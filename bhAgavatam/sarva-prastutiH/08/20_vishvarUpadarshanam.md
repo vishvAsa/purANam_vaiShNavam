@@ -9,6 +9,11 @@ title = "२० विश्वरूपदर्शनम्"
 
 भगवान् वामनजीका विराट्‍रूप होकर दो ही पगसे पृथ्वी और स्वर्गको नाप लेना
 </details>
+
+<details><summary>Subba Rau - विषयः</summary>
+
+Notwithstanding he knew the intention Bali gives Vishnu the desired gift for fear of breaking his promise. Vamana assumes Viswarupa and measures the earth with one foot.
+</details>
 </details>
 
 #### श्लोक-१
@@ -26,7 +31,14 @@ title = "२० विश्वरूपदर्शनम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Bali, master of the house, thus counselled by the family-preceptor, was silent for a minute and making up his mind spoke to his guru (thus).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 बलिरेवं गृहपतिः कुलाचार्येण भाषितः।  
 तूष्णीं भूत्वा क्षणं राजन्नुवाचावहितो गुरुम्॥ १ ॥
@@ -46,6 +58,24 @@ title = "२० विश्वरूपदर्शनम्"
 
 एवम् उशनसोक्तो बलिस् तम् उवाचेत्य् आह — मुनिः — **बलिर्** इति । कुलाचार्येण शुक्रेणेत्थम् उक्तः गृह-पतिः यजमानो बलिः क्षणं तूष्णीम् अवस्थाय, हे राजन् ! अवहितः प्रकृतम् अध्यवस्यन् गुरुम् उशनसम् आह ॥ १ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+विंशे त्व् अनृत-भीतोऽसौ ज्ञात्वापि कपटं हरेः ।
+
+ददाव् एव ततो विष्णुः सहसाऽवर्धताद्भुतम् ॥१॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+विंशे ज्ञात्वार्थिनं विष्णुम् अवज्ञाय गुरोर् वचः 
+
+ददौ हर्षाद् बलिः सोऽपि प्राप्त्या हर्षाद् इवैधत ॥
+
+क्षणं तूष्णीम् इति भगवद्-इच्छा-प्रातिकूल्ये कुतो गुरोर् गुरुत्वम् अतोऽस्याज्ञा-लङ्घने न दोष इति निश्चिकायेति भावः ॥१॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-२
@@ -63,7 +93,14 @@ title = "२० विश्वरूपदर्शनम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Bali said:— What thy worship says is true; this is the duty of house-holders, which does not in any manner interfere with their wealth, enjoyment, reputation and living.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 सत्यं भगवता प्रोक्तं धर्मोऽयं गृहमेधिनाम्।  
 अर्थं कामं यशो [^m1]वृत्तिं यो न बाधेत कर्हिचित्॥ २ ॥
@@ -86,6 +123,18 @@ title = "२० विश्वरूपदर्शनम्"
 
 तद् एवाह — **सत्यम्** इति । भगवता त्वया यद् उक्तं तत् सत्यम्, सो ऽयं गृह-स्थानां धर्मः, यः त्वद्-उक्तो धर्मः कर्हिचिद् अपि गृह-मेधिनाम् अर्थादीन् न बाधेत, न विहन्ति, अतः सत्यं गृह-मेधिनां धर्मः ॥ २ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+भगवता त्वया प्रोक्तं सत्यम् । किं तत् ? योऽर्थ-कामादिकं न बाधेत, स हि गृह-मेधिनां धर्म इति ॥२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+अर्थादिकं न बाधेतेति तेन विप्रस्यैतादृश-प्र्लम्बनाद् धर्मं बाधेतैव। भक्तं तु भजनीयस्य भगवतो ज्ञातस्यापि प्रलम्भनाद् बाधेत तमम् इति भावः ॥२॥
+
+**—**ओ)०(ओ—
+</details>
 </details>
 
 #### श्लोक-३
@@ -98,7 +147,14 @@ title = "२० विश्वरूपदर्शनम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Still, such as I am, how could I, being a son of Prahlada, in (mere) greed of wealth, deny (now) like a gambler the Brahmin his quest, having promised that I would give?
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 स चाहं वित्तलोभेन प्रत्याचक्षे कथं द्विजम्।  
 प्रतिश्रु[^m2]तं ददामीति प्राह्रादिः कितवो यथा॥ ३ ॥
@@ -132,6 +188,18 @@ _________________
 [^v4]: A,B,T Omit प्रत्याचक्ष्ये
 
 </details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+कथं प्रत्याचक्षे निराकरोमि ॥३॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+प्राह्लादिर् इति प्रह्लाद-पौत्रस्य मम भगवद्-आनुकूल्यम् एव स्व-धर्म इति गूढोऽभिप्रायः । तेन प्रह्लादेनास्यण्तःकरणे कृपया भक्ति-बीजं पूर्वम् उप्तम् एव, सम्प्रति तु श्री-वामन-देव-कृपया प्राप्तेन प्रेम्णा सिद्ध एवाभूत् । यद् उक्तं—कृपा-सिद्धो यज्ञ-पत्नी वैरोचनि-शुकादयः इति ॥३॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-४
@@ -144,7 +212,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+This earth indeed once said, 'There is no unrighteous act worse than being untruthful; I think I am able to bear any burden except the man given to uttering falsehood.”
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 न [^m3]ह्यसत्यात् [^m4]परोऽधर्म इति होवाच भूरियम्।  
 सर्वं [^m5]वोढुम[^m6]हं [^m7]मन्ये ऋतेऽलीकपरं नरम्॥॥ ४ ॥
@@ -199,7 +272,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+I am not afraid of hell or even poverty, the sea of misery (or even Death), not of the loss of my position, to such a degree as I am afraid of deceiving a Brahmin.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 नाहं बिभेमि निरयान्नाधन्यादसुखार्णवात्।  
 न स्थानच्यवनान्मृत्योर्यथा विप्र[^m8]प्रलोभनात्॥ ५ ॥
@@ -227,6 +307,18 @@ _________________
 [^v12]: A,B,T प्रलम्भ
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+नन्व् अप्रत्याख्याने दोषा उक्तास् तत्राह, नाहम् इति । अधन्याद् दारिद्र्यान् मृत्योर् अपि ॥५॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+अधन्याद् दारिद्र्यात् ॥५॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-६
@@ -239,7 +331,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Everything, wealth or anything else, will (certainly) abandon the dying man. What is the purpose in giving that away in charity unless it be that a Brahmin is satisfied by that (act of giving)?
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 यद्यद्धास्यति लोकेऽस्मिन् संपरे[^m9]तं [^m10]धरादिकम्।  
 [^m11]तस्य [^m12]त्यागनिमित्तं किं विप्रस्तुष्ये[^m13]न्न तेन चेत्॥ ६ ॥
@@ -281,6 +380,18 @@ _________________
 [^v16]: W Omits
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+यद् यद् धनादिकं, तत् सर्वं संपरेतं मृतं पुरुषं हास्यति त्यक्ष्यत्य् एव । तत् किम् इति जीवतैव स्वयं न देयम् ? इति भावः । तथापि तावद् वृत्ति-सङ्कट-परिहारार्थम् अर्धं दीयताम् ? इति चेत् तत्राह—तस्येति । विप्रश् चेत् तेनार्थेन दत्तेनापि न तुष्येत्, तर्हि तस्यार्थस्य त्यागे दाने किं-निमित्तम् ? न किञ्चित् । याचिताद् अल्पस्य दाने विप्रस्यासन्तोषेण दानं व्यर्थम् एव स्यात्, अतस् तद्-याचितं सर्वं देयं न किञ्चिद् इति भावः ॥६॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+यद् यद् धनादिकं कर्तृ, संपरेतं मृतं हास्यति त्यक्ष्यत्य् एव । तेन त्वद्-आज्ञया किञ्चिन्-मात्रेण दत्तेन विप्रश् चेन् न तुष्यति, तर्हि तस्य तावन्-मात्रस्य त्यागे किं-निमित्तं फलम् ? अतः सर्वम् एव वित्तम् एतत्-प्रीत्य्-अर्थं मया दास्यत एवेति भावः । अत्र स्वेष्ट-देवं विष्णुं ज्ञात्वापि प्रवृद्ध-भक्त्य्-उत्थ-सम्भ्रम-प्रणति-स्तुत्य्-आद्य्-अकरणं शुक्राचार्यस्यासुराणां च दुःखाभावार्थम् एव ज्ञेयम् । अत एव विप्र-शब्द-प्रयोगो भाव-गोपनार्थ एव ज्ञेयः ॥६॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-७
@@ -293,7 +404,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+The righteous do like Dadhichee and Sibi good to other beings even at the expense of their life they would not easily give up; and then what concern should there be about land and other things (external to self)?
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 श्रेयः कुर्वन्ति भूतानां साधवो दुस्त्यजासुभिः।  
 दध्यङ्शिबिप्रभृतयः को विकल्पो धरादिषु॥ ७ ॥
@@ -316,6 +434,18 @@ _________________
 [^v17]: A,B,T Omit प्र
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तर्हि न देयम् एव ? इति चेत्, तत्राह—श्रेय इति । दुस्त्यजैर् असुभिर् अपि । को विकल्पो विचारः ? ॥७॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+त्वं सर्वस्वम् एव दित्ससीत्य् अत्रार्थे पूर्व आचारः प्रदर्श्यताम् इति चेत्, तत्राह—श्रेय इति । भूतानाम् अपि श्रेयः, किम् उत स्व-गृहम् आगतस्य विष्णोः ? असुभिर् अहन्ताप्सदैर् अपि । धरादिषु ममतास्पदेषु को विकल्पः, दास्ये न वा दास्ये इत्य्-आद्य्-आत्मकः? अपि तु नैव विकल्पः, किन्तु दास्याम्य् एवेति निश्चय एवेति भावः ॥७॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-८
@@ -328,7 +458,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Time swallowed up the enjoyments here as well as the places in the other world of those great sons of Diti who never showed their back (to the enemy) on the battle-field; and who while here enjoyed the whole world; but no (lasting) fame was attained by them on earth.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 यैरियं [^m14]बुभुजे [^m15]युद्धे दैत्येन्द्रैरनिवर्तिभिः।  
 तेषां कालोऽग्रसील्लोकान् न यशोऽधिगतं भुवि॥ ८ ॥
@@ -358,6 +495,18 @@ _________________
 [^v18]: W Omits सा तु
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+यैर् दैत्येन्द्रैर् युद्धेऽनिवर्तिभिर् इयं भूर् बुभुजे उपभुक्ता । तेषाम् इह लोकान् पर-लोकाश् च भोगान् इति वा । कालोऽग्रसीत् संहृतवान्, न तु भुवि तैर् अधिगतं प्राप्तं यशोऽग्रसीत् । अतः कीर्तिर् एव साध्या नान्यद् इति भावः ॥८॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+स्व-कृत्यादिकम् अनपेक्ष्य नश्वर-भोगार्थम् एव न दातव्यम् इति मतं तु नास्माकम् अभिमतम् इत्य् आह—यैर् इति । युद्धेऽनिवृत्तिभिः । इयं भूः तेषां लोकान् ऐहिकान् पारत्रिकांश् च कालोऽग्रसीत् नाशयाञ्चकार, लोकान् लोकोत्थ-भोगान् इति वा । न तु भुवि तैर् अधिगतं प्राप्तं यशोऽग्रसीत् । अतः कीर्तिर् एव साध्या नान्यद् इति भावोऽपि शुक्राद्य्-अनुरोधेनैव ज्ञापितः । वस्तुतस् तु तस्य कीर्ताद्य्-अपेक्षापि मनसि नास्ति शुद्ध-भक्तत्वाद् इति भावः ॥८॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-९
@@ -370,7 +519,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Very commonly are met those who fight on the battle-field without turning their back and give up their life; but not so commonly those that would with faith spend their money when a worthy and holy man comes in.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 सुलभा युधि विप्रर्षे ह्यनिवृत्तास्तनुत्यजः।  
 न तथा तीर्थ आयाते श्रद्धया ये धनत्यजः॥ ९ ॥
@@ -401,6 +557,23 @@ _________________
 [^v23]: W Omits
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+देह-त्यागाद् अपि धन-त्यागे कीर्तिर् भवतीत्य् आह**—**सुलभा इति । तनुं त्यजन्तीति तनु-त्यजः । तीर्थे पात्रे । अतोऽतिदुष्करो धन-त्याग एव मया कार्य इति भावः ॥९॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+तर्हि युद्धेनैव प्राणास् त्यज्यन्ताम् ? तत्राह—सुलभेति । यद्यपि धनाद्य्-अपेक्षया प्राणा अन्तरङ्गाः, तथापि मोहात् सर्व एव धनादेर् एवान्तरङ्गत्वं मन्यन्त इति भावः ॥९॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+किं च, युद्धे निवृत्ति-रहितेभ्योऽपि दाने निवृत्ति-रहिताः अधिक-यशस्विन इत्य् आह—सुलभा इति तीर्थे सम्प्रदाने । अतस् तनु-त्यागाद् अपि धन-त्यागो दुष्करः, स एव मया कर्तव्य इति भावः ॥९॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-१०
@@ -415,7 +588,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+That a man, thoughtful and full of mercy, should come to difficulty by gratifying the desires of those that resort to him with a request, is really laudable; what need be said that the act would be much more so in the case of those like you who have realised Brahman? Therefore I give this Brahmacharin what he wants.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 मनस्विनः कारुणिकस्य शोभनं यद[^m16]र्थिकामोपनयेन दुर्गतिः।  
 कुतः पुनर्ब्रह्मविदां भवादृशां ततो वटोरस्य ददामि वाञ्छितम्॥ १० ॥
@@ -443,6 +623,18 @@ _________________
 [^v25]: W नि
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तर्हि निर्धनत्वेन दैन्यं स्याद् इति चेत्, तत्राह—मनस्विन इति । यादृश-तादृशानाम् अप्य् अर्थिनां कामोपनयेन काम-पूरणेन दुर्गतिर् दैन्यम् इति यत् तच् छोभनं भद्रम् एव । भवादृशानां तु कामोपनयेन दुर्गतिः शोभनम् इति किं पुनर् वक्तव्यम् ? इत्य् अर्थः ॥१०॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+ननु तर्हि तव दारिद्र्यं भविष्यति ? इति, तत्राह—मनस्विनो दान-वीरस्य शोभनम् एतद् एव यद् अर्थिनां याचकानां यादृश-तादृशानाम् अपि कामोपनयने काम-पूरणेन दुर्गतिर् दारिद्र्यम् । दरिद्रो दुर्गताव् इति दुर्गति-दारिद्र्ययोस् तुल्यथार्थत्वात् भवादृशानां तु कामोपनयेन दुर्गतिः शोभनम् इति किं पुनर् वक्तव्यम् इत्य् अर्थः ॥१०॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-११
@@ -457,7 +649,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Let Him be the same Vishnu (as) you, versed in the Vedas and full of faith and earnestness, worship by means of various sacrifices; let Him be bestower of blessings or an enemy; still I would give Him the desired piece of land, O Sage.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 यजन्ति यज्ञक्रतुभिर्यमादृता भवन्त आम्नायविधानकोविदाः।  
 स [^m17]एव विष्णुर्वरदोऽस्तु वा परो दास्याम्यमुष्मै क्षितिमीप्सितां मुने॥ ११ ॥
@@ -485,6 +684,11 @@ _________________
 [^v27]: W Omits तु
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+ननु नायं बटुः, किन्तु विष्णुस् तव शत्रुर् इत्य् उक्तं, तर्हि सुतराम् एव दास्यामि इत्य् आह—यजन्तीति । परः शत्रुर् वास्तु ॥११॥
+</details>
 </details>
 
 #### श्लोक-१२
@@ -497,7 +701,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Even if He should bind me, faultless as I am, I would not do harm to the cowardly enemy in the form of a Brahmin.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m18]यद्यप्यसावधर्मेण मां बध्नीयादनागसम्।  
 तथाप्येनं न हिंसिष्ये [^m19]धृतब्रह्मतनुं रिपुम्॥ १२ ॥
@@ -529,6 +740,27 @@ _________________
 [^v30]: W विप्रतनु
 
 </details>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+बलिर् अप्य् असुरावेशात् स्तुवन्न् अपि जनार्दनम् ।
+
+> आक्षिपत्य् अन्तरा क्वापि प्रह्लादो नित्य-भक्तिमान् ॥ इति ब्रह्माण्डे ॥१०॥[^९३]
+
+[^९३]: ननु बलिर् विष्णु-भक्तः । स कथं तस्मिन् भीतिं वैरं च पश्यति, भीतं ब्रह्म-तनुं रिपुम् इति ? आह—बलिर् अप्य् असुरावेशात् । यद्यपीदं तात्पर्य-वचनं, नैतच् छ्लोक-मात्र-व्याख्यानाय प्रवृत्तम्, किन्तु आ-दशमाध्यायाद् एकविंश-पर्यन्तम् अध्याय-निकाय-गत-प्रमेय-विवरणम् । अत एवैतद्-अन्ते प्राचीन-कोशेष्व् अध्याय-पूर्तिर् न पठ्यते । तथा हि—बलिर् देवैः सह युद्धं चकारेति दशमे चतुर्दशे चाध्याये श्रूयते । तत् कथं विष्णु-भक्तो विष्णु-भक्तैः सह युद्धं चकार ? आह—बलिर् अप्य् असुरावेशात् । तेनाध्याय-द्वयं व्याख्यातम् । दशम एव चाध्याये बल्यादीन् दैत्यान् वञ्चयित्वा विष्णुर् देवान् अमृतं पाययामासेत्य् उच्यते । येन सम्मोहिता दैत्याः पायिताश् चामृतं सुराः [भा।पु। ८.१२.१३] इत्य् एकादशे रुद्र-वचनं च । तत् कथं विष्णुः स्व-भक्ताय नामृतं ददौ ? आह—बलिर् अप्य् असुरावेशात् । तद् एवम् अध्याय-द्वयं व्याख्यातम् । द्वादशे चाध्याये बलेर् बन्धः श्रूयते, योऽसौ भगवता बद्धः प्रीतेन सुतले पुनः [भा।पु। ८.१३.१४] इति । यदि प्रीतः कथं बबन्ध ? नहि, बन्धः प्रीति-लिङ्गम् । अत एव चतुर्दशे—बलेः पद-त्रयं भूमेः कस्माद् धरिर् अयाचत । भूतेश्वरः कृपण-वल् लब्धार्थोऽपि बबन्ध तम् ॥ [भा।पु। ८.१५.१] इति परीक्षिद् अप्य् आक्षिपतीव । न ह्य् अनागसो बन्धनं युक्तम् इति । आह—बलिर् अप्य् असुरावेशात् । एतेनासुरावेश-फलं बन्धनम् इत्य् अध्याय-द्वयं विवृतम् । एतेनैव, बबन्ध वारुणैः पाशैर् बलिं सूत्येऽहनि क्रतोः [भा।पु। ८.२१.२६] इति गरुड-कृतं बलि-बन्धनं च व्याख्यातम् । तथा चतुर्दशेऽध्याये, प्रह्लादम् आमन्त्र्य नमश्चकार [भा।पु। ८.१५.७] इति प्रह्लादानुमत एव बलिर् देवान् जिगायेति श्रूयते । किं प्रह्लादोऽप्य् असुरावेशात् स्व-पौत्रस्य देव-विजयम् अन्वमन्यत ? नेत्य् आह—प्रह्लादो नित्य-भक्तिमान् । न हि नित्य-भक्तस्य प्रह्लादस्य देव-विजयोऽभिमतः । किन्तु बलेर् असुरावेशं भाविनं च भगवत्-सङ्कल्पं विज्ञाय, तूष्णीम्भाव एवानुमतिर् नाम । तथा विंशेऽध्याये—अथाहम् अप्य् आत्म-रिपोस् तवान्तिकं दैवेन नीतः प्रसभं त्याजित-श्रीः [भा।पु। ८.२२.११] इति प्रह्लादवद् अहम् अपि रिपोर् अपि तव पाद-पद्मं प्रपद्य इति बलिर् आह । किं तर्हि प्रह्लादोऽपि नरसिंहं रिपुम् एव मन्यमानो भयाद् एव शरणम् इयाय ? नेत्य् आह—प्रह्लादो नित्य-भक्तिमान् । किं तर्हि विष्णु-महिमानं जानन्न् अपि बलिस् तं रिपुत्वेन गणयति ? आह—बलिर् अप्य् असुरावेशात् स्तुवन्न् अपि जनार्दनम् । आक्षिपत्य् अन्तरा क्वापि । तथा हि भगवतैव स्फुटम् उक्तं विंशाध्यायान्ते—तत्र दानव-दैत्यानां सङ्गात् ते भाव आसुरः । दृष्ट्वा मद्-अनुभावं वै सद्यः कुण्ठो विनङ्क्ष्यति ॥ [भा।पु। ८.२२.३६] इति । तद् एतद् अपि ब्रह्माण्ड-वचनेन समाख्यातं भगवत्-पादेन । तद् एवं बलि-सम्बद्धं कथा-जातम् एकेनैव श्लोकेन व्याचख्याव् इत्य् अपूर्वं कौशलं गुरुतमाग्रण्यो भगवतो भाष्य-कारस्य ॥ (गोविन्दाचार्यः)
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+शुक्रम् अनुज्ञापनार्थम् एव सन्तोषयन्न् आह—यदीति द्वाभ्याम् । वास्तवार्थस् तु तैर् दर्शितः । शिरसि पदार्पण-प्रार्थनानन्तरम् एव हि तादृशी भक्तिर् जातेति भक्ति-रसाभासत्वे समाधानं च ॥१२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+भीतम् इति विष्णुत्वेऽपि ब्राह्मण-तनुत्व-हेतुकं भयम् अस्यावश्यम्भावीति भावः ॥१२॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-१३
@@ -541,7 +773,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+If this Vishnu of highest glory would not forfeit His name, He might vanquish me in battle and take this land or lie down struck by me.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 एष वा उत्तमश्लोको न जिहासति यद् यशः।  
 हत्वा मैनां हरेद् युद्धे शयीत निहतो [^m20]मम॥ १३ ॥
@@ -575,6 +814,25 @@ _________________
 [^v32]: W Omits
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+यद् यदि यशो न जिहासति तर्हि युद्धेऽयं मां हत्वैनां भूमिं हरेच् छयीत वा । सम्यग् ज्ञातः सन् मम चित्ते शयीतेति वास्तवोऽर्थः ॥१३॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+भीतत्वम् एव दर्शयति—एष इति ॥१३॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+एष वै निश्चितम् उत्तम-श्लोक एव यद् यस्मात् स्व-यशो न जिहासति अतो भूमिर् न दातव्येति मयोक्ते याच्ञा-भङ्ग-पराभवम् असहमानेनानेन, तर्हि युद्धं देहीति प्रार्थिते चोम् इत्य् उक्तवति सति युद्धे मां हत्वा एनां भूमिं हरेद् एव ।
+
+ननु महा-वीरात् त्वत्तोऽस्य पराभवोऽपि सम्भवेद् इति चेत्, तत्राह—शयीतेति । मया निहतो युद्धे शयीतेति काकुः । नैव शयीत विष्णोर् अवध्यत्वाद् इति भावः । यद् वा, नेत्य् अस्यावृत्त्या अस्मद्-अर्थे निषेधार्थे च वर्तनाद् विनापि काक्वा सङ्गतिः ॥१३॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-१४
@@ -592,7 +850,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Prompted by the Deity the preceptor, Sukracharya pronounced a curse upon his disciple who placed no faith in his word and would not do what he bid; but, who, actuated by noble thoughts, would only keep his promise.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 एवमश्रद्धितं शिष्यमनादेशकरं गुरुः।  
 शशाप दैवप्रहितः सत्यसन्धं मनस्विनम्॥ १४ ॥
@@ -621,6 +886,18 @@ _________________
 [^v36]: W Omits शुक्रः
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अश्रद्धितम् अजात-श्रद्धम् ॥१४॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+अश्रद्धा सञ्जातास्येत्य् अश्रद्धितम् । दैवेन भगवत्-प्रेम-सुख-प्रतिकूल-प्राचीनापराधोत्थेनाभाग्येन प्रेरित-बुद्धिः सत्य-प्रतिज्ञम् उत्तम-मनस्कम् ॥१४॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-१५
@@ -641,7 +918,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Thou art conceited as being very wise; yet thou art ignorant, obstinate, disregarding us and violating our command; (so) thou wilt soon fall from thy royal splendour.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 दृढं पण्डितमान्यज्ञः स्तब्धोऽ[^m22]स्यस्मदुपेक्षया।  
 मच्छासनातिगो यस्त्वमचिराद् भ्रश्यसे श्रियः॥ १५ ॥
@@ -671,6 +955,13 @@ _________________
 [^v39]: W यतस्त्वं
 
 </details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+पण्डित-मानी पण्डितानां माननीयः । न विद्यते ज्ञो यस्मात् सः । अस्मद्-उपेक्षया अस्मत्-कर्तृकया उपेक्षयापि स्तब्धः । भयाभावाद् अनम्रः । मच्-छासनम् अतिक्रम्य गच्छसि विष्णुम् इति भावः । तस्मात् न चिराद् अपि श्रियो भ्रश्यसे । भगवद्-दत्तां नित्यां सम्पदं प्राप्स्यसीत्य् एवं वास्तवोऽर्थः ॥१५॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-१६
@@ -691,7 +982,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+(Though) thus cursed by his preceptor he did not swerve from his true promise and duly worshipped Vamana, poured water in assurance of his gift and gave the piece of land to Him.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 एवं शप्तः स्वगुरुणा सत्यान्न चलितो महान्।  
 वामनाय ददावेनामर्चित्वोदक[^m24]पूर्वकम्॥ १६ ॥
@@ -721,6 +1019,13 @@ _________________
 [^v42]: W मिमां
 
 </details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+एतां भूमिम् उदक-दान-पूर्वकम् ॥१६॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-१७
@@ -733,7 +1038,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Then his queen Vindhyavali richly adorned in ornaments of gold brought in a jar of cold water to wash the Brahmin's feet with.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 विन्ध्यावलिस्तदाऽऽगत्य पत्नी जालकमालिनी।  
 आनिन्ये कलशं हैममवनेजन्यपां भृतम्॥ १७ ॥
@@ -756,6 +1068,18 @@ _________________
 [^v43]: W Omits सा
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+जालकं मुक्ताभरण-विशेषस् तन् मालावती । अवनेजनीनाम् अपां कलशम् । भृतं पूर्णम् ॥१७॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+परम-लज्जावत्य् असूर्यम्पश्यापि राज्ञी भर्तुर् भक्ति-निष्ठाम् अवगम्यानन्दाश्रु-स्तिमिता हर्षोत्थं चापल्यं निह्नोतुम् अशक्नुवती दासीर् अप्य् अनपेक्ष्यमाणा कलसं वहन्ती बहिर् निश्चक्रामेत्य् आह—विन्ध्यावलिर् इति । जालकं मल्लिकाद्य्-अपक्व-कोरक इति केचित् । स-पुष्पातिकोमल-फलम् इत्य् अन्ये । क्षारको जालकं क्लीब इत्य् अमरः । जालकं मुक्ताभरण-विशेष इति स्वामि-चरणाः । अवनेजनीनाम् अपां कलसं भृतं पूर्णम् ॥१७॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-१८
@@ -770,7 +1094,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+Gladly did the sacrificer himself wash the glorious feet of Vamana; he bore a few drops on his head of the waters which do purify the whole world.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 यजमानः स्वयं तस्य श्रीमत् पादयुगं मुदा।  
 अवनिज्यावहन्मूर्ध्नि तदपो विश्वपावनीः॥ १८ ॥
@@ -807,7 +1136,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Then the throngs of the gods in heaven, *Gandharvas*, *Vidyadharas*, *Sidhas*, *Charanas*, and all sang the praises of the great *Asura*, of his action and of his straight-forwardness and in great delight let fall showers of flowers.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तदाऽसुरेन्द्रं दिवि देवतागणा गन्धर्वविद्याधरसिद्धचारणाः।  
 तत्कर्म सर्वेऽ[^m25]भि गृणन्त [^m26]आर्जवं प्रसूनवर्षैर्ववृषुर्मुदान्विताः॥ १९ ॥
@@ -839,6 +1175,13 @@ _________________
 [^v44]: A,B,T Omit बलि
 
 </details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+तत् तस्य कर्म आर्जवम् अकाउटिल्यं च गृणन्तः स्तुवन्तः ॥१९॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-२०
@@ -853,7 +1196,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+Thousands of drums were, without a pause sounded; *Gandharvas*, *Kinnaras*, *Kimpurushas* sang, By this noble-minded Bali has been done a thing which is not easy to do, (for) he knew he had bestowed the three worlds on his enemy.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 नेदुर्मुहुर्दुन्दुभयः सहस्रशो गन्धर्वकिंपूरुषकिन्नरा जगुः।  
 मनस्विनानेन कृतं सुदुष्करं विद्वानदाद् यद् रिपवे जगत्त्रयम्॥ २० ॥
@@ -892,7 +1240,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+That dwarf form of *Hari* wonderfully expanded itself encompassing all that are composed of the three *Gunas*, *viz*, the earth, the heavens, cardinal points, Swarga, caves, seas, birds, and beasts, human beings, gods, sages and whatever there was.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तद् वामनं रूपमवर्धताद‍्भुतं हरेरनन्तस्य गुणत्रयात्मकम्।  
 भूः खं दिशो द्यौर्विवराः पयोधयस्तिर्यङ्नृदेवा [^m27]मुनयो यदा[^m28]सत॥ २१ ॥
@@ -924,6 +1279,23 @@ _________________
 [^v45]: A,B,T Omit यत्
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अवर्धत “वाञ्छातः प्रतिगृह्यताम्” इति बलिना पूर्वम् उक्तत्वात् । गुण-त्रयम् आत्मनि यस्य तत् । अत एव भूः खम् इत्य्-आदयो यद् यस्मिन्न् आसत स्थितवन्तः ॥२१॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+गुण-त्रय-युक्त आत्मा यत्र तद् इति गुण-त्रय-संवलितं यथा स्यात् तथाऽवर्धत इत्य् अर्थः ॥२१॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+अवर्धत वाञ्छातः पर्तिगृह्यताम् इति बलिना पूर्वम् उक्तत्वात् । गुण-त्रयं माया तत्-कार्यं च आत्मनि सर्वाधिष्ठानत्वात् स्वस्मिन्न् एव यस्य तत् । अत एव भूः खम् इत्य्-आदयो यद् यस्मिन् आसत स्थितवन्तः ॥२१॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-२२
@@ -938,7 +1310,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+On that body of *Gunas* of that wonderful form of *Hari*, Bali espied his priests, preceptor, judges, also this whole universe: and all the three Gunas together with the Bhutas; the senses with their objects and the mind and the Jivas.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 काये बलिस्तस्य महाविभूतेः सहर्त्विगाचार्यसदस्य एतत्।  
 ददर्श विश्वं त्रिगुणं गुणात्मके भूतेन्द्रियार्थाशयजीवयुक्तम्॥ २२ ॥
@@ -963,6 +1342,23 @@ _________________
 
 तदा ऋत्विगादि-सहितो बलिर् महा-विभूतेस् तस्य भगवतः काये गुण-त्रय-परिणामात्मकं जगद्-आश्रय-भूते भूत-पञ्चकादि-युक्तम् एतत्-कृत्स्नं विश्वं ददर्श ॥ २२ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ऋत्विग्-आदि-सहितो बलिस् तस्य हरेः काये एतद् विश्वं ददर्श ॥२२॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+गुणा ऐश्वर्यादयः षट्, तद्-आत्मकैः ॥२२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+गुणानाम् आत्मके उत्तमाधिष्ठातरि भूतानि च इन्द्रियाणि च, अर्थाः शब्दादयश् च, आशयोऽन्तःकरणानि च, जीवांश् च, तैर् युक्तम् ॥२२॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-२३
@@ -977,7 +1373,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Bali who had an army like that of Indra (Bali who occupied the place of Indra) saw the Rasatala resting on the sole of the feet, the earth on the feet, mountains on the shanks, birds on the knee-joints, the group of Maruts on the thighs, of the all-encompassing form of the perfect Being.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 रसामचष्टाङ्घ्रितलेऽथ पादयोर्महीं महीध्रान‍्पुरुषस्य जङ्घयोः।  
 पतत्त्रिणो जानुनि विश्वमूर्तेरूर्वोर्गणं [^m29]मारुतमिन्द्रसेनः॥ २३ ॥
@@ -1000,6 +1403,23 @@ _________________
 
 तद् एव प्रपञ्चयति — **रसाम्** इति पादोनैः सप्तभिः । पाद-तले रसां रसा-तलम् अधो-लोकम् अचष्टापश्यत् तथा पादयोः महीं पुरुषस्य भगवतो जङ्घयोर् महीध्रान् पर्वतान् जानुनि पतत्रिणः विश्व-मूर्तेर् भगवतः ऊर्वोर् मारुतं गणं वायु-सङ्घम् इन्द्र-सेनो बलिः इन्द्रस्य सेनेव सेना यस्य स इन्द्र-पुरे स्थितत्वाद् अचष्टेत्य्-अनुषङ्गः । ऐक्षद् इत्य्-अपकर्षो वा ॥ २३ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तद् एव प्रपञ्चयति—रसाम् इति । पादोनैः सप्तभिः, मारुतं गणं वायु-सङ्घम् । इन्द्रस्य सेनेव सेना यस्य सः । इन्द्र-पदे स्थितत्वात् । अचष्ट ऐक्षत ॥२३॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+इन्द्रसेन इति नूनं बलेर् नामैव—स इन्द्रसेनो भगवत्-पदाम्बुजम् [भा।पु। १०.८५.३८] इति श्री-दशमात् ॥२३॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+तद् एव प्रपञ्चयति—रसाम् इति । पादोनैः सप्तभिः । रसां भू-तलं महीं भूतलोपरिस्थान् नगर-गृहाट्ट-वृक्षादीन् इत्य् अर्थः । महीध्रान् तद्-उपरि-गतान् पर्वतान् इत्य् अर्थः । पतत्त्रिणस् तद्-उपरि-चरान् पक्षिणः । मारुतं गणं वायु-सङ्घम् । इन्द्रस्य सेनेव सेना यस्य सः ॥२३॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-२४
@@ -1014,7 +1434,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+He saw Sandhya (twilight) on the garment, Prajapatis on the secret parts and the Asuras headed by himself on the lower limb, the sky in the navel, the seven seas in the bowels and the hordes of stars on the chest, of the Lord of unlimited Prowess.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 सन्ध्यां विभोर्वाससि गुह्य ऐक्षत् प्रजापतीञ्जघने [^m30]आत्म[^m31]मुख्यान्।  
 नाभ्यां नभः कुक्षिषु सप्तसिन्धूनुरुक्रमस्योरसि [^m32]चर्क्षमालाम्॥ २४ ॥
@@ -1040,6 +1467,18 @@ _________________
 
 विभोर् वाससि वस्त्रे सन्ध्यां जघने आत्मा स्वयं बलिर् मुख्यो येषां तान् प्रजा-पतीन् असुरान् नाभ्यां नभो ऽन्तरिक्षं कुक्षिषु सप्त-सिन्धून् समुद्रान् उरु-क्रमस्य भगवतः उरसि नक्षत्र-पङ्क्तिम् ॥ २४ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+आत्मा स्वयं बलिर् मुख्यो येषां, तान् असुरान् । ऋक्ष-मालां नक्षत्र-पङ्क्तिम् ॥२४॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+आत्म-मुख्यान् बलि-प्रधानान् असुरान् । भू-तल-लक्षितोऽपि बलिः स्वेषां तज्-जघनाधिष्टानत्वात् जघन एवैक्षत इत्य् अर्थः । एवम् अग्रेऽपि ज्ञेयम् ॥२४॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-२५
@@ -1054,7 +1493,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+O son, he saw Dharma on the heart, Rita and Satya (true knowledge and truthfulness) on the breasts, the Moon in the mind, and Lakshmi with lotus in her hand on the bosom, all the samans and articulate sounds about the neck of Murari.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 हृद्यङ्ग धर्मं स्तनयोर्मुरारेर्ऋतं च सत्यं च मनस्यथेन्दुम्।  
 श्रियं च वक्षस्यरविन्दहस्तां कण्ठे च सामा[^m33]दि समस्त[^m34]रेफान्॥ २५ ॥
@@ -1086,6 +1532,23 @@ _________________
 [^v46]: W मितिभावः
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अङ्ग हे राजन् । समस्तान् रेफांश् च शब्दान् ॥२५॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+हृदीति पञ्चकम् ॥२५॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+ऋतं प्रिय-वाक्यं समस्तान् रेफान् रेफोपलक्षितान् अ-कारादि-सर्व-वर्णान् ॥२५॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-२६
@@ -1100,7 +1563,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+He saw Indra and the other gods on the arms, the cardinal points in the ears, the celestial region on the head (crown), clouds in the locks of hair, wind in the nostril, the Sun in the eyes, and Agni (fire) in the mouth of the Supreme Being.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 इन्द्रप्रधानानमरान्भुजेषु तत्कर्णयोः ककुभो द्यौश्च मूर्ध्नि।  
 केशेषु मेघाञ्छ्वसनं नासिकायामक्ष्णोश्च सूर्यं वदने च वह्निम्॥ २६ ॥
@@ -1120,6 +1590,11 @@ _________________
 
 भुजेषु इन्द्रः प्रधानो मुख्यो येषां तान् सुरान् तस्य भगवतः कर्णयोः ककुभः दिशः मूर्ध्नि द्यौः द्याश् च केशेषु मेघान् नासिकायां श्वसनं श्वासात्मकं वायुं, बाह्य-वायोर् उक्तत्वाद् अक्षणोर् नेत्रयोः सूर्य, वदने मुखे वह्निम् ॥ २६ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+द्यौश् च द्यां च ॥२६॥
+</details>
 </details>
 
 #### श्लोक-२७
@@ -1134,7 +1609,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+He saw the Vedas in the speech, Varuna in the tongue, injunction and prohibition, the day and the night, in the winking (rise and fall of the eyelids), anger on the forehead and greed in the lower lip, of the Supreme Person.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 वाण्यां च छन्दांसि रसे जलेशं भ्रुवोर्निषेधं च विधिं च पक्ष्मसु।  
 अहश्च रात्रिं च परस्य पुंसो मन्युं ललाटेऽधर एव लोभम्॥ २७ ॥
@@ -1154,6 +1636,23 @@ _________________
 
 वाण्यान् तु च्छन्दांसि वेदान्, रसने रसनेन्द्रिये, जलेशं वरुणं, भ्रुवोर् निषेधं निवृत्त्यात्मकं शास्त्रार्थं विधिं प्रवृत्त्यात्मकं शास्त्रार्थं च पक्ष्मसु अहश् च रात्रश् च परम-पुरुषस्य ललाटे मन्युं अधरोष्ठे लोभम् ॥ २७ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+रसे रसने ॥२७॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+तत्र अधर एवेत्य् अस्माद् एव-कारः सर्वत्र योज्यः । अधर-प्रकाशाप्रकाशयोर् लोभालोभावगमात्, तस्मिन् लोभत्वम् । छायासु तत्-प्रकाश-प्रतिकूलेषु भावेषु हसिते कौतुक-विशेषे । तद्-आश्रितैव सेति भावः ॥२७॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+रसे रसने । पक्ष्मासु पक्ष्मोन्मीलन-निमीलनयोः ॥२७॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-२८
@@ -1168,7 +1667,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+He saw Love in the sense of touch, water in the seed, unrighteousness on the back, sacrificial activity in the steps, Death (Yama) in the shadow, Maya in the laughter, the various species of plants and herbs in the hair on the body, of the Supreme Person.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 स्पर्शे च कामं नृप रे[^m35]तसोऽम्भः पृष्ठे त्वधर्मं क्रमणेषु यज्ञम्।  
 छायासु मृत्युं हसिते च मायां तनूरुहे[^m36]ष्वोषधिजातयश्च॥ २८ ॥
@@ -1193,6 +1699,18 @@ _________________
 
 स्पर्शे त्वग्-इन्द्रिये कामं, रेतसि जलं, पृष्ठे त्व् अधर्मं, क्रमणेषु पाद-न्यासेषु यज्ञं, छायासु मृत्युम् अन्तकं, हसिते मायां तनूरुहेषु लोमसु ओषधी-जातीः ॥ २८ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+रेतसा रेतसि । क्रमणेषु पाद-न्यासेषु । ओषधि-जातय ओषधि-जातीः ॥२८॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+रेतसा रेतसि । क्रमणेषु पाद-न्यासेषु । ओषधि-जातीश् च ॥२८॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-२९
@@ -1207,7 +1725,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+He the warrior Bali saw rivers in the arteries, rocks in the nails, Brahma in Buddhi (reasoning power), the hosts of gods and Rishis in the breath, all the mobile and the immobile creatures on the body, of the supreme Person.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 न[^m37]दीश्च नाडीषु शिला नखेषु बुद्धावजं देवगणानृषींश्च।  
 प्राणेषु गात्रे स्थिरजङ्गमानि [^m38]सर्वाणि भूतानि ददर्श वीरः॥ २९ ॥
@@ -1235,6 +1760,11 @@ _________________
 [^v47]: W Omits सर्वाणि
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+प्राणेष्व् इन्द्रियेषु ॥२९॥
+</details>
 </details>
 
 #### श्लोक-३०
@@ -1249,7 +1779,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+On seeing this Universe resting on the Perfect Person all the Asuras lost their heart, O son, (especially) on seeing His Chakra called Sudarsana of irresistible force and splendour, the Saranga-bow resounding like thundering clouds.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 सर्वात्मनीदं भुवनं निरीक्ष्य सर्वेऽसुराः कश्मलमापुरङ्ग।  
 सुदर्शनं चक्रमसह्यतेजो धनुश्च शार्ङ्गं स्तनयित्नुघोषम्॥ ३० ॥
@@ -1261,6 +1798,11 @@ _________________
 
 [^v48]: W Omits सुदर्शन
 
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+सर्वात्मनीत्य्-आदि-वाक्यान्तरम् । सुदर्शनम् इत्य्-आदीनाम् ईशम् उपतस्थुर् इत्य् उत्तरेणान्वयः ॥३०॥
 </details>
 </details>
 
@@ -1276,7 +1818,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Then waited on Him, the conch Panchajanya of deep noise like that of clouds, Vishnu's Gada Kaumodaki of immense strength, the sword called Vidyadhara or Nandaka adorned with studs refulgent like a hundred moons, the two excellent quivers with inexhaustible stock of arrows.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 पर्जन्यघोषो जलजः पाञ्चजन्यः कौमोदकी विष्णुगदा तरस्विनी।  
 [^m39]विद्याधरोऽसिः शतचन्द्रयुक्तस्तूणोत्तमावक्षयसायकौ च॥ ३१ ॥
@@ -1287,6 +1836,18 @@ _________________
 <details><summary>वीरराघवः</summary>
 
 जलजं शङ्खं विशिनष्टि — पाञ्चजन्याभिधः पर्जन्यस्येव घोषो यस्य सः, गदां विशिनष्टि कौमोदक्य्-अभिधा तरस्विनी बलवती । असिं खड्गं विशिनष्टि विद्याया आधारः विद्याधराभिधो वा तस्यैव नन्दक इति नामान्तरश् च तं चन्द्राकाराणि मण्डलानि यस्य तेन चर्मणा खेटाख्येन युक्तः तूणोत्तमौ तूण-श्रेष्ठौ विशिनष्टि - अक्षय-सायकाभिधौ इदम् अन्वर्थं नाम ॥ ३१ ॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+विद्याधर-संज्ञोऽसिः ॥३१॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+तद् एव प्रत्यक्षीभूय सुदर्शनादय ईशम् उपतस्थुर् इति द्वाभ्याम् अन्वयः । विद्याधर-संज्ञोऽसिः । शत-चन्द्रं फलकं तद्-युक्तः ॥३१॥
+
+—ओ)०(ओ**—**
 </details>
 </details>
 
@@ -1302,7 +1863,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+His great attendants headed by Sunanda, as well as the protectors of the world waited on the Lord (adorned) with brilliant crowns, Angadas, earrings, Srivatsa mark, the peerless jewel of Kaustubha, zones and Pitambaras.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 सुनन्दमुख्या उपतस्थुरीशं [^m40]स्वपार्षदमुख्याः सहलोक[^m41]पालैः।  
 स्फुरत्किरीटाङ्गदमीनकुण्डलश्रीवत्सरत्नोत्तममेखलाम्बरैः॥ ३२ ॥
@@ -1331,6 +1899,18 @@ _________________
 
 सुनन्दनः मुख्यः आदिर् येषां ते हरेः पार्षदाश् च लोक-पालैः सहिता ईशम् उपतस्थुः, ईशस्य समीपे स्व-स्व-स्थानेषु स्थितवन्त इत्य् अर्थः । तदा हे राजन् ! उरु-क्रमो भगवान् स्फुरद्भिः किरीटादिभिः मधु-व्रतानां स्रक् पङ्क्तिः यस्यां तया वन-मालया च आवृतो व्याप्तो ऽलङ्कृत इति यावत्, रराज तत्र मीनाकारे कुण्डले रत्नोत्तमः कौस्तुभः, कुण्डलेत्य् अन्तस्य पृथक् पदत्वे, स्फुरन्ति किरीटादीनि यस्य सः श्रीवत्सादिभिः वन-मालया च आवृतो रराजेत्य् अर्थः ॥ ३२ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+मीन-कुण्डले मकर-कुण्डले । स्फुरन्ति किरीटादीनि यस्य सः ॥३२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+पार्षदेषु मुख्याः सुनन्द-मुख्या इति तेएष्व् अपि सुनन्दो मुख्य इत्य् अर्थः । कुण्डल इत्य् अन्तं पृथक् पदम् ॥३२॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-३३
@@ -1345,7 +1925,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Adorned with Vanamala hovered about by bees, the glorious Lord of mighty feet shone supreme and covered the whole earth of Bali with one foot, the Sky with the main body and the cardinal points with His arms.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 मधुव्रतस्रग्वनमालया वृतो रराज राजन् भगवानुरुक्रमः।[^m42]  
 क्षितिं पदैकेन बलेर्विचक्रमे नभः शरीरेण दिशश्च बाहुभिः॥ ३३ ॥
@@ -1361,6 +1948,23 @@ _________________
 [^v48]: A,B,T Omit
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+मधु-व्रतानां स्रजो यस्यां तया वन-मालया श्रीवत्सादिभिश् चावृतो व्याप्तः । उरुक्रमत्वम् एवाह—क्षितिम् इति ॥३३॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+एकेन दक्षिणेन पदा विक्षिप्यमाण-चरणेन ॥३३॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+मधु-व्रतानां स्रङ् मालाकारः समूहो यत्र तथा-भूतया वन-मालया वृतो व्याप्तः । उरुक्रमत्वम् एवाह—क्षितिम् इति ॥३३॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-३४
@@ -1375,7 +1979,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+As the second foot measured Svarga there was nothing left for the third; the foot of the Lord of glorious Power above and below passed beyond Maharloka, Janoloka and also the Tapoloka (and reached Satyaloka).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 पदं द्वितीयं क्रमतस्त्रिविष्टपं न वै तृती[^m43]याय तदीयमण्वपि।  
 उरुक्रमस्याङ्घ्रिरुपर्युप[^m44]र्यथो महर्जनाभ्यां तपसः परं गतः॥ ३४ ॥
@@ -1420,5 +2031,35 @@ _________________
 
 इप्पत्तनॆय अध्यायवु मुगियितु. ॥20॥  
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां अष्टम स्कन्धे विश्वरूपदर्शनं नाम विंशोऽध्यायः ॥20॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+द्वितीयं पदं क्रमतो विक्षिपतस् त्रि-विष्टपं तदीयं किञ्चिन् मात्रं जातम् । तृतीयाय तु न किञ्चिद् अपि । तत्र हेतुः—उरुक्रमस्याङ्घ्रिस् त्रि-विष्टपाद् उपर्य् उपरि गच्छन् महर्-जनाभ्यां तपसश् च परं गतः सत्य-लोकं गत इति ।
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+द्वितीयं वाम-चरणं विक्षिपतस् तस्य त्रिपिष्टपं तदीयं तत्-पद-सम्बन्धि सत् अणु यत् किञ्चिद् एव जातम् । तृतीयाय पुनर् विक्षप्यमाण-वाम-चरणाय तु अण्व् अपि नावशिष्टम् इत्य् अर्थः । शरीरादिभिर् नभ-आदि-व्याप्तिभिश् च प्रार्थित-क्षिति-त्रिपद-मात्र-भूमेर् अपि तस्य नान्याय्यः । तावद् भूमाव् ऊर्ध्वावस्थितैर् अप्य् अपेक्षितत्वात् ॥३४॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+द्वितीयं वाम-पदं क्रममाणस्य तस्य त्रिपिष्टपं तदीयं प्राप्तम् एवाभूद् इति शेषः ।तृतीयाय तृतीय-पद-न्यासार्थम् अण्व् अपि नावशिष्टम् इत्य् अर्थः । अत्र त्रिपद-मात्र-भूमेः प्रतिगृहीतत्वेऽपि भुजाद्य्-अङ्गैर् नभ-आदि-व्याप्तिश् च नाऽन्याय्या । तावद् भूमाव् ऊर्ध्वावस्थितेर् अप्य् अपेक्षितत्वादिति सन्दर्भः । नभ-आदीनाम् अपि पद-द्वयान्तर्-भूतत्वात् पद-द्वयेनैव व्याप्तिर् उच्यत इत्य् अपरैः ॥३४॥
+
+—ओ)०(ओ**—**
+
+इति सारार्थ-दर्शिन्यां हर्षिण्यां भक्त-चेतसाम् ।
+
+अष्टम-स्कन्धे विंशोऽयं सङ्गतः सङ्गतः सताम् ॥*॥
+
+> —ओ)०(ओ—  
+> इति श्रीमद्-भागवते महा-पुराणे ब्रह्म-सूत्र-भाष्ये पारमहंस्यं संहितायां वैयासिक्याम् अष्टम-स्कन्धे   
+> विश्व-रूप-दर्शनं नाम   
+> विंशोऽध्यायः ।
+
+॥ ८.२० ॥
+
+(८.२१)
 </details>
 </details>

@@ -22,7 +22,7 @@ title = "०६ ध्यान"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 किरीटकेयूरमहार्हनिष्कै-  
 र्मण्युत्तमालङ्कृतसर्वगात्रम्।  

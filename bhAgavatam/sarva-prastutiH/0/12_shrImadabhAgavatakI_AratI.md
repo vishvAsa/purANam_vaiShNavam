@@ -28,7 +28,7 @@ title = "१२ श्रीमदभागवतकी आरती"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 आरति अतिपावन पुरानकी।  
 धर्म-भक्ति-विज्ञान-खानकी॥ टेक॥  

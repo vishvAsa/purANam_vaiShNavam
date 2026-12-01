@@ -21,7 +21,7 @@ unicode_script = "devanagari"
 त्वमेव सर्वं मम देवदेव॥
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 त्वमेव माता च पिता त्वमेव  
 त्वमेव बन्धुश्च सखा त्वमेव।  

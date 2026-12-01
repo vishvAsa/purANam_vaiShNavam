@@ -28,7 +28,7 @@ title = "११ वन्दनम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 सर्गस्थितिनिरोधार्थं कामाकाममयो हि यः।  
 तं कामं कामकामघ्नं कामाभावाय कामये॥  

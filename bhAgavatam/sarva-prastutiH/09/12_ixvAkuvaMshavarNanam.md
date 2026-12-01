@@ -9,6 +9,11 @@ title = "१२ इक्ष्वाकुवंशवर्णनम्"
 
 इक्ष्वाकुवंशके शेष राजाओंका वर्णन
 </details>
+
+<details><summary>Subba Rau - विषयः</summary>
+
+An account of the kings of Rama's line in the past and in the future.
+</details>
 </details>
 
 #### श्लोक-१
@@ -26,7 +31,14 @@ title = "१२ इक्ष्वाकुवंशवर्णनम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Kusa's son was Atithi whose son was Nishadha, his son Nabha and his son Pundareeka, of whom Kshemadhanva was born.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 कुशस्य चातिथिस्तस्मान्निषधस्तत्सुतो नभः।  
 पुण्डरीकोऽथ तत्पुत्रः क्षेमधन्वाभवत्ततः॥ १ ॥
@@ -46,6 +58,22 @@ title = "१२ इक्ष्वाकुवंशवर्णनम्"
 
 कुशस्य श्री-राम-सुतस्यातिथिः सुतो ऽभवत् तस्माद् अतिथेः निषधाख्यः तत्-सुतः निषध-सुतः नभः, अथ नभात् पुण्डरीकः, तत्-पुत्रः पुण्डरीक-पुत्रः क्षेमधन्वा ॥ १ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+द्वादशे राम-पुत्रस्य कुशस्यान्वय उच्यते ।
+
+एवम् इक्ष्वाकु-पुत्रस्य शशादस्येरितोऽन्वयः ॥
+
+कुशस्य राम-पुत्रस्यातिथिः सुतोऽभवत् ।
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+द्वादशे कुश-वंशस्य सुमित्रान्तस्य कीर्तनम् ।
+
+समाप्तश् चेक्ष्वाकु-सूनोर् विकुक्षेर् अयम् अन्वयः ॥१॥
+</details>
 </details>
 
 #### श्लोक-२
@@ -58,7 +86,14 @@ title = "१२ इक्ष्वाकुवंशवर्णनम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+His son was Devaneeka whose son was Aneeha (Heeva) of whom Pariyathra was born; his son was Balasthala and his son Vajranabha imbued with an amsa of Surya.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 देवानीकस्त[^m1]तोऽनीहः पारि[^m2]यात्रोऽथ तत्सुतः।  
 ततो बल[^m3]च्चलस्तस्माद् वज्रनाभोऽर्कसंभवः॥ २ ॥
@@ -92,6 +127,16 @@ _________________
 [^v2]: A,B omit चलात्
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अर्क-संभवोऽर्कस्यांशात् संभूतः ।
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+अर्क-सम्भवः अर्कस्यांशात् सम्भूतः ॥२॥
+</details>
 </details>
 
 #### श्लोक-३
@@ -104,7 +149,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau (vv. 3–4)</summary>
+
+Vajranabha's son was Khagana and his son Vidhriti; of this last was born Hiranyanabha who became a pupil of Jaimani and the teacher of Yoga system, from whom the sage Kausalya Yagnavalkya received instruction in Yoga relating to Atman, which is the way to attaining great powers and having the knot of the heart cut off.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m4]खगणस्तत्सुतस्तस्माद् वि[^m5]धृतिश्चाभवत् सुतः।  
 ततो हिरण्यनाभोऽभूद् योगाचार्यस्तु जैमिनेः॥ ३ ॥
@@ -129,6 +181,18 @@ _________________
 
 तत्-सुतो वज्रनाभ-सुतः ख-गणः तस्मात् ख-गणाद् विधृतिः सुतो ऽभवत् तत्तौ विधृतेर् हिरण्य-नाभः समभवत् । स च योगाचार्यस्य जैमिनेः शिष्यः ॥ ३ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ततो विधृतेर् हिरण्य-नाभः । कथं-भूतः, जैमिनेः शिष्यो योगाचार्यः ॥३॥
+
+तद् आह---यतः सकाशात् कौशल्यो याज्ञवल्क्य-ऋषिर् आध्यात्मं योगम् अध्यगात् । महान्त उदया सिद्धयो यस्मिंस् तम् । हृदय-ग्रन्थेर् भेदकं च ॥४॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+हिरण्यनाभस् तु जैमिनेः शिष्यः सन् योगाश्चार्योऽभूद् इत्य् अन्वयः । यतो हिरण्यनाभात् । कौशल्यो याज्ञवल्क्य ऋषिः आध्यात्मं योगम् अध्यगात् ॥३-४॥
+</details>
 </details>
 
 #### श्लोक-४
@@ -141,7 +205,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 शि[^m6]ष्यः कौसल्य आध्यात्मं याज्ञवल्क्योऽध्यगाद् यतः।  
 योगं महोदयमृषिर्हृदयग्रन्थिभेद[^m7]नम्॥ ४ ॥
@@ -180,7 +244,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+Hiranyanabha's son was Pushya of whom Dhruvasandhi was born; his son was Sudarsana; his son Agnivarna; his son Seegra; and his son Maru.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 पुष्यो हिरण्यनाभस्य ध्रुवसन्धिस्ततोऽभवत्।  
 सुदर्शनोऽथाग्निवर्णः शीघ्रस्तस्य [^m8]मरुस्सुतः॥ ५ ॥
@@ -217,7 +286,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Having attained perfection in Yoga this Maru is at the village of Kalapa; at the end of the age of Kali he will revive the interrupted solar-race.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 योऽसावास्ते योगसिद्धः कलापग्राम[^m9]माश्रितः।  
 कलेरन्ते सूर्यवंशं नष्टं भावयिता पुनः॥ ६ ॥
@@ -240,6 +316,16 @@ _________________
 
 मरुतं विशिनष्टि - यो ऽसाव् इति । यो ऽसौ मरुत् योगेन सिद्धः जित-कायः कलाप-ग्रामाख्यं ग्रामम् आश्रितो ऽधुनाप्य्-आस्ते किमर्थम् इत्य्-अत्राह - कलेर् युगस्यान्ते ऽवसाने नष्टं सूर्य-वंशं पुनर्-भावयितो भावयिष्यति पुत्र-पौत्रादि-परम्परया प्रवर्त्तयिष्यति, तद् अर्थं तत्रास्ते इति भावः ॥ ६ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+मरुं विशिनष्टि---योऽसाव् इति । पुनर् भावयिता भावयिष्यति ।
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+यो मरुः प्रसू-श्रुतं पुत्रम् उत्पाद्य कलाप-ग्रामम् आश्रितोऽद्याप्य् आस्ते । भावयिता पुनः पुत्रम् उत्पाद्य प्रवर्तयिष्यते इत्य् अर्थः ॥६॥
+</details>
 </details>
 
 #### श्लोक-७
@@ -252,7 +338,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Of Maru Prasusruta (Prasnuh, or, Susrutah) was born, his son was Sandhi, his son Amarshana (Marshana) and his son Mahasvat (Sumahan) of whom Visvasaahva was born.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तस्मा[^m10]त् प्रसुश्रुतस्त[^m10]स्य सन्धिस्तस्या[^m11]पिमर्षणः।  
 [^m12]महस्वांस्तत्सुतस्तस्माद् विश्वसा[^m13]ह्वोऽन्वजायत॥ ७ ॥
@@ -288,6 +381,11 @@ _________________
 [^v4]: A साह्वो
 
 </details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+तस्मान् मरोः ॥७॥
+</details>
 </details>
 
 #### श्लोक-८
@@ -300,7 +398,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Of this last Prasenajit was the son who will again be born as Takshaka; and his son was Brihatbala who was killed in battle by thy father.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 ततः प्रसेनजित् तस्मात् तक्षको भविता पुनः।  
 ततो बृहद‍्बलो यस्तु पित्रा ते समरे हतः॥ ८ ॥
@@ -326,6 +431,11 @@ _________________
 [^v5]: A ह्व
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+पित्राऽभिमन्युना ॥८॥
+</details>
 </details>
 
 #### श्लोक-९
@@ -338,7 +448,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau (vv. 9–10)</summary>
+
+These are the kings of Ikshvaku race in time past and now listen to the names of those that will be in time to come: Bhrihatbala will have a son named Brihadrana; his son will be Urukriya; (Urukhsata, or, Urukshaya) his son Vatsavriddha; his son Prithivyoma; his son Bhanu; his son Divaka; and his son Vahineepati.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 एते हीक्ष्वाकुभूपाला अतीताः शृण्वनागतान्।  
 बृहद‍्बलस्य भविता पुत्रो ना[^m14]म बृहद्रणः॥ ९ ॥
@@ -356,6 +473,11 @@ _________________
 
 परीक्षिद्राजेन्द्रने! इक्ष्वाकुवंशदल्लि इन्दिनवरॆगॆ इष्टु भूपालरु आगिहोगिद्दारॆ. ईग मुन्दॆ आगुववर विषयवन्नु केळु. बृहद्बलनिगॆ बृहद्रण पुत्रनागुवनु. ॥9॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तत् तस्माद् अमित्रजित् ॥१२॥
+</details>
 </details>
 
 #### श्लोक-१०
@@ -368,7 +490,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 उरु[^m15]क्षतस्ततस्तस्य वत्स[^m16]प्रीतो भविष्यति।  
 प्रतिव्योमस्ततो भानुः[^m17]दिवाको वाहिनीपतिः॥ १० ॥
@@ -409,7 +531,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+His son will be Sahadeva, the warrior; his son Brihadasva; then Bhanuman; then Prateekasva, then Suprateeka.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 सहदेवस्ततो [^m18]वीरो बृहदश्वोऽथ भानुमान्।  
 प्रतीकाश्वो भानुमतः सुप्रती[^m19]कोऽथ तत्सुतः॥ ११ ॥
@@ -446,7 +573,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+Then Marudeva (Merudeva) will be born; then Sunakshatra; then Puskara (Rikshaka, or, Rukshaka); his son will be Antariksha; his son Sutapas (Sutapta) and his son Amitajit.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 भविता [^m20]मरुदेवोऽथ [^m21]सुनक्षत्रोऽथ [^m22]ऋक्षकः।  
 तस्यान्तरिक्षस्तत्पुत्रः [^m23]सुतपास्तदमित्रजित्॥ १२ ॥
@@ -489,7 +621,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+And his son will be Brihadraja; (Brihadbhoja or Brihadvaja) his son Barhis and his son Kritanjaya (Dhananjaya); his son Rananjaya and his son Sanjaya (Srunjaya).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 बृह[^m24]द्वाजिस्तु तस्यापि बर्हिस्तस्मात् [^m25]धनञ्जयः।  
 रणञ्जयस्तस्य सुतः [^m26]सृञ्जयो भविता ततः॥ १३ ॥
@@ -530,7 +667,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+Then Sakya will be born; of him Suddhoda of whom Laangala will be born; then Prasenajit of whom Kshudraka will be born.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तस्माच्छाक्योऽथ शुद्धोदो लाङ्गलस्तत्सुतः स्मृतः।  
 ततः प्रसेनजित् तस्मात् क्षुद्रको भविता ततः॥ १४ ॥
@@ -567,7 +709,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+And of this last will be born Ranaka (Konaka); his son will be Suratha; his son Sumitra who will be the last of the line; and these are the kings to be born of Brihatbala’s line.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m27]कुणको भविता तस्मात् सुरथस्तनयस्ततः।  
 सुमित्रो नाम निष्ठा[^m28]न्त स्त्वेते बार्हद‍्बला[^m29]न्नृपाः॥ १५ ॥
@@ -596,6 +745,16 @@ _________________
 
 ततः क्षुद्रकात्-कुण्डको भविता तस्मात् कुणकात्-सुरथस्-तनयो भविष्यति । तस्मात् सुमित्र इति प्रसिद्धः सुतो भविता । स तु निष्ठान्तः निष्ठा वंशस्य स्थितिः तस्या अन्तः अन्तिमावधि-भूतः । एते 'बृहद्-बलस्य भविते'त्य्-आदिना उक्ताः बार्हद्-वलाः बृहद्-बल-गोत्र-जाः भाविनो नृपाः ॥ १५ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+निष्ठा वंशस्य स्थितिस् तस्या अन्तः ॥१५॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+नाम-निष्ठयोर् वाचक-वाच्ययोर् अन्तो नाशो यस्मात् सः । तस्माद् अन्यो न भविष्यतीत्य् अर्थः । यद् वा, नाम्नैव, न तु कयाचन कीर्त्या नितरां तिष्ठन्तीति नाम-निष्ठा बृहद्-बल-सुतादयस् तेषाम् अपि अन्तः-प्रवाहः समाप्तिर् यस्मात् सः ॥१५॥
+</details>
 </details>
 
 #### श्लोक-१६
@@ -608,7 +767,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Thus the dynasty of Ikshvakus will terminate in Sumitra. When he becomes the king, Ikshvaku’s race will come to an end in the age of Kali.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 इक्ष्वाकूणामयं वंशः सुमित्रान्तो भविष्यति।  
 यतस्तं प्राप्य राजानं संस्थां प्राप्स्यति वै कलौ॥ १६ ॥
@@ -641,5 +807,10 @@ _________________
 
 हन्नॆरडनॆय अध्यायवु मुगियितु. ॥12॥  
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां नवम स्कन्धे इक्ष्वाकुवंशवर्णनं नाम द्वादशोऽध्यायः ॥12॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तद् एवाह---इक्ष्वाकूणाम् इति ॥१६॥
 </details>
 </details>

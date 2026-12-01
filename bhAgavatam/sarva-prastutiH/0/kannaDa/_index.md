@@ -1,8 +1,10 @@
 +++
-title = "+00"
+title = "+ಕನ್ನಡ"
 unicode_script = "kannada"
 
 +++
+
+ಗೀತಾ-ಸೇವಾ-ಟ್ರಸ್ಟ್ -ಇವರಿನ್ದ ಪ್ರಕಾಶಿಸಲ್ಪಟ್ಟಿದ್ದು - ಇಲ್ಲಿ ಅಧ್ಯಯನಸೌಕರ್ಯಕ್ಕಾಗೆ ರಕ್ಷಿಸಲ್ಪಟ್ಟಿದೆ.
 
 <details><summary>Misc Detail</summary>
 

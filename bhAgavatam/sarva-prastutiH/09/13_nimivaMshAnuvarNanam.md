@@ -9,6 +9,11 @@ title = "१३ निमिवंशानुवर्णनम्"
 
 राजा निमिके वंशका वर्णन
 </details>
+
+<details><summary>Subba Rau - विषयः</summary>
+
+The story of Nimi and his line.
+</details>
 </details>
 
 #### श्लोक-१
@@ -26,7 +31,14 @@ title = "१३ निमिवंशानुवर्णनम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Nimi, son of Ikshvaku, invited Vasishta to be his priest; after having commenced his sacrifice Vasishta told him, “I am already requested by Indra (to be his priest)”.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 निमिरिक्ष्वाकुतनयो वसिष्ठमवृतर्त्विजम्।  
 आरभ्य सत्रं सोऽप्याह शक्रेण प्राग्वृतोऽस्मि भोः॥ १ ॥
@@ -49,6 +61,27 @@ _________________
 
 एवं "क्षुवतस्तु मनोर्जज्ञे इक्ष्वाकुर्-घ्राणतः सुतः । तस्य पुत्र-शत-ज्येष्ठा विकुक्षिनिमिदण्डकाः॥" (भाग ९-६-४) इत्य् उपक्रान्तानाम् इक्ष्वाकु-सुतानां विकुक्षेर् वंशः कथितः अथ निमेर् वंशं विवक्षुस् तावन् निमेर् औरसः पुत्रो नाभूद् इति दर्शयितुं तत्-कथाम् आह - निमिर् इत्य्-आदिना अराजक-भयम् इत्य् अतः प्राक्तनेन । इक्ष्वाकोस् तनयो निमिः कदाचित् सत्रम् आरभ्य वसिष्ठम् ऋत्विजम् अवृत, "त्वम् ऋत्विक् भवेति" वसिष्ठम् उवाचेत्य् अर्थः । ततः स वसिष्ठः "भो हे निमे! प्राक् त्वद्-वरणात् प्रागेव अहं शक्रेण वृतो ऽस्मि ॥ १ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+इक्ष्वाकोर् एव पुत्रस्य निमेर् वंशस् त्रयोदशे ।
+
+वर्ण्यते जज्ञिरे यत्र ब्रह्म-ज्ञा जनकादयः ॥
+
+निमेर् औरसः पुत्रो नाभूद् इति दर्शयन् कथाम् आह**---**निमिर् इत्य् एकादशभिः । सत्रम् आरभ्य वसिष्ठम् ऋत्विजम् अवृत वव्रे ॥१॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+अथ त्रयोदशे निमिः प्राहेति योग-बलेन लिङ्ग-शरीरम् अवलम्ब्यैवेति ज्नेयम् ॥१॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+निमेर् इक्ष्वाकु-पुत्रस्य वंशम् उक्त्वा त्रयोदशे ।
+
+समार्पितः सूर्य-वंशो विष्णु-वैष्णव-सङ्कथ ॥
+</details>
 </details>
 
 #### श्लोक-२
@@ -61,7 +94,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+“Having finished his sacrifice I shall return, till then wait for me”. The host, the landlord (Nimi), kept silence and Vasishta too attended the sacrifice of Indra.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तं निर्वर्त्यागमिष्यामि तावन्मां प्रतिपालय।  
 तूष्णीमासीद् गृहपतिः सोऽपीन्द्रस्याकरोन्मखम्॥ २ ॥
@@ -84,6 +124,16 @@ _________________
 
 अतस् तं शक्रस्य मखं निर्वर्त्य निष्पाद्य कारयित्वेत्य् अर्थः । आगमिष्यामि तावत्-पर्यन्तं त्वं प्रतिपालय प्रतीक्षस्वेत्य् आह - ततो गृह-पतिः निमिः तूष्णीम् आसीत् किञ्चिद् अप्य् अवदंस् तस्थौ । ततः स वसिष्ठः शक्रस्य मखम् अकरोत् ॥ २ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तं शक्रस्य मखं निर्वर्त्य । प्रतिपालय प्रतीक्षस्वेति गृह-पतिर् निमिः ॥२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+प्रतिपालय प्रतीक्षस्वेति गृह-पतिर् निमिः ॥२॥
+</details>
 </details>
 
 #### श्लोक-३
@@ -96,7 +146,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Nimi, a wise man, thought life was transient and proceeded with his sacrifice with other priests before his preceptor returned.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 निमि[^m1]श्चलमिदं विद्वान् सत्रमारभतात्मवान्।  
 ऋत्विग्भिरपरैस्तावन्नागमद् यावता गुरुः॥ ३ ॥
@@ -122,6 +179,16 @@ _________________
 [^v1]: A,B तावदन्थै
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+इदं जीवितं चलम् अस्थिरं विद्वान् ॥३॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+इदं जीवितं चलम् अस्थिरं विद्वान् यत आत्मवान् सुबुद्धिः ॥३॥
+</details>
 </details>
 
 #### श्लोक-४
@@ -134,7 +201,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Coming down on finishing Indra’s sacrifice and observing the violation of his disciple preceptor Vasishta cursed him; “Let Nimi’s body fall, for being proud of his knowledge (for his conceitedness as a learned man).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 शिष्यव्यतिक्रमं वीक्ष्य निर्वर्त्य गुरुरागतः।  
 अशपत् प[^m2]ततां देहो निमेः पण्डितमानिनः॥ ४ ॥
@@ -162,6 +236,16 @@ _________________
 [^v2]: T,W omit
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+इन्द्रस्य मखं निर्वर्त्यागतो गुरुः शिष्यस्य व्यतिक्रमम् अन्यायं वीक्ष्य निमेर् देहः पतत्व् इत्य् अशपत् ॥४॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+निर्वर्त्य शक्रस्य मखं निष्पाद्य आगतः शिष्यस्य निमेर् व्यतिक्रमम् स्वस्यानपेक्षाम् ॥४॥
+</details>
 </details>
 
 #### श्लोक-५
@@ -174,7 +258,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Nimi also pronounced a curse on his preceptor who violated *dharma*, “Let thy body also fall for not knowing *dharma* on account of greed”.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 निमिः प्रतिददौ शापं गुरवेऽधर्मवर्तिने।  
 तवापि प[^m3]ततां देहो लोभाद् धर्ममजानतः॥ ५ ॥
@@ -199,6 +290,11 @@ _________________
 
 **निमिर्** इति । तद् आकर्ण्य निमिर् अपि धर्मानुवर्त्तिने गुरवे वसिष्ठाय प्रतिशापं ददौ, किम् इति? वित्त-लोभाद् धर्मम् अजानतः तवापि देहः पतताम् इति ॥ ५ ॥
 </details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+अधर्म-वर्तिने लोभात् इन्द्रतो मत्तोऽपि दक्षिणाकाङ्क्षा-रूपात् ॥५॥
+</details>
 </details>
 
 #### श्लोक-६
@@ -211,7 +307,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Having pronounced this curse, Nimi, thoroughly versed in the lore relating to Atman, cast off his body; and the great-grandfather (Vasishta) was born of Urvasi as a son to Mitra and Varuna.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 इत्युत्ससर्ज स्वं देहं निमिरध्यात्मकोविदः।  
 मित्रावरुणयोर्जज्ञे [^m4]ह्यूर्वश्यां प्रपितामहः॥ ६ ॥
@@ -239,6 +342,16 @@ _________________
 [^v3]: A,B add इति भाव
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+उर्वशी-दर्शनात् स्कन्नं रेतस् ताभ्यां कुम्भे निषिक्तं तस्मात् प्रपितामहो वसिष्ठो जज्ञे । तद् आह---मित्रा-वरुणयोर् इति । तथा च श्रुतिः---कुम्भे रेतः सिषिचतुः समानम्\[ऋ।वे। ७.३३.२४\] इति ॥६॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+प्रपितामहो वशिष्ठः देहं त्यक्त्वा, मित्रावरुणयोर् जज्ञे इति ऊर्वशी-दर्शनतस् तदीय-रेतसः कुम्भ-निहिताद् इत्य् अर्थः । तथा च श्रुतिः---कुम्भे रेतः सिषिचतुः समानम्\[ऋ।वे। ७.३३.२४\] इति ॥६॥
+</details>
 </details>
 
 #### श्लोक-७
@@ -251,7 +364,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+The great sages preserved his (Nimi’s) body in balms and when the sacrifice was completed, they said to the gods that were present there:—
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 गन्धवस्तुषु तद्देहं निधाय मुनिसत्तमाः।  
 समाप्ते सत्रयागेऽथ देवानूचुः समागतान्॥ ७ ॥
@@ -274,6 +394,11 @@ _________________
 [^v4]: A,B सत्रे
 
 </details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+तद्-देहं निमि-शरीरम् ॥७॥
+</details>
 </details>
 
 #### श्लोक-८
@@ -286,7 +411,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+“May this body come back to life if the Lords are pleased”! When they said, “Let it be so”, Nimi said, “Let me not be imprisoned in a body”.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 राज्ञो जीवतु देहोऽयं प्रसन्नाः प्रभवो यदि।  
 तथेत्युक्ते निमिः प्राह मा भून्मे देहबन्धनम्॥ ८ ॥
@@ -309,6 +441,21 @@ _________________
 [^v4]: T,W omits किमिति ।
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+यदि प्रसन्नाः प्रभवः समर्थाश् चेत्, तर्हि जीवत्व् इत्य् ऊचुः ॥८॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+निमिः प्राहेति । योग-बलेन लिङ्ग-शरीरम् अवलम्ब्यैवेति ज्ञेयम् ॥८॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+यदि प्रसन्नाः प्रभवः समर्थाश् च, तर्हि जीवत्व् इत्य् ऊचुः । तथेति देवैर् उक्ते सति ॥८॥
+</details>
 </details>
 
 #### श्लोक-९
@@ -321,7 +468,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+“Sages afraid of separation (or decay) do not like the relation to a body; but they devote themselves to the lotus-like feet of Hari.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 यस्य योगं न वाञ्छन्ति वियोगभयकातराः।  
 भजन्ति चरणाम्भोजं मुनयो हरिमेधसः॥ ९ ॥
@@ -341,6 +495,23 @@ _________________
 
 तत्र हेतुं वदन्न् आह — **यस्येति** । मुनयो वियोग-भय-कातराः देह-योगे सति पुनर्-वियोगः स्यात् अतो वियोग-भय-दुःखोदर्कत्वात् पूर्वं यस्य देहस्य योगं न वाञ्छन्तीत्य् अर्थः किन्तु हरि-मेधसो भगवतः चरणाम्भोजम् एव भजन्ते । हरिर् आश्रितानां संसृति-बन्धं हरतीति तथा, स चासौ मेधास् तेषाम् इष्ट-प्रापणानिष्ट-परिहारोपयुक्त-ज्ञानवान् तस्य ॥ ९ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+यस्य देहस्य योगं न वाञ्छन्ति, अपि तु मोक्षायैव भजन्ति ॥९॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+अस्य वियोगो भविष्यतीति भयेन कातरा विक्लवात्मानः सन्तो यस्य योग-मात्रं, किम् उत तत्-सम्बन्धिना जन्मना[^४०] नाना-जातीय-सुखं न वाञ्छन्ति, किन्तु भजन्ति केवलम् । ननु, चरणाम्भोजं भजन्तीति सेवा सुखेच्छा दर्शिता । सेवा च देहं विना न सम्भवति, तर्हि कथं तद् उपयुक्तं देहम् अपि न वाञ्छन्ति ? नेत्य् आह---देहम् इति । दुःखावहम् एव न कामये तदीय-परम-सेवोपयुक्त-देहस् तु पार्षद-रूप एव । स च नित्य-सुखात्मक एवेति भावः । आश्रयाद् इति पाठेऽपि स एवार्थः ॥९-१०॥
+
+[^४०]: तत्-सम्बन्धि-नाना-जन्मना (ङ)
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+भजन्तीति देहाभावे चरणाम्भोज-भजनासम्भवान् मम भगवत्-पार्षद-देहोऽस्त्व् इति प्रार्था-रूपो गूढो ध्वनिः ॥९॥ नावरुरुत्से न धर्तुम् इच्छामि । उदके उदकेऽपि । उदके जल-चराद् अन्यस्मात् अन्यत्र स्थले स्वभावाच् च मृत्युर् इत्य् अर्थः ॥१०॥
+</details>
 </details>
 
 #### श्लोक-१०
@@ -353,7 +524,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+“I do not like to go into this body which leads to pain, grief (delusion) and fear; for, it is everywhere (always) open to peril as fishes are in water.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 देहं [^m5]नैवारुरुत्सेऽहं दुःखशोक[^m6]भयाश्रयम्।  
 सर्वत्रास्य यतो मृत्युर्मत्स्यानामुदके यथा॥ १० ॥
@@ -397,7 +573,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+The gods said:— Without body do thou freely live in the eyes of embodied creatures, indicated by the rise and fall of the eye-lids, taking thy place in the body itself.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 विदेह उष्यतां कामं लोचनेषु शरीरिणाम्।  
 उन्मेषणनिमेषाभ्यां लक्षितोऽध्यात्मसंस्थितः॥ ११ ॥
@@ -420,6 +603,21 @@ _________________
 [^v5]: T,W omits य्थीयताम्
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+निमिर् विदेह एव सन्न् उष्यतां वसतु । कामं यथेच्छम् । एवं सति युष्माभिः प्रार्थितं जीवितम् अस्य भविष्यति न च देह-बन्ध इति भावः । स चाध्यात्म-संस्थितो लोचनयोः स्थितः सन्न् उन्मेषण-निमेषाभ्यां तत् प्रवर्तकत्वेन लक्षितो वर्तत इति शेषः ॥११॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+देवा ऊचुर् इति । देवास् तु यत् किञ्चिद् एव समादधत् ऊचुर् इत्य् अमर-कोषात् । राज्ञो जीवतु देहोऽयम् इति मुन्य्-अर्थितस्य राज्ञा तन्-निषेधस्य च करणे सङ्कटत्वापातात् तदीय-परमाभीष्टस्य च दातुं शक्यत्वाद् इति भावः ॥११॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+देवा ऊचुर् इति । देहो जीवत्व् इति मुनीनां प्रार्थितं न जीवत्व् इति राज्ञः पार्षद-देहो भवत्व् इति तृतीय-प्रार्थितस्य दातुम् अशक्यत्वाद् उभयम् एव दित्सन्त ऊचुर् इत्य् अर्थः । निमिर् विदेह एव उष्यतां वसतु, लक्षितो ज्ञातः सन् लोचनेषु अध्यात्म-संस्थित इत्य् आभ्याम् जीवितं देह-बन्धाभावश् चेत्य् उभय-प्रार्थितं सेत्स्यतीति भावः ॥११॥
+</details>
 </details>
 
 #### श्लोक-१२
@@ -432,7 +630,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+The great sages perceived the fear of anarchy on the part of men and churned the body of Nimi whence a son was born.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 अराजकभयं नॄणां मन्यमाना महर्षयः।  
 देहं ममन्थुः स्म निमेः कुमारः समजायत॥ १२ ॥
@@ -455,6 +660,16 @@ _________________
 
 तद् एवं मृताद् अपि निमेर् देहाद् वंश-प्रवृत्तिं दर्शयति — **अराजक-भयम्** इति । नृणाम् अराजकत्व-निमित्तं भयं मन्यमानाः सम्भावयन्तो ये महर्षयो निमेर् देहं ममन्थुः मथितवन्तः ततः कुमारः समजायत ॥ १२ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तद् एव मृताद् अपि निमेर् देहाद् वंश-प्रवृत्तिं दर्शयति---अराजक-भयम् इति ॥१२॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+अराजक इति । ततः स्व-वाक्यं चाव्यर्थं ते चक्रुर् इति भावः ॥१२॥
+</details>
 </details>
 
 #### श्लोक-१३
@@ -467,7 +682,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+By birth he was called Janaka and, being born of a body occupied by no Jiva, he was called Vaideha (or Videha) and also Mithila being born by churning; and by him the city of Mithila was founded.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m7]जननाज्जनकः सोऽभूद् वैदेहस्तु विदेहजः।  
 मिथिलो मथनाज्जातो मिथिला येन निर्मिता॥ १३ ॥
@@ -492,6 +714,16 @@ _________________
 
 तस्यान्वर्थानि त्रीणि नामान्य् आह — **जननाद्** इति । जननाद् अनितर-साधारण-जन्मनो निमित्ताज् जनक-पदाभिधेयो बभूव; यद् वा स्व-देह-द्वारा जनयितृत्वाज् जनकः विदेहतः जीव-वियुक्त-देहाज् जातत्वाद् विदेहाख्यः । मन्थनाज् जातत्वान् मिथिलः येन मिथिल-शब्दाभिधेयेन निर्मितत्वात् पुर्य् अपि मिथिलाख्या बभूवेत्य् अर्थः ॥ १३ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तस्यान्वर्थानि त्रीणि नामान्य् आह---जन्मनासाधारणेन । जन एव जनकः । यद् वा, स्व-देह-द्वारा जनकत्वात् स निमिर् जनकोऽभूद् इत्य् अर्थः । मिथिला येन निर्मिता इत्य् अनेन व्युत्पत्त्य् अन्तरम् अर्थाद् उक्तम् ॥१३॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+जन्मना असाधारणेन जायत इति जनकः ॥१३॥
+</details>
 </details>
 
 #### श्लोक-१४
@@ -504,7 +736,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+His son was Udavasu whose son was Nandivardhana; his son Suketu (Sukesa) and his son Devaratha, O king.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तस्मादुदावसुस्तस्य पुत्रोऽभून्नन्दिवर्धनः।  
 ततः सुकेतुस्तस्यापि देवरातो मही[^m8]पते॥ १४ ॥
@@ -532,7 +769,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Of the last was born Brihadratha of great power, father of Sudhrit; of Sudhrit, Drishtaketu was born; his son was Haryasva and of this last Maru was the son.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तस्माद् बृहद्रथस्तस्य महावीर्यः सु[^m9]धृत्पिता।  
 [^m10]सुधृतेर्धृष्टके[^m10]तुर्वै हर्यश्वोऽथ मरुस्ततः॥ १५ ॥
@@ -557,6 +801,16 @@ _________________
 
 **तस्माद्** देवरातात् बृहद्रथः तस्य बृहद्रथस्य महावीर्यः । तत्-पुत्रं वदन् तं विशिनष्टि — सुहृत्-पितेति । सुहृदः पुत्रस्य पितेत्य् अर्थः । पुत्रो सुहृदः धृष्ट-केतुः अथ धृष्टकेतोर् हर्यश्वः, ततो हर्यश्वान् मरुः ॥ १५ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+सुधृत् सुधृतिस् तस्य पिता ॥१५॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+सुधृतेः पिता सुधृत्-पिता ॥१५॥
+</details>
 </details>
 
 #### श्लोक-१६
@@ -569,7 +823,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+Maru’s son was Pratipaka (Prateendhaka) and from him descended Kritiratha, (Kritaratha), of whom was born Devameedha whose son was Vistruta (Vidhruta) whose son was Mahadhriti.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 मरोः [^m11]प्रतिन्धकस्तस्माज्जातः [^m12]कृतरथो यतः।  
 देवमीढस्तस्य [^m13]पुत्रो वि[^m14]धृतोऽथ महाधृतिः॥ १६ ॥
@@ -617,7 +876,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau (vv. 17–18)</summary>
+
+His son was Kritirata whose son was Maharoman;. his son Svarnaroman who begot Hrasvaroman; from him descended Seeradhvaja; when he ploughed the earth for the sake of sacrifice, Sita was obtained at the point of the ploughshare and hence he is known as Seeradhvaja.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m15]कृतिरातस्ततस्तस्मान्महारोमाथ तत्सुतः।  
 स्वर्णरोमा सुतस्तस्य ह्रस्वरोमा व्यजायत॥ १७ ॥
@@ -652,7 +916,9 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 ततः सीरध्वजो जज्ञे यज्ञार्थं कर्षतो महीम्।  
 सीता सीराग्रतो जाता तस्मात् सीरध्वजः स्मृतः॥ १८ ॥
@@ -672,6 +938,11 @@ _________________
 
 ततो ह्रस्वरोम्णः सीर-ध्वजो जज्ञे तस्मिन् सीर-ध्वज-शब्द-प्रवृत्तौ निमित्तम् आह — यतो ह्रस्वरोमस्य यज्ञार्थं महीं भुवं कर्षतः कर्षयतस् सतः सीराल्-लाङ्गलाग्रात् सीता दाशरथेर् भार्या पूर्वं भूयिष्ठा सती जाता प्रादुर्भूता तस्मान् निमित्तात् ह्रस्वरोमा सीर-ध्वज-शब्दाभिधेयो बभूव, सीर एव ध्वजवत् ख्याति-हेतुर् यस्य स सीर-ध्वजः ॥ १८ ॥
 </details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+कर्षतो यस्य सीता राम-पत्नी शीराग्रतो लाङ्गलाग्रतो जाता तस्माद् एव हेतोः शीर एव ध्वजः कीर्ति-व्यञ्जको यस्य सः ॥१८॥
+</details>
 </details>
 
 #### श्लोक-१९
@@ -684,7 +955,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+His son was Kusadhvaja and his son Dharmadhvaja. The latter had two sons named Kritadhvaja and Mitadhvaja.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 कुशध्वजस्तस्य पुत्रस्ततो धर्मध्वजो नृपः।  
 धर्मध्वजस्य द्वौ पुत्रौ कृतध्वजमितध्वजौ॥ १९ ॥
@@ -716,7 +992,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+(Of the two) the elder begot Kesidhvaja and the younger Khandikya; Kritadhvaja’s son was, O king, deeply learned in Sastras relating to Atman.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 कृतध्वजात् केशिध्वजः खाण्डिक्यस्तु मितध्वजात्।  
 कृतध्वजसुतो राजन्नात्मविद्याविशारदः॥ २० ॥
@@ -741,6 +1024,16 @@ _________________
 [^v10]: A,B त्
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तस्य केशिध्वजस्य भानुमान् ॥२१॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+द्रुतः पलायितः । तस्य केशिध्वजस्य भानुमान् । तत् तस्य ॥२१॥
+</details>
 </details>
 
 #### श्लोक-२१
@@ -753,7 +1046,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+Khaandikya versed in the true knowledge (sastra) of karma (action) ran away afraid of Kesidhvaja; he had a son called Bhaanuman and his son was Sudyumna.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 खाण्डिक्यः कर्म[^m16]तन्त्रज्ञो भीतः केशिध्वजाद् [^m17]द्रतः।  
 भानुमांस्तस्य पुत्रोऽभूच्छतद्युम्नस्तु तत्सुतः॥ २१ ॥
@@ -795,7 +1093,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+His son was Suchi whose son was Sanadvaja; Sanadvaja’s son was Urdhvaketu (Urjaketu) who had a son called Purujit (Kurujit).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m18]शुचिस्तत्तनयस्तस्मात् सनद्वाजस्ततोऽभवत्।  
 [^m19]ऊर्ध्वकेतुः सनद्वाजादजोऽथ [^m20]कुरुजित्सुतः॥ २२ ॥
@@ -814,6 +1119,11 @@ _________________
 
 तस्मात् शतद्युम्नात् शुचिस् तनयो ऽभूत् ततः शुचेः सनद्वाजो ऽभवत् सनद्वाजाद् ऊर्ध्व-केतुः, अथोर्ध्वकेतोर् अजः स च पुरुजित् सुतो यस्य तथाभूतः ॥ २१-२२ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तत् तस्मात् सुपार्श्वकः ॥२२॥
+</details>
 </details>
 
 #### श्लोक-२३
@@ -826,7 +1136,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+His son was Arishta Nemi; his son Sruthayu; (Sutayu) his son Suparsvaka (ga); and his son was Chitratha who begot Kshemadhi (Kshemadri) the lord of Mithila.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 अरिष्टनेमिस्तस्यापि श्रुतायुस्तत्सुपार्श्वकः।  
 ततश्चित्रर[^m21]थस्तस्य क्षे[^m22]मापिर्मिथिलाधिपः॥ २३ ॥
@@ -865,7 +1180,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Of this last was born Samaratha (Hemaratha) whose son was Satyaratha (Krityaratha) and his son was Upaguru who had a son called Upagupta endowed with an amsa of Agni.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m23]तस्माद्धेमरथस्तस्य सुतः [^m24]सत्यरथस्ततः।  
 आसीदुपगुरुस्तस्मादुप[^m25]गुप्तोऽग्निसंभवः॥ २४ ॥
@@ -894,6 +1216,16 @@ _________________
 
 तस्मात् क्षेमाद्रेः हेम-रथस् सुतः तस्मात् कृत्यरथः तस्माद् उपगुरुर् आसीत् तस्माद् उपगुरोर् उपगुप्तः स चाऽग्नि-सम्भवः अग्नेर् अंशात् सम्भूतः ॥ २४ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अग्नि-संभवोऽग्नेर् अंशात् संभूतः ॥२४॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+अग्नि-संभवोऽग्न्य्-अंश-संभूतः ॥२४॥
+</details>
 </details>
 
 #### श्लोक-२५
@@ -906,7 +1238,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+His son was Vasvanata (Svasana or Vaivasvata), his son Yuyudha (Suvarcha or Yuyudha) whose son was Subhashana; his son was Sruta; his son Jaya; his son Vijaya; and his son Rita.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m26]वस्वनन्तोऽथ[^m26] [^m27]तत्पुत्रो [^m28]सुवर्चा यत् [^m29]सुभूषणः।  
 श्रुतस्ततो जयस्तस्माद् विजयो[^m30]ऽस्मा[^m31]दृतः सुतः॥ २५ ॥
@@ -941,6 +1280,11 @@ _________________
 
 तत उपगुप्ताच् छ्वसनः पुत्रो ऽभवत् ततः सुवर्चाः यत् यस्मात् सुभाषणो जज्ञे ततः सुभाषणाच् श्रुतो जज्ञे,  तस्माच् श्रुतात् जयः तस्माज् जयाद् विजयः अस्य विजयस्य सुतो धृतः, व्रतः इति पाठान्तरम् ॥ २५ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+यद् यस्मात् सुभाषणः ॥२५॥
+</details>
 </details>
 
 #### श्लोक-२६
@@ -953,7 +1297,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+His son was Sunaka; his son Vitahavya (Veerahavya or Veetihavya) and his son Dhriti; Dhriti's son was Bahulasva (Vipulaswa) whose son was Krithi possessed of great self-control.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m32]शुनकस्तत्सुतो जज्ञे [^m33]वीतिहव्यो धृतिस्ततः।  
 [^m34]बहुलाश्वो [^m35]धृतेस्तस्य कृति[^m36]रस्य महावशी॥ २६ ॥
@@ -998,7 +1347,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+These are indeed, O king, princes of Mithlia, all versed in the lore relating to Atman, and through the grace of the Lord of Yogas they were all free from the conflicting passions such as pleasure and pain, though they were leading a domestic life.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 एते वै [^m37]मैथिला राजन्नात्मविद्याविशारदाः।  
 योगेश्वरप्रसादेन द्वन्द्वैर्मुक्ता गृहेष्वपि॥ २७ ॥
@@ -1034,5 +1390,10 @@ _________________
 
 हदिमूरनॆय अध्यायवु मुगियितु. ॥13॥  
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां नवम स्कन्धे निमिवंशानुवर्णनं नाम त्रयोदशोऽध्यायः ॥13॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+योगेश्वरा याज्ञवल्क्यादयस् तेषां प्रसादेन ॥२७॥
 </details>
 </details>

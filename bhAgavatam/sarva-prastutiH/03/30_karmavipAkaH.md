@@ -5,9 +5,21 @@ title = "३० कर्मविपाकः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+
+
 <details><summary>भागसूचना</summary>
 
 देह-गेहमें आसक्त पुरुषोंकी अधोगतिका वर्णन
+</details>
+
+<details><summary>विषयः (गौडीय-प्रस्तुतिः)</summary>
+
+देहगेहासक्तपुरुषाणां पापादघोगति-कथनम् ।
+</details>
+
+<details><summary>Subba Rau - विषयः</summary>
+
+In order to produce Vairagya or renunciation in the mind of Devahuti Kapila describes the sufferings in hell and other experiences of those that seek after worldly enjoyments.
 </details>
 </details>
 
@@ -26,7 +38,14 @@ title = "३० कर्मविपाकः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Kapila said:—This (ignorant) creature does not certainly understand the great power of that time (the Lord), just as clouds do not know the power of the mighty Vāyu though they are being drifted by him.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तस्यैतस्य जनो नूनं नायं वेदोरुविक्रमम्।  
 काल्यमानोऽपि बलिनो वायोरिव घनावलिः॥ १ ॥
@@ -46,6 +65,37 @@ title = "३० कर्मविपाकः"
 
 एवं कालस्येश्वर-रूपस्येति प्रश्नस्योत्तरम् उक्तम् अथ काल-प्रभाव-वर्णन-पूर्वक प्राप्य-भूत-पर-ब्रह्म-व्यतिरिक्त-वस्तु-वैतृष्ण्य-रूप-वैराग्य-रूपोपासनारम्भाभ्यर्हितोपाय-सिद्ध्यर्थम् इहामुत्र संचरतो जीवस्य गर्भ-जन्म-बाल्य-कौमार-पौगण्ड-यौवन-जरा-मरण-जाग्रत्-स्वप्न-सुषुप्ति-मूर्च्छादिषु क्लेशान् "आचक्ष्व जीव-लोकस्य विविधा मम संसृतीः" इति पृष्टान् एव प्रपञ्चयत्य् अध्याय-त्रयेण कपिलः । तत्र जीवास् त्रिविधाः केचन बद्धाः इष्टापूर्त-दत्ताद्य्-अकारिणः केवल-पाप-कर्माणः अन्ये पुनर् इष्टादिकारिणः पुण्य-कर्माणः अपरे त्व् इष्टादि-पूर्वक-ब्रह्मोपासकाः तत्र केवलेष्टादिकारिणां भगवद्-उपासकानां च यावज्-जीवं स्वानुष्ठेय-पराणां धूमाद्य् अर्चिरादि-गतिभ्यां चन्द्रमसः स्थानं भगवल्-लोकं च प्राप्तानां तत्र भोगानुभवं तत्र भगवन्तं प्राप्तानाम् अपुनरावृत्तिः चन्द्रमसः स्थानं प्राप्तानां तु पुनर्-आवृत्तिर् इति द्वात्रिंशेनाध्यायेन वक्ष्यन्न् अनिष्टादि-कारिणां केवल-पाप-कारिणां यावद्-देहम् अधर्मेण देह-कलत्र-पुत्रादि-पोषण-रतिं तद्-धेतुक-क्लेशान् ततो मृतानां यम-यातनानुभव-प्रकारं पुनर् गर्भ-जन्मादि-क्लेशानुभव-प्रकारं चोपपादयत्य् अध्याय-द्वयेन । न तस्येति । तस्य भगवदात्मकस्य एतस्य प्रकृतस्य बलिनः कालस्य उरु-विक्रममयं जनः काल्यमानो ऽपि स्वयं तेन परिच्छिद्यमानो ऽपि न वेद नूनं ध्रुवं वायोर् विक्रमं यथा मेघ-पङ्क्तिर् न वेद तद्-वत् ॥ १ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+त्रिंशे तु कायकान्तादि- लालनाकुल-चेतसाम् ।
+
+कामिनां तामसी पापाद् अधोगतिर् उदीर्यते ॥
+
+काल-प्रभाव-वर्णन-पूर्वकं वैराग्याय विचित्र-कर्म-कृतां संसृतिम् अध्याय-त्रयेण प्रपञ्चयति । तस्यैतस्य बलिनः कालस्य । बलिनेति वा पाठः । काल्यमानो विचाल्यमानोऽपि । वायोर् विक्रमं यथा मेघ-पङ्क्तिर् न वेद ॥१॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+बलिनेति पाठे तेन कालेनैवेति शेषः ॥१॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+निर्गुणां सगुणां भक्तिं ज्ञान-योगौ च सात्त्विकौ ।
+
+हरिः पञ्चभिर् अध्यायैर् दर्शयामास मातरम् ॥
+
+अध्याय-त्रितयेनाथ क्रमेण किल कर्मणाम् ।
+
+तामसीं राजसीं चापि सात्त्विकीं गतिम् ऐक्षयत् ॥
+
+त्रिंशे तारुण्य-वृद्धत्वम् ऋति-नारक-यन्त्रणाः ।
+
+प्राह सांसारिकाणां स्त्री-पुत्राद्य्-आकुल-चेतसाम् ॥
+
+अथ हरि-भक्तिं विना विचित्र-कर्म-कृतां सांसारिकं दुःखम् अध्याय-त्रयेण प्रपञ्चयति । तस्य कालस्य बलिनो बलिनेति च पाठः ॥१॥
+</details>
 </details>
 
 #### श्लोक-२
@@ -58,7 +108,14 @@ title = "३० कर्मविपाकः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Whatever he acquires with great labour with a view to enjoying happiness, the supreme Lord makes it slip (from his hands); and for their sake man sorrows;
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 यं यमर्थमुपादत्ते दुःखेन सुखहेतवे।  
 तं तं धुनोति भगवान् पुमाञ्छोचति यत्कृते॥ २ ॥
@@ -81,6 +138,16 @@ _________________
 
 विक्रमम् एवाह । यं यम् इति । अयं पुमान् दुःखेन प्रयासेन सुख-हेतवे सुखार्थं यं यम् अर्थम् उपादत्ते संपादयति तं तम् अर्थं कालात्मको भगवान् धुनोति विहतं करोति यत्-कृते यद्-अर्थं यन्-निमित्तं पुमान् शोचति ॥ २ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+विक्रमम् एवाह---यं यम् अर्थं दुःखेन प्रयासेनोपादत्ते आपादयति, तं तम् अर्थं भगवान् कालो धुनोति विनाशयति । यत्-कृते यन्-निमित्तम् ॥२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+भगवान् कालः ॥२॥
+</details>
 </details>
 
 #### श्लोक-३
@@ -93,7 +160,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+For, through a misapprehension the unwise man regards as permanent the house, lands, wealth and other belongings which are transient and which pertain to the perishable body and its relations as wife, son and so on.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 यदध्रुवस्य देहस्य सानुबन्धस्य दुर्मतिः।  
 ध्रुवाणि मन्यते मोहाद् गृहक्षे[^m1]त्रवसूनि च॥ ३ ॥
@@ -116,6 +190,16 @@ _________________
 
 शोके हेतुः यद् यस्मात् सानुबन्धस्य कलत्रादि-सहितस्याध्रुवस्य देहस्य संबन्धीनि गृहादीनि वसु धनम्, अनुक्त-समुच्चयार्थश् चकारः, दुर्मतिर् अयं जनः मोहात् ध्रुवाणि मन्यते अतस् तद्-विहतौ शोचतीत्य् अर्थः ॥ ३ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+शोके हेतुः, यत् यस्मात् सानुबन्धस्य कलत्रादि-सहितस्य देहस्य सम्बन्धीनि गृहादीनि । वसु द्रव्यम् । अनुक्त-समुच्चयार्थश् च-कारः ॥३॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+शोके को हेतुः । **यद्** यस्मात् सानुबन्धस्य कलत्रादि-सहितस्य ॥३॥
+</details>
 </details>
 
 #### श्लोक-४
@@ -128,7 +212,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Whatever race of beings the jiva may under the influence of this grand force be born in, he finds delight or pleasure in every one of those bodies, and does not lose his attachment to them.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 जन्तुर्वै भव एतस्मिन् यां यां योनिमनुव्रजेत्।  
 तस्यां तस्यां स लभते निर्वृतिं न विरज्यते॥ ४ ॥
@@ -148,6 +239,16 @@ _________________
 
 दुर्मतित्वं दर्शयन् यौवन-जरयोः शोकं प्रपञ्चयति । जन्तुर् इति चतुर्दशभिः । एतस्मिन् भवे संसारे ऽयं जन्तुर् जीवः यां यां देव-मनुष्यादि-योनिं प्राप्नुयात् तस्यां तस्यां योनौ निर्वृतिं सुखं लभते न विरज्यते न विरक्तो भवति च ॥ ४ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+दुर्मतित्वं दर्शयन् दुःखं प्रपञ्चयति---जन्तुर् इति चतुर्दशभिः ॥४॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+दुर्मतित्वं दर्शयति---जन्तुर् इति ॥४॥
+</details>
 </details>
 
 #### श्लोक-५
@@ -160,7 +261,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Even in hell, the creature does not like to lose its body being deluded by the Lord's Maya, even when it finds only hellish enjoyment.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 नरकस्थोऽपि देहं वै न पुमांस्त्यक्तुमिच्छति।  
 नारक्यां निर्वृतौ सत्यां देवमायाविमोहितः॥ ५ ॥
@@ -180,6 +288,16 @@ _________________
 
 नरकस्थो ऽपि पुमान् भगवन्-माया-विमोहितः नारक्यां नरकाहारादिभिर् जातायां निर्वृतौ सत्यां देहं नारक-देहम् अपि त्यक्तुं नेच्छति ॥ ५ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+नारक्यां नरकाहारादिभिर् जातायाम् ॥५॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+नारक्यां नरकाहार-स्त्री-सङ्गादिभिर् जातायाम् ॥५॥
+</details>
 </details>
 
 #### श्लोक-६
@@ -192,7 +310,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+With his heart strongly rooted in his own body, wife, children and other relations, house, animals and property (money), man regards himself as one blessed.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 आत्मजायासुतागारपशुद्रविणबन्धुषु।  
 निरूढमूलहृदय आत्मानं बहु मन्यते॥ ६ ॥
@@ -212,6 +337,16 @@ _________________
 
 आत्मा देहः अगारं गृहं द्रविणं धनं बन्धवः कुटुम्बिनः आत्मादिषु निरूढ-मूलं प्रसृत-मनोरथं हृदयं यस्य स आत्मानं बहु मन्यते मादृशः कश्चित् सुखी नास्तीति श्लाघते इत्य् अर्थः ॥ ६ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+निरूढ-मूलं प्रसृत-मनोरथं हृदयं यस्य । बहु मन्यते कृतार्थोऽहम् इति श्लाघते ॥६॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+निरूढं मूलं यस्य तादृशं हृदयं यस्य सः ॥६॥
+</details>
 </details>
 
 #### श्लोक-७
@@ -224,7 +359,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+With all his body burning on account of the anxiety of maintaining these (belongings), the deluded man full of impious thoughts constantly does sinful things ;
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 सन्दह्यमानसर्वाङ्ग एषामुद्वहनाधिना।  
 करोत्यविरतं मूढो दुरितानि दुराशयः॥ ७ ॥
@@ -244,6 +386,21 @@ _________________
 
 एषाम् आत्मादीनाम् उद्वहनादिना पोषण-चिन्तया परितप्त-सर्वाङ्गः अत एव मूढः दुराशयः दुष्ट-चित्तः दुरितान्य् एवाविरतं करोति ॥ ७ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+उद्वहनाधिना पोषण-चिन्तया ॥७॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+सन्दह्येति क्वचित् पाठः । नैष पुण्यारण्य-सम्मतः ॥७॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+उद्वहनाधिना रक्षण-पोषणानुरञ्जन-विवाह-प्रदानादि-चिन्तया ॥७॥
+</details>
 </details>
 
 #### श्लोक-८
@@ -256,7 +413,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+With his mind and senses stolen away (diverted from the right path) by the charms exercised in privacy upon him by bad women and by the words of lisping children ;
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 आक्षिप्तात्मेन्द्रियः स्त्रीणामसतीनां च मायया।  
 रहोरचितयाऽऽलापैः शिशूनां कलभाषिणाम्॥ ८ ॥
@@ -268,6 +432,21 @@ _________________
 <details><summary>वीरराघवः</summary>
 
 दुराशयत्वम् आह । आक्षिप्तेति स्त्रीणां मायया असतीनां पुंश्चलीनाम् अपि रहसि रचितया संभोगादि-रूपया मायया कलभाषिणां मधुर-भाषिणां शिशूनाम् आलापैश् चाक्षिप्तान्यासक्तन्य् आत्मेन्द्रियाणि समनस्कानीन्द्रियाणि यस्य सः ॥ ८ ॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+दुराशयत्वम् आह---आक्षिप्त आत्मा इन्द्रियाणि च यस्य । कया ? असतीनां पुंश्चलीनाम् अपि रहसि रचितया सम्भोगादि-रूपया । मधुर-भाषिणां शिशूनाम् आलापैश् च । सुखवन् मन्यत इत्य् उत्तरेणान्वयः ॥८॥ कूटाः वित्त-शाठ्यादि-बहुला धर्मा येषु दुःख-प्रधानेषु ॥९॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+आक्षिप्तात्मेति युग्मकम् ॥८॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+कूटाः वित्त-शाठ्यादि-बहुला धर्मा येषु दुःख-तन्त्रेषु दुःख-प्रधानेषु ॥९॥
 </details>
 </details>
 
@@ -281,7 +460,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+Being (ever) on his alert in his household affairs which include the performance of many a specious Dharma and which are the source of misery and attempting at the remedies of that misery, the householder thinks himself (imagines himself) to be happy.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 गृहेषु कूटधर्मेषु दुःखतन्त्रेष्वतन्द्रितः।  
 कुर्वन्दुःखप्रतीकारं सुखवन्मन्यते गृही॥ ९ ॥
@@ -313,7 +497,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+He nourishes thein with things which are acquired in various ways with extreme trouble (to himself and to others) and by taking care of them he goes down (works towards misery and hell) ; (while) he has but to enjoy what is left remaining (almost nothing).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 अर्थैरापादितैर्गुर्व्या हिंसयेतस्ततश्च तान्।  
 पुष्णाति येषां पोषेण शेषभुग्यात्यधः स्वयम्॥ १० ॥
@@ -333,6 +524,16 @@ _________________
 
 इतस् ततः गुर्व्या बहुलया हिंसया हिंसादिनोपायेनापादितैः संपादितैर् अर्थैः वित्तादिभिस् तान् पुत्र-कलत्रादीन् पुष्णाति येषां पुत्रादीनां पोषेण शेषभुक् तत्-पोषणोपयुक्तावशिष्टम् अनुभवन् सुखलेशो ऽपि तस्य दुर्लभ इति भावः स्वयम् अधः निरये याति ॥ १० ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+येषां पोषणेनाधो याति तान् पुष्णाति । शेष-भुग् इति भोगोऽपि तस्य दुर्लभ इत्य् अर्थः ॥१०॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+शेष-भुक् तद्-भुक्तावशिष्ट-भुग् इति भोगोऽपि तस्य दुर्लभ इत्य् अर्थः ॥१०॥
+</details>
 </details>
 
 #### श्लोक-११
@@ -345,7 +546,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+When the means of his living becomes slender (day by day) and it (the same course) is tried again and again (without success), the person is overcome with covetousness, grows weaker and entertains a desire for the property of other people.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 वार्तायां लुप्यमानायामारब्धायां पुनः पुनः।  
 लोभाभिभूतो निःसत्त्वः परार्थे कुरुते स्पृहाम्॥ ११ ॥
@@ -365,6 +573,16 @@ _________________
 
 वार्त्तायां जीविकायां पुनः पुनर् आरब्धायां लुप्यमानायां दैवेन विहतायां सत्यां लोभेनाभिभूतः व्याप्तो निःसत्त्वः अशक्तः परार्थे परस्वे स्पृहां कुरुते ॥ ११ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+वार्तायां जीविकायाम् । निःसत्त्वोऽशक्तः । परार्थे पर-स्वे ॥११॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+वार्तायां जीविकायाम् ॥११॥
+</details>
 </details>
 
 #### श्लोक-१२
@@ -377,7 +595,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Unable to maintain his family, with the future frowning upon him, with his efforts rendered futile and deprived of his wealth, the distressed man sighs thinking over his condition in his clouded mind.[*]
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 कुटुम्बभरणाकल्पो मन्दभाग्यो [^m2]वृथोद्यमः।  
 श्रिया विहीनः कृपणो ध्यायञ्छ्वसिति मूढधीः॥ १२ ॥
@@ -400,6 +625,16 @@ _________________
 
 कुटुम्ब-भरणे ऽकल्पः असमर्थः मन्द-भाग्यः भाग्य-हीनः अत एव वृथोद्यमः व्यर्थ-प्रयत्नः क्रिया-विहीनः सत्क्रिया-रहितः कृपणो दीनः ध्यायन् वृथा चिन्तयन् मूढधीर् वसति ॥ १२ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अकल्पोऽसमर्थः ॥१२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+पुत्रादि-जीवनोपायं ध्यायन् ॥१२॥
+</details>
 </details>
 
 #### श्लोक-१३
@@ -412,7 +647,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+So his wives aud others do not as before treat him with respect or kindness when he is unable to support them, even as poor farmers cease to be kind to old and weak oxen ; 14-15. Still he does not feel renunciation to them ; though he is now fed by those who were fed by himself, though deformed on account of old age, though he looks forward to death and is like the dog eating what is thrown to him in disregard, though overtaken by disease and eating little owing to loss of appetite and though he continues to be in the house incapable of any movement.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 एवं स्वभरणाकल्पं तत्कलत्रादयस्तथा।  
 नाद्रियन्ते यथा पूर्वं कीनाशा इव गोजरम्॥ १३ ॥
@@ -438,6 +680,21 @@ _________________
 
 एवं स्व-भरणे विकलं तत्-कलत्रादयः पूर्वं कुटुम्ब-पोषण-दशायां यथा आद्रियन्ते तथा नाद्रियन्ते नादरं कुर्वन्ति यथा गो-जरं वृद्ध-बलीवर्दं कीनाशाः कृषीवला नाद्रियन्ते तद्-वत् । गोरजम् इति पाठान्तरं तदा यथा गां हित्वा अजं नेच्छन्ति तद्-वद् इत्य् अर्थः ॥ १३ ॥
 </details>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+कीनाशः कर्षको मतः ॥१३॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+पूर्वं यथाद्रियन्ते तथादरं न कुर्वन्ति । कीनाशाः कृपणाः कृषीवलाः । गो-जरं वृद्धं बलीवर्दम् ॥१३॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+कीनाशः कृषीवलाः । गो-जरं वृद्ध-बलीवर्दम् ॥१३॥
+</details>
 </details>
 
 #### श्लोक-१४
@@ -450,7 +707,9 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तत्राप्यजातनिर्वेदो भ्रियमाणः स्वयम्भृतैः।  
 ज[^m3]रयोपात्तवैरूप्यो मरणाभिमुखो गृहे॥ १४ ॥
@@ -462,6 +721,21 @@ _________________
 <details><summary>वीरराघवः</summary>
 
 तत्राप्य् अनादरणे ऽप्य् अजात-निर्वेदः अनुत्पन्न-परितापः स्वयम् आत्मना पूर्वं भृतैः पुष्टैर् भ्रियमाणः पोष्यमाणः जरया उपात्तं प्राप्तं वैरूप्यं पलित-वलितादि यस्य सः मरणायाभिमुखः सम्मुख-मरणः सन् गृहे आस्ते ॥ १४ ॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+भ्रियमाणः पुष्यमाणः ॥१४॥ अवमत्यावज्ञयोपन्यस्तं समीपे प्रक्षिप्तम् । गृह-पालः श्वा । आहरन् भुञ्जानः । आमयावी रोगी ॥१५॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+तत्रापीति सार्धकम् ॥१४॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+पूर्वं भृतैः पुत्रादिभिर् भ्रियमाणं पुष्यमाणः, पोषण-प्रकारम् आह---अवमत्या अवज्ञया उपन्ञस्तं प्रक्षिप्तं गृह-पालः श्वेव आहरन् भुञ्जानः आमयावी रोगी ॥१४-१५॥
 </details>
 </details>
 
@@ -475,7 +749,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 आस्तेऽवमत्योपन्यस्तं गृहपाल इवाहरन्।  
 आमयाव्यप्रदीप्ताग्निरल्पाहारोऽल्पचेष्टितः॥ १५ ॥
@@ -507,7 +781,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+His eye-balls are shot out by the wind trying to find a way out and the passage in his lungs is choked with phelgm and he suffers extreme agony owing to difficulty in breathing caused by asthma, while gurgling sounds are heard from the throat.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 वायुनोत्क्रमतोत्तारः कफसंरुद्धनाडिकः[^m4]।  
 कासश्वासकृतायासः[^m5] कण्ठे घुरघुरायते॥ १६ ॥
@@ -534,6 +815,21 @@ _________________
 
 कफेन श्लेष्मणा संरुद्धा नाड्यो यस्य तेन वायुना कफ-निरुद्ध-नाडि-रूप-मार्गेण वायुना उत्क्रमिते बहिर् निर्गते तारे नेत्रे यस्य कास-श्वासाभ्यां कृत आयासो यस्य सः । कण्ठे घुरघुरायते घुरघुर-शब्दं करोति ॥ १६ ॥
 </details>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+उत्तारम् उद्गतिं विद्यात् ॥१६॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+उत्तारो बहिर् निर्गत-नेत्रः । कफेन संरुद्धाः नाड्यो मार्ग-भूता यस्य । कास-श्वासाभ्यां कृत आयासो यस्य । घुर-घुर इति शब्दं करोति ॥१६॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+उत्क्रमता काशाद्य्-आधिक्येन ऊर्ध्वम् उत्तिष्ठता कफ-रुद्ध-नाडी-मार्गेण वायुना हेतुना उद्वर्तिता तारा अक्ष्णः कनीनिका यस्य सः । घुर-घुर इति शब्दं करोति ॥१६॥
+</details>
 </details>
 
 #### श्लोक-१७
@@ -546,7 +842,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+When he lies down surrounded by his sorrowing relations (wife, children, and others), the man who is bound by the cords of Yama (death) does not (cannot) speak (reply), though requested (to speak a word by the relations about him).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 शयानः परिशोचद‍्भिः प[^m6]रिवीतः स्वबन्धुभिः।  
 वाच्यमानोऽपि न ब्रूते कालपाशवशं गतः॥ १७ ॥
@@ -569,6 +872,11 @@ _________________
 
 शयानः परितः शोचद्भिः स्व-जनैः परिवेष्टितः वाच्यमानो ऽपि संबोध्य तात ! तातेत्य् आहूतो ऽपि किञ्चिद् अपि न ब्रूते, यतः काल-पाश-वशं मृत्यु-पाश-वशं गतः प्राप्तः । एवं यौवन-जरयोः क्लेशा उक्ताः ॥ १७ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+परिवीतः परिवेष्टितः । वाच्यमणो बन्धो तातेत्य् आहूयमानः ॥१७॥
+</details>
 </details>
 
 #### श्लोक-१८
@@ -581,7 +889,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+So the man who has not subdued his senses and has given his mind wholly to supporting his family (household) dies (will die) having lost his good sense and consciousness in his extreme agony, while his kith and kin sit weeping around him.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 एवं कुटुम्बभरणे व्या[^m7]पृतात्माजितेन्द्रियः।  
 म्रियते रुदतां स्वानामुरुवेदनयास्तधीः॥ १८ ॥
@@ -604,6 +919,11 @@ _________________
 
 अथ मरण-क्लेशान् आह द्वाभ्याम् । एवं कुटुम्ब-भरणे व्यापृता व्यापारिताः आत्मानः देहेन्द्रियाणि येन सः । अत एवाजितेन्द्रिय उरु-वेदनया बहुलया मरण-वेदनयास्तधीर् नष्ट-मतिः स्वानां स्व-बन्धूनां रुदतां सतां म्रियते ॥ १८ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+अस्त-धीर् नष्ट-मतिः ॥१८॥
+</details>
 </details>
 
 #### श्लोक-१९
@@ -616,7 +936,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Then he sees two very fearful messengers of Yama who stand before him with angry looks, and, with his heart full of fear, he passes urine and excreta.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 यमदूतौ तदा प्राप्तौ भीमौ सरभसेक्षणौ।  
 स दृष्ट्वा त्रस्तहृदयः शकृन्मूत्रं विमुञ्चति॥ १९ ॥
@@ -639,6 +966,16 @@ _________________
 
 तदा मरण-समये प्राप्ताव् आगतौ सरभसं सक्रोधम् ईक्षणं ययोस् तौ भीमौ भयङ्करौ यमस्य दूतौ दृष्ट्वा सः म्रियमाणः त्रस्त-हृदयः शकृन्-मलं मूत्रं च विमुञ्चति ॥ १९ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+मृतस्य पुण्य-पापाभ्यां द्वे गती । तत्र पाप-गतिम् आह---यम-दूताव् इत्य्-आदि यावत् समाप्ति । स-रभसं स-क्रोधम् ईक्षणं ययोस् तौ दृष्ट्वा ॥१९॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+मृतस्य पापात्मनो गतिम् आह---यमदूताव् इति । स म्रियमाणः ॥१९॥
+</details>
 </details>
 
 #### श्लोक-२०
@@ -651,7 +988,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+His soul now passing into Yātanā-deha (the special body with which the soul is provided for undergoing sufferings in hell), they bind him with cords about the neck and violently drag him along the long road even as the king’s men drag one about to be punished. 21—22. With his heart breaking under the threats, shivering with fear, being bitten by hellish hounds on the road, full of distress, remembering his own sinful ways; harassed by hunger and thirst, afflicted by the sun, forest, fire and violent blasts on the road, covered with red hot sand, being severely beaten on the back with whips, he tries to move his limbs (to get away) though powerless, on the road where there is no shelter or water.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 यातनादेह आवृत्य पाशैर्बद्‍ध्वा गले बलात्।  
 नयतो दीर्घमध्वानं दण्ड्यं राजभटा यथा॥ २० ॥
@@ -671,6 +1015,21 @@ _________________
 
 मृतस्य पुण्य-पापाभ्यां द्वे गती, तत्र पाप-गतिम् आह । यावद् अध्याय-समाप्ति । तौ यम-दूतौ मृतं यातना-देहे आवृत्य निरुध्य कण्ठे बलात् पाशैर् बद्ध्वा दीर्घम् अध्वानं नयतः गमयतः यथा लोके दण्डनार्हं राजभृत्यास् तद्-वत् ॥ २० ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+आवृत्य निरुध्य ॥२०॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+यातना-देहे तम् आवृत्य प्रवेशन-पूर्वकं निरुद्ध्येत्य् अर्थः । नयतः ताव् इति शेषः ॥२०॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+स्थूल-देहान् निष्काश्य यातना-मय-देहे तं प्रवेश्य आवृत्य निरुध्य तौ नयतः प्रापयतः ॥२०॥
+</details>
 </details>
 
 #### श्लोक-२१
@@ -683,7 +1042,9 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तयोर्निर्भिन्नहृदयस्तर्जनैर्जातवेपथुः।  
 पथि श्वभिर्भक्ष्यमाण आर्तोऽघं स्वमनुस्मरन्॥ २१ ॥
@@ -703,6 +1064,21 @@ _________________
 
 तयोर् दूतयोस् तर्जनैर् भिन्नं हृदयं यस्य सः अत एव सञ्जात-शरीर-कम्पः पथि श्वभिर् भक्ष्यमाणः दश्यमान-शरीरः आर्त्तः सन् स्वीयम् अघं पापम् अनुस्मरंश् चलतीति द्वितीयेनान्वयः ॥ २१ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तयोस् तर्जनैर् निर्भिन्नं हृदयं यस्य । आर्तः संश् चलतीति द्वितीयेनान्वयः ॥२१॥ क्षुत्-तृड्भ्यां परीतो व्याप्तः । तप्ता वालुका यस्मिन् । निर्गत आश्रमो विश्राम-स्थानम् उदकं च यस्मिन् ॥२२॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+तयोर् इति युग्मकम् ॥२१॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+तयोस् तर्जनैः स्वम् अघं तस्यैव पापस्य फलम् इदम् अनुभवामीति स्मरन् निराश्रमोदके विश्राम-स्थल-जल-रहिते पथि ॥२१॥
+</details>
 </details>
 
 #### श्लोक-२२
@@ -717,7 +1093,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 क्षुत्तृट्परीतोऽर्कदवानलानिलैः सन्तप्यमानः पथि तप्तवालुके।  
 कृच्छ्रेण पृष्ठे कशया च ताडितश्चलत्यशक्तोऽपि निराश्रमोदके॥ २२ ॥
@@ -749,7 +1125,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Frequently he falls fatigued and swoons, rises again and is being carried by the most abominable path, and through darkness to the abode of Yama *i.e.* hell.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तत्र तत्र पतञ्छ्रान्तो मूर्च्छितः पुनरुत्थितः।  
 पथा पापीयसा नीतस्तमसा यमसादनम्॥ २३ ॥
@@ -772,6 +1155,11 @@ _________________
 
 तमसा तमः-प्रचुरेण तामस-कर्म-प्राप्येण वा पापिष्ठेन पथा मार्गेण यम-सादनं यम-सन्निधिं प्रति नीतो भवति ॥ २३ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+यम-सादनं नीतो भवति ॥२३॥
+</details>
 </details>
 
 #### श्लोक-२४
@@ -784,7 +1172,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+On this road, 99,000 Yojanas long, he is dragged in three or even two hours and experiences these sufferings. 25—26. His limbs are bound (with rags) and burnt with brands; he has at some stages to eat his own flesh cut out by himself or by others in the abode of Yama; his entrails are pulled out by hounds and the kites of hell, while he is alive to see it; he is subjected to torment by serpents, scorpions, fearful mosquitoes and others that bite him.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 योजनानां सहस्राणि नवतिं नव चाध्वनः।  
 त्रिभिर्मुहूर्तैर्द्वाभ्यां वा नीतः प्राप्नोति यातनाः॥ २४ ॥
@@ -804,6 +1199,21 @@ _________________
 
 तत्रैव विशेषम् आह । योजनानाम् इति । अध्वनः सम्बन्धिनां योजनानां नवतिं नव च सहस्राणि त्रिभिर् मुहूर्तैः पापाधिक्ये द्वाभ्यां मुहूर्ताभ्यां नीतः यातनां प्राप्नोति ॥ २४ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तत्रैव विशेषम् आह---**अध्वनः** सम्बन्धिनां **योजनानां नवतिं नव** च **सहस्राणि** पापाधिक्ये **द्वाभ्यां वा नीतः** सन् ॥२४॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+**योजनानाम्** इति चतुष्कम् ॥२४॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+**अध्वनः** सम्बन्धिनां **योजनानां नवतिं सहस्राणि** नवत्य्-अधिकानि । पापाधिक्ये द्वाभ्याम् एव मुहूर्ताभ्यां नीतः सन् ॥२४॥
+</details>
 </details>
 
 #### श्लोक-२५
@@ -816,7 +1226,9 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 आदीपनं स्वगात्राणां वेष्टयित्वोल्मुकादिभिः।  
 आत्ममांसादनं क्वापि स्वकृत्तं परतोऽपि वा॥ २५ ॥
@@ -836,6 +1248,16 @@ _________________
 
 यातनाः संक्षेपतो दर्शयति चतुर्भिः । आदीपनम् इति । उल्मुकादिभिर् वेष्टयित्वा च स्वाङ्गानाम् आदीपनं प्रज्वलनं स्वेन कृत्तं यत् स्व-मांसं तस्यादनं भक्षणम् ॥ २५ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+यातनाः सङ्क्षेपतो दर्शयति चतुर्भिः । आदीपनं प्रज्वलनं प्राप्नोति । स्वेन कृत्तम् अन्येन वा कृत्तं छिन्नं यत् स्वस्य मांसं तस्य भक्षणम् इत्य् अर्थः ॥२५॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+यातना एवाह---आदीपनं प्रज्वलनम् इत्य्-आदीनां प्राप्नोतीत्य् अनेनान्वयः । स्वेन कृत्तं छिन्नं पुरतः परेण वा ॥२५॥
+</details>
 </details>
 
 #### श्लोक-२६
@@ -848,7 +1270,9 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 जीवतश्चान्त्राभ्युद्धारः श्वगृध्रैर्यमसादने।  
 सर्पवृश्चिकदंशाद्यैर्दशद‍्भिश्चात्मवैशसम्॥ २६ ॥
@@ -868,6 +1292,21 @@ _________________
 
 यम-सादने श्व-गृध्रैः जीवत एव स्वस्यान्त्राणाम् अभ्युद्धारः बहिर् निष्कासनं दशद्भिः सर्पादिभिर् आत्म-वैशसम् आत्म-पीडाम् ॥ २६ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+आत्मनो वैशसं पीडाम् ॥२६॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+उद्धारम् इति सम्मतः पाठः । प्राप्नोतीति योजनया पीडाम् इत्य् अपि द्वितीयान्तेन व्याख्या सामान्यत्वात् ॥२६॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+वैशसं पीडाम् ॥२६॥
+</details>
 </details>
 
 #### श्लोक-२७
@@ -880,7 +1319,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+He has his limbs cut off one by one; he is sometimes trampled under the foot of elephants and other animals; he is hurled down from the tops of mountains; he is shut up under water or in caves.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 कृन्तनं चावयवशो गजादिभ्यो भिदापनम्।  
 पातनं गिरिशृङ्गेभ्यो रोधनं चाम्बुगर्तयोः॥ २७ ॥
@@ -900,6 +1346,21 @@ _________________
 
 अवयवशः कृन्तनं छेदनं गजादिभ्यः भिदापनं भेद-प्रापणम् अन्वुगर्तयोः निरोधनम् इत्य् एवं-रूपाः ॥ २७ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+भिदापनं भेद-प्रापणम् ॥२७॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+कृन्तनं कर्तनम् ॥२७॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+भिदाया विदारणस्य आपनं प्रापणम् ॥२७॥
+</details>
 </details>
 
 #### श्लोक-२८
@@ -912,7 +1373,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Whether man or woman, every one must in the regions of hell known as Tāmisra, Andhatāmisra, and Raurava etc., undergo these extreme sufferings brought about by their mutual relations.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 यास्तामिस्रान्धतामिस्रा रौरवाद्याश्च यातनाः।  
 भु[^m8]ङ्‍क्ते नरो वा नारी वा मिथः सङ्गेन निर्मिताः॥ २८ ॥
@@ -941,6 +1409,11 @@ _________________
 
 याश् च तामिस्रादयः पञ्चमे स्कन्धे विस्तरेण वक्ष्यमाणा यातनाः स्त्री पुरुषो वा परस्परं संगेन निर्मिताः सम्पादिताः यातनाः भुङ्क्ते ऽनुभवति ॥ २८ ॥
 </details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+या यातना ताश् च भुङ्क्ते । मिथः सङ्गेनेति । पापिष्ठ-गृहस्थ-प्रसङ्गान् नर-नार्योस् तयोः पापिष्ठत्वे प्राप्तेः परस्पर-सङ्गः पापातिशय-हेतुर् इति ॥२८॥
+</details>
 </details>
 
 #### श्लोक-२९
@@ -953,7 +1426,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+O mother, the wise see that both heaven and hell are to be seen even here; those sufferings that are in hell are also in experience in this world, too.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 अत्रैव नरकः स्वर्ग इति मातः प्रचक्षते।  
 या यातना वै नारक्यस्ता इहाप्युपलक्षिताः॥ २९ ॥
@@ -973,6 +1453,21 @@ _________________
 
 न चैतद् असम्भावितम् इति मन्तव्यम् अत्रापि दृश्यमानत्वाद् इत्य् आह । अत्रैवेति । हे मातः ! स्वर्गो नरकश् चात्रैव लोके वर्त्तते इत्य् आचक्षते नारक्यः नरक-सम्बन्धिन्यो या यातनास् त इहाप्य् उपलक्षिताः दृष्टाः । वै निश्चितम् ॥ २९ ॥
 </details>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+अत्रैवेत्य् एव-शब्दः सामीप्यार्थे---सामीप्ये च प्रधाने च एव-शब्दोऽवधारणः इति शब्द-निर्णये अत्राप्य् अस्तीत्य् अर्थः ॥२९॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+न चैतद् असम्भावितम् अत्रापि दृश्यमानत्वाद् इत्य् आह---अतैवेति ॥२९॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+न चैतद् असम्भावितम् अत्रापि राज-दण्डे कासांचित् प्रत्यवयव-कृन्तनादि-यातनानां तथा स्रक्-चन्दन-वर्नितादि-सुख-भोगानां च दृशमानत्वाद् इत्य् आह---अत्रैवेति ॥२९॥
+</details>
 </details>
 
 #### श्लोक-३०
@@ -985,7 +1480,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+He who is thus given to maintaining his family or to the satisfaction of his own appetite leaves both here (both his family and body) and going to the other world, eats the fruit of his worldly attachment.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 एवं कुटुम्बं बिभ्राण उदरम्भर एव वा।  
 विसृज्येहोभयं प्रेत्य भुङ्‍क्ते तत्फलमीदृशम्॥ ३० ॥
@@ -1005,6 +1507,16 @@ _________________
 
 एवं कुटुम्ब-भरणः कुटुम्ब-पोषण-परः उदरम्-भरः स्व-देह-पोषण-मात्र-परो वा उभयं कुटुम्बं स्व-देहं च विसृज्य प्रेत्य पर-लोकं प्राप्य ईदृशम् उक्त-विधं केवलं कुटुम्ब-पोषणादि-फलं भुङ्क्ते ॥ ३० ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+उभयं कुटुम्बं स्वं देहं च ॥३०॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+उभयं कुटुम्बम् उदरं च । प्रेत्य मृत्वा ॥३०॥
+</details>
 </details>
 
 #### श्लोक-३१
@@ -1017,7 +1529,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+He who has thus provided himself with a wallet of sin, loses this gross body which he maintained here at the expense of other beings and singly falls into the hell of darkness.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 एकः प्रपद्यते ध्वान्तं हित्वेदं स्वकलेवरम्।  
 कुशलेतरपाथेयो भूतद्रोहेण यद् भृतम्॥ ३१ ॥
@@ -1037,6 +1556,16 @@ _________________
 
 पापार्जितं धनं भुञ्जते बहवः कर्तैव नरकं यातीत्य् आह । एक इति । भूत-द्रोहेण यद् भृतं पुष्टं तत् स्व-कलेवरं चेहैव हित्वा कुशलात् पुण्याद् इतरत् पापं तद् एव पाथेयं भोग्यं यस्य सः अध्वानं निरय-मार्गम् एक एव प्रपद्यते ॥ ३१ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+पापार्जितं धनं भुञ्जते बहवः, कर्तैन नरकं यातीत्य् आह---एक इति । भूत-द्रोहेण यद् भृतं तत् स्थूलं स्व-कलेवरम् इहैव हित्वा । कुशलाद् इतरत् पापं तद् एव पाथेयं भोग्यं यस्य ॥३१॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+कुशलेतरत् पापम् एव पाथेयं मरण-पथ-भोग्यं यस्य सः । भूत-द्रोहेण यद् भूतं पुष्टीकृतं तत् स्थूलं कलेवरं हित्वा ॥३१॥
+</details>
 </details>
 
 #### श्लोक-३२
@@ -1049,7 +1578,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Like a person who is deprived of his wealth the man in hell eats the fruit of his sinful ways of supporting his family—the fruit which is brought to him there (by the power of) Providence.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 दैवेनासादितं तस्य शमलं निरये पुमान्।  
 भुङ्‍क्ते कुटुम्बपोषस्य हृतवित्त इवातुरः॥ ३२ ॥
@@ -1069,6 +1605,21 @@ _________________
 
 ननु पापम् अपि विहाय गच्छतु तत्राह । दैवेनेति । तस्य कुटुम्ब-पोषणस्य शमलं पापं दैवेनेश्वरेण प्रापितं निरये नरके पुमान् भुङ्क्ते अपहृतवित्त इवातुरः ॥ ३२ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ननु पापम् अपि विहाय गच्छतु तत्राह---दैवेनेति । तस्य कुटुम्ब-पोषणस्य शमलं पापं दैवनेनेश्वरेण प्रापितं भुङ्क्ते ॥३२॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+दैवेनेत्य् उक्तेऽपि नेश्वरस्य नैर्घृण्यम् ईश्वरस् तु पर्जन्यवद् द्रष्टव्य इति न्यायात् ॥३२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+तस्य पाप-कृतस्य कुटुम्ब-पोषस्य शमलं मालिन्यं दैव-प्रापितं कुटुम्ब-विरहित एव भुङ्क्ते हृत-वित्त इव ॥३२॥
+</details>
 </details>
 
 #### श्लोक-३३
@@ -1081,7 +1632,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+The jīva who is very eager to support his family by purely unrighteous ways, falls into the hell called the Andhatāmisra the lowest (and the most abominable) region of darkness.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 केवलेन ह्यधर्मेण कुटुम्बभरणोत्सुकः।  
 याति जीवोऽन्धतामिस्रं चरमं तमसः पदम्॥ ३३ ॥
@@ -1101,6 +1659,16 @@ _________________
 
 ननु कुटुम्ब-पोषणं विहितम् एव तत्राह केवलेन ईषद् अपि धर्म-लेश-रहितेनाधर्मेण कुटुम्ब-भरणासक्तः जीवः तमसो नरकस्य चरमं पदं स्थानम् अन्धतामिस्राख्यं याति ॥ ३३ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ननु कुटुम्ब-पोषणं विहितम् एव तत्राह---केवलेनेति । तमसो नरकस्य चरमं पदं स्थानम् ॥३३॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+तमसो नरकस्य पदं स्थानम् ॥३३॥
+</details>
 </details>
 
 #### श्लोक-३४
@@ -1113,7 +1681,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Having regularly gone through the sufferings and the miserable states (of being born as pigs, dogs, etc., which are below (to be passed through before reaching human life) and after being purified by such sufferings, he may come back to the human body (state).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 अधस्तान्नरलोकस्य यावतीर्यातनाद[^m9]यः।  
 क्रमशः समनुक्रम्य पुनरत्राव्रजेच्छुचिः॥ ३४ ॥
@@ -1152,5 +1727,26 @@ _________________
 
 इति श्रीमद्-भागवते महा-पुराणे तृतीय-स्कन्धे श्रीमद्-वीर-राघवाचार्य-कृत-भागवत-चंद्र-चंद्रिकायां त्रिंशो ऽध्यायः ॥ ३० ॥
 
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+पुनर् मनुष्य-शरीर-प्राप्ति-प्रकारम् आह---नर-लोकस्य मनुष्य-देहस्य प्राप्तेर् अधस्ताद् अर्वाग् यावत्यो यातनाः । आदि-शब्देन श्व-सूकरादि-योनयश् च यास्ताः सर्वाः क्रमेण संप्राप्य भोगेन क्षीण-पापः शुचिः सन्न् अत्र पुनर् नरत्वं प्राप्नोतीत्य् अर्थः ॥३४॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+यावत्यो यातनाः । यावच्-छब्देन श्वशूकरादि-योनयो यास् ताः क्रमेण प्राप्य भोगेन क्षीण-पापः शुचिः सन् पुनर् नरत्वं प्राप्नुयात् ॥३४॥
+
+इति सारार्थ-दर्शिन्यां हर्षिण्यां भक्त-चेतसाम् ।
+
+त्रिंशोऽत्र तृतीये सङ्गतः सङ्गतः सताम् ॥\*॥
+
+
+> इति श्रीमद्-भागवते महा-पुराणे ब्रह्म-सूत्र-भाष्ये पारमहंस्यं > संहितायां वैयासिक्यां तृतीय-स्कन्धे >
+> विदुर-मैत्रेय-संवादे कापिलेये कर्म-विपाको नाम >
+> त्रिंशोऽध्यायः ।
+
+॥ ३.३० ॥
 </details>
 </details>

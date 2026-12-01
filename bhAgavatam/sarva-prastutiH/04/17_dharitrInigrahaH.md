@@ -5,9 +5,21 @@ title = "१७ धरित्रीनिग्रहः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+
+
 <details><summary>भागसूचना</summary>
 
 महाराज पृथुका पृथ्वीपर कुपित होना और पृथ्वीके द्वारा उनकी स्तुति करना
+</details>
+
+<details><summary>विषयः (गौडीय-प्रस्तुतिः)</summary>
+
+क्षुत्-पीडित-प्रजानाम् अन्न-दानार्थे ग्रस्त-बीजां पृथिवीं हन्तुम् उद्यतस्य पृथोस् तया स्तवनम् ।
+</details>
+
+<details><summary>Subba Rau - विषयः</summary>
+
+[His subjects suffer from scarcity of food. The Earth not allowing to grow the seeds sown into her, he tries to punish her. The terrified goddess Earth praises him.]
 </details>
 </details>
 
@@ -26,7 +38,14 @@ title = "१७ धरित्रीनिग्रहः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Thus Prithu the glorious son of Vena, celebrated for his good qualities and good deeds, pleased his people (by) granting them what they desired and showing them great regard and sympathy.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 एवं स भगवान् वैन्यः ख्यापितो गुणकर्मभिः।  
 छन्दयामास तान् कामैः प्रतिपूज्याऽभिनन्द्य च॥ १ ॥
@@ -49,6 +68,34 @@ title = "१७ धरित्रीनिग्रहः"
 [^v1]: A,T त्यगणः
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ततः सप्तदशे लोक-क्षुधाः प्रशमयन् पृथुः ।
+
+ग्रस्त-बीजां महीं हन्तुं यत्तो भीत्या तया स्तुतः ॥
+
+छन्दयाम् आस तोषितवान् ॥१॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+ततः यशोवर्णश्रुत्यनन्तरं, यत्तः सावधानः, तया भूम्या । एवं पूर्वोक्तरीत्या तान्सूतादीन् ॥१॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+अथेदृश-लोक-साहाय्याय भविष्यामीति सञ्जात-सुखस्य तस्य वृत्तम् आह---एवम् इति ॥१॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+पृथुः सप्तदशे लोकैः क्षुधार्तैर् अन्नम् अर्थितः ।
+
+धरां ग्रस्त-समस्तानां निघ्नन् भीत्या तया स्तुतः ॥\*।
+
+छान्दयामास तोषितवान् ॥१॥
+</details>
 </details>
 
 #### श्लोक-२
@@ -61,7 +108,14 @@ title = "१७ धरित्रीनिग्रहः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+He treated equally with respect all the different castes of people of whom Brahmins were the foremost, as well as his servants, ministers and priests, the residents of his city and of his kingdom and the tradesmen and his employees.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 ब्राह्मण प्रमुखान् वर्णान् भृत्यामात्यपुरोधसः।  
 पौराञ्जानपदान् श्रेणीः प्रकृतीः समपूजयत्॥ २ ॥
@@ -84,6 +138,21 @@ title = "१७ धरित्रीनिग्रहः"
 [^v2]: B,W निजयो
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+भृत्यान् अमात्यान् पुरोधसः पुरोहितांश् च । श्रेणीस् तैलिक-ताम्बूलिकादीन् पौर-विशेषान् । प्रकृतीर् नियोगिनः ॥२॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+समपूजयत् धन्याः स्थ भो धन्याः स्थ युष्मानहं साधु पालयानीत्येतद् एव मत्कर्तृकं युष्मत्परिचरणं भूयाद् इति मधुरमभाषत । विजयध्वजस्तु राज्ञा समानवयसः श्रेणयस्त्वङ्गरक्षका इत्य् आह ॥२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+श्रेणीस् तैलिक-ताम्बूलिकादिन् प्रकृतीर् नियोग-वर्तिनः समपूजयत् । धन्याः स्थ, भो धन्याः स्थ । युष्मान् अहं साधु पालयानीत्य् एतद् एव मत्-कर्तृकं युष्मत्-परिचरणं भूयाद् इति मधुरम् अभ्यभाषत ॥२॥
+</details>
 </details>
 
 #### श्लोक-३
@@ -101,7 +170,14 @@ title = "१७ धरित्रीनिग्रहः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Vidura said:—Why did the mother Earth capable of assuming various forms—particularly assume that of a cow whom Prithu milked? Who was the calf? What does milking her mean?
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 कस्माद्दधार गोरूपं [^m1]धरिणी बहुरूपिणी।  
 यां दुदोह पृथुस्तत्र को वत्सो दोहनं च किम्॥ ३ ॥
@@ -133,6 +209,16 @@ _________________
 [^v5]: A,B,T omit धरित्रीं
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+दोहनं पात्रम् ॥३॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+विदुरः सूतादिभिः सूचितं गोदोहनादिपृथुविक्रमं विस्तरतः श्रोतुं लोकोपकाराय पृच्छति कस्माद् इति । तत्र पृथुदोहनावसरे ॥३॥
+</details>
 </details>
 
 #### श्लोक-४
@@ -145,7 +231,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+The goddess earth being by nature uneven—how did he make her even (a level plain)? And for what reason did Indra carry away his sacrificial horse?
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 प्रकृत्या विषमा देवी कृता तेन समा कथम्।  
 तस्य मेध्यं हयं देवः कस्य हेतोरपाहरत्॥ ४ ॥
@@ -170,6 +263,11 @@ _________________
 [^v7]: A,B,T omit तस्य
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+मेध्यं यज्ञार्हम् ॥४॥
+</details>
 </details>
 
 #### श्लोक-५
@@ -182,7 +280,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+O sage, after obtaining Gnana and Vignana from the venerable Sanatkumara, the foremost one among those that have realised Brahman, what goal did he attain to?
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 सनत्कुमारा[^m2]द‍्भगवन् ब्रह्मन् ब्रह्मविदुत्तमात्।  
 लब्ध्वा ज्ञानं सविज्ञानं राजर्षिः कां गतिं गतः॥ ५ ॥
@@ -207,6 +312,21 @@ _________________
 
 हे भगवन् ! मैत्रेय ! ब्रह्मविदां मध्ये उत्तमात् सनत्कुमारात् ब्रह्मविषयं सविज्ञानं उपासनात्मकज्ञानसहितं, ज्ञानं श्रवणजन्यं ज्ञानं लब्ध्वा राजर्षिः पृथुः कां गतिं गतः प्राप्तः ॥ ५ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+स-विज्ञानम् अपरोक्ष-ज्ञान-सहितम् ॥५॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+प्रकृत्या स्वभावतः । तेन पृथुना । देव इन्द्रः ॥४-५॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+कां गतिं ब्रह्म-रूपां भगवद्-रूपां वा ॥५॥
+</details>
 </details>
 
 #### श्लोक-६
@@ -219,7 +339,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau (vv. 6–7)</summary>
+
+And of (many) other works (deeds) of the glorious Lord Sri Krishna of hallowed name as conveyed in the stories of His former Avatāra as Prithu, be thou pleased to tell me who am a votary full of intense devotion to thee as well as to Adhokshaja, and also tell me who it was that troubled this earth in the form of Vena.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 यच्चाऽन्यदपि कृष्णस्य [^m3]ब्रह्मन् भगवतः प्रभोः।  
 श्रवः सुश्रवसः पुण्यं पूर्वदेहकथाश्रयम्॥ ६ ॥
@@ -234,6 +361,26 @@ _________________
 
 सुश्रवसः शोभन कीर्तेः प्रभोः भगवतः कृष्णस्य । यः पूर्वदेहः प्रथमोऽवतारः पृथुः तस्य या कथा तदाश्रयं तत्प्रतिपाद्यं पुण्यं शृण्वतां पुण्यसम्पादकं श्रवो यशः, यच्चाऽन्यदपृष्टमपि तत्सर्वम् ॥ ६ ॥
 </details>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+पूर्वतनानां कथा सम्बन्धेन हरेर् यशः ॥६॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+पूर्व-देहः पृथ्व्-अवतारस् तत्-कथाश्रयम् । श्रवो यशः । सुष्ठु श्रवो यस्य ॥६॥
+</details>
+
+<details><summary>जीव-गोस्वामी (कृष्ण-सन्दर्भः ४४)</summary>
+
+पूर्व-देहः पृथ्व्-अवतारः । लोक-दृष्टाव् अभिव्यक्ति-रीत्या पूर्वत्वम् । तत्-कथैवाश्रयो यस्य तत्
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+यच् चान्यद् इति द्वयेन । श्री-विदुरस्य सर्वत्राप्य् एतद् एव हार्दं व्यक्तं भवेद् इत्य् अत्र भवान् इति क्वचित् चित्सुख-सम्मतोऽयम् । देहत्वम् आवेशावतारत्वं पूर्वत्वं प्राक् प्रकाशापेक्षयैव ॥६॥
+</details>
 </details>
 
 #### श्लोक-७
@@ -246,7 +393,9 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 भक्ताय मेऽनुरक्ताय तव चाऽधोक्षजस्य च।  
 वक्तुमर्हसि योऽदुह्य द्वैन्यरूपेण गामिमाम्॥ ७ ॥
@@ -265,6 +414,26 @@ _________________
 <details><summary>वीरराघवः</summary>
 
 तव अधोक्षजस्य च भक्ताय अनुरक्ताय मे मह्यं वक्तुमर्हसि । कोऽसावधोक्षजो यस्य भक्तायेत्युक्तं - तत्राऽह - योऽधोक्षजो वैन्यरूपेण पृथुरूपेणाऽवतीर्णः इमां गां पृथ्वीम् अदुह्यत् दुग्धवान् ॥ ७ ॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अदुह्यद् दुग्धवान् ॥७॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+कृष्णस्यैव पूर्वदेहः पृथुरयम् अत एव श्रीगर्गमुनिना श्रीनन्दराजाय नामकरणसंस्कारावसरे उक्तम्---
+
+> पुरानेन व्रजपते साधवो दस्युपीडिताः । >
+> अराजके रक्ष्यमाणा जिग्युर्दस्यून्समेधिताः ॥
+
+इत्य् उक्तम्, वेने विप्रहते बहवो दस्यवो जाताः पुनर् भगवता तदेहत आविर्भूय ते मारिता इति ध्येयम् ॥६-७॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+अदुह्यद् इत्य् आर्षम् अधोक् ॥७॥
 </details>
 </details>
 
@@ -286,7 +455,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Sūta said.—Thus requested by Vidura regarding the accounts of Vāsudeva, Maitreya with a glad heart praised him and said as follows.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 चोदितो विदुरेणैवं वासुदेवकथां प्रति।  
 प्रशस्य तं प्रीतमना मैत्रेयः प्रत्यभाषत॥ ८ ॥
@@ -309,6 +485,16 @@ _________________
 [^v8]: A,B,T अभाषत
 
 </details>
+
+<details><summary>जीव-गोस्वामी (श्री-कृष्ण-सन्दर्भः ४५)</summary>
+
+तत्-प्रशंसया प्रीत-मनस्त्वेन चास्यापि तथैव तात्पर्यं लभ्यते । अत एवात्र वसुदेव-नन्दनत्वेनैव वासुदेव-शब्दः प्रयुक्तः ॥
+
+
+
+
+*न कतमेनापि व्याख्यातम्।*
+</details>
 </details>
 
 #### श्लोक-९
@@ -328,7 +514,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Maitreya said.—O dear son! when Prithu was installed (on the throne) by Brahmins and was appointed to be the protector of the people, the earth not producing food, his subjects with their bodies emaciated from (starvation) hunger came to their king and said
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m5]यदाऽभिषिक्तः पृथुरङ्ग विप्रैरामन्त्रितो जनतायाश्च पालः।  
 प्रजा निरन्ने क्षितिपृष्ठ एत्य क्षुत्क्षामदेहाः पतिम[^m6]भ्यवोचन्॥ ९ ॥
@@ -360,6 +553,26 @@ _________________
 [^v9]: W omits
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+जनतायास् त्वं पाल इत्य् आमन्त्रितो नियुक्तः । तदा निरन्ने क्षिति-तले सति । क्षुधाक्षामाः क्षीणा देहा यासां ताः प्रजा एत्य पतिं पृथुम् अब्रुवन् ॥९॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+एवं यथा त्वयाहं चोदितस् तथा विदुरेणेत्य् अर्थः ॥८-९॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+तत्-प्रेरणया प्रीतमनस्त्वेन चास्यापि तथैव तात्पर्यं लभ्यते । अत एवात्र वासुदेवः, श्री-वसुदेव-नन्दनः श्री-कृष्ण एव ॥९॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+जनतायास् त्वं पाल इत्य् आमन्त्रितो नियुक्तश् च तदा ॥९॥
+</details>
 </details>
 
 #### श्लोक-१०
@@ -382,7 +595,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+O king, we are burnt with hunger as trees are by the fire in their hollows; we have now sought refuge with thee as worthy of it and as one who has been obtained to be our lord and as one capable of providing us with the means of living.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 वयं राजन् ! जाठरेणाभितप्ता यथाऽग्निना कोटरस्थेन [^m8]वृक्षाः।  
 त्वामद्य याताः शरणं शरण्यं य[^m9]स्साधितो वृत्तिकरः पतिर्नः॥ १० ॥
@@ -414,6 +634,21 @@ _________________
 [^v10]: A,B,T omit वयं
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+जाठरेणाग्नि-नाभि-तप्ताः । यः साधितो विप्रैर् मन्थनेन संपादितस् तं त्वां शरणं याताः ॥१०॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+कोटरं वृक्षविवरम् । शरण्यं शरणागतपालकम् ॥१०॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+यस् त्वं साधितो विप्रैर् मन्थनेन सम्पादितः ॥१०॥
+</details>
 </details>
 
 #### श्लोक-११
@@ -428,7 +663,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Therefore (we pray) thou mayest endeavour to bestow food upon us who are afflicted with hunger, O king of kings, before we perish for want of food; and thou art indeed the protector of thy people and the lord of their life.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तन्नो भवा[^m10]नीहतु [^m11]रातवेऽन्नं क्षुधार्दितानां नरदेवदेव।  
 यावन्न-नङ्क्ष्यामह उज्झि[^m12]तोर्जा वार्तापतिस्त्वं किल लोकपालः॥ ११ ॥
@@ -459,6 +701,21 @@ _________________
 [^v12]: A,B,T रा
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तत् तस्मान् नोऽस्माकम् अन्नं रातवे रातुं दातुम् ईहतु ईहतां यत्नं करोतु । उज्झितोर्जास् त्यक्तान्नाः सत्यः । वार्ताया जीविकायाः पतिः ॥११॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+यतस्त्वं नो वृत्तिकरस्ततो हेतोः । रा-दाने\ऽतस्तुप्रत्ययः । चतुर्थी तुमुन्नर्थे छान्दसी । वस्तुतस् तादर्थ्ये एव सा । ऊर्जः कार्तिक उत्साहबलान्नप्राणनेषु च इति कोशात् । वार्ताया वृत्तेः पतिः कर्त्ता वार्ता कृष्याद्युदन्तयोः इति । ननु वृष्टिहेतुककृष्याद्युत्पादकत्वेनेन्द्र एव वार्तापतिर्नाहम् इति चेदाहुत्वम् इति । किलाश्वेताश् च ये लोका अर्थात्सात्त्विका देवास् तेषां पालः यज्ञादिना पालको वृष्टिहेतुकयज्ञकर्तृत्वेन तवैवेन्द्रकर्मवृष्टिहेतुत्वम् अपि । इन्द्रस्तु-त्वहत्तहविर्द्वारा वृष्टिहेतुत्वान्न मुख्यो वृत्तिकर इत्य् अर्थः ॥११॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+तत् तस्मान् नोऽस्माकम् अस्मभ्यम् अन्नं रातवे रातुं दातुम् ईहतु ईहतां यत्नं करोतु । अत्र या विलम्ब्यताम् इत्य् आहुः---यावद् इति । उज्झितोर्जास् त्यक्तान्नाः सत्यः । वार्ताया जीविका-कर्ता ॥११॥
+</details>
 </details>
 
 #### श्लोक-१२
@@ -476,7 +733,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Maitreya said.—Having heard the piteous complaint of his subjects Prithu contemplated a long while, O foremost one among the Kurus; and he (then) came to perceive the cause of the scarcity.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 पृथुः प्रजानां करुणं निशम्य परिदेवितम्।  
 दीर्घं दध्यौ कुरुश्रेष्ठ निमित्तं सोऽन्वपद्यत॥ १२ ॥
@@ -496,6 +760,26 @@ _________________
 
 प्रजानां करुणं परिदेवितं विलापं निशम्य श्रुत्वा पृथुः दीर्घं चिरं दध्यौ चिन्तितवान् । हे कुरुश्रेष्ठ ! स पृथुः निमित्तं लोकस्य निरन्नत्वे निमित्तं हेतुं अन्वपद्यत ज्ञातवान् ॥ १२ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+परिदेवितं विलापम् । निमित्तं हेतुम् अन्वपद्यत ज्ञातवान् ॥१२॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+हेतुं भूग्रस्तबीजत्वलक्षणम् ॥१२॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+निमित्तं वक्ष्यमाणानुसारेण पृथिव्या ग्रस्त-बीजत्वम् ॥१२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+निमित्तं हेतुम् ॥१२॥
+</details>
 </details>
 
 #### श्लोक-१३
@@ -508,7 +792,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Having by force of his intelligence formed a resolve thus, Prithu took up his bow and fixed the arrow in it aiming it at the earth like the angry destroyer of the Tirupura.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 इति व्यवसितो बुद्‍ध्या प्रगृहीतशरासनः।  
 सन्दधे विशिखं [^m13]भूमेः क्रुद्धस्त्रिपुरहा यथा॥ १३ ॥
@@ -533,6 +824,26 @@ _________________
 
 **इतीति** । पृथिव्या ओषधिबीजानि ग्रस्तानीति व्यवसितः निश्चिन्वानः प्रगृहीतं शरासनं धनुर्येन सः, यथा त्रिपुरहन्ता रुद्रः तथा भूमेः हेतोः क्रुद्धः विशिखं बाणं सन्दधे ॥ १३ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+पृथिव्या ओषधि-बीजानि ग्रस्तानीति व्यवसितो निश्चितवान् सन् ॥१३॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+ममाभिषेके जाते\ऽपि यदियं बीजानि गोपायति तदस्यां चतुर्थमुपायम् एव करवाणीति व्यवसितं निश्चयो यस्येति वा । भूमेर् इति द्वितीयार्थे षष्ठी भूमिं प्रति ॥१३॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+इति वक्ष्यमाण-तत्-कर्तव्य-व्यवसितो निश्चितवान् । ममाभिषेके सञ्जातेऽपि बीजानि गोपायतीति क्रुद्धः ॥१३॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+पृथिव्यैव ओषधि-बीजानि ग्रस्तानीति अन्वपद्यत ज्ञातवान् । ममाभिषेके जातेऽपि यदीयं बीजानि गोपायति, तद् अस्यां चतुर्थम् उपायम् एव करवाणीति व्यवसितं निश्चयो यस्य सः । भूमेर् भूमिं प्रति ॥१३॥
+</details>
 </details>
 
 #### श्लोक-१४
@@ -545,7 +856,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Trembling at the sight of the king who had taken up his weapon, the earth assumed the form of a cow and in terror began to run away like the deer chased by the hunter.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 प्रवेपमाना धरणी नि[^m14]शाम्योदायुधं [^m15]च तम्।  
 गौः सत्यपाद्रवद‍्भीता मृगीव मृग[^m16]युद्रुता॥ १४ ॥
@@ -577,6 +895,16 @@ _________________
 [^v14]: A,B,T add क्रुद्धेन
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+मृगयुना द्रुताऽनुगता मृगीव ॥१४॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+निशाम्य दृष्ट्वा । तं पृथुम् । स्वीयमार्तिकबृहद्देहात्स्वल्पं गोरूपं कृत्वा पृथिव्यधिष्ठात्री देवतैवापाद्रवन्न तु सामस्त्येन मार्तिक-रूपेण, देवतां प्रत्येव तेन बाणसन्धानं कृतं न तु जाड्यावच्छिन्नभूमण्डलं प्रतीति ध्येयम् । मृगयुना व्याधेन ॥१४॥
+</details>
 </details>
 
 #### श्लोक-१५
@@ -589,7 +917,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+The son of Vena enraged at her, with his eyes red (like blood) and with the arrow set in his bow, pursued her whithersoever she ran (for shelter).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m17]तामन्वधावत्तद्वैन्यः कुपितोऽत्यरुणेक्षणः।  
 शरं धनुषि सन्धाय यत्र यत्र पलाय[^m18]ते॥ १५ ॥
@@ -617,6 +952,21 @@ _________________
 [^v15]: A,B,T omit
 
 </details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+तत्तदा स चासौ वैन्यस्तद्वैन्य इति वा ॥१५॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+तद् इति तत्र तत्रेत्य् अर्थः । ताम् एवान्वद्रवद् इति पाठः क्वचित् ॥१५॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+तत् तदा ॥१५॥
+</details>
 </details>
 
 #### श्लोक-१६
@@ -629,7 +979,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Running to all the cardinal points, the intermediate points, to the heaven and the earth, and in the space between them she saw him everywhere pursuing with his weapon ready for use.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 सा दिशो विदिशो देवी रोदसी चान्तरं तयोः।  
 [^m19]धावन्ती तत्र तत्रैनं ददर्शानूद्यतायुधम्॥ १६ ॥
@@ -659,6 +1016,21 @@ _________________
 [^v18]: A,B,T प्रविष्टं
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+रोदसि द्यावापृथिव्यौ तयोर् अन्तरम् अन्तरिक्षं च । अनु पृष्ठतः उद्यतम् आयुधं येन ॥१६॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+एनं पृथुम् ॥१६॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+रोदसी द्याव्-आपृथिव्यौ तयोर् अन्तरम् अन्तरिक्षम् अनु स्व-पृष्ठ-देशे उद्यतायुधम् एनं पृथुं ददर्श ॥१६॥
+</details>
 </details>
 
 #### श्लोक-१७
@@ -671,7 +1043,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau (vv. 17–18)</summary>
+
+In the world she did not obtain protection against the son of Vena, even as people do not against Death; thereupon she came back in great fear and with a heart full of pain, and said to the most fortunate king, "O knower of Dharma, kind to those that seek refuge with thee, be thou pleased to protect me too, for thou art intended for the protection of creatures.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 लोके नाविन्दत त्राणं वैन्यान्मृत्योरिव प्रजाः।  
 त्रस्ता तदा निववृते हृदयेन विदूयता॥ १७ ॥
@@ -690,6 +1069,16 @@ _________________
 <details><summary>वीरराघवः</summary>
 
 मृत्योः भीताः प्रजा इव वैन्यात् पृथो स्त्रस्ता सती त्राणं रक्षणोपायं लोके न अविन्दत नालभत । किन्तु तदा विदूयता नितरां उपतप्तेन हृदयेन निववृते न्यवर्तत ॥ १७ ॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+जीवन्भद्राणि पश्यतीति भावेन निवृत्ता । विदूयता उपतापवता ॥१७॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+निववृते पृथोर् अभिमुखी-बभूव ॥१७॥
 </details>
 </details>
 
@@ -711,7 +1100,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 उवा[^m21]च च महाभा[^m22]गं धर्मज्ञापन्नवत्सल।  
 त्राहि मा[^m23]मपि भूतानां पालनेऽवस्थितो भवान्॥ १८ ॥
@@ -759,7 +1148,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Such as thou art why dost thou strike me who am helpless and innocent? How could one known to be versed in Dharma strike a woman.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 स त्वं जिघांससे कस्माद्दीनामकृत [^m24]किल्बिषाम्।  
 अहनिष्यत्कथं योषां धर्मज्ञ इति यो मतः॥ १९ ॥
@@ -785,6 +1181,21 @@ _________________
 [^v22]: A,B,T सि
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**यो धर्म-ज्ञ** इति **मतः**, **स** भवान् **योषां मां** **कथम् अहनिष्यद्** धनिष्यति ॥१९॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+धर्मज्ञापन्नवत्सलेति संबुद्धिद्वयेन मां स्त्रियं तत्रापि गोरूपां हन्तुं नार्हसि धर्मज्ञत्वादापन्नवत्सलत्वाच्चेन्याह---भूतानाम् इति । श्लेषेणाहम् अपि पञ्चभूतान्तर्गतत्वेनाभूतमस्मि सर्वभूतधर्माणां मयि विद्यमानत्वेन चाहम् एव सर्वभूतान्यप्यस्मीति अतो विशेषो भावानां भूमावेवोपलक्ष्यते इत्य् उक्तेः ॥१८-१९॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+**अहनिष्यद्** धनिष्यति ॥१९॥
+</details>
 </details>
 
 #### श्लोक-२०
@@ -797,7 +1208,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Creatures do not indeed aim their stroke at women though they are at fault; what need then be said that those who like thee are merciful and tender to the distressed ought not (to do so).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 प्रहरन्ति न वै स्त्रीषु कृतागस्स्वपि जन्तवः।  
 किमुत त्वद्विधा राजन्! करुणा दीनवत्सलाः॥ २० ॥
@@ -820,6 +1238,16 @@ _________________
 
 हे राजन् ! सामान्यजना अपि कृतागस्स्वपि कृतापराधास्वपि स्त्रीषु न वै प्रहरन्ति; किमुत दीनवत्सलाः करुणाः त्वादृशाः न प्रहरन्तीति ॥ २० ॥
 </details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+जन्तवो\ऽतीव मूढाः ॥२०॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+**जन्तवः** साधारण-जन्तु-तुल्या मूढा अपि मनुष्या इत्य् अर्थः ॥२०॥
+</details>
 </details>
 
 #### श्लोक-२१
@@ -832,7 +1260,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+How wilt thou support thyself and these thy subjects from being drowned into water after having rent me, the strongest ship on board which the universe is established?
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 मां [^m25]विपाट्याऽजरां नावं यत्र विश्वं प्रतिष्ठितम्।  
 आत्मानं च प्रजाश्चेमाः कथमम्भसि धास्यसि॥ २१ ॥
@@ -858,6 +1293,21 @@ _________________
 [^v23]: A,B,T नावरूपां
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अजरां दृढाम् । धास्यसि धारयिष्यसि ॥२१॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+विपाट्य विदार्य । अजरां सदा नूतनवस्थितां, यत्र मयि । अंभसीति । मयि मृतायां गर्भोद एव स्थास्यसीति भावः ॥२१॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+विपाठ्य विदार्य अजरां दृढां, अम्भसीति मयि मृतायां सत्यां गर्भोद एव स्थास्यतीत्य् अर्थः ॥२१॥
+</details>
 </details>
 
 #### श्लोक-२२
@@ -875,7 +1325,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Prithu said.—O earth, I will punish thee for neglecting my command—thee who receivest thy share in the scarifice and dost not yield wealth to us.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 वसुधे त्वां वधिष्यामि मच्छासनपराङ्‍मुखीम्।  
 भागं बर्हिषि या वृङ्‍क्ते न तनो[^m26]षि च [^m27]नो वसु॥ २२ ॥
@@ -905,6 +1362,26 @@ _________________
 [^v24]: A,B,T ऽद्यं
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+बर्हिषि यज्ञे या भवती देवता-रूपेण भागं वृङ्क्ते भजते । वसु धान्यादिकम् ॥२२॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+वसुधे इति । हेतुगर्भा संबुद्धिः । वसु धान्यादि दधाति स्वस्मिन्निरुणद्धि यतो\ऽतस् त्वां हनिष्यामीत्यभिप्रायः । तद् एवाह---भागमित्य्-आदिना बर्हिः स्यात्कुशयज्ञयोः इति कोशः । भागम् ॐ भूःस्वाहेत्यादिमन्त्रदत्तं हविर्भागम् ॥२२॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+वसुधेत्य्-आदि वाक्यम् अपि बिभीषिका-मात्रम् ॥२२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+बर्हिषि यज्ञे या भवती देवता-रूपिणी भागं वृङ्क्ते भजते । वसु धान्यादिकम् ॥२२॥
+</details>
 </details>
 
 #### श्लोक-२३
@@ -917,7 +1394,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+It cannot be said that a bad cow which from day to day feeds on grass but does not yield milk, does not deserve to be punished therefor.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 यवसं जग्ध्यनुदिनं नैव दोग्ध्यौधसं पयः।  
 तस्यामेवं हि दुष्टायां [^m28]दण्डो नाऽत्र न शस्यते॥ २३ ॥
@@ -943,6 +1427,21 @@ _________________
 [^v25]: A,B,T omit परं
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+गो-रूपेण तु यवसं तृणं जग्धि अत्तीत्य् अर्थः । पयस् तु नैव दोग्धि दुग्धं न स्रवति । **अत्र** अस्मिन्न् अपराधे ॥२३॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+इत्य् अर्थ इति । अत्तेर्लटि जघादेशाविधानादार्षो\ऽयं प्रयोग इति भावः । अपराधे निरर्थकभागभक्षण-रूपे नद्वयं प्रकृतार्थं गमयति इति वामनः ॥२३॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+गो-रूपेण यवसं तृणं जग्धि अत्ति पयस् तु न दोग्धि, न पूरयति न ददातीति यावत् । काम-पुरोऽस्म्य् अहं नृणाम् इतिवत् । तस्याम् एवम्-भूतायां त्वय्य् अपराधिन्याम् ॥२३॥
+</details>
 </details>
 
 #### श्लोक-२४
@@ -955,7 +1454,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Thou dost not return the plants and seeds which were at first sown into thee by Brahma; and thou keepest them from growing, foolishly disregarding me.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 त्वं ख[^m29]ल्वोषधिबीजानि प्राक् सृष्टानि स्वयम्भुवा।  
 न मुञ्चस्यात्मरुद्धानि मामवज्ञाय मन्दधीः॥ २४ ॥
@@ -978,6 +1484,11 @@ _________________
 
 स्वयम्भुवा ब्रह्मणा भूतानां जीवनार्थत्वे प्राक्कल्पादौ सृष्टानि ओषधिबीजानि आत्मनि स्वस्यां रुद्धानि आत्मनि ग्रस्तानीत्यर्थः । मां भूतपालनाधिकृतमवज्ञाय पराभूय अत एव मन्दधीः त्वं न मुञ्चसि; अतस्त्वद्वध उचित एवेति भावः ॥ २४ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+आत्मनि देहे रुद्धानि ॥२४॥
+</details>
 </details>
 
 #### श्लोक-२५
@@ -990,7 +1501,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+I will redress the grievance of these beings afflicted with hunger by means of thy fat (marrow) when thou art split open with my arrows.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 अमूषां क्षुत्परीतानामार्तानां परिदेवितम्।  
 शमयिष्यामि मद‍्बाणैर्भिन्नायास्तव मेदसा॥ २५ ॥
@@ -1010,6 +1528,21 @@ _________________
 
 तर्हि किं मद्बधसाध्यं ? प्रत्युतमद्वधे अन्नं न स्यात्तत्राह - **अमूषा**मिति । क्षुत्परीतानां क्षुधा परितो व्याप्तानां अत एव आर्तानां अमूषां प्रजानां परिदेवितं दुःखं मद्बाणैर्भिन्नायाः तव मेदसा मांसेन शमयिष्यामि ॥ २५ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+मद्-वधे सर्वथा अन्नं न स्याद् इति चेत्, अत आह । अमूषां प्रजानाम् । मेदसा मांसेन ॥२५॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+त्वद्-अधिकरणकप्रजाजीवनार्थब्रह्मसृष्टौषध्यदानेन तव चौर्यदोषो\ऽप्य् अस्तीति त्वद्-दण्डे न दोष इति भावः । न दास्यामीति दराग्रह एवात्र ममावज्ञा ॥२४-२५॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+मेदसा मांसेन ॥२५॥
+</details>
 </details>
 
 #### श्लोक-२६
@@ -1022,7 +1555,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Be it a man or a woman or an impotent creature, any one who is proud and self-conceited and is merciless to other beings—to kill him is no killing on the part of kings.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 पुमान् योषिदुत क्लीब आत्मसम्भा[^m30]वितोऽधमः।  
 भूतेषु निरनुक्रोशो नृपाणां तद्वधोऽ[^m31]वधः॥ २६ ॥
@@ -1049,6 +1589,21 @@ _________________
 
 यदप्युक्तम् - "अहनिष्यत्कथं योषां धर्मज्ञ इति यो मतः" (भाग. 4-17-19) इति तत्राह - **पुमानिति** । पुमान् योषिद्वा क्लीबः नपुंसको वा आत्मसम्भावितः आत्मनैव सम्भावितः न तु परैः । अत एव अधमः भूतेषु निरनुक्रोशः निष्कृपः स्यात् । तर्हि पुमादिविभागमनादृत्य तद्वध एव नृपाणामुचित इत्यर्थः ॥ २६ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+यद् उक्तं योषां कथं हनिष्यति ? इति तत्राह---पुमान् इति । तस्य वधोऽवध एव ॥२६॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+अधमो भूत्वा य आत्मानं संभावयति सर्वोत्कृष्टं मन्यते स आत्मसंभावनः यदि शूद्रो गैरिकादिरक्तवस्त्रं धृत्वा किञ्चिदधीत्य चात्मानं ब्राह्मणाधिकं मन्येत तदा तद्वधे नृपस्यादोष एव पाखण्डित्वात् तस्य वध्या हि धर्मध्वजिनस्ते हि पातकिनो\ऽधिकाः इति सूतवधोपाख्याने श्रीसङ्कर्षणोक्तेः । निरनुक्रोशो निर्दयः ॥२६॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+यद् उक्तं योषां कथं हनिष्यसीति ? तत्राह---पुमान् इति । आत्म-सम्भावनो मिथ्याहङ्कार-मत्तः निरनुक्रोशो निर्दयः । तस्य वधोऽवध एव ॥२६॥
+</details>
 </details>
 
 #### श्लोक-२७
@@ -1061,7 +1616,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Having with my arrows rent thee into small particles like seasum seeds—thee who art obstinate and proud and a false cow, I shall support all these creatures by dint of my own Yoga.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 त्वां स्तब्धां दुर्मदां नीत्वा मायागां तिलशः शरैः।  
 आत्मयोगबले[^m32]नेमा धारयिष्याम्यहं प्रजाः॥ २७ ॥
@@ -1087,6 +1649,21 @@ _________________
 [^v26]: A,B,T मायया
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+यच् चोक्तं कथम् अम्भसि धास्यसि ? इति तत्राह---त्वाम् इति । तिलशस् तिल-प्रमाणानि खण्डानि इत्य् एवं भूताम् अवस्थां नीत्वा ॥२७॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+स्तब्धामात्मसंभावनावतीम् । ननु मद्वधेन तव गोवधो भावी किं च, गोमांसं कथं भोजयिष्यसीति चेदाह---मायया गां वस्तुतो नेत्यर्थः, आत्म-योगबलेनौत्पत्तिक-स्वरूपया धारणशक्त्या ॥२७॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+यच् चोक्तं कथम् अम्भसि धास्यसि ? इति तत्राह---त्वाम् इति । तिलशस् तिल-प्रमाणानि खण्डानि इत्य् एवं भूताम् अवस्थां नीत्वा ॥२७॥
+</details>
 </details>
 
 #### श्लोक-२८
@@ -1099,7 +1676,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+The earth trembled (with fear) and bowed to him who bore a form like that of Yama, the embodiment of anger; and with joined hands she said (as follows).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 एवं मन्युमयीं मूर्तिं कृतान्तमिव बिभ्रतम्।  
 प्रणता प्राञ्जलिः प्राह मही सञ्जातवेपथुः॥ २८ ॥
@@ -1121,6 +1705,16 @@ _________________
 
 [^v27]: W मन्यु
 
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+मन्यु-मयीं मूर्तिं बिभ्रतः कृतान्त-तुल्यत्वम् उच्यते, नतु कृतान्तस्य मन्यु-मयी मूर्तिर् इति ॥२८॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+मन्यु-मयीं मन्यु-प्रचुरां मूर्तिं बिभ्रतं तन्-मयतया सम्पादयन्तम् इत्य् अर्थः ॥२८॥
 </details>
 </details>
 
@@ -1144,7 +1738,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Earth said.—I bow to the Supreme Person who by virtue of his Māyā has exhibited himself in various forms and appears to be full of guṇas; I bow to Him who has by the realisation of His own self always been free from the waves of illusion in respect of Adhibūta Adhyātma and Adhidaiva (lit. substance, action and organs).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 नमः परस्मै पुरुषाय मायया विन्यस्तनानातनवे गुणात्मने।  
 नमः स्वरूपानुभवेन नि[^m34]र्धुतद्रव्यक्रियाकारकविभ्रमोर्मये॥ २९ ॥
@@ -1184,6 +1785,42 @@ _________________
 [^v35]: W मित्युक्तम्
 
 </details>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+ब्रह्मादि-जीव-देहास् तु माया-देहाः प्रकीर्तिताः इति वाराहे ॥२९॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+शुद्ध-सत्त्व-तनुं देवम् अकस्माद् अति-दारुणम् ।
+
+वीक्षमाणा पृथुं पृथ्वी तुष्टाव करुणोक्तिभिः ॥
+
+मायया विन्यस्ता रचिता नाना-घोरादि-तनवो येन । गुणात्मने गुण-मयत्वेन प्रतीय-मानाय । वस्तुतस् तु निर्धुता निरस्ता द्रव्य-क्रिया-कारकेष्व् अधिभूताध्यात्माधिदैवेषु विभ्रमोऽहङ्कारः, तन्-निमित्ता ऊर्मयो राग-द्वेषादयश् च यस्मिंस् तस्मै ॥२९॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+मन्यमयीं क्रोधप्रचुराम् ॥२८-२९॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+पृथिव्य् उवाचेत्य् एव पाठः । पुरुषाय भूयसे विन्यस्त-मायेति सम्बन्धोक्तिः ॥२९॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+विन्यस्ता निर्मिता नाना-भूतास्मद्-आद्यास् तनुर् यस्य तस्मै । यतो गुणात्मने गुण-मयाय । यद् उक्तं -- मही-तलं तज्-जघनम् इत्य् आदि । ननु तर्हि स्व-तनुं तां किम् अहं हन्मीति तत्राह । स्वरूपानुभवेनेति यावत् स्वरूप-शक्तेर् अनुभवो न स्यात् तावद् एव माया-शक्तिमतस् तवास्मद्-आद्यास् तनुः । स्वरूपानुभवेन तु विनिर्धूतानि निरस्तानि द्रव्य-क्रिया-कारकाणि अधिभूताध्यात्माधिदैवानि तैर् विभ्रमोर्मिः संसारतरङ्गश् च यस्मात् तस्मै । यद् उक्तं---
+
+> यावन् न जायेत परावरेऽस्मिन् >
+> विश्वेश्वरे द्रष्टरि भक्ति-योगः । >
+> तावत् स्थवीयः पुरुषस्य रूपं >
+> क्रियावसाने प्रयतः स्मरेत ॥ \[भा।पु। २.२.१४\] इति । >
+> अमुनी भगवद्-रूपे मया ते ह्य् अनुवर्णिते । >
+> उभे अपि न गृह्णन्ति माया-सृष्टे विपश्चितः ॥ \[भा।पु। २.१०.३५\] > इति च ॥२९॥
+</details>
 </details>
 
 #### श्लोक-३०
@@ -1198,7 +1835,9 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 येनाऽह[^m35]मात्मायतनं[^m35] विनिर्मिता धात्रा यतोऽयं गुणसर्गसङ्‍ग्रहः।  
 स एव मां हन्तुमुदायुधः स्वराडुपस्थितोऽन्यं शरणं कमाश्रये॥
@@ -1215,6 +1854,21 @@ _________________
 
 तदेव विशदयन्त्याह - **येनेति** । येन धात्रा दधाति विदधाति सृजतीति धाता, तेन त्वया आत्मायतनं आत्मनां व्यष्टि जीवानाम् आयतनं स्थानभूताऽहं विनिर्मिता सृष्टा । कथम्भूताऽहम् ? यतः यस्यां मयि गुणसर्गसंग्रहः गुणमय प्रकृति परिणामात्मक देवादिप्रपञ्चो वर्तते स एव धात्रा भवान् उदायुधः उद्धृतायुधः स्वराट् स्वतन्त्रस्सन्। स्वराडित्यनेन न ह्यन्यो निवारको त्यभिप्रेतम् । मां स्वसृष्टां भूमिं हन्तुमुपस्थितः ततः त्वत्तोऽन्यं कं शरणं रक्षणोपायम् आश्रये ? न कमपि, किन्तु त्वामेवेत्यभिप्रायः ॥ ३० ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अहो सर्व-जीवाश्रयत्वेन सृष्टां मां कथं हन्तुं प्रवर्तत इत्य् आह । येन विधात्रात्मनां जीवानाम् आयतनम् अहं निर्मिता । यतो यस्यां मयि गुण-सर्गस्य चतुर्-विध-भूत-ग्रामस्य सङ्ग्रहो धारणम् । स्वराट् स्व-तन्त्रः ॥३०॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+स्वयं देवतारूपत्वात्पृथ्वी हरेरन्यस्यैवंविधोक्तिर्न संभवतीति ज्ञाततत्त्वात्तं स्तौति स्म करुणोक्तिभिर्दीनवचनैः आदिना शान्तविमूढयोर्ग्रहः । शान्ता अशान्ता उत मूढयोनयः इत्य् उक्तेः । विधात्रा त्वया, अन्यं त्वद्-इतरम् ॥३०॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+एकं चेत् तर्हि त्वद्-उक्ति-प्रामाण्येनैव त्वयि मम नास्ति ममतेत्य् अतस् त्वां हन्म्य् एवेत्य् अत आह---येनेति । नहि स्व-हस्तेनारोपिता वल्ली स्व-हस्तेनैव छिद्यते इति भावः । तत्राप्य् उपकारिकास्मीत्य् आह---आत्मनां जीवानाम् आयतनं यतो यस्यां मयि गुण-सर्गस्य चतुर्विध-भूत-ग्रामस्य सङ्ग्रहो धारणम् । स्वराट् स्वतन्त्रः ॥३०॥
+</details>
 </details>
 
 #### श्लोक-३१
@@ -1229,7 +1883,16 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau (vv. 30–31)</summary>
+
+That very Maker of absolute power, by whom I have been created to be the abode of Jīvas and on whom stands supported all the four classes of creatures conditioned by the guṇas of Prakṛiti, has now come with His uplifted weapon to strike me down. With whom else could I seek refuge?
+
+He who in the beginning created all this universe of mobile and immobile objects by means of his Māyā resting upon (investing) Jīvas and possessed of incomprehensible powers—He Himself art thou, and associated with the same Māyā thou hast come to protect the world, and how wouldst thou intent upon promoting righteousness strike me down.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 य एतदादावसृजच्चराचरं स्वमाययाऽऽत्माश्रययाऽवितर्क्यया।  
 तयैव सोऽयं किल गोप्तुमुद्यतः कथं नु मां धर्मपरो जिघांस[^m36]सि॥ ३१ ॥
@@ -1265,6 +1928,21 @@ _________________
 [^v39]: A,B,T omit नरू
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+सृष्टि-संहार-कारकोऽहम् एवेति चेत् तथापि प्रजा-पालने प्रवृत् तस्य मद्-वधोऽनुचित एवेत्य् आह---य एतद् इति । आत्माश्रयया जीव-विषयिण्या ॥३१॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+जीवविषयिण्या जीवावरकया तर्कितुमशक्यया ॥३१॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+ननु मयैव जगत् सृज्यते संह्रियते चेति सत्यम् । तद् अपि सम्प्रति पालने प्रवृत् तस्य तव मद्-वधोऽनुचित इत्य् आह---य इति ॥३१॥
+</details>
 </details>
 
 #### श्लोक-३२
@@ -1279,7 +1957,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Certainly the aim of the Lord's activity is not under the force of the same Māyā (as) perceived by people who have no control over their minds. It is the one Supreme ruler who did everything and caused everything to be done, and who is many and yet one and the Supreme Lord.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 नूनं [^m37]बतेशस्य समीहितं जनैः [^m38]त्वन्मायया दुर्जययाऽकृतात्मभिः।  
 न लक्ष्यते यस्त्वकरोदकारयत् योऽनेक एकः परत[^m39]स्स ईश्वरः॥ ३२ ॥
@@ -1322,6 +2007,36 @@ _________________
 [^v44]: A,B,T add इति ।
 
 </details>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+स परतः ईश्वर इत्य् आक्षेपः ॥३२॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अतो दुर्ज्ञेयम् ईश्वर-चेष्टितम् इत्य् आह---नूनम् इति । अकृतात्मभिर् विक्षिप्त-चित्तैः । य ईश्वरः स्व-तन्त्रः । अकरोद् ब्रह्माणम् । परत इति तेन ब्रह्मणा चराचरम् अकारयत् । यश् च स्वत एकः परतो माययाऽनेकः ॥३२॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+बत खेदे ॥३२॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+नूनम् इति । तच्-छब्द-तद्-उपाधि[^१७]-विशिष्टत्वेन स्वयम् एव भगवान् एक एवानेकः सन् जगद् अकरोत् । तद्-असंसर्गित्वेन तु स्वयम् एक एव सन् तत्-तद्-वाराकारयत्, न केवलम् एतावद् एव तद्-ऐश्वर्यम्, परतो जगतः परस्मिन् वैकुण्ठेऽपि ईश्वर इति । अतो युक्तम् एवालक्ष्य-चेष्टितत्वम् इत्य् अर्थः । स्व ईश्वर इति चित्-सुखः[^१८] । स्वं स्वयम् ॥३२॥
+
+[^१७]: तच्-छक्त्य्-उपाधि इति पुरीदासस्य सम्मत-पाठः ।
+
+
+[^१८]: इति चित्- सम्बन्धे इति क्वचित् पाठः
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+ननु तर्हि त्वं माम अधर्मिणं ब्रूषे ? तत्र नहि नहि, किन्तु दुर्लक्ष्यम् एतद् ऐश्वर्यम् इत्य् आह---नूनम् इति । अकृतात्मभिर् विक्षिप्त-चित्तैः । य ईश्वरोऽकरोत् सर्गम् अकारयद् विसर्गम् । स्वत एकः परतो मायया अनेकश् च ॥३२॥
+</details>
 </details>
 
 #### श्लोक-३३
@@ -1336,7 +2051,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+I bow to Him, who brings about the creation, preservation, etc. of this universe by means of substance i.e., the Mahābhūtas, the organs of sense and action and presiding deities, and the principle of Buddhi and Ahamkāra,—to that Highest and Perfect Person who is the creator and whose powers are perfect and boundless and are yet kept mysterious.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 सर्गादि योऽस्याऽनुरुणद्धि शक्तिभिर्द्रव्यक्रियाकारकचेतनात्मभिः।  
 तस्मै समुन्नद्धनिरुद्धशक्त्ये नमः परस्मै पुरुषाय वेधसे॥ ३३ ॥
@@ -1364,6 +2086,37 @@ _________________
 [^v45]: A,B,T omit स्व
 
 </details>
+
+<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
+
+[^१९]: निरुद्ध- इत्य् अन्यत्र।
+</details>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+> विरुद्ध-शक्तयो यस्य नित्या युगपद् एव च । >
+> तस्मै नमो भगवते विष्णवे सर्व-जिष्णवे ॥ इति वाराहे ॥३३॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तस्माद् अचिन्त्य-शक्तये केवलं नम इत्य् आह । सर्गादि जन्म-स्थिति-भङ्गम् अस्य जगतोऽनुरुणद्ध्य् अनुवर्तते करोति । द्रव्याणि महा-भूतानि । क्रिया इन्द्रियाणि । कारका देवाः । चेतना बुद्धिः । आत्माऽहङ्कारः । तैः स्व-शक्ति-रूपैः समुन्नद्धाः समुत्कटा निरुद्धाः शक्तयो यस्य ॥३३॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+समुत्कटाः प्रबलाः, निरुद्धाः स्वाधीनाः, शक्तयः सृष्ट्यादिविषयाः ॥३३॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+कारकाः प्रकृति-प्रवर्तका देवाः ॥३३॥ (भगवत्-सन्दर्भः ११)
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+तस्माद् अचिन्त्य-शक्तये केवलं नम इत्य् आह---अनुरुणद्धि भक्त-जीवस्यानुरोधेन करोति । द्रव्य-क्रिया-कारकाणि भूतेन्द्रिय-देवताः । चेतना बुद्धिः । आत्माऽहङ्कारस् तैः समुन्नद्धाः प्रबलाः परस्पर-विरुद्धाश् च शक्तयो यस्येति पालन-संहार-शक्ती उभे अपि प्रबले इत्य् अतः पालयितुं संहर्तुं च त्वं प्रभुर् यथेच्छसि, तथा कुरु । तुभ्यं नम एवेति भावः ॥३३॥
+</details>
 </details>
 
 #### श्लोक-३४
@@ -1378,7 +2131,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Thou art the same Lord, O Unborn one, who appearing as the first Varāha lifted me up from the bottom of the sea in order to place me firmly on the water.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 स वै भवानात्मविनिर्मितं जगद् भूतेन्द्रियान्तः करणात्मकं विभो!  
 संस्थापयिष्यन्नज मां रसातलादभ्युज्जहाराम्भस आदिसूकरः॥ ३४ ॥
@@ -1406,6 +2166,21 @@ _________________
 [^v46]: A,B,T omit
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+प्राणिनां धारणार्थं मां रसातलाद् उद्धृत्येदानीं प्रजा-रक्षणे प्रवृत् तस्य मद्-वधो न युक्त इति स-करुणम् आह द्वाभ्याम् । हे अज ! यः सृष्टवान्, स एव भवान् स्व-निर्मितं चराचरं जगत् सम्यक् स्थापयितुम् आदि-शूकरः सन् माम् अब्युज्जहार ॥३४॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+हे अजेति । त्वं तु नानातनूराविर्भावयस्येव न तु जायस इति भावः । उक्तार्थसमर्थनाय पुनर् आमन्त्रयति---विभो इति । विविधं भातीति विभुर् इति निरुक्तेरेकस्यैव तव बहुरूपतया भानम् इति भावः । रसातलादंभसो गर्भोदसंज्ञाज्जलात् उद्दधार ॥३४॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+स्वस्मिन् कारुण्यम् उत्पादयन्ती पूर्व-वृत्तं स्मारयति---स वा इति द्वाभ्याम् ॥३४॥
+</details>
 </details>
 
 #### श्लोक-३५
@@ -1420,7 +2195,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Now thou, the same Varāha in the form of a hero called Prithu, hast come to protect the people who dwell on me as on board a ship on the surface of water and thou triest to strike me for the sake of milk.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 अपामुपस्थे मयि नाव्यवस्थिताः प्रजा भवानद्यरिरक्षिषुः किल।  
 स वीरमूर्तिः समभूद्धराधरो यो मां पयस्युग्रशरो जिघांस[^m40]सि॥ ३५ ॥
@@ -1449,6 +2231,26 @@ _________________
 [^v48]: 4,B,T लक्षित
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+स एव धराधरो वराहोऽद्य अपाम् उपस्थे उपरि मयि नावि आधार-भूतायाम् अवस्थिताः प्रजा रक्षितुम् इच्छुर् वीर-मूर्तिः पृथु-रूपः समभूत् । एवं-भूतो यः स त्वं पयसि निमित्ते मां जिघां**ससि** इति चित्रम् इत्य् अर्थः ॥३५॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+पयसि पयüपलक्षिते\ऽन्नादौ निमित्ते स एव मत्स्वामी धराधर आदिवराहस्त्वम् । अत्राशयम् आह---इमास्त्वत्प्रजा मदपत्यान्येव मदुत्सङ्गे स्थितानि नित्यमहं स्तन्यं पयः पाययाम्येव सांप्रतमेतद्दुर्वृत्तमालक्ष्य शीलं शिक्षयन्ती माताप्यहं क्रुद्धा पयो न पाययामीति त्वं गृहपतिर्मां ताडयसीति भाव इति विश्वनाथः । स्वामिव्याख्याने इत्य् अर्थ इति । जले निमित्ते\ऽन्नोत्पादनकारणे सति यन्मत्ताडनं तदद्भुतं न हि केवलाहं बीजोत्पादने हेतुः, किं तु जलम् अपि धरणिसलिलसंयोगस्यैव बीजाङ्कुरोत्पत्तौ हेतुत्वाद् इति भावः ॥३५॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+यो माम् इत्य् आदौ गोपायसे अग्रसर इति सम्बन्धः ॥३५॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+उपस्थे उपरि-स्थायां मयि नावि नौका-रूपायां स एव धराधर आदि-शूकरो मत्-स्वामी त्वं यो मां स-भार्यां पयसि निमित्ते जिघांससि । अयम् अर्थः---इमास् त्वत्-प्रजा मद्-अपत्यान्य् एव मद्-उत्सङ्गे स्थितानि नित्यम् अहं स्तनं पयः पाययान्य् एव साम्प्रतम् एतद् दुर्वृत्तम् आलक्ष्य शीलं शीलयन्ती माताप्य् अहं क्रुद्धा पयो न पाययामीति त्वं गृह-पतिर् मां ताडयसीति ॥३५॥
+</details>
 </details>
 
 #### श्लोक-३६
@@ -1463,7 +2265,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Certainly, the action of the world's Rulers is not comprehended by creatures like me whose minds are deluded by his creations out of the gunas—I bow to those glorious Rulers, O, valiant one.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 नूनं जनैरीहितमीश्वराणामस्मद्विधैस्तद‍्गुणसर्गमायया।  
 न ज्ञायते मोहितचित्त[^m41]वृर्त्मभिस्तेभ्यो नमो वीरयशस्करेभ्यः॥ ३६ ॥
@@ -1507,5 +2316,45 @@ _________________
 
 इति श्रीमद्भागवते चतुर्थस्कन्धे श्री वीरराघवविदुषा लिखितायां भागवत चन्द्रचन्द्रिकायां व्याख्यायां सप्तदशोऽध्यायः ॥ १७ ॥
 
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तस्माद् ईश्वर-चेष्टितं दुर्ज्ञेयम् इति कैमुत्य-न्यायेनोपसंहरति---नूनम् इति । तस्येश्वरस्य गुण-सर्ग-रूपया मायया मोहितं चित्तम् एव वर्त्म येषाम् । मोहितानि चित्त-वर्त्मानि येषाम् इति वा तैर् जनैर् ईश्वराणां हरि-भक्तानाम् एव तावद् ईहितं न ज्ञायते, किं पुनस् तस्य परमेश्वरस्य । अत एव परमेश्वर-वत् तेभ्योऽपि नम एव केवलम् । वीराणां जितेन्द्रियाणां यशः कुर्वन्ति ये तेभ्यः यथा वीराणां यशो वर्धेत तथा चेष्टतां, न तु यथेष्टम् इति भावः ॥३६॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+यत उभयनिमित्तककार्ये\ऽन्यतरस्यं ताडनं तस्माद् इत्य् अर्थः । चित्तवर्त्मनामनेकत्वात्समासान्तरम् आह---मोहितानीति । ईश्वराणामीश्वरम् अपि वशीकर्तुं समर्थानां वशीकुर्वन्ति मां भक्त्या सस्त्रियः सत्पतिं यथा इति नवमे श्रीमुखोक्तेः । अत एव भगवन्तं वशीकर्तुं समर्थत्वाद् एव वीराणां दयावीराणां चेष्टतां प्रार्थनायां लोट् । भवांस् तथा चेष्टताम् । इति भाव इति । त्वं चेन्मयि न दयसे तदा वीरयशो नश्यतीत्याशयः । एतेन पृथिव्याः पृथोरधिकारिपुरुषत्वमारो\ऽप्य् अ हरिभक्तत्वम् अपि ध्वनितम् ॥३६॥
+
+इति श्रीमद्-भागवत-भावार्थ-दीपिका-प्रकाशे चतुर्थ-स्कन्धे सप्तदशो\ऽध्यायः ॥१७॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+ईश्वराणाम् अन्येषाम् अपि । वीर-यशस्-करेभ्य इति तथापि भद्रम् एव ते करिष्यन्तीति भावः ॥३६॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+किं च, त्वं मां हनिष्यसीति विश्व-सत्य् अप्य् अहं न विश्वसिमि । ईश्वराणां खलु का स्त्री, के वा पुत्र-भृत्यादय इत्य् आह---नूनम् इति । तस्येश्वरस्य गुण-सर्ग-मायया गुणेषु देव-मनुष्य-तिर्यग्-योनिषु सर्गा यतस् त्वया मायया अविद्यया मोहितं भ्रमितं चित्त-वर्त्म त्वच्-चरणोन्मुखं येषां तैर् अस्मद्-विधैर् जनैः । वीराणां दया-वीराणां यशः कुर्वन्तीति तेभ्य इति त्वं चेन् मां न दयसे, तदा दया-वीराणां यश एव यास्यतीति भावः ॥३६॥
+
+इति सारार्थ-दर्शिन्यां हर्षिण्यां भक्त-चेतसाम् ।
+
+सप्तदशश् चतुर्थोऽयं सङ्गतः सङ्गतः सताम् ॥\*॥
+
+
+
+
+इति श्रीमद्-भागवते महा-पुराणे ब्रह्म-सूत्र-भाष्ये पारमहंस्यं संहितायां वैयासिक्यां चतुर्थ-स्कन्धे
+
+धरा-निग्रहो नाम सप्तदशोऽध्यायः ।
+
+॥४.१७॥
+
+
+
+
+**(४.१८)**
 </details>
 </details>

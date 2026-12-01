@@ -9,6 +9,11 @@ title = "०४ गजेन्द्रमोक्षणम्"
 
 गज और ग्राहका पूर्वचरित्र तथा उनका उद्धार
 </details>
+
+<details><summary>Subba Rau - विषयः</summary>
+
+Hoo Hoo a Gandharva cursed by the sage Devala became the Alligator and was saved by Hari. So also king Indradyumna cursed by Agastya was the elephant now saved by the Lord.
+</details>
 </details>
 
 #### श्लोक-१
@@ -26,7 +31,14 @@ title = "०४ गजेन्द्रमोक्षणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:—At that moment the gods, Rishis, Ghandarvas, Brahma, Rudra, and others let fall showers of flowers singing in praise of that work of Hari.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तदा देवर्षिगन्धर्वा ब्रह्मेशानपुरोगमाः।  
 मुमुचुः कुसुमासारं शंसन्तः कर्म तद्धरेः॥ १ ॥
@@ -51,6 +63,20 @@ title = "०४ गजेन्द्रमोक्षणम्"
 [^v2]: A क्षरू
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+चतुर्थे तु तयोर् ग्राहः प्राप गन्धर्वतां पुनः ।
+
+गजं स्व-पार्षदं कृत्वा हरिर् निन्ये निजं पदम् ॥१॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+पार्षदत्वं गजेन्द्रस्य गन्धर्वत्वं च यादसः ।
+
+चतुर्थे भगवद्-वाक्यं हितम् उक्तं मरिष्यताम् ॥१॥
+</details>
 </details>
 
 #### श्लोक-२
@@ -63,7 +89,12 @@ title = "०४ गजेन्द्रमोक्षणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+The celestial drums were sounded; Ghandarvas danced and sang; Rishis, Charanas and Siddhas offered their praises to the supreme Person (Purushottama).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 नेदुर्दुन्दुभयो दिव्या गन्धर्वा ननृतुर्जगुः।  
 ऋषयश्चारणाः सिद्धास्तुष्टुवुः पुरुषोत्तमम्॥ २ ॥
@@ -98,7 +129,14 @@ title = "०४ गजेन्द्रमोक्षणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+That which was an alligator soon stood transformed in to a most wonderful form; he is the great Ghandarva called Hoo Hoo (now) released from the curse of Devala.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 योऽसौ ग्राहः स वै सद्यः परमाश्चर्यरूपधृत्[^m1]।  
 मुक्तो देवलशापेन हूहूर्गन्धर्वसत्तमः॥ ३ ॥
@@ -126,6 +164,18 @@ _________________
 [^v4]: W Omits सः
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**हूहू** -संज्ञो **गन्धर्व-सत्तमः**, असौ **देवलस्य शापेन ग्राहो** जातः । **स वै** स तु ततः **सद्यो मुक्तः** सन्न् **उत्तम-श्लोकम् अगायत **इत्य् अन्वयः । एवं हीतिहासोत्तमे कथा सरसि स्त्रीभिः क्रीडन्न् असौ स्नातुं प्रविष्टं देवलं पादे प्रगृह्य विचकर्ष । स च प्रकुपितो "ग्राहो भव" इति शशाप, तेन च प्रसादितः सन्न् उवाच—एवम् एव गजेन्द्रं गृह्णीष्व, ततश् च गजेन्द्रम् उद्धरन् हरिस् त्वाम् अपि मोचयिष्यतीति ॥३॥
+
+कथं-भूतम् ? याशसो धाम आश्रयम् । अतः कीर्तन्याः कीर्तनीया गुणाः सती कथा च यस्य तम् ॥४॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+देवल-शापेनेत्य् एवम् अत्र कथा । सरसि स्त्रीभिः क्रीडन्न् असौ स्नातुं प्रविष्टं देवलं पादे प्रगृह्य विचकर्ष । स च कुपितो "ग्राहो भव" इति शशाप । तेन च प्रसादितः सन्न् उवाच । "एवम् एव गजेन्द्रं गृहीतवन्तं त्वाम् हरिर् मोचयिष्यति" इति । अधीशं कीदृशं ? **यशसो धाम** आश्रयम् ॥३-४॥
+</details>
 </details>
 
 #### श्लोक-४
@@ -138,7 +188,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+He bowed down to the supreme Lord most highly praised and destitute of change and sang in praise of Hari who is the abode of all renown and whose excellent attributes are fit to be sung and whose story is good in the telling.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 प्रणम्य शिरसाधीशमुत्तमश्लोकमव्ययम्।  
 अगायत यशोधाम कीर्त[^m2]न्यगुणसत्कथम्॥ ४ ॥
@@ -175,7 +230,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Having become the object of the Lord's compassion, he went round Him and bowed to Him; and all the world looking on he set off to his own region when (thus) set free from the curse.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 सोऽनुकम्पित ईशेन परिक्रम्य प्रणम्य तम्।  
 लोकस्य पश्यतो लोकं [^m3]स्वमगान्मुक्तकिल्बिषः॥ ५ ॥
@@ -203,6 +265,11 @@ _________________
 [^v6]: W स्वकीयं लो
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+स्वं लोकं गन्धर्व-लोकम् ॥५॥
+</details>
 </details>
 
 #### श्लोक-६
@@ -215,7 +282,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Ganjendra become free from the bondage of ignorance through the touch of the glorious Lord, attained to a form like that of the Lord clad in Pitambara and endowed with four arms.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 गजेन्द्रो भगवत्स्पर्शाद् विमुक्तोऽज्ञानबन्धनात्।  
 प्राप्तो भगवतो रूपं पीतवासाश्चतुर्भुजः॥ ६ ॥
@@ -238,6 +312,16 @@ _________________
 [^v7]: W वत्सा
 
 </details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+विमुक्त इति तत्-सारूप्यस्य मायातीतत्वम् उक्तम् ॥६॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+**भगवत्-स्पर्शात्** भगवत्-कर्मक-स्पर्शात्, तत्र मनो-वचोभ्यां स्पर्शात् **अज्ञान-बन्धतो मुक्तः** । स्थूल-देहेन स्पर्शात् स्पर्श-मणि-न्यायेन **भगवतो रूपं प्राप्तो** ध्रुव इवेति ज्ञेयम् । देहम् अव्ययं करोतु [८.३.१९] इति पूर्व-प्रार्थनात् ॥६॥
+</details>
 </details>
 
 #### श्लोक-७
@@ -250,7 +334,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+He was indeed formerly a king of the Pandya country, the foremost of the Dravidas. He was known as Indradyumna, solely given to austere observances (to propitiate) Vishnu.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 स वै पूर्वमभूद् राजा पाण्ड्यो द्रविडसत्तमः।  
 इन्द्रद्युम्न इति ख्यातो विष्णुव्रतपरायणः॥ ७ ॥
@@ -287,7 +376,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Once while in his hermitage on the Kulachala he had controlled his mind, worn matted hair, and undertaken the vow of silence and having bathed at the proper hour of worship he worshipped the imperishable Hari, the Ruler of Rulers.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 स एकदाऽऽराधनकाल आत्मवान् गृहीतमौनव्रत ईश्वरं हरिम्।  
 जटाधरस्तापस आप्लुतोऽच्युतं [^m4]तम[^m5]र्चयामास कुलाचलाश्रमः[^m6]॥ ८ ॥
@@ -321,6 +417,16 @@ _________________
 [^v9]: A,B,T बिभर्तिति
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**कुलाचले** मलयाद्राव् **आश्रमो** यस्य ॥८॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+**कुलाचले** मलयाद्राव् **आश्रमो** यस्य सः ॥८॥
+</details>
 </details>
 
 #### श्लोक-९
@@ -335,7 +441,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Unexpectedly there came the celebrated Muni Agastya accompanied by the crowds of his pupils. Finding the king seated in a secret place and remaining silent, without offering worship and attention, the sage got angry with him.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 यदृच्छया तत्र महायशा मुनिः समागमच्छिष्यगणैः परिश्रितः।  
 तं वीक्ष्य तूष्णीमकृतार्हणादिकं रहस्युपासीनमृषिश्चुकोप ह॥ ९ ॥
@@ -358,6 +471,21 @@ _________________
 [^v10]: A,B,T हा
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**तूष्णीं रहस्य् उपासीनं वीक्ष्य** ॥९॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+**चुकोप ह** इति न स्वावमानेन, किन्तु विध्य्-अतिक्रमेण । अत एव **विप्रावमन्ता** इति वक्ष्यति । अनेन च पूर्व-पूर्व-विप्रेष्व् अवमानं कृतवान् इति बोध्यते । तत्र हेतुः—**स्तब्ध-मतिर्** इत्य् अनेन दर्शितः । कोप-विधानं चेदं तद्-अपराध-जन्य-महा-दुःख-भोगान्तर-शान्तये अभूद् इति कृपा-मयम् एव ज्ञेयम् ॥९-१०॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+मुनिर् अगस्त्यः ॥९॥
+</details>
 </details>
 
 #### श्लोक-१०
@@ -372,7 +500,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+He pronounced a curse upon the king saying·" this is an unrighteous wicked soul with no culture, who treats Brahmins with contempt. Let him be steeped in blinding darkness and become an elephant because he has a proud heart like that of an elephant.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तस्मा इमं शापमदादसाधुरयं दुरात्माकृतबुद्धि[^m7]रत्र।  
 [^m8]विप्रावमन्ता विशतां तमोऽन्धं[^m8] यथा गजः स्तब्धमतिः [^m9]स एव॥ १० ॥
@@ -403,6 +538,16 @@ _________________
 
 तस्मै इन्द्रद्युम्नाय शापम् अदाद् ऋषिर् इत्यनुषङ्गः । शापम् एवाह - असाधुर् इति । अयम् इन्द्रद्युम्नो ऽसाधुः दुरात्मा अकृता अशिक्षिता बुद्धिर् यस्य तादृशो ऽद्याधुना विप्रावमन्ता विप्रान् अस्मान् अवमन्यते परिभवतीति तथा, अतो हेतोः तमिस्रम् अज्ञानं विशतां प्राप्नोतु, यथा गजः स्तब्ध-मतिः तथैवायम् अज्ञो भवतु स एव गज एव भवत्व् इति शेषः ॥ १० ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+शापम् एवाह—**असाधुर्** इत्य्-आदि । **अकृट**ऽशिक्षिता **बुद्धिर्** यस्य । **गजो यथा स्तब्ध-मतिस्** तथैवायम् । अतः स एव गज एव, भवत्व् इति शेषः ॥१०॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+**अकृत-बुद्धिः** अशिक्षित-धीः । स एव गज एव भवत्व् इति शेषः ॥१०॥
+</details>
 </details>
 
 #### श्लोक-११
@@ -420,7 +565,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:—O king, the worshipful Agastya cursed him thus and departed with his followers. The royal sage king Indradyumna also, considered that to be the will of the Lord.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 एवं शप्त्वा गतोऽगस्त्यो भगवान् नृप सानुगः।  
 इन्द्रद्युम्नोऽपि राजर्षिर्दिष्टं तदुपधार[^m10]यन्॥ ११ ॥
@@ -438,6 +590,28 @@ _________________
 
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! शापानुग्रह समर्थराद अगस्त्यऋषिगळु इन्द्र द्युम्ननिगॆ हीगॆ शापवन्नु कॊट्टु शिष्यरॊडनॆ अल्लिन्द हॊरटु होदरु. इदु नन्न प्रारब्धवे हीगित्तु ऎन्दु राजर्षियु सन्तोषपट्टु शापवन्नु स्वीकरिसिदनु. ॥11॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**दिष्टं** दैव-प्रापितं **तद् उपधारयन्न्** आलोचयन् ॥११॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+एवम् इत्य् अर्धकम् । अत एव्**आगस्त्यो** **भगवान्** इति दयालुत्व-सर्वज्ञत्वादिनैव तं शशापेति भावः । तत्र चान्यथास्यान्यत्रापि बहुत्रेदृशापराधास् तत्-फल-दुर्भोगाश् च समुत्पत्स्यन्ते । स्तब्धत्वं सति शिक्षा-मात्रेणाचिकित्स्यत्वात्[^२७] । ततश् चास्य कदाचिद् अपि  न निस्तारः[^२८] स्याद् इति तद्-अभिप्रायो ज्ञेयः ॥११॥
+
+[^२७]:
+    शिक्षा-मात्रेण चिकित्स्यत्वात् (ङ)
+
+
+[^२८]:
+    कदाचित् तन्-निस्तारः (ङ)
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+**दिष्टं** दुरदृष्टम् **उपधारयन्** जानन् ॥११॥
+</details>
 </details>
 
 #### श्लोक-१२
@@ -452,7 +626,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Though born as an elephant, which obscures self-knowledge, he even as an elephant had reminiscences of his past life and this was due to the virtue of his worship of Hari.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 आपन्नः कौञ्जरीं योनिमात्मस्मृतिविनाशिनीम्।  
 हर्यर्चनानुभावेन यद‍्गजत्वेऽप्यनुस्मृतिः॥ १२ ॥
@@ -477,6 +658,21 @@ _________________
 [^v12]: A,B,T Omit तत्
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**कौञ्जरीं** **योनिम् आपन्नः** । तर्हि पश्चात् कथं स्मृतिर् जाता ? तत्राह—**हरेर् अर्चनस्यानुभावेन **इति ॥१२॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+हर्य्-अर्चनेति । **गजत्वेऽप्य् अनुस्मृतिर् यद् **अभूत्, तत् तु **हर्य्-अर्चनानुभावेन** एवेत्य् अर्थः ॥१२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+यस्य गजत्वे **यद् गजत्वे** ॥१२॥
+</details>
 </details>
 
 #### श्लोक-१३
@@ -491,7 +687,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Having thus set the Lord of elephant herds at liberty, Hari, Padmanabha, riding on Garuda whose deeds are being sung by Gandharvas, Siddhas and the gods, returned to His wonderful abode along with him that has been restored to his position as his own attendant.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 एवं विमोक्ष्य गजयूथपमब्जनाभस्तेनापि पार्षदगतिं गमितेन युक्तः।  
 गन्धर्वसिद्धविबुधै[^m11]रनुगीयमानकर्माद‍्भुतं स्व[^m12]भवनं गरुडासनोऽगात्॥ १३ ॥
@@ -523,6 +726,16 @@ _________________
 [^v13]: A,B,T Omit अगात्
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**अद्भुतं स्व-भवनम् अगात्** ॥१३॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+**विमोक्ष्येति** ग्राहाद् इति शेषः ॥१३॥
+</details>
 </details>
 
 #### श्लोक-१४
@@ -537,7 +750,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+O king, this glorious work of Sri Krishna (Narayana), viz., the rescue of the great elephant has been told thee by me. It is capable of leading those who listen to it to Swarga and to renown; it removes their sins brought on by Kali and prevents their bad dreams, O best of Kurus.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m13]एवं महाराज तवेरितो मया कृष्णानुभावो गजराजमोक्षणम्।  
 स्वर्ग्यं यशस्यं कलिकल्मषापहं दुःस्वप्ननाशं कुरुवर्य शृण्वताम्॥ १४ ॥
@@ -571,6 +791,16 @@ _________________
 [^v16]: A,B,T Omit
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+एतद् गज-राज-मोक्षणं नाम कृष्णानुभावस् तवेरितः । कथं-भूतम् ? तत्राह—स्वर्ग्यम् इत्य्-आदि । दुःस्वप्नं नाशयतीति तथा ॥१४॥
+</details>
+
+<details><summary>श्रीनाथ-चक्रवर्ती (चैतन्य-मत-मञ्जुषा)</summary>
+
+कृष्णानुभावो गज-राज-मोक्षणम् इत्य्-आदि । श्री-कृष्णस्यैवानुभावोऽयम्, यतोऽस्य हरि-नाम्नांशेनैव गजं मोचयामास ॥१४॥
+</details>
 </details>
 
 #### श्लोक-१५
@@ -583,7 +813,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+(Therefore) the Brahmanas, who seek after good and who are pure, rise betimes and sing this story with full faith for the prevention of bad dreams and other evils.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m14]यथानुकीर्तयन्त्येतच्छ्रेयस्कामा [^m15]द्विजातयः।  
 शुचयः प्रातरुत्थाय दुःस्वप्नाद्युपशान्तये॥ १५ ॥
@@ -608,6 +845,16 @@ _________________
 
 अतः श्रेयस्-कामा द्वि-जातयः त्रैवर्णिकाः प्रातर् उत्थाय शुचयः शुचीभूताः दुस्स्वप्नाद्य्-उपशान्तये एतद् यथावद् अनुकीर्तयन्ति ॥ १५ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अतः श्रेयस्-कामा ये एतद् यथा-वद् अनुकीर्तयन्ति ।
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+यथा यथावत् ॥१५॥
+</details>
 </details>
 
 #### श्लोक-१६
@@ -620,7 +867,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Hari the Omnipresent Lord, who is one with all creation, being pleased, O best of Kurus, said this to Gajendra, all beings listening to Him.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 इदमाह हरिः प्रीतो गजेन्द्रं कुरुसत्तम।  
 शृण्वतां सर्वभूतानां सर्वभूतमयो विभुः॥ १६ ॥
@@ -643,6 +897,11 @@ _________________
 [^v17]: A,B,T Omit सतां
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अनेन श्रेयो भवतीति कुतो ज्ञातम् ? साक्षाद् भगवद्-वचनाद् एवेत्य् आह—इदम् आहेत्य्-आदि यावत् समाप्ति ॥१६॥
+</details>
 </details>
 
 #### श्लोक-१७
@@ -660,7 +919,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+The Lord said:—Those who rise towards the close of night and having become pure (by bathing) and concentrated their mind, remember Me, thee, this lake, the mountain valley and the forest, these bushes of canes and bamboos, the celestial trees,
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 ये मां त्वां च सरश्चेदं गिरिकन्दरकाननम्।  
 वेत्रकीचकवेणूनां गुल्मानि सुरपादपान्॥ १७ ॥
@@ -669,6 +935,21 @@ _________________
 <details><summary>वीरराघवः</summary>
 
 भगवद्-उक्तिम् एव दर्शयति । य इत्यादिना विमलां मतिम् इत्य्-अन्तेन । ये जनाः त्वां मां च एतत्-सरोवरादींश् चापररात्रान्ते प्रभाते उत्थाय स्मरन्ति ते ऽखिलांहसो मुच्यन्ते इत्य् उत्तरत्रान्वयः, गिर्यादीनां समाहार-द्वन्द्वः, वेत्रादीनाम् इतरेतर-योग-द्वन्द्वः तेषां गुल्मानि सन्दर्भ-विशेषात्मकानि सुर-पादपान् मन्दारादीन् ॥ १७ ॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+प्रसङ्गाद् अन्यस्यापि स्मरणे फलम् उच्यते । सर्वेषां द्वितीयान्तानां स्मरन्तीत्य् अष्टमेनान्वयः ॥१७॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+ये माम् इत्य् अष्टकम् । ये माम् इत्य्-आदिना स्व-भक्तोद्धार-जात-परमानन्दः श्री-भगवान् आशिषो ददाति, य एतत्-प्रसङ्ग-सङ्गिनः, तेषां स्मरणानुवादेन, तत्र तु शेषादीनाम् अप्य् आगमनं ज्ञेयम्, दिविजैः सह संस्तुवद्भिः [भा।पु। ८.३.३१] इत्य् उक्तेः । प्रह्लादोऽयं नित्य-पार्षदः, अक्रूरेण ब्रह्म-ह्रदे दृष्टत्वात् । मत्स्याद्य्-अवतार-कृतानि तदानीं गन्धर्वादिभिर् गीयमानानि । प्रणवादिकम् अपि तत्-प्रसङ्गे कीर्त्यमानम् । गङ्गाद्यास् तद्-अधिष्ठात्र्यः । पुण्य-श्लोकाश् च तल्-लीलान्तः कीर्त्यमानास् तत्-पार्षदादिना प्राप्तत्वेन तत्-सहिता एव चेति ॥१७॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+मां त्वां चेत्य्-आदि द्वितीयान्तानां स्मरन्तीत्य् अष्टमेनान्वयः ॥१७॥
 </details>
 </details>
 
@@ -682,7 +963,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+these summits, the abodes of Brahma and Siva, the sea of milk which is My beloved place, the brilliant Sweta Dwipa,
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 शृङ्गाणीमानि धिष्ण्यानि ब्रह्मणो मे शिवस्य च।  
 क्षीरोदं मे प्रियं धाम श्वेतद्वीपं च भास्वरम्॥ १८ ॥
@@ -691,6 +979,16 @@ _________________
 <details><summary>वीरराघवः</summary>
 
 इमानि त्रिकूटस्य शृङ्गाणि प्रसङ्गाद् अन्येषाम् अपि प्रातः स्मर्तव्यताम् आह - ब्रह्मणश् चतुर्मुखस्य मे हरेः शिवस्य च धिष्ण्यानि स्थानानि त्रयाणां त्रिकूट-गिरि-शृङ्गाणां ब्रह्मादि-स्थानाभिप्रायेण वा इमानीत्य् उक्तं क्षीरोदं क्षीर-सागरं मम प्रियं स्थानं भास्वरं श्वेत-द्वीपञ् च ॥ १८ ॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अव्यक्तं मायाम् । अव्ययं धर्मं भक्ति-लक्षणम् । सोम-कश्यपयोर् अपि पत्नीर् दाक्षायणीः ॥२२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+अव्यक्तं मायां, अव्ययं धर्मं भक्तिम् । सोम-कश्यपयोर् अपि पत्नीः ॥२२॥
 </details>
 </details>
 
@@ -704,7 +1002,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau (vv. 19–21)</summary>
+
+the Sri Vatsa mark, the Kaustubha jewel and the garland (on My bosom), My weapon Gada called Kaumodaki; Sudarsana called Panchajanya, My vehicle Garuda the king of birds, Sesha who is My subtle Amsa and Sri Devi who depends upon Me; the four-faced Brahma, the sage Narada, Siva, and also Prahlada; and also My deeds during My Avataras, Matsya, Kurma, Varaha etc, all productive of unlimited merit, the Sun and the Moon, and the god Agni;
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 श्रीवत्सं कौस्तुभं मालां गदां कौमोदकीं मम।  
 सुदर्शनं पाञ्चजन्यं सुपर्णं पतगेश्वरम्॥ १९ ॥
@@ -729,7 +1032,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 शेषं च मत्कलां सूक्ष्मां श्रियं देवीं मदाश्रयाम्।  
 ब्रह्माणं नारदमृषिं भवं प्रह्रादमेव च॥ २० ॥
@@ -756,7 +1059,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 मत्स्यकूर्मवराहाद्यैरवतारैः कृतानि मे।  
 कर्माण्यनन्तपुण्यानि [^m16]सूर्यं सोमं हुताशनम्[^m16]॥
@@ -781,7 +1084,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau (vv. 22–24)</summary>
+
+the sacred Syllable, Truth, Maya the subtle, cows, wise Brahmins, eternal and unchanging righteousness (which is devotion to the Lord); also the daughters of Daksha who are the wives of Dharma, Soma, and Kasyapa; the Ganga, the Sarasvati, the Nanda, the Kalindi, the white elephant of Indra, Dhruva, the seven great sages and great men of hallowed reputation; also My various forms—those who remember all these do become free from all sin.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 प्रणवं सत्यमव्यक्तं गोविप्रान् धर्मम[^m17]व्ययम्।  
 दाक्षायणीर्ध[^m18]र्मपत्नीः[^m19] सोमकश्यपयोरपि॥ २२ ॥
@@ -813,7 +1121,9 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 गङ्गां सरस्वतीं नन्दां कालिन्दीं सितवारणम्।  
 ध्रुवं ब्रह्मऋषीन्सप्त पुण्यश्लोकांश्च मानवान्॥ २३ ॥
@@ -825,6 +1135,11 @@ _________________
 
 [^v20]: A,B,T Omit
 
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+सित-वारणम् ऐरावतम् ॥२३॥
 </details>
 </details>
 
@@ -838,7 +1153,9 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 उत्थायापररात्रान्ते प्रयताः सुसमाहिताः।  
 स्मरन्ति मम रूपाणि मुच्यन्ते [^m20]तेऽहसोऽखिलात्॥ २४ ॥
@@ -863,6 +1180,11 @@ _________________
 
 प्रातर् उत्थाय ये स्मरन्ति कथम्भूताः प्रयताः सुसमाहिताश् च नियमितान्तर्-बाह्येन्द्रियाः कथम्भूतानि सर आदीनि मम रूपाणि मच्-छरीर-भूतानि ते स्मर्तारो ऽखिलाद् अंहसः पापान् मुच्यन्ते दुःस्वप्नादि-निमित्तेभ्यः सर्व-पापेभ्यो मुच्यन्ते इत्य्-अर्थः ॥ २४ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+सु-समाहिता एकाग्र-चित्ताः । मम रूपाणि मद्-विभूतीः ॥२४॥
+</details>
 </details>
 
 #### श्लोक-२५
@@ -875,7 +1197,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+On those who rise betimes, O dear Gajendra, and pray to me with this story I bestow unclouded memory (of Myself) at the time of death.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 ये मां स्तुवन्त्यनेनाङ्ग! प्रतिबुध्य निशात्यये।  
 तेषां प्राणात्यये चाहं ददामि वि[^m21]पुलां [^m22]मतिम्॥ २५ ॥
@@ -919,7 +1246,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:—Having thus given His precept Hari, the Lord of all the senses, blew His excellent conch and to the joy of all the hosts of gods, mounted the king of birds, (Garuda).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 इत्यादिश्य हृषीकेशः [^m23]प्राध्माय जलजोत्तमम्।  
 हर्षयन्विबुधानीकमारुरोह खगाधिपम्॥ २६ ॥
@@ -957,5 +1291,10 @@ _________________
 
 इति श्रीमद्-भागवते अष्टम-स्कन्धे श्री-वीर-राघव-विदुषा-लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां चतुर्थो ऽध्यायः ॥ ४ ॥
 
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+जल-जोत्तमं शङ्ख-वरं प्रध्माय वादयित्वा ।
 </details>
 </details>

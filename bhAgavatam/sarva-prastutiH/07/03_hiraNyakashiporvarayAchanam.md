@@ -9,6 +9,11 @@ title = "०३ हिरण्यकशिपोर्वरयाचनम्"
 
 हिरण्यकशिपुकी तपस्या और वरप्राप्ति
 </details>
+
+<details><summary>Subba Rau - विषयः</summary>
+
+Hiranyakasipu's tapas to propitiate Brahma and his prayers to Him.
+</details>
 </details>
 
 #### श्लोक-१
@@ -26,7 +31,14 @@ title = "०३ हिरण्यकशिपोर्वरयाचनम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Narada said:— O king, Hiranyakasipu wanted to make himself invincible and destitute of old age and mortality, an unequalled warrior and one absolute ruler.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 हिरण्यकशिपू राजन्नजेयमजरामरम्।  
 आत्मानमप्रतिद्वन्द्वमेकराजं व्यधित्सत॥ १ ॥
@@ -52,6 +64,29 @@ _________________
 [^v1]: W omits इति
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तृतीये तस्य तपसा तप्तं वीक्ष्य जगद्-विधिः ।
+
+आगत्य विस्मितस् तेन संस्तुतश् च वरान् अदात् ॥
+
+तद् एवं साधूनां कदने दानवान् आदिश्य बन्धूनां शोकं तत्त्व-निरूपणेनापनीय यत् कृतवांस् तद् आह—हिरण्यकशिपुर् इत्य्-आदिना । अप्रति-द्वन्द्वं प्रतिपक्ष-हीनम् एक-राजम् एकम् एव राजानं व्यधित्सत कर्तुम् ऐच्छत् ॥१॥
+</details>
+
+<details><summary>श्रीनाथ-चक्रवर्ती (चैतन्य-मत-मञ्जुषा)</summary>
+
+**_अस्मिन् अध्याये न कापि व्याख्या।_**
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+तृतीये स तपस् तप्त्वा देवान् सुस्थित-दुःस्थितान् ।
+
+कृत्वा धातुः सम्ञातात् स्तुतात् प्राप वरान् वरान् ॥
+
+आत्मानं सुत्रक एव राजत इत्य् एक-राजः तं वक्ष्यमाणाभिप्राप्येण ब्रह्म-लोक-पर्यन्तं स्वस्यैवैकादिपत्यं कामयमानोऽभूद् इत्य् अर्थः ॥१॥
+</details>
 </details>
 
 #### श्लोक-२
@@ -64,7 +99,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+(Accordingly) in the valley of the mountain Mandara he performed Tapas of a very fearful character with his arms stretched upwards, eyes fixed in the sky and standing on his great toes on the earth.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 स तेपे मन्दरद्रोण्यां तपः परमदारुणम्।  
 ऊर्ध्वबाहुर्नभोदृष्टिः पादाङ्गुष्ठाश्रितावनिः॥ २ ॥
@@ -84,6 +126,16 @@ _________________
 
 तत्साधनानुष्ठानप्रकारमेव प्रपञ्चयति - **स** इति । सः दैत्यः मन्दरगिरेर्द्रोण्यां अत्युग्रं तपस्तेपे कृतवान् । कथम्भूतस्सन् ऊर्ध्वौ बाहू यस्य । नभसि दृष्टिः यस्य, पादाङ्गुष्ठेनाश्रिताऽवनिः भूमिः येन ॥ २ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ऊर्ध्वौ बाहू यस्य । नभसि दृष्टिर् यस्य । पादाङ्गुष्ठेनाश्रिताऽवनिर् येन ॥२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+अत एव स तेपा इति ॥२॥
+</details>
 </details>
 
 #### श्लोक-३
@@ -96,7 +148,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+With his glowing and radiant matted hair on his head he shone like the fire of Pralaya shooting off rays of light and heat; when he was (thus) engaged in Tapas, the gods went back to their places.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 जटादीधितिभी रेजे संवर्तार्क इवांशुभिः।  
 तस्मिंस्तपस्तप्यमाने देवाः स्थानानि भेजिरे॥ ३ ॥
@@ -111,6 +170,16 @@ _________________
 
 आग अवन जटॆगळु प्रळयकालद सूर्यकिरणगळन्तॆ हॊळॆयुत्तिद्दवु. अवनु हीगॆ तपस्सिनल्लि निरतनादाग देवतॆगळु हिन्दिनन्तॆ तम्म-तम्म स्थानगळल्लि नॆलॆगॊण्डरु. ॥3॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+जटानां दीधितिभिः कान्तिभिः अंशुभी रश्मिभिः प्रलय-कर्त अर्क इव रेजे । पूर्वं येऽलक्षिताः सन्तो भुवि विचेरुस् ते देवाः पुनः स्वानि स्थानानि भेजिरे ॥३॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+स्थानानि स्व-स्व-गृहान् । शत्रोस् तस्य शात्रवम् अनालक्ष्येत्य् अर्थः ॥३॥
+</details>
 </details>
 
 #### श्लोक-४
@@ -123,7 +192,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+The fire of Tapas, that issued forth with fumes from the crown of his head and spread everywhere, afflicted the world above, below and on the sides.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तस्य मूर्ध्नः समुद‍्भूतः स[^m1]धूमोऽग्निस्तपोमयः।  
 तिर्यगूर्ध्वमधोलोका न[^m2]तपद्विष्वगीरितः॥ ४ ॥
@@ -153,6 +229,11 @@ _________________
 [^v3]: A,B,T omit
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+विष्वग् ईरितः सर्वतः प्रसृतं सन् ॥४॥
+</details>
 </details>
 
 #### श्लोक-५
@@ -165,7 +246,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Rivers and seas boiled; the earth tottered with its Dwipas and mountains; planets and stars dropped down: the ten cardinal points flamed forth.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 चुक्षुभुर्नद्युदन्वन्तः [^m3]साद्रिद्वीपा [^m3]चचाल भूः।  
 निपेतुः सग्रहास्तारा जज्वलुश्च दिशो दश॥ ५ ॥
@@ -190,6 +278,11 @@ _________________
 
 नद्यः उदन्वन्तः समुद्राश्च चुक्षुभुः द्वीपैरद्रिभिश्च सहिता भूः भूमिः चचाल, ग्रहैः सहिता स्ताराः नक्षत्राणि निपेतुः, दश दिशो जज्वलुश्च ॥ ५ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+द्वीपैर् अद्रिभिश् च सहिता भूश् चलिता ॥५॥
+</details>
 </details>
 
 #### श्लोक-६
@@ -202,7 +295,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau (vv. 6–7)</summary>
+
+Scorched by that fire the gods abandoned Swarga and went to Brahmaloka and there petitioned to Brahma thus: "O god of gods, Lord of the world, burnt by the Tapas of the great Daitya we are unable to stay in Swarga; be pleased to put it out, O perfect one, if it please thee, before the creatures that bear thee tribute perish, O conqueror.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तेन तप्ता दिवं त्यक्त्वा ब्रह्मलोकं ययुः सुराः।  
 धात्रे विज्ञापयामासुर्देवदेव जगत्पते॥ ६ ॥
@@ -225,7 +323,9 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 दैत्येन्द्रतपसा [^m4]तप्ते दिवि स्थातुं न शक्नुमः।  
 तस्यचोपशमं भूमन् विधेहि यदि मन्यसे।  
@@ -257,6 +357,16 @@ _________________
 [^v4]: W omits
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तव बलि-हाराः कर-प्रदाः पूजा-कारिण इति वा । अभितो भवतीत्य् अभिभूः । हे अभिभूः ! हे सर्वाधिपते ! पाठान्तरे, भो इति संबोधनम् । अभितो यावन् न नङ्क्ष्यन्तीति संबन्धः ॥७॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+अभितो भवतीत्य् अभिभो ! हे सर्वाधिपते ! स-विसर्ग-पाठे भो इति संबोधनम् । अभि अभितः ॥७॥
+</details>
 </details>
 
 #### श्लोक-८
@@ -270,7 +380,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+In performing this austere Tapas this indeed is the purpose of the Daitya. (It is not unknown to Thee). Still be pleased to listen to it as described by us.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तस्याऽयं किल सङ्कल्पश्चरतो दुश्चरं तपः।  
 श्रूयतां [^m6]किन्न्वविदितं[^m6] तवाथापि निवे[^m7]द्यते॥ ८ ॥
@@ -290,6 +407,26 @@ _________________
 [^v5]: W यन्ति
 
 </details>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+जानताम् अपि कर्तव्यं कर्मात्म-सदृशं सदा ।
+
+
+> तत्रात्म-सदृशाज्ञानाद् रागाद्यैर् वा विमोहिताः ॥  
+> जानन्तोऽपि ह्य् असदृशं कर्म कुर्यू ऋते विभुम् ।  
+> चतुरास्यं स् अनायोग्यं कर्म कुर्यात् कथञ्चन ॥ इति नारदीये ॥८॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ब्रह्मणस् तस्मिन् द्वेषम् उत्पादयितुं तत् सङ्कल्पम् आहुः, तस्येति चतुर्भिः । तस्य सङ्कल्पस् तव किं न विदितोऽथाप्य् अस्माभिर् निवेदितस् त्वया श्रूयताम् ॥८॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+तथाप्य् अस्माभिर् निवेदितं श्रूयताम् ॥८॥
+</details>
 </details>
 
 #### श्लोक-९
@@ -302,7 +439,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau (vv. 9–10)</summary>
+
+'Just as, having created this world of living and life-less things by virtue of his constant Tapas and Yoga, Brahma occupies his place (region) exalted over all other regions; so also will I work out and establish a place for myself by means of my growing power, Tapas and (Yajna), since Time and Atman are eternal and infinite.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 सृष्ट्वा चराचरमिदं तपोयोगसमाधिना।  
 अध्यास्ते सर्वधिष्ण्येभ्यः परमेष्ठी निजासनम्॥ ९ ॥
@@ -314,6 +458,28 @@ _________________
 
 [^v6]: A,B,T सर्व
 
+</details>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+तपसा विद्यया वापि ज्ञान-ध्यानादिनाथवा ।
+
+
+> व्यस्तैः समस्तैर् अपि वा कुर्वतां यत्नम् उत्तमम् ॥  
+> संहार-विक्षेप-शतैर् बहु-कोटिभिर् एव वा ।  
+> न शक्यन्ते समारोढुं स्वात्मायोग्या पदानि तु ॥  
+> तथाप्य् आचरतां कुर्युर् दैत्यानां सुर-नायकाः ।  
+> विन्नन्तु तप-आदीनां वैयर्थ्यस्यानुपत्तये ॥ इति प्रकाश-संहितायाम् ॥९-१०॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तपो-योगयोः समाधिना निष्ठया सर्व-धिष्ण्येभ्यः श्रेष्ठं निजासनं सत्य-लोकं यथा अध्यास्तेऽधितिष्ठति ॥९॥ तत् तथैवात्मनः साधायिष्यामि । ननु ब्रह्मणाऽतिदीर्घायुषा तपस् तप्त्वा तत् साधितम् अन्यः कुतस् तत् साधयेत् तत्राहुः, कालात्मनोर् इति । यद्य् अप्य् आयुषोऽल्पत्वेन देहो वारं वारं म्रियेत तथापि कालस्यात्मनश् च नित्यत्वाद् बहुभिर् जन्मभिस् तपस् तप्त्वा तत् पदं साधयिष्याम्य् एवेति ॥१०॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+सर्व-धिष्ण्येभ्यः । वर्धमानेनेति । साम्प्रतिकाद् अपि परमेष्ठितो मम प्रभावोऽधिको भविष्यतीति भावः ॥९॥ ननु ब्रह्मणा अतिदीर्घायुषा तपस् तप्त्वा तत्-साधितं, त्वम् एतावद् आयुष्कं कथं तत् साधयिष्यसीति तत्राह—कालेति, यद्यप्य् आयुषोऽल्पत्वेन मदीयः स्थूलो देहो वा वारं वारं नङ्क्ष्यति, तद् अपि कालस्यात्मनश् च नित्यत्वात् बहुभिर् जन्मभिस् तपस् तप्त्वा तदात्मनः परमेष्ठ्य्-आसनं साधयिष्याम्य् एवेति ॥१०॥
 </details>
 </details>
 
@@ -327,7 +493,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तदहं वर्धमानेन तपोयोगसमाधिना।  
 कालात्मनोश्च नित्यत्वात्साधयिष्ये तथाऽऽत्मनः॥ १० ॥
@@ -359,7 +525,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+'And by my power I shall make it (the arrangement of the universe) a different thing by reversing the old order (by instituting a new arrangement different from what it was before). What is the use of other positions (occupied by) Dhruva, (Vishnu) and others, which are subject to peril under force of Time'.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 अन्यथेदं विधास्येऽहमयथापूर्वमोजसा।  
 किमन्यैः कालनिर्धूतैः क[^m8]ल्पान्ते वैष्णवादिभिः॥ ११ ॥
@@ -392,6 +565,25 @@ _________________
 [^v8]: W omits अर्थः
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+वर्धमाणेनेति यद् उक्तं, तद्-अभिप्रायम् आह—अन्यथेति । अन्यथा सुरासुरादि-व्यत्ययेन । अयथापूर्वं पुण्य-पापादि-व्यत्ययेन । इदं जगद् विधास्यामि । अन्यैर् वैष्णवादिभिर् ध्रुवादि-पदैः किं प्रयोजनम् अतस् तद् एव साधयिष्यामि ॥११॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+किम् अन्यैर् इत्य् आसुर-दृष्ट्या ॥११॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+ततश् च इदं जगद् अन्यथा विधास्ये इति ये ब्रह्मचर्य-तपो-व्रतादिभिर् इह-लोके दुःखिनस् ते पर-लोकेऽपि नरक-भाजो दुःखिनः कर्तव्याः । ये इह-लोके वैषयिक-सुख-भोग-मात्र-निरताः, त एव पर-लोके स्वर्गिणः वैषयिक-सुख-भोगोन्मुख्यम् एव पुण्यम् इष्ट-साधनं च तत् सङ्कोच एव पापम् अनिष्ट-साधनम् इत्य्-आदिकं प्रवर्तनीयम् ।
+
+नन्व् एवं पूर्व-पूर्व-महा-कल्पेषु न प्रवृत्तं तत्राह—अयथा पूर्वम् अपि ओजसा स्व-तेजसा विधास्ये । 
+
+ननु येन सिषाधयिषितं परमेष्ठ्यासनम् एव किं सर्व-धिष्णेभ्यः श्रेष्ठं मन्यसे ? तत्राह—किम् अन्यैर् इति वैष्णव-वादिभिर् ध्रुवादि-पदैः किं प्रयोजनं काल-निर्धूतैर् इति ध्रुव-पदस्यानित्यत्व-मननम् असुर-स्वभावत्वात् ॥११॥
+</details>
 </details>
 
 #### श्लोक-१२
@@ -404,7 +596,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+We are told that, with this obstinate purpose, he is engaged in very austere Tapas; may thou be thyself pleased, O lord of the three worlds, to do at once what is proper!
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 इति शुश्रुम निर्बन्धं तपः परममास्थितः।  
 विधत्स्वानन्तरं युक्तं स्वयं त्रिभुवनेश्वर॥ १२ ॥
@@ -427,6 +626,16 @@ _________________
 [^v9]: A,B,T कुरु
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+इति त्वत्-पदापहरणे तस्य निर्बन्धं शुश्रुम । अत एवासौ तपः परमम् आस्थितो वर्तते । यद् अत्र युक्तं तद् अनन्तरम् एव विधत्स्व ॥१२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+इति त्वत्-पदापहरणे तस्य निर्बन्धं शुश्रुम । अत एवायं तपः परमम् आस्थितः ॥१२॥
+</details>
 </details>
 
 #### श्लोक-१३
@@ -439,7 +648,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+This exalted seat of thine, O Lord of the universe, is intended to promote the origin, welfare, prosperity, protection and exaltation (success) of Brahmins and kine.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तवासनं [^m9]द्विजगवां पारमेष्ठ्यं जगत्पते।  
 भवाय श्रेयसे भूत्यै क्षेमाय विजयाय च॥ १३ ॥
@@ -465,6 +681,28 @@ _________________
 [^v10]: W द्विजगवां
 
 </details>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+भवाय श्रेयसे चैव न कश्चित् तद् अवेक्षते ।
+
+
+> मधुकैटभयोश् चैव हिरण्यादेस् तथैव च ॥  
+> नान्यो ब्रह्म-पदं वाञ्छत्य् ऋजून् योग्यान् विना क्वचित् ।  
+> ततः श्रेयांसि वाञ्छन्ति न तु तत्-पदम् आप्तये ॥ इति ब्रह्माण्डे ।  
+> भवो वृद्धिः समुद्दिष्टः श्रेयो मोक्ष उदाहृतः ।  
+> वृद्धस्य न पुनर् हासो भूतिर् इत्य् एव कथ्यते ॥ इति शब्द-निर्णये ॥१३॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अन्यथा तव स्थान-भ्रंशे सति साधूनाम् अनिष्टं स्याद् इति शोचन्त आहुः, तव पारमेष्ठ्यम् इदम् आसनम् । द्विजानां गवां च भवायोद्भवाय । श्रेयसे सुखाय । भूत्यै ऐश्वर्याय । क्षेमाय लब्ध-पालनाय । विजयायोत्कर्षाय ॥१३॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+ययाव् इति तर्ह्य् अधुनैव वर-दानैस् तत्-तपसो निवर्तयामीत्य् आशयेन ॥१३॥
+</details>
 </details>
 
 #### श्लोक-१४
@@ -477,7 +715,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau (vv. 14–15)</summary>
+
+When thus petitioned to by the gods, the venerable Brahma went accompanied by Bhrigu, Daksha, and others to the hermitage of the great Daitya, but did not find him, as he was covered over with ant-hill, grass, and bamboos and his skin, flesh, and blood had been preyed upon by ants.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 इति विज्ञापितो देवैर्भगवानात्मभूर्नृप।  
 परीतो भृगुदक्षाद्यैर्ययौ दैत्येश्वराश्रमम्॥ १४ ॥
@@ -500,6 +745,16 @@ _________________
 [^v11]: A,B,T भृग्याद्यैः
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+वल्मीकादिभिः प्रतिच्छन्नं प्रथमं न ददर्श । पश्चात् कथञ्चिद् विलक्ष्य तं प्राहेति द्वयोर् अन्वयः । पिपीलिकाभिर् आचीर्णं समन्ताद् भक्षितं मेदश् च त्वक् च मांसं च शोणितं च यस्य ॥१५॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+प्रथमं वल्मीकादिभिः प्रतिच्छन्नं तं न ददर्श । ततः कथञ्चिद् तं विलक्ष्य प्राहेति द्वयोर् अन्वयः । आचीर्णं समन्ताद् भक्षितम् ॥१५॥
+</details>
 </details>
 
 #### श्लोक-१५
@@ -512,7 +767,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m10]न ददर्श प्रतिच्छन्नं वल्मीकतृणकीचकैः।  
 पिपीलिकाभिरा[^m11]चीर्णमेदस्त्वङ्मांसशोणितम्॥ १५ ॥
@@ -554,7 +809,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Discovering him like the sun under the cover of clouds, still scorching the world with the force of his Tapas, Brahma, riding on the swan, said in wonder:—
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तपन्तं तपसा लोकान् यथा[^m12]भ्रपिहितं रविम्।  
 विलक्ष्य विस्मितः प्राह [^m13]हसंस्तं हंसवाहनः॥ १६ ॥
@@ -581,6 +843,24 @@ _________________
 
 तपसा तपोऽग्निना लोकां स्तपन्तं, कमिव विलक्ष्य ? अभ्रैः पिहितं छन्नं रविं यथा सूर्यमिव ॥ १६ ॥
 </details>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+सकामस् तु ततः क्रूरं लोकानां भय-कृद् भवेत् ।
+
+
+> इतरच्-छान्तये सर्व-लोकानां भवति ध्रुवम् ॥ इति प्रकाशिकायाम् ॥१६॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अभ्रैर् अपिहितं छन्नं रविम् इव विलक्ष्य विस्मितः प्राह ॥१६॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+मेघाच्छादितं रविम् इव ॥१६॥
+</details>
 </details>
 
 #### श्लोक-१७
@@ -598,7 +878,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Brahma said:— Arise, O son of Kasyapa race. Arise. Be thou happy. Thou art accomplished of thy Tapas. I have come to confer boons on thee! Ask for any thing which thou wouldst have.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 उत्तिष्ठोत्तिष्ठ भद्रं ते तपस्सिद्धोऽसि काश्यप।  
 वरदोऽहमनुप्राप्तो व्रियतामीप्सितो वरः॥ १७ ॥
@@ -624,6 +911,16 @@ _________________
 [^v14]: A,B,T उक्त
 
 </details>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+ब्रह्माणम् अभजद् ब्रह्म-पदार्थं स हिरण्यकः इति स्कान्धे ॥१७॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+उत्तिष्ठेत्य् अनेन पूर्वम् ऊर्ध्व-स्थितस्य तस्य पश्चाद् उपवेशः सूचितः ॥१७॥
+</details>
 </details>
 
 #### श्लोक-१८
@@ -636,7 +933,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+I have seen this strength of thy heart; most astonishing it is; in thy body eaten by worms life is sticking to the bones.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 अद्राक्षमहमेतत्ते हृत्सारं महदद‍्भुतम्।  
 दंशभक्षितदेहस्य प्राणा ह्यस्थिषु शेरते॥ १८ ॥
@@ -659,6 +963,21 @@ _________________
 [^v15]: A,B,T यन्तीत्यर्थः
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+हृत्-सारं धैर्यम् । दंशैर् मक्षिकादि-विशेषैर् भक्षितो देहो यस्य ॥१८॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+दंश-भक्षितत्वं पूर्वं, पिपीलिका-भक्षितत्वं पश्चाद् इति ज्ञेयम् ॥१८॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+हृत्-सारं धैर्यम् ॥१८॥
+</details>
 </details>
 
 #### श्लोक-१९
@@ -671,7 +990,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Rishis in the past did not do this; those of the future will not do it; who could even without water support life for a hundred divine years?
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 नैतत्पूर्वर्षयश्चक्रुः न करिष्यन्ति चापरे।  
 निर[^m14]म्बुर्धारयेत्प्राणान् को वै दिव्यसमाः शतम्॥ १९ ॥
@@ -696,6 +1022,11 @@ _________________
 
 पूर्वर्षयो भृग्यादयोऽपि नैवं विधाः तपश्चक्रुः अपरे अर्वाचीना न करिष्यन्तीति किम्पुनर्वक्तव्यम् । को वै पुमान् देवमानेन शतं समाः वर्षाणि निरम्बु त्यक्तोदकं यथा भवति तथा प्राणान् धारयेत् न कोऽपीत्यर्थः ॥ १९ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+निरम्बुर् निषिद्धम् अम्बु येन सः । त्यक्तोदक इत्य् अर्थः ॥१९॥
+</details>
 </details>
 
 #### श्लोक-२०
@@ -708,7 +1039,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+For thy resoluteness hard to be found even in those who control their minds, O Diti's son, I am really pleased with thee, who hast been so firm in thy Tapas!
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 व्यवसायेन [^m15]तेऽनैव दुष्करेण मनस्वि[^m16]भिः।  
 तपोनिष्ठेन भवता जितोऽहं दितिनन्दन॥ २० ॥
@@ -738,6 +1076,16 @@ _________________
 [^v16]: W व्यवसाये नैव
 
 </details>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+जितः वशीकृतः । पराभूतं वशस्थं च जितभिद् उच्यते बुधैः इति शब्द-निर्णये ॥२०॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ते त्वया अनेन व्यवसायेनैव तावज् जितोऽहम् । तपो-निष्ठेन भवता तु सुतरां जितः ॥२०॥
+</details>
 </details>
 
 #### श्लोक-२१
@@ -750,7 +1098,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Therefore, O bull among Rakshasas (Asuras), I confer on thee all blessings, the sight of myself, an immortal, cannot be fruitless to thee a mortal.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 ततस्त आशिषः सर्वा ददाम्यसुरपुङ्गव।  
 मर्त्यस्य ते [^m17]ह्यमर्त्यस्य दर्शनं [^m18]नाफलं मम[^m18]॥ २१ ॥
@@ -782,6 +1137,16 @@ _________________
 [^v18]: W omits
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+मर्त्यस्य तवामर्त्यस्य मम दर्शनम् अफलं निष्फलं न भवति ॥२१॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+असुर-जातित्वेऽपि मरण-धर्मवत्त्वान् मर्त्यस्य ते मर्त्येन त्वया ॥२१॥
+</details>
 </details>
 
 #### श्लोक-२२
@@ -799,7 +1164,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Narada said:—Having spoken thus, the First-born God sprinkled the body eaten by moths with the water, in his jar, of divine unfailing virtue.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 इत्युक्त्वाऽऽदिभवो देवो भक्षिताङ्गं पिपीलिकैः।  
 कमण्डलुजलेनौक्षद्दिव्येनामोघराधसा॥ २२ ॥
@@ -819,6 +1191,16 @@ _________________
 
 इतीत्थमुक्त्वा आदिदेवो ब्रह्मा, अमोघराधसा अमोघप्रभावेन दिव्येन कमण्डलुजलेन पिपीलिकैर्भक्षितमङ्गं यस्य तं दैत्यम् औक्षत्प्रोक्षितवान् ॥ २२ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+आदौ भवतीत्य्-अदि-भवो ब्रह्मा । औक्षत् प्रोक्षितवान् ॥२२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+पिपीलिकैर् इति पिपीलिकाद् अंशादिभिर् इत्य् अर्थः । आदि-भवो ब्रह्मा अमोघम् अव्यर्थं राधः संसिद्धिर् यतस् तेन । औक्षत् प्रोक्षितवान् ॥२२॥
+</details>
 </details>
 
 #### श्लोक-२३
@@ -832,7 +1214,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+From that bamboo-bush and ant-hill he rose a youth perfect in all his limbs, endowed with energy, endurance and strength, and adamantine frame brilliant like burning gold and like fire from fuel.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m19]ततः कीचकवल्मीकात् सह ओजो बलान्वितः।  
 सर्वावयवसम्पन्नो वज्रसंहननो युवा।  
@@ -864,6 +1253,16 @@ _________________
 [^v20]: W omits इत्यर्थः
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+वज्रवत् संहननम् अङ्ग-दार्ढ्यं यस्य । तप्तस्य हेम्न इवाभा देह-कान्तिर् यस्य ॥२३॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+वज्रस्येव संहननम् अङ्गस्य दार्ढ्यं यस्य सः ॥२३॥
+</details>
 </details>
 
 #### श्लोक-२४
@@ -876,7 +1275,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+In the sky saw he the god riding on the swan and was transported with joy to see him; he bowed to him bending his head to (so as to touch) the earth.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 स निरीक्ष्याम्बरे देवं हंसवाह[^m20]मधिष्टितम्।  
 ननाम शिरसा भूमौ तद्दर्शनमहोत्सवः॥ २४ ॥
@@ -901,6 +1307,21 @@ _________________
 
 एवं विधः उत्थायाम्बरे हंसवाहनमवस्थितमधिष्टितं देवं ब्रह्माणं निरीक्ष्य स दैत्यस्तस्य ब्रह्मणो दर्शनेन महानुत्सवः सन्तोषो यस्य तादृशः शिरसा भूमौ ननाम ॥ २४ ॥
 </details>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+प्रायस् तु स्तुति-शब्देषु मिश्रा वाचो हरिं विना ।
+
+
+> केचिज् जीव-गुणास् तत्र तन्-नियन्तर् हरेः परे ॥  
+> एक-स्थानैक-कार्यत्वाद् विष्णोः प्राधान्यतस् तथा ।  
+> जीवस्य तद्-अधीनत्वान् न भिन्नाधिकृतं वचः ॥ इति ब्रह्म-तर्के ॥२४॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तस्य दर्शनेन महान् उत्सवो यस्य ॥२४॥
+</details>
 </details>
 
 #### श्लोक-२५
@@ -913,7 +1334,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Folding his hands in a suppliant posture he rose looking at the Lord with wide open eyes. With tears of joy in his eyes, with his hair standing on end, he offered his praises in faltering accents.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 उत्थाय प्राञ्जलिः [^m21]प्रह्व प्रेक्षमाणो दृशा विभुम्।  
 हर्षाश्रुपुलकोद‍्भेदो गिरा गद‍्गद[^m22]याऽगृणात्[^m22]॥ २५ ॥
@@ -943,6 +1371,11 @@ _________________
 [^v21]: W अस्तावीत
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+हर्षेणाश्रूणि पुलकोद्भेदश् च यस्य सः ॥२५॥
+</details>
 </details>
 
 #### श्लोक-२६
@@ -960,7 +1393,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau (vv. 26–27)</summary>
+
+Hiranyakasipu said:—Salutation to the greatest and perfect one who is the support of Rajas, Satva and Tamas who, at the end of Pralaya, by means of his own lustre, manifested this universe enveloped in blinding darkness produced by time, who is light himself and who, himself associated with the three gunas, creates, protects, and destroys this.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 कल्पान्तेकालसृष्टेन योऽन्धेन तमसाऽऽवृतम्।  
 अभिव्यनग् जगदिदं स्वयंज्योतिः स्वरोचिषा॥ २६ ॥
@@ -985,6 +1425,21 @@ _________________
 [^v23]: W omits
 
 </details>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+त्रिवृता प्रकृत्या ॥२७॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अन्धेन निबिडेन । तत्र हेतुः**—**काल-सृष्टेन प्रकृति-गुण-रूपेण न तु ध्वान्तेन । तमसावृतम् इदं जगद्योऽभिव्यक्तम् अकरोत् । यश् च त्रि-गुणेनात्मना इदं जगत् सृजत्य् अवति पालयति लुम्पति संहरति च तस्मै रजः-सत्त्व-तमसां धाम्ने आश्रयाय महते पराय परमेश्वराय नम इति द्वयोर् अन्वयः ॥२६॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+अभिव्यनक् योऽभिव्यक्तम् अकरोत् त्रीन् गुणान् वृणोति स्वीकरोतीति त्रिवृत् आत्मा तेन ॥२६-२७॥
+</details>
 </details>
 
 #### श्लोक-२७
@@ -997,7 +1452,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 आत्मना त्रिवृता चेदं सृजत्यवति लुम्पति।  
 रजस्सत्त्वतमोधाम्ने पराय महते नमः॥ २७ ॥
@@ -1035,7 +1490,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Salutation to the First Cause, the embodiment of knowledge and wisdom, that becomes manifest through the modifications of Prana (breath), Indriyas (senses), Manas (mind) and Buddhi (thought).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 नम आद्याय बीजाय [^m23]नमोविज्ञानमूर्तये।  
 प्राणेन्द्रियमनोबुद्धिविकारैर्व्यक्तिमीयुषे॥ २८ ॥
@@ -1060,6 +1522,18 @@ _________________
 
 यत एवमत एवं आद्याय बीजाय कारणकारणाय ज्ञानविज्ञानमूर्तये शास्त्रविवेकोत्थज्ञानगम्यमृर्तये प्राणैरिन्द्रियैरुभयेन्द्रियैः मनसा बुद्ध्या विकारैः पृथिव्यादिभूतैश्च व्यक्तिं कार्यरूपताम् ईयुषे प्राप्तवते तुभ्यं नमः ॥ २८ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अत्र च स्व-प्रकाशत्वं, जगत्-प्रकाशकत्वं, तत्-कारणत्वं, तत् मृष्ट्य्-आदि-कर्तृत्वं, महत्त्वं, परमेश्वरत्वं, चेति षड्-विधत्वम् उक्तं तद् एव प्रपञ्चयन् नमस्करोति—नम इति चतुर्भिः ।
+
+बीजाय कारणाय । तत्र हेतुः—आद्याय । ज्ञानं ज्ञप्तिर् विज्ञानं विषयाकारं ज्ञानं मूर्तिर् यस्य तस्मै । अनेन स्व-प्रकाशत्वं जगत्-प्रकाशकत्वं च दर्शितं बीजायेति निमित्तत्वम् उक्तम् । उपादानत्वम् आह—प्राणादयो ये विकारास् तै रूपैर् व्यक्तिं कार्याकारम् ईयुषे प्राप्तवते ॥२८॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+प्राणादयो ये विकारास् तैर् व्यक्तिं कार्याकारम् ईयुषे ॥२८॥
+</details>
 </details>
 
 #### श्लोक-२९
@@ -1074,7 +1548,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Thou art the controller of the mobile and the immobile through _Mukhya Prana_ and hence Thou art the protector of all beings, the ruler of the mind, of the life principle, of the heart and the senses. Thou art Mahat and also the director of the Bhutas and Gunas and Vasanas (reminiscences).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 त्वमीशिषे जगतस्तस्थुषश्च प्राणेन मुख्येन पतिः प्रजानाम्।  
 चित्तस्य [^m24]चित्तेर्मन इन्द्रियाणां पतिर्म[^m25]हान् भूतगुणाशयेशः॥ २९ ॥
@@ -1102,6 +1583,16 @@ _________________
 [^v25]: W सर्वेन्द्रिय
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+एवम् आत्मना त्रि-वृता चेत्य् अनेनोक्तं कारणत्वं द्वेधा दर्शितम्, महत्त्वम् ईश्वरत्वं चाह—त्वम् इति । त्वम् एव जगतो जङ्गमस्य तस्थुषः स्थावरस्य च ईशिषे नियन्ता भवसि । केन ? मुख्येन प्राणेन सूत्रात्म-रूपेण । अतस् त्वं प्रजानां पतिः । तासां चित्तस्य चित्तैश् च तत्-परिणाम-भूतायाश् चेतनाया मनसश् च तन्-नियम्यानाम् इन्द्रियाणां च पतिः । अतस् त्वम् एव महान् । भूतानाम् आकाशादीनां तद्-गुणानां शब्दादि-विषयाणाम् आशयानां तद्-वासनानाम् ईशश् च । एतेनैव स्रष्टृत्वं दर्शितम् ॥२९॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+ईशिषे नियन्ता भवसि । केन ? मुख्येन प्राणेन सूत्रात्म-रूपेण । अतस् त्वं प्रजानां पतिः, तासां चित्तस्य चित्तैश् च तत्-परिणाम-भूतायाश् चेतनाया मनसश् च तन्-नियम्यानाम् इन्द्रियाणां च पतिः । महा-भूतानाम् तद्-गुणानाम् आशयानां तद्-वासनानाम् ईशश् च ॥२९॥
+</details>
 </details>
 
 #### श्लोक-३०
@@ -1116,7 +1607,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Thou conductest sacrifices affording them larger scope by thy body in the form of the three Vedas and by the process of offering the oblations! Thou art the Atman of all the living things, eternal without a beginning or end, omniscient (omnipotent) and Antaryamin.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 त्वं सप्ततन्तून् वितनोषि तन्वा त्रय्या [^m26]चतुर्होत्रकविद्यया च।  
 त्वमेक[^m27] आत्माऽऽत्मवता मनादिरनन्तपारः कवि[^m28]रन्तरात्मा॥ ३० ॥
@@ -1150,6 +1648,21 @@ _________________
 [^v26]: A,B,T omit व्याप्य
 
 </details>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+प्राणेन सह सप्त-तन्तून् सप्त-क्रतून् ॥३०॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+इदानीं यज्ञ-प्रवर्तकत्वेनान्तर्यामित्वेन जगत्-पालकत्वम् आह । त्वम् एव सप्त-तन्तून् अग्निष्टोमादि-यज्ञान् विस्तारयसि । कथम् ? त्रय्या तन्वा वेद-त्रय-रूपेण । कथं-भूतया ? चत्वारो होतारो यत्र तच् चातुर्-होत्रकं कर्म तद् विषयया विद्यया । आत्म-वतां प्राणिनाम् आत्म-भूतस् त्वम् एवान्तर्-आत्मा चान्तर्यामी । कुतः ? यतः कविः सर्व-ज्ञः । तत् कुतः ? एकोऽखण्डः । तत्र हेतुः—अनादिर् अनन्त-पारश् चेति । नास्त्य् अन्तः कालतः पारश् च देशतो यस्य सः ॥३०॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+त्वम् एव सप्त-तन्तून् अग्निष्टोमादि-यज्ञान् त्रयी वेद-त्रयं तद्-रूपया तन्वा होता उद्गाता अध्वर्युर् ब्रह्मेति यत्र तच् चतुर्होत्रकं कर्म तद्-विषयया विद्यया च । आत्मवतां देहिनाम् आत्मा जीवः अन्तरात्मा अन्तर्यामी ॥३०॥
+</details>
 </details>
 
 #### श्लोक-३१
@@ -1164,7 +1677,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Thou art time without a winking; Thou reducest the life of beings by parts of time called *Lava, Nimesha, etc.* Thou art changeless Atman occupying the most exalted position, unborn, and unlimited; Thou art the (support of) life and the guide for the living world.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 त्वमेव कालोऽनिमिषो जनानामायुर्लवाद्यावयवैः क्षिणोषि।  
 कूटस्थ आत्मा परमेष्ठ्यजो महांस्त्वं जीवलोकस्य च जीव आत्मा॥ ३१ ॥
@@ -1184,6 +1704,21 @@ _________________
 
 अथ कालान्तरात्मतया तन्नियन्तृत्वमाह - **त्वमेवेति** । त्वमेव अनिमिषः, कालः कालशरीरकस्तन्नियन्ता, अत एव लवाद्यैः कालावयवैस्त्वमेव जनानामायुर्जीवनं क्षिणोषि क्षपयसि, त्वमेव कूटस्थो निर्विकारः, आत्मा परमात्मा, परमेष्ठी निरतिशयस्थानवर्ती, अजः कर्मायत्तजन्मादिशून्यः । “महानज आत्मा" इति श्रुत्यर्थोऽत्राभिसंहितः कृस्त्नस्य जीवलोकस्य जीवः जीवयिता आत्मा त्वमेव "को ह्येवान्यात्कः प्राण्यात्" ( तैत्ति. उ. 2-7) इति श्रुत्यर्थोऽत्राभिसंहितः ॥ ३१ ॥
 </details>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+जीवानां प्राण-धारकः ॥३१॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+काल-रूपेण संहर्तृत्वम् आह—त्वम् एवेति । लवाद्यैः कालावयवैः क्षिणोषि क्षपयसि । तद् एवं सृष्ट्यादि-कर्तृत्वेऽपि निर्विकारत्वम् एवाह—कूट-स्थ इति । तत्र हेतवः—आत्मा ज्ञान-रूपः । परमेष्ठी परमेश्वरः । अजो जन्म-शून्यः । महान् अपरिच्छिन्नः । किं च, जीव-लोक एव कर्म-वशाज् जन्मादिभिर् विक्रियते त्वं तु तस्य जीवो जीवन-हेतुः, यतस् तस्यात्मा नियन्ता ॥३१॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+कूटस्थः निर्विकारत्वेन काल-व्यापी । आत्मा अन्तर्यामी । जीव-लोकस्य जीववच् छरीरस्य जीवाख्य आत्मा पूर्व-श्लोके कर्म-प्रयोज्यत्व-प्रयोजकत्वाभ्याम् कर्मिणाम् आत्मत्वे उक्ते अत्र त्व् अन्येषां सर्वेषाम् अपि ॥३१॥
+</details>
 </details>
 
 #### श्लोक-३२
@@ -1198,7 +1733,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Other than Thyself there is no cause or effect, no immobile or mobile creature; the sciences and the arts are all Thy forms; Thou holdest in Thy womb the golden egg of the Universe; Thou art the perfect Brahman far different from Prakriti consisting of three gunas.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 त्वत्तः परं नापरमप्यने[^m29]जज्जगच्च किञ्चित् व्यतिरिक्तमस्ति।  
 विद्याः कलास्ते तनवश्च सर्वा हिरण्यगर्भोऽसि बृहत्रिपृष्ठः॥ ३२ ॥
@@ -1228,6 +1770,39 @@ _________________
 [^v28]: W omits पृष्ठो
 
 </details>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+परावरेषु यस्मात् त्वं व्याप्तो विष्णुः सनातनः ।
+
+
+> तस्मान् न व्यतिरिक्तत्वम् इत्य् आहुर् वेद-वेदिनः ॥ इति पाद्मे ।
+
+विद्याश् च कलाश् च विद्या-कलाः ।
+
+
+> महा-विद्याः कलाश् चैव त्वप्तनावाश्रिता यतः ।  
+> विद्या तनुर् इति प्राहुर् अतस् त्वां तत्त्व-वेदिः ॥ इति ।
+
+त्रिपृष्ठः तुरीयः ॥३२॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तत् कुतस् तत्राह—त्वत्त इति । त्वत्तो व्यतिरिक्तं यदि किञ्चिद् भवेत् तर्हि तस्मात् तव जन्मादि-विकारो नियम्यत्वादिकं वा भवेत् तत् तु नास्तीत्य् आह—परं कारणम् अपरं कार्यम् । तत्र चैजज् जङ्गमम्, अनेजत् स्थावरं च तद् व्यतिरिक्तं नास्ति ।
+
+ननु मद्-बोधक-शास्त्रं व्यतिरिक्तम् अस्तीति चेत्, न, यतो विद्या वेदोपवेदादि-विद्या-स्थानानि कलाश् च तद् अङ्गानि तवैव तनवो न तु त्वद् व्यतिरिक्ताः । तत् कुतः ? यतस् त्वं बृहद्-ब्रह्मैवासि । तद् अपि कुतस् तत्राह—हिरण्य-रूपं ब्रह्माण्डं गर्भे यस्य सः । त्रि-पृष्ठस् त्रि-गुणात्मकस्य प्रधानस्य पृष्ठे परतः स्थितः । अक्षरात् परतः परः इत्य्-आदि-श्रुतेः ॥३२॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+त्वत्त इत्य् अस्य टीकायां—विद्या वेदोपवेदादि इत्य्-आदि-व्याख्यानाद् विद्या कला इति द्वन्द्व-समासोऽतो विद्याः कलाश् चेति पाठो न सभ्यः ॥३२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+परं कारणम् अपरं कार्यम् अनेजत् स्थावरम् एजत् जङ्गमं, विद्या वेदोपवेदादि-विद्या-स्थानानि कलाश् च तद्-अङ्गानि ते तवैव तनवः हिरण्य-रूपं ब्रह्माण्डं गर्भे यस्य सः । बृहद्-ब्रह्म-वासि त्रयाणां गुणानां पृष्ठे परतः स्थितत्वात् त्रिपृष्टः ॥३२॥
+</details>
 </details>
 
 #### श्लोक-३३
@@ -1242,7 +1817,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+This gross and huge world is Thy body through which Thou enjoyest the objects of the senses, the vital energy and the mind; still Thou remainest in Thy unchanging and unmanifest supreme state; therefore Thou art the subtle Atman, the most Ancient and Perfect Person.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 व्यक्तं विभो स्थूलमिदं शरीरं येनेन्द्रियप्राणमनोगुणांस्त्वम्।  
 [^m30]भुङ्क्षे स्थितो धामनि पारमे[^m31]ष्ट्ये ह्यव्यक्त आत्मा पुरुषः पुराणः॥ ३३ ॥
@@ -1271,6 +1853,16 @@ _________________
 
 यदुक्तं कृत्स्नस्य तच्छरीरत्वं तस्य सर्वान्तरात्मत्वञ्च तदुपसंहरन् नमस्करोति - **व्यक्तमिति** द्वाभ्याम् । हे विभो ! देव ! स्थूलं चिदचिदात्मकमिदं जगत्तव व्यक्तं शरीरं स्थूलशरीरमित्यर्थः । तर्हि किं सूक्ष्मं शरीरम् ? तत्राह - अव्यक्तः प्राकृतैरिन्द्रियेरगम्यः आत्मा सर्वान्तरात्मा जगत्कारणपुरुषः । एवं विधस्त्वं येन शरीरेण चतुर्मुखशरीरेण परमेष्ट्ये स्थाने स्थितः इन्द्रियादीनां गुणान् विषयान् शब्दादीन् भुङ्क्षे, तत्सूक्ष्ममिति शेषः । येन शरीरेण जीवानामिन्द्रियादीन् सृष्ट्वा तद्व्यापारान् लीलारसत्वेन भुङ्क्षे अनुभवसि तत्सूक्ष्मं शरीरमित्यर्थः ॥ ३३ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ननु ब्रह्माण्ड-शरीरस्य जीवस्य मम कुतो ब्रह्मत्वं, कुतो वा ब्रह्माण्ड-गर्भत्वादि ? तत्राह—व्यक्तं कार्यम् इदं तव शरीरम् । व्यक्तं सत्यम् इति वा । येन शरीरेण त्वम् इन्द्रिय-प्राण-मनसां गुणान् विषयान् भुङ्क्षे । किं च, पारमेष्ठ्ये पारमैश्वर्ये धामनि स्वरूपे स्थित एव भूङ्क्षे, न त्व् अस्मद् आदिवत् स्वरूप-तिरो-धानेन । अतस् त्वम् अव्यक्त आत्मा निरुपाधिर् ब्रह्मैव पुराणः पुरुषश् चेत्य् अर्थः ॥३३॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+व्यक्तं वैराज-रूपम् इदं तव स्थूलं शरीरं येन शरीरेण त्वम् इन्द्रिय-प्राण-मनसां गुणान् विषयान् भुङ्क्ते, किन्तु पारमेष्ठ्ये परमैश्वर्ये धामनि स्वरूपे स्थित एव भुङ्क्ते, न तु स्वरूप-तिरोधानेन, अतस् त्वम् अव्यक्तो ब्रह्म आत्मा अन्तर्यामी पुराण-पुरुषो भगवांश् च ॥३३॥
+</details>
 </details>
 
 #### श्लोक-३४
@@ -1283,7 +1875,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Salutation to that Glorious Lord who combines in Himself the intelligent and unintelligent forces and by whom in His unlimited and unmanifest state all this Universe is pervaded.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 अनन्ताव्यक्तरूपेण येनेदमखिलं ततम्।  
 चिदचिच्छक्तियुक्ताय तस्मै भगवते नमः॥ ३४ ॥
@@ -1303,6 +1902,34 @@ _________________
 
 अनन्तं त्रिविधपरिच्छेदरहितमतीन्द्रियं यत्स्वरूपं तदनन्ताव्यक्तरूपं, येनानन्ताव्यक्तरूपेण इदमखिलं जगदन्तरात्मतया ततं व्याप्तं तस्मै चिदचिच्छक्तभ्यां कार्योपयुक्ताऽपृथक् सिद्धस्वविशेषेण भूताभ्यां चेतनाचेतनाभ्यां युक्ताय, तच्छरीरकायेत्यर्थः । भगवते पूर्णषाड्गुण्याय तुभ्यं नमः ॥ ३४ ॥
 </details>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+ब्रह्मणोऽप्य् अधिकं विष्णुं जानन्न् अपि हिरण्यकः ।
+
+
+> ब्रह्माणं तद्-गुणैः स्तौति तद्-विष्णु-विवक्षया ॥ इति च ॥३४॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ननु ब्रह्मत्वं पुराण-पुरुषत्वं कथम् एकस्य ? तत्राह—अनन्त इति । हे अनन्त, येन त्वयाऽव्यक्तेन मनो-वचनागोचरेण रूपेणेदं विश्वं ततं व्याप्तं, तस्मै तुभ्यं भगवतेऽचिन्त्यैश्वर्याय नमः । भगवत्त्वे हेतुः—चिद्-अचिच्-छक्ति-युक्ताय, चिच्-छक्तिर् विद्या, अचिच्-छक्तिर् माया, ताभ्यां युक्तायेति ॥३४॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+अनन्तेत्य् अस्य टीका—वैष्णव-सिद्धान्तानुगता । तत्र चिच्-छक्तिः स्वरूप-भूता, अचिच्-छक्तिर् मायेति ज्ञेयम् ॥३४॥
+</details>
+
+<details><summary>जीव-गोस्वामी (भगवत्-सन्दर्भः १४)</summary>
+
+चिद्-वस्तुनश् चिद्-वस्त्व्-अन्तराश्रयत्वं, रश्म्य्-आभासादि-ज्योतिषो ज्योतिर्-मण्डलाश्रयत्वम् इव ॥३४॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+चिच्-छक्तिर् अन्तरङ्गा स्वरूप-भूता अचिच्-छक्तिर् माया गुण-मयी बहिरङ्गा ताभ्याम् गुणातीत-गुण-मय-लीलार्थं युक्ताय ॥३४॥
+</details>
 </details>
 
 #### श्लोक-३५
@@ -1315,7 +1942,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+If Thou wilt confer on me the desired boons, O foremost among those that confer boons, (the first is) that I may not meet death at the hands of any being of Thy creation, O Lord!
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 यदि दास्यस्याभिमतान् वरान्मे वरदोत्तम।  
 भूतेभ्यस्त्वद्विसृष्टेभ्यो मृत्युर्माभून्मम प्रभो॥ ३५ ॥
@@ -1333,6 +1967,16 @@ _________________
 [^v30]: W omits इत्यर्थः
 
 </details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+अमरत्व-वरो न प्राप्य इति छलेन तं वृणुते—यदीति । त्वद्-विसृष्टेभ्यः साक्षात् त्वत्-सृष्टेभ्यः _॥_३५॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+नन्व् अलम् एतावत्या स्तुत्या वरांस् तावद् गृहाण, तत्राह—यदीति । हिरण्यकशिपोर् अत्रायम् आशयः । यद्य् अहम् अमृत्युर् भूयासम् इति वरं याचिष्ये तदा वरोऽयम् असम्भव एव, यतः कल्पान्ते वयं ब्रह्मादयोऽपि मरिष्याम एवेति मद्-वरं प्रख्यास्यते एव तस्माद् एव युक्त्या वरं वृणोमि यत् फलतोऽमरत्वम् एव प्राप्तं भविष्यतीति, त्वद्-विसृष्टेभ्य इति सर्वेषां भूतानां ब्रह्म-सृष्ट्यत्वाद् अपरः कोऽवशिष्ट इति भावः ॥३५॥
+</details>
 </details>
 
 #### श्लोक-३६
@@ -1345,7 +1989,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau (vv. 36–37)</summary>
+
+The second is that I may not meet death inside or outside, during the day or the night, from any other, and by means of weapons, on the earth, in the sky, at the hands of men or beasts, by means of the dead or the living, be they Suras, or Asuras, or the great Nagas. Thirdly, let me have the boon of being without an equal and an opponent in combat and let me be the one Ruler of all embodied creatures.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 नान्तर्बहिर्दिवा नक्त मन्यस्मादपि चायुधैः।  
 न भूमौ नाऽम्बरे मृत्युर्न नरैर्न मृगैरपि॥ ३६ ॥
@@ -1361,6 +2012,21 @@ _________________
 [^v31]: W omits पृथिव्याम्
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अन्यस्मात् त्वत्-मृष्ट-व्यतिरिक्ताद् अपि । आयुधैर् मृत्युर् मा भूत् ॥३६॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+अन्यस्मात् रुद्र-प्रजापत्य्-आदि-सृष्टाद् इत्य् अर्थः । ब्रह्मत उपर्य् अन्यामननात् ॥३६॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+मृत्युः स्वतोऽपि सम्भवेत्, अत आह—नान्तर् बहिर् दिवा नक्तम् इति । सर्व-देश-काल-निषेधेन स्वाभाविको मृत्युर् वारितः साकारो वराहादि-विष्णुर् ब्रह्म-सृष्ट एव, स तु निराकारः सन्, यदि चक्राद्य्-अस्त्रं चालयेत् तर्ह्य् अनर्थ इत्य् आशङ्क्याह—अन्यस्माद् अपि आयुधैर् न मृत्युः । अन्तर्-बहिः-शब्दाभ्याम् सर्व-देशस्य प्राप्तत्वेऽपि तयोः सम्बन्धि-शब्दत्वेन प्रतियोगि-विशेषोपस्थापकत्वेऽनर्थ इत्य् आशङ्क्य पुनर् देशं निषिद्ध्यति । न भूमाव् इत्य् अनेन सप्त-पातालानां, नाम्बरे इत्य् अनेन सप्त-स्वर्गाणां च निषेधः । पुनर् दक्षादि-सृष्ट-भूतेभ्यो भयम् आशङ्क्याह—न नरैर् इति ॥३६॥
+</details>
 </details>
 
 #### श्लोक-३७
@@ -1373,7 +2039,9 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 व्यसुभिर्वाऽसुमद‍्भिर्वा सुरासुरमहोरगैः।  
 अप्रतिद्वन्द्व[^m32]तां युद्धे [^m33]ह्यैकपत्यं च देहिनाम्॥ ३७ ॥
@@ -1405,6 +2073,21 @@ _________________
 [^v33]: W omits मम
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+व्यसुभिर् अप्राणैः । असुमद्भिः सप्राणैः । यथा आत्मनस् तवास्ति महिमा तथाऽप्रतिद्वन्द्वतादिकं देहीति शेषः ॥३७॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+पुनः कर्तृ-गणं निषेधति—न नरैर् इति पाद-त्रयेण । भगवतोऽप्राकृत-प्राणत्वाद् व्यसुभिर् वासुमद्भिर् वेति तत्रैव सङ्ँस्यते कर्तृ-प्रकरणात् । न चैतत् क्रिय-निषेध-परम्—अप्राणिभिः प्राणिभिर् वेत्य् उक्ते तस्यैव प्राप्तत्वात् । हन्तुर् जीव-देह-साम्येऽपि स प्राण-भागान् निष्क्रान्तस्य कर्तनीय-नखाग्र-भागस्य त्यक्त-प्राणत्वाच् च, श्री-भगवति तु तन्-निषेधितं श्री-रुक्मिणी-देव्या—त्वक्-श्मश्रु-रोम-नख-केश-पिनद्धमन्तः [भा।पु। १०.६०.४५] इत्य्-आदिना । प्राकृतानां निन्दयाप्राकृतानां तेषाम् आनन्द-रूपत्वं साधितम् । अत उक्तं वाराहे—न तस्य प्राकृता मूर्तिर् मेदो-मज्जास्थि-सम्भवाः इत्य्-आदि ॥३७॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+सर्व-जीव-जातीनाम् उल्लेख-नाशक्यत्वाद् आह—वासुभिः प्राण-हीनैः असुमद्भिः प्राण-सहितैः । एवं वस्तुतोऽहम् अमर एवाभूवम् इति मत्वा वरान्तरं वृणोति—अप्रतीति ॥३७॥
+</details>
 </details>
 
 #### श्लोक-३८
@@ -1417,7 +2100,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Lastly, bestow on me the great power of all the protectors of the world and of their own and of thine who are powerful by Tapas and Yoga, in fine, that power which will never diminish.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 सर्वेषां लोकपालानां महिमानं [^m34]तथाऽऽत्मनः।  
 तपोयोगप्रभा[^m35]वाणां यन्नरिष्यति कर्हिचित्॥ ३८ ॥
@@ -1459,5 +2149,32 @@ _________________
 
 इति श्रीमद्भागवते सप्तमस्कन्धे श्रीवीरराघवविदुषा लिखितायां भागवतचन्द्रचन्द्रिकायां व्याख्यायां तृतीयोऽध्यायः ॥ ३ ॥
 
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तपसा योगेन च प्रभावो येषां तेषाम् । यद् अणिमाद्य्-ऐश्वर्यं न रिष्यति न नश्यति तच् च देहीत्य् अर्थः ॥३८॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+यथा आत्मनस् तवास्ति, तथा तपो-योगाभ्याम् प्रभावो येषां तेषाम् अणिमाद्य्-ऐश्वर्यं न रिष्यति न नश्यति, तच् च देहीति ॥३८॥
+
+
+इति सारार्थ-दर्शिन्यां हर्षिण्यां भक्त-चेतसाम् ।
+
+सप्तमस्य तृतीयोऽध्यायः सङ्गतः सङ्गतः सताम् ॥
+
+इति श्रीमद्-भागवते महा-पुराणे ब्रह्म-सूत्र-भाष्ये 
+
+पारमहंस्यां संहितायां वैयासिक्यां सप्तम-स्कन्धे 
+
+युधिष्ठिर-नारद-संवादे 
+
+तृतीयोऽध्यायः ॥
+
+॥ ७.३ ॥
+
+(७.४)
 </details>
 </details>

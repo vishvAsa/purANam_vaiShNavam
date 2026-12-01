@@ -9,6 +9,11 @@ title = "०७ हरिश्चन्द्रोपाख्यानम्"
 
 राजा त्रिशङ्कु और हरिश्चन्द्रकी कथा
 </details>
+
+<details><summary>Subba Rau - विषयः</summary>
+
+The story of Harischandra a descendant of Mandhatri.
+</details>
 </details>
 
 #### श्लोक-१
@@ -27,7 +32,14 @@ title = "०७ हरिश्चन्द्रोपाख्यानम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:—Ambarisha mentioned above as an excellent son of Mandhatri was adopted by his grandfather; his son Yavanasva, (Yuvanasva) and his son was Hareetha and these are the three important members of the Mandhatri family (and they (severally) became the first of three different lines).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 मान्धा[^m1]तुः पुत्रप्रवरो योऽम्बरीषः प्रकीर्तितः।  
 [^m2]पितामहेन प्रवृतो [^m3]युवनाश्व[^m4]स्तु तत्सुतः।  
@@ -65,6 +77,29 @@ _________________
 [^v1]: A,B द्द
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+मान्धातुर् अन्वयः प्रोक्तः सप्तमे यत्र गीयते ।
+
+पुरुकुत्सस्य चाख्यानं हरिश्चन्द्रस्य चोत्तमम् ॥
+
+पुत्र-प्रवरः पुत्र-श्रेष्ठः । स पितामहेन युवनाश्वेन प्रवृतः पुत्रत्वेन स्वीकृतः । अत एव तस्य मान्धातृ-प्रवर्ग्यत्वम्। तत्-सुतोऽम्बरीषस्य सुतः । इमे यौवनाश्वाम्बरीष-हारीता मान्धातृ-गोत्रस्य प्रवरा अवान्तर-विशेष-प्रवर्तकाः । यद् वा, यौवनाश्व-विशेषणम् । पितामहेन मान्धात्र सह आर्षेय-वरणे प्रवृतः । मान्धात प्रवरो येषां ते इमे अम्बरीष-यौवनाश्व-हारीताः । यथाहाश्वलायनः---हरित-कुत्स-पिङ्ग-दर्भ-भैम-गवानाम् आङ्गिरसाम्बरीष-यौवनाश्वेति मान्धातारं हैके ब्रुवते। अतीत्याङ्गिरसं मान्धात्र्-अम्बरीष-यौवनाश्वेति इति ॥१॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+मान्धातुर् इति सार्धकम् । पितामहेन प्रवृत्तो यौवनाश्वस् तु तत्-सुत इत्य् एव पाठः । दृश्यते चायं गौड-विदेहेषु । अर्थस् तु तस्याम्बरीषस्य सुतो यौवनाश्वः । अयम् अपि मान्धातृ-सनामेत्य् अर्थः । विष्णु-पुराणे तु युवनाश्व इति नाम यथा गर्भश् च युवनाश्वस्योदरेऽभवत् । ततो मान्धाताऽभवत् इति पूर्वम् उक्त्वा तत्रैव गद्यान्तरेणाह---अम्बरीषस्य मान्धातृ-तनयस्य युवनाश्वः पुत्रोऽभूत् । तस्माद् धारितः, यतोऽङ्गिरसा हारीत \[वि।पु। ४.३.२-३\] इति । टीकायाम् अर्थान्तरे---आर्षेय-प्रवरेण प्रवृत इति ऋषिभिः स्व-गोत्रत्वेन वृत इत्य् अर्थः । तेन सह तस्याम्बरीषस्य स्तो हारीतो युवनाश्वेन प्रवृत इति ॥१॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+सप्तमे तु हरिश्चन्द्रो मान्धार्त्र्-अन्वय-सम्भवः ।
+
+वरुणं वञ्चयन् पुत्र-स्नेहाद् ईजे नृ-मेधतः ॥
+
+पितामहेन युवनाश्वेन प्रवृतः पुत्र-द्वयेन स्वीकृतः । तत्-सुतः अम्बरीष-पुत्रो यौवनाश्वः । इमे अम्बरीष-युवनाश्व-हारीताः मान्धातृ-प्रवरा मान्धातैव प्रवरो येषां ते ॥१॥
+</details>
 </details>
 
 #### श्लोक-२
@@ -77,7 +112,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Narmada who was given to Purukutsa in marriage by her brothers, the Uragas, took him to Rasatala as desired by the king of Nagas.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 नर्मदा भ्रातृभिर्दत्ता पुरुकुत्साय [^m6]योरगैः।  
 तया रसातलं नीतो भुजगेन्द्रप्रयुक्तया॥ २ ॥
@@ -95,6 +137,18 @@ _________________
 
 मान्धातन हिरिय मग पुरुकुत्सनिगॆ रसातलवासिगळाद नागरु तम्म सहोदरि नर्मदॆयन्नु विवाहमाडि कॊट्टिद्दरु. नागराज वासुकिय आज्ञॆयन्तॆ नर्मदॆयु तन्न पतियन्नु रसातलक्कॆ कॊण्डुहोदळु.॥2॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+पुरुकुत्सस्य वंशं कथयिष्यन्न् आदौ तावत् तस्य विवाहं प्रभावं चाह---
+
+उरगैर् भ्रातृभिर् या दत्ता नर्मदा तया ॥२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+मान्धातृ-पुत्रस्य पुरुकुत्सस्य वंशं वदन् प्रथमं तस्य विवाहम् आह---मर्मदा खलु या उरुगैर् दत्ता तया स पुरुकुत्सो रसातलं नीताः ॥२॥
+</details>
 </details>
 
 #### श्लोक-३
@@ -107,7 +161,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+There Purukutsa endowed with the power of Vishnu slew certain Gandharwas who deserved to be destroyed and obtained a boon from the Naga that there should be no fear of a serpent to those that remember this story.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 गन्धर्वा[^m7]न्सोवधीत् तत्र [^m8]वध्यान्स्तान् विष्णुशक्ति[^m9]धृत्।  
 नागाल्लब्धवरः सर्पादभयं स्मरता[^m10]मिमम्॥ ३ ॥
@@ -138,6 +199,16 @@ _________________
 
 अथ पुरुकुत्स-सन्तानं वक्ष्यन् तावत्-तद्-वृत्तान्तम् आह - **नर्मदेति** । भ्रातृभिर्-उरगैर्-नागैर्-या नर्मदाख्या नाग-कन्यका पुरुकुत्साय दत्ता, तथा भुजगेन्द्रैर् भातृभिः प्रचोदितया नर्मदया रसातलं नीतो यः पुरुकुत्सः स विष्णु-शक्ति-धृत् भगवद्-आहित-बलः अत एवाऽवध्यान् अपि गन्धर्वान् अवधीत् हतवान् । ततो नागात् भुजगेन्द्रात् लब्धः प्राप्तो वरो येन तादृशो बभूव । वर-स्व-रूपं दर्शयति - "सर्पद्-अभयं स्मरताम् इमम् इति" (भाग. ९-७-३) इमं नर्मदया रसातल-नयनादि-वृत्तान्तं स्मरतां जनानां सर्पद्-अभयं भयाभाव इति मद्-वृत्तान्तं स्मरतां सर्पद्-भयं मा भूद् इत्य्-एवंविधं वरं वृणवानस् तं लब्धवान् इत्य् अर्थः ॥ २, ३ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+वध्यान् वधार्हान् । स च पुरुकुत्सो नागाल् लब्ध-वरोऽभूत् । वरम् आह---इदं नर्मदया रसातलानयनादिकं स्मरतां सर्पाद् अभयम् इति ॥३॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+वधार्हान् अवधीत् । इदं रसातलानयनादिकं स्मरतां जनानां सर्पाद् अभयम् स्यात् ॥३॥
+</details>
 </details>
 
 #### श्लोक-४
@@ -150,7 +221,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Purukutsa's son was Trasaddasyu who was the father of Anaranya; his son was Haryasva (Tryarune) of whom was born Aruna; Aruna's son was Tribandhana (Tribandhura).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 त्रस[^m11]दस्युः पौरु[^m12]कुत्सो योऽनरण्यस्य देहकृत्।  
 हर्यश्वस्तत्सुतस्तस्मा[^m13]दरुणोऽथ त्रि[^m14]बन्धुरः॥ ४ ॥
@@ -190,6 +268,21 @@ _________________
 [^v5]: T,W omit गतः
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+देह-कृत् पिता । त्रसद्-दस्योः सुतोऽनरण्य इत्य् अर्थः ॥४॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+त्रसद्दस्युर् इति अयम् अपि मान्धातृ-सनामेत्य् अर्थः ॥४॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+देहकृत् पिता । त्रसद्दस्योः सुतोऽनरण्य इत्य् अर्थः ॥४॥
+</details>
 </details>
 
 #### श्लोक-५
@@ -202,7 +295,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau (vv. 5–6)</summary>
+
+Of this last was born Satyavrata who became celebrated as Trisanku and who, under his preceptor's curse, became a Chandala (out-cast) and by virtue of Visvamitra's power, proceeded to Swarga with the mortal body and even to this day is seen in the heavens; for he was hurled down with his head towards the earth (downwards) by the gods, but he was made to stop in the heavens by the virtue of the same Visvamitra.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तस्य सत्यव्रतः पुत्रस्त्रिशङ्कुरिति विश्रुतः।  
 प्राप्त[^m15]श्चण्डालतां शापाद् गुरोः कौशिकतेजसा॥ ५ ॥
@@ -211,6 +311,16 @@ _________________
 _________________
 तस्य सत्यव्रतः पुत्रस्त्रिशङ्कुरिति विश्रुतः ।  
 प्राप्तश्चाण्डालतां शापाद्गुरोः कौशिकतेजसा ॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+त्रयः शङ्कव इव दुःख-हेतवो दोषा यस्यासौ त्रिशङ्कुः । तद् उक्तं हरिवंशे---
+
+> पितुश् चापरितोषेण गुरोर् दोग्ध्री-वधेन च । >
+> अप्रोक्षितोपयोगाच् च त्रि-विधस् ते व्यतिक्रमः ॥ इति ।
+
+परिणीयमान-विप्र-कन्यापहरणात् क्रुद्धस्य गुरोः पितुः शापात् । कौशिकस्य विश्वामित्रस्य तेजसा प्रभावेण ॥५॥
 </details>
 </details>
 
@@ -224,7 +334,9 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 सशरीरो गतः स्वर्गमद्यापि दिवि दृश्यते।  
 पातितोऽवाक्शिरा देवैस्तेनैव स्तम्भितो बलात्॥ ६ ॥
@@ -247,6 +359,11 @@ _________________
 [^v6]: A गत?
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तेनैव कौशिकेन ॥६॥
+</details>
 </details>
 
 #### श्लोक-७
@@ -259,7 +376,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Trisanku's son was Harischandra on whose account there raged a war of many years between Visvamitra and Vasishta (who took the form of two birds Adi and Baka).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 त्रैशङ्कवो हरिश्चन्द्रो विश्वामित्रवसिष्ठयोः।  
 यन्निमित्तमभूद् युद्धं पक्षिणोर्बहुवार्षिकम्॥ ७ ॥
@@ -279,6 +403,16 @@ _________________
 
 त्रैशङ्कवः त्रि-शङ्कोः पुत्रो हरिश्-चन्द्रः - तद्-वृत्तान्तम् आह यन्-निमित्तं यो हरिश्-चन्द्रो निमित्तं कारणं यस्य तत्, बहु-वार्षिकं युद्धं पक्षिणोः पक्षित्वं प्राप्तयोः विश्वामित्र-वसिष्ठयोः बभूव, विश्वामित्रो राजसूय-दक्षिणाच्-छलेन सर्वस्वापहारेण हरिश्-चन्द्रं यातयामास । तच्-छ्रुत्वा कुपितो हरिश्-चन्द्र-गुरुर्-वसिष्ठः विश्वामित्रं त्वम् आडिर्-भवेति शशाप, आडिर्-बलाका "शरारिर्-आठिर्-आडिश्-च बलाका बिस-कण्ठिकां" (अम. को. २-२४१) इति कोशात् । विश्वामित्रो ऽपि वसिष्ठं त्वं भासो भवेति शशाप । तयोश् च युद्धम् अभूद् इति श्रुति-प्रसिद्धम् ॥ ७ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+पक्षिणोर् आडी-बकयोः । विश्वामित्रो राजसूय-दक्षिणाच् छलेन हरिश्चन्द्र-सर्वस्वम् अपहृत्य यातयाम् आस, तच् छ्रुत्वा कुपितो वशिष्ठोऽपि विश्वामित्रं त्वम् आडी भवेति शशाप । सोऽपि त्वं बको भवेति वसिष्ठं शशाप । तयोश् च युद्धम् अभूद् इति प्रसिद्धम् ॥७॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+पक्षिणोर् इति विश्वामित्रो राजसूय-दक्षिणाच् छलेन हरिश्चन्द्रस्य सर्वस्वम् अपजहार । तच् छ्रुत्वा कुपितो वशिष्ठोऽपि विश्वामित्रं त्वम् आडी भवेति शशाप । सोऽपि त्वं बको भवेति वसिष्ठं शशाप । ततस् तयोर् युद्धम् अभूत् ॥७॥
+</details>
 </details>
 
 #### श्लोक-८
@@ -291,7 +425,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau (vv. 8–9)</summary>
+
+Harischandra was childless and cheerless and as advised by Narada he sought Varuna for protection, and said, "O Lord, may a son be born to me! If he be a warrior, O great king, I shall worship thee sacrificing him". Varuna said, "Be it so"; and through his grace was born his son Rohita.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 सोऽनपत्यो विषण्णात्मा नारदस्योपदेशतः।  
 वरुणं शरणं यातः पुत्रो मे जायतां प्रभो॥ ८ ॥
@@ -311,6 +452,21 @@ _________________
 
 हरिश्-चन्द्रस्यैव चरित्रान्तरम् आह - स इत्य्-आदिना यावद्-अध्याय-समाप्ति । स हरिश्-चन्द्रो ऽनपत्यः अपुत्रस्-सन् अत एव विषण्णः दुःखितः आत्मा मनो यस्य सः नारदस्योपदेशात् वरुणं शरणं गतः । कथं शरणं [^v7]यातः तत्राह - पुत्र इत्य्-आदिना यजा इत्य्-अन्तेन । वरुणं शरणम् उपगम्य हे प्रभो! मम पुत्रो जायतां, तथा अनुगृहाण ॥ ८ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+हरिश्चन्द्रो ह वैधस ऐक्ष्वाको राजा पुत्र आस इत्य्-आदि-श्रुति-प्रसिद्धं हरिश्चन्द्रस्य चरितम् आह---सोऽनपत्य इत्य्-आदि यावत्-समाप्ति । कथं शरणं यातः ? तद् आह---पुत्रो मे जायताम् ॥८॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+श्री-भगवद्-दैवतस्य श्री-भागवत एव समञ्जसत्वं बोधयितुं हरिश्चन्द्रस्य चरितम् आह---सोऽनपत्य इत्य् आदिना । एवम् अन्यत्रापि ज्ञेयम् । तत्र स इति युग्मकम् ॥८॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+स हरिश्चन्द्रः ॥८॥
+</details>
 </details>
 
 #### श्लोक-९
@@ -323,7 +479,9 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 यदि वीरो महाराज तेनैव त्वां [^m16]यजे इति।  
 तथेति वरुणे[^m17]नास्य पुत्रो जातस्तु रोहितः॥ ९ ॥
@@ -348,6 +506,16 @@ _________________
 
 हे महाराज! वरुण! यदि वीर मम पुत्रो जायेत तर्हि तेनैव पुरुष-पशुना त्वां यजै यजानीति भाषा-बन्धेन शरणं गतः । ततस् तथैवाऽस्त्व् इति उक्तवता वरुणेन निमित्तेनाऽन्येन हेतुना अस्य हरिश्-चन्द्रस्य पुत्रो जातः, स च रोहित इति प्रसिद्धः ॥ ९ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+यदि वीरः पुत्रो मे जायेत, तर्हि तेनैव पुरुष-पशुना त्वां यजे । यजामीति भाषया तथेत्य् उक्तवता वरुणेन निमित्तेनास्य रोहितो नाम पुत्रो जातः ॥९॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+तथेति वरं ददता वरुणेन हेतुना ॥९॥
+</details>
 </details>
 
 #### श्लोक-१०
@@ -360,7 +528,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Varuna said, "A son is born, O beloved king; worship me with him". Harischandra said, "when the sacrificial animal passes the first ten days of birth, it will be fit for sacrifice".
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 जातः [^m18]सुतस्त्वनेनाङ्ग मां यजस्वेति सोऽब्रवीत्।  
 यदा पशुर्निर्दशः स्यादथ मेध्यो भवेदिति॥ १० ॥
@@ -385,6 +560,16 @@ _________________
 
 ततो वरुणः "**तव पुत्रस् तु** जातः, तेन पुत्रेण पुरुष-पशुना मां यजस्व" इत्य् अब्रवीत् । एवम् उक्तवन्तं वरुणं हरिश्-चन्द्र आह - यदा पशुर्-निर्देशः निर्गत-दश-दिनः तदा मेध्यो भवेत् याग-योग्यो भवेद् इत्य् आह ॥ १० ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+जाते पुत्रे स वरुणो जातः सुतो माम् अनेन यजस्वेत्य् अब्रवीत् । यदा पशुर् निर्दशो निर्गत-दश-दिवसः स्याद् इत्य् अत्र स राजाऽब्रवीद् इत्य् अनुषङ्गः ॥१०॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+ततश् च स वरुणः जात इत्य् आदि अब्रवीत् । ततश् च राजा पुत्र-स्नेहात् तं वञ्चयन् यदेत्य् आदि अब्रवीत् । निर्दशः निर्गत-दश-दिवसः स्यात् ॥१०॥
+</details>
 </details>
 
 #### श्लोक-११
@@ -397,7 +582,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+When the ten days passed, he came and said, "worship me"— Harischandra said, “when teeth appear, the animal will be fit for sacrifice”, 12 “Teeth have appeared, do thou sacrifice”, said he: then Harischandra said, “When his teeth fall he becomes fit for sacrifice”.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 निर्दशे च [^m19]समागत्य यजस्वेत्याह सोऽब्रवीत्।  
 दन्ताः पशो [^m20]प्रजायेरन्नथ मेध्यो भवेदिति॥ ११ ॥
@@ -436,7 +626,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 जाता दन्ता यजस्वेति स प्रत्याहाथ सोऽब्रवीत्।  
 यदा पतन्त्यस्य दन्ता [^m21]ह्यथ मेध्यो भवेदिति॥ १२ ॥
@@ -473,7 +663,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+“The teeth of the animal have fallen, do thou sacrifice”, said he. Harischandra said, “when the teeth grow again the animal becomes pure”.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 पशोर्निपतिता दन्ता यजस्वेत्याह सोऽब्रवीत्।  
 यदा पशोः पुनर्दन्ता जायन्तेऽथ पशुः शुचिः॥ १३ ॥
@@ -505,7 +700,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+“They have grown again, do thou sacrifice”, said he. Harischandra said, “when he wears armour, O king, a Kshatriya becomes pure to be a sacrificial animal”.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 पुनर्जाता यजस्वेति स प्रत्याहाथ सोऽब्रवीत्।  
 सान्ना[^m22]हिको यदा राजन् राजन्योऽथ पशुः शुचिः॥ १४ ॥
@@ -531,6 +733,16 @@ _________________
 [^v7]: A,B सा
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+राजन् हे वरुण ! राजन्यः पशुर् यदा सान्नाहिकः कवच-सम्बन्धार्हः सङ्ग्राम-समर्थः । अथ तदा शुचिः ॥१४॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+राजन् हे वरुण ! राजन्यः पशुर् यदा सान्नाहिकः कवच-बन्धार्हः स्यात् तदा शुचिः ॥१४॥
+</details>
 </details>
 
 #### श्लोक-१५
@@ -543,7 +755,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Thus, through affection to his son and with a heart bound up with love, whatever time the king went on appointing to evade him, all that time the god waited.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 इति पुत्रानुरागेण स्नेहयन्त्रितचेतसा।  
 कालं वञ्चयता तं तमुक्तो देवस्तमैक्षत॥ १५ ॥
@@ -563,6 +782,16 @@ _________________
 
 इति इत्थं पुत्रे अनुरागो यस्य, पुत्रेय स्नेहस्-तेन यन्त्रितं वशीकृतं चेतो यस्य, अत एव तं तं निर्दशादि-रूपं कालं वञ्चयता हरिश्-चन्द्रेणोक्तो देवो वरुणः तद्-अस्य सन्नाह-योग्यत्वम् ऐक्षत । प्रत्यवेक्षमाणो बभूव ॥ १५ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+इत्य् एवं तं तं कालं वञ्चयता राज्ञोक्तः, प्रार्थितो देवो वरुणस् तं तं कालं प्रत्यैक्षतेत्य् अर्थः ॥१५॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+तं तं कालं वञ्चयतोक्तः प्रार्थितो देवो वरुणस् तं तं कालं प्रत्यैक्षतेत्य् अन्वयः ॥१५॥
+</details>
 </details>
 
 #### श्लोक-१६
@@ -575,7 +804,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Having known what his father had intended to do, Rohita took up a bow and bent into the forest to save his life.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 रोहितस्तदभिज्ञाय पितुः कर्म चिकीर्षितम्।  
 प्राणप्रेप्सुर्धनुष्पाणिररण्यं प्रत्यपद्यत॥ १६ ॥
@@ -595,6 +831,11 @@ _________________
 
 एवं स्थिते, तदा रोहितः पितुस् तच्-चिकीर्षितम् आत्म-पशुना वरुण-यजनम् अभिज्ञाय प्राणप्रेप्सुः जिजीविषुः धनुः पाणौ यस्य तथा भूतो ऽरण्यं जगाम ॥ १६ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+चिकीर्षितम् आत्मना पशुना वरुण-यजनम् ॥१६॥
+</details>
 </details>
 
 #### श्लोक-१७
@@ -607,7 +848,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+When he was informed that his father was possessed by Varuṇa and suffering from Mahodara (a disease), Rohita was returning to the city; but Indra prevented him.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 पितरं वरुणग्रस्तं श्रुत्वा जातमहोदरम्।  
 रोहितो ग्राममेयाय तमिन्द्रः प्रत्यषेधत॥ १७ ॥
@@ -627,6 +875,11 @@ _________________
 
 ततः कुपितेन वरुणेन ग्रस्तम्, ग्रास-स्व-रूपम् एवाऽऽह - जात-महोदरम् इति । क्रुद्धेन वरुणेनोत्पादित-महोदरम् इत्य् अर्थः । एवम्-भूतं पितरं वरुण-ग्रस्तं श्रुत्वा रोहितः ग्रामम् एयाय आगन्तुम् उद्यतः, तम् इन्द्रः प्रत्यषेधत मा गा इत्य् उक्तवान् ॥ १७ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ततश् च कुपितेन वरुणेन ग्रस्तम्, अत एव जातं महद्-उदरं यस्य तं पितरं श्रुत्वा ॥१७॥
+</details>
 </details>
 
 #### श्लोक-१८
@@ -639,7 +892,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Indra counselled Rohita to be wandering all over the earth and visiting holy places and sacred waters; accordingly he too lived in the forest for a year (for many years).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 भूमेः पर्यटनं [^m23]पुण्यं तीर्थक्षेत्रनिषेवणैः।  
 रोहितायादिशच्छक्रः सोऽप्यरण्ये[^m24]ऽवसत् समाम्[^m24]॥ १८ ॥
@@ -667,6 +927,11 @@ _________________
 [^v8]: T,W भूप
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+समां वर्षम् ॥१८॥
+</details>
 </details>
 
 #### श्लोक-१९
@@ -679,7 +944,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Similarly in the second, third, fourth and fifth year: again and again Indra came up in the form of an old brahmin and advised him (in the same way).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 एवं द्वितीये [^m25]तार्तीये चतुर्थे पञ्चमे तथा।  
 अभ्येत्याभ्येत्य स्थविरो विप्रो भू[^m26]त्वाऽऽथ वृत्रहा॥ १९ ॥
@@ -706,6 +978,16 @@ _________________
 
 एवं द्वितीये, तृतीये, चतुर्थे, पञ्चमे चेत्य् एवं प्रति-वर्षं वृत्र-हा इन्द्रः स्थविरो वृद्धो विप्रो भूत्वा अभ्येत्याभ्येत्य प्रत्यषेधत । ग्रामं मा गाः, किन्तु भू-मण्डलं पर्यटेत्य् उक्तवान् इत्य् अर्थः ॥ १९ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+द्वितीये च वर्षे वृत्र-हा अभ्येत्याभ्येत्य तथैव तं प्रतिषेधन् किञ्चित् किञ्चिद् आह ॥१९॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+एवं द्वितीयेऽपि वर्षे पुनः कृपयैवागतं तं वृत्रहा पुनः प्रतिषेधन् तथैवाह ॥१९॥
+</details>
 </details>
 
 #### श्लोक-२०
@@ -718,7 +1000,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+Having spent there his sixth year also, Rohita returned to the city and (on his way) purchased Sunassepa, the second son of Ajeegarta.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 षष्ठं संवत्सरं तत्र चरित्वा रोहितः पुरीम्।  
 उपव्रजन्नजीगर्तादक्रीणान्मध्यमं सुतम्॥ २० ॥
@@ -740,7 +1027,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau (vv. 21–22)</summary>
+
+Rohita bowed to his father offering Sunassepa to be used as the sacrificial animal in his place; then Harischandra of great renown and sung in the assemblies of the great was free from the disease and proceeded to worship Varuṇa and the other gods with a human sacrifice: there Viswamitra possessed of self-control became the *Hota* and *Jamadagni* (one possessed of self-control) Adhvaryu.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 शुनःशेपं पशुं पित्रे प्रदाय समवन्दत।  
 ततः पुरुषमेधेन हरिश्चन्द्रो महायशाः॥ २१ ॥
@@ -749,6 +1043,16 @@ _________________
 <details><summary>वीरराघवः</summary>
 
 तञ् च पित्रे हरिश्-चन्द्राय प्रदाय स्व-प्रतिनिधितया यागार्थं दत्त्वा समविन्दत ग्रामं प्राप्य सुखं स्थितो बभूवेत्य् अर्थः । ततो महायशा महारथो हरिश्-चन्द्रः पुरुष-मेधेन क्रतुना ॥ २१ ॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+वरुणेन मुक्तम् उदरं यस्य । महत्सु कथा यस्य सः । आत्मवान् जमदग्निर् अध्वर्युर् अभूत् ॥२१॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+महत्सु अयतिआत्म स्यात् ॥२१॥
 </details>
 </details>
 
@@ -762,7 +1066,9 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 मुक्तोदरोऽयजद् देवान् वरुणादीन् [^m27]महत्कथः।  
 विश्वामित्रोऽभवत् तस्मिन् हो[^m28]ताध्वर्युरथात्मवान्॥ २२ ॥
@@ -779,6 +1085,11 @@ _________________
 
 वरुणादीन् देवान् अयजत् । मुक्तोदरः मुक्तम् अपगतम् उदरं महोदरं यस्य तथाभूतश् च बभूवेत्य् अर्थः । तत्र पुरुष-मेधे विश्वामित्रो होता, बभूव । भृगु-वंश-ज आत्मवान् ॥ २२ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+अयास्यो मुनिः सामग उद्गाता अभूद् इत्य् अर्थः ॥२२॥
+</details>
 </details>
 
 #### श्लोक-२३
@@ -791,7 +1102,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Vasishta acted as Brahma and sage Agastya sang Sama hymns. Being pleased with him Indra bestowed on him a chariot of gold. 24. & 25. The greatness of Sunassepa will be told later on; having seen the resoluteness of the king and his wife in being truthful, Visvamitra was very much pleased with him and conferred on him uninterrupted light of wisdom.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 जमदग्नि[^m29]र्वसिष्ठोऽभूत् ब्रह्माऽऽयास्यस्तु[^m29] सामगः।  
 तस्मै तुष्टो ददाविन्द्रः शातकौम्भमयं रथम्॥ २३ ॥
@@ -811,6 +1129,16 @@ _________________
 
 हीगॆ आरु वर्षगळ काल रोहितनु काडिनल्ले इद्दनु. एळनॆय वर्षदल्लि अवनु तन्न नगरक्कॆ हॊरटाग अजीगर्तनिन्द अवन नडुवण पुत्र शुनःशेपनन्नु हणकॊट्टु पडॆदु अवनन्नु यज्ञपशुवन्नागिसलु तन्न तन्दॆगॆ ऒप्पिसि, अवन चरणगळिगॆ वन्दिसिकॊण्डनु. परम यशोवन्तनू, श्रेष्ठ चरित्रवुळ्ळवनू आद हरिश्चन्द्रनु महोदर रोगदिन्द बिडुगडॆहॊन्दलु पुरुष मेधद मूलक वरुणने मॊदलाद देवतॆगळ यज्ञवन्नु माडिदनु. आ यज्ञदल्लि विश्वामित्ररु होतृगळागिद्दरु. परम संयमि जमदग्नियु अध्वर्यु आगिद्दनु. वसिष्ठरु ब्रह्मन कॆलस निर्वहिसिदरु. अयास्य मुनियु सामगान माडुव उद्गातृवादनु. आ समयदल्लि इन्द्रनु प्रसन्ननागि हरिश्चन्द्रनिगॆ ऒन्दु चिन्नद रथवन्नु कॊट्टिद्दनु.॥20-23॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+उपरिष्टाद् विश्वामित्र-सुताख्यान-प्रसङ्गेन ॥२३॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+उपरिष्टात् विश्वामित्र-सुताख्यान-कथा-प्रसङ्गे ॥२३॥
+</details>
 </details>
 
 #### श्लोक-२४
@@ -823,7 +1151,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 शुनःशेपस्य माहात्म्यमुपरिष्टात् [^m30]प्रवक्ष्यते।  
 सत्य[^m31]सारां धृतिं दृष्ट्वा सभार्यस्य च भूपतेः॥ २४ ॥
@@ -852,13 +1180,32 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 विश्वामित्रो भृशं प्रीतो ददावविहतां गतिम्।  
 मनः पृथिव्यां तामद‍्भिस्तेज[^m32]सापोऽनिलेन तत्॥ २५ ॥
 
 [^m32]: M,Ma साऽम्भो
 
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अविहतां गतिं ज्ञानम् । ताम् एव गतिम् आह सार्धाभ्यम् । मनः पृथिव्यां धारयन् ज्ञान-कलां ध्यात्वा तयाज्ञानं विनिर्दहंस् तां च हित्वा मुक्त्वा मुक्त-बन्धनस् तस्थाव् इत्य् अन्वयः । मनो-मूलो हि संसारः । मनश् चान्न-मयम्, अन्न-मयं हि सोम्य मनः इति श्रुतेः । अतोऽन्न-शब्द-वाच्यायां पृथिव्यां मनो धारयन्न् एकी-कुर्वन्, तां पृथिवीमद्भिर् एकी-कुर्वन्, अपस् तेजसा, तत् तेजोऽनिलेन ॥२४॥
+
+तं च खे आकाशे, तच् च भूतादाव् अहङ्कारे, तं च भूतादिम् अहङ्कारं महात्मनि महत्-तत्त्वे तस्मिन् विषयाकारं व्यावर्त्य ज्ञान-कलां ज्ञानांशम् आत्मत्वेन ध्यात्वा तया ध्यान-वृत्ति-रूपयात्मावरकम् अज्ञानं विनिर्दहन् ॥२५॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+तादृशस्य चात्यन्त-वैदिक-कर्म-परत्वं चेत् कथं चिद् ब्रह्म कैवल्यम् एव स्यात्, न तु भगवत्-सम्बन्ध इत्य् आह---सत्यं सारम् इत्य् आदि ॥२४॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+गतिं ज्ञानम् । गतिम् एवाह---मन इति । अन्न-मयं हि सोम्य मनः इति श्रुतेर् मनसोऽनुवर्तित्वाद् अन्न-शब्द-वाच्यायां पृथिव्यां धारयन् तां पृथ्वीम् अद्भिर् अप्सु धारयन्, ता आपस् तेजसा तेजसि, तत्-तेज अनिले ॥२४॥ तं वायुं खे । तच् च खं भूतादाव् अहङ्कारे, तं चाहङ्कारं महात्मनि, महत्-तत्त्वे तस्मिन् तं च महान्तं ज्ञान-कलां ज्ञान-कलायां विद्यायां ध्यात्वा, तयैव विद्यया अज्ञानम् अविद्यां विनिर्दहन् ॥२५॥
 </details>
 </details>
 
@@ -872,7 +1219,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau (vv. 26–27)</summary>
+
+The king resolved his mind into Prithivi (earth), Prithivi into water and water into Agni and Agni into Anila (air) and the air into the sky and the sky into Ahankara (the course of the Bhutas) and Ahankara into the Mahattatva and contemplated in Mahattatva the intellectual aspect to be Atman, to the exclusion of its objective form; and by this contemplation he burnt down nescience and having shunned that aspect also, he stood free from bondage and in his own essential nature of absolute bliss and consciousness beyond the range of description and inference.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 खे वायुं धारयंस्तच्च [^m33]भूतादौ तं महात्मनि।  
 तस्मिञ्ज्ञानकलां ध्यात्वा तयाज्ञानं विनिर्दहन्॥ २६ ॥
@@ -905,7 +1257,9 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m34]पीत्वा तां स्वेन भावेन निर्वाणसुखसंविदा।  
 अनिर्देश्याप्रतर्क्येण तस्थौ विध्वस्तबन्धनः॥ २७ ॥
@@ -943,5 +1297,31 @@ _________________
 
 एळनॆय अध्यायवु मुगियितु. ॥7॥  
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां नवम स्कन्धे हरिश्चन्द्रोपाख्यानं नाम सप्तमोऽध्यायः ॥7॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+निर्वाण-सुख-संविदा तां च हित्वा मुक्त-बन्धः सन्न् अनिर्देश्येन अप्रतर्क्येण स्वेन भावेन स्व-स्वरूपेण तस्थौ ॥२६॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+तां विद्यां च हित्वा स्वेन भावेन स्व-स्वरूपेण तस्थौ । कीदृशेन निर्वाण-सुखस्य सम्पद्य् अत्र तेन ॥२६॥
+
+
+इति सारार्थ-दर्शिन्यां हर्षिण्यां भक्त-चेतसाम् ।
+
+नवमे सप्तमोऽध्यायः सङ्गतः सङ्गतः सताम् ॥\*॥
+
+
+> इति श्रीमद्-भागवते महा-पुराणे ब्रह्म-सूत्र-भाष्ये पारमहंस्यं > संहितायां वैयासिक्यां नवम-स्कन्धे
+
+हरिश्चन्द्रोपाख्यानम् नाम
+
+सप्तमोऽध्यायः ।
+
+॥ ९.७ ॥
+
+(९.८)
 </details>
 </details>

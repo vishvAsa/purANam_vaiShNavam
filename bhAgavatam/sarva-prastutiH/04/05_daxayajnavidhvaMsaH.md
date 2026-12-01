@@ -5,9 +5,21 @@ title = "०५ दक्षयज्ञविध्वंसः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+
+
 <details><summary>भागसूचना</summary>
 
 वीरभद्रकृत दक्षयज्ञविध्वंस और दक्षवध
+</details>
+
+<details><summary>विषयः (गौडीय-प्रस्तुतिः)</summary>
+
+वीरभद्र-कृत-यज्ञ-विध्वंसः, दक्ष-वधश् च ।
+</details>
+
+<details><summary>Subba Rau - विषयः</summary>
+
+*Hearing of Sati's casting off her body Śaṅkara creates in his anger Virabhadra out of his jaṭā (or matted locks) and causes Daksha's death.*
 </details>
 </details>
 
@@ -28,7 +40,14 @@ title = "०५ दक्षयज्ञविध्वंसः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Maitreya said:—On hearing from Nārada of Pārvati's death on account of Daksha the Prajapati's neglect of her and of the routing of the host of his followers by the Ribhus in that sacrifice, Śiva was filled with anger which knew no bounds.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 भवो भवान्या निधनं प्रजापतेरसत्कृताया [^m1]अवगम्य नारदात्।  
 स्वपार्षदसैन्यं च तदध्व[^m2]रर्भुभिर्विद्रावितं क्रोधमपारमा[^m3]दधे॥ १ ॥
@@ -67,6 +86,34 @@ title = "०५ दक्षयज्ञविध्वंसः"
 [^v2]: W adds तस्य
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+पञ्चमे तु सती-देह-त्यागम् आकर्ण्य शङ्करः ।
+
+वीरभद्रं रुषोत्पाद्य तेन दक्षम् अघातयत् ॥
+
+प्रजा-पतेर् हेतोर् निधनम् । कुतः ? तेनासत्-कृतायाः । तस्याध्वरे ऋभवो देवास् तैः ॥१॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+तेन वीरभद्रेण निधने हेतुं पृच्छति कुत इति । तेन दक्षेण । असत्कृताया अवज्ञातायाः । तस्य दक्षस्य! अपारं महान्तम् ॥१॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+तद्-अध्वर-र्त्विग्-विद्रावितम् इति चित्सुखः ॥१॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+पञ्चमे श्रुत-वृत्तान्तः कुप्यान् दक्षम् अघातयत् ।
+
+उत्कृत्य स्व-जटोत्थेन वीरभद्रेण धूर्जटिः ॥
+
+प्रजापतेर् हेतोर् निधनम् । कुतः तेनासत्कृतायाः तस्याध्वरे ये ऋभवो देवास् तैः ॥१॥
+</details>
 </details>
 
 #### श्लोक-२
@@ -81,7 +128,14 @@ title = "०५ दक्षयज्ञविध्वंसः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Filled with rage, biting his lips Dhūrjati (Siva) looked terrible and rose in impatience pulling out his matted locks which were of dazzling and terrific splendour like the streaks of lightning and flames of fire; and with a laugh and deep roar he dashed his jaṭā (matted locks) on the ground.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 क्रुद्धः सुदष्टो[^m4]ष्ठपुटः स धूर्जटिर्जटां तडिद्वह्नि सटोग्र रोचिषम्।  
 उत्कृत्य [^m5]रुद्रः सहसोत्थितो हसन् गम्भीरनादो विससर्ज तां भुवि॥ २ ॥
@@ -105,6 +159,21 @@ title = "०५ दक्षयज्ञविध्वंसः"
 
 ततः स धूर्जटिः रुद्रः घोरस्सन् क्रुद्धस्सन् सुष्टु दष्टः ओष्ठपुटो येन सः । तडितां वह्नीनां च सटा ज्वालाः तद्वदुग्रं रोचिः यस्या स्तां जटां **उत्कृत्य** उत्पाट्य उत्थितः गम्भीरो नादो यस्य सः, हसन् तां जटां भुवि विससर्ज अपातयत् ॥ २ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+स धूर्जटिः रुद्रो घोरः सन् जटाम् उत्कृत्योत्पाट्योत्थितः संस् तां भुवि विससर्ज । सुदष्ट ओष्ठ-पुटो येन । तडितां वह्नीनां च सटा ज्वालास् तद्वद् उग्रं रोचिर् यस्यास् ताम् ॥२॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+धूता कंपिता जटा अस्येति धूर्जटिः पृषोदरादिः । सुदष्टे ओष्ठयोः पुटे\ऽग्रे येन स तथा । पुटमग्रे च संश्लेषे इति निरुक्तिः । सटा जटाकेशरयोः इति मेदिनी । लक्षितलक्षणामाश्रित्य स्वामिचरणैर्ज्वालेत्युक्तम् । तां जटाम् ॥२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+सटा ज्वालाः रुद्रो घोरः सन् ॥२॥
+</details>
 </details>
 
 #### श्लोक-३
@@ -119,7 +188,14 @@ title = "०५ दक्षयज्ञविध्वंसः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Out of it arose Virabhadra (of enormous dimensions) who by his stature touched the skies, who was endowed with a thousand arms, who looked like the dark clouds, had three eyes (shining) like three suns, and prominent tusks, who wore locks of hair which looked like flames of fire and a garland of skulls and who was armed with various weapons for ready use.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 ततोऽतिकायस्तनुवा स्पृश[^m6]न्दिवं सहस्रबाहुर्घन[^m7]रुक् त्रिसूर्यदृक्।  
 करालदंष्ट्रो ज्वलदग्निमूर्धजः कपालमाली विविधोद्यतायुधः॥ ३ ॥
@@ -152,6 +228,21 @@ title = "०५ दक्षयज्ञविध्वंसः"
 [^v6]: A,B,J,T शाः
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ततो जटायाः सकाशाद् **अतिक्**आयो वीरभद्रो जात इति शेषः । तनुवा तन्वा देहेन दिवं स्पृशन्**,** अत्युच्च इत्य् अर्थः । घन-रुक् कृष्ण-वर्णः । त्रयः सूर्या इव दृशो यस्य । करालास् तुङ्गा दंष्ट्रा यस्य । ज्वलद्-अग्निर् इव मूर्धजा यस्य । कपाल-माला-युक्ताः । विविधान्य् उद्यतान्य् आयुधानि यस्य ॥३॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+इत्य् अर्थ इति । अल्पदेहेन दिवः स्पर्शानुपपत्तेर् इति भावः । करालो दन्तुरे तुङ्गे भीषणे त्वभिधेयवत् इति मेदिनी ॥३॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+ततो जटायाः तन्वा दिवं स्पृशन् । त्रयः सूर्या इव दृशो यस्य सोऽभवत् ॥३॥
+</details>
 </details>
 
 #### श्लोक-४
@@ -167,7 +258,14 @@ title = "०५ दक्षयज्ञविध्वंसः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Virabhadra praying with joined palms to know what he should do, the worshipful Lord of the Bhutas says (said) : "Destroy Daksha and his sacrifice; thou art the leader of my attendants, O soldier of Rudra, thou art my portion."
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तं किं करोमीति गृणन्तमाह बद्धाञ्जलिं भगवान् भूतनाथः।  
 दक्षं सयज्ञं जहि मद‍्भटानां त्वमग्रणी रुद्र [^m8]भटांशको मे॥ ४ ॥
@@ -190,6 +288,21 @@ title = "०५ दक्षयज्ञविध्वंसः"
 
 किं करोमि किं करवाणीति गृणन्तं भाषमाणं बद्धाञ्जलिं तं वीरभद्रं भूतनाथो भगवान् रुद्रः आह उवाच - हे रुद्र ! हे भट ! युद्धकुशल ! मद्भटानां त्वमग्रणीः नायकः मे अंशभूतः स यज्ञं दक्षं जहि विनाशय ॥ ४ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+हे रुद्र ! हे भट**,** युद्ध-कुशल ! मद्-भटानां त्वम् अग्रणीः सन् स-यज्ञं दक्षं जहि । ब्रह्म-तेजो दुर्जयम् इति मा मंस्थाः, यतस् त्वं मेऽ**ं**शकः ॥४॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+भटः स्यात्पुंसि वीरे च विशेषे पामरस्य च इति मेदिनी ॥४॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+हे रुद्र ! हे भट ! हे युद्ध-कुशल ! त्वं मे अंशक इति ब्रह्म-तेजो दुर्जयम् इति मा मंस्था इति भावः ॥४॥
+</details>
 </details>
 
 #### श्लोक-५
@@ -204,7 +317,14 @@ title = "०५ दक्षयज्ञविध्वंसः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Thus commanded by the wrathful Siva, he went round his Lord, the God of gods, and by virtue of the irresistible force (he felt within himself) he thought himself capable of braving the strength of the great (the stronger), O son (Vidura.)
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 आज्ञप्त एवं कुपितेन मन्युना स देवदेवं परिचक्रमे प्र[^m9]भुम्।  
 मेने तदाऽऽत्मानमस[^m10]ह्यरंह[^m11]सा महीयसां तात सह[^m12]स्सहिष्णुम्॥ ५ ॥
@@ -243,6 +363,21 @@ _________________
 [^v7]: W omits विभुं
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+मन्युना रुद्रेन । परिचक्रमे प्रदक्षिणीचकार । असङ्गम् अप्रतिघातं यद् रंहो वेगस् तेन । भो तात ! महीयसां बलीयसाम् अपि सहः सहिष्णुं बलं सोढुं क्षमं मेने ॥५॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+मन्युर्दैन्ये क्रतौ क्रोधे शोकऽशङ्करबुद्धिषु इति धरणिः । नमस्ते रुद्र मन्यव इति श्रुतेश् च । मन्यू रुद्रः स वीरभद्रो देवदेवं महादेवम् । कथारसाविष्टचेतस्त्वेन प्रीत आह हे तातेति । यद्वासङ्गस्यात्मारामस्य रुद्रस्य रंहसा बलेन ॥५॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+मन्युना रुद्रेन । परिचक्रमे प्रदक्षिणी-चकार । असङ्गं केनापि सह गन्तुम् अशक्यं यद् रंहो वेगस् तेन । यद् वा, असङ्गस्यात्म-रूपस्य रुद्रस्य रंहसा महीयसां बलीयसाम् अपि सहः सहिष्णुं बलं सोढुं क्षमं मेने ॥५॥
+</details>
 </details>
 
 #### श्लोक-६
@@ -257,7 +392,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Then followed by the roaring attendants of Rudra, he made a terrible roar raising the Śūla which would put an end even to Yama who kills all, and ran in great impatience with his feet adorned with jingling ornaments.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 अन्वीयमानः स तु रुद्रपार्षदैः भृशं नदद‍्भिर्व्यनदत्सुभैरवम्।  
 उद्यम्य शूलं जगदन्तकान्तकं [^m13]स प्राद्रवद्घोषण भूषणाङ्घ्रिः॥ ६ ॥
@@ -289,6 +431,21 @@ _________________
 [^v9]: W omits ध्वनद्भिः
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+जगद्-अन्तको मृत्युस् तस्याप्य् अन्तकं शूलम् । घोषयन्ति शब्दं कुर्वन्तीति घोषणानि नूपुरादीनि भूषणानि ययोस् ताव् अङ्घ्री यस्य सः ॥६॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+स वीरभद्रः । प्रसिद्धम् । सुभैरवमतिभयङ्करं यथा स्यात्तथा व्यनदत् । शूलविशेषणं वा प्राद्रवदतिवेगेनागच्छत् ॥६॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+जगद्-अन्तकस्याप्य् अन्तक-तुल्यम् । घोषणानि शब्दायमानानि भूषणानि ययोस् ताव् अङ्घ्री यस्य सः ॥६॥
+</details>
 </details>
 
 #### श्लोक-७
@@ -303,7 +460,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Then (Now) the priests, the sacrificer and those who formed the assembly observed the dust in the northern direction; the Brāhmins and their wives began to think thus: "What darkness is this? or whence is this cloud of dust?
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 अथर्त्विजो यजमानः सदस्याः ककुभ्युदीच्यां प्रसमीक्ष्य रेणुम्।  
 तमः किमेतत्कुत एतद्रजोऽभूदिति द्विजा द्विजपत्न्यश्च दघ्युः॥ ७ ॥
@@ -331,6 +495,26 @@ _________________
 [^v10]: A,B,J नु
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ककुभि दिशि । तमो न भवति किं तु रज इति ज्ञात्वाहुः । रज एतत् कुतोऽभूत् ? दध्युश् चिन्तयाम् आसुः ॥७॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+अथ वीरभद्रागमनारंभे । प्रथमं तम इति ततस्तम एतन्न किन्तु रज इति ज्ञात्वाहुः । एतद्रजः कुतो\ऽभूद् इति ॥७॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+पुनर् अपि विविधं संशेरते---बाता इति । उपदण्डत्वाद्राज्ये चौरभयं सर्वथा नास्तीति भावः । ह प्रसिद्धम् ॥८॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+प्रथमं तम इति । ततस् तम एतन् न भवति, किन्तु रज इति ज्ञात्वाआहुः । रज एतत् कुतोऽभूद् इति ॥७॥
+</details>
 </details>
 
 #### श्लोक-८
@@ -345,7 +529,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Winds do not blow; there are certainly no thieves; the King Prāchīnabarhis of terrible command is still alive; cows are not driven in such haste; whence is this dust? Does the world now prepare itself for a Pralaya or deluge?"
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 वाता न वान्ति नहि सन्ति दस्यवः प्राचीनबर्हिर्जीव[^m14]तीहोग्रदण्डः।  
 गावो न काल्यन्त इदं कुतो रजो लोकोऽधुना किं प्रलयाय कल्पते॥ ८ ॥
@@ -383,6 +574,21 @@ _________________
 [^v11]: A,B,T omit सन्तीति भावः ।
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+हेत्व्-अन्तरासम्भवेन औत्पात्तिकं कल्पयन्ति---वाता इति । दस्यूनाम् अभावे हेतुः, प्राचीनबर्हिस् तदानीन्तनो राजा जीवतीति । न काल्यन्ते न शीघ्रं नीयन्ते ॥८॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+पुनर् अपि विविधं संशेरते---बाता इति । उपदण्डत्वाद्राज्ये चौरभयं सर्वथा नास्तीति भावः । ह प्रसिद्धम् ॥८॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+पुनर् अपि विविधं संशेरते---वाता इति । प्राचीनबर्हिस् तदानीन्तनो राजा इति स्पष्टम् ॥८॥
+</details>
 </details>
 
 #### श्लोक-९
@@ -397,7 +603,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+The women of whom Prasūti, the wife of Daksha, was the chief remarked with a perplexed heart, "This is the fruit of his (Daksha's) fault in that he put the innocent Satī to disgrace before the eyes of his other daughters." 10—11. Having angered *Him* who at the time of dissolution dances with His matted locks waving wildly and with the elephants of the cardinal points hanging by the points of His Śūla and spreading out His banner-like arms furnished with weapons (lifted for use) riving all sides with His thundering laughter;—having angered Him and filled Him with rage,—Him who is of irresistible splendour and prowess, who could not be even seen when He knits His frowning brows and who with His terrible tusks scatters the host of stars, how could there be security to this Prajāpati Daksha who has provoked His anger?
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 प्रसूतिमिश्राः स्त्रिय उद्विग्नचित्ता ऊचुर्विपाको वृजिनस्यै[^m15]व तस्य।  
 [^m16]पश्य[^m17]न्तीनां दुहितॄणां प्रजेशः सुतां सतीमवदध्यावना[^m18]गसम्॥ ९ ॥
@@ -433,6 +646,21 @@ _________________
 [^v12]: A,B,T add यत्
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+प्रसूतिर् दक्ष-पत्नी सा मिश्रा मुख्या यासाम् । विपाकः फलम् । पश्यन्तीनाम् इति तस्याः दुःखाधिक्ये हेतुः---**अवदध्यौ** अवज्ञातवान् । अनागाम् अनागसम् ॥९॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+तस्य कस्येत्याकाङ्क्षायाम् आह---यद् इति ॥९॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+प्रसूतिर् दक्ष-पत्नी सा मिश्रा मुख्या यासां तातस्य वृ**जिनस्य** अपराधस्य एष विपाकः फलम् । पश्यन्तीनाम् इति तस्या दुःखाधिक्ये हेतुः---**अवदध्यौ** अवज्ञातवान् । अनागां निरपराधम् ॥९॥
+</details>
 </details>
 
 #### श्लोक-१०
@@ -447,7 +675,9 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 यस्त्वन्तकाले व्युप्तजटाकलापः स्वशूलसूच्यर्पित दिग्गजेन्द्रः।  
 वितत्य नृत्यत्युदितास्त्रदोर्ध्वजा[^m19]नुच्चाट्टहासस्तनयित्नुभिन्न[^m20]दिक्॥ १० ॥
@@ -476,6 +706,26 @@ _________________
 
 असह्यपराक्रमं रुद्रं कोपयतो दक्षस्य अमङ्गलमवश्यम्भावीत्याहुः - **यस्त्विति** द्वाभ्याम् । यो रुद्रोऽन्तकाले प्रलयकाले व्युप्तो विकीर्णः जटाकलापो यस्य स्वशूलस्य सूच्या अग्रेण अर्पिता प्रोताः दिग्गजेन्द्रा येन उदितानि उन्नमितानि अस्त्राणि यैस्ते । दोषः बाहव एव ध्वजाः तान् वितत्य प्रसार्य, उच्चोऽट्टहासः स एव स्तनयित्नुर्गर्जितं तेन, भिन्ना विदीर्णा दिशो येन सः । हर्षेण नृत्यति ॥ १० ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+न चेदं सुतावज्ञा-मात्रं, किं तु रुद्रावज्ञानं च, अतो नास्य भद्रं भविष्यतीत्य् आहुः---यस् त्व् इति द्वाभ्याम् । व्युप्तो विकीर्णो जटा-कलापो यस्य । स्व-शूलस्य सूच्याम् अग्रेऽर्पिताः प्रोता दिग्-गजेन्द्रा येन । उदितान्य् उन्नमितान्य् अस्त्राणि यैस् ते । दोषो बाहव एव ध्वजास् तान् वितत्य हर्षेण नृत्यति । उच्चोऽट्ट-हासः कठोरो हास एव स्तनयित्नुर् गर्जितं तेन भिन्ना विदीर्णा दिशो येन सः ॥१०॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+उन्नमितान्युच्चैःकृतानि ॥१०॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+यस् त्व् अन्त-काल इति युग्मकम् ॥१०॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+न चास्य प्रजापतेस् तेजस्वित्वं श्री-रुद्रे प्रभवतीत्य् आहुः---यस् त्व् इति द्वाभ्याम् । व्युप्त-जटा-कलापः विकीर्ण-जटा-पुञ्जः । उदितान्य् उन्नमितान्य् अस्त्राणि येषु ते दोषो बाहव एव ध्वजास् तान् वितत्य नृत्यति । स्तनयित्नुर् गर्जितं तेन भिन्ना विदीर्णा दिशो येन सः ॥१०॥
+</details>
 </details>
 
 #### श्लोक-११
@@ -490,7 +740,9 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 अमर्षयित्वा तमसह्यतेजसं मन्युप्लुतं [^m21]दुर्निरीक्ष्यं भ्रुकुट्या।  
 करालदंष्ट्राभि रुदस्तभागणं स्यात्स्वस्ति किं कोपयतो विधातुः॥ ११ ॥
@@ -517,6 +769,26 @@ _________________
 
 तमेवम्भूतम् असह्यमप्रतिघातं तेजो यस्य तं रुद्रममर्षयित्वा असहनयुक्तं कृत्वा मन्युना क्रोधेन प्लुतं व्याप्तं अत एव दुर्निरीक्ष्यं द्रष्टुमशक्यं भ्रुकुट्या उग्रदंष्ट्राभिश्च उदस्तः उत्क्षिप्तः भागणो नक्षत्रसंघो येन तं कोपयतो विधातुरपि किं स्वस्ति स्यात् विधातुरप्येवम्, अन्यस्य का कथेत्यर्थः ॥ ११ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अमर्षयित्वाऽसहन-युक्तं कृत्वा । मन्यु-प्लुतं क्रोध-व्याप्तम् । उदस्तो विक्षिप्तो भगणो नक्षत्र-सङ्घो येन । पुनश् च तं कोपयतो विधातुर् अपि किं स्वस्ति स्यान् न स्याद् एव, काऽन्यस्य कथा ॥११॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+एतेन दक्षापराधेन सर्व एव महाविपदि सपापनौरिव निमज्जाम इति भावः । भगण एव भागणः, स्वार्थिको\ऽण् ॥११॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+अमर्षोऽसहनं कोपस् तु तत्-कार्य-भूतः ॥११॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+अमर्षयित्वा कोपयित्वा उदन्त उत्क्षिप्तो भागणो वह्नि-सूर्यादीनाम् अपि ज्योतिर्-गणो येन तम् । पुनर् अपि प्रेयस्य्-अवमानेन कोपयतो विधातुः प्रजापतेः पितुर् ब्रह्मणोऽपि किं स्वस्ति स्यात् ? काऽन्यस्य कथेति दक्षस्य दौरात्म्येन सर्व एव महा-विपदि निमङ्क्ष्याम इति भावः ॥११॥
+</details>
 </details>
 
 #### श्लोक-१२
@@ -531,7 +803,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+When the people with their bewildered vision were thus wildly talking about it, there appeared frequently on earth and in the heavens and on all sides most terrible ill-omens in thousands, which filled even the great Daksha with fear.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 बह्वेवमुद्विग्नदृशोच्यमाने जनेन दक्षस्य [^m22]मुहुर्महात्मनः।  
 उत्पेतु रुत्पाततमाः सहस्रशो भयावहा दिवि भूमौ च पर्यक्॥ १२ ॥
@@ -559,6 +838,21 @@ _________________
 उद्विग्ना प्रचलिता दृक् यस्य तेन जनेन बहु यथा भवति एवमुच्यमाने सति सहस्रशः उत्पाततमा महोत्पाता महात्मानः स्थिरचित्तस्यापि दक्षस्य भयावहा दिवि भूमौ च पर्यक् परितः उत्थिताः ॥ १२ ॥
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+उद्विग्ना प्रचलिता दृग् यस्य तेन जनेन बहु यथा भवत्य् एवम् उच्यमाने सत्य्-उत्पात-तमा महोत्पाता उत्थिताः । पर्यक् सर्वतश् च । कथं-भूताः ? महात्मनोऽपि दक्षस्य भयावहाः ॥१२॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+जनेन तत्रत्यलोकेन । महात्मनो विपरीतलक्षणया दुरात्मनः । यद् वा, महे यज्ञोत्सवे आत्मा बुद्धिर् यस्य यज्ञाविष्टचेतसः कर्मतन्त्रं वितनुताम् इत्य्-आदिनन्द्युक्तेः । अपिनातितेजस्विन इत्य् अर्थः स्वाम्यभिप्रेतः ॥१२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+हेमातवः, सत्यम् एव ब्रूथेत्य् एवं जनेन तत्रत्य-लोक-समूहेनापि बहु उच्यमाने महात्मनोऽपि दक्षस्य । यद् वा, विपरीत-लक्षणस्य दुरात्मन इत्य् अर्थः ॥१२॥
+</details>
 </details>
 
 #### श्लोक-१३
@@ -573,7 +867,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+O Vidura, by this time the great sacrifice was invested on all sides by the attendants of Rudra who came running in vehement haste with various weapons ready to aim (at the enemy) and who were dwarfish, bloodred and yellow in complexion and had mouths and stomachs like those of the Makara.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तावत्स रुद्रानुचरैर्मखो महान् नाना[^m23]युधैर्वामनकै रुदायुधैः।  
 पिङ्गैः पिशङ्गैर्मकरोदराननैः पर्या[^m24]प्लवद‍्भिर्विदुरान्वरुध्यत॥ १३ ॥
@@ -605,6 +906,21 @@ _________________
 [^v13]: A,B,T तु
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+नानायुधानि येषाम् । वामनकैर् ह्रस्वैः । उद्यतायुधैः । पिङ्गैः कपिलैः । पिशङ्गैः पीतैः । मकरस्येवोदरमाननं च येषां तैः । परितो धावद्भिर् अवरुद्धः ॥१३॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+यावदुत्पाता उत्पन्नास्तावत्कालक्षेपमन्तरेण ॥१३॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+वामनकैर् ह्रस्व-देहैः । अन्वरुध्यत आव्रियत ॥१३॥
+</details>
 </details>
 
 #### श्लोक-१४
@@ -619,7 +935,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Some broke the Prāgvamsa (the sacrificial room with its columns turned towards the east); others broke the apartment of the sacrificer's wife; and some others the hall in the front, the apartment where the offerings are stored, the room of the sacrificer and the kitchen.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 केचिद‍्बभञ्जुः प्राग्वंशं पत्नी[^m25]शालां मथापरे।  
 सद आग्नीध्रशालां च तद्विहारं महानसम्॥ १४ ॥
@@ -649,6 +972,16 @@ _________________
 [^v15]: A,B,T तं
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+यज्ञ-शालायाः पूर्व-पश्चिम-स्तम्भयोर् अर्पितं पूर्व-पश्चिमायतं काष्ठं प्राग्-वंशस् तम् । यज्ञ-शालायाः पश्चिमतः पत्नी-शाला ताम् । यज्ञ-शालायाः पुरतः स्थितं सदो मण्डपः । सदसः पुरो हविर् धानं तस्योत्तरत आग्नीध्र-शालाम् । तद् विहारं यजमान-गृहम् । महानसं पाक-भोजन-शालाम् ॥१४॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+यज्ञ-शालायाः पूर्व-पश्चिम-स्तम्भयोर् अर्पितं पूर्व-पश्चिमायतं काष्ठं प्राग्-वंशः । यज्ञ-शालायाः पश्चिमतः पत्नी-शाला । यज्ञ-शालायाः पुरतः सदो मण्डपः । सदसः पुरतो हविर् धानं तस्योत्तरत आग्नीध्र-शाला । तद्-विहारं यजमान-गृहम् । महानसं पाक-भोजन-शालाम् ॥१४॥
+</details>
 </details>
 
 #### श्लोक-१५
@@ -663,7 +996,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Some broke the sacrificial utensils to pieces and some others extinguished the fires, some made water into the sacrificial basins, while some others demolished the zone-like constructions around the sacrificial platform.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 रुरुजुर्यज्ञपात्राणि तथैकेऽग्नी[^m26]नशामयन्।  
 कुण्डेष्वमूत्रयन् केचिद‍्बिभिदुर्वे[^m27]दिमेखलाः॥ १५ ॥
@@ -690,6 +1030,21 @@ _________________
 
 रुरुजुः बभुञ्जुः । अमूत्रयन् मूत्रं कृतवन्तः । तथोत्तरवेद्याः मेखलाः सीमासूत्राणि बिभिदुः ॥ १५ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+रुरुजुर् बभञ्जुः । उत्तर-वेद्या मेखलाः सीमा-सूत्राणि । आज्ञा गुरूणां ह्य् अविचारणीया इति हेतोर् न ते दोष-भाजिन इति भावः ॥१५॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+हविःशालायाः पूर्वभागे यजमानादिस्थित्यर्थे गृहे प्राग्वंशशब्दो वर्त्तते । प्राग्वंशः प्राग्धविर्गेहात् इत्यमरोक्तेः ॥१४-१५॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+रुरुजुर् बभञ्जुः ॥१५॥
+</details>
 </details>
 
 #### श्लोक-१६
@@ -704,7 +1059,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Some struck the sages and hermits and some others threatened their wives; some seized the gods who were near and tried to run away.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 अबाधन्त मुनीनन्ये एके पत्नीरतर्जयन्।  
 अपरे जगृहुर्देवान् प्रत्यासन्नान् पलायितान्॥ १६ ॥
@@ -727,6 +1089,21 @@ _________________
 
 अतर्जयन् अभर्त्सयन् । अपरे पलायितान् पुनरनुधावनेन प्रत्यासन्नान् देवान् जगृहुः गृहीतवन्तः ॥ १६ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+प्रत्यासन्नान् पलायितान् समीप-स्थान् पलायितान् अपि जगृहुः ॥१६॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+तिष्ठत, भवतीः संप्रति विधवाः कुर्म इत्यश्लीलवचोभिर्वा पत्नीरतर्जयन । तर्जन्युत्थानपूर्वकमकथयन् । प्रत्यासन्नान्समीपस्थान् ॥१६॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+तिष्ठत भवतीः सम्प्रति विधवाः कुर्महे इति अश्लील-वचनैर् वा पत्नीर् अतर्जयन् ॥१६॥
+</details>
 </details>
 
 #### श्लोक-१७
@@ -741,7 +1118,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Maṇiman arrested Bhṛigu and Virabhadra took hold of the Prajāpati Daksha; Chaṇḍīsa seized the god Pūshana and Nandīsvara the god Bhaga.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 भृगुं बबन्ध मणिमान् वीरभद्रः प्रजापतिम्।  
 [^m28]चण्डीशः पूषणं देवं भगं नन्दीश्वरोऽग्रहीत्॥ १७ ॥
@@ -767,6 +1151,16 @@ _________________
 [^v16]: A,B,T omit पूषणं
 
 </details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+मणिमान्कश्चिद्रुद्रगणनाथः । प्रजापतिं दक्षम् । चण्डीशचण्डेश्वरः ॥१७॥
+
+
+
+
+*न कतमेनापि व्याख्यातम्।*
+</details>
 </details>
 
 #### श्लोक-१८
@@ -781,7 +1175,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Seeing that they were being severely pelted with stones all the priests, those of the assembly and the gods took to flight in different directions.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 सर्व एवर्त्विजो दृष्ट्वा सदस्याः सदिवौकसः।  
 तैरर्द्यमानाः सुभृशं ग्रावभिर्नैकधाऽद्रवन्॥ १८ ॥
@@ -801,6 +1202,21 @@ _________________
 
 सर्वे दिवौकोभिः देवैस्सहिताः सदस्याः सभ्याः ऋत्विजः रुद्रानुचरैः वध्यमानान् भृग्वादीन् दृष्ट्वा भृशं ग्रावभिः शिलाभिरर्द्यमानाः ताड्यमानाः अनेकधादुद्रुवुः ॥ १८ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ग्रावभिर् अर्द्यमानाः नैकधा अनेकधा दुद्रुवुः ॥१८॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+सदस्या विधिदर्शिनः ॥१८॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+ग्रावभिर् अर्द्यमानाः नैकधा दुद्रुवुः ॥१८॥
+</details>
 </details>
 
 #### श्लोक-१९
@@ -815,7 +1231,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+The glorious Virabhadra cut off the beard of Bhṛigu who was pouring the offering with the Sruva in his hand and who had laughed in the assembly showing his beard.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 जुह्वतः स्रुवहस्तस्य श्मश्रूणि भगवान् भवः।  
 भृगोर्लुलु[^m29]ञ्चे सदसि [^m30]योऽहसत् [^m31]श्मश्रु दर्शयन्॥ १९ ॥
@@ -849,6 +1272,21 @@ _________________
 [^v18]: W ञ्छे
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+स्रुवो हस्ते यस्य । भवो वीरभद्रः । लुलुञ्चे उत्पाटितवान् ॥१९॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+लुञ्च-अपनयने ॥१९॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+भवो वीरभद्रः । लुलुञ्चे उत्पाटयामास ॥१९॥
+</details>
 </details>
 
 #### श्लोक-२०
@@ -863,7 +1301,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+In great rage the worshipful Virabhadra pulled out the eyes of Bhaga who fell on the ground and who, standing in the sacrificial hall, had made a sign to the upraiding Daksha with his eye.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 भगस्य नेत्रे भगवान् पातितस्य रुषा भुवि।  
 उज्जहार सदस्योऽक्ष्णा यः शपन्त[^m32]मसूसुचत्॥ २० ॥
@@ -889,6 +1334,21 @@ _________________
 
 भगवान् वीरभद्रः रुषा क्रोधेन भूमौ पातितस्य भगस्य नेत्रे उज्जहार उद्धृतवान्, यो भगः सदसि सभायां स्थितस्सन् शपन्तं शिवनिन्दां कुर्वन्तं दक्षम् अक्ष्णा नेत्रेणाऽसूसुचत् सूचितवान् प्रेरितवानित्यर्थः ॥ २० ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+उज्जहाराद् धृतवान् । यः सदस्थः सभायां स्थितः सन् शपन्तं शिव-निन्दां कुर्वन्तं दक्षम् अक्ष्णाक्षिनि-कोचेनासूसुचत् प्रेरितवान् ॥२०॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+अक्षिनिकोचेन नेत्रचालनेन ॥२०॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+शपन्तं दक्षम् अक्षि-निकोचेन असूसुचत् प्रेरितवान् ॥२०॥
+</details>
 </details>
 
 #### श्लोक-२१
@@ -903,7 +1363,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+As Bala broke the teeth of the king of Kalingas, so did he break down the teeth of the god Pūshan who had laughed showing his teeth, while the most worshipful Rudra was being reproached.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m33]पूष्णश्चापातयद्दन्तान् [^m34]कालिङ्गस्य यथा बलः।  
 शप्यमाने गरिमणि योऽहसद्दर्शयन्दतः॥ २१ ॥
@@ -931,6 +1398,26 @@ _________________
 [^v19]: T ट
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+कलिङ्ग-देश-राजस्यानिरुद्धोद्वाहे बलभद्रो यथा द्यूते दन्तान् पातितवान् । गरिमणि गुरुतरे रुद्रे निन्द्यमाने दतो दन्तान् दर्शयन् यो जहास । पूष्णोर् इति पाठेद् विवचनं---ऐन्द्रापौष्णश् चरुर् भवति इत्य् अत्रान्य-सहितस्यापि पूष्णो दन्त-पात-प्राप्त्य्-अर्थं सूचितवान् । तथा हि---पूषा प्रपिष्ट-भागोऽदन्तको हि तं देवा अब्रुवन् इति विहितस्य पेषणस्य द्वि-दैवत्याभावात् तत्र, तस्य दन्ताः सन्तीति वक्तव्यं स्यात् । नचैतत् सङ्गच्छत इत्य् आशङ्क्य तत्रापि तस्य दन्त-पातोऽवस्थाभेदे प्रवृत्तेन द्वि-वचनेन प्राप्यते, अत एव पूष्णोऽनुग्रहं द्वेधा वक्ष्यति । पूषा तु यजमानस्य दद्भिर् जक्षतु पिष्ट-भुक् इति । केवलश् चेत् प्रपिष्ट-भुग् भविष्यति । अन्य-सहितश् चेद् यजमानस्य दद्भिर् भक्षयिष्यतीत्य् अर्थः ॥२१॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+ऐन्द्रापूषाणौ देवते चरोः स ऐन्द्रापौष्णः । देवाताद्वन्द्वे च ७.३.२ इति पदद्वयादिवृद्धिः । देवताद्वन्द्वे च ६.३.२६ इति पूर्वपदस्यानङ् । अन्यसहितस्येन्द्रसहितस्यापि दन्तपातप्राप्तिरर्थः । प्रयोजनं तद् इति द्विवचनमित्यविशेषणं सूचितवान्मैत्रेय इति शेषः । तद्दर्शयति---तथा हीति । प्रकर्षेण पिष्टः प्रपिष्टो गोधूमचूर्णतण्डुलचूर्णादिस्तल्लक्षणो भागो यस्य स तथा । अदन्तको दन्तरहितः । हि यतो देवास्तं पूषाणमितीत्थमदन्तकमब्रुवन्न् इति मन्त्रविहितस्य पेषणस्य पिष्टभागस्य पूषेत्येकवचनश्रुतेर्द्विदैवत्याभावात् । तत्रेंद्रसाहित्यावस्थायां तस्य पूष्णः वक्तव्यं स्यात् पिष्टातिरिक्तचरुद्रव्यस्य सत्त्वात् । एतत्सदन्तत्वं न च सङ्गच्छते, कुतस् तस्य पूष्णः सदन्तत्वे पूषा तु यजमानस्य दद्भिर्जक्षतु पिष्टभुक् इत्यग्रिमानुग्रहस्यायोग्यत्वापातात् । तत्रापीन्द्रसाहित्यावस्थायाम् अपि । अवस्थाभेदे केवले साहित्य-रूपे । अत एवावस्थाभेदेन पूष्णो द्विविधत्वाद् एव । इत्यर्थः---इति तात्पर्यम् । कालिङ्गस्य कलिङ्गदेशनृपस्य ॥२१॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+पूष्णोर् इति पाठे टीकायां तत्-सहितस्यापीति । इन्द्र-सहितो यः पूषा तस्यापि दन्त-पातम् अकरोद् इति प्राप्त्य्-अर्थम् इत्य् अर्थः । तत्र तस्य दन्तीति तद्-रहितस्येति वक्तव्यं स्यात् । इतीति किं तत्राह दन्ती, स तु पूषा दन्तवान् इत्य् अर्थः । तस्य दन्ताः सन्तीति वा पाठः । आशङ्क्य विचार्य । तत्रापि इन्द्र-सहितत्वेऽपीति पूष्ण इत्य्-आदि पूर्वार्धम् । शप्यमान इत्य्-आदि परार्धम् अनयोः पद्यार्धयोर् विपर्ययेण पाठस् तु न स्वामि-चित्सुखयोः सम्मतः ॥२१॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+कलिङ्ग-देश-राजस्यानिरुद्धोद्वाहे बलभद्रो यथा दन्तान् द्यूते उत्पाटितवान्, गरिमणि गरिमवति रुद्रे । दतो दन्तान् । पुष्णोर् इति पाठे द्वि-वचनम् ऐन्द्रापौष्णश् चरुर् भवतीत्य् अत्रेन्द्र-सहितस्यान्यस्यापि पुष्णो दन्त-पातन-प्राप्त्य्-अर्थं ज्ञेयम् ॥२१॥
+</details>
 </details>
 
 #### श्लोक-२२
@@ -945,7 +1432,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+(Throwing him down and) seating himself on the chest of Daksha he cut (his head) with his sharp-edged weapon, but then the three-eyed god Virabhadra was unable to sever it.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 आक्रम्योरसि दक्षस्य शितधारेण हेतिना।  
 छिन्दन्नपि तदुद्धर्तुं नाशक्नोत् त्र्यम्बकस्तदा॥ २२ ॥
@@ -969,6 +1463,21 @@ _________________
 **त्र्यम्बको** वीरभद्रः **दक्षस्योरसि आक्रम्य** पादं विन्यस्य  
 **शितधारेण हेतिना** खड्गेन **छिन्दन्नपि तदा तच्छिर** इत्यपकृष्यते, **उद्धर्तुं तदा नाऽशक्नोत्** असमर्थोऽभवत् ॥ २२ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+छिन्दन्न् अपीत्य् अत्र शिर इत्य् उपरि व्यक्तीभविष्यति । त्र्यम्बको वीरभद्रः ॥२२॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+तच्छिर उद्धर्तुं छेत्तुम् । तदा छेदनावसरे ॥२२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+हेतिना खड्गेन तन्-मस्तकं त्र्यम्बको वीरभद्रः ॥२२॥
+</details>
 </details>
 
 #### श्लोक-२३
@@ -983,7 +1492,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Thus finding that even the skin of Daksha was not cut by the weapons charmed with the Vedic mantras called Astras, Vīrabhadra who is another form of Hara, the Lord of *Pasus* (souls), was greatly astounded and long pondered what to do.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 शस्त्रैरस्त्रान्वितै[^m35]रेनमनिर्भिन्नत्वचं हरः।  
 विस्मयं परमापन्नो दध्यौ पशुपतिश्चिरम्॥ २३ ॥
@@ -1010,6 +1526,21 @@ _________________
 पशूनां पतिः स वीरभद्रः मखे अध्वरे संज्ञपनं ॥ २३ ॥
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अस्त्रान्वितैर् मन्त्र-सहितैः । अनिर्भिन्ना त्वग् यस्य तथा-भूतं दृष्ट्वेति शेषः ॥२३॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+तच्छिर उद्धर्तुं छेत्तुम् । तदा छेदनावसरे ॥२३॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+शस्त्रैः खड्गादिभिः अस्त्रान्वितैर् शर-त्रिशूलादि-सहितैर् इच्छन्न् अत्वचं दृष्ट्वेति शेषः ॥२३॥
+</details>
 </details>
 
 #### श्लोक-२४
@@ -1024,7 +1555,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Recollecting the method of slaying the sacrificial animal in a sacrifice, the Lord of souls cut by that method the head of Daksha whom he now made the animal to be sacrificed by the sacrificer, and severed it from his body.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 दृष्ट्वा संज्ञप[^m36]नं योगं पशूनां स पतिर्मखे।  
 यजमानप[^m37]शोः कस्य कायात्तेनाहरच्छिरः॥ २४ ॥
@@ -1052,6 +1590,21 @@ _________________
 यद्वा, यजमानस्य यः पशुः देवतोद्देशेन यजमानेन त्यक्ष्यमाणः पशुः तस्य, संज्ञपनं मारणं **योगम्** उपायं निश्चित्य  
 तेनैव योगेन तस्य दक्षस्य कायात् शिर अहरत् उद्धृतवान् ॥ २४ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+स पशूनां पतिर् मखे संज्ञपनं योगं कण्ठ-निष्पीडनादि-रूपं मारणोपायं दृष्ट्वा तेनोपायेनाहरत् ॥२४॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+स प्रसिद्धः पशुपतिः वीरभद्रः अंशांशिनोरभेदोपचाराद्भवत्र्यंबकपशुपतिहरशब्दा वीरभद्रवाचका एव वह्निकणवह्निन्यायेन वा । यजमान एव पशुस् तस्य ॥२४॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+संज्ञपनं योगं कण्ठ-निष्पीडनेन त्रोटनं, तेनोपायेनाहरत् ॥२४॥
+</details>
 </details>
 
 #### श्लोक-२५
@@ -1066,7 +1619,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Then arose a shout of approbation "Well done! Excellent", from among the *Bhūtas*, *Pretas*, and *Piśachas* who praised that act of Vīrabhadra, while the shout to the contrary effect (censuring the act) arose from others (Brahmins and others.)
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 साधुवादस्तदा तेषां कर्म [^m38]तत्तस्य [^m39]शंसताम्।  
 भूतप्रेतपिशाचानामन्येषां तद्विपर्ययः॥ २५ ॥
@@ -1091,6 +1651,21 @@ _________________
 
 तच्छिरश्छेदनरूपं कर्म शंसतां स्तुवतां भूतादीनां साधुवादः अभवत् । अन्येषां ब्राह्मणादीनां तद्विपर्ययः असाधुवादः अभवदित्यर्थः ॥ २५ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अन्येषां ब्राह्मणादीनां तद्-विपर्ययोऽसाधु-वादः अभूद् इति शेषः ॥२५॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+तेषां रुद्रगणानाम् । साधु कृतम् इति जल्पः साधुवादः ॥२५॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+अन्येषां विप्रादीनां तद्-विपर्ययोऽसाधु-वादः ॥२५॥
+</details>
 </details>
 
 #### श्लोक-२६
@@ -1105,7 +1680,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+In his rage he threw Daksha's head as an offering into the same *Dakshiṇāgni* and, having burnt that sacrificial edifice, he set out for the Kailāsa, the home of the Guhyakas.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 जुहावैतच्छिरस्त[^m40]स्मिन् दक्षिणाग्नावमर्षितः।  
 तद्देवयजनं दग्ध्वा प्रातिष्ठद् गुह्यकालयम्॥ २६ ॥
@@ -1141,5 +1723,40 @@ _________________
 गुह्यकालयं कैलासं प्रातिष्ठत् प्रययौ ॥ २६ ॥  
 इति श्रीमद्भागवते चतुर्थस्कन्धे श्रीवीरराघवविदुषा लिखितायां भागवतचन्द्रचन्द्रिकायां व्याख्यायां पञ्चमोऽध्यायः ॥ ५ ॥
 
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+गुह्यकालयं कैलासम् ॥२६॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+तस्मिन्यज्ञे । दक्षिणसंज्ञाग्नौ । स च (दक्षश्च) देवयजनं च (यज्ञश्च) इति समाहारद्वन्द्वो वा ॥२६॥
+
+इति श्रीमद्-भागवत-भावार्थ-दीपिका-प्रकाशे चतुर्थ-स्कन्धे पञ्चमो\ऽध्यायः ॥५॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+गुह्यकालयं कैलासम् ॥२६॥
+
+इति सारार्थ-दर्शिन्यां हर्षिण्यां भक्त-चेतसाम् ।
+
+चतुर्थे पञ्चमोऽध्यायः सङ्गतः सङ्गतः सताम् ॥\*॥
+
+
+
+
+इति श्रीमद्-भागवते महा-पुराणे ब्रह्म-सूत्र-भाष्ये पारमहंस्यं संहितायां वैयासिक्यां चतुर्थ-स्कन्धे श्री-विदुर-मैत्रेय-संवादे दक्ष-यज्ञ-विध्वंसनं नाम
+
+पञ्चमोऽध्यायः ।
+
+॥५॥
+
+
+
+
+**(४.६)**
 </details>
 </details>

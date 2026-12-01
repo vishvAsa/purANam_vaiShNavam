@@ -9,6 +9,11 @@ title = "०२ गजेन्द्रोपाख्याने"
 
 ग्राहके द्वारा गजेन्द्रका पकड़ा जाना
 </details>
+
+<details><summary>Subba Rau - विषयः</summary>
+
+Description of the scene where the great elephant was seized by the Alligator.
+</details>
 </details>
 
 #### श्लोक-१
@@ -26,7 +31,14 @@ title = "०२ गजेन्द्रोपाख्याने"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:—There was a beautiful and lofty mountain, O king, well known as the Trikuta surrounded by the sea of milk, ten thousand yojanas in height.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 आसीद् गिरिवरो राजंस्त्रिकूट इति विश्रुतः।  
 क्षीरोदेनावृतः श्रीमान् योजनायुतमुच्छ्रितः॥ १ ॥
@@ -55,6 +67,28 @@ _________________
 
 उक्तम् एवाह । आसीद् इत्यादिना अध्याय-त्रयेण । ग्राह-ग्रहणात् प्राक्तनीं गजेन्द्रस्यावस्थां वक्तुं तावत् तद्-आवास-स्थानं त्रिकूटाचलं वर्णयति - **आसीद् इति** । हे राजन् ! त्रिकूट इति प्रसिद्धः कश्चिद् गिरि-श्रेष्ठः, आसीत् । स च क्षीर-समुद्रेणा ऽऽवृतः, क्षीराब्धि-द्वीपस्थ इत्य् अर्थः । श्रीमान् शोभावान् रत्नादि-समृद्धिमान् वा योजनायुतोन्नतः ॥ १ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तुर्ये मन्व्-अन्तरे प्रोक्तं गजेन्द्रस्य विमोक्षणम् ।
+
+द्वितीयादि-त्रिभिस् तत् तु विस्तरेणोपवर्ण्यते ॥
+
+द्वितीये तु गजेन्द्रस्य गजीभिः क्रीडतो जले ।
+
+दैवाद् ग्राह-गृहीतस्य हरि-स्मृतिर् उदीर्यते ॥
+
+आसीद् अस्ति ॥१॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+त्रिकूट-तत्र-स्थोऽद्यानसरो-वर्णन-विश्रुतेः ।
+
+द्वितीयेऽत्र गजेन्द्रेण ग्राहार्तेन हरिः स्मृतः ॥
+
+आसीद् अस्ति ॥१॥
+</details>
 </details>
 
 #### श्लोक-२
@@ -67,7 +101,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+It occupies an area of as many yojanas as it is high, and it has three summits of gold, silver and iron with which it illuminates the sea of milk, the cardinal points and the sky;
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तावता विस्तृतः पर्यक् त्रिभिः शृङ्गैः पयोनिधिम्।  
 [^m1]दिशश्च रोचयन्नास्ते रौप्यायसहिरण्मयैः॥ २ ॥
@@ -92,6 +133,16 @@ _________________
 
 परितस् तावता योजनायुतेन विस्तृतश् च । त्रिकूट-समाख्या-बीजम् आह - रौप्याय-स-हिरण्मयैः त्रिभिः शृङ्गैः मुख्यैः पयोनिधिं दिशश् च रोचयन्न् अद्याप्य् आस्ते ॥ २ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तावता योजनायुतेन । पर्यक् परितः । त्रिकूट-समाख्या-बीजम् आह—त्रिभिः शृङ्गैर् मुख्यैः ॥२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+पर्यक् परितः । तावता योजनायुतेनैव । त्रिकूट-समाख्याया बीजम् आह—त्रिभिः मुख्यैर् शृङ्गैर् दिशः ऊर्ध्व-गता एव ॥२॥
+</details>
 </details>
 
 #### श्लोक-३
@@ -104,7 +155,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+And also the directions with other summits beautifully formed of precious jewels and minerals and covered with various trees, creepers and shrubs and resounding with cataracts of mountain currents.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 अन्यैश्च ककुभः सर्वा रत्नधातुविचित्रितैः।  
 नानाद्रुमलतागुल्मैर्निर्घोषैर्निर्झराम्भसाम्॥ ३ ॥
@@ -130,6 +188,16 @@ _________________
 
 तथा रत्नैर् धातुभिर् गैरिकादिभिर् विचित्रैर् अन्यैश् च शृङ्गैः ककुभां दिशः रोचयन् आस्ते इति पूर्वेणान्वयः । नानाविधैर् द्रुम-लतानां गुल्मैर् लताभिर् गुल्मैश् च इति वा । निर्झराम्भसां गिरि-नदी-जलानां घोषैश् च रोचयन्न् आस्ते इति पूर्वेणान्वयः ॥ ३ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अन्यैश् च शृङ्गैर् निर्झराम्भसां निर्घोषैश् च ककुभः । सर्वा रोचयन्न् आस्त इति पूर्वेणैवान्वयः । कथं-भूतैः शृङ्गैः । रत्नैर् धातुभिश् च विचित्रितैः । नाना-विधानां द्रुम-लतानां गुल्मा येषु तैः ।
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+अन्यैः शृङ्गैः ककुभः सर्वा अष्टाव् एव पर्यक् दिशो रोचयन्न् आस्त इति पूर्वेणैवान्वयः । निर्घोषैर् दिशां रोचना तासु प्रतिध्वनि-समर्पणेनेति ज्ञेयम् ॥३॥
+</details>
 </details>
 
 #### श्लोक-४
@@ -142,7 +210,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+On every side its foot is washed by the waves of milk and so it makes the earth (about it) dark green on account of its glossy rocks of emerald green.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m2]स चावनिज्यमानाङ्घ्रिः समन्तात् पयऊर्मिभिः।  
 करोति श्यामलां भूमिं [^m3]हरिन्मरकताश्मभिः॥ ४ ॥
@@ -174,6 +249,16 @@ _________________
 [^v2]: A,B,T पाठ
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+पयस ऊर्मिभिः समन्ताद् अवनिज्यमानाम् अङ्घ्रयो मुल-प्रान्ता यस्य । हरिद्भिः पलाश-वर्णैः ॥४॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+पयस ऊर्मिभिः समन्ताद् अवनिज्यमाना अङ्घ्रयो मुल-प्रान्ता यस्य सः । हरित्सु अष्ट-दिक्षु स्थितैर् मरकताश्मभिर् मध्य-वर्तिनीं भूमिं दुर्वादल-श्यामलां करोति ॥४॥
+</details>
 </details>
 
 #### श्लोक-५
@@ -186,7 +271,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+Its valleys are frequented by Siddhas, Charanas, Gandharvas, great Nagas, Kinnaras and Apsaras women, who (all) gather there for sport.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 सिद्धचारणगन्धर्व[^m4]विद्याधरमहोरगैः।  
 किन्नरैरप्सरोभिश्च क्रीडद‍्भिर्जुष्ट[^m5]कन्दरः॥ ५ ॥
@@ -218,7 +308,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+There, noble lions roar impatiently as if in reply to rival lions at the mountain, the caves of which are deeply resonant with the sounds of Kinnara music.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 यत्र संगीतसन्नादैर्नदद‍्गुहममर्षया।  
 अभिगर्जन्ति हरयः श्लाघिनः परशङ्कया॥ ६ ॥
@@ -243,6 +340,16 @@ _________________
 [^v4]: W घिन
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+किन्नरादीनां सङ्गीत-सन्नादैर् नदन्त्यो गुहा यस्मिन् प्रदेशे तम् अभिगर्जन्ति । हरयः सिंहाः । अमर्षया असहनेन ॥६॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+किन्नरादीनां सङ्गीत-सन्नादैर् नदन्त्यो गुहा यस्मिन् तम् प्रदेशम् अभि लक्ष्यीकृत्य अमर्षया असहनेन । पर-शङ्कया गर्जन्ति । श्लाघिनः कत्थमानाः ॥६॥
+</details>
 </details>
 
 #### श्लोक-७
@@ -255,7 +362,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+It was picturesque with valleys studded with many forests, herds of beasts, charming trees, lakes, parks and birds of sweet voices.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 नानारण्यपशुव्रातसङ्कुलद्रोण्यलङ्कृतः।  
 चित्रद्रुमसुरोद्यानकलकण्ठविहङ्गमः॥ ७ ॥
@@ -278,6 +392,16 @@ _________________
 [^v5]: A,B,T add अस्ति
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+नाना ये आरण्याः पशवस् तेषां व्रातैः सङ्कुलाभिर् द्रोणीभिर् अलङ्कृत आस्ते । किं च, चित्रा द्रुमा येषु तेषु सुरोद्यानेषु कल-कण्ठा मधुर-स्वना विहङ्गमा यस्मिन् ॥७॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+चित्रा द्रुमा येषु तेषु सुरोद्यानेषु कलकण्ठा विहङ्गमा यत्र स आस्ते ॥७॥
+</details>
 </details>
 
 #### श्लोक-८
@@ -290,7 +414,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+It was adorned with rills and lakes of crystal water in which shoals of sand glittered like jewels and it was wafted with winds, fragrant and cool, by blowing over perfumed waters in which the celestial women bathed and sported.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 सरित्सरोभिरच्छोदैः पुलिनैर्मणिवालुकैः।  
 देवस्त्रीमज्जनामोदसौर[^m6]भाम्ब्वनिलैर्युतः॥ ८ ॥
@@ -315,6 +446,16 @@ _________________
 
 किञ्च । सरितश् च सरांसि च तैर् अच्छोदैः निर्मलोदक-युक्तैः मणय एव वालुका येषु तैः पुलिनैश् च देव-स्त्रीणां मज्जनेन य आमोदः तेन सौरभेण युक्तान्य् अम्बून्य् अनिलाश् च तैश् च युक्तः आस्ते ॥ ८ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+किं च, स्वच्छोदकैः सरित्-सरोभिर् युतः । मणय इव वालुका येषु, तैः पुलिनैश् च युतः । देव-स्त्रीणां मज्जनेन य आमोदस् तेन सौरभ-युक्तान्य् अम्बून्य् अनिलाश् च तैश् च युत आस्ते ॥८॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+देव-स्त्रीणां मज्जनेन य आमोदस् तेन सौरभ्य-युक्तान्य् अम्बूनि अनिलाश् च तैर् युतः ॥८॥
+</details>
 </details>
 
 #### श्लोक-९
@@ -327,7 +468,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+In one of its valleys there was a garden (paradise) called ‘Ritumat’ belonging to the noble and glorious Varuna, which was the play-ground of the celestial women.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तस्य द्रोण्यां भगवतो वरुणस्य महात्मनः।  
 उद्यानमृतुमन्नाम [^m7]ह्याक्रीडं सुरयोषिताम्॥ ९ ॥
@@ -355,6 +503,16 @@ _________________
 [^v6]: W क्रीडा
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तस्य द्रोण्यां वरुणस्योद्यानम् आस्ते ॥९॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+ऋतुमान् नामोद्यानम् आस्ते ॥९॥
+</details>
 </details>
 
 #### श्लोक-१०
@@ -367,7 +525,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau (vv. 10–14)</summary>
+
+On every side it was adorned with celestial trees, always bearing flowers and fruits, viz., Mandaras, Parijatas, Asokas and Champakas, Chutas, Priyalas, Jack trees, Mango trees, and Amratakas, Kramukas, Nalikeras, Karjuras and Bijapurakas, Madhukas, Salatalas, Tamalas, Asanas, Arjunas, Arishtas, Udumburas, Plakshas, Banian trees, Kimsuka and Sandalwood trees, Pichumandas, Kovidaras, Saralas, Suradarus, Draksha, Ikshu, Rambha, Jambu, Badari, Akshabhayamalas, and surrounded by Bilva, Kapitha, Jambiras, Bhallataka and others. In that garden was a great lake full of golden lotuses in blossom.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 सर्वतोऽलङ्कृतं दिव्यैर्नित्यं[^m8] पुष्पफलद्रुमैः।  
 मन्दारैः पारिजातैश्च पाटलाशोकचम्पकैः॥ १० ॥
@@ -383,6 +548,11 @@ _________________
 सर्वतोऽलङ्कृतैर्दिव्यैः नित्यपुष्पफलद्रुमैः।  
 मन्दारैः पारिजातैश्च पाटलाशोकचम्पकैः॥ १० ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+गिरि-वनादि सर्वं ध्येयम् इति वक्ष्यति । अतो गिरिम् उपवर्ण्य वनं वर्णयति—सर्वतोऽलङ्कृतम् इति । पुनर् गिरिं वर्णयति—इति चतुर्भिः । मन्दारादिभिर् वृत इत्य् अन्वयः ॥१०॥
+</details>
 </details>
 
 #### श्लोक-११
@@ -395,7 +565,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 चूतैः प्रियालैः पनसैराम्रैराम्रातकैरपि।  
 क्रमुकैर्नालिकेरैश्च खर्जूरैर्बीजपूरकैः॥ ११ ॥
@@ -412,7 +582,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 मधूकैः सालतालैश्च तमालैरसनार्जुनैः।  
 अरिष्टोदुम्बरप्लक्षैर्वटैः किंशुकचन्दनैः॥ १२ ॥
@@ -429,7 +599,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 पिचुमन्दैः कोविदारैः सरलैः सुरदारुभिः।  
 द्राक्षेक्षुरम्भाजम्बूभिर्बदर्यक्षाभयामलैः॥ १३ ॥
@@ -455,7 +625,9 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 बिल्वैः कपित्थैर्जम्बीरैर्वृतो भल्लातकै[^m9]रपि।  
 तस्मिन्सरः सुविपुलं लसत्काञ्चनपङ्कजम्॥ १४ ॥
@@ -483,6 +655,16 @@ _________________
 [^v7]: A,B,T Omit परि
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तस्मिन् गिरौ सर आस्ते । तद् वर्णयति—सुविपुलम् इत्य्-आदि सार्धैः पञ्चभिः । लसन्ति काञ्चन-पङ्कजानि यस्मिन् ॥१४॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+मन्दारादिभिर् वृत इति पुं-लिङ्ग-निर्देशेन गिरि-वर्णनेन व्याख्यायमाने तस्मिन् सर इत्य् अत्र तत्-पदेन प्रक्रान्ते गिराव् एवोच्यमाने तत्रत्य सरसि गजेन्द्रावगाहनादि-कथायां सत्याम् ऋतुमन् नाम्नो वरुणोद्यानस्य वर्णनम् अप्रस्तुतत्वाद् व्यर्थं स्यात् तस्माद् वृत इत्य् आर्ष्यत्वाद् वृतम् इत्य् उद्यान-विशेषणम् एव व्याख्येयं, अस्मिन्न् उद्याने सर आस्ते तद् वर्णयति सार्धैः पञ्चभिः । शकुन्तैः पक्षिभिः सहितम् । मत्स्यानां कच्छपानां च सञ्चारेण चलतां पद्मानां रजसा युक्तं पयो यस्मिंस् तत् । नित्यम् ऋतवः फल-पुष्पादि-सम्पादनार्थं येषु तैः ॥१४-१९॥
+</details>
 </details>
 
 #### श्लोक-१५
@@ -495,7 +677,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+It looked grand with the splendour of Lilies, Utpalas, Kalharas, and Satapatras and was delightful with gladsome bees humming and with birds singing sweet notes.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 कुमुदोत्पलकह्लारशतपत्रश्रियोर्जितम्।  
 मत्तषट्पद[^m10]निर्घुष्टं शकुन्तै[^m11]श्च कलस्वनैः[^m11]॥ १५ ॥
@@ -512,6 +701,11 @@ _________________
 
 कुमुदादीनां श्रियोर्जितं समृद्धं, मत्तैर् मधुपान-मत्तैः षट्पदैः भृङ्गैः कलो मधुरः स्वनो येषां तैः । शकुन्तैः पक्षिभिश् च निर्घुष्टं ध्वनितम् ॥ १५ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+कुमुदादीनां श्रिया ऊर्जितम् । कलः स्वनो येषां तैः शकुन्तैश् च निर्धुष्टम् ॥१५॥
+</details>
 </details>
 
 #### श्लोक-१६
@@ -524,7 +718,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+It was full of swans, Ruddy geese, and water-fowls called Chakravakas; over the lake everywhere were heard the grateful cries of innumerable water-fowls, Koyashties and Datyuhas.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 हंसकारण्डवाकीर्णं चक्राह्वैः सारसैरपि।  
 जलकुक्‍कुटकोयष्टिदात्यूहकुलकूजितम्॥ १६ ॥
@@ -533,6 +734,11 @@ _________________
 <details><summary>वीरराघवः</summary>
 
 हंसैः कारण्डवैश् च आकीर्णं सङ्कुलं चक्रवाकैः सारसैर् अप्य् आकीर्णम् । समस्तेनाप्य् आकीर्ण-पदेन प्रधानत्वात् सापेक्षेण अप्य् अन्वयः । जल-कुक्कुटादीनां कुलैः कूजितम् । कलेति पाठान्तरम् । तत्र कलं मधुरं भवति यथा तथा कूजितम् ॥ १६ ॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+चक्राह्वैः सारसैर् अप्य् आकिर्णम् । जल-कुक्कुटादीनां कुलैः कूजितम् ॥१६॥
 </details>
 </details>
 
@@ -546,7 +752,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau (vv. 17–19)</summary>
+
+Its waters were overlaid with the pollen of lotuses agitated by the movements of fishes and turtles; it was surrounded with Kadambas, Canes, Nala, Nipa, Vanchulakas, Kundas, Kurabakas, Asokas, Sirishas, Kutajas, Ingudas, Kubjakas, Swarnayuthas, Nagas and Punnagas; Mallikas, Satapatras, Madhavi and other creepers; thus it was full of grandeur with these trees and many others bearing fruits in every season.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 मत्स्यकच्छपसञ्चारचलत्पद्मरजः पयः।  
 कदम्बवेतस[^m12]नलनीपवञ्जुलकैर्वृतम्॥ १७ ॥
@@ -569,6 +782,11 @@ _________________
 
 मत्स्यानां कच्छपानाञ् च सञ्चारेण च चलतां चलानां पद्मानां रजसा युक्तं पयो जलं यस्मिन् कदम्बादिभिः युतम् ॥ १७ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+मत्स्यानां कच्छपानां च सञ्चारेण चलतां पद्मानां रजसा युक्तं पयो यस्मिंस् तत् ॥१७॥
+</details>
 </details>
 
 #### श्लोक-१८
@@ -581,7 +799,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 कुन्दैः कुरबकाशोकैः शिरीषैः कुटजेङ्गुदैः।  
 कुब्जकैः स्वर्णयूथीभिर्नागपुन्नागजातिभिः॥ १८ ॥
@@ -603,7 +821,9 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 मल्लिकाशतपत्रैश्च माधवीजालकादिभिः।  
 शोभितं तीरजैश्चान्यैर्नित्यर्तुभिरलं द्रुमैः॥ १९ ॥
@@ -623,6 +843,11 @@ _________________
 
 नित्यम् ऋतवः फल-पुष्पादि-सम्पत्ति-हेतवो येषां तैर् अन्यैश् च नीरजैर् द्रुमैर् अलम् अलङ्कृतम्, अलम् अत्यर्थं शोभितम् इति वा ऽन्वयः ॥ १९ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+नित्यम् ऋतवः फल-पुष्पादि-संपत्ति-हेतवो येषां तैर् अलं शोभितम् ॥१९॥
+</details>
 </details>
 
 #### श्लोक-२०
@@ -637,7 +862,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+There, once upon a time, a king elephant resorted to that mountain and those forests, in company with his consorts and ranged about, breaking and treading down the thorny shrubs growing under Canes and Kichaka bamboos.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तत्रैकदा तद‍्गिरिकाननाश्रयः करेणुभिर्वारणयूथपश्चरन्।  
 सकण्ट[^m13]कं कीचकवेणुवेत्रवद् विशालगुल्मं प्ररुजन्वनस्पतीन्॥ २० ॥
@@ -664,6 +896,16 @@ _________________
 
 तत्रैवं स्थिते एकदा तद्-गिरि-काननाश्रयः वारण-यूथपः गजेन्द्रः करेणुभिः गजीभिश् चरन् तृषार्दितेन स्व-यूथेन वृतस् तस्य सरोवरस्याभ्याशं समीपम् अगमद् इति पञ्चमेनान्वयः । किं कुर्वन् ? कण्टकैस् सहितं कीचक-वेणु-वेत्रवन्तं विशालं गुल्मं लतादि सन्दर्भं वनस्पतींश् च प्ररुजन् प्रभञ्जन् ॥ २० ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तत्रैवं सत्य् एकदा तद्-गिरि-काननाश्रयो वारण-यूथपः करेणुभिश् चरंस् तृषार्दितेन स्व-यूथेन वृतः सरोवरस्याभ्याशं समीपम् अगमद् इति पश्चिमेनान्वयः । किं कुर्वन् । कीचक-वेणु-वेत्र-वन्तं विशालं गुल्मं लतादि-सन्दर्भं वनस्पतींश् च प्ररुजन् प्रभञ्जन् ॥२०॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+तत्रैकदा वारण-यूथपः अगमद् इति पञ्चमेनान्वयः । किं कुर्वन् करेणुभिश् चरन् स्व-भक्ष्यं भुञ्जानः कीचक-वेत्रवन्तं विशालं गुल्मं प्ररुजन् प्रभञ्जन् ॥२०॥
+</details>
 </details>
 
 #### श्लोक-२१
@@ -678,7 +920,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Perceiving him by scent alone, lions and great elephants, tigersand other wild beasts and beasts of prey, and rhinoceroses and huge serpents, white and black sarabhas and chamaris take to flight in terror.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 यद‍्गन्धमात्राद्धरयो गजेन्द्रा व्याघ्रादयो व्यालमृगाः सखड्गाः।  
 महोरगाश्चापि भयाद् द्रवन्ति सगौरकृष्णाः शरभाश्चमर्यः॥ २१ ॥
@@ -698,6 +947,16 @@ _________________
 
 तम् एव विशिनष्टि - यस्य गजेन्द्रस्य गन्ध-मात्रात् वायु-प्रसार-मात्रात् सिंह-प्रभृतयो मृगाः प्रतिपक्षिणो गजाश् च भयात् पलायन्ते ॥ २१ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+कथं-भुतः ? यस्य गन्ध-मात्राद् धरयः सिंहा गजेन्द्रादयश् च भयाद् द्रवन्ति पलायन्ते ॥२१॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+हरयः सिंहाः ॥२१॥
+</details>
 </details>
 
 #### श्लोक-२२
@@ -712,7 +971,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Elsewhere the weaker animals, *viz.*, wolves, hogs, buffaloes, bisons, bears, porcupines, gopuchchas, salavrikas, monkeys; deer, hares and others fearlessly roam by suffrage.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 वृ[^m14]का वराहा महिषर्क्षशल्या गोपुच्छ[^m15]सालावृकमर्कटाश्च।  
 [^m16]अन्यत्र क्षुद्रा हरिणाः शशादयश्चरन्त्यभीता यदनुग्रहेण॥ २२ ॥
@@ -738,6 +1004,16 @@ _________________
 
 अन्ये क्षुद्रा हरिण्यादयो मृगास् तु यस्य गजेन्द्रस्य अनुग्रहेणा ऽनुज्ञानेन अभीता निर्भयाश् चरन्ति चेरुः ॥ २२ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+वृकादयः क्षुद्रा अल्पाः प्राणिनोऽन्यत्र तद्-दृष्टि-पथं त्यक्त्वा चरन्ति ॥२२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+यद्-अनुग्रहेण तु वृकाद्याः क्षुद्रा अपि चरन्ति । किन्त्व् अन्यत्र तद्-दृष्टि-पथं त्यक्त्वा ॥२२॥
+</details>
 </details>
 
 #### श्लोक-२३
@@ -752,7 +1028,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Oppressed with heat, surrounded by other elephants, male and female, and followed by the youthful elephants dripping with temporal juice, shaking by its weight the mountain all over and attended by swarms of bees drinking the temporal juice;.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 स घर्मतप्तः करिभिः करेणुभिर्वृतो मदच्युत्कलभैर[^m17]भिद्रुतः।  
 गिरिं गरिम्णा परितः प्रकम्पयन् निषेव्यमाणोऽलिकुलैर्मदाशनैः॥ २३ ॥
@@ -769,6 +1052,16 @@ _________________
 
 स गजेन्द्रो घर्मेणा ऽऽतपेन तप्तः मद-स्रावि-करिभिः करेणुभिः कलभैश् च अनुद्रुतः, मद-स्राविभिः कलभैश् चा ऽनुद्रुत इति वा । गरिम्णा स्थौल्येन गिरिं प्रकम्पयन्, मदम् अश्रन्तीति तथा तैर् अलिकुलैर् निषेव्यमाणः ॥ २३ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+पुनः कीदृशः ? घर्म-तप्तः । मद-च्युन् मद-स्रावी । मदम् अश्नन्तीति तथा तैः ॥२३॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+तस्मिन्न्न् एव सरोवरे अभ्यासो यस्य तद् यथा स्यात् तथेति तत्रावगाहनादौ निःशङ्कत्वं व्यञ्जितम् ॥२३-२४॥
+</details>
 </details>
 
 #### श्लोक-२४
@@ -783,7 +1076,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+The king elephant scented the breeze blowing from the lake not very far off, — the breeze laden with the pollen of lotus, his eyes wild with pride, accompanied by his herd, panting with thirst, soon made to the vicinity of the lake.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 सरोऽनिलं पङ्कजरेणुरूषितं जिघ्रन्वि[^m18]दूरान्मदविह्वलेक्षणः।  
 वृतः स्वयूथेन तृषार्दितेन तत् सरोवराभ्याशमथागमद् द्रुतम्॥ २४ ॥
@@ -820,7 +1118,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+He plunged into it; and to his heart's content drank of its nectar-like water highly perfumed with the pollen of golden lotuses and lilies and, also sucking it up with his trunk, showered himself all over with that water and became refreshed.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 विगाह्य तस्मिन्नमृताम्बु निर्मलं हेमारविन्दोत्पलरेणुवासितम्।  
 पपौ निकामं निजपुष्करोद्‍धृतं [^m19]ह्यात्मानमद‍्भिः स्नपयन्गतक्लमः॥ २५ ॥
@@ -850,6 +1155,16 @@ _________________
 [^v8]: A,B,T अमृताम्बु
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+निजेन पुष्करेण कराग्रेणोद्धृतम् । गत-क्लमः सन्निकामं पपौ ॥२५॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+निजेन पुष्करेण कराग्रेण ॥२५॥
+</details>
 </details>
 
 #### श्लोक-२६
@@ -864,7 +1179,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+The haughty elephant, yet full of compassion and like unto a householder, made his mates and youthful attendants drink of the water and bathed them with the water drawn up by means of his trunk; but through the supreme will of the Lord, the poor creature did not perceive the (impending) peril.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m20]स्वपुष्करेणोद्‍धृतशीकराम्बुभिर्निपाययन्संस्नपयन्यथा गृही।  
 घृणी करेणूः कलभांश्च दुर्मदो नाऽचष्ट कृच्छ्रं कृपणोऽजमायया॥ २६ ॥
@@ -895,6 +1217,11 @@ _________________
 [^v12]: W Omits इत्यर्थः
 
 </details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+करेणुः स्त्रीः कलभान् सुतांश् च स्नपयन् ॥२६॥
+</details>
 </details>
 
 #### श्लोक-२७
@@ -909,7 +1236,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+There, O king, a very powerful alligator prompted by Providence revengefully seized him by the foot. Having thus come to distress through the will of the Lord, the powerful elephant exerted himself according to his strength (to shake off the hold).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तं तत्र कश्चिन्नृप दैवचोदितो ग्राहो बलीयांश्चरणे रुषाऽग्रहीत्।  
 यदृच्छयैवं व्यसनं गतो गजो यथाबलं सोऽतिबलो विचक्रमे॥ २७ ॥
@@ -943,7 +1275,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+On seeing the Lord of the herd being dragged with great force, the she-elephants shrieked, not knowing what to do, while the other elephants (though helping him) from behind and on the sides could not rescue him.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तथाऽऽतुरं यूथपतिं करेणवो विकृष्यमाणं तरसा बलीयसा।  
 विचुक्रुशुर्दीनधियोऽपरे गजाः पार्ष्णिग्रहास्तारयितुं न चाशकन्॥ २८ ॥
@@ -966,6 +1305,16 @@ _________________
 [^v13]: A,B,T Omit
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+दीन-धियः करेण-वस्तं केवलं विचुक्रुशुः ॥२८॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+ग्राहेण विकृष्यमाणं तं दीन-धियः करेणवः केवलं विचुक्रुशुर् एव पार्ष्णि-ग्रहास् तद्-उद्धरणे साहाय्यवन्तः ॥२८॥
+</details>
 </details>
 
 #### श्लोक-२९
@@ -980,7 +1329,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+O Lord of the earth, while the great elephant and the alligator were thus fighting the duel and were dragging each other from outside and inside and (still) both alive, a thousand years rolled away and at this the Immortals were astonished.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 नियुध्यतोरेवमिभेन्द्रनक्रयोर्विकर्षतोरन्तरतो बहिर्मिथः।  
 समाः सहस्रं व्यगमन् महीपते सप्राणयोश्चित्रममंसतामराः॥ २९ ॥
@@ -1014,7 +1368,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Then it came about that through that long period of time the courage, energy, strength, and force of the great elephant thus dragged and harassed in water were almost exhausted; on the other hand everything was in the other way with the aquatic monster (the inhabitant of water).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 ततो गजेन्द्रस्य मनोबलौजसां कालेन दीर्घेण महानभूद् व्ययः।  
 विकृष्यमाणस्य जलेऽवसीदतो विपर्ययोऽभूत् सकलं जलौकसः॥ ३० ॥
@@ -1034,6 +1395,16 @@ _________________
 
 ततः सहस्र-समानन्तरं दीर्घेण भूयसा कालेन जले विकृष्यमाणस्य अत एव अवसीदतः खिद्यतो गजेन्द्रस्य मन-आदीनां व्ययः क्षयो ऽभूत् । तत्र मन उत्साह-शक्तिः, बलं शरीरम्, ओज ऐन्द्रियम् । जलम् ओक आश्रयो यस्य तस्य ग्राहस्य तु इदं हेतु-गर्भम् । सकलं मन-आदिकं विपर्ययो ऽभूत्, अधिकम् अभूद् इत्य् अर्थः ॥ ३० ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+मन उत्साह-शक्तिः, बलं शारीरम्, ओजः ऐन्द्रियं तेषाम् । सकलं बलादि । विपर्ययो विपरीतम् अधिकम् । जलौकसो ग्राहस्य ॥३०॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+जलौकसो ग्राहस्य । विपर्ययो बलादीनां व्ययस्याभावः प्रत्युताधिक्यम् इत्य् अर्थः । सकलं सर्वं यथा स्यात् तथाभूत्, विपर्ययस्योत्पत्तिः सम्पूर्णैव न त्व् अंशेनेत्य् अर्थः ॥३०॥
+</details>
 </details>
 
 #### श्लोक-३१
@@ -1048,7 +1419,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+When the lordly elephant was thus in danger of life, the creature long unable to rescue himself, under imperceptible force (and through chance), began to ponder and arrived at this conclusion.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 इत्थं गजेन्द्रः स यदाऽऽप संकटं प्राणस्य देही विवशो यदृच्छया।  
 अपारयन्नात्मविमोक्षणे चिरं दध्याविमां बुद्धिमथाभ्यपद्यत॥ ३१ ॥
@@ -1071,6 +1449,16 @@ _________________
 [^v14]: A,B,T मन्व
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+स इत्थं यदा प्राणस्य सङ्कटम् आप । यतो देही ॥३१॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+दध्यौ किम् इदं मे कर्मेति यदा पराममर्श, तदा इमां बुद्धिं सहसैव प्राप ॥३१॥
+</details>
 </details>
 
 #### श्लोक-३२
@@ -1085,7 +1473,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+"These elephants, my relations cannot rescue me in this distress; much less the she-elephants; I am now bound with cords in the form of the alligator by the Omnipotent Maker; even in this condition I resort (for my shelter) to that perfect Being who is the last resort of all.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 न मामिमे ज्ञातय आतुरं गजाः कुतः करिण्यः प्रभवन्ति मोचितुम्।  
 ग्राहेण पाशेन विधातुरावृतोह्यहञ्च[^m21] तं यामि परं परायणम्॥ ३२ ॥
@@ -1115,6 +1510,16 @@ _________________
 [^v15]: A,B,T द
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+बुद्धिम् एवाह—न माम् इति । अहं न च प्रभवामि । यतो ग्राह-रुपेण केवलं विधातुः पाशेनावृतः । तथापि तं परं परमेश्वरं परेषां ब्रह्मादीनाम् अयनम् आश्रय-भूतं शरणं यामि ॥३२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+बुद्धिम् एवाह न माम् इमे गजा अपि मोक्षितुं मोक्षयितुम् प्रभवन्ति करिण्यः कुतः ? यतो ग्राह-रूपेण विधातुः पाशेनावृतः, तद् अपि परं परमेश्वरं परायणं परमाश्रयं शरणं यामि, अहं चेति यद्यप्य् अहं पशुत्वाद् अज्ञस् तद् अपीत्य् अर्थः ॥३२॥
+</details>
 </details>
 
 #### श्लोक-३३
@@ -1129,7 +1534,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+"We should go to Him as our asylum, who is the most powerful Lord, beyond the range of our preception and protects the affrighted fugitive pursued by the powerful serpent of death with irresistible force, — Him afraid of whom Death himself takes to flight."
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 यः कश्चनेशो बलिनोऽन्तकोरगात् प्रचण्डवेगादभिधावतो भृशम्।  
 भीतं प्रपन्नं परिपाति यद‍्भयान्मृत्युः प्रधावत्यरणं तमीमहि॥ ३३ ॥
@@ -1164,5 +1576,40 @@ _________________
 
 इति श्रीमद्-भागवते अष्टम-स्कन्धे श्री-वीर-राघव-विदुषा लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां द्वितीयो ऽध्यायः ॥ २ ॥
 
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+कोऽसौ यं शरणं यासि ? तत्राह—यः कश्चनेति । अन्तक एवोरगस् तस्मात् । तं शरणम् ईमहि व्रजेम । यद्-भयाद् इत्य् अत्र श्रुतिः ।
+
+
+> भीषास्माद् वातः पवते भीषोदेति सूर्यः ।   
+> भीषास्माद् अग्निश् चेन्द्रश् च मृत्युर् धावति पञ्चमः ॥ इति ॥३३॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+कोऽसौ यं शरणं यासीति ? तत्राह—य इति । यद्-भयाद् इत्य् अत्र श्रुतिः—
+
+
+> भीषास्माद् वातः पवते भीषोदेति सूर्यः ।   
+> भीषास्माद् अग्निश् चेन्द्रश् च मृत्युर् धावति पञ्चमः ॥ इति ॥३३॥
+
+
+
+
+इति सारार्थ-दर्शिन्यां हर्षिण्यां भक्त-चेतसाम् ।
+
+अष्टमस्य द्वितीयोऽयं सङ्गतः सङ्गतः सताम् ॥*॥
+
+—ओ)०(ओ**—**
+
+
+> इति श्रीमद्-भागवते महा-पुराणे ब्रह्म-सूत्र-भाष्ये पारमहंस्यं संहितायां वैयासिक्याम् अष्टम-स्कन्धे   
+> गजेन्द्रोपाख्याने द्वितीयोऽध्यायः ।
+
+॥ ८.२ ॥
+
+(८.३)
 </details>
 </details>

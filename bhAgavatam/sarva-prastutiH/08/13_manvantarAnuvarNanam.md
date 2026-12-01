@@ -9,6 +9,11 @@ title = "१३ मन्वन्तरानुवर्णनम्"
 
 आगामी सात मन्वन्तरोंका वर्णन
 </details>
+
+<details><summary>Subba Rau - विषयः</summary>
+
+Manvantaras, Seventh to Fourteenth, described.
+</details>
 </details>
 
 #### श्लोक-१
@@ -26,7 +31,14 @@ title = "१३ मन्वन्तरानुवर्णनम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:—The son of Vivasvat, the Manu, is the well-known Sraddhadeva. He is the Seventh and present Manu. Hear of his descendants.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 मनुर्विवस्वतः पुत्रः श्राद्धदेव इति श्रुतः।  
 सप्तमो वर्तमानो यस्तदपत्यानि मे शृणु॥ १ ॥
@@ -46,6 +58,24 @@ title = "१३ मन्वन्तरानुवर्णनम्"
 
 तद् एवं षष्ठं चाक्षुष-मन्वन्तरं सचरित्राजितावतारं निरूप्या ऽथ सप्तमादि-मन्वन्तराण्य् आह मुनिः यावद्-अध्याय-समाप्ति - **मनुरिति** । अधुना विद्यमानः सप्तमो मनुः विवस्वतः पुत्रः श्राद्ध-देव इति प्रसिद्धः । तस्य श्राद्ध-देवस्या ऽपत्यानि पुत्रान् कथयतो मे मत्तः शृणु ॥ १ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+त्रयोदशे तु वर्ण्यन्ते सप्तमादीन्य् अनुक्रमात् ।
+
+मन्व्-अन्तराणि सर्वाणि षड्-विधानि पृथक् पृथक् ॥
+
+सप्तमादि-मन्व्-अन्तराण्य् आह—मनुर् इत्य्-आदिना यावद् अध्याय-समाप्ति ॥१॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+मन्वन्तराणि मन्व्-आदि-षट्कवन्ति समासतः ।
+
+सप्तमादीनि कथ्यन्ते क्रमाद् अत्र त्रयोदशे ॥१॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-२
@@ -58,7 +88,12 @@ title = "१३ मन्वन्तरानुवर्णनम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+The sons are Ikshvaku, Nabhaga, Dhrishta, Saryati, Narishyanta, Naabhaga and the seventh is called Dishta.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 इक्ष्वा[^m1]कुर्नभगश्चैव[^m1] धृष्टः शर्यातिरेव च।  
 नरिष्यन्तोऽथ नाभागः सप्तमो दिष्ट उच्यते॥ २ ॥
@@ -78,7 +113,12 @@ title = "१३ मन्वन्तरानुवर्णनम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+Karusha, Prishadhra, and the tenth is known as Vasumat. These are the ten sons of Vaivaswata Manu, O victorious king.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 करू[^m2]षकः पृषध्रश्च दशमो वसुमान्स्मृतः।  
 मनोर्वैवस्वतस्यैते दश पुत्राः परन्तप॥ ३ ॥
@@ -115,7 +155,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+The Adityas, Vasus, Rudras, Visvadevas, the family of the Gods, Maruts, Aswins, Ribhava are the Gods, O king, and Indra among them is Purandara.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 आदित्या वसवो रुद्रा विश्वेदेवा मरुद‍्गणाः।  
 अश्विनावृ[^m3]भवो राजन्निन्द्रस्तेषां पुरन्दरः॥ ४ ॥
@@ -141,6 +188,11 @@ _________________
 [^v1]: A,B,T Omit देवानाम्
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+आदित्य्-आदयो देवा इत्य् अन्वयः ॥४॥
+</details>
 </details>
 
 #### श्लोक-५
@@ -153,7 +205,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+Kasyapa, Atri, Vasishta, Viswamitra, Gautama, Jamadagni and Bharadwaja are seven sages known at the time.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 कश्यपोऽत्रिर्वसिष्ठश्च विश्वामित्रोऽथ गौतमः।  
 जमदग्निर्भरद्वाज इति [^m4]सप्तर्षयः स्मृताः॥ ५ ॥
@@ -188,7 +245,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+During this Manvantara also there has been an Avatara of the Lord Vishnu (in relation to Kasyapa and Aditi) born as the youngest of Aditi's sons, in the form of a dwarf (Vamana).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m5]अत्रापि भगवज्जन्म कश्यपाददितेरभूत्।  
 आदित्यानामवरजो विष्णुर्वामनरूप[^m6]धृत्॥ ६ ॥
@@ -215,6 +279,16 @@ _________________
 
 अवतारम्-आह - **अत्रापीति** । अत्रा ऽपि सप्तमे मन्वन्तरे कश्यपात्पितुः अदितेर् मातुश्-च भगवज्-जन्मा ऽभूत्, भगवान् अवततारेत्य् अर्थः । स च विष्णुः उपेन्द्राख्यो वामन-रूपं धरतीति तथा आदित्यानां विवस्वानर्यमा पूषेत्य्-आदीनां षष्ठ-स्कन्धोक्तानां मध्ये अवरं जन्म यस्य सः, आदित्यानां कनीयान् इत्य् अर्थः ॥ ६ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+भगवतो जन्म अवतारः । तम् एवाह—आदित्यानां विवस्वान् अर्यमा पूषेत्य्-आद्य्-उक्तानां मध्ये अवरं जन्म यस्य सः ॥६॥
+</details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+अत्रापीति पद्यं स्वाम्य्-असम्मतं, किन्तु पुस्तकेषु दृश्यते ॥६॥
+</details>
 </details>
 
 #### श्लोक-७
@@ -227,7 +301,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+I have briefly described to you seven Manvantaras and shall now tell you of the coming Manvantaras with which Vishnu's Avataras are also connected.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 संक्षेपतो मयोक्तानि सप्त मन्वन्तराणि ते।  
 भविष्या[^m7]ण्यपि वक्ष्यामि विष्णोः श[^m8]क्त्यन्वितानि च॥ ७ ॥
@@ -257,6 +338,11 @@ _________________
 [^v2]: W Omits अथ
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+शक्त्याऽवतारेणान्वितानि ॥७॥
+</details>
 </details>
 
 #### श्लोक-८
@@ -269,7 +355,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Vivaswat had two wives, both daughters of Viswakarma, namely, Sajna and Chaya of whom, O great king, I have already told you.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 विवस्वतश्च द्वे [^m9]जाये विश्वकर्मसुते उभे।  
 संज्ञा छाया च राजेन्द्र ये प्रागभिहिते तव॥ ८ ॥
@@ -295,6 +388,11 @@ _________________
 [^v3]: A,B,T इति
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अष्टमं मनुं वक्तुं कथाम् आह**—**विवस्वत इति त्रिभिः ॥८॥
+</details>
 </details>
 
 #### श्लोक-९
@@ -307,7 +405,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Some say that he had a third wife called Badava; of these the children of Sajna are three, Yama, Yami and Sraddhadeva; know also the children of Chaya.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तृती[^m10]यां वडवामेके[^m10] तासां संज्ञासुतास्त्रयः।  
 यमो यमी श्राद्धदेवश्छायायाश्च सुताञ्छृणु॥ ९ ॥
@@ -327,6 +432,11 @@ _________________
 [^v5]: W Omits
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+एके वडवां तृतीयाम् आहुः, मम तु संज्ञैव वडवेति मतम् । तद् उक्तं षष्ठे—सैव भूत्वाथ वडवा नासत्यौ सुषुवे भुवि इति। यमश् च यमी च यमुना श्राद्ध-देवश् चेति त्रयः सुताः ॥
+</details>
 </details>
 
 #### श्लोक-१०
@@ -339,7 +449,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Savarni and a daughter Tapati who became the wife of Samvarana and the third son was Sanaischara; and the Aswins are the sons of Badava.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 सावर्णिस्तपती[^m11] कन्या भार्या संवरणस्य या।  
 शनैश्चरस्तृतीयोऽभूदश्विनौ वडवात्मजौ॥ १० ॥
@@ -365,6 +482,11 @@ _________________
 [^v6]: W सूतौ
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+सावर्णिः पुत्रः ॥१०॥
+</details>
 </details>
 
 #### श्लोक-११
@@ -377,7 +499,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+On the advent of the eighth Manvantara Saavarni will be Manu; Nirmoka, Virajaska and others, O king, the sons of Saavarni.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 अष्टमेऽन्तर[^m12] आयाते सावर्णिर्भविता मनुः।  
 निर्मोह[^m13]विरजस्काद्याः सा[^m14]वर्णेस्तनया [^m15]नृपाः॥ ११ ॥
@@ -423,7 +550,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+Then the Gods are Sutapas, Virajas and Amritaprabhas, Bali the son of Virochana will become Indra for them.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तत्र देवाः सुतपसो विरजा अमृतप्र[^m16]भाः।  
 तेषां विरोचनसुतो बलिरिन्द्रो भविष्यति॥ १२ ॥
@@ -461,7 +593,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+That Bali bestowed this earth (in the seventh Manvantara) on Vishnu who asked for three feet of ground and eschewing the rich place of Indra achieved by him will gradually attain realisation.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 दत्त्वेमां याचमानाय विष्णवे यः पदत्रयम्।  
 राद्धमिन्द्रपदं [^m17]हित्वा ततः सिद्धिमवाप्स्य[^m18]ति॥ १३ ॥
@@ -479,6 +618,11 @@ _________________
 [^v9]: A,B,T तत्प्र
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+पद-त्रयं याचमानायेमां सर्वां महीं सप्तमे मन्व्-अन्तरे दत्त्वाऽष्टमे मन्व्-अन्तरे विष्णोः प्रसादेन च राद्धं लब्धम् इन्द्र-पदं हित्वेत्य् अर्थः ॥१३॥
+</details>
 </details>
 
 #### श्लोक-१४
@@ -491,7 +635,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+That Bali who was bound by the glorious Lord and by the same Lord pleased with him was installed in the region of Sutala surpassing the splendour of Swarga—is still there like the king of the celestial region.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 योऽसौ भगवता बद्धः प्रीतेन सुतले पुनः।  
 निवेशितोऽधिके स्वर्गादधुनाऽऽस्ते स्वराडिव॥ १४ ॥
@@ -511,6 +662,13 @@ _________________
 
 यो ऽसौ बलिर् भगवता बद्धः पुनः प्रीतेन तेनैव भगवता सुतले स्वर्गाद् अप्य् अधिके लोके निवेशितो ऽधुना स्वराड्-इन्द्र इवा ऽऽस्ते ॥ १४ ॥
 </details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+योऽसाव् इति पुनर् निवेशित इत्य् अन्वयः _॥१४॥_
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-१५
@@ -523,7 +681,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Galava, the glorious Rama, Drona's son Aswathama, Kripa, Rishya sringa and our father the glorious Badarayana;
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 गालवो दीप्तिमान् रामो द्रोणपुत्रः कृपस्तथा।  
 ऋष्यशृङ्गः पितास्माकं भगवान् बादरायणः॥ १५ ॥
@@ -532,6 +697,11 @@ _________________
 <details><summary>वीरराघवः</summary>
 
 अत्र मन्वन्तरे भविष्यतः सप्तर्षीन् आह - **गालव** इति । रामः परशुरामः, द्रोण-पुत्रो ऽश्वत्थामा, कृपः कृपाचार्यः ॥ १५ ॥
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+रामः परशुरामः। द्रोण-पुत्रोऽश्वत्थामा । इदानीं तु स्व-योगत आसते ॥१५-१६॥
 </details>
 </details>
 
@@ -545,7 +715,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+These will be the seven sages then and they are even now practising their yoga, O king, in their respective hermitages.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 इमे सप्तर्षय[^m19]स्तस्मिन् भविष्यन्ति स्वयोगतः।  
 इदानीमासते राजन् स्वे स्व आश्रममण्डले॥ १६ ॥
@@ -585,7 +760,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+The powerful Lord takes an Avatara called Sarvabhauma in relation to Devaguhya and Sarasvati. He snatches the state from Purandara and confers it on Bali.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m20]देवगुह्यात्सरस्वत्यां सार्वभौ[^m21]म इति प्रभुः।  
 स्थानं पुरन्दराद्‍धृत्वा बलये दास्यतीश्वरः॥ १७ ॥
@@ -617,6 +799,13 @@ _________________
 [^v13]: A,B,T लमधि
 
 </details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+अद्भुत इन्द्रः ॥१९॥
+
+**—**ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-१८
@@ -629,7 +818,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+The Ninth Manu is Dakshasaavarni born of Varuna; and his sons are Bhutaketu, Deepthakethu and others, O king.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 नवमो दक्षसावर्णिर्मनुर्वरुणसम्भवः।  
 [^m22]धृतकेतुर्दीप्तकेतुरित्याद्यास्तत्सुता[^m23] नृ[^m24]पाः॥ १८ ॥
@@ -677,7 +871,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+Paras and Marichigarbhas and others are the Gods and Adbhuta was Indra, it is said; Dyutimat and others will then be the seven sages.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m25]पारा मरीचिगर्भाद्या दे[^m26]वा इन्द्रोऽद‍्भुतः स्मृतः।  
 द्युतिमत्प्रमुखास्तत्र भविष्यन्त्यृषयस्ततः॥ १९ ॥
@@ -719,7 +918,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+Of Ayushmat by Amboodara Rishabha will be born with the Amsa of Hari, and Adbhuta will enjoy the three worlds made prosperous by Him.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 आयुष्मतोऽम्बुधारायामृषभो भग[^m27]वत्कला।  
 भविता येन सं[^m28]राद्धां त्रिलोकीं भोक्ष्य[^m29]तेऽद‍्भुतः॥ २० ॥
@@ -758,7 +962,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+The tenth Manu is Brahma Saavarni the worthy son of Upasloaka; his sons are Bhoorishena and others; Havishmat and others will be Brahmins (sages). [Even in that Manvantara there will be an Avatara of Hari known as Srimurti in the house of the Prajapatis; and by Him the world will be made happy.]
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 दशमो ब्रह्मसावर्णिरुपश्लोकसुतो महान्।  
 तत्सुता भूरिषेणाद्या हविष्मत्प्रमुखा द्विजाः॥ २१ ॥
@@ -780,7 +989,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Havishman, Sukriti, Satya, Jaya, and Murti are the Brahmins (sages) then; Suvasana, Virudha and others are the Gods; Sambhu is Indra.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 हविष्मान्सु[^m30]कृतिः सत्यो [^m31]जटामूर्तिस्तदा द्विजाः।  
 [^m32]सुवासनवि[^m33]रुद्धाद्या देवाः शम्भुः सुरेश्वरः॥ २२ ॥
@@ -816,6 +1032,11 @@ _________________
 [^v20]: A,B,T भविता
 
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+हविष्मत्-प्रमुखा इत्य् उक्तानाम् एव केषाञ्चिन् नामान्य् आह**—**हविष्मान् इति ॥२२॥
+</details>
 </details>
 
 #### श्लोक-२३
@@ -828,7 +1049,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Born of Vishuchi, Vishvaksena will make friends with Sambhu; the glorious Lord thus appeared in His own essential form in the house of Prajapati.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 विष्वक्सेनो विषूच्यां तु शम्भोः[^m34]सख्यं करिष्यति।  
 [^m35]जातोंऽशांशेन भगवान् गृहे विश्व[^m36]सृजो विभुः॥ २३ ॥
@@ -857,6 +1085,13 @@ _________________
 
 अवतारम् आह - विष्वक्सेनो विभुर् भगवान् विश्वजितो गृहे तद्-भार्यायां विषूच्यां स्वांशेना ऽवतीर्णः शम्भोर् इन्द्रस्य सख्यं करिष्यति ॥ २३ ॥
 </details>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+विषूच्यां जातः सन् ॥२३॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-२४
@@ -869,7 +1104,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+The eleventh Manu is Dharmasavarni, possessed of control over his mind; he will have ten sons named Satyadharma and others.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 मनुर्वै धर्मसावर्णिरेकादशम आत्मवान्।  
 अनाग[^m37]तास्तत्सुताश्च सत्यधर्मादयो दश॥ २४ ॥
@@ -892,6 +1134,11 @@ _________________
 
 एकादश-मन्वन्तर-षट्कम् आह - **मनुर्** इति । आत्मवान् प्रशस्त-मनस्को धर्म-सावर्णिर् इति प्रसिद्धः एकादशो मनुर् भविष्यति । एकादशम् इत्य् आर्षम् । तस्य धर्म-सावर्णेस् सुताः दश सत्य-धर्मादयो ऽनागताः भवितारः ॥ २४ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+एकादशम् इत्य्-आदिर् आर्षः ॥२४॥
+</details>
 </details>
 
 #### श्लोक-२५
@@ -904,7 +1151,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+Vihangamas, Kamagamas, Nirvanaruchis are the Gods; Vaidhrita is Indra, and for them Aruna and others are the sages.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 विहङ्गमाः कामगमा निर्वा[^m38]णाः रुचयः सुराः।  
 इन्द्र[^m39]स्तु वैधृतस्तेषामृषयश्चारुणादयः॥ २५ ॥
@@ -946,7 +1198,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+Then the son of Aryaka, known as Dharmasetu, born of Vaidhrita, with the Amsa of Hari will protect the three worlds.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m40]आर्यकस्य सुतस्तत्र धर्मसेतुरिति स्मृतः।  
 वैधृ[^m41]तायां हरेरंशस्त्रिलोकीं धारयिष्यति॥ २६ ॥
@@ -990,7 +1247,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+The twelfth Manu will be Rudrasavarni, O king, and his sons are Devavan, Upadeva, Devasreshta and others.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 भविता [^m42]रुद्रसावर्णी राजन् द्वादशमो मनुः।  
 देववानुपदेवश्च देव[^m43]ज्जेष्ठादयः सुताः॥ २७ ॥
@@ -1029,7 +1291,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+Ritadhama will be then Indra; Harita and others the Gods, and the Rishis are Tapomurti, Tapaswi, Agnidhraka and others.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m44]ऋतुधामा च तत्रेन्द्रो देवाश्च हरितादयः।  
 ऋषयश्च तपोमूर्तिस्तप[^m45]श्चाग्नीध्रकादयः॥ २८ ॥
@@ -1071,7 +1338,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Born as the son of Satyasahas and Sunrita, the powerful Swadhama with an Amsa of Hari will make the period of that Manu very glorious.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 स्वधामाख्यो हरेरंशः साधयिष्यति तन्मनोः।  
 अन्तरं सत्य[^m46]सहसः सूनृतायाः सुतो विभुः॥ २९ ॥
@@ -1094,6 +1368,18 @@ _________________
 
 स्व-सुधामाख्यो हरेर् अंशावतारः, तस्य मनोः रुद्र-सावर्णेर् अन्तरं साधयिष्यति । स सत्य-सहस् सूनृतयोः सुतः ॥ २९ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तस्य मनोर् अन्तरं साधयिष्यति, सत्यसहसः सूनृतायाश् च सुतः सन् ॥२९॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+मनोर् अन्तरं मन्वन्तरम् इत्य् अर्थहेतु । सहसः पितुः ॥२९॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-३०
@@ -1106,7 +1392,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+The thirteenth Manu will be Devasavarni, master of his mind; Chitrasena, Vichitra, and others are his sons.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 मनुस्त्रयोदशो भाव्यो देवसावर्णिरात्मवान्।  
 चित्रसेनविचित्राद्या देवसावर्णिदेहजाः॥ ३० ॥
@@ -1141,7 +1432,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+The Gods then bear the names of Sukarma, Sutrama, etc. and Divaspati will be Indra; Nirmoka, Tatvadarsa and others will be the seven sages then.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 देवाः सुकर्मसुत्रामसंज्ञा इन्द्रो दिवस्पतिः।  
 निर्मो[^m47]कतत्त्वदर्शाद्या भविष्यन्त्यृषयस्तदा॥ ३१ ॥
@@ -1176,7 +1472,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+The son of Devahotra, master of yoga, with an Amsa of Hari will be born of Brihati and become the helper of Divaspati, (the Indra).
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 देवहोत्रस्य तनय उपहर्ता दिवस्पतेः।  
 योगेश्वरो हरेरंशो बृहत्यां सम्भविष्यति॥ ३२ ॥
@@ -1196,6 +1499,18 @@ _________________
 
 देव-होत्रस्य भार्यायां बृहत्यां हरेर् अंशः सम्भविष्यति, स च योगेश्वराख्यो देव-होत्रस्य तनयो दिवस्पतेर् इन्द्रस्य उपहर्ता इष्ट-सम्पादको भविता ॥ ३२ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+दिवस्पतेर् इन्द्रस्योपहर्ता संपादकः संभविष्यति ॥३२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+दिवस्पतेर् इन्द्रस्य उपहर्ता उपकर्ता ॥३२॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-३३
@@ -1208,7 +1523,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>Subba Rau</summary>
+
+The fourteenth Manu will be Indrasavarni; Uru, Gambheerabuddhi and others will be his sons.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 मनुर्वा इन्द्रसावर्णिश्चतुर्दशम एष्यति[^m48]।  
 [^m49]उरुगम्भीरवस्वाद्या[^m49] इन्द्रसावर्णिवीर्यजाः॥ ३३ ॥
@@ -1242,7 +1562,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Pavitras and Chakshusas will be the Gods and Suchi the Indra; Agni, Bahu, Suchi, Suddha, Magadha and others will be the sages.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m50]पवित्राश्चाक्षुषा देवाः शुचिरिन्द्रो भविष्यति।  
 अग्निर्बाहुः शुचिः [^m51]शुक्रो मागधाद्यास्तपस्विनः॥ ३४ ॥
@@ -1274,6 +1601,13 @@ _________________
 
 देव-गणास् तु पवित्रादि-संज्ञिताः । इन्द्रश् शुचिर् इति प्रसिद्धः भविष्यति । तपस्विनः सप्तर्षयो अग्न्य्-आदयः ॥ ३४ ॥
 </details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+तपस्विन ऋषयः ॥३४॥
+
+—ओ)०(ओ**—**
+</details>
 </details>
 
 #### श्लोक-३५
@@ -1286,7 +1620,14 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau</summary>
+
+Then Hari will appear as the son of Satrayana and Vitana and bear the name of Brihatbhanu and, O great king, He will extend the courses of sacrificial duties.
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 [^m52]सत्रायणस्य तनयो बृहद‍्भानुस्तदा हरिः।  
 [^m53]वितानायां महाराज क्रियातन्तून्वितायिता॥ ३५ ॥
@@ -1311,6 +1652,11 @@ _________________
 
 हरिर् भगवान् सत्रायणस्य तनयो बृहद्-भानुर् इति प्रसिद्धो भविष्यति । हे महाराज ! स च बृहद्-भानुः वितानायां सत्रायणस्य भार्यायां जातः क्रिया-तन्तून् यज्ञ-कर्म-सन्तानान् वितायिता विस्तारयिष्यति ॥ ३५ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+क्रियातन्तून् कर्म-सन्ततीः । वितायिता विस्तारयिष्यति ॥३५॥
+</details>
 </details>
 
 #### श्लोक-३६
@@ -1323,7 +1669,16 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+
+
+<details><summary>Subba Rau (vv. 36–37)</summary>
+
+O king, these fourteen Manu periods relating to the past, the present and the future have been described to thee and a Kalpa of a thousand Yugas is measured by these.
+
+[Vishnu will be gracious unto him who, O king, will listen to this account of the fourteen Manus.]
+</details>
+
+<details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 राजंश्चतुर्दशैतानि त्रिकालानुगतानि ते।  
 प्रोक्तान्येभि[^m54]र्मतः कल्पो युगसाहस्रपर्ययः॥ ३६ ॥
@@ -1361,5 +1716,32 @@ _________________
 
 इति श्रीमद्-भागवते अष्टम-स्कन्धे श्री-वीर-राघव-विदुषा लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां त्रयोदशो ऽध्यायः ॥ १३ ॥
 
+</details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+युग-साहस्रेण पर्ययः परिवर्तो यस्य। युग-सहस्र-प्रमाण इत्य् अर्थः ॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+युग-सहस्रेण पर्यायोऽन्तो यस्य सः ।
+
+इति सारार्थ-दर्शिन्यां हर्षिण्यां भक्त-चेतसाम् ।
+
+त्रयोदशोऽष्टमस्यायं सङ्गतः सङ्गतः सताम् ॥*॥
+
+—ओ)०(ओ**—**
+
+
+> इति श्रीमद्-भागवते महा-पुराणे ब्रह्म-सूत्र-भाष्ये पारमहंस्यं संहितायां वैयासिक्याम् अष्टम-स्कन्धे   
+> मन्वन्तरानुवर्णनं नाम   
+> त्रयोदशोऽध्यायः ।
+
+॥१३॥
+
+—ओ)०(ओ**—**
+
+(८.१४)
 </details>
 </details>
