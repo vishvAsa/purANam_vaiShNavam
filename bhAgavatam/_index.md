@@ -13,3 +13,8 @@ unicode_script: devanagari
 
 S. Subba Rau (tr.), The Srimad Bhagavatam, 2 vols., Tirupati: Sri Venkatesa Printing Works, 1928 ([Pramāṇa (`in.purana.bhagavata~en-subbarau`)](https://indike.org/pramana/in.purana.bhagavata~en-subbarau), Public domain (translation first published before 1931); scan hosted by the Internet Archive, transcribed for Pramāṇa by Gemini 3.8 Flash).
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका) - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Shrimad Bhagavata Anvitartha Prakashika By Gangasahaya Edited By Ramtej Pandey Sanskrit Puranas Pothi Illustrated Delhi 1987 Chaukhamba Sanskrit Pratishthan; ed. Ramtej Pandey; Chaukhamba Sanskrit Pratishthan; 1987 ([Pramāṇa (`in.purana.bhagavata!anvitarthaprakasika`)](https://indike.org/pramana/in.purana.bhagavata!anvitarthaprakasika), Scan of a printed edition hosted by the Internet Archive (archive.org); the ancient text is in the public domain; the edition's own matter (introduction, notes) may be under copyright — shown with attribution).
+</details>
