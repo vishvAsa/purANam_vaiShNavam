@@ -14,6 +14,18 @@ title = "१० इन्द्रवृत्रासुरयुद्धव�
 
 Requested by the gods Dahyan casts off his body through yoga. With the Vajrayudha made of those bones Indra fights with Vrithra.
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Chapter Summary</summary>
+
+As described in this chapter, after Indra obtained the body of Dadhīci, a thunderbolt was prepared from Dadhīci’s bones, and a fight took place between Vṛtrāsura and the demigods.
+
+Following the order of the Supreme Personality of Godhead, the demigods approached Dadhīci Muni and begged for his body. Dadhīci Muni, just to hear from the demigods about the principles of religion, jokingly refused to relinquish his body, but for higher purposes he thereafter agreed to give it up, for after death the body is usually eaten by low animals like dogs and jackals. Dadhīci Muni first merged his gross body made of five elements into the original stock of five elements and then engaged his soul at the lotus feet of the Supreme Personality of Godhead. Thus he gave up his gross body. With the help of Viśvakarmā, the demigods then prepared a thunderbolt from Dadhīci’s bones. Armed with the thunderbolt weapon, they prepared themselves to fight and got up on the backs of elephants.
+
+At the end of Satya-yuga and the beginning of Tretā-yuga, a great fight took place between the demigods and the *asuras.* Unable to tolerate the effulgence of the demigods, the *asuras* fled the battle, leaving Vṛtrāsura, their commander in chief, to fight for himself. Vṛtrāsura, however, seeing the demons fleeing, instructed them in the importance of fighting and dying in the battlefield. One who is victorious in battle gains material possessions, and one who dies in the battlefield attains a residence at once in the celestial heavens. In either way, the fighter benefits.
+</details>
+</details>
 </details>
 
 #### श्लोक-१
@@ -33,8 +45,6 @@ Requested by the gods Dahyan casts off his body through yoga. With the Vajrayudh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -57,11 +67,6 @@ Sri Suka said:— The glorious Hari, protector of the Universe, thus instructed 
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षिद्राजने! विश्वद जीवनदातनाद श्रीहरियु इन्द्रनिगॆ हीगॆ आदेशवन्नु कॊट्टु, देवतॆगळ ऎदुरिनल्ले अन्तर्धान हॊन्दिदनु.॥1॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-हरिरेवमादिश्यान्तर्दधावित्याह मुनिः । इन्द्रमिति । एवमित्थमिन्द्रं समादिश्याज्ञाप्य विश्वस्य सुखकरो भगवाननिमेषाणां देवानां पश्यतां सतां तत्रैवान्तरधीयतान्तर्हितवान् ॥ १ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 दशमे केशवादिष्ट- दध्यङ्ङ् अस्थिज-वज्र-धृत् ।
@@ -69,11 +74,32 @@ Sri Suka said:— The glorious Hari, protector of the Universe, thus instructed 
 इन्द्रोऽयुध्यत वृत्तेण सासुरेण-स-निर्जरः ॥१॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+हरिरेवमादिश्यान्तर्दधावित्याह मुनिः । इन्द्रमिति । एवमित्थमिन्द्रं समादिश्याज्ञाप्य विश्वस्य सुखकरो भगवाननिमेषाणां देवानां पश्यतां सतां तत्रैवान्तरधीयतान्तर्हितवान् ॥ १ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 दधीचो याचितात् प्राप्तैर् अस्थिभिर् वज्र-निर्मितिः ।
 
 दशमेऽभूज् जयश् चाजौ देवानाम् असुरैः सह ॥१॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*bādarāyaṇiḥ* *uvāca* — Śrī Śukadeva Gosvāmī said; *indram* — Indra, the heavenly King; *evam* — thus; *samādiśya* — after instructing; *bhagavān* — the Supreme Personality of Godhead; *viśva*-*bhāvanaḥ* — the original cause of all cosmic manifestations; *paśyatām* *animeṣāṇām* — while the demigods were looking on; *tatra* — then and there; *eva* — indeed; *antardadhe* — disappeared; *hariḥ* — the Lord.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śrī Śukadeva Gosvāmī said: After instructing Indra in this way, the Supreme Personality of Godhead, Hari, the cause of the cosmic manifestation, then and there disappeared from the presence of the onlooking demigods.**
+</details>
 </details>
 </details>
 
@@ -86,8 +112,6 @@ Sri Suka said:— The glorious Hari, protector of the Universe, thus instructed 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -110,19 +134,35 @@ O Bharata! the great Rishi of Atharva race, solicited according to instructions,
 अनन्तर देवतॆगळु उदार शिरोमणि अथर्ववेदियाद दधीचिय बळिगॆहोगि भगवन्तन आज्ञानुसारवागि बेडि कॊण्डरु. देवतॆगळ बेडिकॆयन्नु केळि दधीचिगळिगॆ बहळ आनन्दवायितु. अवरु नगुत्ता देवतॆगळल्लि हेळिदरु.॥2॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-हे भारत ! भगवदुक्तप्रकारेण देवैरभियाचितो दध्यङ्ङाथर्वणः अथर्वणः पुत्रः मुनिः परब्रह्ममननशीलः महान् "कृतकृत्याः प्रतीक्षन्ते मृत्युं प्रियमिवातिथिम्" इत्युक्तविधगुणसम्पन्नः अत एव मोदमानः हृष्टचित्तः प्रहसन्निव परिहासं कुर्वन्निवेदं वक्ष्यमाणमुवाच ॥ २ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 मोदमान एव तन् मुखाद् धर्मं श्रोतु-कामः प्रत्याचक्षाण इवोवाच—अपीति द्वाभ्याम् ॥२॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+हे भारत ! भगवदुक्तप्रकारेण देवैरभियाचितो दध्यङ्ङाथर्वणः अथर्वणः पुत्रः मुनिः परब्रह्ममननशीलः महान् "कृतकृत्याः प्रतीक्षन्ते मृत्युं प्रियमिवातिथिम्" इत्युक्तविधगुणसम्पन्नः अत एव मोदमानः हृष्टचित्तः प्रहसन्निव परिहासं कुर्वन्निवेदं वक्ष्यमाणमुवाच ॥ २ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 मोदमानेऽपि प्रहसन्न् इव याच्ञा-प्रत्याख्यानेन तान् तिरस्कुर्वन्न् इव ॥२॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tathā* — in that manner; *abhiyācitaḥ* — being begged; *devaiḥ* — by the demigods; *ṛṣiḥ* — the great saintly person; *ātharvaṇaḥ* — Dadhīci, the son of Atharvā; *mahān* — the great personality; *modamānaḥ* — being merry; *uvāca* — said; *idam* — this; *prahasan* — smiling; *iva* — somewhat; *bhārata* — O Mahārāja Parīkṣit.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O King Parīkṣit, following the Lord’s instructions, the demigods approached Dadhīci, the son of Atharvā. He was very liberal, and when they begged him to give them his body, he at once partially agreed. However, just to hear religious instructions from them, he smiled and jokingly spoke as follows.**
+</details>
 </details>
 </details>
 
@@ -135,8 +175,6 @@ O Bharata! the great Rishi of Atharva race, solicited according to instructions,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -159,19 +197,35 @@ O gods, do you not realise what unbearable misery with loss of consciousness is 
 देवतॆगळिरा! प्राणिगळिगॆ सायु वाग ऎष्टु कष्टवागुत्तदॆ? ऎम्बुदु बहुशः निमगॆ गॊत्तिल्लवॆन्दु काणुत्तदॆ. प्रज्ञॆ इरुववरॆगॆ अवरिगॆ असह्य पीडॆयन्नु सहिसबेकागुत्तदॆ मत्तु कॊनॆगॆ अवु मूर्छितरागुत्तारॆ. ॥3॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-उक्तिमेवाह - अपीत्यादिना विष्णव इत्यन्तेन । तावत्तेषां विवक्षितं श्रोतुकामः प्रत्यचिख्यासुरिवाह दध्यङ् - अपीति । हे वृन्दारकाः ! शरीरिणां संस्थायामन्तकाले यो दुःसहः सोढुमशक्यश्चेतनापहः चैतन्यहरः अभिद्रोहः क्लेशस्तमपि किं न जानोथ ॥ ३ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 हे वृन्दारकाः ! अपि किं संस्थायां मृत्यौ योऽभिद्रोहो दुःखं तं न जानीथ ॥३॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+उक्तिमेवाह - अपीत्यादिना विष्णव इत्यन्तेन । तावत्तेषां विवक्षितं श्रोतुकामः प्रत्यचिख्यासुरिवाह दध्यङ् - अपीति । हे वृन्दारकाः ! शरीरिणां संस्थायामन्तकाले यो दुःसहः सोढुमशक्यश्चेतनापहः चैतन्यहरः अभिद्रोहः क्लेशस्तमपि किं न जानोथ ॥ ३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 संस्थायां मृत्यौ ॥३॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*api* — although; *vṛndārakāḥ* — O demigods; *yūyam* — all of you; *na* *jānītha* — do not know; *śarīriṇām* — of those who have material bodies; *saṁsthāyām* — at the time of death, or while quitting this body; *yaḥ* — which; *tu* — then; *abhidrohaḥ* — severe pain; *duḥsahaḥ* — unbearable; *cetana* — the consciousness; *apahaḥ* — which takes away.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O elevated demigods, at the time of death, severe, unbearable pain takes away the consciousness of all living entities who have accepted material bodies. Don’t you know about this pain?**
+</details>
 </details>
 </details>
 
@@ -184,8 +238,6 @@ O gods, do you not realise what unbearable misery with loss of consciousness is 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -208,24 +260,45 @@ The body is the most beloved thing sought after in the world by all the Jeevas w
 जगत्तिनल्लि बदुकिर बेकॆन्दु बयसुव जीविगॆ शरीरवु तुम्बा अमूल्यवू, प्रियवू, इष्टवाद वस्तु आगिदॆ. इन्तह स्थितियल्लि स्वतः भगवान् विष्णुवे जीवियल्लि अवर शरीर वन्नु केळिदरू कॊडुव साहसवन्नु यारु ताने माडियारु? ॥4॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-इह लोके जीवितुमिच्छूनां जीवानामात्मा देहः प्रेष्ठः प्रियतमः । अत एवेप्सितः इष्टस्तं प्रेष्ठं देहं भिक्षमाणाय विष्णवेऽपि दातुं को वा उत्सहतोत्साहं कुर्यात् । न कोऽप्युत्सहेतेत्यर्थः । विष्णव इत्यनेन “अभ्यागतः स्वयं विष्णुः” इति प्रकारेण विष्णुरूपाय याचमानायेत्यर्थ उक्तः ॥ ४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 आत्मा देहः । वयं जानीम एव, किन्तु श्री-विष्णुर् अस्मन्-मुखेन याचत इति चेत्, तत्राह—याचते विष्णवेऽपि दातुं क उत्सहेत ॥४॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+जिजीविषूणामिति ॥ इह प्रियेषु वस्तुषु जीवानामात्मा देहः प्रेष्ठः प्रियतमः । यतः जिजीविषूणामीप्सितः धनादि दत्त्वाऽपि रक्षणीयः । अतो भिक्षमाणाय अतिथिरूपेण याचमानाय विष्णवेऽपि तं दातुं क उत्सहेत ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+इह लोके जीवितुमिच्छूनां जीवानामात्मा देहः प्रेष्ठः प्रियतमः । अत एवेप्सितः इष्टस्तं प्रेष्ठं देहं भिक्षमाणाय विष्णवेऽपि दातुं को वा उत्सहतोत्साहं कुर्यात् । न कोऽप्युत्सहेतेत्यर्थः । विष्णव इत्यनेन “अभ्यागतः स्वयं विष्णुः” इति प्रकारेण विष्णुरूपाय याचमानायेत्यर्थ उक्तः ॥ ४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 आत्मा देहः । वयं जानीम एव, किन्तु श्री-विष्णुर् अस्मन्-मुखेन याचत इति चेत्, तत्राह—विष्णवेऽपि दातुं क उत्सहेत ॥४॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-जिजीविषूणामिति ॥ इह प्रियेषु वस्तुषु जीवानामात्मा देहः प्रेष्ठः प्रियतमः । यतः जिजीविषूणामीप्सितः धनादि दत्त्वाऽपि रक्षणीयः । अतो भिक्षमाणाय अतिथिरूपेण याचमानाय विष्णवेऽपि तं दातुं क उत्सहेत ।
+*jijīviṣūṇām* — aspiring to remain alive; *jīvānām* — of all living entities; *ātmā* — the body; *preṣṭhaḥ* — very dear; *iha* — here; *īpsitaḥ* — desired; *kaḥ* — who; *utsaheta* — can bear; *tam* — that body; *dātum* — to deliver; *bhikṣamāṇāya* — begging; *viṣṇave* — even to Lord Viṣṇu.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**In this material world, every living entity is very much addicted to his material body. Struggling to keep his body forever, everyone tries to protect it by all means, even at the sacrifice of all his possessions. Therefore, who would be prepared to deliver his body to anyone, even if it were demanded by Lord Viṣṇu?**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+It is said, *ātmānaṁ sarvato rakṣet tato dharmaṁ tato dhanam:* one must protect his body by all means; then he may protect his religious principles and thereafter his possessions. This is the natural desire of all living entities. No one wants to give up his body unless it is forcibly given away. Even though the demigods said that they were demanding Dadhīci’s body for their benefit in accordance with the order of Lord Viṣṇu, Dadhīci superficially refused to give them his body.
+</details>
 </details>
 </details>
 
@@ -243,8 +316,6 @@ The body is the most beloved thing sought after in the world by all the Jeevas w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -270,11 +341,6 @@ The gods said:— What is it which is difficult to part with, O holy one, for th
 देवतॆगळॆन्दरु — ब्राह्मणोत्तमरे! निम्मन्तह उदाररू मत्तु प्राणिगळ मेलॆ दयॆतोरुव महा पुरुषराद निम्मन्नु दॊड्ड-दॊड्ड महानु भावरू प्रशंसॆ माडुत्तारॆ. निम्मन्तहवरल्लि प्राणिगळ ऒळितिगागि कॊडदिरुव याव वस्तुविदॆ? ॥5॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवमुक्ता देवास्तमाहुः - किं न्विति । हे ब्रह्मन् ! पुण्यश्लोकैरीड्यानि कर्माणि चरित्राणि येषाम् । पुण्यश्लोकेति सध्बुद्धयन्तं वा अत एव महतां भूतान्यनुकम्पयन्तीति तथा तेषां भूतानुकम्पाशीलानां भवादृशानां पुंसां किं नु तदुदुस्त्यजमात्मपर्यन्तदातॄणां न किमपि दुस्त्यजमस्तीति भावः ॥ ५ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 पुण्य-श्लोकैर् ईड्यानि कर्माणि येषाम् ॥५॥
@@ -283,6 +349,27 @@ The gods said:— What is it which is difficult to part with, O holy one, for th
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 किमिति ॥ हे ब्रह्मन् ! भवद्विधानां भूतानुकम्पिनां प्राणिषु दयातिशयवतां महतामुदारचित्तानामत एव पुण्यश्लोकैः सत्कीर्त्तिभिरपि ईड्वानि स्तुत्यानि कर्माणि येषां तेषां पुंसां यद्दुस्त्यजं तत्किं नु न किमपीत्यर्थः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवमुक्ता देवास्तमाहुः - किं न्विति । हे ब्रह्मन् ! पुण्यश्लोकैरीड्यानि कर्माणि चरित्राणि येषाम् । पुण्यश्लोकेति सध्बुद्धयन्तं वा अत एव महतां भूतान्यनुकम्पयन्तीति तथा तेषां भूतानुकम्पाशीलानां भवादृशानां पुंसां किं नु तदुदुस्त्यजमात्मपर्यन्तदातॄणां न किमपि दुस्त्यजमस्तीति भावः ॥ ५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*devāḥ* *ūcuḥ* — the demigods said; *kim* — what; *nu* — indeed; *tat* — that; *dustyajam* — difficult to give up; *brahman* — O exalted *brāhmaṇa*; *puṁsām* — of persons; *bhūta*-*anukampinām* — who are very sympathetic toward the suffering living entities; *bhavat*-*vidhānām* — like Your Lordship; *mahatām* — who are very great; *puṇya*-*śloka*-*īḍya*-*karmaṇām* — whose pious activities are praised by all great souls.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The demigods replied: O exalted brāhmaṇa, pious persons like you, whose activities are praiseworthy, are very kind and affectionate to people in general. What can’t such pious souls give for the benefit of others? They can give everything, including their bodies.**
+</details>
 </details>
 </details>
 
@@ -295,8 +382,6 @@ The gods said:— What is it which is difficult to part with, O holy one, for th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -322,11 +407,6 @@ Certainly people who are intent upon (gaining) their own purpose, do not realise
 पूज्यरे! बेडुववरु स्वार्थिगळागिरुत्तारॆ. इदरल्लि सन्देहवे इल्ल. अवरल्लि कॊडुववन कष्टवन्नु तिळियुव बुद्धिये इरुवुदिल्ल. अवरल्लि अष्टु तिळुवळिकॆ इद्दरॆ अवरेकॆ बेडुत्तिद्दरु? हीगॆये दातृवादवनू बेडुववर विपत्तन्नु अरियनु. इल्लदिद्दरॆ ‘इल्ल’ ऎम्बुदु अवन बायिन्द ऎन्दिगू बरुत्तिरले इल्ल. (आद्दरिन्द तावु नम्म विपत्तन्नु मनगण्डु नम्म बेडिकॆयन्नु पूर्णगॊळिसिरि.) ॥6॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-यदुक्तमभिद्रोहं किं न जानीथ इति तत्राहुः - नूनमिति । स्वार्थपरः स्वप्रयोजनासक्तः पुमान् परस्य सङ्कटं नूनं न वेद यदि परसङ्कटं वेद तर्हि न याचेतैव यदि याच्यमान ईश्वरः दानसमर्थस्तर्हि नेति न दास्यामीति नाह न ब्रूते अतो यथा तव सङ्कटं वयं स्वार्थपराः न जानीमस्तथा प्रत्याचक्षाणस्त्वमप्यस्मत्सङ्कटं न जानासीति भावः ॥ ६ ॥
-</details>
-
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
 
 आज्ञयैव महा-विष्णोः कार्यथार्थम् अपि च क्वचित् ।
@@ -342,11 +422,6 @@ Certainly people who are intent upon (gaining) their own purpose, do not realise
 याचको यदि वेद, तर्हि न याचेत । यद् ईश्वरो दान-समर्थश् चेत्, तर्हि सोऽपि नेति नाह । अतो यथा तव सङ्कटं स्वार्थ-परा वयं न जानीम । एवं प्रत्याचक्षाणस् त्वम् अस्मत्-सङ्कटं न जानासीति भावः ॥६॥
 </details>
 
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-ऋषिर् आह—नूनम् इत्य्-आदि न याचतेत्य् अन्तम् । देवाः प्रत्याहुः—नूनम् इत्य्-आदि-पद्यम् एव न याचतेति चतुरक्षर-विनाभूतम् । ततश् चार्थान्तर-न्यासस्यात्र विशेषतोऽयम् अर्थः । याचको लोकः, नूनं स्वार्थ-परः स्वर्गाद्य्-ऐश्वर्य-भोग-परः । परस्य दातुः सङ्कटं स्व-देहास्थि-प्रदाने पीडां न वेद । यदि देवत्वेन विवेकवत्त्वाद् वेद, तर्हि न याचेतेति तेन युष्माकं विवेक-भावान् न देवत्वं, किन्तु व्याघ्रादि-पशु-तुल्यत्वम् इति ऋषिणोक्तं श्रुत्वा देवैः प्रत्युक्तम् । दाता लोकोऽपि नूनं स्वार्थ-परः देहेन्द्रियादिषु ममत्वे चिर-जीवित्व-सुख-परः परेषां याचकानां सङ्कटं घोर-शत्रूपद्रवादि-दुःखं न वेद, यदि ऋषित्वेन विज्ञान-विवेक-दयादिमत्त्वाद् वेद, तर्हि नेति नाहं न दास्यामीति न ब्रूयात्, यद् यस्माद् ईश्वरस् तद्-दान-समर्थः, तेन तवापि विज्ञानाद्य्-अभावान् न ऋषित्वम्, प्रत्युत शोक-मोहादि-सम्भावाद् गवादि-पशु-तुल्यत्वम् इति भावः ॥६॥
-</details>
-
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 दुःखलक्षणोपद्रवः शरीरिणां भवति तमपि किन्न जानीथ । यद्वा । यूयं तमभिद्रोहं न जानीथेति ज्ञायतेऽन्यथा युष्माकमियं याच्ञा न स्यादिति शेषः ।  
@@ -356,6 +431,37 @@ Certainly people who are intent upon (gaining) their own purpose, do not realise
 ९ ॥ अहो इति ॥ पारक्यैः मरणानन्तरं शृगालादिभक्ष्यैः अस्स्वार्थैः आत्मोपयोगशून्यैः क्षणभङ्गुरैः स्वं वित्तं ज्ञातयः पुत्रादयो विग्रहो देहस्तैर्र्यत् यो मर्त्यो नोपकुर्यात् परोपकारं न कुर्याद्यदि तदा तस्याहो दैन्यमहो कष्टं तस्य जीवनं केवलं दैन्येन दुःखभोगार्थमेवेत्यर्थः ।  
 १० ॥ एवमिति ॥ एवं कृतं व्यवस्थितं निश्चयो येन स आथर्वणो दध्यङ् परे ब्रह्मणि भगवति आत्मानं मनः सन्नयन् तनुं जहौ ।  
 ११ ॥ यतेति ॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+यदुक्तमभिद्रोहं किं न जानीथ इति तत्राहुः - नूनमिति । स्वार्थपरः स्वप्रयोजनासक्तः पुमान् परस्य सङ्कटं नूनं न वेद यदि परसङ्कटं वेद तर्हि न याचेतैव यदि याच्यमान ईश्वरः दानसमर्थस्तर्हि नेति न दास्यामीति नाह न ब्रूते अतो यथा तव सङ्कटं वयं स्वार्थपराः न जानीमस्तथा प्रत्याचक्षाणस्त्वमप्यस्मत्सङ्कटं न जानासीति भावः ॥ ६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+ऋषिर् आह—नूनम् इत्य्-आदि न याचतेत्य् अन्तम् । देवाः प्रत्याहुः—नूनम् इत्य्-आदि-पद्यम् एव न याचतेति चतुरक्षर-विनाभूतम् । ततश् चार्थान्तर-न्यासस्यात्र विशेषतोऽयम् अर्थः । याचको लोकः, नूनं स्वार्थ-परः स्वर्गाद्य्-ऐश्वर्य-भोग-परः । परस्य दातुः सङ्कटं स्व-देहास्थि-प्रदाने पीडां न वेद । यदि देवत्वेन विवेकवत्त्वाद् वेद, तर्हि न याचेतेति तेन युष्माकं विवेक-भावान् न देवत्वं, किन्तु व्याघ्रादि-पशु-तुल्यत्वम् इति ऋषिणोक्तं श्रुत्वा देवैः प्रत्युक्तम् । दाता लोकोऽपि नूनं स्वार्थ-परः देहेन्द्रियादिषु ममत्वे चिर-जीवित्व-सुख-परः परेषां याचकानां सङ्कटं घोर-शत्रूपद्रवादि-दुःखं न वेद, यदि ऋषित्वेन विज्ञान-विवेक-दयादिमत्त्वाद् वेद, तर्हि नेति नाहं न दास्यामीति न ब्रूयात्, यद् यस्माद् ईश्वरस् तद्-दान-समर्थः, तेन तवापि विज्ञानाद्य्-अभावान् न ऋषित्वम्, प्रत्युत शोक-मोहादि-सम्भावाद् गवादि-पशु-तुल्यत्वम् इति भावः ॥६॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*nūnam* — certainly; *sva*-*artha*-*paraḥ* — interested only in sense gratification in this life or the next; *lokaḥ* — materialistic people in general; *na* — not; *veda* — know; *para*-*saṅkaṭam* — the pain of others; *yadi* — if; *veda* — know; *na* — not; *yāceta* — would ask; *na* — no; *iti* — thus; *na* *āha* — does not say; *yat* — since; *īśvaraḥ* — able to give charity.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Those who are too self-interested beg something from others, not knowing of others’ pain. But if the beggar knew the difficulty of the giver, he would not ask for anything. Similarly, he who is able to give charity does not know the beggar’s difficulty, for otherwise he would not refuse to give the beggar anything he might want as charity.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+This verse describes two people — one who gives charity and one who begs for it. A beggar should not ask charity from a person who is in difficulty. Similarly, one who is able to give charity should not deny a beggar. These are the moral instructions of the *śāstra.* Cāṇakya Paṇḍita says, *san-nimitte varaṁ tyāgo vināśe niyate sati:* everything within this material world will be destroyed, and therefore one should use everything for good purposes. If one is advanced in knowledge, he must always be prepared to sacrifice anything for a better cause. At the present moment the entire world is in a dangerous position under the spell of a godless civilization. The Kṛṣṇa consciousness movement needs many exalted, learned persons who will sacrifice their lives to revive God consciousness throughout the world. We therefore invite all men and women advanced in knowledge to join the Kṛṣṇa consciousness movement and sacrifice their lives for the great cause of reviving the God consciousness of human society.
+</details>
 </details>
 </details>
 
@@ -373,8 +479,6 @@ Certainly people who are intent upon (gaining) their own purpose, do not realise
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -397,24 +501,40 @@ The Rishi said:— Eager to learn the truth of righteousness from you, you were 
 दधीचि ऋषिगळु हेळिदरु — देवतॆगळिरा! निम्म बायिन्द धर्मद मातुगळन्नु केळलिक्कागिये नानु निम्म बेडिकॆयन्नु उपेक्षॆमाडिद्दु. इदो तॆगॆदुकॊळ्ळिरि. नानु नन्न प्रियवाद शरीरवन्नु निमगागि ईगले बिट्टु बिडुत्तेनॆ. एकॆन्दरॆ, ऒन्दल्ल ऒन्दु दिन इदु तानागि नन्नन्नु बिट्टु होगुवन्तहुदु. ॥7॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवमुक्तो दध्यङ् स्वाभिप्रायमाह – धर्ममिति चतुर्भिः । वो युष्माकं धर्मं श्रोतुकामेन मया प्रकृतं प्रत्युदाहृताः प्रत्याख्याताः आत्मानं मां त्यजन्तं प्रारब्धभङ्गात्स्वयमेव त्यजन्तं तमेतं वः युष्माकं प्रियं देहमहं सन्त्यजामि सम्यगहङ्कारापोहेन त्यजामि ॥ ७ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 मे मया प्रत्युदाहृताः प्रत्युक्ताः । मां त्यजन्तं त्यक्त्वा यान्तम् आत्मानं देहम् ॥७॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+धर्ममिति ॥ वो युष्माकं मुखाद्धर्मं श्रोतुकामेन मे मया यूयं प्रत्युदाहृताः निराकृता इवोक्ताः न वस्तुतः । अत एषोऽहं त्यजन्तं त्यक्ष्यन्तं प्रियमप्यात्मानं देहं वो युष्माकमर्थे सन्त्यजामि । त्यजन्तमित्यनेन अन्ते मामयं त्यक्ष्यतीति धर्मयशोलाभाय तच्चागः प्रथमत एवोचित इति सूचितम् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवमुक्तो दध्यङ् स्वाभिप्रायमाह – धर्ममिति चतुर्भिः । वो युष्माकं धर्मं श्रोतुकामेन मया प्रकृतं प्रत्युदाहृताः प्रत्याख्याताः आत्मानं मां त्यजन्तं प्रारब्धभङ्गात्स्वयमेव त्यजन्तं तमेतं वः युष्माकं प्रियं देहमहं सन्त्यजामि सम्यगहङ्कारापोहेन त्यजामि ॥ ७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 धर्मं वः श्रोतु-कामेनेति । स धर्मो युष्मत्-प्रत्युत्तरेणैव श्रुतं, भवतु तावत् स्वाभिप्रायं ज्ञापय इत्य् आह—एष इति । आत्मानं देहं त्यजन्तम् अचिराद् एव त्यक्षन्तं सम्यक् त्यजामीति स देहो यावन् मां न त्यजति तावद् अहम् एव तं त्यजामि युष्मभ्यं ददामीत्य् एतावत् तु भाग्यं मम भवत्व् इति भावः ॥७॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-धर्ममिति ॥ वो युष्माकं मुखाद्धर्मं श्रोतुकामेन मे मया यूयं प्रत्युदाहृताः निराकृता इवोक्ताः न वस्तुतः । अत एषोऽहं त्यजन्तं त्यक्ष्यन्तं प्रियमप्यात्मानं देहं वो युष्माकमर्थे सन्त्यजामि । त्यजन्तमित्यनेन अन्ते मामयं त्यक्ष्यतीति धर्मयशोलाभाय तच्चागः प्रथमत एवोचित इति सूचितम् ।
+*śrī*-*ṛṣiḥ* *uvāca* — the great saint Dadhīci said; *dharmam* — the principles of religion; *vaḥ* — from you; *śrotu*-*kāmena* — by the desire to hear; *yūyam* — you; *me* — by me; *pratyudāhṛtāḥ* — replied to the contrary; *eṣaḥ* — this; *vaḥ* — for you; *priyam* — dear; *ātmānam* — body; *tyajantam* — leaving me anyway, today or tomorrow; *santyajāmi* — give up; *aham* — I.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The great sage Dadhīci said: Just to hear from you about religious principles, I refused to offer my body at your request. Now, although my body is extremely dear to me, I must give it up for your better purposes since I know that it will leave me today or tomorrow.**
+</details>
 </details>
 </details>
 
@@ -427,8 +547,6 @@ The Rishi said:— Eager to learn the truth of righteousness from you, you were 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -454,19 +572,54 @@ He who, O Lords, does not try to do righteousness or seek for glory through merc
 देवशिरोमणिगळे! ई विनाशियाद शरीरदिन्द दुःखितराद प्राणिगळ मेलॆ दयॆगैदु मुख्यवागि धर्मवन्नु हागू गौणवागि कीर्तियन्नु सम्पादिसदिरुववनु जड वाद गिड-मरगळिन्दलू कीळुमट्टदवनु. ॥8॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-हे नाथाः ! यः पुमानध्रुवेणात्मना देहेन धर्मं यशो वा भूतदयया नेहेत न साधयेत् स पुमान् स्थावरैरपि शोच्यः । स्थावरा अपि हि स्वविनाशेनापि परैरुपयुज्यन्ते । अतोऽनुपकारकस्तेभ्योऽपि निकृष्ट इत्यभिप्रायः ॥ ८ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 अध्रुवेणात्मना देहेन । हे नाथाः ॥८॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+हे नाथाः ! यः पुमानध्रुवेणात्मना देहेन धर्मं यशो वा भूतदयया नेहेत न साधयेत् स पुमान् स्थावरैरपि शोच्यः । स्थावरा अपि हि स्वविनाशेनापि परैरुपयुज्यन्ते । अतोऽनुपकारकस्तेभ्योऽपि निकृष्ट इत्यभिप्रायः ॥ ८ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 हे नाथाः ॥८॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yaḥ* — anyone who; *adhruveṇa* — impermanent; *ātmanā* — by the body; *nāthāḥ* — O lords; *na* — not; *dharmam* — religious principles; *na* — not; *yaśaḥ* — fame; *pumān* — a person; *īheta* — endeavors for; *bhūta*-*dayayā* — by mercy for the living beings; *saḥ* — that person; *śocyaḥ* — pitiable; *sthāvaraiḥ* — by the immobile creatures; *api* — even.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O demigods, one who has no compassion for humanity in its suffering and does not sacrifice his impermanent body for the higher causes of religious principles or eternal glory is certainly pitied even by the immovable beings.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+In this regard, a very exalted example was set by Lord Śrī Caitanya Mahāprabhu and the Six Gosvāmīs of Vṛndāvana. Concerning Śrī Caitanya Mahāprabhu it is said in *Śrīmad-Bhāgavatam* (11.5.34):
+
+*tyaktvā sudustyaja-surepsita-rājya-lakṣmīṁ  
+dharmiṣṭha ārya-vacasā yad agād araṇyam  
+māyā-mṛgaṁ dayitayepsitam anvadhāvad  
+vande mahā-puruṣa te caraṇāravindam*
+
+“We offer our respectful obeisances unto the lotus feet of the Lord, upon whom one should always meditate. He left His householder life, leaving aside His eternal consort, whom even the denizens of heaven adore. He went into the forest to deliver the fallen souls, who are put into illusion by material energy.” To accept *sannyāsa* means to commit civil suicide, but *sannyāsa* is compulsory, at least for every *brāhmaṇa,* every first-class human being. Śrī Caitanya Mahāprabhu had a very young and beautiful wife and a very affectionate mother. Indeed, the affectionate dealings of His family members were so pleasing that even the demigods could not expect such happiness at home. Nevertheless, for the deliverance of all the fallen souls of the world, Śrī Caitanya Mahāprabhu took *sannyāsa* and left home when He was only twenty-four years old. He lived a very strict life as a *sannyāsī,* refusing all bodily comforts. Similarly, His disciples the Six Gosvāmīs were ministers who held exalted positions in society, but they also left everything to join the movement of Śrī Caitanya Mahāprabhu. Śrīnivāsa Ācārya says:
+
+*tyaktvā tūrṇam aśeṣa-maṇḍala-pati-śreṇīṁ sadā tucchavat  
+bhūtvā dīna-gaṇeśakau karuṇayā kaupīna-kanthāśritau*
+
+These Gosvāmīs left their very comfortable lives as ministers, Zamindars and learned scholars and joined Śrī Caitanya Mahāprabhu’s movement, just to show mercy to the fallen souls of the world (*dīna-gaṇeśakau karuṇayā*). Accepting very humble lives as mendicants, wearing no more than loincloths and torn quilts (*kaupīna-kantha*), they lived in Vṛndāvana and followed Śrī Caitanya Mahāprabhu’s order to excavate Vṛndāvana’s lost glories.
+
+Similarly, everyone else with a materially comfortable condition in this world should join the Kṛṣṇa consciousness movement to elevate the fallen souls. The words *bhūta-dayayā, māyā-mṛgaṁ dayitayepsitam* and *dīna-gaṇeśakau karuṇayā* all convey the same sense. These are very significant words for those interested in elevating human society to a proper understanding of life. One should join the Kṛṣṇa consciousness movement, following the examples of such great personalities as Śrī Caitanya Mahāprabhu, the Six Gosvāmīs and, before them, the great sage Dadhīci. Instead of wasting one’s life for temporary bodily comforts, one should always be prepared to give up one’s life for better causes. After all, the body will be destroyed. Therefore one should sacrifice it for the glory of distributing religious principles throughout the world.
+</details>
 </details>
 </details>
 
@@ -479,8 +632,6 @@ He who, O Lords, does not try to do righteousness or seek for glory through merc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -506,19 +657,63 @@ This is the extent (definition) of undecaying righteousness sought after by men 
 दॊड्ड-दॊड्ड महात्मरु ई अविनाशियाद धर्मवन्नु उपासनॆ माडिरुवरु. अदर स्वरूपवु मनुष्यनु यावुदे प्राणिय दुःखदल्लि दुःखवन्नू, सुखदल्लि सुखवन्नु अनुभविसुवुदिष्टे आगिदॆ. ॥9॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-अव्ययोऽक्षयिष्णुः धर्मः पुण्यश्लोकैरेतावानेव उपासितः उपार्जितः कियान् । भूतानां शोकेन शोचति हर्षेण हृष्यति यः आत्मा स्वयमिति य एतावानेव ॥ ६ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 भूतानां शोकेन शोचति हर्षेण हृष्यति य आत्मा स्वयं तस्य यो धर्म एतावान् एवाव्यय इत्य् अर्थः ॥९॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+अव्ययोऽक्षयिष्णुः धर्मः पुण्यश्लोकैरेतावानेव उपासितः उपार्जितः कियान् । भूतानां शोकेन शोचति हर्षेण हृष्यति यः आत्मा स्वयमिति य एतावानेव ॥ ६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 आत्मा मनः ॥९॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*etāvān* — this much; *avyayaḥ* — imperishable; *dharmaḥ* — religious principle; *puṇya*-*ślokaiḥ* — by famous persons who are celebrated as pious; *upāsitaḥ* — recognized; *yaḥ* — which; *bhūta* — of the living beings; *śoka* — by the distress; *harṣābhyām* — and by the happiness; *ātmā* — the mind; *śocati* — laments; *hṛṣyati* — feels happiness.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**If one is unhappy to see the distress of other living beings and happy to see their happiness, his religious principles are appreciated as imperishable by exalted persons who are considered pious and benevolent.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+One generally follows different types of religious principles or performs various occupational duties according to the body given to him by the modes of material nature. In this verse, however, real religious principles are explained. Everyone should be unhappy to see others in distress and happy to see others happy. *Ātmavat sarva-bhūteṣu:* one should feel the happiness and distress of others as his own. It is on this basis that the Buddhist religious principle of nonviolence — *ahiṁsaḥ parama-dharmaḥ* — is established. We feel pain when someone disturbs us, and therefore we should not inflict pain upon other living beings. Lord Buddha’s mission was to stop unnecessary animal killing, and therefore he preached that the greatest religious principle is nonviolence.
+
+One cannot continue killing animals and at the same time be a religious man. That is the greatest hypocrisy. Jesus Christ said, “Do not kill,” but hypocrites nevertheless maintain thousands of slaughterhouses while posing as Christians. Such hypocrisy is condemned in this verse. One should be happy to see others happy, and one should be unhappy to see others unhappy. This is the principle to be followed. Unfortunately, at the present moment so-called philanthropists and humanitarians advocate the happiness of humanity at the cost of the lives of poor animals. That is not recommended herein. This verse clearly says that one should be compassionate to all living entities. Regardless of whether human, animal, tree or plant, all living entities are sons of the Supreme Personality of Godhead. Lord Kṛṣṇa says in *Bhagavad-gītā* (14.4):
+
+*sarva-yoniṣu kaunteya  
+mūrtayaḥ sambhavanti yāḥ  
+tāsāṁ brahma mahad yonir  
+ahaṁ bīja-pradaḥ pitā*
+
+“It should be understood that all species of life, O son of Kuntī, are made possible by birth in this material nature, and that I am the seed-giving father.” The different forms of these living entities are only their external dresses. Every living being is actually a spirit soul, a part and parcel of God. Therefore one should not favor only one kind of living being. A Vaiṣṇava sees all living entities as part and parcel of God. As the Lord says in *Bhagavad-gītā* (5.18 and 18.54):
+
+*vidyā-vinaya-sampanne  
+brāhmaṇe gavi hastini  
+śuni caiva śvapāke ca  
+paṇḍitāḥ sama-darśinaḥ*
+
+“The humble sage, by virtue of true knowledge, sees with equal vision a learned and gentle *brāhmaṇa,* a cow, an elephant, a dog and a dog-eater \[outcaste\].”
+
+*brahma-bhūtaḥ prasannātmā  
+na śocati na kāṅkṣati  
+samaḥ sarveṣu bhūteṣu  
+mad-bhaktiṁ labhate parām*
+
+“One who is transcendentally situated at once realizes the Supreme Brahman and becomes fully joyful. He never laments or desires to have anything; he is equally disposed to every living entity. In that state he attains pure devotional service unto Me.” A Vaiṣṇava, therefore, is truly a perfect person because he laments to see others unhappy and feels joy at seeing others happy. A Vaiṣṇava is *para-duḥkha-duḥkhī;* he is always unhappy to see the conditioned souls in an unhappy state of materialism. Therefore a Vaiṣṇava is always busy preaching Kṛṣṇa consciousness throughout the world.
+</details>
 </details>
 </details>
 
@@ -531,8 +726,6 @@ This is the extent (definition) of undecaying righteousness sought after by men 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -555,19 +748,54 @@ Alas the poor sense! Alas the misery! of that mortal who does not help others wi
 जगत्तिनल्लिरुव हण, जन, शरीर मुन्ताद पदार्थगळु क्षणभङ्गुरवागिवॆ. इवु नमगॆ याव उपयोगक्कू बरुवुदिल्ल. कॊनॆगॆ बेरॆयवरिगे उपयोगियागिवॆ. आदरू अय्यो! ई मरणधर्मवुळ्ळ मनुष्यनु इवुगळ मूलक बेरॆ यवरिगॆ उपकार माडुवुदिल्लवल्ल! इदॆन्तह कार्पण्य! ऎष्टु दुःखद मातागिदॆ!॥10॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-मर्त्यैः कर्तृभिः पारक्यैः श्वशृगालादिभक्ष्यैः क्षणभङ्गुरैरस्थिरैरस्वार्थेरात्मोपयोगशून्यैः स्वज्ञातिभिर्विग्रहैर्देहैश्च साधनैर्नोपकुर्यादिति यदेतदहो कष्टमहो दैन्यं च ॥ १० ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 पारक्यैः श्व-शृगालादि-भक्ष्यैः । अस्वार्थैर् आत्मोपयोग-शून्यैः । स्वं वित्तम् । ज्ञातयः पुत्रादयः । विग्रहो देहः । तैर् नोपकुर्याद् इति यत् ॥१०॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+मर्त्यैः कर्तृभिः पारक्यैः श्वशृगालादिभक्ष्यैः क्षणभङ्गुरैरस्थिरैरस्वार्थेरात्मोपयोगशून्यैः स्वज्ञातिभिर्विग्रहैर्देहैश्च साधनैर्नोपकुर्यादिति यदेतदहो कष्टमहो दैन्यं च ॥ १० ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 अदातारम् आक्षिपति—अहो इति । पारक्यैः शृगालादिभिर् भक्ष्यैः स्वं वित्तं ज्ञातयः पुत्रादयः विग्रहा देहाः, तैः ॥१०॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*aho* — alas; *dainyam* — a miserable condition; *aho* — alas; *kaṣṭam* — simply tribulation; *pārakyaiḥ* — which after death are eatable by dogs and jackals; *kṣaṇa*-*bhaṅguraiḥ* — perishable at any moment; *yat* — because; *na* — not; *upakuryāt* — would help; *a*-*sva*-*arthaiḥ* — not meant for self-interest; *martyaḥ* — a living entity destined to die; *sva* — with his wealth; *jñāti* — relatives and friends; *vigrahaiḥ* — and his body.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**This body, which is eatable by jackals and dogs after death, does not actually do any good for me, the spirit soul. It is usable only for a short time and may perish at any moment. The body and its possessions, its riches and relatives, must all be engaged for the benefit of others, or else they will be sources of tribulation and misery.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Similar advice is also given in *Śrīmad-Bhāgavatam* (10.22.35):
+
+*etāvaj janma-sāphalyaṁ  
+dehinām iha dehiṣu  
+prāṇair arthair dhiyā vācā  
+śreya-ācaraṇaṁ sadā*
+
+“It is the duty of every living being to perform welfare activities for the benefit of others with his life, wealth, intelligence and words.” This is the mission of life. One’s own body and the bodies of his friends and relatives, as well as one’s own riches and everything else one has, should be engaged for the benefit of others. This is the mission of Śrī Caitanya Mahāprabhu. As stated in *Caitanya-caritāmṛta* (*Ādi* 9.41):
+
+*bhārata-bhūmite haila manuṣya-janma yāra  
+janma sārthaka kari’ kara para-upakāra*
+
+“One who has taken birth as a human being in the land of India \[Bhārata-varṣa\] should make his life successful and work for the benefit of all other people.
+
+The word *upakuryāt* means *para-upakāra,* helping others. Of course, in human society there are many institutions to help others, but because philanthropists do not know how to help others, their propensity for philanthropy is ineffectual. They do not know the ultimate goal of life (*śreya ācaraṇam*), which is to please the Supreme Lord. If all philanthropic and humanitarian activities were directed toward achieving the ultimate goal of life — to please the Supreme Personality of Godhead — they would all be perfect. Humanitarian work without Kṛṣṇa is nothing. Kṛṣṇa must be brought to the center of all our activities; otherwise no activity will have value.
+</details>
 </details>
 </details>
 
@@ -588,8 +816,6 @@ Alas the poor sense! Alas the misery! of that mortal who does not help others wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -615,19 +841,40 @@ _________________
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! अथर्ववेदियाद महर्षि दधीचियु हीगॆ निश्चयिसिकॊण्डु तन्नन्नु परब्रह्म परमात्मनाद भगवन्तनल्लि लीनगॊळिसि तन्न स्थूलशरीरवन्नु, त्यजिसिबिट्टरु.॥11॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं कृतनिश्चयो देहं तत्याज दध्यङ्ङित्याह मुनिः । एवमिति । एवम् इत्थं कृतव्यवसितः कृतव्यवसायः आथर्वणो दध्यङ् परब्रह्मण्यात्मानं प्रत्यगात्मानं सन्नयन समर्पयंस्तनुं देहं जहौ तत्याज ॥ ११ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 कृतं व्यवसितं निश्चयो येन । आत्मानं क्षेत्र-ज्ञं सन्नयन्न् एकी-कुर्वंस् तनुं जहौ ॥११॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं कृतनिश्चयो देहं तत्याज दध्यङ्ङित्याह मुनिः । एवमिति । एवम् इत्थं कृतव्यवसितः कृतव्यवसायः आथर्वणो दध्यङ् परब्रह्मण्यात्मानं प्रत्यगात्मानं सन्नयन समर्पयंस्तनुं देहं जहौ तत्याज ॥ ११ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 आत्मानं मनः ॥११॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*bādarāyaṇiḥ* *uvāca* — Śrī Śukadeva Gosvāmī said; *evam* — thus; *kṛta*-*vyavasitaḥ* — making certain of what to do (in giving his body to the demigods); *dadhyaṅ* — Dadhīci Muni; *ātharvaṇaḥ* — the son of Atharvā; *tanum* — his body; *pare* — to the Supreme; *bhagavati* — Personality of Godhead; *brahmaṇi* — the Supreme Brahman; *ātmānam* — himself, the spirit soul; *sannayan* — offering; *jahau* — gave up.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śrī Śukadeva Gosvāmī said: Dadhīci Muni, the son of Atharvā, thus resolved to give his body to the service of the demigods. He placed himself, the spirit soul, at the lotus feet of the Supreme Personality of Godhead and in this way gave up his gross material body made of five elements.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+As indicated by the words *pare bhagavati brahmaṇy ātmānaṁ sannayan,* Dadhīci placed himself, as spirit soul, at the lotus feet of the Supreme Personality of Godhead. In this regard, one may refer to the incident of Dhṛtarāṣṭra’s leaving his body, as described in the First Canto of *Śrīmad-Bhāgavatam* (1.13.55). Dhṛtarāṣṭra analytically divided his gross material body into the five different elements of which it was made — earth, water, fire, air and ether — and distributed them to the different reservoirs of these elements; in other words, he merged these five elements into the original *mahat-tattva.* By identifying his material conception of life, he gradually separated his spirit soul from material connections and placed himself at the lotus feet of the Supreme Personality of Godhead. The example given in this connection is that when an earthen pot is broken, the small portion of the sky within the pot is united with the large sky outside the pot. Māyāvādī philosophers misunderstand this description of *Śrīmad-Bhāgavatam.* Therefore Śrī Rāmānuja Svāmī, in his book *Vedānta-tattva-sāra,* has described that this merging of the soul means that after separating himself from the material body made of eight elements — earth, water, fire, air, ether, false ego, mind and intelligence — the individual soul engages himself in devotional service to the Supreme Personality of Godhead in His eternal form (*īśvaraḥ paramaḥ kṛṣṇaḥ sac-cid-ānanda-vigrahaḥ/ anādir ādir govindaḥ sarva-kāraṇa-kāraṇam*). The material cause of the material elements absorbs the material body, and the spiritual soul assumes its original position. As described by Śrī Caitanya Mahāprabhu, *jīvera ‘svarūpa’ haya-kṛṣṇera ‘nitya-dāsa’:* the constitutional position of the living entity is that he is the eternal servant of Kṛṣṇa. When one overcomes the material body through cultivation of spiritual knowledge and devotional service, one can revive his own position and thus engage in the service of the Lord.
+</details>
 </details>
 </details>
 
@@ -640,8 +887,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -664,19 +909,54 @@ When he controlled his senses, his vital air, mind and thought, realised the tru
 अवर इन्द्रियगळु, प्राणगळु, मनस्सु, बुद्धि संयमितवागित्तु, दृष्टि तत्त्वमयवागित्तु. अवर ऎल्ल बन्धनगळु कडिदु होगि द्दवु. आद्दरिन्द अवरु भगवन्तन चिन्तनॆ माडुत्ता समाधिस्थरागि शरीरवन्नु त्यजिसिदरु. अदु बिट्टु होदुदु अवरिगॆ अरिवागले इल्ल. ॥12॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-कथम्भूतस्तत्याज यता नियता अक्षा इन्द्रियाणि येन । शोभनं विषयेभ्यः प्रत्याहृतं मनो बुद्धिश्च यस्य । तत्त्वं प्रत्यगात्मशरीरकपरब्रह्मयाथात्म्यं पश्यतीति तत्त्वदृक् । ध्वस्तानि बन्धनानि पुण्यपापात्मकानि यस्मात् । परमम् “स्वपार्ष्णिना पीड्य" इत्यादिना द्वितीयस्कन्धोक्तं देहोत्क्रमणयोगमाश्रितः जहाविति पूर्वेणान्वयः । ततो गतं देहं न बुबुधे ॥ १२ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 यता अक्षादयो येन । तत्त्वं पश्यतीति तथा । ध्वस्तानि बन्धनानि यस्य ॥१२॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+कथम्भूतस्तत्याज यता नियता अक्षा इन्द्रियाणि येन । शोभनं विषयेभ्यः प्रत्याहृतं मनो बुद्धिश्च यस्य । तत्त्वं प्रत्यगात्मशरीरकपरब्रह्मयाथात्म्यं पश्यतीति तत्त्वदृक् । ध्वस्तानि बन्धनानि पुण्यपापात्मकानि यस्मात् । परमम् “स्वपार्ष्णिना पीड्य" इत्यादिना द्वितीयस्कन्धोक्तं देहोत्क्रमणयोगमाश्रितः जहाविति पूर्वेणान्वयः । ततो गतं देहं न बुबुधे ॥ १२ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 योगं समाधिं गतं स्वस्माद् विच्युतम् ॥१२॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yata* — controlled; *akṣa* — senses; *asu* — the life air; *manaḥ* — the mind; *buddhiḥ* — intelligence; *tattva*-*dṛk* — one who knows the *tattvas,* the material and spiritual energies; *dhvasta*-*bandhanaḥ* — liberated from bondage; *āsthitaḥ* — being situated in; *paramam* — the supreme; *yogam* — absorption, trance; *na* — not; *deham* — the material body; *bubudhe* — perceived; *gatam* — left.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Dadhīci Muni controlled his senses, life force, mind and intelligence and became absorbed in trance. Thus he cut all his material bonds. He could not perceive how his material body became separated from his self.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The Lord says in *Bhagavad-gītā* (8.5):
+
+*anta-kāle ca mām eva  
+smaran muktvā kalevaram  
+yaḥ prayāti sa mad-bhāvaṁ  
+yāti nāsty atra saṁśayaḥ*
+
+“Whoever, at the time of death, quits his body remembering Me alone, at once attains My nature. Of this there is no doubt.” Of course, one must practice before one is overcome by death, but the perfect *yogī,* namely the devotee, dies in trance, thinking of Kṛṣṇa. He does not feel his material body being separated from his soul; the soul is immediately transferred to the spiritual world. *Tyaktvā dehaṁ punar janma naiti mām eti:* the soul does not enter the womb of a material mother again, but is transferred back home, back to Godhead. This *yoga, bhakti-yoga,* is the highest *yoga* system, as explained by the Lord Himself in *Bhagavad-gītā* (6.47):
+
+*yoginām api sarveṣāṁ  
+mad-gatenāntarātmanā  
+śraddhāvān bhajate yo māṁ  
+sa me yuktatamo mataḥ*
+
+“Of all *yogīs,* he who always abides in Me with great faith, worshiping Me in transcendental loving service, is most intimately united with Me in *yoga* and is the highest of all.” The *bhakti-yogī* always thinks of Kṛṣṇa, and therefore at the time of death he can very easily transfer himself to Kṛṣṇaloka, without even perceiving the pains of death.
+</details>
 </details>
 </details>
 
@@ -690,8 +970,6 @@ When he controlled his senses, his vital air, mind and thought, realised the tru
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-
-
 <details><summary>Subba Rau (vv. 13–14)</summary>
 
 Then, armed with the Vajra forged by Viswakarman out of the bones of the Rishi, and thereby strengthened and also endowed with Lord Hari's power, surrounded.by all the hosts of the gods, and sung by the assemblies of sages, Indra shone riding on his excellent elephant, promising joy to the three worlds.
@@ -701,11 +979,6 @@ Then, armed with the Vajra forged by Viswakarman out of the bones of the Rishi, 
 
 अथेन्द्रो वज्रमुद्यम्य निर्मितं विश्वकर्मणा।  
 मुनेः शुक्तिभिरुत्सिक्तो भगवत्तेजसान्वितः॥ १३ ॥
-</details>
-
-<details><summary>वीरराघवः</summary>
-
-अथ मुनेर्दधीचोऽस्थिभिः शल्यैर्विश्वकर्मणा विनिर्मित वज्रमायुधमुद्यम्य उद्धृत्य भगवत्तेजसान्वितः अत एव उत्सिक्तः ऊर्जित इन्द्रः ॥ १३ ॥
 </details>
 
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
@@ -718,14 +991,35 @@ Then, armed with the Vajra forged by Viswakarman out of the bones of the Rishi, 
 अथेन्द्रोऽशोभतेत्य् उत्तरेणान्वयः । मुनेः शक्तिभिर् अस्थिभिर् निर्मितम् । उत्सिक्त ऊर्जितः । मुनेर् अस्थिभिर् इति वा पाठः ॥१३॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+अथेति युग्मम् ॥ अथ मुनेः शक्तिभिः अस्थिभिः विश्वकर्मणा निर्मितं वज्रमुद्यम्य उत्सिक्तः उन्नद्धः भगवत्तेजसाऽन्वितः सर्वैर्देवगणैर्वृतः गजेन्द्रस्य ऐरावतस्योपरि स्थितः मुनिगणैश्च स्तूयमानः इन्द्रः त्रैलोक्यं हर्षयन्निव अशोभत । अत्र शक्तिभिरितिसक्थिभिरस्थिभिरिति च पाठः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+अथ मुनेर्दधीचोऽस्थिभिः शल्यैर्विश्वकर्मणा विनिर्मित वज्रमायुधमुद्यम्य उद्धृत्य भगवत्तेजसान्वितः अत एव उत्सिक्तः ऊर्जित इन्द्रः ॥ १३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 सक्थिभिर् अस्थिभिः । शक्तिभिर् इति च पाठः ॥१३॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-अथेति युग्मम् ॥ अथ मुनेः शक्तिभिः अस्थिभिः विश्वकर्मणा निर्मितं वज्रमुद्यम्य उत्सिक्तः उन्नद्धः भगवत्तेजसाऽन्वितः सर्वैर्देवगणैर्वृतः गजेन्द्रस्य ऐरावतस्योपरि स्थितः मुनिगणैश्च स्तूयमानः इन्द्रः त्रैलोक्यं हर्षयन्निव अशोभत । अत्र शक्तिभिरितिसक्थिभिरस्थिभिरिति च पाठः ।
+*atha* — thereafter; *indraḥ* — the King of heaven; *vajram* — the thunderbolt; *udyamya* — firmly taking up; *nirmitam* — manufactured; *viśvakarmaṇā* — by Viśvakarmā; *muneḥ* — of the great sage, Dadhīci; *śaktibhiḥ* — by the power; *utsiktaḥ* — saturated; *bhagavat* — of the Supreme Personality of Godhead; *tejasā* — with spiritual power; *anvitaḥ* — endowed; *vṛtaḥ* — encircled; *deva*-*gaṇaiḥ* — by the other demigods; *sarvaiḥ* — all; *gajendra* — of his elephant carrier; *upari* — upon the back; *aśobhata* — shone; *stūyamānaḥ* — being offered prayers; *muni*-*gaṇaiḥ* — by the saintly persons; *trai*-*lokyam* — to the three worlds; *harṣayan* — causing pleasure; *iva* — as it were.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Thereafter, King Indra very firmly took up the thunderbolt manufactured by Viśvakarmā from the bones of Dadhīci. Charged with the exalted power of Dadhīci Muni and enlightened by the power of the Supreme Personality of Godhead, Indra rode on the back of his carrier, Airāvata, surrounded by all the demigods, while all the great sages offered him praise. Thus he shone very beautifully, pleasing the three worlds as he rode off to kill Vṛtrāsura.**
+</details>
 </details>
 </details>
 
@@ -748,9 +1042,12 @@ _________________
 स्तूयमानो मुनिगणैसैलोक्यं हर्षयन्निव ॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 सर्वैः देवगणैः परिवृतो गजेन्द्रस्य ऐरावतस्योपरि पर्यशोभत । ततो मुनिगणैः स्तूयमानो लोकत्रयं हर्षयन्निव शत्रोरहतत्वाद्धर्षयन्निवेति इवशब्दः प्रयुक्तः ॥ १४ ॥
+</details>
 </details>
 </details>
 
@@ -763,8 +1060,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -787,24 +1082,40 @@ O King, Indra (enraged) in rage ran at Vrithra with great force to cut him who w
 भगवन्तन शक्तियन्नु पडॆद इन्द्रनु बल-पौरुषगळ परमावधियन्नु एरिदनु. आग विश्व कर्मनु दधीचि ऋषिय अस्थिगळिन्द वज्रायुध वन्नु निर्मिसि इन्द्रनिगॆ कॊट्टनु. अदन्नु कैयल्लि हिडिदुकॊण्डु महेन्द्रनु ऐरावतवन्नु एरिदनु. अवनॊडनॆ इतर देवतॆगळू युद्धक्कॆ सन्नद्धरादरु. दॊड्ड-दॊड्ड ऋषि-मुनिगळु इन्द्रनन्नु स्तुतिस तॊडगिदरु. आग अवनु मूरु लोकवन्नु सन्तोष पडिसुत्ता वृत्रासुरनन्नु संहारमाडुवुदक्कागि तन्न सर्वशक्तियन्नु तॊडगिसि क्रुद्धनाद भगवान् रुद्रनु अन्तकन मेलॆ ऎरगुवन्तॆ वृत्रासुरन मेलॆ मुत्तिगॆ हाकिदनु. परीक्षितने! वृत्रासुरनू कूड दैत्य सेनापतिगळ दॊड्ड सैन्यदॊडनॆ युद्धक्कागि शत्रुवन्नु ऎदुरिसि निन्तनु. ॥13-15॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-असुरसैन्यानां नायकैः पर्यस्तं परिवेष्टितं शत्रुं वृत्रमभ्यद्रवदभिमुखमगात् यथा प्रलयकाले क्रुद्धो रुद्रः अन्तगं प्रति अन्तमवसानं गच्छतीति अन्तगः प्रपञ्चः तं प्रति । अन्तक इति पाठे अन्तं करोतीत्यन्तकः “अन्येभ्योऽपि दृश्यते" इति ढः प्रत्ययः । जगद्विनाशकृदित्यर्थः । अन्तकमिति द्वितीयान्तपाठे त्वन्तकं मृत्युं प्रतिवेत्यभूतोपमेयम् ॥ १५ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 असुरानीकानां यूथ-पैः पर्यस्तं परिवृतम् ॥१५॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+वृत्रमिति ॥ हे राजन् ! स इन्द्रः क्रुद्धः सन् ओजसा वेगेन असुरानीकानां यूथपैः पर्यस्तं परिवृतं वृत्रं छेत्तुमभ्यद्रवत् । यथा प्रलयसमये क्रुद्धो रुद्रोऽन्तकं यमं हन्तुमभिद्रवति तद्वदित्यर्थः । रुद्रो यममपि हन्तुं शक्नोतीत्यभिप्रायेण दृष्टान्तः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+असुरसैन्यानां नायकैः पर्यस्तं परिवेष्टितं शत्रुं वृत्रमभ्यद्रवदभिमुखमगात् यथा प्रलयकाले क्रुद्धो रुद्रः अन्तगं प्रति अन्तमवसानं गच्छतीति अन्तगः प्रपञ्चः तं प्रति । अन्तक इति पाठे अन्तं करोतीत्यन्तकः “अन्येभ्योऽपि दृश्यते" इति ढः प्रत्ययः । जगद्विनाशकृदित्यर्थः । अन्तकमिति द्वितीयान्तपाठे त्वन्तकं मृत्युं प्रतिवेत्यभूतोपमेयम् ॥ १५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 पर्यस्तं परिवृतम् अन्तकम् इवेति रुद्रो हि यमम् अपि संहर्तुं शक्नोतीत्य् अभिप्रायेण । यद् वा, सिंहः सिंहम् इवेतिवद् अयं दृष्टान्तः ॥१५॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-वृत्रमिति ॥ हे राजन् ! स इन्द्रः क्रुद्धः सन् ओजसा वेगेन असुरानीकानां यूथपैः पर्यस्तं परिवृतं वृत्रं छेत्तुमभ्यद्रवत् । यथा प्रलयसमये क्रुद्धो रुद्रोऽन्तकं यमं हन्तुमभिद्रवति तद्वदित्यर्थः । रुद्रो यममपि हन्तुं शक्नोतीत्यभिप्रायेण दृष्टान्तः ।
+*vṛtram* — Vṛtrāsura; *abhyadravat* — attacked; *śatrum* — the enemy; *asura*-*anīka*-*yūthapaiḥ* — by the commanders or captains of the soldiers of the *asuras*; *paryastam* — surrounded; *ojasā* — with great force; *rājan* — O King; *kruddhaḥ* — being angry; *rudraḥ* — an incarnation of Lord Śiva; *iva* — like; *antakam* — Antaka, or Yamarāja.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**My dear King Parīkṣit, as Rudra, being very angry at Antaka \[Yamarāja\] had formerly run toward Antaka to kill him, Indra angrily and with great force attacked Vṛtrāsura, who was surrounded by the leaders of the demoniac armies.**
+</details>
 </details>
 </details>
 
@@ -817,8 +1128,6 @@ O King, Indra (enraged) in rage ran at Vrithra with great force to cut him who w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -841,24 +1150,47 @@ Thereupon a most terrible battle raged on the banks of the Narmada between the g
 आ समयदल्लि नडॆयुत्तिद्द वैवस्वत मन्वन्तरद मॊदलने चतुर्युगद त्रेतायुगवु आगले प्रारम्भगॊण्डित्तु. अदे समयदल्लि नर्मदा नदिय दडदल्लि देवासुरर ई भयङ्कर सङ्ग्रामवु नडॆयितु. ॥16॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-ततोऽसुरैः सह सुराणां परमदारुणो रणः संग्रामोऽभूत् । कदा क्व तत्राह - प्रथमे चतुर्युगे त्रेतामुखे त्रेतायुगारम्भे प्रथमेऽन्तरे इति पाठे प्रथमे कृतत्रेतयोरन्तरालकाले प्रथममन्वन्तरे वा । नर्मदायां नद्याम् ॥ १६ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 रणः सङ्ग्रामः । प्रथमे चतुर्-युगे त्रेता-युगस्य मुखे आरम्भे ॥१६॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तत इति ॥ तदा वैवस्वतमन्वन्तरस्य प्रथमे चतुर्युगे त्रेतायुगस्य मुखे प्रारम्भे नर्मदातीरे सुराणामसुरैः सह परमदारुणो रणः अभवत् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+ततोऽसुरैः सह सुराणां परमदारुणो रणः संग्रामोऽभूत् । कदा क्व तत्राह - प्रथमे चतुर्युगे त्रेतामुखे त्रेतायुगारम्भे प्रथमेऽन्तरे इति पाठे प्रथमे कृतत्रेतयोरन्तरालकाले प्रथममन्वन्तरे वा । नर्मदायां नद्याम् ॥ १६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 त्रेता-युगे त्रेतारम्भे । प्रथमे युगे वैवस्वत-मन्वन्तरस्य प्रथमे चतुर्-युगे ॥१६॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-तत इति ॥ तदा वैवस्वतमन्वन्तरस्य प्रथमे चतुर्युगे त्रेतायुगस्य मुखे प्रारम्भे नर्मदातीरे सुराणामसुरैः सह परमदारुणो रणः अभवत् ।
+*tataḥ* — thereafter; *surāṇām* — of the demigods; *asuraiḥ* — with the demons; *raṇaḥ* — a great battle; *parama*-*dāruṇaḥ* — very fearful; *tretā*-*mukhe* — in the beginning of Tretā-yuga; *narmadāyām* — on the bank of the river Narmadā; *abhavat* — took place; *prathame* — in the first; *yuge* — millennium.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Thereafter, at the end of Satya-yuga and the beginning of Tretā-yuga, a fierce battle took place between the demigods and the demons on the bank of the Narmadā.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Herein the Narmadā does not mean the Narmadā River in India. The five sacred rivers in India — Gaṅgā, Yamunā, Narmadā, Kāverī and Kṛṣṇā — are all celestial. Like the Ganges River, the Narmadā River also flows in the higher planetary systems. The battle between the demigods and the demons took place in the higher planets.
+
+The words *prathame yuge* mean “in the beginning of the first millennium,” that is to say, in the beginning of the Vaivasvata *manvantara.* In one day of Brahmā there are fourteen Manus, who each live for seventy-one millenniums. The four *yugas* — Satya, Tretā, Dvāpara and Kali — constitute one millennium. We are presently in the *manvantara* of Vaivasvata Manu, who is mentioned in *Bhagavad-gītā* (*imaṁ vivasvate yogaṁ proktavān aham avyayam/ vivasvān manave prāha*). We are now in the twenty-eighth millennium of Vaivasvata Manu, but this fight took place in the beginning of Vaivasvata Manu’s first millennium. One can historically calculate how long ago the battle took place. Since each millennium consists of 4,300,000 years and we are now in the twenty-eighth millennium, some 120,400,000 years have passed since the battle took place on the bank of the river Narmadā.
+</details>
 </details>
 </details>
 
@@ -871,8 +1203,6 @@ Thereupon a most terrible battle raged on the banks of the Narmada between the g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau (vv. 17–18)</summary>
 
@@ -893,6 +1223,19 @@ On seeing Indra, the ruler of the Maruts, accompanied by Rudras, Vasus, Adityas,
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 रुद्रैरिति युग्मम् ॥ हे राजन् ! रुद्रादिभिर्देवगणैः स्वया श्रिया च रोचमानं वज्रधरं मरुत्पतिं शक्रं दृष्ट्वा वृत्रः पुरःसरः स्वामी येषां ते असुरा मृधे युद्धे नामृष्यन् नासहन्त
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*rudraiḥ* — by the Rudras; *vasubhiḥ* — by the Vasus; *ādityaiḥ* — by the Ādityas; *aśvibhyām* — by the Aśvinī-kumāras; *pitṛ* — by the Pitās; *vahnibhiḥ* — and the Vahnis; *marudbhiḥ* — by the Maruts; *ṛbhubhiḥ* — by the Ṛbhus; *sādhyaiḥ* — by the Sādhyas; *viśve*-*devaiḥ* — by the Viśvadevas; *marut*-*patim* — Indra, the heavenly King; *dṛṣṭvā* — seeing; *vajra*-*dharam* — bearing the thunderbolt; *śakram* — another name of Indra; *rocamānam* — shining; *svayā* — by his own; *śriyā* — opulence; *na* — not; *amṛṣyan* — tolerated; *asurāḥ* — all the demons; *rājan* — O King; *mṛdhe* — in the fight; *vṛtra*-*puraḥsarāḥ* — headed by Vṛtrāsura.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O King, when all the asuras came onto the battlefield, headed by Vṛtrāsura, they saw King Indra carrying the thunderbolt and surrounded by the Rudras, Vasus, Ādityas, Aśvinī-kumāras, Pitās, Vahnis, Maruts, Ṛbhus, Sādhyas and Viśvadevas. Surrounded by his company, Indra shone so brightly that his effulgence was intolerable to the demons.**
+</details>
 </details>
 </details>
 
@@ -922,11 +1265,6 @@ On seeing Indra, the ruler of the Maruts, accompanied by Rudras, Vasus, Adityas,
 आग देवेन्द्रनु कैयल्लि वज्रायुधवन्नु धरिसिकॊण्डु रुद्र, वसुगळु, आदित्यरु, अश्विनीकुमाररिब्बरु, पितृगणरु, अग्नि, मरुद्गणरु, ऋभुगणरु, साध्यगणरु, विश्वेदेव मुन्तादवरॊडनॆ तन्न कान्तियिन्द शोभायमाननागिद्दनु. वृत्रासुररे मुन्ताद दैत्यरु अवरु मुन्दॆ बन्दिरुवुदन्नु नोडि उरिदुबिद्दनु. ॥17-18॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-हे राजन् ! मृधे युद्धे रुद्रादिभिः परिवृतं वज्रायुधधरं स्वया प्रभया रोचमानं मरुत्पतिमिन्द्रं दृष्ट्वा वृत्रप्रभृतयोऽसुराः नामृष्यन्नासहन्त ॥ १७-१८ ॥
-</details>
-
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 यता वशीकृता अक्षा इन्द्रियाणि असवः प्राणाः मनोबुद्धिश्च येन सः तत्त्वदृक् अतो ध्वस्तबन्धनः निरस्तदेहाद्यध्यासः परमं योगं समाधिलक्षणमास्थितः सन् गतं त्यक्तं देहं न बुबुधे मरणपीडां नानुभूतवान् । एतेन दधीचेरपि मुक्तिरभूदिति सूचितम् ।  
@@ -934,6 +1272,14 @@ On seeing Indra, the ruler of the Maruts, accompanied by Rudras, Vasus, Adityas,
 २२ ॥ न त इति ॥ पुङ्खः शरस्य मूलप्रदेशः एकस्य शरस्य मूलदेशमनु तत्संलग्नो परस्य पुङ्खो यथा भवति तथा पतितैः शरजालैः समन्ततः सञ्छन्नास्ते देवा नादृश्यन्त । यथा नभस्यैर्घनैः छन्नानि ज्योतींषि यथा न दृश्यन्ते तद्वत् एतेन तेषां तदप्राप्तिः सूचिता ।  
 २३ ॥ न त इति ॥ शस्त्राणामस्त्राणां च यानि वर्षाणि तेषामोघाः सुरसैनिकान्न व्यासेदुः न प्रापुः । यतो लघुहस्तैः शीघ्रभेदिभिर्देवैः सिद्धपथ आकाशमार्गे स्वाप्राप्तेः पूर्वमेव सहस्रधा च्छिन्नाः ।  
 २४ ॥ अथेति ॥ क्षीणा अस्त्राणां शस्त्राणां च ओघा येषां ते असुराः अथानन्तरं गिरिशृङ्गैर्द्रुमैरुपलैः पाषाणैश्च सुरबलमभ्यवर्षन् तांश्च गिरिशृङ्गादीन् देवाः पूर्ववत्
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+हे राजन् ! मृधे युद्धे रुद्रादिभिः परिवृतं वज्रायुधधरं स्वया प्रभया रोचमानं मरुत्पतिमिन्द्रं दृष्ट्वा वृत्रप्रभृतयोऽसुराः नामृष्यन्नासहन्त ॥ १७-१८ ॥
+</details>
 </details>
 </details>
 
@@ -956,6 +1302,19 @@ Namuchi, Sambara, Anarvan, Dwimoordhan (the two-headed Rakshasa), Rishabha, Amba
 
 नमुचिः शम्बरोऽनर्वा द्विमूर्धा ऋषभोऽम्बरः।  
 हयग्रीवः शङ्कुशिरा विप्रचित्तिरयोमुखः॥ १९ ॥
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*namuciḥ* — Namuci; *śambaraḥ* — Śambara; *anarvā* — Anarvā; *dvimūrdhā* — Dvimūrdhā; *ṛṣabhaḥ* — Ṛṣabha; *asuraḥ* — Asura; *hayagrīvaḥ* — Hayagrīva; *śaṅkuśirāḥ* — Śaṅkuśirā; *vipracittiḥ* — Vipracitti; *ayomukhaḥ* — Ayomukha; *pulomā* — Pulomā; *vṛṣaparvā* — Vṛṣaparvā; *ca* — also; *prahetiḥ* — Praheti; *hetiḥ* — Heti; *utkalaḥ* — Utkala; *daiteyāḥ* — the Daityas; *dānavāḥ* — the Dānavas; *yakṣāḥ* — the Yakṣas; *rakṣāṁsi* — the Rākṣasas; *ca* — and; *sahasraśaḥ* — by the thousands; *sumāli*-*māli*-*pramukhāḥ* — others, headed by Sumāli and Māli; *kārtasvara* — of gold; *paricchadāḥ* — dressed in ornaments; *pratiṣidhya* — keeping back; *indra*-*senā*-*agram* — the front of Indra’s army; *mṛtyoḥ* — for death; *api* — even; *durāsadam* — difficult to approach; *abhyardayan* — harassed; *asambhrāntāḥ* — without fear; *siṁha*-*nādena* — with a sound like a lion; *durmadāḥ* — furious; *gadābhiḥ* — with clubs; *parighaiḥ* — with iron-studded bludgeons; *bāṇaiḥ* — with arrows; *prāsa*-*mudgara*-*tomaraiḥ* — with barbed missiles, mallets and lances.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Many hundreds and thousands of demons, demi-demons, Yakṣas, Rākṣasas \[man-eaters\] and others, headed by Sumāli and Māli, resisted the armies of King Indra, which even death personified cannot easily overcome. Among the demons were Namuci, Śambara, Anarvā, Dvimūrdhā, Ṛṣabha, Asura, Hayagrīva, Śaṅkuśirā, Vipracitti, Ayomukha, Pulomā, Vṛṣaparvā, Praheti, Heti and Utkala. Roaring tumultuously and fearlessly like lions, these invincible demons, all dressed in golden ornaments, gave pain to the demigods with weapons like clubs, bludgeons, arrows, barbed darts, mallets and lances.**
+</details>
 </details>
 </details>
 
@@ -983,9 +1342,12 @@ Puloman, Vrishaparwan, Praheti, Heti, Utkala, and other sons of Diti and Danu, Y
 
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 नमुच्यादयः ॥ १९-२० ॥
+</details>
 </details>
 </details>
 
@@ -1015,14 +1377,17 @@ Puloman, Vrishaparwan, Praheti, Heti, Utkala, and other sons of Diti and Danu, Y
 आ नमूचि, शम्बर, अनर्वा, द्विमूर्धा, ऋषभ, अम्बर, हयग्रीव, शङ्कुशिर, विप्रचित्ति, अयोमुख, पुलोमा, वृषपर्वा, प्रहेति, हेति, उत्कल, सुमालि, मालि मुन्ताद साविरारु दैत्य-दानवरु हागू यक्ष-राक्षसरु स्वर्णाभरण उपकरणगळिन्द सुसज्जितरागि देवराज इन्द्रन सेनॆयन्नु मुन्दॆ बरदन्तॆ तडॆदरु. परीक्षितने! आग देवतॆगळ सेनॆयु स्वतः मृत्युविगू कूड अजेयवागित्तु. ॥19-21॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+नमुचिरिति सार्द्धत्रयम् ॥ कार्तस्वरपरिच्छदाः स्वर्णभूषिताः नमुचिरित्यादयः उत्कल इत्यन्ताः सहस्रशः अन्ये च दैतेयादयः सुमालिमालिप्रमुखाश्च मृत्योरपि दुरासदं दुष्प्रवेशमपीन्द्रसेनाग्रं सिंहनादेन भयङ्करगर्जनेन प्रतिषिध्य निवार्याभ्यार्दयन् पीडितवन्तः । अभ्यर्दयन्निति ह्रस्वपाठे आडभाव आर्षः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तथा समालिप्रभृतयश्च सर्वे कार्त्तस्वरपरिच्छदाः सुवर्णमयाः परिच्छदाः परिकरा येषां ते मृत्योरपि दुरासदं दुष्प्रापमिन्द्रसेनाग्रमिन्द्रसेनाया अग्रं पुरोभागं प्रतिषिध्यावरुध्य ॥ २१ ॥
 </details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-नमुचिरिति सार्द्धत्रयम् ॥ कार्तस्वरपरिच्छदाः स्वर्णभूषिताः नमुचिरित्यादयः उत्कल इत्यन्ताः सहस्रशः अन्ये च दैतेयादयः सुमालिमालिप्रमुखाश्च मृत्योरपि दुरासदं दुष्प्रवेशमपीन्द्रसेनाग्रं सिंहनादेन भयङ्करगर्जनेन प्रतिषिध्य निवार्याभ्यार्दयन् पीडितवन्तः । अभ्यर्दयन्निति ह्रस्वपाठे आडभाव आर्षः ।
 </details>
 </details>
 
@@ -1061,8 +1426,6 @@ Highly proud and quite unbewildered they roared like lions and struck the gods w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-
-
 <details><summary>Subba Rau</summary>
 
 Soolas (tridents), axes, swords, Sataghnis (a four armed weapon barbed with iron needles); Bhusumdis, (another weapon barbed with iron thorns one above the other in height), and poured on the great gods showers of weapons and missiles.
@@ -1087,19 +1450,35 @@ _________________
 आ दुरहङ्कारिगळाद असुररु सिंहनादवन्नु माडुत्ता बहु ऎच्चरिकॆयिन्द देव सेनॆयन्नु प्रहरिस तॊडगिदरु. अवरॆल्लरु गदॆ, परिघ, बाण, प्रास, मुद्गर, तोमर, शूल, परशु, खड्ग, शतघ्नि (तोपु), भशुण्डी मुन्ताद अस्त्र-शस्त्रगळ मळॆयिन्द देवतॆगळन्नु ऎल्ल कडॆगळिन्द मुच्चिबिट्टरु. ॥22-23॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-असम्भ्रान्ता अपरवशाः सन्तः दुर्मदा सिंहनादेनाभ्यद्रवन् गदादिभिः शस्त्रैश्च विबुधर्षभान् सुरान् सर्वतोऽवाकिरन् तत्र शतघ्नी चतुर्हस्ता लोहकण्टकसंयुक्ताः ॥ २२-२३ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 शतघ्नी च चतुर्-हस्ता लोह-कण्टक-सञ्चिता । भुशुण्डी सर्वतो-लोह-कण्टकानुक्रमोन्नता॥ इत्य् अभिधानम् ॥२३॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+असम्भ्रान्ता अपरवशाः सन्तः दुर्मदा सिंहनादेनाभ्यद्रवन् गदादिभिः शस्त्रैश्च विबुधर्षभान् सुरान् सर्वतोऽवाकिरन् तत्र शतघ्नी चतुर्हस्ता लोहकण्टकसंयुक्ताः ॥ २२-२३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 स्यात् शतघ्नी चतुर्हस्ता लौहकण्टक-सञ्चिता । भूशुण्डी सर्वतो लौह-कण्टकानुक्रमोन्नता इत्यभिधानम् ॥२४॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śūlaiḥ* — by spears; *paraśvadhaiḥ* — by axes; *khaḍgaiḥ* — by swords; *śataghnībhiḥ* — by *śataghnīs*; *bhuśuṇḍibhiḥ* — by *bhuśuṇḍis*; *sarvataḥ* — all around; *avākiran* — scattered; *śastraiḥ* — with weapons; *astraiḥ* — with arrows; *ca* — and; *vibudha*-*ṛṣabhān* — the chiefs of the demigods.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Armed with lances, tridents, axes, swords and other weapons like śataghnīs and bhuśuṇḍis, the demons attacked from different directions and scattered all the chiefs of the demigod armies.**
+</details>
 </details>
 </details>
 
@@ -1112,8 +1491,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1136,19 +1513,35 @@ Covered on all sides with networks of the arrows that fell in volleys, they (the
 मोडगळु मुच्चिदाग आकाशद नक्षत्रगळु काणदे इरुवन्तॆये नाल्कू कडॆगळिन्दलू ऒन्दर मेलॊन्दरन्तॆ प्रयोगिसिद बाणगळ सुरिमळॆयिन्द मुच्चिहोद देवतॆगळु काणदे होदरु.॥24॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-पुङ्खो मूलदेशः एकस्य पुङ्खमनु तत्संलग्नोऽपरस्य पुङ्खो यथा भवति तथा समन्तात्पतितैः शरजालैः संछन्नास्ते देवा न दृश्यन्त यथा नभोघनैर्नभःस्थैर्मेधैराच्छन्नानि ज्योतींषि इत्यनेन तेषां तदप्राप्तिः सूचिता ॥ २४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 पुङ्खो मूल-देशः । एकस्य मूल-देशम् अनु तत् संल्लग्नोऽपरस्य पुङ्खो यथा भवति तथा । नभ-स्थैर् घनैर् ज्योतींषीवेत्य् अनेन तेषां तद् अप्राप्तिः सूचिता ॥२४॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+पुङ्खो मूलदेशः एकस्य पुङ्खमनु तत्संलग्नोऽपरस्य पुङ्खो यथा भवति तथा समन्तात्पतितैः शरजालैः संछन्नास्ते देवा न दृश्यन्त यथा नभोघनैर्नभःस्थैर्मेधैराच्छन्नानि ज्योतींषि इत्यनेन तेषां तदप्राप्तिः सूचिता ॥ २४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 ते देवाः पुङ्खः शरस्य मूल-देश एकस्य पुङ्खम् अनु पतितो यः शरस् तस्य पुङ्खम् अन्व् एवं पतितैः । नभस्थैर्घनैर् ज्योतींषीवेत्य् अनेन तेषां तद्-अप्राप्तिः सूचिता ॥२४॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*na* — not; *te* — they (the demigods); *adṛśyanta* — were seen; *sañchannāḥ* — being completely covered; *śara*-*jālaiḥ* — by networks of arrows; *samantataḥ* — all around; *puṅkha*-*anupuṅkha* — one arrow after another; *patitaiḥ* — falling; *jyotīṁṣi* *iva* — like the stars in the sky; *nabhaḥ*-*ghanaiḥ* — by the dense clouds.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**As the stars in the sky cannot be seen when covered by dense clouds, the demigods, being completely covered by networks of arrows falling upon them one after another, could not be seen.**
+</details>
 </details>
 </details>
 
@@ -1161,8 +1554,6 @@ Covered on all sides with networks of the arrows that fell in volleys, they (the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1188,14 +1579,30 @@ _________________
 परीक्षितने! आदरॆ अस्त्र-शस्त्रगळ मळॆयु देवतॆगळन्नु मुट्टलु साध्यवे आगलिल्ल. एकॆन्दरॆ, अवरु तम्म कैचळकदिन्द अवुगळन्नु आकाशदल्लिये साविरारु तुण्डुगळागुवन्तॆ कत्तरिसिबिट्टरु. ॥25॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ताम् एवाह—न त इति । शस्त्राणाम् अस्त्राणां च यानि वर्षाणि तेषाम् ओघाः नासेदुर् न प्रापुः । सिद्ध-पथे आकाशे ॥२५॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तामेवाह । न त इति ते । शस्त्राणामत्राणां च यानि वीर्याणि तेषामोघाः सङ्घाः सुरसैनिकान्नासेदुर्न प्रापुः किन्तु । लघुहस्तैर्हस्तलाघवशालिभिस्तैर्देवैः सहस्रधा सिद्धपथे आकाशे छिन्ना बभूवुः ॥ २५ ॥
 </details>
+</details>
 
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-ताम् एवाह—न त इति । शस्त्राणाम् अस्त्राणां च यानि वर्षाणि तेषाम् ओघाः नासेदुर् न प्रापुः । सिद्ध-पथे आकाशे ॥२५॥
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*na* — not; *te* — those; *śastra*-*astra*-*varṣa*-*oghāḥ* — showers of arrows and other weapons; *hi* — indeed; *āseduḥ* — reached; *sura*-*sainikān* — the armies of the demigods; *chinnāḥ* — cut; *siddha*-*pathe* — in the sky; *devaiḥ* — by the demigods; *laghu*-*hastaiḥ* — quick-handed; *sahasradhā* — into thousands of pieces.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The showers of various weapons and arrows released to kill the soldiers of the demigods did not reach them because the demigods, acting quickly, cut the weapons into thousands of pieces in the sky.**
+</details>
 </details>
 </details>
 
@@ -1208,8 +1615,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1235,14 +1640,30 @@ _________________
 असुरर शस्त्रास्त्रगळु मुगिदुहोदाग अवरु देवतॆगळ सैन्यद मेलॆ पर्वत शिखरगळन्नु, वृक्षगळन्नु, कल्लुबण्डॆगळन्नु मळॆगरॆदरु. आदरॆ देवतॆगळु अवन्नु मॊदलिनन्तॆ तुण्डरिसि हाकिदरु.॥26॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+क्षीणा अस्त्राणां च शस्त्राणां च ओघा येषाम् । गिरि-शृङ्गैर् द्रुमैर् उपलैश् च ॥२६॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 अथ तीक्ष्णाश्छिन्ना अस्त्रशस्त्राणामोघा येषां ते दानवा गिरिशृङ्गैर्दुमैः उपलैः पाषाणैश्च सुराणां बलमभ्यवर्षन् तान् गिरिशृङ्गादीन्पूर्ववद्देवाश्चिच्छिदुश्छिन्नवन्तः ॥ २६ ॥
 </details>
+</details>
 
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-क्षीणा अस्त्राणां च शस्त्राणां च ओघा येषाम् । गिरि-शृङ्गैर् द्रुमैर् उपलैश् च ॥२६॥
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*atha* — thereupon; *kṣīṇa* — being reduced; *astra* — of the arrows released by *mantras*; *śastra* — and weapons; *oghāḥ* — the multitudes; *giri* — of mountains; *śṛṅga* — with the peaks; *druma* — with trees; *upalaiḥ* — and with stones; *abhyavarṣan* — showered; *sura*-*balam* — the soldiers of the demigods; *cicchiduḥ* — broke to pieces; *tān* — them; *ca* — and; *pūrva*-*vat* — as before.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**As their weapons and mantras decreased, the demons began showering mountain peaks, trees and stones upon the demigod soldiers, but the demigods were so powerful and expert that they nullified all these weapons by breaking them to pieces in the sky as before.**
+</details>
 </details>
 </details>
 
@@ -1257,8 +1678,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1276,24 +1695,40 @@ _________________
 रविक्षतांस्तत्रसुरिन्द्रसैनिकान् ॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-अथ वृत्रो नाथो येषां तेऽसुराः सर्वे स्वशस्त्राणां पूगैः सङ्घैरक्षतानताडितानत एवं स्वस्तिमतः सुखिनः तथा दुमैर्दृषद्भिः पाषाणैर्विविधैरद्रीणां शृङ्गैश्वाक्षतानिन्द्रसैनिकान्निशाम्य दृष्ट्वा सर्वेऽसुरास्तत्रसुः भीताः ॥ २७ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 तान् इन्द्र-सैनिकान् शस्त्राणाम् अस्त्राणां च पूगैः समूहैर् अक्षतान् क्षत-शून्यान् स्वस्ति-मतः सुखिनो द्रुमादिभिश् चाविक्षतान् निशाम्य दृष्ट्वा । वृत्तो नाथो येषां ते । तत्रसुर् भीताः ॥२७॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तानितं ॥ तानिन्द्रसैनिकान् शस्त्राणामस्त्राणा च पूगैः समूहैरक्षतान् क्षतशून्यान् स्वस्तिमन्तः सुखिनो द्रुमादिभिश्चाविद्यतान्निशाम्य वृत्रोऽनाथो येषां ते असुराः तत्रसुः भीता जाताः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+अथ वृत्रो नाथो येषां तेऽसुराः सर्वे स्वशस्त्राणां पूगैः सङ्घैरक्षतानताडितानत एवं स्वस्तिमतः सुखिनः तथा दुमैर्दृषद्भिः पाषाणैर्विविधैरद्रीणां शृङ्गैश्वाक्षतानिन्द्रसैनिकान्निशाम्य दृष्ट्वा सर्वेऽसुरास्तत्रसुः भीताः ॥ २७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 निशम्य दृष्ट्वा । तत्रसुर् भीताः ॥२७॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-तानितं ॥ तानिन्द्रसैनिकान् शस्त्राणामस्त्राणा च पूगैः समूहैरक्षतान् क्षतशून्यान् स्वस्तिमन्तः सुखिनो द्रुमादिभिश्चाविद्यतान्निशाम्य वृत्रोऽनाथो येषां ते असुराः तत्रसुः भीता जाताः ।
+*tān* — them (the soldiers of the demigods); *akṣatān* — not injured; *svasti*-*mataḥ* — being very healthy; *niśāmya* — seeing; *śastra*-*astra*-*pūgaiḥ* — by the bunches of weapons and *mantras*; *atha* — thereupon; *vṛtra*-*nāthāḥ* — the soldiers led by Vṛtrāsura; *drumaiḥ* — by the trees; *dṛṣadbhiḥ* — by the stones; *vividha* — various; *adri* — of mountains; *śṛṅgaiḥ* — by the peaks; *avikṣatān* — not injured; *tatrasuḥ* — became afraid; *indra*-*sainikān* — the soldiers of King Indra.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**When the soldiers of the demons, commanded by Vṛtrāsura, saw that the soldiers of King Indra were quite well, having not been injured at all by their volleys of weapons, not even by the trees, stones and mountain peaks, the demons were very much afraid.**
+</details>
 </details>
 </details>
 
@@ -1308,8 +1743,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1332,24 +1765,45 @@ All the efforts repeatedly made by the Daityas against the gods to whom Krishna 
 परीक्षिद्राजने! तम्म असङ्ख्य शस्त्रास्त्रगळू कूड देवतॆगळ सैन्यक्कॆ एनू तॊन्दरॆयन्नु माडलागदे इरुवुदन्नू, मर बण्डॆगळु, पर्वतगळ दॊड्ड-दॊड्ड शिखरगळिन्दलू देवतॆगळ शरीरद मेलॆ गायद गॆरॆयू आगदे कुशलरे आगि इरुवुदन्नु कण्डु अवरॆल्लरिगू तुम्बा भयवायितु. क्षुद्र मनुष्यरु प्रयोगिसुव कठोरवू, अमङ्गळ करवू आद कॆट्ट मातुगळु श्रीकृष्णपरमात्मनिन्द संरक्षितराद भक्तर मेलॆ ऎळ्ळष्टु प्रभाववु बीळदन्तॆये दैत्यरु देवतॆगळन्नु सोलिसलिक्कागि माडिद प्रयत्नगळॆल्लवू निष्फलवादुवु. ॥27-28॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-देवगणेषु दैत्यैर्ये ये कृताः प्रयासास्ते सर्वे विमोघा व्यर्था अभवन् तत्र हेतुं वदन् देवगणान्विशिनष्टि । कृष्णानुकूलेष्विति । कृष्णोऽनुकूलो येषां तेषु तत्र दृष्टान्तमाह । यथेति । क्षुद्रैः प्रयुक्ताः रुशती रुशत्योऽकल्याण्यः रूक्षाः परुषा वाचो यथा महत्सु विमोहकाः क्षोभका न भवन्ति तथेति ॥ २८ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 कृताः कृताः पुनः पुनः कृताः । कृष्णोऽनुकूलो येषां तेषु देव-गणेषु । रुशतीः रुशत्य अकल्याण्यो रूक्षाः परुषा वाचो यथा महत्सु क्षोभ-कर्त्र्यो न भवन्ति तद्वत् ।
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+सर्वे इति ॥ कृष्णोऽनुकूलो येषां तेषु देवगणेषु दैत्यैः कृताः कृताः पुनः पुनः कृताः प्रयासाः प्रहारप्रयत्नलक्षणाः सर्वे विमोघाः वृथा अभवन् । यथा महत्सु साधुषु क्षुद्रैर्बहिर्मुखैः पुरुषैः प्रयुक्ताः रुशतीः रुशत्यः शापरूपाः । पूर्वसवर्णदीर्घ आर्षः । रूक्षाः परुषाः निन्दापरा वाचो यथा अकल्याणकर्य्यः क्षोभकर्यो वा न भवन्ति तद्वत् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+देवगणेषु दैत्यैर्ये ये कृताः प्रयासास्ते सर्वे विमोघा व्यर्था अभवन् तत्र हेतुं वदन् देवगणान्विशिनष्टि । कृष्णानुकूलेष्विति । कृष्णोऽनुकूलो येषां तेषु तत्र दृष्टान्तमाह । यथेति । क्षुद्रैः प्रयुक्ताः रुशती रुशत्योऽकल्याण्यः रूक्षाः परुषा वाचो यथा महत्सु विमोहकाः क्षोभका न भवन्ति तथेति ॥ २८ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 कृताः कृताः पुनः पुनः कृताः यथा महत्सु वैष्णवेषु ऊषतीर् उषत्यः यूयं शीघ्रं म्रियध्वम् इत्य् अकल्याण्यः । रूक्षाः परुषा वाचः रे रे अधमा इत्य्-आद्याः ॥२८॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-सर्वे इति ॥ कृष्णोऽनुकूलो येषां तेषु देवगणेषु दैत्यैः कृताः कृताः पुनः पुनः कृताः प्रयासाः प्रहारप्रयत्नलक्षणाः सर्वे विमोघाः वृथा अभवन् । यथा महत्सु साधुषु क्षुद्रैर्बहिर्मुखैः पुरुषैः प्रयुक्ताः रुशतीः रुशत्यः शापरूपाः । पूर्वसवर्णदीर्घ आर्षः । रूक्षाः परुषाः निन्दापरा वाचो यथा अकल्याणकर्य्यः क्षोभकर्यो वा न भवन्ति तद्वत् ।
+*sarve* — all; *prayāsāḥ* — endeavors; *abhavan* — were; *vimoghāḥ* — futile; *kṛtāḥ* — performed; *kṛtāḥ* — again performed; *deva*-*gaṇeṣu* — unto the demigods; *daityaiḥ* — by the demons; *kṛṣṇa*-*anukūleṣu* — who were always protected by Kṛṣṇa; *yathā* — just as; *mahatsu* — unto the Vaiṣṇavas; *kṣudraiḥ* — by insignificant persons; *prayuktāḥ* — used; *ūṣatīḥ* — unfavorable; *rūkṣa* — rough; *vācaḥ* — words.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**When insignificant persons use rough words to cast false, angry accusations against saintly persons, their fruitless words do not disturb the great personalities. Similarly, all the efforts of the demons against the demigods, who were favorably situated under the protection of Kṛṣṇa, were futile.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+There is a Bengali saying that if a vulture curses a cow to die, the curse will not be effective. Similarly, accusations made by demoniac persons against devotees of Kṛṣṇa cannot have any effect. The demigods are devotees of Lord Kṛṣṇa, and therefore the curses of the demons were futile.
+</details>
 </details>
 </details>
 
@@ -1364,8 +1818,6 @@ All the efforts repeatedly made by the Daityas against the gods to whom Krishna 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1388,11 +1840,6 @@ The Asuras who feel no love to Hari found their effort rendered futile, had thei
 भगवद्विमुखराद असुररु तम्म प्रयत्नवु व्यर्थवादुदन्नु कण्डु उत्साहगुन्दिदरु. अवर पराक्रमद गर्ववु नुच्चुनूरायितु. आग अवरु तम्म अधिपतियाद वृत्रासुरनन्नु युद्धभूमियल्ले बिट्टु पलायन माडिदरु. एकॆन्दरॆ देवतॆगळु अवर बल-पौरुषगळॆल्लवन्नु सॆळॆदु कॊण्डिद्दरु.॥29॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-हरौ भगवत्यभक्ताः अत एवान्तः सुरैर्गृहीतः सारो बलं येषाम् अत एव हतः युद्धे दर्पो गर्वो येषां तेऽसुरा वितथं व्यर्थं स्वप्रयासं निरीक्ष्य अधुनास्माकं सर्वे प्रयासाः व्यर्था एवेत्यालोच्यतेऽतिप्रसिद्धा अपि दैत्या एवं ते इत्यस्यापौनरुक्त्यमाजिमुखे युद्धारम्भे पतिं वृत्रं विसृज्य पलायनाय मनो दधुः चक्रुः ॥ २९ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 हतो युद्धे दर्पो येषां ते । आत्तः परैर् गृहीतः सारो धैर्यं येषाम् । ते अति-प्रसिद्धा अपि ते दैत्याः । एवं ते इत्य् अस्यापौनर् उक्त्यम् । आजि-मुखे युद्धारम्भे । पतिं विसृज्य पलायनाय मनो दधुः । यतो हराव् अभक्ताः ॥२९॥
@@ -1401,6 +1848,27 @@ The Asuras who feel no love to Hari found their effort rendered futile, had thei
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 त इति ॥ हरौ अभक्ताः हतो निवृत्तो युद्धे दर्पो गर्वो येषां ते आत्तः परैर्गृहीतः सारो येषां ते अति प्रसिद्धाः ते असुराः अत्रैकस्तच्छब्दः प्रसिद्धवाची अपरः परामर्शक इत्यपौनरुक्त्यम् । स्वप्रयासं वितथं निरीक्ष्य आजिमुखे युद्धारम्भे पतिं वृत्रं विसृज्य पलायनाय मनो दधुः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+हरौ भगवत्यभक्ताः अत एवान्तः सुरैर्गृहीतः सारो बलं येषाम् अत एव हतः युद्धे दर्पो गर्वो येषां तेऽसुरा वितथं व्यर्थं स्वप्रयासं निरीक्ष्य अधुनास्माकं सर्वे प्रयासाः व्यर्था एवेत्यालोच्यतेऽतिप्रसिद्धा अपि दैत्या एवं ते इत्यस्यापौनरुक्त्यमाजिमुखे युद्धारम्भे पतिं वृत्रं विसृज्य पलायनाय मनो दधुः चक्रुः ॥ २९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*te* — they (the demons); *sva*-*prayāsam* — their own endeavors; *vitatham* — fruitless; *nirīkṣya* — seeing; *harau* *abhaktāḥ* — the *asuras,* those who are not devotees of the Supreme Personality of Godhead; *hata* — defeated; *yuddha*-*darpāḥ* — their pride in fighting; *palāyanāya* — for leaving the battlefield; *āji*-*mukhe* — in the very beginning of the battle; *visṛjya* — leaving aside; *patim* — their commander, Vṛtrāsura; *manaḥ* — their minds; *te* — all of them; *dadhuḥ* — gave; *ātta*-*sārāḥ* — whose prowess was taken away.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The asuras, who are never devotees of Lord Kṛṣṇa, the Supreme Personality of Godhead, lost their pride in fighting when they found all their endeavors futile. Leaving aside their leader even in the very beginning of the fight, they decided to flee because all their prowess had been taken away by the enemy.**
+</details>
 </details>
 </details>
 
@@ -1415,8 +1883,6 @@ The Asuras who feel no love to Hari found their effort rendered futile, had thei
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1439,11 +1905,6 @@ The thoughtful warrior Vrithra saw his Asura followers running away as well as h
 तन्न अनुयायिगळाद दैत्यवीररु भयगॊण्डु ओडिहोगुत्तिरुवुदन्नू, तन्न सैन्यवु चॆल्लापिल्लि यागुत्तिरुवुदन्नु कण्डु धीर-वीरनाद वृत्रासुरनिगॆ नगुबन्तु. ॥30॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-अथ धीरो वृत्रः प्रधावतः तीव्रेण भयेन पलायमानांस्ताननुगान् भृत्यान् प्रेक्ष्य तथा किञ्चिद्भग्नमवशिष्टं पलायितं बलं च प्रेक्ष्य विहस्येदं वक्ष्यमाणं बभाषे ॥ ३० ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 प्रधावतः पलायमानान् प्रेक्ष्य आदाव् एव तीव्रेण भयेन पलायितं भग्नं च तद् बलं सैन्यं तच् च प्रेक्ष्य एतद् वक्ष्यमाणं बभाषे ॥३०॥
@@ -1458,6 +1919,27 @@ The thoughtful warrior Vrithra saw his Asura followers running away as well as h
 ३१ ॥ द्वाविति ॥ योगरतो योगमार्गे प्रवृत्तः जितासुः वशीकृतप्राणेन्द्रियश्च सन् ब्रह्मसंधारण्या भगवद्ध्यानेन कलेवरं जह्यादिति यत्स एको मृत्युः अग्रणीः अनिवृत्तः अपराङ्मुखश्च सन् वीरशये रणभूमौ कलेवरं विजह्यादिति यत्स चैको मृत्युः तौ द्वौ मृत्यू इह शास्त्रे सम्मतौ अत एव दुरापौ दुर्लभौ ।  
 ३२ ॥ इति श्रीकृष्णसेवार्थमन्वितार्थप्रकाशिकाम् ॥ गङ्गासहायः षष्ठस्य दशमे निरमादिमाम् ॥ इति श्रीमद्भागवते महापुराणे षष्ठस्कन्धेऽन्वितार्थप्रकाशिकायां दशमोऽध्यायः ।
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+अथ धीरो वृत्रः प्रधावतः तीव्रेण भयेन पलायमानांस्ताननुगान् भृत्यान् प्रेक्ष्य तथा किञ्चिद्भग्नमवशिष्टं पलायितं बलं च प्रेक्ष्य विहस्येदं वक्ष्यमाणं बभाषे ॥ ३० ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*vṛtraḥ* — Vṛtrāsura, the commander of the demons; *asurān* — all the demons; *tān* — them; *anugān* — his followers; *manasvī* — the great-minded; *pradhāvataḥ* — fleeing; *prekṣya* — observing; *babhāṣa* — spoke; *etat* — this; *palāyitam* — fleeing; *prekṣya* — seeing; *balam* — army; *ca* — and; *bhagnam* — broken; *bhayena* — out of fear; *tīvreṇa* — intense; *vihasya* — smiling; *vīraḥ* — the great hero.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Seeing his army broken and all the asuras, even those known as great heroes, fleeing the battlefield out of intense fear, Vṛtrāsura, who was truly a great-minded hero, smiled and spoke the following words.**
+</details>
+</details>
 </details>
 
 #### श्लोक-३१
@@ -1471,8 +1953,6 @@ The thoughtful warrior Vrithra saw his Asura followers running away as well as h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1495,14 +1975,30 @@ That heroic person (Vrithra) uttered words most opportune and agreeable to the t
 वीरशिरोमणि वृत्रा सुरनु समयक्कॆ सरियागि वीरोचित वाणियिन्द विप्रचित्ति, नमुचि, पुलोमा, मय, अनर्वा, शम्बर मुन्ताद दैत्यरन्नु सम्बोधिसुत्ता असुररे! ओडबेडिरि. नन्न ऒन्दु मातन्नु केळिकॊळ्ळिरि ॥31॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तद् एव विशिनष्टि । कालोपपन्नाम् अवसरोचिताम् । मनस्विनां रुचिराम् । हे मय, हे अनर्वन्, मे वाचं शृणुत ॥३१॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 एतद्वभाष इत्येतदेव प्रपञ्चयति । पुरुषश्रेष्ठः मनस्वी प्रशस्तमनस्कः वृत्रः कालोचितां मनस्विनां रुचिरां च वाचमुवाच । उक्तमेवाह । हे विप्रचित्ते ! इत्यादिना यावदध्यायपरिसमाप्ति । हे मय ! हेऽनर्वन् ! मे वाचं शृणुध्वम् ॥ ३१ ॥
 </details>
+</details>
 
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-तद् एव विशिनष्टि । कालोपपन्नाम् अवसरोचिताम् । मनस्विनां रुचिराम् । हे मय, हे अनर्वन्, मे वाचं शृणुत ॥३१॥
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*kāla*-*upapannām* — suitable to the time and circumstances; *rucirām* — very beautiful; *manasvinām* — to the great, deep-minded personalities; *jagāda* — spoke; *vācam* — words; *puruṣa*-*pravīraḥ* — the hero among heroes, Vṛtrāsura; *he* — O; *vipracitte* — Vipracitti; *namuce* — O Namuci; *puloman* — O Pulomā; *maya* — O Maya; *anarvan* — O Anarvā; *śambara* — O Śambara; *me* — from me; *śṛṇudhvam* — please hear.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**According to his position and the time and circumstances, Vṛtrāsura, the hero among heroes, spoke words that were much to be appreciated by thoughtful men. He called to the heroes of the demons, “O Vipracitti! O Namuci! O Pulomā! O Maya, Anarvā and Śambara! Please hear me and do not flee.”**
+</details>
 </details>
 </details>
 
@@ -1517,8 +2013,6 @@ That heroic person (Vrithra) uttered words most opportune and agreeable to the t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1548,19 +2042,40 @@ _________________
 हुट्टिदवनु ऒन्दल्ल ऒन्दुदिन अवश्यवागि सायलेबेकु. इदरल्लि सन्देहवे इल्ल. ई जगत्तिनल्लि विधातनु मृत्युविनिन्द तप्पिसि कॊळ्ळुव याव उपायवन्नू तिळिसिल्ल. इन्तह स्थितियल्लि मृत्युविन मूलक स्वर्गादि लोकगळु, कीर्तियु सिगुवुदादरॆ अन्तह मृत्युवन्नु याव बुद्धिवन्तनु ताने स्वागतिसुवुदिल्ल? ॥32॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-सर्वतः सर्वस्य जातस्य जन्तोरेष मृत्युर्ध्रुवः निश्चितः मृत्युं विशिनष्टि । यस्य मृत्योरिह लोके प्रतिक्रिया प्रतीकारः न कॢप्ता नास्ति । किञ्च । शत्रुभ्यो मृत्युभयनिमित्तात्पलायनादयशस्करात्परलोकहानिकरात्तेभ्यो मृत्युरेव स्वर्गसंपादकः कीर्त्तिकरश्च श्रेयान् सङ्ग्रामे शत्रुभ्यो मृत्युर्दुर्लभश्चातस्तमेव वृणीतेत्याह । लोक इति द्वाभ्याम् । अथ हे दानवाः ! ततः सङ्ग्रामे मृत्योर्यदि लोकः वीरस्वर्गः यशश्च स्यात्तर्ह्यमुं मृत्युं युक्तं प्राप्तं को नाम न वृणोति किन्तु वृणुयादेव ॥ ३२ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 ततो मृत्योर् इह यशो लोकः स्वर्गश् च यदि स्यात् अथ तर्हि अमुं मृत्युम् । युक्तं समीचीनं प्राप्तं वा ॥३२॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+सर्वतः सर्वस्य जातस्य जन्तोरेष मृत्युर्ध्रुवः निश्चितः मृत्युं विशिनष्टि । यस्य मृत्योरिह लोके प्रतिक्रिया प्रतीकारः न कॢप्ता नास्ति । किञ्च । शत्रुभ्यो मृत्युभयनिमित्तात्पलायनादयशस्करात्परलोकहानिकरात्तेभ्यो मृत्युरेव स्वर्गसंपादकः कीर्त्तिकरश्च श्रेयान् सङ्ग्रामे शत्रुभ्यो मृत्युर्दुर्लभश्चातस्तमेव वृणीतेत्याह । लोक इति द्वाभ्याम् । अथ हे दानवाः ! ततः सङ्ग्रामे मृत्योर्यदि लोकः वीरस्वर्गः यशश्च स्यात्तर्ह्यमुं मृत्युं युक्तं प्राप्तं को नाम न वृणोति किन्तु वृणुयादेव ॥ ३२ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 ततो मृत्योर् इह यशः स्वर्गश् च यदि स्यात्, अथ तर्हि अमुं मृत्युम् । युक्तं समिचितम् ॥३२॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*jātasya* — of one who has taken birth (all living beings); *mṛtyuḥ* — death; *dhruvaḥ* — inevitable; *eva* — indeed; *sarvataḥ* — everywhere in the universe; *pratikriyā* — counteraction; *yasya* — of which; *na* — not; *ca* — also; *iha* — in this material world; *kḷptā* — devised; *lokaḥ* — promotion to higher planets; *yaśaḥ* — reputation and glory; *ca* — and; *atha* — then; *tataḥ* — from that; *yadi* — if; *hi* — indeed; *amum* — that; *kaḥ* — who; *nāma* — indeed; *mṛtyum* — death; *na* — not; *vṛṇīta* — would accept; *yuktam* — suitable.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Vṛtrāsura said: All living entities who have taken birth in this material world must die. Surely, no one in this world has found any means to be saved from death. Even providence has not provided a means to escape it. Under the circumstances, death being inevitable, if one can gain promotion to the higher planetary systems and be always celebrated here by dying a suitable death, what man will not accept such a glorious death?**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+If by dying one can be elevated to the higher planetary systems and be ever-famous after his death, who is so foolish that he will refuse such a glorious death? Similar advice was also given by Kṛṣṇa to Arjuna. “My dear Arjuna,” the Lord said, “do not desist from fighting. If you gain victory in the fight, you will enjoy a kingdom, and even if you die you will be elevated to the heavenly planets.” Everyone should be ready to die while performing glorious deeds. A glorious person is not meant to meet death like cats and dogs.
+</details>
 </details>
 </details>
 
@@ -1575,8 +2090,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1610,13 +2123,6 @@ _________________
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां षष्ठ स्कन्धे इन्द्र-वृत्रासुर युद्धवर्णनं नाम दशमोऽध्यायः ॥10॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-दुरापौ दुर्लभौ द्वौ मृत्यू इह लोके शास्त्रसम्मतौ कौ तौ तावज्जितासुर्जितान्तर्बाह्येन्द्रियप्राणो योगसक्तः ब्रह्मसन्धारणया ब्रह्मविषयकधारणायोगेन कलेवरं त्यजेदिति यत्स एकः तथा वीरशये रणभूमौ अनिवृत्तोऽपराङ्मुखः कलेवरं जह्यादिति यत् सोऽपरो मृत्युः तथा चोक्तम् । द्वाविमौ पुरुषौ लोके सूर्यमण्डलभेदिनौ । परिव्राड्योगयुक्तश्च रणे चाभिमुखो हतः । इति ॥ ३३ ॥
-
-इति श्रीमद्भागवते महापुराणे षष्ठस्कन्धे श्रीमद्वीरराघवाचार्यकृतभागवतचन्द्रचन्द्रिकायां दशमोऽध्यायः ॥ १० ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 ब्रह्म-सन्धारणया कलेवरं जह्याद् इति यत्स एको मृत्युः । वीर-शये रण-भूमाव् अनिवृत्तोऽपराङ् भुखः सन् जह्याद् इति यत् स एकः । तौ द्वाव् इह शास्त्रे सम्मतौ मृत्यू । तथा च स्मृतिः—
@@ -1625,6 +2131,23 @@ _________________
 > द्वाव् इमौ पुरुषौ लोके सूर्य-मण्डल-भेदिनौ ।   
 > परिव्राड् योग-युक्तश् च रणे चाभिमुखो हतः ॥ इति ॥३३॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+कालेति ॥ पुरुषेषु प्रकृष्टो वीरः वृत्रः कालोपपन्नां तदवसरोचितां मनस्विनां रुचिरां शौर्यव्यञ्जिकां वाचमुवाच । हे विप्रचित्त्यादयः ! मे वचः शृणुध्वम् । तडार्थः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+दुरापौ दुर्लभौ द्वौ मृत्यू इह लोके शास्त्रसम्मतौ कौ तौ तावज्जितासुर्जितान्तर्बाह्येन्द्रियप्राणो योगसक्तः ब्रह्मसन्धारणया ब्रह्मविषयकधारणायोगेन कलेवरं त्यजेदिति यत्स एकः तथा वीरशये रणभूमौ अनिवृत्तोऽपराङ्मुखः कलेवरं जह्यादिति यत् सोऽपरो मृत्युः तथा चोक्तम् । द्वाविमौ पुरुषौ लोके सूर्यमण्डलभेदिनौ । परिव्राड्योगयुक्तश्च रणे चाभिमुखो हतः । इति ॥ ३३ ॥
+
+इति श्रीमद्भागवते महापुराणे षष्ठस्कन्धे श्रीमद्वीरराघवाचार्यकृतभागवतचन्द्रचन्द्रिकायां दशमोऽध्यायः ॥ १० ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
@@ -1647,8 +2170,19 @@ _________________
 (६.११)
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-कालेति ॥ पुरुषेषु प्रकृष्टो वीरः वृत्रः कालोपपन्नां तदवसरोचितां मनस्विनां रुचिरां शौर्यव्यञ्जिकां वाचमुवाच । हे विप्रचित्त्यादयः ! मे वचः शृणुध्वम् । तडार्थः ।
+*dvau* — two; *sammatau* — approved (by *śāstra* and great personalities); *iha* — in this world; *mṛtyū* — deaths; *durāpau* — extremely rare; *yat* — which; *brahma*-*sandhāraṇayā* — with concentration on Brahman, Paramātmā or Parabrahma, Kṛṣṇa; *jita*-*asuḥ* — controlling the mind and senses; *kalevaram* — the body; *yoga*-*rataḥ* — being engaged in the performance of *yoga*; *vijahyāt* — one may leave; *yat* — which; *agraṇīḥ* — taking the lead; *vīra*-*śaye* — on the battlefield; *anivṛttaḥ* — not turning back.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**There are two ways to meet a glorious death, and both are very rare. One is to die after performing mystic yoga, especially bhakti-yoga, by which one can control the mind and living force and die absorbed in thought of the Supreme Personality of Godhead. The second is to die on the battlefield, leading the army and never showing one’s back. These two kinds of death are recommended in the śāstra as glorious.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+*Thus end the Bhaktivedanta purports of the Sixth Canto, Tenth Chapter, of the* Śrīmad-Bhāgavatam, *entitled “The Battle Between the Demigods and Vṛtrāsura.”*
+</details>
 </details>
 </details>

@@ -14,6 +14,20 @@ title = "०४ गजेन्द्रमोक्षणम्"
 
 Hoo Hoo a Gandharva cursed by the sage Devala became the Alligator and was saved by Hari. So also king Indradyumna cursed by Agastya was the elephant now saved by the Lord.
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Chapter Summary</summary>
+
+This Fourth Chapter describes the previous birth of Gajendra and the crocodile. It tells how the crocodile became a Gandharva and how Gajendra became an associate of the Supreme Personality of Godhead.
+
+There was a king on the Gandharva planet whose name was Hūhū. Once this King Hūhū was enjoying with women in the water, and while enjoying he pulled the leg of Devala Ṛṣi, who was also taking a bath in the water. Upon this, the sage became very angry and immediately cursed him to become a crocodile. King Hūhū was very sorry when cursed in that way, and he begged pardon from the sage, who in compassion gave him the benediction that he would be freed when Gajendra was delivered by the Personality of Godhead. Thus the crocodile was delivered when killed by Nārāyaṇa.
+
+When Gajendra, by the mercy of the Lord, became one of the Lord’s associates in Vaikuṇṭha, he got four hands. This achievement is called *sārūpya-mukti,* or the liberation of receiving a spiritual body exactly like that of Nārāyaṇa. Gajendra, in his previous birth, had been a great devotee of Lord Viṣṇu. His name was Indradyumna, and he was the King of the Tāmila country. Following the Vedic principles, this King retired from family life and constructed a small cottage in the Malayācala Hills, where he always worshiped the Supreme Personality of Godhead in silence. Agastya Ṛṣi, along with many disciples, once approached King Indradyumna’s *āśrama,* but because the King was meditating on the Supreme Personality of Godhead, he could not receive Agastya Ṛṣi properly. Thus the *ṛṣi* became very angry and cursed the King to become a dull elephant. In accordance with this curse, the King was born as an elephant, and he forgot all about his previous activities in devotional service. Nonetheless, in his birth as an elephant, when he was dangerously attacked by the crocodile, he remembered his past life in devotional service and remembered a prayer he had learned in that life. Because of this prayer, he again received the mercy of the Lord. Thus he was immediately delivered, and he became one of the Lord’s four-handed associates.
+
+Śukadeva Gosvāmī ends this chapter by describing the good fortune of the elephant. Śukadeva Gosvāmī says that by hearing the narration of Gajendra’s deliverance, one can also get the opportunity to be delivered. Śukadeva Gosvāmī vividly describes this, and thus the chapter ends.
+</details>
+</details>
 </details>
 
 #### श्लोक-१
@@ -30,8 +44,6 @@ Hoo Hoo a Gandharva cursed by the sage Devala became the Alligator and was saved
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -54,6 +66,15 @@ Sri Suka said:—At that moment the gods, Rishis, Ghandarvas, Brahma, Rudra, and
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षिद्राजने! आ समयदल्लि ब्रह्म-रुद्ररे मुन्ताद देवतॆगळू, गन्धर्वरू, ऋषिगळू श्रीहरिय ई अद्भुत कार्यवन्नु प्रशंसिसुत्ता हूमळॆयन्नु सुरिस तॊडगिदरु.॥1॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+चतुर्थे तु तयोर् ग्राहः प्राप गन्धर्वतां पुनः ।
+
+गजं स्व-पार्षदं कृत्वा हरिर् निन्ये निजं पदम् ॥१॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 [^v1]तदा किमभूत् ? तदाह[^v1] - **तदेति** । तदा गजेन्द्र-मोचन-दशायां ब्रह्म-रुद्र-मुख्या देवादयः तत् गजेन्द्र-मो[^v2]क्षण-रूपं हरेः कर्म अद्भुतं शंसन्तः प्रशंसन्तः कुसुम-वर्षं मुमुचुः ॥ १ ॥
@@ -63,19 +84,31 @@ Sri Suka said:—At that moment the gods, Rishis, Ghandarvas, Brahma, Rudra, and
 [^v2]: A क्षरू
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-चतुर्थे तु तयोर् ग्राहः प्राप गन्धर्वतां पुनः ।
-
-गजं स्व-पार्षदं कृत्वा हरिर् निन्ये निजं पदम् ॥१॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 पार्षदत्वं गजेन्द्रस्य गन्धर्वत्वं च यादसः ।
 
 चतुर्थे भगवद्-वाक्यं हितम् उक्तं मरिष्यताम् ॥१॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*śukaḥ* *uvāca* — Śrī Śukadeva Gosvāmī said; *tadā* — at that time (when Gajendra was delivered); *deva*-*ṛṣi*-*gandharvāḥ* — the demigods, sages and Gandharvas; *brahma*-*īśāna*-*purogamāḥ* — headed by Lord Brahmā and Lord Śiva; *mumucuḥ* — showered; *kusuma*-*āsāram* — a covering of flowers; *śaṁsantaḥ* — while praising; *karma* — transcendental activity; *tat* — that (*gajendra-mokṣaṇa*); *hareḥ* — of the Supreme Personality of Godhead.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śrī Śukadeva Gosvāmī said: When the Lord delivered Gajendra, King of the elephants, all the demigods, sages and Gandharvas, headed by Brahmā and Śiva, praised this activity of the Supreme Personality of Godhead and showered flowers upon both the Lord and Gajendra.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+It is evident from this chapter that great sages like Devala Ṛṣi, Nārada Muni and Agastya Muni will sometimes curse someone. The curse of such a personality, however, is in fact a benediction. Both the crocodile, who had been a Gandharva in his previous life, and Gajendra, who had been a king named Indradyumna, were cursed, but both of them benefited. Indradyumna, in his birth as an elephant, attained salvation and became a personal associate of the Lord in Vaikuṇṭha, and the crocodile regained his status as a Gandharva. We find evidence in many places that the curse of a great saint or devotee is not a curse but a benediction.
+</details>
 </details>
 </details>
 
@@ -110,6 +143,14 @@ The celestial drums were sounded; Ghandarvas danced and sang; Rishis, Charanas a
 स्वर्गदल्लि देवदुन्दुभिगळु मॊळगिदवु. गन्धर्वाप्सरॆयरु नृत्यगानवन्नु माडतॊडगिदरु. ऋषि-चारण-सिद्धरु भगवान् श्रीपुरुषोत्तमनन्नु स्तुतिसतॊडगिदरु. ॥2॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+नेदुरिति ॥ देवानां दुन्दुभयो नेदुर्गन्धर्वा ननृतुर्जगुश्च ऋष्यादयः पुरुषोत्तमं भगवन्तं तुष्टुवुः ।  
+पञ्चम इति ॥ दैवतो नाम प्रसिद्धः पञ्चमो मनुः स च तामसस्य प्रियव्रतात्मजस्य सोदरो भ्राता तस्य मनोरर्जुनः पूर्वो मुख्यो येषां तादृशाः बलिविन्ध्यादयः सुताः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 [^v3]तथा दिव्याः दुन्दुभयः नेदुः गन्धर्वा ननृतुः जगुश् च ऋषि-प्रभृतयः पुरुषोत्तमं हरिं तुष्टुवुः ॥ २ ॥
@@ -117,11 +158,19 @@ The celestial drums were sounded; Ghandarvas danced and sang; Rishis, Charanas a
 [^v3]: W Omits तथा
 
 </details>
+</details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-नेदुरिति ॥ देवानां दुन्दुभयो नेदुर्गन्धर्वा ननृतुर्जगुश्च ऋष्यादयः पुरुषोत्तमं भगवन्तं तुष्टुवुः ।  
-पञ्चम इति ॥ दैवतो नाम प्रसिद्धः पञ्चमो मनुः स च तामसस्य प्रियव्रतात्मजस्य सोदरो भ्राता तस्य मनोरर्जुनः पूर्वो मुख्यो येषां तादृशाः बलिविन्ध्यादयः सुताः ।
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*neduḥ* — vibrated; *dundubhayaḥ* — kettledrums; *divyāḥ* — in the sky of the higher planetary system; *gandharvāḥ* — residents of Gandharvaloka; *nanṛtuḥ* — danced; *jaguḥ* — and sang; *ṛṣayaḥ* — all the saintly sages; *cāraṇāḥ* — the inhabitants of the Cāraṇa planet; *siddhāḥ* — the inhabitants of the Siddha planet; *tuṣṭuvuḥ* — offered prayers; *puruṣa*-*uttamam* — to the Supreme Personality of Godhead, Puruṣottama, the best of males.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**There was a beating of kettledrums in the heavenly planets, the inhabitants of Gandharvaloka began to dance and sing, while great sages and the inhabitants of Cāraṇaloka and Siddhaloka offered prayers to the Supreme Personality of Godhead, Puruṣottama.**
+</details>
 </details>
 </details>
 
@@ -134,8 +183,6 @@ The celestial drums were sounded; Ghandarvas danced and sang; Rishis, Charanas a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -163,14 +210,6 @@ _________________
 गजेन्द्रन कालन्नु हिडिदुकॊण्डिद्द आ मॊसळॆयु भगवन्तन चक्रस्पर्शिसुत्तले परम आश्चर्यमय दिव्यशरीरवन्नु हॊन्दितु. इवनु मॊदलु देवलर शापदिन्द मॊसळॆयागिद्द हूहू ऎम्ब गन्धर्वनु. ईग भगवन्तन कृपॆयिन्द अवनु मुक्तनादनु. ॥3॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-यो ऽसौ ग्राहः [^v4]स पूर्वस्मिन् जन्मनि हूहूर् नाम गन्धर्व-श्रेष्ठः सः देवलस्य शापेन निमित्तेन ग्राहो जातः स वै ग्राहो देवलस्य शापेन मुक्तः, सद्यः परमाश्चर्य-रूप-धृत् प्राक्तनाद्भुततम-गन्धर्व-रूप-धृत् ॥ ३ ॥
-
-[^v4]: W Omits सः
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **हूहू** -संज्ञो **गन्धर्व-सत्तमः**, असौ **देवलस्य शापेन ग्राहो** जातः । **स वै** स तु ततः **सद्यो मुक्तः** सन्न् **उत्तम-श्लोकम् अगायत **इत्य् अन्वयः । एवं हीतिहासोत्तमे कथा सरसि स्त्रीभिः क्रीडन्न् असौ स्नातुं प्रविष्टं देवलं पादे प्रगृह्य विचकर्ष । स च प्रकुपितो "ग्राहो भव" इति शशाप, तेन च प्रसादितः सन्न् उवाच—एवम् एव गजेन्द्रं गृह्णीष्व, ततश् च गजेन्द्रम् उद्धरन् हरिस् त्वाम् अपि मोचयिष्यतीति ॥३॥
@@ -178,15 +217,44 @@ _________________
 कथं-भूतम् ? याशसो धाम आश्रयम् । अतः कीर्तन्याः कीर्तनीया गुणाः सती कथा च यस्य तम् ॥४॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+य इति ॥ योऽसौ ग्राहः स वै पूर्वं हूहूर्नाम गन्धर्वसत्तम आसीत् । स भगवत्स्पर्शन देवलशापेन मुक्तः परमाश्चर्यरूपधृक् अभूत् ।  
+विभुरिति ॥ तत्र विभुनामा इन्द्र आसीत् । हे राजन् ! भूतरयादयो देवा आसन् । हिरण्‍यरोमादयो द्विजाः सप्त ऋषयः आदिपदेन “हिरण्‍यरोमा वेदशिरा ऊर्ध्वबाहुस्तथापरः ॥ देवबाहुः सुधामा च पर्जन्यश्च महामुनिः ॥ एते सप्तर्षयो विप्राः तत्रासन् रैवतेऽन्तरे ॥ ” इति हरिवंशोक्ता अन्येऽपि ज्ञेयाः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+यो ऽसौ ग्राहः [^v4]स पूर्वस्मिन् जन्मनि हूहूर् नाम गन्धर्व-श्रेष्ठः सः देवलस्य शापेन निमित्तेन ग्राहो जातः स वै ग्राहो देवलस्य शापेन मुक्तः, सद्यः परमाश्चर्य-रूप-धृत् प्राक्तनाद्भुततम-गन्धर्व-रूप-धृत् ॥ ३ ॥
+
+[^v4]: W Omits सः
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 देवल-शापेनेत्य् एवम् अत्र कथा । सरसि स्त्रीभिः क्रीडन्न् असौ स्नातुं प्रविष्टं देवलं पादे प्रगृह्य विचकर्ष । स च कुपितो "ग्राहो भव" इति शशाप । तेन च प्रसादितः सन्न् उवाच । "एवम् एव गजेन्द्रं गृहीतवन्तं त्वाम् हरिर् मोचयिष्यति" इति । अधीशं कीदृशं ? **यशसो धाम** आश्रयम् ॥३-४॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-य इति ॥ योऽसौ ग्राहः स वै पूर्वं हूहूर्नाम गन्धर्वसत्तम आसीत् । स भगवत्स्पर्शन देवलशापेन मुक्तः परमाश्चर्यरूपधृक् अभूत् ।  
-विभुरिति ॥ तत्र विभुनामा इन्द्र आसीत् । हे राजन् ! भूतरयादयो देवा आसन् । हिरण्‍यरोमादयो द्विजाः सप्त ऋषयः आदिपदेन “हिरण्‍यरोमा वेदशिरा ऊर्ध्वबाहुस्तथापरः ॥ देवबाहुः सुधामा च पर्जन्यश्च महामुनिः ॥ एते सप्तर्षयो विप्राः तत्रासन् रैवतेऽन्तरे ॥ ” इति हरिवंशोक्ता अन्येऽपि ज्ञेयाः ।
+*yaḥ* — he who; *asau* — that; *grāhaḥ* — became a crocodile; *saḥ* — he; *vai* — indeed; *sadyaḥ* — immediately; *parama* — very nice; *āścarya* — wonderful; *rūpa*-*dhṛk* — possessing the form (of his original Gandharva position); *muktaḥ* — was delivered; *devala*-*śāpena* — by the cursing of Devala Ṛṣi; *hūhūḥ* — whose name was formerly Hūhū; *gandharva*-*sattamaḥ* — the best of Gandharvaloka; *praṇamya* — offering his obeisances; *śirasā* — by the head; *adhīśam* — unto the supreme master; *uttama*-*ślokam* — who is worshiped by the choicest verses; *avyayam* — who is the supreme eternal; *agāyata* — he began to chant; *yaśaḥ*-*dhāma* — the glories of the Lord; *kīrtanya*-*guṇa*-*sat*-*katham* — whose transcendental pastimes and qualities are glorious.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The best of the Gandharvas, King Hūhū, having been cursed by Devala Muni, had become a crocodile. Now, having been delivered by the Supreme Personality of Godhead, he assumed a very beautiful form as a Gandharva. Understanding by whose mercy this had happened, he immediately offered his respectful obeisances with his head and began chanting prayers just suitable for the transcendental Lord, the supreme eternal, who is worshiped by the choicest verses.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The story of how the Gandharva had become a crocodile will be described later. The curse by which the Gandharva took this position was actually a blessing, not a curse. One should not be displeased when a saintly person curses someone, for his curse, indirectly, is a blessing. The Gandharva had the mentality of an inhabitant of the celestial planetary system, and for him to become an associate of the Supreme Lord would have taken millions of long years. However, because he was cursed by Devala Ṛṣi, he became a crocodile and in only one life was fortunate enough to see the Supreme Personality of Godhead face to face and be promoted to the spiritual world to become one of the Lord’s associates. Similarly, Gajendra was also delivered by the Supreme Personality of Godhead when he was freed from the curse of Agastya Muni.
+</details>
 </details>
 </details>
 
@@ -226,16 +294,19 @@ _________________
 अवनु सर्वेश्वरनाद श्रीभगवन्तन चरणगळल्लि शिरवन्निट्टु प्रणामगैदु, अवन सत्कीर्तियन्नु गानमाडतॊडगिदनु. वास्तविकवागि अविनाशी भगवन्तने सर्वश्रेष्ठ कीर्तियिन्द सम्पन्ननागिरु वनु. अवन गुणगळु मत्तु मनमोहक लीलॆगळे गानमाडलु योग्यवादुवुगळु. ॥4॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-उत्तम-श्लोकम् अव्ययं यशसो धाम आश्रयम् अतः कीर्तन्याः कीर्तनीयाः गुणाः सत्कथाश् च यस्य तम् अधीशं हरिं शिरसा प्रणम्यागायतेत्य् अन्वयः ॥ ४ ॥
-</details>
-
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 तुर्ये गन्धर्वतां ग्राहं पार्षदत्वं गजं हरिः ॥ प्रापय्य च ययौ लोकं तत्र श्लोकास्तु षड्वशः ( २६ ) ॥ चत्वार्युवाचेति सार्द्धा अष्टाविंशत्यनुष्टुभः ( २८ ॥ ) ।  
 प्रणम्येति ॥ उत्तमश्लोकम् अव्ययं यशसां धाम आश्रयं कीर्त्तन्याः कीर्त्तनार्हाः गुणाः सत्याः कथाश्च यस्य तम् अधीशं भगवन्तं शिरसा प्रणम्य •तमगायत । तडार्यः ।  
 पत्नीति ॥ शुभ्रस्य विकुण्ठारख्या पत्न्यासीत् । तयोर्विकुण्ठाशुभ्रयोर्भगवान् कलया स्वांशेन वैकुण्ठ इति नाम्ना प्रसिद्धोऽन्यैश्च वैकुण्ठाख्यैः सुरसत्तमैः सह स्वयं जज्ञे अवतीर्णः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+उत्तम-श्लोकम् अव्ययं यशसो धाम आश्रयम् अतः कीर्तन्याः कीर्तनीयाः गुणाः सत्कथाश् च यस्य तम् अधीशं हरिं शिरसा प्रणम्यागायतेत्य् अन्वयः ॥ ४ ॥
+</details>
 </details>
 </details>
 
@@ -248,8 +319,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -275,16 +344,6 @@ Having become the object of the Lord's compassion, he went round Him and bowed t
 भगवन्तन कृपापूर्ण स्पर्शदिन्द अवन पापगळॆल्ल नाशवागि होदुवु. अवनु भगवन्तनिगॆ प्रदक्षिणॆ बन्दु अवन चरणगळल्लि वन्दिसिकॊण्डु ऎल्लरू नोडु-नोडुत्तिरुवन्तॆ तन्न लोकक्कॆ तॆरळिदनु. ॥5॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवम् इतिहासोत्तमे कथा सरसि स्त्रीभिः सह क्रीडन्न् असौ हूहूः स्नातुं प्रविष्टं देवलं प्रगृह्य विचकर्ष स च प्रकुपितो ग्राहो भवेति शशाप स च प्रसादितस् सन् उवाच एवम् एव गजेन्द्रं गृह्णीष्व, ततश् च गजेन्द्रम् उद्धरन् हरिः त्वाम् अपि मोचयिष्यतीति ईशेन हरिणा गान-प्रीतेनानुकम्पितः अनुकम्पा-विषयीकृतः स गन्धर्वस् तम् ईशं परिक्रम्य प्रदक्षणीकृत्य प्रणम्य च लोकस्य ब्रह्मादि-जनस्य पश्यतः सतः मुक्तं किल्बिषं देवल-शाप-रूपं यस्य तादृशस् [^v5]सन् [^v6]स्व-लोकम् अगात् ॥ ५ ॥
-
-[^v5]: W Omits सन्
-
-[^v6]: W स्वकीयं लो
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 स्वं लोकं गन्धर्व-लोकम् ॥५॥
@@ -302,6 +361,32 @@ Having become the object of the Lord's compassion, he went round Him and bowed t
 पञ्चमे मनुसंख्याने कृता देवैर्हरेः स्तुतिः ॥ विप्राशापाद्गतश्रीकैस्तत्र श्लोकाः खमार्गणाः (५०) ॥ षडुवाचेति ( ६ ) पादोना ऊनषष्टिरनुष्टुभः ( ५९ ॥ । ) ।  
 वैकुण्ठ इति ॥ देव्या स्वक्रीडासाधनभूतया रमया लक्ष्म्या प्रार्थ्यमानेन वैकुण्ठसंज्ञकेन भगवता तस्या लक्ष्म्याः प्रियकाम्यया सर्वलोकनमसस्कृतः वैकुण्ठा-
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवम् इतिहासोत्तमे कथा सरसि स्त्रीभिः सह क्रीडन्न् असौ हूहूः स्नातुं प्रविष्टं देवलं प्रगृह्य विचकर्ष स च प्रकुपितो ग्राहो भवेति शशाप स च प्रसादितस् सन् उवाच एवम् एव गजेन्द्रं गृह्णीष्व, ततश् च गजेन्द्रम् उद्धरन् हरिः त्वाम् अपि मोचयिष्यतीति ईशेन हरिणा गान-प्रीतेनानुकम्पितः अनुकम्पा-विषयीकृतः स गन्धर्वस् तम् ईशं परिक्रम्य प्रदक्षणीकृत्य प्रणम्य च लोकस्य ब्रह्मादि-जनस्य पश्यतः सतः मुक्तं किल्बिषं देवल-शाप-रूपं यस्य तादृशस् [^v5]सन् [^v6]स्व-लोकम् अगात् ॥ ५ ॥
+
+[^v5]: W Omits सन्
+
+[^v6]: W स्वकीयं लो
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*saḥ* — he (King Hūhū); *anukampitaḥ* — being favored; *īśena* — by the Supreme Lord; *parikramya* — circumambulating; *praṇamya* — offering his obeisances; *tam* — unto Him; *lokasya* — all the demigods and men; *paśyataḥ* — while seeing; *lokam* — to the planet; *svam* — his own; *agāt* — went back; *mukta* — being delivered; *kilbiṣaḥ* — from the reactions of his sin.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Having been favored by the causeless mercy of the Supreme Personality of Godhead and having regained his original form, King Hūhū circumambulated the Lord and offered his obeisances. Then, in the presence of all the demigods, headed by Brahmā, he returned to Gandharvaloka. He had been freed of all sinful reactions.**
+</details>
+</details>
 </details>
 
 #### श्लोक-६
@@ -313,8 +398,6 @@ Having become the object of the Lord's compassion, he went round Him and bowed t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -337,6 +420,14 @@ Ganjendra become free from the bondage of ignorance through the touch of the glo
 गजेन्द्रनू भगवन्तन स्पर्शमात्रदिन्दले अज्ञानद बन्धनदिन्द मुक्तनादनु. अवनिगॆ भगवन्तन सारूप्यवु प्राप्तवायितु. अवनु पीताम्बर धारियागि चतुर्भुजदिन्द कङ्गॊळिसिदनु. ॥6॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+गजेन्द्र इति ॥ गजेन्द्रस्तु भगवतो हरेः स्पर्शाद्धेतोर्ज्ञानलक्षणबन्धनाद्विमुक्तः सन् पीतवासाश्चतुर्भुजश्चेति भगवतो रूपं सारूप्यं प्राप्तः ।  
+राजन्निति ॥ हे राजन् ! अघनाशनम् एतद्गजेन्द्रमोक्षणं हरेः कर्म ते तुभ्यं मे मया उदितम् । अथ पञ्चमं रैवतं मन्वन्तरं शृणु ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 गजेन्द्रस् तु भगवतो हरेः स्पर्शाद् धेतोर् अज्ञान-बन्धनात् कर्म-बन्धनाद् विमुक्तः भगवतः रूपं प्राप्तः भग[^v7]वतः सारूप्यं प्राप्तः । तद् एव दर्शयति पीतं पिशङ्गं वासो वस्त्रं यस्य चत्वारो भुजा यस्य सः ॥ ६ ॥
@@ -344,6 +435,9 @@ Ganjendra become free from the bondage of ignorance through the touch of the glo
 [^v7]: W वत्सा
 
 </details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -355,10 +449,20 @@ Ganjendra become free from the bondage of ignorance through the touch of the glo
 **भगवत्-स्पर्शात्** भगवत्-कर्मक-स्पर्शात्, तत्र मनो-वचोभ्यां स्पर्शात् **अज्ञान-बन्धतो मुक्तः** । स्थूल-देहेन स्पर्शात् स्पर्श-मणि-न्यायेन **भगवतो रूपं प्राप्तो** ध्रुव इवेति ज्ञेयम् । देहम् अव्ययं करोतु [८.३.१९] इति पूर्व-प्रार्थनात् ॥६॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-गजेन्द्र इति ॥ गजेन्द्रस्तु भगवतो हरेः स्पर्शाद्धेतोर्ज्ञानलक्षणबन्धनाद्विमुक्तः सन् पीतवासाश्चतुर्भुजश्चेति भगवतो रूपं सारूप्यं प्राप्तः ।  
-राजन्निति ॥ हे राजन् ! अघनाशनम् एतद्गजेन्द्रमोक्षणं हरेः कर्म ते तुभ्यं मे मया उदितम् । अथ पञ्चमं रैवतं मन्वन्तरं शृणु ।
+*gajendraḥ* — the King of the elephants, Gajendra; *bhagavat*-*sparśāt* — because of being touched by the hand of the Supreme Personality of Godhead; *vimuktaḥ* — was immediately freed; *ajñāna*-*bandhanāt* — from all kinds of ignorance, especially the bodily concept of life; *prāptaḥ* — achieved; *bhagavataḥ* — of the Supreme Personality of Godhead; *rūpam* — the same bodily features; *pīta*-*vāsāḥ* — wearing yellow garments; *catuḥ*-*bhujaḥ* — and four-handed, with conchshell, disc, club and lotus.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Because Gajendra, King of the elephants, had been touched directly by the hands of the Supreme Personality of Godhead, he was immediately freed of all material ignorance and bondage. Thus he received the salvation of sārūpya-mukti, in which he achieved the same bodily features as the Lord, being dressed in yellow garments and possessing four hands.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+If one is favored by the Supreme Personality of Godhead by having his gross body touched by the Lord, his body turns into a spiritual body, and he can go back home, back to Godhead. Gajendra assumed a spiritual body when his body was touched by the Lord. Similarly, Dhruva Mahārāja assumed his spiritual body in this way. *Arcanā-paddhati,* daily worship of the Deity, provides an opportunity to touch the body of the Supreme Personality of Godhead, and thus it enables one to be fortunate enough to get a spiritual body and go back to Godhead. Not only by touching the body of the Supreme Lord, but simply by hearing about His pastimes, chanting His glories, touching His feet and offering worship — in other words, by serving the Lord somehow or other — one is purified of material contamination. This is the result of touching the Supreme Lord. One who is a pure devotee (*anyābhilāṣitā-śūnyam*), who acts according to the *śāstra* and the words of the Supreme Personality of Godhead, certainly becomes purified. Like Gajendra, he assumes a spiritual body and returns home, back to Godhead.
+</details>
 </details>
 </details>
 
@@ -393,12 +497,28 @@ He was indeed formerly a king of the Pandya country, the foremost of the Dravida
 गजेन्द्रनु हिन्दिन जन्मदल्लि द्रविडदेशद पाण्ड्य वंशीय राजनागिद्दनु. अवनिगॆ इन्द्रद्युम्न ऎम्ब हॆसरित्तु. अवनु भगवन्तन श्रेष्ठ उपासकनागिद्दु, ख्यातनागिद्दनु. ॥7॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 गजे[^v8]न्द्रस्य पूर्व-जन्म-वृत्तान्तम् आह - स वा इति । स वै गजेन्द्रः पूर्वस्मिन् जन्मनि पाण्ड्य-देश-पतिः द्रविडेषु श्रेष्ठः इन्द्रद्युम्नाख्यः राजा बभूव । स च विष्णु-व्रत-परायणः विष्णु-व्रतं श्री-विष्णु-भजनात्मकं तद् एव परम् उत्कृष्टम् अयम् अनुष्ठेयं यस्य तादृशः आसीत् ॥ ७ ॥
 
 [^v8]: A,B,T द्वपू
 
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*saḥ* — this elephant (Gajendra); *vai* — indeed; *pūrvam* — formerly; *abhūt* — was; *rājā* — a king; *pāṇḍyaḥ* — of the country known as Pāṇḍya; *draviḍa*-*sat*-*tamaḥ* — the best of those born in Draviḍa-deśa, South India; *indradyumnaḥ* — by the name Mahārāja Indradyumna; *iti* — thus; *khyātaḥ* — celebrated; *viṣṇu*-*vrata*-*parāyaṇaḥ* — who was a first-class Vaiṣṇava, always engaged in the service of the Lord.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**This Gajendra had formerly been a Vaiṣṇava and the king of the country known as Pāṇḍya, which is in the province of Draviḍa \[South India\]. In his previous life, he was known as Indradyumna Mahārāja.**
+</details>
 </details>
 </details>
 
@@ -413,8 +533,6 @@ He was indeed formerly a king of the Pandya country, the foremost of the Dravida
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -448,6 +566,13 @@ _________________
 ऒम्मॆ इन्द्रद्युम्न महा राजनु राज्यवैभवगळन्नु बिट्टु मलय पर्वतदल्लि इरुत्तिद्दनु. अवनु जटॆगळन्नु बॆळॆसि, तपस्विय वेषवन्नु धरिसिद्दनु. ऒन्दुदिन स्नानानन्तर पूजॆय समय मनस्सन्नु एकाग्रगॊळिसि, मौनव्रतवन्नान्तु अवनु सर्वशक्तिसम्पन्न भगवन्त नन्नु आराधिसतॊडगिद्दनु. ॥8॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**कुलाचले** मलयाद्राव् **आश्रमो** यस्य ॥८॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 एवं स्थिते जटा [^v9]धरतीति तथा तापसः तपो-निष्ठः कुलाचले मलयाद्राव् आश्रमः आश्रयो यस्य तादृशः स इन्द्रद्युम्नः एकदा भगवद्-आराधन-काले समाहित-चित्तस् सन् गृहीतं मौनात्मकं व्रतं येन तादृश ईश्वरं हरिं समर्चयामास ॥ ८ ॥
@@ -455,15 +580,24 @@ _________________
 [^v9]: A,B,T बिभर्तिति
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**कुलाचले** मलयाद्राव् **आश्रमो** यस्य ॥८॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 **कुलाचले** मलयाद्राव् **आश्रमो** यस्य सः ॥८॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*saḥ* — that Indradyumna Mahārāja; *ekadā* — once upon a time; *ārādhana*-*kāle* — at the time of worshiping the Deity; *ātmavān* — engaged in devotional service in meditation with great attention; *gṛhīta* — taken; *mauna*-*vrataḥ* — the vow of silence (not talking with anyone); *īśvaram* — the supreme controller; *harim* — the Personality of Godhead; *jaṭā*-*dharaḥ* — with matted locks; *tāpasaḥ* — always engaged in austerity; *āplutaḥ* — always merged in love for the Supreme Personality of Godhead; *acyutam* — the infallible Lord; *samarcayām* *āsa* — was worshiping; *kulācala*-*āśramaḥ* — he made his *āśrama* in Kulācala (the Malaya Hills).
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Indradyumna Mahārāja retired from family life and went to the Malaya Hills, where he had a small cottage for his āśrama. He wore matted locks on his head and always engaged in austerities. Once, while observing a vow of silence, he was fully engaged in the worship of the Lord and absorbed in the ecstasy of love of Godhead.**
+</details>
 </details>
 </details>
 
@@ -478,8 +612,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -502,6 +634,13 @@ Unexpectedly there came the celebrated Muni Agastya accompanied by the crowds of
 अदे समयक्कॆ दैवयोगदिन्द परमतपस्विगळाद अगस्त्यमुनिगळु तन्न शिष्यसन्दोहदॊन्दिगॆ अल्लिगॆ आगमिसिदरु. इन्द्रद्युम्ननु प्रजापालनॆ, गृहस्थरिगॆ उचितवाद अतिथिसेवॆ मुन्ताद धर्मगळन्नु त्यजिसि, तपस्विगळन्तॆ एकान्तदल्लि मौनवागि कुळितु उपासनॆ माडुवुदन्नु कण्ड अवरु राजन मेलॆ क्रोधगॊण्डरु. ॥9॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**तूष्णीं रहस्य् उपासीनं वीक्ष्य** ॥९॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तदा शिष्य-गणैः परिवृतो महा-यशा मुनिर् अगस्त्यो यदृच्छया तत्रेन्द्रद्युम्नाश्रमे समागतः तम् इन्द्रद्युम्नं तूष्णीम् अवस्थितम् अकृतम् असमर्पितम् अर्ध्यादिकं येन तं रहसि एकान्ते उपासीनम् उपविष्टं वीक्ष्य ऋषिर् अगस्त्यश्चुकोप हेति कष्टे ईदृशस्यापि म[^v10]हन्निग्रह-विषयता बभूवेति खिद्यति मुनिः ॥ ९ ॥
@@ -509,11 +648,9 @@ Unexpectedly there came the celebrated Muni Agastya accompanied by the crowds of
 [^v10]: A,B,T हा
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**तूष्णीं रहस्य् उपासीनं वीक्ष्य** ॥९॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -523,6 +660,17 @@ Unexpectedly there came the celebrated Muni Agastya accompanied by the crowds of
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 मुनिर् अगस्त्यः ॥९॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yadṛcchayā* — out of his own will (without being invited); *tatra* — there; *mahā*-*yaśāḥ* — very celebrated, well-known; *muniḥ* — Agastya Muni; *samāgamat* — arrived; *śiṣya*-*gaṇaiḥ* — by his disciples; *pariśritaḥ* — surrounded; *tam* — him; *vīkṣya* — seeing; *tūṣṇīm* — silent; *akṛta*-*arhaṇa*-*ādikam* — without offering a respectful reception; *rahasi* — in a secluded place; *upāsīnam* — sitting in meditation; *ṛṣiḥ* — the great sage; *cukopa* — became very angry; *ha* — it so happened.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**While Indradyumna Mahārāja was engaged in ecstatic meditation, worshiping the Supreme Personality of Godhead, the great sage Agastya Muni arrived there, surrounded by his disciples. When the Muni saw that Mahārāja Indradyumna, who was sitting in a secluded place, remained silent and did not follow the etiquette of offering him a reception, he was very angry.**
+</details>
 </details>
 </details>
 
@@ -537,8 +685,6 @@ Unexpectedly there came the celebrated Muni Agastya accompanied by the crowds of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -572,24 +718,45 @@ _________________
 ‘‘ई राजनु गुरुहिरियरिन्द शिक्षणवन्नु ग्रहिसलिल्ल, अभिमानक्कॆ वशनागि परोप कारदिन्द निवृत्तनागि मनबन्दन्तॆ माडुत्तिद्दानॆ. ब्राह्मणरिगॆ अपमानमाडुव इवनु आनॆयन्तॆ जडबुद्धियवनागिद्दानॆ. अदरिन्द इवनिगॆ घोर अज्ञानमय आनॆय जन्मवु दॊरॆयलि’’ ऎन्दु शापवन्नु कॊट्टरु. ॥10॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तस्मै इन्द्रद्युम्नाय शापम् अदाद् ऋषिर् इत्यनुषङ्गः । शापम् एवाह - असाधुर् इति । अयम् इन्द्रद्युम्नो ऽसाधुः दुरात्मा अकृता अशिक्षिता बुद्धिर् यस्य तादृशो ऽद्याधुना विप्रावमन्ता विप्रान् अस्मान् अवमन्यते परिभवतीति तथा, अतो हेतोः तमिस्रम् अज्ञानं विशतां प्राप्नोतु, यथा गजः स्तब्ध-मतिः तथैवायम् अज्ञो भवतु स एव गज एव भवत्व् इति शेषः ॥ १० ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 शापम् एवाह—**असाधुर्** इत्य्-आदि । **अकृट**ऽशिक्षिता **बुद्धिर्** यस्य । **गजो यथा स्तब्ध-मतिस्** तथैवायम् । अतः स एव गज एव, भवत्व् इति शेषः ॥१०॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तस्मा इति ॥ क्रुद्धश्च तस्मै इन्द्रद्युम्नाय इमं शापमदात् । अयं असाधुः दुरात्मा अकृतबुद्धिः अशिक्षितबुद्धिः विप्राणामवमन्ता अतः यथा गजः स्तब्धमतिस्तस्तथैवायं मत्तः स एव गज एव भवत्विति शेषः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तस्मै इन्द्रद्युम्नाय शापम् अदाद् ऋषिर् इत्यनुषङ्गः । शापम् एवाह - असाधुर् इति । अयम् इन्द्रद्युम्नो ऽसाधुः दुरात्मा अकृता अशिक्षिता बुद्धिर् यस्य तादृशो ऽद्याधुना विप्रावमन्ता विप्रान् अस्मान् अवमन्यते परिभवतीति तथा, अतो हेतोः तमिस्रम् अज्ञानं विशतां प्राप्नोतु, यथा गजः स्तब्ध-मतिः तथैवायम् अज्ञो भवतु स एव गज एव भवत्व् इति शेषः ॥ १० ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 **अकृत-बुद्धिः** अशिक्षित-धीः । स एव गज एव भवत्व् इति शेषः ॥१०॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-तस्मा इति ॥ क्रुद्धश्च तस्मै इन्द्रद्युम्नाय इमं शापमदात् । अयं असाधुः दुरात्मा अकृतबुद्धिः अशिक्षितबुद्धिः विप्राणामवमन्ता अतः यथा गजः स्तब्धमतिस्तस्तथैवायं मत्तः स एव गज एव भवत्विति शेषः ।
+*tasmai* — unto Mahārāja Indradyumna; *imam* — this; *śāpam* — curse; *adāt* — he gave; *asādhuḥ* — not at all gentle; *ayam* — this; *durātmā* — degraded soul; *akṛta* — without education; *buddhiḥ* — his intelligence; *adya* — now; *vipra* — of a *brāhmaṇa*; *avamantā* — insulter; *viśatām* — let him enter; *tamisram* — darkness; *yathā* — as; *gajaḥ* — an elephant; *stabdha*-*matiḥ* — possessing blunt intelligence; *saḥ* — he; *eva* — indeed.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Agastya Muni then spoke this curse against the King: This King Indradyumna is not at all gentle. Being low and uneducated, he has insulted a brāhmaṇa. May he therefore enter the region of darkness and receive the dull, dumb body of an elephant.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+An elephant is very strong, it has a very big body, and it can work very hard and eat a large quantity of food, but its intelligence is not at all commensurate with its size and strength. Thus in spite of so much bodily strength, the elephant works as a menial servant for a human being. Agastya Muni thought it wise to curse the King to become an elephant because the powerful King did not receive Agastya Muni as one is obliged to receive a *brāhmaṇa.* Yet although Agastya Muni cursed Mahārāja Indradyumna to become an elephant, the curse was indirectly a benediction, for by undergoing one life as an elephant, Indradyumna Mahārāja ended the reactions for all the sins of his previous life. Immediately after the expiry of the elephant’s life, he was promoted to Vaikuṇṭhaloka to become a personal associate of the Supreme Personality of Godhead, Nārāyaṇa, in a body exactly like that of the Lord. This is called *sārūpya-mukti.*
+</details>
 </details>
 </details>
 
@@ -607,8 +774,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -639,6 +804,8 @@ Sri Suka said:—O king, the worshipful Agastya cursed him thus and departed wit
 **दिष्टं** दैव-प्रापितं **तद् उपधारयन्न्** आलोचयन् ॥११॥
 </details>
 
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 एवम् इत्य् अर्धकम् । अत एव्**आगस्त्यो** **भगवान्** इति दयालुत्व-सर्वज्ञत्वादिनैव तं शशापेति भावः । तत्र चान्यथास्यान्यत्रापि बहुत्रेदृशापराधास् तत्-फल-दुर्भोगाश् च समुत्पत्स्यन्ते । स्तब्धत्वं सति शिक्षा-मात्रेणाचिकित्स्यत्वात्[^२७] । ततश् चास्य कदाचिद् अपि  न निस्तारः[^२८] स्याद् इति तद्-अभिप्रायो ज्ञेयः ॥११॥
@@ -655,6 +822,22 @@ Sri Suka said:—O king, the worshipful Agastya cursed him thus and departed wit
 
 **दिष्टं** दुरदृष्टम् **उपधारयन्** जानन् ॥११॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*śukaḥ* *uvāca* — Śrī Śukadeva Gosvāmī said; *evam* — thus; *śaptvā* — after cursing; *gataḥ* — left that place; *agastyaḥ* — Agastya Muni; *bhagavān* — so powerful; *nṛpa* — O King; *sa*-*anugaḥ* — with his associates; *indradyumnaḥ* — King Indradyumna; *api* — also; *rājarṣiḥ* — although he was a *rājarṣi*; *diṣṭam* — because of past deeds; *tat* — that curse; *upadhārayan* — considering; *āpannaḥ* — got; *kauñjarīm* — of an elephant; *yonim* — the species; *ātma*-*smṛti* — remembrance of one’s identity; *vināśinīm* — which destroys; *hari* — the Supreme Personality of Godhead; *arcana*-*anubhāvena* — because of worshiping; *yat* — that; *gajatve* — in the body of an elephant; *api* — although; *anusmṛtiḥ* — the opportunity to remember his past devotional service.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śukadeva Gosvāmī continued: My dear King, after Agastya Muni had thus cursed King Indradyumna, the Muni left that place along with his disciples. Since the King was a devotee, he accepted Agastya Muni’s curse as welcome because it was the desire of the Supreme Personality of Godhead. Therefore, although in his next life he got the body of an elephant, because of devotional service he remembered how to worship and offer prayers to the Lord.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+This is the unique position of a devotee of the Supreme Personality of Godhead. Although the King was cursed, he welcomed the curse because a devotee is always aware that nothing can happen without the desire of the Supreme Lord. Although the King was not at fault, Agastya Muni cursed him, and when this happened the King considered it to be due to his past misdeeds. *Tat te ’nukampāṁ susamīkṣamāṇaḥ* (*Bhāg.* 10.14.8). This is a practical example of how a devotee thinks. He regards any reverses in life as blessings of the Supreme Personality of Godhead. Therefore, instead of being agitated by such reverses, he continues his activities of devotional service, and Kṛṣṇa takes care of him and enables him to be promoted to the spiritual world, back to Godhead. If a devotee has to suffer the reactions of his past misdeeds, the Supreme Lord arranges for him to be given only a token of these reactions, and very soon he is freed from all the reactions of material contamination. One should therefore adhere to devotional service, and the Lord Himself will very soon see to one’s promotion to the spiritual world. A devotee should not be disturbed by unfortunate circumstances, but must continue his regular program, depending on the Lord for everything. The word *upadhārayan,* “considering,” is very significant in this verse. This word indicates that a devotee knows what is what; he understands what is happening in material, conditional life.
+</details>
+</details>
 </details>
 
 #### श्लोक-१२
@@ -668,8 +851,6 @@ Sri Suka said:—O king, the worshipful Agastya cursed him thus and departed wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -692,6 +873,13 @@ Though born as an elephant, which obscures self-knowledge, he even as an elephan
 इदाद बळिक आत्मविस्मृतियन्नु गॊळिसुव आनॆय योनियु राजनिगॆ प्राप्तवायितु. आदरॆ अवनु आनॆयागिद्दरू भगवन्तन आराधनॆय प्रभावदिन्द अवनिगॆ भगवन्तन स्मृतियु हिन्दिनन्तॆये इत्तु. ॥12॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**कौञ्जरीं** **योनिम् आपन्नः** । तर्हि पश्चात् कथं स्मृतिर् जाता ? तत्राह—**हरेर् अर्चनस्यानुभावेन **इति ॥१२॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 हे नृप ! [^v11]एवं इत्थं शप्त्वा भगवान् अगस्त्यः सानुगः सशिष्यो गतः ययौ तत इन्द्रद्युम्नो ऽपि राजर्षिः तद् अगस्त्य-शापात्मकं दिष्टं प्रारब्धम् एव उपधारयन् निश्चिन्वन् आत्मनः परमात्मनः स्मृति-विनाशिनीं कौञ्जरीं योनिम् आपन्नः प्राप्तः तर्हि पश्चात् कथं [^v12]तत्-स्मृतिर् जाता तत्राह - गजत्वे ऽप्य् अनुस्मृतिर् इति यत् तत् हर्य्-अर्चनानुभावेन पूर्व-जन्मनि भगवद्-आराधन-प्रभावेण अभूद् इत्य्-अर्थः ॥ ११,१२ ॥
@@ -701,11 +889,9 @@ Though born as an elephant, which obscures self-knowledge, he even as an elephan
 [^v12]: A,B,T Omit तत्
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**कौञ्जरीं** **योनिम् आपन्नः** । तर्हि पश्चात् कथं स्मृतिर् जाता ? तत्राह—**हरेर् अर्चनस्यानुभावेन **इति ॥१२॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -715,6 +901,7 @@ Though born as an elephant, which obscures self-knowledge, he even as an elephan
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 यस्य गजत्वे **यद् गजत्वे** ॥१२॥
+</details>
 </details>
 </details>
 
@@ -729,8 +916,6 @@ Though born as an elephant, which obscures self-knowledge, he even as an elephan
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -762,22 +947,9 @@ _________________
 भगवान् श्रीहरियु हीगॆ गजेन्द्रन उद्धारमाडि अवनन्नु तन्न पार्षदनन्नागिसिकॊण्डनु. गन्धर्वरु, सिद्धरु, देवतॆगळु श्रीहरिय ई लीलॆयन्नु हाडतॊडगि दरु मत्तु अवनु पार्षदरूपी गजेन्द्रनॊन्दिगॆ गरुडवाहननागि अलौकिकवाद तन्न लोकक्कॆ हॊरटु होदनु. ॥13॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवम् इत्थं गज-यूथ-पं गजेन्द्रं विमोक्ष्य पार्षदत्वं प्रापितेन तेनापि गजेन्द्राख्य-जीवेनापि अपि-शब्दात् स्व-पार्षदैश् च युक्तो ऽब्जनाभो हरिर् गन्धर्वादिभिर् उपगीयमानं कर्म यस्य गरुड आसनं वाहनं यस्य सः अद्भुतं स्व-भवनम् [^v13]अगात् ययौ इत्य्-अर्थः ॥ १३ ॥
-
-[^v13]: A,B,T Omit अगात्
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **अद्भुतं स्व-भवनम् अगात्** ॥१३॥
-</details>
-
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-**विमोक्ष्येति** ग्राहाद् इति शेषः ॥१३॥
 </details>
 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
@@ -785,6 +957,49 @@ _________________
 एवमिति युग्मम् ॥ हे नृप ! भगवान् अगस्त्य एवं शप्त्वा सानुगः शिष्यैः सहितस्तत्स्थानात् गतः । राजर्षिः इन्द्रद्युम्नोऽपि तत् शापात्मकं दिष्टं स्वप्रारब्धफलमित्युपधारयन्निथिन्वन् आत्मनः स्वस्वरूपस्य स्मृतिविनाशिनीं कौञ्जरीं योनिमापन्नः प्राप्तः यद्गजत्वेऽप्यात्मनः पूर्वजन्मनिः अनुस्मृतिस्तद्धर्यर्चनस्यान्नुभावेनैवेत्यर्थः ।
 
 एवमिति ॥ अब्जनाभो भगवान् एवमुक्तप्रकारेण गजयूथपं गजेन्द्रं विमोक्ष्य पार्षदगतिं गमितेन प्रापितेन तेन गजेन्द्रयूथपेन अपिशब्दात्स्वपार्षदैश्च युक्तः गन्धर्वादिभिरुपगीयमानं कर्म गजेन्द्रमोक्षणादि यस्य स गरुडासनः गरुडमारूढः अद्भुतमलौकिकं स्वभवनं वैकुण्ठमगात् ययौ ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवम् इत्थं गज-यूथ-पं गजेन्द्रं विमोक्ष्य पार्षदत्वं प्रापितेन तेनापि गजेन्द्राख्य-जीवेनापि अपि-शब्दात् स्व-पार्षदैश् च युक्तो ऽब्जनाभो हरिर् गन्धर्वादिभिर् उपगीयमानं कर्म यस्य गरुड आसनं वाहनं यस्य सः अद्भुतं स्व-भवनम् [^v13]अगात् ययौ इत्य्-अर्थः ॥ १३ ॥
+
+[^v13]: A,B,T Omit अगात्
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+**विमोक्ष्येति** ग्राहाद् इति शेषः ॥१३॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*evam* — thus; *vimokṣya* — delivering; *gaja*-*yūtha*-*pam* — the King of the elephants, Gajendra; *abja*-*nābhaḥ* — the Supreme Personality of Godhead, from whose navel sprouts a lotus flower; *tena* — by him (Gajendra); *api* — also; *pārṣada*-*gatim* — the position of the Lord’s associate; *gamitena* — who had already gotten; *yuktaḥ* — accompanied; *gandharva* — by the denizens of Gandharvaloka; *siddha* — the denizens of Siddhaloka; *vibudhaiḥ* — and by all great learned sages; *upagīyamāna* — were being glorified; *karma* — whose transcendental activities; *adbhutam* — all-wonderful; *sva*-*bhavanam* — to His own abode; *garuḍa*-*āsanaḥ* — sitting on the back of Garuḍa; *agāt* — returned.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Upon delivering the King of the elephants from the clutches of the crocodile, and from material existence, which resembles a crocodile, the Lord awarded him the status of sārūpya-mukti. In the presence of the Gandharvas, the Siddhas and the other demigods, who were praising the Lord for His wonderful transcendental activities, the Lord, sitting on the back of His carrier, Garuḍa, returned to His all-wonderful abode and took Gajendra with Him.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+In this verse the word *vimokṣya* is significant. For a devotee, *mokṣa* or *mukti* — salvation — means getting the position of the Lord’s associate. The impersonalists are satisfied to get the liberation of merging in the Brahman effulgence, but for a devotee, *mukti* (liberation) means not to merge in the effulgence of the Lord, but to be directly promoted to the Vaikuṇṭha planets and to become an associate of the Lord. In this regard, there is a relevant verse in *Śrīmad-Bhāgavatam* (10.14.8):
+
+*tat te ’nukampāṁ susamīkṣamāṇo  
+bhuñjāna evātma-kṛtaṁ vipākam  
+hṛd-vāg-vapurbhir vidadhan namas te  
+jīveta yo mukti-pade sa dāya-bhāk*
+
+“One who seeks Your compassion and thus tolerates all kinds of adverse conditions due to the *karma* of his past deeds, who engages always in Your devotional service with his mind, words and body, and who always offers obeisances unto You, is certainly a bona fide candidate for liberation.” A devotee who tolerates everything in this material world and patiently executes his devotional service can become *mukti-pade sa dāya-bhāk,* a bona fide candidate for liberation. The word *dāya-bhāk* refers to a hereditary right to the Lord’s mercy. A devotee must simply engage in devotional service, not caring about material situations. Then he automatically becomes a rightful candidate for promotion to Vaikuṇṭhaloka. The devotee who renders unalloyed service to the Lord gets the right to be promoted to Vaikuṇṭhaloka, just as a son inherits the property of his father.
+
+When a devotee gets liberation, he becomes free from material contamination and engages as a servant of the Lord. This is explained in *Śrīmad-Bhāgavatam* (2.10.6): *muktir hitvānyathā rūpaṁ svarūpena vyavasthitiḥ.* The word *svarūpa* refers to *sārūpya-mukti* — going back home, back to Godhead, and remaining the Lord’s eternal associate, having regained a spiritual body exactly resembling that of the Lord, with four hands, holding the *śaṅkha, cakra, gadā* and *padma.* The difference between the *mukti* of the impersonalist and that of the devotee is that the devotee is immediately appointed an eternal servant of the Lord, whereas the impersonalist, although merging in the effulgence of the *brahmajyoti,* is still insecure and therefore generally falls again to this material world. *Āruhya kṛcchreṇa paraṁ padaṁ tataḥ patanty adho ’nādṛta-yuṣmad-aṅghrayaḥ* (*Bhāg.* 10.2.32). Although the impersonalist rises to the Brahman effulgence and enters into that effulgence, he has no engagement in the service of the Lord, and therefore he is again attracted to materialistic philanthropic activities. Thus he comes down to open hospitals and educational institutions, feed poor men and perform similar materialistic activities, which the impersonalist thinks are more precious than serving the Supreme Personality of Godhead. *Anādṛta-yuṣmad-aṅghrayaḥ*. The impersonalists do not think that the service of the Lord is more valuable than serving the poor man or starting a school or hospital. Although they say *brahma satyaṁ jagan mithyā* — “Brahman is real, and the material world is false” — they are nonetheless very eager to serve the false material world and neglect the service of the lotus feet of the Supreme Personality of Godhead.
+</details>
 </details>
 </details>
 
@@ -799,8 +1014,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -830,6 +1043,18 @@ _________________
 कुरुवंशशिरोमणि परीक्षितने! नानु निनगॆ भगवान् श्रीकृष्णन महिमॆयन्नु हागू गजेन्द्रन उद्धारद कथॆयन्नु हेळिदॆनु. ई कथाप्रसङ्गवु केळुववर कलिमल मत्तु दुःस्वप्नवन्नु इल्लवागिसि, अवरिगॆ यशस्सु, उन्नति हागू स्वर्गवन्नु कॊडुवन्तहुदु. ॥14॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+एतद् गज-राज-मोक्षणं नाम कृष्णानुभावस् तवेरितः । कथं-भूतम् ? तत्राह—स्वर्ग्यम् इत्य्-आदि । दुःस्वप्नं नाशयतीति तथा ॥१४॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+एतदिति ॥ हे महाराज कुरुवर्य ! गजेन्द्रमोक्षणरूपः कृष्णस्यानुभावस्तव तुभ्यं मयेरितः कथित एतद्भगवच्चरितं शृण्वतां जनानां स्वग्र्यं स्वर्गप्राप्तिसाधनं यशस्यं यशस्करं कलिकल्मषाप्यपहन्ति तादृशं तथा दुःस्वप्नं
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 यत् पृष्टं "बादरायण एतत् ते" (भाग. 8-1-31) इत्यादिना तस्योत्तरम् उक्तम् उपसंहरन् गजेन्द्र-मोक्ष-कथा-श्रवण-फलम् आह - एतद् इति । हे महाराज ! एतद् गजेन्द्र-मोक्षण-रूपः कृष्णानुभावः हरि-प्रभावः तव तुभ्यं मयेरितः कथितः । इदं [^v14]गजेन्द्र-मोक्षणं शृण्वतां जनानां स्वर्ग्यं स्वर्ग-साधनं यशस्-करं कलि-कल्मषापहं कलौ युगे यत् कल्मषं तद् अपहन्तीति तथा, कलिः कलहः तन्-निमित्तं पापं [^v15]हन्तीति [^v16]तथा तद् इति[^v16] वा । हे कुरु-वर्य ! दुस्स्वप्न-नाशं दुस्स्वप्नं नाशयतीति तथा ॥ १४ ॥
@@ -841,20 +1066,24 @@ _________________
 [^v16]: A,B,T Omit
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-एतद् गज-राज-मोक्षणं नाम कृष्णानुभावस् तवेरितः । कथं-भूतम् ? तत्राह—स्वर्ग्यम् इत्य्-आदि । दुःस्वप्नं नाशयतीति तथा ॥१४॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>श्रीनाथ-चक्रवर्ती (चैतन्य-मत-मञ्जुषा)</summary>
 
 कृष्णानुभावो गज-राज-मोक्षणम् इत्य्-आदि । श्री-कृष्णस्यैवानुभावोऽयम्, यतोऽस्य हरि-नाम्नांशेनैव गजं मोचयामास ॥१४॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-एतदिति ॥ हे महाराज कुरुवर्य ! गजेन्द्रमोक्षणरूपः कृष्णस्यानुभावस्तव तुभ्यं मयेरितः कथित एतद्भगवच्चरितं शृण्वतां जनानां स्वग्र्यं स्वर्गप्राप्तिसाधनं यशस्यं यशस्करं कलिकल्मषाप्यपहन्ति तादृशं तथा दुःस्वप्नं
+*etat* — this; *mahā*-*rāja* — O King Parīkṣit; *tava* — unto you; *īritaḥ* — described; *mayā* — by me; *kṛṣṇa*-*anubhāvaḥ* — the unlimited potency of Lord Kṛṣṇa (by which He can deliver a devotee); *gaja*-*rāja*-*mokṣaṇam* — delivering the King of the elephants; *svargyam* — giving elevation to higher planetary systems; *yaśasyam* — increasing one’s reputation as a devotee; *kali*-*kalmaṣa*-*apaham* — diminishing the contamination of the Kali-yuga; *duḥsvapna*-*nāśam* — counteracting the causes of bad dreams; *kuru*-*varya* — O best among the Kurus; *śṛṇvatām* — of persons who hear this narration.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**My dear King Parīkṣit, I have now described the wonderful power of Kṛṣṇa, as displayed when the Lord delivered the King of the elephants. O best of the Kuru dynasty, those who hear this narration become fit to be promoted to the higher planetary systems. Simply because of hearing this narration, they gain a reputation as devotees, they are unaffected by the contamination of Kali-yuga, and they never see bad dreams.**
+</details>
 </details>
 </details>
 
@@ -867,8 +1096,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -896,19 +1123,9 @@ _________________
 अदक्कागि श्रेयस्सन्नु बयसुव द्विजरु दुःस्वप्नादिगळ शान्तिगागि प्रातःकाल ऎद्दॊडनॆये पवित्ररागि इदन्नु पारायण माडुत्तारॆ. ॥15॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-अतः श्रेयस्-कामा द्वि-जातयः त्रैवर्णिकाः प्रातर् उत्थाय शुचयः शुचीभूताः दुस्स्वप्नाद्य्-उपशान्तये एतद् यथावद् अनुकीर्तयन्ति ॥ १५ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 अतः श्रेयस्-कामा ये एतद् यथा-वद् अनुकीर्तयन्ति ।
-</details>
-
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-यथा यथावत् ॥१५॥
 </details>
 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
@@ -917,6 +1134,39 @@ _________________
 दुःस्वप्नफलं नाशयतीति तादृशं च ।  
 यथेति ॥ अत एव श्रेयस्कामाः धर्माद्यर्थिनः द्विजातयस्त्रैवर्णिकाः प्रातरुत्थाय शुचयः सन्तो दुःस्वप्नाद्युपशान्तये आदिपदेन धर्मादिश्रेयोलाभाय च एतत् गजेन्द्रमोक्षणं भगवच्चरितं यथा यथावदनुकीर्तयन्ते ।  
 १६ ॥ ये मामित्यष्टकम् ॥ ये प्रयताः शुद्धाः जनाः अपररात्रान्ते प्रभाते उत्थाय त्वां मां इन्द्रं सरः इत्यादीनि मम रूपाणि मद्धिभूतीश्च स्मरन्ति इत्यन्वयः । तेऽखिलादेनसः पापाद्विमुच्यन्ते गिर्यादिकानां समाहारद्वन्द्वः, वेत्रादीनामितरेतरयोगद्वन्द्वः । तेषां गुल्मानि संदर्भविशेषात्मकानि सुरपादपान् मन्दारादीन् इमानि त्रिकूटस्य शृङ्गाणि ब्रह्मणश्चतुर्मुखस्य मे मम हरेः शिवस्य च धिष्ण्यानि स्थानानि क्षीरोदं क्षीरसागरं मे मम प्रियं धाम स्थानं तथा भास्वरं श्वेतद्वीपं च मम प्रियं स्थानं ममेत्यस्य सर्वत्रान्वयः । श्रीवत्सं वक्षःस्थले रोमरेखाविशेषात्मकं कौस्तुभं मणिं मालां वैजयन्तीं कौमोदकीं गदां सुदर्शनं चक्रं पाञ्चजन्यं शङ्खं पतगेश्वरं सुपर्णं गरुडं सूक्ष्मां मत्कलां
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+अतः श्रेयस्-कामा द्वि-जातयः त्रैवर्णिकाः प्रातर् उत्थाय शुचयः शुचीभूताः दुस्स्वप्नाद्य्-उपशान्तये एतद् यथावद् अनुकीर्तयन्ति ॥ १५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+यथा यथावत् ॥१५॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yathā* — without deviation; *anukīrtayanti* — they chant; *etat* — this narration of the deliverance of Gajendra; *śreyaḥ*-*kāmāḥ* — persons who desire their own auspiciousness; *dvi*-*jātayaḥ* — the twice-born (*brāhmaṇas, kṣatriyas* and *vaiśyas*); *śucayaḥ* — especially the *brāhmaṇas,* who are always clean; *prātaḥ* — in the morning; *utthāya* — after getting up from sleep; *duḥsvapna*-*ādi* — beginning with sleeping badly at night; *upaśāntaye* — to counteract all troublesome positions.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Therefore, after getting up from bed in the morning, those who desire their own welfare — especially the brāhmaṇas, kṣatriyas, vaiśyas and in particular the brāhmaṇa Vaiṣṇavas — should chant this narration as it is, without deviation, to counteract the troubles of bad dreams.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Every verse in the Vedic literature, especially in the *Śrīmad-Bhāgavatam* and *Bhagavad-gītā,* is a Vedic *mantra.* Here the words *yathānukīrtayanti* are used to recommend that this literature be presented as it is. Unscrupulous persons, however, deviate from the actual narration and interpret the text in their own way with grammatical jugglery. Such deviations are to be avoided. This is a Vedic injunction supported by Śukadeva Gosvāmī, one of the *mahājanas,* or authorities. He says, *yathānukīrtayanti:* one should recite the *mantra* as it is, without deviation, for then one will be eligible to rise to the platform of all good fortune. Śukadeva Gosvāmī especially recommends that those who are *brāhmaṇas* (*śucayaḥ*) recite all these *mantras* after rising from bed in the morning.
+
+Because of sinful activities, at night we have bad dreams, which are very troublesome. Indeed, Mahārāja Yudhiṣṭhira was obliged to see hell because of a slight deviation from devotional service to the Lord. Therefore, *duḥsvapna* — bad dreams — occur because of sinful activities. A devotee sometimes accepts a sinful person as his disciple, and to counteract the sinful reactions he accepts from the disciple, he has to see a bad dream. Nonetheless, the spiritual master is so kind that in spite of having bad dreams due to the sinful disciple, he accepts this troublesome business for the deliverance of the victims of Kali-yuga. After initiation, therefore, a disciple should be extremely careful not to commit again any sinful act that might cause difficulties for himself and the spiritual master. Before the Deity, before the fire, before the spiritual master and before the Vaiṣṇavas, the honest disciple promises to refrain from all sinful activity. Therefore he must not again commit sinful acts and thus create a troublesome situation.
+</details>
 </details>
 </details>
 
@@ -929,8 +1179,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -953,14 +1201,6 @@ Hari the Omnipresent Lord, who is one with all creation, being pleased, O best o
 परीक्षितने! गजेन्द्रन स्तुतियिन्द प्रसन्ननाद सर्वव्यापकनू, सर्वस्वरूपनू आद भगवान् श्रीहरियु ऎल्ल जनरु केळुवन्तॆ ई मातन्नु हेळिद्दनु. ॥16॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-अनेन कीर्तितेन दुस्स्वप्नाद्य्-उपशान्तिर् भवति इति कुतो ज्ञायते ? इत्य्-अपेक्षायां भगवद्-वचनाद् एवेत्य् आह - इदम् इति । हे कुरु-सत्तम ! सर्व-भूतानां शृण्वतां [^v17]सतां सर्व-भूत-प्रचुरो विभुर् हरिः प्रीतो गजेन्द्रं प्रति इदं वक्ष्यमाणम् आह ॥ १६ ॥
-
-[^v17]: A,B,T Omit सतां
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 अनेन श्रेयो भवतीति कुतो ज्ञातम् ? साक्षाद् भगवद्-वचनाद् एवेत्य् आह—इदम् आहेत्य्-आदि यावत् समाप्ति ॥१६॥
@@ -969,6 +1209,30 @@ Hari the Omnipresent Lord, who is one with all creation, being pleased, O best o
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 इदमिति ॥ हे कुरुसत्तम ! गजेन्द्रमोक्षानन्तरं तत्रत्यानां सर्वभूतानां शृण्वतां सतामेव सर्वभूतमयः सर्वात्मा विभुः सर्वान्तर्यामी हरिः प्रीतः सन् गजेन्द्रं प्रति इदं वक्ष्यमाणमाह स्म ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+अनेन कीर्तितेन दुस्स्वप्नाद्य्-उपशान्तिर् भवति इति कुतो ज्ञायते ? इत्य्-अपेक्षायां भगवद्-वचनाद् एवेत्य् आह - इदम् इति । हे कुरु-सत्तम ! सर्व-भूतानां शृण्वतां [^v17]सतां सर्व-भूत-प्रचुरो विभुर् हरिः प्रीतो गजेन्द्रं प्रति इदं वक्ष्यमाणम् आह ॥ १६ ॥
+
+[^v17]: A,B,T Omit सतां
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*idam* — this; *āha* — said; *hariḥ* — the Supreme Personality of Godhead; *prītaḥ* — being pleased; *gajendram* — unto Gajendra; *kuru*-*sat*-*tama* — O best of the Kuru dynasty; *śṛṇvatām* — hearing; *sarva*-*bhūtānām* — in the presence of everyone; *sarva*-*bhūta*-*mayaḥ* — all-pervading Personality of Godhead; *vibhuḥ* — the great.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O best of the Kuru dynasty, the Supreme Personality of Godhead, the Supersoul of everyone, being thus pleased, addressed Gajendra in the presence of everyone there. He spoke the following blessings.**
+</details>
 </details>
 </details>
 
@@ -987,8 +1251,6 @@ Hari the Omnipresent Lord, who is one with all creation, being pleased, O best o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-
-
 <details><summary>Subba Rau</summary>
 
 The Lord said:—Those who rise towards the close of night and having become pure (by bathing) and concentrated their mind, remember Me, thee, this lake, the mountain valley and the forest, these bushes of canes and bamboos, the celestial trees,
@@ -1000,15 +1262,20 @@ The Lord said:—Those who rise towards the close of night and having become pur
 वेत्रकीचकवेणूनां गुल्मानि सुरपादपान्॥ १७ ॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-भगवद्-उक्तिम् एव दर्शयति । य इत्यादिना विमलां मतिम् इत्य्-अन्तेन । ये जनाः त्वां मां च एतत्-सरोवरादींश् चापररात्रान्ते प्रभाते उत्थाय स्मरन्ति ते ऽखिलांहसो मुच्यन्ते इत्य् उत्तरत्रान्वयः, गिर्यादीनां समाहार-द्वन्द्वः, वेत्रादीनाम् इतरेतर-योग-द्वन्द्वः तेषां गुल्मानि सन्दर्भ-विशेषात्मकानि सुर-पादपान् मन्दारादीन् ॥ १७ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 प्रसङ्गाद् अन्यस्यापि स्मरणे फलम् उच्यते । सर्वेषां द्वितीयान्तानां स्मरन्तीत्य् अष्टमेनान्वयः ॥१७॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+भगवद्-उक्तिम् एव दर्शयति । य इत्यादिना विमलां मतिम् इत्य्-अन्तेन । ये जनाः त्वां मां च एतत्-सरोवरादींश् चापररात्रान्ते प्रभाते उत्थाय स्मरन्ति ते ऽखिलांहसो मुच्यन्ते इत्य् उत्तरत्रान्वयः, गिर्यादीनां समाहार-द्वन्द्वः, वेत्रादीनाम् इतरेतर-योग-द्वन्द्वः तेषां गुल्मानि सन्दर्भ-विशेषात्मकानि सुर-पादपान् मन्दारादीन् ॥ १७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -1018,6 +1285,17 @@ The Lord said:—Those who rise towards the close of night and having become pur
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 मां त्वां चेत्य्-आदि द्वितीयान्तानां स्मरन्तीत्य् अष्टमेनान्वयः ॥१७॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*bhagavān* *uvāca* — the Supreme Personality of Godhead said; *ye* — those who; *mām* — Me; *tvām* — you; *ca* — also; *saraḥ* — lake; *ca* — also; *idam* — this; *giri* — hill (Trikūṭa Mountain); *kandara* — caves; *kānanam* — gardens; *vetra* — of cane; *kīcaka* — hollow bamboo; *veṇūnām* — and of another kind of bamboo; *gulmāni* — clusters; *sura*-*pādapān* — celestial trees; *śṛṅgāṇi* — the peaks; *imāni* — these; *dhiṣṇyāni* — abodes; *brahmaṇaḥ* — of Lord Brahmā; *me* — of Me; *śivasya* — of Lord Śiva; *ca* — also; *kṣīra*-*udam* — the Ocean of Milk; *me* — My; *priyam* — very dear; *dhāma* — place; *śveta*-*dvīpam* — known as the white island; *ca* — also; *bhāsvaram* — always brilliant with spiritual rays; *śrīvatsam* — the mark named Śrīvatsa; *kaustubham* — the Kaustubha gem; *mālām* — garland; *gadām* — club; *kaumodakīm* — known as Kaumodakī; *mama* — My; *sudarśanam* — Sudarśana disc; *pāñcajanyam* — conchshell named Pāñcajanya; *suparṇam* — Garuḍa; *pataga*-*īśvaram* — the king of all birds; *śeṣam* — the resting place Śeṣa Nāga; *ca* — and; *mat*-*kalām* — My expanded part; *sūkṣmām* — very subtle; *śriyam* *devīm* — the goddess of fortune; *mat*-*āśrayām* — all dependent upon Me; *brahmāṇam* — Lord Brahmā; *nāradam* *ṛṣim* — the great saint Nārada Muni; *bhavam* — Lord Śiva; *prahrādam* *eva* *ca* — as well as Prahlāda; *matsya* — the Matsya incarnation; *kūrma* — the Kūrma incarnation; *varāha* — the boar incarnation; *ādyaiḥ* — and so on; *avatāraiḥ* — by different incarnations; *kṛtāni* — done; *me* — My; *karmāṇi* — activities; *ananta* — unlimited; *puṇyāni* — auspicious, pious; *sūryam* — the sun-god; *somam* — the moon-god; *hutāśanam* — the fire-god; *praṇavam* — the *oṁkāra mantra*; *satyam* — the Absolute Truth; *avyaktam* — the total material energy; *go*-*viprān* — the cows and *brāhmaṇas*; *dharmam* — devotional service; *avyayam* — never ending; *dākṣāyaṇīḥ* — the daughters of Dakṣa; *dharma*-*patnīḥ* — bona fide wives; *soma* — of the moon-god; *kaśyapayoḥ* — and of the great *ṛṣi* Kaśyapa; *api* — also; *gaṅgām* — the river Ganges; *sarasvatīm* — the river Sarasvatī; *nandām* — the river Nandā; *kālindīm* — the river Yamunā; *sita*-*vāraṇam* — the elephant Airāvata; *dhruvam* — Dhruva Mahārāja; *brahma*-*ṛṣīn* — great *ṛṣis*; *sapta* — seven; *puṇya*-*ślokān* — extremely pious; *ca* — and; *mānavān* — human beings; *utthāya* — getting up; *apara*-*rātra*-*ante* — at the end of the night; *prayatāḥ* — being very careful; *su*-*samāhitāḥ* — with concentrated minds; *smaranti* — remember; *mama* — My; *rūpāṇi* — forms; *mucyante* — are delivered; *te* — such persons; *aṁhasaḥ* — from sinful reactions; *akhilāt* — of all kinds.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The Supreme Personality of Godhead said: Freed from all sinful reactions are those who rise from bed at the end of night, early in the morning, and fully concentrate their minds with great attention upon My form; your form; this lake; this mountain; the caves; the gardens; the cane plants; the bamboo plants; the celestial trees; the residential quarters of Me, Lord Brahmā and Lord Śiva; the three peaks of Trikūṭa Mountain, made of gold, silver and iron; My very pleasing abode \[the Ocean of Milk\]; the white island, Śvetadvīpa, which is always brilliant with spiritual rays; My mark of Śrīvatsa; the Kaustubha gem; My Vaijayantī garland; My club, Kaumodakī; My Sudarśana disc and Pāñcajanya conchshell; My bearer, Garuḍa, the king of the birds; My bed, Śeṣa Nāga; My expansion of energy the goddess of fortune; Lord Brahmā; Nārada Muni; Lord Śiva; Prahlāda; My incarnations like Matsya, Kūrma and Varāha; My unlimited all-auspicious activities, which yield piety to he who hears them; the sun; the moon; fire; the mantra oṁkāra; the Absolute Truth; the total material energy; the cows and brāhmaṇas; devotional service; the wives of Soma and Kaśyapa, who are all daughters of King Dakṣa; the rivers Ganges, Sarasvatī, Nandā and Yamunā \[Kālindī\]; the elephant Airāvata; Dhruva Mahārāja; the seven ṛṣis; and the pious human beings.**
+</details>
 </details>
 </details>
 
@@ -1031,8 +1309,6 @@ The Lord said:—Those who rise towards the close of night and having become pur
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-
-
 <details><summary>Subba Rau</summary>
 
 these summits, the abodes of Brahma and Siva, the sea of milk which is My beloved place, the brilliant Sweta Dwipa,
@@ -1044,19 +1320,25 @@ these summits, the abodes of Brahma and Siva, the sea of milk which is My belove
 क्षीरोदं मे प्रियं धाम श्वेतद्वीपं च भास्वरम्॥ १८ ॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-इमानि त्रिकूटस्य शृङ्गाणि प्रसङ्गाद् अन्येषाम् अपि प्रातः स्मर्तव्यताम् आह - ब्रह्मणश् चतुर्मुखस्य मे हरेः शिवस्य च धिष्ण्यानि स्थानानि त्रयाणां त्रिकूट-गिरि-शृङ्गाणां ब्रह्मादि-स्थानाभिप्रायेण वा इमानीत्य् उक्तं क्षीरोदं क्षीर-सागरं मम प्रियं स्थानं भास्वरं श्वेत-द्वीपञ् च ॥ १८ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 अव्यक्तं मायाम् । अव्ययं धर्मं भक्ति-लक्षणम् । सोम-कश्यपयोर् अपि पत्नीर् दाक्षायणीः ॥२२॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+इमानि त्रिकूटस्य शृङ्गाणि प्रसङ्गाद् अन्येषाम् अपि प्रातः स्मर्तव्यताम् आह - ब्रह्मणश् चतुर्मुखस्य मे हरेः शिवस्य च धिष्ण्यानि स्थानानि त्रयाणां त्रिकूट-गिरि-शृङ्गाणां ब्रह्मादि-स्थानाभिप्रायेण वा इमानीत्य् उक्तं क्षीरोदं क्षीर-सागरं मम प्रियं स्थानं भास्वरं श्वेत-द्वीपञ् च ॥ १८ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 अव्यक्तं मायां, अव्ययं धर्मं भक्तिम् । सोम-कश्यपयोर् अपि पत्नीः ॥२२॥
+</details>
 </details>
 </details>
 
@@ -1081,12 +1363,15 @@ the Sri Vatsa mark, the Kaustubha jewel and the garland (on My bosom), My weapon
 सुदर्शनं पाञ्चजन्यं सुपर्णं पतगेश्वरम्॥ १९ ॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तथा मम श्रीवत्सादीन् तत्र मालां वन-मालां कौमोदकी-नाम्नीं गदां [^v18]पतगेश्वरं[^v18] पतगानां पक्षिणाम् ईश्वरं सुपर्णं गरुडम् ॥ १९ ॥
 
 [^v18]: W Omits
 
+</details>
 </details>
 </details>
 
@@ -1111,9 +1396,12 @@ _________________
 भवं प्रह्लादमेव च ॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 शेषम् अनन्तं कथम्भूतं मत्-कलां सूक्ष्मां दुष्प्रतर्क्य-मत्-कला-भूतम् इत्य्-अर्थः । अहम् एवाश्रयो यस्यास् तां देवीं श्रियं महा-लक्ष्मीं, ब्रह्माणं चतुर्मुखं, ऋषिं नारदं, भवं रुद्रम् ॥ २० ॥
+</details>
 </details>
 </details>
 
@@ -1136,9 +1424,12 @@ _________________
 
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 मम मत्स्याद्य्-अवतारैः कृतान्य् अनन्त-पुण्यानि शृण्वताम् इति शेषः । यानि कर्माणि चरितानि तानि च सोमं चन्द्रं हुताशनम् अग्निम् ॥ २१ ॥
+</details>
 </details>
 </details>
 
@@ -1170,12 +1461,15 @@ the sacred Syllable, Truth, Maya the subtle, cows, wise Brahmins, eternal and un
 
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 प्रणवं ओङ्कारं, सत्यं भूत-हित-रूपं धर्मं, अव्यक्तं प्रधानम् अव्ययं धर्मं भगवद्-भक्ति-[^v19]योग-लक्षणं, दाक्षायणीः दक्ष-दुहितृृः, धर्मस्य पत्नीः सोम-कश्यपयोर् अपि पत्नीः ॥ २२ ॥
 
 [^v19]: W Omits योग
 
+</details>
 </details>
 </details>
 
@@ -1189,13 +1483,18 @@ the sacred Syllable, Truth, Maya the subtle, cows, wise Brahmins, eternal and un
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-
-
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 गङ्गां सरस्वतीं नन्दां कालिन्दीं सितवारणम्।  
 ध्रुवं ब्रह्मऋषीन्सप्त पुण्यश्लोकांश्च मानवान्॥ २३ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+सित-वारणम् ऐरावतम् ॥२३॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
 
@@ -1204,10 +1503,6 @@ the sacred Syllable, Truth, Maya the subtle, cows, wise Brahmins, eternal and un
 [^v20]: A,B,T Omit
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-सित-वारणम् ऐरावतम् ॥२३॥
 </details>
 </details>
 
@@ -1220,8 +1515,6 @@ the sacred Syllable, Truth, Maya the subtle, cows, wise Brahmins, eternal and un
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -1244,14 +1537,17 @@ _________________
 श्रीभगवन्तनु हेळिदनु — गजेन्द्रने! याव जनरु ब्राह्मीमुहूर्तदल्लॆद्दु इन्द्रियनिग्रह पूर्वकवागि, एकाग्रमनस्सिनिन्द नन्नन्नु-निन्नन्नु हागू ई सरोवर, पर्वत मत्तु गुहॆगळन्नु, वनवन्नू, बॆत्त-बिदिरुगळ पॊदरुगळन्नु, इल्लिय दिव्य वृक्षगळन्नू, पर्वत शिखरगळन्नू, नन्न-ब्रह्म देवर-शिवन निवासस्थानगळन्नु, ननगॆ प्रियवाद क्षीरसागर, प्रकाशमय श्वेतद्वीपवन्नु, श्रीवत्स, कौस्तुभमणि, वनमालॆ, नन्न कौमोदकीगदॆ, सुदर्शन चक्र, पाञ्चजन्य शङ्ख इवुगळन्नू, पक्षि राज गरुड, नन्न सूक्ष्मवाद कलास्वरूपवाद आदिशेषनन्नु, नन्नल्ले आश्रितळागिरुव लक्ष्मीदेवि यन्नु, ब्रह्मदेवरन्नु, देवर्षिनारदरन्नू, शङ्कर नन्नु हागू भक्तराज प्रह्लादनन्नू, मत्स्य, कूर्म, वराह मुन्ताद अवतारगळल्लि नाम माडिद अनन्त पुण्यमय चरित्रॆगळन्नु, सूर्य, चन्द्र, अग्नि, ॐकार, सत्य, मूलप्रकृति, गोवु, ब्राह्मणरु, अविनाशी सनातनधर्मवन्नु, सोम, कश्यप इवरन्नु मत्तु धर्मन पत्नी दक्षकन्यॆयरन्नु, गङ्गा, सरस्वती, अलकनन्दा, यमुना, गजराज, ऐरावत, भक्तशिरोमणि ध्रुव, एळु सप्तर्षिगळन्नु, पुण्यकीर्ति (नळ, युधिष्ठिर, जनक मुन्ताद) महापुरुषरन्नु हीगॆ इवरॆल्लरन्नु स्मरिसुत्तारो, अवरु समस्त पापगळिन्द बिडुगडॆ हॊन्दुवरु. एकॆन्दरॆ, इवॆल्लवू नन्न स्वरूपगळे आगिवॆ. ॥17-24॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+सु-समाहिता एकाग्र-चित्ताः । मम रूपाणि मद्-विभूतीः ॥२४॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 प्रातर् उत्थाय ये स्मरन्ति कथम्भूताः प्रयताः सुसमाहिताश् च नियमितान्तर्-बाह्येन्द्रियाः कथम्भूतानि सर आदीनि मम रूपाणि मच्-छरीर-भूतानि ते स्मर्तारो ऽखिलाद् अंहसः पापान् मुच्यन्ते दुःस्वप्नादि-निमित्तेभ्यः सर्व-पापेभ्यो मुच्यन्ते इत्य्-अर्थः ॥ २४ ॥
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-सु-समाहिता एकाग्र-चित्ताः । मम रूपाणि मद्-विभूतीः ॥२४॥
 </details>
 </details>
 
@@ -1293,9 +1589,25 @@ _________________
 प्रिय गजेन्द्रने! ब्राह्मी मुहूर्तदल्लि ऎच्चरगॊण्डु नीनु माडिद स्तोत्रदिन्द नन्नन्नु स्तुतिसुववर मृत्युविन समयदल्लि अवरिगॆ नानु निर्मल बुद्धियन्नु करुणिसुवॆनु. ॥25॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 ये च जनाः निशात्यये निशापगमे प्रभाते प्रतिबुद्ध्य अनेन त्वत्-कृतेन स्तोत्रेण मां स्तुवन्ति तेषां प्राणात्यये प्रयाण-काले विमलां मद्-विषयां मतिम् अहं ददामि ॥ २५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*ye* — those who; *mām* — unto Me; *stuvanti* — offer prayers; *anena* — in this way; *aṅga* — O King; *pratibudhya* — getting up; *niśa*-*atyaye* — at the end of night; *teṣām* — for them; *prāṇa*-*atyaye* — at the time of death; *ca* — also; *aham* — I; *dadāmi* — give; *vipulām* — the eternal, unlimited; *gatim* — transferral to the spiritual world.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**My dear devotee, unto those who rise from bed at the end of night and offer Me the prayers offered by you, I give an eternal residence in the spiritual world at the end of their lives.**
+</details>
 </details>
 </details>
 
@@ -1313,8 +1625,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1353,14 +1663,6 @@ _________________
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां अष्टम स्कन्धे गजेन्द्रमोक्षणं नामचतुर्थोऽध्यायः ॥4॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-इतीत्थम् आदिश्य आज्ञाप्य हृषीकेशो हरिः जलजोत्तमं शङ्ख-श्रेष्ठं प्राध्माय ध्वनयित्वा ब्रह्मादि-देवता-वर्गं हर्षयन् खगाधिपं गरुडम् अरुरोह आरुह्य स्व-भवनम् अगाद् इत्य्-अर्थः ॥ २६ ॥
-
-इति श्रीमद्-भागवते अष्टम-स्कन्धे श्री-वीर-राघव-विदुषा-लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां चतुर्थो ऽध्यायः ॥ ४ ॥
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 जल-जोत्तमं शङ्ख-वरं प्रध्माय वादयित्वा ।
@@ -1372,5 +1674,34 @@ _________________
 
 तद्रूपं शेषं सङ्कर्षणम् अहमेवाश्रयो यस्यास्तां देवीं देदीप्यमानां श्रियं महालक्ष्मीं ब्रह्माणं चतुर्मुखं नारदमृर्षिं भवं श्रीमहादेवं प्रह्लादं च श्रोतॄणामनन्तपुण्यानि मे मया मत्स्याद्यवतारैः कृतानि कर्माणि सूर्यं सोमं हुताशनं प्रणवमोङ्कारं सत्यं यथार्थवचनमव्यक्तं प्रधानं गाः विप्रान् ब्राह्मणांश्च अव्ययं धर्मं भगवद्भक्तिरूपं दाक्षायणीर्दक्षदुहितृर्धर्मस्य पत्नीस्तथा सोमकाश्यपयोरपि पत्नीर्दाक्षायणी गङ्गाद्याः पञ्चनदीः सितवारणमैरावतं ध्रुवमुत्तानपादपुत्रं सप्त ब्रह्मर्षीन् पुण्यश्लोकान् धार्मिकान् मानवांश्च ॥ १७–२४ ॥ ये मामिति ॥ अङ्ग हे गजेन्द्रः ! ये जना निशात्यये प्रभाते प्रतिबुध्य अनेन त्वत्कृतेन स्तोत्रेण मां स्तुवन्ति तेषां प्राणात्यये प्राणप्रयाणकाले विमलां मद्विषयां मतिमहं ददामि दास्यामि ।  
 इति श्रीभागवते महापुराणे अष्टमस्कन्धेऽन्वितार्थप्रकाशिकायां चतुर्थोऽध्यायः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+इतीत्थम् आदिश्य आज्ञाप्य हृषीकेशो हरिः जलजोत्तमं शङ्ख-श्रेष्ठं प्राध्माय ध्वनयित्वा ब्रह्मादि-देवता-वर्गं हर्षयन् खगाधिपं गरुडम् अरुरोह आरुह्य स्व-भवनम् अगाद् इत्य्-अर्थः ॥ २६ ॥
+
+इति श्रीमद्-भागवते अष्टम-स्कन्धे श्री-वीर-राघव-विदुषा-लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां चतुर्थो ऽध्यायः ॥ ४ ॥
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*śukaḥ* *uvāca* — Śrī Śukadeva Gosvāmī said; *iti* — thus; *ādiśya* — advising; *hṛṣīkeśaḥ* — the Supreme Personality of Godhead, known as Hṛṣīkeśa; *prādhmāya* — blowing; *jala*-*ja*-*uttamam* — the conchshell, the best of the aquatics; *harṣayan* — pleasing; *vibudha*-*anīkam* — the host of demigods, headed by Lord Brahmā and Lord Śiva; *āruroha* — got up; *khaga*-*adhipam* — on the back of Garuḍa.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śrī Śukadeva Gosvāmī continued: After giving this instruction, the Lord, who is known as Hṛṣīkeśa, bugled with His Pāñcajanya conchshell, in this way pleasing all the demigods, headed by Lord Brahmā. Then He mounted the back of His carrier, Garuḍa.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+*Thus end the Bhaktivedanta purports of the Eighth Canto, Fourth Chapter, of the* Śrīmad-Bhāgavatam, *entitled “Gajendra Returns to the Spiritual World.”*
+</details>
 </details>
 </details>

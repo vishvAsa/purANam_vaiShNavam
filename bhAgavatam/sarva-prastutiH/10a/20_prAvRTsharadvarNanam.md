@@ -5,8 +5,6 @@ title = "२० प्रावृट्शरद्वर्णनम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-
-
 <details><summary>भागसूचना</summary>
 
 वर्षा और शरद्ऋतुका वर्णन
@@ -20,6 +18,14 @@ title = "२० प्रावृट्शरद्वर्णनम्"
 <details><summary>Subba Rau - विषयः</summary>
 
 Rainy season and the season succeeding it (Sarad) described.
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Chapter Summary</summary>
+
+To enhance the description of Lord Kṛṣṇa’s pastimes, Śrī Śukadeva Gosvāmī describes in this chapter the beauty of Vṛndāvana during autumn and the rainy season. In the course of his presentation he gives various charming instructions in metaphorical terms.
+</details>
 </details>
 </details>
 
@@ -37,8 +43,6 @@ Rainy season and the season succeeding it (Sarad) described.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -68,20 +72,6 @@ _________________
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! गॊल्लबालकरु तम्म मनॆगॆ होगि मनॆयल्लिद्द तायि तङ्गि-हॆण्डति स्त्रीयर बळियल्लि श्रीकृष्ण-बलरामरु दावाग्नियिन्द नम्मन्नु रक्षिसिदुदु मत्तु प्रलम्बासुरनन्नु वधिसिदुदु मुन्ताद अवर अद्भुत कर्मवन्नु वर्णिसिदरु. ॥1॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं वसन्त-ग्रीष्मयोः भगवतः क्रीडा अनुवर्णिताः । अथ प्रावृट्-छरदौस् ता अनुवर्णयितुं दृष्टान्तैस् [^v1]तैस् तावद् देयोपादेय-विभागं प्रदर्शयन्न् एव [^v2]प्रावृषं तात्कालिकान् कांश्चिद् विहारांश् च अनुवर्णयति विंशे[^v3]नाध्यायेन । तावत् [^v4]प्रथमं भगवत्-क्रीडा[^v4]-वृत्त-शेषम् आह — **तयोर् इति** द्वाभ्याम् । आत्मनः आत्मनां, दवाग्नेः मोक्षणात्मकं तद्-राम-कृष्णयोः अद्भुतं कर्म प्रलम्ब-वधं च गोपाः स्त्रीभ्यो यशोदादिभ्यः कथयामासुः ॥ १ ॥
-
-[^v1]: K,T,W omit तैः
-
-[^v2]: A,B प्रावृडुतुं
-
-[^v3]: K,T,W omit अध्यायेन
-
-[^v4]: K,T,W omit
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 विंशे प्रावृट्-शरच्-छोभा वर्णनेन वनोचिताः ।
@@ -97,6 +87,25 @@ _________________
 
 गोप-रामैर् युज्यत इति गोप-राम-युक् तस्य तथा ।\*। हेयान्य् उपमानानि पाखण्डादीनि, आदेयानि भक्ताचरितादीनि ।\*। तत्र तयोर् द्वयोर् मध्ये । उत्पत्तितो दंशमशकचित्रित-पृष्ठ-बहुपादादीनाम्, जीवनतो जीवन-हेतु-जल-वृष्टेः । सत्त्वं द्रव्ये प्राणि-मात्रे सत्त्वं सत्ता-स्वाभावयोः इति यादवः । परिधिः परिखाकाष्ठोप-सूर्य-शशि-मण्डले इति धरणिः ॥१॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं वसन्त-ग्रीष्मयोः भगवतः क्रीडा अनुवर्णिताः । अथ प्रावृट्-छरदौस् ता अनुवर्णयितुं दृष्टान्तैस् [^v1]तैस् तावद् देयोपादेय-विभागं प्रदर्शयन्न् एव [^v2]प्रावृषं तात्कालिकान् कांश्चिद् विहारांश् च अनुवर्णयति विंशे[^v3]नाध्यायेन । तावत् [^v4]प्रथमं भगवत्-क्रीडा[^v4]-वृत्त-शेषम् आह — **तयोर् इति** द्वाभ्याम् । आत्मनः आत्मनां, दवाग्नेः मोक्षणात्मकं तद्-राम-कृष्णयोः अद्भुतं कर्म प्रलम्ब-वधं च गोपाः स्त्रीभ्यो यशोदादिभ्यः कथयामासुः ॥ १ ॥
+
+[^v1]: K,T,W omit तैः
+
+[^v2]: A,B प्रावृडुतुं
+
+[^v3]: K,T,W omit अध्यायेन
+
+[^v4]: K,T,W omit
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>श्रीनाथ-चक्रवर्ती (चैतन्य-मत-मञ्जुषा)</summary>
 
@@ -133,6 +142,17 @@ _________________
 
 **गोपास्** तस्य सखायः **स्त्रीभ्यः** स्व-स्व-मातृभ्यः ॥१॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*śukaḥ* *uvāca* — Śrī Śukadeva Gosvāmī said; *tayoḥ* — of the two of Them, Lord Kṛṣṇa and Lord Balarāma; *tat* — that; *adbhutam* — amazing; *karma* — action; *dāva*-*agneḥ* — from the forest fire; *mokṣam* — the deliverance; *ātmanaḥ* — of themselves; *gopāḥ* — the cowherd boys; *strībhyaḥ* — to the ladies; *samācakhyuḥ* — they described in detail; *pralamba*-*vadham* — the killing of Pralambāsura; *eva* — indeed; *ca* — also.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śukadeva Gosvāmī said:To the ladies of Vṛndāvana, the cowherd boys then related in full detail Kṛṣṇa’s and Balarāma’s wonderful activities of delivering them from the forest fire and killing the demon Pralamba.**
+</details>
+</details>
 </details>
 
 #### श्लोक-२
@@ -144,8 +164,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -173,6 +191,18 @@ _________________
 व्रजदल्लिद्द वृद्धराद गोपालकरू, गोपियरू राम-कृष्णर अलौकिक लीलॆगळन्नु केळि विस्मितरादरु. ‘श्रीकृष्ण मत्तु बलरामन वेषदल्लि यारो देव श्रेष्ठरु व्रजदल्लि आगमिसिरुवरु’ ऎन्दु अवरॆल्लरू भाविसिदरु. ॥2॥
 </details>
 
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+न स्पष्टानि दृश्यानि ज्योतींसि सूर्यादीनि यत्र तत् । गुणैर् गुण-कार्यैर् इन्द्रियादिभिः । प्रकाशकत्वात् सत्त्व-साम्यं विद्युतः, अभिमान्य् एव गर्जत्यतोऽभिमानस्य रजः-कार्यत्वात् तत्-कार्यस्य गर्जनस्यापि रजस् त्वम् एवेति, अम्बुदानाम् आच्छादकत्वेन तमः साम्यम् उह्यम् ॥२॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+गोपेति ॥ तद्गोपैर्वर्णितं तयोः कर्म उपाकर्ण्य श्रुत्वा विस्मिताः गोपवृद्धा गोप्यश्च व्रजं गतौ व्रजेऽवतीर्णौ कृष्णरामौ देवप्रवरौ सेनिरे ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तद्-गोप-बालैः उक्तम् आकर्ण्य विस्मिताः गोप-वृद्धाः [^v5]नन्दादयः गोप्यश् च राम-कृष्णौ व्रजं गतौ देव-श्रेष्ठौ मेनिरे देव-श्रेष्ठाव् एव राम-कृष्ण-रूपेण व्रजे [^v6]जनितौ इत्य् अमन्यन्तेत्य् अर्थः ॥ २ ॥
@@ -182,11 +212,9 @@ _________________
 [^v6]: A,B जातौ
 
 </details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-न स्पष्टानि दृश्यानि ज्योतींसि सूर्यादीनि यत्र तत् । गुणैर् गुण-कार्यैर् इन्द्रियादिभिः । प्रकाशकत्वात् सत्त्व-साम्यं विद्युतः, अभिमान्य् एव गर्जत्यतोऽभिमानस्य रजः-कार्यत्वात् तत्-कार्यस्य गर्जनस्यापि रजस् त्वम् एवेति, अम्बुदानाम् आच्छादकत्वेन तमः साम्यम् उह्यम् ॥२॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -208,9 +236,15 @@ _________________
 **गोपाश् च** तासां श्वश्रूः **देव-प्रवरौ** निखिल-देव-श्रेष्ठौ साक्षात् प्रभुं **मेनिरे** न च तत्र वात्सल्य-शैथिल्यं किन्तु तत्-पुष्टिर् एव स्वात्मजे निखिल-क्षितीशे सति तन्-मात्रादीनां तत्र वात्सल्य-पुष्टेर् एव प्रतीतेर् इत्य् उक्तम् ॥२॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-गोपेति ॥ तद्गोपैर्वर्णितं तयोः कर्म उपाकर्ण्य श्रुत्वा विस्मिताः गोपवृद्धा गोप्यश्च व्रजं गतौ व्रजेऽवतीर्णौ कृष्णरामौ देवप्रवरौ सेनिरे ।
+*gopa*-*vṛddhāḥ* — the elder cowherd men; *ca* — and; *gopyaḥ* — the cowherd ladies; *ca* — also; *tat* — that; *upākarṇya* — hearing; *vismitāḥ* — surprised; *menire* — they considered; *deva*-*pravarau* — two eminent demigods; *kṛṣṇa*-*rāmau* — the brothers Kṛṣṇa and Balarāma; *vrajam* — to Vṛndāvana; *gatau* — come.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The elder cowherd men and ladies were amazed to hear this account, and they concluded that Kṛṣṇa and Balarāma must be exalted demigods who had appeared in Vṛndāvana.**
+</details>
 </details>
 </details>
 
@@ -223,8 +257,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -254,6 +286,28 @@ _________________
 इदाद बळिक वर्षाऋतुविन शुभागमनवायितु. सकल प्राणिगळिगू जीवनवन्नित्तु सलहुव कालवदु. सूर्य-चन्द्रर सुत्तलू पदे-पदे प्रकाशमय वृत्तवु काणतॊडगितु. गुडुगु-सिडिलु-मिञ्चु-गाळिगळिन्द आकाशवु क्षोभॆगॊण्डितु. ॥3॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तत्र प्रावृड्-वर्णनं, तत इत्य्-आदि द्वा-विंशत्या । **सर्वेषां प्राणिनां समुद्भव** उत्पत्तितो जीवनतश् च यस्यां सा **प्रावृट्** । **विद्योतमानाः** **परिधयः** परिवेषादि-शोभा यस्यां सा । **विस्फुर्जितं** सङ्क्षुभितं **नभस् तलं** यस्यां सा ॥३॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+स्थितो ज्ञेयः ।  
+१३ ॥ कृष्णस्येति ॥ योगमाययाऽनुभावितं संपादितं दावाग्नेः आत्मनः क्षेमं क्षेमकरम् । क्षेमशब्दात्तत्करोतीति णिजन्तादच् । तत् कृष्णस्य योगवीर्यं वीक्ष्य ते गोपाः तं श्रीकृष्णममरं देवं मेनिरे ।  
+१४ ॥ गा इति ॥ सहरामो रामेण सहितो गोपैरेवमभिष्टुतो जनार्दनः कृष्णः गाः सन्निवर्त्य सायाह्ने सायंकाले वेणुं विरणयन् गोष्ठं व्रजमगात् ।  
+१५ ॥ गोपीनामिति ॥ यासां गोपीनां येन श्रीकृष्णेन विना क्षणमपि । क्ष्णैवमार्षम् । युगशतमिव अभवत् । तासां गोपीनां गोविन्ददर्शने सति परम आनन्द आसीत् ।  
+१६ ॥ इति श्रीकृष्णसेवार्थमन्वितार्थप्रकाशिकाम् ॥ गङ्गासहायो निरमाद्दशमस्र्योनविंशके ॥ इति श्रीभागवते दशमेऽन्वितार्थप्रकाशिकायामेकोनविंशोऽध्यायः ।  
+१९ ॥ विंशे प्रावृट्शरच्छोभा दृष्टान्तैश्चानुवर्ण्यिता ॥ प्रावृट्क्रीडोच्यते तत्र श्लोका नवपयोधयः ( ४२ ) ॥ एकमेवास्त्युवाचेति श्लोकतुल्या ( ४९ ) अनुष्टुभः ।  
+२० ॥ तयोरिति ॥ दावाग्नेरात्मनो मोक्षं कृष्णस्य कर्म प्रलम्बवधं च रामस्य कर्म इति तयोः तत् अद्भुतं कर्म गोपाः स्त्रीभ्यः स्वस्य मातृभ्यो यशोदादिगोपीभ्यश्च ताः श्रावयितुं गोपवृद्धान् समाचख्युः उत्तर-  
+श्लोकस्वारस्यात् ।  
+तत इति ॥ ततो ग्रीष्मानन्तरं सर्वेषां सत्त्वानां प्राणिनां समुद्भवो वृद्धिः उत्पत्तिर्वा जीवनसाधनतश्च यस्यां विद्योद्यमानाः परिधयः परिवेषा दिशो वा यस्यां विस्फूर्जितं विद्युद्भिंतं गर्जनयुक्तं वा नभस्तलं यस्यां सा प्रावृट् प्रावर्त्तत ।  
+४ ॥ अष्टाविति ॥ पर्जन्यः सूर्यः स्वस्य गोभिः किरणैः । टजभाव आर्षः । अष्टौ मासान् कार्तिकमारभ्य ज्येष्ठपर्यन्तं यद्भूम्याः उदमयं जलरूपं वसु धनं निपीतं तत्पुनर्वर्षाकाले आगते सति मोक्तुमारेभे । अत्र करमादाय समये पुनः प्रतिदानाद्राजोपमा सूचिता ।  
+५ ॥ तडित्वन्त इति ॥ यथा करुणा दयालवो दुःखितं जनं वीक्ष्य तत्सुखाय स्वजीवनमपि त्यजन्ति तथा महामेघा अपि तडित्वन्तस्ताभिर्नेत्रस्थानीयाभिस्तडिद्भिस्तप्तं विश्वं निरीक्ष्य चण्डश्वसनेन खरतरपवनेन वेपिताः कम्पिताः अस्य विश्वस्य प्राणनमाप्यायनकरम् । प्रीणनमित्यपि पाठः । जीवनसाधन-
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 ततः प्रावृड् वर्ष-ऋ[^v7]तुः प्रावर्तत[^v7] । प्रावृषं विशिनष्टि सर्वेषां प्राणिनां समुद्भवः उत्पत्तितो जीवनतश् च यस्यां विद्योतमानाः [^v8]विद्युद्भिः द्योतमानाः[^v8] परिधयो दिशो यस्यां विस्फूर्जितं वज्र-निर्घोषं नभस् स्थलं यस्यां सा प्रावृट् प्रावर्ततेत्य् अन्वयः ॥ ३ ॥
@@ -268,11 +322,9 @@ _________________
 
 विद्योतमान परिधिः विद्युद्भिर्द्योतमानपरिधिः विस्फूर्जिता नभस्तला च ॥ ३ ॥ 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-तत्र प्रावृड्-वर्णनं, तत इत्य्-आदि द्वा-विंशत्या । **सर्वेषां प्राणिनां समुद्भव** उत्पत्तितो जीवनतश् च यस्यां सा **प्रावृट्** । **विद्योतमानाः** **परिधयः** परिवेषादि-शोभा यस्यां सा । **विस्फुर्जितं** सङ्क्षुभितं **नभस् तलं** यस्यां सा ॥३॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -299,19 +351,15 @@ _________________
 तत्र तावद् वर्षा-वर्णनं द्वाविंशत्या, **ततो** ग्रीष्मानन्तरं **प्रावृट्** वर्षा प्रावर्तन्त **सर्वेषां सत्त्वानां** प्राणिनां **समुद्भव** उत्पत्तितो जीवनं च **वृद्धिर्** यस्यां सा **परिधिश्** चन्द्रार्कयोर् मण्डलं **विस्फूर्जितं** सङ्क्षुमितं **नभस्-तलं** वियद्य् अस्यां सा ॥३॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-स्थितो ज्ञेयः ।  
-१३ ॥ कृष्णस्येति ॥ योगमाययाऽनुभावितं संपादितं दावाग्नेः आत्मनः क्षेमं क्षेमकरम् । क्षेमशब्दात्तत्करोतीति णिजन्तादच् । तत् कृष्णस्य योगवीर्यं वीक्ष्य ते गोपाः तं श्रीकृष्णममरं देवं मेनिरे ।  
-१४ ॥ गा इति ॥ सहरामो रामेण सहितो गोपैरेवमभिष्टुतो जनार्दनः कृष्णः गाः सन्निवर्त्य सायाह्ने सायंकाले वेणुं विरणयन् गोष्ठं व्रजमगात् ।  
-१५ ॥ गोपीनामिति ॥ यासां गोपीनां येन श्रीकृष्णेन विना क्षणमपि । क्ष्णैवमार्षम् । युगशतमिव अभवत् । तासां गोपीनां गोविन्ददर्शने सति परम आनन्द आसीत् ।  
-१६ ॥ इति श्रीकृष्णसेवार्थमन्वितार्थप्रकाशिकाम् ॥ गङ्गासहायो निरमाद्दशमस्र्योनविंशके ॥ इति श्रीभागवते दशमेऽन्वितार्थप्रकाशिकायामेकोनविंशोऽध्यायः ।  
-१९ ॥ विंशे प्रावृट्शरच्छोभा दृष्टान्तैश्चानुवर्ण्यिता ॥ प्रावृट्क्रीडोच्यते तत्र श्लोका नवपयोधयः ( ४२ ) ॥ एकमेवास्त्युवाचेति श्लोकतुल्या ( ४९ ) अनुष्टुभः ।  
-२० ॥ तयोरिति ॥ दावाग्नेरात्मनो मोक्षं कृष्णस्य कर्म प्रलम्बवधं च रामस्य कर्म इति तयोः तत् अद्भुतं कर्म गोपाः स्त्रीभ्यः स्वस्य मातृभ्यो यशोदादिगोपीभ्यश्च ताः श्रावयितुं गोपवृद्धान् समाचख्युः उत्तर-  
-श्लोकस्वारस्यात् ।  
-तत इति ॥ ततो ग्रीष्मानन्तरं सर्वेषां सत्त्वानां प्राणिनां समुद्भवो वृद्धिः उत्पत्तिर्वा जीवनसाधनतश्च यस्यां विद्योद्यमानाः परिधयः परिवेषा दिशो वा यस्यां विस्फूर्जितं विद्युद्भिंतं गर्जनयुक्तं वा नभस्तलं यस्यां सा प्रावृट् प्रावर्त्तत ।  
-४ ॥ अष्टाविति ॥ पर्जन्यः सूर्यः स्वस्य गोभिः किरणैः । टजभाव आर्षः । अष्टौ मासान् कार्तिकमारभ्य ज्येष्ठपर्यन्तं यद्भूम्याः उदमयं जलरूपं वसु धनं निपीतं तत्पुनर्वर्षाकाले आगते सति मोक्तुमारेभे । अत्र करमादाय समये पुनः प्रतिदानाद्राजोपमा सूचिता ।  
-५ ॥ तडित्वन्त इति ॥ यथा करुणा दयालवो दुःखितं जनं वीक्ष्य तत्सुखाय स्वजीवनमपि त्यजन्ति तथा महामेघा अपि तडित्वन्तस्ताभिर्नेत्रस्थानीयाभिस्तडिद्भिस्तप्तं विश्वं निरीक्ष्य चण्डश्वसनेन खरतरपवनेन वेपिताः कम्पिताः अस्य विश्वस्य प्राणनमाप्यायनकरम् । प्रीणनमित्यपि पाठः । जीवनसाधन-
+*tataḥ* — then; *prāvartata* — began; *prāvṛṭ* — the rainy season; *sarva*-*sattva* — of all living beings; *samudbhavā* — the source of generation; *vidyotamāna* — flashing with lightning; *paridhiḥ* — its horizon; *visphūrjita* — agitated (by thunder); *nabhaḥ*-*talā* — the sky.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Then the rainy season began, giving life and sustenance to all living beings. The sky began to rumble with thunder, and lightning flashed on the horizon.**
+</details>
 </details>
 </details>
 
@@ -324,8 +372,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -348,6 +394,23 @@ Like unto Saguna Brahman, the sky was overcast with dense and dark clouds attend
 आकाशदल्लि दट्टवाद मत्तु कप्पाद मेघगळु आवरिसिदुवु. गुडुगिन शब्ददॊडनॆ मिञ्चु काणिसिकॊण्डितु. सूर्य-चन्द्र-तारॆगळु मुच्चिरुत्तिद्दवु. ब्रह्मस्वरूपनागिद्दरू गुणगळिन्द मुच्चि होदाग जीवन स्थितियन्तॆ आकाशवु शोभिसुत्तित्तु. ॥4॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**सान्द्रैर्** निबिडैर् **नीलाम्बुदैर् विद्युद्**-गर्जित-सहितैर् **आच्छन्नम्** । **स-गुणं** गुणैर् आच्छन्नं जीवाख्यम् । विद्युद्-गर्जिताम्बुदानां सत्त्व-रजस्-तमोभिर् उपमा ॥४॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+*न व्याखातम्।*
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+सान्द्रेति ॥ तदा विद्युद्भिः स्तनयित्नुभिः गर्जितैश्च सहितैः सान्द्रैः निबिडैर्नीलैश्चाम्बुदैर्मेघैराच्छन्नमत एवास्पष्टं ज्योतिश्चन्द्रसूर्यादिरूपं यत्र तादृशं सद्द्ब्योम सगुणं ब्रह्मजीवख्यं यथा सत्त्वादिभिराच्छन्नमस्पष्टज्योतिर्भाति तथा बभौ । विद्युद्गर्जिताम्बुदानां सत्त्वादिभिः सादृश्यम् । अत्राध्याये बह्व्य उपमास्तत्र काश्चिदुपादेयविषयाः काश्चिद्धेयविषयाश्च । यथा सान्द्रेत्युपमा ध्येयविषयतया उपादेयविषया अष्टावित्यदिका राजभिरुपादेयविषया ॥ आसन्नुत्पथवाहिन्य इत्यादिका हेयविषया इत्याद्यूह्यम् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 **सान्द्रेति** । सान्द्रैः निबिडैः नीलाम्बुदैः विद्युद्-गर्जित-सहितैः आच्छन्नम् अत एव [^v9]अस्पष्टानि ज्योतींषि सूर्य-चन्द्रादीनि यस्मिन् तद् व्योम-सगुणं ब्रह्मेव बभौ, यथा प्रकृत्या तिरोहितं ज्योतिः ज्ञान-रूपत्वात् विषय-प्रकाशक-धर्म-भूत-ज्ञानं यस्य तत् सगुणं, ब्रह्मा गुण-त्रयवश्यं ब्रह्मागुणतो बृहत्त्वार्हं जीव-स्व-रूपं भाति तद्वद् इत्य् अर्थः । अनेन आकाशस्य यावच्-छरदं नीलाम्बुद-विद्युत्-स्तनयितृ-सम्बन्धवज् जीवस्य यावन्-मुक्ति, गुणवश्यत्वं सूर्यादि-ज्योति-स्थानीय-धर्म-भूत-ज्ञानस्य सङ्कोचेन प्रसराभावः । व्योमवत् स्वतो निर्मलस्य आगन्तुक-मालिन्यं चेति तद्-अपनोदक-मोक्षोपाये यतितव्यम् इत्य् अभिप्रेतम्, ब्रह्म-शब्देन मुक्ति-दशायां ज्ञान-द्वारा बृहत्त्वम् अस्तीति सूचितम् ॥ ४ ॥
@@ -360,16 +423,9 @@ Like unto Saguna Brahman, the sky was overcast with dense and dark clouds attend
 
 अस्पष्टत्वहेतुमाह - आच्छन्नं प्रकृत्या तिरोहितं ज्योति ज्ञान रूपं ब्रह्मैव ॥ ४-६ ॥ 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**सान्द्रैर्** निबिडैर् **नीलाम्बुदैर् विद्युद्**-गर्जित-सहितैर् **आच्छन्नम्** । **स-गुणं** गुणैर् आच्छन्नं जीवाख्यम् । विद्युद्-गर्जिताम्बुदानां सत्त्व-रजस्-तमोभिर् उपमा ॥४॥
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-*न व्याखातम्।*
-</details>
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -391,9 +447,20 @@ Like unto Saguna Brahman, the sky was overcast with dense and dark clouds attend
 **विद्युद्**-गर्जित-सहितैः **सान्द्रैर् नीलाम्बुदैर्** **आच्छन्नं व्योम वभौ अस्पष्टानि ज्योतींषि** यत्र तत् । **सगुणं** ब्रह्म् एव समष्टि-जीव-चैतन्यम् इवेति विद्युद्-गर्जिताम्बुदानां सत्त्व-रजस् तमोभिर् उपमा । हिरण-गर्भोपासकैर् उपादेया अम्बुदादिभिर् व्योम्न इव गुणैर् हिरण्य-गर्भस्यालेप इति तद्-भावः ॥४॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-सान्द्रेति ॥ तदा विद्युद्भिः स्तनयित्नुभिः गर्जितैश्च सहितैः सान्द्रैः निबिडैर्नीलैश्चाम्बुदैर्मेघैराच्छन्नमत एवास्पष्टं ज्योतिश्चन्द्रसूर्यादिरूपं यत्र तादृशं सद्द्ब्योम सगुणं ब्रह्मजीवख्यं यथा सत्त्वादिभिराच्छन्नमस्पष्टज्योतिर्भाति तथा बभौ । विद्युद्गर्जिताम्बुदानां सत्त्वादिभिः सादृश्यम् । अत्राध्याये बह्व्य उपमास्तत्र काश्चिदुपादेयविषयाः काश्चिद्धेयविषयाश्च । यथा सान्द्रेत्युपमा ध्येयविषयतया उपादेयविषया अष्टावित्यदिका राजभिरुपादेयविषया ॥ आसन्नुत्पथवाहिन्य इत्यादिका हेयविषया इत्याद्यूह्यम् ।
+*sāndra* — dense; *nīla* — blue; *ambudaiḥ* — by the clouds; *vyoma* — the sky; *sa*-*vidyut* — along with lightning; *stanayitnubhiḥ* — and thunder; *aspaṣṭa* — diffuse; *jyotiḥ* — its illumination; *ācchannam* — covered; *brahma* — the spirit soul; *iva* — as if; *sa*-*guṇam* — with the material qualities of nature; *babhau* — was manifest.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The sky was then covered by dense blue clouds accompanied by lightning and thunder. Thus the sky and its natural illumination were covered in the same way that the spirit soul is covered by the three modes of material nature.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Lightning is compared to the mode of goodness, thunder to the mode of passion, and clouds to the mode of ignorance. Thus the cloudy sky at the onset of the rainy season is analogous to the pure spirit soul when he becomes disturbed by the modes of nature, for at that time he is covered and his original brilliant nature is only dimly reflected through the haze of the material qualities.
+</details>
 </details>
 </details>
 
@@ -406,8 +473,6 @@ Like unto Saguna Brahman, the sky was overcast with dense and dark clouds attend
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -437,14 +502,6 @@ _________________
 सूर्यनु राजनन्तॆ पृथिविरूपवाद प्रजॆयिन्द कन्दायवागि ऎण्टु तिङ्गळुकाल सङ्ग्रहिसिद नीरन्नु ईग समयबन्दाग अवनु तन्न किरणगळॆम्ब कैगळिन्द पुनः अदक्कॆ हञ्चतॊडगिदनु. ॥5॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**अष्टाव् इति** । यत् अष्टौ मासान् अत्यन्त-संयोगे द्वितीया । कार्तिकाद् आरभ्य यावज्-ज्येष्ठं स्व-गोभिः स्व-किरणैः नितरां पीतं गृहीतं उदकात्मकं वसु धनं तत् स्व-गोभिर् एव पुनर् उचित-काले आगते प्राप्ते सति मोक्तुं पर्जन्यो वर्षाधिदेवः सूर्यः प्रारेभे । अनेन राज्याधिकृतः शिक्षितः पर्जन्यवत् यथोचित[^v10] काले प्रजाभ्यो धनानि गृहीत्वा पुनर् अर्थिभ्यो दद्याद् इति, यावज्-ज्ञानोदयं गृहीतान् कामान् सति ज्ञानोदये जह्याद् इति मुमुक्षु-शिक्षा वा ॥ ५ ॥
-
-[^v10]: A,B तं कालेषु
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **पर्जन्यः** सूर्यः । **स्व-गोभिर्** निज-रश्मिभिः । **काले** यथोचित-समये । अत्र राजोपमा कराद् आनतः समये पुनर् दानतश् च सूचिता ॥५॥
@@ -454,6 +511,19 @@ _________________
 
 वर्षतीति **पर्जन्यः** पृषु-सेचने पृषेः यस्य जोन्य-प्रत्ययश् चौणादिकः । रविकरा एव मेघाकारेण परिणता वर्षतीति निरूपितं हरिवंशे । आदित्याज् जायते वृष्टि इति मनुक्तेश् च । **स्व-गोभिः** मेघाकारेण परिणतैः । **अष्टौ मासान्** इति कालाध्वनोर् अत्यन्त-संयोगे इति द्वितीया । **वसु** द्रव्यम् । **उदमयम्** जल-रूपम् । अत्र स्वरूपे मयट् ॥५॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**अष्टाव् इति** । यत् अष्टौ मासान् अत्यन्त-संयोगे द्वितीया । कार्तिकाद् आरभ्य यावज्-ज्येष्ठं स्व-गोभिः स्व-किरणैः नितरां पीतं गृहीतं उदकात्मकं वसु धनं तत् स्व-गोभिर् एव पुनर् उचित-काले आगते प्राप्ते सति मोक्तुं पर्जन्यो वर्षाधिदेवः सूर्यः प्रारेभे । अनेन राज्याधिकृतः शिक्षितः पर्जन्यवत् यथोचित[^v10] काले प्रजाभ्यो धनानि गृहीत्वा पुनर् अर्थिभ्यो दद्याद् इति, यावज्-ज्ञानोदयं गृहीतान् कामान् सति ज्ञानोदये जह्याद् इति मुमुक्षु-शिक्षा वा ॥ ५ ॥
+
+[^v10]: A,B तं कालेषु
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -479,6 +549,22 @@ _________________
 
 **पर्जन्यो** रविः **स्व-गोभिः** स्व-किरणैः **काले** यथोचित-समये प्रथमातिशतोक्त्या नृपेणोपमा सूच्यते, तेनेयम् उपादेया सहि प्रजातः करं गृहीत्वा समये तस्यै दद्याद् इति ॥५॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*aṣṭau* — eight; *māsān* — during months; *nipītam* — drunk; *yat* — which; *bhūmyāḥ* — of the earth; *ca* — and; *uda*-*mayam* — consisting of water; *vasu* — the wealth; *sva*-*gobhiḥ* — by his own rays; *moktum* — to release; *ārebhe* — began; *parjanyaḥ* — the sun; *kāle* — the proper time; *āgate* — when it arrived.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**With its rays, the sun had for eight months drunk up the earth’s wealth in the form of water. Now that the proper time had arrived, the sun began releasing this accumulated wealth.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The *ācāryas* compare the sun’s evaporating the earth’s wealth of water to a king’s collecting taxes. In Chapter Twenty, of *Kṛṣṇa, the Supreme Personality of Godhead,* Śrīla Prabhupāda explains this analogy as follows: “Clouds are accumulated water drawn from the land by the sunshine. Continually for eight months the sun evaporates all kinds of water from the surface of the globe, and this water is accumulated in the shape of clouds, which are distributed as water when there is need. Similarly, a government exacts various taxes from the citizens, such as income tax and sales tax, which the citizens are able to pay by their different material activities: agriculture, trade, industry and so on. This taxation is compared to the sun’s drawing water from the earth. When there is again need of water on the surface of the globe, the same sunshine converts the water into clouds and distributes it all over the globe. Similarly, the taxes collected by the government must be distributed to the people again, as educational work, public work, sanitation work and so on. This is very essential for a good government. The government should not simply exact taxes for useless squandering; the tax collection should be utilized for the public welfare of the state.”
+</details>
+</details>
 </details>
 
 #### श्लोक-६
@@ -490,8 +576,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -523,6 +607,21 @@ _________________
 दयाळुगळाद मनुष्यरु पीडॆगॊळ गादवरन्नु रक्षिसुव सलुवागि तम्म प्राणगळन्नादरू ऒत्तॆयिडुवन्तॆये मोडगळु मिञ्चॆम्ब कण्णुगळ मूलकवागि प्रपञ्चद जनर कष्टगळन्नु नोडि गाळिय प्रेरणॆयिन्द जनर श्रेयस्सिगागि जीवनरूपी नीरन्नु सुरिसतॊडगिदवु. ॥6॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**अस्य** विश्वस्य **प्रीणनम्** आप्यायन-करं **जीवनम्** उदकं **मुमुचुः** । कृपालवो यथा तप्तं जनं निरीक्ष्यानुकम्पमानास् तद्-आप्यायनाय स्व-**जीवनम्** अपि त्यजन्ति । **तद्वन्** **महान्तो मेघास् तडिन्**-नेत्रैर् विश्वं तप्तं निरीक्ष्य वायुभिर् **वेपिता** जीवनं मुमुचुर् इति ॥६॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+*आप्यायन-करम्* तृप्ति-करम् ।
+
+> आप्यायनं पालने च समुद्रे वरुणे तथा । >
+> रवौ चन्द्रे वारि-जीवे धावने प्रिय-दर्शने ॥ इति ॥४॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 [^v11]**तटित्वन्त** इति । चण्ड-श्वसनेन तीव्र-वायुना कम्पिताः मेघाः प्राणिनां जीवनं जीवन-साधनम् अम्बु जलम् । करुणा इत्य् अर्श-आद्य्-अन्तः करुणावन्त इव मुमुचुः, प्राण-[^v12]सञ्जीवनं ह्य् अस्य [^v13]मुमुचुर् इति पाठान्तरम् । तदा अस्य विश्वस्य प्राण-[^v14]संजीवनं करं जीवनं जलं करुणा इव मुमुचुः इत्य् अर्थः । अनेन दुःखितं जनम् अवलोक्य मेघवच्-छ्वासेन कम्पित-[^v15]गात्राः करुणावन्तश् च स्व-जीवन-पर्यन्त-दानेन उपकुर्युर् इति [^v16]शिक्षा कृता ॥ ६ ॥
@@ -540,19 +639,9 @@ _________________
 [^v16]: W शीक्षा
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**अस्य** विश्वस्य **प्रीणनम्** आप्यायन-करं **जीवनम्** उदकं **मुमुचुः** । कृपालवो यथा तप्तं जनं निरीक्ष्यानुकम्पमानास् तद्-आप्यायनाय स्व-**जीवनम्** अपि त्यजन्ति । **तद्वन्** **महान्तो मेघास् तडिन्**-नेत्रैर् विश्वं तप्तं निरीक्ष्य वायुभिर् **वेपिता** जीवनं मुमुचुर् इति ॥६॥
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-*आप्यायन-करम्* तृप्ति-करम् ।
-
-> आप्यायनं पालने च समुद्रे वरुणे तथा । >
-> रवौ चन्द्रे वारि-जीवे धावने प्रिय-दर्शने ॥ इति ॥४॥
-</details>
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -573,6 +662,28 @@ _________________
 
 **श्वसनो** वायुः **तडित्वन्तो** विद्युन् नेत्रामेघा जगत् तप्तं वीक्ष्यास **प्रीडनम्** आप्यायकं जीवनं जलं **मुमुचुः** **कारुणिका** दयालवो यथा तत्-पक्षे श्व-सवेपावनुभावौ ते **हि** तप्तं जनं वीक्ष्य **जीवनं** जीवितं च त्यजन्ति यथा रन्तिदेवः स्व-मात्राप्यायकं जलं यथा च दधीचिर् जीवितम् अत्यजत् इयं दानवीर दयावीरैर् उपापादेया ॥६॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*taḍit*-*vantaḥ* — displaying lightning; *mahā*-*meghāḥ* — the great clouds; *caṇḍa* — fierce; *śvasana* — by the wind; *vepitāḥ* — shaken; *prīṇanam* — the gratification; *jīvanam* — their life (their water); *hi* — indeed; *asya* — of this world; *mumucuḥ* — they released; *karuṇāḥ* — merciful personalities; *iva* — just as.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Flashing with lightning, great clouds were shaken and swept about by fierce winds. Just like merciful persons, the clouds gave their lives for the pleasure of this world.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Just as great, compassionate personalities sometimes give their lives or wealth for the happiness of society, the rain clouds poured down their rain upon the parched earth. Although the clouds were thus dissipated, they freely provided rainfall for the happiness of the earth.
+
+In *Kṛṣṇa, the Supreme Personality of Godhead,* Śrīla Prabhupāda comments as follows on this verse: “During the rainy season, there are strong winds blustering all over the country and carrying clouds from one place to another to distribute water. When water is urgently needed after the summer season, the clouds are just like a rich man who, in times of need, distributes his money even by exhausting his whole treasury. So the clouds exhaust themselves by distributing water all over the surface of the globe.
+
+“When Mahārāja Daśaratha, the father of Lord Rāmacandra, used to fight with his enemies, it was said that he approached them just like a farmer uprooting unnecessary plants and trees. And when there was need of giving charity, he used to distribute money exactly as the cloud distributes rain. The distribution of rain by clouds is so sumptuous that it is compared to the distribution of wealth by a great, munificent person. The clouds' downpour is so sufficient that the rains even fall on rocks and hills and on the oceans and seas where there is no need for water. It is like a charitable person who opens his treasury for distribution and who does not discriminate whether the charity is needed or not. He gives in charity openhandedly.”
+
+Metaphorically speaking, the lightning in rain clouds is the light by which they see the distressed condition of the earth, and the blowing winds are their heavy breathing, such as that found in a distressed person. Distressed to see the condition of the earth, the clouds tremble in the wind like a compassionate person. Thus they pour down their rain.
+</details>
+</details>
 </details>
 
 #### श्लोक-७
@@ -584,8 +695,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -613,6 +722,18 @@ The earth that had shrunk under the heat of summer and is now drenched by the go
 सकामभावदिन्द तपस्सु माडुवाग शरीरवु दुर्बलवागि, अदर फलवु दॊरॆताग अदु हृष्ट- पुष्टवागुवन्तॆ ग्रीष्मऋतुविनल्लि ऒणगिहोगिद्द भूमियु ईग वर्षाऋतुवु बन्दॊडनॆ वृद्धिहॊन्दि हच्च-हसिरायितु. ॥7॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**तपसा** ग्रीष्मेण कृशा । **देव-मीढा** पर्जन्य-सिक्ता । **वर्षीयसी** उच्छूना पुष्टा । **काम्यं** **तपो** यस्य तस्य **तनुः** कामान् **संप्राप्य** **यथे**ति ॥७-८॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+उष्ण उष्णागमस् तपः इत्य् अमरः । काम्यं कामना-प्रधानं **तप** *यस्य* । **तत्-फलं** तपः-फलं प्राप्य यथा *पुष्टिम्* आयाति तथेति योज्यम् ॥७॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तपः-कृशेति । तपसा ग्रीष्मेण कृशा शुष्का देवेन पर्जन्येन मीढा सिक्ता भूमिः वर्षीयसी प्रवृद्धा बभूव । सस्यादि-सम्पन्ना बभूवेत्य् अर्थः । यथा काम्यं तपो यस्य तस्य पुंसः तनुः तावत् तपो-दशायां कृशा सती तत्-फलं काम्य-तपः-फलं प्राप्य परिपुष्टा भवति[^v17] । अनेन का[^v18]म्यस्य तपसः केवलं देव-सुख-साधनत्वम् एव, न तु आत्म-सुख-साधनत्वम् इति शिक्षितम् ॥ ७ ॥
@@ -627,16 +748,9 @@ The earth that had shrunk under the heat of summer and is now drenched by the go
 
 तपःकृशा सूर्यरश्मितापकृशा देवेन वर्षसिक्ता वर्षीयसी माननीया ॥ ७-९ ।। 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**तपसा** ग्रीष्मेण कृशा । **देव-मीढा** पर्जन्य-सिक्ता । **वर्षीयसी** उच्छूना पुष्टा । **काम्यं** **तपो** यस्य तस्य **तनुः** कामान् **संप्राप्य** **यथे**ति ॥७-८॥
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-उष्ण उष्णागमस् तपः इत्य् अमरः । काम्यं कामना-प्रधानं **तप** *यस्य* । **तत्-फलं** तपः-फलं प्राप्य यथा *पुष्टिम्* आयाति तथेति योज्यम् ॥७॥
-</details>
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -662,6 +776,22 @@ The earth that had shrunk under the heat of summer and is now drenched by the go
 
 **तपसा** ग्रीष्मेण **कृशा** ततो **देवेनेन्द्रेण मीडा** जलेन सिक्ता **मही वर्षीयसी** पुष्टा आसीत् **काम्यं तपो** यस्य तस्य पुंसस् **तनुर् यथा** **तपः-फलं** भोग्यं **प्राप्ये**ति परिणाम-दर्शिभिः सद्मिर् हयेयम् ॥७॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tapaḥ*-*kṛśā* — emaciated by the summer heat; *deva*-*mīḍhā* — mercifully sprinkled by the god of rain; *āsīt* — became; *varṣīyasī* — fully nourished; *mahī* — the earth; *yathā* *eva* — just as; *kāmya* — based on sense gratification; *tapasaḥ* — of one whose austerities; *tanuḥ* — the body; *samprāpya* — after obtaining; *tat* — of those austere practices; *phalam* — the fruit.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The earth had been emaciated by the summer heat, but she became fully nourished again when moistened by the god of rain. Thus the earth was like a person whose body has been emaciated by austerities undergone for a material purpose, but who again becomes fully nourished when he achieves the fruit of those austerities.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+In *Kṛṣṇa, the Supreme Personality of Godhead,* Śrīla Prabhupāda comments on this verse as follows: “Before the rainfall, the whole surface of the globe becomes almost depleted of all kinds of energies and appears very lean. After the rainfall, the whole surface of the earth becomes green with vegetation and appears very healthy and strong. Here a comparison is made to the person undergoing austerities for fulfillment of a material desire. The flourishing condition of the earth after a rainy season is compared to the fulfillment of material desires. Sometimes, when a country is subjugated by an undesirable government, persons and parties undergo severe penances and austerities to get control of the government, and when they attain control they flourish by giving themselves generous salaries. This also is like the flourishing of the earth in the rainy season. Actually, one should undergo severe austerities and penances only to achieve spiritual happiness. In the *Śrīmad-Bhāgavatam* it is recommended that *tapasya,* or austerity, should be accepted for realizing the Supreme Lord. By accepting austerity in devotional service, one regains his spiritual life, and as soon as one regains his spiritual life, he enjoys unlimited spiritual bliss. But if someone undertakes austerities and penances for some material gain, it is stated in the *Bhagavad-gītā* that the results are temporary and are desired only by persons of less intelligence.”
+</details>
+</details>
 </details>
 
 #### श्लोक-८
@@ -673,8 +803,6 @@ The earth that had shrunk under the heat of summer and is now drenched by the go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -702,6 +830,18 @@ _________________
 कलियुगदल्लि पापवु प्रबलवादाग वैदिक सम्प्रदायवु मरॆयागि पाखण्ड मतगळु प्रचारवागुवन्तॆये, वर्षाकालद सायङ्कालगळल्लि कार्मुगिलिनिन्दागि कत्तलॆ आवरिसि ग्रह, तारॆगळु कण्डुबरदे मिणुकु हुळुगळ प्रकाशवु काणिसुत्तदॆ. ॥8॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अनुशुष्यन्त्यः । अस्वतन्त्रस्येन्द्रिय-परतन्त्रस्य । स्वतन्त्रस्य निरङ्कुशस्येति वा ॥८॥
+
+
+
+
+**वंशीधरः (भावार्थ-दीपिका-प्रकाशः) निशा-मुखेषु** सन्ध्यासु । खद्योतो ज्योतिरिङ्गणः इत्य् अमरः । **पाखण्डा** वेद-विरुद्ध-मार्गाः । **पापेन** जआनां जन्मान्तरीय-कुत्सिता-दृष्टेन । एतेन दुर्जन-वृद्ध्या सज्जनाभिभवोऽपि सूचितः ॥८॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 **निशा-मुखेष्व् इति** । निशा-मुखेषु इति [^v19]सायं-कालेषु[^v19] खद्योता [^v20]तेजो-विशिष्टा कीट-विशेषा[^v20] एव भान्ति [^v21]तत्र हेतुः तमसेति । एतेन दिवसे तेषां शोभा नास्तीति भावः[^v21] । न तु ग्रहश्-चन्द्र-[^v22]गुरु-शुक्रादयः मेघकृततमो-वृतत्वात् गगनस्येत्य् अर्थः । यथा कलौ युगे पापेन [^v23]पाप-प्रचुरेण पाषण्डा वेद-विरुद्धा आगमा एव भान्ति, न तु वेदाः [^v24]अनेन वैदिक-धर्माभास-रुचिः पाप-हेतुकेति सूचितम् ॥ ८ ॥
@@ -719,16 +859,9 @@ _________________
 [^v24]: A,B add भान्ति । तद्वत्
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-अनुशुष्यन्त्यः । अस्वतन्त्रस्येन्द्रिय-परतन्त्रस्य । स्वतन्त्रस्य निरङ्कुशस्येति वा ॥८॥
-
-
-
-
-**वंशीधरः (भावार्थ-दीपिका-प्रकाशः) निशा-मुखेषु** सन्ध्यासु । खद्योतो ज्योतिरिङ्गणः इत्य् अमरः । **पाखण्डा** वेद-विरुद्ध-मार्गाः । **पापेन** जआनां जन्मान्तरीय-कुत्सिता-दृष्टेन । एतेन दुर्जन-वृद्ध्या सज्जनाभिभवोऽपि सूचितः ॥८॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -749,6 +882,22 @@ _________________
 
 पाषण्डा वेदविरुद्धाः सौगतादिपन्थाः हेयैवेयम् उपमा ॥८॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*niśā*-*mukheṣu* — during the moments of evening twilight; *khadyotāḥ* — the glowworms; *tamasā* — because of the darkness; *bhānti* — shine; *na* — not; *grahāḥ* — the planets; *yathā* — as; *pāpena* — because of sinful activities; *pāṣaṇḍāḥ* — atheistic doctrines; *na* — and not; *hi* — certainly; *vedāḥ* — the *Vedas*; *kalau* *yuge* — in the Age of Kali.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**In the evening twilight during the rainy season, the darkness allowed the glowworms but not the stars to shine forth, just as in the Age of Kali the predominance of sinful activities allows atheistic doctrines to overshadow the true knowledge of the Vedas.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Prabhupāda comments as follows: “During the rainy season, in the evening there are many glowworms visible about the tops of trees, hither and thither, and they glitter just like lights. But the luminaries of the sky — the stars and the moon — are not visible. Similarly, in the Age of Kali, persons who are atheists or miscreants become very prominently visible, whereas persons who are actually following the Vedic principles for spiritual emancipation are practically obscured. This age, Kali-yuga, is compared to the cloudy season of the living entities. In this age, real knowledge is covered by the influence of the material advancement of civilization. The cheap mental speculators, atheists and manufacturers of so-called religious principles become prominent like the glowworms, whereas persons strictly following the Vedic principles or scriptural injunctions become covered by the clouds of this age. People should learn to take advantage of the actual luminaries of the sky — the sun, moon and stars — instead of the glowworms’ light. Actually, the glowworms cannot give any light in the darkness of night. As clouds sometimes clear, even in the rainy season, and sometimes the moon, stars and sun become visible, so even in this Kali-yuga there are sometimes advantages. The Vedic movement of Lord Caitanya — the distribution of the chanting of the Hare Kṛṣṇa *mantra —* is understood in this way. People seriously eager to find real light should take advantage of this movement instead of looking toward the light of mental speculators and atheists.”
+</details>
+</details>
 </details>
 
 #### श्लोक-९
@@ -760,8 +909,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -784,16 +931,6 @@ On hearing the roar of clouds frogs that had been sleeping in silence began to c
 नित्यकर्मगळु मुगिदनन्तर गुरुगळ आदेशदन्तॆ ब्रह्मचारिगळु वेदगळन्नु पठिसुवन्तॆ, इष्टरवरॆगॆ सुम्मनिद्द कप्पॆगळु मेघगर्जनॆयन्नु केळि वट गुट्टलु प्रारम्भिसिदवु. ॥9॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**श्रुत्वेति** । पर्जन्यस्य निनदं गर्जितम् आकर्ण्य मण्डूकाः [^v25]भेकाः गिरं व्यसृजन् ध्वनिं चक्रुः । यथा ब्राह्मणाः शिष्याः, आचार्यस्य नित्य-कर्मणः प्राक् तूष्णीं शयानाः तस्य नियमात्यये नित्य-कर्मावसाने तस्य ध्वनिं श्रुत्वा अधीयते तद्वत् । अनेन आचार्य-सन्निधौ अध्ययनावसरं प्रतीक्षमाणः[^v26] आसीतेति सूचितम् ॥ ९ ॥
-
-[^v25]: T,W omit भेकाः
-
-[^v26]: A,B add तूष्णीं
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 नित्य-कर्मावसाने आचार्य-निनदं **श्रुत्वा** तच्-छिष्या यथाधीयते तद्वद् इति ॥९॥
@@ -803,6 +940,21 @@ On hearing the roar of clouds frogs that had been sleeping in silence began to c
 
 *नित्य-कर्मावसाने* सन्ध्याजपादि-कर्मणोन्ते । **मण्डूका** भेकाः भेके मण्डुक-वर्षामूशालूर् अप्लवदर्दुराः इत्य् अमरः । एतेन भगवद् अनुग्रहम् इच्छद्भिः कालो वन्ध्यो न कार्य इति ध्वनितम् ॥९॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**श्रुत्वेति** । पर्जन्यस्य निनदं गर्जितम् आकर्ण्य मण्डूकाः [^v25]भेकाः गिरं व्यसृजन् ध्वनिं चक्रुः । यथा ब्राह्मणाः शिष्याः, आचार्यस्य नित्य-कर्मणः प्राक् तूष्णीं शयानाः तस्य नियमात्यये नित्य-कर्मावसाने तस्य ध्वनिं श्रुत्वा अधीयते तद्वत् । अनेन आचार्य-सन्निधौ अध्ययनावसरं प्रतीक्षमाणः[^v26] आसीतेति सूचितम् ॥ ९ ॥
+
+[^v25]: T,W omit भेकाः
+
+[^v26]: A,B add तूष्णीं
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -823,6 +975,22 @@ On hearing the roar of clouds frogs that had been sleeping in silence began to c
 
 **प्राक् तूष्णीं शयाना** निद्राणावन् निश्चेष्टा **मण्डूका** **गिरो** व्यसृजन् विविधं व्यस्तरयन् **ब्राह्मणा** यथा नित्य-कर्मान्ते ऋग्-ध्यानार्थं कृतमौना आचार्याह्वनं **श्रुत्वा**धीयन्ते तद्वद् इति वर्णिभिर् इयम् उपादेया ॥९॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrutvā* — hearing; *parjanya* — of the rain clouds; *ninadam* — the resounding; *maṇḍukāḥ* — the frogs; *sasṛjuḥ* — emitted; *giraḥ* — their sounds; *tūṣṇīm* — silently; *śayānāḥ* — lying; *prāk* — previously; *yadvat* — just as; *brāhmaṇāḥ* — *brāhmaṇa* students; *niyama*-*atyaye* — after finishing their morning duties.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The frogs, who had all along been lying silent, suddenly began croaking when they heard the rumbling of the rain clouds, in the same way that brāhmaṇa students, who perform their morning duties in silence begin reciting their lessons when called by their teacher.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Prabhupāda comments: “After the first rainfall, when there is a thundering sound in the clouds, all the frogs begin to croak, like students suddenly engaged in reading their studies. Students are generally supposed to rise early in the morning. They do not usually arise of their own accord, however, but only when there is a bell sounded in the temple or other spiritual institution. By the order of the spiritual master they immediately rise, and after finishing their morning duties they sit down to study the *Vedas* or chant Vedic *mantras.* Everyone is sleeping in the darkness of Kali-yuga, but when there is a great *ācārya,* by his calling only everyone takes to the study of the *Vedas* to acquire actual knowledge.”
+</details>
+</details>
 </details>
 
 #### श्लोक-१०
@@ -834,8 +1002,6 @@ On hearing the roar of clouds frogs that had been sleeping in silence began to c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -867,16 +1033,6 @@ _________________
 जितेन्द्रियनल्लद पुरुषन शरीर मत्तु धन-सम्पत्तुगळु अपव्ययवागुवन्तॆ, ग्रीष्म ऋतुविनल्लि ऒणगिहोगिद्द सण्ण-पुट्ट नदिगळु वर्षाकालदल्लि मेरॆ मीरि हरिय तॊडगिदवु. ॥10॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**आसन्न् इति** । अम्बुभिः वर्ष-जलैः पूरिता क्षुद्र-नद्यः उत्पथ-वाहिन्यः आसन् "क्षुद्रा नद्यः न शुष्यन्तीः" इति पाठे शोष-रहितास् सत्यः उत्पथ-वाहिन्य; आसन्न् इत्य् अर्थः । 'अनुशुष्यन्तीः' इत्य् अपि पाठः । तदा आसन्न-शोषा इत्य् अर्थः । उभयत्रापि विभक्ति-व्यत्यय आर्षः । यथा अस्वतन्त्रस्य इन्द्रिय-परवशस्य पुंसो गेह-द्रव्य-समृद्धयः, न शुष्यन्त्यः दान-भोगयोर् अभावात् । यद् वा अनुशुष्यन्त्यः धर्मानुपयुक्तत्वेनेति भावः । जितेन्द्रियस्य तु दान-भोगाभ्यां शुष्यन्त्यः धर्मोपयोग-द्वारा आसन्न-शोषाश् च । द्रव्य-सम्पदां शोषो नाम, तद्-व्यय एव । अम्बु-पूरिता इति पाठे तु अजितेन्द्रियस्य, यथा द्रव्य-सम्पदः वराटिका-पर्यन्तैः अप्यार्जनैः पूरिताः ततः पुनः वृद्ध्य्-आदिभिः निन्दितैः वर्धन्त एव । अपात्र-गामिन्यो वा, तद्वद् इत्य् अर्थः । अनेनैवास्वतन्त्रेन्द्रिय-सम्पदश् चला व्यर्थाश् चेति सूचितम् ॥ १० ॥
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-अनुशुष्यती शोषरहिता अनुशुष्यतीति पाठे आसन्नशोषा इत्यर्थः ॥ १०-११ ॥ 
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **अनुशुष्यतीर्** अनुशुष्यन्त्यः । **अस्वतन्त्रस्ये**न्द्रिय-परतन्त्रस्य । स्वतन्त्रस्य निरङ्कुशस्येति वा ॥१०॥
@@ -886,6 +1042,21 @@ _________________
 
 **क्षुद्र-नद्यः** फल्गु-जलाः । उत्पथ-वाहिन्यः तोयाधिक्यात् तटम् उद्रिच्य यान्त्यः । *अनु* वर्षानन्तरं *शुष्यन्तः* । इन्द्रिय-वशवर्तिनो **देहो** हि व्यभिचारादिन्**ओत्पथगामी**, **द्रविणम्** अपि तद् अर्थ-व्ययेन तादृशम् एव, **सम्पदो**ऽत्र गवाश्वादि-रूपाः ता अपि तद् अर्थम् उपयोगात् तादृश एव, तथा नश्यत्य् अपि शीघ्रम् एव । पूर्व-व्याख्याने *इन्द्रिय*-पदम् अक्षरार्थालभ्यमतोऽकार-प्रश्लिष्यैवाह---*स्वतन्त्रस्ये*ति । स्वतन्त्रस्यापि *निरङ्कुश*-गजवद् देहादय उत्पथगा नष्टाश् च भवन्तीति भावः । अनेन रजोगुण-स्वभावः सूचितः ॥१०॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**आसन्न् इति** । अम्बुभिः वर्ष-जलैः पूरिता क्षुद्र-नद्यः उत्पथ-वाहिन्यः आसन् "क्षुद्रा नद्यः न शुष्यन्तीः" इति पाठे शोष-रहितास् सत्यः उत्पथ-वाहिन्य; आसन्न् इत्य् अर्थः । 'अनुशुष्यन्तीः' इत्य् अपि पाठः । तदा आसन्न-शोषा इत्य् अर्थः । उभयत्रापि विभक्ति-व्यत्यय आर्षः । यथा अस्वतन्त्रस्य इन्द्रिय-परवशस्य पुंसो गेह-द्रव्य-समृद्धयः, न शुष्यन्त्यः दान-भोगयोर् अभावात् । यद् वा अनुशुष्यन्त्यः धर्मानुपयुक्तत्वेनेति भावः । जितेन्द्रियस्य तु दान-भोगाभ्यां शुष्यन्त्यः धर्मोपयोग-द्वारा आसन्न-शोषाश् च । द्रव्य-सम्पदां शोषो नाम, तद्-व्यय एव । अम्बु-पूरिता इति पाठे तु अजितेन्द्रियस्य, यथा द्रव्य-सम्पदः वराटिका-पर्यन्तैः अप्यार्जनैः पूरिताः ततः पुनः वृद्ध्य्-आदिभिः निन्दितैः वर्धन्त एव । अपात्र-गामिन्यो वा, तद्वद् इत्य् अर्थः । अनेनैवास्वतन्त्रेन्द्रिय-सम्पदश् चला व्यर्थाश् चेति सूचितम् ॥ १० ॥
+</details>
+
+<details><summary>श्रीसुदर्शनसूरिः</summary>
+
+अनुशुष्यती शोषरहिता अनुशुष्यतीति पाठे आसन्नशोषा इत्यर्थः ॥ १०-११ ॥ 
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -908,6 +1079,22 @@ _________________
 
 ऋत्वन्तरे **अनुशुष्यन्त्यः** **क्षुद्रनद्यो** वृष्यमानैर् अल्पैर् अपि जलैर् **उत्पथ-वाहिन्य** **आसन्** स्वतन्त्रस्यातिक्रान्त-शास्त्राङ्कुशस्य **देह**-**सम्पदो** यौवन-वलाद्याः **द्रविण-सम्पदः** पञ्चष-ग्रामाधि-पत्याद्याः परोद्वेजिका इति हेयैवेयम् ॥१०॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*āsan* — they became; *utpatha*-*gāminyaḥ* — strayed from their courses; *kṣudra* — insignificant; *nadyaḥ* — the rivers; *anuśuṣyatīḥ* — drying up; *puṁsaḥ* — of a person; *yathā* — as; *asvatantrasya* — who is not independent (that is, who is under the control of his senses); *deha* — the body; *draviṇa* — physical property; *sampadaḥ* — and riches.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**With the advent of the rainy season, the insignificant streams, which had become dry, began to swell and then strayed from their proper courses, like the body, property and money of a man controlled by the urges of his senses.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Prabhupāda comments: “During the rainy season, many small ponds, lakes and rivulets become filled with water; otherwise the rest of the year they remain dry. Similarly, materialistic persons are dry, but sometimes, when they are in a so-called opulent position, with a home or children or a little bank balance, they appear to be flourishing, but immediately afterwards they become dry again, like the small rivulets and ponds. The poet Vidyāpati said that in the society of friends, family, children, wife, etc., there is certainly some pleasure, but that pleasure is compared to a drop of water in the desert. Everyone is hankering after happiness, just as in the desert everyone is hankering after water. If in the desert there is a drop of water, it may of course be said that the water is there, but the benefit from that drop of water is very insignificant. In our materialistic way of life, which is just like a desert, we are hankering after an ocean of happiness, but in the form of society, friends and mundane love we are getting no more than a drop of water. Our satisfaction is never achieved, as the small rivulets, lakes and ponds are never filled with water in the dry season.”
+</details>
+</details>
 </details>
 
 #### श्लोक-११
@@ -919,8 +1106,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -946,11 +1131,6 @@ With green grass the earth looked green; with Indra-gopa insects she looked crim
 कॆलवु कडॆगळल्लि भूमियु हुल्लिनिन्दागि हच्च-हसिरागियू, कॆलवॆडॆगळल्लि चन्द्रचूडगळॆम्ब हुळुगळिन्द तुम्बिद्दु कॆम्पागियू, मत्तॆ कॆलवॆडॆगळल्लि नायिकॊडॆगळिन्द तुम्बिद्दु बिळुपागियू काणिसुत्तिद्दु नाना बण्णद उडुगॆ तॊडिगॆगळन्नु धरिसिद राजन सैनिकरन्तॆ काणुत्तित्तु. ॥11॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**हरितेति** । भूमिः हरिभिः हरित-वर्णैः शष्पैः बाल-तृणैः हरित-वर्णा इन्द्र-गोपैः कीट-विशेषैः लोहिता, उद्गतैः शिलीन्ध्र-कुसुमैः कृतच्-छाया, लोहित-पीत-वर्णा च बभूव । नृणां श्रीर् इव, यथा नृणां राज्ञां श्रीः सेना-सम्पत् हरित-लोहित-पीत-वर्ण-पटैः विचित्र-वर्णा भवति, तद्वत् इदं वास्तवार्थ-कथनम् । यद् वा नृणां स्व-देहालंकार-मात्र-पराणां श्रीः वस्त्राभरणादि-सम्पत् तथेत्य् अर्थः । अनेन मूर्खाणां सम्पत् स्वोपकार-मात्र-पर्यवसन्ना न तु परोपकारार्थेति सूचितम् ॥ ११ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **हरिभिर् नीलैः शष्पैर्** बाल-तृणैर् नील-वर्णा । क्वचिद् **इन्द्र-गोपैः** कीट-विशेषैर् **लोहिता** । तत्र तत्र्**ओच्छिलीन्ध्रैश्** छत्राकारैर् उद्भिदैः **कृत-च्छाया** **नृणां** राज्ञां **श्रीः** सेनासम्पद् इव ॥११॥
@@ -960,6 +1140,24 @@ With green grass the earth looked green; with Indra-gopa insects she looked crim
 
 **कीट** -*विशेषैः* प्रथम-वर्षणोद्भूतैर् जपा-पुष्प-प्रभैः । **लोहिता** रक्ता । तत्र-तत्र स्थले । यथा राज्ञां सेनायां केचिन् नील-वसनाः *केचिद्* रक्ताम्बराः केचिच् छ्वेताम्बराः सन्त्येवम् अत्रापीति बोध्यम् । एतेन **भूमि**-वद् एक एव चेतनो गुण-सङ्गेन नाना-स्वभावः प्रतीयतेऽतो नानात्व-स्वरूप-संसारस्यासारत्वाद् धेयत्वेन हरि-भक्तिर् एव कार्येति ध्वनितम् ॥११॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+छत्राकारैरुद्भिद्रजविशेषैः कृतच्छाया श्वेतवर्णा च भूः नृणां राज्ञां श्रीः सेना सम्पत् यथा नानावर्णवस्त्रादिना नानावर्णा भवति तथाऽभूत् ।  
+१२ ॥ जलेति ॥ यथा सर्वेऽपि हरिनिषेवणाद्रुचिरं रूपं बिभ्रति परमधर्मत्वात् परमसुखदत्वाच्च तथा जलौकसो मीनादयः स्थलौकसो गोवृक्षादयश्च नववारिनिषेवणात् रुचिरं रूपमविभ्रन् अबिभरुः । लुप्तमाव आर्षः निषेवेयेति निषेवणादिति च पाठौ ।  
+१३ ॥ सरिद्भिरिति ॥ यथा कामेन भोगवासनयाक्तं युक्तं गुणयुक्त विषयासक्तम् अपक्वयोगिनश्चित्तं क्षुभ्यति तथा श्वसनः पवनस्तेन जाता ये ऊर्मयस्तद्वान् सरिद्भिः सङ्गतश्च सिन्धुर्नदविशेषः समुद्रो वा चुक्षुभे अतिचञ्चलतां प्राप । अत्र सिन्धुर्नदीविशेषः पाश्चात्यः ! विशेषणे पुंस्त्वमार्षम् इति चक्रवर्त्ती । तोषणी तु समुद्रपरतया व्याचष्टे ।  
+१४ ॥ गिरय इति ॥ यथा अधोक्षजचेतसः भगवच्चित्ता जनाः व्यसनैः कष्टैः अभिभूयमाना बाध्यमाना अपि न व्यथन्ते तथा वर्षधाराभिर्हन्यमाना अपि गिरयो न
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**हरितेति** । भूमिः हरिभिः हरित-वर्णैः शष्पैः बाल-तृणैः हरित-वर्णा इन्द्र-गोपैः कीट-विशेषैः लोहिता, उद्गतैः शिलीन्ध्र-कुसुमैः कृतच्-छाया, लोहित-पीत-वर्णा च बभूव । नृणां श्रीर् इव, यथा नृणां राज्ञां श्रीः सेना-सम्पत् हरित-लोहित-पीत-वर्ण-पटैः विचित्र-वर्णा भवति, तद्वत् इदं वास्तवार्थ-कथनम् । यद् वा नृणां स्व-देहालंकार-मात्र-पराणां श्रीः वस्त्राभरणादि-सम्पत् तथेत्य् अर्थः । अनेन मूर्खाणां सम्पत् स्वोपकार-मात्र-पर्यवसन्ना न तु परोपकारार्थेति सूचितम् ॥ ११ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -981,12 +1179,20 @@ With green grass the earth looked green; with Indra-gopa insects she looked crim
 **हरिभिर्** निलैः **शष्पैर्** वाल-तृणैः **भूः** क्वचिद् **धरिता** नील-वर्ण **इन्द्र-गोपैर्** अरुणैः कीट-विशेषैः क्वचिल् **लोहिता उच्छीलीन्ध्रैः** छत्राकारैर् उद्भिजैः **कृत-च्छाया** **नृणां** राज्ञां **श्रीः** सेनासम्पद् **इव** हरित-रक्तादि पट-गेह-युक्तेवाभूद् इति राज्ञामियम् उपादेया ॥११॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-छत्राकारैरुद्भिद्रजविशेषैः कृतच्छाया श्वेतवर्णा च भूः नृणां राज्ञां श्रीः सेना सम्पत् यथा नानावर्णवस्त्रादिना नानावर्णा भवति तथाऽभूत् ।  
-१२ ॥ जलेति ॥ यथा सर्वेऽपि हरिनिषेवणाद्रुचिरं रूपं बिभ्रति परमधर्मत्वात् परमसुखदत्वाच्च तथा जलौकसो मीनादयः स्थलौकसो गोवृक्षादयश्च नववारिनिषेवणात् रुचिरं रूपमविभ्रन् अबिभरुः । लुप्तमाव आर्षः निषेवेयेति निषेवणादिति च पाठौ ।  
-१३ ॥ सरिद्भिरिति ॥ यथा कामेन भोगवासनयाक्तं युक्तं गुणयुक्त विषयासक्तम् अपक्वयोगिनश्चित्तं क्षुभ्यति तथा श्वसनः पवनस्तेन जाता ये ऊर्मयस्तद्वान् सरिद्भिः सङ्गतश्च सिन्धुर्नदविशेषः समुद्रो वा चुक्षुभे अतिचञ्चलतां प्राप । अत्र सिन्धुर्नदीविशेषः पाश्चात्यः ! विशेषणे पुंस्त्वमार्षम् इति चक्रवर्त्ती । तोषणी तु समुद्रपरतया व्याचष्टे ।  
-१४ ॥ गिरय इति ॥ यथा अधोक्षजचेतसः भगवच्चित्ता जनाः व्यसनैः कष्टैः अभिभूयमाना बाध्यमाना अपि न व्यथन्ते तथा वर्षधाराभिर्हन्यमाना अपि गिरयो न
+*haritāḥ* — greenish; *haribhiḥ* — which is green; *śaṣpaiḥ* — because of the newly grown grass; *indragopaiḥ* — because of the *indragopa* insects; *ca* — and; *lohitā* — reddish; *ucchilīndhra* — by the mushrooms; *kṛta* — afforded; *chāyā* — shelter; *nṛṇām* — of men; *śrīḥ* — the opulence; *iva* — just as; *bhūḥ* — the earth; *abhūt* — became.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The newly grown grass made the earth emerald green, the indragopa insects added a reddish hue, and white mushrooms added further color and circles of shade. Thus the earth appeared like a person who has suddenly become rich.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Śrīdhara Svāmī comments that the word *nṛṇām* indicates men of the royal order. Thus the colorful display of dark green fields decorated with bright red insects and white mushroom umbrellas can be compared to a royal parade displaying the military strength of a king.
+</details>
 </details>
 </details>
 
@@ -999,8 +1205,6 @@ With green grass the earth looked green; with Indra-gopa insects she looked crim
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1034,6 +1238,23 @@ _________________
 ऎल्ल हॊल-गद्दॆगळु सस्य समृद्धियिन्द कूडिद्दु रैतरिगॆ आनन्दवन्नुण्टु माडुत्तवॆ. सर्वस्ववू दैवाधीनवॆम्ब रहस्यवन्नु तिळियदिद्द धनिकरिगॆ रैतर सम्पत्तु नोडि इवरू नम्मन्तॆ धनिकरागुवरल्ल ऎन्दु अनुतापवुण्टागुत्तदॆ. ॥12॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**क्षेत्राण्** ईति । तदा हि वृष्टेर् अविच्छेदे लसन्तः प्रियङ्ग्व्-आदयो **मुदं ददति**, विच्छेदे शुष्यन्तो**ऽनुतापं** चेति ॥१२॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**क्षेत्राणि** केदाराः । **सम्पद्भिः** फलोद्रेकैः । **दैवाधीनां** वर्षणावर्षणञ् *चेत्य्* अजानताम् । याद् वा, धनिनां क्रीत-बह्वन्नानां क्षेत्राणि बहुसस्यैर् उपतापम्---अहो दैवेन किं कृतं ? किम् अर्थम् अस्माभिर् एतावद् अन्नं गृहीतम् अधुना तु मूलम् अपि नष्टं कुतो लाभ ? इत्य् अनुतापो भवतीति भावः । एतेन विषयादि-इन्द्रिय-**कर्षण**-शीलानां ज्ञान-समुद्रेकैः क्षेत्राणि शरीराणि **मुदं ददति**, धनिनां रजोमत्तानाम् **अनुतापम्** अहो अस्माभिः कुतो न त्यक्त-विषयैर् हरि-सेवा कृतेति भावः । मानिनाम् इति पाठे कृषिर् निकृष्टं कर्म, वयं प्रतिष्ठिता न कुर्महे इति गर्वताम् अनुतापम् । हन्त-हन्त यदि कृषिं वयम् अकरिष्याम तदैतादृशीः सस्य-संपदः प्राप्स्यामेति पश्चात् तापं ददुर्मानिभ्य एवेत्य् अर्थः । यतस् ते मुदनुतापादिकं दैवाधीनं न जानन्तीत्य् अर्थः । यथा निवृत्ति-कर्म-परान् ब्रह्म-लोकं गच्छतो दृष्ट्वा प्रवृत्तिपराः स्वर्गस्था अनुनयन्तीति गम्योपमा भक्तैर् हेया ॥१२॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+क्षेत्राणीति ॥ क्षेत्राणि कर्तॄणि सस्यसंपद्भिः कर्षकाणां मुदं ददुः । दैवाधीनं सर्वं लाभालाभादिकमित्यजानतां धनिनां धनाद्यभिमानवताम् उपतापं कष्टं ददौ । अत्र वृष्ट्या लसद्भिः सस्यैर्मोदः वृष्टेर्विच्छेदेन सस्यशोषणादुपताप इत्याशयमाहुः । परे तु कर्षकाणां सस्यसम्पत्त्या मोदः कृषिं निकृष्टं कर्म मत्वा पूर्वं ताम् अकुर्वाणानां मानिनां धनिनां वा चित्ते कृषित्यागात्स्वस्य तत् सम्पद्लाभेनानुताप इत्याहुः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 **क्षेत्राणीति** । क्षेत्राणि सस्य-समृद्धिभिः कृषीवलानां मुदं फलम् अदृष्टाधीनम् इत्य् अजानतां मानिनां फल-समृद्धि-द्वेषिणाम् अनुतापं च ददुः । अनेन पर-समृ[^v27]द्धिं दृष्ट्वा हर्षवतां[^v27] भवितव्यम् इति शिक्षितम् ॥ १२ ॥
@@ -1046,16 +1267,9 @@ _________________
 
 मानिनां परसमृद्धिद्वेषिणाम् अभिमानवताम् ॥ १२ ॥ 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**क्षेत्राण्** ईति । तदा हि वृष्टेर् अविच्छेदे लसन्तः प्रियङ्ग्व्-आदयो **मुदं ददति**, विच्छेदे शुष्यन्तो**ऽनुतापं** चेति ॥१२॥
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**क्षेत्राणि** केदाराः । **सम्पद्भिः** फलोद्रेकैः । **दैवाधीनां** वर्षणावर्षणञ् *चेत्य्* अजानताम् । याद् वा, धनिनां क्रीत-बह्वन्नानां क्षेत्राणि बहुसस्यैर् उपतापम्---अहो दैवेन किं कृतं ? किम् अर्थम् अस्माभिर् एतावद् अन्नं गृहीतम् अधुना तु मूलम् अपि नष्टं कुतो लाभ ? इत्य् अनुतापो भवतीति भावः । एतेन विषयादि-इन्द्रिय-**कर्षण**-शीलानां ज्ञान-समुद्रेकैः क्षेत्राणि शरीराणि **मुदं ददति**, धनिनां रजोमत्तानाम् **अनुतापम्** अहो अस्माभिः कुतो न त्यक्त-विषयैर् हरि-सेवा कृतेति भावः । मानिनाम् इति पाठे कृषिर् निकृष्टं कर्म, वयं प्रतिष्ठिता न कुर्महे इति गर्वताम् अनुतापम् । हन्त-हन्त यदि कृषिं वयम् अकरिष्याम तदैतादृशीः सस्य-संपदः प्राप्स्यामेति पश्चात् तापं ददुर्मानिभ्य एवेत्य् अर्थः । यतस् ते मुदनुतापादिकं दैवाधीनं न जानन्तीत्य् अर्थः । यथा निवृत्ति-कर्म-परान् ब्रह्म-लोकं गच्छतो दृष्ट्वा प्रवृत्तिपराः स्वर्गस्था अनुनयन्तीति गम्योपमा भक्तैर् हेया ॥१२॥
-</details>
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1082,9 +1296,22 @@ _________________
 **क्षेत्राणि मानिनां** तद् अभिमानवतां **कर्षकाणां** वृष्टि-सातत्ये लसद्मिः **शष्पैर् मुदं** तद् विच्छेदे तु शुष्यद्मिर् **अनुतापं ददुः** मुदादिकं **दैवधीनम् अजानतां** यथा क्षेत्राणि शरीराणि **सम्पद्भिः** पुष्टानि सन्ति तद् अभिमानिनां मुदं सम्पद् विगमे तु कृशानि सन्ति तापम् इति गम्योपमा सद्भिर् हेया ॥१२॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-क्षेत्राणीति ॥ क्षेत्राणि कर्तॄणि सस्यसंपद्भिः कर्षकाणां मुदं ददुः । दैवाधीनं सर्वं लाभालाभादिकमित्यजानतां धनिनां धनाद्यभिमानवताम् उपतापं कष्टं ददौ । अत्र वृष्ट्या लसद्भिः सस्यैर्मोदः वृष्टेर्विच्छेदेन सस्यशोषणादुपताप इत्याशयमाहुः । परे तु कर्षकाणां सस्यसम्पत्त्या मोदः कृषिं निकृष्टं कर्म मत्वा पूर्वं ताम् अकुर्वाणानां मानिनां धनिनां वा चित्ते कृषित्यागात्स्वस्य तत् सम्पद्लाभेनानुताप इत्याहुः ।
+*kṣetrāṇi* — the fields; *śaṣya*-*sampadbhiḥ* — with their wealth of grains; *karṣakāṇām* — to the farmers; *mudam* — joy; *daduḥ* — gave; *māninām* — to others who are falsely proud; *anutāpam* — remorse; *vai* — indeed; *daiva*-*adhīnam* — the control of destiny; *ajānatām* — not understanding.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**With their wealth of grains, the fields gave joy to the farmers. But those fields created remorse in the hearts of those who were too proud to engage in farming and who failed to understand how everything is under the control of the Supreme.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+It is common for people living in large cities to become miserable and disgusted when there is ample rainfall. They do not understand or have forgotten that the rain is nourishing the crops they will eat. Although they certainly enjoy eating, they do not appreciate that with the rain the Supreme Lord is feeding not only human beings but also plants, animals and the earth itself.
+
+Modern, sophisticated people often look down their noses at those engaged in agricultural work. In fact, in American slang, a simple, unintelligent person is sometimes called “a farmer.” There are also government agencies that restrict agricultural production because certain capitalists fear the effect on market prices. Because of various artificial and manipulative practices in modern governments, we find widespread food shortages throughout the world — even in the United States, among the poverty-stricken — and at the same time we find the governments paying farmers not to plant crops. Sometimes these governments throw huge amounts of food into the ocean. Thus the administration of the arrogant and ignorant, those who are too proud to obey the laws of God or too ignorant to recognize them, will always cause frustration among the people, whereas a God conscious government will provide abundance and happiness for all.
+</details>
 </details>
 </details>
 
@@ -1097,8 +1324,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1124,6 +1349,18 @@ All the inhabitants of earth and water put on a winning form and appearance when
 हरिसेवॆयिन्द अन्तर्बाह्य ऎरडू रूपगळू सुन्दरवागुवन्तॆ वर्षा कालद हॊस नीरिन पानदिन्द जलचर भूचर प्राणिगळ सौन्दर्यगळु हॆच्चिदवु. ॥13॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**अबिभ्रद्** अबिभरुः **यथा हरि-निषेवये**ति । हरि-सेवायां प्रवृत्ता हि सद्य एव **सर्वे** **रुचिरा** भवन्ति । तस्यां परम-धर्मत्वात् परम-सुखत्वाच् च तद्वद् इति ॥१३॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+यद् वा, **जलौकसः** पाताल-स्थाः, स्थलोकसो भूमिष्ठाः । **सर्वे** अन्तरिक्षादि-वासिनः । सर्वेषां दुःखं वारयतीति वारि ज्ञानम्, **नवं** निर्दोषं च तद्-**वारि** नव-वारि तस्यातितरां सेवयाभ्यास-लक्षणया । **रुचिरं** निर्दोषं ब्रह्म-रूपम् **अबिभ्रद्** बिभ्रति । किं-भूतया---यथावद्-**धरि-सेवया** जातयेति शेषः । यथाश्रुतास् तु स्वामिनैव स्फुटितः ॥१३॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 **जलस्थलौकस** इति । जलौकसः स्थलौकसश् च [^v28]सर्वे नवस्य [^v29]वारिणो निषेवया रुचिं रूपम् अबिभ्रन्न् अभिभरुः । संज्ञा-पूर्वक-विधेः अनित्यत्वात् आर्षत्वाद् वा अभ्यस्त-लक्षणजुस् अभावः यथा हृदय-कमलस्थ-हरि-निषेवया रुचिरं रूपं बिभ्रति तद्वत् ।  
@@ -1144,16 +1381,9 @@ All the inhabitants of earth and water put on a winning form and appearance when
 
 रुचिरं रूपमिति " वसति हृदि सनातने च तस्मिन् भवति पुमान् जगतोऽस्य सौम्यरूपः" इत्यर्थ उक्तः ।। १३-१७ ॥ 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**अबिभ्रद्** अबिभरुः **यथा हरि-निषेवये**ति । हरि-सेवायां प्रवृत्ता हि सद्य एव **सर्वे** **रुचिरा** भवन्ति । तस्यां परम-धर्मत्वात् परम-सुखत्वाच् च तद्वद् इति ॥१३॥
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-यद् वा, **जलौकसः** पाताल-स्थाः, स्थलोकसो भूमिष्ठाः । **सर्वे** अन्तरिक्षादि-वासिनः । सर्वेषां दुःखं वारयतीति वारि ज्ञानम्, **नवं** निर्दोषं च तद्-**वारि** नव-वारि तस्यातितरां सेवयाभ्यास-लक्षणया । **रुचिरं** निर्दोषं ब्रह्म-रूपम् **अबिभ्रद्** बिभ्रति । किं-भूतया---यथावद्-**धरि-सेवया** जातयेति शेषः । यथाश्रुतास् तु स्वामिनैव स्फुटितः ॥१३॥
-</details>
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1179,6 +1409,22 @@ All the inhabitants of earth and water put on a winning form and appearance when
 
 **अबिभ्रद्** अबिभरुः **यथे**ति **हरि-सेवायां** प्रवृत्ताः सर्वे धृतैर् वैष्णव-चिह्नैः रूपं मनोज्ञं लभन्ते तद्वद् इत्य् उपादेयेयम् ॥१३॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*jala* — of the water; *sthala* — and the land; *okasaḥ* — the residents; *sarve* — all; *nava* — new; *vāri* — of the water; *niṣevayā* — by taking recourse; *abibhran* — they took on; *ruciram* — attractive; *rūpam* — form; *yathā* — just as; *hari*-*niṣevayā* — by rendering devotional service to the Supreme Personality of Godhead.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**As all creatures of the land and water took advantage of the newly fallen rainwater, their forms became attractive and pleasing, just as a devotee becomes beautiful by engaging in the service of the Supreme Lord.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Prabhupāda comments as follows: “We have practical experience of this with our students in the International Society for Krishna Consciousness. Before becoming students, they were dirty-looking, although they had naturally beautiful personal features; but due to having no information of Kṛṣṇa consciousness they appeared very dirty and wretched. Since they have taken to Kṛṣṇa consciousness, their health has improved, and by their following the rules and regulations their bodily luster has increased. When they are dressed with saffron-colored cloth, with *tilaka* on their foreheads and beads in their hands and on their necks, they look exactly as if they have come directly from Vaikuṇṭha.”
+</details>
+</details>
 </details>
 
 #### श्लोक-१४
@@ -1190,8 +1436,6 @@ All the inhabitants of earth and water put on a winning form and appearance when
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1221,14 +1465,6 @@ _________________
 वर्षा-ऋतुमें हवाके झोकोंसे समुद्र एक तो यों ही उत्ताल तरंगोंसे युक्त हो रहा था, अब नदियोंके संयोगसे वह और भी क्षुब्ध हो उठा—ठीक वैसे ही जैसे वासनायुक्त योगीका चित्त विषयोंका सम्पर्क होनेपर कामनाओंके उभारसे भर जाता है॥ १४॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**सरिद्भिर् इति** । सिन्धुस् समुद्रस् सरिद्भिः सङ्गतो वातोद्धूत-तरङ्गश् च । [^v31]चुक्षोभ सचचाल, यथा अपक्व-योगिनः अनिष्पन्न-समाधेः पुंसः चित्तं विषय-स्पृहा-युक्तं गुणयुक् च गुणैर् विषयैर् युज्यत इति तथा भूतं च सत् क्षुभ्यति तद्वत् । कामासक्तम् इति श्वसनोर्मि-साम्यं, गुणयुग् इति श्वसनोर्मि-सरित्-सङ्ग-साम्यं चित्त-चाञ्चल्य-निमित्त-कामाञ्जन-गुण-योग-निवर्तक-भगवत्-समाधि-विपाकार्थं यतितव्यम् इति सूचितम् ॥ १४ ॥
-
-[^v31]: A,B चुक्षुभे
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **कामाक्तं** काम-वासनायुक्तम् इति **श्वसनोर्मि**-साम्यम् । **गुणैर्** **विषयैर्** युज्यत इति **सरित्**-सङ्गति-साम्यम् ॥१४॥
@@ -1238,6 +1474,19 @@ _________________
 
 श्व-सनेन वायुना श्वसन स्पर्शनो वायुः इत्य् अमरः । एतेन हरि-भक्त-विषय-**योगो** हेय इति सूचितम् ॥ १४ ॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**सरिद्भिर् इति** । सिन्धुस् समुद्रस् सरिद्भिः सङ्गतो वातोद्धूत-तरङ्गश् च । [^v31]चुक्षोभ सचचाल, यथा अपक्व-योगिनः अनिष्पन्न-समाधेः पुंसः चित्तं विषय-स्पृहा-युक्तं गुणयुक् च गुणैर् विषयैर् युज्यत इति तथा भूतं च सत् क्षुभ्यति तद्वत् । कामासक्तम् इति श्वसनोर्मि-साम्यं, गुणयुग् इति श्वसनोर्मि-सरित्-सङ्ग-साम्यं चित्त-चाञ्चल्य-निमित्त-कामाञ्जन-गुण-योग-निवर्तक-भगवत्-समाधि-विपाकार्थं यतितव्यम् इति सूचितम् ॥ १४ ॥
+
+[^v31]: A,B चुक्षुभे
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1258,6 +1507,17 @@ _________________
 
 **सिन्धुः** पाश्चात्यो नदः । **कामाक्तं** भोग-वासना-**युक्तम्** इति **श्वसनोर्मि**-साम्यं **गुणैर्** विषयैर् युज्यत इति **सरित्**-सङ्गति-साम्यम् इति ज्ञेयम् ॥१४॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*saridbhiḥ* — with the rivers; *saṅgataḥ* — on account of meeting; *sindhuḥ* — the ocean; *cukṣobha* — became agitated; *śvasana* — blown by the wind; *ūrmi*-*mān* — having waves; *apakva* — immature; *yoginaḥ* — of a *yogī*; *cittam* — the mind; *kāma*-*aktam* — tainted with lust; *guṇa*-*yuk* — maintaining connection with objects of sense gratification; *yathā* — just as.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Where the rivers joined the ocean it became agitated, its waves blown about by the wind, just as the mind of an immature yogī becomes agitated because he is still tainted by lust and attached to the objects of sense gratification.**
+</details>
+</details>
 </details>
 
 #### श्लोक-१५
@@ -1269,8 +1529,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1293,14 +1551,6 @@ Beaten by the volleys of rain mountains remained unagitated like those who devot
 तम्म चित्तवन्नु भगवन्तनल्लि समर्पिसिद पुरुषरिगॆ ऎष्टे दुःखगळ हॊरॆगळू कूड यावुदे व्यथॆयन्नु उण्टु माडदन्तॆ, मुसलधार मळॆय आघात बीळुत्तिद्दरू पर्वतगळिगॆ यावुदे व्यथॆ उण्टागुवुदिल्ल. ॥15॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**गिरय** इति । वर्ष-धाराभिर् अभिहन्यमाना [^v32]अपि गिरयो न विव्यधुः यथा अधोक्षजे एव चेतांसि येषां ते, व्यसनैः आध्यात्मिकादि-तापैः पीड्यमाना अपि न व्यथन्ति तद्वत् । भगवद्-भक्तिर् एव ताप-त्रय-विघातिनीत्य् उक्तं भवति ॥ १५ ॥
-
-[^v32]: K,T,W omit अपि
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **अधोक्षज** एव चेतो येषां ते ॥१५॥
@@ -1310,6 +1560,19 @@ Beaten by the volleys of rain mountains remained unagitated like those who devot
 
 दिव्यथुः विलीना बभूवुः । **गिरणो**द्गिरण-समर्थवत् त्वादि-गरीणां व्यथाभाव-मात्रे दृष्टान्तः, न तु बुद्धिमत्त्वा-बुद्धिमत्त्वसत्त्वे इति । न **विव्यथुर्** न विव्यथिरे प्रत्युत रज-आद्य्-अपगमाद् अशोभन्तैर्वेत्य् अर्थः । **व्यसनैर्** आध्यात्मिकादि-तापैः । **अधोक्षज-चेतस्** त्वाद् *एव* न व्यर्थते तपन्ति विविधास् तापा नैतान् मद्-गत-चेतसः इति श्री-कपिलोक्तेः । प्रत्युत दैन्य-वृद्ध्या गर्वासूयादि-मालिन्य-रहिता एव भवन्तीति सद्भिर् उपादेयम् इति ॥१५॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**गिरय** इति । वर्ष-धाराभिर् अभिहन्यमाना [^v32]अपि गिरयो न विव्यधुः यथा अधोक्षजे एव चेतांसि येषां ते, व्यसनैः आध्यात्मिकादि-तापैः पीड्यमाना अपि न व्यथन्ति तद्वत् । भगवद्-भक्तिर् एव ताप-त्रय-विघातिनीत्य् उक्तं भवति ॥ १५ ॥
+
+[^v32]: K,T,W omit अपि
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1330,6 +1593,22 @@ Beaten by the volleys of rain mountains remained unagitated like those who devot
 
 **गिरयो न विव्यथिरे** प्रत्युत धूल्याद्य् अपगमाच् छुशुभिरे **अधोक्षज-चेतसो यथा व्यसनैर्** आराध्यात्मिकादि-दुःखैर् न व्यथन्ते तपन्ति विविधास् तापानैतान् मद-गत-चेतसः \[भा।पु। ३.२५.२३\] इति वचनात् प्रत्युत दैन्याभिवृद्धेर् गर्वासूयादि-मालिन्यापगमाच् छोभतरा भवन्तीति रतिमताम् उपादेयेयम् ॥१५॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*girayaḥ* — the mountains; *varṣa*-*dhārābhiḥ* — by the rain-bearing clouds; *hanyamānāḥ* — being struck; *na* *vivyathuḥ* — did not shake; *abhibhūyamānāḥ* — being attacked; *vyasanaiḥ* — by dangers; *yathā* — as; *adhokṣaja*-*cetasaḥ* — those whose minds are absorbed in the Supreme Lord.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Just as devotees whose minds are absorbed in the Personality of Godhead remain peaceful even when attacked by all sorts of dangers, the mountains in the rainy season were not at all disturbed by the repeated striking of the rain-bearing clouds.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+When splashed by torrents of rain, the mountains are not shaken; rather, they are cleansed of dirt and become resplendent and beautiful. Similarly, an advanced devotee of the Supreme Lord is not shaken from his devotional program by disturbing conditions, which instead cleanse his heart of the dust of attachment to this world. Thus the devotee becomes beautiful and resplendent by tolerating difficult conditions. In fact, a devotee accepts all reverses in life as the mercy of Lord Kṛṣṇa, realizing that all suffering is due to the sufferer’s own previous misdeeds.
+</details>
+</details>
 </details>
 
 #### श्लोक-१६
@@ -1341,8 +1620,6 @@ Beaten by the volleys of rain mountains remained unagitated like those who devot
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1376,6 +1653,23 @@ _________________
 सततवागि अभ्यास माडदिरुव वेदगळु द्विजरिगॆ कालानुक्रमदल्लि मरॆतु होगुवन्तॆ, शुद्धसंस्कार हीनवाद मार्गगळु हुल्लिनिन्द तुम्बि कॊण्डु अदन्नु गुरुतिसुवुदे कष्टवायितु. ॥16॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**असंस्कृता** अक्षुण्णा **नाभ्यस्यमाना** इत्य् असंस्कृत-साम्यम् । **कालेन चाहता** इति **तृणाच्छादन**-साम्यम् ॥१६॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**सन्दिग्धाः** इतो यान्तीतो वेति सन्देहास्पदाः । **असंस्कृताः** **तृणाद्य्** अपनयन-हीनाः । **कालेन** चिरकालेन **हता** अपठिता एव । अनेन सच्-छास्त्रं ज्ञानोत्पत्तये सदैवाभ्यसनीयम् इति दर्शितम् ॥१४॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+मार्गा इति ॥ यथा द्विजैः पठिता अपि श्रुतयो नाभ्यस्यमानाः लुप्तसंस्काराः कालहता विस्मृताः सत्यः संदिग्धाः भवन्ति तथा तृणैश्छन्नाः असंस्कृताश्च मार्गाः अयं मार्गोऽस्ति न वेति सन्दिग्धाः बभूवुः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 **मार्गा** इति । तृणैः छन्नाः असंस्कृता अक्षुण्णाः वर्षासु पथिकानां प्रायशो गमनाभावाद् इति भावः । [^v33]अत एव[^v33] सन्दिग्धा [^v34]सन्देह-जनकाः[^v34] बभूवुः यथा श्रुतयो वेदाः द्विजैः नाभ्यस्यमाना अनावर्त्यमाना इत्य् असंस्कृत-साम्यं, यतो नाभ्यस्यमानाः अत एव कालेन केनचित् कालेन आहता विस्मृताश् च भवन्ति, कालेन चाहता इति तृणाच् छादन-साम्यम् । अनेनाधीतानां वेदानाम् आवृत्तिं कुर्वतैव स्थेयम्, अन्यथा तु प्रत्यवाय इति सूचितम् । तथा च स्मर्यते —  
@@ -1389,16 +1683,9 @@ _________________
 [^v34]: T,W omit
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**असंस्कृता** अक्षुण्णा **नाभ्यस्यमाना** इत्य् असंस्कृत-साम्यम् । **कालेन चाहता** इति **तृणाच्छादन**-साम्यम् ॥१६॥
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**सन्दिग्धाः** इतो यान्तीतो वेति सन्देहास्पदाः । **असंस्कृताः** **तृणाद्य्** अपनयन-हीनाः । **कालेन** चिरकालेन **हता** अपठिता एव । अनेन सच्-छास्त्रं ज्ञानोत्पत्तये सदैवाभ्यसनीयम् इति दर्शितम् ॥१४॥
-</details>
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1420,9 +1707,15 @@ _________________
 **मार्गास् तृणैश् छन्ना असंसकृता** अक्षुण्णाः **सन्दिग्धा** **बभूवुः नाभ्यस्यमाना** इत्य् असंस्कृत-साम्यं **काल-हता** इति तृणच् छदन-साम्यम् इति वटभिर् इयं हेया ॥१६॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-मार्गा इति ॥ यथा द्विजैः पठिता अपि श्रुतयो नाभ्यस्यमानाः लुप्तसंस्काराः कालहता विस्मृताः सत्यः संदिग्धाः भवन्ति तथा तृणैश्छन्नाः असंस्कृताश्च मार्गाः अयं मार्गोऽस्ति न वेति सन्दिग्धाः बभूवुः ।
+*mārgāḥ* — the roads; *babhūvuḥ* — became; *sandigdhāḥ* — obscured; *tṛṇaiḥ* — by grass; *channāḥ* — covered over; *hi* — indeed; *asaṁskṛtāḥ* — not cleansed; *na* *abhyasyamānāḥ* — not being studied; *śrutayaḥ* — the scriptures; *dvijaiḥ* — by the *brāhmaṇas*; *kālena* — by the effects of time; *ca* — and; *āhatāḥ* — corrupted.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**During the rainy season the roads, not being cleansed, became covered with grass and debris and were thus difficult to make out. These roads were like religious scriptures that brāhmaṇas no longer study and that thus become corrupted and covered over with the passage of time.**
+</details>
 </details>
 </details>
 
@@ -1435,8 +1728,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -1454,6 +1745,23 @@ _________________
 चञ्चलवाद अनुरागवुळ्ळ कामिनियु गुणवन्तनाद पुरुषन बळियल्लू स्थिरभावदिन्द इरुवुदिल्ल. हागॆये लोकोप कारिगळाद मेघगळल्लि मिञ्चुगळु स्थिरवागि इरुवुदिल्ल. ॥17॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+यथा **कामिन्यः** पुंश्-चल्यः ॥१७॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**लोक-बन्धुषु** जल-प्रदानेनोपकारिषु **गुणिषु** विद्वतोपशमादि-गुण-युक्तेषु, अनेन विवेकिना हरौ **स्थिरा** भक्तिर् विधेया न **विद्युद्वच् चले**ति भावः ॥१७॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+लोकेति ॥ यथा चलमस्थिरं सौहृदं प्रेम यासां ताः कामिन्यः पुंश्चल्यः यथा गुणिषु रूपादिमत्स्वपि पुरुषेषु प्रतिषु स्थैर्यं न कुर्वन्ति तथा लोकबन्धुषु जीवनहेतुजलप्रदानेन सर्वप्राण्युपकारिषु मेघेषु विद्युततः स्थैर्यं नियतदेशे चिरकालं सङ्गं न चक्रुः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 **लोक-बन्धुष्व्** इति । सर्व-प्राणि-जीवन-भूत-जल-प्रदानेन महोपकर्तृत्वाल् लोकानां बन्धुषु मेघेषु विद्युत्तस् तटितः । चलं सौहृदं यासां तथा भूता बभूवुः अनियत-देशम् अल्प-कालं च सङ्गं चक्रुर् इत्य् अर्थः यद् वा स्थैर्यं न चक्रुर् इत्य् अपि दार्ष्ण्यान्तिकान्वयि, चल-सौहृदास् सत्यः स्थैर्यं न चक्रुः । यथा कामिन्यः पुंश्चल्यः गुणिषु सौन्दर्य-सौशील्यादि-गुणाश्रयेष्व् अपि निर्धनेषु पुरुषेषु चल-सौहृदाः स्थैर्यं न कुर्वन्ति [^v35]तथा । अनेन यत्नतः कामिनी[^v36]-सङ्गः परिहार्य इति सूचितम्[^v37] ॥ १७ ॥
@@ -1465,16 +1773,9 @@ _________________
 [^v37]: A,B add भवति
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-यथा **कामिन्यः** पुंश्-चल्यः ॥१७॥
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**लोक-बन्धुषु** जल-प्रदानेनोपकारिषु **गुणिषु** विद्वतोपशमादि-गुण-युक्तेषु, अनेन विवेकिना हरौ **स्थिरा** भक्तिर् विधेया न **विद्युद्वच् चले**ति भावः ॥१७॥
-</details>
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1496,9 +1797,20 @@ _________________
 **कामिन्यः** पूंशल्यो यथा **गुणिषु** निखिल-कला-विज्ञेष्व् अपि **पुरुषेष्व्** इति येयैर्वेयम् ॥१७॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-लोकेति ॥ यथा चलमस्थिरं सौहृदं प्रेम यासां ताः कामिन्यः पुंश्चल्यः यथा गुणिषु रूपादिमत्स्वपि पुरुषेषु प्रतिषु स्थैर्यं न कुर्वन्ति तथा लोकबन्धुषु जीवनहेतुजलप्रदानेन सर्वप्राण्युपकारिषु मेघेषु विद्युततः स्थैर्यं नियतदेशे चिरकालं सङ्गं न चक्रुः ।
+*loka* — of all the world; *bandhuṣu* — who are the friends; *megheṣu* — among the clouds; *vidyutaḥ* — the lightning; *cala*-*sauhṛdāḥ* — fickle in their friendship; *sthairyam* — steadiness; *na* *cakruḥ* — did not maintain; *kāminyaḥ* — lusty women; *puruṣeṣu* — among men; *guṇiṣu* — who are virtuous; *iva* — as.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Though the clouds are the well-wishing friends of all living beings, the lightning, fickle in its affinities, moved from one group of clouds to another, like lusty women unfaithful even to virtuous men.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Prabhupāda comments: “During the rainy season, lightning appears in one group of clouds and then immediately in another group of clouds. This phenomenon is compared to a lusty woman who does not fix her mind on one man. A cloud is compared to a qualified person because it pours rain and gives sustenance to many people; a man who is qualified similarly gives sustenance to many living creatures, such as family members or many workers in business. Unfortunately, his whole life can be disturbed by a wife who divorces him; when the husband is disturbed, the whole family is ruined, the children are dispersed or the business is closed, and everything is affected. It is therefore recommended that a woman desiring to advance in Kṛṣṇa consciousness peacefully live with a husband and that the couple not separate under any condition. The husband and wife should control sex indulgence and concentrate their minds on Kṛṣṇa consciousness so their life may be successful. After all, in the material world a man requires a woman and a woman requires a man. When they are combined, they should live peacefully in Kṛṣṇa consciousness and should not be restless like the lightning, flashing from one group of clouds to another.”
+</details>
 </details>
 </details>
 
@@ -1511,8 +1823,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1538,16 +1848,6 @@ In the heavens possessed of an attribute (sound) Indra's rain bow destitute of a
 त्रिगुणात्मकवाद ई प्रपञ्चदल्लि निर्गुणनाद परब्रह्मनु बॆळगुवन्तॆ मेघगळ गुडुगु सिडिलुगळिन्द तुम्बिरुव आकाशदल्लि निर्गुणियाद नाणिल्लद इन्द्रधनुस्सु (कामन बिल्लु) मूडि बरुत्तदॆ. ॥18॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**धनुर् इति** । गुणिनि शब्द-गुणके वियत्य् आकाशे माहेन्द्रं धनुः निर्गुणं मौर्वी-रहितम् अभाद् बभौ यथा गुण-व्यतिकरे गुण-त्रय-परिणामात्मके व्यक्ते देहे अगुणवान् गुण-त्रय-रहितः पुरुषः जीवो भाति तद्वत् वियद्-धनुषोर् इव देहात्मनोः विलक्षण-स्व-रूप-स्व-भावत्वम् उक्तम् ॥ १८ ॥
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-गुणिनि शब्दगुणके निर्गुण गुणत्रयरहितः ॥ १८ ॥ 
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **निर्गुणं** ज्यारहितम् अपि **गुणिनि** गर्जित-शब्दवति **अभाद्** अशोभत । **गुण-व्यतिकरात्मके** व्यक्ते प्रपञ्चे**ऽगुणवान्** निर्गुणः **पुरुषो** **यथे**ति ॥१८॥
@@ -1557,6 +1857,26 @@ In the heavens possessed of an attribute (sound) Indra's rain bow destitute of a
 
 **निर्गुणः** अनुगत-सच्चिदात्मना **यथा** भाति तद्वद् इत्य् अर्थः । एतेन **कालेनाभ्यसतां** सगुण एव निर्गुणताम् आपद्यत इति ध्वनितम् ॥१८॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+धनुरिति ॥ यथा वस्तुतः अगुणवानपि पुरुषः गुणव्यतिकरे गुणकार्ये व्यक्ते प्रपञ्चे भाति तथा गुणिनि गर्जितशब्दगुणवति वियति आकाशे निर्गुणं ज्यारहितं माहेन्द्रं धनुरभात् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**धनुर् इति** । गुणिनि शब्द-गुणके वियत्य् आकाशे माहेन्द्रं धनुः निर्गुणं मौर्वी-रहितम् अभाद् बभौ यथा गुण-व्यतिकरे गुण-त्रय-परिणामात्मके व्यक्ते देहे अगुणवान् गुण-त्रय-रहितः पुरुषः जीवो भाति तद्वत् वियद्-धनुषोर् इव देहात्मनोः विलक्षण-स्व-रूप-स्व-भावत्वम् उक्तम् ॥ १८ ॥
+</details>
+
+<details><summary>श्रीसुदर्शनसूरिः</summary>
+
+गुणिनि शब्दगुणके निर्गुण गुणत्रयरहितः ॥ १८ ॥ 
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1580,9 +1900,20 @@ In the heavens possessed of an attribute (sound) Indra's rain bow destitute of a
 माहेन्द्रं **धनुर् निर्गुणम्** अज्यां **गुणिनी** गर्जितवति **वियति** खे **अभात् पुरुषो** विष्णुर् **अगुणवान्** माया-गुणातीतो **व्यक्ते** प्रपञ्चे **गुण-व्यतिकरात्मके** विविध-लीलाभिर् भाति **यथा** तद्वद् इत्य् उपादेयेयं तत्-स्वरूप-विदाम् ॥१८॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-धनुरिति ॥ यथा वस्तुतः अगुणवानपि पुरुषः गुणव्यतिकरे गुणकार्ये व्यक्ते प्रपञ्चे भाति तथा गुणिनि गर्जितशब्दगुणवति वियति आकाशे निर्गुणं ज्यारहितं माहेन्द्रं धनुरभात् ।
+*dhanuḥ* — the bow (rainbow); *viyati* — within the sky; *māhā*-*indram* — of Lord Indra; *nirguṇam* — without qualities (or without a bowstring); *ca* — although; *guṇini* — within the sky, which has definite qualities like sound; *abhāt* — appeared; *vyakte* — within the manifest material nature; *guṇa*-*vyatikare* — which consists of the interactions of material qualities; *aguṇa*-*vān* — He who has no contact with material qualities; *puruṣaḥ* — the Supreme Personality; *yathā* — just as.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**When the curved bow of Indra \[the rainbow\] appeared in the sky, which had the quality of thundering sound, it was unlike ordinary bows because it did not rest upon a string. Similarly, when the Supreme Lord appears in this world, which is the interaction of the material qualities, He is unlike ordinary persons because He remains free from all material qualities and independent of all material conditions.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Prabhupāda comments as follows: “Sometimes, in addition to the roaring thunder of the clouds, there is an appearance of a rainbow, which stands as a bow without a string. Actually, a bow is in the curved position because it is tied at its two ends by the bowstring; but in the rainbow there is no such string, and yet it rests in the sky so beautifully. Similarly, when the Supreme Personality of Godhead descends to this material world, He appears just like an ordinary human being, but He is not resting on any material condition. In the *Bhagavad-gītā,* the Lord says that He appears by His internal potency, which is free from the bondage of the external potency. What is bondage for the ordinary creature is freedom for the Personality of Godhead.”
+</details>
 </details>
 </details>
 
@@ -1595,8 +1926,6 @@ In the heavens possessed of an attribute (sound) Indra's rain bow destitute of a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1622,6 +1951,23 @@ The moon did not shine forth, being hidden behind the clouds illumined by her ow
 पुरुषनल्लिरुव देहात्मभ्रान्तियिन्द कूडिद अहङ्कारवु आत्मवन्नु मुच्चिबिडुवन्तॆ, चन्द्रन बॆळदिङ्गळिन्दले प्रकाशगॊण्ड मोडगळ आवरणदिन्द चन्द्रनु मरॆयागिद्दानॆ. ॥19॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**स्व-भासा** भासितयाहम्-**मत्ये**ति स्व-चैतन्येनैव प्रकाशितेनाहङ्कारेण **च्छन्नो** जीवो **यथा** । यद् वा, **अहं** विद्वान् दाता वेत्ता शूर इति स्व-प्रतीत्यैवारोपितया इति ॥१९॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+जीवो *यथा* वस्त्व् आत्मना न भाति तद्वद् इति । न हि परिछिन्नेनाहङ्कारेणापरिच्छिन्न आत्माच्छादितुं शक्यते इत्य् अरुच्य् आह---यद् वेति । **यथाहं** विद्वान् इत्य्-आदि-रूपेणेति एतेनाहम् अतित्यागेन यथार्थात्म-ज्ञानं भवतीति ॥१९॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+नेति ॥ यथा स्वभासा भासितया अहंमत्या स्वचैतन्येनैव प्रकाशितेनाहंकारेण छन्नः पुरुषो जीवो न राजते । यद्वा । अहं विद्वान् दाता शूर इति स्वप्रतीत्यूऐवारोपितया अहम्मत्येति तथा स्वज्योत्स्नया राजितैः प्रकाशितैरपि मेघैराच्छन्न इव प्रतीयमानः उडुपश्चन्द्रो न रराज न प्रचकाशे ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 **नेति** । उडुपः चन्द्रः स्व-ज्योत्स्नया राजितैः प्रकाशितैः घनैः मेघैः छन्नो न रराज । घनेभ्यो विलक्षणतया न रराजेत्य् अर्थः । यथा पुरुषः प्रत्यगात्मा स्व-भासा स्वापृथक्-सिद्ध-धर्म-भूत-ज्ञानेन भासितया समुन्नतया अहम् मत्या देहात्म-भ्रान्त्या देहात् पृथङ् न प्रकाशते तद्वत् देहात्म-भ्रान्तिर् आत्म-स्व-रू[^v38]पापह्नव-हेतुर् इति सा यत्नेन परिहार्येत्य् उक्तम् ॥ १९ ॥
@@ -1634,16 +1980,9 @@ The moon did not shine forth, being hidden behind the clouds illumined by her ow
 
 राजितैः प्रकाशितैः अहंमत्या स्वभासा भासितया स्वज्ञानमूलेन देहात्माभिमानेन ॥ १९-२० ।। 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**स्व-भासा** भासितयाहम्-**मत्ये**ति स्व-चैतन्येनैव प्रकाशितेनाहङ्कारेण **च्छन्नो** जीवो **यथा** । यद् वा, **अहं** विद्वान् दाता वेत्ता शूर इति स्व-प्रतीत्यैवारोपितया इति ॥१९॥
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-जीवो *यथा* वस्त्व् आत्मना न भाति तद्वद् इति । न हि परिछिन्नेनाहङ्कारेणापरिच्छिन्न आत्माच्छादितुं शक्यते इत्य् अरुच्य् आह---यद् वेति । **यथाहं** विद्वान् इत्य्-आदि-रूपेणेति एतेनाहम् अतित्यागेन यथार्थात्म-ज्ञानं भवतीति ॥१९॥
-</details>
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1667,9 +2006,24 @@ The moon did not shine forth, being hidden behind the clouds illumined by her ow
 **उडुपश्** चन्द्रः स्वीयया तुषार-मय्या **ज्योत्स्नया** राजितैः प्रकाशितैः सम्वर्धितैश् च **घनैश्** **छन्नो न रराज यथा स्वभासा** स्वधर्म-सम्विदा भासितया प्रकाशितया सम्वर्धितया च ब्राह्मणो\ऽहं स्थूलो\ऽहम् इत्य्-आदि-रूपया **अहं-मत्या** वृतः **पुरुषो** जीवो न राजते तद्वद् इति ज्ञानिभिर् अयम् उपादेया ॥१९॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-नेति ॥ यथा स्वभासा भासितया अहंमत्या स्वचैतन्येनैव प्रकाशितेनाहंकारेण छन्नः पुरुषो जीवो न राजते । यद्वा । अहं विद्वान् दाता शूर इति स्वप्रतीत्यूऐवारोपितया अहम्मत्येति तथा स्वज्योत्स्नया राजितैः प्रकाशितैरपि मेघैराच्छन्न इव प्रतीयमानः उडुपश्चन्द्रो न रराज न प्रचकाशे ।
+*na* *rarāja* — did not shine forth; *uḍupaḥ* — the moon; *channaḥ* — covered; *sva*-*jyotsnā* — by its own light; *rājitaiḥ* — which are illuminated; *ghanaiḥ* — by the clouds; *aham*-*matyā* — by false ego; *bhāsitayā* — which is illuminated; *sva*-*bhāsā* — by his own luster; *puruṣaḥ* — the living entity; *yathā* — as.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**During the rainy season the moon was prevented from appearing directly by the covering of the clouds, which were themselves illumined by the moon’s rays. Similarly, the living being in material existence is prevented from appearing directly by the covering of the false ego, which is itself illumined by the consciousness of the pure soul.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The analogy given here is excellent. During the rainy season we cannot see the moon in the sky, because the moon is covered by clouds. These clouds, however, are radiant with the glow of the moon’s own rays. Similarly, in our conditioned, material existence we cannot directly perceive the soul, because our consciousness is covered by the false ego, which is the false identification with the material world and the material body. Yet it is the soul’s own consciousness that illumines the false ego.
+
+As the *Gītā* describes, the energy of the soul is consciousness, and when this consciousness manifests through the screen of false ego, it appears as dull, material consciousness, in which there is no direct vision of the soul or God. In the material world, even great philosophers ultimately resort to hazy ambiguities when speaking about the Absolute Truth, just as the cloudy sky manifests only in a dull and indirect way the iridescent light of the moon.
+
+In material life, our false ego is often enthusiastic, hopeful and apparently aware of various material affairs, and such consciousness encourages us to push on in material existence. But in truth we are merely experiencing the dull reflection of our original, pure consciousness, which is Kṛṣṇa consciousness — direct perception of the soul and God. Not realizing that the false ego merely hampers and dulls our real, spiritual consciousness, which is fully enlightened and blissful, we mistakenly think that material consciousness is full of knowledge and happiness. This is comparable to thinking that the luminous clouds are lighting up the night sky, while in fact it is the moonshine that illumines the sky, and the clouds that merely dull and hamper the moonshine. The clouds appear luminous because they are filtering and impeding the brilliant rays of the moon. Similarly, at times material consciousness appears pleasurable or enlightened because it is screening or filtering the original, blissful and enlightened consciousness coming directly from the soul. If we can understand the ingenious analogy given in this verse, we can easily advance in Kṛṣṇa consciousness.
+</details>
 </details>
 </details>
 
@@ -1682,8 +2036,6 @@ The moon did not shine forth, being hidden behind the clouds illumined by her ow
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1711,11 +2063,6 @@ _________________
 तापत्रयगळिन्द बॆन्दु परितपिसुव गृहस्थरमनॆगॆ हरिदासरु बन्दाग अवरिगॆ आगुव आनन्दोत्सवदन्तॆ, मेघगळ शुभागमनदिन्द नविलुगळु केकॆहाकिकॊण्डु नृत्यवाडुत्ता आनन्दोत्सववन्नु आचरिसुत्तिरुवुवु. ॥20॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**मेघेति** । मेघागमे उत्सवः येषाम् अतो हृष्टाः शिखण्डिनः मयूराः प्रत्यनन्दन् । यथा गृहेषु तप्ताः त्रिभिः तापैर् इति शेषः । अत एव निर्विण्णाः जनाः अच्युत-भक्तानाम् आगमने सति प्रतिनन्दन्ति तद्वत् । ताप-त्रय-तप्तैः अवश्यम् अच्युत-जन-सङ्गतिः कार्येत्य् उक्तम् ॥ २० ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **मेघा** **गमेनोत्सवो** येषाम् अतो **हृष्टाः** ॥२०॥
@@ -1725,6 +2072,21 @@ _________________
 
 **शिखण्डिनो** मयूराः । कुटुम्ब-पालनादि-क्लेशेन **तप्ता** अत एव **निर्विण्णा** अहो महा-क्लेशदं **गृहं** हेयम् अति निश्चिताः । अनेन स्व-कल्याणार्थं हरि-भक्तागमने आनन्द एव कार्य इति भावः । पद्भिर् मूलैः शाखोपशाखा-पत्र-पुष्फ-फलैर् अनेक-देहाः । प्राक् ग्रीष्मे । तपसा तापेन । क्षामाः कृशाः । यथा प्राक् कुटुम्बावस्थायां कामानाम् अनुसेवया जातेन तपसा श्रमेण श्रान्ता इन्द्रिय-दौर्बल्यम् आप्ताः पडपाः सन्तः पादेन हरि-पादोपासनेन पान्ति रक्षन्त्य् आत्मानम् इति । पादपास् तपस्विनः जातेन तपसा श्रमेण श्रान्ता इन्द्रिय-दौर्बल्यम् आप्ताः पादपाः सन्तः, पादेन हरि-पादोपासनेन पान्ति रक्षन्त्य् आत्मानम् इति पादपास् तपस्विनः सद्-गति-साधनत्वात् पद्भिश् शास्त्रैः पद्यन्ते सर्व-पुरुषार्था एभिर् इति पदस्तैः । अपः पुरुषार्थावाप्ति-हेतून् ज्ञान-रसान् पीत्वास्वाद्य । नानात्मानो मूर्तयो विग्रहा येषां ते सर्व-भूतात्मानो भवन्तीति भावः । यद् वा, प्राग् वनिताद्य् अभावेन तपसा कामाग्निना श्रान्ताः कामानुसेवया पश्चात् स्त्र्याद्य् अवप्त्या सततं काम-भोगेन पुत्र-तत्-पुत्रादि-रूपेण नानात्मानो भवन्तीति भावः । एतेन विषय-त्याग-पूर्वकं शास्त्र-विचारेण ज्ञानावाप्तिर् भवतीति सूचितम् ॥२०॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+मेघेति ॥ यथा गृहेषु स्थिताः अतः तापत्रयेण तप्ता अत एव निर्विण्णाः श्रान्ता विरक्ताश्च जना अच्युतजनस्य
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**मेघेति** । मेघागमे उत्सवः येषाम् अतो हृष्टाः शिखण्डिनः मयूराः प्रत्यनन्दन् । यथा गृहेषु तप्ताः त्रिभिः तापैर् इति शेषः । अत एव निर्विण्णाः जनाः अच्युत-भक्तानाम् आगमने सति प्रतिनन्दन्ति तद्वत् । ताप-त्रय-तप्तैः अवश्यम् अच्युत-जन-सङ्गतिः कार्येत्य् उक्तम् ॥ २० ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1751,9 +2113,20 @@ _________________
 **मेघागमेनोत्सवो** येषां ते **शिखण्डिनः** **प्रत्यनन्दन् यथा निर्विण्षाः** सत्-प्रसङ्गिनो **गृहस्था अच्युत-जनानाम्** **आगमेन हृष्टाः** प्रतिनन्दन्ति तद्वद् इति सत्-सेविनाम् उपादेयेयम् ॥२०॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-मेघेति ॥ यथा गृहेषु स्थिताः अतः तापत्रयेण तप्ता अत एव निर्विण्णाः श्रान्ता विरक्ताश्च जना अच्युतजनस्य
+*megha* — of clouds; *āgama* — because of the arrival; *utsavāḥ* — who celebrate a festival; *hṛṣṭāḥ* — becoming joyful; *pratyanandan* — they cried out in greeting; *śikhaṇḍinaḥ* — the peacocks; *gṛheṣu* — within their homes; *tapta* — those who are distressed; *nirviṇṇāḥ* — and then become happy; *yathā* — just as; *acyuta* — of the infallible Personality of Godhead; *jana* — of the devotees; *āgame* — upon the arrival.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The peacocks became festive and cried out a joyful greeting when they saw the clouds arrive, just as people distressed in household life feel pleasure when the pure devotees of the infallible Supreme Lord visit them.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+After the dry summer season, the peacocks become jubilant with the arrival of the first thundering rain clouds, and thus they dance in great happiness. Śrīla Prabhupāda comments, “We have practical experience of this: many of our students were dry and morose previous to their coming to Kṛṣṇa consciousness, but having come into contact with devotees they are now dancing like jubilant peacocks.”
+</details>
 </details>
 </details>
 
@@ -1766,8 +2139,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1795,6 +2166,27 @@ Trees that had at first shrunk under summer heat, drank water through their feet
 सकाम भावदिन्द तपस्सु माडुववर शरीरवु मॊदलिगॆ कृशवागिद्दरू, कामनापूर्ति यादाग हृष्ट-पुष्टरागुवन्तॆ, ग्रीष्मदल्लि ऒणगि होगिद्द वृक्षगळू ईग वर्षा ऋतुविनल्लि बेरुगळिन्द नीरन्नुण्डु सॊम्पागि चिगुरिकॊळ्ळुत्तवॆ. ॥21॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**नानात्म-मूर्तयः** अनेक-रूप-देहाः ॥२१॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**पद्भिर्** मूलैः । शाखोपशाखापत्र-पुष्प-फलैर् अनेक-देहाः । **प्राक्** ग्रीष्मे । **तपसा** तापेन । **क्षामाः** कृशाः । यथा प्राक् कुटु बावस्थायां **कामानाम्-अनुसेवया** जातेन तपसा श्रमेण **श्रान्ता** इन्द्रिय-दौर्बल्यम् आप्ताः **पादपाः** सन्तः । पादेन हरि-पादोपासनेन पान्ति रक्षत्यात्मानम् इति पादपास् तपस्विनः सद्-गति-साधनत्वात् पद्मिश् शास्त्रः पद्यन्ते सर्व पुरुषार्था एभिर् इति पदस्तः । **अपः** पुरुषार्था-बाप्ति-हेतून् ज्ञान-रसान् **पीत्वा** स्वाद्य । **नानात्मानो मूर्तयो** विग्रहा येषां ते सर्व-भूतात्मानो भवतीति भावः । यद् वा, प्राग्-वनिताद्य-भावेन तपसा कामाग्निना श्रान्ताः कामानुसेवया पश्चात् स्त्र्याद्यव् आप्त्या सततं काम-भोगेन पुत्र-तत्-पुत्रादि-रूपेण नानात्मानो भवतीति भावः । एतेन विषय-त्याग-पूर्वकं शास्त्र-विचारेण ज्ञानावाप्तिर् भवतीति सूचितम् ॥२१॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+विव्यथुः पीडां न प्रापुः । तङभाव आर्षः ।  
+भगवद्भक्तस्यागमे सति प्रत्युत्थानादिभिः प्रतिनन्दन्ति तथा पूर्वं ग्रीष्मतापेन तप्ता निर्विण्णाः अत एव मेघागमेनोत्सवो येषां ते हृष्टाः शिखण्डिनो मयूराः प्रत्यनन्दन् । मेघानां नादं श्रुत्वा स्वयमपि नादपूर्वकमनृत्यन् ।  
+पीत्वेति ॥ प्राक् प्रथमं ग्रीष्मतापेन क्षामाः शुष्काः पादपा वृक्षाः पङ्ग्द्भिर्मूलैरापः जलानि पीत्वा नानात्ममूर्तयः नवाङ्कुरपत्रपुष्पल्लवफलादिनानेकरूपदेहा आसन् । यथा पूर्वं तपसा क्षामा दुर्बलाः श्रान्ताः शिथिलेन्द्रियाः पश्चात्कामानानुसेवया नानात्ममूर्तयः स्थूलादिदेहा भवन्ति तथा ।  
+२२ ॥ जलौघैरिति ॥ ईश्वरे इन्द्रे वर्षति वर्षोपद्रवं कुर्वति सति जलौघैर्जलप्रवाहैः सेतवो जलनिरोधार्थं पारगमनार्थं च क्षेत्रनद्यादिषु पाषाणादिभिर्विनिर्मिता निरभिद्यन्त । यथा पाखण्डिनां वेदविद्वेषिणामसद्वादैः कुतकैर्वेदमार्गा वेदप्रतिपादितवर्णाश्रमधर्माः कलौ युगे भिद्यन्ते तथा ।  
+२३ ॥ व्यमुञ्चन्निति ॥ वायुभिर्नुन्नाः प्रेरिता घना भूतेभ्यः दुःखितेभ्यो प्राणिभ्यः अमृतम् अमृतवज्जीवनहेतुं जलं व्यमुञ्चन् । यथा द्विजैः पुरोहितादिभिः ईरिताः प्रेरिताः विशपतयः विशां प्रजानां पतयो राजानः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 **पीत्वेति** । पाद-पाः वृक्षाः पद्भिः मूलैः अपो जलानि पीत्वा नानात्म-मूर्तयः नाना-विधा आत्मनां मूर्तयः शाखा-पल्लव-पुष्प-फलादि-रूपाः येषां तथा भूताः बभूवुः । यथा प्राक्-काम्य-तपः-फल-रूप-कामानुसेवातः प्राक्-तपश्-चर्या-दशायां तपसा श्रान्ताः क्षामाः कृशाश् च । जनाः कामानुसेवया नानात्म-मूर्तयो भवन्ति [^v39]कलत्र-पुत्र-पौत्रादि-परिजन-रूपेणेति तद्वत् । अनेन काम्य-तपसः शरीरावयव-[^v40]पुष्टि-फलकत्व-मात्रं सूचितम् । यद् वा फलाभिसन्धि-रहित-भगवद्-आराधनात्मक-तपश्-चर्या-दशायां तपसा श्रान्ताः कृशाश् च तत्-फलानुभवात्मक-मुक्ति-दशायां काम्यन्त इति कामाः, भगवतः कल्याण-गुणास् तेषां अनुसेव्या  
@@ -1813,16 +2205,9 @@ Trees that had at first shrunk under summer heat, drank water through their feet
 
 रामानुसेवया परस्त्रीसेवया ॥ २१ ॥ 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**नानात्म-मूर्तयः** अनेक-रूप-देहाः ॥२१॥
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**पद्भिर्** मूलैः । शाखोपशाखापत्र-पुष्प-फलैर् अनेक-देहाः । **प्राक्** ग्रीष्मे । **तपसा** तापेन । **क्षामाः** कृशाः । यथा प्राक् कुटु बावस्थायां **कामानाम्-अनुसेवया** जातेन तपसा श्रमेण **श्रान्ता** इन्द्रिय-दौर्बल्यम् आप्ताः **पादपाः** सन्तः । पादेन हरि-पादोपासनेन पान्ति रक्षत्यात्मानम् इति पादपास् तपस्विनः सद्-गति-साधनत्वात् पद्मिश् शास्त्रः पद्यन्ते सर्व पुरुषार्था एभिर् इति पदस्तः । **अपः** पुरुषार्था-बाप्ति-हेतून् ज्ञान-रसान् **पीत्वा** स्वाद्य । **नानात्मानो मूर्तयो** विग्रहा येषां ते सर्व-भूतात्मानो भवतीति भावः । यद् वा, प्राग्-वनिताद्य-भावेन तपसा कामाग्निना श्रान्ताः कामानुसेवया पश्चात् स्त्र्याद्यव् आप्त्या सततं काम-भोगेन पुत्र-तत्-पुत्रादि-रूपेण नानात्मानो भवतीति भावः । एतेन विषय-त्याग-पूर्वकं शास्त्र-विचारेण ज्ञानावाप्तिर् भवतीति सूचितम् ॥२१॥
-</details>
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1844,13 +2229,20 @@ Trees that had at first shrunk under summer heat, drank water through their feet
 **पादपास्** तरवः **पद्भिर्** **अपः** पीत्वा **नाना**-रूपा घन-पलाश-पुष्पादि-मय्यः **आत्म**-मूर्तयो येषां तथासन् **यथा** सकाम-**तपसा** **प्राक्-क्षामाः** कृशाः शान्ताश् च पुरुषास् तपोऽन्ते कामानुसेवया तत्-फल-पान-भोजन-रमण-जोषणेन नाना-स्वभाववन्तो भवन्ति तद्वद् इति निष्कामैर् हेयेयम् ॥२१॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-विव्यथुः पीडां न प्रापुः । तङभाव आर्षः ।  
-भगवद्भक्तस्यागमे सति प्रत्युत्थानादिभिः प्रतिनन्दन्ति तथा पूर्वं ग्रीष्मतापेन तप्ता निर्विण्णाः अत एव मेघागमेनोत्सवो येषां ते हृष्टाः शिखण्डिनो मयूराः प्रत्यनन्दन् । मेघानां नादं श्रुत्वा स्वयमपि नादपूर्वकमनृत्यन् ।  
-पीत्वेति ॥ प्राक् प्रथमं ग्रीष्मतापेन क्षामाः शुष्काः पादपा वृक्षाः पङ्ग्द्भिर्मूलैरापः जलानि पीत्वा नानात्ममूर्तयः नवाङ्कुरपत्रपुष्पल्लवफलादिनानेकरूपदेहा आसन् । यथा पूर्वं तपसा क्षामा दुर्बलाः श्रान्ताः शिथिलेन्द्रियाः पश्चात्कामानानुसेवया नानात्ममूर्तयः स्थूलादिदेहा भवन्ति तथा ।  
-२२ ॥ जलौघैरिति ॥ ईश्वरे इन्द्रे वर्षति वर्षोपद्रवं कुर्वति सति जलौघैर्जलप्रवाहैः सेतवो जलनिरोधार्थं पारगमनार्थं च क्षेत्रनद्यादिषु पाषाणादिभिर्विनिर्मिता निरभिद्यन्त । यथा पाखण्डिनां वेदविद्वेषिणामसद्वादैः कुतकैर्वेदमार्गा वेदप्रतिपादितवर्णाश्रमधर्माः कलौ युगे भिद्यन्ते तथा ।  
-२३ ॥ व्यमुञ्चन्निति ॥ वायुभिर्नुन्नाः प्रेरिता घना भूतेभ्यः दुःखितेभ्यो प्राणिभ्यः अमृतम् अमृतवज्जीवनहेतुं जलं व्यमुञ्चन् । यथा द्विजैः पुरोहितादिभिः ईरिताः प्रेरिताः विशपतयः विशां प्रजानां पतयो राजानः ।
+*pītvā* — having drunk; *āpaḥ* — water; *pāda*-*pāḥ* — the trees; *padbhiḥ* — with their feet; *āsan* — assumed; *nānā* — various; *ātma*-*mūrtayaḥ* — bodily features; *prāk* — previously; *kṣāmāḥ* — emaciated; *tapasā* — by austerities; *śrāntāḥ* — fatigued; *yathā* — as; *kāma*-*anusevayā* — by enjoying acquired desired objects.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The trees had grown thin and dry, but after they drank the newly fallen rainwater through their feet, their various bodily features blossomed. Similarly, one whose body has grown thin and weak from austerity again exhibits his healthy bodily features upon enjoying the material objects gained through that austerity.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The word *pāda* means foot, and *pā* means drinking. Trees are called *pādapa* because they drink through their roots, which are likened to feet. Upon drinking the newly fallen rainwater, the trees in Vṛndāvana began to manifest new leaves, sprouts and blossoms, and they thus enjoyed new growth. Similarly, materialistic persons often perform severe austerities to acquire the object of their desire. For example, politicians in America undergo grueling austerities while traveling about the countryside campaigning for election. Businessmen also will often deny personal comfort to make their business successful. Such austere persons, upon acquiring the fruits of their austerity, again become healthy and satisfied, like trees eagerly drinking rainwater after enduring the austerity of a dry, hot summer.
+</details>
 </details>
 </details>
 
@@ -1863,8 +2255,6 @@ Trees that had at first shrunk under summer heat, drank water through their feet
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1894,6 +2284,23 @@ _________________
 मनस्सिगॆ अहितवाद कार्यगळु मनॆयल्लि नडॆयुत्तिद्दरू विषयी पुरुषरु आ मनॆयन्नु तॊरॆदु होगुवुदिल्लवो हागॆये, मळॆ सुरियुविकॆयिन्द सरोवरगळु कॊच्चॆयागिद्दरू सारसपक्षिगळु अवन्नु वर्षाकालदल्लि बिट्टु होगुवुदिल्ल. ॥22॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**अशान्तानि** पङ्क-कण्टकादि-युक्तानि **रोधांसि** तटानि येषां तेष्व् अपि **न्यूषुर्** नितराम् अवसन् । **सारसाश्** चक्रवाकाः । **अशान्तानि** घोराण्य् अनुपरतानि वा कृत्यानि येषु तेष्व् अपि **गृहेषु** ॥२२॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**अङ्ग** हे नृप । **ग्राम्याः** प्राकृत-जनाः । एतेन संसारिणां स्वभावो ध्वनितः । किं च, सर्वकृत्यावसाने हरि-स्मरणादिकं करिष्याम इति न ध्येयम्, किं तु कृतानाम् अवसानाभावाद्य् अदोष-रतिस् तदैवेत्य् अपि सूचितम् ॥२२॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+सरःस्विति ॥ अङ्ग हे राजन् ! अशान्तानि पङ्ककण्टकादियुक्तानि मुहुः पतन्ति वा रोधांसि तटानि येषां तेष्वपि सरःसु सारसाः पक्षिणः न्युषुः न्यवसन् । यथा अशान्तानि दुःखोदर्काणि कृत्यानि कर्माणि येषु तेष्वपि गृहेषु दुराशया विषयाविष्टचित्ता ग्राम्या गृहस्था निवसन्ति तथा ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 **सरस्स्व् इति** । अङ्ग ! हे राजन् ! अशान्तानि अनिर्मलानि कलुषितानि इति यावत् । तानि तोयानि येषु तथा भूतेष्व् अपि सरस्सु सारसाः चक्रवाकाः गोन[^v41]र्दाख्यपक्षि-विशेषा वा न्यूषुः नितराम् उषितवन्तः । 'अशान्त-रोधस्स्व् इति' पाठे अशान्तानि सलिलाकुलानि पङ्क-कण्टकादि-युक्तानि रोधांसि तटानि येषां तेष्व् अपि सरस्स्व् इत्य् अर्थः । अशान्तान्य् अनुपरतानि कृत्यानि येषु । तेष्व् अपि गृहेषु दुराशयाः वैषयिक-सुखाभास-लेश-लिप्सवो, ग्राम्याः पामरा इव, ते यथा निवसन्ति तद्वत् । अनेन ग्राम्याणां विषयाः दुःख-प्रचुरा अल्प-सुखाश् चेत्य् उक्तं भवति ॥ २२ ॥
@@ -1906,16 +2313,9 @@ _________________
 
 अशान्तरोधस्सु सलिलाकुलतीरेषु अशान्ततोयेष्विति वा पाठः ॥ २२ ॥  
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**अशान्तानि** पङ्क-कण्टकादि-युक्तानि **रोधांसि** तटानि येषां तेष्व् अपि **न्यूषुर्** नितराम् अवसन् । **सारसाश्** चक्रवाकाः । **अशान्तानि** घोराण्य् अनुपरतानि वा कृत्यानि येषु तेष्व् अपि **गृहेषु** ॥२२॥
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**अङ्ग** हे नृप । **ग्राम्याः** प्राकृत-जनाः । एतेन संसारिणां स्वभावो ध्वनितः । किं च, सर्वकृत्यावसाने हरि-स्मरणादिकं करिष्याम इति न ध्येयम्, किं तु कृतानाम् अवसानाभावाद्य् अदोष-रतिस् तदैवेत्य् अपि सूचितम् ॥२२॥
-</details>
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1944,9 +2344,20 @@ _________________
 **अशान्तानि** पङ्कादिवन्ति **रोधांसि** येषां तेष्व् अपि **सरःसु** **सारसाः** पक्षिवेदाः **न्यूषुर्** नितराम् अवसन् **अशान्तान्य्** अनुपरतानि कृत्यानि येषु तादृशेष्व् अपि **गृहेषु** यथा **ग्राम्या** विवेक-रहिताः दुराशया गृहम् एव सर्वार्थदम् इति दुष्ट-भावाः **अङ्ग** हे राजन् इयं हेयैव ॥२२॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-सरःस्विति ॥ अङ्ग हे राजन् ! अशान्तानि पङ्ककण्टकादियुक्तानि मुहुः पतन्ति वा रोधांसि तटानि येषां तेष्वपि सरःसु सारसाः पक्षिणः न्युषुः न्यवसन् । यथा अशान्तानि दुःखोदर्काणि कृत्यानि कर्माणि येषु तेष्वपि गृहेषु दुराशया विषयाविष्टचित्ता ग्राम्या गृहस्था निवसन्ति तथा ।
+*saraḥsu* — upon the lakes; *aśānta* — disturbed; *rodhaḥsu* — whose banks; *nyūṣuḥ* — continued to dwell; *aṅga* — my dear King; *api* — indeed; *sārasāḥ* — the cranes; *gṛheṣu* — in their homes; *aśānta* — feverish; *kṛtyeṣu* — where activities are performed; *grāmyāḥ* — materialistic men; *iva* — indeed; *durāśayāḥ* — whose minds are contaminated.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The cranes continued dwelling on the shores of the lakes, although the shores were agitated during the rainy season, just as materialistic persons with contaminated minds always remain at home, despite the many disturbances there.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+During the rainy season there are often mud slides around the shores of lakes, and thorny bushes, stones and other debris sometimes accumulate there. Despite all these inconveniences, ducks and cranes continue meandering around the lakeshores. Similarly, innumerable painful occurrences are always disturbing family life, but a materialistic man never even considers leaving his family in the hands of his grown sons and going away for spiritual improvement. He regards such an idea as shocking and uncivilized, because he is completely ignorant of the Absolute Truth and his relationship to that Truth.
+</details>
 </details>
 </details>
 
@@ -1959,8 +2370,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1992,6 +2401,20 @@ _________________
 कलियुगदल्लि नास्तिकर मिथ्यावादगळिन्द वैदिक मतवु ऎल्लॆ मीरुवन्तॆ, वर्षाकालदल्लि देवॆन्द्रनु सुरिसुत्तिरुव मुसलधारॆयन्तह मळॆय नीरिन प्रवाहदिन्द हलवारु अणॆकट्टु, सेतुवॆगळू कॊच्चिकॊण्डु होगुत्तवॆ. ॥23॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**ईश्वरे** इन्द्रे ॥२३॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+नरक-हेतुत्वाद् **असद्-वादैः** । एतेन **पाखण्डि**-सङ्गाद् विहित-धर्म-त्यागेन नरकावश्यम्भावित्वम् इति तात्पर्यम् ॥२३॥
+
+विशां प्रजानां पतयः । विटपतय इति सम्यक् प्रतिभाति । छान्दसत्त्वाश्रयणे तु विश्पतय इत्य्
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 **जलौघैर्** इति । ईश्वरे पर्जन्ये वर्षति सति जल-पूरैः उत्कटैः सेतवः जल-निरोदार्था[^v42] मृत्-पाषाण[^v43]-निर्मिताः, निरभिद्यन्त त्रुटिता बभूवुः । यथा कलौ युगे प्रवृत्ते सति पाषण्डानां वेद-बाह्यानां असद्-वादैः वेद-मार्गा वर्णाश्रम-[^v44]धर्मा निर्भिद्यन्ते तद्वत् । अनेन पाषण्ड-वादानां अश्रोतव्यत्वम् उक्तम् ॥ २३ ॥
@@ -2008,18 +2431,9 @@ _________________
 
 वेदमार्गा वर्णाश्रमधर्माः ॥ २३ ॥ 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**ईश्वरे** इन्द्रे ॥२३॥
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-नरक-हेतुत्वाद् **असद्-वादैः** । एतेन **पाखण्डि**-सङ्गाद् विहित-धर्म-त्यागेन नरकावश्यम्भावित्वम् इति तात्पर्यम् ॥२३॥
-
-विशां प्रजानां पतयः । विटपतय इति सम्यक् प्रतिभाति । छान्दसत्त्वाश्रयणे तु विश्पतय इत्य्
-</details>
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2040,6 +2454,17 @@ _________________
 
 **ईश्वरे** ईश्वरत्वाभिमान-वशाद् **अतिवृष्टि**-कारिणीति **कालि**-साम्यं इयं च हेया ॥२३॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*jala*-*oghaiḥ* — by the floodwater; *nirabhidyanta* — became broken; *setavaḥ* — the dikes; *varṣati* — when he is showering rain; *īśvare* — Lord Indra; *pāṣaṇḍinām* — of the atheists; *asat*-*vādaiḥ* — by the false theories; *veda*-*mārgāḥ* — the paths of the *Vedas*; *kalau* — in the Kali-yuga; *yathā* — as.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**When Indra sent forth his rains, the floodwaters broke through the irrigation dikes in the agricultural fields, just as in the Kali-yuga the atheists’ false theories break down the boundaries of Vedic injunctions.**
+</details>
+</details>
 </details>
 
 #### श्लोक-२४
@@ -2051,8 +2476,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2084,16 +2507,6 @@ Impelled by winds clouds showered nectar down to creatures below just as Lords o
 ब्राह्मणर प्रेरणॆयिन्द धनिकरादवरु जनोपयोगि कल्याण कार्यगळन्नु माडुवन्तॆ, वर्षाकालदल्लि वायुविन प्रेरणॆयिन्द दट्टवाद मेघगळु प्राणिगळ हितद सलुवागि अमृतमयवाद नीरन्नु सुरिसुत्तवॆ. ॥24॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**व्यमुञ्चन्न् इति** । वायुना नुन्नाः प्रेरिताः सन्तो घना मेघा भूतेभ्यो ऽमृतवज्-जीवन-हेतुं जलं व्यमुञ्चन्, यथा द्विजैः पुरोहितादिभिः ईरिताः प्रेरिताः विश्पतयो जनाध्यक्षा राजानः उचित-कालेषु आशिषः कामान् अर्थिभ्यो विमुञ्चन्ति तद्वत् । राजभिः एवं भवितव्यम् इत्य् उक्तं भवति ॥ २४ ॥
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-प्रेरिताः विशो वैश्याः तेषां पतयः दासदासीजनाध्यक्षाः ॥ २४-२५ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **नुन्नाः** प्रेरिताः । **आशिषः** कामान् । **विश्पतयो** राजानः, वणिजां पतयो व । **द्विजेरिताः** पुरोहितैर् उक्ताः ॥२४॥
@@ -2106,6 +2519,21 @@ Impelled by winds clouds showered nectar down to creatures below just as Lords o
 > अमृतं व्योम्नि देवान्ने यज्ञ-शेषे रसायने । >
 > अयाचिते जले दुग्धे मोक्षे\ऽन्ने हेम्नि गो-रसे ॥ इति यादवः ॥ २२ > ॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**व्यमुञ्चन्न् इति** । वायुना नुन्नाः प्रेरिताः सन्तो घना मेघा भूतेभ्यो ऽमृतवज्-जीवन-हेतुं जलं व्यमुञ्चन्, यथा द्विजैः पुरोहितादिभिः ईरिताः प्रेरिताः विश्पतयो जनाध्यक्षा राजानः उचित-कालेषु आशिषः कामान् अर्थिभ्यो विमुञ्चन्ति तद्वत् । राजभिः एवं भवितव्यम् इत्य् उक्तं भवति ॥ २४ ॥
+</details>
+
+<details><summary>श्रीसुदर्शनसूरिः</summary>
+
+प्रेरिताः विशो वैश्याः तेषां पतयः दासदासीजनाध्यक्षाः ॥ २४-२५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2126,6 +2554,22 @@ Impelled by winds clouds showered nectar down to creatures below just as Lords o
 
 **नुन्नाः** प्रेरिताः **आशिषः** कामान् **विश्पतयो** राजानः **द्विजैरीरिताः** प्रवर्तिताः इति राज्ञाम् उपादेया ॥२४॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*vyamuñcan* — they released; *vāyubhiḥ* — by the winds; *nunnāḥ* — impelled; *bhūtebhyaḥ* — to all living beings; *ca* — and; *amṛtam* — their nectarean water; *ghanāḥ* — the clouds; *yathā* — as; *āśiṣaḥ* — charitable benedictions; *viṭ*-*patayaḥ* — kings; *kāle* *kāle* — from time to time; *dvija* — by the *brāhmaṇas*; *īritāḥ* — encouraged.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The clouds, impelled by the winds, released their nectarean water for the benefit of all living beings, just as kings, instructed by their brāhmaṇa priests, dispense charity to the citizens.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Prabhupāda comments: “In the rainy season, the clouds, tossed by the wind, deliver water, which is welcomed like nectar. When the Vedic followers, the *brāhmaṇas,* inspire rich men like kings and the wealthy mercantile community to give charity in the performance of great sacrifices, the distribution of such wealth is also nectarean. The four sections of human society, namely the *brāhmaṇas,* the *kṣatriyas,* the *vaiśyas* and the *śūdras,* are meant to live peacefully in a cooperative mood; this is possible when they are guided by expert Vedic *brāhmaṇas* who perform sacrifices and distribute wealth equally.”
+</details>
+</details>
 </details>
 
 #### श्लोक-२५
@@ -2137,8 +2581,6 @@ Impelled by winds clouds showered nectar down to creatures below just as Lords o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2164,11 +2606,6 @@ When the forest was thus in the most thriving condition with Kharjuras and Jambu
 वर्षाऋतुविनल्लि वृन्दावनवु हीगॆ शोभाय मानवागिद्दु, पक्ववाद खर्जूरदिन्दलू, नेरळॆ हण्णुगळिन्दलू समृद्धवागित्तु. अन्तह सुन्दरवाद वनदल्लि विहरिसलु राम-श्यामरु गॊल्ल बालकरॊडनॆ मत्तु गोवुगळ जॊतॆगॆ प्रवेशिसिदरु. ॥25॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तद् एवं वर्षर्तुम् अनुवर्ण्याथ तदा कृतानि कानिचिद् भगवच्-चेष्टितानि वर्णयति **एवम् इत्य्-आदिभिः** सप्तभिः । इत्थं पक्वानि खर्जूरादि-फलान्य् अस्मिन् सन्तीति तद्वत् । तद्-वर्षिष्ठं वृद्धं प्रभूतम् इति यावत् । वनं हरिः सबल-देवो गोपालैस् सह रन्तुं प्राविशत् ॥ २५ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 प्रावृषि कृतां क्रीडां वर्णयति---एवं वनम् इति सप्तभिः । **वर्षिष्ठं** समृद्धम् ॥२५॥
@@ -2178,6 +2615,21 @@ When the forest was thus in the most thriving condition with Kharjuras and Jambu
 
 *प्रावृषि* वर्ष-र्तौ । **तद् वनं** वृन्डवनम् । अतिशयेन वृद्धं **वर्षिष्ठं** समृद्धम् । वर्षं वृष्टिस् तद् विद्यतेऽस्येति वर्षम्, मत्व्-अर्थीयोऽच् । अतिशयेन वर्षं वर्षिष्ठं प्रभूत-वर्षोपेतम् इति वा ॥२५॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+एवमिति ॥ एवं वर्षिष्ठं समृद्धं पक्वखर्जूरजम्बुमत् तत् वृन्दावनं गोगोपालैर्वृतः सबलो हरिः रन्तुं प्राविशत् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तद् एवं वर्षर्तुम् अनुवर्ण्याथ तदा कृतानि कानिचिद् भगवच्-चेष्टितानि वर्णयति **एवम् इत्य्-आदिभिः** सप्तभिः । इत्थं पक्वानि खर्जूरादि-फलान्य् अस्मिन् सन्तीति तद्वत् । तद्-वर्षिष्ठं वृद्धं प्रभूतम् इति यावत् । वनं हरिः सबल-देवो गोपालैस् सह रन्तुं प्राविशत् ॥ २५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2201,9 +2653,15 @@ When the forest was thus in the most thriving condition with Kharjuras and Jambu
 प्रावृषं वर्णयित्वा तदानीन्तनीं हरेर् लिलाम् आह---सप्तभिः । **वर्षिष्ठं** समृद्धम् ॥२५॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-एवमिति ॥ एवं वर्षिष्ठं समृद्धं पक्वखर्जूरजम्बुमत् तत् वृन्दावनं गोगोपालैर्वृतः सबलो हरिः रन्तुं प्राविशत् ।
+*evam* — thus; *vanam* — forest; *tat* — that; *varṣiṣṭham* — most resplendent; *pakva* — ripe; *kharjura* — dates; *jambu* — and *jambu* fruits; *mat* — having; *go* — by the cows; *gopālaiḥ* — and the cowherd boys; *vṛtaḥ* — surrounded; *rantum* — with the purpose of playing; *sa*-*balaḥ* — accompanied by Lord Balarāma; *prāviśat* — He entered; *hariḥ* — Lord Kṛṣṇa.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**When the Vṛndāvana forest had thus become resplendent, filled with ripe dates and jambu fruits, Lord Kṛṣṇa, surrounded by His cows and cowherd boyfriends and accompanied by Śrī Balarāma, entered that forest to enjoy.**
+</details>
 </details>
 </details>
 
@@ -2216,8 +2674,6 @@ When the forest was thus in the most thriving condition with Kharjuras and Jambu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2249,6 +2705,18 @@ _________________
 कॆच्चलुगळल्लि हालु तुम्बि भारवाद्दरिन्द हसुगळु निधानवागि नडॆदु होगुत्तिद्दवु. भगवान् श्रीकृष्णनु अवुगळ हॆसरिडिदु कूगिदाग अवु प्रेमपरवशरागि बेग-बेगने ओड तॊडगिदवु. हीगॆ ओडुवाग अवुगळ कॆच्चलुगळिन्द हालु धाराकारवागि सुरियुत्तित्तु. ॥26॥
 </details>
 
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+दुग्धाधार-स्थलम् ऊधस् तस्य भारेण । **स्नुत-स्तनीः** क्षरित-स्तन्यः ॥२६॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+धेनव इति ॥ भूयसा महता ऊधोभारेण मन्दगामिन्योऽपि धेनवो भगवता आहूताः स्नुतस्तनीः स्नुतस्तन्यः सत्यः । पूर्वसवर्णदीर्घ आर्षः । स्तुतस्तना इत्यपि पाठः । प्रीत्या द्रुतं ययुः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 भूयसा ऊधसः पयः-कोशस्य भारेण मन्दगामिन्यो ऽपि धेनवो भगवता आहूताः स्नुत-स्तन्यस् सत्यो द्रुतम् एव ययुः ॥ २६ ॥
@@ -2258,11 +2726,9 @@ _________________
 
 ऊधः क्षीराधारस्थानम् ॥ २६ ॥ 
 </details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-दुग्धाधार-स्थलम् ऊधस् तस्य भारेण । **स्नुत-स्तनीः** क्षरित-स्तन्यः ॥२६॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2284,9 +2750,20 @@ _________________
 **स्नुत-स्तनीर्** इति प्रथमार्थे द्वीतीया प्रीति-चिह्नम् इदम् ॥२६॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-धेनव इति ॥ भूयसा महता ऊधोभारेण मन्दगामिन्योऽपि धेनवो भगवता आहूताः स्नुतस्तनीः स्नुतस्तन्यः सत्यः । पूर्वसवर्णदीर्घ आर्षः । स्तुतस्तना इत्यपि पाठः । प्रीत्या द्रुतं ययुः ।
+*dhenavaḥ* — the cows; *manda*-*gāminyaḥ* — moving slowly; *ūdhaḥ* — of their udders; *bhāreṇa* — because of the weight; *bhūyasā* — very great; *yayuḥ* — they went; *bhagavatā* — by the Lord; *āhūtāḥ* — being called; *drutam* — quickly; *prītyā* — out of affection; *snuta* — wet; *stanāḥ* — their udders.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The cows had to move slowly because of their weighty milk bags, but they quickly ran to the Supreme Personality of Godhead as soon as He called them, their affection for Him causing their udders to become wet.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Prabhupāda comments, “The cows, being fed by new grasses, became very healthy, and their milk bags were all very full. When Lord Kṛṣṇa called them by name, they immediately came to Him out of affection, and in their joyful condition the milk flowed from their bags.”
+</details>
 </details>
 </details>
 
@@ -2299,8 +2776,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2326,6 +2801,23 @@ As he passed through the woods he saw the sylvan people highly rejoiced, rows of
 आ वृन्दावनदल्लि श्रीकृष्णनु आनन्दतुन्दिलराद वनवासिगळन्नु, जेनन्नु सुरिसुत्तिरुव वृक्षगळन्नु, मैतुम्बि भोर्गरॆयुत्ता हरियुत्तिद्द गिरिनदिगळन्नु, अवुगळ समीपदल्ले इद्द गुहॆगळन्नु नोडिदनु. ॥27॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**वनौकसः** पुलिन्दीः **प्रमुदिता** भगवान् **ददृशे** । तथा **वन-राजीर् मधु-च्युतो** मधु-स्रवा ददृशे । **गिरेः** सकाशाज् **जल-धाराश्** च तासां **नादाद्** **आसन्ना** निकट-वर्तिनीर् **गुहाश्** च। यद् वा, वनौकसः प्रमुदिता आसन् । तथा वन-राजीर् वन-राजयो वन-परम्परा मधु-च्युत आसन् । गिरेर् जल-धारा आसन् । तान् एवं-भूतान् **आददृशे** सर्वतो ददर्श भगवान् । तथा धाराणां नादान् गुहाश् चेति ॥२७॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+यद् वा, **वनौकसो** गावो मृगादयश् च । **प्रमुदिताः** प्रकृष्टानन्दाः । आसन्न् इति क्रिया-पदं पृथक् कृत्वा सर्वेषां पदानां प्रथमान्तता बोध्या । मधु-च्युतश् चोतन्-मकरन्दाः । गो-पक्षे मधु मधुरं क्षीरं च्योतन्ति स्रवन्तीति **मधु-च्युतः** ॥२७॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+वनौकस इति ॥ तदा वनौकसः पुलिन्दमृगपक्ष्यादयः सर्वे प्रमुदिता आसन् तथा गिरेः सकाशात् जलधारा आसन् । तदा श्रीकृष्णोऽपि वनराजीर्मधुच्युतो मधुस्रुत आ सर्वतः ददृशे । तदार्थः । गिरिरुहाश्च रम्या आ ददृशे तथा धाराणां कीचकपक्ष्यादीनां चानेकविधान् नादान्मनोहरशब्दांश्च शुश्राव । अत्र ययोचितशेषेण सर्वत्रान्वयः । यद्वा । तत्र कृष्णो वनौकसः पुलिन्दीः प्रमुदिताः ददृशे । वनराजीर्मधुच्युतो ददृशे । गिरेः सकाशाज्जलधारा दूरवर्तिनींरपि नादाद्धेतोरसन्ना निकटवर्तिनीः ददृशे । गुहाश्च ददृशे । अयं च नादादिति पञ्चम्यन्तपाठेऽर्थः । नादानिति पाठे जलधाराः आसन्नाः गिरेर्गुहाश्च ददृशे । धाराणां गुहानां च नादान् शुश्रावेति शेषः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 वनौकः-प्रभृतीन् [^v45]ददर्शेत्य् अन्वयः । प्रमुदिताः मधु-च्युत इति च वनराजी इत्य् अस्य विशेषणं, मधु-च्युतः मधूनि स्रवन्त्यः प्रमुदिताः फल-पुष्प-समृद्धिभिः मुदिता इव स्थिताः [^v46]वनौकसः पुलिन्दीर् इति वा । गिरेः सकाशात् जल-धारास् तासां नादान् आसन्ना निकटवर्तिनीः गुहाश् च ददृशुः इत्य् अर्थः ॥ २७ ॥
@@ -2340,16 +2832,9 @@ As he passed through the woods he saw the sylvan people highly rejoiced, rows of
 
 जलधारागिरे निर्झरयुक्तगिरेः नादसमदाना: निर्झरनादेन समनादाः ॥ २७ ॥  
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**वनौकसः** पुलिन्दीः **प्रमुदिता** भगवान् **ददृशे** । तथा **वन-राजीर् मधु-च्युतो** मधु-स्रवा ददृशे । **गिरेः** सकाशाज् **जल-धाराश्** च तासां **नादाद्** **आसन्ना** निकट-वर्तिनीर् **गुहाश्** च। यद् वा, वनौकसः प्रमुदिता आसन् । तथा वन-राजीर् वन-राजयो वन-परम्परा मधु-च्युत आसन् । गिरेर् जल-धारा आसन् । तान् एवं-भूतान् **आददृशे** सर्वतो ददर्श भगवान् । तथा धाराणां नादान् गुहाश् चेति ॥२७॥
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-यद् वा, **वनौकसो** गावो मृगादयश् च । **प्रमुदिताः** प्रकृष्टानन्दाः । आसन्न् इति क्रिया-पदं पृथक् कृत्वा सर्वेषां पदानां प्रथमान्तता बोध्या । मधु-च्युतश् चोतन्-मकरन्दाः । गो-पक्षे मधु मधुरं क्षीरं च्योतन्ति स्रवन्तीति **मधु-च्युतः** ॥२७॥
-</details>
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2373,9 +2858,15 @@ As he passed through the woods he saw the sylvan people highly rejoiced, rows of
 **वनौकसः** पुलिन्दीः **प्रमुदिताः** **मधूनां च्युत** क्षरणं यासु, ता **वनराजीः । गिरेर् जल-धाराश्** च दूर-वर्तिनीर् अपि **नादाद्** धेतोर् **आसन्नाः** समीप-वर्तिनीर् **ददर्श** **हरिः,** **गुहाश्** च **ददर्श** ॥२७॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-वनौकस इति ॥ तदा वनौकसः पुलिन्दमृगपक्ष्यादयः सर्वे प्रमुदिता आसन् तथा गिरेः सकाशात् जलधारा आसन् । तदा श्रीकृष्णोऽपि वनराजीर्मधुच्युतो मधुस्रुत आ सर्वतः ददृशे । तदार्थः । गिरिरुहाश्च रम्या आ ददृशे तथा धाराणां कीचकपक्ष्यादीनां चानेकविधान् नादान्मनोहरशब्दांश्च शुश्राव । अत्र ययोचितशेषेण सर्वत्रान्वयः । यद्वा । तत्र कृष्णो वनौकसः पुलिन्दीः प्रमुदिताः ददृशे । वनराजीर्मधुच्युतो ददृशे । गिरेः सकाशाज्जलधारा दूरवर्तिनींरपि नादाद्धेतोरसन्ना निकटवर्तिनीः ददृशे । गुहाश्च ददृशे । अयं च नादादिति पञ्चम्यन्तपाठेऽर्थः । नादानिति पाठे जलधाराः आसन्नाः गिरेर्गुहाश्च ददृशे । धाराणां गुहानां च नादान् शुश्रावेति शेषः ।
+*vana*-*okasaḥ* — the aborigine girls of the forest; *pramuditāḥ* — joyful; *vana*-*rājīḥ* — the trees of the forest; *madhu*-*cyutaḥ* — dripping sweet sap; *jala*-*dhārāḥ* — waterfalls; *gireḥ* — on the mountains; *nādāt* — from their resounding; *āsannāḥ* — nearby; *dadṛśe* — He observed; *guhāḥ* — caves.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The Lord saw the joyful aborigine girls of the forest, the trees dripping sweet sap, and the mountain waterfalls, whose resounding indicated that there were caves nearby.**
+</details>
 </details>
 </details>
 
@@ -2388,8 +2879,6 @@ As he passed through the woods he saw the sylvan people highly rejoiced, rows of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2419,6 +2908,18 @@ _________________
 मळॆयु बन्दाग श्रीकृष्णनु कॆलवॊम्मॆ मरद पॊटरॆगळल्लियू, कॆलवु वेळॆ गुहॆगळल्लियू अडगिकॊळ्ळुत्तिद्दनु. कॆलवुवेळॆ गड्डॆ गॆणसु-हण्णुगळन्नु तिन्नुत्ता गोपबालकरॊन्दिगॆ आटवाडुत्तिद्दनु. ॥28॥
 </details>
 
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**वनस्पति-क्रोडे** वृक्ष-मूले । यद् वा, वनस्पतीनां क्रोदं सुखं येन, स वनस्पति-क्रोडः । इन्द्रस् तस्मिन्न् **अभिवर्षति** सति। क्रोदः शनौ शुकरे नारक्षोङ्क-सुख-सद्मसु इति धरणिः । **कन्दानि** शालूकादीनि, **मूलानि** मधुर-मूलकादीनि, **फलान्य्** आम्रब्व्-आदीनि ॥२८॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+क्वचिदिति ॥ कन्दमूलफलाशनो भगवान् देवे वर्षति सति क्वचित्कदाचित् वनस्पतिक्रोडे कदाचिद्गिरिगुहायां वा निर्विशन् । निर्विश्येति च पाठः । रेमे । कन्दो वर्त्तलो मूलं दीर्घम् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 कदाचित् पर्जन्ये अभितो वर्षति सति वनस्पति-क्रोडे वृक्ष-मूले गुहायां वा प्रविशन् [^v47]भगवान् कन्दानि मूलानि फलान्य् एव अशनं यस्य तथा भूतो रेमे ॥ २८ ॥
@@ -2431,11 +2932,9 @@ _________________
 
 क्रोडे मध्यभागे ॥ २८- ३७ ॥ 
 </details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**वनस्पति-क्रोडे** वृक्ष-मूले । यद् वा, वनस्पतीनां क्रोदं सुखं येन, स वनस्पति-क्रोडः । इन्द्रस् तस्मिन्न् **अभिवर्षति** सति। क्रोदः शनौ शुकरे नारक्षोङ्क-सुख-सद्मसु इति धरणिः । **कन्दानि** शालूकादीनि, **मूलानि** मधुर-मूलकादीनि, **फलान्य्** आम्रब्व्-आदीनि ॥२८॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2457,9 +2956,20 @@ _________________
 मेघेऽ**भितो** **वर्षति** सति **वनस्पतेस्** तरोः **क्रोडे** गुहायां वा निर्विशन् धावित्वा विशन् **रेमे** । **कन्द-मूलयोर्** वर्तुलत्व-दीर्घत्वाभ्यां भेदः ॥२८॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-क्वचिदिति ॥ कन्दमूलफलाशनो भगवान् देवे वर्षति सति क्वचित्कदाचित् वनस्पतिक्रोडे कदाचिद्गिरिगुहायां वा निर्विशन् । निर्विश्येति च पाठः । रेमे । कन्दो वर्त्तलो मूलं दीर्घम् ।
+*kvacit* — sometimes; *vanaspati* — of a tree; *kroḍe* — in the hollow; *guhāyām* — in a cave; *ca* — or; *abhivarṣati* — when it was raining; *nirviśya* — entering; *bhagavān* — the Supreme Lord; *reme* — enjoyed; *kanda*-*mūla* — roots; *phala* — and fruits; *aśanaḥ* — eating.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**When it rained, the Lord would sometimes enter a cave or the hollow of a tree to play and to eat roots and fruits.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Sanātana Gosvāmī explains that during the rainy season bulbs and roots are very tender and palatable, and Lord Kṛṣṇa would eat them along with wild fruits found in the forest. Lord Kṛṣṇa and His young boyfriends would sit in the hollow of a tree or within a cave and enjoy pastimes while waiting for the rain to stop.
+</details>
 </details>
 </details>
 
@@ -2472,8 +2982,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2501,15 +3009,30 @@ _________________
 कॆलवु वेळॆ श्रीकृष्णनु नदिय तीरद बण्डॆय मेलॆ बलराम नॊडनॆयू, गोपबालकरॊन्दिगू कुळितु मनॆयिन्द तन्द मॊसरन्नवन्नु मॆल्लुत्तिद्दनु. ॥29॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-कदाचित् गृहाद् आनीतं दध्य्-अन्नं सलिल-समीपे स्थितायां शिलायां पात्र-भूतायां सह-भोजनीयैः गोपैस् सह बुभुजे ॥ २९ ॥
-</details>
-
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 **संभोजनीयः** श्रीदामादिभिर्-गोपैः ॥२९॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+वणिजां पतयो वा । एत्वाद्यभाव आर्षः । काले काले दुःखितेभ्यः प्राणिभ्यः आशिषः कामान् प्रयच्छन्ति तथा ।  
+दधीति ॥ सङ्कर्षणेनान्वितः सहितः श्रीकृष्णः संभोजनीयैः सह भोजनयोग्यैः सखिभिर्गोपैः सह सलिलस्यान्तिके समीपे शिलायामुपविश्य गृहादुपानीतं दध्योदनं बुभुजे । अद्यापि कुण्डतटे भोजनस्थल्यो लोकैर्दृश्यन्ते ।  
+शाद्वलेति द्वयम् ॥ शाद्वलं हरिततृणविशिष्टो देशः तदुपरि संविश्य तृणं रोमन्थेन चर्वतः तृप्तान् मोलितेक्षणान् वृषान् वत्सतरान् दम्यान् स्वस्य ऊधसो भारेण श्रमो यासां ताः गाश्च वीक्ष्य तथा सर्वभूतानां मुदावहाम् आत्मनः शक्त्या आह्लादनीनाम्न्या उपबृंहितां संवर्द्धितां तां प्रावृट्श्रियं च वीक्ष्य भगवान् तां पूजयांचक्रे बहुमन्यत ।  
+३१ ॥ एवमिति ॥ एवं क्रीडापरत्वेन तस्मिन् व्रजे रामकेशवयोनिवसतोः सतोः विगतानि अभ्राणि यस्यां स्वच्छानि अम्वूनि यस्याम् अपरूपः शान्तः अनिलो यस्यां सा च सा च शरत्समभवत् ।  
+३२ ॥ शरदेति ॥ नीरजानां कुमुदादीनामुत्पत्तिर्यया तया शारदा हेतुना नीराणि प्रकृतिं स्वच्छतां मधुरतां च निजस्वभावं ययुः । यथा दुःसङ्गेन योगभ्रष्टानां चेतांसि पुनर्योगस्य भक्तियोगस्य नितरां सेवया प्रकृतिं स्वच्छतां याति तद्वत् ।  
+३३ ॥ व्योम्न इति ॥ यथा चतुर्णामाश्रमिणामशुभं कष्टं श्रीकृष्णे जाता भक्तिः हरति "तावत्कर्माणि कुर्वीत न निर्विद्येत यावता ॥ मत्कथाश्रवणादौ वा श्रद्धा यावन्न जायते ॥ " इत्याद्युक्तेः । तथा व्योमादीनां चतुर्णां मेघादिचतुरो मलान् शरदहरदित्यन्वयः । तथा हि यथा ब्रह्मचारिणो गुर्वर्थजलाहरणादिश्रमं भक्तिर्हरति तया परिपूर्णस्य कृतार्थस्य गुरुणा प्रयोजनाभावात् गुरुभिरपि
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+कदाचित् गृहाद् आनीतं दध्य्-अन्नं सलिल-समीपे स्थितायां शिलायां पात्र-भूतायां सह-भोजनीयैः गोपैस् सह बुभुजे ॥ २९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2531,14 +3054,15 @@ _________________
 **उपानीतं** गृह-जनैः प्रापितः **सम्भोजनीयैः** सह-भोजयितव्यैर् जातिभिः सहः सम्वाद-शब्दवत् सम् इति सहार्थकं । **सलिलान्तिके शिलायाम्** उपविश्य ॥२९॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-वणिजां पतयो वा । एत्वाद्यभाव आर्षः । काले काले दुःखितेभ्यः प्राणिभ्यः आशिषः कामान् प्रयच्छन्ति तथा ।  
-दधीति ॥ सङ्कर्षणेनान्वितः सहितः श्रीकृष्णः संभोजनीयैः सह भोजनयोग्यैः सखिभिर्गोपैः सह सलिलस्यान्तिके समीपे शिलायामुपविश्य गृहादुपानीतं दध्योदनं बुभुजे । अद्यापि कुण्डतटे भोजनस्थल्यो लोकैर्दृश्यन्ते ।  
-शाद्वलेति द्वयम् ॥ शाद्वलं हरिततृणविशिष्टो देशः तदुपरि संविश्य तृणं रोमन्थेन चर्वतः तृप्तान् मोलितेक्षणान् वृषान् वत्सतरान् दम्यान् स्वस्य ऊधसो भारेण श्रमो यासां ताः गाश्च वीक्ष्य तथा सर्वभूतानां मुदावहाम् आत्मनः शक्त्या आह्लादनीनाम्न्या उपबृंहितां संवर्द्धितां तां प्रावृट्श्रियं च वीक्ष्य भगवान् तां पूजयांचक्रे बहुमन्यत ।  
-३१ ॥ एवमिति ॥ एवं क्रीडापरत्वेन तस्मिन् व्रजे रामकेशवयोनिवसतोः सतोः विगतानि अभ्राणि यस्यां स्वच्छानि अम्वूनि यस्याम् अपरूपः शान्तः अनिलो यस्यां सा च सा च शरत्समभवत् ।  
-३२ ॥ शरदेति ॥ नीरजानां कुमुदादीनामुत्पत्तिर्यया तया शारदा हेतुना नीराणि प्रकृतिं स्वच्छतां मधुरतां च निजस्वभावं ययुः । यथा दुःसङ्गेन योगभ्रष्टानां चेतांसि पुनर्योगस्य भक्तियोगस्य नितरां सेवया प्रकृतिं स्वच्छतां याति तद्वत् ।  
-३३ ॥ व्योम्न इति ॥ यथा चतुर्णामाश्रमिणामशुभं कष्टं श्रीकृष्णे जाता भक्तिः हरति "तावत्कर्माणि कुर्वीत न निर्विद्येत यावता ॥ मत्कथाश्रवणादौ वा श्रद्धा यावन्न जायते ॥ " इत्याद्युक्तेः । तथा व्योमादीनां चतुर्णां मेघादिचतुरो मलान् शरदहरदित्यन्वयः । तथा हि यथा ब्रह्मचारिणो गुर्वर्थजलाहरणादिश्रमं भक्तिर्हरति तया परिपूर्णस्य कृतार्थस्य गुरुणा प्रयोजनाभावात् गुरुभिरपि
+*dadhi*-*odanam* — boiled rice mixed with yogurt; *samānītam* — sent; *śīlāyām* — on a stone; *salila*-*antike* — near the water; *sambhojanīyaiḥ* — who would take meals with Him; *bubhuje* — He ate; *gopaiḥ* — together with the cowherd boys; *saṅkarṣaṇa*-*anvitaḥ* — in the company of Lord Balarāma.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Lord Kṛṣṇa would take His meal of boiled rice and yogurt, sent from home, in the company of Lord Saṅkarṣaṇa and the cowherd boys who regularly ate with Him. They would all sit down to eat on a large stone near the water.**
+</details>
 </details>
 </details>
 
@@ -2551,8 +3075,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -2571,6 +3093,13 @@ _________________
 तृप्तान्व षान्वत्सतरान् गाश्च स्वोधोभरश्रमाः ॥
 </details>
 
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**वत्सतरान्** अल्प-वत्सान् ॥३०॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 क्वचित् शाद्वलोपरि हरित-तृणाकीर्ण-प्रदेशे उपविश्य वृषादीन् वीक्ष्य भगवान् सर्व-भूतार्णां मुदम् आवहतीति तथा तां आत्म-शक्त्या स्व-सङ्कल्पात्मिकया उपबृंहितां प्रवर्धितां तां प्रावृट्-श्रियं पूजयाञ् चक्रे बह्वम् अन्येतेत्य् अन्वयः । चर्वतो मीलितेक्षणान् दृप्तान् इति वृषान् इत्य् अस्य विशेषणम्, चर्वतः तृणानि खादतः मीलितानीक्षणानि यैस् तान् दृप्तान् गर्वितान् स्वोधसां भरेण[^v48] श्रमो यासां ताः गाश् च ॥ ३० ॥
@@ -2578,11 +3107,9 @@ _________________
 [^v48]: A,B add भारेण
 
 </details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**वत्सतरान्** अल्प-वत्सान् ॥३०॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2598,6 +3125,22 @@ _________________
 
 **चर्वतो** रोमन्थायमानात् अत्र पश्यन्न् इति शेषः। **बुभुजे** इति पूर्व-स्थेन आनुषङ्गः ॥३०॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śādvala* — a grassy patch; *upari* — upon; *saṁviśya* — sitting; *carvataḥ* — who were grazing; *mīlita* — closed; *īkṣaṇān* — their eyes; *tṛptān* — satisfied; *vṛṣān* — the bulls; *vatsatarān* — the calves; *gāḥ* — the cows; *ca* — and; *sva* — their own; *ūdhaḥ* — of the milk bags; *bhara* — by the weight; *śramāḥ* — fatigued; *prāvṛṭ* — of the rainy season; *śriyam* — the opulence; *ca* — and; *tām* — that; *vīkṣya* — seeing; *sarva*-*kāla* — always; *sukha* — pleasure; *āvahām* — giving; *bhagavān* — the Supreme Personality of Godhead; *pūjayām* *cakre* — honored; *ātma*-*śakti* — from His internal potency; *upabṛṁhitām* — expanded.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Lord Kṛṣṇa watched the contented bulls, calves and cows sitting on the green grass and grazing with closed eyes, and He saw that the cows were tired from the burden of their heavy milk bags. Thus observing the beauty and opulence of Vṛndāvana’s rainy season, a perennial source of great happiness, the Lord offered all respect to that season, which was expanded from His own internal potency.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The lush beauty of the rainy season in Vṛndāvana is meant to enhance the pleasure pastimes of Śrī Kṛṣṇa. Thus, to set the scene for the Lord’s loving affairs, His internal potency makes all the arrangements described in this chapter.
+</details>
+</details>
 </details>
 
 #### श्लोक-३१
@@ -2609,8 +3152,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau (vv. 30–31)</summary>
 
@@ -2637,6 +3178,8 @@ The glorious Hari was gratified to see bulls lying on the green and chewing the 
 
 **ताम्** पूर्वोक्ताम् । **आत्म-शक्त्या** मायया **उपबृंहिताम्** ॥३१॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2689,6 +3232,7 @@ The glorious Hari was gratified to see bulls lying on the green and chewing the 
 **आत्म-शक्त्या** ह्लादिन्या **उपबृंहितां** जोषितां **पूजयाञ्चक्रे** श्लाघितवान् ॥३१॥
 </details>
 </details>
+</details>
 
 #### श्लोक-३२
 
@@ -2699,8 +3243,6 @@ The glorious Hari was gratified to see bulls lying on the green and chewing the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2730,6 +3272,18 @@ While Rama and Krishna thus dwelt at Vraja, there set in the season of *Sarad* c
 हीगॆ राम-केशवरिब्बरू महदानन्ददिन्द व्रजदल्लि निवासमाडुत्तिरलागि, वर्षाऋतुवु कळॆदु शरदृतुविन आगमनवायितु. आकाशवु मोडगळिल्लदॆ निर्मलवायितु. वायुवु मन्द-मन्दवागि बीसतॊडगितु. ॥32॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अथ शरदं वर्णयति---**एवं निवसतोर्** इत्य् अष्टादशभिः । \[**व्यभ्रा**\] विगतान्य् अभ्राणि यस्याः सा, **स्वच्छान्य् अम्बूनि** यस्यां सा, **अपरुषः** शान्तोऽ**निलो** यस्यां सा च सा च ॥३२॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**अपरुषो** ऽनिष्ठुरः ॥३०॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 अथ शरदागमम् आह — **एवम् इति** । तस्मिन् व्रजे इत्थं निवसतोः [^v49]राम-केशवयोः[^v49] [^50]समभवत् सम्यक्-प्रावर्तत । कथम्भूता ? विगतानि अभ्राणि यस्यां स्वच्छान्य् अम्बूनि यस्यां, अपरुषस् सुख-स्पर्शो ऽनिलो [^v51]वायुः यस्यां, ततस् त्रयाणां कर्मधारयः ॥ ३१,३२ ॥
@@ -2741,16 +3295,9 @@ While Rama and Krishna thus dwelt at Vraja, there set in the season of *Sarad* c
 [^v51]: K,T,W omit वायुः
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-अथ शरदं वर्णयति---**एवं निवसतोर्** इत्य् अष्टादशभिः । \[**व्यभ्रा**\] विगतान्य् अभ्राणि यस्याः सा, **स्वच्छान्य् अम्बूनि** यस्यां सा, **अपरुषः** शान्तोऽ**निलो** यस्यां सा च सा च ॥३२॥
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**अपरुषो** ऽनिष्ठुरः ॥३०॥
-</details>
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2771,6 +3318,17 @@ While Rama and Krishna thus dwelt at Vraja, there set in the season of *Sarad* c
 
 अथ शरद् ऋतुं वर्णयति---**एवम्** इत्य् आद्य्-अष्टादशभिः **स्वच्छान्य्-अम्बूनि** यस्यां **अपरुषोऽनिलो** यस्यां सा च सा च सा ॥३२॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*evam* — in this manner; *nivasatoḥ* — while the two of Them were dwelling; *tasmin* — in that; *rāma*-*keśavayoḥ* — Lord Rāma and Lord Keśava; *vraje* — in Vṛndāvana; *śarat* — the fall season; *samabhavat* — became fully manifest; *vyabhrā* — free from clouds in the sky; *svaccha*-*ambu* — in which the water was clear; *aparuṣa*-*anilā* — and the wind was gentle.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**While Lord Rāma and Lord Keśava were thus dwelling in Vṛndāvana, the fall season arrived, when the sky is cloudless, the water clear and the wind gentle.**
+</details>
+</details>
 </details>
 
 #### श्लोक-३३
@@ -2782,8 +3340,6 @@ While Rama and Krishna thus dwelt at Vraja, there set in the season of *Sarad* c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2811,6 +3367,19 @@ During Sarad that made lotuses thrive, waters regained their natural state just 
 योगभ्रष्टनादवन चित्तवु पुनः योगाभ्यास माडुवुदरिन्द निर्मलवागुवन्तॆ, सरोवरगळल्लि पुनः कमलगळु अरळि, जलाशयगळ नीरु तन्न सहजवाद स्वच्छतॆयन्नु पडॆदुकॊण्डितु. ॥33॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**नीरजानाम् उत्पत्तिर्** यया तया शरदा कृत्वा । नीरजानाम् उत्पत्त्या वा ॥३३॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**शरत्** ऋतुः अब्दर्तू शरदौ स्त्रियाम् इति कोशात् । **आश्रमिणां** ब्रह्म-चार्यादीनाम् । तया भक्त्या । तेन गुर्वर्थोदकाहरणेन । अनुपयोगात् उपयोगाभावात् । तस्य शिष्यस्य । अनियोगात् अनाज्ञापनात् । यावन् मां न विजानीयात् तात्परिचरेद् गुरुम् इत्य् आद्य् उक्तेः । अकृतार्थं नियुजीत कृतार्थ तु क्वचिन् मुनिः इत्य् उक्तेश् च । **अपो** ददातीत्य् अशब्दो मेघस् तम् । अपत्यादिभिः साङ्कर्यं सम्पर्कम् । शबलश् चित्रवर्णे ना गवि स्त्री सङ्करे त्रिषु इति धरणिः । सङ्कुला मिलिताः । मद्-भक्तस् तु चरेद् अविधि-गोचरः इत्य् उक्तेर् भक्तस्य मलधारणादेर् अनावश्यकत्वात् । एवं भक्तिवत् । यतीनाम् । सन्न्यासिनाम् । एतेन हरि-भक्ति-शून्याः सन्न्यासिनोऽपि कामादिभिस् [ताद्ञन्त]{।मर्क्} इति भावः । तद् वन् न रिक्तम् अतयो यतयोऽपि
+रुद्धास्त्रोतोगणास् तमरणं भज वासुदेवम् इति पृथुं प्रति सनत् कुमारोक्तेः ॥३३॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 अथ मुमुक्षूणां हितं दर्शयन्न् इव समीचीनैः दृष्टान्तैः शारदान् धर्मान् अनुवर्णयति **शारदानीत्य्-आदिना** यावद्-अध्याय-समाप्ति । पूर्वं शारदानि [^v52]शरत्-सम्बन्धीनि[^v52] नीराणि जलानि [^v53]निर्मलान्य् एव स्थितानि अन्तरा प्रावृषि रजोत्पत्त्या पङ्क-प्रादुर्भवेन, भ्रष्टानि इत्य् उत्तर-[^v54]स्वारस्यात् अध्याहर्तव्यम् । पुनः प्रकृतिं स्व स्व-भावं ययुः । यथा योगिनां चित्तानि निर्मलान्य् एव क्वचित् [^v55]योग-भ्रष्टान्य् अपि, पुनर् अपि पुनर् योग-निषेवया प्रकृतिं यान्ति तद्वत् । योग-भ्रंशेन चित्त-कालुष्ये सति पुनर् योगम् एव सेवेतेति शिक्षितम् । "शरदा नीर-जोत्पत्त्या" इति पाठान्तरम् । नीरजानां उत्पत्तिर् यस्यां तया शरदा हेतु-भूतया नीराणि प्रकृतिं स्वच्छ[^v56]त्वाविकारत्वशान्तत्वादि-रूपां ययुः उत्तरार्धं तु पूर्ववत् ॥ ३३ ॥
@@ -2826,17 +3395,9 @@ During Sarad that made lotuses thrive, waters regained their natural state just 
 [^v56]: A,B त्वाप्रकृतिवि
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**नीरजानाम् उत्पत्तिर्** यया तया शरदा कृत्वा । नीरजानाम् उत्पत्त्या वा ॥३३॥
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**शरत्** ऋतुः अब्दर्तू शरदौ स्त्रियाम् इति कोशात् । **आश्रमिणां** ब्रह्म-चार्यादीनाम् । तया भक्त्या । तेन गुर्वर्थोदकाहरणेन । अनुपयोगात् उपयोगाभावात् । तस्य शिष्यस्य । अनियोगात् अनाज्ञापनात् । यावन् मां न विजानीयात् तात्परिचरेद् गुरुम् इत्य् आद्य् उक्तेः । अकृतार्थं नियुजीत कृतार्थ तु क्वचिन् मुनिः इत्य् उक्तेश् च । **अपो** ददातीत्य् अशब्दो मेघस् तम् । अपत्यादिभिः साङ्कर्यं सम्पर्कम् । शबलश् चित्रवर्णे ना गवि स्त्री सङ्करे त्रिषु इति धरणिः । सङ्कुला मिलिताः । मद्-भक्तस् तु चरेद् अविधि-गोचरः इत्य् उक्तेर् भक्तस्य मलधारणादेर् अनावश्यकत्वात् । एवं भक्तिवत् । यतीनाम् । सन्न्यासिनाम् । एतेन हरि-भक्ति-शून्याः सन्न्यासिनोऽपि कामादिभिस् [ताद्ञन्त]{।मर्क्} इति भावः । तद् वन् न रिक्तम् अतयो यतयोऽपि
-रुद्धास्त्रोतोगणास् तमरणं भज वासुदेवम् इति पृथुं प्रति सनत् कुमारोक्तेः ॥३३॥
-</details>
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2857,6 +3418,17 @@ During Sarad that made lotuses thrive, waters regained their natural state just 
 
 **नीरजानाम् उत्पत्तिर्** यस्यां तया **शरदा** हेतुना प्रकृतिं स्वच्छताम् उपादेयेयम् ॥३३॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śaradā* — by the effect of the autumn season; *nīraja* — the lotus flowers; *utpattyā* — which regenerates; *nīrāṇi* — the bodies of water; *prakṛtim* — to their natural state (of cleanliness); *yayuḥ* — returned; *bhraṣṭānām* — of those who are fallen; *iva* — just as; *cetāṁsi* — the minds; *punaḥ* — once again; *yoga* — of devotional service; *niṣevayā* — by practice.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The autumn season, which regenerated the lotus flowers, also restored the various bodies of water to their original purity, just as the process of devotional service purifies the minds of the fallen yogīs when they return to it.**
+</details>
+</details>
 </details>
 
 #### श्लोक-३४
@@ -2868,8 +3440,6 @@ During Sarad that made lotuses thrive, waters regained their natural state just 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2899,14 +3469,6 @@ _________________
 भगवन्तन अनन्य भक्तियु ब्रह्मचारी, गृहस्थ, वानप्रस्थ मत्तु सन्न्यासि इवर ऎल्लर रीतिय कष्ट मत्तु अशुभगळन्नु नाशमाडिबिडुवन्तॆये, शरदृतुवु आकाशवन्नु मोडगळिन्दलू, वर्षाकालदल्लि बॆळॆद जीव-जन्तुगळन्नु, भूमियल्लि इरुव कॆसरन्नु, नीरिन कॊळॆयन्नु नाशमाडि बिट्टितु. ॥34॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**व्योम्न** इति । क्रमेण व्योम-भूत-पृथिवी-जलानां चतुर्णां अभ्र-शाबल्य-पङ्क-मलानि चत्वारि शरद् अहरत्, यथा चतुर्णाम् आश्रमिणां अशुभं कृष्ण-भक्तिः हरति तद्वत् । तत्राब्दं मेघं भूतानां ज्योतिस्-सलिल-मरुतां शाबल्यं सम्पर्कं वर्षासु तेषां मिथस्-सम्पर्काच्-छरदि तन्-निवृत्तेर् इति भावः । यथा कृष्ण-भक्तिः ब्रह्म-चारिणो गुरूपदिष्टार्थ-ग्रहण-प्रतिबन्धकम् अज्ञानात्मकम् अशुभं हरति, यथा च गृहस्थस्य विषय-सङ्ग-दोषं यथा वनस्थस्य कदाचिद् अशक्त्या स्वाश्रमोचित-धर्मानुष्ठान-प्रयुक्त-प्रत्यवायम्, यथा च यतिनः कृष्ण-प्राप्ति-प्रतिबन्धकं पुण्य-पापात्मकं [^v57]संवासनं कामादि-दोष-रूपं[^v57] अशुभं हरति तथेत्य् अर्थः । अनेनावश्यं चतुर्भिर् अपि आश्रमिभिः कृष्ण-भक्तिः कार्येत्य् उक्तम् ॥ ३४ ॥
-
-[^v57]: T,W omit
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **व्योम्नोऽब्दम्** इति व्योमादीनां चतुर्णां चतुरो **मलान्** **शरद्** अहरत्, **आश्रमिणां** चतुर्णां **कृष्णे** जाता **भक्तिर्** **यथाशुभम्** असुखं हरति । तथा हि, ब्रह्मचारिणो गुर्व्-अर्थोदकाहरणादि-कष्टं यथा भक्तिर् हरति । तया पूर्णस्य तेनानुपयोगात् । गुरुभिर् अपि कृतार्थस्य तस्यानियोगात् । एवं व्योम्नोऽब्दं शरज् **अहार** । यथा च गृहिणोऽपत्यादि-साङ्कर्यं भक्तिर् हरति, विविक्त-वास-रुच्य्-उत्पत्तेः । तथा **भूतानां शाबल्यं** साङ्कर्यं शरत् । वर्षासु वृष्टिभिया सङ्कुलानि वसन्ति । यथा च वन-स्थस्य मल-धारण-क्लेशं भक्तिर् हरति एवं **भुवः पङ्कं** शरत् । यथा च यतीनां कामादि-वासनाम् अलं श्री-कृष्ण-भक्तिर् हरति एवम् **अपां** मलं शरद् इति ॥३४॥
@@ -2922,6 +3484,19 @@ _________________
 
 ननु, सर्वदा सर्वेभ्यः किम् अर्थं न ददतीत्य् आह---अयं भावः इति । उपाध्याया देवान्दातिरिक्त-शस्त्र्दाध्यापका यथा कर्म-विद्यां सर्वेभ्यो ददति नैवं ज्ञानिनोपीत्य् आह---अपीति । प्रवृषीव वर्षताव् इव सर्वत्र नेति भावः ॥३४॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**व्योम्न** इति । क्रमेण व्योम-भूत-पृथिवी-जलानां चतुर्णां अभ्र-शाबल्य-पङ्क-मलानि चत्वारि शरद् अहरत्, यथा चतुर्णाम् आश्रमिणां अशुभं कृष्ण-भक्तिः हरति तद्वत् । तत्राब्दं मेघं भूतानां ज्योतिस्-सलिल-मरुतां शाबल्यं सम्पर्कं वर्षासु तेषां मिथस्-सम्पर्काच्-छरदि तन्-निवृत्तेर् इति भावः । यथा कृष्ण-भक्तिः ब्रह्म-चारिणो गुरूपदिष्टार्थ-ग्रहण-प्रतिबन्धकम् अज्ञानात्मकम् अशुभं हरति, यथा च गृहस्थस्य विषय-सङ्ग-दोषं यथा वनस्थस्य कदाचिद् अशक्त्या स्वाश्रमोचित-धर्मानुष्ठान-प्रयुक्त-प्रत्यवायम्, यथा च यतिनः कृष्ण-प्राप्ति-प्रतिबन्धकं पुण्य-पापात्मकं [^v57]संवासनं कामादि-दोष-रूपं[^v57] अशुभं हरति तथेत्य् अर्थः । अनेनावश्यं चतुर्भिर् अपि आश्रमिभिः कृष्ण-भक्तिः कार्येत्य् उक्तम् ॥ ३४ ॥
+
+[^v57]: T,W omit
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2949,6 +3524,26 @@ _________________
 
 **व्योमादीनां** चतुर्णां चतुरो **मलान् अब्दादि**-रूपान् **शरज्-जहार** **यथा** ब्रह्मारिप्रभृतीनां चतुर्णाम् **आश्रमिणां** सत्-प्रसङ्गाज् जाता, **कृष्णे भक्तिस्** तत्-तद् आश्रम-गतम्-**अशुभं,** कष्ट-रूपं मलं हरति । तथाहि गुरौ निवसतो वर्णिनस् तद् अर्थोदकाहरणादिकं कष्टं भक्तिर् इव व्योम्नोऽब्दं शरद् अहरत् । गृहस्थस्य ऋणत्रयापनुत्तये कलत्रादि-साङ्कर्यं भक्तिर् इव वृष्टि-हेतुक **भूतानां शाबल्यं** शरद् अहरत् वनस्थस्य नख-केश-मलादि-क्लेशं भक्तिर् इव **भुवः** **पङ्कं** शरद् अहरत् । यतेः कामादि-वासनां भक्तिर् इवायां मलं शरद् अहरत् भक्तौ सत्याम् आश्रम-धर्म-परित्यागस् तस्यां सर्वान् अर्थ-विनाशकत्वात् । स्वयं फल-रूपात्वाच् चेति प्रसिद्धेर् इत्य् उपादेयेयम् ॥३४॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*vyomnaḥ* — in the sky; *ap*-*bhram* — the clouds; *bhūta* — of the animals; *śābalyam* — the crowded condition; *bhuvaḥ* — of the earth; *paṅkam* — the muddy covering; *apām* — of the water; *malam* — the contamination; *śarat* — the autumn season; *jahāra* — removed; *āśramiṇām* — of the members of the four different spiritual orders of human society; *kṛṣṇe* — for Lord Kṛṣṇa; *bhaktiḥ* — devotional service; *yathā* — just as; *aśubham* — all inauspiciousness.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Autumn cleared the sky of clouds, let the animals get out of their crowded living conditions, cleaned the earth of its covering of mud, and purified the water of contamination, in the same way that loving service rendered to Lord Kṛṣṇa frees the members of the four spiritual orders from their respective troubles.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Every human being must perform the prescribed duties corresponding to one of the four spiritual orders of life. These divisions are 1) celibate student life, *brahmacarya;* 2) married life, *gṛhastha;* 3) retired life, *vānaprastha;* and 4) renounced life, *sannyāsa.* A *brahmacārī* must perform many menial duties during his student life, but as he becomes advanced in loving service to Kṛṣṇa, his superiors recognize his spiritual status and elevate him to higher duties. The innumerable obligations performed on behalf of wife and children constantly harass a householder, but as he becomes advanced in loving service to Kṛṣṇa, he is automatically elevated by the laws of nature to more enjoyable, spiritual occupations, and he somehow minimizes material duties.
+
+Those in the *vānaprastha,* or retired, order of life also perform many duties, and these can also be replaced by ecstatic loving service to Kṛṣṇa. Similarly, renounced life has many natural difficulties, not the least of which is that *sannyāsīs,* or renounced men, are inclined to meditate on the impersonal aspect of the Absolute Truth. As stated in the *Bhagavad-gītā* (12.5), *kleśo ’dhikataras teṣām avyaktāsakta-cetasām*: “For those whose minds are attached to the unmanifested, impersonal feature of the Lord, advancement is exceedingly painful.” But as soon as a *sannyāsī* takes to preaching the glories of Kṛṣṇa in every town and village, his life becomes a blissful sequence of beautiful spiritual realizations.
+
+In the autumn season the sky returns to its natural blue color. The vanishing of the clouds is like the vanishing of troublesome duties in *brahmacārī* life. Just after summer comes the rainy season, when the animals sometimes become disturbed by the torrential storms and thus huddle together. But the autumn season signals the time for the animals to go to their respective areas and live more peacefully. This represents a householder’s becoming free from the harassment of family duties and being able to devote more of his time to spiritual responsibilities, which are the real goal of life both for himself and his family. The removal of the muddy layer on the earth is like the removal of the inconveniences of *vānaprastha* life, and the purification of the water is like the sanctification of *sannyāsa* life by one’s preaching the glories of Kṛṣṇa without sex desire.
+</details>
+</details>
 </details>
 
 #### श्लोक-३५
@@ -2960,8 +3555,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2993,16 +3586,6 @@ _________________
 पुत्रेषण, वित्तेषण मत्तु दारेषणगळॆम्ब ईषण त्रयगळन्नु परित्याग माडि, कामक्रोधादिगळन्नु दूरिकरिसि, पापरहितरागि शुद्धात्मराद ब्रह्मज्ञानिगळन्तॆ, मोडगळु तम्मल्लिद्द नीरॆल्लवन्नू दान माडि परिशुद्धवाद तेजस्सिनिन्द कङ्गॊळिसिदवु. ॥35॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**सर्वस्वम् इति** । जलदा मेघाः सर्व-स्व-भूतं जलं हित्वा शुभ्रं वर्चो येषां तथा-भूताः विरेजिरे, यथा मुनयो भगवन्-मनन-शीलाः त्यक्ताः दार-धन-पुत्राणां ईषणाः यैः तथा-भूताः निवृत्त[^v58]-पापाः विराजन्ते तद्वत् । [^v59]अनेन अवश्यं मुनिभिः ईषणास् त्याज्या इत्य् उक्तम् ॥ ३५ ॥
-
-[^v58]: A,B रस्त
-
-[^v59]: T,W omit अनेन
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **त्यक्तैषणाः** त्यक्ताः पुत्र-वित्त-लोकैषणा यैस् ते ॥३५॥
@@ -3012,6 +3595,26 @@ _________________
 
 **सर्वस्वं** सर्वेषां स्वं धनं धनोत्पादकं जलम्, **जलाद्** एव सर्व-धनोत्पत्तेः प्रसिद्धत्वात् । **शुभ्र-वर्चसः** शुक्ल-वर्णाः शुक्ल-शुभ्र-शुचिश्वेत इत्य् आद्य् अमरोक्तेः । वर्चो नपुंसकं रूपे विष्ठायाम् अपि तेजसि । पुंसि चन्द्रस्य तनये इति मेदिनी । पुत्रैषणा तु पुत्रा मे भवेयुस् ते च श्रुत-शीलाचार-युक्ताश् चिर-जीविनो धनिनो यशस्विनश् च भवेयुर् इत्य् एवं-रूपा, वित्तैषणा तु---वित्तं मे बहु भवेद्-व्ययश् चाल्पो भवेद् **यथा**-कथं धन-समृद्धिर् मे भवत्व् इत्य् एवं-रूपा, लोकैषणा तु-लोका मां सर्वे श्लाघयन्तु कोऽपि मां न निन्देत् सुखं च मेऽत्र परत्र च स्याद् इत्य् एवं रूपा ज्ञेया । **मुक्त-किल्बिषाः** त्यक्त-वासनाः ॥३५॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+सर्वस्वमिति ॥ जलदा मेघाः सर्वस्वं सर्वं जलं हित्वा शुभ्रं शुक्लं वर्चः कान्तिः येषां ते तथा सन्तो विरेजुः । यथा मुक्तं किल्विषं कर्मवासनारूपं येषां ते मुनयः त्यक्ता पुत्रवित्तलोकैषणा यैस्ते अत एवं शान्ता अक्षुभितचित्ताः राजन्ते तथा ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**सर्वस्वम् इति** । जलदा मेघाः सर्व-स्व-भूतं जलं हित्वा शुभ्रं वर्चो येषां तथा-भूताः विरेजिरे, यथा मुनयो भगवन्-मनन-शीलाः त्यक्ताः दार-धन-पुत्राणां ईषणाः यैः तथा-भूताः निवृत्त[^v58]-पापाः विराजन्ते तद्वत् । [^v59]अनेन अवश्यं मुनिभिः ईषणास् त्याज्या इत्य् उक्तम् ॥ ३५ ॥
+
+[^v58]: A,B रस्त
+
+[^v59]: T,W omit अनेन
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -3033,9 +3636,20 @@ _________________
 **त्यक्ताः** पुत्र-वित्त-लोकैषणा यैस् ते इत्य् उपादेयेयम् ॥३५॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-सर्वस्वमिति ॥ जलदा मेघाः सर्वस्वं सर्वं जलं हित्वा शुभ्रं शुक्लं वर्चः कान्तिः येषां ते तथा सन्तो विरेजुः । यथा मुक्तं किल्विषं कर्मवासनारूपं येषां ते मुनयः त्यक्ता पुत्रवित्तलोकैषणा यैस्ते अत एवं शान्ता अक्षुभितचित्ताः राजन्ते तथा ।
+*sarva*-*svam* — everything they possess; *jala*-*dāḥ* — the clouds; *hitvā* — having given up; *virejuḥ* — shone forth; *śubhra* — pure; *varcasaḥ* — their effulgence; *yathā* — just as; *tyakta*-*eṣaṇāḥ* — who have given up all desires; *śāntāḥ* — pacified; *munayaḥ* — sages; *mukta*-*kilbiṣāḥ* — freed from evil propensities.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The clouds, having given up all they possessed, shone forth with purified effulgence, just like peaceful sages who have given up all material desires and are thus free of all sinful propensities.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+When the clouds are filled with water, they are dark and cover the sun’s rays, just as the material mind of an impure man covers the soul shining within. But when the clouds pour down their rain, they become white and then brilliantly reflect the shining sun, just as a man who gives up all material desires and sinful propensities becomes purified and then brilliantly reflects his own soul and the Supreme Soul within.
+</details>
 </details>
 </details>
 
@@ -3048,8 +3662,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3075,6 +3687,23 @@ Somewhere hills allowed their currents to flow and somewhere they did not, just 
 ज्ञानिगळादवरु ज्ञानामृतवन्नु कॆलवु वेळॆ कॆलवरिगॆ अनुग्रहिसुवन्तॆ मत्तॆ कॆलवरिगॆ अनुग्रहिसदॆयू इरुवन्तॆ, वर्षाकालदल्लि तुम्बि हरियुत्तिद्द गिरिनदिगळु शरत्कालदल्लि अमृतप्रायवाद नीरिनिन्द कूडि हरियुत्तिद्दरॆ, कॆलवु वेळॆ बत्तिहोगुत्तिद्दवु. ॥36॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+गिरय इति । अयं भावः, न ह्य् उपाध्यायाः कर्म-विद्याम् इव **ज्ञानिनो** **ज्ञानामृतं** सर्वतो वितरन्ति, अपि तु कृपया क्वचिद् एव । एवं **गिरयः** **शिवं** निर्मलं **तोयं** **क्वचिन्** **मुमुचुः** क्वचिन् न । न पुनः प्रावृषीव सर्वत इति ॥३६॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+ननु सर्वदा सर्वेभ्यः किम् अर्थं न ददतीत्य् आह---अयं भाव इति । उपाध्याया वेदान्तातिरिक्त-शास्त्राध्यापका **यथा** कर्म-विद्यां सर्वेभ्यो **ददति** नैवं **ज्ञानिनो**पीत्य् आह---अपीति । प्रावृषीव वर्षताव् इव सर्वत्र नेति भावः ॥३६॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+गिरय इति ॥ गिरयः शिवं तोयं निर्मलं जलं क्वचिन्मुमुचुः क्वचिच्च न मुमुचुः न पुनः प्रावृषीव सर्वतः । तथा ज्ञानिनो ज्ञानामृतं मोक्षसाधनं तत्त्वज्ञानं कस्मिंश्चिदेव काले कस्मैचिदधिकारिणे ददते । उपाध्यायाः कर्मविद्यामिव नहिसर्वेभ्यो ददते ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 **गिरय** इति । पर्वताः कश्चिन्-निर्मलं जलं मुमुचुः कश्चिन्न मुमुचुश् च ज्ञानिनो यथा क्वचित् तत्त्व-त्रय-याथात्म्य-ज्ञानात्मकम् अमृतं केभ्यश्चित् शुश्रूषुभ्यो ददते [^v60]केभ्यश् च न ददते[^v60] । अनेन सर्वेभ्यो ऽपि प्रष्टृभ्यो नोपदेष्टव्यं ज्ञानिभिः ज्ञानम् इत्य् उक्तम्  । [^v61]तथा चोक्तं[^v61] भगवता —  
@@ -3088,16 +3717,9 @@ Somewhere hills allowed their currents to flow and somewhere they did not, just 
 [^v61]: A,B तथैवोक्तं
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-गिरय इति । अयं भावः, न ह्य् उपाध्यायाः कर्म-विद्याम् इव **ज्ञानिनो** **ज्ञानामृतं** सर्वतो वितरन्ति, अपि तु कृपया क्वचिद् एव । एवं **गिरयः** **शिवं** निर्मलं **तोयं** **क्वचिन्** **मुमुचुः** क्वचिन् न । न पुनः प्रावृषीव सर्वत इति ॥३६॥
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-ननु सर्वदा सर्वेभ्यः किम् अर्थं न ददतीत्य् आह---अयं भाव इति । उपाध्याया वेदान्तातिरिक्त-शास्त्राध्यापका **यथा** कर्म-विद्यां सर्वेभ्यो **ददति** नैवं **ज्ञानिनो**पीत्य् आह---अपीति । प्रावृषीव वर्षताव् इव सर्वत्र नेति भावः ॥३६॥
-</details>
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -3129,9 +3751,20 @@ Somewhere hills allowed their currents to flow and somewhere they did not, just 
 **गिरय** इति आचार्याह्य् अधिकारिणि ब्रह्म-विद्याम् उपदिशन्ति न च यत्र क्वापि एवं गिरयः । **शिवं** जलं **क्वचिद्** एव **मुमुचुः** केचित् तु **ने**ति एवम् आह---सूत्रकारः अनाविष्कुर्वन्न् अन्वयादि ति कर्म-विद्यान्तु सर्वत्रोपदिशन्ति प्रावृषीव वारीत्य् उपादेयेयम् ॥३६॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-गिरय इति ॥ गिरयः शिवं तोयं निर्मलं जलं क्वचिन्मुमुचुः क्वचिच्च न मुमुचुः न पुनः प्रावृषीव सर्वतः । तथा ज्ञानिनो ज्ञानामृतं मोक्षसाधनं तत्त्वज्ञानं कस्मिंश्चिदेव काले कस्मैचिदधिकारिणे ददते । उपाध्यायाः कर्मविद्यामिव नहिसर्वेभ्यो ददते ।
+*girayaḥ* — the mountains; *mumucuḥ* — released; *toyam* — their water; *kvacit* — sometimes; *na* *mumucuḥ* — they did not release; *śivam* — pure; *yathā* — just as; *jñāna* — of transcendental knowledge; *amṛtam* — the nectar; *kāle* — at the appropriate time; *jñāninaḥ* — experts in spiritual knowledge; *dadate* — bestow; *na* *vā* — or not.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**During this season the mountains sometimes released their pure water and sometimes did not, just as experts in transcendental science sometimes give the nectar of transcendental knowledge and sometimes do not.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The first part of this chapter described the rainy season, and the second part has been dealing with the autumn season, which begins when the rain stops. During the rainy season water always flows from the mountains, but during the autumn the water sometimes flows and sometimes does not. Similarly, great saintly teachers sometimes speak expansively on spiritual knowledge, and sometimes they are silent. The self-realized soul is closely in touch with the Supreme Soul, and according to His desires a competent spiritual scientist may or may not describe the Absolute Truth, depending on the specific circumstances.
+</details>
 </details>
 </details>
 
@@ -3144,8 +3777,6 @@ Somewhere hills allowed their currents to flow and somewhere they did not, just 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3175,16 +3806,6 @@ _________________
 कुटुम्ब पोषणॆयल्ले मैमरॆत मूढजनरु तम्म आयुस्सु क्षणॆ-क्षणे क्षीणवागुत्तिरुवुदन्नु तिळियलाररु. अन्तॆये आळविल्लद जलाशयदल्लि वासमाडुव जलचरगळु जलाशयद नीरु दिने-दिने बत्ति होगुत्तिरुवुदन्नु तिळियुवुदिल्ल. ॥37॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**नैवेति** । गाध-जलेचराः अल्प-जल-चारिणः क्षीयमाणं जलं नैवाविन्दन् नैव ज्ञातवन्तः, यथा मूढाः अज्ञाः कुटुम्ब-पोषण-रता नरा अल्पायुषस् तथाऽप्य् अन्वहं क्षीयमाणम् आयुर् न जानन्ति तद्वत् । अनेन कुटुम्बिभिर् अपि देहात्मनोर् याथात्म्यं परिशीलयद्भिः अन्वहम् आयुः-क्षयानु-सन्धान-निमित्त-परितापवद्भिश् च भवितव्यम् इत्य् उक्तं भवति ॥ ३७ ॥
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-गाधजलेचराः अल्पजलचारिणः ॥ ३७-३८ ॥ 
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **गाधे** क्षुद्रे **जले चरन्तीति** तथा ते मीनादयः ॥३७॥
@@ -3194,6 +3815,26 @@ _________________
 
 **गाध-जलेचराः** अल्पाम्बुवासिनो मत्स्यादयः । **क्षीयमाणम्** शुष्यमाणम् । अर्विदन् प्रापुः । **क्षय्यम्** क्षेतुं क्षीयमाणम् इति यावत् ॥३७॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+नेति ॥ गाधजलेचराः क्षुद्रजले वर्तमानाः अपि मत्स्यादयो जलमन्वहं क्षीयमाणं नैवाविदन् नैव ज्ञातवन्तः । "विद्लृ लाभे" लङ् । औचित्यात् ज्ञाने वृत्तिः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**नैवेति** । गाध-जलेचराः अल्प-जल-चारिणः क्षीयमाणं जलं नैवाविन्दन् नैव ज्ञातवन्तः, यथा मूढाः अज्ञाः कुटुम्ब-पोषण-रता नरा अल्पायुषस् तथाऽप्य् अन्वहं क्षीयमाणम् आयुर् न जानन्ति तद्वत् । अनेन कुटुम्बिभिर् अपि देहात्मनोर् याथात्म्यं परिशीलयद्भिः अन्वहम् आयुः-क्षयानु-सन्धान-निमित्त-परितापवद्भिश् च भवितव्यम् इत्य् उक्तं भवति ॥ ३७ ॥
+</details>
+
+<details><summary>श्रीसुदर्शनसूरिः</summary>
+
+गाधजलेचराः अल्पजलचारिणः ॥ ३७-३८ ॥ 
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -3222,9 +3863,20 @@ _________________
 **गाध-जले** स्वल्पाम्बुनि **चरन्तो** मीनादयो **नैवाविदन्** **कुटुम्ब**-पोषणैकरताः सम्पन्नाः **यथायुर्** इति हेयेयम् ॥३७॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-नेति ॥ गाधजलेचराः क्षुद्रजले वर्तमानाः अपि मत्स्यादयो जलमन्वहं क्षीयमाणं नैवाविदन् नैव ज्ञातवन्तः । "विद्लृ लाभे" लङ् । औचित्यात् ज्ञाने वृत्तिः ।
+*na* — not; *eva* — indeed; *avidan* — appreciated; *kṣīyamāṇam* — diminishing; *jalam* — the water; *gādha*-*jale* — in shallow water; *carāḥ* — those who move; *yathā* — as; *āyuḥ* — their life span; *anu*-*aham* — every day; *kṣayyam* — diminishing; *narāḥ* — men; *mūḍhāḥ* — foolish; *kuṭumbinaḥ* — living with family members.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The fish swimming in the increasingly shallow water did not at all understand that the water was diminishing, just as foolish family men cannot see how the time they have left to live is diminishing with every passing day.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+After the rainy season the water gradually goes down, but stupid fish do not understand this; thus they are often stranded on the lakeshores and riverbanks. Similarly, those infatuated with family life do not understand that the remainder of their life is constantly decreasing; thus they fail to perfect their Kṛṣṇa consciousness and are stranded in the cycle of birth and death.
+</details>
 </details>
 </details>
 
@@ -3237,8 +3889,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3264,11 +3914,6 @@ Those that dwelt in shallow waters were afflicted by the severity of the Sun of 
 इन्द्रियगळिगॆ वशनाद कृपण, दरिद्रनु कुटुम्बद नानारीतिय तापगळिन्द परितपिसुवन्तॆ, आळविल्लद नीरिनल्लि वासिसुव जलचरगळु शरत्कालद प्रखर सूर्यन तापदिन्द परितपिसतॊडगिदवु. ॥38॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**गाधेति** । गाध-वारिचराः क्षुद्र-जल-चरा शरदि यो ऽर्कस् तज्जं तापम् अविन्दन् लेभिरे यथा अजितेन्द्रियः इन्द्रिय-परतन्त्रः कुटुम्बी दरिद्रः धन-धान्य-हीनः कृपणः दीनः क्षुत्-प्रयुक्तं तापं जानाति तद्वत् जितेन्द्रियेण भवितव्यम् इति सूचितम् ॥ ३८ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **अविन्दन्** लेभिरे ॥३८॥
@@ -3278,6 +3923,27 @@ Those that dwelt in shallow waters were afflicted by the severity of the Sun of 
 
 शरदर्कश्शरद् ऋतु-सूर्यः, तज्जम् । एतेन कुटुम्बिनो गृह-क्लेशं सहन्ते न तु तत् त्यजन्तीति भावः ॥३८॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तथाभूतस्यानियोगात् । एवं व्योम्नोऽब्दमावरकं मेघं शरज्जहार । अभ्रमित्यपि पाठः । यथा च गृहिणोऽपत्यादिसाङ्कर्यं श्राद्धादौ प्राप्तबन्धुसाङ्कर्यं च भक्तिर्हरति तत्साङ्कर्यस्य भजनाविरोधित्त्वेन विविक्तवासरुच्युत्पत्तेः । तथाभूतानां शाबल्यं संमदं शरदहरत् । वर्षासु वृष्टिभयेन सङ्कुला लोका वसन्ति । शरदि तु व्यवहर्तॄणां भिक्षूणां चैकत्रस्थितानां यथेष्टगमनात् । यथा च वानस्थस्य मलं केशनखादिधारणक्लेशं भक्तिर्हरति तद्रसिकस्य तत्राग्रहाभावात् तथा भुवः पङ्कं शरदहरत् । यथा च यतीनां कामादिवासनामलं तद्दूरीकरणार्थप्रयत्नं च भक्तिर्हरति तथा शुद्धचित्तस्य विरक्तस्य कृतकृत्यस्य कर्तव्याभावात् तथाऽपां मलं शरदहरत् ।  
+वेत्तेर्लङि जुसोऽभाव आर्षो वा । यथा मूढाः कुटुम्बिनो नराः आयुः अन्वहं क्षयं क्षीयमाणं न जानन्ति तथा ।  
+गाधेति ॥ गाधे क्षुद्रे वारिणि चरन्तीति गाधवारिचरा मीनादयः शरदर्कजं तापमविन्दन् लेभिरे । यथा पूर्वं सम्पन्नः पश्चात् दरिद्रः कृपणः दीनः कुटुम्बी अविजितेन्द्रियश्च जनः संसारतापं लभते तथा ।  
+३९ ॥ निश्चलेति । आत्मनि मनसि सम्यगुपरते विरक्ते सति मुनिर्यथा व्युपरतागमो निवृत्तवेदघोषो भवति ततः परमध्ययनाभावात्तथा शरदागमे सति निश्चलाम्बुः समुद्रस्तूष्णीमभूत् ।  
+४० ॥ केदारेभ्य इति ॥ केदारेभ्यः शालिक्षेत्रेभ्यः क्षरन्तीः अपो दृढैः सेतुभिः तन्निर्गममार्गनिरोधेन कर्षका अगृह्णन् ततः परं वृष्ट्यभावात् अरक्षन् । यथा प्राणैरिन्द्रियैः क्षुभितैर्द्वारभूतैः खेभ्यः स्रवज्ज्ञानं तन्निरोधेन इन्द्रियप्रत्याहारेण योगिनो रक्षन्ति तथा ।  
+४१ ॥ शरदीति ॥ यथा देहाभिमानजं तापमाध्यात्मिकादि त्रिविधं दुःखं बोधो हरति । यथा च स्वविरहजं योषितां तापं मुकुन्दो हरति तथा शरदकंश्र्वजांस्तापान्भूतानां कर्षकादीनामुडुपश्चन्द्रोऽहरत् ।  
+४२ ॥ खमिति ॥ शब्दब्रह्मणो वेदस्यार्थात् पूर्वोत्तरमीमांसानिर्णीतान् दर्शयतीति तथा तत्सत्त्वयुक्तं चित्तं यथा शोभते तथा शरदा विमलाः
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**गाधेति** । गाध-वारिचराः क्षुद्र-जल-चरा शरदि यो ऽर्कस् तज्जं तापम् अविन्दन् लेभिरे यथा अजितेन्द्रियः इन्द्रिय-परतन्त्रः कुटुम्बी दरिद्रः धन-धान्य-हीनः कृपणः दीनः क्षुत्-प्रयुक्तं तापं जानाति तद्वत् जितेन्द्रियेण भवितव्यम् इति सूचितम् ॥ ३८ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -3304,15 +3970,20 @@ Those that dwelt in shallow waters were afflicted by the severity of the Sun of 
 **अविन्दन्** लेभिरे **कृपणो** दीनः **जितेन्द्रियस्य** तु **दारिद्र्यं** भूषणम् इति भावः ॥३८॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-तथाभूतस्यानियोगात् । एवं व्योम्नोऽब्दमावरकं मेघं शरज्जहार । अभ्रमित्यपि पाठः । यथा च गृहिणोऽपत्यादिसाङ्कर्यं श्राद्धादौ प्राप्तबन्धुसाङ्कर्यं च भक्तिर्हरति तत्साङ्कर्यस्य भजनाविरोधित्त्वेन विविक्तवासरुच्युत्पत्तेः । तथाभूतानां शाबल्यं संमदं शरदहरत् । वर्षासु वृष्टिभयेन सङ्कुला लोका वसन्ति । शरदि तु व्यवहर्तॄणां भिक्षूणां चैकत्रस्थितानां यथेष्टगमनात् । यथा च वानस्थस्य मलं केशनखादिधारणक्लेशं भक्तिर्हरति तद्रसिकस्य तत्राग्रहाभावात् तथा भुवः पङ्कं शरदहरत् । यथा च यतीनां कामादिवासनामलं तद्दूरीकरणार्थप्रयत्नं च भक्तिर्हरति तथा शुद्धचित्तस्य विरक्तस्य कृतकृत्यस्य कर्तव्याभावात् तथाऽपां मलं शरदहरत् ।  
-वेत्तेर्लङि जुसोऽभाव आर्षो वा । यथा मूढाः कुटुम्बिनो नराः आयुः अन्वहं क्षयं क्षीयमाणं न जानन्ति तथा ।  
-गाधेति ॥ गाधे क्षुद्रे वारिणि चरन्तीति गाधवारिचरा मीनादयः शरदर्कजं तापमविन्दन् लेभिरे । यथा पूर्वं सम्पन्नः पश्चात् दरिद्रः कृपणः दीनः कुटुम्बी अविजितेन्द्रियश्च जनः संसारतापं लभते तथा ।  
-३९ ॥ निश्चलेति । आत्मनि मनसि सम्यगुपरते विरक्ते सति मुनिर्यथा व्युपरतागमो निवृत्तवेदघोषो भवति ततः परमध्ययनाभावात्तथा शरदागमे सति निश्चलाम्बुः समुद्रस्तूष्णीमभूत् ।  
-४० ॥ केदारेभ्य इति ॥ केदारेभ्यः शालिक्षेत्रेभ्यः क्षरन्तीः अपो दृढैः सेतुभिः तन्निर्गममार्गनिरोधेन कर्षका अगृह्णन् ततः परं वृष्ट्यभावात् अरक्षन् । यथा प्राणैरिन्द्रियैः क्षुभितैर्द्वारभूतैः खेभ्यः स्रवज्ज्ञानं तन्निरोधेन इन्द्रियप्रत्याहारेण योगिनो रक्षन्ति तथा ।  
-४१ ॥ शरदीति ॥ यथा देहाभिमानजं तापमाध्यात्मिकादि त्रिविधं दुःखं बोधो हरति । यथा च स्वविरहजं योषितां तापं मुकुन्दो हरति तथा शरदकंश्र्वजांस्तापान्भूतानां कर्षकादीनामुडुपश्चन्द्रोऽहरत् ।  
-४२ ॥ खमिति ॥ शब्दब्रह्मणो वेदस्यार्थात् पूर्वोत्तरमीमांसानिर्णीतान् दर्शयतीति तथा तत्सत्त्वयुक्तं चित्तं यथा शोभते तथा शरदा विमलाः
+*gādha*-*vāri*-*carāḥ* — those who were moving in shallow water; *tāpam* — suffering; *avindan* — experienced; *śarat*-*arka*-*jam* — due to the sun in the autumn season; *yathā* — as; *daridraḥ* — a poor person; *kṛpaṇaḥ* — miserly; *kuṭumbī* — absorbed in family life; *avijita*-*indriyaḥ* — who has not controlled the senses.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Just as a miserly, poverty-stricken person overly absorbed in family life suffers because he cannot control his senses, the fish swimming in the shallow water had to suffer the heat of the autumn sun.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Although, as described in the previous verse, unintelligent fish are not aware of the diminishing water, one may think these fish are still happy according to the old proverb “Ignorance is bliss.” But even the ignorant fish are scorched by the autumn sun. Similarly, although an attached family man may consider his ignorance of spiritual life blissful, he is constantly disturbed by the problems of family life, and, indeed, his uncontrolled senses lead him into a situation of unrelieved anguish.
+</details>
 </details>
 </details>
 
@@ -3325,8 +3996,6 @@ Those that dwelt in shallow waters were afflicted by the severity of the Sun of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3352,6 +4021,23 @@ Virgin tracts of land slowly had their mire dried up and creatures began to thri
 विवेक सम्पन्ननाद साधकनु निधानवागि शरीरवे मुन्ताद अनात्म वस्तुगळल्लिद्द ‘नानु’, ‘नन्नदु’ ऎम्ब अहन्तॆ, ममतॆगळन्नु तॊरॆयुवन्तॆ, शरत्कालदल्लि भूमियु कॆसरन्नू तॊरॆदु, औषधिलतॆगळु परिपक्ववागुत्तवॆ. ॥39॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**शनैः शनैर्** इति । तत्र **ममताम्** इव **पङ्कम्** **अहन्ताम्** इव **आमताम्** अपक्वतां **जहुर्** इति ॥३९॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+तत्र तयोः । **स्थलानि** भू-प्रदेशाः । **वीरुधं** तत्-फलानि ॥३९॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+शनैरिति ॥ यथा धीराः पुरुषाः शनैः शनैः अनात्मसु शरीरादिषु अहन्तां त्यजन्ति तथा वीरुधः आमतामपक्वतां जहुः । यथा धीरा ममतां जहति तथा स्थलानि पङ्कं जहुः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 **शनैर् इति** । स्थलानि शनैः शनैः पङ्कं जहुः वीरुधस् तु आमम् अपक्वतां [^v62]जहुः, यथा धीरा ज्ञानिनः शरीरादिषु देहेन्द्रियादिषु अनात्मसु आत्म-व्यतिरिक्तषु अहम् ममतां अहन्तां ममतां च जहति, तद्वत् । तत्र अहन्ता-साम्यं पङ्कस्य, ममता-साम्यं आमस्येति विवेकः । अवश्यं ज्ञानिभिः अहङ्कार-ममकारौ यत्नेन परिहर्तव्याव् इत्य् उक्तं भवति ॥ ३९ ॥
@@ -3364,16 +4050,9 @@ Virgin tracts of land slowly had their mire dried up and creatures began to thri
 
 आमं जलजाड्यम् ॥ ३९ ॥ 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**शनैः शनैर्** इति । तत्र **ममताम्** इव **पङ्कम्** **अहन्ताम्** इव **आमताम्** अपक्वतां **जहुर्** इति ॥३९॥
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-तत्र तयोः । **स्थलानि** भू-प्रदेशाः । **वीरुधं** तत्-फलानि ॥३९॥
-</details>
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -3400,9 +4079,20 @@ Virgin tracts of land slowly had their mire dried up and creatures began to thri
 **स्थालानि पङ्कं शनैः जहुः** वीरुधश् **चामम्**-अपक्वतां यथा **धीरा** हरि-भक्ताः शरीरेष्व् **अहन्तं** गृहादिषु **ममतां** च **जहति** शरीरादीनाम्-अनात्मत्वेन्**आनहम्** अर्थत्वात् गृहादेः परेशस्याध्सीनत्वाद् इत्य् उपादेयेयम् ॥३९॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-शनैरिति ॥ यथा धीराः पुरुषाः शनैः शनैः अनात्मसु शरीरादिषु अहन्तां त्यजन्ति तथा वीरुधः आमतामपक्वतां जहुः । यथा धीरा ममतां जहति तथा स्थलानि पङ्कं जहुः ।
+*śanaiḥ* *śanaiḥ* — very gradually; *jahuḥ* — gave up; *paṅkam* — their mud; *sthalāni* — the places of land; *āmam* — their unripe condition; *ca* — and; *vīrudhaḥ* — the plants; *yathā* — as; *aham*-*mamatām* — egotism and possessiveness; *dhīrāḥ* — sober sages; *śarīra*-*ādiṣu* — focused upon the material body and other external objects; *anātmasu* — which are completely distinct from the real self.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Gradually the different areas of land gave up their muddy condition and the plants grew past their unripe stage, in the same way that sober sages give up egotism and possessiveness. These are based on things different from the real self, namely, the material body and its by-products.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The word *ādiṣu* in this verse indicates the by-products of the body, such as children, home and wealth.
+</details>
 </details>
 </details>
 
@@ -3415,8 +4105,6 @@ Virgin tracts of land slowly had their mire dried up and creatures began to thri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3446,16 +4134,6 @@ _________________
 मनस्सु निःसङ्कल्पवादाग आत्मारामनाद पुरुषनु कर्मकाण्डद जञ्जाटदिन्द दूरवागि शान्तनागुवन्तॆ, शरत्कालदल्लि समुद्रवु यावुदे क्षुब्धतॆयू इल्लदॆ गम्भीरवागियू, शान्तवागियू, स्थिरवायितु. ॥40॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**निश्चलेति** । शारदागमे शरदः प्रवृत्तौ सत्यां समुद्रो निश्चलाम्बु-धरः तूष्णीं बभूव यथा मुनिश् शुभाश्रय-मनन-शीलः व्युपरतः आगमः अन्न-पानाद्यागमो यस्य सः, अनुपनतान्न-पानो ऽपि आत्मनि शरीरे उपरते ऽपि आदि-कर्मणि क्तः उप्रन्तुम् आरब्धव्यत्य् अपि देह-विपत्ति-पर्यन्त-दशायाम् अपि निश्चलस् तूष्णीम् आस्ते, तद्वत् । मुनिनैवं भवितव्यम् इति शिक्षा ॥ ४० ॥
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-मनस्युपरते श्रीभगवद्व्याख्यानरते सति विशेषेण उपरतागमः शास्त्रव्याख्यानरहितो यथा भवतीति ॥ ४०-४२ ॥ 
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **आत्मन्य् उपरते** त्यक्त-क्रिये **मुनिर्** इव **निश्चलाम्बुः** स एव **व्युपरतागमो** निवृत्त-वेद-घोष इव **तूष्णीम् अभुद्** इति ॥४०॥
@@ -3465,6 +4143,21 @@ _________________
 
 **आत्मनि** मनसि । यद् वा, **उपे** शर्व-पाले हरौ-**रते** सति स इव **मुनिर्** इव ॥४०॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**निश्चलेति** । शारदागमे शरदः प्रवृत्तौ सत्यां समुद्रो निश्चलाम्बु-धरः तूष्णीं बभूव यथा मुनिश् शुभाश्रय-मनन-शीलः व्युपरतः आगमः अन्न-पानाद्यागमो यस्य सः, अनुपनतान्न-पानो ऽपि आत्मनि शरीरे उपरते ऽपि आदि-कर्मणि क्तः उप्रन्तुम् आरब्धव्यत्य् अपि देह-विपत्ति-पर्यन्त-दशायाम् अपि निश्चलस् तूष्णीम् आस्ते, तद्वत् । मुनिनैवं भवितव्यम् इति शिक्षा ॥ ४० ॥
+</details>
+
+<details><summary>श्रीसुदर्शनसूरिः</summary>
+
+मनस्युपरते श्रीभगवद्व्याख्यानरते सति विशेषेण उपरतागमः शास्त्रव्याख्यानरहितो यथा भवतीति ॥ ४०-४२ ॥ 
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -3492,6 +4185,22 @@ _________________
 
 शरद्-**आगमे समुद्रो निश्चिलाम्बुर् अभुत्** यथ्**आत्मनि** चित्ते भगवत् **उपरते** समाहिते **मुनिस् तूष्णीं** सन् **व्युपरतागमो** निवृत्त-वेद-घोषो भवति तद्वद् इत्य् उपदेयेयम् ॥४०॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*niścala* — motionless; *ambuḥ* — its water; *abhūt* — became; *tūṣnīm* — quiet; *samudraḥ* — the ocean; *śarat* — of the fall season; *āgame* — with the coming; *ātmani* — when the self; *uparate* — has desisted from material activities; *samyak* — completely; *muniḥ* — a sage; *vyuparata* — giving up; *āgamaḥ* — recitation of the Vedic *mantras.*.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**With the arrival of autumn, the ocean and the lakes became silent, their water still, just like a sage who has desisted from all material activities and given up his recitation of Vedic *mantras.***
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+One recites ordinary Vedic mantras for material promotion, mystic power and impersonal salvation. But when a sage is completely free of personal desire, he vibrates the transcendental glories of the Supreme Lord exclusively.
+</details>
+</details>
 </details>
 
 #### श्लोक-४१
@@ -3503,8 +4212,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3530,11 +4237,6 @@ Cultivators led water to their several fields by putting up strong dams, just as
 योगिगळादवरु प्रत्याहारद मूलक मनस्सु मत्तु इन्द्रियगळन्नु विषयगळिन्द तडॆदु निल्लिसि, ज्ञानवन्नु रक्षिसिकॊळ्ळुवरो, हागॆये रैतरु शरत्कालदल्लि गद्दॆगळिगॆ बलवाद बदुगळन्नु कट्टि सोरिहोगुव नीरन्नु तडॆयुत्तिद्दरु. ॥41॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-केदारेभ्य इति पञ्चमी । कृषीवलाः शालि-क्षेत्रेभ्यः प्रवहन्तीः अपः जलानि दृढैः सेतुभिः बन्धनैः अगृह्णन् निरुद्धवन्तः ततः परं वृष्ट्य्-अभावाद् इति भावः । यथा योगिनः प्राणैर् इन्द्रियैः तद्-द्वारा स्रवत् बाह्य-विषय-ग्रहणं प्रवणी-भवत् ज्ञानं धर्म-भूत-ज्ञानं तन्-निरोधेन प्राण-निरोधेन आत्म-स्व-रूप-गोचरं कुर्वन्ति, तद्वत्, इन्द्रिय-निरोध-परेणात्म-स्व-रूप-परिशीलन-परेण च भवितव्यम् इति सूचितम् ॥ ४१ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **केदारेभ्यो** बद्धे सेतु-शालि-क्षेत्रेभ्यो **दृढैः** **सेतुभिर्** **अपोऽगृह्णन्** । ततः परं वृष्ट्य्-अभावात् । **प्राणैर्** इन्द्रियैः । **तन्** **निरोधेने**न्द्रिय-प्रत्याहारेण ॥४१॥
@@ -3544,6 +4246,16 @@ Cultivators led water to their several fields by putting up strong dams, just as
 
 **कर्षकाः** कृषी-वलाः ॥४१॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+केदारेभ्य इति पञ्चमी । कृषीवलाः शालि-क्षेत्रेभ्यः प्रवहन्तीः अपः जलानि दृढैः सेतुभिः बन्धनैः अगृह्णन् निरुद्धवन्तः ततः परं वृष्ट्य्-अभावाद् इति भावः । यथा योगिनः प्राणैर् इन्द्रियैः तद्-द्वारा स्रवत् बाह्य-विषय-ग्रहणं प्रवणी-भवत् ज्ञानं धर्म-भूत-ज्ञानं तन्-निरोधेन प्राण-निरोधेन आत्म-स्व-रूप-गोचरं कुर्वन्ति, तद्वत्, इन्द्रिय-निरोध-परेणात्म-स्व-रूप-परिशीलन-परेण च भवितव्यम् इति सूचितम् ॥ ४१ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -3574,6 +4286,22 @@ Cultivators led water to their several fields by putting up strong dams, just as
 
 **केदारेभ्यः** स्रवन्तीर् **अपः** **कर्षका दृढैः सेतुभिर् अगृह्नन्** ररक्षुः **यथा** योगिनः **प्राणैर्** विषय-क्षुभितैर् इन्द्रियैः **स्रवज् ज्ञानं** तेषां **निराधेन** प्रत्याहारेणेतीयम् उपादेया ॥४१॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*kedārebhyaḥ* — from the flooded fields of rice paddy; *tu* — and; *apaḥ* — the water; *agṛhṇan* — took; *karṣakāḥ* — the farmers; *dṛḍha* — strong; *setubhiḥ* — with dikes; *yathā* — as; *prāṇaiḥ* — through the senses; *sravat* — flowing out; *jñānam* — consciousness; *tat* — of those senses; *nirodhena* — by the strict control; *yoginaḥ* — *yogīs.*.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**In the same way that the practitioners of yoga bring their senses under strict control to check their consciousness from flowing out through the agitated senses, the farmers erected strong mud banks to keep the water within their rice fields from draining out.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Prabhupāda comments: “In autumn, farmers save the water within the fields by building strong walls so that the water contained within the field cannot run out. There is hardly any hope for new rainfall; therefore they want to save whatever is in the field. Similarly, a person who is actually advanced in self-realization protects his energy by controlling the senses. It is advised that after the age of fifty one should retire from family life and conserve the energy of the body for utilization in the advancement of Kṛṣṇa consciousness. Unless one is able to control the senses and engage them in the transcendental loving service of Mukunda, there is no possibility of salvation.”
+</details>
+</details>
 </details>
 
 #### श्लोक-४२
@@ -3585,8 +4313,6 @@ Cultivators led water to their several fields by putting up strong dams, just as
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3616,11 +4342,6 @@ _________________
 देहाभिमानदिन्द उण्टाद अज्ञानवन्नु ज्ञानवु होगलाडिसुवन्तॆयू, गोपियर विरहतापवन्नु श्रीकृष्णनु होगलाडिसुवन्तॆये, शरत्कालद सूर्यन प्रखर किरणगळिन्द प्राणिगळिगॆ उण्टाद तापवन्नु शरश्चन्द्रनु रात्रियल्लि परिहरिसुत्तानॆ. ॥42॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**शरद् इति** । उडुपः चन्द्रः भूतानां शरदि यो ऽर्कः तस्यांशुभ्यो जातान् तापान् जहार । उत्तरार्धस्य यथेत्य् आदिः । यथा देहाभिमानेन जातं तापं पर-कृत-निन्दादि-प्रयुक्तं देह-याथात्म्य-गोचरो बोधो हरति यथा च व्रज-योषितां तापं मन्मथ-प्रयुक्तं मुकुन्दो जहार, तद्वत् । 'देहाभिमानजं तापम्' इति पाठे बोध इति कर्तृ-पदम् अध्याहर्तव्यम् । यथोक्त एवार्थः । अनेन हेयत्वज्ञानार्थं देह-याथात्म्य-परिशीलनम् अपि कर्तव्यम् इत्य् उक्तं भवति ॥ ४२ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **देहाभिमान-जं बोध** इव **व्रज-योषितां** **मुकुन्द** इव चेत्य् अर्थः ॥४२॥
@@ -3630,6 +4351,16 @@ _________________
 
 **देहो** \ऽहम् इत्य् **अभिमानेन** जातं तापम् । **बोध** आत्म-ज्ञानम् । **मुकुन्दो** **व्रज-योषितां** तातं यथेति दृष्टान्त् तद्-वयम् अत्र इव-शब्दाध्याहारेण ज्ञेयम् ॥३०॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**शरद् इति** । उडुपः चन्द्रः भूतानां शरदि यो ऽर्कः तस्यांशुभ्यो जातान् तापान् जहार । उत्तरार्धस्य यथेत्य् आदिः । यथा देहाभिमानेन जातं तापं पर-कृत-निन्दादि-प्रयुक्तं देह-याथात्म्य-गोचरो बोधो हरति यथा च व्रज-योषितां तापं मन्मथ-प्रयुक्तं मुकुन्दो जहार, तद्वत् । 'देहाभिमानजं तापम्' इति पाठे बोध इति कर्तृ-पदम् अध्याहर्तव्यम् । यथोक्त एवार्थः । अनेन हेयत्वज्ञानार्थं देह-याथात्म्य-परिशीलनम् अपि कर्तव्यम् इत्य् उक्तं भवति ॥ ४२ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -3657,6 +4388,17 @@ _________________
 
 **उडुपश्** चन्द्रः **शरद्-अर्कांशुजं तापम् अहरत् बोध** इव **देहाभिमानजं** तापं **मुकुन्द** इव **व्रज-योषितां** विरहः, तम् इत्य् उपादेया ॥४२॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śarat*-*arka* — of the autumn sun; *aṁśu* — from the rays; *jān* — generated; *tāpān* — suffering; *bhūtānām* — of all creatures; *uḍupaḥ* — the moon; *aharat* — has taken away; *deha* — with the material body; *abhimāna*-*jam* — based on false identification; *bodhaḥ* — wisdom; *mukundaḥ* — Lord Kṛṣṇa; *vraja*-*yoṣitām* — of the women of Vṛndāvana.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The autumn moon relieved all creatures of the suffering caused by the sun’s rays, just as wisdom relieves a person of the misery caused by his identifying with his material body and as Lord Mukunda relieves Vṛndāvana’s ladies of the distress caused by their separation from Him.**
+</details>
+</details>
 </details>
 
 #### श्लोक-४३
@@ -3668,8 +4410,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3692,6 +4432,18 @@ By virtue of Sarad the sky shone cloudless and with clear stars like the mind of
 वेदगळ अर्थवन्नु स्पष्टवागि तिळिदिरुव सत्त्वगुणिय चित्तवु अत्यन्त शोभायमानवागिरुवन्तॆ, शरदृतुविन रात्रॆयल्लि मेघरहितवाद निर्मल आकाशवु तारॆगळ ज्योतिगळिन्द बॆळगुत्तिरुत्तदॆ. ॥43॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**शरदा विमलास् तारका** यस्मिंस् तत् । **शब्द-ब्रह्मणो** वेदस्यार्थान् पूर्वोत्तर-मीमांसा-निर्णीतान् दर्शयतीति तथा तद्वत् ॥४३.४४॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**सत्त्वेन** व्यवसायेन गुणेन वा **युक्तं** शोभते इति । पूर्व-मीमांसा-निर्णीतार्था विधि-निषेधार्थ-वादादि-रूपाः, उत्तर-मीमांसा-निर्णीतार्थाः श्रवणादि-साधनैश् शास्त्रोपदिष्ट-पञ्च-कोशादि-विवेकेन वस्तुतत्त्वावधारणोपयोगिनस् तान् । शुद्ध-चित्ते एव श्रवणादिना ज्ञानं जायते नान्यथेति तात्पर्यम् ॥४३॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 **खम् इति** । निर्मेघं मेघ-रहितं शरदि विमलास् तारका यस्मिन् तथा-भूतं सत् [^v63]खम् अशोभत, यथा सत्त्व-युक्तं सत्त्व-गुण-युक्तं, सत्त्व-प्रचुरम् इति यावत् तच्-चित्तं शब्द-ब्रह्मणो वेदस्य यो ऽर्थो ऽर्थ-पञ्चक-रूपः तं पश्यतीति [^v64]तथा । नन्द्य्-आदित्वात् कर्तरि ल्युः । यद् वा शब्द-ब्रह्मर्थो [^v65]दृश्यते ऽनेनेति तथा करणे ल्युट् । सत्त्व-प्रवणं चेतो रागाद्य्-अकलुषितं सत् निर्मलम् अतीन्द्रिय-वेदार्थ-प्रकाशकं भवति तद्वद् इत्य् अर्थः । सत्त्व-प्राचुर्याय आहार-शुद्ध्या भवितव्यम् इति सूचितम् । अत्र तारका-स्थानीयाः वेदार्थाः परमात्म-तद्-आराधनाराधकादि-स्व-रूपात्मकाः, आकाश-स्थानीयं चेतः, मेघ-स्थानीयं रजः तमश् चेति विवेकः ॥ ४३ ॥
@@ -3708,16 +4460,9 @@ By virtue of Sarad the sky shone cloudless and with clear stars like the mind of
 
 प्राणैरिन्द्रियैः शब्दब्रह्म वेदः ॥ ४३-४५ ॥ 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**शरदा विमलास् तारका** यस्मिंस् तत् । **शब्द-ब्रह्मणो** वेदस्यार्थान् पूर्वोत्तर-मीमांसा-निर्णीतान् दर्शयतीति तथा तद्वत् ॥४३.४४॥
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**सत्त्वेन** व्यवसायेन गुणेन वा **युक्तं** शोभते इति । पूर्व-मीमांसा-निर्णीतार्था विधि-निषेधार्थ-वादादि-रूपाः, उत्तर-मीमांसा-निर्णीतार्थाः श्रवणादि-साधनैश् शास्त्रोपदिष्ट-पञ्च-कोशादि-विवेकेन वस्तुतत्त्वावधारणोपयोगिनस् तान् । शुद्ध-चित्ते एव श्रवणादिना ज्ञानं जायते नान्यथेति तात्पर्यम् ॥४३॥
-</details>
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -3738,6 +4483,22 @@ By virtue of Sarad the sky shone cloudless and with clear stars like the mind of
 
 **शब्द-ब्रह्मणो** वेदस्य येऽर्था निवृत्त-कर्म-ज्ञान-भक्ति-रूपास् तेषां **दर्शनं** यत्र तच् **चित्तं** कीदृक् **सत्व-युक्तं** साधुत्व-विशिष्टं, तत्र स्वस्य चित्तेन साम्यं **निर्मेघत्वस्य** सत्व-युक्तत्वेन **शरदः** **शब्द-ब्रह्मणा** ताराणां निवृत्त-कर्म-ज्ञानाभ्यां तारापद-वाच्यस्य ताराधीशस्य भक्त्येतीयम् उपादेया ॥४३॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*kham* — the sky; *aśobhata* — shone brilliantly; *nirmegham* — free from clouds; *śarat* — in the fall; *vimala* — clear; *tārakam* — and starry; *sattva*-*yuktam* — endowed with (spiritual) goodness; *yathā* — just as; *cittam* — the mind; *śabda*-*brahma* — of the Vedic scripture; *artha* — the purport; *darśanam* — which directly experiences.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Free of clouds and filled with clearly visible stars, the autumn sky shone brilliantly, just like the spiritual consciousness of one who has directly experienced the purport of the Vedic scriptures.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The clear and starry autumn sky can also be compared to the pure heart of the devotee. The spiritual nature is always brilliant, clean and blissful, and this spiritual nature, called *vaikuṇṭha,* immediately satisfies all the desires of the soul. This is the secret of Kṛṣṇa consciousness.
+</details>
+</details>
 </details>
 
 #### श्लोक-४४
@@ -3749,8 +4510,6 @@ By virtue of Sarad the sky shone cloudless and with clear stars like the mind of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3778,15 +4537,25 @@ With hosts of stars the full moon shone in the sky and on the earth Sri Krishna,
 परीक्षितने! भूमण्डलदल्लि यदुवंशीयरल्लि यदुपति भगवान् श्रीकृष्णनु शोभिसुत्तिरुवन्तॆये, आकाशदल्लि तारॆगळिन्द कूडिद चन्द्रनु शोभिसतॊडगिदनु. ॥44॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**अखण्डेति** । शशी चन्द्रो व्योम्नि आकाशे निर्मेघे अखण्डं पूर्ण-मण्डलं यस्य तथा-भूतो नक्षत्र-समूहैः सह, यथा यदु-पतिः श्री-कृष्णो भुवि वृष्णीनां समूहेनाऽऽवृतो रराज तद्वत् । अनेन यदु-पतेश् चन्द्रवत्-सर्व-लोकाह्लादकत्वम् अभिप्रेतम् ॥ ४४ ॥
-</details>
-
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 **अखण्ड-मण्डलः** परिपूर्ण-कलः ॥४४॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+अखण्डेति ॥ यथा वृष्णिचक्रेण यादवसमूहेनावृतो यदुपतिः कृष्णो भुवि सुधर्मायां सभायां रराज तथा उडुगणैः सह अखण्डमण्डलः शशी पूर्णश्चन्द्रो व्योम्नि रराज ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**अखण्डेति** । शशी चन्द्रो व्योम्नि आकाशे निर्मेघे अखण्डं पूर्ण-मण्डलं यस्य तथा-भूतो नक्षत्र-समूहैः सह, यथा यदु-पतिः श्री-कृष्णो भुवि वृष्णीनां समूहेनाऽऽवृतो रराज तद्वत् । अनेन यदु-पतेश् चन्द्रवत्-सर्व-लोकाह्लादकत्वम् अभिप्रेतम् ॥ ४४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -3808,9 +4577,20 @@ With hosts of stars the full moon shone in the sky and on the earth Sri Krishna,
 **अखण्ड-मण्डलत्वस्य** स्वयं भगवत्वेन तुल्यता **ओषधीशत्वस्य** **यदु-पतित्वेन** **उडु-गणानां** **कृष्ण-चक्रैः** नन्दोपनन्द-वसुदेवाक्रूरादिभिर् इति ध्यानार्थम् उपादेया ॥४४॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-अखण्डेति ॥ यथा वृष्णिचक्रेण यादवसमूहेनावृतो यदुपतिः कृष्णो भुवि सुधर्मायां सभायां रराज तथा उडुगणैः सह अखण्डमण्डलः शशी पूर्णश्चन्द्रो व्योम्नि रराज ।
+*akhaṇḍa* — unbroken; *maṇḍalaḥ* — its sphere; *vyomni* — in the sky; *rarāja* — shone forth; *uḍu*-*gaṇaiḥ* — along with the stars; *śaśī* — the moon; *yathā* — as; *yadu*-*patiḥ* — the master of the Yadu dynasty; *kṛṣṇaḥ* — Lord Kṛṣṇa; *vṛṣṇi*-*cakra* — by the circle of Vṛṣṇis; *āvṛtaḥ* — surrounded; *bhuvi* — upon the earth.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The full moon shone in the sky, surrounded by stars, just as Śrī Kṛṣṇa, the Lord of the Yadu dynasty, shone brilliantly on the earth, surrounded by all the Vṛṣṇis.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Sanātana Gosvāmī explains that in Vṛndāvana the full moon is eternally risen, and this full moon is like the full manifestation of the Absolute Truth, Śrī Kṛṣṇa. When He was manifest on earth, Lord Kṛṣṇa was surrounded by prominent members of the Vṛṣṇi dynasty such as Nanda, Upananda, Vasudeva and Akrūra.
+</details>
 </details>
 </details>
 
@@ -3823,8 +4603,6 @@ With hosts of stars the full moon shone in the sky and on the earth Sri Krishna,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3850,11 +4628,6 @@ In the embraces of the temperate breeze that blew from woods in full blossom peo
 विकसितवाद वन कुसुमगळन्नु आलङ्गिसिकॊण्डु मॆल्ल-मॆल्लने मत्तु समशीतोष्णवागि बीसुत्तिद्द मारुतवु समस्त जनर तापवन्नु परिहरिसुत्तित्तु. गोपियर विरह तापवन्नु मात्र परिहरिसलु समर्थवागलिल्ल. अवर मनस्सुगळन्नु श्रीकृष्णने अपहरिसि बिट्टिद्दनु. ॥45॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**आश्लिष्येति** । जनाः समं मितं शीतम् उष्णं च यस्य तं, प्रकृष्टानि सूनानि कुसुमानि यस्य तस्य वनस्य मारुतम् आश्लिष्य अनुभाव्य तापं जहुः । ग्रीष्म-शैत्य-प्रयुक्तं दुःखं जहुर् इत्य् अर्थः । गोप्यस् तु तापं मन्मथ-तापं न जहुः । तत्र हेतुं वदन् विशिनष्टि — कृष्णेन हृतानि चेतांसि यासां तथा-भूताः । अनेन कृष्णस्य यौवनावस्था गोपि-चित्त-समाकृष्टिश् च सूचिता ॥ ४५ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **समो** ऽन्यूनाधिकः **शीतश्** च्**ओष्णश्** च तम् । न तु **गोप्यः**, **कृष्णापहृत-चेतस्त्वेन** तासां **सन्तापो** दुःसह इति । यद् वा, **न**-कार उपमार्थः । तदा कृष्ण-हृत-चेतस इति चेतसा कृष्णम् **आश्लिष्य** यथा, इत्य् अर्थः ॥४५॥
@@ -3864,6 +4637,21 @@ In the embraces of the temperate breeze that blew from woods in full blossom peo
 
 **प्रसून-वनं** पुष्प-वनम् । दार्ष्टान्तिकाद् वैषम्यं दृष्टान्ते मत्वा तस्यार्थान्तरम् आह---तद् वेति । तदा शरदि । इत्य् अर्थ इति । **कृष्णे हृतं** प्रापितं **चेतो** याभिस् तास् तथा । कृष्णाध्यानेन सञ्जातानन्दा इति तात्पर्यम् ॥४५॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+आश्लिष्येति ॥ समः अन्यूनाधिकः यस्तं प्रसूनपरिपूर्तस्य वनस्य मारुतमश्लिष्य जना घर्मजनितं तापं जहुः । गोप्यस्तु कृष्णेन हृतानि चेतांसि यासां तादृश्यः अतस्तं मारुतमश्लिष्य तापं न जहुः । यद्वा नकार उपमार्थः । "तत्सा दृश्यमभावश्च तदन्यत्वं तदल्पता ॥ अप्राशस्त्यं विरोधश्च नञर्थाः षट् प्रकीर्तिताः ॥ " इत्युक्तेः । तदा कृष्णहृतचेतसः चेतसा कृष्णमाश्लिष्य गोप्य इवेत्यर्थः । नेति काकुर्वा जहुरेवेत्यर्थः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**आश्लिष्येति** । जनाः समं मितं शीतम् उष्णं च यस्य तं, प्रकृष्टानि सूनानि कुसुमानि यस्य तस्य वनस्य मारुतम् आश्लिष्य अनुभाव्य तापं जहुः । ग्रीष्म-शैत्य-प्रयुक्तं दुःखं जहुर् इत्य् अर्थः । गोप्यस् तु तापं मन्मथ-तापं न जहुः । तत्र हेतुं वदन् विशिनष्टि — कृष्णेन हृतानि चेतांसि यासां तथा-भूताः । अनेन कृष्णस्य यौवनावस्था गोपि-चित्त-समाकृष्टिश् च सूचिता ॥ ४५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (दिग्-दर्शिनी)</summary>
 
@@ -3900,9 +4688,15 @@ In the embraces of the temperate breeze that blew from woods in full blossom peo
 **समो** न्यूनाधिकः **शीतश्** च्**ओष्णश्** च तं **प्रसून-वन-मारुतम् आश्लिष्य गोप्यस्** तु **तापं न जहुः** यतः **कृष्णे**ति विरहिण्य इत्य् अर्थः, किन्तु तापं प्रापुर् इत्य् अर्थः ॥४५॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-आश्लिष्येति ॥ समः अन्यूनाधिकः यस्तं प्रसूनपरिपूर्तस्य वनस्य मारुतमश्लिष्य जना घर्मजनितं तापं जहुः । गोप्यस्तु कृष्णेन हृतानि चेतांसि यासां तादृश्यः अतस्तं मारुतमश्लिष्य तापं न जहुः । यद्वा नकार उपमार्थः । "तत्सा दृश्यमभावश्च तदन्यत्वं तदल्पता ॥ अप्राशस्त्यं विरोधश्च नञर्थाः षट् प्रकीर्तिताः ॥ " इत्युक्तेः । तदा कृष्णहृतचेतसः चेतसा कृष्णमाश्लिष्य गोप्य इवेत्यर्थः । नेति काकुर्वा जहुरेवेत्यर्थः ।
+*āśliṣya* — embracing; *sama* — equal; *śīta*-*uṣṇam* — between cold and heat; *prasūna*-*vana* — of the forest of flowers; *mārutam* — the wind; *janāḥ* — the people in general; *tāpam* — suffering; *jahuḥ* — were able to abandon; *gopyaḥ* — the *gopīs*; *na* — not; *kṛṣṇa* — by Lord Kṛṣṇa; *hṛta* — stolen; *cetasaḥ* — whose hearts.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Except for the gopīs, whose hearts had been stolen by Kṛṣṇa, the people could forget their suffering by embracing the wind coming from the flower-filled forest. This wind was neither hot nor cold.**
+</details>
 </details>
 </details>
 
@@ -3915,8 +4709,6 @@ In the embraces of the temperate breeze that blew from woods in full blossom peo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3948,6 +4740,23 @@ _________________
 समर्थरादवरिन्द माडल्पडुव क्रियॆगळन्नु, फलगळु अनुसरिसुववन्तॆ, शरत्कालदल्लि हसुगळू, जिङ्कॆगळू, पक्षिगळू, हॆङ्गसरू, ऋतु मतियरू-सन्तानोत्पत्तिय कामनॆयिन्द कूडि होरिगळन्नु, गण्डुपक्षिगळन्नु, गण्डसरन्नू, अनुसरिसिदवु. ॥46॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**पुष्पिण्यो** गर्भिण्यः । **अन्वीयमानाः** **स्व-वृषैः** स्व-पतिभिर् अनिच्छन्त्योऽपि बलाद् अनुगम्यमानाः । **ईश्वरा**राधनार्थाः **क्रियाः** बलात् **फलैर्** अनुगम्यमानाः समस्त-भोग-गर्भा यथेति ॥४६॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+यद् वा, **ईश-क्रियाः** सभाग्य-कर्माणि यथायत्नेनैव **फलन्ति** तद्वद् इति भावः ॥४४॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+गाव इति ॥ गावो मृगाः मृग्यः । पुंस्त्वमार्षम् । खगाः खग्यो नार्यश्च अनिच्छन्त्योऽपि शरदा निमित्तेन स्ववृषैः स्वपतिभिरन्वीयमाना संभोगार्थं बलादनुगम्यमानाः पुष्पिण्यो गर्भिण्योऽभवन् । यथा ईश्वरा राधनाथीः क्रियाः पतिस्थानी येश्वरसंबन्धात् फलैः भोगादिभिः पुष्पिण्यो भवन्ति धर्मादिसर्वपुरुषार्थजनिका भवन्ति ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 **गाव इति** । गवादयः स्व-वृषैः स्व-स्व-प्रियैः अन्वीयमानाः शरदा निमित्त-भूतया पुष्पिण्यो गर्भिण्यो बभूवुः । यथा ईश्वराराध[^v66]नात्मिकाः क्रियाः स्व-साध्यैः फलैः धर्मादि-पुरुषार्थैः अन्वीयमाना समस्त-भोग-गर्भा भवन्ति, तद्वत् । अनेनेश्वर-क्रियाणां फलाऽविना-भावित्वम् उक्तम् ॥ ४६ ॥
@@ -3960,16 +4769,9 @@ _________________
 
 पुष्पिण्यः शोभायुक्ताः ऋतुयुक्ताश्च ॥ ४६-४७ ॥  
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**पुष्पिण्यो** गर्भिण्यः । **अन्वीयमानाः** **स्व-वृषैः** स्व-पतिभिर् अनिच्छन्त्योऽपि बलाद् अनुगम्यमानाः । **ईश्वरा**राधनार्थाः **क्रियाः** बलात् **फलैर्** अनुगम्यमानाः समस्त-भोग-गर्भा यथेति ॥४६॥
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-यद् वा, **ईश-क्रियाः** सभाग्य-कर्माणि यथायत्नेनैव **फलन्ति** तद्वद् इति भावः ॥४४॥
-</details>
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -4003,9 +4805,20 @@ _________________
 **मृगाः खगाः** इत्य् आर्षं मृग्य खग्य इत्य् अर्थः । **स्व-वृषैः** स्व-पतिभिर् अनिच्छन्त्योऽपि बलाद् अनुगम्य-मानाः **पुष्पिण्यः** स-गर्भाः **अभवन्** यथेशक्रिया भगवद् अर्चन-लक्षणा निष्कामा अपि **फलैः** सुख-भोगैर् अनुगम्यमानास् तद्-गर्भा इत्य् अर्थः इयम् उपादेया ॥४६॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-गाव इति ॥ गावो मृगाः मृग्यः । पुंस्त्वमार्षम् । खगाः खग्यो नार्यश्च अनिच्छन्त्योऽपि शरदा निमित्तेन स्ववृषैः स्वपतिभिरन्वीयमाना संभोगार्थं बलादनुगम्यमानाः पुष्पिण्यो गर्भिण्योऽभवन् । यथा ईश्वरा राधनाथीः क्रियाः पतिस्थानी येश्वरसंबन्धात् फलैः भोगादिभिः पुष्पिण्यो भवन्ति धर्मादिसर्वपुरुषार्थजनिका भवन्ति ।
+*gāvaḥ* — the cows; *mṛgāḥ* — the female deer; *khagāḥ* — the female birds; *nāryaḥ* — the women; *puṣpiṇyaḥ* — in their fertile periods; *śaradā* — because of the autumn; *abhavan* — became; *anvīyamānāḥ* — followed; *sva*-*vṛṣaiḥ* — by their respective mates; *phalaiḥ* — by good results; *īśa*-*kriyāḥ* — activities performed in service to the Supreme Lord; *iva* — as.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**By the influence of the autumn season, all the cows, doe, women and female birds became fertile and were followed by their respective mates in search of sexual enjoyment, just as activities performed for the service of the Supreme Lord are automatically followed by all beneficial results.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Prabhupāda comments, “On the arrival of the autumn season, all the cows, deer, birds and females in general become pregnant, because in that season generally all the husbands become impelled by sex desire. This is exactly like the transcendentalists who, by the grace of the Supreme Lord, are bestowed with the benediction of their destinations in life. Śrīla Rūpa Gosvāmī has instructed in his *Upadeśāmṛta* that one should perform devotional service with great enthusiasm, patience and conviction and should follow the rules and regulations, keep oneself clean from material contamination and stay in the association of devotees. By following these principles, one is sure to achieve the desired result of devotional service. For he who patiently follows the regulative principles of devotional service, the time will come when he will achieve the result, as the wives who reap results by becoming pregnant.”
+</details>
 </details>
 </details>
 
@@ -4018,8 +4831,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -4053,11 +4864,6 @@ _________________
 परीक्षितने! राजन शुभागमनदिन्द कळ्ळरन्नु बिट्टु उळिदवरॆल्लरू निर्भयरागुवन्तॆये, सूर्योदयदिन्द कन्नैदिलॆगळन्नु बिट्टु उळिद कमलवे मुन्ताद पुष्पगळु विकसितवागुत्तवॆ. ॥47॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**उदहृष्यन्न् इति** । कुमुदम् इति जात्य-अभिप्रायम् एक-वचनम् । कुमुदान्य् उत्पलानि विना सर्वाणि वारिजानि सूर्येणोदहृष्यन् विकासेन हृष्टा इव लक्षिता बभूवुः । यथा हे नृप ! दस्यून् चोर-व्याघ्रादीन् विना इतरे सर्वे जनाः राज्ञा हेतुना निर्भया हृष्यन्ति, तद्वत् । अनेन राज्ञा दस्यु-नुद्वेजयता भवितव्यम् इत्य् उक्तम् ॥ ४७ ॥
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^३६]: उपाहृष्यन्
@@ -4079,6 +4885,21 @@ _________________
 **कुमुद्** इति । द्वितीया-बहुत्वे प्रथमैक-वचनम् । *कुत्सिते* चौर-जाराद्य्-अवकाश-योग्ये रात्रि-काले *मुद्* आनन्दो यस्येति । *दस्यु-साम्यं* चौर-तौल्यम् ॥४७॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+उदहृष्यन्निति ॥ हे नृप ! वारिजानि कमलानि सूर्योत्थाने सूर्य उदिते सति उदहृष्यन्
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**उदहृष्यन्न् इति** । कुमुदम् इति जात्य-अभिप्रायम् एक-वचनम् । कुमुदान्य् उत्पलानि विना सर्वाणि वारिजानि सूर्येणोदहृष्यन् विकासेन हृष्टा इव लक्षिता बभूवुः । यथा हे नृप ! दस्यून् चोर-व्याघ्रादीन् विना इतरे सर्वे जनाः राज्ञा हेतुना निर्भया हृष्यन्ति, तद्वत् । अनेन राज्ञा दस्यु-नुद्वेजयता भवितव्यम् इत्य् उक्तम् ॥ ४७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
 दिवा विकसतां कमलानां रात्रि-विकासि-कुमुदैः सह प्रतियोगित्वेन वैरितयैव तैर् विना विकसनेन शोभा-विशेषो ध्वनितः, अत एव उच्चैर् अतिशयेनाहृष्यन् सुखं विकसितानीत्य् अर्थः । **राज्ञा** हेतुना **लोकानां दस्युभिर्** लुण्ठकैः सह वैरं व्यक्तम् एव, अतस् तान् **विना निर्भयाः** सन्तो **यथो**च्चैर् हृष्यन्ति, **सूर्यस्योदये** सत्य् एव राज्ञश् च सत्ता-मात्र एवेति, विशेषापेक्षया तु-शब्दः । यद् वा, चार्थे उक्त-समुच्चये, राज्ञि च्**ओत्थिते** न सन्तीत्य् अर्थः । पूर्वं राज्ञो\ऽसत्त्वेन भूता दस्यवस् तस्य वृत्तौ यथा निवर्तन्ते, यथा वेन-मरणे जाताः, श्री-पृथु-प्रादुर्भावे सति निवृत्ता इति । यद् वा, कुमुद्विनेति कुमुद्विनेति कुमुदानि च न्**ओदहृष्यन्न्** इत्य् अर्थः । दस्यून् विनेति---दस्यवस्तु सभया भवन्तीत्य् अर्थः । हे **नृपेति** ! भवादृशेनैव राज्ञा तद्-भवतीति । किं वा, भवता तद् विज्ञायत एवेति भावः ॥४७॥
@@ -4099,9 +4920,15 @@ _________________
 **सूर्य-स्थानेन वारिजानि** पद्मान्युधृष्यन् कुमुद्-विनेति विभक्ति-लोप आर्षः । कुमुदे\ऽपि कुमुत् स्मृतम् इति विश्वः कैरवाणि विनेत्य् अर्थः । कुत्सिता मुद्येषां जानीति दस्युभिः सादृश्यं **यथा** सिंहासनाधिष्ठितेन **राज्ञा लोका निर्भरा** भवन्ति **दस्यून् विने**ति राज्ञाम् उपादेयेयम् ॥४७॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-उदहृष्यन्निति ॥ हे नृप ! वारिजानि कमलानि सूर्योत्थाने सूर्य उदिते सति उदहृष्यन्
+*udahṛṣyan* — blossomed abundantly; *vāri*-*jāni* — the lotuses; *sūrya* — the sun; *utthāne* — when it had arisen; *kumut* — the night-blooming *kumut* lotus; *vinā* — except; *rājñā* — because of the presence of a king; *tu* — indeed; *nirbhayāḥ* — fearless; *lokāḥ* — the populace; *yathā* — as; *dasyūn* — the thieves; *vinā* — except for; *nṛpa* — O King.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O King Parīkṣit, when the autumn sun rose, all the lotus flowers blossomed happily, except the night-blooming kumut, just as in the presence of a strong ruler everyone becomes fearless, except the thieves.**
+</details>
 </details>
 </details>
 
@@ -4114,8 +4941,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -4141,16 +4966,6 @@ In cities and villages the earth shone in great splendour with sacrifices of the
 शरत्कालदल्लि दॊड्ड- दॊड्ड पट्टणगळल्लियू, हळ्ळिगळल्लियू आग्रायणवू (नवान्नप्राशन), इन्द्रन सम्बन्धवाद उत्सवगळु नडॆयतॊडगिदवु. मागिनिन्त बॆळॆगळिन्द भूमियु सम्पन्नवागित्तु मत्तु भगवान् श्रीकृष्णन हागू बलरामन उपस्थितियल्लि भूमण्डलवु अत्यन्त शोभिसतॊडगितु. ॥48॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**पुर-ग्रामेष्व् इति** । पुरेषु ग्रामेषु चाग्रयणैः नूतन-व्रीह्य्-आदि-भक्षणाभ्यनुज्ञानार्थैर् आग्रयणाख्य-याग-रूपैः ऐन्द्रियैः इन्द्रिय-प्रीत्य् अर्थैः अन्यैश् च महद्भिः उत्सवैः सर्व-सस्याढ्या भूः बभौ हरेः कलाभ्यां राम-कृष्णाभ्यां तु नितरां बभौ छत्र-न्यायेन कलाभ्याम् इत्य् उक्तिः ॥ ४८ ॥
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-हरेः कलाभ्यां नितरां सुखिताः ॥ ४८ ॥ 
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **आग्रयणैर्** नवान्न-प्राशनार्थ-वैदिकैर् **ऐन्द्रियैर्** इन्द्रियार्थैर् लौकिकैश् **च महोत्सवैः** । **कलाभ्यां** राम-कृष्णाभ्यां दर्शनादि-महोत्सवाभ्याम् ॥४८॥
@@ -4165,6 +4980,28 @@ In cities and villages the earth shone in great splendour with sacrifices of the
 
 प्रबोधनान्ते वृश्चिक इति ज्ञेयम् । शरद्-अन्तत्वाच् छरद्-व्यवहारः । **इन्द्रियैर्** इन्द्र-देवताकैः इन्द्रम् इन्द्रिय-कामस् तु \[भा।पु। २.३.९\] इत्य् उक्तेर् इन्द्र-पूजा-मयैर् इत्य् अर्थः । कार्त्तिक-मध्ये हि तत्-पूजा व्रजादौ पूर्वम् आसीत् तां खण्डयित्वैव श्री-भगवता गोवर्धन-पूजा प्रवर्तितेति । इदं शरद्-वर्णनम् इन्द्र-मख-भङ्गात् प्राग् इति इन्द्र-पूजाया लोक-परम्परा-गतत्वं श्री-व्रज-राजेन वर्णितम् इति विश्वनाथादयः । \"आभ्यां राम-कृष्णाभ्यां । नितरां बभौ\" इति योज्यम् । त्यद्-आदीनां बुद्धि-स्थ-परामर्शकत्वात् [इदमा]{।मर्क्} राम-कृष्णौ परामृश्येते । यद् वा, बलभद्रस्य हरि-कलात्वाल् लिङ्ग-समवायेन कृष्णेऽपि तद्-उक्तिर् न विरुद्धा । बलस्य कला त्वं तु वासुदेव-कलानन्तः सहस्र-वदनः स्वराट् इत्य् उक्तेः । अहं भवो यस्य कला कलायाः इति तद्-उक्तेश् च, दिष्ट्या हरेऽस्या भवतः पदो भुवो भारोपनीतः \[भा।पु। १०.२.३८\] इति द्वितीयाध्याये देव-कृत-स्तुताव् उक्तत्वाच् च । यद् वा, **हरेश्** चन्द्रमसः **कलाभ्यां** शुक्ल-द्वितीयासायम् उदिताभ्याम् **उत्सवैर्** राजकीय-पुरुष-प्रभृति-कृतैर् इत्य् अर्थः। हरिश् चन्द्रार्क-वाताश्वे शुक-भेक-यमादिषु इति मेदिनी ॥४८॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तारका यस्मिंस्तत् निर्गता मेघा यस्मिंस्तत् खमाकाशमशोभत ।  
+प्रफुल्लितानि जातानि परंतु कुमुत् कुमुदं विना यथा धर्मात्मना राज्ञा सर्वे लोका जनाः निर्भया हृष्टा भवन्ति परंतु दस्यून् विना कुत्सिते मुद्यस्येति व्युत्पत्त्या रात्रौ विकासेन वा दस्युसाम्यम् ।  
+पुरेत ॥ पुरेषु ग्रामेषु च आग्रयणैर्नवान्नप्राशनार्थैर्वैदिकैर्यज्ञैः । अत्र “नवान्नं नैव नन्दायां न प्रसुप्ते जनार्दने ॥ न कृष्णपक्षे धनुषि तुलायां नैव कारयेत् ॥ ” इति निषेधात् प्रबोधिन्यन्तरवृश्चिके ज्ञेयम् । शरदन्तरस्तवात् शरद्व्यवहारः इन्द्रियैरिन्र्दियार्थैर्लौकिकैश्च महोत्सवैः हरेः कलाभ्यामवताराभ्यां रामकृष्ण्वाभ्यां च दर्शनादिमहोत्सवैः पक्वसस्यैराढ्या संपन्ना भूः नितरामतिशयेन बभौ अशोभत । यद्वा । इन्द्रियैः इन्द्रदेवतार्कैः इन्द्रमखभङ्गात्पूर्वस्याः शरदो वर्णनमिदम् । कीदृशी भूः हरेः कला शक्तिः आभ्यां रामकृष्णाभ्यां हरेश्चन्द्रस्य शुक्लद्वितीया सायमुदिताभ्याम् उत्सवैः लोककृतैः यथा सैव भूरिति यथा शेषेण व्याख्याप्रक्रमस्वारस्यात् । “हरिश्चन्द्रार्कवाताश्च” इत्यादि मेदिनी ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**पुर-ग्रामेष्व् इति** । पुरेषु ग्रामेषु चाग्रयणैः नूतन-व्रीह्य्-आदि-भक्षणाभ्यनुज्ञानार्थैर् आग्रयणाख्य-याग-रूपैः ऐन्द्रियैः इन्द्रिय-प्रीत्य् अर्थैः अन्यैश् च महद्भिः उत्सवैः सर्व-सस्याढ्या भूः बभौ हरेः कलाभ्यां राम-कृष्णाभ्यां तु नितरां बभौ छत्र-न्यायेन कलाभ्याम् इत्य् उक्तिः ॥ ४८ ॥
+</details>
+
+<details><summary>श्रीसुदर्शनसूरिः</summary>
+
+हरेः कलाभ्यां नितरां सुखिताः ॥ ४८ ॥ 
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>श्रीनाथ-चक्रवर्ती (चैतन्य-मत-मञ्जुषा)</summary>
 
@@ -4211,11 +5048,22 @@ In cities and villages the earth shone in great splendour with sacrifices of the
 इति स्मरणात् बोधिन्य्-अन्ते वृश्चिके इति बोध्यं शरद्-अन्तत्वात् तु शरद्-व्यवहारः । **इन्द्रियैर्** इन्द्रियार्थैः लौकिकैश् च । **भूः** कीदृशी ? **हरेः** **कला** शक्तिः । **आभ्यां** राम-कृष्णाभ्यां **नितरां बभौ** ॥४८॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-तारका यस्मिंस्तत् निर्गता मेघा यस्मिंस्तत् खमाकाशमशोभत ।  
-प्रफुल्लितानि जातानि परंतु कुमुत् कुमुदं विना यथा धर्मात्मना राज्ञा सर्वे लोका जनाः निर्भया हृष्टा भवन्ति परंतु दस्यून् विना कुत्सिते मुद्यस्येति व्युत्पत्त्या रात्रौ विकासेन वा दस्युसाम्यम् ।  
-पुरेत ॥ पुरेषु ग्रामेषु च आग्रयणैर्नवान्नप्राशनार्थैर्वैदिकैर्यज्ञैः । अत्र “नवान्नं नैव नन्दायां न प्रसुप्ते जनार्दने ॥ न कृष्णपक्षे धनुषि तुलायां नैव कारयेत् ॥ ” इति निषेधात् प्रबोधिन्यन्तरवृश्चिके ज्ञेयम् । शरदन्तरस्तवात् शरद्व्यवहारः इन्द्रियैरिन्र्दियार्थैर्लौकिकैश्च महोत्सवैः हरेः कलाभ्यामवताराभ्यां रामकृष्ण्वाभ्यां च दर्शनादिमहोत्सवैः पक्वसस्यैराढ्या संपन्ना भूः नितरामतिशयेन बभौ अशोभत । यद्वा । इन्द्रियैः इन्द्रदेवतार्कैः इन्द्रमखभङ्गात्पूर्वस्याः शरदो वर्णनमिदम् । कीदृशी भूः हरेः कला शक्तिः आभ्यां रामकृष्णाभ्यां हरेश्चन्द्रस्य शुक्लद्वितीया सायमुदिताभ्याम् उत्सवैः लोककृतैः यथा सैव भूरिति यथा शेषेण व्याख्याप्रक्रमस्वारस्यात् । “हरिश्चन्द्रार्कवाताश्च” इत्यादि मेदिनी ।
+*pura* — in the towns; *grāmeṣu* — and villages; *āgrayaṇaiḥ* — with performances of the Vedic sacrifice for tasting the first grains of the new harvest; *indriyaiḥ* — with other (worldly) celebrations; *ca* — and; *mahā*-*utsavaiḥ* — great celebrations; *babhau* — shone; *bhūḥ* — the earth; *pakva* — ripe; *śaṣya* — with her grains; *āḍhyā* — rich; *kalā* — she who is the expansion of the Lord; *ābhyām* — with those two (Kṛṣṇa and Balarāma); *nitarām* — very much; *hareḥ* — of the Supreme Personality of Godhead.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**In all the towns and villages people held great festivals, performing the Vedic fire sacrifice for honoring and tasting the first grains of the new harvest, along with similar celebrations that followed local custom and tradition. Thus the earth, rich with newly grown grain and especially beautified by the presence of Kṛṣṇa and Balarāma, shone beautifully as an expansion of the Supreme Lord.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The word *āgrayaṇaiḥ* refers to a particular authorized Vedic sacrifice, and the word *indriyaiḥ* refers to folk ceremonies that have somewhat worldly objectives.
+
+Śrīla Prabhupāda comments as follows: “During autumn, the fields become filled with ripened grains. At that time, the people become happy over the harvest and observe various ceremonies, such as Navanna, the offering of new grains to the Supreme Personality of Godhead. The new grains are first offered to the Deities in various temples, and all are invited to take sweet rice made of these new grains. There are other religious ceremonies and methods of worship, particularly in Bengal, where the greatest of all such ceremonies is held, called Durgā-pūjā.”
+</details>
 </details>
 </details>
 
@@ -4228,8 +5076,6 @@ In cities and villages the earth shone in great splendour with sacrifices of the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -4257,25 +5103,6 @@ _________________
 साधकरु तम्म योग साधनॆगळिन्द कालानुक्रमवागि दिव्यशरीरगळन्नु पडॆदुकॊळ्ळुवन्तॆ, वर्षाकालदल्लि ऒन्दे स्थळदल्लि नॆलॆसिद्द वैश्यरु, राजरु, सन्न्यासिगळु मत्तु स्नातकरु शरत्कालवु प्रारम्भवागुत्तले स्वॆच्छॆयिन्द तम्म-तम्म कार्यगळल्लि तॊडगिदरु. ॥49॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**वणिग् इत्य्-आदि** । वणिग्-आदयः तावद्-वर्षेण रुद्धाः शरदि निर्गम्यार्थान् प्रयोजनानि प्रपेदिरे । तत्र वणिजः क्रय-विक्रयादि-व्यापारिणः, मुनयः सन्न्यासिनः, नृपाः जयिनः, स्नाताः तीर्थ-यात्रा-पराः एते वाणिज्य-स्वच्छन्द-[^v67]सञ्चार-विजय-तीर्थ-स्नानादि-रूपानर्थान् प्रपेदिरे इत्य् अर्थः । [^v68]यथा सिद्धास् तपस् सिद्धाः फल-काले आगते सति अस्माल्-लोकात् निर्गत्य स्व-पिण्डान् स्व-स्व-तपस्-साध्य-भोग्य-जातं प्रतिपद्यन्ते तद्वत् । अनेन तपसः फलाऽविना-भावित्वम् उक्तम् ॥ ४९ ॥
-
-[^v67]: A,B omit सं
-
-[^v68]: A,B यद्वा
-
-इति श्रीमद्-भागवते दशम-स्कन्धे पूर्वार्धे श्री-वीर-राघव-विदुषा लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां विंशो ऽध्यायः ॥ २० ॥
-
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-यथा सिद्धाः खपिण्डान् काल आगते यथा तपः सिद्धाः अस्माल्लोकान्निर्गत्य फलकाले स्वपिण्डान् भोग्यजातं प्रतिपद्यन्ते तद्वत् ॥ ४९ ॥  
-
-इति श्रीमद्भागवतव्याख्याने दशमस्कन्धे श्रीसुदर्शनसूरिकृतशुकपक्षीये विंशतितमोऽध्यायः ॥ २० ॥
-</details>
-
 <details><summary>अनुवाद (समाप्ति)</summary>
 
 इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां दशमस्कन्धे पूर्वार्धे प्रावृट्शरद्वर्णनं नाम विंशतितमोऽध्यायः॥ २० ॥
@@ -4297,6 +5124,35 @@ _________________
 
 *स्वाच्छन्द्यम्* स्वेच्छया विचरणम् । **काले** देवादि-देह-प्राप्ति-समये । **वर्षेण** वृष्टया वर्षो स्त्री भारताद्य् अंबु-वृष्ट्य-शब्दे प्रावृषि स्त्रियाम् इति यादवः ॥४९॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+वणिगिति ॥ वणिजो मुनयो नृपाः स्नातका वेदव्रतानुष्ठानोत्तरं कृतसमावर्त्तनाथ वर्षेण वर्षाकालेन रुद्धाः सस्यादिना मार्गप्रतिरोधेन हिंसाबाहुल्येन च प्रवृत्तौ प्रतिबद्धाः शरत्काले आगते सति स्वस्थानान्निर्गम्यर्थान् यथाक्रमेण वाणिज्यस्वाच्छन्द्यदिग्विजयविवाहोद्यमादीन् प्रपेदिरे प्रापद्यन्त । यथा मन्त्रयोगादिसिद्धाः आयुधा प्रतिरुद्धा अन्तकाले आगते स्वपिण्डान् स्वयोग्यान् देवादिक्षेहान् प्राप्नुवन्ति
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**वणिग् इत्य्-आदि** । वणिग्-आदयः तावद्-वर्षेण रुद्धाः शरदि निर्गम्यार्थान् प्रयोजनानि प्रपेदिरे । तत्र वणिजः क्रय-विक्रयादि-व्यापारिणः, मुनयः सन्न्यासिनः, नृपाः जयिनः, स्नाताः तीर्थ-यात्रा-पराः एते वाणिज्य-स्वच्छन्द-[^v67]सञ्चार-विजय-तीर्थ-स्नानादि-रूपानर्थान् प्रपेदिरे इत्य् अर्थः । [^v68]यथा सिद्धास् तपस् सिद्धाः फल-काले आगते सति अस्माल्-लोकात् निर्गत्य स्व-पिण्डान् स्व-स्व-तपस्-साध्य-भोग्य-जातं प्रतिपद्यन्ते तद्वत् । अनेन तपसः फलाऽविना-भावित्वम् उक्तम् ॥ ४९ ॥
+
+[^v67]: A,B omit सं
+
+[^v68]: A,B यद्वा
+
+इति श्रीमद्-भागवते दशम-स्कन्धे पूर्वार्धे श्री-वीर-राघव-विदुषा लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां विंशो ऽध्यायः ॥ २० ॥
+
+</details>
+
+<details><summary>श्रीसुदर्शनसूरिः</summary>
+
+यथा सिद्धाः खपिण्डान् काल आगते यथा तपः सिद्धाः अस्माल्लोकान्निर्गत्य फलकाले स्वपिण्डान् भोग्यजातं प्रतिपद्यन्ते तद्वत् ॥ ४९ ॥  
+
+इति श्रीमद्भागवतव्याख्याने दशमस्कन्धे श्रीसुदर्शनसूरिकृतशुकपक्षीये विंशतितमोऽध्यायः ॥ २० ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -4340,8 +5196,21 @@ _________________
 (१०.२१)
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-वणिगिति ॥ वणिजो मुनयो नृपाः स्नातका वेदव्रतानुष्ठानोत्तरं कृतसमावर्त्तनाथ वर्षेण वर्षाकालेन रुद्धाः सस्यादिना मार्गप्रतिरोधेन हिंसाबाहुल्येन च प्रवृत्तौ प्रतिबद्धाः शरत्काले आगते सति स्वस्थानान्निर्गम्यर्थान् यथाक्रमेण वाणिज्यस्वाच्छन्द्यदिग्विजयविवाहोद्यमादीन् प्रपेदिरे प्रापद्यन्त । यथा मन्त्रयोगादिसिद्धाः आयुधा प्रतिरुद्धा अन्तकाले आगते स्वपिण्डान् स्वयोग्यान् देवादिक्षेहान् प्राप्नुवन्ति
+*vaṇik* — the merchants; *muni* — renunciant sages; *nṛpa* — kings; *snātāḥ* — and *brahmacārī* students; *nirgamya* — going out; *arthān* — their desired objects; *prapedire* — obtained; *varṣa* — by the rain; *ruddhāḥ* — checked; *yathā* — as; *siddhāḥ* — perfected persons; *sva*-*piṇḍān* — the forms they aspire for; *kāle* — when the time; *āgate* — has come.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The merchants, sages, kings and brahmacārī students, kept in by the rain, were at last free to go out and attain their desired objects, just as those who achieve perfection in this life can, when the proper time comes, leave the material body and attain their respective forms.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Prabhupāda comments, “In Vṛndāvana the autumn season was very beautiful then because of the presence of the Supreme Personality of Godhead, Kṛṣṇa and Balarāma. The mercantile community, the royal order and great sages were free to move to achieve their desired benedictions. Similarly, the transcendentalists, when freed from the encagement of the material body, also achieved their desired goal. During the rainy season, the mercantile community cannot move from one place to another and so do not get their desired profit. Nor can the royal order go from one place to another to collect taxes from the people. As for saintly persons, who must travel to preach transcendental knowledge, they also are restrained by the rainy season. But during the autumn, all of them leave their confines. In the case of the transcendentalist, be he a *jñānī,* a *yogī* or a devotee, because of the material body he cannot actually enjoy spiritual achievement. But as soon as he gives up the body, or after death, the *jñānī* merges into the spiritual effulgence of the Supreme Lord, the *yogī* transfers himself to the various higher planets, and the devotee goes to the planet of the Supreme Lord, Goloka Vṛndāvana or one of the Vaikuṇṭhas, and thus enjoys his eternal spiritual life.”
+
+*Thus end the purports of the humble servants of His Divine Grace A.C. Bhaktivedanta Swami Prabhupāda to the Tenth Canto, Twentieth Chapter, of the* Śrīmad-Bhāgavatam, *entitled “The Rainy Season and Autumn in Vṛndāvana.”*
+</details>
 </details>
 </details>

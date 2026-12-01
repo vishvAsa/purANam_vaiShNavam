@@ -14,6 +14,20 @@ title = "१२ वृत्रवधः"
 
 Vritra slain by Indra.
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Chapter Summary</summary>
+
+This chapter describes how Indra, the King of heaven, killed Vṛtrāsura despite great reluctance.
+
+After Vṛtrāsura finished speaking, he released his trident against King Indra with great anger, but Indra, using his thunderbolt, which was many times more powerful than the trident, broke the trident to pieces and cut off one of Vṛtrāsura’s arms. Nevertheless, Vṛtrāsura used his remaining arm to strike Indra with an iron mace, making the thunderbolt fall from Indra’s hand. Indra, being very ashamed of this, did not pick up the thunderbolt from the ground, but Vṛtrāsura encouraged King Indra to pick it up and fight. Vṛtrāsura then spoke to King Indra as follows, instructing him very well.
+
+“The Supreme Personality of Godhead,” he said, “is the cause of victory and defeat. Not knowing that the Supreme Lord is the cause of all causes, fools and rascals try to take credit for victory or defeat themselves, but everything is actually under the control of the Lord. No one but Him has any independence. The *puruṣa* (the enjoyer) and *prakṛti* (the enjoyed) are under the control of the Lord, for it is by His supervision that everything works systematically. Not seeing the hand of the Supreme in every action, a fool considers himself the ruler and controller of everything. When one understands, however, that the real controller is the Supreme Personality of Godhead, he is freed from the relativities of the world, such as distress, happiness, fear and impurity.” Thus Indra and Vṛtrāsura not only fought, but also engaged in philosophical discourses. Then they began to fight again.
+
+This time Indra was more powerful, and he severed Vṛtrāsura’s remaining arm. Vṛtrāsura then assumed a gigantic form and swallowed King Indra, but Indra, being protected by the talisman known as Nārāyaṇa-kavaca, was able to protect himself even within Vṛtrāsura’s body. Thus he emerged from Vṛtrāsura’s abdomen and severed the demon’s head from his body with his powerful thunderbolt. Severing the demon’s head took one complete year to accomplish.
+</details>
+</details>
 </details>
 
 #### श्लोक-१
@@ -32,8 +46,6 @@ Vritra slain by Indra.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -61,11 +73,6 @@ _________________
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — ऎलै परीक्षि द्राजने! वृत्रासुरनु रणभूमियल्लि तन्न शरीरवन्नु बिडलु बयसुत्तिद्दनु. एकॆन्दरॆ, अवन दृष्टियल्लि इन्द्रन मेलॆ विजयवन्नुगळिसि स्वर्गवन्नु पडॆयुवुदक्किन्तलू देहत्यागमाडि श्रीभगवन्त नन्नु पडॆयुवुदे श्रेष्ठवागित्तु. अदक्कागि अवनु कैटभासुरनु हिन्दॆ प्रळय जलदल्लि भगवान् विष्णुवन्नु ऎदुरिसलु होदन्तॆत्रिशूलवन्नॆत्तिकॊण्डु इन्द्रन मेलॆ ऎरगिदनु. ॥1॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवमभिलषितभगवदेकदास्यो निरयौपमाभिमानविषयैश्वर्यकैवल्यौ जिहासितस्वकलेवरौ वृत्रौ युयुधे इत्याह मुनिः । एवमिति । हे नृप ! स्वकलेबरं हातुमिच्छतुरत एवाजौ युद्धे जयान्मृत्युमेव वरं श्रेष्ठं मन्यमानः शुलं गृहीत्वा सुरेन्द्रं मघवन्तं प्रति अध्यपतत्तदभिमुखमगात् । यथा महापुरुषं भगवन्तं प्रत्यप्सु प्रलयोदके कैटभाख्योऽसुरस्तद्वत् ॥ १ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 द्वादशेऽति-विषण्णेन स्मयम् उत्साहितेन तु ।
@@ -75,6 +82,16 @@ _________________
 महा-पुरुषं श्री-विष्णुम् । अप्सु प्रलयोदके ॥१॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवमभिलषितभगवदेकदास्यो निरयौपमाभिमानविषयैश्वर्यकैवल्यौ जिहासितस्वकलेवरौ वृत्रौ युयुधे इत्याह मुनिः । एवमिति । हे नृप ! स्वकलेबरं हातुमिच्छतुरत एवाजौ युद्धे जयान्मृत्युमेव वरं श्रेष्ठं मन्यमानः शुलं गृहीत्वा सुरेन्द्रं मघवन्तं प्रति अध्यपतत्तदभिमुखमगात् । यथा महापुरुषं भगवन्तं प्रत्यप्सु प्रलयोदके कैटभाख्योऽसुरस्तद्वत् ॥ १ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 यत् शौर्येण गतोत्साहः शक्रोऽभूद् येन बोधितः ।
@@ -82,6 +99,22 @@ _________________
 तं संस्तूयमहा-युद्धेऽहन्न् इति द्वादशे कथा ॥
 
 माम् अयम् इति कर्तव्य-मूढो न हन्ति, तद् अहम् एव स्व-सौन्दर्यं दर्शयन्न् इमम् उत्साहयानि कोपयानि च यतो माम् अयं शीघ्रं नहन्याद् इत्य् आशयेनाह पुनर् योद्धुं प्रवृत्त इत्य् आह—शूलम् इति । अप्सु प्रलयोदके ॥१॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*ṛṣiḥ* *uvāca* — Śrī Śukadeva Gosvāmī said; *evam* — thus; *jihāsuḥ* — very eager to give up; *nṛpa* — O King Parīkṣit; *deham* — the body; *ājau* — in battle; *mṛtyum* — death; *varam* — better; *vijayāt* — than victory; *manyamānaḥ* — thinking; *śūlam* — trident; *pragṛhya* — taking up; *abhyapatat* — attacked; *sura*-*indram* — the King of heaven, Indra; *yathā* — just as; *mahā*-*puruṣam* — the Supreme Personality of Godhead; *kaiṭabhaḥ* — the demon Kaiṭabha; *apsu* — when the whole universe was inundated.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śukadeva Gosvāmī said: Desiring to give up his body, Vṛtrāsura considered death in the battle preferable to victory. O King Parīkṣit, he vigorously took up his trident and with great force attacked Lord Indra, the King of heaven, just as Kaiṭabha had forcefully attacked the Supreme Personality of Godhead when the universe was inundated.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Although Vṛtrāsura repeatedly encouraged Indra to kill him with the thunderbolt, King Indra was morose at having to kill such a great devotee and was hesitant to throw it. Vṛtrāsura, disappointed that King Indra was reluctant despite his encouragement, took the initiative very forcefully by throwing his trident at Indra. Vṛtrāsura was not at all interested in victory; he was interested in being killed so that he could immediately return home, back to Godhead. As confirmed in *Bhagavad-gītā* (4.9), *tyaktvā dehaṁ punar janma naiti:* after giving up his body, a devotee immediately returns to Lord Kṛṣṇa and never returns to accept another body. This was Vṛtrāsura’s interest.
+</details>
 </details>
 </details>
 
@@ -96,8 +129,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -120,19 +151,35 @@ Then whirling with force his trident barbed with spikes terrible like the fire o
 वीरनाद वृत्रासुरनु प्रळयकालद अग्निय ज्वालॆगळन्तॆ तीक्ष्णवागिद्द तुदिगळुळ्ळ त्रिशूलवन्नु तिरुगिसुत्ता अतिरभसदिन्द इन्द्रन मेलॆ बीसि हॊडॆदनु मत्तु कडुसिट्टिनिन्द सिंहनादवन्नु माडि ‘ऎलवो पापिये! ईग नीनु बदुकलारॆ’ ऎन्दु अब्बरिसिदनु. ॥2॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-ततोऽसुरेन्द्रो वीरो वृत्रः प्रलयकालवह्निवत्कठोरा दुःसहा जिह्वा शिखा यस्य तच्छूलमाविध्य भ्रामयित्वा क्रोधेन महेन्द्राय क्षिप्त्वा विनद्य सिंहनादं कृत्वा हे पाप ! हतोऽसीति जगाद ॥ २ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 युगान्ताग्नि-वत् कठोरा जिह्वा शिखा यस्य तत् । आविध्य भ्रामयित्वा ॥२॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+ततोऽसुरेन्द्रो वीरो वृत्रः प्रलयकालवह्निवत्कठोरा दुःसहा जिह्वा शिखा यस्य तच्छूलमाविध्य भ्रामयित्वा क्रोधेन महेन्द्राय क्षिप्त्वा विनद्य सिंहनादं कृत्वा हे पाप ! हतोऽसीति जगाद ॥ २ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 जिह्वा शिखा आविध्य भ्राम꣡ ॥२॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tataḥ* — thereafter; *yuga*-*anta*-*agni* — like the fire at the end of every millennium; *kaṭhora* — sharp; *jihvam* — possessing points; *āvidhya* — twirling; *śūlam* — the trident; *tarasā* — with great force; *asura*-*indraḥ* — the great hero of the demons, Vṛtrāsura; *kṣiptvā* — throwing; *mahā*-*indrāya* — unto King Indra; *vinadya* — roaring; *vīraḥ* — the great hero (Vṛtrāsura); *hataḥ* — killed; *asi* — you are; *pāpa* — O sinful one; *iti* — thus; *ruṣā* — with great anger; *jagāda* — be cried out.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Then Vṛtrāsura, the great hero of the demons, whirled his trident, which had points like the flames of the blazing fire at the end of the millennium. With great force and anger he threw it at Indra, roaring and exclaiming loudly, “O sinful one, thus shall I kill you!”**
+</details>
 </details>
 </details>
 
@@ -147,8 +194,6 @@ Then whirling with force his trident barbed with spikes terrible like the fire o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -176,19 +221,35 @@ _________________
 आ भयङ्कर त्रिशूलवु ग्रह मत्तु उल्कॆगळन्तॆ तिरुगुत्ता आकाशदल्लि बरुत्तिरु वुदन्नु नोडियू इन्द्रनु स्वल्पवू अळ्ळॆदॆयन्नु तोरि सलिल्ल. अष्टे अल्लदॆ आ त्रिशूलदॊन्दिगॆ वासुकि नागदन्तॆ विशालवागिद्द वृत्रासुरन भुजवन्नु नूरु गिण्णुगळिन्द बॆळगुत्तिद्द तन्न वज्रायुधदिन्द कत्तरिसि हाकिदनु. ॥3॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-ततो वज्री इन्द्रः खे आकाशे आपतदागच्छद्विचलत्परिभ्रमच्च ग्रहोल्कवत् दुष्प्रेक्ष्यं दुर्निरीक्ष्यं च यच्छूलं ग्रहश्च उल्काश्चेति द्वन्द्वाद्वतिः ग्रहः सूर्यः उल्का अङ्गाराः तच्छूलं तथा तस्य वृत्रस्य उरगराजभोगं वासुकिदेहाकारं भुजं चाजातविक्लवः अनुदिताधैर्यः सन् शतं पर्वाणि यस्य तेन वज्रेणाच्छिनत अद्भुतं यथा भवति तथेति क्रियाविशेषणं शूलविशेषणं भुजविशेषणं वा ॥ ३ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 तत् खे आपतद् आगच्छत् । विचलत् परिभ्रमत् । ग्रहश् चोल्का च ग्रहोल्कं तद्वद् दुष्प्रेक्ष्यम् । शतं पर्वाणि यस्य तेन । उरग-राजो वासुकिस् तस्य भोगो देहस् तद् आकारम् ॥३॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+ततो वज्री इन्द्रः खे आकाशे आपतदागच्छद्विचलत्परिभ्रमच्च ग्रहोल्कवत् दुष्प्रेक्ष्यं दुर्निरीक्ष्यं च यच्छूलं ग्रहश्च उल्काश्चेति द्वन्द्वाद्वतिः ग्रहः सूर्यः उल्का अङ्गाराः तच्छूलं तथा तस्य वृत्रस्य उरगराजभोगं वासुकिदेहाकारं भुजं चाजातविक्लवः अनुदिताधैर्यः सन् शतं पर्वाणि यस्य तेन वज्रेणाच्छिनत अद्भुतं यथा भवति तथेति क्रियाविशेषणं शूलविशेषणं भुजविशेषणं वा ॥ ३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 आपतत् आगच्छत् ॥३॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*khe* — in the sky; *āpatat* — flying toward him; *tat* — that trident; *vicalat* — rotating; *graha*-*ulka*-*vat* — like a falling star; *nirīkṣya* — observing; *duṣprekṣyam* — unbearable to see; *ajāta*-*viklavaḥ* — not afraid; *vajreṇa* — with the thunderbolt; *vajrī* — Indra, the holder of the thunderbolt; *śata*-*parvaṇā* — possessing one hundred joints; *ācchinat* — cut; *bhujam* — the arm; *ca* — and; *tasya* — of him (Vṛtrāsura); *uraga*-*rāja* — of the great serpent Vāsuki; *bhogam* — like the body.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Flying in the sky, Vṛtrāsura’s trident resembled a brilliant meteor. Although the blazing weapon was difficult to look upon, King Indra, unafraid, cut it to pieces with his thunderbolt. Simultaneously, he cut off one of Vṛtrāsura’s arms, which was as thick as the body of Vāsuki, the King of the serpents.**
+</details>
 </details>
 </details>
 
@@ -203,8 +264,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -230,24 +289,40 @@ With one arm cut off, full of rage, Vritra dashed towards Indra with a Parigha (
 ऒन्दु तोळु कत्तरिसि होदुदरिन्द वृत्रासुरनिगॆ तडॆयलारदष्टु कोपवुण्टायितु. आग अवनु वज्रधारियागिद्द इन्द्रन बळिगॆ होगि आतन गद्दद मेलू मत्तु ऐरावतद मेलू परिघायुधदिन्द बलवागि हॊडॆदनु. अदरिन्द इन्द्रन कैयिन्द वज्रा युधवु जारि बिद्दु होयितु. ॥4॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-ततो वृत्रः छिन्नः एकः बाहुर्यस्य सः अत एव संरब्धः नितरां क्रुद्धः गृहीतवज्रमिन्द्रमासाद्य समीपमागत्य परिघेणायुधविशेषेण तताड । अथामरेभमैरावतं च तताड । एवं ताडितस्य तस्य मघोन इन्द्रस्य हस्ताद्वज्रमायुधं न्यपतद्विगलितमभूत् ॥ ४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 हनौ कपोल-प्रान्ते । अमरेभम् ऐरावतं च ॥४॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+छिनेति ॥ छिन्न एको बाहुर्यस्य स तथाभूतोऽपि वृत्रः संरब्धः क्रुद्धः सन् गृहीतो वज्रो येन स तमिन्द्रमासाद्य प्राप्य परिघेण लोहदण्डविशेषेण हनौ कपोलप्रान्ते तताड । अथानन्तरमेवामरेभम् ऐरावतं च ततांड । "अनित्यण्यन्ताश्चुरादयः" इति न णिच् आर्षत्वाद्वा । मघोनः इन्द्रस्य हस्ताद्वज्रं च न्यपतत् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+ततो वृत्रः छिन्नः एकः बाहुर्यस्य सः अत एव संरब्धः नितरां क्रुद्धः गृहीतवज्रमिन्द्रमासाद्य समीपमागत्य परिघेणायुधविशेषेण तताड । अथामरेभमैरावतं च तताड । एवं ताडितस्य तस्य मघोन इन्द्रस्य हस्ताद्वज्रमायुधं न्यपतद्विगलितमभूत् ॥ ४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 हनौ कपोल-प्रान्ते ॥४॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-छिनेति ॥ छिन्न एको बाहुर्यस्य स तथाभूतोऽपि वृत्रः संरब्धः क्रुद्धः सन् गृहीतो वज्रो येन स तमिन्द्रमासाद्य प्राप्य परिघेण लोहदण्डविशेषेण हनौ कपोलप्रान्ते तताड । अथानन्तरमेवामरेभम् ऐरावतं च ततांड । "अनित्यण्यन्ताश्चुरादयः" इति न णिच् आर्षत्वाद्वा । मघोनः इन्द्रस्य हस्ताद्वज्रं च न्यपतत् ।
+*chinna* — cut off; *eka* — one; *bāhuḥ* — whose arm; *parigheṇa* — with a mace of iron; *vṛtraḥ* — Vṛtrāsura; *saṁrabdhaḥ* — being very angry; *āsādya* — reaching; *gṛhīta* — taking up; *vajram* — the thunderbolt; *hanau* — on the jaw; *tatāḍa* — struck; *indram* — Lord Indra; *atha* — also; *amara*-*ibham* — his elephant; *vajram* — the thunderbolt; *ca* — and; *hastāt* — from the hand; *nyapatat* — fell; *maghonaḥ* — of King Indra.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Although one of his arms was severed from his body, Vṛtrāsura angrily approached King Indra and struck him on the jaw with an iron mace. He also struck the elephant that carried Indra. Thus Indra dropped the thunderbolt from his hand.**
+</details>
 </details>
 </details>
 
@@ -262,8 +337,6 @@ With one arm cut off, full of rage, Vritra dashed towards Indra with a Parigha (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -286,19 +359,35 @@ The gods and the Asuras, the companies of Charanas and Sidhas applauded that mos
 वृत्रासुरन आ अद्भुतवाद कर्मवन्नु कण्डु देवतॆगळू, असुररू, चारणरू, सिद्धगणरू मुन्तादवरॆल्लरू आतनन्नु प्रशंसॆमाडिदरु. आदरॆ अवरे इन्द्रन सङ्कटवन्नु नोडि पदे-पदे अय्यो! अय्यो! ऎन्दु कूगिकॊळ्ळतॊडगिदरु.॥5॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+वृत्रस्येति ॥ तदतिमहाद्भुतं वृत्रस्य कर्म सुरादयः सर्वैऽपूजयन् सत्कृतवन्तः । पुरुहूतस्येन्द्रस्य तत्सङ्कटं निरीक्ष्य सुरादयो हा हेति भृशं विचुक्रुशुश्च ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तद्वृत्रस्य महदद्भुतं च कर्म निरीक्ष्य सर्वे सुरादयः अपूजयन्नहो एतस्य पराक्रम इति वह्नमन्यन्त । तथा पुरुहूतस्येन्द्रस्य सङ्कटं निरीक्ष्य भृशं हाहेति विचुक्रुशुर्भृशमिति सङ्कटविशेषणं वा ॥ ५ ॥
 </details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 पुरुहुत इन्द्रः ॥५॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-वृत्रस्येति ॥ तदतिमहाद्भुतं वृत्रस्य कर्म सुरादयः सर्वैऽपूजयन् सत्कृतवन्तः । पुरुहूतस्येन्द्रस्य तत्सङ्कटं निरीक्ष्य सुरादयो हा हेति भृशं विचुक्रुशुश्च ।
+*vṛtrasya* — of Vṛtrāsura; *karma* — the accomplishment; *ati* — very; *mahā* — greatly; *adbhutam* — wonderful; *tat* — that; *sura* — the demigods; *asurāḥ* — and the demons; *cāraṇa* — the Cāraṇas; *siddha*-*saṅghāḥ* — and the society of Siddhas; *apūjayan* — glorified; *tat* — that; *puruhūta*-*saṅkaṭam* — the dangerous position of Indra; *nirīkṣya* — seeing; *hā* *hā* — alas, alas; *iti* — thus; *vicukruśuḥ* — lamented; *bhṛśam* — very much.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The denizens of various planets, like the demigods, demons, Cāraṇas and Siddhas, praised Vṛtrāsura’s deed, but when they observed that Indra was in great danger, they lamented, “Alas! Alas!”**
+</details>
 </details>
 </details>
 
@@ -313,8 +402,6 @@ The gods and the Asuras, the companies of Charanas and Sidhas applauded that mos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -337,11 +424,6 @@ Out of shame in the presence of his enemy Indra did not take up the Vajra which 
 परीक्षितने! आ वज्रायुधवु इन्द्रन कैयिन्द जारि वृत्रासुरन बळियल्ले बिद्दित्तु. अदरिन्द महेन्द्रनिगॆ बहळ नाचिकॆयागि अवनु अदन्नु मत्तॆ ऎत्तिकॊळ्ळलिल्ल. आग वृत्रासुरनु हेळिदनु इन्द्रने! वज्रवन्नु ऎत्तिकॊण्डु निन्न शत्रुवन्नु संहरिसुववनागु. इदु विषादपडुव कालवल्ल.॥6॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तत इन्द्रः स्वहस्ताच्छत्रु सन्निधौ च्युतं वज्रायुधमत एव लज्जितो वज्रं पुनर्न जगृहे न गृहीतवान् । तमगृहीतवज्रमिन्द्रं वृत्र आह बभाषे । उक्तिमेवाह । हर इत्यादिना अमुष्य पराजय इत्यन्तेन । हे हरे ! इन्द्र ! पुनर्गृहीतवज्रस्त्वं स्वशत्रुं मां जहि । अयं विषादकालः शोककालो न भवति ॥ ६ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 पुनश् च तम् आह वृत्रः ॥६॥
@@ -350,6 +432,27 @@ Out of shame in the presence of his enemy Indra did not take up the Vajra which 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 इन्द्र इति ॥ अरेः सन्निधौ स्वहस्तात् च्युतं वज्रं विलज्जितः इन्द्रः पुनर्न जगृहे तदा च वृत्रस्तमिन्द्रमाह स्म । हे हरे इन्द्र ! आत्तवज्रः संस्त्वं शत्रुं मां जहि । अयं विषादस्य कालो न भवति ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तत इन्द्रः स्वहस्ताच्छत्रु सन्निधौ च्युतं वज्रायुधमत एव लज्जितो वज्रं पुनर्न जगृहे न गृहीतवान् । तमगृहीतवज्रमिन्द्रं वृत्र आह बभाषे । उक्तिमेवाह । हर इत्यादिना अमुष्य पराजय इत्यन्तेन । हे हरे ! इन्द्र ! पुनर्गृहीतवज्रस्त्वं स्वशत्रुं मां जहि । अयं विषादकालः शोककालो न भवति ॥ ६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*indraḥ* — King Indra; *na* — not; *vajram* — the thunderbolt; *jagṛhe* — took up; *vilajjitaḥ* — being ashamed; *cyutam* — fallen; *sva*-*hastāt* — from his own hand; *ari*-*sannidhau* — in front of his enemy; *punaḥ* — again; *tam* — unto him; *āha* — said; *vṛtraḥ* — Vṛtrāsura; *hare* — O Indra; *ātta*-*vajraḥ* — taking up your thunderbolt; *jahi* — kill; *sva*-*śatrum* — your enemy; *na* — not; *viṣāda*-*kālaḥ* — the time for lamentation.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Having dropped the thunderbolt from his hand in the presence of his enemy, Indra was practically defeated and was very much ashamed. He dared not pick up his weapon again. Vṛtrāsura, however, encouraged him, saying, “Take up your thunderbolt and kill your enemy. This is not the time to lament your fate.”**
+</details>
 </details>
 </details>
 
@@ -364,8 +467,6 @@ Out of shame in the presence of his enemy Indra did not take up the Vajra which 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -388,19 +489,9 @@ For ruffians engaged in a fight there may be victory sometime; at some other tim
 सर्वज्ञनू, सनातननू, जगत्तिन उत्पत्ति-स्थिति-लयगळिगॆ कारणनागिरुववनू आद आदिपुरुषनाद भगवन्तनॊब्बनिगे ऎन्दॆन्दिगू जयवु. देहाभिमानिगळू, युद्धक्कागि उत्सुकराद आततायिगळिगॆ यावागलू जयवे सिगुत्तदॆ ऎम्बुदिल्ल. अवरु कॆलवॊम्मॆ गॆद्दरॆ, कॆलवॊम्मॆ सोलुत्तारॆ.॥7॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-ननु पराजयेन लज्जितोऽहं योद्धुं नोत्सहे तत्राह । युयुत्सतामिति । आततायिनां जिघांसतां योद्धुमिच्छूनां पुंसां सदा सर्वत्र च जयो न वै न भवति । किन्तु कुत्रचिदेव कस्मिंश्चिद्देशे काले एव जयो भवतीत्यर्थः । तत्र हेतुं वदन् पुंसो विशिनष्टि । परात्मनामिति । परः परमपुरुष आत्मान्तः प्रविश्य तत्तत्कर्मानुसारेण नियन्ता येषां कर्मवश्यत्वात् परमपुरुषनियाम्यत्वाञ्च तत्तद्देशकालकर्मानुरूपसुखदुःखादिकालानुभवाय जयापजयावीश्वरकारिताविति न तत्र लज्जाशोकौ कर्तव्यौ इति भावः । सर्वस्य नियन्तुरकर्मवश्यस्य परमपुरुषस्य तु सर्वत्र सर्वदा जय एव भवतीत्याह । विनेति । एकं परमपुरुषं विनान्येषां पुंसां सर्वदा जय एव न भवति परमपुरुषस्य तु भवतीत्यन्वयः । तत्र हेतुं वदस्तं विशिनष्टि । जगदुत्पत्तिस्थितिलयानामीश्वरं कर्त्तारं तदुपयुक्तो गुण उच्यते । सर्वज्ञमिति । अनेन कर्मसङ्कुचितज्ञानजीवव्यावृत्तिः अनेनाकर्मवश्यत्वमप्युक्तं भवति । तत्तज्जीवकर्मानुसारेणोत्पत्त्यादिकर्त्रान्तरविरहादकर्मवश्यत्वाच्च तस्य देशकालनिमित्तकर्मायत्तकर्त्रन्तरप्रयुक्तजयापजयौ न स्तः । किन्तु सर्वदा सर्वत्र जय एवेति भावः । यदि जगदुत्पत्त्यादिकर्त्ता परमपुरुषस्तर्हि किमुपादानकारणं जगतस्तत्राह । आद्यमिति । आदौ भवमाद्यं कारणत्वेनावस्थितमुपादानकारणमपि स एवेति भावः । लोके पटाद्युपादानकारणस्य तन्त्वादेरपि कारणान्तरदर्शनात्कारणस्यापि तस्य कारणान्तरं सम्भाव्येतेत्याशङ्कां निराकुर्वन्विशिनष्टि । सनातनमिति नित्यमित्यर्थः । कार्यं ह्यनित्यं स तु नित्यः कारणान्तररहित इत्यर्थः ॥ ७ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 सदा जयो नैव किन्तु कुत्रचिज् जय एकत्र कुत्रचिन् नैव । यद् वा, कुत्रचिद् अपि युयुत्सतां सदा जयो नैव किन्त्व् एकत्रैव । कदाचिद् एवेत्य् अर्थः । परो देह आत्मा येषां, पराधीनात्मनाम् इति वा । आद्यम् अनादिम् । सनातनं नित्यम् ॥७॥
-</details>
-
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-आततायिनां शस्त्रवतां कुत्रचित् शत्रुषु सदा जय एकत्र शत्रौ न जयश् च । यथा युष्माकम् असुरेषु सदा जयः, मयि तु न जय इत्य् अर्थः । यतः परः अनात्मात्मीयः अस्वाधीन आत्मा परमेश्वरो येषां परमेश्वरस्य तु सदैव जय इत्य् आह—विनैकम् इति । तेन, स्वाधीनीकृत-परमेश्वराणाम् अर्जुनादीनाम् इव न युष्माकंसदा जय इति भावः ॥७॥
 </details>
 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
@@ -414,6 +505,53 @@ For ruffians engaged in a fight there may be victory sometime; at some other tim
 ११ ॥ ननु स्वकर्मद्वारा जीव एव सृष्ट्यादिहेतुरिति मीमांसका मन्यन्ते तत्राह-अविद्वानिति ॥ एवमीश्वरं स्वतन्त्रं सर्वनियन्तारमविद्वान् अजानन्ननीशं पराधीनतया असमर्थमात्मानं जीवमीश्वरं स्वतन्त्रं मन्यते । ननु पित्रादयः सृष्टारो व्याघ्रादयो हन्तारः प्रसिद्धास्तत्राह । वस्तुतः स्वयं भगवानेव भूतैर्भूतानि सृजति तैरेव तानि ग्रसते ।  
 १२ ॥ आयुरिति ॥ याः पुरुषस्य आयुः श्रीः कीर्तिंरैश्वर्यं चेत्याशिषः काम्यमानाः सन्ति ता अपि तत्काले आयुराद्युचिते काले भगवत एव भवन्ति । अनिच्छोरपि विपर्यया अप-
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+ननु पराजयेन लज्जितोऽहं योद्धुं नोत्सहे तत्राह । युयुत्सतामिति । आततायिनां जिघांसतां योद्धुमिच्छूनां पुंसां सदा सर्वत्र च जयो न वै न भवति । किन्तु कुत्रचिदेव कस्मिंश्चिद्देशे काले एव जयो भवतीत्यर्थः । तत्र हेतुं वदन् पुंसो विशिनष्टि । परात्मनामिति । परः परमपुरुष आत्मान्तः प्रविश्य तत्तत्कर्मानुसारेण नियन्ता येषां कर्मवश्यत्वात् परमपुरुषनियाम्यत्वाञ्च तत्तद्देशकालकर्मानुरूपसुखदुःखादिकालानुभवाय जयापजयावीश्वरकारिताविति न तत्र लज्जाशोकौ कर्तव्यौ इति भावः । सर्वस्य नियन्तुरकर्मवश्यस्य परमपुरुषस्य तु सर्वत्र सर्वदा जय एव भवतीत्याह । विनेति । एकं परमपुरुषं विनान्येषां पुंसां सर्वदा जय एव न भवति परमपुरुषस्य तु भवतीत्यन्वयः । तत्र हेतुं वदस्तं विशिनष्टि । जगदुत्पत्तिस्थितिलयानामीश्वरं कर्त्तारं तदुपयुक्तो गुण उच्यते । सर्वज्ञमिति । अनेन कर्मसङ्कुचितज्ञानजीवव्यावृत्तिः अनेनाकर्मवश्यत्वमप्युक्तं भवति । तत्तज्जीवकर्मानुसारेणोत्पत्त्यादिकर्त्रान्तरविरहादकर्मवश्यत्वाच्च तस्य देशकालनिमित्तकर्मायत्तकर्त्रन्तरप्रयुक्तजयापजयौ न स्तः । किन्तु सर्वदा सर्वत्र जय एवेति भावः । यदि जगदुत्पत्त्यादिकर्त्ता परमपुरुषस्तर्हि किमुपादानकारणं जगतस्तत्राह । आद्यमिति । आदौ भवमाद्यं कारणत्वेनावस्थितमुपादानकारणमपि स एवेति भावः । लोके पटाद्युपादानकारणस्य तन्त्वादेरपि कारणान्तरदर्शनात्कारणस्यापि तस्य कारणान्तरं सम्भाव्येतेत्याशङ्कां निराकुर्वन्विशिनष्टि । सनातनमिति नित्यमित्यर्थः । कार्यं ह्यनित्यं स तु नित्यः कारणान्तररहित इत्यर्थः ॥ ७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+आततायिनां शस्त्रवतां कुत्रचित् शत्रुषु सदा जय एकत्र शत्रौ न जयश् च । यथा युष्माकम् असुरेषु सदा जयः, मयि तु न जय इत्य् अर्थः । यतः परः अनात्मात्मीयः अस्वाधीन आत्मा परमेश्वरो येषां परमेश्वरस्य तु सदैव जय इत्य् आह—विनैकम् इति । तेन, स्वाधीनीकृत-परमेश्वराणाम् अर्जुनादीनाम् इव न युष्माकंसदा जय इति भावः ॥७॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yuyutsatām* — of those who are belligerent; *kutracit* — sometimes; *ātatāyinām* — armed with weapons; *jayaḥ* — victory; *sadā* — always; *ekatra* — in one place; *na* — not; *vai* — indeed; *para*-*ātmanām* — of the subordinate living entities, who work only under the direction of the Supersoul; *vinā* — except; *ekam* — one; *utpatti* — of the creation; *laya* — annihilation; *sthiti* — and maintenance; *īśvaram* — the controller; *sarva*-*jñam* — who knows everything (past, present and future); *ādyam* — the original; *puruṣam* — enjoyer; *sanātanam* — eternal.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Vṛtrāsura continued: O Indra, no one is guaranteed of being always victorious but the original enjoyer, the Supreme Personality of Godhead, Bhagavān. He is the cause of creation, maintenance and annihilation, and He knows everything. Being dependent and being obliged to accept material bodies, belligerent subordinates are sometimes victorious and sometimes defeated.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The Lord says in *Bhagavad-gītā* (15.15):
+
+*sarvasya cāhaṁ hṛdi sanniviṣṭo  
+mattaḥ smṛtir jñānam apohanaṁ ca*
+
+“I am seated in everyone’s heart, and from Me come remembrance, knowledge and forgetfulness.” When two parties fight, the fighting actually goes on under the direction of the Supreme Personality of Godhead, who is Paramātmā, the Supersoul. Elsewhere in the *Gītā* (3.27) the Lord says:
+
+*prakṛteḥ kriyamāṇāni  
+guṇaiḥ karmāṇi sarvaśaḥ  
+ahaṅkāra-vimūḍhātmā  
+kartāham iti manyate*
+
+“The bewildered spirit soul, under the influence of the three modes of material nature, thinks himself the doer of activities that are in actuality carried out by nature.” The living entities work only under the direction of the Supreme Lord. The Lord gives orders to material nature, and she arranges facilities for the living entities. The living entities are not independent, although they foolishly think themselves the doers (*kartā*).
+
+Victory is always with the Supreme Personality of Godhead. As for the subordinate living entities, they fight under the arrangement of the Supreme Personality of Godhead. Victory or defeat is not actually theirs; it is an arrangement by the Lord through the agency of material nature. Pride in victory, or moroseness in defeat, is useless. One should fully depend on the Supreme Personality of Godhead, who is responsible for the victory and defeat of all living entities. The Lord advises, *niyataṁ kuru karma tvaṁ karma jyāyo hy akarmaṇaḥ:* “Perform your prescribed duty, for action is better than inaction.” The living entity is ordered to act according to his position. Victory or defeat depends on the Supreme Lord. *Karmaṇy evādhikāras te mā phaleṣu kadācana:* “You have a right to perform your prescribed duty, but you are not entitled to the fruits of actions.” One must act sincerely, according to his position. Victory or defeat depends on the Lord.
+
+Vṛtrāsura encouraged Indra, saying, “Don’t be morose because of my victory. There is no need to stop fighting. Instead, you should go on with your duty. When Kṛṣṇa desires, you will certainly be victorious.” This verse is very instructive for sincere workers in the Kṛṣṇa consciousness movement. We should not be jubilant in victory or morose in defeat. We should make a sincere effort to implement the will of Kṛṣṇa, or Śrī Caitanya Mahāprabhu, and we should not be concerned with victory and defeat. Our only duty is to work sincerely, so that our activities may be recognized by Kṛṣṇa.
+</details>
+</details>
 </details>
 
 #### श्लोक-८
@@ -425,8 +563,6 @@ For ruffians engaged in a fight there may be victory sometime; at some other tim
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -449,19 +585,40 @@ The cause of victory and defeat is that Lord who is in the form of Time, under w
 ई ऎल्ल लोकगळू मत्तु लोकपालकरू बलॆयल्लि सिक्किहाकिकॊण्डिरुव पक्षिगळन्तॆ यावुदर वशक्कॆ ऒळपट्टु चेष्टॆ माडु त्तिरुवरो आ कालवे ऎल्लर जय-पराजयगळिगू कारणवु.॥8॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तस्याकर्मवश्यत्वेन यत्स्वातन्त्र्यमुक्तं तदेवोदाहरणमुखेन प्रपञ्चयति । लोका इति । सपालाः पालकैर्ब्रह्मादिभिः सहिताः सर्वे लोकाः विवशाः परमपुरुषवशं गता यस्य परमपुरुषस्य वशे वश इच्छाः "वशकान्तौ” इति धातुपाठात् वशे इच्छायां निमित्तभूतायां श्वसन्ति स्वतन्त्रतस्तदिच्छानिमित्तजीवना इत्यर्थः । तथा च श्रुतिः "को ह्येवान्यात् कः प्राण्याद्यदेष आकाश आनन्दो न स्यात्" इति यथा शिचा पाशेन बद्धा द्विजाः पक्षिणः बन्धयितुर्वशे श्वसन्ति तद्वत्स एव कालरूप ईश्वरः इह जयापजयादिषु कारणं हेतुभूतः ॥ ८ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 पराधीनताम् एवाह—लोका इति सप्तभिः । यस्य वशे स्थिताः स्वयं विवशाः सन्तः श्वसन्ति चेष्टन्ते । द्विजाः पक्षिणः । शिचा जालेन । कालः कलयतीति भगवान् । इह जयादौ कारणम् ॥८॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तस्याकर्मवश्यत्वेन यत्स्वातन्त्र्यमुक्तं तदेवोदाहरणमुखेन प्रपञ्चयति । लोका इति । सपालाः पालकैर्ब्रह्मादिभिः सहिताः सर्वे लोकाः विवशाः परमपुरुषवशं गता यस्य परमपुरुषस्य वशे वश इच्छाः "वशकान्तौ” इति धातुपाठात् वशे इच्छायां निमित्तभूतायां श्वसन्ति स्वतन्त्रतस्तदिच्छानिमित्तजीवना इत्यर्थः । तथा च श्रुतिः "को ह्येवान्यात् कः प्राण्याद्यदेष आकाश आनन्दो न स्यात्" इति यथा शिचा पाशेन बद्धा द्विजाः पक्षिणः बन्धयितुर्वशे श्वसन्ति तद्वत्स एव कालरूप ईश्वरः इह जयापजयादिषु कारणं हेतुभूतः ॥ ८ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 तस्माद् युष्माकं कर्माधीनानां तु शुभाशुभादृष्टानुकूलः काल एव जय-पराजययोः कारणम् इत्य् आह—लोका इति । यस्य वशे स्थिताः श्वसन्ति चेष्टन्ते, द्विजाः पक्षिणः शिचा जालेन ॥८॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*lokāḥ* — the worlds; *sa*-*pālāḥ* — with their chief deities or controllers; *yasya* — of whom; *ime* — all these; *śvasanti* — live; *vivaśāḥ* — fully dependent; *vaśe* — under the control; *dvijāḥ* — birds; *iva* — like; *śicā* — by a net; *baddhāḥ* — bound; *saḥ* — that; *kālaḥ* — time factor; *iha* — in this; *kāraṇam* — the cause.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**All living beings in all the planets of this universe, including the presiding deities of all the planets, are fully under the control of the Lord. They work like birds caught in a net, who cannot move independently.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The difference between the *suras* and the *asuras* is that the *suras* know that nothing can happen without the desire of the Supreme Personality of Godhead, whereas the *asuras* cannot understand the supreme will of the Lord. In this fight, Vṛtrāsura is actually the *sura,* whereas Indra is the *asura.* No one can act independently; rather, everyone acts under the direction of the Supreme Personality of Godhead. Therefore victory and defeat come according to the results of one’s *karma,* and the judgment is given by the Supreme Lord (*karmaṇā-daiva-netreṇa*). Since we act under the control of the Supreme according to our *karma,* no one is independent, from Brahmā down to the insignificant ant. Whether we are defeated or victorious, the Supreme Lord is always victorious because everyone acts under His directions.
+</details>
 </details>
 </details>
 
@@ -474,8 +631,6 @@ The cause of victory and defeat is that Lord who is in the form of Time, under w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -498,11 +653,6 @@ Not knowing that That Time is the cause of Energy, dauntlessness, strength, pers
 आ कालवे मनुष्यर मनोबल, इन्द्रियबल, देहबल, प्राणगळु, जीवन मत्तु मृत्युरूपवागिदॆ. मनुष्यनु इदन्नु तिळियदॆ ई जडवाद शरीरवे जयापजयगळ कारणवॆन्दु भाविसुत्तानॆ.॥9॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-न केवलं जयापजययोरेव हेतुरपि त्वोजआदीनामपि निर्वाहक इत्याह । ओज इति । ओजः प्रवृत्तिसामर्थ्यं सहो वेगः बलं धारणसामर्थ्यं प्राणो जीवनममृतं मोक्षः मृत्युः संसारः ओजआदीन्प्रति तं परमात्मानं हेतुमज्ञायाविज्ञाय आर्षत्वात्प्रयोगस्यानञ्पूर्वं इति न प्रतिषेधः अतो ल्यप् । परमात्मानमेव ओजआदीनां कारणमज्ञात्वा ओजः केवलं परमात्मा स्वात्मानमेव कारणं मन्यतेऽतो यं जडः अज्ञो जन इत्यर्थः । जडमिति पाठे जडमज्ञः स्वात्मानम् एव कारणं मन्यतेऽयं जन इत्यर्थः ॥ ९ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 ओज-आदि-रूपं कालं तं हेतुम् अज्ञायाविज्ञाय जडं सन्तम् आत्मानं देहं हेतुं मन्यते ॥९॥
@@ -511,6 +661,27 @@ Not knowing that That Time is the cause of Energy, dauntlessness, strength, pers
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 ओज इति ॥ ओज आदिरूपेण स्थितं तं भगवन्तमेव हेतुमज्ञाय अविज्ञाय । ल्यबार्षः । जनो मोहात् जडमस्वतन्त्रमात्मानं देहमेव हेतुं मन्यते । ओजः सहो बलं क्रमादिन्द्रियमनोदेहशक्तयः स्पष्टमन्यत् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+न केवलं जयापजययोरेव हेतुरपि त्वोजआदीनामपि निर्वाहक इत्याह । ओज इति । ओजः प्रवृत्तिसामर्थ्यं सहो वेगः बलं धारणसामर्थ्यं प्राणो जीवनममृतं मोक्षः मृत्युः संसारः ओजआदीन्प्रति तं परमात्मानं हेतुमज्ञायाविज्ञाय आर्षत्वात्प्रयोगस्यानञ्पूर्वं इति न प्रतिषेधः अतो ल्यप् । परमात्मानमेव ओजआदीनां कारणमज्ञात्वा ओजः केवलं परमात्मा स्वात्मानमेव कारणं मन्यतेऽतो यं जडः अज्ञो जन इत्यर्थः । जडमिति पाठे जडमज्ञः स्वात्मानम् एव कारणं मन्यतेऽयं जन इत्यर्थः ॥ ९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*ojaḥ* — the strength of the senses; *sahaḥ* — the strength of the mind; *balam* — the strength of the body; *prāṇam* — the living condition; *amṛtam* — immortality; *mṛtyum* — death; *eva* — indeed; *ca* — also; *tam* — Him (the Supreme Lord); *ajñāya* — without knowing; *janaḥ* — a foolish person; *hetum* — the cause; *ātmānam* — the body; *manyate* — considers; *jaḍam* — although as good as stone.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Our sensory prowess, mental power, bodily strength, living force, immortality and mortality are all subject to the superintendence of the Supreme Personality of Godhead. Not knowing this, foolish people think the dull material body to be the cause of their activities.**
+</details>
 </details>
 </details>
 
@@ -523,8 +694,6 @@ Not knowing that That Time is the cause of Energy, dauntlessness, strength, pers
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -547,14 +716,47 @@ Like a woman (a doll) made of wood and like a beast (puppet) acting under the fo
 इन्द्रने! मरद बॊम्बॆ मत्तु यन्त्रद जिङ्कॆयु अवन्नु कुणिसुववन कैयल्लिरुवन्तॆये नीनु समस्त प्राणिगळु भगवन्तनिगॆ अधीनवॆन्दु तिळि.॥10॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 एवं परमात्मनो जयापजयाद्यभावे हेतुतया सर्वस्य वशित्वं कारणत्वम् ईशितृत्वं चोक्तमथ जीवस्य तद्विपर्ययमाह । यथेति सार्द्धद्वयेन । हे मघवन्प्रभो ! इन्द्र ! विभो ! परमात्मदृष्टयेदं सम्बोधनं दारुमयी दारुणो विकारभूता नारी यन्त्रमयः यन्त्रबलादागतः यन्त्रेण गृहीतो मृग इत्यर्थः । यथा पुरुषतन्त्रः आद्यमप्राणिदृष्टान्ताभिप्रायकम् । द्वितीयं तु प्राणिदृष्टान्ताभिप्रायकमिति वेदितव्यम् । एवं सर्वाणि भूतानीश्वरतन्त्राणीवेश्वरयन्त्राण्येवेश्वरवश्यान्येवेत्यर्थः । वदित्यव्ययमिवकारार्थकं चादेराकृतिगणत्वात् । एवं जीवस्य पारतन्त्र्यमुक्तम् ॥ १० ॥
 </details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 किं च, तस्य कास्यापि वशयिता यः पुरुषः सोऽपि यस्य वशे स स्वयं भगवान् एव सर्व-कारण-कारणम् इति स-दृष्टान्तम् आह—यथेति द्वाभ्याम् । ईश-तन्त्राणि तसेश्वरस्याधीनानि ॥१०॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yathā* — just as; *dāru*-*mayī* — made of wood; *nārī* — a woman; *yathā* — just as; *patra*-*mayaḥ* — made of leaves; *mṛgaḥ* — an animal; *evam* — thus; *bhūtāni* — all things; *maghavan* — O King Indra; *īśa* — the Supreme Personality of Godhead; *tantrāṇi* — depending upon; *viddhi* — please know; *bhoḥ* — O sir.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O King Indra, as a wooden doll that looks like a woman or as an animal made of grass and leaves cannot move or dance independently, but depends fully on the person who handles it, all of us dance according to the desire of the supreme controller, the Personality of Godhead. No one is independent.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+This is confirmed in *Caitanya-caritāmṛta* (*Ādi* 5.142):
+
+*ekale īśvara kṛṣṇa, āra saba bhṛtya  
+yāre yaiche nācāya, se taiche kare nṛtya*
+
+“Lord Kṛṣṇa alone is the supreme controller, and all others are His servants. They dance as He makes them do so.” We are all servants of Kṛṣṇa; we have no independence. We are dancing according to the desire of the Supreme Personality of Godhead, but out of ignorance and illusion we think we are independent of the supreme will. Therefore it is said:
+
+*īśvaraḥ paramaḥ kṛṣṇaḥ  
+sac-cid-ānanda-vigrahaḥ  
+anādir ādir govindaḥ  
+sarva-kāraṇa-kāraṇam*
+
+“Kṛṣṇa, who is known as Govinda, is the supreme controller. He has an eternal, blissful, spiritual body. He is the origin of all. He has no other origin, for He is the prime cause of all causes.” (*Brahma-saṁhitā* 5.1)
+</details>
 </details>
 </details>
 
@@ -567,8 +769,6 @@ Like a woman (a doll) made of wood and like a beast (puppet) acting under the fo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -594,11 +794,6 @@ The Jeeva (the intelligent principle), Prakriti (the principle of matter), Mahat
 श्रीभगवन्तन अनुग्रहविल्लदे पुरुष, प्रकृति, महत्तत्त्व, अहङ्कार, पञ्च-भूतगळु, इन्द्रियगळु मत्तु अन्तःकरण चतुष्टय इवु यावुवू ई विश्वद उत्पत्तिये मुन्तादवुगळन्नु माडलु समर्थवागुवुदिल्ल. ॥11॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-पुरुषः जीवः प्रकृतिः प्रधानं चित्समष्टि संसृष्टमचेतनं व्यक्तं महत्तत्त्वमात्माहङ्कारः भूतान्याकाशादीनि इन्द्रियाणि ज्ञानकर्मोभयात्मकानि दशेंद्रियाण्याशयोऽतःकरणम् एते यस्य भगवतोऽनुग्रहाद्विना तदनुप्रवेशरूपानुग्रहमन्तरेणास्य विश्वस्य सर्गादौ उत्पत्तिस्थितिलयेषु न शक्नुवन्ति न प्रभवन्ति एषां परमपुरुषकार्यत्वादिति भावः । प्रकृत्यादिग्रहणं दृष्टान्तार्थं यथा प्रकृत्यादयोऽस्य सर्गादौ न शक्नुवन्ति तथा पुरुषश्चतुर्मुखादिजीवोपि तदनुग्रहं विनास्य सर्गादौ न शक्नोति तत्कार्यत्वादित्यर्थः ॥ ११ ॥
-</details>
-
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
 
 मन्यतेऽनीशम् ईश्वरम् ।
@@ -615,6 +810,16 @@ The Jeeva (the intelligent principle), Prakriti (the principle of matter), Mahat
 ननु स्वारम्भक-प्रधान-पुरुषादि-तन्त्राणीति युक्तं तत्राह—पुरुष इति । व्यक्तं महत्-तत्त्वम् । आत्माऽहङ्कारः ॥११॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+पुरुषः जीवः प्रकृतिः प्रधानं चित्समष्टि संसृष्टमचेतनं व्यक्तं महत्तत्त्वमात्माहङ्कारः भूतान्याकाशादीनि इन्द्रियाणि ज्ञानकर्मोभयात्मकानि दशेंद्रियाण्याशयोऽतःकरणम् एते यस्य भगवतोऽनुग्रहाद्विना तदनुप्रवेशरूपानुग्रहमन्तरेणास्य विश्वस्य सर्गादौ उत्पत्तिस्थितिलयेषु न शक्नुवन्ति न प्रभवन्ति एषां परमपुरुषकार्यत्वादिति भावः । प्रकृत्यादिग्रहणं दृष्टान्तार्थं यथा प्रकृत्यादयोऽस्य सर्गादौ न शक्नुवन्ति तथा पुरुषश्चतुर्मुखादिजीवोपि तदनुग्रहं विनास्य सर्गादौ न शक्नोति तत्कार्यत्वादित्यर्थः ॥ ११ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 पुरुषो महत्-स्रष्टा स्वांशोऽपि किम् उत प्रकृत्यादय इत्य् अर्थः । व्यक्तं महत्-तत्त्वम् आत्मानम् अहङ्कारः । एते यस्यानुग्रहाद् विना सर्गादौ न शक्नुवन्ति । न च पुरुषश् च, स एव कथं तद्-अनुग्राह्य इति वाच्यम् । पर-ब्रह्मणोऽपि तद्-अनुग्राह्यत्व-चरणारविन्दात्, यथा,
@@ -622,6 +827,29 @@ The Jeeva (the intelligent principle), Prakriti (the principle of matter), Mahat
 
 > मदीयं महिमानं च परं ब्रह्मेति शब्दितम् ।  
 > वेत्स्यस्य् अनुगृहीतं मे सम्प्रश्नैर् विवृतं हृदि ॥ [भा।पु। ८.२४.३८] ॥११॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*puruṣaḥ* — the generator of the total material energy; *prakṛtiḥ* — the material energy or material nature; *vyaktam* — the principles of manifestation (*mahat-tattva*); *ātmā* — the false ego; *bhūta* — the five material elements; *indriya* — the ten senses; *āśayāḥ* — the mind, intelligence and consciousness; *śaknuvanti* — are able; *asya* — of this universe; *sarga*-*ādau* — in the creation, etc.; *na* — not; *vinā* — without; *yat* — of whom; *anugrahāt* — the mercy.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The three puruṣas — Kāraṇodakaśāyī Viṣṇu, Garbhodakaśāyī Viṣṇu and Kṣīrodakaśāyī-Viṣṇu — the material nature, the total material energy, the false ego, the five material elements, the material senses, the mind, the intelligence and consciousness cannot create the material manifestation without the direction of the Supreme Personality of Godhead.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+As confirmed in the *Viṣṇu Purāṇa, parasya brahmaṇaḥ śaktis tathedam akhilaṁ jagat:* whatever manifestations we experience are nothing but various energies of the Supreme Personality of Godhead. These energies cannot create anything independently. This is also confirmed by the Lord Himself in *Bhagavad-gītā* (9.10): *mayādhyakṣeṇa prakṛtiḥ sūyate sa-carācaram.* “This material nature is working under My direction, O son of Kuntī, and it is producing all moving and unmoving living beings.” Only under the direction of the Lord, the Supreme Person, can *prakṛti,* which is manifested in twenty-four elements, create different situations for the living entity. In the *Vedas* the Lord says:
+
+*madīyaṁ mahimānaṁ ca  
+parabrahmeti śabditam  
+vetsyasy anugṛhītaṁ me  
+sampraśnair vivṛtaṁ hṛdi*
+
+“Since everything is a manifestation of My energy, I am known as Parabrahman. Therefore everyone should hear from Me about My glorious activities.” The Lord also says in *Bhagavad-gītā* (10.2), *aham ādir hi devānām:* “I am the origin of all the demigods.” Therefore the Supreme Personality of Godhead is the origin of everything, and no one is independent of Him. Śrīla Madhvācārya also says, *anīśa jīva-rūpeṇa:* the living entity is *anīśa,* never the controller, but is always controlled. Therefore when a living entity becomes proud of being an independent *īśvara,* or god, that is his foolishness. Such foolishness is described in the following verse.
+</details>
 </details>
 </details>
 
@@ -634,8 +862,6 @@ The Jeeva (the intelligent principle), Prakriti (the principle of matter), Mahat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -661,19 +887,40 @@ A man without such culture regards his incapable self to be Iswara; but it is th
 भगवन्तने ऎल्लवन्नू नियन्त्रण माडु त्तानॆ नियामकनागिद्दानॆ ऎम्बुदन्नु अरिय दवने ई परतन्त्रजीवनन्नु स्वतन्त्रकर्ता भोक्ता ऎन्दु तिळियुत्तानॆ. वास्तववागि भगवन्तने प्राणिगळ मूलक प्राणिगळ उत्पत्तियन्नु, प्राणिगळ मूलकवे प्राणिगळ संहार माडिसुत्तानॆ.॥12॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं कार्यत्वमुक्तमथानीशत्वमाह । अविद्वानिति । इमं परमपुरुषायत्तोत्पत्त्यादिमन्तं तत्परतन्त्रमत एवानीश्वरमात्मानमविद्वानजानन्नीश्वरं मन्यते स्वात्मानमीश्वरं मन्यते जन इति शेषः “पुरुषः प्रकृतिर्व्यक्तम्" इति व्यष्टिसृष्ट्यादौ परमपुरुषस्य प्रयोजकत्वं प्रकृत्यादीनां तत्कार्याणां प्रयोज्यकर्तृत्वं चोक्तं तदेव प्रपञ्चयति । भूतैरित्यर्द्धेन । स्वयमात्मनाप्रयोजककर्त्रा स्वेनेत्यर्थः । भूतैः पृथिव्यादिभिः स्वानुग्रहीतैः भूतगृहीतैः भूतग्रहणं प्रकृत्यादीनामप्युपलक्षणं प्रकृत्यादिभिः स्वानुप्रवेशाहितशक्तिभिः भूतानि देवमनुष्यादिव्यष्टिभूतानि सृजति तथा तैरेव भूतानि ग्रसते च व्यष्टिसृष्टेः सद्वारकत्वकथनेन समष्टिसृष्टेरद्वारकर्तेति सूचितम् "अनेन जीवेनात्मनानुप्रविश्य नामरूपे व्याकरोत्” इति श्रुत्यर्थोत्रानुसन्धेयः ॥ १२ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 ननु स्व-कर्म-द्वारा जीव एव सृष्ट्य्-आदि-हेतुर् इति मीमांषका मन्यन्ते तत्राह—एवम् अविद्वान् अनीशम् एवात्मानम् ईश्वरं स्व-तन्त्रं मन्यते । ननु पित्रादयः स्रष्टारो दृश्यन्ते व्याघ्रादयस् तु हन्तारः ? तत्राह—भूतैर् इति । स्वयम् ईश्वरः ॥१२॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं कार्यत्वमुक्तमथानीशत्वमाह । अविद्वानिति । इमं परमपुरुषायत्तोत्पत्त्यादिमन्तं तत्परतन्त्रमत एवानीश्वरमात्मानमविद्वानजानन्नीश्वरं मन्यते स्वात्मानमीश्वरं मन्यते जन इति शेषः “पुरुषः प्रकृतिर्व्यक्तम्" इति व्यष्टिसृष्ट्यादौ परमपुरुषस्य प्रयोजकत्वं प्रकृत्यादीनां तत्कार्याणां प्रयोज्यकर्तृत्वं चोक्तं तदेव प्रपञ्चयति । भूतैरित्यर्द्धेन । स्वयमात्मनाप्रयोजककर्त्रा स्वेनेत्यर्थः । भूतैः पृथिव्यादिभिः स्वानुग्रहीतैः भूतगृहीतैः भूतग्रहणं प्रकृत्यादीनामप्युपलक्षणं प्रकृत्यादिभिः स्वानुप्रवेशाहितशक्तिभिः भूतानि देवमनुष्यादिव्यष्टिभूतानि सृजति तथा तैरेव भूतानि ग्रसते च व्यष्टिसृष्टेः सद्वारकत्वकथनेन समष्टिसृष्टेरद्वारकर्तेति सूचितम् "अनेन जीवेनात्मनानुप्रविश्य नामरूपे व्याकरोत्” इति श्रुत्यर्थोत्रानुसन्धेयः ॥ १२ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 ननु स्व-कर्म-द्वारा जीव एव सृष्ट्य्-आदि-हेतुर् इति मीमांषका मन्यन्ते तत्राह—एवम् अविद्वान् अनीशम् एवात्मानम् जीवम् ईशं मन्यते । ननु पित्रादयः स्रष्टारो दृश्यन्ते व्याघ्रादयस् तु हन्तारः ? तत्राह—भूतैर् इति ॥१२॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*avidvān* — one who is foolish, without knowledge; *evam* — thus; *ātmānam* — himself; *manyate* — considers; *anīśam* — although totally dependent on others; *īśvaram* — as the supreme controller, independent; *bhūtaiḥ* — by the living entities; *sṛjati* — He (the Lord) creates; *bhūtāni* — other living entities; *grasate* — He devours; *tāni* — them; *taiḥ* — by other living beings; *svayam* — Himself.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**A foolish, senseless person cannot understand the Supreme Personality of Godhead. Although always dependent, he falsely thinks himself the Supreme. If one thinks, “According to one’s previous fruitive actions, one’s material body is created by the father and mother, and the same body is annihilated by another agent, as another animal is devoured by a tiger,” this is not proper understanding. The Supreme Personality of Godhead Himself creates and devours the living beings through other living beings.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+According to the conclusion of the philosophy known as *karma-mīmāṁsā,* one’s *karma,* or previous fruitive activity, is the cause of everything, and therefore there is no need to work. Those who arrive at this conclusion are foolish. When a father creates a child, he does not do so independently; he is induced to do so by the Supreme Lord. As the Lord Himself says in *Bhagavad-gītā* (15.15), *sarvasya cāhaṁ hṛdi sanniviṣṭo mattaḥ smṛtir jñānam apohanaṁ ca:* “I am in everyone’s heart, and from Me come remembrance, knowledge and forgetfulness.” Unless one receives dictation from the Supreme Personality of Godhead, who sits within everyone’s heart, one cannot be induced to create anything. Therefore the father and mother are not the creators of the living entity. According to the living entity’s *karma,* fruitive activities, he is put into the semen of the father, who injects the living entity into the womb of the mother. Then according to the body of the mother and father (*yathā-yoni yathā-bījam*), the living entity accepts a body and takes birth to suffer or enjoy. Therefore the Supreme Lord is the original cause of one’s birth. Similarly, the Supreme Lord is the cause of one’s being killed. No one is independent; everyone is dependent. The true conclusion is that the only independent person is the Supreme Personality of Godhead.
+</details>
 </details>
 </details>
 
@@ -686,8 +933,6 @@ A man without such culture regards his incapable self to be Iswara; but it is th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -710,19 +955,40 @@ Length of life, wealth, fame, authority, blessings, all that fall to the lot of 
 समयवु विरुद्धवागिद्दरॆ मनुष्यनु बयसदे इद्दरू मृत्यु अपकीर्ति मुन्तादवुगळु अवनिगॆ ऒदगुत्तवॆ. हागॆये समयवु अनुकूलवागि द्दाग अवनु बयसदे इद्दरू आयस्सू, सम्पत्तू, कीर्ति, अधिकार मुन्ताद भोगगळु अवनल्लि बन्दु सेरुवुवु.॥13॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-अस्त्वेवं तथापि पराजितोहं पुनरात्मनो न जयं सम्भावयामीत्यत्राह । आयुरिति । हि यस्मादीश्वरायत्ता स्वस्वकर्मानुगुणदेवमनुष्यादिसृष्टिस्तस्मादायुरादयोपि तदायत्तानि यतः देशकालपरिणामकर्मानुगुणाः पुरुषस्य या आशिषस्ता सर्वास्तत्काले उचितकाले तत्तत्कर्मफलानुभवदशायामित्यर्थः । भवन्त्येव तत्र दृष्टान्तः । यथेति यथाऽनिच्छोः मरणदारिद्र्यादिकमनिच्छोरपि पुंसः तद्विपर्ययाः आयुरादिविपर्ययाः मरणदारिद्र्यापकीर्तिप्रभृतयोपि भवन्ति तथा आयुरादयोपीत्यर्थः । तत्रायुर्जीवनं श्रीः सम्पत् ऐश्वर्यं प्रभुत्वं यद्वैश्वर्यं सम्पत् श्रीस्तेजः भगवत्सहायस्य तेऽधुना आयुरादयो भवेयुरेवेति भावः ॥ १३ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 ननु त्वया परजितस्य मम जयादि-शङ्कैव नास्ति किम् इति मां बलाद् युद्धे प्रवर्तयसि तत्राह—आयुर् इति । तत्-काले जयादि-काले । विपर्यया अकीर्त्य्-आदयः ।
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+अस्त्वेवं तथापि पराजितोहं पुनरात्मनो न जयं सम्भावयामीत्यत्राह । आयुरिति । हि यस्मादीश्वरायत्ता स्वस्वकर्मानुगुणदेवमनुष्यादिसृष्टिस्तस्मादायुरादयोपि तदायत्तानि यतः देशकालपरिणामकर्मानुगुणाः पुरुषस्य या आशिषस्ता सर्वास्तत्काले उचितकाले तत्तत्कर्मफलानुभवदशायामित्यर्थः । भवन्त्येव तत्र दृष्टान्तः । यथेति यथाऽनिच्छोः मरणदारिद्र्यादिकमनिच्छोरपि पुंसः तद्विपर्ययाः आयुरादिविपर्ययाः मरणदारिद्र्यापकीर्तिप्रभृतयोपि भवन्ति तथा आयुरादयोपीत्यर्थः । तत्रायुर्जीवनं श्रीः सम्पत् ऐश्वर्यं प्रभुत्वं यद्वैश्वर्यं सम्पत् श्रीस्तेजः भगवत्सहायस्य तेऽधुना आयुरादयो भवेयुरेवेति भावः ॥ १३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 ननु त्वया पराजितस्य मम जयादि-शङ्कैव नास्ति किम् इति बलान् मां युद्धे प्रवर्तयसीति तत्राह—आयुर् इति । तत्-काले आयुर्-आद्य्-अनुकूले काले अतस् तवायं जय-कालस् त्वं जेष्यसीति भावः । विपर्यया मृत्यु-दारिद्रादयः ॥१३॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*āyuḥ* — longevity; *śrīḥ* — opulence; *kīrtiḥ* — fame; *aiśvaryam* — power; *āśiṣaḥ* — benedictions; *puruṣasya* — of the living entity; *yāḥ* — which; *bhavanti* — arise; *eva* — indeed; *hi* — certainly; *tat*-*kāle* — at that proper time; *yathā* — just as; *anicchoḥ* — of one not desiring; *viparyayāḥ* — reverse conditions.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Just as a person not inclined to die must nonetheless give up his longevity, opulence, fame and everything else at the time of death, so, at the appointed time of victory, one can gain all these when the Supreme Lord awards them by His mercy.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+It is not good to be falsely puffed up, saying that by one’s own effort one has become opulent, learned, beautiful and so on. All such good fortune is achieved through the mercy of the Lord. From another point of view, no one wants to die, and no one wants to be poor or ugly. Therefore, why does the living entity, against his will, receive such unwanted troubles? It is due to the mercy or chastisement of the Supreme Personality of Godhead that one gains or loses everything material. No one is independent; everyone is dependent on the mercy or chastisement of the Supreme Lord. There is a common saying in Bengal that the Lord has ten hands. This means that He has control everywhere — in the eight directions and up and down. If He wants to take everything away from us with His ten hands, we cannot protect anything with our two hands. Similarly, if He wants to bestow benedictions upon us with His ten hands, we cannot factually receive them all with our two hands; in other words, the benedictions exceed our ambitions. The conclusion is that even though we do not wish to be separated from our possessions, sometimes the Lord forcibly takes them from us; and sometimes He showers such benedictions upon us that we are unable to receive them all. Therefore either in opulence or in distress we are not independent; everything is dependent on the sweet will of the Supreme Personality of Godhead.
+</details>
 </details>
 </details>
 
@@ -735,8 +1001,6 @@ Length of life, wealth, fame, authority, blessings, all that fall to the lot of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -759,24 +1023,40 @@ Therefore the thoughtful man must be equally unchanged when glory or inglory, vi
 आदुदरिन्द कीर्ति-अपकीर्ति, जय-पराजय, सुख-दुःख, जीवन-मरण इवुगळल्लि यावुदे ऒन्दर इच्छॆ-अनिच्छॆ इरिसदॆ ऎल्ल परिस्थितियल्लि समभावदिन्द इरबेकु. हर्ष-शोकगळिगॆ वशीभूतनागबारदु.॥14॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-यत एव सर्वमीश्वरायत्तं कर्मानुगुणं चात एव न विक्रियेत विवेकीत्याह । तस्मादिति । यस्मात्सर्वमायुरादिकम् ईश्वरायत्तं कर्मानुगुणं विपर्ययवद्भवति तस्माद्विवेकी कीर्त्यकीर्त्योर्जयपराजययोस्तथामरणजीवनयोश्च निमित्तयोर्ये सुखदुःखे ताभ्यां कीर्त्यादिनिमित्तसुखादिना विकारं न प्राप्नुयादित्यर्थः ॥ १४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 यस्माद् एवं सर्वम् ईश्वराधीनं, तस्मात् समः स्याद् धर्ष-विषाद-हीनो भवेत् ॥१४॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तस्मादिति ॥ तमात्सर्वेश्वराधीनत्वात् अकीर्तियशसोर्जयापजययोः अपि तथा मृत्युजीवितयोश्चेत्येतेषां कार्यभूताभ्यां सुखदुःखाभ्यां समः स्यात् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+यत एव सर्वमीश्वरायत्तं कर्मानुगुणं चात एव न विक्रियेत विवेकीत्याह । तस्मादिति । यस्मात्सर्वमायुरादिकम् ईश्वरायत्तं कर्मानुगुणं विपर्ययवद्भवति तस्माद्विवेकी कीर्त्यकीर्त्योर्जयपराजययोस्तथामरणजीवनयोश्च निमित्तयोर्ये सुखदुःखे ताभ्यां कीर्त्यादिनिमित्तसुखादिना विकारं न प्राप्नुयादित्यर्थः ॥ १४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 समः समभावनावान् स्यात् सुख-दुःखयोः ॥१४॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-तस्मादिति ॥ तमात्सर्वेश्वराधीनत्वात् अकीर्तियशसोर्जयापजययोः अपि तथा मृत्युजीवितयोश्चेत्येतेषां कार्यभूताभ्यां सुखदुःखाभ्यां समः स्यात् ।
+*tasmāt* — therefore (because of being fully dependent on the pleasure of the Supreme Personality of Godhead); *akīrti* — of defamation; *yaśasoḥ* — and fame; *jaya* — of victory; *apajayayoḥ* — and defeat; *api* — even; *samaḥ* — equal; *syāt* — one should be; *sukha*-*duḥkhābhyām* — with the distress and happiness; *mṛtyu* — of death; *jīvitayoḥ* — or of living; *tathā* — as well as.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Since everything is dependent on the supreme will of the Personality of Godhead, one should be equipoised in fame and defamation, victory and defeat, life and death. In their effects, represented as happiness and distress, one should maintain oneself in equilibrium, without anxiety.**
+</details>
 </details>
 </details>
 
@@ -789,8 +1069,6 @@ Therefore the thoughtful man must be equally unchanged when glory or inglory, vi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -813,24 +1091,52 @@ Satva, Rajas and Tamas are the qualities of Prakriti (matter), but not of Atman 
 सत्त्व, रज, तम ई त्रिगुणगळु प्रकृतियदागिवॆ. आत्मनदल्ल. आद्दरिन्द आत्मवन्नु अदर साक्षि मात्रवॆन्दु तिळि युवमनुष्यनिगॆ अवुगळ गुण-दोषगळु अण्टिकॊळ्ळुवुदिल्ल. ॥15॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-किञ्च भगवदुक्तरीत्या मदुक्तरीत्या च मुक्तेरेव निरतिशयपुरुषार्थत्वादनभिसंहितफलसङ्गकर्तृकस्य युद्धादिकर्मण आयुराद्यानुषङ्गिकफलप्रापणद्वारा तत्साधनत्वाञ्चोक्तविधयुद्धकर्म कुर्वन्देहावसाने मुक्तोपि भवतीत्याह । सत्वमिति । सत्वादयो गुणाः नात्मनः जीवस्य किन्तु प्रकृतेरेव गुणा इति निर्विवादं तत्र सत्वादिगुणपरिणामरूपे देहे स्थितम् आत्मानं यः पुमान्साक्षिणं दृष्टारं मन्यते तत्कर्तृत्वं देहगतं मत्वा आत्मानं कर्त्तारं मन्यत इत्यर्थः । स तु न बध्यते किन्तु संसारबन्धान्मुच्यत इति भावः ॥ १५ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 सम-दृष्टाव् उपायम् आह—सत्त्वम् इति । हर्षादिभिर् न बध्यते ॥१५॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+सत्त्वमिति ॥ सत्त्वादयः प्रकृतेर्गुणा भवन्ति आत्मनो गुणा न भवन्ति । तत्र कार्यकारणसङ्घातात्मके देहे स्थितमात्मानं यः साक्षिमात्रं तदध्यासरहितं वेद जानाति स हर्षविषादादिभिर्न बध्यते न लिप्यत इत्यर्थः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+किञ्च भगवदुक्तरीत्या मदुक्तरीत्या च मुक्तेरेव निरतिशयपुरुषार्थत्वादनभिसंहितफलसङ्गकर्तृकस्य युद्धादिकर्मण आयुराद्यानुषङ्गिकफलप्रापणद्वारा तत्साधनत्वाञ्चोक्तविधयुद्धकर्म कुर्वन्देहावसाने मुक्तोपि भवतीत्याह । सत्वमिति । सत्वादयो गुणाः नात्मनः जीवस्य किन्तु प्रकृतेरेव गुणा इति निर्विवादं तत्र सत्वादिगुणपरिणामरूपे देहे स्थितम् आत्मानं यः पुमान्साक्षिणं दृष्टारं मन्यते तत्कर्तृत्वं देहगतं मत्वा आत्मानं कर्त्तारं मन्यत इत्यर्थः । स तु न बध्यते किन्तु संसारबन्धान्मुच्यत इति भावः ॥ १५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 जय-पराजयाद्या गुण-कार्या एव । आत्मा तु गुण-व्यतिरिक्त एवेति विवेकेन हर्ष-विषादौ न कार्याव् इत्य् आह—सत्त्वम् इति । न बध्यते संसार-बन्धं न प्राप्नोति ॥१५॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-सत्त्वमिति ॥ सत्त्वादयः प्रकृतेर्गुणा भवन्ति आत्मनो गुणा न भवन्ति । तत्र कार्यकारणसङ्घातात्मके देहे स्थितमात्मानं यः साक्षिमात्रं तदध्यासरहितं वेद जानाति स हर्षविषादादिभिर्न बध्यते न लिप्यत इत्यर्थः ।
+*sattvam* — the mode of goodness; *rajaḥ* — the mode of passion; *tamaḥ* — the mode of ignorance; *iti* — thus; *prakṛteḥ* — of the material nature; *na* — not; *ātmanaḥ* — of the spirit soul; *guṇāḥ* — the qualities; *tatra* — in such a position; *sākṣiṇam* — an observer; *ātmānam* — the self; *yaḥ* — anyone who; *veda* — knows; *saḥ* — he; *na* — not; *badhyate* — is bound.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**One who knows that the three qualities — goodness, passion and ignorance — are not qualities of the soul but qualities of material nature, and who knows that the pure soul is simply an observer of the actions and reactions of these qualities, should be understood to be a liberated person. He is not bound by these qualities.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+As the Lord explains in *Bhagavad-gītā* (18.54):
+
+*brahma-bhūtaḥ prasannātmā  
+na śocati na kāṅkṣati  
+samaḥ sarveṣu bhūteṣu  
+mad-bhaktiṁ labhate parām*
+
+“One who is transcendentally situated at once realizes the Supreme Brahman and becomes fully joyful. He never laments or desires to have anything; he is equally disposed to every living entity. In that state he attains pure devotional service unto Me.” When one attains self-realization, the *brahma-bhūta* stage, one knows that whatever happens during his life is due to the contamination of the modes of material nature. The living being, the pure soul, has nothing to do with these modes. In the midst of the hurricane of the material world, everything changes very quickly, but if one remains silent and simply observes the actions and reactions of the hurricane, he is understood to be liberated. The real qualification of the liberated soul is that he remains Kṛṣṇa conscious, undisturbed by the actions and reactions of the material energy. Such a liberated person is always jubilant. He never laments or aspires for anything. Since everything is supplied by the Supreme Lord, the living entity, being fully dependent on Him, should not protest or accept anything in terms of his personal sense gratification; rather, he should receive everything as the mercy of the Lord and remain steady in all circumstances.
+</details>
 </details>
 </details>
 
@@ -843,8 +1149,6 @@ Satva, Rajas and Tamas are the qualities of Prakriti (matter), but not of Atman 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -867,24 +1171,45 @@ Look at me, O Indra, who, defeated and deprived of weapon and an arm too in batt
 देवेन्द्रने! नन्नन्नादरो नोडु! नीनु नन्न कैयन्नु मत्तु शस्त्रवन्नु कत्तरिसि ऒन्दु रीतियल्लि सोलिसिरुवॆ. हीगिद्दरू नानु निन्न प्राणगळन्नु अपहरिसलु यथाशक्ति प्रयत्नवन्नु माडुत्तले इद्देनॆ.॥16॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-अस्मिन्नर्थे मामेव दृष्टान्तभूतं पश्येत्याह । पश्येति । हे शक्र ! मृधे युधे वृक्णं छिन्नमायुधं त्रिशूलं भुजश्च यस्य तं निर्जितं पराजितमपि पुनस्तव प्राणान्हर्तुमिच्छया यथाशक्तिं घटमानं यतमानं युयुत्सुं मां पश्य ॥ १६ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 हर्ष-विषाद-निवृत्त्यै तवाहम् एव गुरुर् इत्य् आह—पश्येति । वृक्णम् आयुधं भुजश् च यस्य ॥१६॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+अत्रार्थेऽहमेव ते गुरुरित्याह— पश्येति ॥ हे शक्र ! वृक्णं च्छिन्नमायुधं भुजश्च यस्य तमत एव त्वया निर्जितं तथापि तव प्राणजिहीर्षया यथाशक्ति मृधे घटमानं मां पश्य । अतस्त्वमपि अहमिव विषादरहितो भव ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+अस्मिन्नर्थे मामेव दृष्टान्तभूतं पश्येत्याह । पश्येति । हे शक्र ! मृधे युधे वृक्णं छिन्नमायुधं त्रिशूलं भुजश्च यस्य तं निर्जितं पराजितमपि पुनस्तव प्राणान्हर्तुमिच्छया यथाशक्तिं घटमानं यतमानं युयुत्सुं मां पश्य ॥ १६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 अत्रार्थे अहम् एव ते गुरुर् इत्य् आह—पश्येति ॥१६॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-अत्रार्थेऽहमेव ते गुरुरित्याह— पश्येति ॥ हे शक्र ! वृक्णं च्छिन्नमायुधं भुजश्च यस्य तमत एव त्वया निर्जितं तथापि तव प्राणजिहीर्षया यथाशक्ति मृधे घटमानं मां पश्य । अतस्त्वमपि अहमिव विषादरहितो भव ।
+*paśya* — look; *mām* — at me; *nirjitam* — already defeated; *śatru* — O enemy; *vṛkṇa* — cut off; *āyudha* — my weapon; *bhujam* — and my arm; *mṛdhe* — in this fight; *ghaṭamānam* — still trying; *yathā*-*śakti* — according to my ability; *tava* — of you; *prāṇa* — the life; *jihīrṣayā* — with the desire to take away.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O my enemy, just look at me. I have already been defeated, for my weapon and arm have been cut to pieces. You have already overwhelmed me, but nonetheless, with a desire to kill you, I am trying my best to fight. I am not at all morose, even under such adverse conditions. Therefore you should give up your moroseness and continue fighting.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Vṛtrāsura was so great and powerful that in effect he was acting as the spiritual master of Indra. Although Vṛtrāsura was on the verge of defeat, he was not at all affected. He knew that he was going to be defeated by Indra, and he voluntarily accepted that, but since he was supposed to be Indra’s enemy, he tried his best to kill Indra. Thus he performed his duty. One should perform his duty under all circumstances, even though one may know what the result will be.
+</details>
 </details>
 </details>
 
@@ -897,8 +1222,6 @@ Look at me, O Indra, who, defeated and deprived of weapon and an arm too in batt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -921,15 +1244,25 @@ The battle-field is a gambling house where life is the stake, arrows are the dic
 ई युद्धवु ऒन्दु जूजिन आटवागिदॆ. इदरल्लि प्राणवन्ने पणक्कॆ ऒड्डलागुत्तदॆ. बाणगळ दाळगळु ऎसॆयल्पडुत्तवॆ. वाहनवे हासु-हलगॆयागिदॆ. इदरल्लि यारु गॆल्लुवरु, यारु सोलुवरु ऎम्बुदु मॊदलिगॆ गॊत्तागुवुदिल्ल. ॥17॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-यदि नूनं मम जयो भवेत्तर्हि योत्स्यामीत्याशङ्कमानं प्रवदन्समरं द्यूतत्वेन रूपयति । प्राणग्लह इति । गृह्यत इति ग्लहः जितेन गृह्यमाणः पणः प्राण एवं ग्लहो यस्मिन् वाहनानि हस्त्यश्वरथादीन्येवासनानि अस्यन्ते क्षिप्यन्ते इतस्ततश्चाल्यंत इत्यासनानि फलका यस्मिन्निषवः शरा एवाक्षाः देवनाक्षा यस्मिन्सोयं द्यूतसदृशः संग्रामः अत्र द्यूततुल्ये संग्रामे कस्य जयः कस्य वा पराजय इति न ज्ञायते द्यूत इव जयपराजयौ तावद्दुर्ज्ञेयौ इत्यर्थः । इत्थं तु लोकदृष्ट्योक्तं मयो नूनं भगवत्सहायस्य तव जय एव निश्चित इति भावः ॥ १७ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 अनियतत्वं द्यूत-रूपकेणोपसंहरति । प्राण एव ग्लहः पणो यस्मिन् । इषव एवाक्षाः पाशका यस्मिन् । वाहनान्य् एवेतस् ततश् चाल्यमानान्य् आसनानि फलका यस्मिन् ॥१७॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+प्राणेति ॥ अयं समर एव द्यूतं प्राणा एव ग्लहः पणो यस्मिन् सः इषव एवाक्षाः पाशकाः यस्मिन् सः वाहनानि हस्त्यश्वादीन्येव ततस्ततश्चाल्यमानानि आसनानि फलका यस्मिन् तथा च यथा द्यूते जयपराजयौ पूर्वं ज्ञातुमशक्यौ तथाऽत्र समरे अमुष्य जयोऽमुष्य पराजय इति न ज्ञायते ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+यदि नूनं मम जयो भवेत्तर्हि योत्स्यामीत्याशङ्कमानं प्रवदन्समरं द्यूतत्वेन रूपयति । प्राणग्लह इति । गृह्यत इति ग्लहः जितेन गृह्यमाणः पणः प्राण एवं ग्लहो यस्मिन् वाहनानि हस्त्यश्वरथादीन्येवासनानि अस्यन्ते क्षिप्यन्ते इतस्ततश्चाल्यंत इत्यासनानि फलका यस्मिन्निषवः शरा एवाक्षाः देवनाक्षा यस्मिन्सोयं द्यूतसदृशः संग्रामः अत्र द्यूततुल्ये संग्रामे कस्य जयः कस्य वा पराजय इति न ज्ञायते द्यूत इव जयपराजयौ तावद्दुर्ज्ञेयौ इत्यर्थः । इत्थं तु लोकदृष्ट्योक्तं मयो नूनं भगवत्सहायस्य तव जय एव निश्चित इति भावः ॥ १७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -941,9 +1274,15 @@ The battle-field is a gambling house where life is the stake, arrows are the dic
 युद्धम् इदं द्यूत-क्रीडनम् एव । दोष-बुद्ध्यापि रागिभिस् त्यक्तुम् अशक्यम् इत्य् आह—प्राण एव । ग्लहः पणो यत्र । इषव एवाक्षाः पाशका यस्मिन् । वाहनानि अन्स्त्य्-अश्वादीन्य् एव आसनानि फलका यस्मिन् ॥१७॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-प्राणेति ॥ अयं समर एव द्यूतं प्राणा एव ग्लहः पणो यस्मिन् सः इषव एवाक्षाः पाशकाः यस्मिन् सः वाहनानि हस्त्यश्वादीन्येव ततस्ततश्चाल्यमानानि आसनानि फलका यस्मिन् तथा च यथा द्यूते जयपराजयौ पूर्वं ज्ञातुमशक्यौ तथाऽत्र समरे अमुष्य जयोऽमुष्य पराजय इति न ज्ञायते ।
+*prāṇa*-*glahaḥ* — life is the stake; *ayam* — this; *samaraḥ* — battle; *iṣu*-*akṣaḥ* — the arrows are the dice; *vāhana*-*āsanaḥ* — the carriers such as the horses and elephants are the game board; *atra* — here (in this gambling match); *na* — not; *jñāyate* — is known; *amuṣya* — of that one; *jayaḥ* — victory; *amuṣya* — of that one; *parājayaḥ* — defeat.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O my enemy, consider this battle a gambling match in which our lives are the stakes, the arrows are the dice, and the animals acting as carriers are the game board. No one can understand who will be defeated and who will be victorious. It all depends on providence.**
+</details>
 </details>
 </details>
 
@@ -961,8 +1300,6 @@ The battle-field is a gambling house where life is the stake, arrows are the dic
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -985,15 +1322,25 @@ Sri Suka said:— Having heard the straight-forward speech of Vritra, Indra felt
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! वृत्रासुरन ई सत्यवाद हागू निष्कपटवाद वचनगळन्नु केळि इन्द्रनु अवनन्नु आदरिसिदनु मत्तु तन्न वज्रवन्नु ऎत्तिकॊण्डनु. अनन्तर यावुदे अच्चरियिल्लदॆ नसुनगुत्ता अवनु हेळतॊडगिदनु. ॥18॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं तत्त्वकथनेन युद्धाय प्रोत्साहितः उपात्तवज्रः शक्रः तमाहेत्याह मुनिः । इन्द्र इति । गतालीकं निष्कपटं वृत्रस्य वचः श्रुत्वाऽपूजयद्बह्वमन्यत स्वीकृतवज्रायुधः शक्रो विगतस्मयः ज्ञानिनामियं रीतिरित्याश्चर्यरहितः प्रहसन् सावधानं स्ववचः समाकर्णनाय प्रहसंस्तं वृत्रमुवाच ॥ १८ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 गतालीकं निष्कपटम् ॥१८॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+इन्द्र इति ॥ इन्द्रः गतालोकं निष्कपटं वृत्रवचः श्रुत्वा गृहीतवज्रः सन् तमपूजयत्
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं तत्त्वकथनेन युद्धाय प्रोत्साहितः उपात्तवज्रः शक्रः तमाहेत्याह मुनिः । इन्द्र इति । गतालीकं निष्कपटं वृत्रस्य वचः श्रुत्वाऽपूजयद्बह्वमन्यत स्वीकृतवज्रायुधः शक्रो विगतस्मयः ज्ञानिनामियं रीतिरित्याश्चर्यरहितः प्रहसन् सावधानं स्ववचः समाकर्णनाय प्रहसंस्तं वृत्रमुवाच ॥ १८ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -1005,9 +1352,20 @@ Sri Suka said:— Having heard the straight-forward speech of Vritra, Indra felt
 गत-विस्मय इति हन्त हन्त कथम् असुरस्याप्य् एतावन्ति भक्ति-ज्ञान-वैराग्याणीति प्रथमं विस्मितो हास्य-रहित एवासीत् । ततः प्रह्लाद-बलि-प्रभृति-स्मृत्या भक्तिर् अस्मादृशेभ्योऽपि कोटि-गुणिता खल्व् असुरेष्व् अपि सम्भवेद् एवे इति विस्मयापाये तस्य प्रहर्ष-हेतुको हासश् चाभूद् इत्य् अर्थः ॥१८॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-इन्द्र इति ॥ इन्द्रः गतालोकं निष्कपटं वृत्रवचः श्रुत्वा गृहीतवज्रः सन् तमपूजयत्
+*śrī*-*śukaḥ* *uvāca* — Śrī Śukadeva Gosvāmī said; *indraḥ* — King Indra; *vṛtra*-*vacaḥ* — the words of Vṛtrāsura; *śrutvā* — hearing; *gata*-*alīkam* — without duplicity; *apūjayat* — worshiped; *gṛhīta*-*vajraḥ* — taking up the thunderbolt; *prahasan* — smiling; *tam* — unto Vṛtrāsura; *āha* — said; *gata*-*vismayaḥ* — giving up his wonder.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śukadeva Gosvāmī said: Hearing the straightforward, instructive words of Vṛtrāsura, King Indra praised him and again took the thunderbolt in his hand. Without bewilderment or duplicity, he then smiled and spoke to Vṛtrāsura as follows.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+King Indra, the greatest of the demigods, was astonished to hear the instructions of Vṛtrāsura, who was supposed to be a demon. He was struck with wonder that a demon could speak so intelligently. Then he remembered great devotees like Prahlāda Mahārāja and Bali Mahārāja, who had been born in the families of demons, and thus he came to his senses. Even so-called demons sometimes have exalted devotion for the Supreme Personality of Godhead. Therefore Indra smiled reassuringly at Vṛtrāsura.
+</details>
 </details>
 </details>
 
@@ -1025,8 +1383,6 @@ Sri Suka said:— Having heard the straight-forward speech of Vritra, Indra felt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1049,11 +1405,6 @@ Indra said:— O Danu's son, happily thou hast attained wisdom and heaven, since
 देवेन्द्रनु हेळिदनु — भले दानवराज! नीनु निजवागि सिद्धने आगिरुवॆ. अदक्के निन्नल्लि धैर्य, निश्चय, भगवद्भाव विलक्षणवागिदॆ. नीनु समस्त प्राणिगळ सुहृदनाद आत्मस्वरूपनाद जगदीश्वरन भक्तियन्नु अनन्यभावदिन्द माडिरुवॆ. ॥19॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-उक्तमेवाह । अहो इत्यादिना स्वातकोदकैरित्यन्तेन । हे दानव, त्वं सिद्धोसि कृतकृत्योसि सिद्धोहम् इति कथं त्वया ज्ञातस्तत्राह । यस्य ते तव ईदृशी मतिर्वर्त्तते किञ्च सिद्धत्वापादिकानन्या भगवद्भक्तिरेव सा च तवास्तीत्याह । भक्त इति । त्वं सर्वात्मनोपायोपेयादिभावेन जगदीश्वरमन्तरात्मानमत एव सुहृदं निरतिशयप्रियं भगवन्तं भक्त आर्षत्वार्त्कतरि क्तः सेवितवान् ॥ १९ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 भक्तः सेवितवान् असि ॥१९॥
@@ -1067,6 +1418,39 @@ Indra said:— O Danu's son, happily thou hast attained wisdom and heaven, since
 २० ॥ खल्वेइवति ॥ रजःप्रकृतेस्तव सत्त्वात्मनि वासुदेवे भगवति दृढा निश्चला मतिः भक्तिरिति यत्तदिदं खलु महदाश्चर्यम् ।  
 २१ ॥ यस्येति ॥ निश्रेयसं मोक्षस्तस्येश्वरे दातरि हरौ भगवति यस्य भक्तिरस्ति तस्य अमृताम्भोधी विक्रीडतः तव क्षुद्रैः खातकोदकैः गर्त्तादिजलोपमैः स्वर्गादिभिः किं न किंचित्प्रयोजनम् । अस्माकं तु भक्त्यभावादेतैरेव निर्वृतिरिति भावः ।  
 २२ ॥ इतीति ॥ हे नृप ! अन्योऽन्यं धर्मजिज्ञासया इत्येवं धर्मं ब्रुवाणौ महावीर्यौ युधां युद्धानां युध्यन्त
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+उक्तमेवाह । अहो इत्यादिना स्वातकोदकैरित्यन्तेन । हे दानव, त्वं सिद्धोसि कृतकृत्योसि सिद्धोहम् इति कथं त्वया ज्ञातस्तत्राह । यस्य ते तव ईदृशी मतिर्वर्त्तते किञ्च सिद्धत्वापादिकानन्या भगवद्भक्तिरेव सा च तवास्तीत्याह । भक्त इति । त्वं सर्वात्मनोपायोपेयादिभावेन जगदीश्वरमन्तरात्मानमत एव सुहृदं निरतिशयप्रियं भगवन्तं भक्त आर्षत्वार्त्कतरि क्तः सेवितवान् ॥ १९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*indraḥ* *uvāca* — Indra said; *aho* — hello; *dānava* — O demon; *siddhaḥ* *asi* — you are now perfect; *yasya* — whose; *te* — your; *matiḥ* — consciousness; *īdṛśī* — such as this; *bhaktaḥ* — a great devotee; *sarva*-*ātmanā* — without diversion; *ātmānam* — to the Supersoul; *suhṛdam* — the greatest friend; *jagat*-*īśvaram* — to the Supreme Personality of Godhead.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Indra said: O great demon, I see by your discrimination and endurance in devotional service, despite your dangerous position, that you are a perfect devotee of the Supreme Personality of Godhead, the Supersoul and friend of everyone.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+As stated in *Bhagavad-gītā* (6.22):
+
+*yaṁ labdhvā cāparaṁ lābhaṁ  
+manyate nādhikaṁ tataḥ  
+yasmin sthito na duḥkhena  
+guruṇāpi vicālyate*
+
+“Established in Kṛṣṇa consciousness, one never departs from the truth, and upon gaining this he thinks there is no greater gain. Being situated in such a position, one is never shaken, even in the midst of the greatest difficulty.” An unalloyed devotee is never disturbed by any kind of trying circumstance. Indra was surprised to see that Vṛtrāsura, undisturbed, was fixed in devotional service to the Lord, for such a mentality is impossible for a demon. However, by the grace of the Supreme Personality of Godhead, anyone can become an exalted devotee (*striyo vaiśyās tathā śūdrās te ’pi yānti parāṁ gatim*). An unalloyed devotee is sure to return home, back to Godhead.
+</details>
 </details>
 </details>
 
@@ -1104,14 +1488,42 @@ Thou hast indeed got over Vishnu's Maya that deludes people; for, thou hast triu
 खण्डितवागियू नीनु जनरन्नु मोहिसु वन्तह भगवन्तन मायॆयन्नु दाटिबिट्टिरुवॆ. ईगलादरो नीनु आसुरी स्वभाववन्नु बिट्टु महापुरुषनागिरुवॆ. ॥20॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+भवानिति ॥ भवान् जनमोहिनीं वैष्णवीं मायाम् अतार्षीत् अजैषीत् । इडभाव आर्षः । यद्यस्मादासुरं भावं क्रौर्यमौढ्यादिकं विहाय महापुरुषतां ज्ञानवैराग्यभक्त्यादिभक्तलक्षणं गतः प्राप्त इत्यर्थः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 किञ्च जनान्मोहयतीति तथा तां वैष्णवीं मायां भवानतार्षीः कुतः यद्यस्माद्भवानासुरं भावं तामसत्वं विहाय महापुरुषतां श्रेष्ठपुरुषतां सत्वोत्तरपुरुषताम् इति यावत् गतः प्राप्तवानसि ॥ २० ॥
 </details>
+</details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-भवानिति ॥ भवान् जनमोहिनीं वैष्णवीं मायाम् अतार्षीत् अजैषीत् । इडभाव आर्षः । यद्यस्मादासुरं भावं क्रौर्यमौढ्यादिकं विहाय महापुरुषतां ज्ञानवैराग्यभक्त्यादिभक्तलक्षणं गतः प्राप्त इत्यर्थः ।
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*bhavān* — your good self; *atārṣīt* — has surmounted; *māyām* — the illusory energy; *vai* — indeed; *vaiṣṇavīm* — of Lord Viṣṇu; *jana*-*mohinīm* — which deludes the mass of people; *yat* — since; *vihāya* — giving up; *āsuram* — of the demons; *bhāvam* — the mentality; *mahā*-*puruṣatām* — the position of an exalted devotee; *gataḥ* — obtained.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**You have surmounted the illusory energy of Lord Viṣṇu, and because of this liberation, you have given up the demoniac mentality and have attained the position of an exalted devotee.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Lord Viṣṇu is the *mahā-puruṣa.* Therefore one who becomes a Vaiṣṇava attains the position of a *mahā-pauruṣya.* This position was attained by Mahārāja Parīkṣit. It is said in the *Padma Purāṇa* that the distinction between a demigod and a demon is that a demigod is a devotee of Lord Viṣṇu whereas a demon is just the opposite: *viṣṇu-bhaktaḥ smṛto daiva āsuras tad-viparyayaḥ.* Vṛtrāsura was considered a demon, but actually he was more than qualified as a devotee, or *mahā-pauruṣya.* If one somehow becomes a devotee of the Supreme Lord, whatever his position, he can be brought to the position of a perfect person. This is possible if an unalloyed devotee tries to serve the Lord by delivering him in this way. Therefore Śukadeva Gosvāmī says in *Śrīmad-Bhāgavatam* (2.4.18):
+
+*kirāta-hūṇāndhra-pulinda-pulkaśā  
+ābhīra-śumbhā yavanāḥ khasādayaḥ  
+ye ’nye ca pāpā yad-apāśrayāśrayāḥ  
+śudhyanti tasmai prabhaviṣṇave namaḥ*
+
+“Kirātas, Hūṇas, Āndhras, Pulindas, Pulkaśas, Ābhīras, Śumbhas, Yavanas and members of the Khasa races, and even others addicted to sinful acts can be purified by taking shelter of the devotees of the Lord, for He is the supreme power. I beg to offer my respectful obeisances unto Him.” Anyone can be purified if he takes shelter of a pure devotee and molds his character according to the pure devotee’s direction. Then, even if one is a Kirāta, Āndhra, Pulinda or whatever, he can be purified and elevated to the position of a *mahā-pauruṣya.*
+</details>
 </details>
 </details>
 
@@ -1124,8 +1536,6 @@ Thou hast indeed got over Vishnu's Maya that deludes people; for, thou hast triu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1148,14 +1558,35 @@ It is really very wonderful that thou, born with the proclivities of Rajas, hast
 नीनु रजोगुण प्रकृतियवनागिद्दरू विशुद्ध सत्त्वस्वरूपनाद भगवान् वासुदेवनल्लि निन्न बुद्धियु दृढवागि तॊडगिदॆ, इदु खण्डितवागि दॊड्ड आश्चर्यद मातागिदॆ. ॥21॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 किञ्चेदं महदाश्चर्यं खलु किं तत् यद्रजः प्रकृतेः राजसस्वभावस्य तव सर्वात्मनि षाड्गुण्यपूर्णे वासुदेवे निश्चयमतिरिवस्थितेति यत् ॥ २१ ॥
 </details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 महद्-आश्चर्यम् इति । पुनर् अपि विस्मयोदयः । **रजः-स्वभावस्य तव** कथं **दृढा** भक्तिः प्रह्लादादौ तु नारदादि-महद्-अनुग्रहेणैव रजः-स्वभावापगमात् तत्रोचितैव भक्तिर् इति भावः । **सत्त्वात्मनि** शुद्ध-सत्त्व-मूर्तौ ॥२१॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*khalu* — indeed; *idam* — this; *mahat* *āścaryam* — great wonder; *yat* — which; *rajaḥ* — influenced by the mode of passion; *prakṛteḥ* — whose nature; *tava* — of you; *vāsudeve* — in Lord Kṛṣṇa; *bhagavati* — the Supreme Personality of Godhead; *sattva*-*ātmani* — who is situated in pure goodness; *dṛḍhā* — firm; *matiḥ* — consciousness.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O Vṛtrāsura, demons are generally conducted by the mode of passion. Therefore, what a great wonder it is that although you are a demon, you have adopted the mentality of a devotee and have fixed your mind on the Supreme Personality of Godhead, Vāsudeva, who is always situated in pure goodness.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+King Indra wondered how Vṛtrāsura could have been elevated to the position of an exalted devotee. As for Prahlāda Mahārāja, he was initiated by Nārada Muni, and therefore it was possible for him to become a great devotee, although he was born in a family of demons. For Vṛtrāsura, however, Indra could not detect such causes. Therefore he was struck with wonder that Vṛtrāsura was such an exalted devotee that he could fix his mind without deviation upon the lotus feet of Lord Kṛṣṇa, Vāsudeva.
+</details>
 </details>
 </details>
 
@@ -1168,8 +1599,6 @@ It is really very wonderful that thou, born with the proclivities of Rajas, hast
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1192,19 +1621,40 @@ To thee that hast developed devotion to the Almighty Lord Hari that grants final
 परम कल्याणद स्वामियाद भगवान् श्रीहरिय चरणगळल्लि प्रेममय भक्तिभाववन्नु इरिसुववनिगॆ जगत्तिन भोगगळ आवश्यकतॆ एनिदॆ? अमृत समुद्रदल्लि विहरिसुववनिगॆ क्षुद्रवाद हळ्ळ-कॊळ्ळगळ नीरिनिन्द एनु प्रयोजनविदॆ? ॥22॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-अत एव न तवैश्वर्यकैवल्यादिषु मतिरित्याह - यस्येति । निःश्रेयसेश्वरे मोक्षाधिपतौ आश्रितानां संसृतिबन्धहारिणि भगवति यस्य पुंसो भक्तितस्य अमृताम्भोधौ ब्रह्मानन्दसमुद्रे विक्रीडतः विहरतः पुंसः क्षुद्रैरल्पैः खातकोदकैर्गर्तोदकतुल्यैरैश्वर्यकैवल्यादिसुखैः किं तानि तव तुच्छानीति भावः ॥ २२ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 तस्य तव **खातकोदकैर्** गर्तादि-जलोपमैः स्वर्गादिभिः किम् ॥२२॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+अत एव न तवैश्वर्यकैवल्यादिषु मतिरित्याह - यस्येति । निःश्रेयसेश्वरे मोक्षाधिपतौ आश्रितानां संसृतिबन्धहारिणि भगवति यस्य पुंसो भक्तितस्य अमृताम्भोधौ ब्रह्मानन्दसमुद्रे विक्रीडतः विहरतः पुंसः क्षुद्रैरल्पैः खातकोदकैर्गर्तोदकतुल्यैरैश्वर्यकैवल्यादिसुखैः किं तानि तव तुच्छानीति भावः ॥ २२ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 तव स्वर्गादि-भोगोपेक्षा युक्तैवेत्य् आह—यस्येति । **खातोदकैः** गर्तादि-जलोपमैः स्वर्गादिभिः **किम्** ? अस्माकं तु भक्त्य्-अभावाद् एतैर् एव निर्वृतिर् इति भावः ॥२२॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yasya* — of whom; *bhaktiḥ* — devotional service; *bhagavati* — to the Supreme Personality of Godhead; *harau* — Lord Hari; *niḥśreyasa*-*īśvare* — the controller of the supreme perfection of life, or supreme liberation; *vikrīḍataḥ* — swimming or playing; *amṛta*-*ambhodhau* — in the ocean of nectar; *kim* — what is the use; *kṣudraiḥ* — with small; *khātaka*-*udakaiḥ* — ditches of water.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**A person fixed in the devotional service of the Supreme Lord, Hari, the Lord of the highest auspiciousness, swims in the ocean of nectar. For him what is the use of the water in small ditches?**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Vṛtrāsura has formerly prayed (*Bhāg.* 6.11.25), *na nāka-pṛṣṭhaṁ na ca pārameṣṭhyaṁ na sārva-bhaumaṁ na rasādhipatyam.* “I do not want the facilities for happiness on Brahmaloka, Svargaloka or even Dhruvaloka, not to speak of this earth or the lower planets. I simply want to return home, back to Godhead.” This is the determination of a pure devotee. A pure devotee is never attracted to any exalted position within this material world. He simply wants to associate with the Supreme Personality of Godhead like the inhabitants of Vṛndāvana *—* Śrīmatī Rādhārāṇī, the *gopīs,* Kṛṣṇa’s father and mother (Nanda Mahārāja and Yaśodā), Kṛṣṇa’s friends and Kṛṣṇa’s servants. He wants to associate with Kṛṣṇa’s atmosphere of Vṛndāvana’s beauty. These are the highest ambitions of a devotee of Kṛṣṇa. Devotees of Lord Viṣṇu may aspire for a position in Vaikuṇṭhaloka, but a devotee of Kṛṣṇa never aspires even for the facilities of Vaikuṇṭha; he wants to return to Goloka Vṛndāvana and associate with Lord Kṛṣṇa in His eternal pastimes. Any material happiness is like water in a ditch, whereas the spiritual happiness eternally enjoyed in the spiritual world is like an ocean of nectar in which a devotee wants to swim.
+</details>
 </details>
 </details>
 
@@ -1225,8 +1675,6 @@ To thee that hast developed devotion to the Almighty Lord Hari that grants final
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1249,14 +1697,30 @@ Sri Suka said:— Thus discoursing to each other with the desire of enquiring in
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — राजेन्द्र! हीगॆ महापराक्रमिगळाद, योधश्रेष्ठराद इन्द्रनु मत्तु वृत्रासुरनु धर्मवन्नु तिळियुव इच्छॆयिन्द परस्पर माताडुत्ता युद्धवन्नु माड तॊडगिदरु. ॥23॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**युधां** सङ्ग्रामाणां **पती** मुख्यौ ॥२३॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 एवं परस्परं ब्रुवाणौ इन्द्रवृत्रौ युयुधाते इत्याह मुनिः इतीति । इतीत्थं धर्मजिज्ञासया भगवद्धर्मविचारेण तत्पूर्वमित्यर्थः । एवं ब्रुवाणौ भाषमाणौ युधां योधृृणां पती मुख्यौ अपारवीर्यौ इन्द्रवृत्रौ हे नृप ! युयुधाते युद्धङकृतवन्तौ ॥ २३ ॥
 </details>
+</details>
 
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-**युधां** सङ्ग्रामाणां **पती** मुख्यौ ॥२३॥
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*śukaḥ* *uvāca* — Śrī Śukadeva Gosvāmī said; *iti* — thus; *bruvāṇau* — speaking; *anyonyam* — to one another; *dharma*-*jijñāsayā* — with a desire to know the supreme, ultimate religious principle (devotional service); *nṛpa* — O King; *yuyudhāte* — fought; *mahā*-*vīryau* — both very powerful; *indra* — King Indra; *vṛtrau* — and Vṛtrāsura; *yudhām* *patī* — both great military commanders.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śrī Śukadeva Gosvāmī said: Vṛtrāsura and King Indra spoke about devotional service even on the battlefield, and then as a matter of duty they again began fighting. My dear King, both of them were great fighters and were equally powerful.**
+</details>
 </details>
 </details>
 
@@ -1269,8 +1733,6 @@ Sri Suka said:— Thus discoursing to each other with the desire of enquiring in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1293,24 +1755,40 @@ Vritra, vanquisher of enemies, brandished his terrible Parigha and hurled it at 
 राजने! शत्रुसंहारकनाद वृत्रासुरनु उक्किनिन्द माडिद भयङ्करवाद ऒन्दु परिघायुधवन्नु ऎडगैयल्लि ऎत्तिकॊण्डु आकाशदल्लि गिर-गिरनॆ तिरुगिसुत्ता इन्द्रन मेलॆ ऎसॆदनु. ॥24॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तदेवाह आविध्येति । अरिन्दमो वृत्रः कार्ष्णायसं कृष्णलोहमयं घोरं परिघं वामहस्तेनाविध्य भ्रामयित्वा इन्द्राय प्राहिणोत् प्रचिक्षेप हे मारिष श्रेष्ठ राजन् ! ॥ २४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 हे **मारिष** ! श्रेष्ठ-राजन् ॥२४॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+आविध्येति ॥ हे मारिष मान्य ! अरिन्दमः वृत्रः कार्ष्णायसं लोहरचितं घोरं परिघं वामहस्तेन आविध्य भ्रामयित्वा इन्द्राय प्राहिणोत् प्रक्षिप्तवान् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तदेवाह आविध्येति । अरिन्दमो वृत्रः कार्ष्णायसं कृष्णलोहमयं घोरं परिघं वामहस्तेनाविध्य भ्रामयित्वा इन्द्राय प्राहिणोत् प्रचिक्षेप हे मारिष श्रेष्ठ राजन् ! ॥ २४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 **आविध्य** भ्रामयित्वा । **मारिष** ! हे मान्य ॥२४॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-आविध्येति ॥ हे मारिष मान्य ! अरिन्दमः वृत्रः कार्ष्णायसं लोहरचितं घोरं परिघं वामहस्तेन आविध्य भ्रामयित्वा इन्द्राय प्राहिणोत् प्रक्षिप्तवान् ।
+*āvidhya* — whirling; *parigham* — the club; *vṛtraḥ* — Vṛtrāsura; *kārṣṇa*-*ayasam* — made of iron; *arim*-*damaḥ* — who was competent to subdue his enemy; *indrāya* — at Indra; *prāhiṇot* — threw; *ghoram* — very fearful; *vāma*-*hastena* — with his left hand; *māriṣa* — O best of kings, Mahārāja Parīkṣit.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O Mahārāja Parīkṣit, Vṛtrāsura, who was completely able to subdue his enemy, took his iron club, whirled it around, aimed it at Indra and then threw it at him with his left hand.**
+</details>
 </details>
 </details>
 
@@ -1345,14 +1823,30 @@ But Indra with his Vajra of hundred joints cut off at once both Vritra’s Parig
 आदरॆ देवेन्द्रनु वृत्रासुरन आ परिघ हागू आनॆय सॊण्डिलनन्तिरुव अवन भुजवन्नु तन्न नूरुगिण्णुगळिन्द कूडिद वज्रायुधदिन्द ऎरडन्नू ऒट्टिगॆ कत्तरिसिबिट्टनु.॥25॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+स इति ॥ स तु देव इन्द्रः वृत्रस्य परिघं करभोपमं हस्तिशावकशुण्डाकारं करं च शतपर्वणा वज्रेण युगपच्चिच्छेद ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 स देवः इन्द्रस्तु वृत्रस्य परिघं करभोपमं दिग्गजशुण्डातुल्यं करं वामहस्तं च युगपदेव शतपर्वणा वज्रेण चिच्छेद छिन्नवान् ॥ २५ ॥
 </details>
+</details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-स इति ॥ स तु देव इन्द्रः वृत्रस्य परिघं करभोपमं हस्तिशावकशुण्डाकारं करं च शतपर्वणा वज्रेण युगपच्चिच्छेद ।
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*saḥ* — he (King Indra); *tu* — however; *vṛtrasya* — of Vṛtrāsura; *parigham* — the iron club; *karam* — his hand; *ca* — and; *karabha*-*upamam* — as strong as the trunk of an elephant; *ciccheda* — cut to pieces; *yugapat* — simultaneously; *devaḥ* — Lord Indra; *vajreṇa* — with the thunderbolt; *śata*-*parvaṇā* — having one hundred joints.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**With his thunderbolt named Śataparvan, Indra simultaneously cut to pieces Vṛtrāsura’s club and his remaining hand.**
+</details>
 </details>
 </details>
 
@@ -1365,8 +1859,6 @@ But Indra with his Vajra of hundred joints cut off at once both Vritra’s Parig
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1389,24 +1881,45 @@ With both his arms cut at the root and streaming with blood, the Asura shone lik
 हीगॆ ऎरडू तोळुगळू बुडसहित कत्तरिसल्पडलु वृत्रासुरन ऎड-बल हॆगलुगळिन्द रक्तद धारॆ हरिय तॊडगितु. आग अवनु इन्द्रन वज्रायुधद एटिनिन्द रॆक्कॆगळु कत्तरिसि होगि आकाशदिन्द नॆलक्कुरुळिद महा पर्वतवो ऎम्बन्तॆ काणुत्तिद्दवु. ॥26॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-उत्कृत्तं छिन्नं मूलं ययोस्ताभ्यां बाहुभ्यां रक्तं स्रवतीति रक्तस्रवोऽसुरो वृत्रः बभौ रराज यथा गोत्रो गिरिर्वत्रिणेन्द्रेण छिन्नौ पक्षौ यस्य तादृशः खादाकाशाद्धष्टो गलितो हतस्सन् भाति तद्वत् ॥ २६ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **उत्कृत्तं मूलं** ययोस् ताभ्याम् । **रक्तं स्रवतीति** तथा । **गोत्रः** पर्वतः ॥२६॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+दोर्भ्यामिति ॥ उत्कृत्तं मूलं ययोस्ताभ्यां दोर्भ्यां भुजाभ्यां रक्तं रुधिरं स्रवतीति तथाभूतोऽसुरः वृत्रो यथा वज्रिणा हतः च्छिन्नपक्षः खात् अत्युच्चप्रदेशाद् भ्रष्टः पतितो गोत्रः पर्वतो भाति तथा बभौ ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+उत्कृत्तं छिन्नं मूलं ययोस्ताभ्यां बाहुभ्यां रक्तं स्रवतीति रक्तस्रवोऽसुरो वृत्रः बभौ रराज यथा गोत्रो गिरिर्वत्रिणेन्द्रेण छिन्नौ पक्षौ यस्य तादृशः खादाकाशाद्धष्टो गलितो हतस्सन् भाति तद्वत् ॥ २६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 **गोत्रः** पर्वतः ॥२६॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-दोर्भ्यामिति ॥ उत्कृत्तं मूलं ययोस्ताभ्यां दोर्भ्यां भुजाभ्यां रक्तं रुधिरं स्रवतीति तथाभूतोऽसुरः वृत्रो यथा वज्रिणा हतः च्छिन्नपक्षः खात् अत्युच्चप्रदेशाद् भ्रष्टः पतितो गोत्रः पर्वतो भाति तथा बभौ ।
+*dorbhyām* — from the two arms; *utkṛtta*-*mūlābhyām* — cut from the very root; *babhau* — was; *rakta*-*sravaḥ* — profusely discharging blood; *asuraḥ* — Vṛtrāsura; *chinna*-*pakṣaḥ* — whose wings are cut; *yathā* — just as; *gotraḥ* — a mountain; *khāt* — from the sky; *bhraṣṭaḥ* — falling; *vajriṇā* — by Indra, the carrier of the thunderbolt; *hataḥ* — struck.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Vṛtrāsura, bleeding profusely, his two arms cut off at their roots, looked very beautiful, like a flying mountain whose wings have been cut to pieces by Indra.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+It appears from the statement of this verse that sometimes there are flying mountains and that their wings are cut by the thunderbolt of Indra. Vṛtrāsura’s huge body resembled such a mountain.
+</details>
 </details>
 </details>
 
@@ -1419,8 +1932,6 @@ With both his arms cut at the root and streaming with blood, the Asura shone lik
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau (vv. 27–30)</summary>
 
@@ -1440,6 +1951,19 @@ _________________
 
 **महा-प्राणो** महा-बलः । **महा-वीर्यो** महा-प्रभावः** । कृत्वाऽधराम्** इत्य् आदेर् जग्रासेति तृतीयेणान्वयः ॥२७॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*mahā*-*prāṇaḥ* — very great in bodily strength; *mahā*-*vīryaḥ* — showing uncommon prowess; *mahā*-*sarpaḥ* — the biggest snake; *iva* — like; *dvipam* — an elephant; *kṛtvā* — placing; *adharām* — the lower; *hanum* — jaw; *bhūmau* — on the ground; *daityaḥ* — the demon; *divi* — in the sky; *uttarām* *hanum* — the upper jaw; *nabhaḥ* — like the sky; *gambhīra* — deep; *vaktreṇa* — with his mouth; *leliha* — like a snake; *ulbaṇa* — fearful; *jihvayā* — with a tongue; *daṁṣṭrābhiḥ* — with teeth; *kāla*-*kalpābhiḥ* — exactly like the time factor, or death; *grasan* — devouring; *iva* — as if; *jagat*-*trayam* — the three worlds; *ati*-*mātra* — very high; *mahā*-*kāyaḥ* — whose great body; *ākṣipan* — shaking; *tarasā* — with great force; *girīn* — the mountains; *giri*-*rāṭ* — the Himālaya Mountains; *pāda*-*cārī* — moving on foot; *iva* — as if; *padbhyām* — by his feet; *nirjarayan* — crushing; *mahīm* — the surface of the world; *jagrāsa* — swallowed; *saḥ* — he; *samāsādya* — reaching; *vajriṇam* — Indra, who carries the thunderbolt; *saha*-*vāhanam* — with his carrier, the elephant.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Vṛtrāsura was very powerful in physical strength and influence. He placed his lower jaw on the ground and his upper jaw in the sky. His mouth became very deep, like the sky itself, and his tongue resembled a large serpent. With his fearful, deathlike teeth, he seemed to be trying to devour the entire universe. Thus assuming a gigantic body, the great demon Vṛtrāsura shook even the mountains and began crushing the surface of the earth with his legs, as if he were the Himālayas walking about. He came before Indra and swallowed him and Airāvata, his carrier, just as a big python might swallow an elephant.**
+</details>
+</details>
 </details>
 
 #### श्लोक-२८
@@ -1451,8 +1975,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -1468,24 +1990,27 @@ _________________
 **नभोवद् गम्भीरेण वक्त्रेण** । **लेलिहः** सर्पस् तद्वद् **उल्बणया जिह्वया** **।काल-कल्पाभिः** काल-तुल्याभिर् **दंष्ट्राभिर् ग्रसन्न् इव** ॥२८॥
 </details>
 
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-**नभोवद् गम्भीरेण वक्त्रेण** । **लेलिहः** सर्पस् तद्वद् **उल्बणया जिह्वया** ॥२८॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **आक्षिपन्** चालयन् । **निर्जरयन्** चूर्णयन् ॥२९॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+कृत्वेति सार्द्धत्रयम् ॥ दैत्यो वृत्रः अधरां हनुं भूमौ कृत्वा उत्तरां हनुं दिवि स्वर्गे कृत्वा नभोवद्गम्भीरेण वक्त्रेण लेलिहः सर्पस्तद्वदुल्बणया भयङ्करया जिह्वया कालकल्पाभिः मृत्युतुल्याभिर्दंष्ट्राभिश्च जगत्त्रयं ग्रसन्निव । शतार्षः । अतिमात्रोऽत्युच्छ्रितो महान् कायो यस्य सः महाप्राणः महावीर्यश्च अतस्तरसामवेगेन गिरीन् आक्षिपन् चालयन् पद्ध्यां महीं निर्जरयन् संचूर्णयन् पादचारी गिरिराडिव वज्रिणं वज्रधरमिन्द्रं समासाद्य झटिति प्राप्य सवाहनमैरावतसहितं महासर्पोऽजगरः द्विपमिव जग्रास । तडभाव आर्षः ॥ २७-३० ॥
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+**नभोवद् गम्भीरेण वक्त्रेण** । **लेलिहः** सर्पस् तद्वद् **उल्बणया जिह्वया** ॥२८॥
 </details>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 **निर्जरयन्** जीर्णीकुर्वन् **तरसा जग्रासेत्य्** अन्वयः ॥२९॥
 </details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-कृत्वेति सार्द्धत्रयम् ॥ दैत्यो वृत्रः अधरां हनुं भूमौ कृत्वा उत्तरां हनुं दिवि स्वर्गे कृत्वा नभोवद्गम्भीरेण वक्त्रेण लेलिहः सर्पस्तद्वदुल्बणया भयङ्करया जिह्वया कालकल्पाभिः मृत्युतुल्याभिर्दंष्ट्राभिश्च जगत्त्रयं ग्रसन्निव । शतार्षः । अतिमात्रोऽत्युच्छ्रितो महान् कायो यस्य सः महाप्राणः महावीर्यश्च अतस्तरसामवेगेन गिरीन् आक्षिपन् चालयन् पद्ध्यां महीं निर्जरयन् संचूर्णयन् पादचारी गिरिराडिव वज्रिणं वज्रधरमिन्द्रं समासाद्य झटिति प्राप्य सवाहनमैरावतसहितं महासर्पोऽजगरः द्विपमिव जग्रास । तडभाव आर्षः ॥ २७-३० ॥
 </details>
 </details>
 
@@ -1505,9 +2030,12 @@ _________________
 जग्रास स समासाद्य वज्रिणं सहवाहनम्॥ २९ ॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 स दैत्यो वृत्रः अधरां भूमौ उत्तरां हनुं दिवि कृत्वा निधाय नभोवद्गम्भीरेण वक्त्रेण लेलिहस्सर्पः पुनः पुनरतिशये न वा लेढि लेलिहः यङ्लुगन्तात्पचाद्यच् तद्वदुल्बणया क्रूरया जिह्वया सवाहनमैरावतसहितं वज्रिणं इन्द्रमासाद्य प्राप्य जग्रास निगीर्णवान् कथंभूतस्सन् कालकल्पाभिर्मृत्युतुल्याभिर्द्रंष्टाभिर्जगत्त्रयं प्रसन्निवातिमात्रोच्छ्रितो महादेहो यस्यात एव तरसा बलेन गिरीनाक्षिपन् इतस्ततश्चालयन् पादचारी पर्वतराडिव पद्भ्यां महीं निर्दरयंश्चूर्णयन् पद्भ्यां गिरीनाक्षिपन्महीं निर्दरयंश्चेति वान्वयः महाप्राणो महाबलः महावीर्योतिप्रभावस्सर्पो द्विपं गजमिव जग्रासेति दृष्टान्तीभूतः ॥ २७-२९ ॥
+</details>
 </details>
 </details>
 
@@ -1549,6 +2077,19 @@ _________________
 ३२ ॥ भित्त्वेति ॥ वलभित् इन्द्रः विभुः भगवदनुग्रहेण समर्थः वज्रेण तस्य कुक्षिं भित्त्वा वहिर्निष्क्रम्य ओजसा वलेन शत्रोर्वृत्रस्य शिरः गिरिशृङ्गमिव वज्रेणोच्चकर्त्त चिच्छेद । अत्र वृत्रेणेन्द्रे ग्रस्ते सम हन्ताऽन्यो नास्तीति मत्वा वृत्रो योगेन देहं त्यक्तुं समाधिं चकार । तेन निश्चेष्टस्य तस्य कुक्षिं भित्त्वा इन्द्रः सुखेन तच्छिरश्चकर्त इति गिरिशृङ्गमिव वज्रेणेति दृष्टान्तेन लभ्यते ।  
 ३३ ॥ वज्रस्त्विति ॥ आशुवेगः अतिवेगवानपि वज्रस्तस्य वृत्रस्य कन्धरं कन्धरां कृन्तन् तस्य समन्तात्सर्वदिक्षु परिवर्तमानोऽपि ज्योतिषां सूर्यादीनामयने दक्षिणोत्तरगतिरूपे संवत्सरे योऽहर्गणः षष्ट्युत्तरशतत्रयात्मको भवेत् तावताऽहर्गणेन वार्त्रहत्ये वृत्रहत्यायोग्ये काले शिरो न्यपातयत् । यद्वा । स्वार्थे तद्धितः । वृत्रहत्यायां वृत्रहननार्थं परिवर्त्तमान इत्यर्थः । यद्वा । आशुवेगोऽपि समन्तात् परिवर्त्तमानः कन्धरायाः सर्वतो दिक्षु भ्रमन्नेव कृन्तन् नत्वेकतो दिशः तत्रापि वर्षमितेन कालेन कन्धराया महासारत्वात्
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*vṛtra*-*grastam* — swallowed by Vṛtrāsura; *tam* — him (Indra); *ālokya* — seeing; *sa*-*prajāpatayaḥ* — with Lord Brahmā and other *prajāpatis*; *surāḥ* — all the demigods; *hā* — alas; *kaṣṭam* — what a tribulation; *iti* — thus; *nirviṇṇāḥ* — being very morose; *cukruśuḥ* — lamented; *sa*-*mahā*-*ṛṣayaḥ* — with the great sages.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**When the demigods, along with Brahmā, other prajāpatis and other great saintly persons, saw that Indra had been swallowed by the demon, they became very morose. “Alas,” they lamented. “What a calamity! What a calamity!”**
+</details>
+</details>
 </details>
 
 #### श्लोक-३१
@@ -1560,8 +2101,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1584,15 +2123,25 @@ Though swallowed by the great Asura Indra did not die; he only got down into the
 आदरॆ देवराजनिगॆ याव अपायवू आगलिल्ल. नारायण कवचवॆम्ब महापुरुष विद्यॆयु आतनन्नु संरक्षिसितु. योग बलवू आतनन्नु कापाडितु. आदुदरिन्द वृत्रासुरनु इन्द्रनन्नु नुङ्गिद्दरू, अवनु हॊट्टॆयॊळगॆ सेरिद्दरू सायलिल्ल. ॥31॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-वृत्रेण ग्रस्तं तमिन्द्रमालक्ष्य दृष्ट्वा ब्रह्मादिभिर्महर्षिभिश्च सहिताः सर्वे सुराः हा अद्येन्द्रस्य कष्टं प्राप्तम् इति निर्विण्णाश्चिन्ताक्रान्ताश्चुक्रुशुः असुरेन्द्रेण वृत्रेण निगीर्णोपीन्द्रो न ममार न मृतः किन्तूदरं प्रविष्टो महापुरुषेण भगवता सन्नद्धो रक्षितः महापुरुषेण नारायणकवचात्मकेन सन्नद्धो दंशितो वा भगवन्मायाबलेन योगमायाबलोपबृंहितेनेत्यर्थः ॥ ३०-३१ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **महा-पुरुषेण** कवच-रूपेण श्री-नारायणेन **सन्नद्धो** दंशितः । **योग-बलेन **माया-बलेन च ॥३१॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+निगीर्ण इति ॥ महापुरुषेण श्रीमन्नारायणकवचरूपेण सन्नद्धो दंशितः योगमायाबलेन चेति योगबलेन स्वमायाबलेन च सन्नद्धः तत्र योगोऽष्टाङ्गः माया अन्तर्द्धाय पवनादिरूपेण स्थितः इन्द्रः असुरन्द्रेण निगीर्णः अतः उदरं गतोऽपि न ममार ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+वृत्रेण ग्रस्तं तमिन्द्रमालक्ष्य दृष्ट्वा ब्रह्मादिभिर्महर्षिभिश्च सहिताः सर्वे सुराः हा अद्येन्द्रस्य कष्टं प्राप्तम् इति निर्विण्णाश्चिन्ताक्रान्ताश्चुक्रुशुः असुरेन्द्रेण वृत्रेण निगीर्णोपीन्द्रो न ममार न मृतः किन्तूदरं प्रविष्टो महापुरुषेण भगवता सन्नद्धो रक्षितः महापुरुषेण नारायणकवचात्मकेन सन्नद्धो दंशितो वा भगवन्मायाबलेन योगमायाबलोपबृंहितेनेत्यर्थः ॥ ३०-३१ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -1604,9 +2153,15 @@ Though swallowed by the great Asura Indra did not die; he only got down into the
 **महा-पुरुषेण** श्री-नारायण-कवचेन **संनद्धो** दंशितः । **योग-बलेन** स्व-माया-बलेन च, तत्र **योगो**ऽष्टाङ्गः । माया अन्तर्धाय पवनादि-रूपेण स्थितिः ॥३१॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-निगीर्ण इति ॥ महापुरुषेण श्रीमन्नारायणकवचरूपेण सन्नद्धो दंशितः योगमायाबलेन चेति योगबलेन स्वमायाबलेन च सन्नद्धः तत्र योगोऽष्टाङ्गः माया अन्तर्द्धाय पवनादिरूपेण स्थितः इन्द्रः असुरन्द्रेण निगीर्णः अतः उदरं गतोऽपि न ममार ।
+*nigīrṇaḥ* — swallowed; *api* — although; *asura*-*indreṇa* — by the best of the demons, Vṛtrāsura; *na* — not; *mamāra* — died; *udaram* — the abdomen; *gataḥ* — reaching; *mahā*-*puruṣa* — by the armor of the Supreme Lord, Nārāyaṇa; *sannaddhaḥ* — being protected; *yoga*-*māyā*-*balena* — by the mystic power that Indra himself possessed; *ca* — also.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The protective armor of Nārāyaṇa, which Indra possessed, was identical with Nārāyaṇa Himself, the Supreme Personality of Godhead. Protected by that armor and by his own mystic power, King Indra, although swallowed by Vṛtrāsura, did not die within the demon’s belly.**
+</details>
 </details>
 </details>
 
@@ -1619,8 +2174,6 @@ Though swallowed by the great Asura Indra did not die; he only got down into the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1643,19 +2196,35 @@ The skilful Indra, vanquisher of Bala, cut open his stomach with his Vajra and c
 अवनु तन्न वज्रदिन्द आतन हॊट्टॆयन्नु सीळिहाकि हॊरक्कॆ बन्दु कडु रभसदिन्द पर्वत शिखरदन्तॆ उन्नतवागिद्द आतन तलॆयन्नु कडिदुहाकिदनु.॥32॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-वज्रेण तस्य वृत्रस्य कुक्षिं भित्वा विभुः बलभिदिन्द्रः कुक्षेः बहिर्निर्गत्य शत्रोर्वृत्रस्य शिरः पर्वतस्य शृङ्गमिव उच्चकर्त चिच्छेद ॥ ३२ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **बल-भिद्** इन्द्रः । **उच्चकर्त** चिच्छेद ॥३२॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+वज्रेण तस्य वृत्रस्य कुक्षिं भित्वा विभुः बलभिदिन्द्रः कुक्षेः बहिर्निर्गत्य शत्रोर्वृत्रस्य शिरः पर्वतस्य शृङ्गमिव उच्चकर्त चिच्छेद ॥ ३२ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 **उच्चकर्त** चिच्छेद ॥३२॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*bhittvā* — piercing; *vajreṇa* — by the thunderbolt; *tat*-*kukṣim* — the abdomen of Vṛtrāsura; *niṣkramya* — getting out; *bala*-*bhit* — the slayer of the demon Bala; *vibhuḥ* — the powerful Lord Indra; *uccakarta* — cut off; *śiraḥ* — the head; *śatroḥ* — of the enemy; *giri*-*śṛṅgam* — the peak of a mountain; *iva* — like; *ojasā* — with great force.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**With his thunderbolt, King Indra, who was also extremely powerful, pierced through Vṛtrāsura’s abdomen and came out. Indra, the killer of the demon Bala, then immediately cut off Vṛtrāsura’s head, which was as high as the peak of a mountain.**
+</details>
 </details>
 </details>
 
@@ -1670,8 +2239,6 @@ The skilful Indra, vanquisher of Bala, cut open his stomach with his Vajra and c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1694,11 +2261,6 @@ But to cut off Vritra (his head) the weapon Vajra went round and round cutting i
 ग्रहगळिगॆ उत्तरायण-दक्षिणायन गतिगळिगॆ तगलुवष्टु कालदल्लि, अन्दरॆ ऒन्दु वर्षद अवधियल्लि वृत्र संहारयोगवु ऒदगिदाग तीव्रवेगदिन्द सुत्तु त्तिद्द वज्रायुधवु आतन कुत्तिगॆयन्नु ऎल्ल कडॆ गळिन्दलू कत्तरिसि भूमियल्लि बीळिसितु. ॥33॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-अतिविपुलां वृत्रस्य कन्धरां कियता कालेन चिच्छेदेत्यत्राह वज्रस्त्विति आशुवेगस्तीक्ष्णधारो वज्रो वज्रायुधं तस्य वृत्रस्य कन्धरं कण्ठं पुंस्त्वमार्षं समन्तात्कन्धरायाः अभितः परिवर्त्तमानः कृन्तन् छिन्दन् वार्त्रहत्ये वृत्रहत्यासम्बन्धिनि ज्योतिषामयने संवत्सरे योऽन्हां षष्ठ्युत्तरत्रिशतसंख्याकानां गणः तेन तावता कालेनेत्यर्थः । न्यपातयच्चिरो भूमौ पातितवानित्यर्थः । ज्योतिषां सूर्यादीनामयनं दक्षिणोत्तरगतिः तदात्मके संवत्सर इत्यर्थः । वार्त्रहत्ये इत्यनेन कार्त्स्न्येन संवत्सरसम्बधित्वं वृत्रहत्यायाः सूचितम् ॥ ३३ ॥
-</details>
-
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
 
 सन्धितः समयेनेन्द्रो वृत्रेणाथो कर-ग्रहः ।
@@ -1716,9 +2278,30 @@ But to cut off Vritra (his head) the weapon Vajra went round and round cutting i
 तस्य **कन्धरं** कन्धराम् । **आशु-वेगो**ऽतिवेगवान् । **ज्योतिषां** सूर्यादीनाम् । **अयने** दक्षिणोत्तर-गति-रूपे संवत्सरे योऽ**हर्गणः** षष्ट्य्-उत्तर-शत-त्रयात्मकस् तावताहर्-गणेन **वार्त्र-हत्ये** वृत्र-हत्या-योग्ये काले **न्यपातयत्** । यद् वा, स्वार्थे तद्धितः । वृत्र-हत्यायां वृत्र-हननार्थं **परिवर्तमान** इत्य् अर्थः ॥३३॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+अतिविपुलां वृत्रस्य कन्धरां कियता कालेन चिच्छेदेत्यत्राह वज्रस्त्विति आशुवेगस्तीक्ष्णधारो वज्रो वज्रायुधं तस्य वृत्रस्य कन्धरं कण्ठं पुंस्त्वमार्षं समन्तात्कन्धरायाः अभितः परिवर्त्तमानः कृन्तन् छिन्दन् वार्त्रहत्ये वृत्रहत्यासम्बन्धिनि ज्योतिषामयने संवत्सरे योऽन्हां षष्ठ्युत्तरत्रिशतसंख्याकानां गणः तेन तावता कालेनेत्यर्थः । न्यपातयच्चिरो भूमौ पातितवानित्यर्थः । ज्योतिषां सूर्यादीनामयनं दक्षिणोत्तरगतिः तदात्मके संवत्सर इत्यर्थः । वार्त्रहत्ये इत्यनेन कार्त्स्न्येन संवत्सरसम्बधित्वं वृत्रहत्यायाः सूचितम् ॥ ३३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 **आशु-वेगो** ऽपि **समन्तात्** **परिवर्तमानः** **कन्धरायाः** सर्वतो दिक्षु भ्रमन्न् एव **कृन्तन्,** न त्व् एकतो दिशः । कन्धराया महा-सारत्वाद् इति भावः । तावता **अहर्-गणेन** कर्तित्वा भूमौ **न्यपातयत्** योऽहर्-गणः । **ज्योतिषां** सूर्यादीनां सम्बन्धिनी **अयने** द्वे दक्षिणोत्तरे अभिव्याप्य भवेद् इत्य् अर्थः । अयने कीदृशे ? **वात्रहत्ये** वृत्र-हत्या-योग्ये, दण्डादि य प्रत्ययान्तात् स्वार्थिके नाना तत्र भावार्थे नाना वा रूपम् ॥३३॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*vajraḥ* — the thunderbolt; *tu* — but; *tat*-*kandharam* — his neck; *āśu*-*vegaḥ* — although very fast; *kṛntan* — cutting; *samantāt* — all around; *parivartamānaḥ* — revolving; *nyapātayat* — caused to fall; *tāvat* — so many; *ahaḥ*-*gaṇena* — by days; *yaḥ* — which; *jyotiṣām* — of the luminaries like the sun and moon; *ayane* — in moving to both sides of the equator; *vārtra*-*hatye* — at the time suitable for killing Vṛtrāsura.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Although the thunderbolt revolved around Vṛtrāsura’s neck with great speed, separating his head from his body took one complete year — 360 days, the time in which the sun, moon and other luminaries complete a northern and southern journey. Then, at the suitable time for Vṛtrāsura to be killed, his head fell to the ground.**
+</details>
 </details>
 </details>
 
@@ -1733,8 +2316,6 @@ But to cut off Vritra (his head) the weapon Vajra went round and round cutting i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1762,19 +2343,35 @@ _________________
 आग आकाशदल्लि देवदुन्दुभिगळु मॊळगिदवु. महर्षिगळॊडनॆ गन्धर्वरु, सिद्धरु मुन्तादवरु परमानन्दभरितरागि वृत्रसंहारवन्नु कॊण्डाडुव दिव्य मन्त्रगळिन्द देवराजनन्नु स्तुतिसुत्ता हूमळॆयन्नु करॆयतॊडगिदरु. ॥34॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तदा वृत्रशिरश्छेदनानन्तरं खे दिवि देवदुन्दुभयो दध्वनुः महर्षीणां सङ्घैः सहिता गन्धर्वास्सिद्धाश्च वार्त्रघ्नलिङ्गैः वृत्रहंतुरिन्द्रस्य प्रकाशकैर्मन्त्रैस्तं इद्रमभिष्टुवन्तः मुदा हर्षेण कुसुमैरभ्यवर्षन् ॥ ३४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **वार्त्र-घ्न-लिङ्गैर्** वृत्र-हन्तुर् वीर्य-प्रकाशकैः, वार्त्र-हत्याय शवसे पृतनाषाह्याय च [ऋ।वे। ३.३७.२१] इत्य्-आद्यैस् **तम्** इन्द्रम् **अभिष्टुवाना** अभिष्टुवन्तः ॥३४॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तदा वृत्रशिरश्छेदनानन्तरं खे दिवि देवदुन्दुभयो दध्वनुः महर्षीणां सङ्घैः सहिता गन्धर्वास्सिद्धाश्च वार्त्रघ्नलिङ्गैः वृत्रहंतुरिन्द्रस्य प्रकाशकैर्मन्त्रैस्तं इद्रमभिष्टुवन्तः मुदा हर्षेण कुसुमैरभ्यवर्षन् ॥ ३४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 वार्त्र-घ्न-लिङ्गैर् वृत्र-हन्तुर् वीर्य-प्रकाशकैः, वार्त्र-हत्या-यशसे पृतनाषाह्याय च [ऋ।वे। ३.३७.२१] इत्य्-आद्यैर् मन्त्रैस् **तम्** इन्द्रम् **अभिष्टुवाना** ॥३४॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tadā* — at that time; *ca* — also; *khe* — in the higher planetary systems in the sky; *dundubhayaḥ* — the kettledrums; *vineduḥ* — sounded; *gandharva* — the Gandharvas; *siddhāḥ* — and the Siddhas; *sa*-*maharṣi*-*saṅghāḥ* — with the assembly of saintly persons; *vārtra*-*ghna*-*liṅgaiḥ* — celebrating the prowess of the killer of Vṛtrāsura; *tam* — him (Indra); *abhiṣṭuvānāḥ* — praising; *mantraiḥ* — by various *mantras*; *mudā* — with great pleasure; *kusumaiḥ* — with flowers; *abhyavarṣan* — showered.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**When Vṛtrāsura was killed, the Gandharvas and Siddhas in the heavenly planets beat kettledrums in jubilation. With Vedic hymns they celebrated the prowess of Indra, the killer of Vṛtrāsura, praising Indra and showering flowers upon him with great pleasure.**
+</details>
 </details>
 </details>
 
@@ -1787,8 +2384,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1822,6 +2417,13 @@ O Vanquisher of enemies, the light of Atman issuing forth from Vritra's body att
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां षष्ठ स्कन्धे वृत्रवधोनाम द्वादशोऽध्यायः ॥12॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**अलोकं** लोकातीतं भगवन्तम् ॥३५॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 हेऽरिन्दम ! वृन्त्रस्य देहान्निर्गतमात्मज्योतिः ज्योतिरूपः स्वप्रकाशरूप आत्मा सर्वलोकानां पश्यतां सताम् अलोकं प्राकृतलोकविलक्षणं श्रीवैकुण्ठं समपद्यत स्वं लोकमिति पाठे मुक्तानां स्वतः प्राप्तं स्थानमित्यर्थः ॥ ३५ ॥ 
@@ -1829,11 +2431,9 @@ O Vanquisher of enemies, the light of Atman issuing forth from Vritra's body att
 इति श्रीमद्भागवते महापुराणे षष्ठस्कन्धे श्रीमद्वीरराघवाचार्य्यकृतभागवतचन्द्रचन्द्रिकायां द्वादशोऽध्यायः ॥ १२ ॥
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**अलोकं** लोकातीतं भगवन्तम् ॥३५॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -1856,5 +2456,23 @@ O Vanquisher of enemies, the light of Atman issuing forth from Vritra's body att
 ॥ ६.१२ ॥
 
 (६.१३)
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*vṛtrasya* — of Vṛtrāsura; *dehāt* — from the body; *niṣkrāntam* — coming out; *ātma*-*jyotiḥ* — the spirit soul, which was as brilliant as the effulgence of Brahman; *arim*-*dama* — O King Parīkṣit, subduer of enemies; *paśyatām* — were watching; *sarva*-*devānām* — while all the demigods; *alokam* — the supreme abode, filled with the Brahman effulgence; *samapadyata* — achieved.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O King Parīkṣit, subduer of enemies, the living spark then came forth from Vṛtrāsura’s body and returned home, back to Godhead. While all the demigods looked on, he entered the transcendental world to become an associate of Lord Saṅkarṣaṇa.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Viśvanātha Cakravartī Ṭhākura explains that Indra, not Vṛtrāsura, was actually killed. He says that when Vṛtrāsura swallowed King Indra and his carrier, the elephant, he thought, “Now I have killed Indra, and therefore there is no more need of fighting. Now let me return home, back to Godhead.” Thus he stopped all his bodily activities and became situated in trance. Taking advantage of the silence of Vṛtrāsura’s body, Indra pierced the demon’s abdomen, and because of Vṛtrāsura’s trance, Indra was able to come out. Now, Vṛtrāsura was in *yoga-samadhi,* and therefore although King Indra wanted to cut his throat, the demon’s neck was so stiff that Indra’s thunderbolt took 360 days to cut it to pieces. Actually it was the body left by Vṛtrāsura that was cut to pieces by Indra; Vṛtrāsura himself was not killed. In his original consciousness, Vṛtrāsura returned home, back to Godhead, to become an associate of Lord Saṅkarṣaṇa. Here the word *alokam* means the transcendental world, Vaikuṇṭhaloka, where Saṅkarṣaṇa eternally resides.
+
+*Thus end the Bhaktivedanta purports of the Sixth Canto, Twelfth Chapter, of the* Śrīmad-Bhāgavatam, *entitled “Vṛtrāsura’s Glorious Death.”*
+</details>
 </details>
 </details>

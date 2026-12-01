@@ -114,6 +114,16 @@ Sri Engal Aalwaan’s Commentary:
 खाण्डिक्य बोले—हे केशिध्वज! मैंने जिस कारणसे तुम्हारा राज्य नहीं माँगा वह सुनो । इन राज्यादिकी आकांक्षा तो मूर्खोंको हुआ करती है ॥ २ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+"BUT," said Keśidhwaja, "why have you not asked of me my kingdom, now free from all annoyance? what else except dominion is acceptable to the warrior race?" "I will tell you," replied Kháńd́ikya, "why I did not make such a demand, nor require that territory which is an object of ignorant ambition.
+</details>
+
+<details><summary>Dutt</summary>
+
+Kesidhwaja said "But why have you not demanded of me my kingdom free from all troubles; what else save dominion is acceptable to the warrior?" Whereto Khāndikya replied "I will tell you why I did not make such a demand nor require that territory which is an object of ignorant ambition.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 केशिध्वज निबोध त्वं मया न प्रार्थितं यतः ।  
@@ -157,6 +167,16 @@ Sri Engal Aalwaan’s Commentary:
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 क्षत्रियोंका धर्म तो यही है कि प्रजाका पालन करें और अपने राज्यके विरोधियोंका धर्म-युद्धसे वध करें ॥ ३ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+It is the duty of the warrior to protect his subjects in peace, and to kill in fight the enemies of his sway.
+</details>
+
+<details><summary>Dutt</summary>
+
+It is the duty of the warrior to protect his subjects in peace and to kill in fight the enemies of his way.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -212,6 +232,16 @@ What you said is right, the duty of a *Kshatriya* is looking after the *prajaas*
 यह बन्धनका कारण होती है ॥ ४ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+It is no fault that you should have taken my kingdom from one who was unable to defend it, to whom it was a bondage, and who was thus freed from the incumbrance of ignorance.
+</details>
+
+<details><summary>Dutt</summary>
+
+It is no fault that you should have taken my kingdom from one who was unable to defend it, to whom it was a bondage and who was thus freed from the incumbrance of ignorance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तत्राशक्तस्य मे दोषो नैवास्त्यपहृते त्वया ।  
@@ -256,6 +286,16 @@ When I am weak and not capable of protecting my country, as I lost to you, and y
 और वही मन्त्री आदि अन्य जनोंको  
 राग एवं लोभ आदि दोषोंसे उत्पन्न होती है  
 केवल धर्मानुरोधसे नहीं ॥ ५ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+My desire of dominion originated in my being born to possess it: the ambition of others, which proceeds from human frailties, is not compatible with virtue.
+</details>
+
+<details><summary>Dutt</summary>
+
+My desire of dominion originated from my being born to possess it; the ambition of others which proceeds from human frailties, is not compatible with virtue. To solicit gift is not the duty of a prince and warrior.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -308,6 +348,16 @@ When others have got all the defects, it is all because of their desire and othe
 तुम्हारा राज्य नहीं माँगा ॥ ६ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+To solicit gifts is not the duty of a prince and warrior: and for these reasons I have not asked for your kingdom, nor made a demand which ignorance alone would have suggested.
+</details>
+
+<details><summary>Dutt</summary>
+
+It is for this reason I have not demanded of you the kingdom, a request which is the outcome of ignorance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 न याच्ञा क्षत्रबन्धूनां धर्मायैतत्सतां मतम् ।  
@@ -349,6 +399,16 @@ What *Keshidhvaja* wanted to test was - in order to rule over the *prajaas*, you
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 जो लोग अहंकाररूपी मदिराका पान करके उन्मत्त हो रहे हैं तथा जिनका चित्त ममताग्रस्त हो रहा है वे मूढ़जन ही राज्यकी अभिलाषा करते हैं; मेरे-जैसे लोग राज्यकी इच्छा नहीं करते ॥ ७ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+Those only who are destitute of knowledge, whose minds are engrossed by selfishness, who are intoxicated with the inebriating beverage of self-sufficiency, desire kingdoms; not such as I am."
+</details>
+
+<details><summary>Dutt</summary>
+
+Those only, who are ignorant, whose minds are attached to selfishness and who are intoxicated with the liquor of self-sufficiency, desire kingdoms; not such as I am".
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -398,6 +458,16 @@ What was told earlier, that those who do not have the *viveka* go and run after 
 
 श्रीपराशरजी बोले—तब राजा केशिध्वजने प्रसन्न होकर खाण्डिक्य जनकको साधुवाद दिया  
 और प्रीतिपूर्वक कहा, मेरा वचन सुनो— ॥ ८ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+When king Keśidhwaja heard these words, he was much pleased, and exclaimed, "It is well spoken!" Then addressing Kháńd́ikya affectionately, he said, "Listen to my words.
+</details>
+
+<details><summary>Dutt</summary>
+
+Parāçara said:—Being greatly delighted, the king Kesidhwaja praised Khāndikya and said to him affectionately "Listen to my words.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -487,6 +557,16 @@ In this *shloka*, in order to tell the *yoga svaroopa*, and what is necessary as
 हे कुलनन्दन! बड़े सौभाग्यकी बात है कि तुम्हारा मन विवेकसम्पन्न हुआ है अतः तुम अविद्याका स्वरूप सुनो ॥ १० ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+Through desire of escaping death by the ignorance of works I exercise the regal power, celebrate various sacrifices, and enjoy pleasures subversive of purity. Fortunate is it for you that your mind has attached itself to the dominion of discrimination. Pride of your race! now listen to the real nature of ignorance.
+</details>
+
+<details><summary>Dutt</summary>
+
+Through the desire of escaping death by the ignorance of works I exercise the regal power, celebrate various sacrifices and enjoy pleasures subversive of purity. Fortunate it is for you that your mind has attached itself to the dominion of discrimination. Pride of your race now listen to the real nature of ignorance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तदिदं ते मनो दिष्ट्या विवेकैश्वर्यतां गतम् ।  
@@ -531,6 +611,16 @@ Sri Engal Aalwaan’s Commentary:
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 संसार-वृक्षकी बीजभूता यह अविद्या दो प्रकारकी है—अनात्मामें आत्मबुद्धि और जो अपना नहीं है उसे अपना मानना ॥ ११ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+The (erroneous) notion that self consists in what is not self, and the opinion that property consists in what is not one's own, constitute the double seed of the tree of ignorance.
+</details>
+
+<details><summary>Dutt</summary>
+
+The mistaken notion that self consists in what is not self and that property consists in what is not one's own constitute the double seed of the tree of ignorance.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -629,6 +719,16 @@ Four *shlokaas* explain this *ahamkaara* and *mamakaara*. This *dehi*, who is th
 शरीरमें आत्मबुद्धि करेगा? ॥ १३ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+The ill judging embodied being, bewildered by the darkness of fascination, situated in a body composed of the five elements, loudly asserts, 'This is I:' but who would ascribe spiritual individuality to a body in which soul is distinct from the ether, air, fire, water, and earth (of which that body is composed)?
+</details>
+
+<details><summary>Dutt</summary>
+
+The ill judging embodied being, bewildered by the darkness of fascination situated in a body composed of five elements, loudly asserts 'This is I' but who would ascribe spiritual individuality to a body in which soil is distinct from ether, air, fire, water and earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 आकाशवाय्वग्निजलपृथिवीभ्यः पृथक्स्थिते ।  
@@ -662,6 +762,16 @@ Who can think that the body is *aatman*? This body is made of *pancha bhootaas*,
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 और आत्माके देहसे परे होनेपर भी देहके उपभोग्य गृह-क्षेत्रादिको कौन प्राज्ञ पुरुष ‘अपना’ मान सकता है ॥ १४ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+What man of understanding assigns to disembodied spirit corporeal fruition, or lands, houses, and the like, that it should say, 'These are mine?'
+</details>
+
+<details><summary>Dutt</summary>
+
+What man of understanding assigns to disembodied spirit corporeal fruition or what lands, houses and the like that it should say, 'These are mine?'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -709,6 +819,16 @@ Sri Vishnu Puraanam – Amsha 6 human or deva, and gets different enjoyments bec
 इस प्रकार इस शरीरके अनात्मा होनेसे इससे उत्पन्न हुए पुत्र-पौत्रादिमें भी कौन विद्वान् अपनापन करेगा ॥ १५ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+What wise man entertains the idea of property in sous or grandsons begotten of the body after the spirit has abandoned it?
+</details>
+
+<details><summary>Dutt</summary>
+
+What wise man entertains the idea of property in sons or grandsons begotten of the body after the spirit has abandoned it?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 इत्थं च पुत्रपौत्रेषु तद्देहोत्पादितेषु कः ।  
@@ -752,6 +872,16 @@ Sri Engal Aalwaan’s Commentary:
 मनुष्य सारे कर्म देहके ही उपभोगके लिये करता है;  
 किन्तु जब कि यह देह अपनेसे पृथक् है,  
 तो वे कर्म केवल बन्धन (देहोत्पत्ति)- के ही कारण होते हैं ॥ १६ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+Man performs all acts for the purpose of bodily fruition, and the consequence of such acts is another body; so that their result is nothing but confinement to bodily existence.
+</details>
+
+<details><summary>Dutt</summary>
+
+Man performs all acts for the purpose of bodily fruition and the consequence of such acts is another body; so that their result is nothing but confinement to bodily existence.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -804,6 +934,16 @@ Sri Vishnu Puraanam – Amsha 6 again, for bandha, for giving birth to more bodi
 मृत्तिका (मृण्मय अन्न) और जलकी सहायतासे ही स्थिर रहता है ॥ १७ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+In the same manner as a mansion of clay is plastered with clay and water, so the body, which is of earth, is perpetuated by earth and water (or by eating and drinking).
+</details>
+
+<details><summary>Dutt</summary>
+
+In the same manner as a mansion of clay is plastered with clay and water, so the body which of earth is perpetuated by earth and water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 मृण्मयं हि यथा गेहं लिप्यते वै मृदम्भसा ।  
@@ -847,6 +987,16 @@ Mixing water and mud, the house is smeared and made of mud only. Similarly, this
 यदि यह पंचभूतात्मक शरीर पांचभौतिक पदार्थोंसे पुष्ट होता है तो इसमें पुरुषने क्या भोग किया ॥ १८ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+The body, consisting of the five elements, is nourished by substances equally composed of those elements: but since this is the case, what is there in this life that man should be proud of?
+</details>
+
+<details><summary>Dutt</summary>
+
+The body consisting of five elements is nourished by substances equally composed of those elements; but since this is the case, what is there in this life that man should be proud of?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 पञ्चभूतात्मकैर्भोगैः पञ्चभूतात्मकं वपुः ।  
@@ -877,6 +1027,16 @@ The next two *shlokaas* tell how this kind of a wrong understanding or *ajnyaana
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 यह जीव अनेक सहस्र जन्मोंतक सांसारिक भोगोंमें पड़े रहनेसे उन्हींकी वासनारूपी धूलिसे आच्छादित हो जानेके कारण केवल मोहरूपी श्रमको ही प्राप्त होता है ॥ १९ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+Travelling the path of the world for many thousands of births, man attains only the weariness of bewilderment, and is smothered by the dust of imagination.
+</details>
+
+<details><summary>Dutt</summary>
+
+Travelling the path of the world for many thousands of births, man attains only the weariness of bewilderment and is smothered by the dust of imagination.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -962,6 +1122,16 @@ Sri Engal Aalwaan’s Commentary:
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 मोह-श्रमके शान्त हो जानेपर पुरुष स्वस्थ-चित्त हो जाता है और निरतिशय एवं निर्बाध परम निर्वाण पद प्राप्त कर लेता है ॥ २१ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+When that dust is washed away by the bland water of real knowledge, then the weariness of bewilderment sustained by the wayfarer through repeated births is removed. When that weariness is relieved, the internal man is at peace, and he obtains that supreme felicity which is unequalled and undisturbed. This soul is (of its own nature) pure, and composed of happiness and wisdom. The properties of pain, ignorance, and impurity, are those of nature (Prakriti), not of soul.
+</details>
+
+<details><summary>Dutt</summary>
+
+When that dust is washed away by the bland water of real knowledge, then the weariness of bewilderment, sustained by the wayfarer through repeated births, is removed. When that weariness is relieved the internal man is at peace and he obtains that supreme felicity which is unequalled and undisturbed. This soul is pure and composed of wisdom and happiness. The properties of pain, ignorance and impurity are those of nature and not of soul.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -1071,6 +1241,16 @@ Sri Vishnu Puraanam – Amsha 6 knowership is never lost. His *dharma bhoota jny
 उसी प्रकार प्रकृतिके संसर्गसे ही आत्मा अहंकारादिसे दूषित होकर प्राकृत धर्मोंको स्वीकार करता है; वास्तवमें तो वह अव्ययात्मा उनसे सर्वथा पृथक् है ॥ २३-२४ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+There is no affinity between fire and water, but when the latter is placed over the former in a caldron it bubbles and boils, and exhibits the properties of fire. In like manner, when soul is associated with Prakriti it is vitiated by egotism and the rest, and assumes the qualities of grosser nature, although essentially distinct from them, and incorruptible. Such is the seed of ignorance, as I have explained it to you.
+</details>
+
+<details><summary>Dutt</summary>
+
+O Muni, there is no affinity between fire and water but when the latter is placed over the former in a cauldron, it bubbles and boils and exhibits the properties of fire. In the same manner when soul is associated with Prakriti it is vitiated by egotism and the rest and assumes the qualities of grosser nature although essentially distinct from them and compatible.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 जलस्य नाग्निसंसर्गः स्थालीसंगात्तथापि हि ।  
@@ -1124,6 +1304,18 @@ Sri Vishnu Puraana, Amsha 6, Chapter 7, Shloka 24:
 इस प्रकार मैंने तुम्हें यह अविद्याका बीज बतलाया; इस अविद्यासे प्राप्त हुए क्लेशोंको नष्ट करनेवाला योगसे अतिरिक्त और कोई उपाय नहीं है ॥ २५ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+There is but one cure of worldly sorrows, the practice of devotion; no other is known." [^wil_6_7_2_n1]
+
+[^wil_6_7_2_n1]: The text is somewhat obscure, but it is in some degree cleared up by the next illustration. No one would think of applying the property of self--the idea of possession or personality--to soul, separated from body: but the objection is equally applicable to soul in the body; for whilst there it is as distinct in its nature from the materials of body as if it was disembodied, and quite as incapable of individual personal fruition.
+</details>
+
+<details><summary>Dutt</summary>
+
+Such is the seed of ignorance as I have explained it to you: there is but one remedy for earthly sorrows—the practice of devotion; no other is known".
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तदेतत्कथितं बीजमविद्याया मया तव ।  
@@ -1175,6 +1367,16 @@ Like this, I have told you the nature of *avidyaa*. I have told you the root cau
 तुम निमिवंशमें योगशास्त्रके मर्मज्ञ हो, अतः उस योगका वर्णन करो ॥ २६ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+"Then," said Kháńd́ikya, "do you, who are the chief of those versed in contemplative devotion, explain to me what that is; for in the race of the descendants of Nimi you are best acquainted with the sacred writings in which it is taught."
+</details>
+
+<details><summary>Dutt</summary>
+
+Thereupon Khandikya said:—"Do you then the foremost of those versed in contemplative devotion explain to me what that is, for in the race of the descendants of Nimi you are best acquainted with the sacred writings in which it is taught".
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तं तु ब्रूहि महाभाग योगं योगविदुत्तम ।  
@@ -1214,6 +1416,16 @@ Keshidhvaja now starts to teach the nature of yoga.
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 केशिध्वज बोले—हे खाण्डिक्य! जिसमें स्थित होकर ब्रह्ममें लीन हुए मुनिजन फिर स्वरूपसे च्युत नहीं होते, मैं उस योगका वर्णन करता हूँ; श्रवण करो ॥ २७ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+"Hear," replied Keśidhwaja, "the account of, the nature of contemplative devotion, which I impart to you, and by perfection in which the sage attains resolution into Brahma, and never suffers birth again.
+</details>
+
+<details><summary>Dutt</summary>
+
+Whereto Kesidhwaja replied: "Hear the account of the nature of contemplative devotion, which I am imparting to you and by perfection in which the sage attains resolution into Brahma and never suffers birth again.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -1261,6 +1473,16 @@ Sri Engal Aalwaan’s Commentary:
 मनुष्यके बन्धन और मोक्षका कारण केवल मन ही है; विषयका संग करनेसे वह बन्धनकारी और विषयशून्य होनेसे मोक्षकारक होता है ॥ २८ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+The mind of man is the cause both of his bondage and his liberation: its addiction to the objects of sense is the means of his bondage; its separation from objects of sense is the means of his freedom.
+</details>
+
+<details><summary>Dutt</summary>
+
+The mind of man is the cause both of his bondage and his liberation its addiction to the objects of sense is the means of his bondage; its separation from objects of sense is the means of his liberation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 मन एव मनुष्याणां कारणं बन्धमोक्षयोः ।  
@@ -1304,6 +1526,16 @@ Sri Vishnu Puraanam – Amsha 6 For *manushyaas*, humans, mind only is the cause
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 अतः विवेकज्ञानसम्पन्न मुनि अपने चित्तको विषयोंसे हटाकर मोक्षप्राप्तिके लिये ब्रह्मस्वरूप परमात्माका चिन्तन करे ॥ २९ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+The sage who is capable of discriminative knowledge must therefore restrain his mind from all the objects of sense, and therewith meditate upon the supreme being, who is one with spirit, in order to attain liberation; for that supreme spirit attracts to itself him who meditates upon it, and who is of the same nature, as the loadstone attracts the iron by the virtue which is common to itself and to its products.
+</details>
+
+<details><summary>Dutt</summary>
+
+The sage, who is capable of discriminative knowledge, must therefore restrain his mind from all objects of sense and therewith meditate upon the supreme being, who is identical with spirit, in order to obtain liberation; for that supreme spirit attracts to itself him who meditates upon it, and who is of the same nature, as the lodestone attracts the iron by the virtue which is common to itself and to its products.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -1662,6 +1894,24 @@ Sri Vishnu Puraanam – Amsha 6
 योगीको चाहिये कि अपने चित्तको ब्रह्मचिन्तनके योग्य बनाता हुआ ब्रह्मचर्य, अहिंसा, सत्य, अस्तेय और अपरिग्रहका निष्कामभावसे सेवन करे ॥ ३६ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+Contemplative devotion is the union with Brahma, effected by that condition of mind which has attained perfection through those exercises which complete the control of self: and he whose contemplative devotion is characterized by the property of such absolute perfection, is in truth a sage, expectant of final liberation from the world. [^wil_6_7_3_n1] [^wil_6_7_3_n2] [^wil_6_7_3_n3] [^wil_6_7_3_n4]
+
+[^wil_6_7_3_n1]: That is, in the race of princes of Mithilá.
+
+[^wil_6_7_3_n2]: The term Yoga, which is that used in the text, in its literal acceptation signifies 'union,' 'junction,' from ### 'to join:' in a spiritual sense it denotes 'union of separated with universal soul; and with some latitude of expression it comes to signify the means by which such union is affected. In the Bhagavad Gítá it is variously applied, but ordinarily denotes the performance of religious ceremonies as a duty, and not for interested purposes. Thus Krishńa says to Arjuna, "Engaging in Yoga, perform rites, Dhananjaya, being indifferent to success or failure: such indifference is called Yoga." II. v. 48. It is elsewhere defined, 'exemption from the contact of pain:' VI. v. 23. The word has been accordingly rendered 'devotion' by Wilkins, and 'devotio' by Schlegel, in their translations of the Gítá. In this place, however, it is used in a less general sense, and signifies, as is subsequently explained, reunion with spirit through the exercises necessary to perfect abstraction as they are taught and practised by the followers of Patanjali.
+
+[^wil_6_7_3_n3]: This illustration is however only to a limited extent, explanatory of the nature of Yoga; for though the loadstone and iron unite, by virtue of a community of kind, yet the union that takes place is only that of contiguity, Samyoga not that of identification or unity, Tadaikyam. Some further explanation therefore is required.
+
+[^wil_6_7_3_n4]: The first stage is the Átma prayatna, the practice of moral and religious restraint, Yama, Niyama, &c. When the novice is perfect in these, then he is fit to attain the perfectibility of an adept, through the especial practices which treatises on the Yoga prescribe. When the mind has attained the state which can alone be attained through them, then the union with Brahma, which is the consequence, is called Yoga: ###. The Átma prayatna is defined to be that which has Yama, &c. for its object. The next phrase is explained, 'depending upon, or relating to, such control.' ### is the same as ### condition or state of mind which is ### perfected: of that state of mind, union with Brahma, is Yoga. Union with Brahma is the abstraction that proposes the identity of the living with the supreme spirit of the Jívátma, with Brahma; and Yoga is understanding of the identity of the contemplator and the object contemplated. A text of Yajnyawalkya is quoted to this effect: 'Know holy wisdom to be the same with Yoga, (the practice of) which has eight divisions. That which is termed Yoga is union of the living with the supreme soul.'
+</details>
+
+<details><summary>Dutt</summary>
+
+Contemplative devotion is the union with Brahma effected by that condition of mind which has attained perfection through those exercises which complete the control of self; and he, whose contemplative devotion is characterised by the property of such absolute perfection, is in truth, O sage, expectant of final liberation from the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 ब्रह्मचर्यमहिंसां च सत्यास्तेयापरिग्रहान् ।  
@@ -1703,6 +1953,16 @@ The *aatma gunaas*, the discipline which a yogi has to practice are told here. *
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 तथा संयत चित्तसे स्वाध्याय, शौच, सन्तोष और तपका आचरण करे तथा मनको निरन्तर परब्रह्ममें लगाता रहे ॥ ३७ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+"The sage, or Yogi, when first applying himself to contemplative devotion is called the novice or practitioner (Yoga yuj); when he has attained spiritual union he is termed the adept, or he whose meditations are accomplished. Should the thoughts of the former be unvitiated by any obstructing imperfection, he will obtain freedom, after practising devotion through several lives. The latter speedily obtains liberation in that existence (in which he reaches perfection), all his acts being consumed by the fire of contemplative devotion. The sage who would bring his mind into a fit state for the performance of devout contemplation must be devoid of desire, and observe invariably continence, compassion, truth, honesty, and disinterestedness: he must fix his mind intently on the supreme Brahma, practising holy study, purification, contentment, penance, and self-control.
+</details>
+
+<details><summary>Dutt</summary>
+
+"The Yogi, when he first gives himself up to the practice of contemplative devotion, is called the novice or practitioner; when he has attained spiritual union, he is called the adept or he whose meditations are accomplished. Should the thoughts of the former be unvitiated by any obstructing imperfection, he will obtain freedom after practising devotion through several lives. The latter speedily obtains liberation in that existence, all his acts being consumed by the fire of contemplative devotion. The sage, who would bring his mind into a proper state for the performance of devout contemplation, must be devoid of desire and observe invariably continence, compassion, truth, honesty, and disinterestedness; he must fix his mind upon the supreme Brahma, practising holy study, purification, contentment, penance and self-control.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -1748,6 +2008,16 @@ Sri Engal Aalwaan’s Commentary:
 ये पाँच-पाँच यम और नियम बतलाये गये हैं । इनका सकाम आचरण करनेसे पृथक्-पृथक् फल मिलते हैं और निष्कामभावसे सेवन करनेसे मोक्ष प्राप्त होता है ॥ ३८ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+These virtues, respectively termed the five acts of restraint (Yana), and five of obligation (Niyama), bestow excellent rewards when practised for the sake of reward, and eternal liberation when they are not prompted by desire (of transient benefits).
+</details>
+
+<details><summary>Dutt</summary>
+
+These virtues, respectively termed the five acts of restraint and five of obligation bestow excellent rewards when practised for the sake of reward and eternal liberation and when they are not prompted by the desire of transient benefits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 एते यमात् सनियमाः पञ्च पञ्च च कीर्तिताः ।  
@@ -1781,6 +2051,16 @@ Sri Vishnu Puraanam – Amsha 6 Five *Yamas* and five *Niyamaas* are told for a 
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 यतिको चाहिये कि भद्रासनादि आसनोंमेंसे किसी एकका अवलम्बन कर यम-नियमादि गुणोंसे युक्त हो योगाभ्यास करे ॥ ३९ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+Endowed with these merits, the sage self restrained should sit in one of the modes termed Bhadrásana, &c., and engage in contemplation.
+</details>
+
+<details><summary>Dutt</summary>
+
+Endowed with these merits, the sage, self-restrained, should sit in one of the modes termed Bhadrāsana and engage in contemplation.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -1836,6 +2116,16 @@ We are studying Chapter 7 of *Amsha* 6. Where *Keshidhvaja* is teaching the natu
 अभ्यासके द्वारा जो प्राणवायुको वशमें किया जाता है उसे ‘प्राणायाम’ समझना चाहिये । वह सबीज (ध्यान तथा मन्त्रपाठ आदि आलम्बनयुक्त) और निर्बीज (निरालम्ब) भेदसे दो प्रकारका है ॥ ४० ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+Bringing his vital airs, called Práńá, under subjection, by frequent repetition, is thence called Práńáyáma, which is as it were a seed with a seed.
+</details>
+
+<details><summary>Dutt</summary>
+
+Bringing his vital airs called Prāna under subjection, by frequent repetition is thence called Prānāyāma which is, as it were, a seed with a seed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 प्राणाख्यमनिलं वश्यमभ्यासात्कुरुते तु यत् ।  
@@ -1882,6 +2172,16 @@ Sri Vishnu Puraanam – Amsha 6 *vigraha*, or chanting a *mantra*, or *mantra ja
 जब योगी प्राण और अपानवायुद्वारा एक-दूसरेका निरोध करता है  
 तो [क्रमशः रेचक और पूरक नामक] दो प्राणायाम होते हैं  
 और इन दोनोंका एक ही समय संयम करनेसे [कुम्भक नामक] तीसरा प्राणायाम होता है ॥ ४१ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+In this the breath of expiration and that of inspiration are alternately obstructed, constituting the act twofold; and the suppression of both modes of breathing produces a third.
+</details>
+
+<details><summary>Dutt</summary>
+
+In this, the breath of expiration and that of inspiration are alternately obstructed constituting the act two-fold; and the suppression of both modes of breathing produces a third.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -1997,6 +2297,16 @@ Sri Vishnu Puraanam – Amsha 6 *Agarbha*. When *Japa* and *Dhyaana* are include
 तो उसका आलम्बन भगवान् अनन्तका हिरण्यगर्भ आदि स्थूलरूप होता है ॥ ४२ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+The exercise of the Yogi, whilst endeavouring to bring before his thoughts the gross form of the eternal, is denominated Álambana.
+</details>
+
+<details><summary>Dutt</summary>
+
+The exercise, of yogi, whilst endeavouring to bring before his thoughts the gross form of the eternal, is denominated Alambana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तस्य चालम्बनवतः स्थूलरूपं द्विजोत्तम ।  
@@ -2087,6 +2397,28 @@ This is *Pratyaahaara* told here. These two *shlokaas* are telling about *Pratya
 ऐसा करनेसे अत्यन्त चंचल इन्द्रियाँ उसके वशीभूत हो जाती हैं । इन्द्रियोंको वशमें किये बिना कोई योगी योग-साधन नहीं कर सकता ॥ ४४ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+He is then to perform the Pratyáhára, which consists in restraining his organs of sense from susceptibility to outward impressions, and directing them entirely to mental perceptions. By these means the entire subjugation of the unsteady senses is effected; and if they are not controlled, the sage will not accomplish his devotions. When by the Práńáyáma the vital airs are restrained, and the senses are subjugated by the Pratyáhára, then the sage will he able to keep his mind steady in its perfect asylum." [^wil_6_7_4_n1] [^wil_6_7_4_n2] [^wil_6_7_4_n3] [^wil_6_7_4_n4] [^wil_6_7_4_n5] [^wil_6_7_4_n6]
+
+[^wil_6_7_4_n1]: Vinishpannasamádhi is the expression of the text, which can scarcely be regarded as an appellative. The commentator terms the adept Brahmajnáni, 'He who knows Brahma.'
+
+[^wil_6_7_4_n2]: After three lives, according to the Váyu Sanhitá, as quoted in the comment.
+
+[^wil_6_7_4_n3]: There are various postures in which the Yogi is directed to sit when he engages in meditation. In the Bhadrásana he is directed to cross his legs underneath him, and to lay hold of his feet on each side with his hands.
+
+[^wil_6_7_4_n4]: It is itself figuratively the seed of the fruit, which is meditation; but it is to be accompanied with what is also technically called Bíja, or seed, inaudible repetition of certain prayers, and meditation on the visible form of the deity, termed likewise Álambana, and presently mentioned.
+
+[^wil_6_7_4_n5]: Práńáyáma is performed by three modifications of breathing: the first act is expiration, which is performed through the right nostril, whilst the left is closed with the fingers of the right hand; this is called Rechaka: the thumb is then placed upon the right nostril, and the fingers raised from the left, through which breath is inhaled; this is called Púraka: in the third act both nostrils are closed, and breathing suspended; this is Kumbhaka: and a succession of these operations is the practice of Práńáyáma.
+
+[^wil_6_7_4_n6]: Álambana is the silent repetition of prayer.
+</details>
+
+<details><summary>Dutt</summary>
+
+He is then to perform Pratyāhāra, which consists in restraining his organs of sense from susceptibility to outward impressions, and directing them entirely to mental perceptions. By these means the entire subjugation of the unsteady senses is effected: and if they are not controlled the sage will not accomplish his devotions. When by the Prānāyāma the vital airs are restrained and the senses are subjugated by Pratyāhāra then the sage will be able to keep his mind steady in its perfect asylum".
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 वश्यता परमा तेन जायतेऽतिचलात्मनाम् ।  
@@ -2172,6 +2504,16 @@ In the mind, the *sthoola roopa* of *Paramaatman* has to be steadily contemplate
 खाण्डिक्य बोले—हे महाभाग! यह बतलाइये कि जिसका आश्रय करनेसे चित्तके सम्पूर्ण दोष नष्ट हो जाते हैं वह चित्तका शुभाश्रय क्या है? ॥ ४६ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+Kháńd́ikya then said to Keśidhwaja, "Illustrious sage, inform me what is that perfect asylum of the mind, resting on which it destroys all the products of (human) infirmity."
+</details>
+
+<details><summary>Dutt</summary>
+
+Khāndikya then said to Kesidhwaja "Illustrious sage, inform me what is that perfect asylum of the mind resting on which it destroys all the products of human infirmity".
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 कथ्यतां मे महाभाग चेतसो यश्शुभाश्रयः ।  
@@ -2219,6 +2561,16 @@ Sri Engal Aalwaan’s Commentary:
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 केशिध्वज बोले—हे राजन्! चित्तका आश्रय ब्रह्म है जो कि मूर्त और अमूर्त अथवा अपर और पर-रूपसे स्वभावसे ही दो प्रकारका है ॥ ४७ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+To this, Keśidhwaja replied, "The asylum of mind is spirit (Brahma), which of its own nature is twofold, as being with or without form; and each of these is supreme and secondary. Apprehension of spirit, again, is threefold.
+</details>
+
+<details><summary>Dutt</summary>
+
+To this Keshidhwaja replied. "The asylum of mind is Brahma, which, of its own nature, is two-fold; as being with or without form; and each of these, is supreme and secondary.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -2274,6 +2626,16 @@ How can they be told as *Brahma dvidhaa*? Because they are all *Brahmaatmaka*. *
 हे भूप! इस जगत‍्में ब्रह्म, कर्म और उभयात्मक नामसे तीन प्रकारकी भावनाएँ हैं ॥ ४८ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+I will explain the different kinds to you: they are, that which is called Brahma, that which is named from works, and that which comprehends both.
+</details>
+
+<details><summary>Dutt</summary>
+
+Apprehension of Brahma or spirit is again three-fold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 त्रिविधा भावना भूप विश्वमेतन्निबोधताम् ।  
@@ -2324,6 +2686,16 @@ There are three *bhaavanaas* told. In this whole world, in this *prakruti mandal
 इस प्रकार ये त्रिविध भावनाएँ हैं ॥ ४९ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+That mental apprehension which consists of Brahma is one; that which is formed of works is another; and that which comprehends both is the third: so that mental apprehension (of the object or asylum of the thoughts) is threefold.
+</details>
+
+<details><summary>Dutt</summary>
+
+I will explain the different kinds to you, they are that which is called Brahma, that which is named from works, and that which comprehends both is the third. So that mental apprehension is three-fold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 कर्मभावात्मिका ह्येका ब्रह्मभावात्मिका परा ।  
@@ -2365,6 +2737,16 @@ One is said to be *Karmabhaavanaa*. The next is *Brahmabhaavanaa*, and the third
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 सनन्दनादि मुनिजन ब्रह्मभावनासे युक्त हैं और देवताओंसे लेकर स्थावर-जंगमपर्यन्त समस्त प्राणी कर्मभावनायुक्त हैं ॥ ५० ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+Sanandana and other (perfect sages) were endowed with apprehension of the nature of Brahma. The gods and others, whether animate or inanimate, are possessed of that which regards acts.
+</details>
+
+<details><summary>Dutt</summary>
+
+Sanandana and other were endowed with the apprehension of the nature of Brahma. The celestials and others whether animate or inanimate are possessed of that which regards acts.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -2413,6 +2795,16 @@ Sri Vishnu Puraanam – Amsha 6 told in the *Puraanaas. Bilva*, the trees are al
 हिरण्यगर्भादिमें ब्रह्मकर्ममयी उभयात्मिका भावना है ॥ ५१ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+The apprehension that comprehends both works and spirit exists in Hirańyagarbha and others, who are possessed of contemplative knowledge of their own nature, and who also exercise certain active functions, as creation and the rest.
+</details>
+
+<details><summary>Dutt</summary>
+
+The apprehension, that comprehends both works and spirit, exists in Hiranyagarbha and others, who are possessed of contemplative knowledge of their own nature and who also exercise certain active functions as creation and the rest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 हिरण्यगर्भादिषु च ब्रह्मकर्मात्मिका द्विधा ।  
@@ -2454,6 +2846,16 @@ Sri Engal Aalwaan’s Commentary:
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 हे राजन्! जबतक विशेष ज्ञानके हेतु कर्म क्षीण नहीं होते तभीतक अहंकारादि भेदके कारण भिन्न दृष्टि रखनेवाले मनुष्योंको ब्रह्म और जगत‍्की भिन्नता प्रतीत होती है ॥ ५२ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+Until all acts, which are the causes of notions of individuality, are discontinued, spirit is one thing, and the universe is another, to those who contemplate objects as distinct and various; but that is called true knowledge, or knowledge of Brahma, which recognises no distinctions, which contemplates only simple existence, which is undefinable by words, and is to be discovered solely in one's own spirit.
+</details>
+
+<details><summary>Dutt</summary>
+
+Until all acts, which are the causes of notions of individuality, are discontinued, spirit is one thing and universe is another, to those who contemplate objects as distinct and various; but that is called true knowledge or knowledge of Brahma which recognises no distinctions, which contemplates only simple existence which is undefinable by words and is to be discovered solely in one's own spirit.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -2564,6 +2966,16 @@ Because it is *Brahmaatmaka*, it is said to be *Brahma samjnitam*. It is said to
 वही परमात्मा विष्णुका अरूप नामक परम रूप है, जो उनके विश्वरूपसे विलक्षण है ॥ ५४ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+That is the supreme, unborn, imperishable form of Vishńu, who is without (sensible) form, and is characterised as a condition of the supreme soul, which is variously modified from the condition of universal form.
+</details>
+
+<details><summary>Dutt</summary>
+
+That is the supreme unborn, imperishable form of Vishnu, who is without form and characterised as a condition of the supreme soul, which is variously modified from the condition of universal form.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तच्च विष्णोः परं रूपमरूपाख्यमनुत्तमम् ।  
@@ -2614,6 +3026,16 @@ Sri Vishnu Puraanam – Amsha 6 Two *roopaas* of *Paramaatman* are told - *para 
 
 हे राजन्! योगाभ्यासी जन पहले-पहल उस रूपका चिन्तन नहीं कर सकते,  
 इसलिये उन्हें श्रीहरिके विश्वमय स्थूल रूपका ही चिन्तन करना चाहिये ॥ ५५ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+But this condition cannot be contemplated by sages in their (early) devotions, and they must therefore direct their minds to the gross form of Hari, which is of universal perceptibility.
+</details>
+
+<details><summary>Dutt</summary>
+
+The sages, in the early stage, cannot perceive this form so they must direct their minds to the gross form of Hari, which is of universal perceptibility.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -2669,6 +3091,16 @@ Sri Engal Aalwaan’s Commentary:
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 हिरण्यगर्भ, भगवान् वासुदेव, प्रजापति, मरुत् , वसु, रुद्र, सूर्य, तारे, ग्रहगण, गन्धर्व, यक्ष और दैत्य आदि समस्त देवयोनियाँ तथा मनुष्य, पशु, पर्वत, समुद्र, नदी, वृक्ष, सम्पूर्ण भूत एवं प्रधानसे लेकर विशेष (पंचतन्मात्रा) पर्यन्त उनके कारण तथा चेतन, अचेतन, एक, दो अथवा अनेक चरणोंवाले प्राणी और बिना चरणोंवाले जीव—ये सब भगवान् हरिके भावनात्रयात्मक मूर्तरूप हैं ॥ ५६—५९ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+They must meditate upon him as Hirańyagarbha, as the glorious Vásava, as Prajápati, as the winds, the Vasus, the Rudras, the suns, stars, planets, Gandharbas, Yakshas, Daityas, all the gods and their progenitors, men, animals, mountains, oceans, rivers, trees, all beings, and all sources of beings, all modifications whatever of nature and its products, whether sentient or unconscious, one-footed, two-footed, or many-footed; all these are the sensible form of Hari, to be apprehended by the three kinds of apprehension.
+</details>
+
+<details><summary>Dutt</summary>
+
+They must meditate upon him as Hiranyagarbha, as the glorious Vāsava, as Prajāpati, as the winds, the Vasus, the Rudras, the suns, stars, planets, Gandharvas, Yakshas, Daityas, all the celestials, and their progenitors, men, animals, mountains, oceans, rivers, trees, all beings and all sources of beings, all modifications of natures, and its products, whether sentient of unconscious, one-footed, two-footed, or many-footed; all these are the sensible form of Hari, to be apprehended by three kinds of apprehension.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -2744,6 +3176,16 @@ Sri Vishnu Puraana, Amsha 6, Chapter 7, Shloka 59:
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 यह सम्पूर्ण चराचर जगत्, परब्रह्मस्वरूप भगवान् विष्णुका, उनकी शक्तिसे सम्पन्न ‘विश्व’ नामक रूप है ॥ ६० ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+All this universal world, this world of moving and stationary beings, is pervaded by the energy of Vishńu, who is of the nature of the supreme Brahma.
+</details>
+
+<details><summary>Dutt</summary>
+
+All this universal world, this world of moving and stationary beings is pervaded by the energy of Vishnu, who is of the nature of supreme Brahma.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -2833,6 +3275,16 @@ The third *shakti* of *Paramaatman* is also going to be told. The first two are 
 हे राजन्! इस अविद्या-शक्तिसे आवृत होकर वह सर्वगामिनी क्षेत्रज्ञ-शक्ति सब प्रकारके अति विस्तृत सांसारिक कष्ट भोगा करती है ॥ ६२ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+This energy is either supreme, or, when it is that of conscious embodied spirit, it is secondary.
+</details>
+
+<details><summary>Dutt</summary>
+
+This energy is supreme, or when it is that of conscious embodied spirit it is secondary.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 यया क्षेत्रज्ञशक्तिस्सा वेष्टिता नृप सर्वगा ।  
@@ -2874,6 +3326,16 @@ Everyone performs based on the *karmaas*. The *kshetrajnya shakti*, is covered b
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 हे भूपाल! अविद्या-शक्तिसे तिरोहित रहनेके कारण ही क्षेत्रज्ञ-शक्ति सम्पूर्ण प्राणियोंमें तारतम्यसे दिखलायी देती है ॥ ६३ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+Ignorance, or that which is denominated from works, is a third energy; by which the omnipresent energy of embodied spirit is ever excited, and whence it suffers all the pains of repeated worldly existence.
+</details>
+
+<details><summary>Dutt</summary>
+
+Ignorance, or that which is denominated from works, is a third energy; by which the omnipresent energy of embodied spirit is ever excited and whence it suffers all the pains of repeated worldly existence.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -3018,6 +3480,22 @@ Compared to the birds, deer and other animals have more. *Pashus* like cow and o
 मनुष्योंसे नाग, गन्धर्व और यक्ष आदि समस्त देवगणोंमें, देवताओंसे इन्द्रमें, इन्द्रसे प्रजापतिमें और प्रजापतिसे हिरण्यगर्भमें उस शक्तिका विशेष प्रकाश है ॥ ६६-६७ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+Obscured by that energy (of ignorance or illusion), the energy that is denominated from embodied spirit is characterised by different degrees of perfection in all created beings. In things without life it exists in a very small degree: it is more in things that have life, but are (without motion): in insects it is still more abundant, and still more in birds; it is more in wild animals, and in domestic animals the faculty is still greater: men have more of this (spiritual). faculty than animals, and thence arises their authority over them: the faculty exists in an ascending degree in Nágas, Gandharbas, Yakshas, gods, Śakra, Prajápati, and Hirańyagarbha: and is above all predominant in that male (Vishńu) of whom all these various creatures are but the diversified forms, penetrated universally by his energy, as all-pervading as the ether. [^wil_6_7_5_n1] [^wil_6_7_5_n2] [^wil_6_7_5_n3]
+
+[^wil_6_7_5_n1]: The Brahma that is without form (Amúrtta) may be Para or Apara. Supreme formless spirit is, without attributes of any kind. Secondary formless spirit is invested with the attributes of power, glory, truth, perfection. Spirit embodied, or with form in his highest state, is, according to our text, Vishńu, and his manifestations. Spirit in an inferior or secondary series of bodily forms is Brahmá and all other living beings.
+
+[^wil_6_7_5_n2]: The term is Bhávaná, defined to be, 'function to be engendered by knowledge;' the mental impression or apprehension following upon knowledge.' Here it implies in particular the formation of a fixed idea by the Yogi of the object of his contemplations. It is also termed Bháva-bhávaná, 'apprehension of the being, the existence, or substantiality, of the object; the thing contemplated.'
+
+[^wil_6_7_5_n3]: The term used throughout is Śakti, power,' 'ability,' 'energy' By the first kind, or Pará, is understood knowledge able to appreciate abstract truth, or the nature of universal soul; by the second, ability to understand the nature of embodied soul; and by the third, inability to discern one's own nature, and reliance on moral or ceremonial merit. These different kinds are called energies, because they are the energies or faculties of the supreme spirit, or, according to the Vaishńavas, of Vishńu, accompanying soul in all its various conditions of existence.
+</details>
+
+<details><summary>Dutt</summary>
+
+Obscured by that energy, the energy that is denominated from embodied spirit, is characterised by different degrees of perfection in all created beings. In inanimate things it exists in a very small degree; it is more in things that have life, but are (without motion); in insects it is still more abundant, and still more in birds: it is more in wild animals and in domestic animals the faculty is still greater: men have more of this faculty than animals, and thence arises their authority over them; the faculty exists in a supreme degree in Nāgas, Gandharvas, Yakshas, celestials, Sakra, Prajāpati and Hiranyagarbha; and is above ail predominant in that male (Vishnu) of whom all these various creatures are but the diversified forms, permeated universally by his energy, as all-pervading as the other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तेभ्योऽपि नागगन्धर्वयक्षाद्या देवता नृप ॥ ६६ ॥  
@@ -3109,6 +3587,16 @@ Those who do not have *praana* in them, like mountain, which does not breathe, f
 जिसका योगिजन ध्यान करते हैं और जिसे बुधजन ‘सत्’ कहकर पुकारते हैं ॥ ६९ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+"The second state of him who is called Vishńu, and which is to be meditated upon by the (advanced) sage, is that imperceptible, shapeless form of Brahma, which is called by the wise, 'That which is,' and in which all the before described energies reside.
+</details>
+
+<details><summary>Dutt</summary>
+
+"That state of Vishnu, which is without form, is to be meditated upon by the sages and this imperceptible and shapeless form of Brahma is called by the wise 'that which is' and in which all the energies, described before, reside.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 द्वितीयं विष्णुसंज्ञस्य योगिध्येयं महामते ।  
@@ -3169,6 +3657,11 @@ Then, he tells about the *amoorta roopa*, which is said to be *sattaa maatra*. *
 वही भगवान् का विश्वरूपसे विलक्षण द्वितीय रूप है ॥ ७० ॥
 </details>
 
+<details><summary>Dutt</summary>
+
+O lord of men, from this state of Vishnu and which is formless, proceeds his universal form and other great form and other forms endowed with his diverse energies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 समस्ताः शक्तयश्चैता नृप यत्र प्रतिष्ठिताः ।  
@@ -3226,6 +3719,11 @@ After having told about the three *shaktis* which are all residing in *Bhagavaan
 सर्वशक्तिमय रूप धारण करता है ॥ ७१ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+Thence proceeds the form of the universal form, the other great form of Hari, which is the origin of those manifested forms (or incarnations) that are endowed with every kind of energy, and which, whether the forms of gods, animals, or men, are assumed by him (Hari) in his sport. This active interposition of the undefinable god, all-comprehending and irresistible, is for the purpose of benefiting the world, and is not the necessary consequence of works.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 समस्तशक्तिरूपाणि तत्करोति जनेश्वर ।  
@@ -3270,6 +3768,11 @@ Sri Vishnu Puraanam – Amsha 6 *shlokaas* tell about *deva, tiryak, manushya, s
 
 इन रूपोंमें अप्रमेय भगवान् की जो व्यापक एवं अव्याहत चेष्टा होती है  
 वह संसारके उपकारके लिये ही होती है, कर्मजन्य नहीं होती ॥ ७२ ॥
+</details>
+
+<details><summary>Dutt</summary>
+
+For the behoof of the universe he assumes various forms, that of the celestial, birds and men—but he is never born being influenced by his pristine actions; he is all-comprehending and irresistible.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -3320,6 +3823,16 @@ When He incarnates as a human, He acts like a human. We can see this in *Raama* 
 हे राजन्! योगाभ्यासीको आत्म-शुद्धिके लिये भगवान् विश्वरूपके उस सर्वपापनाशक रूपका ही चिन्तन करना चाहिये ॥ ७३ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+This form of the universal form is to be meditated upon by the sage for the object of purification, as it destroys all sin.
+</details>
+
+<details><summary>Dutt</summary>
+
+This universal form of his is to be meditated upon by the sage for the purpose of purification for it washes away all sins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तद्रूपं विश्वरूपस्य तस्य योगयुजा नृप ।  
@@ -3367,6 +3880,16 @@ The *baddha, mukta* forms are all His own form only. They are all His *shareera*
 जिस प्रकार वायुसहित अग्नि ऊँची ज्वालाओंसे युक्त होकर शुष्क तृणसमूहको जला डालता है उसी प्रकार चित्तमें स्थित हुए भगवान् विष्णु योगियोंके समस्त पाप नष्ट कर देते हैं ॥ ७४ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+In the same manner as fire, blazing in the wind, burns dry grass, so Vishńu, seated in the heart, consumes the sins of the sage; and therefore let him resolutely effect the fixation of his mind upon that receptacle of all the three energies (Vishńu), for that is the operation of the mind which is called perfect Dháraná: and thus the perfect asylum of individual as well as universal spirit, that which is beyond the three modes of apprehension, is attained, for the eternal emancipation of the sage.
+</details>
+
+<details><summary>Dutt</summary>
+
+As the fire, combined with wind, consumes twigs with its increased flame, so this form of Vishnu, when meditated upon by the sage in his heart, destroys all sins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 यथाग्निरुद्धतशिखः कक्षं दहति सानिलः ।  
@@ -3400,6 +3923,11 @@ Just as the fire which is burning with huge flames, assisted by the air, burns e
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 इसलिये सम्पूर्ण शक्तियोंके आधार भगवान् विष्णुमें चित्तको स्थिर करे, यही शुद्ध धारणा है ॥ ७५ ॥
+</details>
+
+<details><summary>Dutt</summary>
+
+Let us therefore fix our mind resolutely upon him who is the asylum of three fold energies and this is the operation of the mind which is called perfect Dhāranā: and thus the perfect asylum of individual as well as universal spirit, that which beyond the three modes of apprehension, is attained for the eternal emancipation of the sage.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -3445,6 +3973,11 @@ That which is the *aadhaara* of all the *shaktis*, the mind has to be establishe
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 हे राजन्! तीनों भावनाओंसे अतीत भगवान् विष्णु ही योगिजनोंकी मुक्तिके लिये उनके [स्वतः] चंचल तथा [किसी अनूठे विषयमें] स्थिर रहनेवाले चित्तके शुभ आश्रय हैं ॥ ७६ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+The minds of other beings, which are not fixed upon that asylum, are altogether impure, and are all the gods and the rest, who spring from acts.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -3508,6 +4041,11 @@ The reason why the *Shubhaashraya* is beyond the *tribhaavanaa*, is told here. I
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 हे पुरुषसिंह! इसके अतिरिक्त मनके आश्रयभूत जो अन्य देवता आदि कर्मयोनियाँ हैं, वे सब अशुद्ध हैं ॥ ७७ ॥
+</details>
+
+<details><summary>Dutt</summary>
+
+O foremost of men, the gods and others who rest in the minds are impure and spring from acts.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -3576,6 +4114,16 @@ All others are *ashuddhaas*, it is said. The *baddha* and *mukta roopaas* told, 
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 भगवान् का यह मूर्तरूप चित्तको अन्य आलम्बनोंसे निःस्पृह कर देता है । इस प्रकार चित्तका भगवान् में स्थिर करना ही धारणा कहलाती है ॥ ७८ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+The retention or apprehension by the mind of that visible form of Vishńu, without regard to subsidiary forms, is thence called Dháraná; and I will describe to you the perceptible form of Hari, which no mental retention will manifest, except in a mind that is fit to become the receptacle of the idea.
+</details>
+
+<details><summary>Dutt</summary>
+
+The apprehension by the mild, of that visible form of Vishnu without regard to subsidiary forms is thence called Dhāranā and I will now describe to you the perceptible form of Hari which no mental retention will manifest except in a mind that is fit to become the receptacle of the idea.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -3674,6 +4222,16 @@ O King, what is the *sthoola roopa* of *Bhagavaan*? How is it to be meditated up
 जो प्रसन्नवदन और कमलदलके समान सुन्दर नेत्रोंवाले हैं, सुन्दर कपोल और विशाल भालसे अत्यन्त सुशोभित हैं तथा अपने सुन्दर कानोंमें मनोहर कुण्डल पहने हुए हैं, जिनकी ग्रीवा शंखके समान और विशाल वक्षःस्थल श्रीवत्सचिह्नसे सुशोभित है, जो तरंगाकार त्रिवली तथा नीची नाभिवाले उदरसे सुशोभित हैं, जिनके लम्बी-लम्बी आठ अथवा चार भुजाएँ हैं तथा जिनके जंघा एवं ऊरु समानभावसे स्थित हैं और मनोहर चरणारविन्द सुघरतासे विराजमान हैं उन निर्मल पीताम्बरधारी ब्रह्मस्वरूप भगवान् विष्णुका चिन्तन करे ॥ ८०—८३ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+The meditating sage must think (he beholds internally the figure) of Vishńu, as having a pleased and lovely countenance, with eyes like the leaf of the lotus, smooth cheeks, and a broad and brilliant forehead; ears of equal size, the lobes of which are decorated with splendid pendants; a painted neck, and a broad breast, on which shines the Srivatsa mark; a belly falling in graceful folds, with a deep-seated navel; eight long arms, or else four; and firm and well-knit thighs and legs, with well-formed feet and toes. Let him, with well-governed thoughts, contemplate, as long as he can persevere in unremitting attention, Hari as clad in a yellow robe, wearing a rich diadem on his head, and brilliant armlets and bracelets on his arms, and bearing in his hands the bow, the shell, the mace, the sword, the discus, the rosary, the lotus, and the arrow.
+</details>
+
+<details><summary>Dutt</summary>
+
+The meditating sage must think of Vishnu as having a delightful and lovely countenance with eyes like the leaf of the lotus, smooth cheeks, and a broad and brilliant forehead; ears of equal size, the lobes of which are embellished with splendid pendants, a painted neck and a broad breast on which shines the mystic mark of Sribatsa; a belly falling in graceful fold, with a deep-seated navel; eight long arms or else four; and firm and well knit thighs and legs, with well-formed feet and toes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 प्रसन्नवदनं चारुपद्मपत्रोपमेक्षणम् ।  
@@ -3753,6 +4311,11 @@ Firm and steady, and flat, His legs and thighs, and His Lotus Feet, which are mo
 * चतुर्भुज-मूर्तिके ध्यानमें चारों हाथोंमें क्रमशः शंख, चक्र, गदा और पद्मकी भावना करे तथा अष्टभुजरूपका ध्यान करते समय छः हाथोंमें तो शार्ङ्ग आदि छः आयुधोंकी भावना करे तथा शेष दोमें पद्म और बाण अथवा वरद और अभय-मुद्राका चिन्तन करे ।
 </details>
 
+<details><summary>Dutt</summary>
+
+Let him, with well-governed thoughts, contemplate, as long as he can persevere with undivided attention, Hari as clad in a yellow raiment, wearing a rich diadem on his head and brilliant armlets and bracelets on his arms and bearing in his hands, the bow, the shell, the mace, the sword, the discus, the rosary, the lotus and the arrow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 किरीटहारकेयूरकटकादिविभूषितम् ॥ ८४ ॥  
@@ -3812,6 +4375,16 @@ With complete concentration, the *yogi* has to meditate on the form of the Lord 
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 जब चलते-फिरते, उठते-बैठते अथवा स्वेच्छानुकूल कोई और कर्म करते हुए भी ध्येय मूर्ति अपने चित्तसे दूर न हो तो इसे सिद्ध हुई माननी चाहिये ॥ ८७ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+When this image never departs from his mind, whether he be going or standing, or be engaged in any other voluntary act, then he may believe his retention to be perfect.
+</details>
+
+<details><summary>Dutt</summary>
+
+The Yogi may believe his retention to be perfect when this image never vanishes from his mind, whether he be going or standing, or be engaged in any other voluntary act.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -3900,6 +4473,16 @@ First, it is said that he has to meditate *Bhagavaan* with all the *astra, bhoos
 जब यह धारणा भी पूर्ववत् स्थिर हो जाय तो भगवान् के किरीट, केयूरादि आभूषणोंसे रहित रूपका स्मरण करे ॥ ८९ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+The sage may then meditate upon the form of Vishńu without his arms, as the shell, mace, discus, and bow; and as placid, and bearing only his rosary.
+</details>
+
+<details><summary>Dutt</summary>
+
+The sage may then meditate upon the form of Vishnu without his arms as the shell, mace, discus and bow and as placid and bearing only his rosary.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 सा यदा धारणा तद्वदवस्थानवती ततः ।  
@@ -3945,6 +4528,16 @@ The next stage is without *bhooshanaas* also, thinking about all the various *an
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 तदनन्तर विज्ञ पुरुष अपने चित्तमें एक (प्रधान) अवयव-विशिष्ट भगवान् का हृदयसे चिन्तन करे और फिर सम्पूर्ण अवयवोंको छोड़कर केवल अवयवीका ध्यान करे ॥ ९० ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+When the idea of this image is firmly retained, then he may meditate on Vishńu without his diadem, bracelets, or other ornaments.
+</details>
+
+<details><summary>Dutt</summary>
+
+When the idea of this image is firmly retained, then he may meditate on Vishnu without his diadem, bracelets or other ornaments.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -4002,6 +4595,30 @@ Then, he has to think of each *avayava* of *Bhagavaan*. This is the fourth dhaar
 एक अनवरत धारा है  
 उसे ही ध्यान कहते हैं;  
 यह अपनेसे पूर्व यम-नियमादि छः अंगोंसे निष्पन्न होता है ॥ ९१ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+He may next contemplate him as having but one single limb, and may then fix his whole thoughts upon the body to which the limbs belong. This process of forming a lively image in the mind, exclusive of all other objects, constitutes Dhyána, or meditation, which is perfected by six stages; and when an accurate knowledge of self, free from all distinction, is attained by this mental meditation, that is termed Samádhi. [^wil_6_7_6_n1] [^wil_6_7_6_n2] [^wil_6_7_6_n3] [^wil_6_7_6_n4] [^wil_6_7_6_n5] [^wil_6_7_6_n6] [^wil_6_7_6_n7]
+
+[^wil_6_7_6_n1]: The first, which has been intended to be described in the foregoing passages, was the universal, visible form of Vishńu; the second is his formless or imperceptible condition.
+
+[^wil_6_7_6_n2]: Sat 'what is being.'
+
+[^wil_6_7_6_n3]: Retention, or holding of the image or idea formed in the mind by contemplation: from Dhri, 'to hold,' literally or figuratively.
+
+[^wil_6_7_6_n4]: The explanation of Dhárańá given in the text is rendered unnecessarily perplexed by the double doctrine here taught, and the attempt to combine the abstractions of Yoga theism with the sectarian worship of Vishńu.
+
+[^wil_6_7_6_n5]: The two last implements are from the comment; the text specifies only six.
+
+[^wil_6_7_6_n6]: They are, 1. Yama &c., acts of restraint and obligation; 2. Ásana, sitting in particular postures; 3. Prańáyáma, modes of breathing; 4. Pratyáhára, exclusion of all external ideas; 5. Bhávaná, apprehension of internal ideas; 6. Dhárańá, fixation or retention of those ideas.
+
+[^wil_6_7_6_n7]: The result of the Dhyána or Samádhi is the absence of all idea of individuality, when the meditator, the meditation, and the thing or object meditated upon, are all considered to be but one. According to the text of Patanjali: 'Restraint of the body, retention of the mind, and meditation, which thence is exclusively confined to one object, is Dhyána: the idea of identification with the object of such meditation, so as if devoid of individual nature, is Samádhi.'
+</details>
+
+<details><summary>Dutt</summary>
+
+He may next contemplate him as having but one single limb and may then fix his whole thoughts upon the body to which the limbs belong. The process of forming a lively image in the mind exclusive of all other objects, constitutes Dhyāna, or meditation, which is perfected by six stages and when an accurate knowledge of self, free from all distinction, is attained by this mental meditation that, is termed Samadhi.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -4103,6 +4720,16 @@ Sri Vishnu Puraanam – Amsha 6 previous chapter is told as *para vidyaa* and *a
 हे राजन्! [समाधिसे होनेवाला भगवत्साक्षात्काररूप] विज्ञान ही प्राप्तव्य परब्रह्मतक पहुँचानेवाला है तथा सम्पूर्ण भावनाओंसे रहित एकमात्र आत्मा ही प्रापणीय (वहाँतक पहुँचनेवाला) है ॥ ९३ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+"(When the Yogi has accomplished this stage, he acquires) discriminative knowledge, which is the means of enabling living soul, when all the three kinds of apprehension are destroyed, to attain the attainable supreme Brahma.
+</details>
+
+<details><summary>Dutt</summary>
+
+"After accomplishing this stage the Yogi acquires discriminative knowledge, which is the means of enabling living soul when all the three kinds of apprehension are destroyed to attain the attainable supreme being.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 विज्ञानं प्रापकं प्राप्ये परे ब्रह्मणि पार्थिव ।  
@@ -4149,6 +4776,16 @@ Sri Vishnu Puraanam – Amsha 6 also be getting rid of all his blemish, his *kar
 और ज्ञान करण है;  
 [ज्ञानरूपी करणके द्वारा क्षेत्रज्ञके] मुक्तिरूपी कार्यको सिद्ध करके  
 वह विज्ञान कृतकृत्य होकर निवृत्त हो जाता है ॥ ९४ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+Embodied spirit is the user of the instrument, which instrument is true knowledge; and by it that (identification) of the former (with Brahma) is attained.
+</details>
+
+<details><summary>Dutt</summary>
+
+Embodied spirit is the user of the instrument, which instrument is true knowledge; and by it that identification of the former is attained.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -4198,6 +4835,16 @@ It will get him liberation, and he will never return to *samsaara* again. *Kshet
 उस समय यह भगवद्-भावसे भरकर  
 परमात्मासे अभिन्न हो जाता है ।  
 इसका भेद-ज्ञान तो अज्ञानजन्य ही है ॥ ९५ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+Liberation, which is the object to be effected, being accomplished, discriminative knowledge ceases. When endowed with the apprehension of the nature of the object of inquiry, then, there is no difference between it (individual and) supreme spirit: difference is the consequence of the absence of (true) knowledge.
+</details>
+
+<details><summary>Dutt</summary>
+
+Liberation which is the object to be effected being accomplished discriminative knowledge ceases. When endowed with the apprehension of the nature of the object of enquiry, then there is no difference between the individual and supreme spirit; difference is the outcome of the absence of true knowledge.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -4270,6 +4917,16 @@ Sri Vishnu Puraanam – Amsha 6
 भेद उत्पन्न करनेवाले अज्ञानके सर्वथा नष्ट हो जानेपर ब्रह्म और आत्मामें असत् (अविद्यमान) भेद कौन कर सकता है? ॥ ९६ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+When that ignorance which is the cause of the difference between individual and universal spirit is destroyed finally and for ever, who shall ever make that distinction between them which does not exist? Thus have I, Kháńd́ikya, in reply to your question, explained to you what is meant by contemplative devotion, both fully and summarily.
+</details>
+
+<details><summary>Dutt</summary>
+
+When that ignorance which is the cause of the difference between the individual and universal spirit b destroyed finally and for ever who shall ever make that distinction between them which does not exist? Thus I have, O Khāndikya, in reply to your question, explained to you what is meant by contemplative devotion both fully and summarily.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 विभेदजनकेऽज्ञाने नाशमात्यन्तिकं गते ।  
@@ -4322,6 +4979,20 @@ The *moksha svaroopa* is only explained here. The differences with respect to *d
 हे खाण्डिक्य! इस प्रकार तुम्हारे पूछनेके अनुसार मैंने संक्षेप और विस्तारसे योगका वर्णन किया; अब मैं तुम्हारा और क्या कार्य करूँ? ॥ ९७ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+What else do you wish to hear?" [^wil_6_7_7_n1] [^wil_6_7_7_n2]
+
+[^wil_6_7_7_n1]: The expressions of the text are somewhat obscure, nor does the commentator make them much more intelligible, until he cuts the matter short by stating the meaning to be, that 'discriminative knowledge enables the living spirit to attain Brahma.'
+
+[^wil_6_7_7_n2]: The text is very elliptical and obscure. Having stated that embodied spirit (Kshetrajna) is the Karańin, the possessor or user of the Karana, which is knowledge, it adds, ### literally, 'by that, of that, that;' i. e. Tat, 'that which is; and Brahma, or supreme spirit, is the attainment of that spirit which abides in body by that instrument, or discriminative knowledge, of which it has become possessed through perfect meditation.
+</details>
+
+<details><summary>Dutt</summary>
+
+What else do you wish to hear?"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 इत्युक्तस्ते मया योगः खाण्डिक्य परिपृच्छतः ।  
@@ -4355,6 +5026,16 @@ Sri Vishnu Puraana, Amsha 6, Chapter 7, Shloka 97:
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 खाण्डिक्य बोले—आपने इस महायोगका वर्णन करके मेरा सभी कार्य कर दिया, क्योंकि आपके उपदेशसे मेरे चित्तका सम्पूर्ण मल नष्ट हो गया है ॥ ९८ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+Kháńd́ikya replied to Keśidhwaja, and said, "The explanation which you have given me of the real nature of contemplative devotion has fulfilled all my wishes, and removed all impurity from my mind.
+</details>
+
+<details><summary>Dutt</summary>
+
+Khāndikya replied to Keshidhwaja and said:—"The explanation that has been given by you of the real nature of contemplative devotion, has satisfied all my wishes and removed all impurity from my mind.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -4399,6 +5080,16 @@ He shows the indication that he has absorbed the knowledge, which *Keshidhvaja* 
 हे राजन्! मैंने जो ‘मेरा’ कहा यह भी असत्य ही है, अन्यथा ज्ञेय वस्तुको जाननेवाले तो यह भी नहीं कह सकते ॥ ९९ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+The expression 'mine,' which I have been accustomed to use, is untruth, and cannot be otherwise declared by those who know what is to be known. The words 'I' and 'mine' constitute ignorance; but practice is influenced by ignorance.
+</details>
+
+<details><summary>Dutt</summary>
+
+The expression 'mine' that I have been accustomed to use is untruth and cannot be otherwise declared by those who know what is to be known. The words 'I' and 'mine' constitute ignorance; but practice is influenced by ignorance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 ममेति यन्मया चोक्तमसदेतन्न चान्यथा ।  
@@ -4441,6 +5132,16 @@ I said "My, mine, that I have heard everything, my mind has now been cleared". T
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 ‘मैं’ और ‘मेरा’ ऐसी बुद्धि और इनका व्यवहार भी अविद्या ही है, परमार्थ तो कहने-सुननेकी बात नहीं है क्योंकि वह वाणीका अविषय है ॥ १०० ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+Supreme truth cannot be defined, for it is not to be explained by words.
+</details>
+
+<details><summary>Dutt</summary>
+
+Supreme truth cannot be defined for it is not to be explained by words.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -4491,6 +5192,16 @@ Sri Vishnu Puraanam – Amsha 6 **अजमदहषादिववशेषर�
 हे केशिध्वज! आपने इस मुक्तिप्रद योगका वर्णन करके मेरे कल्याणके लिये सब कुछ कर दिया, अब आप सुखपूर्वक पधारिये ॥ १०१ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+Depart therefore, Keśidhwaja; you have done all that is necessary for my real happiness, in teaching me contemplative devotion, the inexhaustible bestower of liberation from existence."
+</details>
+
+<details><summary>Dutt</summary>
+
+Depart, therefore, Keshidwaja; you have done all that is necessary for my real happiness, in teaching me contemplative devotion, the exhaustible bestower of liberation from existence".
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 तद‍्गच्छ श्रेयसे सर्वं ममैतद्भवता कृतम् ।  
@@ -4528,6 +5239,16 @@ You can return, O *Keshidhvaja*. You told me everything for my good, *shreyas*. 
 श्रीपराशरजी बोले—हे ब्रह्मन्! तदनन्तर खाण्डिक्यसे यथोचित पूजित हो राजा केशिध्वज अपने नगरमें चले आये ॥ १०२ ॥
 </details>
 
+<details><summary>Wilson</summary>
+
+Accordingly king Keśidhwaja, after receiving suitable homage from Kháńd́ikya, returned to his city.
+</details>
+
+<details><summary>Dutt</summary>
+
+After receiving becoming homage from Khāndikya, Keshidhwaja came back to his capital.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 यथार्हं पूजया तेन खाण्डिक्येन स पूजितः ।  
@@ -4561,6 +5282,16 @@ Sri Vishnu Puraana, Amsha 6, Chapter 7, Shloka 102:
 <details><summary>पादटिप्पनी</summary>
 
 * यद्यपि खाण्डिक्य उस समय राजा नहीं था; तथापि वनमें जो उसके दुर्ग, मन्त्री और भृत्य आदि थे उन्हींका स्वामी अपने पुत्रको बनाया ।
+</details>
+
+<details><summary>Wilson</summary>
+
+Kháńd́ikya, having nominated his son Rájá, retired to the woods to accomplish his devotions, his whole mind being intent upon Govinda: there his entire thoughts being engrossed upon one only object, and being purified by practices of restraint, self-control, and the rest, he obtained absorption into the pure and perfect spirit which is termed Vishńu.
+</details>
+
+<details><summary>Dutt</summary>
+
+And having made his son Raja he repaired to woods to accomplish his devotions, his whole mind being intent on Govinda. His whole mind being devoted to one object only and being purified by the practice of self-restraint, self-control and the rest he obtained absorption into the pure and perfect spirit which is termed Vishnu.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
@@ -4707,6 +5438,18 @@ Sri Engal Aalwaan’s Commentary:
 <details><summary>अनुवाद (हिन्दी)</summary>
 
 हे द्विज! इस प्रकार अनेकों कल्याणप्रद भोगोंको भोगते हुए उन्होंने पाप और मल (प्रारब्ध-कर्म) का क्षय हो जानेपर तापत्रयको दूर करनेवाली आत्यन्तिक सिद्धि प्राप्त कर ली ॥ १०६ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+Keśidhwaja also, in order to attain liberation, became averse from his own perishable works, and lived amidst objects of sense (without regarding them), and instituted religious rites without expecting therefrom any advantages to himself. Thus by pure and auspicious fruition, being cleansed from all sin, the also obtained that perfection which assuages all affliction for ever. [^wil_6_7_9_n1]
+
+[^wil_6_7_9_n1]: The commentator, in order to explain how Kháńd́ikya should have given what he did not possess, states that it is to be understood that Keśidhwaja relinquished to him the kingdom; or the term Rájá may denote merely, master of, or acquainted with, mystic prayers, or Mantras.
+</details>
+
+<details><summary>Dutt</summary>
+
+And in order to obtain liberation Keshidhwaja became averse from his own perishable works and lived amidst objects of sense and practised religious rites without expecting any benefit therefrom. Being freed from ail sins by pure and auspicious fruition he obtained that perfection which removes all miseries.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>

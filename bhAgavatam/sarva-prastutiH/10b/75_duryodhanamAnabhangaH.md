@@ -5,8 +5,6 @@ title = "७५ दुर्योधनमानभङ्गः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-
-
 <details><summary>भागसूचना</summary>
 
 राजसूय यज्ञकी पूर्ति और दुर्योधनका अपमान
@@ -20,6 +18,20 @@ title = "७५ दुर्योधनमानभङ्गः"
 <details><summary>Subba Rau - विषयः</summary>
 
 Duryodhana's vanity piqued by his mistakes in the sabha.
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Chapter Summary</summary>
+
+This chapter describes the glorious conclusion of the Rājasūya sacrifice, and how Prince Duryodhana was humiliated in King Yudhiṣṭhira’s palace.
+
+At the time of Mahārāja Yudhiṣṭhira’s Rājasūya sacrifice, many of his relatives and well-wishers endeavored to please him by performing necessary services. When the sacrifice was complete, the King adorned the priests, the exalted members of the assembly and his own relatives with fragrant sandalwood paste, flower garlands and fine clothing. Then they all went to the banks of the Ganges to perform the ritual bathing that marks the end of the sponsor’s period of initiation for the sacrifice. Before the final bathing, there was much sporting in the river among the male and female participants. Sprinkled with aromatic water and other liquids, Draupadī and the other ladies appeared most beautiful, their faces shining with bashful laughter.
+
+After the priests had executed the final rituals, the King and his queen, Śrīmatī Draupadī, bathed in the Ganges. Then all those present who belonged to the orders of *varṇāśrama* bathed. Yudhiṣṭhira put on new clothes and worshiped the learned *brāhmaṇas,* his family, friends and well-wishers, each in the particular manner suitable for them, and offered them all various gifts. The guests then departed for their homes. But King Yudhiṣṭhira was so anxious about his imminent separation from those who were dear to him that he compelled several of his relatives and closest friends, including Lord Kṛṣṇa, to remain in Indraprastha a bit longer.
+
+King Yudhiṣṭhira’s royal palace had been constructed by Maya Dānava, who had endowed it with many wonderful features and opulences. King Duryodhana burned with envy when he saw these riches. One day, Yudhiṣṭhira was seated with Lord Kṛṣṇa in his royal assembly hall. Attended by his subordinates and family members, he was manifesting magnificence equal to that of Lord Indra. At that time Duryodhana entered the hall in a fitful mood. Bewildered by the mystic craft of Maya Dānava, Duryodhana mistook parts of the solid floor for water and thus lifted his garment, while in one place he fell into the water, mistaking it for the solid floor. When Bhīmasena, the ladies of the court and the royal princes present saw this, they began to laugh. Although Mahārāja Yudhiṣṭhira tried to stop them, Lord Kṛṣṇa encouraged their laughter. Thoroughly embarrassed, Duryodhana left the assembly hall in a fury and immediately departed for Hastināpura.
+</details>
 </details>
 </details>
 
@@ -37,8 +49,6 @@ Duryodhana's vanity piqued by his mistakes in the sabha.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau (vv. 1–2)</summary>
 
@@ -68,6 +78,8 @@ The king said:— At the splendid success in the Rajasuya of Ajatasatru all the 
 सम्भ्रम उत्सवः । अजामविद्यां तनोति विस्तारयतीत्यजातः कलिस्तद्रूपो दुर्योधनः स एव शत्रुर्यस्य सो\ऽजातशत्रुः । यद् वा, -अजातः श्री-कृष्णस्तेन हताः शत्रवो यस्य स तथा । मध्यमपदलोपी समासः । यद् वा, -शत्रुर् इति भावप्रधानो निर्देशः । तथा च न जातं शत्रुत्वं यस्य स तथा । तस्य युधिष्ठिरस्य । तमलौकिकम् ॥१॥
 </details>
 
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
 पापम् इत्य्-आदिना प्रागुक्तस्यापि कारणविशेषप्रकारं बुभुत्सुर् उक्तानुवादपूर्वकं पृच्छति---अजातशत्रोर् इति द्वाभ्याम् । अनेन दुष्टदुर्योधने\ऽपि तस्य द्वेषाभावः सूचितः । तमनिर्वचनीयम्, राजसूय एव महानुदय उत्सवो विभूतिर्वा, तेनोत्कर्षो वा तम्, नृदेवा राजानो ये चान्ये समागतास्ते सर्वे। ब्रह्मन्! हे साक्षाद्वेदरूपेति तत् त्वया विज्ञायत एवेति भावः ॥१॥
@@ -86,6 +98,17 @@ The king said:— At the splendid success in the Rajasuya of Ajatasatru all the 
 
 श्रुतं त्वन्-मुखात् ॥१॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*rājā* *uvāca* — the King (Parīkṣit) said; *ajāta*-*śatroḥ* — of Yudhiṣṭhira, whose enemy was never born; *tam* — that; *dṛṣṭvā* — seeing; *rājasūya* — of the Rājasūya sacrifice; *mahā* — great; *udayam* — the festiveness; *sarve* — all; *mumudire* — were delighted; *brahman* — O *brāhmaṇa* (Śukadeva); *nṛ*-*devāḥ* — the kings; *ye* — who; *samāgatāḥ* — assembled; *duryodhanam* — Duryodhana; *varjayitvā* — excepting; *rājānaḥ* — kings; *sa* — together with; *ṛṣayaḥ* — sages; *surāḥ* — and demigods; *iti* — thus; *śrutam* — heard; *naḥ* — by us; *bhagavan* — my lord; *tatra* — for that; *kāraṇam* — the reason; *ucyatām* — please speak.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Mahārāja Parīkṣit said: O brāhmaṇa, according to what I have heard from you, all the assembled kings, sages and demigods were delighted to see the wonderful festivities of King Ajātaśatru’s Rājasūya sacrifice, with the sole exception of Duryodhana. Please tell me why this was so, my lord.**
+</details>
+</details>
 </details>
 
 #### श्लोक-२
@@ -97,8 +120,6 @@ The king said:— At the splendid success in the Rajasuya of Ajatasatru all the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -126,6 +147,13 @@ _________________
 परीक्षिद्राजनु केळिदनु — पूज्यरे! अजातशत्रुवाद युधिष्ठिरन राजसूय यज्ञवन्नु नोडलु बन्दिरुव मनुष्यरू, राजरू, ऋषि-मुनिगळू, देवतॆगळू मुन्तादवरॆल्लरू आनन्दितरादरु. आदरॆ दुर्योधननिगॆ मात्र सन्तोषवागलिल्ल, दुःखवायितु ऎन्दु नीवु हेळिदिरि. इदर कारणवन्नु दयविट्टु हेळिरि. ॥1-2॥
 </details>
 
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**तत्र** दुर्योधनाप्रसन्नतायाम् ॥२॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः [यान्त्रिकम्]</summary>
 
 “दुर्योधनमृते पापम्” (भाग. १०-७४-५३) इत्यस्यैव विस्तर-बुभुत्सया प्रष्टुम् उक्तम् अनुवदति राजा — **अजातशत्रोरिति** द्वाभ्याम् । [[राजसूर्यस्य|राज-सूयस्य]] [^v1]महोदयं महोत्सवं[^v1] दृष्ट्वा मुमुदिरे सन्तुतुषुर् इति नोऽस्माभिः श्रुतं त्वन्-मुखाद् एवेत्य् अर्थः । हे भगवन् ! तत्र [[दुर्योधनसन्तोषे|दुर्योधनाऽसन्तोषे]] कारणम् उच्यताम् ॥ १,२ ॥
@@ -133,11 +161,9 @@ _________________
 [^v1]: T,W °य महोत्सवं
 
 </details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**तत्र** दुर्योधनाप्रसन्नतायाम् ॥२॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -147,6 +173,7 @@ _________________
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 यो न सेहे श्रियं स्फीताम् इत्य् अनेनोक्तं मात्सर्यम् एकं कारणं कारणान्तरम् अपि विवक्षुः स्मृत्य्-आरूढम् अवर्णितं राजसूय-परिशिष्ट-भागम् अपि सिंहावलोक-न्यायेन वर्णयति---पितामहस्येत्य् आदिना ॥२॥
+</details>
 </details>
 </details>
 
@@ -167,8 +194,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -191,11 +216,6 @@ Rishi said:— During the Rajasuya sacrifice of Thy nobleminded grandfather all 
 श्रीशुकमहामुनिगळु हेळिदरु — परीक्षितने! निन्न पितामह युधिष्ठिरनु महात्मनागिद्दनु. अवन प्रेमबन्धनक्कॆ सिलुकिद ऎल्ल बन्धुबान्धवरु राजसूय यज्ञदल्लि बेरॆ-बेरॆ सेवाकार्यगळन्नु वहिसिकॊण्डिद्दरु. ॥3॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-तद् वक्तुं प्रस्तौति — **पितामहस्येति** । ते तव पितामहस्य महात्मनो राज्ञो युधिष्ठिरस्य राज-सूये तस्य राज्ञो बान्धवाः प्रेम-बन्धनाः प्रेम-यन्त्रिताः परिचर्यायाम् आसन् परिचेरुर् इत्य् अर्थः ॥ ३ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 दुर्योधनस्यासहन-कारणत्वेन याग-महोत्सवम् एव पुनः सिंहावलोकनेन निरूपयति---**पितामहस्य** इत्य्-आदिना । एकदान्तः-पुरे तस्य \[भा।पु। १०.८५.३१\] इत्य् अतः प्राक्तनेन ग्रन्थेन । **प्रेम-बन्धनाः** प्रेम-यन्त्रिताः ॥३॥
@@ -205,6 +225,21 @@ Rishi said:— During the Rajasuya sacrifice of Thy nobleminded grandfather all 
 
 **तस्य** युधिष्ठिरस्य । **प्रेमैव बन्धनम्** आयत्तीकरण-साधनं येषां ते ॥३॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+प्रश्नमुत्तरयिष्यन् पूर्ववर्णितयागमहोत्सवशेषं वर्णयति-पितामहस्येति ॥ महात्मनः ते तव पितामहस्य युधिष्ठिरस्य राजसूये यज्ञे प्रेमबन्धनाः प्रेमैव बन्धनं येषां ते तस्य बान्धवाः परिचर्यायामासन् । तत्तत्कार्यसाधका बभूवुरित्यर्थः । प्रेमबन्धना इत्यनेन ते स्वयमेव तत्तत्कर्मणि प्रवृत्ताः नतु राज्ञा प्रवर्त्तिताः । अतः साभिमानानामशक्ये पादावनेजनकर्मणि कृष्णः स्वयमेव प्रवृत्तः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+तद् वक्तुं प्रस्तौति — **पितामहस्येति** । ते तव पितामहस्य महात्मनो राज्ञो युधिष्ठिरस्य राज-सूये तस्य राज्ञो बान्धवाः प्रेम-बन्धनाः प्रेम-यन्त्रिताः परिचर्यायाम् आसन् परिचेरुर् इत्य् अर्थः ॥ ३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -221,9 +256,20 @@ Rishi said:— During the Rajasuya sacrifice of Thy nobleminded grandfather all 
 यो न सेहे श्रियं स्फीताम् \[भा।पु। १०.७४.५३\] इत्य् अनेनोक्तं मात्सर्यम् एकं कारणं, कारणान्तरम् अपि विवक्षुः स्मृत्य्-आरूढम् अवर्णितं राजसूय-परिशिष्ट-भागम् अपि सिंहावलोक-न्यायेन वर्णयति---**पितामहस्य** इत्य्-आदिना । **प्रेम-बन्धना** इत्य् अनेन स्वेच्छयैव स्व-रोचिते कर्मणि प्रवृत्ताः, न तु राज्ञा प्रवर्तिताः । अतः **पादावनेजन**-कर्मणि (१०.७५.५) साभिमानानाम् अशक्ये कृष्ण एव प्रवृत्तः ॥३-५॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-प्रश्नमुत्तरयिष्यन् पूर्ववर्णितयागमहोत्सवशेषं वर्णयति-पितामहस्येति ॥ महात्मनः ते तव पितामहस्य युधिष्ठिरस्य राजसूये यज्ञे प्रेमबन्धनाः प्रेमैव बन्धनं येषां ते तस्य बान्धवाः परिचर्यायामासन् । तत्तत्कार्यसाधका बभूवुरित्यर्थः । प्रेमबन्धना इत्यनेन ते स्वयमेव तत्तत्कर्मणि प्रवृत्ताः नतु राज्ञा प्रवर्त्तिताः । अतः साभिमानानामशक्ये पादावनेजनकर्मणि कृष्णः स्वयमेव प्रवृत्तः ।
+*śrī*-*bāḍarāyaniḥ* *uvāca* — Śrī Bādarāyaṇi (Śukadeva Gosvāmī) said; *pitāmahasya* — of the grandfather; *te* — your; *yajñe* — at the sacrifice; *rājasūye* — the Rājasūya; *mahā*-*ātmanaḥ* — of the great soul; *bāndhavāḥ* — family members; *paricaryāyām* — in humble service; *tasya* — for him; *āsan* — were situated; *prema* — by love; *bandhanāḥ* — who were bound.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śrī Bādarāyaṇi said: At the Rājasūya sacrifice of your saintly grandfather, his family members, bound by their love for him, engaged themselves in humble services on his behalf.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+King Yudhiṣṭhira did not force his relatives to accept different tasks at the sacrifice. Rather, out of their love for him they volunteered for such duties.
+</details>
 </details>
 </details>
 
@@ -236,8 +282,6 @@ Rishi said:— During the Rajasuya sacrifice of Thy nobleminded grandfather all 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau (vv. 4–7)</summary>
 
@@ -260,16 +304,6 @@ Bhima was the superintendent of the culinary department, Duryodhana of treasures
 भीमसेननु पाकशालॆगॆ अध्यक्षनागिद्दनु. दुर्योधननु धनाक्षनागिद्दनु. सहदेवनु अभ्यागतर स्वागत-सत्कारदल्लि नियुक्तनागिद्दनु. नकुलनु सामग्रिगळन्नु सङ्ग्रहिसुव कार्यवन्नु नोडिकॊळ्ळुत्तिद्दनु. ॥4॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-तद् एव प्रपञ्चयति — **भीम इति** । महानसाध्यक्षः पाकशालाध्यक्षो बभूव । सुयोधनो [^v2]दुर्योधनः[^v2] धनाध्यक्ष आस, पूजायां सम्मानने [^v3]सहदेवः[^v3], द्रव्य-साधने नाना-वस्तु-सम्पादने नकुलो ऽभवद् इत्य् अर्थः ॥ ४ ॥
-
-[^v2]: B omits दुर्योधनः
-
-[^v3]: T,W omit सहदेवः
-
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^८]: सतां
@@ -285,6 +319,26 @@ Bhima was the superintendent of the culinary department, Duryodhana of treasures
 **महानसाध्यक्षः** पाक-शालाध्यक्षः महानसः पाकशाला-प्रभूत-शकटालये इति निरुक्तिः । धनाध्यक्षः सूतस् ततः समागत-धन-स्वीकार-परः । तद्-धस्ते धन-वर्धिनी रेखाभूद् अतः श्री-कृष्णानुज्ञया स एव धनाध्यक्षः कृतस् तद्-धस्त-गत-धनस्याक्षयत्वाद् इति ग्रन्थान्तराद् अवसेयम् ॥४-७॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+भीम इति ॥ भीमो महानसं पाकशाला तत्र अध्यक्षो नियोक्ता क्वापि पाककर्त्ता च
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+तद् एव प्रपञ्चयति — **भीम इति** । महानसाध्यक्षः पाकशालाध्यक्षो बभूव । सुयोधनो [^v2]दुर्योधनः[^v2] धनाध्यक्ष आस, पूजायां सम्मानने [^v3]सहदेवः[^v3], द्रव्य-साधने नाना-वस्तु-सम्पादने नकुलो ऽभवद् इत्य् अर्थः ॥ ४ ॥
+
+[^v2]: B omits दुर्योधनः
+
+[^v3]: T,W omit सहदेवः
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
 तद् एव चतुर्भिर् विविच्य वदन्न् आदौ मुख्य-कर्मसु स्थितान् आह---**भीम** इति द्वाभ्याम् । भीमादीनां तत्-तत्-कर्मणि प्रवृत्तिस् तत्र तेषां श्रद्धा-विशेषात्, तेन नैपुण्याच् च । अत एव सर्वान्ते निर्दिष्टं **महा-मनाः** \[१०.७५.५\] इति प्रत्येकं सर्वेषाम् एव विशेषणं ज्ञेयम् ॥४॥
@@ -299,9 +353,15 @@ Bhima was the superintendent of the culinary department, Duryodhana of treasures
 **सतां** श्री-भगवत्-पक्षपातिनां **शुश्रूषणे** जिष्णुर् अध्यक्षः सताम् एव पाद-प्रक्षालने श्री-कृष्णो\ऽध्यक्षः । अयं भावः नास्मिन् कर्मण्य् असौ श्री-युधिष्ठिरेण नियुक्तः किन्तु प्रेम-बन्धना इत्य् उक्तत्वात् स्वयम् एव प्रवृत्तः तत् त्व् अन्येषाम् अभिमानित्वात् तेन कर्मणा हीनो यज्ञः सच्-छिद्रः स्यात् तच् च मद्-एक-बन्धोर् अस्य मा भूद् इति कृपयैवेति ॥५॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-भीम इति ॥ भीमो महानसं पाकशाला तत्र अध्यक्षो नियोक्ता क्वापि पाककर्त्ता च
+*bhīmaḥ* — Bhīma; *mahānasa* — of the kitchen; *adhyakṣaḥ* — the supervisor; *dhana* — of the treasury; *adhyakṣaḥ* — the supervisor; *suyodhanaḥ* — Suyodhana (Duryodhana); *sahadevaḥ* — Sahadeva; *tu* — and; *pūjāyām* — in worshiping (guests as they arrived); *nakulaḥ* — Nakula; *dravya* — needed items; *sādhane* — in procuring; *guru* — of respectable elders; *śuśrūṣaṇe* — in serving; *jiṣṇuḥ* — Arjuna; *kṛṣṇaḥ* — Kṛṣṇa; *pāda* — feet; *avanejane* — in washing; *pariveṣaṇe* — in distributing (food); *drupada*-*jā* — the daughter of Drupada (Draupadī); *karṇaḥ* — Karṇa; *dāne* — in giving gifts; *mahāmanāḥ* — magnanimous; *yuyudhānaḥ* *vikarṇaḥ* *ca* — Yuyudhāna and Vikarṇa; *hārdikyaḥ* *vidura*-*ādayaḥ* — Hārdikya (Kṛtavarmā), Vidura and others; *bāhlīka*-*putrāḥ* — the sons of Bāhlīka-rāja; *bhūn*-*ādyāḥ* — headed by Bhūriśravā; *ye* — who; *ca* — and; *santardana*-*ādayaḥ* — Santardana and so on; *nirūpitāḥ* — engaged; *mahā* — vast; *yajñe* — at the sacrifice; *nānā* — various; *karmasu* — in duties; *te* — they; *tadā* — at that time; *pravartante* *sma* — carried on; *rāja*-*indra* — O best of kings (Parīkṣit); *rājñaḥ* — of the King (Yudhiṣṭhira); *priya* — gratification; *cikīrṣavaḥ* — wishing to do.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Bhīma supervised the kitchen, Duryodhana looked after the treasury, while Sahadeva respectfully greeted the arriving guests. Nakula procured needed items, Arjuna attended the respectable elders, and Kṛṣṇa washed everyone’s feet, while Draupadī served food, and generous Karṇa gave out the gifts. Many others, such as Yuyudhāna; Vikarṇa, Hārdikya; Vidura; Bhūriśravā and other sons of Bāhlīka; and Santardana, similarly volunteered for various duties during the elaborate sacrifice. They did so because of their eagerness to please Mahārāja Yudhiṣṭhira, O best of kings.**
+</details>
 </details>
 </details>
 
@@ -334,14 +394,6 @@ Bhima was the superintendent of the culinary department, Duryodhana of treasures
 अर्जुननु गुरुजनर सेवा-शुश्रूषॆगळ हॊणॆयन्नु हॊत्तिद्दनु. भगवान् श्रीकृष्णनु अतिथिगळ कालुगळन्नु तॊळॆयुव कॆलसमाडुत्तिद्दनु. द्रौपदादेवियु ऊट बडिसुव व्यवस्थॆयन्नु नोडिकॊळ्ळुत्तिद्दळु. उदारशिरोमणियाद कर्णनु मुक्तहस्तदिन्द दानमाडुत्तिद्दनु. ॥5॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-जिष्णुर् अर्जुनः सतां शुश्रूषणे चन्दनाऽऽलेपनादौ, कृष्णः [[प्रादावनेजने|पादावनेजने]] पाद-प्रक्षालने, द्रुपदजः धृष्टद्युम्नः परिवेषणे भक्ष्य-भोज्यादि-विनियोगे, कर्णस् तु दाने निरूपितः इति वचन-परिणामेन उत्तरत्र सम्बन्धः [^v4]॥ ५ ॥
-
-[^v4]: T,W omit इति वचनपरिणामेन उत्तरत्र सम्बन्धः
-
-</details>
-
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 त्सवं च कीर्तयेत् । उपलक्षणतया शृणुयात्स्मरेद्वा स सर्वपापैः प्रमुच्यते ।  
@@ -353,6 +405,17 @@ Bhima was the superintendent of the culinary department, Duryodhana of treasures
 ६ ॥ निरूपिता इति ॥ हे राजेन्द्र ! एवं भीमादयः तदा महायज्ञे नानाकर्मसु निरूपिताः प्रयुक्ताः सन्तो राज्ञो युधिष्ठिरस्य प्रियं कर्तुमिच्छवो यथा नियोगं प्रवर्तन्ते स्म प्रावर्तन्त । भीष्मादयस्तु प्रेमबन्धनत्वात्स्वयं प्रवृत्ता अनुमोदिता एव ।  
 ७ ॥ ऋत्विगिति ॥ ऋत्विजश्च सदस्याश्च बहुविदः सर्वज्ञाश्च तेषु सुहृत्तमेषु मित्रसंवन्धिवान्धवादिषु च सूनृतं प्रियवचः समर्हणमलंकारादिदक्षिणा च ताभिः यथोचितं स्विष्टेषु सम्यक् पूजितेषु सत्सु चैद्ये सात्वतपतेः श्रीकृष्णस्य चरणं प्रविष्टे सति सर्वे ततो धुनद्यां गङ्गायामवभृथसंज्ञकस्नपनं चक्रुः ।  
 ८ ॥ मृदङ्गेति ॥ अवभृथसंबन्धिनि उत्सवे मृदङ्गादयोऽन्यानि च विचित्राणि वादित्राणि नेदुः । धुन्धुरी आनद्ववाद्यभेदः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+जिष्णुर् अर्जुनः सतां शुश्रूषणे चन्दनाऽऽलेपनादौ, कृष्णः [[प्रादावनेजने|पादावनेजने]] पाद-प्रक्षालने, द्रुपदजः धृष्टद्युम्नः परिवेषणे भक्ष्य-भोज्यादि-विनियोगे, कर्णस् तु दाने निरूपितः इति वचन-परिणामेन उत्तरत्र सम्बन्धः [^v4]॥ ५ ॥
+
+[^v4]: T,W omit इति वचनपरिणामेन उत्तरत्र सम्बन्धः
+
+</details>
 </details>
 </details>
 
@@ -366,8 +429,6 @@ Bhima was the superintendent of the culinary department, Duryodhana of treasures
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-
-
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 युयुधानो विकर्णश्च [^m6]हार्दिक्य[^m6] विदुरादयः।  
@@ -376,6 +437,13 @@ Bhima was the superintendent of the culinary department, Duryodhana of treasures
 [^m6]: B,G,J,M,Ma क्यो
 
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+युयुधान इति ॥ युयुधानः सात्यकिः विकर्णो दुर्योधनभ्राता हार्दिक्यः कृतवर्मा बाह्लीकपौत्रो भूरि आदिना भूरिश्रवःप्रमुखाः पुत्रा इति पुत्रपौत्रयोरभेदात् ये च सन्तर्दनः पृथाभागिनेयः तद्भ्रातृप्रमुखाः तदादयः स्वस्वकर्मसु आसन् ।
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -386,10 +454,6 @@ Bhima was the superintendent of the culinary department, Duryodhana of treasures
 
 **विकर्णो** दुर्योधन-भ्राता शिष्टः विरा इति पाठः स्पष्टः । **हार्दिक्यः** कृतवर्मा । आदि-शब्दाच् छ्री-भीष्म-द्रोणादयो दुःशासनादयश् च तत्र कृताकृत-परिज्ञाने भीष्म-द्रौणौ महामती \[म।भा। २.३२.५\] इति सभा-पर्वोक्त्या । तत्रैव तौ ज्ञेयौ । बाह्लीक-पुत्रः सोमदत्तः तत्-पुत्रो भूरिः आदि-शब्दाद् भूरिश्रवः-प्रभृतयः, तथापि बाह्लीक-पुत्रा इति पुत्र-पौत्रयोर् अभेदात् सन्तर्दनः केकयः श्री-पृथा-भगिनी श्रुतिकीर्ति-पुत्रः आदि-शब्दात् तद्-भ्रातरश् च ॥६॥
 </details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-युयुधान इति ॥ युयुधानः सात्यकिः विकर्णो दुर्योधनभ्राता हार्दिक्यः कृतवर्मा बाह्लीकपौत्रो भूरि आदिना भूरिश्रवःप्रमुखाः पुत्रा इति पुत्रपौत्रयोरभेदात् ये च सन्तर्दनः पृथाभागिनेयः तद्भ्रातृप्रमुखाः तदादयः स्वस्वकर्मसु आसन् ।
 </details>
 </details>
 
@@ -402,8 +466,6 @@ Bhima was the superintendent of the culinary department, Duryodhana of treasures
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -430,15 +492,20 @@ _________________
 परीक्षितने! हीगॆये सात्यकि, विकर्ण, हार्दिक्य, विदुर, भूरिश्रवा मॊदलाद बाह्लिकन मक्कळु, सन्तर्दनरे मुन्तादवरॆल्लरू राजसूय यज्ञदल्लि बेरॆ-बेरॆ कार्यदल्लि नियुक्तरादरु. ऎल्लर आशयवू कूड युधिष्ठिरनिगॆ प्रिय मत्तु हितवन्नुण्टुमाडबेकॆन्दे इत्तु. ॥6-7॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-युयुधानः सात्यकिः तत्-प्रभृतयः महा-यज्ञे नाना-कर्मसु निरूपिताः सन्तः राज्ञो युधिष्ठिरस्य प्रियं कर्तुम् इच्छवः यथा-नियोगं प्रवर्तन्ते स्म प्रावर्तन्त ॥ ६,७ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **निरूपिताः** नियुक्ताः सन्तो **नाना-कर्मसु प्रवर्तन्ते** **स्म** ॥७॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+युयुधानः सात्यकिः तत्-प्रभृतयः महा-यज्ञे नाना-कर्मसु निरूपिताः सन्तः राज्ञो युधिष्ठिरस्य प्रियं कर्तुम् इच्छवः यथा-नियोगं प्रवर्तन्ते स्म प्रावर्तन्त ॥ ६,७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -455,6 +522,7 @@ _________________
 कृष्णः पादावनेजने ॥५-७॥
 </details>
 </details>
+</details>
 
 #### श्लोक-८
 
@@ -467,8 +535,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -496,11 +562,6 @@ When the priests, members of the assembly and those who were known for extensive
 परीक्षितने! हीगॆ ऋत्विजरु, सदस्यरु, विद्वांसरु, इष्ट-मित्ररु, बन्धु-बान्धवरु समस्तरू प्रिय वचनगळिन्दलू, मर्यादॆगळिन्दलू, दक्षिणॆगळिन्दलू यथायोग्यवागि पूजिसल्पट्टु. शिशुपालनु भक्तवत्सलनाद भगवन्तन चरणगळल्लि सेरिहोदनु. बळिक धर्मराजनु देवगङ्गॆयल्लि अवभृतस्नानक्कागि हॊरटनु. ॥8॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**ऋत्विगिति** । ऋत्विजश् च सदस्याश् च बहुविदश् च तेषु सुहृत्तमेषु च सूनृतादिभिः स्विष्टेषु सम्यक् पूजितेषु सत्सु तत्र सूनृतं प्रिय-वाक्यम्, अर्हणम् अलङ्कारादि, सात्वत-पतेः श्री-कृष्णस्य चरणं प्रविष्टे सति च द्यु-नद्यां गङ्गायाम् अवभृथ-स्नपनं चक्रुः ॥ ८ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 ऋत्विजश् च सदस्याश् च सभासदो बहुविदश् च तेषु स्विष्टेषु सम्यक् पूजितेषु सूनृतं प्रियवाक् समर्हणमलङ्कारादि दक्षिणाश् च प्रसिद्धास्ताभिः द्युनद्यां गङ्गायाम् ॥८-१०॥
@@ -510,6 +571,16 @@ When the priests, members of the assembly and those who were known for extensive
 
 ततः कालव्यवधानाभावेन ॥८-९॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**ऋत्विगिति** । ऋत्विजश् च सदस्याश् च बहुविदश् च तेषु सुहृत्तमेषु च सूनृतादिभिः स्विष्टेषु सम्यक् पूजितेषु सत्सु तत्र सूनृतं प्रिय-वाक्यम्, अर्हणम् अलङ्कारादि, सात्वत-पतेः श्री-कृष्णस्य चरणं प्रविष्टे सति च द्यु-नद्यां गङ्गायाम् अवभृथ-स्नपनं चक्रुः ॥ ८ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -525,6 +596,22 @@ When the priests, members of the assembly and those who were known for extensive
 
 द्युनद्याम् इत्य् अनेन तत्रैव तस्य विधानाद् इति गम्यते ॥८-१५॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*ṛtvik* — the priests; *sadasya* — the prominent members of the assembly who helped officiate in the sacrifice; *bahu*-*vitsu* — those who were greatly learned; *suhṛt*-*tameṣu* — and the best well-wishers; *su* — well; *iṣṭeṣu* — being honored; *sūnṛta* — with pleasing words; *samarhaṇa* — auspicious offerings; *dakṣiṇābhiḥ* — and gifts expressing gratitude; *caidye* — the King of Cedi (Śiśupāla); *ca* — and; *sātvata*-*pateḥ* — of the Lord of the Sātvatas (Kṛṣṇa); *caraṇam* — the feet; *praviṣṭe* — having entered; *cakruḥ* — they executed; *tataḥ* — then; *tu* — and; *avabhṛtha*-*snapanam* — the *avabhṛtha* bath, which completed the sacrifice; *dyu* — of heaven; *nadyām* — in the river (the Yamunā).
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**After the priests, the prominent delegates, the greatly learned saints and the King’s most intimate well-wishers had all been properly honored with pleasing words, auspicious offerings and various gifts as remuneration, and after the King of Cedi had entered the lotus feet of the Lord of the Sātvatas, the avabhṛtha bath was performed in the divine river Yamunā.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The gifts offered to the distinguished guests included valuable jewelry.
+</details>
+</details>
 </details>
 
 #### श्लोक-९
@@ -536,8 +623,6 @@ When the priests, members of the assembly and those who were known for extensive
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -565,10 +650,15 @@ At (the festive occasion of) Avabhrita (ablutions) Mridangas, Sankhas, Panavas, 
 अवनु अवभृत स्नान माडतॊडगिदाग मृदङ्ग, शङ्ख, पणव, आनक, नगारि, ढक्कॆ गोमुख मॊदलाद मङ्गळवाद्यगळु मॊळगिदवु. ॥9॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः [यान्त्रिकम्]</summary>
 
 तद् एव प्रपञ्चयितुं तावद् गङ्गां प्रति गमनारम्भं प्रस्तौति — **मृदङ्गेति** । अवभृथे ऽवभृथ-सम्बन्धिनि उत्सवे मृदङ्गादयः । अन्यानि वादित्राणि वाद्यानि च विचित्राणि नेदुः दध्वनुः ॥ ९ ॥
 </details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -578,6 +668,17 @@ At (the festive occasion of) Avabhrita (ablutions) Mridangas, Sankhas, Panavas, 
 <details><summary>जीव-गोस्वामी (लघु-वैष्णव-तोषणी)</summary>
 
 धुन्धुरी आनकभेदः पटहो दुन्दुभिर्वा ॥९॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*mṛdaṅga* — *mṛdaṅga* drums; *śaṅkha* — conchshells; *paṇava* — smaller drums; *dhundhuri* — a kind of large military drum; *ānaka* — kettledrums; *go*-*mukhāḥ* — a wind instrument; *vāditrāṇi* — music; *vicitrāṇi* — variegated; *neduḥ* — sounded; *āvabhṛtha* — of the *avabhṛtha* bath; *utsave* — during the celebration.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**During the avabhṛtha celebration, the music of many kinds of instruments resounded, including mṛdaṅgas, conchshells, panavas, dhundhuris, kettledrums and gomukha horns.**
+</details>
 </details>
 </details>
 
@@ -590,8 +691,6 @@ At (the festive occasion of) Avabhrita (ablutions) Mridangas, Sankhas, Panavas, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -614,6 +713,13 @@ Courtesans danced in great joy, songsters sang in accompaniment to lofty tunes o
 नर्तकियरु नर्तनमाडिदरु. गायकरु गुम्पु-गुम्पागि हाडतॊडगिदरु. वीणॆ, कॊळलु, ताळगळु नुडिसल्पट्टवु. इवुगळ शब्दवु आकाशदल्लॆल्ल प्रतिध्वनिसितु. ॥10॥
 </details>
 
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+तेषां वाद्यानाम् । स वाद्यगायननृत्यादिध्वनिः ॥१०-१३॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः [यान्त्रिकम्]</summary>
 
 **नर्तक्य इति** । तेषां च तासां च तेषां “पुमान् स्त्रिया” इत्य् एकशेषः । गायकानां नर्तकीनां चेत्य् अर्थः । वीणादीनां नादः, यद्वा तेषां मृदङ्गादीनां वीणादीनां च स प्रसिद्धो नादः दिवम् अन्तरिक्षम् अस्पृशत् [^v5]व्याप्तवान्[^v5] ॥ १० ॥
@@ -621,11 +727,9 @@ Courtesans danced in great joy, songsters sang in accompaniment to lofty tunes o
 [^v5]: T,W व्याप्तम्
 
 </details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-तेषां वाद्यानाम् । स वाद्यगायननृत्यादिध्वनिः ॥१०-१३॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -635,6 +739,17 @@ Courtesans danced in great joy, songsters sang in accompaniment to lofty tunes o
 <details><summary>जीव-गोस्वामी (लघु-वैष्णव-तोषणी)</summary>
 
 वीणा कच्छपी वेणुरूपाङ्गं तलं करतालं नर्तकीनामुचिते लास्ये तेषाम् एव प्राधान्यात् ॥१०॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*nārtakyaḥ* — female dancers; *nanṛtuḥ* — danced; *hṛṣṭāḥ* — joyful; *gāyakāḥ* — singers; *yūthaśaḥ* — in groups; *jaguḥ* — sang; *vīṇā* — of *vīṇās*; *veṇu* — flutes; *tala* — and hand cymbals; *unnādaḥ* — the loud sound; *teṣām* — their; *saḥ* — it; *divam* — the heavens; *aspṛśat* — touched.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Female dancers danced with great joy, and choruses sang, while the loud vibrations of vīnās, flutes and hand cymbals reached all the way to the heavenly regions.**
+</details>
 </details>
 </details>
 
@@ -647,8 +762,6 @@ Courtesans danced in great joy, songsters sang in accompaniment to lofty tunes o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -666,15 +779,25 @@ Adorned with golden wreaths the kings issued forth with their regiments of well-
 
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**चित्रेति** । रुक्म-मालाः स्वर्ण-मालाः एषां सन्तीति तथा व्रीह्यादित्वात् मत्वर्थीय इनिः । ते भूपाः चित्राः ध्वजादयो येषां तैः इभेन्द्रादिभिः स्वलङ्कृतैः भटैश् च सह निर्जग्मुः ॥ ११ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 चित्राणि ध्वज-पताकाग्राणि येषु तैर् इभेन्द्रैः स्यन्दनैर् अर्वभिर् अश्वरि भटैश् च । एवं चतुरङ्गैः सैन्यैर् निर्ययुः ॥११॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+चित्रेति ॥ रुक्मस्य स्वर्णस्य माला एषां सन्ति ते भूपाः चित्राणि ध्वजपाकाग्रयाणि येषां तैरभेन्द्रैः स्यन्दनैः रथैः अर्वभिः अश्वैः स्वलंकृतैर्भटैश्च एवं चतुरङ्गसैन्यैर्निर्ययुः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**चित्रेति** । रुक्म-मालाः स्वर्ण-मालाः एषां सन्तीति तथा व्रीह्यादित्वात् मत्वर्थीय इनिः । ते भूपाः चित्राः ध्वजादयो येषां तैः इभेन्द्रादिभिः स्वलङ्कृतैः भटैश् च सह निर्जग्मुः ॥ ११ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -691,9 +814,15 @@ Adorned with golden wreaths the kings issued forth with their regiments of well-
 चित्राणि ध्वज-पताकाग्राणि येषु तैर् इभेन्द्रादिभिश् चतुरङ्ग-सैन्यैः सह निर्ययुः । अर्वाणोऽश्वाः ॥११-१३॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-चित्रेति ॥ रुक्मस्य स्वर्णस्य माला एषां सन्ति ते भूपाः चित्राणि ध्वजपाकाग्रयाणि येषां तैरभेन्द्रैः स्यन्दनैः रथैः अर्वभिः अश्वैः स्वलंकृतैर्भटैश्च एवं चतुरङ्गसैन्यैर्निर्ययुः ।
+*citra* — of various colors; *dhvaja* — with flags; *patāka* — and banners; *agraiḥ* — excellent; *ibha* — with elephants; *indra* — lordly; *syandana* — chariots; *arvabhiḥ* — and horses; *su*-*alaṅkṛtaiḥ* — well ornamented; *bhaṭaiḥ* — with foot soldiers; *bhū*-*pāḥ* — the kings; *niryayuḥ* — departed; *rukma* — gold; *mālinaḥ* — wearing necklaces.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**All the kings, wearing gold necklaces, then set off for the Yamunā. They had flags and banners of various colors and were accompanied by infantrymen and well-adorned soldiers riding lordly elephants, chariots and horses.**
+</details>
 </details>
 </details>
 
@@ -706,8 +835,6 @@ Adorned with golden wreaths the kings issued forth with their regiments of well-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -743,15 +870,20 @@ _________________
 सुवर्णद हारगळिन्द समलङ्कृतराद यदु, सृञ्जय, काम्बोज, कुरु, केकय मत्तु कोसल देशगळ राजरु बण्ण-बण्णद ध्वजपताकॆगळिन्द अलङ्कृतवागिद्द महागजगळ मेलू, कुदुरॆगळ मेलू, रथगळल्लियू कुळितु पदाति सैनिकरॊडनॆ भूमियन्ने नडुगिसुत्ता युधिष्ठिर महाराजनन्नु मुन्दुमाडिकॊण्डु अवभृतक्कॆ होगुत्तिद्दरु. ॥11-12॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**यदूर् इति** । यजमानो युधिष्ठिरः पुरस्सरः पुरो-यायी येषां ते यद्वादयः सैन्यैः भुवं कम्पयन्तो निर्ययुर् इति पूर्वेण सम्बन्धः ॥ १२ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 यजमानो युधिष्ठिरः पुरःसरो येषां ते ॥१२॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**यदूर् इति** । यजमानो युधिष्ठिरः पुरस्सरः पुरो-यायी येषां ते यद्वादयः सैन्यैः भुवं कम्पयन्तो निर्ययुर् इति पूर्वेण सम्बन्धः ॥ १२ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -761,6 +893,17 @@ _________________
 <details><summary>जीव-गोस्वामी (लघु-वैष्णव-तोषणी)</summary>
 
 भूपानेवाह---यद्विति । काम्बोजाः सुदक्षिणादयः ॥१२॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yadu*-*sṛñjaya*-*kāmboja* — the Yadus, Sṛñjayas and Kāmbojas; *kuru*-*kekaya*-*kośalāḥ* — the Kurus, Kekayas and Kośalas; *kampayantaḥ* — making tremble; *bhuvam* — the earth; *sainyaiḥ* — with their armies; *yajamāna* — the performer of the sacrifice (Mahārāja Yudhiṣṭhira); *puraḥ*-*sarāḥ* — placing in their front.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The massed armies of the Yadus, Sṛñjayas, Kāmbojas, Kurus, Kekayas and Kośalas made the earth tremble as they followed Yudhiṣṭhira Mahārāja, the performer of the sacrifice, in procession.**
+</details>
 </details>
 </details>
 
@@ -773,8 +916,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -800,11 +941,6 @@ The members of the sacrificial assembly, the priests, great brahmins with immens
 यज्ञद सदस्यरु, ऋत्विजरु, बहळष्टु मन्दि ब्राह्मणश्रेष्ठरु उच्चस्वरदल्लि, मन्त्रगळन्नु पठिसतॊडगिदरु. देवतॆगळु, ऋषिगळु, पितृगळु, गन्धर्वरु आकाशदिन्द हूमळॆगरॆयुत्ता युधिष्ठिरनन्नु हॊगळुत्तिद्दरु. ॥13॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**सदस्येति** । सदस्यादयो भूयसा ब्रह्म-घोषेण निर्ययुः, तदा देवादयः पुष्प-वर्षिणः तुष्टुवुश् च ॥ १३ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 सदस्या ऋत्विजोऽन्ये च द्विज-श्रेष्ठा निर्ययुः ॥१३॥ किं च, गन्धादिभिः स्वलङ्कृता नरा नार्यश् च मिथो विजह्रुः ॥१४॥
@@ -814,6 +950,21 @@ The members of the sacrificial assembly, the priests, great brahmins with immens
 
 न केवलं निर्ययुरेवेत्य् आह---किं चेति ॥१४॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+सदस्येति ॥ सदस्याश्च ऋत्विजश्च अन्ये च द्विजश्रेष्ठा भूयसा महता ब्रह्मघोषेण वेदपाठघोषेण सह निर्ययुः । देवादयस्तु पुष्पवर्षिणः सन्तस्तुष्टुवुः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**सदस्येति** । सदस्यादयो भूयसा ब्रह्म-घोषेण निर्ययुः, तदा देवादयः पुष्प-वर्षिणः तुष्टुवुश् च ॥ १३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -830,9 +981,15 @@ The members of the sacrificial assembly, the priests, great brahmins with immens
 नृदेव्यो नृ-देवस्य युधिष्ठिरस्य पत्न्यः द्रौपदी-यौधेयी-प्रभृतय एव । एतत् सुखम् उपलब्धुं यथा दिवि विमान-वरैर् देव्यस् तथैव रथादिभिर् निरगमन् मातुलेयेति । यथा पत्युर् भागिनेये भागिनेय-शब्दः प्रयुज्यते तथैव पत्युर् मातुलेयेऽपि मातुलेय उच्यते । तस्य देवरत्वात् तेनैव सह परिहासौचित्यात् ता देव रानुत-सखीन् इत्य् उत्तर-वाक्य-दृष्टेश् च । स एवात्र गृहीतः, न तु स मातुलेयस् तेन सह परिहासानौचित्यात् तस्माद् अत्र मातुलेयः प्रसिद्धः कृष्ण एव ततश् च मातुलेयैः कृष्ण-गद-सारणादिभिः सखिभिर् भीमार्जुनादिभिश् च ॥१४॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-सदस्येति ॥ सदस्याश्च ऋत्विजश्च अन्ये च द्विजश्रेष्ठा भूयसा महता ब्रह्मघोषेण वेदपाठघोषेण सह निर्ययुः । देवादयस्तु पुष्पवर्षिणः सन्तस्तुष्टुवुः ।
+*sadasya* — the officiating witnesses; *ṛtvik* — the priests; *dvija* — and *brāhmaṇas*; *śreṣṭhāḥ* — most excellent; *brahma* — of the *Vedas*; *ghoṣeṇa* — with sounding; *bhūyasā* — abundant; *deva* — the demigods; *ṛṣi* — divine sages; *pitṛ* — forefathers; *gandharvāḥ* — and singers of heaven; *tuṣṭuvuḥ* — recited praises; *puṣpa* — flowers; *varṣiṇaḥ* — raining down.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The assembly officials, the priests and other excellent brāhmaṇas resoundingly vibrated Vedic mantras, while the demigods, divine sages, Pitās and Gandharvas sang praises and rained down flowers.**
+</details>
 </details>
 </details>
 
@@ -867,14 +1024,30 @@ Men and women well adorned with spices and flowers, ornaments and cloths sported
 गन्धमाल्याभरण वस्त्रगळिन्द समलङ्कृतरागिद्द इन्द्रप्रस्थद नर-नारियरु ओकुळिय नीरु, हालु, ऎण्णॆ, बॆण्णॆ मुन्तादवुगळन्नु ऒब्बर मेलॊब्बरु ऎरचाडुत्ता, आटवाडुत्ता हिम्बालिसुत्तिद्दरु. ॥14॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+स्वलंकृता इति ॥ गन्धादिभिः स्वलंकृता नरा नार्यश्च विविधै रसैः परस्परं विलिम्पन्त्योऽभिषिञ्चन्त्यश्च विजह्रुः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः [यान्त्रिकम्]</summary>
 
 **स्वलङ्कृता इति** । किञ्च गन्धादिभिः स्वलङ्कृताः नराः नार्यश् च विविधैः रसैः विलिम्पन्तो ऽभिषिञ्चन्तश् च मिथो विजह्रुः ॥ १४ ॥
 </details>
+</details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-स्वलंकृता इति ॥ गन्धादिभिः स्वलंकृता नरा नार्यश्च विविधै रसैः परस्परं विलिम्पन्त्योऽभिषिञ्चन्त्यश्च विजह्रुः ।
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*su*-*alaṅkṛtāḥ* — well decorated; *narāḥ* — men; *nāryaḥ* — and women; *gandha* — with sandalwood paste; *srak* — flower garlands; *bhūṣaṇa* — jewelry; *ambaraiḥ* — and clothing; *vilimpantyaḥ* — smearing; *abhiṣiñcantyaḥ* — and sprinkling; *vijahruḥ* — they played; *vividhaiḥ* — various; *rasaiḥ* — with liquids.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Men and women, all adorned with sandalwood paste, flower garlands, jewelry and fine clothing, sported by smearing and sprinkling one another with various liquids.**
+</details>
 </details>
 </details>
 
@@ -887,8 +1060,6 @@ Men and women well adorned with spices and flowers, ornaments and cloths sported
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -911,11 +1082,6 @@ Courtesans sported, being smeared with and themselves smearing others with, oil 
 वाराङ्गनॆयरु ऎण्णॆ, हालु, तुप्प, बॆण्णॆ, पन्नीरु, अरसिन इवे मुन्तादुवन्नु बॆरसिद केसरी मिश्रितवाद कॆम्पुनीरन्नु पुरुषर मेलॆ ऎरचुत्ता मत्तु पुरुषरू अवर मेलॆ ऎरचुत्ता ओकुळिय आटवन्नाडुत्तिद्दरु. ॥15॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-रसान् एवाह — **तैलेति** । पुम्भिः कर्तृभिः तैलादिभिः लिप्ताः वार-योषितः पुनस् तैः विलिम्पन्त्यः विजह्रुः । गो-रसो दधि-क्षीरादिः, गन्धोदिकं चन्दनोदकम् ॥ १५ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 रसान् एवाह---तैलेति । किं च, सान्द्र-कुङ्कुमादिभिः पुम्भिर् लिप्तास् तान् प्रलिम्पन्त्यो वार-योषितश् च विजह्रुः ॥१५॥
@@ -925,6 +1091,21 @@ Courtesans sported, being smeared with and themselves smearing others with, oil 
 
 अन्यदाह्लादलीलाम् आह---किं चेति ॥१५॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+रसानेवाह—तैलेति ॥ पुंभिः कर्त्तृभिस्तैलादिभिर्लिप्ता वारयोषितो वेश्यास्तैरेव तान् प्रलिम्पन्त्यो विजह्रुः । गोरसो दधिक्षीरादिः गन्धोदकं चन्दनाद्युदकम् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+रसान् एवाह — **तैलेति** । पुम्भिः कर्तृभिः तैलादिभिः लिप्ताः वार-योषितः पुनस् तैः विलिम्पन्त्यः विजह्रुः । गो-रसो दधि-क्षीरादिः, गन्धोदिकं चन्दनोदकम् ॥ १५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -941,9 +1122,20 @@ Courtesans sported, being smeared with and themselves smearing others with, oil 
 दतीभिर् उदकनोदन-विचित्र-चर्म-यन्त्रैः मल-धियां दुर्योधनादीनाम् एव न तु साधूनाम् ॥१५-१७॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-रसानेवाह—तैलेति ॥ पुंभिः कर्त्तृभिस्तैलादिभिर्लिप्ता वारयोषितो वेश्यास्तैरेव तान् प्रलिम्पन्त्यो विजह्रुः । गोरसो दधिक्षीरादिः गन्धोदकं चन्दनाद्युदकम् ।
+*taila* — with vegetable oil; *go*-*rasa* — yogurt; *gandha*-*uda* — perfumed water; *haridrā* — turmeric; *sāndra* — plentiful; *kuṅkumaiḥ* — and with vermilion powder; *pumbhiḥ* — by the men; *liptāḥ* — smeared; *pralimpantyaḥ* — smearing them in turn; *vijahruḥ* — played; *vāra*-*yoṣitaḥ* — the courtesans.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The men smeared the courtesans with plentiful oil, yogurt, perfumed water, turmeric and kuṅkuma powder, and the courtesans playfully smeared the men with the same substances.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Prabhupāda describes this scene as follows: “The men and women of Indraprastha, their bodies smeared with scents and floral oils, were nicely dressed in colorful garments and decorated with garlands, jewels and ornaments. They were all enjoying the ceremony, and they threw on each other liquid substances like water, oil, milk, butter and yogurt. Some even smeared these on each other’s bodies. In this way, they were enjoying the occasion. The professional prostitutes were also engaged by jubilantly smearing these liquid substances on the bodies of the men, and the men reciprocated in the same way. All the liquid substances had been mixed with turmeric and saffron, and their color was a lustrous yellow.”
+</details>
 </details>
 </details>
 
@@ -958,8 +1150,6 @@ Courtesans sported, being smeared with and themselves smearing others with, oil 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -987,14 +1177,6 @@ Escorted by guards the consorts of kings, curious to have a look at the grand pr
 आ समयदल्लि अवभृतोत्सववन्नु नोडुव सलुवागि श्रेष्ठवाद विमानगळल्लि कुळितु आकाशदल्लि असङ्ख्यात देवियरु उपस्थितरागिरुवन्तॆये इन्द्रप्रस्थद राजमहिषियरु सैनिकरिन्द संरक्षितरागि सुन्दरवाद पल्लक्किगळल्लि कुळितु आगमिसिद्दरु. पाण्डवर सोदरमावन मगनाद श्रीकृष्ण मत्तु अवन स्नेहितरु आ राणियर मेलॆ ओकुळियन्नु चॆल्लुत्तिद्दरु. इदरिन्द राजमहिषियर मुखवु नाचिकॆयिन्दलू, मन्दहासदिन्दलू विकसितवागि अत्यन्त शोभायमानवागि काणुत्तित्तु. ॥16॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**गुप्ता इति** । दिवि यथा विमान-श्रेष्ठैः [^v6]देव्यो देवपत्न्यो[^v6] देवस्त्रियः तथा नृ-देव्यः राज्ञां स्त्रियः नृभिः भटैः गुप्ताः रथादि-यानैः एतद् अवभृथ-स्नपनम् उपलब्धुं द्रष्टुं निरगमन् निर्जग्मुः, ताः नृ-देव्यः मातुलेयैः सखिभिश्च सिच्यमानाः सव्रीडेन हासेन विकसन्ति वदनानि यासां ताः विरेजुः ॥ १६ ॥
-
-[^v6]: K,T,W omit देवपत्न्यः
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 नृभिर्गुप्ता रथादियानैदेव्यो यथा तद्वत् मातुलेयैः सखिभिश् च परितः सिच्यमानाः सव्रीडेन हासेन विकसन्ति वदनानि यासां ताः ॥१६॥
@@ -1004,6 +1186,28 @@ Escorted by guards the consorts of kings, curious to have a look at the grand pr
 
 एतत् क्रीडनम् । उपलब्धं चक्षुर्विषयीकर्तुम् । देव्यो देवाङ्गनाः । मातुलेयैर् इति कृष्णपट्टराज्यभिप्रायेण सहदेवादिभिरित्य् अर्थः । सखिभिः पतिकनिष्ठसखिभिः । ता नृदेव्यः ॥१६॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+नर्तक्य इति ॥ पूर्वार्द्धं स्पष्टम् । स तेषां गायकादीनां वीणादिकानामुन्नादो दिवमन्तरिक्षमस्पृशत् व्याप्तवान् ।  
+गुप्ता इति ॥ यथा एतदवभृथस्नपनमुपलब्धुं दिवि देव्यो देवाङ्गना विमानवरैर्निर्गमन् तथा द्रष्टुं नृभिर्भटैः गुप्ता नृदेव्यो युधिष्ठिरपत्न्यः द्रौपदीयौधेयीप्रभृतयः रथादिभिर्निर्गमन् निर्जग्मुः । ताश्च मातुलैयैः पत्युर्मातुलपुत्रैः कृष्णगदसार-  
+णादिभिः सखिभिर्भार्गाजर्जुनादिभिश्च परिषिच्यमानाः सव्रीडेन लज्जासहितेन हासेन विकसन्ति वदनानि यासां ता विरेजुः । अत्र यथा पत्युर्भागिनेये भागिनेयशब्दः प्रयुज्यते तथा पत्युर्मातुलेये मातुलेयशब्दः प्रयुक्तः । तस्य देवरत्वेन परिहासौचित्यात् स्वमातुलेयस्य तु भ्रातृत्वेन परिहासानौचित्यात् ।  
+१७ ॥ स इति ॥ सन्तः समीचीना अश्वा यस्य तं रुक्ममाला अस्य सन्तीति तथा तं रथमारूढः स सम्राट् युधिष्ठिरः स्वपत्नीभिर्द्रौपदीयादिभिः व्यरोचत । क्रियाभिः प्रयाजादिभिर्यथा क्रतुराट् मूर्त्तिमान् राजसूयो व्यरोचत तथेति ।  
+१८ ॥ पत्नीति ॥ पत्नीसंयाजो यागविशेषः अवभृथसंवन्धिकर्माण अवभृथ्यानि तैश्चरित्वा ताननुष्ठाय ते
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**गुप्ता इति** । दिवि यथा विमान-श्रेष्ठैः [^v6]देव्यो देवपत्न्यो[^v6] देवस्त्रियः तथा नृ-देव्यः राज्ञां स्त्रियः नृभिः भटैः गुप्ताः रथादि-यानैः एतद् अवभृथ-स्नपनम् उपलब्धुं द्रष्टुं निरगमन् निर्जग्मुः, ताः नृ-देव्यः मातुलेयैः सखिभिश्च सिच्यमानाः सव्रीडेन हासेन विकसन्ति वदनानि यासां ताः विरेजुः ॥ १६ ॥
+
+[^v6]: K,T,W omit देवपत्न्यः
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1020,13 +1224,20 @@ Escorted by guards the consorts of kings, curious to have a look at the grand pr
 नृदेव्यः द्रौपद्याद्याः श्री-युधिष्ठिरपत्न्यः मातुलेयो\ऽत्र पत्युर्मातुलेयः श्री-कृष्णसखायश् च पत्युर् एव भ्रातरः श्री-भीमादयः तत्तुल्या अन्ये च केचित् । देवरान् श्री-कृष्णभीमादीन् तत्तुल्यानन्यांश्चेति ॥१६॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-नर्तक्य इति ॥ पूर्वार्द्धं स्पष्टम् । स तेषां गायकादीनां वीणादिकानामुन्नादो दिवमन्तरिक्षमस्पृशत् व्याप्तवान् ।  
-गुप्ता इति ॥ यथा एतदवभृथस्नपनमुपलब्धुं दिवि देव्यो देवाङ्गना विमानवरैर्निर्गमन् तथा द्रष्टुं नृभिर्भटैः गुप्ता नृदेव्यो युधिष्ठिरपत्न्यः द्रौपदीयौधेयीप्रभृतयः रथादिभिर्निर्गमन् निर्जग्मुः । ताश्च मातुलैयैः पत्युर्मातुलपुत्रैः कृष्णगदसार-  
-णादिभिः सखिभिर्भार्गाजर्जुनादिभिश्च परिषिच्यमानाः सव्रीडेन लज्जासहितेन हासेन विकसन्ति वदनानि यासां ता विरेजुः । अत्र यथा पत्युर्भागिनेये भागिनेयशब्दः प्रयुज्यते तथा पत्युर्मातुलेये मातुलेयशब्दः प्रयुक्तः । तस्य देवरत्वेन परिहासौचित्यात् स्वमातुलेयस्य तु भ्रातृत्वेन परिहासानौचित्यात् ।  
-१७ ॥ स इति ॥ सन्तः समीचीना अश्वा यस्य तं रुक्ममाला अस्य सन्तीति तथा तं रथमारूढः स सम्राट् युधिष्ठिरः स्वपत्नीभिर्द्रौपदीयादिभिः व्यरोचत । क्रियाभिः प्रयाजादिभिर्यथा क्रतुराट् मूर्त्तिमान् राजसूयो व्यरोचत तथेति ।  
-१८ ॥ पत्नीति ॥ पत्नीसंयाजो यागविशेषः अवभृथसंवन्धिकर्माण अवभृथ्यानि तैश्चरित्वा ताननुष्ठाय ते
+*guptāḥ* — guarded; *nṛbhiḥ* — by soldiers; *niragaman* — they went out; *upalabdhum* — to see first-hand; *etat* — this; *devyaḥ* — the wives of the demigods; *yathā* — as; *divi* — in the sky; *vimāna* — on their airplanes; *varaiḥ* — excellent; *nṛ*-*devyaḥ* — the queens (of King Yudhiṣṭhira); *tāḥ* — they; *mātuleya* — by their maternal cousins (Lord Kṛṣṇa and His brothers, such as Gada and Sāraṇa); *sakhibhiḥ* — and by their friends (such as Bhīma and Arjuna); *pariṣicyamānāḥ* — being sprinkled; *sa*-*vrīḍa* — shy; *hāsa* — with smiles; *vikasat* — blossoming; *vadanāḥ* — whose faces; *virejuḥ* — they appeared splendid.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Surrounded by guards, King Yudhiṣṭhira’s queens came out on their chariots to see the fun, just as the demigods’ wives appeared in the sky in celestial airplanes. As maternal cousins and intimate friends sprinkled the queens with liquids, the ladies’ faces bloomed with shy smiles, enhancing the queens’ splendid beauty.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The maternal cousins referred to here are Lord Kṛṣṇa and such brothers of His as Gada and Sāraṇa, and the friends mentioned are such persons as Bhīma and Arjuna.
+</details>
 </details>
 </details>
 
@@ -1041,8 +1252,6 @@ Escorted by guards the consorts of kings, curious to have a look at the grand pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1070,14 +1279,6 @@ Those queens also sprinkled with their syringes their brothers-in-law and friend
 हागॆये पल्लक्किगळल्लि कुळितिद्द राणियरू कूड भावमैदुनर मेलू, सखियर मेलू जीर्कॊळवॆयिन्द ओकुळियन्नु ऎरचुत्तिद्दरु. हीगॆ परस्पर ओकुळिय आटवन्नाडुत्तिद्दाग स्त्रीयर बट्टॆगळॆल्लवू ऒद्दॆयागिद्दवु. आटवाडुव सम्भ्रमदल्लि अवर मुडिगळु सडिलवागि मुडिद हूवुगळु नक्षत्रगळन्तॆ उदुरुत्तिद्दवु. परीक्षितने! अवर इन्तह सुन्दरवाद मत्तु पवित्रवाद विहारवन्नु कण्डु मलिनवाद अन्तःकरणवुळ्ळ पुरुषर मनस्सु क्षोभॆगॊण्डवु. ॥17॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**ता इति** । ताः नृ-देव्यः दृतीभिः उदक-नोदन-चर्म-यन्त्रैः । देवरान् पति-भ्रातॄन् उत सखीन् सखीन् अपि सिषिचुः । स्वयं च [^v7]सिक्ताः क्लिष्टानि सिक्तानि[^v7] अम्बराणि यासां ताः, अत एव विवृतं व्यक्तं गात्रं शरीरम् । कुचौ ऊरू मध्य-प्रदेशश् च यासां ताः, औत्सुक्यात् तत्-प्रयुक्त-जल-क्रीडातिशयात् मुक्तेभ्यः श्लथेभ्यः कबरेभ्यः केश-बन्धेभ्यः च्यवमानानि गलन्ति माल्यानि पुष्पाणि यासां ताः, रुचिरैः विहारैः मल-धियां कामिनां क्षोभं चित्त-चाञ्चल्यं कामोद्रेकम् इति यावत् दधुश् चक्रुः ॥ १७ ॥
-
-[^v7]: B omits
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **देवरान्** पति-भ्रातृन् । **उत सखीन्** सखीन् अपि । **दृतीभिर्** उदक-नोदन-चर्म-यन्त्रैः सेचन-पात्रैश् च । **मल-धियां** कामिनाम् ॥१७॥
@@ -1087,6 +1288,24 @@ Those queens also sprinkled with their syringes their brothers-in-law and friend
 
 **ता** नृ-देव्यः । **दृतिश्** चर्म-पुटे मत्स्ये इति मेदिनी । स्याद् दृतिर् भेदने सेक-पात्रे च साध्वसे तथा इति निरुक्तिः । आर्द्र-चर्म-स्पर्शस्याशुचित्वापादकत्वाद् आह---*सेचन-पात्रैश्* चेति, वंश-दलादि-निर्मितैर् इत्य् अर्थः । **मला** मलिना कामाविष्टा **धीर्** येषां तेषाम् ॥१७॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+ता इति ॥ क्लिन्नानि सिक्तानि अम्बराणि यासां ताः अत एव विवृतं व्यक्तं गात्रं शरीरं कुचावूरू मध्यप्रदेशश्च यासां ता औत्सुक्यात्तत्तत्प्रयुक्तजलक्रीडातिशयात् मुक्तेभ्यः श्लथद्वन्धेभ्यः कबरेभ्यः च्यवमानानि गलन्ति माल्यानि पुष्पाणि यासां तादृश्यस्तादृतीभिरुदकनोदनचर्ममन्त्रैर्देवरान् पतिभ्रातॄन् उत अपि सखीनपि सिषिचुः । एवं च रुचिरैर्विहारैः मलधियां काममलवासितान्तःकरणानां दुर्योधनादीनां नतु साधूनां क्षोभं चित्तचाञ्चल्यं कामोद्रेकं दधुः चक्रुः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**ता इति** । ताः नृ-देव्यः दृतीभिः उदक-नोदन-चर्म-यन्त्रैः । देवरान् पति-भ्रातॄन् उत सखीन् सखीन् अपि सिषिचुः । स्वयं च [^v7]सिक्ताः क्लिष्टानि सिक्तानि[^v7] अम्बराणि यासां ताः, अत एव विवृतं व्यक्तं गात्रं शरीरम् । कुचौ ऊरू मध्य-प्रदेशश् च यासां ताः, औत्सुक्यात् तत्-प्रयुक्त-जल-क्रीडातिशयात् मुक्तेभ्यः श्लथेभ्यः कबरेभ्यः केश-बन्धेभ्यः च्यवमानानि गलन्ति माल्यानि पुष्पाणि यासां ताः, रुचिरैः विहारैः मल-धियां कामिनां क्षोभं चित्त-चाञ्चल्यं कामोद्रेकम् इति यावत् दधुश् चक्रुः ॥ १७ ॥
+
+[^v7]: B omits
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1108,9 +1327,20 @@ Those queens also sprinkled with their syringes their brothers-in-law and friend
 स्वपत्नीभिर् जल-विहारानन्तरम् उत्थिताभिः जल-विहार-पूर्व-वृत्त-वर्णनम् इदं वा ज्ञेयं क्रियाभिर् अङ्ग-क्रियाभिः क्रतु-राट् स-शरीरो राजसूय इव ॥१८॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-ता इति ॥ क्लिन्नानि सिक्तानि अम्बराणि यासां ताः अत एव विवृतं व्यक्तं गात्रं शरीरं कुचावूरू मध्यप्रदेशश्च यासां ता औत्सुक्यात्तत्तत्प्रयुक्तजलक्रीडातिशयात् मुक्तेभ्यः श्लथद्वन्धेभ्यः कबरेभ्यः च्यवमानानि गलन्ति माल्यानि पुष्पाणि यासां तादृश्यस्तादृतीभिरुदकनोदनचर्ममन्त्रैर्देवरान् पतिभ्रातॄन् उत अपि सखीनपि सिषिचुः । एवं च रुचिरैर्विहारैः मलधियां काममलवासितान्तःकरणानां दुर्योधनादीनां नतु साधूनां क्षोभं चित्तचाञ्चल्यं कामोद्रेकं दधुः चक्रुः ।
+*tāḥ* — they, the queens; *devarān* — their husband’s brothers; *uta* — and also; *sakhīn* — their friends; *siṣicuḥ* — they squirted; *dṛtībhiḥ* — with syringes; *klinna* — drenched; *ambarāḥ* — whose dresses; *vivṛta* — visible; *gātra* — whose arms; *kuca* — breasts; *ūru* — thighs; *madhyāḥ* — and waists; *autsukya* — due to their excitement; *mukta* — loosened; *kavarāt* — from the braids of their hair; *cyavamāna* — slipping; *mālyāḥ* — whose small flower garlands; *kṣobham* — agitation; *dadhuḥ* — they created; *mala* — dirty; *dhiyam* — for those whose consciousness; *ruciraiḥ* — charming; *vihāraiḥ* — with their play.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**As the queens squirted water from syringes at their brothers-in-law and other male companions, their own garments became drenched, revealing their arms, breasts, thighs and waists. In their excitement, the flowers fell from their loosened braids. By these charming pastimes they agitated those with contaminated consciousness.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Prabhupāda writes: “Such behavior between pure males and females is enjoyable, but persons who are materially contaminated become lustful.”
+</details>
 </details>
 </details>
 
@@ -1123,8 +1353,6 @@ Those queens also sprinkled with their syringes their brothers-in-law and friend
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1152,11 +1380,6 @@ Having mounted the chariot drawn by best horses and decked with gold ornaments, 
 चक्रवर्ति महाराज युधिष्ठिरनु द्रौपदिये मॊदलाद तन्न पत्नियरॊडनॆ सुन्दरवाद कुदुरॆ गळन्नु हूडल्पट्ट, सुवर्णमालॆगळिन्द समलङ्कृतवाद दिव्यरथदल्लि कुळितु प्रयाजवे मॊदलाद यज्ञक्रियॆगळिन्द कूडि मूर्तिवत्तागि आविर्भविसिद राजसूय यज्ञदन्तॆये प्रकाशिसिदनु. ॥18॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**स इति** । सन्तः समीचीनाः अश्वाः यस्य रुक्म-माला अस्य सन्तीति तथा तं रथम् आरूढः सम्राड् युधिष्ठिरः क्रियाभिः अङ्ग-क्रियाभिः प्रयाजादिभिः क्रतु-राट् राज-सूय इव स्वपत्नीभिः व्यरोचत रराज ॥ १८ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **क्रियाभिर्** अङ्ग-क्रियाभिः **क्रतु-राट्** स-शरीरो राजसूय इव ॥१८॥
@@ -1167,6 +1390,16 @@ Having mounted the chariot drawn by best horses and decked with gold ornaments, 
 **स** युधिष्ठिरः ॥१८॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**स इति** । सन्तः समीचीनाः अश्वाः यस्य रुक्म-माला अस्य सन्तीति तथा तं रथम् आरूढः सम्राड् युधिष्ठिरः क्रियाभिः अङ्ग-क्रियाभिः प्रयाजादिभिः क्रतु-राट् राज-सूय इव स्वपत्नीभिः व्यरोचत रराज ॥ १८ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
 स्वस्य पत्न्यः श्री-द्रौपदी यौधेयी-प्रभृतयश् च, ताभिः सह विशेषेण सर्वेभ्य आधिक्येनारोचत अशोभत ॥१८॥
@@ -1175,6 +1408,22 @@ Having mounted the chariot drawn by best horses and decked with gold ornaments, 
 <details><summary>जीव-गोस्वामी (लघु-वैष्णव-तोषणी)</summary>
 
 अथ पुना राज्ञो गमनं वर्णयति---स इति । स्वस्य पल्यः श्री-द्रौपद्याद्याः ताभिः सह ॥१८॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*saḥ* — he; *samrāṭ* — the emperor, Yudhiṣṭhira; *ratham* — his chariot; *āruḍhaḥ* — mounted; *sat* — excellent; *aśvam* — whose horses; *rukma* — golden; *mālinam* — with hangings; *vyarocata* — he shone forth; *sva*-*patnībhiḥ* — with his wives; *kriyābhiḥ* — with its rituals; *kratu* — of sacrifices; *rāṭ* — the king (Rājasūya); *iva* — as if.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The emperor, mounted upon his chariot drawn by excellent horses wearing golden collars, appeared splendid in the company of his wives, just like the brilliant Rājasūya sacrifice surrounded by its various rituals.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+King Yudhiṣṭhira with his queens appeared like the personified Rājasūya sacrifice surrounded by its beautiful rituals.
+</details>
 </details>
 </details>
 
@@ -1187,8 +1436,6 @@ Having mounted the chariot drawn by best horses and decked with gold ornaments, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1211,14 +1458,6 @@ After conducting the sacrificial rites of Patnī-Samyaja and Avabhṛtya, the ki
 अनन्तर ऋत्विजरु पत्नीसंयाज (ऒन्दु यज्ञक्रियॆ)वॆम्ब विशेषयागवन्नू मत्तु यज्ञान्त-स्नानद सम्बन्धवाद कर्मगळन्नु युधिष्ठिरनिन्द माडिसि, अवनिन्द शुद्धाचमन माडिसिदनन्तर द्रौपदियॊडनॆ गङ्गास्नानवन्नु माडिसिदरु. ॥19॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**पत्नीति** । पत्नी-संयाजाः याग-विशेषाः अवभृथस्य सम्बन्धि आवभृथ्यं तच् च कर्म चरित्वा अनुष्ठाय [^v8]ते[^v8] ऋत्विजः तं सम्राजम् आचान्तं कृत-आचमनं कृष्णया द्रौपद्या च सहितं स्नापयाञ्चक्रुः ॥ १९ ॥
-
-[^v8]: K,T,W omit ते
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 पत्नी संयाजो याग-विशेषः अवभृथ-सम्बन्धि आवभृथ्यं च तैश् चरित्वा तान् अनुष्ठायेत्य् अर्थः ॥१९-२१॥
@@ -1228,6 +1467,19 @@ After conducting the sacrificial rites of Patnī-Samyaja and Avabhṛtya, the ki
 
 *इत्य् अर्थ* इति छान्दसत्वात् कर्मणि तृतीयेति भावः । तं युधिष्ठिरम् । आचान्तं कारिताचमनम् । णिज्-अन्ताच् चमेः क्तः ॥१९-२०॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**पत्नीति** । पत्नी-संयाजाः याग-विशेषाः अवभृथस्य सम्बन्धि आवभृथ्यं तच् च कर्म चरित्वा अनुष्ठाय [^v8]ते[^v8] ऋत्विजः तं सम्राजम् आचान्तं कृत-आचमनं कृष्णया द्रौपद्या च सहितं स्नापयाञ्चक्रुः ॥ १९ ॥
+
+[^v8]: K,T,W omit ते
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1243,6 +1495,17 @@ After conducting the sacrificial rites of Patnī-Samyaja and Avabhṛtya, the ki
 
 पत्नी-संयाजो याग-विशेषः आवभृथ्यानि अवभृथ-सम्बन्धि-कर्माणि च तैश् चरित्वा तान्य् अनुष्ठायेत्य् अर्थः ॥१९-२४॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*patnī*-*saṁyāja* — the ritual performed by the sponsor of the sacrifice and his wife consisting of oblations to Soma, Tvaṣṭā, the wives of certain demigods, and Agni; *avabhṛthyaiḥ* — and the rituals which solemnize the completion of the sacrifice; *caritvā* — having executed; *te* — they; *tam* — him; *ṛtvijaḥ* — the priests; *ācāntam* — having sipped water for purification; *snāpayām* *cakruḥ* — they had him bathe; *gaṅgāyām* — in the Ganges; *saha* — along with; *kṛṣṇayā* — Draupadī.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The priests led the King through the execution of the final rituals of patnī-saṁyāja and avabhṛthya. Then they had him and Queen Draupadī sip water for purification and bathe in the Ganges.**
+</details>
+</details>
 </details>
 
 #### श्लोक-२०
@@ -1254,8 +1517,6 @@ After conducting the sacrificial rites of Patnī-Samyaja and Avabhṛtya, the ki
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1281,10 +1542,20 @@ The celestial Dundubhis as well as Dundubhis of human make simultanously sounded
 आ समयदल्लि नुडिसिद दुन्दुभिगळॊडनॆ देवदुन्दुभिगळू मॊळगिदवु. देवर्षि-पितृ-मनुष्यरु धर्मराजन मेलॆ पुष्पवृष्टियन्नु सुरिसिदरु. ॥20॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+देवेति ॥ नराणां दुन्दुभिभिः समं सह देवानां दुन्दुभयो नेदुः । देवादयः पुष्पवर्षाणि मुमुचुः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः [यान्त्रिकम्]</summary>
 
 **देवदुन्दुभय इति** । नराणां दुन्दुभिभिः समं सह देवानां दुन्दुभयो नेदुः, देवादयः पुष्प-वर्षाणि मुमुचुः ॥ २० ॥
 </details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1296,9 +1567,15 @@ The celestial Dundubhis as well as Dundubhis of human make simultanously sounded
 देवादीनां यथापूर्वं पुष्पवर्षणे श्रैष्ठ्यम् ॥२०॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-देवेति ॥ नराणां दुन्दुभिभिः समं सह देवानां दुन्दुभयो नेदुः । देवादयः पुष्पवर्षाणि मुमुचुः ।
+*deva* — of demigods; *dundubhayaḥ* — kettledrums; *neduḥ* — resounded; *nara* — of human beings; *dundubhibhiḥ* — kettledrums; *samam* — together with; *mumucuḥ* — released; *puṣpa* — of flowers; *varṣāṇi* — downpours; *deva* — demigods; *ṛṣi* — sages; *pitṛ* — forefathers; *mānavāḥ* — and humans.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The kettledrums of the gods resounded, along with those of human beings. Demigods, sages, forefathers and humans all poured down showers of flowers.**
+</details>
 </details>
 </details>
 
@@ -1311,8 +1588,6 @@ The celestial Dundubhis as well as Dundubhis of human make simultanously sounded
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1338,15 +1613,25 @@ At that hour in that Ganga all the people following Varnasrama rules bathed, for
 महाराज युधिष्ठिरनु द्रौपदियॊडनॆ अवभृत स्नानमाडिद नन्तर इतर समस्त वर्णदवरू गङ्गॆयल्लि स्नानमाडिदरु. ई पवित्र स्नानदिन्द महापातकियादरू तन्न पापगळिन्द क्षणदल्ले मुक्तनागि होगुत्तानॆ. ॥21॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**सस्नुरिति** । ततः स्नापनानन्तरं चातुर्वर्ण्य-चातुराश्रम्य-व्यवस्थया ऽवस्थिताः सर्वे जनाः सस्नुः स्नानं चक्रुः । तत्र कारणम् आह — **महापातकीति** । यतः स्नानात् महापातक्य् अपि किल्बिषात् ब्रह्म-हत्यादि-पातकात् मुच्येत, किं पुनर् इतरे पातकिनस् ततो मुच्येरन्न् इति कैमुत्य-न्याय-द्योतनार्थो ऽपिशब्दः, पाप-निवृत्तये सस्नुर् इति भावः ॥ २१ ॥
-</details>
-
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 तत्र गङ्गायाम् । ततो युधिष्ठिरस्नानानन्तरम् । यतो\ऽवभृथस्नानात् । सद्यः-स्नानसमकालम् एवेत्य् अर्थः ॥२१॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+सस्नुरिति ॥ यजमानस्नानानन्तरं चातुर्वर्ण्यचातुराश्रम्यवन्तः सर्वे नरास्तत्र गङ्गायां सस्नुः स्नानं चक्रुः । यतः स्नानात् महापातकी ब्रह्महत्यावानपि किल्बिषात् ततः पातकात् सद्यो विमुच्येत । अतः पातकनिवृत्त्यर्थं सर्वे सस्नुः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**सस्नुरिति** । ततः स्नापनानन्तरं चातुर्वर्ण्य-चातुराश्रम्य-व्यवस्थया ऽवस्थिताः सर्वे जनाः सस्नुः स्नानं चक्रुः । तत्र कारणम् आह — **महापातकीति** । यतः स्नानात् महापातक्य् अपि किल्बिषात् ब्रह्म-हत्यादि-पातकात् मुच्येत, किं पुनर् इतरे पातकिनस् ततो मुच्येरन्न् इति कैमुत्य-न्याय-द्योतनार्थो ऽपिशब्दः, पाप-निवृत्तये सस्नुर् इति भावः ॥ २१ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1358,9 +1643,15 @@ At that hour in that Ganga all the people following Varnasrama rules bathed, for
 ततस् तस्मात् युधिष्ठिरस्नपनात्पश्चात् वर्णा ब्राह्मणादयः तत्र चाश्रमयुता आश्रमिण इत्य् अर्थः । वर्णाश्रमाभ्यां युता इत्यन्त्यजा अपि गृहीताः किन्तु तत्सहयोगस्तेषां न युक्त इति पश्चाद् एव ते ज्ञेयाः, श्री-विष्णु-पुराणे शतधन्वनो मयूरजन्मन्य् अपि तत्स्नाने शुद्धिश्रवणात् यतो यत्रावभृथतीर्थे किम् उत श्री-युधिष्ठिरादिश्रीवेदव्यासाद्यधिष्ठिते किमुततरां गाङ्गे किमुततमां साक्षाच्छ्रीकृष्णसनाथे इति भावः ॥२१॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-सस्नुरिति ॥ यजमानस्नानानन्तरं चातुर्वर्ण्यचातुराश्रम्यवन्तः सर्वे नरास्तत्र गङ्गायां सस्नुः स्नानं चक्रुः । यतः स्नानात् महापातकी ब्रह्महत्यावानपि किल्बिषात् ततः पातकात् सद्यो विमुच्येत । अतः पातकनिवृत्त्यर्थं सर्वे सस्नुः ।
+*sasnuḥ* — bathed; *tatra* — there; *tataḥ* — after this; *sarve* — all; *varṇa*-*āśrama* — the social system of sanctified occupational and spiritual orders; *yutāḥ* — who belonged to; *narāḥ* — humans; *mahā* — greatly; *pātakī* — one who is sinful; *api* — even; *yataḥ* — by which; *sadyaḥ* — immediately; *mucyeta* — can be freed; *kilbiṣāt* — from contamination.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**All the citizens belonging to the various orders of varṇa and āśrama then bathed in that place, where even the most grievous sinner can immediately be freed from all sinful reactions.**
+</details>
 </details>
 </details>
 
@@ -1373,8 +1664,6 @@ At that hour in that Ganga all the people following Varnasrama rules bathed, for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1397,11 +1686,6 @@ Then the king wore two new silk cloths and was well-adorned and he honoured the 
 बळिक युधिष्ठिरनु नवीन रेष्मॆय पञ्चॆ-उत्तरीयवन्नु धरिसिकॊण्डु विध-विधवाद आभरणगळिन्द अलङ्कृतनादनु. मत्तॆ ऋत्विजरिगॆ, सदस्यरिगॆ, ब्राह्मणरिगॆ वस्त्राभूषणगळन्नु कॊट्टु सत्करिसिदनु. ॥22॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**अथेति** । राजा युधिष्ठिरः अहते नूतने क्षौमे दुकूले परिधाय आभरणादिभिः ऋत्विगादीन् आनर्च अर्चितवान् ॥ २२ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 अहते नूतने आनर्चार्चितवान् ॥२२-२३॥
@@ -1411,6 +1695,21 @@ Then the king wore two new silk cloths and was well-adorned and he honoured the 
 
 अथ स्नानोत्तरम् । क्षुमा अतसी तज्जे क्षौमे । अहतं नवमम्बरम् इति पूर्वोक्तलक्षणम् वेत्य् अर्थः ॥२२॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+अथेति ॥ अथ स्नानानन्तरम् अहते नूतने क्षौमे वस्त्रे परिधाय स्वलंकृतो राजा आभरणादिभिः ऋत्विगादीन् आनर्च पूजितवान् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**अथेति** । राजा युधिष्ठिरः अहते नूतने क्षौमे दुकूले परिधाय आभरणादिभिः ऋत्विगादीन् आनर्च अर्चितवान् ॥ २२ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1422,9 +1721,20 @@ Then the king wore two new silk cloths and was well-adorned and he honoured the 
 अथानन्तरम् एव ॥२२॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-अथेति ॥ अथ स्नानानन्तरम् अहते नूतने क्षौमे वस्त्रे परिधाय स्वलंकृतो राजा आभरणादिभिः ऋत्विगादीन् आनर्च पूजितवान् ।
+*atha* — next; *rājā* — the King; *ahate* — unused; *kṣaume* — a pair of silken garments; *paridhāya* — putting on; *su*-*alaṅkṛtaḥ* — nicely ornamented; *ṛtvik* — the priests; *sadasya* — the officiating members of the assembly; *vipra* — the *brāhmaṇas*; *ādīn* — and others; *ānarca* — he worshiped; *ābharaṇa* — with ornaments; *ambaraiḥ* — and clothing.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Next the King put on new silken garments and adorned himself with fine jewelry. He then honored the priests, assembly officials, learned brāhmaṇas and other guests by presenting them with ornaments and clothing.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Prabhupāda writes: “The King not only dressed himself and decorated himself, but he also gave clothing and ornaments to all the priests and to the others who had participated in the *yajñas.* In this way he worshiped them all.”
+</details>
 </details>
 </details>
 
@@ -1437,8 +1747,6 @@ Then the king wore two new silk cloths and was well-adorned and he honoured the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1464,15 +1772,25 @@ The king devoted to Sri Narayana honoured at every step all the relations and pr
 नारायण परायणनू, ऎल्लरल्लियू भगवन्तनन्ने काणुववनू, श्रीकृष्णन परमभक्तनू आद युधिष्ठिरनु बन्धुगळन्नू, ज्ञातिगळन्नू, राजरन्नू, सुहृदरन्नू, समस्तरन्नू पुनःपुनः पूजिसि सत्करिसिदनु. ॥23॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**बन्धूनिति** । मित्रान् इति पुंस्त्वम् आर्षम् । तन् नृपान् इत्यस्य विशेषणम् । अभीक्ष्णं पुनः पुनः पूजयामास । तत्र हेतुत्वेन विशिनष्टि — नारायणः परो यस्य सः, सर्वस्य नारायणात्मकत्व-बुद्धि-युक्त इत्य् अर्थः ॥ २३ ॥
-</details>
-
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 अन्यांस् तत्रागतान् ॥२३-२४॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+बन्ध्विति ॥ नारायणपरायणो नृपो युधिष्ठिरः बन्ध्वादीन् सर्वानभीक्ष्णं पुनः पुनः पूजयामास ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**बन्धूनिति** । मित्रान् इति पुंस्त्वम् आर्षम् । तन् नृपान् इत्यस्य विशेषणम् । अभीक्ष्णं पुनः पुनः पूजयामास । तत्र हेतुत्वेन विशिनष्टि — नारायणः परो यस्य सः, सर्वस्य नारायणात्मकत्व-बुद्धि-युक्त इत्य् अर्थः ॥ २३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1486,9 +1804,15 @@ The king devoted to Sri Narayana honoured at every step all the relations and pr
 आदिशब्दगृहीतान् एव विवृणोति-बन्धुज्ञातिनृपानिति । बन्धून् श्री-कृष्णादीन् ज्ञातीन् श्री-भीष्मादीन् मित्राणि विराटादीनि सुहृदः सम्बन्धिनः द्रुपदादीन् नृपानिति सर्वत्र विशेष्यम् अन्यानुदासीननृपांश् च बन्ध्वादीनां यथापूर्वश्रेष्ठ्येन तत्तत्क्रमेण पूजनं नारायणः नारायणस्त्वं न हि सर्वदेहिनामात्मासि इत्य्-आद्य्-उक्तमाहात्म्यः श्री-कृष्णः तत्परः सन् तत्प्रीत्यर्थम् इति भावः ॥२३॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-बन्ध्विति ॥ नारायणपरायणो नृपो युधिष्ठिरः बन्ध्वादीन् सर्वानभीक्ष्णं पुनः पुनः पूजयामास ।
+*bandhūn* — his more distant relatives; *jñātīn* — his immediate family members; *nṛpān* — the kings; *mitra* — his friends; *suhṛdaḥ* — and well-wishers; *anyān* — others; *ca* — also; *sarvaśaḥ* — in all sorts of ways; *abhīkṣṇam* — constantly; *pūjayām* *āsa* — worshiped; *nārāyaṇa*-*paraḥ* — devoted to Lord Nārāyaṇa; *nṛpaḥ* — the King.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**In various ways King Yudhiṣṭhira, who had totally dedicated his life to Lord Nārāyaṇa, continuously honored his relatives, his immediate family, the other kings, his friends and well-wishers, and all others present as well.**
+</details>
 </details>
 </details>
 
@@ -1503,8 +1827,6 @@ The king devoted to Sri Narayana honoured at every step all the relations and pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1535,15 +1857,25 @@ _________________
 आ समयदल्लि समस्त जनरू रत्नकुण्डलगळिन्दलू, पुष्पहारगळिन्दलू, रुमालुगळिन्दलू, कवचगळिन्दलू, पट्टॆवस्त्रगळिन्दलू, बहुमूल्य रत्नहारगळिन्दलू समलङ्कृतरागि देवतॆगळन्तॆ शोभिसुत्तिद्दरु. स्त्रीयरू कूड थळ-थळिसुव ओलॆगळन्नु धरिसि, गुङ्गुरु कूदलुगळिन्द अलङ्कृतवाद मुखकमलगळिन्दलू, सुवर्णमयवाद सॊण्टपट्टियिन्दलू कूडि अत्यन्त शोभायमानरागि काणुत्तिद्दरु. ॥24॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**सर्व इति** । सर्वे जनाः नराः सुराणाम् इव रुक् कान्तिर् येषां ते, मणि-कुण्डलादीनां द्वन्द्वः, ततो मत्वर्थीयो ऽच्, मणि-कुण्डलाभ्यां सहिताः स्रगादयो येषाम् इति वा, तथा-भूताः विरेजुः । नार्यस् तु कुण्डल-युगेन अलक-बृन्देन च जुष्टा वक्त्रस्य श्रीर् यासां तथा-भूताः कनक-मेखलया उपलक्षिताश् च विरेजुः ॥ २४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 सुराणाम् इव रुक् कान्तिर्येषां मणिकुण्डलैः सहिताः स्रगुष्णीषादयो येषां ते कुण्डलयुगेनालकवृन्देन च जुष्ट । वक्त्रश्रीर्यासां ताः ॥२४-२९॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+सर्वे इति ॥ सुराणामिव रुक् कान्तिर्येषां ते तथा मणिकुण्डभ्यां सहिताः स्रगादयो येषां ते सर्वे जना विरेजुः तथा कुण्डलयुगेन अलकवृन्देन च जुष्टस्य वक्त्रस्य श्रीर्यासां ता नार्यश्च कनकमय्या मेखलया कटिसूत्रेण विरेजुः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**सर्व इति** । सर्वे जनाः नराः सुराणाम् इव रुक् कान्तिर् येषां ते, मणि-कुण्डलादीनां द्वन्द्वः, ततो मत्वर्थीयो ऽच्, मणि-कुण्डलाभ्यां सहिताः स्रगादयो येषाम् इति वा, तथा-भूताः विरेजुः । नार्यस् तु कुण्डल-युगेन अलक-बृन्देन च जुष्टा वक्त्रस्य श्रीर् यासां तथा-भूताः कनक-मेखलया उपलक्षिताश् च विरेजुः ॥ २४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1555,9 +1887,15 @@ _________________
 जनाः पुमांसः ॥२४॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-सर्वे इति ॥ सुराणामिव रुक् कान्तिर्येषां ते तथा मणिकुण्डभ्यां सहिताः स्रगादयो येषां ते सर्वे जना विरेजुः तथा कुण्डलयुगेन अलकवृन्देन च जुष्टस्य वक्त्रस्य श्रीर्यासां ता नार्यश्च कनकमय्या मेखलया कटिसूत्रेण विरेजुः ।
+*sarve* — all; *janāḥ* — the men; *sura* — like the demigods; *rucaḥ* — whose effulgent complexions; *maṇi* — jeweled; *kuṇḍala* — with earrings; *srak* — flower garlands; *uṣṇīṣa* — turbans; *kañcuka* — jackets; *dukūla* — silk garments; *mahā*-*arghya* — very precious; *hārāḥ* — and pearl necklaces; *nāryaḥ* — the women; *ca* — and; *kuṇḍala* — of earrings; *yuga* — with pairs; *alaka*-*vṛnda* — and locks of hair; *juṣṭa* — adorned; *vaktra* — of whose faces; *śriyaḥ* — the beauty; *kanaka* — gold; *mekhalayā* — with belts; *virejuḥ* — shone brilliantly.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**All the men there shone like demigods. They were adorned with jeweled earrings, flower garlands, turbans, waistcoats, silk dhotīs and valuable pearl necklaces. The lovely faces of the women were beautified by their matched earrings and locks of hair, and they all wore golden belts.**
+</details>
 </details>
 </details>
 
@@ -1570,8 +1908,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau (vv. 25–26)</summary>
 
@@ -1587,15 +1923,20 @@ Then the priests of great virtue, the *sadasyas* versed in the Vedas, brahmins, 
 
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**अथेति** । महत् शीलं सुस्वभावः सद्वृत्तिर् वा येषां ते ऋत्विगादयः पूजिताः सन्तः, हे नृप ! तम् अनुज्ञाप्य तद्-अनुज्ञाम् उपादायेत्य् अर्थः, स्व-धामानि स्व-गृहाणि ययुः ॥ २५ ॥
-</details>
-
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 अथावभृथस्नानानन्तरम् ॥२५॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**अथेति** । महत् शीलं सुस्वभावः सद्वृत्तिर् वा येषां ते ऋत्विगादयः पूजिताः सन्तः, हे नृप ! तम् अनुज्ञाप्य तद्-अनुज्ञाम् उपादायेत्य् अर्थः, स्व-धामानि स्व-गृहाणि ययुः ॥ २५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1612,6 +1953,7 @@ Then the priests of great virtue, the *sadasyas* versed in the Vedas, brahmins, 
 **महा-शीलाः** परम-कुलीनाः ॥२५-३०॥
 </details>
 </details>
+</details>
 
 #### श्लोक-२६
 
@@ -1622,8 +1964,6 @@ Then the priests of great virtue, the *sadasyas* versed in the Vedas, brahmins, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -1655,6 +1995,13 @@ _________________
 तं युधिष्ठिरम् ॥२६-२७॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+अथेति युग्मम् ॥ हे नृप ! ये समागताः पूजिताश्च ते महाशीलाः सुस्वभावाः महाशाला इति पाठे परमकूलीनाः ऋत्विगादयः अथानन्तरं तं राजानमनुज्ञाप्य पृष्ट्वा स्वधामानि ययुः ।
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
 लोकपालाः श्रीब्रह्मादयः, तेषां देवान्तर्गतत्वे\ऽपि पृथगुक्तिः पूजाविशेषाद्यपेक्षय तं श्री-युधिष्ठिरं स्वधामानि स्व-स्व-गृहान्, हे नृपेति यज्ञसमाप्त्य्-आदिना सन्तोषात् ॥२६॥ ।
@@ -1665,9 +2012,15 @@ _________________
 हरिः सर्व-दोष-हरो रूप-गुणादिना स्वस्यापि मनोहरः श्री-कृष्णः तस्य दासो भक्तस् तस्य, अत एव राजा चासौ ऋषिश् च सर्वज्ञानादि-पूर्णस् तस्येति राजसूय-महोदयस्य तस्य सर्व-गुण-पूर्णतादिकं सूचितम् अत एव प्रशंसन्तो\ऽपि नैवातृप्यन् किन्तु प्रीत्यानारतम् एव प्रशंसन्ति स्मेत्य् अर्थः । तत्र दृष्टान्तः मर्त्या मरण-धर्मा नित्यं रोगार्तः अमृतं मरणादि-दुःख-हरं परम-सुख-करं च दिव्य-रसं पिबन् यथा न तृप्यति, तद्वत् ॥२६-२७॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-अथेति युग्मम् ॥ हे नृप ! ये समागताः पूजिताश्च ते महाशीलाः सुस्वभावाः महाशाला इति पाठे परमकूलीनाः ऋत्विगादयः अथानन्तरं तं राजानमनुज्ञाप्य पृष्ट्वा स्वधामानि ययुः ।
+*atha* — then; *ṛtvijaḥ* — the priests; *mahā*-*śīlāḥ* — of exalted character; *sadasyāḥ* — the officials of the sacrifice; *brahma* — of the *Vedas*; *vādinaḥ* — expert authorities; *brahma* — the *brāhmaṇas*; *kṣatriya* — *kṣatriyas*; *viṭ* — *vaiśyas*; *śūdrāḥ* — and *śūdras*; *ājānaḥ* — the kings; *ye* — who; *samāgatāḥ* — had come; *deva* — the demigods; *ṛṣi* — sages; *pitṛ* — forefathers; *bhūtāni* — and ghostly spirits; *loka* — of the planets; *pālāḥ* — the rulers; *saha* — with; *anugāḥ* — their followers; *pūjitāḥ* — worshiped; *tam* — from him; *anujñāpya* — taking permission; *sva* — their own; *dhāmāni* — to the abodes; *yayuḥ* — they went; *nṛpa* — O King (Parīkṣit).
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Then the highly cultured priests, the great Vedic authorities who had served as sacrificial witnesses, the specially invited kings, the brāhmaṇas, kṣatriyas, vaiśyas, śūdras, demigods, sages, forefathers and mystic spirits, and the chief planetary rulers and their followers — all of them, having been worshiped by King Yudhiṣṭhira, took his permission and departed, O King, each for his own abode.**
+</details>
 </details>
 </details>
 
@@ -1680,8 +2033,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1704,16 +2055,6 @@ They were not satiated with praising the great splendour and success of the Raja
 परीक्षिद्राजने! अमृतपान माडुत्ता-माडुत्ता मनुष्यनु तृप्तनागदिरुवन्तॆये हरिदासनाद, राजर्षियाद युधिष्ठिरन राजसूय यागवन्नु ऎष्टु हॊगळिदरू जनरिगॆ तृप्तिये आगुत्तिरलिल्ल. ॥27॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**हरिदासस्येति** । राज-सूय-महोत्सवं प्रशंसन्तो नातृप्यन्, यथा मर्त्यः अमृतं पिबन् न तृप्यति तद्-वत् ॥ २६,२७ ॥
-</details>
-
-<details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
-
-हरिः सर्व-दोष-हरो रूप-गुणादिना च सर्व-मनोहरः श्री-कृष्णस् तस्य दासो भक्तस् तस्य, अत एव राजा चासौ ऋषिश् च सर्वज्ञानादि-पूर्णस् तस्य, इति राजसूय-महोदयस्य सर्व-गुणतादिकं सूचितम् । अत एवं प्रशंसन्तः स्तुवन्तो\ऽपि नैवातृप्यन्, प्रीत्यानारतम् एव प्रशंसन्ति स्मेत्य् अर्थः । तत्र दृष्टान्तः---मर्त्या मरण-धर्मा नित्य-रोगार्तो\ऽमृतं मरण-दुःखादि-हरं परम-सुख-करं च दिव्य-रसं पिबन् यथा न तृप्यति, तद्वत् ॥२७॥
-</details>
-
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 ऋत्विजः आचान्तं कृताचमनं कृष्णया द्रौपद्या सहितं तं राजानं गङ्गायां स्नापयांचक्रुः ।  
@@ -1722,6 +2063,32 @@ They were not satiated with praising the great splendour and success of the Raja
 २९ ॥ इत्थमिति ॥ इत्थं धर्मसुतो राजा युधिष्ठिरः अन्यैर्दुस्तरमपि मनोरथं राजसूयसमाप्तीच्छारूपं महार्णवं कृष्णेन कर्णधारस्थानीयेन समुत्तीर्य समाप्य गतज्वरो निश्चिन्त आसीत् ।  
 ३० ॥ एकदेति ॥ एकदा अच्युते आत्मा मनो यस्य तस्य युधिष्ठिरस्यान्तःपुरे श्रियं सम्पदं तथा राजसूयस्य महित्वं च वीक्ष्य स्वस्य तदभावात् दुर्योधनः अतप्यत् ।  
 ३१ ॥ यस्मिन्निति ॥ यस्मिन्नन्तःपुरे विश्वसृजा विश्वकर्मणा मयेन भगवता वा उपक्लृप्ता रचिता नानाविधा नरेन्द्रार्दीनां योग्या लक्ष्मीर्लक्ष्म्योभोग्या विभूतयो भान्ति । पूर्वसवर्णदीर्घः आर्षः । ताभिर्विभूतिभिः सह द्रुपदराजसुता द्रौपदी पतीन्
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**हरिदासस्येति** । राज-सूय-महोत्सवं प्रशंसन्तो नातृप्यन्, यथा मर्त्यः अमृतं पिबन् न तृप्यति तद्-वत् ॥ २६,२७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
+
+हरिः सर्व-दोष-हरो रूप-गुणादिना च सर्व-मनोहरः श्री-कृष्णस् तस्य दासो भक्तस् तस्य, अत एव राजा चासौ ऋषिश् च सर्वज्ञानादि-पूर्णस् तस्य, इति राजसूय-महोदयस्य सर्व-गुणतादिकं सूचितम् । अत एवं प्रशंसन्तः स्तुवन्तो\ऽपि नैवातृप्यन्, प्रीत्यानारतम् एव प्रशंसन्ति स्मेत्य् अर्थः । तत्र दृष्टान्तः---मर्त्या मरण-धर्मा नित्य-रोगार्तो\ऽमृतं मरण-दुःखादि-हरं परम-सुख-करं च दिव्य-रसं पिबन् यथा न तृप्यति, तद्वत् ॥२७॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*hari* — of Lord Kṛṣṇa; *dāsasya* — of the servant; *rāja*-*ṛṣeḥ* — of the saintly King; *rājasūya* — of the Rājasūya sacrifice; *mahā*-*udayam* — the great celebration; *na* — not; *eva* — indeed; *atṛpyan* — they became satiated; *praśaṁsantaḥ* — glorifying; *piban* — drinking; *martyaḥ* — a mortal man; *amṛtam* — immortal nectar; *yathā* — as.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**As they all glorified the wonderful Rājasūya-yajña performed by that great saintly King and servant of Lord Hari, they were not satiated, just as an ordinary man is never satiated when drinking nectar.**
+</details>
 </details>
 </details>
 
@@ -1734,8 +2101,6 @@ They were not satiated with praising the great splendour and success of the Raja
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1761,15 +2126,25 @@ But the closer friends as well as the kith and kin and also Krishna were importu
 बळिक युधिष्ठिरनु प्रयाण हॊरटिद्द तन्न सुहृदरन्नु, नॆण्टरिष्टरन्नु, बन्धुगळन्नु मत्तु श्रीकृष्णनन्नु अवर वियोगवन्नु सहिसिकॊळ्ळलारदॆ प्रेमदिन्द अवरॆल्लरन्नू तडॆहिडिदु इरिसिकॊण्डनु. ॥28॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**तत इति** । सुहृदश् च सम्बन्धिनो ज्ञातींश् च बान्धवांश् च जिगमिषून् प्रेम्णा निवारयामास, त्यागाद् विश्लेषात् कातरः प्रेम्णा च कृष्णं वारयामास ॥ २८ ॥
-</details>
-
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 तत ऋत्विग्-आदि-प्रस्थानोत्तरम् ॥२८॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तत इति ॥ ततः त्यागात् विश्लेषात् कातरो भीतः राजा युधिष्ठिरः सुहृदो मित्राणि संबन्धिनो विवाहाः बान्धवा गोत्रिणः तान् कृष्णं च प्रेम्णा निवासयामास ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**तत इति** । सुहृदश् च सम्बन्धिनो ज्ञातींश् च बान्धवांश् च जिगमिषून् प्रेम्णा निवारयामास, त्यागाद् विश्लेषात् कातरः प्रेम्णा च कृष्णं वारयामास ॥ २८ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1786,9 +2161,15 @@ But the closer friends as well as the kith and kin and also Krishna were importu
 इति तत्र सङ्क्षिप्ते क्रमः पुनर् उत्तरेणानेनैव प्रकरणेन ज्ञेयः ततस् तस्मात् ऋत्विगादीनां स्व-स्व-धाम-यानात् पश्चात् सुहृदः श्री-भीष्मादयः सम्बन्धिनो द्रुपदादयः बान्धवा मित्राणि तथा कृष्णं स्वयं भगवन्तं च तस्य निवासने पूर्वोक्तम् एव हेतुं कार्य-द्वारा विशिष्य दर्शयति त्यागे कातरः विरह-दुःखाद् भीतः इति ॥२८॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-तत इति ॥ ततः त्यागात् विश्लेषात् कातरो भीतः राजा युधिष्ठिरः सुहृदो मित्राणि संबन्धिनो विवाहाः बान्धवा गोत्रिणः तान् कृष्णं च प्रेम्णा निवासयामास ।
+*tataḥ* — then; *yudhiṣṭhiraḥ* *rājā* — King Yudhiṣṭhira; *suhṛt* — his friends; *sambandhi* — family members; *bāndhavān* — and relatives; *premṇā* — out of love; *nivārayām* *āsa* — stopped them; *kṛṣṇam* — Lord Kṛṣṇa; *ca* — and; *tyāga* — by separation; *kātaraḥ* — distressed.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**At that time Rājā Yudhiṣṭhira stopped a number of his friends, immediate family members and other relatives from departing, among them Lord Kṛṣṇa. Out of love Yudhiṣṭhira could not let them go, for he felt the pain of imminent separation.**
+</details>
 </details>
 </details>
 
@@ -1801,8 +2182,6 @@ But the closer friends as well as the kith and kin and also Krishna were importu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1832,15 +2211,20 @@ The Lord also, O dear prince, stayed there for the pleasure of the king, having 
 परीक्षितने! भगवान् श्रीकृष्णनु यदुवंशद वीरराद साम्बरे मॊदलादवरन्नु द्वारकॆगॆ कळिसि कॊट्टु, तानु युधिष्ठिरराजन अभिलाषॆयन्नु पूर्णगॊळिसलिक्कागि, अवनिगॆ आनन्दवन्नुण्टु माडुवुदक्कागि स्वल्पकाल अल्ले इरलु बयसिदनु. ॥29॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**भगवानिति** । तस्य युधिष्ठिरस्य प्रियङ्करः प्रियं चिकीर्षुर् इति यावत्, कुशस्थलीं द्वारकां प्रति साम्बादीन् यदु-वीरान् प्रस्थाप्य प्रयाप्य, स्वयं तत्रैव अन्यानि कतिचिद् दिनानि अवात्सीत् उषितवान् ॥ २९ ॥
-</details>
-
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 तत्र युधिष्ठिर-नगरे । युधिष्ठिर-प्रियार्थम् ॥२९॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**भगवानिति** । तस्य युधिष्ठिरस्य प्रियङ्करः प्रियं चिकीर्षुर् इति यावत्, कुशस्थलीं द्वारकां प्रति साम्बादीन् यदु-वीरान् प्रस्थाप्य प्रयाप्य, स्वयं तत्रैव अन्यानि कतिचिद् दिनानि अवात्सीत् उषितवान् ॥ २९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1850,6 +2234,17 @@ The Lord also, O dear prince, stayed there for the pleasure of the king, having 
 <details><summary>जीव-गोस्वामी (लघु-वैष्णव-तोषणी)</summary>
 
 न च तेन स्वातन्त्र्य-भङ्गाच् छ्री-कृष्णस्य तत्रानिच्छा-शङ्कया प्रत्युत भक्त-प्रीतेर् एव तत्-प्रीतित्वात् प्रीतिर् एवाभूद् इत्य् आह---भगवान् अपीति । परम-स्वतन्त्रो\ऽपि तत्र इन्द्रप्रस्थे नितरां श्रीमहिषीवर्गसाहित्य्-आदिना अवात्सीत् यतस् तस्य परम-भक्तस्य श्री-युधिष्ठिरस्य प्रियङ्करः ननु द्वारका-वासिनाम् अपि चिर-विरहातुराणां प्रियाचरणं योग्यं तत्राह---प्रस्थाप्येति । तेषाम् आश्वासनार्थम् एवेति भावः । ननु तेषां प्रस्थापनेन कथं तेषाम् आश्वासनं स्यात् तत्राह---स्वान् स्वांश-भूतान् इति श्री-प्रद्युम्नस्य द्वारकायां स्थितत्वात् साम्बादीन् इत्य् उक्तं साम्बादिभिः पुत्रैस् तु तन्मातरो\ऽपि गृह्यन्ते ॥२९॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*bhagavān* — the Supreme Lord; *api* — and; *tatra* — there; *aṅga* — my dear (King Parīkṣit); *nyāvātsīt* — remained; *tat* — for his (Yudhiṣṭhira’s); *priyam* — pleasure; *karaḥ* — acting; *prasthāpya* — sending; *yadu*-*vīrān* — the heroes of the Yadu dynasty; *ca* — and; *sāmba*-*ādīn* — headed by Sāmba; *ca* — and; *kuśasthalīm* — to Dvārakā.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**My dear Parīkṣit, the Supreme Lord remained there for some time to please the King, after first sending Sāmba and the other Yadu heroes back to Dvārakā.**
+</details>
 </details>
 </details>
 
@@ -1862,8 +2257,6 @@ The Lord also, O dear prince, stayed there for the pleasure of the king, having 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1889,11 +2282,6 @@ Thus king Yudhishtira crossed, with the help of Krishna, the impassable sea of h
 हीगॆ धर्मनन्दननाद युधिष्ठिरनु दाटलु अत्यन्त दुस्तरवागिद्द मनोरथवॆम्ब महासमुद्रवन्नु भगवान् श्रीकृष्णन कृपाविशेषदिन्द सुलभवागि दाटि निश्चिन्तनादनु. ॥30॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**इत्थमिति** । सुदुस्तरं मनोरथं राज-सूय-चिकीर्षा-रूपं महार्णवं कृष्णेन कर्णधार-स्थानीयेन समुत्तीर्य गत-ज्वरो निश्चिन्त आसीत् ॥ ३० ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 गतज्वरो निश्चिन्त आसीत् ॥३०॥
@@ -1904,6 +2292,16 @@ Thus king Yudhishtira crossed, with the help of Krishna, the impassable sea of h
 इत्थं पूर्वोक्त-रीत्या ॥३०॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**इत्थमिति** । सुदुस्तरं मनोरथं राज-सूय-चिकीर्षा-रूपं महार्णवं कृष्णेन कर्णधार-स्थानीयेन समुत्तीर्य गत-ज्वरो निश्चिन्त आसीत् ॥ ३० ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
 श्री-कृष्णेन साक्षाद्-भगवता हेतुना सम्यक् सुखेन सम्पूर्णतया उत्तीर्य । धर्म-सुत इति तत्र तस्य योग्यता सूचिता ॥३०॥
@@ -1912,6 +2310,24 @@ Thus king Yudhishtira crossed, with the help of Krishna, the impassable sea of h
 <details><summary>जीव-गोस्वामी (लघु-वैष्णव-तोषणी)</summary>
 
 मनोरथ-महार्णवं यक्ष्ये विभूतीर् भवत इत्य् आरभ्य तद्देवदेवभगवतश् चरणारविन्देत्याद्यन्तेनोक्तलक्षणं कृष्णेन हेतुना सम्यक् सुखेन सम्पूर्णतया चोत्तीर्य ॥३०॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*ittham* — in this manner; *rājā* — the King; *dharma* — of the lord of religion (Yamarāja); *sutaḥ* — the son; *manaḥ*-*ratha* — of his desires; *mahā* — huge; *arṇavam* — the ocean; *su* — very; *dustaram* — difficult to cross; *samuttīrya* — successfully crossing; *kṛṣṇena* — through the agency of Lord Kṛṣṇa; *āsīt* — he became; *gata*-*jvaraḥ* — freed of his feverish condition.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Thus King Yudhiṣṭhira, the son of Dharma, was at last relieved of his burning ambition, having by the grace of Lord Kṛṣṇa successfully crossed the vast and formidable ocean of his desires.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The previous chapters of *Śrīmad-Bhāgavatam* clearly explain that King Yudhiṣṭhira intensely desired to demonstrate to the world the supremacy of Kṛṣṇa, the Supreme Personality of Godhead, and the blessings received by those who surrender to Him. To do this, King Yudhiṣṭhira performed the Rājasūya sacrifice, a very difficult task.
+
+Śrīla Prabhupāda writes in this connection: “In the material world, everyone has a particular type of desire to be fulfilled, but one is never able to fulfill his desires to his full satisfaction. But King Yudhiṣṭhira, because of his unflinching devotion to Kṛṣṇa, could fulfill all his desires successfully by the performance of the Rājasūya sacrifice. From the description of the Rājasūya yajña, it appears that such a function is a great ocean of opulent desires. It is not possible for an ordinary man to cross over such an ocean; nevertheless, by the grace of Lord Kṛṣṇa, King Yudhiṣṭhira was able to cross over it very easily, and thus he became freed from all anxieties.”
+</details>
 </details>
 </details>
 
@@ -1924,8 +2340,6 @@ Thus king Yudhishtira crossed, with the help of Krishna, the impassable sea of h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1951,14 +2365,6 @@ On a certain day, Duryodhana was greatly troubled at heart to note the splendour
 हागॆ उळिदुकॊण्डवरल्लि दुर्योधननू ऒब्बनु. ऒन्दु दिन भगवन्तन परमप्रेमि युधिष्ठिर राजन अन्तःपुरद सौन्दर्य-सम्पत्तन्नू, राजसूय यज्ञदिन्द प्राप्तवाद महत्ववन्नु नोडिद दुर्योधनन मनस्सु मत्सरदिन्द कुदियतॊडगितु. ॥31॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**एकदेति** । अच्युते भगवति आत्मा मनो यस्य तस्य युधिष्ठिरस्याऽन्तःपुरे श्रियं सम्पदं राज-सूयस्य महत्त्वं चाऽवलोक्य [^v9]दुर्योधनो ऽतप्यत्[^v9] ॥ ३१ ॥
-
-[^v9]: B आलोक्य
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 अच्युते आत्मा यस्य तस्य ॥३१॥
@@ -1968,6 +2374,19 @@ On a certain day, Duryodhana was greatly troubled at heart to note the splendour
 
 अन्तःपुरे पुरवद् विस्तीर्णे विमाने\ऽतस् तन्-मध्ये । तस्य युधिष्ठिरस्य ॥३१॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**एकदेति** । अच्युते भगवति आत्मा मनो यस्य तस्य युधिष्ठिरस्याऽन्तःपुरे श्रियं सम्पदं राज-सूयस्य महत्त्वं चाऽवलोक्य [^v9]दुर्योधनो ऽतप्यत्[^v9] ॥ ३१ ॥
+
+[^v9]: B आलोक्य
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1983,6 +2402,17 @@ On a certain day, Duryodhana was greatly troubled at heart to note the splendour
 
 दुर्योधन-मान-भङ्ग-प्रकारम् आह---एकदेति । अच्युतात्मनः कृष्णासक्त-मनसः ॥३१॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*ekadā* — one day; *antaḥ*-*pure* — within the palace; *tasya* — his (Mahārāja Yudhiṣṭhira’s); *vīkṣya* — observing; *duryodhanaḥ* — Duryodhana; *śrīyam* — opulence; *atapyat* — he was pained; *rājasūyasya* — of the Rājasūya sacrifice; *mahitvam* — the greatness; *ca* — and; *acyuta*-*ātmanaḥ* — of him (King Yudhiṣṭhira) whose very soul was Lord Acyuta.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**One day Duryodhana, while observing the riches of King Yudhiṣṭhira’s palace, felt greatly disturbed by the magnificence of both the Rājasūya sacrifice and its performer, the King, whose life and soul was Lord Acyuta.**
+</details>
+</details>
 </details>
 
 #### श्लोक-३२
@@ -1996,8 +2426,6 @@ On a certain day, Duryodhana was greatly troubled at heart to note the splendour
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2015,6 +2443,18 @@ In that harem shine all phases of splendour that may be found in the cities of p
 
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+नरेन्द्रादीनां लक्ष्मीर् लक्ष्म्यो विभूतयो विश्वसृजा मयेनोपकॢप्ता विरचिताः । ताभिः सह । कुरु-राड् दुर्योधनोऽतप्यत् ॥३२॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+यस्मिन्नन्तःपुरे । ताभिर्नरेन्द्रादिविभूतिभिः । यस्यां द्रुपदराजसुतायाम् । कुरुराट् कुरुनगरहस्तिनापुरेश इत्य् अर्थः ॥३२॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः [यान्त्रिकम्]</summary>
 
 श्रियम् एव प्रपञ्चयन् तत्-परितापम् आह — **यस्मिन्निति** द्वाभ्याम् । यस्मिन्न् अन्तःपुरे विश्वसृजा विश्वकर्मणा उपक्लृप्ताः रचिताः नाना-विधाः नरेन्द्रादीनां लक्ष्म्यः भोग्य-भोगोपकरण-भोग-स्थानादि-लक्ष्म्यः भान्ति, द्रुपद-राज-सुता द्रौपदी ताभिः लक्ष्मीभिः [^v10]पतिम् उपतस्थे[^v10] पर्यचरत्, यस्यां द्रुपद-राज-सुतायां विषक्तम् आसक्तं हृदयं यस्य सः, कुरु-राट् दुर्योधनः अतप्यत् ॥ ३२ ॥
@@ -2027,16 +2467,9 @@ In that harem shine all phases of splendour that may be found in the cities of p
 
 यस्मिन्नन्तःपुरे लक्ष्मीः सम्पदः ताभिरुपलक्षिताः पतीन् कुरुराट् दुर्योधनः ॥३२ ॥ 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-नरेन्द्रादीनां लक्ष्मीर् लक्ष्म्यो विभूतयो विश्वसृजा मयेनोपकॢप्ता विरचिताः । ताभिः सह । कुरु-राड् दुर्योधनोऽतप्यत् ॥३२॥
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-यस्मिन्नन्तःपुरे । ताभिर्नरेन्द्रादिविभूतिभिः । यस्यां द्रुपदराजसुतायाम् । कुरुराट् कुरुनगरहस्तिनापुरेश इत्य् अर्थः ॥३२॥
-</details>
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2052,6 +2485,17 @@ In that harem shine all phases of splendour that may be found in the cities of p
 
 नरेन्द्रादीनां लक्ष्म्यः सम्पदो नाना-विधा भान्ति । विश्वसृजा मयेनोपकॢप्ता विरचिता । ताभिर् लक्ष्मीभिः सहिता द्रौपदी । यस्यां यासु लक्ष्मीषु विषक्त-हृदयः मात्सर्याविष्ट-चित्तः कुरु-राड् दुर्योधनः ॥३२॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yasmin* — in which (palace); *nara*-*indra* — of the kings among men; *ditija*-*indra* — of the kings of the demons; *sura*-*indra* — and of the kings of the demigods; *lakṣmīḥ* — the opulences; *nānā* — variegated; *vibhānti* — were manifest; *kila* — indeed; *viśva*-*sṛjā* — by the cosmic manufacturer (Maya Dānava); *upakḷptāḥ* — provided; *tābhiḥ* — with them; *patīn* — her husbands, the Pāṇḍavas; *drupada*-*rāja* — of King Drupada; *sutā* — the daughter, Draupadī; *upatasthe* — served; *yasyām* — to whom; *viṣakta* — attached; *hṛdayaḥ* — whose heart; *kuru*-*rāṭ* — the Kuru prince, Duryodhana; *atapyat* — lamented.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**In that palace all the collected opulences of the kings of men, demons and gods were brilliantly manifest, having been brought there by the cosmic inventor, Maya Dānava. With those riches Draupadī served her husbands, and Duryodhana, the prince of the Kurus, lamented because he was very much attracted to her.**
+</details>
+</details>
 </details>
 
 #### श्लोक-३३
@@ -2065,8 +2509,6 @@ In that harem shine all phases of splendour that may be found in the cities of p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2106,6 +2548,23 @@ _________________
 परीक्षितने! पाण्डवरिगागि मयनिन्द निर्मिसिकॊट्टिद्द आ सभाभवनदल्लि नरेन्द्रर, दैत्येन्द्रर मत्तु सुरेन्द्रर वैभववु ऎद्दुकाणुत्तित्तु. नाना प्रकारद भोगसामग्रिगळु आ सभाभवनदल्लिद्दु, अवुगळ मूलक द्रौपदियु तन्न पतिगळ सेवॆ माडुत्तिद्दळु. अन्तह राजभवनदल्लि आ दिनगळल्लि श्रीकृष्णन साविरारु राणियरु वासिसुत्तिद्दरु. अवरु नितम्बगळ भार दिन्द निधानवागि नडॆयुत्तिद्दरु. आग अवर काल्गॆज्जॆगळ झण-झण निनादवु ऎल्लॆडॆ व्यापिसित्तु. सुन्दरवाद कटिभागवुळ्ळ अवरु धरिसिद्द बिळिय मुत्तिन हारगळु कुचगळिगॆ लेपितवाद कुङ्कुम केसरियिन्दागि कॆम्पागि काणुत्तिद्दवु. कुण्डलगळु मत्तु मुङ्गुरुळुगळ नलिदाटदिन्द अवर मुखद शोभॆयु इन्नू हॆच्चागुत्तित्तु. इन्तह वैभववन्नु कण्ड दुर्योधननु अन्तह वैभववु तनगिल्लवल्ल ऎन्दु परितपिसिदनु. परीक्षितने! निज हेळबेकॆन्दरॆ, दुर्योधनन मनस्सु द्रौपदियल्लि आसक्तवागिद्दुदे अवन सन्तापक्कॆ मुख्य कारणवागित्तु. ॥32-33॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**महिषी-सहस्रम्** इति बहुत्वोपलक्षणम् । **क्वणद्भिर्** **अङ्घ्रिभिः शोभा** यस्य । **मध्ये** **सुचारु** सुचारु-मध्यम् इत्य् अर्थः । **कुच-कुङ्कुमैः शोणा हारा** यस्य तत् । **श्रीमन्ति मुखानि** यस्य तत् । **चलैः कुण्डलैः कुन्तलैश् चाढ्यं** सम्पन्नम् अशोभतेति शेषः ॥३३॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+*तदा* यज्ञान्तोत्सवे । *इत्य् अर्थ* इति-मध्य-शब्दस्यैद्-अन्तत्वं निपात्यते । **मध्यं सुचारु** यस्य तन्-मध्ये सुचारु इति विग्रहाद् इति ध्येयम् ॥३३-३५॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+यस्मिन्निति ॥ यस्मिंश्चान्तःपुरे तदा दुर्योधनपरिहासकाले श्रोणीभरेण नितम्बभरेण च हेतुना शनकैर्गच्छदिति शेषः । क्वणद्भिः आभरणैः शब्दं कुर्वद्भिरङ्घ्रिभिः शोभा यस्य तत् मध्ये सुचारु चारुमध्यमित्यर्थः । कुचकुङ्कुमैः शोणा हारा यस्य तत् श्रीमन्ति मुखानि यस्य तत् प्रचलैः चपलैः कुण्डलैः कुन्तलैश्चाढ्यं सम्पन्नं मधुपतेः श्रीकृष्णस्य महिषीणां सहस्रमशोभतेति शेषः । इदं च बहुत्वोपलक्षणम् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः [यान्त्रिकम्]</summary>
 
 **यस्मिन्निति** । तदा दुर्योधन-परिताप-काले यस्मिन्न् अन्तःपुरे यदु-पतेः कृष्णस्य महिषी-सहस्रं पत्नी-सहस्रं परितापावहत्वेनाऽऽसीद् इति शेषः । सहस्रम् इति बहुत्वोपलक्षणम् । कथम्-भूतम् ? श्रोणी-भरेण नितम्ब-भरेण शनकैः क्वणद्भिः चरण-आभरण-ध्वनन-पूर्वकं चलद्भिः अङ्घ्रिभिः शोभा यस्य तत्, मध्ये सुचारु चारु-मध्यम् इत्य् अर्थः । कुच-कुङ्कुमैः शोणाः [^v11]हाराः[^v11] यस्य तत्, [^v12]श्रीमन्ति शोभा-युक्तानि मुखानि यस्य तत्[^v12], चपलैः कुण्डलैः कुन्तलैश् चाऽऽढ्यं सम्पन्नम् ॥ ३३ ॥
@@ -2120,16 +2579,9 @@ _________________
 
 मधुपतेः कृष्णस्य महिषीसहस्रम् आस्ते इत्यर्थः । अनेन महत्त्वं कथितं तस्मिन् अन्तःपुरे श्रियं दृष्ट्वा दुर्योधनः अतप्यदिति पूर्वेणान्वयः ॥ ३३ ॥ स्
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**महिषी-सहस्रम्** इति बहुत्वोपलक्षणम् । **क्वणद्भिर्** **अङ्घ्रिभिः शोभा** यस्य । **मध्ये** **सुचारु** सुचारु-मध्यम् इत्य् अर्थः । **कुच-कुङ्कुमैः शोणा हारा** यस्य तत् । **श्रीमन्ति मुखानि** यस्य तत् । **चलैः कुण्डलैः कुन्तलैश् चाढ्यं** सम्पन्नम् अशोभतेति शेषः ॥३३॥
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-*तदा* यज्ञान्तोत्सवे । *इत्य् अर्थ* इति-मध्य-शब्दस्यैद्-अन्तत्वं निपात्यते । **मध्यं सुचारु** यस्य तन्-मध्ये सुचारु इति विग्रहाद् इति ध्येयम् ॥३३-३५॥
-</details>
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2146,9 +2598,20 @@ _________________
 महिषीणां सहस्रम् सहस्राणि श्रीमन्ति मुखानि यस्य तत् व्यराजतेति शेषः ॥३३॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-यस्मिन्निति ॥ यस्मिंश्चान्तःपुरे तदा दुर्योधनपरिहासकाले श्रोणीभरेण नितम्बभरेण च हेतुना शनकैर्गच्छदिति शेषः । क्वणद्भिः आभरणैः शब्दं कुर्वद्भिरङ्घ्रिभिः शोभा यस्य तत् मध्ये सुचारु चारुमध्यमित्यर्थः । कुचकुङ्कुमैः शोणा हारा यस्य तत् श्रीमन्ति मुखानि यस्य तत् प्रचलैः चपलैः कुण्डलैः कुन्तलैश्चाढ्यं सम्पन्नं मधुपतेः श्रीकृष्णस्य महिषीणां सहस्रमशोभतेति शेषः । इदं च बहुत्वोपलक्षणम् ।
+*yasmin* — in which; *tadā* — at that time; *madhu* — of Mathurā; *pateḥ* — of the Lord; *mahiṣī* — the queens; *sahasram* — thousands; *śroṇī* — of their hips; *bhareṇa* — with the weight; *śanakaiḥ* — slowly; *kvaṇat* — tinkling; *aṅghri* — of whose feet; *śobham* — the charm; *madhye* — at the middle (the waist); *su*-*cāru* — very attractive; *kuca* — from their breasts; *kuṅkuma* — with the *kuṅkuma* powder; *śoṇa* — reddened; *hāram* — whose pearl necklaces; *śrī*-*mat* — beautiful; *mukham* — whose faces; *pracala* — moving; *kuṇḍala* — with earrings; *kuntala* — and locks of hair; *āḍhyam* — richly endowed.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Lord Madhupati’s thousands of queens were also staying in the palace. Their feet moved slowly, weighed down by their hips, and the bells on their feet tinkled charmingly. Their waists were very slender, the kuṅkuma from their breasts reddened their pearl necklaces, and their swaying earrings and flowing locks of hair enhanced the exquisite beauty of their faces.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Prabhupāda writes: “After looking at such beauties in the palace of King Yudhiṣṭhira, Duryodhana became envious. He became especially envious and lustful upon seeing the beauty of Draupadī because he had cherished a special attraction for her from the very beginning of her marriage with the Pāṇḍavas. In the marriage selection assembly of Draupadī, Duryodhana had also been present, and with other princes he had been very much captivated by the beauty of Draupadī, but he had failed to achieve her.”
+</details>
 </details>
 </details>
 
@@ -2161,8 +2624,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2180,6 +2641,13 @@ In some part of the sabha constructed by Maya the emperor Dharmaraja was seen in
 
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**क्वापि** कदाचित् स विरेज इति शेषः । **स्वस्य चक्षुषा** हिताहित-ज्ञापकेन ॥३४-३५॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः [यान्त्रिकम्]</summary>
 
 **सभायामिति** । क्वापि कदाचित् मयेन दत्तायां, मय-विद्यायाम् इति पाठे विद्या-प्रभाव-रचितायाम् इत्य् अर्थः । स्व-चक्षुषा हित-अहित-ज्ञापकेन कृष्णेन परिवृतो रेजे इति शेषः ॥ ३४ ॥
@@ -2189,11 +2657,9 @@ In some part of the sabha constructed by Maya the emperor Dharmaraja was seen in
 
 स्वचक्षुषा नेत्रभूतेन ॥ ३४-३७॥ 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**क्वापि** कदाचित् स विरेज इति शेषः । **स्वस्य चक्षुषा** हिताहित-ज्ञापकेन ॥३४-३५॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2234,6 +2700,22 @@ In some part of the sabha constructed by Maya the emperor Dharmaraja was seen in
 
 स्वस्य चक्षुषा हिताहित-ज्ञापकेन कृष्णेनापि वृतः । व्यरोचतेति शेषः ॥३४॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*sabhāyām* — in the assembly hall; *maya* — by Maya Dānava; *kḷptāyām* — constructed; *kva* *api* — on one occasion; *dharma*-*sutaḥ* — the son of Yamarāja (Yudhiṣṭhira); *adhirāṭ* — the emperor; *vṛtaḥ* — accompanied; *anugaiḥ* — by his attendants; *bandhubhiḥ* — by his family members; *ca* — and; *kṛṣṇena* — by Lord Kṛṣṇa; *api* — also; *sva* — his own; *cakṣuṣā* — eye; *āsīnaḥ* — seated; *kāñcane* — made of gold; *sākṣāt* — in person; *āsane* — on a throne; *maghavān* — Lord Indra; *iva* — as if; *pārameṣṭhya* — of Brahmā, or of supreme rulership; *śriyā* — with the opulences; *juṣṭaḥ* — joined; *stūyamānaḥ* — being praised; *ca* — and; *vandibhiḥ* — by the court poets.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**It so happened that Emperor Yudhiṣṭhira, the son of Dharma, was sitting just like Indra on a golden throne in the assembly hall built by Maya Dānava. Present with him were his attendants and family members, and also Lord Kṛṣṇa, his special eye. Displaying the opulences of Brahma himself, King Yudhiṣṭhira was being praised by the court poets.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Śrīdhara Svāmī explains that Lord Kṛṣṇa is described here as Yudhiṣṭhira’s special eye since He advised the King on what was beneficial and what was not.
+</details>
+</details>
 </details>
 
 #### श्लोक-३५
@@ -2269,14 +2751,17 @@ _________________
 ऒन्दु दिन राजाधिराजनाद युधिष्ठिर महाराजनु तन्न अनुजरिन्दलू, सम्बन्धिगळिन्दलू, तन्न कण्मणियू, परमहितैषियू आद भगवान् श्रीकृष्णनॊडनॆ मयसभॆयल्लि स्वर्णसिंहासनदल्लि देवेन्द्रनन्तॆ विराजमाननागिद्दनु. अवनल्लिद्द भोग-सामग्रिगळू, राज्यलक्ष्मियू ब्रह्मन ऐश्वर्यक्कॆ समानवागित्तु. वन्दीजनरु अवनन्नु स्तुतिसुत्तिद्दरु. ॥34-35॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+सभायामिति युग्मम् ॥ तस्मिन्नन्तःपुरे मयदानवेन क्लृप्तायां सभायां क्वापि कदाचित् अनुजैर्बन्धुभिश्च स्वचक्षुषा चक्षुर्वद्वर्द्धिता हितज्ञापकेन श्रीकृष्णेनापि परिवृतः पारमेष्ठ्यश्रिया चक्रवर्तियोग्यछत्रचामरादिशोभया जुष्टः सेवितः वन्दिभिश्च स्तूयमानः काञ्चने आसने आसीनः अधिराज् राजा धर्मसुतो युधिष्ठिरः साक्षात् मघवानिन्द्र इव विरेजे ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः [यान्त्रिकम्]</summary>
 
 किञ्च **आसीन इति** । पारमेष्ठ्य-श्रिया चतुर्मुख-सम्पत्-सदृशा श्रिया जुष्टः सेवितः इन्द्र इव आसीनः उपविष्टवान् ॥ ३५ ॥
 </details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-सभायामिति युग्मम् ॥ तस्मिन्नन्तःपुरे मयदानवेन क्लृप्तायां सभायां क्वापि कदाचित् अनुजैर्बन्धुभिश्च स्वचक्षुषा चक्षुर्वद्वर्द्धिता हितज्ञापकेन श्रीकृष्णेनापि परिवृतः पारमेष्ठ्यश्रिया चक्रवर्तियोग्यछत्रचामरादिशोभया जुष्टः सेवितः वन्दिभिश्च स्तूयमानः काञ्चने आसने आसीनः अधिराज् राजा धर्मसुतो युधिष्ठिरः साक्षात् मघवानिन्द्र इव विरेजे ।
 </details>
 </details>
 
@@ -2289,8 +2774,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2318,14 +2801,6 @@ _________________
 अदे समयक्कॆ अभिमानियाद दुर्योधननु तन्न तम्मन्दिराद दुःशासनरे मॊदलादवरॊन्दिगॆ अल्लिगॆ बन्दनु. अवन तलॆयल्लि किरीट, कत्तिनल्लि हारगळु, कैयल्लि खड्गविद्दु, अवनु क्रोधगॊण्डु द्वारपालकरन्नु तिरस्करिसुत्ता प्रवेशिसिदनु. ॥36॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**तत्रेति** । किरीट-माले अस्य स्त इति तथा, मानी साहङ्कारः, असिः खड्गो हस्ते यस्य सः, भ्रातृभिः दुश्शासनादिभिः [^v13]परीतः[^v13] परिवृतः, नृपान् क्षिपन् निन्दन्, तत्र सभायां न्यविशत् विवेश । रुषेति पाठे द्वार-पालान् क्षिपन्न् इत्य् अर्थः ॥ ३६ ॥
-
-[^v13]: K,T,W omit परीतः
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 मानी साहङ्कारः । किरीटं च माला च विद्येते यस्य सः । न्यविशत् विवेश । क्षिपन् द्वाः-स्थादीन् अधिक्षिपन् ॥३६॥
@@ -2335,6 +2810,24 @@ _________________
 
 तत्र सभायाम् ॥३६॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तत्रेति ॥ मानी साहंकारः भ्रातृभिर्दुःशासनादिभिः परीतः परिवृतः असिहस्तः किरीटं च माला च विद्येते यस्येति किरीटमाली । यद्वा । महार्घ्यकिरीटमालाः किरीटाग्राणि तद्वान् । प्रशंसायामिनिः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**तत्रेति** । किरीट-माले अस्य स्त इति तथा, मानी साहङ्कारः, असिः खड्गो हस्ते यस्य सः, भ्रातृभिः दुश्शासनादिभिः [^v13]परीतः[^v13] परिवृतः, नृपान् क्षिपन् निन्दन्, तत्र सभायां न्यविशत् विवेश । रुषेति पाठे द्वार-पालान् क्षिपन्न् इत्य् अर्थः ॥ ३६ ॥
+
+[^v13]: K,T,W omit परीतः
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2353,9 +2846,20 @@ _________________
 क्षिपन् द्वाःस्थादीनाक्रोशन् ॥३६॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-तत्रेति ॥ मानी साहंकारः भ्रातृभिर्दुःशासनादिभिः परीतः परिवृतः असिहस्तः किरीटं च माला च विद्येते यस्येति किरीटमाली । यद्वा । महार्घ्यकिरीटमालाः किरीटाग्राणि तद्वान् । प्रशंसायामिनिः ।
+*tatra* — there; *duryodhanaḥ* — Duryodhana; *mānī* — proud; *parītaḥ* — surrounded; *bhrātṛbhiḥ* — by his brothers; *nṛpa* — O King; *kirīṭa* — wearing a crown; *mālī* — and a necklace; *nyaviśat* — entered; *asi* — a sword; *hastaḥ* — in his hand; *kṣipan* — insulting (the doorkeepers); *ruṣā* — angrily.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Proud Duryodhana, holding a sword in his hand and wearing a crown and necklace, angrily went into the palace in the company of his brothers, O King, insulting the doorkeepers as he entered.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Prabhupāda writes that Duryodhana “was always in an envious and angry mood, and therefore, on a slight provocation, he spoke sharply with the doorkeepers and became angry.”
+</details>
 </details>
 </details>
 
@@ -2368,8 +2872,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -2390,11 +2892,6 @@ _________________
 आ सभा भवनदल्लि मयनु निर्मिसिद मायॆयिन्दागि दुर्योधननु मोहितनागि नॆलवन्नु जलवॆन्दू भ्रमिसि तन्न बट्टॆगळन्नु ऎत्ति हिडिदनु हागू जलवन्नु नॆलवॆन्दु तिळिदु अदरल्लि बिद्दुबिट्टनु. ॥37॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**स्थल इति** । शत्रूणां जल-स्थल-बुद्धि-विपर्यास-कारिणीं सभां आविशन् दुर्योधनस् तावत् स्थले जल-भ्रान्त्येति शेषः, वस्त्रान्तम् अभ्यगृह्णाद् उद्धृतवान्, तथा क्वचित् स्थले जलं मत्वा न्यपतत्, तथा जले च स्थल-वद्-भ्रान्त्या न्यपतत् । जल-विषयक-ज्ञानस्य स्थल-विषयक-ज्ञान-सारूप्य-ज्ञापनाय वत्-करणम् । तद्-आत्मिकया भ्रान्त्येत्य् अर्थः । भ्रान्तौ कारणं वदन् विशिनष्टि — मयस्य मायया विमोहित इति ॥ ३७ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 तत्र स्थले वस्त्रान्तम् अभ्यगृह्णाद् आकुञ्चितवान् । कुतः? तस्मिन् स्थले एव भ्रान्त्या जलं मत्वा जले चापतत् । कुतः? स्थलवद्-भ्रान्त्या ॥३७-३८॥
@@ -2404,6 +2901,16 @@ _________________
 
 आकुञ्चितवान् सङ्कोचितवान् । तत्र हेतुमाशङ्कते---कुत इति । भ्रान्तिर् अपि कुतस् तत्राह---मयमायेत्यादि ॥३७॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**स्थल इति** । शत्रूणां जल-स्थल-बुद्धि-विपर्यास-कारिणीं सभां आविशन् दुर्योधनस् तावत् स्थले जल-भ्रान्त्येति शेषः, वस्त्रान्तम् अभ्यगृह्णाद् उद्धृतवान्, तथा क्वचित् स्थले जलं मत्वा न्यपतत्, तथा जले च स्थल-वद्-भ्रान्त्या न्यपतत् । जल-विषयक-ज्ञानस्य स्थल-विषयक-ज्ञान-सारूप्य-ज्ञापनाय वत्-करणम् । तद्-आत्मिकया भ्रान्त्येत्य् अर्थः । भ्रान्तौ कारणं वदन् विशिनष्टि — मयस्य मायया विमोहित इति ॥ ३७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2455,6 +2962,17 @@ _________________
 
 स्थले वस्त्रान्तम् अभ्यगृह्णात् आकुञ्चितवान् तस्मिन् स्थल एव जलं मत्वा तथा जले चापतत् । कुतः ? तस्मिन् जलेऽपि स्थलवत् स्थल इव या भ्रान्तिस् तया स्थलं मत्वेत्य् अर्थः । मयस्य माया द्वेष्टृ-जन-विज्ञापनी शक्तिर् या तया विमोहितः ॥३७॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*sthale* — on solid ground; *abhyagṛhṇāt* — he picked up; *vastra* — of his garment; *antam* — the end; *jalam* — water; *matvā* — thinking; *sthale* — and in another place; *apatat* — he fell; *jale* — into water; *ca* — and; *sthala* — solid ground; *vat* — as if; *bhrāntyā* — by the illusion; *maya* — of Maya Dānava; *māyā* — by the magic; *vimohitaḥ* — bewildered.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Bewildered by the illusions created through Maya Dānava’s magic, Duryodhana mistook the solid floor for water and lifted the end of his garment. And elsewhere he fell into the water, mistaking it for the solid floor.**
+</details>
+</details>
 </details>
 
 #### श्लोक-३८
@@ -2466,8 +2984,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2497,15 +3013,20 @@ Bheema saw and laughed at him: so also did the ladies and other princes, though 
 अवनु बिद्दुदन्नु नोडि भीमसेन, राणियरु हागू नॆरॆदिद्द राजरॆल्लरू नगतॊडगिदरु. युधिष्ठिरनु नगबारदॆन्दु तडॆयत्तिद्दरू, अवरिगॆ श्रीकृष्णन सङ्केत-अनुमोदनॆयू दॊरकित्तु. ॥38॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**जहासेति** । तम् एवम्-भूतं दुर्योधनं दृष्ट्वा भीमः जहास हसितवान् । तथा अन्ये नृपाश् च राज्ञा युधिष्ठिरेण निवार्यमाणा अपि भगवता अनुमोदिताः “तं पश्यत” इत्य् एवं प्रबोधिताः जहसुः ॥ ३८ ॥
-</details>
-
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 तं दुर्योधनम् ॥३८॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**जहासेति** । तम् एवम्-भूतं दुर्योधनं दृष्ट्वा भीमः जहास हसितवान् । तथा अन्ये नृपाश् च राज्ञा युधिष्ठिरेण निवार्यमाणा अपि भगवता अनुमोदिताः “तं पश्यत” इत्य् एवं प्रबोधिताः जहसुः ॥ ३८ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2525,6 +3046,22 @@ Bheema saw and laughed at him: so also did the ladies and other princes, though 
 
 स्त्र्य्-आदयोऽपि जहसुः । राज्ञा नेत्रेङ्गितेन मा हसतेति निवार्यमाणा अपि । कुतः ? कृष्णेनानुमोदिताः हसतेति भ्रुवा दत्तानुमतय इत्य् अर्थः ॥३८॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*jahāsa* — laughed; *bhīmaḥ* — Bhīma; *tam* — him; *dṛṣṭvā* — seeing; *striyaḥ* — the women; *nṛ*-*patayaḥ* — kings; *apare* — and others; *nivāryamāṇāḥ* — being checked; *api* — even though; *aṅga* — my dear (Parīkṣit); *rājñā* — by the King (Yudhiṣṭhira); *kṛṣṇa* — by Lord Kṛṣṇa; *anumoditāḥ* — approved.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**My dear Parīkṣit, Bhīma laughed to see this, and so did the women, kings and others. King Yudhiṣṭhira tried to stop them, but Lord Kṛṣṇa showed His approval.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Viśvanātha Cakravartī mentions that King Yudhiṣṭhira tried to check the laughter by glancing at the women and Bhīma. Lord Kṛṣṇa, however, gave approval with a gesture of His eyebrows. The Lord had come to the earth to remove the burden of wicked kings, and this incident was not unrelated to the Lord’s purpose.
+</details>
+</details>
 </details>
 
 #### श्लोक-३९
@@ -2540,8 +3077,6 @@ Bheema saw and laughed at him: so also did the ladies and other princes, though 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2580,11 +3115,6 @@ _________________
 इदरिन्द दुर्योधननु नाचिकॊण्डु अवन रोम रोमगळॆल्ल क्रोधदिन्द उरियतॊडगितु. अवनु तलॆतग्गिसिकॊण्डु, एनन्नू मातनाडदॆ हस्तिनापुरक्कॆ हॊरटु होदनु. ई घटनॆयन्नु नोडि सत्पुरुषरल्लि हाहाकारवॆद्दितु. धर्मराज युधिष्ठिरन मनस्सु खिन्नवायितु. परीक्षितने! इदॆल्लवू नडॆदरू श्रीकृष्णनु सुम्मनिद्दनु. यावुदे प्रकारदिन्द भूभारवु तग्ग बेकॆम्बुदे अवन इच्छॆयित्तु. निजहेळबेकादरॆ अवन मायॆयिन्दले दुर्यो धननिगॆ अन्तह भ्रमॆ उण्टागित्तु. ॥39॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**स इति** । स दुर्योधनः लज्जितो ऽधोमुखः गजाह्वयं हास्तिनपुरं ययौ । तदा सुमहान् उच्चैः “हा हा दुर्योधनो ऽवमानितः” इति शेषः, इत्य् एवं-विधः शब्दो बभूव । विमना इवाऽभवत्, इव-शब्दो ऽनतिरिक्तार्थकः ॥ ३९ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 भुवो भरं भारं जिहीर्षुर् इति । अद्य सम्पादितेन कलह-बीजेन कुरूणां संहारं करिष्यामीति मत्वेति । किं च, यस्य दृशा दृष्टि-मात्रेण दुर्योधनो भ्रमति स्म भ्रान्तिं प्राप । मय-माया तु निमित्त-मात्रम् । स भू-भार-हरण-बीजं दुर्योधनस्य भ्रमं भीमादि-हास्येन च तस्य पराभवं विधाय तूष्णीम् आसीद् इत्य् अर्थः ॥३९॥
@@ -2596,6 +3126,27 @@ _________________
 
 स दुर्योधनः । बीजहेतुम् आह---किं चेति । यस्य कृष्णस्य । स कृष्णः । तस्य दुर्योधनस्य । इत्य् अर्थ इति---भीमं हास्यास्त वारितवान् दुर्योधनं च न सांत्वितवानिति भावः ॥३९॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+युधिष्ठिरादीन् उपतस्थे सेवितवती । राज्ञो देवांस्तवात्तङ् यस्यां विभूतियुक्तायां द्रौपद्यां विषक्तं हृदयं यस्य सः कुरुराट् दुर्योधनोऽतप्यत् ।  
+दुर्योधनः रुषा द्वारपालादीन् क्षिपन् क्रोशन् हे नृप ! तत्र सभायां न्यविशत् । तङभाव आर्षः ।  
+स्थल इति ॥ सभानिर्माणकर्त्रा मयेन यो हि कश्चिद्दृष्टचित्तोऽत्र प्रविशेत्स एवं भ्रान्तो भवत्विति काचिन्माया देवतारूपा तत्र स्थापिता । तया विमोहितः सः स्थले एव भ्रान्त्या जलं मत्वा तत्रैव स्थलेऽपि वस्त्रान्तम् अभ्यगृह्णात् आकुञ्चितवान् । इत्येकवाक्येऽपि स्थलशब्दद्वयान्वयः सह्यः । तथास्थलवद्‌भ्रान्त्या जलमेव स्थलं मत्वा जले च अपतत् । अत्राधिचेपभयादेव द्वाःस्थादयो मार्गदर्शनार्थं नागमन्निति ज्ञेयम् ।  
+३८ ॥ स इति ॥ स दुर्योधनः तेनोपहासेन व्रीडितो लज्जितः अत एव अवाग्वदनः अधोमुखः रुषा क्रोधाग्निना ज्वलन् तूष्णीं राजानं प्रति स्वगमनप्रश्नादिकमकृत्त्वैव सभातो निष्क्रम्य गजाह्वयं हस्तिनापुरं ययौ । तस्माद्दुष्टानिष्टशङ्कासूचकः भाव्यनर्थसूचको वा सतां सत्पुरुषाणां हा हेति महान् शब्दोऽभूत् । अजातशत्रुर्युधिष्ठिरः विमना इव । इव एवार्थे । अजातशत्रुत्वात्तद्दुःखेन दुःखितः अभवत् ।  
+३९ ॥ बभूवेत्यर्द्धम् ॥ भुवो भरं भारं समुज्जिहीर्षुः अद्य सम्पादितेन कलहबीजेन कुरूणां संहारं करिष्यामीति मत्वा भगवान् श्रीकृष्णस्तु तूष्णीमेव बभूव । यस्य
+
+जहासेति ॥ अङ्ग हे राजन् ! तमेवंभूतं दुर्योधनं दृष्ट्वा भीमो जहास् तथा स्त्रियः परे नृपतयश्च राज्ञा युधिष्ठिरेण निवार्यमाणा अपि कृष्णेनानुमोदिताः कटाक्षेण प्रेरिताः सन्तो जहसुः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**स इति** । स दुर्योधनः लज्जितो ऽधोमुखः गजाह्वयं हास्तिनपुरं ययौ । तदा सुमहान् उच्चैः “हा हा दुर्योधनो ऽवमानितः” इति शेषः, इत्य् एवं-विधः शब्दो बभूव । विमना इवाऽभवत्, इव-शब्दो ऽनतिरिक्तार्थकः ॥ ३९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2612,15 +3163,20 @@ _________________
 भुवो भारं हर्तुम् इच्छुः कलह-बीजोत्थापनाद् इति भावः । यस्य दृशा दृष्टि-मात्रेणैव दुर्योधनो भ्रमति स्म । मयमाया तु निमित्त-मात्रम् इति भावः ॥३९॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-युधिष्ठिरादीन् उपतस्थे सेवितवती । राज्ञो देवांस्तवात्तङ् यस्यां विभूतियुक्तायां द्रौपद्यां विषक्तं हृदयं यस्य सः कुरुराट् दुर्योधनोऽतप्यत् ।  
-दुर्योधनः रुषा द्वारपालादीन् क्षिपन् क्रोशन् हे नृप ! तत्र सभायां न्यविशत् । तङभाव आर्षः ।  
-स्थल इति ॥ सभानिर्माणकर्त्रा मयेन यो हि कश्चिद्दृष्टचित्तोऽत्र प्रविशेत्स एवं भ्रान्तो भवत्विति काचिन्माया देवतारूपा तत्र स्थापिता । तया विमोहितः सः स्थले एव भ्रान्त्या जलं मत्वा तत्रैव स्थलेऽपि वस्त्रान्तम् अभ्यगृह्णात् आकुञ्चितवान् । इत्येकवाक्येऽपि स्थलशब्दद्वयान्वयः सह्यः । तथास्थलवद्‌भ्रान्त्या जलमेव स्थलं मत्वा जले च अपतत् । अत्राधिचेपभयादेव द्वाःस्थादयो मार्गदर्शनार्थं नागमन्निति ज्ञेयम् ।  
-३८ ॥ स इति ॥ स दुर्योधनः तेनोपहासेन व्रीडितो लज्जितः अत एव अवाग्वदनः अधोमुखः रुषा क्रोधाग्निना ज्वलन् तूष्णीं राजानं प्रति स्वगमनप्रश्नादिकमकृत्त्वैव सभातो निष्क्रम्य गजाह्वयं हस्तिनापुरं ययौ । तस्माद्दुष्टानिष्टशङ्कासूचकः भाव्यनर्थसूचको वा सतां सत्पुरुषाणां हा हेति महान् शब्दोऽभूत् । अजातशत्रुर्युधिष्ठिरः विमना इव । इव एवार्थे । अजातशत्रुत्वात्तद्दुःखेन दुःखितः अभवत् ।  
-३९ ॥ बभूवेत्यर्द्धम् ॥ भुवो भरं भारं समुज्जिहीर्षुः अद्य सम्पादितेन कलहबीजेन कुरूणां संहारं करिष्यामीति मत्वा भगवान् श्रीकृष्णस्तु तूष्णीमेव बभूव । यस्य
+*saḥ* — he, Duryodhana; *vrīḍitaḥ* — embarrassed; *avāk* — held down; *vadanaḥ* — whose face; *ruṣā* — with anger; *jvalan* — burning; *niṣkramya* — exiting; *tūṣṇīm* — silently; *prayayau* — he went off; *gaja*-*āhvayam* — to Hastināpura; *hā*-*hā* *iti* — “alas, alas”; *śabdaḥ* — the sound; *su*-*mahān* — very great; *abhūt* — arose; *satām* — from the saintly persons; *ajāta*-*śatruḥ* — King Yudhiṣṭhira; *vimanāḥ* — depressed; *iva* — somewhat; *abhavat* — became; *babhūva* — was; *tūṣṇīm* — silent; *bhagavān* — the Supreme Lord; *bhuvaḥ* — of the earth; *bharam* — the burden; *samujjihīrṣuḥ* — wanting to remove; *bhramati* *sma* — (Duryodhana) became deluded; *yat* — whose; *dṛśā* — by the glance.
+</details>
 
-जहासेति ॥ अङ्ग हे राजन् ! तमेवंभूतं दुर्योधनं दृष्ट्वा भीमो जहास् तथा स्त्रियः परे नृपतयश्च राज्ञा युधिष्ठिरेण निवार्यमाणा अपि कृष्णेनानुमोदिताः कटाक्षेण प्रेरिताः सन्तो जहसुः ।
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Humiliated and burning with anger, Duryodhana turned his face down, left without uttering a word and went back to Hastināpura. The saintly persons present loudly cried out, “Alas, alas!” and King Yudhiṣṭhira was somewhat saddened. But the Supreme Lord, whose mere glance had bewildered Duryodhana, remained silent, for His intention was to remove the burden of the earth.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Prabhupāda writes: “When Duryodhana left in such an angry mood, everyone regretted the incident, and King Yudhiṣṭhira also became very sorry. But despite all occurrences, Kṛṣṇa was silent. He did not say anything against or in favor of the incident. It appeared that Duryodhana had been put into illusion by the supreme will of Lord Kṛṣṇa, and this was the beginning of the enmity between the two sects of the Kuru dynasty. This appeared to be a part of Kṛṣṇa’s plan in His mission to decrease the burden of the world.”
+</details>
 </details>
 </details>
 
@@ -2633,8 +3189,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2662,18 +3216,6 @@ Thus I have told thee what you asked me about on this point, how the ill-will of
 परीक्षितने! आ महा राजसूय यज्ञदल्लि दुर्योधननिगॆ एकॆ मत्सरवुण्टागित्तु? ऎन्दु नीनु केळिद्दॆयल्ल! अदॆल्लवन्नु नानु निनगॆ विस्तारवागि तिळिसिद्देनॆ. ॥40॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-प्रश्नस्य उत्तरम् उक्तं निगमयति — **एतदिति** । हे राजन् ! यद् अहं त्वया पृष्टः तस्य एतद् उत्तरं तुभ्यम् इतीत्थम् अभिहितम् । किं तत् ? यद् दुर्योधनस्य दौरात्म्यं युधिष्ठिर-सम्पद्-अवलोकन-ज-परिताप-रूपं दौर्जन्यम् ॥ ४० ॥
-
-इति श्री-मद्-भागवते महा-पुराणे दशम-स्कन्धे उत्तरार्धे श्री-वीर-राघव-विदुषा लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां पञ्च-सप्ततितमो ऽध्यायः ॥ ७५ ॥
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-॥ इति श्रीमद्भागवतव्याख्याने दशमस्कन्धे श्रीसुदर्शनसूरिकृतशुकपक्षीये पञ्चसप्ततितमोऽध्यायः ॥ ७५ ॥ 
-</details>
-
 <details><summary>अनुवाद (समाप्ति)</summary>
 
 इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां दशमस्कन्धे उत्तरार्धे दुर्योधनमानभङ्गो नाम पञ्चसप्ततितमोऽध्यायः॥ ७५॥
@@ -2697,6 +3239,23 @@ Thus I have told thee what you asked me about on this point, how the ill-will of
 
 इति श्रीमद्-भागवत-भावार्थ-दीपिका-प्रकाशे दशम-स्कन्धोत्तरार्धे पञ्चसप्ततितमो\ऽध्यायः ॥७५॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+प्रश्नस्य उत्तरम् उक्तं निगमयति — **एतदिति** । हे राजन् ! यद् अहं त्वया पृष्टः तस्य एतद् उत्तरं तुभ्यम् इतीत्थम् अभिहितम् । किं तत् ? यद् दुर्योधनस्य दौरात्म्यं युधिष्ठिर-सम्पद्-अवलोकन-ज-परिताप-रूपं दौर्जन्यम् ॥ ४० ॥
+
+इति श्री-मद्-भागवते महा-पुराणे दशम-स्कन्धे उत्तरार्धे श्री-वीर-राघव-विदुषा लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां पञ्च-सप्ततितमो ऽध्यायः ॥ ७५ ॥
+</details>
+
+<details><summary>श्रीसुदर्शनसूरिः</summary>
+
+॥ इति श्रीमद्भागवतव्याख्याने दशमस्कन्धे श्रीसुदर्शनसूरिकृतशुकपक्षीये पञ्चसप्ततितमोऽध्यायः ॥ ७५ ॥ 
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2744,5 +3303,21 @@ Thus I have told thee what you asked me about on this point, how the ill-will of
 
 
 (१०.७६)
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*etat* — this; *te* — to you; *abhihitam* — spoken; *rājan* — O King; *yat* — what; *pṛṣṭaḥ* — asked; *aham* — I; *iha* — in this regard; *tvayā* — by you; *suyodhanasya* — of Suyodhana (Duryodhana); *daurātmyam* — the dissatisfaction; *rājasūye* — during the Rājasūya; *mahā*-*kratau* — the great sacrifice.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**I have now replied to your question, O King, concerning why Duryodhana was dissatisfied on the occasion of the great Rājasūya sacrifice.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+*Thus end the purports of the humble servants of His Divine Grace A.C. Bhaktivedanta Swami Prabhupāda to the Tenth Canto, Seventy-fifth Chapter, of the* Śrīmad-Bhāgavatam, *entitled “Duryodhana Humiliated.”*
+</details>
 </details>
 </details>

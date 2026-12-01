@@ -14,6 +14,18 @@ title = "२२ बलिवामनसंवादः"
 
 _Bali praises the Lord. Prahlada visits Him: ordered to the region of Sutala, Bali goes with Prahlada, Hari watching at the entrance of Bali's court there._
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Chapter Summary</summary>
+
+The summary of this Twenty-second Chapter is as follows. The Supreme Personality of Godhead was pleased by the behavior of Bali Mahārāja. Thus the Lord placed him on the planet Sutala, and there, after bestowing benedictions upon him, the Lord agreed to become his doorman.
+
+Bali Mahārāja was extremely truthful. Being unable to keep his promise, he was very much afraid, for he knew that one who has deviated from truthfulness is insignificant in the eyes of society. An exalted person can suffer the consequences of hellish life, but he is very much afraid of being defamed for deviation from the truth. Bali Mahārāja agreed with great pleasure to accept the punishment awarded him by the Supreme Personality of Godhead. In Bali Mahārāja’s dynasty there were many *asuras* who because of their enmity toward Viṣṇu had achieved a destination more exalted than that of many mystic *yogīs.* Bali Mahārāja specifically remembered the determination of Prahlāda Mahārāja in devotional service. Considering all these points, he decided to give his head in charity as the place for Viṣṇu’s third step. Bali Mahārāja also considered how great personalities give up their family relationships and material possessions to satisfy the Supreme Personality of Godhead. Indeed, they sometimes even sacrifice their lives for the satisfaction of the Lord, just to become His personal servants. Accordingly, by following in the footsteps of previous *ācāryas* and devotees, Bali Mahārāja perceived himself successful.
+
+While Bali Mahārāja, having been arrested by the ropes of Varuṇa, was offering prayers to the Lord, his grandfather Prahlāda Mahārāja appeared there and described how the Supreme Personality of Godhead had delivered Bali Mahārāja by taking his possessions in a tricky way. While Prahlāda Mahārāja was present, Lord Brahmā and Bali’s wife, Vindhyāvali, described the supremacy of the Supreme Lord. Since Bali Mahārāja had given everything to the Lord, they prayed for his release. The Lord then described how a nondevotee’s possession of wealth is a danger whereas a devotee’s opulence is a benediction from the Lord. Then, being pleased with Bali Mahārāja, the Supreme Lord offered His disc to protect Bali Mahārāja and promised to remain with him.
+</details>
+</details>
 </details>
 
 #### श्लोक-१
@@ -30,8 +42,6 @@ _Bali praises the Lord. Prahlada visits Him: ordered to the region of Sutala, Ba
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -54,14 +64,6 @@ Sri Suka said:—Thus worsted by the Lord, Bali the Asura, O king, though compel
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — ऎलै परीक्षितने! हीगॆ भगवन्तनु बलियन्नु बहळवागि तिरस्करिसि माताडिदरू बलियु धैर्यदिन्द कदललिल्ल. स्वल्पवादरू ऎदॆगुन्ददॆ निर्भयनागि इन्तॆन्दनु ॥1॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं भगवतोपाब्धो बलिः तं उवाचेत्य् आह मुनिः - **एवम्** इति । हे राजन् ! इत्थं भगवता विप्रकृतः विप्रलब्धः भिद्यमानः सत्याच् चाल्यमानो ऽपि बलिर् अभिन्नम् अचलितं मनो यस्य सः, अविक्लवम् अदीनं गम्भीरं [^v1]वचो भगवन्तं प्रत्य् आह[^v1]॥ १ ॥
-
-[^v1]: W वचआह
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 द्वाविंशे तु प्रसन्नः सन् प्रस्थाप्य सुतलं बलिम् ।
@@ -75,6 +77,19 @@ Sri Suka said:—Thus worsted by the Lord, Bali the Asura, O king, though compel
 विप्रकृतोऽपकृतः भिद्यमणः सत्त्वाच् चाल्यमानः ॥१॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं भगवतोपाब्धो बलिः तं उवाचेत्य् आह मुनिः - **एवम्** इति । हे राजन् ! इत्थं भगवता विप्रकृतः विप्रलब्धः भिद्यमानः सत्याच् चाल्यमानो ऽपि बलिर् अभिन्नम् अचलितं मनो यस्य सः, अविक्लवम् अदीनं गम्भीरं [^v1]वचो भगवन्तं प्रत्य् आह[^v1]॥ १ ॥
+
+[^v1]: W वचआह
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 बलि-प्रह्लादयोर् विन्द्यावलि-पद्मजयोर् अपि ।
@@ -86,6 +101,17 @@ Sri Suka said:—Thus worsted by the Lord, Bali the Asura, O king, though compel
 ततस् तद्-द्वारि तत्-प्रेम-पशैर् बद्धः सदावसत् ॥
 
 एवम् अनेन प्रकारेण विप्रकृतोऽपकृतः भिद्यमणः सत्त्वाच् चाल्यमानः ॥१॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*śukaḥ* *uvāca* — Śrī Śukadeva Gosvāmī said; *evam* — thus, as aforementioned; *viprakṛtaḥ* — having been put into difficulty; *rājan* — O King; *baliḥ* — Mahārāja Bali; *bhagavatā* — by the Personality of Godhead Vāmanadeva; *asuraḥ* — the King of the *asuras*; *bhidyamānaḥ* *api* — although situated in this uncomfortable position; *abhinna*-*ātmā* — without being disturbed in body or mind; *pratyāha* — replied; *aviklavam* — undisturbed; *vacaḥ* — the following words.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śukadeva Gosvāmī said: O King, although the Supreme Personality of Godhead was superficially seen to have acted mischievously toward Bali Mahārāja, Bali Mahārāja was fixed in his determination. Considering himself not to have fulfilled his promise, he spoke as follows.**
+</details>
 </details>
 </details>
 
@@ -105,8 +131,6 @@ Sri Suka said:—Thus worsted by the Lord, Bali the Asura, O king, though compel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -140,15 +164,26 @@ _________________
 दैत्यराज बलिने कहा—देवताओंके आराध्यदेव! आपकी कीर्ति बड़ी पवित्र है। क्या आप मेरी बातको असत्य समझते हैं? ऐसा नहीं है। मैं उसे सत्य कर दिखाता हूँ। आप धोखेमें नहीं पड़ेंगे। आप कृपा करके अपना तीसरा पग मेरे सिरपर रख दीजिये॥ २॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-वच एवाह - **यद् उत्तम-श्लोकेत्य् आदिभिः** दशभिः । हे उत्तम-श्लोक? मे मयोक्तं वचो यदि यद्य् अपि भवान् व्यलीकम् अनृतं मन्यते तथापि हे सुरर्षभ ! तत् सत्यम् एवाहं करोमि तद् उक्तं प्रलम्भनं न भवतु मम शीर्ष्णि तृतीयं निजं पदं निधेहि ॥ २ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 हे उत्तम-श्लोकेति कटाक्षः । मम वच ईरितं प्रतिश्रुतं न तावद् व्यलीकम् । त्वय कपटेन वामनतया भिक्षित्वा रूपान्तरस्याविष्कृतत्वात् । एवम् अपि यदि भवान् व्यलीकं मन्यते, तथापि ऋतम् एवाहं करोमि । मद्-उक्तं विप्रलम्भनं न भवतु । मे शीर्ष्णि निजं तृतीयं पदं कुरु । न च द्वाभ्यां विश्वं क्रान्तवतो मे तव शिरः पाद-पर्याप्तं न भवतीति मन्येथाः । वित्तेन चेत् पद-द्वयं जातं तर्हीदम् अधिकम् एव स्यात् । वित्ताद् अपि वित्तवतोऽधिकत्वाद् इति भावः ॥२॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+यदीति ॥ हे उत्तमश्लोकेति हे सुरवर्येति च कटाक्षः । यद्यपि ममेरितं प्रतिश्रुतं वचो व्यलीकमनृतं तावन्न भवति । त्वया कपटेन वामनतया भिक्षित्वा ग्रहणसमये रूपान्तरस्याविष्कृतत्वात् तथापि यदि भवान् व्यलीकं मन्यते तदा तद्वचनं प्रलम्भनं वञ्चनपरं यथा ऋतं सत्यमेव करोमि कथं तत्राह निजं तृतीयं पदं मे शीर्ष्णि कुर्विति । नच द्वाभ्यां पद्ध्यां विश्वं क्रान्तवतो मे तव शिरः पदपर्याप्तं कथं स्यादिति मन्तव्यं वित्तेन चेत्पदद्वयपूर्तिर्जाता तर्हीदमधिकमेव स्यात् । वित्तापेक्षयाऽपि वित्तवतोऽधिकत्वादिति भावः ।  
+अहो इति ॥ अहो त्वत्प्रणामस्य प्रभावो यस्मै प्रणामाय कृतः समुद्यम एव प्रपन्नानां शरणमागतानां भक्तानां योऽर्थोऽभिमतः पुरुषार्थस्तस्य विधौ अभक्तेऽपि तस्य संपादने समाहितः सावधानतया स्थितः येन प्रणामोद्यमेन लोकपालैरिन्द्रादिभिरमरैर्देवैः सत्त्वप्रधानैरप्यलब्धपूर्वो योऽनुग्रहः सोऽपसदे नीचे असुरे राजसे मय्यर्पितः त्वत्सर्वस्वमपहर्तुं विष्णुरयमागत इति यदाहं गुरुमुखादश्रौषं तदा त्वत्प्रणामार्थमुद्यममकार्षम् । किन्त्वसुराणां गुरोश्च चित्तखेदभयात् प्रणामं नाकार्षं
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+वच एवाह - **यद् उत्तम-श्लोकेत्य् आदिभिः** दशभिः । हे उत्तम-श्लोक? मे मयोक्तं वचो यदि यद्य् अपि भवान् व्यलीकम् अनृतं मन्यते तथापि हे सुरर्षभ ! तत् सत्यम् एवाहं करोमि तद् उक्तं प्रलम्भनं न भवतु मम शीर्ष्णि तृतीयं निजं पदं निधेहि ॥ २ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
@@ -159,10 +194,20 @@ _________________
 मे **शीर्ष्णि** निजं **तृतीयं पदं कुरु** । न च «द्वाभ्यां विश्वं क्रान्तवतो मम तव शिरः पाद-पर्याप्तं न भवति» इति मन्येथाः । वित्तेन चेत् पद-द्वयं जातं, तर्हीदम् अधिकम् एव स्यात् । वित्ताद् अपि वित्त-स्वामिनोऽधिकत्वाद् इति भावः ॥२॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-यदीति ॥ हे उत्तमश्लोकेति हे सुरवर्येति च कटाक्षः । यद्यपि ममेरितं प्रतिश्रुतं वचो व्यलीकमनृतं तावन्न भवति । त्वया कपटेन वामनतया भिक्षित्वा ग्रहणसमये रूपान्तरस्याविष्कृतत्वात् तथापि यदि भवान् व्यलीकं मन्यते तदा तद्वचनं प्रलम्भनं वञ्चनपरं यथा ऋतं सत्यमेव करोमि कथं तत्राह निजं तृतीयं पदं मे शीर्ष्णि कुर्विति । नच द्वाभ्यां पद्ध्यां विश्वं क्रान्तवतो मे तव शिरः पदपर्याप्तं कथं स्यादिति मन्तव्यं वित्तेन चेत्पदद्वयपूर्तिर्जाता तर्हीदमधिकमेव स्यात् । वित्तापेक्षयाऽपि वित्तवतोऽधिकत्वादिति भावः ।  
-अहो इति ॥ अहो त्वत्प्रणामस्य प्रभावो यस्मै प्रणामाय कृतः समुद्यम एव प्रपन्नानां शरणमागतानां भक्तानां योऽर्थोऽभिमतः पुरुषार्थस्तस्य विधौ अभक्तेऽपि तस्य संपादने समाहितः सावधानतया स्थितः येन प्रणामोद्यमेन लोकपालैरिन्द्रादिभिरमरैर्देवैः सत्त्वप्रधानैरप्यलब्धपूर्वो योऽनुग्रहः सोऽपसदे नीचे असुरे राजसे मय्यर्पितः त्वत्सर्वस्वमपहर्तुं विष्णुरयमागत इति यदाहं गुरुमुखादश्रौषं तदा त्वत्प्रणामार्थमुद्यममकार्षम् । किन्त्वसुराणां गुरोश्च चित्तखेदभयात् प्रणामं नाकार्षं
+*śrī*-*baliḥ* *uvāca* — Bali Mahārāja said; *yadi* — if; *uttamaśloka* — O Supreme Lord; *bhavān* — Your good self; *mama* — my; *īritam* — promised; *vacaḥ* — words; *vyalīkam* — false; *sura*-*varya* — O greatest of all *suras* (demigods); *manyate* — You think so; *karomi* — I shall make it; *ṛtam* — truth; *tat* — that (promise); *na* — not; *bhavet* — will become; *pralambhanam* — cheating; *padam* — step; *tṛtīyam* — the third; *kuru* — just do it; *śīrṣṇi* — on the head; *me* — my; *nijam* — Your lotus feet.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Bali Mahārāja said: O best Personality of Godhead, most worshipable for all the demigods, if You think that my promise has become false, I shall certainly rectify matters to make it truthful. I cannot allow my promise to be false. Please, therefore, place Your third lotus footstep on my head.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Bali Mahārāja could understand the pretense of Lord Vāmanadeva, who had taken the side of the demigods and come before him as a beggar. Although the Lord’s purpose was to cheat him, Bali Mahārāja took pleasure in understanding how the Lord will cheat His devotee to glorify the devotee’s position. It is said that God is good, and this is a fact. Whether He cheats or rewards, He is always good. Bali Mahārāja therefore addressed Him as Uttamaśloka. “Your Lordship,” he said, “You are always praised with the best of selected verses. On behalf of the demigods, You disguised Yourself to cheat me, saying that You wanted only three paces of land, but later You expanded Your body to such an extent that with two footsteps You covered the entire universe. Because You were working on behalf of Your devotees, You do not regard this as cheating. Never mind. I cannot be considered a devotee. Nonetheless, because although You are the husband of the goddess of fortune You have come to me to beg, I must satisfy You to the best of my ability. So please do not think that I wanted to cheat You; I must fulfill my promise. I still have my body. When I place my body for Your satisfaction, please put Your third step on my head.” Since the Lord had covered the entire universe with two steps, one might ask how Bali Mahārāja’s head could be sufficient for His third step? Bali Mahārāja, however, thought that the possessor of wealth must be greater than the possession. Therefore although the Lord had taken all his possessions, the head of Bali Mahārāja, the possessor, would provide adequate place for the Lord’s third step.
+</details>
 </details>
 </details>
 
@@ -177,8 +222,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -201,11 +244,6 @@ _________________
 ननगॆ नरकक्कॆ होगलु अथवा राज्यभ्रष्टनाद बग्गॆ दुःख विल्ल. नानु पाशगळिन्द बन्धितनागि, अपारवाद दुःखसागरदल्लि मुळुगिदरू ननगॆ भयविल्ल. अर्थवॆल्लवू होगि दारिद्र्यबन्तॆन्दू, नीनु नन्नन्नु शिक्षिसुवॆयॆन्दू नानु अञ्जुवुदिल्ल. नानु भयपडुवुदु केवल अपयशस्सिगॆ मात्र. ॥3॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-सर्वतो रक्षणीयम् आत्मानं महीं समर्पयन् न बिभेषि किम् इत्य् अत आह - **बिभेमीति** । निरयादिभ्यो नाहं तथा बिभेमि, कथम्? यथा असाधुवादाद् अनृत-वदनाद् अपकीर्तेर् वा भृशम् उद्विजे तत्र पद-च्युतिः स्थान-भ्रंशः दुरत्ययाद् अनतिक्रमणीयात् व्यसनात् दुःखात् अर्थ-कृच्छ्रात् अर्थ-व्ययात् ॥ ३ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 ननु च,
@@ -215,11 +253,6 @@ _________________
 > आत्मानं सततं रक्षेद् दारैर् अपि धनैर् अपि ॥ 
 
 इत्य्-आदि-वचनाद् आत्म-भय-परिहाराय सर्वस्वं त्यज्यते, त्वं तु कुतो भीतः सन्न् आत्मानम् अर्पयस्यसे ? आह—बिभेमीति । असाधु-वादाद् अपकीर्तेर् यथाऽहं भृशम् उद्विजे, निरयादिभ्यो न तथा बिभेमि ॥३॥
-</details>
-
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-ननु किं वारुण-पाश-बन्ध-भयात् नरक-भयाद् वा आत्मानं दातुम् इच्छसि ? इति, तत्राह—बिभेमीति । अर्थ-कृच्छ्रात् द्रव्योपार्जन-कष्टात् । असाधु-वादाद् भगवद्-भक्ता ब्राह्मण-वञ्चका भवन्ति यथा बलिर् इति वैष्णव-लोक-दुष्कीर्ति-वादात् ॥३॥
 </details>
 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
@@ -235,6 +268,37 @@ _________________
 ५ ॥ यस्मिन्निति ॥ परोक्षहितकारित्वादेव यां मोक्षलक्षणां सिद्धिं फलमेकान्तयोगिनः अनन्यभक्तियोगनिष्ठा लेभिरे तां सिद्धिं बहवो विबुधेतराः असुराः रूढेन दृढेन यस्मिंस्त्वयि वैरानुबन्धेनैव लेभिरे ।  
 ६ ॥ तेनेति ॥ तेन भूरिकर्मणा अचिन्त्यानन्तविचेष्टितेन भवताऽहं निगृहीतो वशीकृतो वारुणैः पाशैर्बद्धश्च नातिव्रीडे लज्जां न प्राप्नोमि न च व्यथे व्यथामपि न प्राप्नोमि । त्वत्कृतनिग्रहादेर्मुक्ति कीर्ति-
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+सर्वतो रक्षणीयम् आत्मानं महीं समर्पयन् न बिभेषि किम् इत्य् अत आह - **बिभेमीति** । निरयादिभ्यो नाहं तथा बिभेमि, कथम्? यथा असाधुवादाद् अनृत-वदनाद् अपकीर्तेर् वा भृशम् उद्विजे तत्र पद-च्युतिः स्थान-भ्रंशः दुरत्ययाद् अनतिक्रमणीयात् व्यसनात् दुःखात् अर्थ-कृच्छ्रात् अर्थ-व्ययात् ॥ ३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+ननु किं वारुण-पाश-बन्ध-भयात् नरक-भयाद् वा आत्मानं दातुम् इच्छसि ? इति, तत्राह—बिभेमीति । अर्थ-कृच्छ्रात् द्रव्योपार्जन-कष्टात् । असाधु-वादाद् भगवद्-भक्ता ब्राह्मण-वञ्चका भवन्ति यथा बलिर् इति वैष्णव-लोक-दुष्कीर्ति-वादात् ॥३॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*bibhemi* — I do fear; *na* — not; *aham* — I; *nirayāt* — from a position in hell; *pada*-*cyutaḥ* — nor do I fear being deprived of my position; *na* — nor; *pāśa*-*bandhāt* — from being arrested by the ropes of Varuṇa; *vyasanāt* — nor from the distress; *duratyayāt* — which was unbearable for me; *na* — nor; *eva* — certainly; *artha*-*kṛcchrāt* — because of poverty, or scarcity of money; *bhavataḥ* — of Your Lordship; *vinigrahāt* — from the punishment I am now suffering; *asādhu*-*vādāt* — from defamation; *bhṛśam* — very much; *udvije* — I become anxious; *yathā* — as.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**I do not fear being deprived of all my possessions, living in hellish life, being arrested for poverty by the ropes of Varuṇa or being punished by You as much as I fear defamation.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Although Bali Mahārāja fully surrendered to the Supreme Personality of Godhead, he could not tolerate being defamed for cheating a *brāhmaṇa-brahmacārī.* Being quite alert in regard to his reputation, he thought deeply about how to prevent being defamed. The Lord, therefore, gave him the good counsel to prevent defamation by offering his head. A Vaiṣṇava does not fear any punishment. *Nārāyaṇa-parāḥ sarve na kutaścana bibhyati* (*Bhāg.* 6.17.28).
+</details>
+</details>
 </details>
 
 #### श्लोक-४
@@ -246,8 +310,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -277,15 +339,20 @@ _________________
 पूज्यतमनाद भगवन्तनु कॊडुव शिक्षॆयु पुरुषरिगॆ श्रेयस्करवॆन्दे नानु भाविसुत्तेनॆ. एकॆन्दरॆ, अन्तह शिक्षॆयन्नु मोहपरवशराद माता-पितृगळागली, सहोदर-सहृदयरागलि कॊडलाररु. ॥4॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-ननु, मया निगृहीतस्य तवाकीर्तिर् एव नेत्य् आह - **पुंसाम्** इति । योग्यतमेन अर्पितं कारितं दण्डम् अहं पुंसां श्लाघ्यतमं यशस्-करम् एव मन्ये हि यस्माद् यं दण्डं मात्रादयो ऽपि मयि नैवार्पयन्ति ॥ ४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 ननु मया निगृहीतत्वात् तवापकीर्तिर् जातैव ? नैवेत्य् आह—पुंसाम् इति । अर्हत्तमैर् अर्पितम् । यं दण्डं मात्रादयोऽपि न ह्य् आदिशन्ति नैवार्पयन्ति । हितैषिणा त्वया निगृहीतोऽहं श्लाध्य एवास्मीति भावः ॥४॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+ननु, मया निगृहीतस्य तवाकीर्तिर् एव नेत्य् आह - **पुंसाम्** इति । योग्यतमेन अर्पितं कारितं दण्डम् अहं पुंसां श्लाघ्यतमं यशस्-करम् एव मन्ये हि यस्माद् यं दण्डं मात्रादयो ऽपि मयि नैवार्पयन्ति ॥ ४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -299,6 +366,29 @@ _________________
 
 ननु मया निग्रहात् तव दुष्कीर्तिर् जायते वा ? इति, तत्राह—पुंसाम् इति । हितैषित्वात् दण्डयन्तोऽपि मात्रादयो यं दण्डम् आ सम्यक् प्रकारेण न दिशन्ति न ददति, मात्रादयो ऐहिक-हितैषिणोऽर्हत्तमास् तु पारलौकिक-हितैषिणो मातृ-कोटिभ्योऽप्य् अतिवत्सला इति भावः ॥४॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*puṁsām* — of men; *ślāghya*-*tamam* — the most exalted; *manye* — I consider; *daṇḍam* — punishment; *arhattama*-*arpitam* — given by You, the supreme worshipable Lord; *yam* — which; *na* — neither; *mātā* — mother; *pitā* — father; *bhrātā* — brother; *suhṛdaḥ* — friends; *ca* — also; *ādiśanti* — offer; *hi* — indeed.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Although a father, mother, brother or friend may sometimes punish one as a well-wisher, they never punish their subordinate like this. But because You are the most worshipable Lord, I regard the punishment You have given me as most exalted.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Punishment meted out by the Supreme Personality of Godhead is accepted by the devotee as the greatest mercy.
+
+*tat te ’nukampāṁ susamīkṣamāṇo  
+bhuñjāna evātma-kṛtaṁ vipākam  
+hṛd-vāg-vapurbhir vidadhan namas te  
+jīveta yo mukti-pade sa dāya-bhāk*
+
+“One who seeks Your compassion and thus tolerates all kinds of adverse conditions due to the *karma* of his past deeds, who engages always in Your devotional service with his mind, words and body, and who always offers obeisances to You is certainly a bona fide candidate for liberation.” (*Bhāg.* 10.14.8) A devotee knows that so-called punishment by the Supreme Personality of Godhead is only His favor to correct His devotee and bring him to the right path. Therefore the punishment awarded by the Supreme Personality of Godhead cannot be compared to even the greatest benefit awarded by one’s material father, mother, brother or friend.
+</details>
+</details>
 </details>
 
 #### श्लोक-५
@@ -310,8 +400,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -341,24 +429,45 @@ _________________
 नीनु अडगिकॊण्डे असुरराद नमगॆ उत्तमवाद शिक्षणवन्नु कॊडुत्ता इरुवॆ. अद्दरिन्द नीनु नमगॆ परम गुरुवागिरुवॆ. नावुगळु धन-कुल-बल मुन्ताद मदगळिन्द कुरुडरादाग नीनु आ वस्तुगळन्नु नम्मिन्द कसिदुकॊण्डु ज्ञानदृष्टियन्नु कॊडुवॆ. ॥5॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-किञ् च त्वम् अस्माकं अनुग्रहीतैवेत्य् आह - **त्वम्** इति । त्वम् अस्माकं पारोक्ष्यो गरुर-समक्षं हितकारी कथम् एतत् ज्ञातम्? इत्य् अत आह - यो भवान् अनेकैः शौर्य-वीर्यादि-प्रयुक्तैर् मदैरन्धानानाम् अस्माकम् विभ्रंशं तन्-मदापनोदकं चक्षुर् इवादिशत् ॥ ५ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 नन्व् अहं देवानां हितैषी, नासुराणाम् ? तत्राह—त्वं नूनम् इति । पारोक्ष्यः शत्रु-च्छलेन वर्तमानः ॥५॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+त्वमिति ॥ त्वन्नोऽस्माकमसुराणां पारोक्ष्यः शत्रुता प्रतीयामानोऽपि परमो गुरुर्हितकारी असि यो भवान् इति शेषः । अतो न मध्यमपुरुषः अनेकैः शौर्यवीर्यधनाभिजनादियुक्तैर्मदैरन्धानांमस्माकमैश्वर्यविभ्रंशात्मकं चक्षुरादिशत् दत्तवान् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+किञ् च त्वम् अस्माकं अनुग्रहीतैवेत्य् आह - **त्वम्** इति । त्वम् अस्माकं पारोक्ष्यो गरुर-समक्षं हितकारी कथम् एतत् ज्ञातम्? इत्य् अत आह - यो भवान् अनेकैः शौर्य-वीर्यादि-प्रयुक्तैर् मदैरन्धानानाम् अस्माकम् विभ्रंशं तन्-मदापनोदकं चक्षुर् इवादिशत् ॥ ५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 नन्व् अहं देवानां हितैषी प्रसिद्धो, नासुराणाम् ? तत्राह—त्वम् इति । गुरु-हित-कारी परोक्षः । शत्रु-च्छलेन वर्तमानत्वाद् इति भावः । प्रत्यक्ष-हित-कारित्वाद् अपि परोक्ष-हित-कारित्वं प्रत्यधिक-सूचकम्, अत एव परमो देवानाम् अन्त्व् अपरमः, तत्-कामितैश्वर्य-प्रदत्तेन वास्तव-हितैषित्वाभावाद् इति भावः । अस्माकं तु त्वं वास्त्व-हित-कृद् एवेत्य् आह—य इति चक्षुर् इति देवानां त्व् आध्याम् इति भावः । आदिशद् इति प्रथम-पुरुष आर्षः ॥५॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-त्वमिति ॥ त्वन्नोऽस्माकमसुराणां पारोक्ष्यः शत्रुता प्रतीयामानोऽपि परमो गुरुर्हितकारी असि यो भवान् इति शेषः । अतो न मध्यमपुरुषः अनेकैः शौर्यवीर्यधनाभिजनादियुक्तैर्मदैरन्धानांमस्माकमैश्वर्यविभ्रंशात्मकं चक्षुरादिशत् दत्तवान् ।
+*tvam* — Your Lordship; *nūnam* — indeed; *asurāṇām* — of the demons; *naḥ* — as we are; *parokṣaḥ* — indirect; *paramaḥ* — the supreme; *guruḥ* — spiritual master; *yaḥ* — Your Lordship; *naḥ* — of us; *aneka* — many; *mada*-*andhānām* — blinded by material opulences; *vibhraṁśam* — destroying our false prestige; *cakṣuḥ* — the eye of knowledge; *ādiśat* — gave.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Since Your Lordship is indirectly the greatest well-wisher of us demons, You act for our best welfare by posing as if our enemy. Because demons like us always aspire for a position of false prestige, by chastising us You give us the eyes by which to see the right path.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Bali Mahārāja considered the Supreme Personality of Godhead a better friend to the demons than to the demigods. In the material world, the more one gets material possessions, the more he becomes blind to spiritual life. The demigods are devotees of the Lord for the sake of material possessions, but although the demons apparently do not have the Supreme Personality of Godhead on their side, He always acts as their well-wisher by depriving them of their positions of false prestige. By false prestige one is misguided, so the Supreme Lord takes away their position of false prestige as a special favor.
+</details>
 </details>
 </details>
 
@@ -371,8 +480,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -398,19 +505,40 @@ _________________
 असुरराद नमगॆ निन्निन्द आगुव उपकारवन्नु नानु ऎष्टॆन्दु हेळलि? अनन्य भावदिन्द योगवन्नाचरिसि योगिगळु पडॆयुव सिद्धियन्ने अनेक असुररु निन्नॊडनॆ दृढमूलवाद वैरभावदिन्दले पडॆदुकॊण्डिल्लवे? ॥6॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-किञ्च यस्मिन् त्वयि वैरानुबन्धेन बहवो दैत्याः सिद्धिं लेभिरे । कां सिद्धिम्? सिद्धिम् एकान्त-योगिनो ऽनन्य-प्रयोजन-त्वद्-भक्ति-योग-निष्ठा लभन्ते ॥ ६ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 शत्रुत्वं पुनर् भक्तान् इवास्मान् अनुग्रहीतुम् एवेत्य् आह—यस्मिन्न् इति । उ अहो । ह प्रसिद्धम् ॥६॥ अतो नात्र मम उज्जा, नापि दुःखम् इत्य् आह—तेन गुरुणा भवता ॥७॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+किञ्च यस्मिन् त्वयि वैरानुबन्धेन बहवो दैत्याः सिद्धिं लेभिरे । कां सिद्धिम्? सिद्धिम् एकान्त-योगिनो ऽनन्य-प्रयोजन-त्वद्-भक्ति-योग-निष्ठा लभन्ते ॥ ६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 मादृशानां त्वद्-एकान्त-भक्तानां खलु का वार्ता ? ये पुनर् असुरास् त्वयि वैरम् अनुबध्नन्ति, तेष्व् अपि तव तावद् अलौकिक्य् एव दया, इत्य् आह—यस्मिन्न् इति । तेन गुरुणा भूरि-कर्मणेति मन्-निग्रहस् ते बहु-कार्यथार्थः । तथा हि—किञ्चिन्-मात्री मे व्रीडा उत्पद्यते सा खलु मे चित्त-शुद्ध्य्-अभावाद् एवेति भावः ॥६-७॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yasmin* — unto You; *vaira*-*anubandhena* — by continuously treating as an enemy; *vyūḍhena* — firmly fixed by such intelligence; *vibudha*-*itarāḥ* — the demons (those other than the demigods); *bahavaḥ* — many of them; *lebhire* — achieved; *siddhim* — perfection; *yām* — which; *u* *ha* — it is well known; *ekānta*-*yoginaḥ* — equal to the achievements of the greatly successful mystic *yogīs*; *tena* — therefore; *aham* — I; *nigṛhītaḥ* *asmi* — although I am being punished; *bhavatā* — by Your Lordship; *bhūri*-*karmaṇā* — who can do many wonderful things; *baddhaḥ* *ca* — I am arrested and bound; *vāruṇaiḥ* *pāśaiḥ* — by the ropes of Varuṇa; *na* *ati*-*vrīḍe* — I am not at all ashamed of this; *na* *ca* *vyathe* — nor am I suffering very much.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Many demons who were continuously inimical toward You finally achieved the perfection of great mystic yogīs. Your Lordship can perform one work to serve many purposes, and consequently, although You have punished me in many ways, I do not feel ashamed of having been arrested by the ropes of Varuṇa, nor do I feel aggrieved.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Bali Mahārāja appreciated the Lord’s mercy not only upon him but upon many other demons. Because this mercy is liberally distributed, the Supreme Lord is called all-merciful. Bali Mahārāja was indeed a fully surrendered devotee, but even some demons who were not at all devotees but merely enemies of the Lord attained the same exalted position achieved by many mystic *yogīs.* Thus Bali Mahārāja could understand that the Lord had some hidden purpose in punishing him. Consequently he was neither unhappy nor ashamed because of the awkward position in which he had been put by the Supreme Personality of Godhead.
+</details>
 </details>
 </details>
 
@@ -456,12 +584,15 @@ _________________
 इन्तह अपार महिमॆयू, अनन्तवाद लीलॆगळुळ्ळ परमपुरुष परमात्मनाद निन्निन्द नानु शिक्षिसल्पट्टु, वरुणपाशगळिन्द बन्धितनागिद्देनॆ. इदरिन्द ननगॆ याव विधवाद नाचिकॆयू, व्यथॆयू इल्ल. ॥7॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तेन एवम् भूतेन भूरि-कर्मणा अचिन्त्य-विविध-विचित्र-चेष्टितेन भवता निगृहीतो वारुणैः पाशैर् बद्धश् चाप्य् अहं न व्रीडे [^v2]न लज्जे न दुःखामि च त्वत्-कृत-निग्रह-बन्धयोः नितरां मम यशस्करत्वाद् इति भावः ॥ ७ ॥
 
 [^v2]: A,B,T नातिलञ्जामि
 
+</details>
 </details>
 </details>
 
@@ -476,8 +607,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -505,6 +634,18 @@ _________________
 प्रभुवे! नन्न पितामहनाद प्रह्लादन कीर्तियु जगत्प्रसिद्धवागिदॆ. अवनन्नु निन्न भक्तरल्लि श्रेष्ठनॆन्दु परिगणिसल्पट्टिदॆ. अवन तन्दॆयाद हिरण्यकशिपुविगॆ निन्नल्लि वैरविद्द कारण अवनु मगुविगॆ अनेक प्रकारद दुःखवन्नु कॊट्टनु. आदरू प्रह्लादनु निन्नन्ने परमाश्रयवन्नागि भाविसिदनु. तन्न जीवनवन्ने अवनु सम्पूर्णवागि निनगॆ ऒप्पिसि बिट्टनु. ॥8॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+किं च, योऽयं दण्ड-रूपो ममानुग्रहस् त्वया कृतः स तु त्वद्-भक्त-पौत्रत्वेन, न त्व् अहम् अनुग्रहस्य पात्रम् इत्य्-आशयेनाह—पितामह इति । भवदीयानां संमतः । यत आविष्कृतः साधु-वादो यस्य । त्वम् एव परम आश्रयो यस्य सः । अतो भवतो विपक्षेण विद्विषा हिरान्यकशिपुना विचित्रं वैशसं हिंसां संप्रापितोऽपि देहादीनाम् असारतां निश्चित्य, अकुतो-भयं ध्रुवं च भवतः पाद-पद्मम् एव प्रपेदे । अथ तस्माद् अहम् अपि दैवेन तस्यैव भाग्येन तवान्तिकं नीत इति चतुर्णाम् अन्वयः ॥८॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+पितामह इति ॥ मे मम पितामहः प्रह्लादो भवदीयत्वेन संमतः आविष्कृतः साधुवादः सत्कीर्तिर्यस्य त्वमेव परमः सेव्यः यस्य सः अत एव भवद्विपक्षेण भवच्छत्रुणा स्वपित्रा हिरण्यकशिपुना विचित्रवैशसं नानाविधं दुःखं प्रापितः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 किञ्चास्मत्पितामहः प्रह्लादः सद्-गुणाश्रयः शरीर-तद्-अनुबन्ध्य्-आदिषु हेयतां निश्चित्य परम-पुरुषार्थ-रूपं त्वत्-पादारविन्दं शरणं गतः तथा अहम् अपि दैवात् त्वत्-समीपं नीतः त्वां प्रपद्य इत्य् आह - पितामह इत्य् आदिभिश् चतुर्भिः । मे पितामहः प्रह्लादः भवदीयानां भागवतानां सम्मतः, अत एवाविष्कृतः साधुवादः कीर्तिर्-यस्य सः स्व-पित्रा भवतो विपक्षेण शत्रुणा हिरण्य-कशिपुना [^v3]विचित्रैर् वैशसं[^v3] नानाविधं दुःखैः सम्प्रापितो ऽपि त्वम् एव परमः सर्व-विध-बन्धुः निरतिशय-पुरुषार्थश् च यस्य तादृशः [^v4]इत्य् अर्थः ॥ ८ ॥
@@ -514,11 +655,9 @@ _________________
 [^v4]: W Omits इत्यर्थः
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-किं च, योऽयं दण्ड-रूपो ममानुग्रहस् त्वया कृतः स तु त्वद्-भक्त-पौत्रत्वेन, न त्व् अहम् अनुग्रहस्य पात्रम् इत्य्-आशयेनाह—पितामह इति । भवदीयानां संमतः । यत आविष्कृतः साधु-वादो यस्य । त्वम् एव परम आश्रयो यस्य सः । अतो भवतो विपक्षेण विद्विषा हिरान्यकशिपुना विचित्रं वैशसं हिंसां संप्रापितोऽपि देहादीनाम् असारतां निश्चित्य, अकुतो-भयं ध्रुवं च भवतः पाद-पद्मम् एव प्रपेदे । अथ तस्माद् अहम् अपि दैवेन तस्यैव भाग्येन तवान्तिकं नीत इति चतुर्णाम् अन्वयः ॥८॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -530,9 +669,20 @@ _________________
 अस्मत्-कुल-दैवतत्वेनैव त्वद्-दण्डो ममावश्यः सह्य एव त्वम् अपि मद्-भक्त-पौत्रोऽयम् इति बुद्ध्यैव मयि स्निह्यसीत्य् आह—पितामह इति । भवद्-विपक्षेण हिरण्यकशिपुणा विचित्रं विपत्तिं प्रापितः प्रापितोऽपि ॥८॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-पितामह इति ॥ मे मम पितामहः प्रह्लादो भवदीयत्वेन संमतः आविष्कृतः साधुवादः सत्कीर्तिर्यस्य त्वमेव परमः सेव्यः यस्य सः अत एव भवद्विपक्षेण भवच्छत्रुणा स्वपित्रा हिरण्यकशिपुना विचित्रवैशसं नानाविधं दुःखं प्रापितः ।
+*pitāmahaḥ* — grandfather; *me* — my; *bhavadīya*-*sammataḥ* — approved by the devotees of Your Lordship; *prahrādaḥ* — Prahlāda Mahārāja; *āviṣkṛta*-*sādhu*-*vādaḥ* — famous, being celebrated everywhere as a devotee; *bhavat*-*vipakṣeṇa* — simply going against You; *vicitra*-*vaiśasam* — inventing different kinds of harassments; *samprāpitaḥ* — suffered; *tvam* — You; *paramaḥ* — the supreme shelter; *sva*-*pitrā* — by his own father.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**My grandfather Prahlāda Mahārāja is famous, being recognized by all Your devotees. Although harassed in many ways by his father, Hiraṇyakaśipu, he still remained faithful, taking shelter at Your lotus feet.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+A pure devotee like Prahlāda Mahārāja, although harassed circumstantially in many ways, never gives up the shelter of the Supreme Personality of Godhead to take shelter of anyone else. A pure devotee never complains against the mercy of the Supreme Personality of Godhead. A vivid example is Prahlāda Mahārāja. Examining the life of Prahlāda Mahārāja, we can see how severely he was harassed by his own father, Hiraṇyakaśipu, yet he did not divert his attention from the Lord even to the smallest extent. Bali Mahārāja, following in the footsteps of his grandfather Prahlāda Mahārāja, remained fixed in his devotion to the Lord, despite the Lord’s having punished him.
+</details>
 </details>
 </details>
 
@@ -547,8 +697,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -578,6 +726,18 @@ _________________
 नम्म तातनाद प्रह्लादन अभिप्राय हीगिद्दितु ऎन्दादरॊन्दु दिन कळचि बिद्दुहोगुव शरीरदिन्द एनु प्रयोजनविदॆ? धन-सम्पत्तन्नु दोचुव स्वजनरन्तॆ कण्डुबरुव कळ्ळरिन्द तनगॆ एनाग बेकागिदॆ? जन्म-मरण चक्रदल्लि कॆडहुवन्तह हॆण्डतियिन्दलादरू एनु लाभविदॆ? ऒन्दल्ल ऒन्दुदिन सायलेबेकागिरुवाग मनॆय कुरितु मोहविडुवुदरल्लि याव स्वार्थविदॆ? इवॆल्ल वस्तुगळल्लि मैमरॆयुवुदु केवल तन्न आयुस्सन्नु हाळुमाडुवुदु मात्रवागिदॆ. ॥9॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अन्तत आयुषोऽन्ते । रिक्थ-हारैः पुत्रैः । इह गेहेषु केवलम् आयुषो व्यय एव न तु सुखं किञ्चित् ॥९॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+किमिति ॥ मर्त्यस्य मरणशीलस्य पुंसः यः अन्ततो देहिनं जहाति तेनानेनात्मना देहेन किं प्रयोजनं तथा रिक्थहारैर्दायादैः पुत्रैः स्वजन इत्याख्या व्यवहारमात्रं येषाम् । वस्तुतस्तु धनधर्मादिक्षयहेतुतया दस्यव एव तैः किं जन्ममरणादिसंसृतिहेतुभूतया जायया भार्ययाऽपि किं गेहैरपि किं न किमपि प्रयोजनं सिद्ध्यति किं त्विह प्रवृत्तिमार्गे एतैः केवलमायुषो व्ययः चय एव भवतीति । निश्चितवानिति शेषः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 मरण-शीलस्य पुंसः आत्मादिभिः देहादिभिः किम्? न किम् अपि न कोपि पुरुषार्थः । किन्तु केवलम् आयुषो व्यय एवेति निश्चितवान् इति शेषः । अन्यथा पुनः पितामह इत्य् अस्यानन्वयापत्तेः । यः अन्ततो जहाति देहिनं तेनाऽनेनाऽत्मना देहेन किम् इत्य् अन्वयः । रिक्थहारैः दायादैः स्व-जन इत्य् आख्या व्यवहारो येषां तैः दस्युभिः दस्यु-तुल्यैः स्व-जनैर् इत्य् अर्थः । संसृतेः हेतु-भूतया भार्यया [^v5]किम् ॥ ९ ॥
@@ -585,20 +745,38 @@ _________________
 [^v5]: W Omits किम् ?
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-अन्तत आयुषोऽन्ते । रिक्थ-हारैः पुत्रैः । इह गेहेषु केवलम् आयुषो व्यय एव न तु सुखं किञ्चित् ॥९॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 ननु सोऽपि पितरम् अनुपेक्ष्य किम् इति मां प्रपेदे, तत्राह—किम् इति द्वाभ्याम् । आत्मना देहेन । रिक्थं त्वत्-सेवार्थकम् अपि धनं हरन्तीति तैः ॥९॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-किमिति ॥ मर्त्यस्य मरणशीलस्य पुंसः यः अन्ततो देहिनं जहाति तेनानेनात्मना देहेन किं प्रयोजनं तथा रिक्थहारैर्दायादैः पुत्रैः स्वजन इत्याख्या व्यवहारमात्रं येषाम् । वस्तुतस्तु धनधर्मादिक्षयहेतुतया दस्यव एव तैः किं जन्ममरणादिसंसृतिहेतुभूतया जायया भार्ययाऽपि किं गेहैरपि किं न किमपि प्रयोजनं सिद्ध्यति किं त्विह प्रवृत्तिमार्गे एतैः केवलमायुषो व्ययः चय एव भवतीति । निश्चितवानिति शेषः ।
+*kim* — what is the use; *ātmanā* *anena* — of this body; *jahāti* — gives up; *yaḥ* — which (body); *antataḥ* — at the end of life; *kim* — what is the use; *riktha*-*hāraiḥ* — the plunderers of wealth; *svajana*-*ākhya*-*dasyubhiḥ* — they who are actually plunderers but who pass by the name of relatives; *kim* — what is the use; *jāyayā* — of a wife; *saṁsṛti*-*hetu*-*bhūtayā* — who is the source of increasing material conditions; *martyasya* — of a person sure to die; *gehaiḥ* — of houses, family and community; *kim* — what is the use; *iha* — in which house; *āyuṣaḥ* — of the duration of life; *vyayaḥ* — simply wasting.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**What is the use of the material body, which automatically leaves its owner at the end of life? And what is the use of all one’s family members, who are actually plunderers taking away money that is useful for the service of the Lord in spiritual opulence? What is the use of a wife? She is only the source of increasing material conditions. And what is the use of family, home, country and community? Attachment for them merely wastes the valuable energy of one’s lifetime.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The Supreme Personality of Godhead, Kṛṣṇa, advises, *sarva-dharmān parityajya mām ekaṁ śaraṇaṁ vraja:* “Give up all other varieties of religion and just surrender unto Me.” The common man does not appreciate such a statement by the Supreme Personality of Godhead because he thinks that during his lifetime his family, society, country, body and relatives are everything. Why should one give up any one of them and take shelter of the Supreme Personality of Godhead? But from the behavior of great personalities like Prahlāda Mahārāja and Bali Mahārāja we understand that surrendering to the Lord is the right action for an intelligent person. Prahlāda Mahārāja took shelter of Viṣṇu against the will of his father. Similarly, Bali Mahārāja took shelter of Vāmanadeva against the will of his spiritual master, Śukrācārya, and all the leading demons. People may be surprised that devotees like Prahlāda Mahārāja and Bali Mahārāja could seek shelter of the side of the enemy, giving up the natural affinity for family, hearth and home. In this connection, Bali Mahārāja explains that the body, which is the center of all material activities, is also a foreign element. Even though we want to keep the body fit and helpful to our activities, the body cannot continue eternally. Although I am the soul, which is eternal, after using the body for some time I have to accept another body (*tathā dehāntara-prāptiḥ*), according to the laws of nature, unless I render some service with the body for advancement in devotional service. One should not use the body for any other purpose. One must know that if he uses the body for any other purpose he is simply wasting time, for as soon as the time is ripe, the soul will automatically leave the body.
+
+We are very interested in society, friendship and love, but what are they? Those in the garb of friends and relatives merely plunder the hard-earned money of the bewildered soul. Everyone is affectionate toward his wife and is attached to her, but what is this wife? The wife is called *strī,* which means, “one who expands the material condition.” If a person lives without a wife, his material conditions are less extensive. As soon as one marries and is connected with a wife, his material necessities increase.
+
+*puṁsaḥ striyā mithunī-bhāvam etaṁ  
+tayor mitho hṛdaya-granthim āhuḥ  
+ato gṛha-kṣetra-sutāpta-vittair  
+janasya moho ’yam ahaṁ mameti*
+
+“The attraction between male and female is the basic principle of material existence. On the basis of this misconception, which ties together the hearts of the male and female, one becomes attracted to his body, home, property, children, relatives and wealth. In this way one increases life’s illusions and thinks in terms of ‘I and mine.’” (*Bhāg.* 5.5.8) Human life is meant for self-realization, not for increasing unwanted things. Actually, a wife increases unwanted things. One’s lifetime, one’s home and everything one has, if not properly used in the service of the Lord, are all sources of material conditions of perpetual suffering under the threefold miseries (*adhyātmika, adhibhautika* and *adhidaivika*). Unfortunately, there is no institution in human society for education on this subject. People are kept in darkness about the goal of life, and thus there is a continuous struggle for existence. We speak of “survival of the fittest,” but no one survives, for no one is free under material conditions.
+</details>
 </details>
 </details>
 
@@ -613,8 +791,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -644,15 +820,25 @@ _________________
 हीगॆ निश्चयमाडिद नन्न पितामह प्रह्लादनु लौकिक दृष्टियिन्द अवन बन्धु-बान्धवरन्नु नाशमाडुव शत्रुवु नीने ऎन्दु तिळिदिद्दरू भयरहितवाद, अविनाशियाद निन्न चरण कमलगळल्ले शरणागिद्दनु. एने इरलि, अवनु संसारदिन्द परम विरक्तनू, अगाधबोधसम्पन्ननू, उदार हृदयनू, सन्त शिरोमणियू आगिद्दनु. ॥10॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-सो ऽस्मत्-पितामहो महान् सद्-गुणाश्रयो ऽगाध-बोधः अपरिमित-ज्ञान-सम्पन्नः सत्तमो भागवत-श्रेष्ठः प्रह्लादः संसारि-जन-सङ्गाद् भीतस् सन् स्व-पक्षं दैत्य-कुलं क्षपयतीति तथा तस्यापि भवतः नास्ति कुतो ऽपि भयं यस्मात् तत्-पाद-पद्मं ध्रुवं नित्य-पुरुषार्थ-रूपं प्रपेदे शरणं जगाम ॥ १० ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 स प्रसिद्धो महान् । स्व-पक्षं दैत्य-कुलं क्षपयतीति तस्यापि ॥१०॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+इत्थमिति ॥ महान् अगाधबोधः अपरिमितज्ञानः सत्तमः सोऽस्मत्पितामहः इत्थं निश्चित्य जनात् जनसङ्गाद्भीतः सन् स्वपक्षं दैत्यकुलं क्षपयतीति तथाभूतस्यापि भवतः ध्रुवं नित्यपुरुषार्थरूपम् । हि यस्मात् अकुतोभयं नास्ति कुतोऽपि भयं यस्मात्तथाभूतं पादपद्मं प्रपेदे शरणं जगाम ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+सो ऽस्मत्-पितामहो महान् सद्-गुणाश्रयो ऽगाध-बोधः अपरिमित-ज्ञान-सम्पन्नः सत्तमो भागवत-श्रेष्ठः प्रह्लादः संसारि-जन-सङ्गाद् भीतस् सन् स्व-पक्षं दैत्य-कुलं क्षपयतीति तथा तस्यापि भवतः नास्ति कुतो ऽपि भयं यस्मात् तत्-पाद-पद्मं ध्रुवं नित्य-पुरुषार्थ-रूपं प्रपेदे शरणं जगाम ॥ १० ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -664,9 +850,15 @@ _________________
 स्व-पक्षं दैत्य-कुलं क्षपयतीति तस्य ॥१०॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-इत्थमिति ॥ महान् अगाधबोधः अपरिमितज्ञानः सत्तमः सोऽस्मत्पितामहः इत्थं निश्चित्य जनात् जनसङ्गाद्भीतः सन् स्वपक्षं दैत्यकुलं क्षपयतीति तथाभूतस्यापि भवतः ध्रुवं नित्यपुरुषार्थरूपम् । हि यस्मात् अकुतोभयं नास्ति कुतोऽपि भयं यस्मात्तथाभूतं पादपद्मं प्रपेदे शरणं जगाम ।
+*ittham* — because of this (as stated above); *saḥ* — he, Prahlāda Mahārāja; *niścitya* — definitely deciding on this point; *pitāmahaḥ* — my grandfather; *mahān* — the great devotee; *agādha*-*bodhaḥ* — my grandfather, who received unlimited knowledge because of his devotional service; *bhavataḥ* — of Your Lordship; *pāda*-*padmam* — the lotus feet; *dhruvam* — the infallible, eternal shelter; *prapede* — surrendered; *hi* — indeed; *akutaḥ*-*bhayam* — completely free of fear; *janāt* — from ordinary common people; *bhītaḥ* — being afraid; *svapakṣa*-*kṣapaṇasya* — of Your Lordship, who kill the demons on our own side; *sat*-*tama* — O best of the best.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**My grandfather, the best of all men, who achieved unlimited knowledge and was worshipable for everyone, was afraid of the common men in this world. Being fully convinced of the substantiality afforded by shelter at Your lotus feet, He took shelter of Your lotus feet, against the will of his father and demoniac friends, who were killed by Your own self.**
+</details>
 </details>
 </details>
 
@@ -681,8 +873,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -708,19 +898,9 @@ _________________
 हागॆ नोडिदरॆ नीनू नन्न शत्रुवे आगिरुवॆ. हागिद्दरू विधियु नन्नन्नु बलवन्तवागि सकल सम्पत्तिनिन्द बेर्पडिसि निन्न बळिगॆ तन्दुबिट्टिदॆ. इदू ऒळ्ळॆयदे आयितु. एकॆन्दरॆ, सम्पत्तु-ऐश्वर्यदिन्द जीविय बुद्धियु जडवागि नन्न ई जीवन मृत्युविन हिडितदल्लिदॆ, इदु अनित्यवागिदॆ ऎम्बुदू तिळियदे होगुत्तानॆ. ॥11॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तथा अहम् अपि दैवात्-प्रसभं बलात् त्यजिता श्रीर् यस्य तादृशः, आत्मनो मम रिपोस् तवान्तिकं समीपं नीतस् त्वत्-पाद-पद्मं प्रपद्य इति शेषः । श्रियं विशिनष्टि, यया श्रिया स्तब्ध-मतिर् अपहृत-ज्ञानः पुमान् कृतान्तस्य मृत्योः सन्निधानवर्त्यपीदं जीवितम् अध्रुवम् अस्थिरं न बुध्यते न मन्यते ॥ ११ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 प्रसभं बलात् त्यजितां श्रीर् यस्य । यया श्रिया स्तब्ध-मतिः सन् पुमान् इदं जीवितम् अध्रुवं न बुध्यते । कथं-भूतम् ? कृतान्तस्यान्तिक-वर्ति मृत्योः सन्निहितम् ॥११॥
-</details>
-
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-आत्म-रिपोर् इति व्याज-स्तुत्यैवोक्तिः । वस्तुतस् तु आत्मनः परम-प्रिय-सुहृदः । यद् वा, आत्मनः स्थूल-सूक्ष्म-देह-द्वयस्य रिपोर् नाशकस्य मोक्ष-प्रदस्य इत्य् अर्थः । यद् वा, आत्मनो मद्-अहङ्कारस्य शत्रोस् त्वयाद्य मम त्रिभुवनाधीशत्वाहङ्कार-महा-रोगः साधु नाशित इत्य् अर्थः । दैवेन प्रह्लाद-पौत्रत्व-प्रापकेन भाग्येन यया श्रिया ध्वस्त-बुद्धिर् अयं मल्-लक्षणो जन इदं जीवितम् अध्रुवं न बुध्यत इत्य् अतो धन्वन्तरिम् इव मत्-सर्व-रोग-चिकित्सकं त्वाम् अहं भाग्येन प्राप्त इति भावः ॥११॥
 </details>
 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
@@ -732,6 +912,46 @@ _________________
 १३ ॥ तस्मै इति ॥ वारुणैः पाशैः यन्त्रितः बद्धः बलिः तस्मै प्रह्लादाय पूर्ववत् समर्हणमर्ध्यादिपूर्वकं पूजनं नोपजहार न कृतवान् किन्तु केवलं मूर्ध्ना ननाम । ततश्च प्रह्लादेन सर्वदा शिष्यमाणं निरहङ्कारित्वं विहाय त्वं बालो बालिशमतिरित्यादि यद्भगवन्तं प्रति साहङ्कारमुक्तं तत्स्मरणेनाश्रुभिर्विलोले चञ्चले लोचने यस्य सः सब्रीडं नीचीनमधःकृतं मुखं यस्य तादृशश्च बभूव ।  
 १४ ॥ स इति ॥ स महामनाः प्रह्लादः सतां पतिं सुनन्दादिभिः अनुगैः पार्षदैरूपासितं तत्रासीनमुपविष्टं वामनरूपं हरिमुद्दीक्ष्य बलेस्तत्कृतमनुग्रहं दृष्ट्वा पुलकैरूत्थितरोमभिरश्रुभिश्च विह्वलः शिरसा नमन्नेवोपैत्य मूर्ध्ना भूमौ ननाम ।  
 १५ ॥ त्वयेति ॥ ऊर्जितं समृद्धमैन्द्रं पदमस्मै त्वयैव पूर्वं दत्तं तदद्य त्वयैव हृतं न हीन्द्रं पदमेतदीयं त्वयाऽपहृतं किन्तु स्वीयमेव पुनः स्वीकृतं तथैव शोभनं तच्चातिशोभनमेव कृतमित्यर्थः । अस्य बले-
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तथा अहम् अपि दैवात्-प्रसभं बलात् त्यजिता श्रीर् यस्य तादृशः, आत्मनो मम रिपोस् तवान्तिकं समीपं नीतस् त्वत्-पाद-पद्मं प्रपद्य इति शेषः । श्रियं विशिनष्टि, यया श्रिया स्तब्ध-मतिर् अपहृत-ज्ञानः पुमान् कृतान्तस्य मृत्योः सन्निधानवर्त्यपीदं जीवितम् अध्रुवम् अस्थिरं न बुध्यते न मन्यते ॥ ११ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+आत्म-रिपोर् इति व्याज-स्तुत्यैवोक्तिः । वस्तुतस् तु आत्मनः परम-प्रिय-सुहृदः । यद् वा, आत्मनः स्थूल-सूक्ष्म-देह-द्वयस्य रिपोर् नाशकस्य मोक्ष-प्रदस्य इत्य् अर्थः । यद् वा, आत्मनो मद्-अहङ्कारस्य शत्रोस् त्वयाद्य मम त्रिभुवनाधीशत्वाहङ्कार-महा-रोगः साधु नाशित इत्य् अर्थः । दैवेन प्रह्लाद-पौत्रत्व-प्रापकेन भाग्येन यया श्रिया ध्वस्त-बुद्धिर् अयं मल्-लक्षणो जन इदं जीवितम् अध्रुवं न बुध्यत इत्य् अतो धन्वन्तरिम् इव मत्-सर्व-रोग-चिकित्सकं त्वाम् अहं भाग्येन प्राप्त इति भावः ॥११॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*atha* — therefore; *aham* — I; *api* — also; *ātma*-*ripoḥ* — who are the traditional enemy of the family; *tava* — of Your good self; *antikam* — the shelter; *daivena* — by providence; *nītaḥ* — brought in; *prasabham* — by force; *tyājita* — bereft of; *śrīḥ* — all opulence; *idam* — this philosophy of life; *kṛta*-*anta*-*antika*-*varti* — always given the facility for death; *jīvitam* — the duration of life; *yayā* — by such material opulence; *adhruvam* — as temporary; *stabdha*-*matiḥ* — such an unintelligent person; *na* *budhyate* — cannot understand.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Only by providence have I been forcibly brought under Your lotus feet and deprived of all my opulence. Because of the illusion created by temporary opulence, people in general, who live under material conditions, facing accidental death at every moment, do not understand that this life is temporary. Only by providence have I been saved from that condition.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Bali Mahārāja appreciated the actions of the Supreme Personality of Godhead, although all the members of the demoniac families except Prahlāda Mahārāja and Bali Mahārāja considered Viṣṇu their eternal traditional enemy. As described by Bali Mahārāja, Lord Viṣṇu was actually not the enemy of the family but the best friend of the family. The principle of this friendship has already been stated. *Yasyāham anugṛhṇāmi hariṣye tad-dhanaṁ śanaiḥ:* the Lord bestows special favor upon His devotee by taking away all his material opulences. Bali Mahārāja appreciated this behavior by the Lord. Therefore he said, *daivena nītaḥ prasabhaṁ tyājita-śrīḥ:* “It is to bring me to the right platform of eternal life that You have put me into these circumstances.”
+
+Actually, everyone should fear the so-called society, friendship and love for which he works so hard all day and night. As indicated by Bali Mahārāja by the words *janād bhītaḥ,* every devotee in Kṛṣṇa consciousness should always be afraid of the common man engaged in pursuing material prosperity. Such a person is described as *pramatta,* a madman chasing the will-o’-the-wisp. Such men do not know that after a hard struggle for life one must change his body, with no certainty of what kind of body he will receive next. Those who are completely established in Kṛṣṇa conscious philosophy and who therefore understand the aim of life will never take to the activities of the materialistic dog race. But if a sincere devotee somehow does fall down, the Lord corrects him and saves him from gliding down to the darkest region of hellish life.
+
+*adānta-gobhir viśatāṁ tamisraṁ  
+punaḥ punaś carvita-carvaṇānām*
+
+(*Bhāg.* 7.5.30)
+
+The materialistic way of life is nothing but the repeated chewing of that which has already been chewed. Although there is no profit in such a life, people are enamored of it because of uncontrolled senses. *Nūnaṁ pramattaḥ kurute vikarma.* Because of uncontrolled senses, people fully engage in sinful activities by which they get a body full of suffering. Bali Mahārāja appreciated how the Lord had saved him from such a bewildered life of ignorance. He therefore said that his intelligence had been stunned. *Stabdha-matir na budhyate*. He could not understand how the Supreme Personality of Godhead favors His devotees by forcibly stopping their materialistic activities.
+</details>
 </details>
 </details>
 
@@ -749,8 +969,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -776,11 +994,6 @@ _________________
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! बलिचक्रवर्तियु हीगॆ हेळुत्तिद्दन्तॆ भगवन्तन प्रेम पात्रनाद प्रह्लादनु चन्द्रनु उदयिसि बन्दन्तॆ अल्लिगॆ आगमिसिदनु. ॥12॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तस्य बलेर् इत्थं भाषमाणस्य सतः, हे कुरु-श्रेष्ठ! उदितो राकापतिश् चन्द्र इव प्रकाशमानो भगवत्-प्रियः प्रह्लादस् तत्राजगाम ॥ १२ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 राका-पतिः पूर्णेन्दुः ॥१२॥
@@ -789,6 +1002,27 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 तस्येति ॥ हे कुरुश्रेष्ठ ! तस्य बलेरित्थं भाषमाणस्य सतः उत्थितः उदितो राकापतिः पूर्णचन्द्र इव प्रकाशमानः भगवत्प्रियः प्रह्लाद आजगाम ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तस्य बलेर् इत्थं भाषमाणस्य सतः, हे कुरु-श्रेष्ठ! उदितो राकापतिश् चन्द्र इव प्रकाशमानो भगवत्-प्रियः प्रह्लादस् तत्राजगाम ॥ १२ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*śukaḥ* *uvāca* — Śrī Śukadeva Gosvāmī said; *tasya* — Bali Mahārāja; *ittham* — in this way; *bhāṣamāṇasya* — while describing his fortunate position; *prahrādaḥ* — Mahārāja Prahlāda, his grandfather; *bhagavat*-*priyaḥ* — the most favored devotee of the Supreme Personality of Godhead; *ājagāma* — appeared there; *kuru*-*śreṣṭha* — O best of the Kurus, Mahārāja Parīkṣit; *rākā*-*patiḥ* — the moon; *iva* — like; *utthitaḥ* — having risen.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śukadeva Gosvāmī said: O best of the Kurus, while Bali Mahārāja was describing his fortunate position in this way, the most dear devotee of the Lord, Prahlāda Mahārāja, appeared there, like the moon rising in the nighttime.**
+</details>
 </details>
 </details>
 
@@ -803,8 +1037,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -827,19 +1059,35 @@ Bali saw his grand-father of radiant glory about him, with eyes broad like lotus
 श्रीसम्पन्ननागिद्द (सौन्दर्यदिन्द कूडिद) कान्तियिन्द विराजिसुत्तिद्द, कमलदन्तॆ विशालकण्णुगळुळ्ळ, आजानु बाहुवागिद्दु उन्नतवागिद्द, श्यामल शरीरदल्लि पीताम्बरवन्नु धरिसिद्द पितामहनाद प्रह्लादनन्नु बलियु नोडिदनु. ॥13॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तम् आगतं स्व-पितामहं प्रह्लादम् इन्द्र-सेनो बलिः सम्यगैक्षताऽपश्यत् । कथम्भूतम्? श्रिया कान्त्या विराजमानं कमलवद् आयते ईक्षणे यस्य प्रांशुं निर्मलम् अञ्जन-त्विषं श्यामलं प्रलम्बावाजानुलम्बौ बाहू यस्य, तं सुभगं सुन्दरम् ॥ १३ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 अञ्जन-त्विषं श्यामम् ॥१३॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तम् आगतं स्व-पितामहं प्रह्लादम् इन्द्र-सेनो बलिः सम्यगैक्षताऽपश्यत् । कथम्भूतम्? श्रिया कान्त्या विराजमानं कमलवद् आयते ईक्षणे यस्य प्रांशुं निर्मलम् अञ्जन-त्विषं श्यामलं प्रलम्बावाजानुलम्बौ बाहू यस्य, तं सुभगं सुन्दरम् ॥ १३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 सुभग-र्षभं सर्व-लोक-प्रियम् ॥१३॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tam* — that Prahlāda Mahārāja; *indra*-*senaḥ* — Bali Mahārāja, who now possessed all the military force of Indra; *sva*-*pitāmaham* — unto his grandfather; *śriyā* — present with all beautiful features; *virājamānam* — standing there; *nalina*-*āyata*-*īkṣaṇam* — with eyes as broad as the petals of a lotus; *prāṁśum* — a very beautiful body; *piśaṅga*-*ambaram* — dressed in yellow garments; *añjana*-*tviṣam* — with his body resembling black ointment for the eyes; *pralamba*-*bāhum* — very long arms; *śubhaga*-*ṛṣabham* — the best of all auspicious persons; *aikṣata* — he saw.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Then Bali Mahārāja saw his grandfather Prahlāda Mahārāja, the most fortunate personality, whose dark body resembled black ointment for the eyes. His tall, elegant figure was dressed in yellow garments, he had long arms, and his beautiful eyes were like the petals of a lotus. He was very dear and pleasing to everyone.**
+</details>
 </details>
 </details>
 
@@ -854,8 +1102,6 @@ Bali saw his grand-father of radiant glory about him, with eyes broad like lotus
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -878,15 +1124,20 @@ Bound down with the cords of Varuna Bali could not as before offer him now the w
 आ समयदल्लि बलियु वरुणपाशदल्लि बन्धितनाद्दरिन्द प्रह्लादनु बन्दाग मॊदलिनन्तॆ पूजिसदे होदनु. कम्बनि तुम्बिद कण्णुगळिन्द कूडि केवल तलॆयन्नु तग्गिसुवुदरिन्दले प्रह्लादनन्नु वन्दिसि पुनः नाचिकॆयिन्द तलॆतग्गिसि कुळितनु. ॥14॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तस्मै प्रह्लादाय पूर्ववद् अर्घ्यादि-पूर्वकम् अर्हणं न चक्रे, तत्र हेतुः - वारुणैः पाशैर् यन्त्रितः बद्धः किन्तु केवलं मूर्ध्ना ननाम नमस्कृतवान् । ततो ऽश्रुभिर् विलोले लोचने यस्य सः, सव्रीडं नीचीनम् अधः कृतं मुखं यस्य तादृशो बभूव ॥ १४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 स्व-कृताहङ्कारादि-रूपापराध-स्मरणेन स-व्रीडं नीचीनम् अधो-मुखं यस्य सः ॥१४॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तस्मै प्रह्लादाय पूर्ववद् अर्घ्यादि-पूर्वकम् अर्हणं न चक्रे, तत्र हेतुः - वारुणैः पाशैर् यन्त्रितः बद्धः किन्तु केवलं मूर्ध्ना ननाम नमस्कृतवान् । ततो ऽश्रुभिर् विलोले लोचने यस्य सः, सव्रीडं नीचीनम् अधः कृतं मुखं यस्य तादृशो बभूव ॥ १४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -896,6 +1147,22 @@ Bound down with the cords of Varuna Bali could not as before offer him now the w
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 अपराधं विना कथं बन्धनम् इत्य् अपराध-लक्षणस्य प्रह्लाद-दृष्टत्वात् स-व्रीडम् । यद् वा, प्रह्लादात् सदैव शिक्षितस्य निरभिमानत्व-लक्षणस्य धर्मस्य भूमि-दान-प्रस्तावे सहसा विस्मरणात् तद्-दर्शने सति स-व्रीडम् । स-व्रीडत्वाद् एव नीचीनं मुखं यस्य सः ॥१४॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tasmai* — unto Prahlāda Mahārāja; *baliḥ* — Bali Mahārāja; *vāruṇa*-*pāśa*-*yantritaḥ* — being bound by the ropes of Varuṇa; *samarhaṇam* — befitting respect; *na* — not; *upajahāra* — offered; *pūrva*-*vat* — like before; *nanāma* — he offered obeisances; *mūrdhnā* — with the head; *aśru*-*vilola*-*locanaḥ* — eyes inundated with tears; *sa*-*vrīḍa* — with shyness; *nīcīna* — downward; *mukhaḥ* — face; *babhūva* *ha* — he so became.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Being bound by the ropes of Varuṇa, Bali Mahārāja could not offer befitting respect to Prahlāda Mahārāja as he had before. Rather, he simply offered respectful obeisances with his head, his eyes being inundated with tears and his face lowered in shame.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Since Bali Mahārāja had been arrested by Lord Vāmanadeva, he was certainly to be considered an offender. Bali Mahārāja seriously felt that he was an offender to the Supreme Personality of Godhead. Certainly Prahlāda Mahārāja would not like this. Therefore Bali Mahārāja was ashamed and hung his head.
+</details>
 </details>
 </details>
 
@@ -910,8 +1177,6 @@ Bound down with the cords of Varuna Bali could not as before offer him now the w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -945,6 +1210,13 @@ _________________
 महात्मनाद सुनन्दरे मॊदलाद भक्तरिन्द सेविसल्पडुत्तिद्द, सत्पुरुषरिगॆ ऒडॆयनाद भक्तवत्सल श्रीहरियु अल्ले निन्तिरुवुदन्नु नोडि पुळकितनागि, आनन्दबाष्पगळन्नु सुरिसुत्ता भगवन्तन बळिगॆ होगि दीर्घदण्ड नमस्कारवन्नु माडि, कैजोडिसि कॊण्डु इन्तॆन्दनु ॥15॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+शिरसा नमन्न् एवोपेत्य मूर्ध्ना ननाम । बलेस् तत्-कृतम् अनुग्रहं दृष्ट्वा पुलकैर् अश्रुभिश् च विक्लवो विह्वलः ॥१५॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 ततः स महामनाः प्रह्लादः सतां भागवतानां पतिं [^v6]सुनन्द-नन्दनादिभिः पार्षदैस् सेव्यमानं तत्रोपविष्टं हरिं वामनं निरीक्ष्य पुलकैर् अश्रुभिश् च विक्लबो विह्वलस् सन् उपेत्य शिरसा भूमौ नमस्कृतवान् । [^v7]उक्तवांश् चेति शेषः ॥ १५ ॥
@@ -954,15 +1226,24 @@ _________________
 [^v7]: A,B,T उवाचचेति
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-शिरसा नमन्न् एवोपेत्य मूर्ध्ना ननाम । बलेस् तत्-कृतम् अनुग्रहं दृष्ट्वा पुलकैर् अश्रुभिश् च विक्लवो विह्वलः ॥१५॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 स तत्र हासीनम् इति वामन-रूपेण पुनर् अवशिष्ट-तत्-सङ्कल्प-प्राप्तये न्याये प्रवृत्तत्वात् ॥१५॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*saḥ* — Prahlāda Mahārāja; *tatra* — there; *ha* *āsīnam* — seated; *udīkṣya* — after seeing; *sat*-*patim* — the Supreme Personality of Godhead, master of the liberated souls; *harim* — Lord Hari; *sunanda*-*ādi*-*anugaiḥ* — by His followers, like Sunanda; *upāsitam* — being worshiped; *upetya* — reaching nearby; *bhūmau* — on the ground; *śirasā* — with his head (bowed down); *mahā*-*manāḥ* — the great devotee; *nanāma* — offered obeisances; *mūrdhnā* — with his head; *pulaka*-*aśru*-*viklavaḥ* — agitated by tears of jubilation.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**When the great personality Prahlāda Mahārāja saw that the Supreme Lord was sitting there, surrounded and worshiped by His intimate associates like Sunanda, he was overwhelmed with tears of jubilation. Approaching the Lord and falling to the ground, he offered obeisances to the Lord with his head.**
+</details>
 </details>
 </details>
 
@@ -982,8 +1263,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1011,6 +1290,13 @@ Prahlada said:—"This great position of Indra was given him (Bali) by Thyself a
 प्रह्लादनु हेळिदनु — भगवन्ता! ई बलिगॆ ऐश्वर्य पूर्णवाद इन्द्रपदवियन्नु कॊट्टवनू नीने,. ईग अदे सार्वभौमत्ववन्नु अपहरिसि दवनू नीने. नीनु कॊडुवुदु ऎष्टु सुन्दरवो पडॆयुवुदू अष्टे सुन्दरवु. मनस्सन्नु मरळु गॊळिसुव राज्यलक्ष्मियिन्द इवनन्नु दूरगॊळिसि दुदु नीनु इवन मेलॆ तोरिद परमानुग्रह वॆन्दे नानु भाविसुत्तेनॆ. ॥16॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+त्वयैवेति । न ह्य् ऐन्द्रं पदम् एतदीयं त्वयापहृतं, किन्तु स्वीयम् एव पुनः स्वी-कृतं, तच् च शोभनम् एव कृतम् । तत्र हेतुः, मन्य इति । यद् यस्माच् छ्रीर् एव यद् आत्म-मोहनं तस्माद् विभ्रंशितः ॥१६॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तद् एवाह - **त्वयैवेति** द्वाभ्याम् । ऐन्द्रं पदं त्वयैवाऽस्मै दत्तं कुतः? यतस् त्वं तत्राप्तिसाधनेन विश्व-जिता यागेनार्चितः आराधितः यद् दत्तं तद् इदानीम् अपहृतं तच् च शोभनम् एव कृतं, शोभनत्वम् एव व्यनक्ति - **मन्य** इति । यद् यस्मात् श्रीर् एवात्ममोहनं तस्माद् अयं विभ्रंशितः इति यत् सो ऽयम् अस्य महान्-अनुग्रह [^v8]एवं त्वया कृत इति मन्ये, अन्यथा ऽयं श्रीमदात् स्व-पर-याथात्म्य-ज्ञान-रहितो विनश्येद् इति भावः ॥ १६ ॥
@@ -1018,11 +1304,9 @@ Prahlada said:—"This great position of Indra was given him (Bali) by Thyself a
 [^v8]: A,B,J मयार्पितं
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-त्वयैवेति । न ह्य् ऐन्द्रं पदम् एतदीयं त्वयापहृतं, किन्तु स्वीयम् एव पुनः स्वी-कृतं, तच् च शोभनम् एव कृतम् । तत्र हेतुः, मन्य इति । यद् यस्माच् छ्रीर् एव यद् आत्म-मोहनं तस्माद् विभ्रंशितः ॥१६॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -1032,6 +1316,22 @@ Prahlada said:—"This great position of Indra was given him (Bali) by Thyself a
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 त्वयैवेति । न ह्य् ऐन्द्रं पदम् एतदीयं त्वयापहृतं, किन्तु स्वीयम् एव पुनः स्वीकृतं, तच् च शोभनम् एव कृतम् । यतः संयतोऽपि जनः, तत् तस्यां सम्पदि सत्यां क आत्मनो गतिस् तत्त्वं यथावद् विचष्टे ? नो कोऽपीत्य् अर्थः । न च अत्र तव दत्तापहार-लक्षणो दोषोऽपि स्नेहेन पुत्र-हस्ते दत्तस्यापि मोदकादेर् अहिताशङ्कया पुनर् अच्छिद्य नीतवतः पितुर् यथा तथेत्य् अर्थः ॥१६॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*prahrādaḥ* *uvāca* — Prahlāda Mahārāja said; *tvayā* — by Your Lordship; *eva* — indeed; *dattam* — which had been given; *padam* — this position; *aindram* — of the King of heaven; *ūrjitam* — very, very great; *hṛtam* — has been taken away; *tat* — that; *eva* — indeed; *adya* — today; *tathā* — as; *eva* — indeed; *śobhanam* — beautiful; *manye* — I consider; *mahān* — very great; *asya* — of him (Bali Mahārāja); *kṛtaḥ* — has been done by You; *hi* — indeed; *anugrahaḥ* — mercy; *vibhraṁśitaḥ* — being bereft of; *yat* — because; *śriyaḥ* — from that opulence; *ātma*-*mohanāt* — which was covering the process of self-realization.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Prahlāda Mahārāja said: My Lord, it is Your Lordship who gave this Bali the very great opulence of the post of heavenly king, and now, today, it is You who have taken it all away. I think You have acted with equal beauty in both ways. Because his exalted position as King of heaven was putting him in the darkness of ignorance, You have done him a very merciful favor by taking away all his opulence.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+As it is said, *yasyāham anugṛhṇāmi hariṣye tad-dhanaṁ śanaiḥ* (*Bhāg.* 10.88.8). It is by the mercy of the Lord that one gets all material opulence, but if such material opulence causes one to become puffed up and forget the process of self-realization, the Lord certainly takes all the opulence away. The Lord bestows mercy upon His devotee by helping him find out his constitutional position. For that purpose, the Lord is always ready to help the devotee in every way. But material opulence is sometimes dangerous because it diverts one’s attention to false prestige by giving one the impression that he is the owner and master of everything he surveys, although actually this is not the fact. To protect the devotee from such a misunderstanding, the Lord, showing special mercy, sometimes takes away his material possessions. *Yasyāham anugṛhṇāmi hariṣye tad-dhanaṁ śanaiḥ*.
+</details>
 </details>
 </details>
 
@@ -1046,8 +1346,6 @@ Prahlada said:—"This great position of Indra was given him (Bali) by Thyself a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1081,24 +1379,45 @@ _________________
 ऐश्वर्य मदवु विद्वांसनन्नू कूड मरळुगॊळिसुत्तदॆ. धनमदविरुवाग यारिगॆ ताने निजवाद स्व-स्वरूपवन्नु कण्डुकॊळ्ळलु साध्यवागुत्तदॆ? आद्दरिन्द आत्मोद्धारक्कॆ तडॆयन्नुण्टु माडुवन्तह ऐश्वर्य कसिदुकॊण्डु महोपकार माडिद समस्त जगत्तिगॆ ईश्वरनाद, ऎल्लर हृदयदल्लि विराजमाननाद, ऎल्लर साक्षीभूतनागिरुव श्रीमन्नारायणनाद निनगॆ नानु नमस्करिसुत्तेनॆ. ॥17॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-किञ्च यया श्रिया विद्वान् अपि यतः संयतो ऽपि मुह्येत् ततस् तस्यां सत्यां कः पुमान् आत्मनो गतिं स्व-रूपं यथावद्-विचष्टे पश्यति? कथम् इति शेषः । कथं विचष्टे? न कथञ्चिद् अपि पश्यतीत्य् अर्थः । तस्मै महोपकर्त्रे जगताम् ईश्वराय सर्वज्ञाय नारायणाय तुभ्यं नमः । केवलं नमस् कर्तुं शक्नुमः, न तु एवं कुरु, एवं न कुर्व् इति विधातुं शक्नुम इति भावः ॥ १७ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 मोहनत्वम् एवाह—यया श्रिया विद्वान् अपि यतः संयतोऽपि मुह्यति, तत् तस्यां सत्यां कोऽन्यः पुमान् आत्मनो गतिं तत्त्वं यथावद् विचष्टे पश्यति । तस्मै महा-कारुणिकाय ॥१७॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+ययेति ॥ यया श्रिया विद्वान् विवेकी यतः संयंतोऽपि मुह्यते ज्ञातमप्यात्मतत्त्वं विस्मरति । तडार्थः । तत्तस्यां सत्यां को वान्यः पुमानात्मनो गतिं तत्त्वं यथावद्विचष्टे पश्यति तस्मै श्रीविभ्रंशनेनोपकारकाय जगदीश्वराय नारायणाय अखिललोकसाक्षिणे ते तुभ्यं नमः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+किञ्च यया श्रिया विद्वान् अपि यतः संयतो ऽपि मुह्येत् ततस् तस्यां सत्यां कः पुमान् आत्मनो गतिं स्व-रूपं यथावद्-विचष्टे पश्यति? कथम् इति शेषः । कथं विचष्टे? न कथञ्चिद् अपि पश्यतीत्य् अर्थः । तस्मै महोपकर्त्रे जगताम् ईश्वराय सर्वज्ञाय नारायणाय तुभ्यं नमः । केवलं नमस् कर्तुं शक्नुमः, न तु एवं कुरु, एवं न कुर्व् इति विधातुं शक्नुम इति भावः ॥ १७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 **_पूर्व-श्लोकस्य टीका द्रष्टव्या।_**
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-ययेति ॥ यया श्रिया विद्वान् विवेकी यतः संयंतोऽपि मुह्यते ज्ञातमप्यात्मतत्त्वं विस्मरति । तडार्थः । तत्तस्यां सत्यां को वान्यः पुमानात्मनो गतिं तत्त्वं यथावद्विचष्टे पश्यति तस्मै श्रीविभ्रंशनेनोपकारकाय जगदीश्वराय नारायणाय अखिललोकसाक्षिणे ते तुभ्यं नमः ।
+*yayā* — by which material opulence; *hi* — indeed; *vidvān* *api* — even a person fortunately advanced in education; *muhyate* — becomes bewildered; *yataḥ* — self-controlled; *tat* — that; *kaḥ* — who; *vicaṣṭe* — can search for; *gatim* — the progress; *ātmanaḥ* — of the self; *yathā* — properly; *tasmai* — unto Him; *namaḥ* — I offer my respectful obeisances; *te* — unto You; *jagat*-*īśvarāya* — unto the Lord of the universe; *vai* — indeed; *nārāyaṇāya* — unto His Lordship Nārāyaṇa; *akhila*-*loka*-*sākṣiṇe* — who are the witness of all creation.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Material opulence is so bewildering that it makes even a learned, self-controlled man forget to search for the goal of self-realization. But the Supreme Personality of Godhead, Nārāyaṇa, the Lord of the universe, can see everything by His will. Therefore I offer my respectful obeisances unto Him.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The words *ko vicaṣṭe gatim ātmano yathā* indicate that when one is puffed up by the false prestige of possessing material opulence, he certainly neglects the goal of self-realization. This is the position of the modern world. Because of so-called scientific improvements in material opulence, people have entirely given up the path of self-realization. Practically no one is interested in God, one’s relationship with God or how one should act. Modern men have altogether forgotten such questions because they are mad for material possessions. If this kind of civilization continues, the time will soon come when the Supreme Personality of Godhead will take away all the material opulences. Then people will come to their senses.
+</details>
 </details>
 </details>
 
@@ -1116,8 +1435,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1148,14 +1465,27 @@ _________________
 तस्य प्रह्रादस्यानुशृण्वत उवाचेति । किञ्चिद् वक्तुं प्रवृत्त इत्य् अर्थः ॥१८॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तस्येति ॥ हे राजन् ! कृताञ्जलेर्बद्धाञ्जलेस्तस्य प्रह्लादस्य शृण्वत एव सतो भगवान् हिरण्यगर्भो ब्रह्मा मधुसूदनं वामनमुवाच । किंचिद्वक्तुमुद्यत इत्यर्थः ।
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 उवाचेति । किञ्चिद् वक्तुं प्रवृत्त इत्य् अर्थः ॥१८॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-तस्येति ॥ हे राजन् ! कृताञ्जलेर्बद्धाञ्जलेस्तस्य प्रह्लादस्य शृण्वत एव सतो भगवान् हिरण्यगर्भो ब्रह्मा मधुसूदनं वामनमुवाच । किंचिद्वक्तुमुद्यत इत्यर्थः ।
+*śrī*-*śukaḥ* *uvāca* — Śrī Śukadeva Gosvāmī said; *tasya* — of Prahlāda Mahārāja; *anuśṛṇvataḥ* — so that he could hear; *rājan* — O King Parīkṣit; *prahrādasya* — of Prahlāda Mahārāja; *kṛta*-*añjaleḥ* — who was standing with folded hands; *hiraṇyagarbhaḥ* — Lord Brahmā; *bhagavān* — the most powerful; *uvāca* — said; *madhusūdanam* — unto Madhusūdana, the Personality of Godhead.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śukadeva Gosvāmī continued: O King Parīkṣit, Lord Brahmā then began to speak to the Supreme Personality of Godhead, within the hearing of Prahlāda Mahārāja, who stood nearby with folded hands.**
+</details>
 </details>
 </details>
 
@@ -1168,8 +1498,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1197,6 +1525,18 @@ _________________
 आदरॆ अष्टरल्लि बलिय पत्नियाद परम साध्वियाद विन्ध्यावलियु वरुण पाशगळिन्द बन्धिसल्पट्ट तन्न पतियन्नु नोडि भयदिन्द गाबरिगॊण्डु भगवन्तन पादगळल्लि नमस्करिसि, कैजोडिसिकॊण्डु, तलॆयन्नु तग्गिसि कॊण्डु प्रार्थिसिदळु. ॥19॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तदैव विन्ध्यावलिर् अपि वक्तुं प्रवृत्ता, तां च संमानयन् हिरण्यगर्भः क्षणं तूष्णीं स्थितः । अतस् तस्या एव वाक्यं प्रथमम् अवतारयति—बद्धं वीक्ष्येति ॥१९॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+बद्धमिति ॥ यदा ब्रह्मा वक्तुं प्रवृत्तस्तदैव हे नृप ! तस्य बलेः पत्नी विन्ध्यावलिनाम्री पतिं बद्धं वीक्ष्य भयेन विह्वला तत्र हेतुमाह । साध्वी पतिव्रता बलेरभिमानोक्तिं स्मृत्वा लज्जयाऽवाङ्मुखी च प्रणता दण्डवद्भूमौ पतनेन कृतनमस्कारा पुनश्च प्राञ्जलिः संयोजिताञ्जलिः सती उपेन्द्रं वामनं प्रति इदं वक्ष्यमाणंबभाषे । ब्रह्मा तु तां संमानयन् क्षणं तूष्णीं स्थितः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 प्रह्लादस्याभिप्रेतम् आविष्कर्तुं हिरण्य-गर्भस् तम् उवाचेत्य् आह - मुनिः **तस्य** इति । [^v9]बद्धाञ्जलेः प्रह्लादस्य शृण्वतस् ततो भगवान् हिरण्य-गर्भो मधु-सूदनम् उवाच किञ्चिद्-वक्तुम्-[^v10]उद्युक्त इत्य् अर्थः । तथैव विन्ध्या-वलिर् अपि किञ्चिद् विज्ञापयितुं प्रवृत्ता, ताञ् च सम्मानयन् हिरण्य-गर्भः [^v11]ब्रह्मा क्षणं तूष्णीम् अवस्थितो ऽतस्तस्या एव वचः प्रथमम् अवतारयति बद्धम् इति श्लोकः स्पष्टार्थः ॥ १८-१९ ॥
@@ -1208,20 +1548,29 @@ _________________
 [^v11]: W Omits ब्रह्मा
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-तदैव विन्ध्यावलिर् अपि वक्तुं प्रवृत्ता, तां च संमानयन् हिरण्यगर्भः क्षणं तूष्णीं स्थितः । अतस् तस्या एव वाक्यं प्रथमम् अवतारयति—बद्धं वीक्ष्येति ॥१९॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 तदैव विन्ध्यावलिर् अपि वक्तुं प्रवृत्ता, तां च संमानयन् हिरण्यगर्भः क्षणं तूष्णीं स्थितः । अतस् तस्या एव वाक्यं प्रथमम् अवतारयति—बद्धं वीक्ष्येति । भय-विह्वला भगवत्य् अपराध-भय-व्यग्रा अवाङ्-मुखी स्त्री-स्वभावान् नीचीन-वदना ॥१९॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-बद्धमिति ॥ यदा ब्रह्मा वक्तुं प्रवृत्तस्तदैव हे नृप ! तस्य बलेः पत्नी विन्ध्यावलिनाम्री पतिं बद्धं वीक्ष्य भयेन विह्वला तत्र हेतुमाह । साध्वी पतिव्रता बलेरभिमानोक्तिं स्मृत्वा लज्जयाऽवाङ्मुखी च प्रणता दण्डवद्भूमौ पतनेन कृतनमस्कारा पुनश्च प्राञ्जलिः संयोजिताञ्जलिः सती उपेन्द्रं वामनं प्रति इदं वक्ष्यमाणंबभाषे । ब्रह्मा तु तां संमानयन् क्षणं तूष्णीं स्थितः ।
+*baddham* — arrested; *vīkṣya* — seeing; *patim* — her husband; *sādhvī* — the chaste woman; *tat*-*patnī* — Bali Mahārāja’s wife; *bhaya*-*vihvalā* — being very disturbed by fear; *prāñjaliḥ* — with folded hands; *praṇatā* — having offered obeisances; *upendram* — unto Vāmanadeva; *babhāṣe* — addressed; *avāk*-*mukhī* — with face downward; *nṛpa* — O Mahārāja Parīkṣit.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**But Bali Mahārāja’s chaste wife, afraid and aggrieved at seeing her husband arrested, immediately offered obeisances to Lord Vāmanadeva \[Upendra\]. She folded her hands and spoke as follows.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Although Lord Brahmā was speaking, he had to stop for a while because Bali Mahārāja’s wife, Vindhyāvali, who was very agitated and afraid, wanted to say something.
+</details>
 </details>
 </details>
 
@@ -1241,8 +1590,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1265,6 +1612,23 @@ Vindhyavali said:—This Universe (the three-fold) is produced by Thee for Thy o
 विन्ध्यावलियु हेळिदळु — स्वामिये! नीनु निन्न्न क्रीडॆगागिये ई मूरु लोकगळन्नु सृष्टिसिरुवॆ. बुद्धि हीनरादवरे तम्मन्नु इदर ऒडॆयरॆन्दु भाविसुत्तारॆ. आदरॆ नीने इदर सृष्टि, स्थिति, लय गळिगॆ कारणनागिरुवॆ. निन्न मायॆयिन्द मोहितरागि तम्मन्नु सुळ्ळु-सुळ्ळे कर्तृवॆन्दु तिळियुव निर्लज्जरादवरु निनगेनु अर्पिस बल्लरु? ॥20॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+त्रि-जगतः कर्तुः प्रभोः पालकस्य अस्यतः संहर्तुश् चेश्वरस्य तवान्ये किम् आवहन्ति, किं समर्पयन्ति ? त्वयावरोपितः कर्तृ-वादः कर्तारः स्वतन्त्रा वयम् इति वाद-मात्रम् अपि येषां ते ।
+
+अयं भावः—लोक-त्रयं मयार्पितं तृतीय-पादाय देहं समर्प्य प्रतिश्रुतम् ऋतं करोमीति देहादेषु स्वाम्य्-आविष्कारेण ब्रुवन्न् अयं कुबुद्धिर् निर्लज्जश् च, यतस् त्वम् एव सर्वस्यापि स्वामी, अतो मन्द-बुद्धिम् एनं केवलं कृपया विमुच्य पालयेति ॥२०॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+र्भवता महानेवानुग्रहः कृत इत्यहं मन्ये । कुतस्तत्राह । यत् यस्मात् श्रीरेवात्ममोहनमात्मज्ञानप्रतिबन्धकं तस्मादयं विभ्रंशितः अन्यथा विवेकरहितोऽयं विनश्येदिति भावः । न चात्र तव दत्तापहारलक्षणो दोषोऽपि स्नेहेन पुत्रहस्ते दत्तस्यापि मोदकादेर्हिताशङ्कया पुनराच्छिद्य नीतवतः पितुर्यथा तथैत्यर्थः ।  
+क्रीडार्थमिति ॥ हे ईश ! ते त्वया आत्मनः स्वस्य क्रीडार्थमिदं त्रिजगत् लोकत्रयात्मकं कृत्स्नं जगत् कृतं सृष्टं तत्र त्वत्क्रीडोपकरणभूते जगति अपरे केचित् त्यक्तहियः निर्लज्जाः । वस्तुतस्तु त्वयैव मायाप्रेरणया अवरोपितः आरोपितः कर्तृवादो वयं स्वतन्त्राः कर्तार इति वादमात्रं येषाम् । यद्वा । अवरोपितः सहसैवावतारितः कर्तृवादो येषां ते कुधियः स्वाम्यं स्वत्वबुद्धिं कुर्युः कुर्वन्ति तथा बुद्धिं कृत्वा वयं दातार इति मन्यन्त इत्यर्थः । वस्तुतस्तु कर्तुः जगतस्स्रष्टुः प्रभोः पालकस्य अस्यतः संहर्तुश्च तव ते कुधियः किमावहन्ति किं समर्पयन्ति न किमपि स्वत्वस्यैवाभावात् । अयं भावः । त्वया पदत्रयभूमियाचने कृते त्वदीयमेव सर्वं यथेच्छं गृहाणेत्येव वक्तव्यं नतु त्रिलोकीशोऽहं मामुपेत्य जनः पुनरन्यत्र याचितुं नार्हतीत्यादि स्वाम्याविष्कारणवचनम् । तथा च साहङ्कारं वदन्नयं त्वन्मायामोहित एवातः कृपयैव बलिं विमुच्य पालय ।  
+२१ ॥ कृत्स्नेति ॥ अविक्लवया अदीनया धिया अनेन बलिना कृत्स्ना भूर्दत्ता ये च कर्मभिरर्जिताः स्वर्गादिलोकास्ते दत्ताः अतः सर्वस्वमेव निवेदितम् तथा आत्मा देहोऽपि दत्तः ।  
+२२ ॥ यदिति ॥ अशठधीः निष्कपटबुद्धिः यस्य तव पादयोः सलिलं
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तद् एवाह - **क्रीडार्थम्** इति । ते त्वया स्वस्य क्रीडार्थम् इदं कृत्स्नं जगत्-कृतं सृष्टं तत्र तस्मिन् त्वत्-क्रीडोपकरण-भूते त्वत्-सृष्टे जगति अपरे केचित् कु-बुद्धयः स्वाम्यं [^v11]स्वत्व-बुद्धिं कुर्युः अस्वे स्वत्व-बुद्धिं [^v12]कुर्वन्ति, अत एव त्यक्ता ह्रीः लज्जा यैस् ते, अन्तरात्मना त्वया अवरोपिताः कर्तृ-वादाः, वयं स्वतन्त्राः इति वादा येषां ते वाद-मात्रेणापि[^v13] स्वामित्वं रहिता इत्य् अर्थः । एवं-विधास् ते कर्तुः स्रष्टुः, प्रभोः पालकस्य, अस्यतः संहर्तुश् च तव किम् आवहन्ति किं समर्पयन्ति? किञ्चित् स्वम् अस्तिचेत् समर्पयेयुः, तद्-अभावात् किं समर्पयन्तीति भावः । कां हानिं कुर्वन्ति? न तव कदाचिद् अपि हा[^v14]निर् इति वा ऽर्थः । अयम् भावः - लोक-त्रयं मयार्पितं तृतीय-पादाय देहं समर्प्य प्रतिश्रुतम् ऋतं करोमीति देहादिषु स्वाम्याविष्कारेण ब्रुवन्न् अयं कुबुद्धिर् निर्लज्जश् च त्वम् एव सर्वस्य स्वामी, अतो मन्द-बुद्धिर् मेनं विमुच्य पालयेति, अयम् एव प्रह्लादस्याप्य् अभिप्रायः ॥ २० ॥
@@ -1278,25 +1642,40 @@ Vindhyavali said:—This Universe (the three-fold) is produced by Thee for Thy o
 [^v14]: A,B,T निरपीति
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-त्रि-जगतः कर्तुः प्रभोः पालकस्य अस्यतः संहर्तुश् चेश्वरस्य तवान्ये किम् आवहन्ति, किं समर्पयन्ति ? त्वयावरोपितः कर्तृ-वादः कर्तारः स्वतन्त्रा वयम् इति वाद-मात्रम् अपि येषां ते ।
-
-अयं भावः—लोक-त्रयं मयार्पितं तृतीय-पादाय देहं समर्प्य प्रतिश्रुतम् ऋतं करोमीति देहादेषु स्वाम्य्-आविष्कारेण ब्रुवन्न् अयं कुबुद्धिर् निर्लज्जश् च, यतस् त्वम् एव सर्वस्यापि स्वामी, अतो मन्द-बुद्धिम् एनं केवलं कृपया विमुच्य पालयेति ॥२०॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 ते त्वया, कुधियो बलि-प्रभृतयः । कर्तुः स्रष्टुः प्रभोः पालयितुः अस्यतः संहर्तुश् च तवेति चतुर्थ्य्-अर्थे षष्ठ्यः । एति भावःआय तुभ्यं किं वस्तु आवहन्ति ददति । अहन्तास्पद-ममतास्पद-वस्तूनां मध्ये कस्मिन् वस्तुनि स्वाम्यं वर्तते यत् तृतीय-पादाय प्रतिश्रुतम् अमृतं करोमीति उक्त्वा स्व-देहं दातुम् इच्छन्ति, त्यक्त-ह्रियः त्रिभुवनस्य देहस्य च त्वत्-सृष्टत्वात् त्वदीयम् एवेदं सर्वं तुभ्यं दत्त्वा स्वकीर्ति-चिकीर्षवो लज्जाम् अपि किं त्यक्तवन्तः ? इत्य् अर्थः । अत एवैते महोन्माद-रोग-ग्रस्तास् त्वया सद्-वैद्येन कृपया साधु चिकित्सिता इत्य् आह—अवरोपितोऽत्यूर्ध्वम् आरोहन्न् अपि सहसैवावरोहितः त्रिभुवन-पालन-कर्तारो वयम् इति मिथ्याहङ्कार-मूलकः कर्तृ-वादो येषां तेषां ते तस्माद् अपराधिनोऽस्य बन्धनम् उचितम् एवेति भावः ॥२०॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-र्भवता महानेवानुग्रहः कृत इत्यहं मन्ये । कुतस्तत्राह । यत् यस्मात् श्रीरेवात्ममोहनमात्मज्ञानप्रतिबन्धकं तस्मादयं विभ्रंशितः अन्यथा विवेकरहितोऽयं विनश्येदिति भावः । न चात्र तव दत्तापहारलक्षणो दोषोऽपि स्नेहेन पुत्रहस्ते दत्तस्यापि मोदकादेर्हिताशङ्कया पुनराच्छिद्य नीतवतः पितुर्यथा तथैत्यर्थः ।  
-क्रीडार्थमिति ॥ हे ईश ! ते त्वया आत्मनः स्वस्य क्रीडार्थमिदं त्रिजगत् लोकत्रयात्मकं कृत्स्नं जगत् कृतं सृष्टं तत्र त्वत्क्रीडोपकरणभूते जगति अपरे केचित् त्यक्तहियः निर्लज्जाः । वस्तुतस्तु त्वयैव मायाप्रेरणया अवरोपितः आरोपितः कर्तृवादो वयं स्वतन्त्राः कर्तार इति वादमात्रं येषाम् । यद्वा । अवरोपितः सहसैवावतारितः कर्तृवादो येषां ते कुधियः स्वाम्यं स्वत्वबुद्धिं कुर्युः कुर्वन्ति तथा बुद्धिं कृत्वा वयं दातार इति मन्यन्त इत्यर्थः । वस्तुतस्तु कर्तुः जगतस्स्रष्टुः प्रभोः पालकस्य अस्यतः संहर्तुश्च तव ते कुधियः किमावहन्ति किं समर्पयन्ति न किमपि स्वत्वस्यैवाभावात् । अयं भावः । त्वया पदत्रयभूमियाचने कृते त्वदीयमेव सर्वं यथेच्छं गृहाणेत्येव वक्तव्यं नतु त्रिलोकीशोऽहं मामुपेत्य जनः पुनरन्यत्र याचितुं नार्हतीत्यादि स्वाम्याविष्कारणवचनम् । तथा च साहङ्कारं वदन्नयं त्वन्मायामोहित एवातः कृपयैव बलिं विमुच्य पालय ।  
-२१ ॥ कृत्स्नेति ॥ अविक्लवया अदीनया धिया अनेन बलिना कृत्स्ना भूर्दत्ता ये च कर्मभिरर्जिताः स्वर्गादिलोकास्ते दत्ताः अतः सर्वस्वमेव निवेदितम् तथा आत्मा देहोऽपि दत्तः ।  
-२२ ॥ यदिति ॥ अशठधीः निष्कपटबुद्धिः यस्य तव पादयोः सलिलं
+*śrī*-*vindhyāvaliḥ* *uvāca* — Vindhyāvali, the wife of Bali Mahārāja, said; *krīḍā*-*artham* — for the sake of pastimes; *ātmanaḥ* — of Yourself; *idam* — this; *tri*-*jagat* — the three worlds (this universe); *kṛtam* — was created; *te* — by You; *svāmyam* — proprietorship; *tu* — but; *tatra* — thereon; *kudhiyaḥ* — foolish rascals; *apare* — others; *īśa* — O my Lord; *kuryuḥ* — have established; *kartuḥ* — for the supreme creator; *prabhoḥ* — for the supreme maintainer; *tava* — for Your good self; *kim* — what; *asyataḥ* — for the supreme annihilator; *āvahanti* — they can offer; *tyakta*-*hriyaḥ* — shameless, without intelligence; *tvat* — by You; *avaropita* — falsely imposed because of a poor fund of knowledge; *kartṛ*-*vādāḥ* — the proprietorship of such foolish agnostics.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śrīmatī Vindhyāvali said: O my Lord, You have created the entire universe for the enjoyment of Your personal pastimes, but foolish, unintelligent men have claimed proprietorship for material enjoyment. Certainly they are shameless agnostics. Falsely claiming proprietorship, they think they can give charity and enjoy. In such a condition, what good can they do for You, who are the independent creator, maintainer and annihilator of this universe?**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Bali Mahārāja’s wife, who was most intelligent, supported the arrest of her husband and accused him of having no intelligence because he had claimed proprietorship of the property of the Lord. Such a claim is a sign of demoniac life. Although the demigods, who are officials appointed by the Lord for management, are attached to materialistic enjoyment, they never claim to be proprietors of the universe, for they know that the actual proprietor of everything is the Supreme Personality of Godhead. This is the qualification of the demigods. But the demons, instead of accepting the exclusive proprietorship of the Supreme Personality of Godhead, claim the property of the universe for themselves through demarcations of nationalism. “This part is mine, and that part is yours,” they say. “This part I can give in charity, and this part I can keep for my enjoyment.” These are all demoniac conceptions. This is described in *Bhagavad-gītā* (16.13): *idam adya mayā labdham imaṁ prāpsye manoratham.* “Thus far I have acquired so much money and land. Now I have to add more and more. In this way I shall be the greatest proprietor of everything. Who can compete with me?” These are all demoniac conceptions.
+
+Bali Mahārāja’s wife accused Bali Mahārāja by saying that although the Supreme Personality of Godhead had arrested him, showing him extraordinary mercy, and although Bali Mahārāja was offering his body to the Supreme Lord for the Lord’s third step, he was still in the darkness of ignorance. Actually the body did not belong to him, but because of his long-standing demoniac mentality he could not understand this. He thought that since he had been defamed for his inability to fulfill his promise of charity, and since the body belonged to him, he would free himself from defamation by offering his body. Actually, however, the body does not belong to anyone but the Supreme Personality of Godhead, by whom the body is given. As stated in *Bhagavad-gītā* (18.61):
+
+*īśvaraḥ sarva-bhūtānāṁ  
+hṛd-deśe ’rjuna tiṣṭhati  
+bhrāmayan sarva-bhūtāni  
+yantrārūḍhāni māyayā*
+
+The Lord is situated in the core of everyone’s heart, and, according to the material desires of the living entity, the Lord offers a particular type of machine — the body — through the agency of the material energy. The body actually does not belong to the living entity; it belongs to the Supreme Personality of Godhead. Under the circumstances, how could Bali Mahārāja claim that the body belonged to him?
+
+Thus Vindhyāvali, Bali Mahārāja’s intelligent wife, prayed that her husband be released, by the Lord’s causeless mercy. Otherwise, Bali Mahārāja was nothing but a shameless demon, specifically described as *tyakta-hriyas tvad-avaropita-kartṛ-vādāḥ,* a foolish person claiming proprietorship over the property of the Supreme Person. In the present age, Kali-yuga, the number of such shameless men, who are agnostics disbelieving in the existence of God, has increased. Trying to defy the authority of the Supreme Personality of Godhead, so-called scientists, philosophers and politicians manufacture plans and schemes for the destruction of the world. They cannot do anything good for the world, and unfortunately, because of Kali-yuga, they have plunged the affairs of the world into mismanagement. Thus there is a great need for the Kṛṣṇa consciousness movement for the benefit of innocent people who are being carried away by propaganda of such demons. If the present status quo is allowed to continue, people will certainly suffer more and more under the leadership of these demoniac agnostics.
+</details>
 </details>
 </details>
 
@@ -1314,8 +1693,6 @@ Vindhyavali said:—This Universe (the three-fold) is produced by Thee for Thy o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1338,15 +1715,25 @@ Brahma said:—“O Creator of beings, their ruler, O God of the gods, pervading
 ब्रह्मदेवरु हेळिदरु — सकल प्राणिगळन्नू सलहतक्कवने! ऎल्ल प्राणिगळिगू ऒडॆयने! जगत्स्वरूपनाद देवश्रेष्ठने! ईग नीनु इवनन्नु बिट्टुबिडु. नीनु इवन सर्वस्ववन्नु पडॆदु कॊण्डि रुवॆ. आद्दरिन्द ईग इवनु शिक्षॆगॆ अर्हनल्ल. ॥21॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-इमम् एव अभिप्रायम् आविष्कर्तुं सम्बोधयन् स्पष्टम् आह - ब्रह्मा भूत-भावनेति। हे भूत-भावन ? भूत-स्रष्टः ! भूतेश ! भूतान्तरात्मन् । अन्तरात्मतया पालकेत्य् अर्थः। हे देव देव ! देवानां जगत्-संहर्तॄणां रुद्रादीनाम् अपि देव ! जगच्-छरीरक ! हृतं सर्व-स्वं यस्मात् तम् एनं बलिं मुञ्च, अयं निग्रहं प्राप्तुं नार्हति ॥ २१ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 तद् एवं प्रह्रादस्य विन्ध्यावलेश् च परमार्थोक्त्या प्रसन्नो हरिः, ब्रह्मा तु लोक-दृष्ट्यैव विज्ञापयति—भूत-भावनेति त्रिभिः ॥२१॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+अथ प्रह्लादविन्ध्यावल्योः परमार्थोक्त्या प्रसन्नं विभुं लोकदृष्ट्यैव ब्रह्मोह-भूतेति ॥ हे भूतभावनेत्याद्याः सम्बुद्धयः । हतं स्वीकृतं सर्वस्वं यस्मात्तमेनं बलिं मुञ्च । अयं निग्रहं दण्डं नार्हति ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+इमम् एव अभिप्रायम् आविष्कर्तुं सम्बोधयन् स्पष्टम् आह - ब्रह्मा भूत-भावनेति। हे भूत-भावन ? भूत-स्रष्टः ! भूतेश ! भूतान्तरात्मन् । अन्तरात्मतया पालकेत्य् अर्थः। हे देव देव ! देवानां जगत्-संहर्तॄणां रुद्रादीनाम् अपि देव ! जगच्-छरीरक ! हृतं सर्व-स्वं यस्मात् तम् एनं बलिं मुञ्च, अयं निग्रहं प्राप्तुं नार्हति ॥ २१ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -1360,9 +1747,20 @@ Brahma said:—“O Creator of beings, their ruler, O God of the gods, pervading
 [अत्रानुरूपार्थकं ६.११.२३, १०.८८.८ पद्य-द्वयं द्रष्टव्यम्।]
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-अथ प्रह्लादविन्ध्यावल्योः परमार्थोक्त्या प्रसन्नं विभुं लोकदृष्ट्यैव ब्रह्मोह-भूतेति ॥ हे भूतभावनेत्याद्याः सम्बुद्धयः । हतं स्वीकृतं सर्वस्वं यस्मात्तमेनं बलिं मुञ्च । अयं निग्रहं दण्डं नार्हति ।
+*śrī*-*brahmā* *uvāca* — Lord Brahmā said; *bhūta*-*bhāvana* — O Supreme Being, well-wisher of everyone, who can cause one to flourish; *bhūta*-*īśa* — O master of everyone; *deva*-*deva* — O worshipable Deity of the demigods; *jagat*-*maya* — O all-pervading one; *muñca* — please release; *enam* — this poor Bali Mahārāja; *hṛta*-*sarvasvam* — now bereft of everything; *na* — not; *ayam* — such a poor man; *arhati* — deserves; *nigraham* — punishment.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Lord Brahmā said: O well-wisher and master of all living entities, O worshipable Deity of all the demigods, O all-pervading Personality of Godhead, now this man has been sufficiently punished, for You have taken everything. Now You can release him. He does not deserve to be punished more.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+When Lord Brahmā saw that Prahlāda Mahārāja and Vindhyāvali had already approached the Lord to ask mercy for Bali Mahārāja, he joined them and recommended Bali Mahārāja’s release on the grounds of worldly calculations.
+</details>
 </details>
 </details>
 
@@ -1375,8 +1773,6 @@ Brahma said:—“O Creator of beings, their ruler, O God of the gods, pervading
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1404,19 +1800,35 @@ _________________
 इवनु तन्न समग्रवाद भू मण्डलवन्नु हागू सत्कर्मगळिन्द सम्पादिसिद स्वर्गादि पुण्यलोकगळन्नू, तन्न सर्वस्ववन्नू हागू आत्मवन्ने (शरीरवन्ने) निनगॆ समर्पिसिबिट्टिरुवनु. हीगॆ माडुवागलू इवन बुद्धियु स्थिरवागिदॆ, धैर्यदिन्द च्युतनागलिल्ल. ॥22॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-निग्रहानर्हत्वम् एव आह - **कृत्स्नेति**। कृत्स्ना भूमिः, ये च कर्मणा सम्पादिता इन्द्रादि-लोकास् ते चेत्य् एतत्-सर्व-स्वं तथा ऽविक्लबया अदीनया बुद्ध्या आत्मा देहश् च अनेन बलिना ते तुभ्यं दत्ताः अतो ऽयम् अनिग्राह्य इत्य् भावः ॥ २२ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 निग्रहान् अर्हत्वे हेतुः—कृत्स्नेति । सर्वस्वम् एवाह—आत्मेति ॥२२॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+निग्रहानर्हत्वम् एव आह - **कृत्स्नेति**। कृत्स्ना भूमिः, ये च कर्मणा सम्पादिता इन्द्रादि-लोकास् ते चेत्य् एतत्-सर्व-स्वं तथा ऽविक्लबया अदीनया बुद्ध्या आत्मा देहश् च अनेन बलिना ते तुभ्यं दत्ताः अतो ऽयम् अनिग्राह्य इत्य् भावः ॥ २२ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 ते तुभ्यम् आत्मा स्व-देहश् च निवेदितः ॥२२॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*kṛtsnāḥ* — all; *te* — unto You; *anena* — by Bali Mahārāja; *dattāḥ* — have been given or returned; *bhūḥ* *lokāḥ* — all land and all planets; *karma*-*arjitāḥ* *ca* — whatever he achieved by his pious activities; *ye* — all of which; *niveditam* *ca* — have been offered to You; *sarvasvam* — everything he possessed; *ātmā* — even his body; *aviklavayā* — without hesitation; *dhiyā* — by such intelligence.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Bali Mahārāja had already offered everything to Your Lordship. Without hesitation, he has offered his land, the planets and whatever else he earned by his pious activities, including even his own body.**
+</details>
 </details>
 </details>
 
@@ -1431,8 +1843,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1466,6 +1876,13 @@ _________________
 ओ करुणाळुवाद प्रभुवे! शुद्ध हृदयदिन्द लोभवन्नु बिट्टु निन्न चरण कमलगळल्लि अर्घ्यपाद्यादिगळन्नु समर्पिसि केवल दूर्वादल (तुलसीदळ)दिन्द निन्नन्नु पूजिसुववनू कूड उत्तमगतियन्नु हॊन्दुत्तानॆ. हीगिरुवाग आदरपूर्वकवागि धैर्य मत्तु स्थिरतॆयिन्द तन्न मूरुलोकगळन्ने निनगॆ दानवागि निन्न पादार विन्दगळल्लि समर्पिसिरुव ई बलियु हेगॆ ताने दुःखक्कॆ भागियागुवनु? ॥23॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तद् एव कैमुत्य-न्यायेनाह । यस्य तव पादयोः सलिल-मात्रम् अपि प्रदाय सर्वोऽपि जन उत्तमां गतिं प्राप्नोति, तस्मै तुभ्यम् असौ बलिस् त्रि-लोकीं दाश्वान् दत्तवान् स आर्तिं कथं प्राप्नुयात् ? ॥२३॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 एतद् एव कैमुत्य-न्यायेनाह - **यत्-पादयोर्** इति । अशठ-धीर-मूर्ख-धीः यस्य तव पादयोः सलिलं विधाया ऽर्घ्य-जलं समर्प्य दूर्वाङ्कुरैर् अपि पूजां विधायोत्तमां गतिम् अपि भजते [^v15]प्राप्नोति । अयं तु बलिर्-अविक्लब-मनाः स्थिर-चित्तस् सन् त्रि-लोकीं दाश्वान् दत्तवान् अतः कथम् अयम् आर्तिं प्राप्नुयात्? तस्मात् एनं विमुञ्चेत्य् अर्थः ॥ २३ ॥
@@ -1473,15 +1890,36 @@ _________________
 [^v15]: A‚T Omit प्राप्नोति
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-तद् एव कैमुत्य-न्यायेनाह । यस्य तव पादयोः सलिल-मात्रम् अपि प्रदाय सर्वोऽपि जन उत्तमां गतिं प्राप्नोति, तस्मै तुभ्यम् असौ बलिस् त्रि-लोकीं दाश्वान् दत्तवान् स आर्तिं कथं प्राप्नुयात् ? ॥२३॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 निग्रहानर्हत्वं कैमुत्य-न्यायेनाह—यद् इति । असौ सर्वोऽपि जन उत्तमां गतिं वैकुण्ठ-प्राप्तिं भजति । बलिस् तु त्रि-लोकीं दाश्वान् दत्तवान् कथम् आर्तिं प्राप्नुयात्? ॥२३॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yat*-*pādayoḥ* — at the lotus feet of Your Lordship; *aśaṭha*-*dhīḥ* — a great-minded person who is without duplicity; *salilam* — water; *pradāya* — offering; *dūrvā* — with fully grown grass; *aṅkuraiḥ* — and with buds of flowers; *api* — although; *vidhāya* — offering; *satīm* — most exalted; *saparyām* — with worship; *api* — although; *uttamām* — the most highly elevated; *gatim* — destination; *asau* — such a worshiper; *bhajate* — deserves; *tri*-*lokīm* — the three worlds; *dāśvān* — giving to You; *aviklava*-*manāḥ* — without mental duplicity; *katham* — how; *ārtim* — the distressed condition of being arrested; *ṛcchet* — he deserves.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**By offering even water, newly grown grass, or flower buds at Your lotus feet, those who maintain no mental duplicity can achieve the most exalted position within the spiritual world. This Bali Mahārāja, without duplicity, has now offered everything in the three worlds. How then can he deserve to suffer from arrest?**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+In *Bhagavad-gītā* (9.26) it is stated:
+
+*patraṁ puṣpaṁ phalaṁ toyaṁ  
+yo me bhaktyā prayacchati  
+tad ahaṁ bhakty-upahṛtam  
+aśnāmi prayatātmanaḥ*
+
+The Supreme Personality of Godhead is so kind that if an unsophisticated person, with devotion and without duplicity, offers at the lotus feet of the Lord a little water, a flower, a fruit or a leaf, the Lord accepts it. Then the devotee is promoted to Vaikuṇṭha, the spiritual world. Brahmā drew the Lord’s attention to this subject and requested that He release Bali Mahārāja, who was suffering, being bound by the ropes of Varuṇa, and who had already given everything, including the three worlds and whatever he possessed.
+</details>
 </details>
 </details>
 
@@ -1502,8 +1940,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1531,6 +1967,19 @@ _________________
 श्रीभगवन्तनु हेळिदनु — ब्रह्मने नानु यार मेलॆ कृपॆदोरुवॆनो अवन धनवन्नु मॊदलिगॆ कित्तुकॊळ्ळुवॆनु. एकॆन्दरॆ, मनुष्यनु धनमददिन्द उन्मत्तनादाग नन्नन्नू, लोकवन्नू (जनरन्नू) तिरस्कारबुद्धियिन्द काणुत्तानॆ. ॥24॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**तस्य विशो** ऽर्थान् । नन्व् अर्थापहारः कोऽयम् अनुग्रहः ? तत्राह—**यन्-मदः** यैर् अर्थैर् मदो यस्य सः । अत एव **स्तब्धो**ऽनम्रः सन् । मद-स्तम्भ-हेतूनाम् अर्थानाम् अपहार एवानुग्रह इत्य् अर्थः ॥२४॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+ब्रह्मनिति ॥ हे ब्रह्मन् ! अहं तावद्यमनुगृह्णामि अनुग्रहीतुमिच्छामि तस्य विशो धनैश्वर्यादि विधुनोमि ततो वियोजयामि यैर्धनादिभिर्मदो यस्य सः अत एव स्तब्धः अनम्रः सन् पुरुषो लोकं मां चावमन्यते तिरस्करोति ।  
+इतीति ॥ इत्येवमुक्तवन्तं पुरातनं पुरुषं श्रीवामनं महानुभावः अत एवाखिलेषु साधुतया संमतः अत एव भक्त्या बाष्पस्य कलाभिः विन्दुभिराकुले ईक्षणे नेत्रे यस्य सः अत एव भक्त्योद्गलः उद्गतं बाष्पं गले यस्य सः बाष्पनिरुद्धगल इत्यर्थः । बद्धाञ्जलिः स बलिर्गद्गदया स्खलिताक्षरया गिरा अब्रवीत् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 एवं विज्ञापितो भगवान् इमम् अनुग्रहीतुम् एव इत्थं मया कृतम् इत्याह, यावद्-[^v16]अध्याय-समाप्ति[^v16] **ब्रह्मन्न्** इति । हे ब्रह्मन् ? अहम् तावद् यम् अनुग्रहीतुम् इच्छामि तस्य विशो ऽर्थान् विधुनोम्य् अपहरामि तावद् अनर्थ-हेत्व्-अर्थापहार एव प्रथमो मद्-अनुग्रह इत्य् अर्थः । अर्थस्यानर्थ-हेतुत्वम् आह - यन्-मदः यस्य धनस्य सम्बन्धी मदो यस्य [^v17]तादृशः अत एव स्तब्धो विवेक-रहितः अनम्रो वा पुरुषो लोकं [^v18]मदान्तर् आत्मस्थं जगत् मां तद्-अन्तर्वर्तिनं[^v18] माञ्चाऽवमन्यते तिरस्करोतीत्य्[^v19] अर्थः ॥ २४ ॥
@@ -1544,21 +1993,29 @@ _________________
 [^v19]: W Omits इत्यर्थः
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**तस्य विशो** ऽर्थान् । नन्व् अर्थापहारः कोऽयम् अनुग्रहः ? तत्राह—**यन्-मदः** यैर् अर्थैर् मदो यस्य सः । अत एव **स्तब्धो**ऽनम्रः सन् । मद-स्तम्भ-हेतूनाम् अर्थानाम् अपहार एवानुग्रह इत्य् अर्थः ॥२४॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 **तस्य विशो** धनानि । नन्व् धनापहारः कोऽयम् अनुग्रहः ? तत्राह—**यन्-मदः **यैर् अर्थैर् मदो यस्य सः ॥२४॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-ब्रह्मनिति ॥ हे ब्रह्मन् ! अहं तावद्यमनुगृह्णामि अनुग्रहीतुमिच्छामि तस्य विशो धनैश्वर्यादि विधुनोमि ततो वियोजयामि यैर्धनादिभिर्मदो यस्य सः अत एव स्तब्धः अनम्रः सन् पुरुषो लोकं मां चावमन्यते तिरस्करोति ।  
-इतीति ॥ इत्येवमुक्तवन्तं पुरातनं पुरुषं श्रीवामनं महानुभावः अत एवाखिलेषु साधुतया संमतः अत एव भक्त्या बाष्पस्य कलाभिः विन्दुभिराकुले ईक्षणे नेत्रे यस्य सः अत एव भक्त्योद्गलः उद्गतं बाष्पं गले यस्य सः बाष्पनिरुद्धगल इत्यर्थः । बद्धाञ्जलिः स बलिर्गद्गदया स्खलिताक्षरया गिरा अब्रवीत् ।
+*śrī*-*bhagavān* *uvāca* — the Supreme Personality of Godhead said; *brahman* — O Lord Brahmā; *yam* — unto anyone to whom; *anugṛhṇāmi* — I show My mercy; *tat* — his; *viśaḥ* — material opulence or riches; *vidhunomi* — take away; *aham* — I; *yat*-*madaḥ* — having false prestige due to this money; *puruṣaḥ* — such a person; *stabdhaḥ* — being dull-minded; *lokam* — the three worlds; *mām* *ca* — unto Me also; *avamanyate* — derides.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The Supreme Personality of Godhead said: My dear Lord Brahmā, because of material opulence a foolish person becomes dull-witted and mad. Thus he has no respect for anyone within the three worlds and defies even My authority. To such a person I show special favor by first taking away all his possessions.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+A civilization that has become godless because of material advancement in opulence is extremely dangerous. Because of great opulence, a materialist becomes so proud that he has no regard for anyone and even refuses to accept the authority of the Supreme Personality of Godhead. The result of such a mentality is certainly very dangerous. To show special favor, the Lord sometimes makes an example of someone like Bali Mahārāja, who was now bereft of all his possessions.
+</details>
 </details>
 </details>
 
@@ -1571,8 +2028,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1595,24 +2050,52 @@ Passing through Samsara and taking birth in diverse wombs the Jivatma, incapable
 ई जीवियु तानु माडिद शुभाशुभ कर्मगळिन्द विवशनागि अनेक योनिगळल्लि अलॆयुत्ता इरुत्तानॆ. ऎन्दाद रॊम्मॆ नन्न हिरिदाद कृपॆयिन्द मनुष्य शरीरवन्नु पडॆयुत्तानॆ. ॥25॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवम् अवमानेनान्यैश् च कर्मभिर् इह लोके नाना-योनिषु संसरन् तिर्यक्-स्थावरादिषु जन्म प्राप्नुवन् अयम् जीवात्मा कर्म-वश्यः यदा कदाचित् यादृच्छिक-सुकृत-विशेषात् पौरुषीं गतिं पुरुष-जन्म प्राप्नुयात् ॥ २५ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 दुर्लभं पुरुष-जन्म कथञ्चिल् लब्धवतो जीवस्य जन्मादि-निमित्तो गर्वो महा-हानि-करः, तस्य च नाशो मद्-अनुग्रहाद् एवेत्य् आह, यदेति द्वाभ्याम् । अनीशः पर-तन्त्रः सन्निजैः कर्मभिर् नाना-योनिषु कृमि-कीटकादिषु संसरन् ॥२५॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+न च सर्वस्यैव धनमपहराम्येव किन्तु व्यवस्थयैवेत्याह--यदेति ॥ अनीशः कर्मवशः अयं जीवात्मा निजकर्मभिर्नानायोनिषु कीटपतङ्गादिषु संसरन् यदा कदाचित्सुकृतवशात्पौरुषीं गतिं मनुष्यजन्म आव्रजेत् प्राप्नुयात् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवम् अवमानेनान्यैश् च कर्मभिर् इह लोके नाना-योनिषु संसरन् तिर्यक्-स्थावरादिषु जन्म प्राप्नुवन् अयम् जीवात्मा कर्म-वश्यः यदा कदाचित् यादृच्छिक-सुकृत-विशेषात् पौरुषीं गतिं पुरुष-जन्म प्राप्नुयात् ॥ २५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 न च सर्वस्यैवानुग्राह-जीवस्य धनानि हरामि कस्यचिन् न हरामि च कस्मैचिद् अतिशयेन ददामि च मद्-अनुग्रहस्य लोकैर् अतर्क्यत्वाद् विविध-जातीयत्वाद् अतो जीवेषु मद्-अनुग्रह-लक्षणं शृण्व् इत्य् आह—यदेति नाना-योनिषु कृमि-कीटादिष्व् अपि अनीशः पर-तन्त्रः संसरन्न् एव यदा कदाचिद् एव पौरुषीं गतिं मनुष्य-जन्म प्राप्नुयात् ॥२५॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-न च सर्वस्यैव धनमपहराम्येव किन्तु व्यवस्थयैवेत्याह--यदेति ॥ अनीशः कर्मवशः अयं जीवात्मा निजकर्मभिर्नानायोनिषु कीटपतङ्गादिषु संसरन् यदा कदाचित्सुकृतवशात्पौरुषीं गतिं मनुष्यजन्म आव्रजेत् प्राप्नुयात् ।
+*yadā* — when; *kadācit* — sometimes; *jīva*-*ātmā* — the living entity; *saṁsaran* — rotating in the cycle of birth and death; *nija*-*karmabhiḥ* — because of his own fruitive activities; *nānā*-*yoniṣu* — in different species of life; *anīśaḥ* — not independent (completely under the control of material nature); *ayam* — this living entity; *pauruṣīm* *gatim* — the situation of being human; *āvrajet* — wants to obtain.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**While rotating in the cycle of birth and death again and again in different species because of his own fruitive activities, the dependent living entity, by good fortune, may happen to become a human being. This human birth is very rarely obtained.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The Supreme Personality of Godhead is fully independent. Thus it is not always a fact that a living being’s loss of all opulence is a sign of the Supreme Lord’s mercy upon him. The Lord can act any way He likes. He may take away one’s opulence, or He may not. There are varieties of forms of life, and the Lord treats them according to the circumstances, as He chooses. Generally it is to be understood that the human form of life is one of great responsibility.
+
+*puruṣaḥ prakṛti-stho hi  
+bhuṅkte prakṛtijān guṇān  
+kāraṇaṁ guṇa-saṅgo ’sya  
+sad-asad-yoni-janmasu*
+
+“The living entity in material nature follows the ways of life, enjoying the three modes of nature. This is due to his association with that material nature. Thus he meets with good and evil amongst various species.” (Bg. 13.22) After thus rotating through many, many forms of life in the cycle of birth and death, the living being gets a chance for a human form. Therefore every human being, especially one belonging to a civilized nation or culture, must be extremely responsible in his activities. He should not risk degradation in the next life. Because the body will change (*tathā dehāntara-prāptir*), we should be extremely careful. To see to the proper use of life is the purpose of Kṛṣṇa consciousness. The foolish living entity declares freedom from all control, but factually he is not free; he is fully under the control of material nature. He must therefore be most careful and responsible in the activities of his life.
+</details>
 </details>
 </details>
 
@@ -1625,8 +2108,6 @@ Passing through Samsara and taking birth in diverse wombs the Jivatma, incapable
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1649,6 +2130,18 @@ Passing through Samsara and taking birth in diverse wombs the Jivatma, incapable
 मनुष्यनागि हुट्टिद बळिक कुलीनतॆ, कर्म, वयस्सु, रूप, विद्यॆ, ऐश्वर्य, सम्पत्तु इत्यादिगळिन्द अहङ्कार बारदिद्दरॆ नन्न अनुग्रहक्कॆ पात्रनागिद्दानॆ ऎन्दु तिळियबेकु. ॥26॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तत्र पौरुष्यां गतौ जन्मादिभिर् अपि यस्य यदि स्तम्भो न भवेत्, तर्ह्य् अयं मद्-अनुग्रह एव ॥२६॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+जन्मेति ॥ तत्र पौरुष्यां गतौ यद्यस्य जीवस्य जन्मकर्मादिभिः स्तम्भो गर्वो न भवेत् तदायं स्तम्भाभावो मदनुग्रहः तथा च गर्वाभावे धनं नापहरामि ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तत्रापि जन्मादिभिर् यस्य पुरुषस्य स्तम्भो मदः अनम्रता वा न भवेत् तत्र तद्-विषये अयं स्तम्भाभाव एव मद्-अनुग्रहो ज्ञेयः। [^v20]तत्र जन्म सत्कुले । कर्म भगवत्-परिचर्यादि, वयो यौवनादि । विद्या श्रौत-स्मार्तादिः । बुद्धिर्-विवेकात्मिका, धनं वित्तम्[^v20] ॥ २६ ॥
@@ -1656,11 +2149,9 @@ Passing through Samsara and taking birth in diverse wombs the Jivatma, incapable
 [^v20]: W Omits
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-तत्र पौरुष्यां गतौ जन्मादिभिर् अपि यस्य यदि स्तम्भो न भवेत्, तर्ह्य् अयं मद्-अनुग्रह एव ॥२६॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -1672,9 +2163,20 @@ Passing through Samsara and taking birth in diverse wombs the Jivatma, incapable
 तत्र पौरुष्याङ्गतौ जन्मादिभिर् यदि भ्रंशोऽवहेलनादि-हेतुर् गर्वो न भवेत् तदा तत्र पुंसि मद्-अनुग्रहोऽयं पूर्वोक्तात् धन-हरण-लक्षणाद् अन्योऽनुमेय इत्य् अर्थः । तस्य धनादिकं नापि हरामि अपहारकत्वाभावाद् इति भावः ॥२६॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-जन्मेति ॥ तत्र पौरुष्यां गतौ यद्यस्य जीवस्य जन्मकर्मादिभिः स्तम्भो गर्वो न भवेत् तदायं स्तम्भाभावो मदनुग्रहः तथा च गर्वाभावे धनं नापहरामि ।
+*janma* — by birth in an aristocratic family; *karma* — by wonderful activities, pious activities; *vayaḥ* — by age, especially youth, when one is capable of doing many things; *rūpa* — by personal beauty, which attracts everyone; *vidyā* — by education; *aiśvarya* — by opulence; *dhana* — by wealth; *ādibhiḥ* — by other opulences also; *yadi* — if; *asya* — of the possessor; *na* — not; *bhavet* — there is; *stambhaḥ* — pride; *tatra* — in such a condition; *ayam* — a person; *mat*-*anugrahaḥ* — should be considered to have received My special mercy.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**If a human being is born in an aristocratic family or a higher status of life, if he performs wonderful activities, if he is youthful, if he has personal beauty, a good education and good wealth, and if he is nonetheless not proud of his opulences, it is to be understood that he is especially favored by the Supreme Personality of Godhead.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+When in spite of possessing all these opulences a person is not proud, this means that he is fully aware that all his opulences are due to the mercy of the Supreme Personality of Godhead. He therefore engages all his possessions in the service of the Lord. A devotee knows very well that everything, even his body, belongs to the Supreme Lord. If one lives perfectly in such Kṛṣṇa consciousness, it is to be understood that he is especially favored by the Supreme Personality of Godhead. The conclusion is that one’s being deprived of his wealth is not to be considered the special mercy of the Lord. If one continues in his opulent position but does not become unnecessarily proud, falsely thinking that he is the proprietor of everything, this is the Lord’s special mercy.
+</details>
 </details>
 </details>
 
@@ -1687,8 +2189,6 @@ Passing through Samsara and taking birth in diverse wombs the Jivatma, incapable
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1711,24 +2211,45 @@ He who is devoted to Me must not be deluded (otherwise it would be very regretta
 कुलीनतॆ, विद्यॆ, सम्पत्तु मुन्तादवुगळु अहङ्कार, जडतॆगळन्नुण्टु माडुवुदादरू, मनुष्यन श्रेयस्सिगॆ प्रतिबन्धकगळागिद्दरू, ननगॆ शरणागतरादवरु इवुगळिन्द मोहितरागुवुदिल्ल. ॥27॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-कथं तर्हि ध्रुवादिभ्यः सम्पदो ददासि? इत्य् अत्राह - **मानेति**। मानो गर्वः स्तम्भो ऽनम्रता ऽविवेको वा तयोर् निमित्तानां जन्मादीनां पूर्व-ग्रन्थ-परिगणितानां समन्ततः सर्व-श्रेयः-प्रतिकूलानां सद्भावे ऽपीति शेषः। मत्-परस् तेषु न मुह्येद् इत्य् अर्थः । हन्त ! हे ब्रह्मन् ॥ २७ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 कथं तर्हि ध्रुवादिभ्योऽर्थ-संपदो ददासि ? इति चेत्, तत्राह—मान एव स्तम्भोऽनम्रता, तस्य निमित्त-भूतानां समन्ततः सर्वशः सर्व-श्रेयः प्रतिकूलानं जन्मादीनां सत्त्वेऽपि, जन्मादिभिर् इति वा । हन्तेति खेदे । हे ब्रह्मन्, मत्-परो न मुह्येत् । अतो भक्तस्येच्छया सम्पदोऽपि ददामि । अभक्तस् तु मुह्येद् इति तद्-अपहार-रूपम् एव तस्यानुग्रहं करोमीति भावः ॥२७॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+केभ्यश्चित् ध्रुवादिभ्यः सम्षदो ददामीत्यांह--मानेति ॥ मानो गर्वः स्तम्भः तत्कार्यम् अनम्रता तयोर्निमित्तानां समन्ततः सर्वतः सर्वेषां श्रेयसां प्रतीपानां विनाशकानां
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+कथं तर्हि ध्रुवादिभ्यः सम्पदो ददासि? इत्य् अत्राह - **मानेति**। मानो गर्वः स्तम्भो ऽनम्रता ऽविवेको वा तयोर् निमित्तानां जन्मादीनां पूर्व-ग्रन्थ-परिगणितानां समन्ततः सर्व-श्रेयः-प्रतिकूलानां सद्भावे ऽपीति शेषः। मत्-परस् तेषु न मुह्येद् इत्य् अर्थः । हन्त ! हे ब्रह्मन् ॥ २७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 किं च, मानो गर्वस् तद्-विशेषः स्तम्भोऽनम्रता, तयोर् निमित्त-भूतानां जन्मादीनां न मुह्येत् । नाग्निस् त्व् अप्यति काष्ठानाम् इतिवत् षष्ठी** । **तैर् जन्मादिभिर् न मुह्येद् इत्य् अर्थः । समन्ततः सर्वथैव हन्त आश्चर्यम् एतद् इति पद-द्वय-प्रयोगात् पूर्ववत् यदि शब्द-प्रयोगाच् च कदाचिद् अपि न मुह्येद् इति स च मत्-परो मद्-एकान्त-भक्त एवात्यन्तिको मद्-अनुग्रहवान् एव पूर्वोक्ताद् अपि शिष्यत एव तादृग्भ्यो ध्रुवादि-भक्तेभ्यः सम्पदो ददाम्य् एवेति भावः । कर्म-जन्या हि सम्पद् अनर्थ-कारिणी ताम् एव प्रथमानुकम्प्य भक्तस्य भगवान् हरति, न तु स्व-दत्ताम् इति केचित् । स्व-भक्त-प्रेम-वर्धन-चतुरस्य हरेर् नायम् अपि नियमः । पाण्डवादाव् अपि सम्पद्-अपहार-दर्शनाद् इत्य् अपरे ॥२७॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-केभ्यश्चित् ध्रुवादिभ्यः सम्षदो ददामीत्यांह--मानेति ॥ मानो गर्वः स्तम्भः तत्कार्यम् अनम्रता तयोर्निमित्तानां समन्ततः सर्वतः सर्वेषां श्रेयसां प्रतीपानां विनाशकानां
+*māna* — of false prestige; *stambha* — because of this impudence; *nimittānām* — which are the causes; *janma*-*ādīnām* — such as birth in a high family; *samantataḥ* — taken together; *sarva*-*śreyaḥ* — for the supreme benefit of life; *pratīpānām* — which are impediments; *hanta* — also; *muhyet* — becomes bewildered; *na* — not; *mat*-*paraḥ* — My pure devotee.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Although aristocratic birth and other such opulences are impediments to advancement in devotional service because they are causes of false prestige and pride, these opulences never disturb a pure devotee of the Supreme Personality of Godhead.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Devotees like Dhruva Mahārāja, who was given unlimited material opulence, have the special mercy of the Supreme Personality of Godhead. Once Kuvera wanted to give Dhruva Mahārāja a benediction, but although Dhruva Mahārāja could have asked him for any amount of material opulence, he instead begged Kuvera that he might continue his devotional service to the Supreme Personality of Godhead. When a devotee is fixed in his devotional service, there is no need for the Lord to deprive him of his material opulences. The Supreme Personality of Godhead never takes away material opulences achieved because of devotional service, although He sometimes takes away opulences achieved by pious activities. He does this to make a devotee prideless or put him in a better position in devotional service. If a special devotee is meant for preaching but does not give up his family life or material opulences to take to the service of the Lord, the Lord surely takes away his material opulences and establishes him in devotional service. Thus the pure devotee becomes fully engaged in propagating Kṛṣṇa consciousness.
+</details>
 </details>
 </details>
 
@@ -1741,8 +2262,6 @@ He who is devoted to Me must not be deluded (otherwise it would be very regretta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1768,19 +2287,9 @@ _________________
 दैत्य- दानव वंशगळॆरडरल्लू अग्रगण्यनागिरुव ई बलियु आ वंशगळ कीर्तियन्नु हॆच्चिसुववनागि द्दानॆ. ईतनु जयिसलु असाध्यवाद नन्न मायॆ यन्नु गॆद्दिरुवनु. नीने नोडुत्तिरुवन्तॆ इष्टु कष्टपडुत्तिद्दरू इवनु मोहितनागलिल्ल. ॥28॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-अस्य चेदानीं मत्-परत्वाद्-अन्यैः दुष्प्रापम् अपि दास्यामीति वक्तुं तस्य मोहाभावम् अनुगृह्णाति - **एष** इति त्रिभिः । एष बलिः दानवानां दैत्यानाञ् च अधिपतिः कीर्ति-वर्द्धनश् च अजयां दुर्जयां मम मायाम् अजैषीज् जयेद् इत्य् अर्थः ॥ २८ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 अस्य चेदानीं मत्-परत्वाद् अन्यैर् दुष्प्रापम् अपि दास्यामीति वक्तुं तस्य मोहाभावम् आह, एष त्रिभिः ॥२८॥
-</details>
-
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-नन्व् आस्ताम् एतत् प्रस्तुतो बलिर् अयं तव कीदृशानुग्रहवान् भक्तो यस्य सम्पदो हरसि ? इति तत्राह—एष इति । अजैषीत् न तु जेष्यति जयतीति वा प्रयुक्तम् । तेन पूर्वम् एव मायां जितवतोऽस्य स्तम्भादयो मायिकाः कुतः सम्भवेयुर् यन् निवर्तनार्थं मया धनैश्वर्य-हरणं कार्यम् इति द्योतितम् । सीदन्न् अपि न मुह्यतीति सम्पद्भिर् अमुह्यन्न् अपि जनो विपत्-प्राप्ति-क्षणे वैक्लव्यान् मुह्यन्न् एव दृष्ट इति भावः ॥२८॥
 </details>
 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
@@ -1790,6 +2299,37 @@ _________________
 ननु बलो तव कीदृशोऽनुग्रहस्तत्राह--एष इति ॥ एष बलिर्दानवानां दैत्यानां च अग्रणीः अधिपतिः कीर्त्तिवर्धनश्च अतः अजयां दुर्जयामपि मम मायामजैषात् जितवान् यतः सर्वस्वापहारेण सीदन्नपि न मुह्यति ।  
 २९ ॥ गुरुणेति ॥ गुरुणा शुक्रेण भर्त्सिसतः शप्तश्च तथापि सुव्रतः दृढसङ्कल्पः सन् सत्यं न जहौ प्रतिश्रुतं नान्यथा कृतवान् । यथा च न ह्येतस्मिन् कुले कश्चिन्निःसत्त्वः कृपणः पुमानित्यादिना छलैरेव प्रायेणाधर्मोऽपि धर्म उक्तः तथैवान्ते विप्रलब्धो ददामीति त्वयाऽहं चाद्यथमानिनेत्यादिना धर्मोऽप्यधर्म उक्तस्तथाप्ययं सत्यवाक् तं धर्मं न त्यजति तृतीयं पदं मे शिरसि कुर्वित्युक्तेः । अन्यस्त्वेवंविधेऽर्थे शठे शाठ्यं प्रकुर्वीतेति नीत्या शाठ्यमेव कुर्यात् ।  
 ३० ॥ एष इति ॥ अहमेवाश्रयो यस्य तादृक् एष बलिर्मे मया अमरैरपि दुष्प्रापं स्थानं प्रापितः प्रापि-
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+अस्य चेदानीं मत्-परत्वाद्-अन्यैः दुष्प्रापम् अपि दास्यामीति वक्तुं तस्य मोहाभावम् अनुगृह्णाति - **एष** इति त्रिभिः । एष बलिः दानवानां दैत्यानाञ् च अधिपतिः कीर्ति-वर्द्धनश् च अजयां दुर्जयां मम मायाम् अजैषीज् जयेद् इत्य् अर्थः ॥ २८ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+नन्व् आस्ताम् एतत् प्रस्तुतो बलिर् अयं तव कीदृशानुग्रहवान् भक्तो यस्य सम्पदो हरसि ? इति तत्राह—एष इति । अजैषीत् न तु जेष्यति जयतीति वा प्रयुक्तम् । तेन पूर्वम् एव मायां जितवतोऽस्य स्तम्भादयो मायिकाः कुतः सम्भवेयुर् यन् निवर्तनार्थं मया धनैश्वर्य-हरणं कार्यम् इति द्योतितम् । सीदन्न् अपि न मुह्यतीति सम्पद्भिर् अमुह्यन्न् अपि जनो विपत्-प्राप्ति-क्षणे वैक्लव्यान् मुह्यन्न् एव दृष्ट इति भावः ॥२८॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*eṣaḥ* — this Bali Mahārāja; *dānava*-*daityānām* — among the demons and unbelievers; *agranīḥ* — the foremost devotee; *kīrti*-*vardhanaḥ* — the most famous; *ajaiṣīt* — has already surpassed; *ajayām* — the insurmountable; *māyām* — material energy; *sīdan* — being bereft (of all material opulences); *api* — although; *na* — not; *muhyati* — is bewildered.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Bali Mahārāja has become the most famous among the demons and nonbelievers, for in spite of being bereft of all material opulences, he is fixed in his devotional service.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+In this verse, the words *sīdann api na muhyati* are very important. A devotee is sometimes put into adversity while executing devotional service. In adversity, everyone laments and becomes aggrieved, but by the grace of the Supreme Personality of Godhead, a devotee, even in the worst condition, can understand that he is going through a severe examination by the Personality of Godhead. Bali Mahārāja passed all such examinations, as explained in the following verses.
+</details>
 </details>
 </details>
 
@@ -1802,8 +2342,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1823,6 +2361,18 @@ _________________
 ज्ञातिभिश्च परित्यक्तो यातनामनुयापितः ॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+न ह्य् एतस्मिन् कुले कश्चिन् निःसत्त्वः कृपणः पुमान् [भा।पु। ८.१९.३] इत्य्-आदिना छलैर् एव मया धर्म उक्तः, तथापि तं धर्म-मयं न त्यजति, अतः सत्य-वाक् ॥३०॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+क्षीणेति ॥ क्षीणं रिक्थं धनं यस्य सः स्थानाच्च्युतः ऐन्द्राधिपत्यात् भ्रष्टः शत्रुभिरस्माभिः क्षिप्तो वचनैस्तिरस्कृतो बद्धश्च ज्ञातिभिः परित्यक्तश्च तेषां रसातलप्रवेशस्योक्तत्वात् यातनां पीडामनुयापितः प्रापितः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 कीर्ति-वर्द्धनत्वम् एव प्रपञ्चयति - क्षीणं रिक्थं धनं यस्य सो ऽपि स्थानात् च्युतो ऽप्य् आधिपत्यात् भ्रष्टो ऽपि शत्रुभिर् अधिक्षिप्तो ऽपि [^v21]बद्धो ऽपि ज्ञातिभिः परित्यक्तो ऽपि यातनां प्रापितो ऽपि ॥ २९ ॥
@@ -1830,11 +2380,9 @@ _________________
 [^v21]: W Omits बद्धोऽपि
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-न ह्य् एतस्मिन् कुले कश्चिन् निःसत्त्वः कृपणः पुमान् [भा।पु। ८.१९.३] इत्य्-आदिना छलैर् एव मया धर्म उक्तः, तथापि तं धर्म-मयं न त्यजति, अतः सत्य-वाक् ॥३०॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
@@ -1847,9 +2395,20 @@ _________________
 इत्य् अनेन धर्मोऽप्य् अधर्म उक्तः । तद् अप्य् अयं सत्य-वाक् सत्यं न त्यजति । अन्यस् त्व् एवंविधेऽर्थे शठे शाठ्यं प्रकुर्वीतेति नीत्या शाठ्यम् एव कुर्यात् । तस्मान् मया भक्त-वत्सलेनापि कृतम् एतस्यैतादृश-कदर्थनं स्व-भक्ति-निष्ठा-निःसीम-धैर्यादि-गुण-प्रख्यापनार्थम् एवेति भावः ॥३०॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-क्षीणेति ॥ क्षीणं रिक्थं धनं यस्य सः स्थानाच्च्युतः ऐन्द्राधिपत्यात् भ्रष्टः शत्रुभिरस्माभिः क्षिप्तो वचनैस्तिरस्कृतो बद्धश्च ज्ञातिभिः परित्यक्तश्च तेषां रसातलप्रवेशस्योक्तत्वात् यातनां पीडामनुयापितः प्रापितः ।
+*kṣīṇa*-*rikthaḥ* — although bereft of all riches; *cyutaḥ* — fallen; *sthānāt* — from his superior position; *kṣiptaḥ* — forcefully thrown away; *baddhaḥ* *ca* — and forcefully bound; *śatrubhiḥ* — by his enemies; *jñātibhiḥ* *ca* — and by his family members or relatives; *parityaktaḥ* — deserted; *yātanām* — all kinds of suffering; *anuyāpitaḥ* — unusually severely suffered; *guruṇā* — by his spiritual master; *bhartsitaḥ* — rebuked; *śaptaḥ* — and cursed; *jahau* — gave up; *satyam* — truthfulness; *na* — not; *su*-*vrataḥ* — being fixed in his vow; *chalaiḥ* — pretentiously; *uktaḥ* — spoken; *mayā* — by Me; *dharmaḥ* — the religious principles; *na* — not; *ayam* — this Bali Mahārāja; *tyajati* — does give up; *satya*-*vāk* — being true to his word.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Although bereft of his riches, fallen from his original position, defeated and arrested by his enemies, rebuked and deserted by his relatives and friends, although suffering the pain of being bound and although rebuked and cursed by his spiritual master, Bali Mahārāja, being fixed in his vow, did not give up his truthfulness. It was certainly with pretension that I spoke about religious principles, but he did not give up religious principles, for he is true to his word.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Bali Mahārāja passed the severe test put before him by the Supreme Personality of Godhead. This is further proof of the Lord’s mercy toward His devotee. The Supreme Personality of Godhead sometimes puts a devotee to severe tests that are almost unbearable. One could hardly even live under the conditions forced upon Bali Mahārāja. That Bali Mahārāja endured all these severe tests and austerities is the mercy of the Supreme Lord. The Lord certainly appreciates the devotee’s forbearance, and it is recorded for the future glorification of the devotee. This was not an ordinary test. As described in this verse, hardly anyone could survive such a test, but for the future glorification of Bali Mahārāja, one of the *mahājanas,* the Supreme Personality of Godhead not only tested him but also gave him the strength to tolerate such adversity. The Lord is so kind to His devotee that when severely testing him the Lord gives him the necessary strength to be tolerant and continue to remain a glorious devotee.
+</details>
 </details>
 </details>
 
@@ -1889,9 +2448,12 @@ _________________
 इवन धन-ऐश्वर्य कसिदुकॊण्डॆ. राज्यपदवि कैबिट्टु होयितु. अनेक विधदिन्द आक्षेपिसिदॆ. शत्रुगळिन्द बन्धिसल्पट्टनु. बन्धु-बान्धवरु तॊरॆदुहोदरु. इष्टे अल्ल, इवन गुरुगळाद शुक्राचार्यरु गदरिसिदरु. कडॆगॆ शापवन्नू कॊट्टरु. नानू कूड वञ्चिसलॆन्दे धर्मोपदेश माडिदॆ. आदरॆ ई सत्यवादियू, दृढव्रतियू आद बलियु तन्न धर्मवन्नु बिडलिल्ल. ॥29-30॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 गुरुणा उशनसा भर्त्सितो ऽपि शप्तो ऽपि सुव्रतः दृढ-सङ्कल्पः सत्यं न तत्याज तथा मया छलैर् एव धर्म उक्तः तथाप्य् अयं सत्य-वाक् तं धर्मं न त्यजति ॥ ३० ॥
+</details>
 </details>
 </details>
 
@@ -1904,8 +2466,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1935,6 +2495,13 @@ _________________
 आद्दरिन्द श्रेष्ठ देवतॆगळिगू अतिकष्टदिन्द दॊरॆयबहुदाद स्थानवन्नु नानु इवनिगॆ कॊट्टिरुवॆनु. इवनु सावर्णि मन्वन्तरदल्लि नन्न आश्रयवन्नु पडॆदु इन्द्रनागुवनु. ॥31॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+मे मय । अहम् एवाश्रयः पालको यस्य सः ॥३१॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 अस्य मोक्ष-प्रदानं सङ्कल्पयति एष इति । अमरैर् अपि प्राप्तुम् अशक्यं स्थानं मल्-लोकं प्रापितः प्रापयिष्यत इत्य् अर्थः । देहावसाने मुक्तो [^v22]भविष्यतीति भावः, जीवद्-दशायाम् इन्द्राधिपत्यं भविष्यद्-अनुगृह्णाति, सावर्णिर् इति । सावर्णैर् मनोन्तरस्य सम्बन्धीन्द्रो ऽयं बलिर् अहम् एवाश्रयो यस्य स भविता भविष्यति । सावर्णि-मन्वन्तरे ऽयम् इन्द्रो भविष्यतीत्य् अर्थः ॥ ३१ ॥
@@ -1942,15 +2509,29 @@ _________________
 [^v22]: W भवतीति
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-मे मय । अहम् एवाश्रयः पालको यस्य सः ॥३१॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 न चास्य सम्पदो हरामीति त्वया ज्ञेयम् इत्य् आह—एष इति । अमरैर् दुष्प्रापम् इति इन्द्र-पदात् स्वर्गाद् अपि सुतलस्याधिक्यं तदानीम् एवाद्भुतं श्री-कृष्ण-दत्त-श्रीदाम-धामवद् इति ज्ञेयम् । न चेन्द्रं पदं त्व् अस्य गतम् इति मन्तव्यम् इत्य् आह—सावर्णेर् इति । न च तद् अपि तत्रापि देवा इमं कदर्थयिष्यन्तीति वाच्यम् । मद्-आश्रयः अहम् अस्य द्वार-पालो भूत्वा जाग्रद् एव स्थास्यामीति भावः ॥३१॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*eṣaḥ* — Bali Mahārāja; *me* — by Me; *prāpitaḥ* — has achieved; *sthānam* — a place; *duṣprāpam* — extremely difficult to obtain; *amaraiḥ* *api* — even by the demigods; *sāvarṇeḥ* *antarasya* — during the period of the Manu known as Sāvarṇi; *ayam* — this Bali Mahārāja; *bhavitā* — will become; *indraḥ* — the lord of the heavenly planet; *mat*-*āśrayaḥ* — completely under My protection.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The Lord continued: Because of his great tolerance, I have given him a place not obtainable even by the demigods. He will become King of the heavenly planets during the period of the Manu known as Sāvarṇi.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+This is the mercy of the Supreme Personality of Godhead. Even if the Lord takes away a devotee’s material opulences, the Lord immediately offers him a position of which the demigods cannot even dream. There are many examples of this in the history of devotional service. One of them is the opulence of Sudāmā Vipra. Sudāmā Vipra suffered severe material scarcity, but he was not disturbed and did not deviate from devotional service. Thus he was ultimately given an exalted position by the mercy of Lord Kṛṣṇa. Here the word *mad-āśrayaḥ* is very significant. Because the Lord wanted to give Bali Mahārāja the exalted position of Indra, the demigods might naturally have been envious of him and might have fought to disturb his position. But the Supreme Personality of Godhead assured Bali Mahārāja that he would always remain under the Lord’s protection (*mad-āśrayaḥ*).
+</details>
 </details>
 </details>
 
@@ -1964,8 +2545,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1997,15 +2576,25 @@ _________________
 अल्लियवरॆगॆ इवनु विश्वकर्मनिन्द निर्मितवाद सुतललोकदल्लि वासिसुवनु. अल्लि इरुववरिगॆ नन्न कृपादृष्टियिन्द मानसिकरोगवागली, बळलिकॆयागली, सोमारितनवागली, अन्तर्बाह्य शत्रुगळिन्द पराजयवागली उण्टागुवुदिल्ल. ॥32॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-आधुनिकं सुतल-लोकाधिपत्यम् अनुगृह्णाति तावद् अधुना विश्व-कर्मणा विनिर्मितं सुतलं लोकम् अध्यास्ताम् तत्राधिपतिर् भूत्वा ऽधिवसत्व् इत्य् अर्थः । सुतलं विशिनष्टि - यत्र सुतले निवसताम् आध्यादयो मत्-कटाक्षेण हेतुना न सम्भवन्ति तत्राधयो मनः-पीडा, व्याधयो दैहिकाः, क्लमः ग्लानिः, तन्द्री अनवधानता पराभवः शीतोष्णादिभिर् अभिभवः उपसर्गो ऽन्यो ऽप्य् उपद्रवः ॥ ३२ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 “स्थानं प्रापितः” इति यद् उक्तं तद् एव स्थानम् आह—तावत् सावर्णि-मन्व्-अन्तर-पर्यन्तं **सुतलमध्यास्ताम्,** अधिवसत्व् इत्य् अर्थः । यद् यस्मिन् **वसताम्** आध्य्-आदयो **ममेक्षया न संभवन्ति** ॥३२॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तावदिति सार्द्धम् ॥ तावत् सावणिमन्वन्तरपर्यन्तं विश्वकर्मणा देवशिल्पिना विनिर्मितं स्वर्गादपि चमत्कृतं सुतलमध्यास्तामधिपतिर्भूत्वा निवस्वित्यर्थः । यत् यत्र निवसत ममेक्षया मम कृपावलोकनेनाध्यादयो न सम्भवन्ति । उपसर्गाः उपद्रवाः स्वर्गादपि सुतलस्याधिक्यं तु तदानीमेव हरेः प्रसादाजातं श्रीकृष्णदत्तसुदामधामवदिति ज्ञेयम् । इन्द्रपदमपि तस्य भविष्यत्येवेति तदपि प्राप्तमेव । वर्त्तमानेन्द्रादृष्टस्य प्राबल्यादधुनैव भगवता न दत्तम् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+आधुनिकं सुतल-लोकाधिपत्यम् अनुगृह्णाति तावद् अधुना विश्व-कर्मणा विनिर्मितं सुतलं लोकम् अध्यास्ताम् तत्राधिपतिर् भूत्वा ऽधिवसत्व् इत्य् अर्थः । सुतलं विशिनष्टि - यत्र सुतले निवसताम् आध्यादयो मत्-कटाक्षेण हेतुना न सम्भवन्ति तत्राधयो मनः-पीडा, व्याधयो दैहिकाः, क्लमः ग्लानिः, तन्द्री अनवधानता पराभवः शीतोष्णादिभिर् अभिभवः उपसर्गो ऽन्यो ऽप्य् उपद्रवः ॥ ३२ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -2017,9 +2606,22 @@ _________________
 विश्वकर्मणो विशेषेण स्वर्गीयामरावती-पुराद् अतिवैशिष्ट्येन निर्मितम् इति भगवद्-अभिप्रायेण तत्-क्षणाद् एव तत् ततोऽधिकं जातम् इति भावः । यत् यत्र ॥३२॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-तावदिति सार्द्धम् ॥ तावत् सावणिमन्वन्तरपर्यन्तं विश्वकर्मणा देवशिल्पिना विनिर्मितं स्वर्गादपि चमत्कृतं सुतलमध्यास्तामधिपतिर्भूत्वा निवस्वित्यर्थः । यत् यत्र निवसत ममेक्षया मम कृपावलोकनेनाध्यादयो न सम्भवन्ति । उपसर्गाः उपद्रवाः स्वर्गादपि सुतलस्याधिक्यं तु तदानीमेव हरेः प्रसादाजातं श्रीकृष्णदत्तसुदामधामवदिति ज्ञेयम् । इन्द्रपदमपि तस्य भविष्यत्येवेति तदपि प्राप्तमेव । वर्त्तमानेन्द्रादृष्टस्य प्राबल्यादधुनैव भगवता न दत्तम् ।
+*tāvat* — as long as you are not in the post of Lord Indra; *sutalam* — in the planet known as Sutala; *adhyāstām* — go live there and occupy the place; *viśvakarma*-*vinirmitam* — which is especially created by Viśvakarmā; *yat* — wherein; *ādhayaḥ* — miseries pertaining to the mind; *vyādhayaḥ* — miseries pertaining to the body; *ca* — also; *klamaḥ* — fatigue; *tandrā* — dizziness or laziness; *parābhavaḥ* — becoming defeated; *na* — not; *upasargāḥ* — symptoms of other disturbances; *nivasatām* — of those who live there; *sambhavanti* — become possible; *mama* — of Me; *īkṣayā* — by the special vigilance.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Until Bali Mahārāja achieves the position of King of heaven, he shall live on the planet Sutala, which was made by Viśvakarmā according to My order. Because it is especially protected by Me, it is free from mental and bodily miseries, fatigue, dizziness, defeat and all other disturbances. Bali Mahārāja, you may now go live there peacefully.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Viśvakarmā is the engineer or architect for the palatial buildings in the heavenly planets. Therefore, since he was engaged to construct the residential quarters of Bali Mahārāja, the buildings and palaces on the planet Sutala must at least equal those on the heavenly planets. A further advantage of this place designed for Bali Mahārāja was that he would not be disturbed by any outward calamity. Moreover, he would not be disturbed by mental or bodily miseries. These are all extraordinary features of the planet Sutala, where Bali Mahārāja would live.
+
+In the Vedic literatures we find descriptions of many different planets where there are many, many palaces, hundreds and thousands of times better than those of which we have experience on this planet earth. When we speak of palaces, this naturally includes the idea of great cities and towns. Unfortunately, when modern scientists try to explore other planets they see nothing but rocks and sand. Of course, they may go on their frivolous excursions, but the students of the Vedic literature will never believe them or give them any credit for exploring other planets.
+</details>
 </details>
 </details>
 
@@ -2032,8 +2634,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2056,6 +2656,18 @@ _________________
 हीगॆ ब्रह्मदेवरिगॆ हेळि बलियन्नु सम्बोधिसुत्ता महाराज इन्द्रसेनने! निनगॆ मङ्गळवागलि. ईग नीनु स्वर्गद देवतॆगळू कूड बयसुवन्तह सुतललोकक्कॆ होगि निन्न परिवारदॊन्दिगॆ इरु. ॥33॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+एवं ब्रह्माणं प्रत्युक्त्वा करुणा-पर-वशः साक्षाद् बलिं प्रत्याह—इन्द्रसेनेति चतुर्भिः ॥३३॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+एवं ब्राह्मणं प्रत्युक्तवा कृपापरवशो भगवान् साक्षाद्वलिं प्रत्याह-इन्द्रसेनेति ॥ हे इन्द्रसेन ! भो महाराज ! ज्ञातिभिः परिवारितः परिवृतस्त्वं स्वर्गिभिरपि प्रार्थ्यं सुतलं लोकं याहि तत्र ते तव भद्रमेवास्तु ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 एवं ब्रह्माणम् उक्त्वा ऽथ बलिम् उवाच हे इन्द्र-सेन महा-राज ! ज्ञातिभिः परिवृतस् त्वं सुतलं स्वर्गिभिर् अपि प्रार्थ्यं लोकं याहि गच्छ तत्र तव भद्रम् एव [^v23]मे ऽनुग्रहाद् अस्तु ॥ ३३ ॥
@@ -2063,20 +2675,29 @@ _________________
 [^v23]: W वदनु
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-एवं ब्रह्माणं प्रत्युक्त्वा करुणा-पर-वशः साक्षाद् बलिं प्रत्याह—इन्द्रसेनेति चतुर्भिः ॥३३॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 एवं ब्रह्माणं प्रत्युक्त्वा साक्षाद् बलिम् आह—इन्द्रसेनेति । महाराजेति तव महाराजत्वं नापयाति, यतः स्वर्गिभिः प्रार्थ्यम् एव, न तु लभ्यम् ॥३३॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-एवं ब्राह्मणं प्रत्युक्तवा कृपापरवशो भगवान् साक्षाद्वलिं प्रत्याह-इन्द्रसेनेति ॥ हे इन्द्रसेन ! भो महाराज ! ज्ञातिभिः परिवारितः परिवृतस्त्वं स्वर्गिभिरपि प्रार्थ्यं सुतलं लोकं याहि तत्र ते तव भद्रमेवास्तु ।
+*indrasena* — O Mahārāja Bali; *mahārāja* — O King; *yāhi* — better go; *bhoḥ* — O King; *bhadram* — all auspiciousness; *astu* — let there be; *te* — unto you; *sutalam* — in the planet known as Sutala; *svargibhiḥ* — by the demigods; *prārthyam* — desirable; *jñātibhiḥ* — by your family members; *parivāritaḥ* — surrounded.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O Bali Mahārāja \[Indrasena\], now you may go to the planet Sutala, which is desired even by the demigods. Live there peacefully, surrounded by your friends and relatives. All good fortune unto you.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Bali Mahārāja was transferred from the heavenly planet to the planet Sutala, which is hundreds of times better than heaven, as indicated by the words *svargibhiḥ prārthyam.* When the Supreme Personality of Godhead deprives His devotee of material opulences, this does not mean that the Lord puts him into poverty; rather, the Lord promotes him to a higher position. The Supreme Personality of Godhead did not ask Bali Mahārāja to separate from his family; instead, the Lord allowed him to stay with his family members (*jñātibhiḥ parivāritaḥ*).
+</details>
 </details>
 </details>
 
@@ -2089,8 +2710,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2113,24 +2732,40 @@ _________________
 अल्लि वासवागिरुव निन्नन्नु लोकपालरू कूड सोलिसलाररु. इतरर मातिरलि, निन्न अप्पणॆयन्नु मीरि नडॆयुव दैत्य रन्नु नन्न सुदर्शनचक्रवे नाशगॊळिसुत्तदॆ. ॥34॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तत्र वसन्तं त्वां लोकेशा इन्द्रादयो ऽपि नाभिभविष्यन्ति किमु वक्तव्यम् अपरे नाभिभविष्यन्तीति, ये च तत्र त्वद्-आज्ञातिलङ्घिनो दैत्यास् तान् मम चक्रं सुदर्शनं सूदयिष्यति हनिष्यति ॥ ३४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 त्वच्-छषनम् अतिगच्छन्त्य् अतिवर्तन्त इति तथा तान् ॥३४॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+नेति ॥ तत्र वसन्तं त्वां लोकेशा इन्द्रादयोऽपि नाभिभविष्यन्ति अपरे नाभिभविष्यन्तीतिं किमु वक्तव्यम् । ये च तत्र त्वच्छासनातिगां आज्ञोल्लङ्घिनो दैत्यास्तान् मम चक्रं सुदर्शनं सूदयिष्यति हनिष्यति ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तत्र वसन्तं त्वां लोकेशा इन्द्रादयो ऽपि नाभिभविष्यन्ति किमु वक्तव्यम् अपरे नाभिभविष्यन्तीति, ये च तत्र त्वद्-आज्ञातिलङ्घिनो दैत्यास् तान् मम चक्रं सुदर्शनं सूदयिष्यति हनिष्यति ॥ ३४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 सूदयिष्यति खण्डयिष्यति ॥३४॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-नेति ॥ तत्र वसन्तं त्वां लोकेशा इन्द्रादयोऽपि नाभिभविष्यन्ति अपरे नाभिभविष्यन्तीतिं किमु वक्तव्यम् । ये च तत्र त्वच्छासनातिगां आज्ञोल्लङ्घिनो दैत्यास्तान् मम चक्रं सुदर्शनं सूदयिष्यति हनिष्यति ।
+*na* — not; *tvām* — unto you; *abhibhaviṣyanti* — will be able to conquer; *loka*-*īśāḥ* — the predominating deities of the various planets; *kim* *uta* *apare* — what to speak of ordinary people; *tvat*-*śāsana*-*atigān* — who transgress your rulings; *daityān* — such demons; *cakram* — disc; *me* — My; *sūdayiṣyati* — will kill.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**On the planet Sutala, not even the predominating deities of other planets, what to speak of ordinary people, will be able to conquer you. As far as the demons are concerned, if they transgress your rule, My disc will kill them.**
+</details>
 </details>
 </details>
 
@@ -2143,8 +2778,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2167,19 +2800,9 @@ _________________
 वीरवरेण्यने! निन्नन्नु, निन्न अनुयायिगळन्नु, निन्न भोग सामग्रिगळन्नु नानु ऎल्ल विधदिन्द रक्षिसुवॆनु. अल्लि नीनु यावागलू नन्नन्नु निन्न बळि यल्ले नोडुत्ता इरुवॆ. ॥35॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-सर्वेभ्यो ऽपि उपद्रवेभ्यस् त्वां सानुगं सपरिच्छदं सोपकरणम् अहं रक्षिष्ये, किञ्च हे वीर ! तत्र सुतले सदा सन्निहितं त्वद्-द्वारि वसन्तं मां भवान् द्रक्ष्यते ॥ ३५ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 तथापि भगवद्-वियोगात् तद् अनिच्छन्तं प्रत्याह—सदेति ॥३५॥
-</details>
-
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-न च मद्-विरह-दुःखम् इत्य् आह—सदा सन्निहितम् इति ॥३५॥
 </details>
 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
@@ -2192,6 +2815,32 @@ _________________
 संनिहितं द्वार्यवस्थितं मां भवान् द्रक्ष्यते । तदार्षः ।  
 इति श्रीकृष्णसेवार्थमन्वितार्थप्रकाशिकाम् ॥ गङ्गासहायेओऽष्टमस्य द्वाविंशे निरमादिमाम् ॥ इति श्रीमद्भागवतेऽष्टमस्कन्धेऽन्वितार्थप्रकाशिकायां द्वाविंशोऽध्यायः ।
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+सर्वेभ्यो ऽपि उपद्रवेभ्यस् त्वां सानुगं सपरिच्छदं सोपकरणम् अहं रक्षिष्ये, किञ्च हे वीर ! तत्र सुतले सदा सन्निहितं त्वद्-द्वारि वसन्तं मां भवान् द्रक्ष्यते ॥ ३५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+न च मद्-विरह-दुःखम् इत्य् आह—सदा सन्निहितम् इति ॥३५॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*rakṣiṣye* — shall protect; *sarvataḥ* — in all respects; *aham* — I; *tvām* — you; *sa*-*anugam* — with your associates; *sa*-*paricchadam* — with your paraphernalia; *sadā* — always; *sannihitam* — situated nearby; *vīra* — O great hero; *tatra* — there, in your place; *mām* — Me; *drakṣyate* — will be able to see; *bhavān* — you.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O great hero, I shall always be with you and give you protection in all respects along with your associates and paraphernalia. Moreover, you will always be able to see Me there.**
+</details>
+</details>
 </details>
 
 #### श्लोक-३६
@@ -2203,8 +2852,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2243,6 +2890,13 @@ _________________
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां अष्टम स्कन्धे वामनप्रादुर्भावे बलिवामनसंवादो नाम द्वाविंशोध्यायः ॥22॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+सङ्गात् य आसुरो भावः, स विनङ्क्ष्यति ॥३६॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 किञ्च, दैत्यानां सङ्गाद् धेतोस् तव य आसुरो भावः स तत्र [^v24]ममानुभावं दृष्ट्वा सद्यः कुण्ठः प्रतिहतो विनङ्क्ष्यति । मद्-अनुभावाद् भवानासुरं भावं त्यक्ष्यतीत्य् अर्थः ॥ ३६ ॥
@@ -2252,11 +2906,9 @@ _________________
 इति श्रीमद्-भागवते महा-पुराणे श्री-वीर-राघव-विदुषा लिखितायां भागवत-चन्द्र-चन्द्रिकायां अष्टम-स्कन्धे व्याख्यायां द्वाविंशो ऽध्यायः ॥ २२ ॥
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-सङ्गात् य आसुरो भावः, स विनङ्क्ष्यति ॥३६॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
@@ -2277,5 +2929,30 @@ _________________
 ॥ ८.२२ ॥
 
 (८.२३)
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tatra* — in that place; *dānava*-*daityānām* — of the demons and the Dānavas; *saṅgāt* — because of the association; *te* — your; *bhāvaḥ* — mentality; *āsuraḥ* — demoniac; *dṛṣṭvā* — by observing; *mat*-*anubhāvam* — My superexcellent power; *vai* — indeed; *sadyaḥ* — immediately; *kuṇṭhaḥ* — anxiety; *vinaṅkṣyati* — will be destroyed.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Because there you will see My supreme prowess, your materialistic ideas and anxieties that have arisen from your association with the demons and Dānavas will immediately be vanquished.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The Lord assured Bali Mahārāja of all protection, and finally the Lord assured him of protection from the effects of bad association with the demons. Bali Mahārāja certainly became an exalted devotee, but he was somewhat anxious because his association was not purely devotional. The Supreme Personality of Godhead therefore assured him that his demoniac mentality would be annihilated. In other words, by the association of devotees, the demoniac mentality is vanquished.
+
+*satāṁ prasaṅgān mama vīrya-saṁvido  
+bhavanti hṛt-karṇa-rasāyanāḥ kathāḥ*
+
+(*Bhāg.* 3.25.25)
+
+When a demon associates with devotees engaged in glorifying the Supreme Personality of Godhead, he gradually becomes a pure devotee.
+
+*Thus end the Bhaktivedanta purports of the Eighth Canto, Twenty-second Chapter, of the* Śrīmad-Bhāgavatam, *entitled “Bali Mahārāja Surrenders His Life.”*
+</details>
 </details>
 </details>

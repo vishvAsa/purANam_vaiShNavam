@@ -5,8 +5,6 @@ title = "१९ दावाग्निपानम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-
-
 <details><summary>भागसूचना</summary>
 
 गौओं और गोपोंको दावानलसे बचाना
@@ -22,6 +20,16 @@ title = "१९ दावाग्निपानम्"
 <details><summary>Subba Rau - विषयः</summary>
 
 The cows tended by Krishna and others enter the forest of Munja; the Gopas go in search of them; and are rescued by Krishna from wild fire.
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Chapter Summary</summary>
+
+This chapter describes how Lord Kṛṣṇa saved the cows and the cowherd boys from a great fire in the Muñjāraṇya forest.
+
+One day the cowherd boys became absorbed in sporting and allowed the cows to wander into a dense forest. Suddenly a forest fire blazed up, and to escape its flames the cows took refuge in a grove of sharp canes. When the cowherd boys missed their animals, they went searching for them, following their hoofprints and the trail of blades of grass and other plants they had trampled or had broken with their teeth. Finally the boys found the cows and removed them from the cane forest, but by that time the forest fire had grown strong and was threatening both the boys and the cows. Thus the cowherd boys took shelter of Śrī Kṛṣṇa, the master of all mystic power, who told them to close their eyes. They did so, and in a moment He had swallowed up the fierce forest fire and brought them all back to the Bhāṇḍīra tree mentioned in the last chapter. Seeing this wonderful display of mystic potency, the cowherd boys thought Kṛṣṇa must be a demigod, and they began to praise Him. Then they all returned home.
+</details>
 </details>
 </details>
 
@@ -39,8 +47,6 @@ The cows tended by Krishna and others enter the forest of Munja; the Gopas go in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -63,6 +69,22 @@ Sri Suka said:—When Gopas were attentive only to play, their cows went on graz
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! ऒम्मॆ गोपबालकरॆल्लरू आटदल्लि मग्नरागिद्दाग अवर गोवुगळु तडॆयुववरे इल्लद कारण बहळ दूरक्कॆ होगिबिट्टवु. हसिरु हुल्लिन आसॆयिन्द ऒन्दु गहनवाद काडन्नु प्रवेशिसिदुवु. ॥1॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ऊनविंशे निविष्टं तु गोप-गोकुलम् अच्युतः ।
+
+मुञ्जारण्यम् अरण्याग्ने ररक्ष तन् निपानतः ॥
+
+**दूर-चारिणीः** दूर-चारिण्यः ॥१॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+तान्न् अपानतः अग्निपानतः ।\*। **दूर-चारिणीः** *दूर-चारिण्यः* । **गह्वरं** यमुना-तीर-कक्षम् गुहा-गहनदं भेषु निकुञ्जे\ऽपि च गह्वरे इति मेदिनी । **तद्-गावः** तेषां गोपानां गावः ॥१॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 अथ [^v1]दवाग्नि-पानान्तरं [^v2]श्री-कृष्ण-कर्मानु[^v3]वर्णयितुं तावत् [^v4]तत्-प्राक्तनं वृत्तान्तम् आह **क्रीडेति** । प्रलम्ब-वधानन्तरम् अपीत्य्-आदिः, गोपेषु क्रीडासक्तेषु सत्सु तेषां गावो दूर-चारिण्यो यथेच्छं चरन्त्यः तृण-लोभेन गह्वरं विविशुः ॥ १ ॥
@@ -81,20 +103,9 @@ Sri Suka said:—When Gopas were attentive only to play, their cows went on graz
 
 खुरदच्छिन्नेः खुरैः दद्भिश्च छिन्नैः ॥ १-६ ॥ 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-ऊनविंशे निविष्टं तु गोप-गोकुलम् अच्युतः ।
-
-मुञ्जारण्यम् अरण्याग्ने ररक्ष तन् निपानतः ॥
-
-**दूर-चारिणीः** दूर-चारिण्यः ॥१॥
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-तान्न् अपानतः अग्निपानतः ।\*। **दूर-चारिणीः** *दूर-चारिण्यः* । **गह्वरं** यमुना-तीर-कक्षम् गुहा-गहनदं भेषु निकुञ्जे\ऽपि च गह्वरे इति मेदिनी । **तद्-गावः** तेषां गोपानां गावः ॥१॥
-</details>
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>श्रीनाथ-चक्रवर्ती (चैतन्य-मत-मञ्जुषा)</summary>
 
@@ -135,6 +146,17 @@ Sri Suka said:—When Gopas were attentive only to play, their cows went on graz
 
 **तद्**-तद्-अनन्तरं **दूर-चारिणीर्** इति प्रथमार्थे द्वितीया ॥१॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*śukaḥ* *uvāca* — Śrī Śukadeva Gosvāmī said; *krīḍā* — in their playing; *āsakteṣu* — while they were completely absorbed; *gopeṣu* — the cowherd boys; *tat*-*gāvaḥ* — their cows; *dūra*-*cāriṇīḥ* — wandering far away; *svairam* — independently; *carantyaḥ* — grazing; *viviśuḥ* — they entered; *tṛṇa* — for grass; *lobhena* — out of greed; *gahvaram* — a dense forest.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śukadeva Gosvāmī said: While the cowherd boys were completely absorbed in playing, their cows wandered far away. They hungered for more grass, and with no one to watch them they entered a dense forest.**
+</details>
+</details>
 </details>
 
 #### श्लोक-२
@@ -146,8 +168,6 @@ Sri Suka said:—When Gopas were attentive only to play, their cows went on graz
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -185,14 +205,6 @@ _________________
 अवर करुहाकदिरुव हसुगळु, हालु कॊडुव हसुगळु, अनेक करुगळिद्द हसुगळु ऒन्दु काडिनिन्द मत्तॊन्दु काडिगॆ होगुत्ता बिसिलिन तापदिन्द परितपिसतॊडगिदवु. अवुगळु दिक्कु गाणदॆ कूगिकॊळ्ळुत्ता कॊनॆगॆ मुञ्जारण्य (नॊजॆहुल्लिन काडु)वन्नु हॊक्कवु. ॥2॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तद् एव प्रपञ्चयति — **अजा** इति । अजादयो वनाद् वनं विशन्त्यः दावेन तापेन तर्षिताः तृषिताः आक्रोशन्त्यः इषीकाटवीम् अत्युच्छ्रित-सान्द्र-तृण-विशेषारण्यं विविशुः, इषीकाटव्य् एव पूर्वत्र [^v5]गह्वर-शब्द-विवक्षिता ॥ २ ॥
-
-[^v5]: A,B,J,W गहन
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **वनाद्** वनान्तरं **निर्विशन्त्यो** दावेन **तर्षितास्** तृषिताः **क्रन्दन्त्य** **इषीकाटवीम्** अत्य्-उच्छ्रित-घन-तृण-विशेषारण्यं **निर्विविशुः** ॥२॥
@@ -205,6 +217,19 @@ _________________
 > अजा स्याद् अप्रसूता गौः सकृत् सूता महिष्य् अपि । >
 > अन्या गाव इह प्रोक्ता इति शब्दार्थ-वेदिनः ॥ इति शब्द-रत्नात् > ॥२॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तद् एव प्रपञ्चयति — **अजा** इति । अजादयो वनाद् वनं विशन्त्यः दावेन तापेन तर्षिताः तृषिताः आक्रोशन्त्यः इषीकाटवीम् अत्युच्छ्रित-सान्द्र-तृण-विशेषारण्यं विविशुः, इषीकाटव्य् एव पूर्वत्र [^v5]गह्वर-शब्द-विवक्षिता ॥ २ ॥
+
+[^v5]: A,B,J,W गहन
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -225,6 +250,17 @@ _________________
 
 **अजा** गुर्जराणां **गावो** गोपानां **महिष्य** उभयेषां बोध्या **ईषीकाणां** शराख्यानां तृणानाम् **अटवीं दावेन** ग्रीष्म-सूर्य-तापेन **तर्षिताः** पिपासां गमिताः ॥२॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*ajāḥ* — the goats; *gāvaḥ* — the cows; *mahiṣyaḥ* — the buffalo; *ca* — and; *nirviśantyaḥ* — entering; *vanāt* — from one forest; *vanam* — to another forest; *īṣīkā*-*aṭavīm* — a forest of canes; *nirviviśuḥ* — they entered; *krandantyaḥ* — crying out; *dāva* — because of a forest fire; *tarṣitāḥ* — thirsty.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Passing from one part of the great forest to another, the goats, cows and buffalo eventually entered an area overgrown with sharp canes. The heat of a nearby forest fire made them thirsty, and they cried out in distress.**
+</details>
+</details>
 </details>
 
 #### श्लोक-३
@@ -236,8 +272,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -265,11 +299,6 @@ Krishna, Rama and all the gopas missed their cattle, became anxious and, going i
 श्रीकृष्ण-बलरामरे मुन्ताद गॊल्लबालकरु तम्म पशुगळ सुळिवे इल्लदुदन्नु नोडि अवरु आटवन्नु बिट्टु, अदक्कागि मरुगुत्ता ऎल्लॆडॆ हुडुकतॊडगिदरु. आदरू अवरिगॆ तम्म हसुगळु कण्डु बरलिल्ल. ॥3॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-ततस् ते क्रीडासक्ताः कृष्णादयो गोपास् तदा पशून् अपश्यन्तो ऽत एव जाता अनुकम्पा येषां तथा-भूताः गवां गतिं गति-कृत-खुर-विन्यासात्मकं चिह्नं विचिन्वन्तो ऽपि न विदुः न लक्षितवन्तः ॥ ३ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **कृष्ण-रामाव्** आदी येषां **ते न** तु तौ ॥३॥
@@ -279,6 +308,16 @@ Krishna, Rama and all the gopas missed their cattle, became anxious and, going i
 
 **ते** गोपाः । अतद्-गुण-संविज्ञानो बहुव्रीहिः **कृष्ण-रामादय** इति ॥३॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+ततस् ते क्रीडासक्ताः कृष्णादयो गोपास् तदा पशून् अपश्यन्तो ऽत एव जाता अनुकम्पा येषां तथा-भूताः गवां गतिं गति-कृत-खुर-विन्यासात्मकं चिह्नं विचिन्वन्तो ऽपि न विदुः न लक्षितवन्तः ॥ ३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -304,6 +343,17 @@ Krishna, Rama and all the gopas missed their cattle, became anxious and, going i
 
 **कृष्ण-रामादय** इत्य् अतद्-गुण-संविज्ञानो बहुव्रीहिः । **ते गोपाः** कृष्न-रामेतरे **पशून्** पश्यन्तो **जातानुतापा** बभूवुः **गवां** **गतिं** **न विविदुः** गो-विषयकेन स्नेहेन परिवृद्धेन ज्ञानस्यान्तर् निगीर्णत्वात् तद्-गुण-संविज्ञानो वाहस्तु ॥३॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*te* — they; *apaśyantaḥ* — not seeing; *paśūn* — the animals; *gopāḥ* — the cowherd boys; *kṛṣṇa*-*rāma*-*ādayaḥ* — led by Kṛṣṇa and Rāma; *tadā* — then; *jāta*-*anutāpāḥ* — feeling remorse; *na* *viduḥ* — they did not know; *vicinvantaḥ* — searching out; *gavām* — of the cows; *gatim* — the path.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Not seeing the cows before them, Kṛṣṇa, Rāma and Their cowherd friends suddenly felt repentant for having neglected them. The boys searched all around, but could not discover where they had gone.**
+</details>
+</details>
 </details>
 
 #### श्लोक-४
@@ -315,8 +365,6 @@ Krishna, Rama and all the gopas missed their cattle, became anxious and, going i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -342,11 +390,6 @@ Having lost their property and not knowing what to do, all of them tried to trac
 गोवुगळे व्रजवासिगळ जीवनाधारवागिद्दवु. अवुगळु सिगदिरुवाग अवरॆल्लरू बुद्धिगॆट्टन्तादरु. बळिक अवरु हसुगळ गॊरसिन गुरुतन्नु, हुल्लु मेदुकॊण्डु होद जागगळिन्द अवन्नु हुडुकुत्ता मुन्दॆ सागिदरु. ॥4॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-ततः कथञ्चिल् लब्धैः तासां गवां खुरैः दद्भिः दन्तैश् च च्छिन्नैः तृणैः गोष्पदैश् च अङ्कितं गवां मार्गम् अन्वगमन् अनुसृत्य जग्मुः, ततः पुनर् अपि नष्ट-जीव्याः नष्टः लीनः आजीव्यः जीवन-साधन-मार्गो येषां ते, अत एव विचेतसः विचाराक्रान्त-चित्ताः ॥ ४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 तासां **गवां** **खुरैर्** दद्भिश् च **च्छिन्नैस्** **तृणैर् गोष्-पदैर् अङ्कितैश्** च भू-प्रदेशैस् तृणैर् वा गवां **मार्गम् अन्वगमन्** । **नष्टाजीव्या** गत-जीविका-साधनाः ॥४॥
@@ -356,6 +399,16 @@ Having lost their property and not knowing what to do, all of them tried to trac
 
 **विचेतसः** इतो गता वात्र *गता* इत्य् एवं नाना-बुद्धयः ॥४॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+ततः कथञ्चिल् लब्धैः तासां गवां खुरैः दद्भिः दन्तैश् च च्छिन्नैः तृणैः गोष्पदैश् च अङ्कितं गवां मार्गम् अन्वगमन् अनुसृत्य जग्मुः, ततः पुनर् अपि नष्ट-जीव्याः नष्टः लीनः आजीव्यः जीवन-साधन-मार्गो येषां ते, अत एव विचेतसः विचाराक्रान्त-चित्ताः ॥ ४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -376,6 +429,17 @@ Having lost their property and not knowing what to do, all of them tried to trac
 
 तेषां **पशूनां**, **खुरैर्** **दद्मिश्** च **छिन्नैस्** तृणैः **गोष्-पदैर् आङ्कितैर्** भूमि-प्रदेशैश् च लक्षितं **गवां** **मार्गम्** **अन्वगमन्** नष्टम् अदर्शनं प्राप्तम्-**आजीव्यं** जीविका-साधनं येषां ते ॥४॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tṛṇaiḥ* — by the blades of grass; *tat* — of those cows; *khura* — by the hooves; *dat* — and the teeth; *chinnaiḥ* — which were broken; *goḥ*-*padaiḥ* — with the hoofprints; *aṅkitaiḥ* — (by places in the ground) which were marked; *gavām* — of the cows; *mārgam* — the path; *anvagaman* — they followed; *sarve* — all of them; *naṣṭa*-*ājīvyāḥ* — having lost their livelihood; *vicetasaḥ* — in anxiety.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Then the boys began tracing out the cows’ path by noting their hoofprints and the blades of grass the cows had broken with their hooves and teeth. All the cowherd boys were in great anxiety because they had lost their source of livelihood.**
+</details>
+</details>
 </details>
 
 #### श्लोक-५
@@ -387,8 +451,6 @@ Having lost their property and not knowing what to do, all of them tried to trac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -424,11 +486,6 @@ _________________
 कॊनॆगॆ अवरु तम्म गोवुगळु मुञ्जाटवियल्लि दारिगाणदॆ कूगिकॊळ्ळुत्तिरुवुदन्नु नोडि अवन्नु हिन्दिरुगिसलु प्रयत्निसतॊडगिदनु. आग अवरॆल्लरू बहळवागि आयासगॊण्डिद्दु, बायारिकॆयिन्द बळलिद्दु अवरिगॆ मुन्दुवरियलू साध्यवागलिल्ल. ॥5॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-मुञ्जाटव्यां भ्रष्टो लीनः मार्गो यस्य तत्, क्रन्दमानं गो-रूप-धनम् अप्राप्य तृषिता अत एव श्रान्तास् ते गोपाः सन्न्यवर्तयन् प्रत्याजग्मुः अन्वेषणाद् विरेमिरे ॥ ५ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **मुञ्जाटव्य्** अपि सैव इषीकाटवी ॥५॥
@@ -438,6 +495,21 @@ _________________
 
 **ते** गोपाः । ततः **मुञ्जाटवीतः** । **भ्रष्ट-मार्गम्** इतस् ततो गतम् । **संन्यवर्तयन्** गत-मार्गम् एवागन्तुकामा अभवन्न् इत्य् अर्थः ॥५॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+मुञ्जेति ॥ मुञ्जाटव्यामिषीकाटव्यां तत्रैव शरवणे भ्रष्टो विच्छिन्नस्ततोऽग्रे प्रवेष्टुमशक्त्यो मार्गो यस्य तत् अत एव क्रन्दमानम् । शानजार्षः । स्वगोधनं संप्राप्य स्वयमपि ग्रीष्मातपेन धावनेन च तृषिताः श्रान्ताश्च ते ततः गाः संन्यवर्त्तयन् परावर्त्तयामासुः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+मुञ्जाटव्यां भ्रष्टो लीनः मार्गो यस्य तत्, क्रन्दमानं गो-रूप-धनम् अप्राप्य तृषिता अत एव श्रान्तास् ते गोपाः सन्न्यवर्तयन् प्रत्याजग्मुः अन्वेषणाद् विरेमिरे ॥ ५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -459,9 +531,15 @@ _________________
 **मुञ्जाटव्यां** तस्मिन्न् एव शरवणे **भ्रष्ट-मार्गं** विस्मृत-पथं **स्व-गोधनं** गवादि-सम्प्राप्य **न्यवर्तयन्** परावर्तयाञ्चक्रुः ॥५॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-मुञ्जेति ॥ मुञ्जाटव्यामिषीकाटव्यां तत्रैव शरवणे भ्रष्टो विच्छिन्नस्ततोऽग्रे प्रवेष्टुमशक्त्यो मार्गो यस्य तत् अत एव क्रन्दमानम् । शानजार्षः । स्वगोधनं संप्राप्य स्वयमपि ग्रीष्मातपेन धावनेन च तृषिताः श्रान्ताश्च ते ततः गाः संन्यवर्त्तयन् परावर्त्तयामासुः ।
+*muñjā*-*aṭavyām* — in the Muñjā forest; *bhraṣṭa*-*mārgam* — who had lost their way; *krandamānam* — crying; *sva* — their own; *go*-*dhanam* — cows (and other animals); *samprāpya* — finding; *tṛṣitāḥ* — who were thirsty; *śrāntāḥ* — and tired; *tataḥ* — then; *te* — they, the cowherd boys; *sannyavartayan* — turned them all back.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Within the Muñjā forest the cowherd boys finally found their valuable cows, who had lost their way and were crying. Then the boys, thirsty and tired, herded the cows onto the path back home.**
+</details>
 </details>
 </details>
 
@@ -474,8 +552,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -503,15 +579,25 @@ Called by the Lord in tones sublime like the roar of clouds and on hearing their
 गोवुगळ आ स्थितियन्नु नोडिद प्रणतार्तिहरनाद श्रीकृष्णनु मेघ सदृशवाद गम्भीर ध्वनियिन्द हसुगळ हॆसरिडिदु करॆयतॊडगिदनु. तम्म हॆसरन्नु केळिद गोवुगळु बहळ हर्षितरागि प्रत्युत्तरवागि तावू ‘अम्बा’ ऎन्दु श्रीकृष्णन करॆगॆ ओगॊट्टवु. ॥6॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तदा भगवता कर्त्रा मेघस्येव गम्भीरया गिरा आहूतास् ताः गावः स्व-स्व-नाम्नां ध्वनिम् आकर्ण्य प्रहर्षिताः प्रतिध्वनुः । ततः प्रतिनादेन गो-धनानि संजग्मुर् इत्य् अर्थतो ऽत्र विवक्षितम् ॥ ६ ॥
-</details>
-
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 **ता** गावः । **स्वा-नाम्नां** गङ्गादि-रूपाणां स्व-नाम्नाम् । **प्रतिनेदुः** प्रत्याक्रोशं चक्रुः ॥६॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+ता इति ॥ कृष्णस्तु आत्मानं दर्शयन् ता आहूतवान् । ततः ता गवादयो भगवता मेघगम्भीरया गिरा आहूताः स्वनाम्नां निनदं ध्वनिं श्रुत्वा प्रहर्षिताः सत्यः प्रतिनेदुः उत्तरदानवत्प्रतिशब्दं कृतवत्यः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तदा भगवता कर्त्रा मेघस्येव गम्भीरया गिरा आहूतास् ताः गावः स्व-स्व-नाम्नां ध्वनिम् आकर्ण्य प्रहर्षिताः प्रतिध्वनुः । ततः प्रतिनादेन गो-धनानि संजग्मुर् इत्य् अर्थतो ऽत्र विवक्षितम् ॥ ६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -533,9 +619,15 @@ Called by the Lord in tones sublime like the roar of clouds and on hearing their
 कथं सम्प्राप्येत्य् अपेक्षायाम् आह---कृष्ण आत्मानं दर्शयन् गा आह्वयामासेति । **ता** गवादयः **प्रतिनेदुः** ताम् इति प्रत्युत्तरं ददुः ॥६॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-ता इति ॥ कृष्णस्तु आत्मानं दर्शयन् ता आहूतवान् । ततः ता गवादयो भगवता मेघगम्भीरया गिरा आहूताः स्वनाम्नां निनदं ध्वनिं श्रुत्वा प्रहर्षिताः सत्यः प्रतिनेदुः उत्तरदानवत्प्रतिशब्दं कृतवत्यः ।
+*tāḥ* — they; *āhūtāḥ* — called; *bhagavatā* — by the Supreme Personality of Godhead; *megha*-*gambhīrayā* — as deep as a cloud; *girā* — with His voice; *sva*-*nāmnām* — of their own names; *ninadam* — the sound; *śrutvā* — hearing; *pratineduḥ* — they replied; *praharṣitāḥ* — greatly enlivened.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The Supreme Personality of Godhead called out to the animals in a voice that resounded like a rumbling cloud. Hearing the sound of their own names, the cows were overjoyed and called out to the Lord in reply.**
+</details>
 </details>
 </details>
 
@@ -550,8 +642,6 @@ Called by the Lord in tones sublime like the roar of clouds and on hearing their
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -581,6 +671,23 @@ _________________
 परीक्षितने! हीगॆ भगवन्तनु आ हसुगळन्नु करॆयुत्तिरुवागले आ वनद नाल्कू कडॆगळल्लि अकस्मात्तागि वनवासी जीविगळ कालस्वरूपवाद काड्गिच्चु हॊत्तिकॊण्डितु. जॊतॆगॆ जोरागि बिरुगाळियु बिसुत्ता आ बॆङ्किय उरियन्नु हॆच्चिसुवुदरल्लि सहायकवायितु. इदरिन्द ऎल्लडॆ हरडिकॊण्ड आ प्रचण्ड अग्नियु तन्न भयङ्कर ज्वालॆगळिन्द समस्त चराचर जीविगळन्नु भस्ममाडतॊडगितु. ॥7॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+गो-गोपानां नाश-हेतुर् **वन-वह्निः** सर्वतः प्रादुर् अभूत् । **सारथिना** वायुना ॥७॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+दुःखाद् अन्तरं दुःखम् इति संसारिणां बोधयन्न् आह---तत इति । **ततः** गो-दर्शनान्तरम् । **धूमकेतुः** अग्निः । **उल्बणोल्मुकैः** चण्डालातैः । **लेलिहानः** अतिशयेनास्वादयन् ॥७॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तत इति ॥ ततः अनन्तरं सारथिना वायुना समीरितः प्रेरितः अत एव उल्बणैरतितीव्रैरुल्युकैः स्थिरजङ्गमान् विलेलिहानः ग्रसमानः वनौकसां गोपालानां च क्षयकृन्नाशकः महान्समन्तात् सर्वतो यदृच्छया केनापि प्राणिदुर्भान्वेन वनधूमकेतुः दावानलः प्रादुरभूत् । अयं दवाग्निरपि कश्चित्प्रलम्बसखो दैत्य इत्याहुः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 ततस् तदा यदृच्छया महान् [^v6]वन-धूम-केतुः दवाग्निर् अभूद् उदभवत् । कथम्-भूतः ? वनौकसां क्षयं नाशं करोतीति तथा-सारथिना वायुना समीरितः उद्दीपितः उल्बणैर् उल्मुकैः ज्वाला-युक्तैः तृण-काष्ठादिभिः स्थावर-जङ्गमात्मकं भूत-जातं विलेलिहानः पुरः पुरः संस्पृशन् ॥ ७ ॥
@@ -593,16 +700,9 @@ _________________
 
 सारथिना वायुना ॥ ७-११ ॥ 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-गो-गोपानां नाश-हेतुर् **वन-वह्निः** सर्वतः प्रादुर् अभूत् । **सारथिना** वायुना ॥७॥
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-दुःखाद् अन्तरं दुःखम् इति संसारिणां बोधयन्न् आह---तत इति । **ततः** गो-दर्शनान्तरम् । **धूमकेतुः** अग्निः । **उल्बणोल्मुकैः** चण्डालातैः । **लेलिहानः** अतिशयेनास्वादयन् ॥७॥
-</details>
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -624,9 +724,20 @@ _________________
 **ततस्** तस्मिन्न् एव **समये दव-धूमकेतुर्** वन-वह्निर् **यद्-दृच्छया**-कस्माद् एवोद्भूद् उद्भूतः प्रलम्ब-सखोयम् असुरः कश्चिद् इत्य् आहुः, **सारथिना** मरुता समीरितः प्रवर्धितः **ऊल्बणैर्** अतितीव्रैर् **उल्मुकैस्** तत् समौर् विस्फुलिङ्गैर् **विलेलिहानो** दन्दह्यमान इत्य् अर्थः । यतो **महान्** व्यापी ॥७॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-तत इति ॥ ततः अनन्तरं सारथिना वायुना समीरितः प्रेरितः अत एव उल्बणैरतितीव्रैरुल्युकैः स्थिरजङ्गमान् विलेलिहानः ग्रसमानः वनौकसां गोपालानां च क्षयकृन्नाशकः महान्समन्तात् सर्वतो यदृच्छया केनापि प्राणिदुर्भान्वेन वनधूमकेतुः दावानलः प्रादुरभूत् । अयं दवाग्निरपि कश्चित्प्रलम्बसखो दैत्य इत्याहुः ।
+*tataḥ* — then; *samantāt* — on all sides; *dava*-*dhūmaketuḥ* — a terrible forest fire; *yadṛcchayā* — suddenly; *abhūt* — appeared; *kṣaya*-*kṛt* — threatening destruction; *vana*-*okasām* — for all those present in the forest; *samīritaḥ* — driven; *sārathinā* — by its chariot driver, the wind; *ulbaṇa* — terrible; *ulmukaiḥ* — with meteorlike sparks; *vilelihānaḥ* — licking; *sthira*-*jaṅgamān* — all moving and nonmoving creatures; *mahān* — very great.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Suddenly a great forest fire appeared on all sides, threatening to destroy all the forest creatures. Like a chariot driver, the wind swept the fire onward, and terrible sparks shot in all directions. Indeed, the great fire extended its tongues of flame toward all moving and nonmoving creatures.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Just as Kṛṣṇa, Balarāma and the cowherd boys were about to take their cows back home, the forest fire previously mentioned raged out of control and surrounded all of them.
+</details>
 </details>
 </details>
 
@@ -641,8 +752,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -676,6 +785,13 @@ _________________
 काड्गिच्चु नाल्कू कडॆगळिन्द तम्म कडॆगॆ बरुत्तिरुवुदन्नु कण्ड गोवुगळू, गोपालरू अत्यन्त भयभीतरादरु. मरणभयदिन्द हॆदरिद जीवियु भगवन्तनिगॆ शरणु होगुवन्तॆ अवरु श्रीकृष्ण मत्तु बलरामरिगॆ शरणागतरागि, अवरन्नु कूगि करॆयुत्ता इन्तॆन्दरु. ॥8॥
 </details>
 
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**तम्** आविर्भूतम् । **प्रपन्नाः** शरणं प्राप्ताः ॥८॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 परित आपतन्तं व्याप्याऽऽगच्छन्तं दवाग्निम् अवलोक्य भीतास् सगावो गोपाः सरामं कृष्णं प्रपन्नाश् शरणं गताः ऊचुः । यथा मृत्यु-भयेन [^v7]संसार-भयेन[^v7] अर्दिताः पीडिताः जनाः हरिम् आश्रित-बन्ध-हरं भगवन्तं प्रपन्नाः स्व-दैन्यं विज्ञापयन्ति तद्वत् ॥ ८ ॥
@@ -683,11 +799,9 @@ _________________
 [^v7]: T,W omit
 
 </details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**तम्** आविर्भूतम् । **प्रपन्नाः** शरणं प्राप्ताः ॥८॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -708,6 +822,17 @@ _________________
 
 **ऊचुश्** चेति । अनेन सर्व-दुर्गाणि \[भा।पु। १०.८.१६\] इत्य्-आदि गर्गोक्ति-स्मरणाद् इत्य् अर्थः । **गावश् चेति** व्यग्रतया अम्बारावस् तासाम् उक्तिः । **हरिं** विष्णुम् ॥८.९॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tam* — that; *āpatantam* — setting upon them; *paritaḥ* — on all sides; *dava*-*agnim* — the forest fire; *gopāḥ* — the cowherd boys; *ca* — and; *gāvaḥ* — the cows; *prasamīkṣya* — intensely watching; *bhītāḥ* — afraid; *ūcuḥ* — they addressed; *ca* — and; *kṛṣṇam* — Lord Kṛṣṇa; *sa*-*balam* — and Lord Balarāma; *prapannāḥ* — taking shelter; *yathā* — as; *harim* — the Supreme Personality of Godhead; *mṛtyu* — of death; *bhaya* — by fear; *arditāḥ* — troubled; *janāḥ* — persons.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**As the cows and cowherd boys stared at the forest fire attacking them on all sides, they became fearful. The boys then approached Kṛṣṇa and Balarāma for shelter, just as those who are disturbed by fear of death approach the Supreme Personality of Godhead. The boys addressed Them as follows.**
+</details>
+</details>
 </details>
 
 #### श्लोक-९
@@ -719,8 +844,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -757,6 +880,15 @@ _________________
 सम्भ्रमे वीप्सा **कृष्ण कृष्णे**ति ॥९॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तमिति ॥ तं दवाग्निं परितः सर्वतः आपतन्तमागच्छन्तं प्रसमीक्ष्य गोपा गावश्च । अत्र गोपाश्च गावं इति पाठो । गोपाः सगाव इति पाठे तु गोस्त्रियोरिति ह्रस्वाभाव आर्षः । भीताः सबलं बलेन सहितं श्रीकृष्णं प्रपन्नाः शरणं गताः सन्तः मृत्युभयेनार्दिताः पीडिता जनाः हरिं शरणागता यथा प्रार्थयन्ते तथा ऊचुश्च रक्षां प्रार्थयामासुः ।
+
+कृष्णेति ॥ स्पष्टम् ।
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
 **महद् वीर्यं** प्रभावो यस्येति श्री-कृष्णं प्रति सम्बोधनम्, तादृश-चातुर्या अग्रज-हस्तेन साक्षात् प्रलम्ब-घातनात् । **अमोघ-विक्रमे**ति श्री-बलदेवं प्रति च महा-दैत्यस्य मुष्टिनैकेनैव[^१३] वधात्, अमितेति पाठे\ऽपि स एवार्थः । एवं त्राण-सामर्थ्यम् उक्तम् । **प्रपन्नाम्** शरणागताम् इति महा-भय-स्वभावेन विनय-भरेण वा ॥९॥
@@ -774,11 +906,15 @@ _________________
 *पूर्व श्लोकस्य व्याख्या द्रष्टव्या।*
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-तमिति ॥ तं दवाग्निं परितः सर्वतः आपतन्तमागच्छन्तं प्रसमीक्ष्य गोपा गावश्च । अत्र गोपाश्च गावं इति पाठो । गोपाः सगाव इति पाठे तु गोस्त्रियोरिति ह्रस्वाभाव आर्षः । भीताः सबलं बलेन सहितं श्रीकृष्णं प्रपन्नाः शरणं गताः सन्तः मृत्युभयेनार्दिताः पीडिता जनाः हरिं शरणागता यथा प्रार्थयन्ते तथा ऊचुश्च रक्षां प्रार्थयामासुः ।
+*kṛṣṇa* *kṛṣṇa* — O Kṛṣṇa, Kṛṣṇa; *mahā*-*vīra* — O most powerful one; *he* *rāma* — O Rāma; *amogha*-*vikrama* — You whose prowess is never thwarted; *dāva*-*agninā* — by the forest fire; *dahyamānān* — who are being burned; *prapannān* — who are surrendered; *trātum* *arhathaḥ* — please save.
+</details>
 
-कृष्णेति ॥ स्पष्टम् ।
+<details><summary>अभय-चरणः - Translation</summary>
+
+**\[The cowherd boys said:\] O Kṛṣṇa! Kṛṣṇa! Most powerful one! O Rāma! You whose prowess never fails! Please save Your devotees, who are about to be burned by this forest fire and have come to take shelter of You!**
+</details>
 </details>
 </details>
 
@@ -791,8 +927,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -822,15 +956,29 @@ _________________
 नावॆल्लरू निश्चयवागियू निम्म बन्धुगळे आगिद्देवॆ. आपद्बान्धवन बन्धुगळाद नावु हीगॆ विनाशहॊन्दबारदु. समस्तवाद धर्मगळन्नु तिळिदिरतक्कवने! नीने नमगॆ एक मात्र रक्षकनू परमाश्रयनू आगिरुवॆ. निन्नदे भरवसॆयिद्द नम्मन्नु रक्षिसु. ॥10॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-उक्तिम् एवाह — **कृष्णेति** द्वाभ्याम् । त्वम् एव बान्धवो येषां ते, अवसादितुं दुःखितुं नार्हन्त्य् एव नूनं ध्रुवम् । हे धर्मज्ञ ! प्रपन्न-परिपालनात्मक-धर्मज्ञ ! वयं त्वम् एव नाथो रक्षको येषां, त्वम् एव परमयनं रक्षणोपायो येषां तथा-भूताश् च ॥ ९,१० ॥
-</details>
-
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 **नूनम्** इदानीम् । **अवसादितुम्** क्लेशम् आप्तुम् । शरणागत-रक्षणे महान् **धर्मो** भवतीति सम्बुद्ध्य्-अभिप्रायः ॥१०॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+गोसेवितैः । गोष्पदं सेवितेति सुट् । खुरादिभिरङ्कितैश्च भूमप्रदेशैस्तृणैर्वा गवां मार्गमन्वगमन् ।  
+नूनमिति ॥  
+हे कृष्ण ! हे सर्वधर्मज्ञ ! नूनं निश्चितमेतत् त्वद्बान्धवास्त्वत्संबन्धिनोऽस्मदाद्या अवसीदितुं दुःखमनुभवितुं नार्हन्ति । इदसीदौ आर्षां । सादितुमिति पाठे अव समन्तात्सादो येषां तेऽवसादास्तद्वदाचरितुमपि नार्हन्ति । आचारक्विबन्तात्तुमुन् । वयं हि त्वन्नाथाः त्वमेव नाथो रक्षको येषां तथाभूताः । तत्र हेतुः त्वमेव परायणमाश्रयो येषां ते अतः कथमवसीदितुमर्हाम इति ।  
+११ ॥ तथेति ॥ अयं कृष्णो मन्त्रादिना वह्निं शमयिष्यति । तत्र रहः संपादनमुचितं मत्वा तथास्त्वित्युक्त्वा तेषु मीलिताक्षेषु सत्सु योगस्य योगमायाया अधीशः भगवानुल्बणमप्यग्निं मुखेन पीत्वा तान् भाण्डीरं नीत्वा कृच्छ्रात् अग्निभयात् व्यमोचयत् ।  
+१२ ॥ ततश्चेति ॥ ततश्च ते गोपाः पुनर्भाण्डीरमापिताः भगवदाज्ञया अक्षीण्युन्मील्य आत्मानं प्रत्येकाभिप्रायेणैकवचनम् । गाश्च दावाग्नेर्मोचिताः निशाम्य दृष्ट्वा विस्मिता आसन् । अयं भाण्डीरो मुञ्जाटव्याः क्रोशपञ्चके
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+उक्तिम् एवाह — **कृष्णेति** द्वाभ्याम् । त्वम् एव बान्धवो येषां ते, अवसादितुं दुःखितुं नार्हन्त्य् एव नूनं ध्रुवम् । हे धर्मज्ञ ! प्रपन्न-परिपालनात्मक-धर्मज्ञ ! वयं त्वम् एव नाथो रक्षको येषां, त्वम् एव परमयनं रक्षणोपायो येषां तथा-भूताश् च ॥ ९,१० ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -859,13 +1007,15 @@ _________________
 **नूनं** निश्चये हे कृष्ण ! **त्वद्-बान्धवा** **अवसादितुं** दुःखित-जनवद् आचरितुम्, अपि **नार्हन्ति** कुतो दावाग्नि-दाहमनुभवेयुर् इत्य् अर्थः । अव समन्ताद् सादो येषां तेऽवसादाः । तद् वद् आचारन्तीति क्विप् ततस्-तुमुद् गाश् च पाहीत्य् आहुः सर्व-धर्वज्ञेति ॥१०॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-गोसेवितैः । गोष्पदं सेवितेति सुट् । खुरादिभिरङ्कितैश्च भूमप्रदेशैस्तृणैर्वा गवां मार्गमन्वगमन् ।  
-नूनमिति ॥  
-हे कृष्ण ! हे सर्वधर्मज्ञ ! नूनं निश्चितमेतत् त्वद्बान्धवास्त्वत्संबन्धिनोऽस्मदाद्या अवसीदितुं दुःखमनुभवितुं नार्हन्ति । इदसीदौ आर्षां । सादितुमिति पाठे अव समन्तात्सादो येषां तेऽवसादास्तद्वदाचरितुमपि नार्हन्ति । आचारक्विबन्तात्तुमुन् । वयं हि त्वन्नाथाः त्वमेव नाथो रक्षको येषां तथाभूताः । तत्र हेतुः त्वमेव परायणमाश्रयो येषां ते अतः कथमवसीदितुमर्हाम इति ।  
-११ ॥ तथेति ॥ अयं कृष्णो मन्त्रादिना वह्निं शमयिष्यति । तत्र रहः संपादनमुचितं मत्वा तथास्त्वित्युक्त्वा तेषु मीलिताक्षेषु सत्सु योगस्य योगमायाया अधीशः भगवानुल्बणमप्यग्निं मुखेन पीत्वा तान् भाण्डीरं नीत्वा कृच्छ्रात् अग्निभयात् व्यमोचयत् ।  
-१२ ॥ ततश्चेति ॥ ततश्च ते गोपाः पुनर्भाण्डीरमापिताः भगवदाज्ञया अक्षीण्युन्मील्य आत्मानं प्रत्येकाभिप्रायेणैकवचनम् । गाश्च दावाग्नेर्मोचिताः निशाम्य दृष्ट्वा विस्मिता आसन् । अयं भाण्डीरो मुञ्जाटव्याः क्रोशपञ्चके
+*nūnam* — certainly; *tvat* — Your; *bāndhavāḥ* — friends; *kṛṣṇa* — our dear Śrī Kṛṣṇa; *na* — never; *ca* — and; *arhanti* — deserve; *avasāditum* — to suffer destruction; *vayam* — we; *hi* — moreover; *sarva*-*dharma*-*jña* — O perfect knower of the nature of all beings; *tvat*-*nāthāḥ* — having You as our Lord; *tvat*-*parāyaṇaḥ* — devoted to You.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Kṛṣṇa! Certainly Your own friends shouldn’t be destroyed. O knower of the nature of all things, we have accepted You as our Lord, and we are souls surrendered unto You!**
+</details>
 </details>
 </details>
 
@@ -883,8 +1033,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -910,11 +1058,6 @@ _________________
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — महाराज! तन्न बन्धुगळाद गॊल्लबालकर दैन्यदिन्द कूडिद वचनवन्नु केळिद भगवान् श्रीकृष्णनु अभयवन्नीयुत्ता इन्तॆदनु - हॆदरबेडिरि. नीवु निम्म कण्णुगळन्नु मुच्चिकॊळ्ळि. ॥11॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-हरिः आश्रितार्तिहरो भगवान् कृपणं बन्धूनां वचो निशम्य आकर्ण्य मा भैष्ट भयं मा कुरुत, लोचनानि निमीलयत पिहितानि कुरुतेत्य् उवाच ॥ ११ ॥
-</details>
-
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 **कृपणम्** दीनम् । **निमीलयते**ति तेषाम् अग्निपान-दर्शनानौचित्यम् । ततः स्थानात् तेषाम् अतिश्रान्तानाम् अलक्षितम् एव शीतल-सच्छाय-भाण्डीर-तरुतल-प्रापणौचित्यं च परामृश्येति भावः
@@ -923,6 +1066,21 @@ _________________
 
 नन्व्, अहो कौतुकिन् **लोचन**मीलिने कथम् अग्नि-परिहारस् तत्राह---**मा भैष्टे**ति । अतोऽन्यथा न त्राण-हेतुर् अस्तीति भावः ॥११॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+वच इति ॥ भगवान् हरिः बन्धूनां गोपानां कृपणं दीनतरं वचो निशम्य श्रुत्वा मा भैष्ट अयमग्निर्दक्ष्यतीति भयं न कुरुत । किंतु लोचनानि संमीलयतेत्यभाषत । यद्येषां प्रत्यक्षेऽग्निं पास्यामि तर्हि एते मां बलान्निवार्याग्निमेव प्रवेक्ष्यन्तीति नेत्रनिमीलनेओक्तिः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+हरिः आश्रितार्तिहरो भगवान् कृपणं बन्धूनां वचो निशम्य आकर्ण्य मा भैष्ट भयं मा कुरुत, लोचनानि निमीलयत पिहितानि कुरुतेत्य् उवाच ॥ ११ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -954,9 +1112,20 @@ _________________
 ननु, विनोदीचूडामने लोचन-मुदनेनैव कथं वह्नि-विनाशस्-तत्राह---**मा भैष्टे**ति नेतोन्यस्द्विनाशोपायोऽस्तीति भावः ॥११॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-वच इति ॥ भगवान् हरिः बन्धूनां गोपानां कृपणं दीनतरं वचो निशम्य श्रुत्वा मा भैष्ट अयमग्निर्दक्ष्यतीति भयं न कुरुत । किंतु लोचनानि संमीलयतेत्यभाषत । यद्येषां प्रत्यक्षेऽग्निं पास्यामि तर्हि एते मां बलान्निवार्याग्निमेव प्रवेक्ष्यन्तीति नेत्रनिमीलनेओक्तिः ।
+*śrī*-*śukaḥ* *uvāca* — Śrī Śukadeva Gosvāmī said; *vacaḥ* — the words; *niśamya* — hearing; *kṛpaṇam* — pitiful; *bandhūnām* — of His friends; *bhagavān* — the Supreme Personality of Godhead; *hariḥ* — Hari; *nimīlayata* — just close; *mā* *bhaiṣṭa* — do not be afraid; *locanāni* — your eyes; *iti* — thus; *abhāṣata* — He spoke.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śukadeva Gosvāmī said: Hearing these pitiful words from His friends, the Supreme Lord Kṛṣṇa told them, “Just close your eyes and do not be afraid.”**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+This verse clearly reveals the simple, sublime relationship between Kṛṣṇa and His pure devotees. The Absolute Truth, the supreme almighty Lord, is actually a young, blissful cowherd boy named Kṛṣṇa. God is youthful, and His mentality is playful. When He saw that His beloved friends were terrified of the forest fire, He simply told them to close their eyes and not be afraid. Then Lord Kṛṣṇa acted, as described in the next verse.
+</details>
 </details>
 </details>
 
@@ -969,8 +1138,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -993,22 +1160,12 @@ When they accordingly shut their eyes, the glorious Lord, the grand master of yo
 भगवन्तन अप्पणॆयन्नु केळिद गोपबालकरु - सरि; हागॆये आगलॆन्दु हेळि तम्म कण्णुगळन्नु मुच्चिकॊण्डरु. आग योगेश्वरनाद भगवान् श्रीकृष्णनु भयङ्करवाद आ काड्गिच्चन्नु तन्न बायिन्द पानमाडि बिट्टनु. हीगॆ अवनु गोपबालकरन्नु घोरवाद सङ्कटदिन्द पारुमाडिदनु. ॥12॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तथेत्य् अङ्गीकृत्य सर्वेषु गोपेषु मीलितान्य् अक्षीणि यैस् तथा-भूतेषु सत्सु भगवान् उल्बणम् उत्कटम् अग्निं मुखेन पीत्वा, तत्र हेतुः योगाधीशः आश्चर्य-शक्त्य्-आत्मक-योगवताम् अधीशः, मुखेन पीत्वेत्यस्य उत्पत्ति-स्थाने लीनं कृत्वा इत्य् अर्थः । "मुखाद् इन्द्रश् चाग्निश् च" (पु.सू. १-६) इति श्रुतिः । कृच्छ्रात् दवाग्निजाद् दुःखात् स-गोधनान् गोपान् अमोचयत् ॥ १२ ॥
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * १. भगवान् श्रीकृष्ण भक्तोंके द्वारा अर्पित प्रेम-भक्ति-सुधा-रसका पान करते हैं। अग्निके मनमें उसीका स्वाद लेनेकी लालसा हो आयी। इसलिये उसने स्वयं ही मुखमें प्रवेश किया।  
 २. विषाग्नि, मुंजाग्नि और दावाग्नि—तीनोंका पान करके भगवान‍्ने अपनी त्रितापनाशकी शक्ति व्यक्त की।  
 ३. पहले रात्रिमें अग्निपान किया था, दूसरी बार दिनमें। भगवान् अपने भक्तजनोंका ताप हरनेके लिये सदा तत्पर रहते हैं।  
 ४. पहली बार सबके सामने और दूसरी बार सबकी आँखें बंद कराके श्रीकृष्णने अग्निपान किया। इसका अभिप्राय यह है कि भगवान् परोक्ष और अपरोक्ष दोनों ही प्रकारसे वे भक्तजनोंका हित करते हैं।
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-पीत्वेति उत्पत्तिस्थाने लीनं कृत्वेत्यर्थः । " मुखादग्निश्चेन्द्रश्च" इति हि श्रुतिः ॥ १२-१३ ।। 
 </details>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
@@ -1020,6 +1177,21 @@ When they accordingly shut their eyes, the glorious Lord, the grand master of yo
 
 भो वयस्याः ! वह्नि-विषाद्य् उपशमकं मणि-मन्त्रौषधादिकम् अयं कृष्णो बहु जानातीति तच् च विविक्तं विना न सिध्येद्, अतोत्र जन-सङ्घट्टे नेत्र-निमीलनम् एव विविक्तम् इत्य् अभिप्रेत्यैवायं ब्रूते, तद्वं दूरतरं स्वनेत्रे मीलयाम इत्य् उक्त्वा ते न्यमीलयन्न् इत्य् आह---तथेति । **भगवान्** महद् ऐश्वर्ययुतः । तीव्रम् अपि तं पीत्वेति तत् पिपासाया जातायास् तद् इच्छा-प्रातिकूल्यम् आचरितुम् असमर्थोग्निर् भयात् परमशील-सुगन्ध-मधुर-रस-पानकीभूय । तदीय-करतले सद्य एव गण्डूष-मात्री बभूव । तदैव **योगाधीशो** **मुखेन** **पीत्वे**त्य् अनेन तदीया योग-माया शक्तिर् एव प्रकटी-भूय तद् अप्य् एतत् स्मरताम् अनुरागार्द्र-चित्त-भक्तानां दुःसह-दुखप्रदम् इत्य् उक्त्वा, तत्-करतलाद् आछिद्य सैव मुखेन पपाव् इति लभ्यते । योगो योग-माया तस्या अधीशत्वात् तस्मिन्न् एव तत् पानोपचारोऽभूद् इति भावः । तन् गो-गोपान् । यद् वा, मुखेनोपायेन पीत्वा । क उपायस् तत्राह---योगाधीश इति । योगैश्वर्य-शक्तिर् एवेति भावः । मुखं प्रसरणे वक्रे प्रारम्भयोपाययोर् अपि इति मेदिनी । **कृच्छ्रात्** *गह्वर-प्रवेश-तृट्-श्रमादि-जनिताद्* इति । योगाधीश इति । योगिनां परक्लेश-शमने सामर्थ्यम् अस्ति, किम् उत योगादीशस्येति तात्पर्यम् ॥१२॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तथेत्य् अङ्गीकृत्य सर्वेषु गोपेषु मीलितान्य् अक्षीणि यैस् तथा-भूतेषु सत्सु भगवान् उल्बणम् उत्कटम् अग्निं मुखेन पीत्वा, तत्र हेतुः योगाधीशः आश्चर्य-शक्त्य्-आत्मक-योगवताम् अधीशः, मुखेन पीत्वेत्यस्य उत्पत्ति-स्थाने लीनं कृत्वा इत्य् अर्थः । "मुखाद् इन्द्रश् चाग्निश् च" (पु.सू. १-६) इति श्रुतिः । कृच्छ्रात् दवाग्निजाद् दुःखात् स-गोधनान् गोपान् अमोचयत् ॥ १२ ॥
+</details>
+
+<details><summary>श्रीसुदर्शनसूरिः</summary>
+
+पीत्वेति उत्पत्तिस्थाने लीनं कृत्वेत्यर्थः । " मुखादग्निश्चेन्द्रश्च" इति हि श्रुतिः ॥ १२-१३ ।। 
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1044,6 +1216,22 @@ When they accordingly shut their eyes, the glorious Lord, the grand master of yo
 
 भोः सखायः ! महा-पुरुषोऽयं हविर् वह्नि-विषादेर् उपशामकम् उपायं वेत्ति स च विजनेन विना न भवेद् अतोत्र-जनतायां लोचन-निमीलनम् एव विजनम् इति तेषु दृढतरं **निमीलिताक्षेषु** सत्सु **योगाधीशो भगवांस्** तम् **उल्वणम्** अप्य् **अग्न्ं मुखेन** योग-मायांशेन उपायेन **पीत्वा** **तान्** सखीन् **कृच्छ्राद्** **व्यमोचयत्** मुखं प्रसारणे वक्त्रे प्रारम्भोपाययोर् अपीति मेदीनि तस्मिंस् तं पातुम् इच्छति योग-मायया प्रवर्तितादुष्ट-संहारिणी तच्-छक्तिर् एव तम् अविवदित्य् अर्थः ॥१२॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tathā* — all right; *iti* — thus speaking; *mīlita* — closing; *akṣeṣu* — their eyes; *bhagavān* — the Supreme Lord; *agnim* — the fire; *ulbaṇam* — terrible; *pītvā* — drinking; *mukhena* — with His mouth; *tān* — them; *kṛcchrāt* — from the danger; *yoga*-*adhīśaḥ* — the supreme controller of all mystic power; *vyamocayat* — delivered.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**“All right,” the boys replied, and immediately closed their eyes. Then the Supreme Lord, the master of all mystic power, opened His mouth and swallowed the terrible fire, saving His friends from danger.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The cowherd boys were suffering from extreme fatigue, hunger and thirst, and were about to be consumed by a horrible forest fire. All this is indicated here by the word *kṛcchrāt.*
+</details>
+</details>
 </details>
 
 #### श्लोक-१३
@@ -1055,8 +1243,6 @@ When they accordingly shut their eyes, the glorious Lord, the grand master of yo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -1079,14 +1265,6 @@ When they accordingly shut their eyes, the glorious Lord, the grand master of yo
 इदाद बळिक गोपबालकरु कण्णुबिट्टु नोडिदाग तावु भाण्डीर वटवृक्षद बळियल्लिरुवुदन्नु नोडिदरु. हीगॆ तम्मन्नु मत्तु गोवुगळन्नु दावानलदिन्द पारागिसिरुवुदन्नु नोडि अत्यन्त विस्मितरादरु. ॥13॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-ततस् ते गोपाः लोचनान्य् उन्मील्य पुनर् भाण्डीरं प्रत्यागताः आत्मानम् आत्मनः प्रत्येकाभिप्रायम् [^v8]एक-वचनम् । तथा मोचिता गाश् च आलोक्य विस्मिता आसन् ॥ १३ ॥
-
-[^v8]: K,T,W omit क
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 क्षणेनैव **भाडीरं प्रापिताः** । **ततोऽक्षिण्य् उन्मील्य विस्मिताः** ॥१३॥
@@ -1096,6 +1274,19 @@ When they accordingly shut their eyes, the glorious Lord, the grand master of yo
 
 **ततः** भाण्डीरागमनानन्तरम् । **ते** गोपाः । भो वयस्याः महाग्नेः प्रतीकारो मया कृतः साम्प्रतम् **अक्षीण्य् उन्मीलय**तेति कृष्णेनोक्तास् ते **पुनर्** अक्षीण्य् उन्मील्यात्मानं मोचितं **गाश् च** **मोचिता** **निशम्य** ज्ञात्वा **विस्मिता** आसन्न् इत्य् अन्वयः । किम्-भूताः---भाण्डीरम् आपिताः प्रापिताः, तेनैवेति सर्वत्र योज्यम् । तत्र श्री-यमुनाद् अक्षिण-कूले श्री-वृन्दावन-मध्ये । स्यारो इति प्रसिद्ध-शिवालय-ग्रामतो वायव्य-दिशि भाण्डीर इति यः प्रसिद्धोऽस्माभिर् दृष्ट-चरो यद् अंशो यत्-सम्बन्धेनाद्यापि तन् नाम्ना ख्यातस् तत्-प्रदेशो यमुना-घट्टश् च विस्पष्टः स एव भाण्डीर-नामेति ॥१३॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+ततस् ते गोपाः लोचनान्य् उन्मील्य पुनर् भाण्डीरं प्रत्यागताः आत्मानम् आत्मनः प्रत्येकाभिप्रायम् [^v8]एक-वचनम् । तथा मोचिता गाश् च आलोक्य विस्मिता आसन् ॥ १३ ॥
+
+[^v8]: K,T,W omit क
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1116,6 +1307,17 @@ When they accordingly shut their eyes, the glorious Lord, the grand master of yo
 
 **ततश्** च हरिणा **भाण्डीरम् आपितास् ते** भो मित्राणि कृतो मया दावाग्नेः प्रतीकारो यूयम् **अक्षीण्य् उन्मीलयते**ति तेनोक्तास् तथा भूत्वा आत्मानं मोचितं **गाश् च मोचिताः निशाम्य** दृष्ट्वा **विस्मिता** **आसन्** अतकर्यास्मिन् कृष्णे असमत्-स्खे शक्तिर् इत्य् अनुभूय चित्रलिखिता इवाभवन्न् इत् अर्थः ॥१३॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tataḥ* — then; *ca* — and; *te* — they; *akṣīṇi* — their eyes; *unmīlya* — opening; *punaḥ* — again; *bhāṇḍīram* — to Bhāṇḍīra; *āpitāḥ* — brought; *niśamya* — seeing; *vismitāḥ* — amazed; *āsan* — they became; *ātmānam* — themselves; *gāḥ* — the cows; *ca* — and; *mocitāḥ* — saved.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The cowherd boys opened their eyes and were amazed to find not only that they and the cows had been saved from the terrible fire but that they had all been brought back to the Bhāṇḍīra tree.**
+</details>
+</details>
 </details>
 
 #### श्लोक-१४
@@ -1127,8 +1329,6 @@ When they accordingly shut their eyes, the glorious Lord, the grand master of yo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1162,14 +1362,6 @@ _________________
 श्रीकृष्णन ई योग सिद्धियन्नु हागू योग मायॆय प्रभाववन्नु मत्तु दावानलदिन्द आद तम्म रक्षणॆयन्नु नोडि अवरॆल्लरू श्रीकृष्णनु साक्षात् देवतॆयॆन्दे भाविसिदरु. ॥14॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-ततस् तस्य कृष्णस्य योग-मायया आश्चर्य-शक्ति-रूपया अनुभाविताः तत्-प्रभाव-विषयीकृताः [^v9]तस्य कृष्णस्य योगात्मकं वीर्यं दवाग्नेर् आत्मनां क्षेमं च वीक्ष्य तं कृष्णम् अमरं दैवतं मेनिरे ॥ १४ ॥
-
-[^v9]: T,W omit तस्य
-
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१५]: तं
@@ -1179,6 +1371,19 @@ _________________
 
 **योग-मायानुभावितं** स्व-सामर्थ्य-कृतम् । तत् **दावाग्न्य्**आक्रान्त-मुञ्जारण्यतो भाण्डीरागमन-रूपं तत्-पान-रूपं च । **योग-वीर्यम्** अपुर्व-सामर्थ्यम् योगोऽपूर्वार्थ-संपत्तौ इति मेदिनि । **तम्** श्री-**कृष्नम्** **अमरम्** जरा-मरण-हीनं परमेशम् ॥१४॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+ततस् तस्य कृष्णस्य योग-मायया आश्चर्य-शक्ति-रूपया अनुभाविताः तत्-प्रभाव-विषयीकृताः [^v9]तस्य कृष्णस्य योगात्मकं वीर्यं दवाग्नेर् आत्मनां क्षेमं च वीक्ष्य तं कृष्णम् अमरं दैवतं मेनिरे ॥ १४ ॥
+
+[^v9]: T,W omit तस्य
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1208,6 +1413,24 @@ _________________
 
 तादृशं प्रभावं वीक्ष्यापि तेषां सख्यं स्थिरम् एवाभूद् इत्य् आह---कृष्णस्येति । **कृष्णस्य** योग-मायया **अनुभावितं** **योग-वीर्यम्** अपूर्वार्थ-सम्प्रापकं प्रभावं ततो **दावाग्नेर् आत्मनः क्षेमं च वीक्ष्य ते** सखायः **तम् अमरं मेनिरे** योगो पूर्वार्थ-सम्प्राप्तौ इति विश्वः । न विद्यते मरो मरणं यस्माद् आश्रितानां तादृशम् इत्य् अर्थः । साक्षाद् ईश्वरो\ऽयम् अस्मत् सखो भजतां भुक्ति-हेतुर् इत्य् अमन्यन्तेत्य् अर्थः ॥१४.१५॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*kṛṣṇasya* — of Lord Kṛṣṇa; *yoga*-*vīryam* — the mystic power; *tat* — that; *yoga*-*māyā* — by His internal power of illusion; *anubhāvitam* — effected; *dāva*-*agneḥ* — from the forest fire; *ātmanaḥ* — of themselves; *kṣemam* — the deliverance; *vīkṣya* — seeing; *te* — they; *menire* — thought; *amaram* — a demigod.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**When the cowherd boys saw that they had been saved from the forest fire by the Lord’s mystic power, which is manifested by His internal potency, they began to think that Kṛṣṇa must be a demigod.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The cowherd boys of Vṛndāvana simply loved Kṛṣṇa as their only friend and exclusive object of devotion. To increase their ecstasy, Kṛṣṇa displayed to them His mystic potency and saved them from a terrible forest fire.
+
+The cowherd boys could never give up their ecstatic loving friendship with Kṛṣṇa. Therefore, rather than considering Kṛṣṇa to be God, after they saw His extraordinary power they thought that perhaps He was a demigod. But since Lord Kṛṣṇa was their beloved friend, they were on the same level with Him, and thus they thought that they too must be demigods. In this way Kṛṣṇa’s cowherd friends became overwhelmed with ecstasy.
+</details>
+</details>
 </details>
 
 #### श्लोक-१५
@@ -1219,8 +1442,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1248,6 +1469,13 @@ In the evening, along with Rama Krishna turned the cows homewards playing on His
 परीक्षितने! सायङ्कालवागुत्तले बलरामनॊन्दिगॆ भगवान् श्रीकृष्णनु मुरळियन्नु नुडिसुत्ता हसुगळन्नु अट्टिसिकॊण्डु व्रजद कडॆगॆ हॊरटनु. गॊल्लबालकरु अवनन्नु स्तुतिसुत्ता अवन हिन्दॆ-हिन्दॆये बरुत्तिद्दरु. ॥15॥
 </details>
 
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**सायाह्ने** सन्ध्या-काले ॥१५॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 ततस् सायाह्ने गास् सन्निपत्य सङ्गीकृत्य सरामः कृष्णो वेणुं [^v10]विरणयन्[^v10] वादयन् गोपैर् अभिष्दुतो गोष्ठं प्रागात् ॥ १५ ॥
@@ -1262,11 +1490,9 @@ In the evening, along with Rama Krishna turned the cows homewards playing on His
 
 इति श्रीमद्भागवतव्याख्याने दशमस्कन्धे श्रीसुदर्शनसूरिकृतशुकपक्षीये एकोनविंशोऽध्यायः ॥ १९ ॥ 
 </details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**सायाह्ने** सन्ध्या-काले ॥१५॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1276,6 +1502,17 @@ In the evening, along with Rama Krishna turned the cows homewards playing on His
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 जनान् वनस्थ-स्थावर-जङ्गम-लोकान् स्व-विरहं दित्सुः पीडयति व्रजस्थ-जनांस् तु स्व-सङ्गम दित्सुस् तं याचयतीति सः ॥१५॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*gāḥ* — the cows; *sannivartya* — turning back; *sāya*-*ahne* — in the late afternoon; *saha*-*rāmaḥ* — together with Lord Balarāma; *janārdanaḥ* — Śrī Kṛṣṇa; *veṇum* — His flute; *viraṇayan* — playing in a specific way; *goṣṭham* — to the cowherd village; *agāt* — He went; *gopaiḥ* — by the cowherd boys; *abhiṣṭutaḥ* — being praised.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**It was now late in the afternoon, and Lord Kṛṣṇa, accompanied by Balarāma, turned the cows back toward home. Playing His flute in a special way, Kṛṣṇa returned to the cowherd village in the company of His cowherd friends, who chanted His glories.**
+</details>
 </details>
 </details>
 
@@ -1288,8 +1525,6 @@ In the evening, along with Rama Krishna turned the cows homewards playing on His
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1325,17 +1560,6 @@ _________________
 इत्त व्रजदल्लि गोपिकॆयरिगॆ श्रीकृष्णनिल्लद ऒन्दॊन्दु क्षणवू नूरु युगगळन्तॆ काणुत्तित्तु. भगवान् श्रीकृष्णनु मरळिदाग अवन दर्शनवन्नु पडॆद अवरॆल्लरू आनन्द सागरदल्लि मुळुगिदरु. ॥16॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तदा गोविन्दस्य दर्शनं गोपीनां यशोदादीनां परमानन्दकरम् आसीत् । तत्र हेतुं वदन् [^v11]दर्शनं विशिनष्टि । यासां गोपीनां येन कृष्णेन विना क्षणम् अपि युग-शतम् इवाभवत्, अतः तद्-दर्शनं परमानन्दकरं बभूव[^v12] ॥ १६ ॥
-
-[^v11]: K,T,W omit दर्शनं
-
-[^v12]: A,B add इत्यर्थः ।
-
-इति श्रीमद्-भागवते दशम-स्कन्धे पूर्वार्धे श्री-वीर-राघव-विदुषा लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां एकोनविंशो ऽध्यायः ॥ १९ ॥
-</details>
-
 <details><summary>अनुवाद (समाप्ति)</summary>
 
 इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां दशमस्कन्धे पूर्वार्धे दावाग्निपानं नामैकोनविंशोऽध्यायः॥ १९ ॥
@@ -1366,6 +1590,22 @@ _________________
     प्रलम्ब-वधादि ।\*। वयं कृष्णागमारूढा इत्य् एव हृष्यताम् ।
     स्वैश्वर्यम् निज-वैभवम् ।\*॥१८॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तदा गोविन्दस्य दर्शनं गोपीनां यशोदादीनां परमानन्दकरम् आसीत् । तत्र हेतुं वदन् [^v11]दर्शनं विशिनष्टि । यासां गोपीनां येन कृष्णेन विना क्षणम् अपि युग-शतम् इवाभवत्, अतः तद्-दर्शनं परमानन्दकरं बभूव[^v12] ॥ १६ ॥
+
+[^v11]: K,T,W omit दर्शनं
+
+[^v12]: A,B add इत्यर्थः ।
+
+इति श्रीमद्-भागवते दशम-स्कन्धे पूर्वार्धे श्री-वीर-राघव-विदुषा लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां एकोनविंशो ऽध्यायः ॥ १९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (दिग्-दर्शिनी)</summary>
 
@@ -1414,5 +1654,23 @@ _________________
 
 
 (१०.२०)
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*gopīnām* — for the young cowherd girls; *parama*-*ānandaḥ* — the greatest happiness; *āsīt* — arose; *govinda*-*darśane* — in seeing Govinda; *kṣaṇam* — a moment; *yuga*-*śatam* — a hundred millenniums; *iva* — just as; *yāsām* — for whom; *yena* — whom (Kṛṣṇa); *vinā* — without; *abhavat* — became.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The young gopīs took the greatest pleasure in seeing Govinda come home, since for them even a moment without His association seemed like a hundred ages.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+After saving the cowherd boys from the blazing forest fire, Kṛṣṇa saved the cowherd girls from the blazing fire of separation from Him. The *gopīs,* headed by Śrīmatī Rādhārāṇī, have the greatest love for Kṛṣṇa, and even a single moment’s separation from Him seems like millions of years to them. The *gopīs* are the greatest devotees of God, and their specific pastimes with Kṛṣṇa will be described later in this work.
+
+*Thus end the purports of the humble servants of His Divine Grace A.C. Bhaktivedanta Swami Prabhupāda to the Tenth Canto, Nineteenth Chapter, of the* Śrīmad-Bhāgavatam, *entitled “Swallowing the Forest Fire.”*
+</details>
 </details>
 </details>

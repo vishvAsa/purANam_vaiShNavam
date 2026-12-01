@@ -14,6 +14,14 @@ title = "१५ प्रियव्रतवंशानुकीर्तन�
 
 *Bharata's race described.*
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Chapter Summary</summary>
+
+In this chapter the descendants of Bharata Mahārāja and many other kings are described. The son of Mahārāja Bharata was named Sumati. He followed the path of liberation given by Ṛṣabhadeva. Some people mistakenly thought Sumati to be the direct incarnation of Lord Buddha. The son of Sumati was Devatājit, and his son was Devadyumna. Devadyumna’s son was Parameṣṭhī, and his son was Pratīha. Pratīha was a very great devotee of Lord Viṣṇu, and he had three sons, named Pratihartā, Prastotā and Udgātā. Pratihartā had two sons, Aja and Bhūmā. The son of Bhūmā was Udgītha, and the son of Udgītha was Prastāva. The son of Prastāva was Vibhu, and the son of Vibhu was Pṛthuṣeṇa, whose son was Nakta. The wife of Nakta, Druti, gave birth to Gaya, who was a very famous and saintly king. Actually King Gaya was a partial incarnation of Lord Viṣṇu, and because of his great devotion to Lord Viṣṇu he received the title Mahāpuruṣa. King Gaya had sons named Citraratha, Sumati and Avarodhana. The son of Citraratha was the emperor Samrāṭ, and his son was Marīci, whose son was Bindu. Bindu’s son was Madhu, and Madhu’s son was Vīravrata. Vīravrata’s two sons were Manthu and Pramanthu, and the son of Manthu was Bhauvana. The son of Bhauvana was Tvaṣṭā, and the son of Tvaṣṭā was Viraja, who glorified the whole dynasty. Viraja had one hundred sons and one daughter. Of these, the son named Śatajit became very famous.
+</details>
+</details>
 </details>
 
 #### श्लोक-१
@@ -29,8 +37,6 @@ title = "१५ प्रियव्रतवंशानुकीर्तन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -52,11 +58,6 @@ Sri Suka said:—Bharata had a son named Sumati; and him indeed, as he followed 
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — ऎलै राजेन्द्रने! भरतन पुत्रनु सुमति ऎम्बुदन्नु हिन्दॆये हेळियागिदॆ. अवनु ऋषभदेवर मार्गवन्नु अनुसरिसिद महात्मनू इदरिन्दले कलियुगदल्लि अनेक पाषण्डिगळाद अनार्यरू तम्म दुष्टबुद्धियिन्दाग आतनन्नु अवैदिकवाद ऒन्दु देवतॆयॆन्दु कल्पिसिकॊळ्ळुवरु. ॥1॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं भरतचरित्रमुपवर्ण्य तत्सन्ततिमुपवर्णयति श्रीशुकः । भरतस्य सुमतिर्नामाभिहितः व्यवहृतः यं सुमतिमृषभस्य पदवीं योगचर्यारूपामनुवर्तमानमवलोक्य केचित्पाखण्डिनोऽनार्याः कलौ पापीयस्या स्वमनीषया अवेदसमान्नातामवेदोक्तां बौद्धदेवतामिति यावत् कल्पयिष्यन्ति बुद्ध एव साक्षात्सुमतिरूपेणावतीर्ण इति स्वकुमनीषया पश्यन्तीत्यर्थः ॥ १ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 एवम् अष्टभिर् अध्यायैर् भरतस्योक्तम् ईहितम् ।
@@ -65,6 +66,16 @@ Sri Suka said:—Bharata had a son named Sumati; and him indeed, as he followed 
 
 ऋषभ-पदवीं जीवन्-मुक्त-मार्गम् अनुवर्तमानं यं दृष्ट्वेति शेषः । यद् वा, यं सुमतिम् अवेद-समाम्नातां देवतां कल्पयिष्यन्ति । बुद्धोऽयं साक्षाद् अवतीर्ण इति मंस्यन्त इत्य् अर्थः ॥१॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं भरतचरित्रमुपवर्ण्य तत्सन्ततिमुपवर्णयति श्रीशुकः । भरतस्य सुमतिर्नामाभिहितः व्यवहृतः यं सुमतिमृषभस्य पदवीं योगचर्यारूपामनुवर्तमानमवलोक्य केचित्पाखण्डिनोऽनार्याः कलौ पापीयस्या स्वमनीषया अवेदसमान्नातामवेदोक्तां बौद्धदेवतामिति यावत् कल्पयिष्यन्ति बुद्ध एव साक्षात्सुमतिरूपेणावतीर्ण इति स्वकुमनीषया पश्यन्तीत्यर्थः ॥ १ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -78,6 +89,22 @@ Sri Suka said:—Bharata had a son named Sumati; and him indeed, as he followed 
 यः प्रियव्रत-वंश्यानां अन्त्योऽस्य विरजस्य च ॥
 
 कलौ तस्य चरितं श्रुत्वा तादृशाचारवन्तोऽस्माकं सुमतिर् एव देवता, यथा बुद्ध इति बौद्ध-सम्प्रदायाद् विच्छिद्य कल्पयिष्यन्ति ॥१॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*śukaḥ* *uvāca* — Śrī Śukadeva Gosvāmī continued to speak; *bharatasya* — of Bharata Mahārāja; *ātma*-*jaḥ* — the son; *sumatiḥ* *nāma*-*abhihitaḥ* — named Sumati; *yam* — unto whom; *u* *ha* *vāva* — indeed; *kecit* — some; *pākhaṇḍinaḥ* — atheists, men without Vedic knowledge; *ṛṣabha*-*padavīm* — the path of King Ṛṣabhadeva; *anuvartamānam* — following; *ca* — and; *anāryāḥ* — not belonging to the Āryans who strictly follow the Vedic principles; *aveda*-*samāmnātām* — not enumerated in the *Vedas*; *devatām* — to be Lord Buddha or a similar Buddhist deity; *sva*-*manīṣayā* — by their own mental speculation; *pāpīyasyā* — most sinful; *kalau* — in this Age of Kali; *kalpayiṣyanti* — will imagine.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śrīla Śukadeva Gosvāmī continued: The son of Mahārāja Bharata known as Sumati followed the path of Ṛṣabhadeva, but in the Age of Kali some unscrupulous people will imagine him to be Lord Buddha himself. These people, who will actually be atheistic and of bad character, will interpret the Vedic principles in an imaginary, infamous way to support their activities. Thus these sinful people will accept Sumati as Lord Buddhadeva and propagate the theory that everyone should follow the principles of Sumati. In this way they will be carried away by mental concoction.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Those who are Āryans strictly follow the Vedic principles, but in this Age of Kali a community has sprung up known as the Arya Samaj, who members are ignorant of the import of the *Vedas* in the *paramparā* system. They decry all bona fide *ācāryas* and pose themselves as the real followers of the Vedic principles, but in fact such non-Āryans do not follow the Vedic principles. Another group of non-Āryans are the Jains, who are referred to in the present verse. Not only do they not follow the Vedic principles, but they have no relationship with Lord Buddha, though they claim to. Imitating the behavior of Sumati, they also claim to be descendants of Ṛṣabhadeva. Those who are Vaiṣṇavas carefully avoid their company because they are ignorant of the path of the *Vedas.* In *Bhagavad-gītā* (15.15) Kṛṣṇa says, *vedaiś ca sarvair aham eva vedyaḥ:* “The real purpose of the *Vedas* is to understand Me.” This is the injunction of all Vedic literatures. One who does not know the greatness of Lord Kṛṣṇa cannot be accepted as an Āryan. Lord Buddha, an incarnation of Lord Kṛṣṇa, adopted a particular means to propagate the philosophy of *bhāgavata-dharma.* He preached almost exclusively among atheists. Atheists do not want any God, and Lord Buddha therefore said that there is no God, but he adopted the means to instruct his followers for their benefit. Therefore he preached in a duplicitous way, saying that there is no God. Nonetheless, he himself was an incarnation of God.
+</details>
 </details>
 </details>
 
@@ -109,6 +136,19 @@ He (Sumati) had by *Vriddhasena* a son called *Devatajit*, (vanquisher of the go
 
 अवन पत्नियाद वृद्धसेनॆयल्लि देवाजित् ऎम्ब पुत्रनु हुट्टिदनु. ॥2॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tasmāt* — from Sumati; *vṛddha*-*senāyām* — in the womb of his wife, named Vṛddhasenā; *devatājit*-*nāma* — named Devatājit; *putraḥ* — a son; *abhavat* — was born.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**From Sumati, a son named Devatājit was born by the womb of his wife named Vṛddhasenā.**
+</details>
+</details>
 </details>
 
 #### श्लोक-३
@@ -119,8 +159,6 @@ He (Sumati) had by *Vriddhasena* a son called *Devatajit*, (vanquisher of the go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -149,6 +187,19 @@ Then his son Devadyumna was born of Asuri and he had by Dhenumati a son called P
 
 तत् तनयो देवताजितः पुत्रः ॥३॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*atha* — thereafter; *āsuryām* — in the womb of his wife, named Āsurī; *tat*-*tanayaḥ* — one son of Devatājit; *deva*-*dyumnaḥ* — named Devadyumna; *tataḥ* — from Devadyumna; *dhenu*-*matyām* — in the womb of Dhenumatī, the wife of Devadyumna; *sutaḥ* — one son; *parameṣṭhī* — named Parameṣṭhī; *tasya* — of Parameṣṭhī; *suvarcalāyām* — in the womb of his wife, named Suvarcalā; *pratīhaḥ* — the son named Pratīha; *upajātaḥ* — appeared.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Thereafter, in the womb of Āsurī, the wife of Devatājit, a son named Devadyumna was begotten. Devadyumna begot in the womb of his wife, Dhenumatī, a son named Parameṣṭhī. Parameṣṭhī begot a son named Pratīha in the womb of his wife, Suvarcalā.**
+</details>
+</details>
 </details>
 
 #### श्लोक-४
@@ -159,8 +210,6 @@ Then his son Devadyumna was born of Asuri and he had by Dhenumati a son called P
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -185,19 +234,40 @@ This prince taught the knowledge of Atman (to many) and, thereby becoming comple
 इवनु अनेक बेरॆ जनरिगॆ आत्मविद्यॆयन्नु उपदेशिसिद्दनु. स्वतः शुद्धचित्तनागि परमपुरुष श्रीनारायणन साक्षात्कारद अनुभववन्नु पडॆदिद्दनु. ॥4॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तस्मात्सुमतेः वृद्धसेनायां भार्यायां देवताजिन्नामा पुत्र उत्पन्न आसुयां देवताजिद्भार्यायां तत्तनयः देवताजित्पुत्रः देवद्युम्नो नाम्नाभवत्ततो देवद्युम्नात्तद्भार्यायां धेनुमत्यां परमेष्ठी नाम सुतो जातः तस्य परमेष्ठिनस्तद्भार्यायां सुवर्चलायां प्रतीहाख्यः पुत्र उपजातः यः प्रतीहः बहुभ्यः आत्मविद्यामाख्याय उपदिश्याख्यानेनैव स्वयं संशुद्धः निर्मलान्तःकरणः परमपुरुषमुपासितवान् । अनुस्मृतिरत्र प्रत्यक्षतापन्नमुपासनं विवक्षितं भवति ॥ २-४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 आत्म-विद्यां बहुभ्य आख्याय व्याख्यानेनैव स्वयं संशुद्धोऽनुसस्मार अपरोक्षतयानुभूतवान् ॥४॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तस्मात्सुमतेः वृद्धसेनायां भार्यायां देवताजिन्नामा पुत्र उत्पन्न आसुयां देवताजिद्भार्यायां तत्तनयः देवताजित्पुत्रः देवद्युम्नो नाम्नाभवत्ततो देवद्युम्नात्तद्भार्यायां धेनुमत्यां परमेष्ठी नाम सुतो जातः तस्य परमेष्ठिनस्तद्भार्यायां सुवर्चलायां प्रतीहाख्यः पुत्र उपजातः यः प्रतीहः बहुभ्यः आत्मविद्यामाख्याय उपदिश्याख्यानेनैव स्वयं संशुद्धः निर्मलान्तःकरणः परमपुरुषमुपासितवान् । अनुस्मृतिरत्र प्रत्यक्षतापन्नमुपासनं विवक्षितं भवति ॥ २-४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 अनुसस्मार अनुबभूव प्राप वा ॥४॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yaḥ* — who (King Pratīha); *ātma*-*vidyām* *ākhyāya* — after instructing many people about self-realization; *svayam* — personally; *saṁśuddhaḥ* — being very advanced and purified in self-realization; *mahā*-*puruṣam* — the Supreme Personality of Godhead, Viṣṇu; *anusasmāra* — perfectly understood and always remembered.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**King Pratīha personally propagated the principles of self-realization. In this way, not only was he purified, but he became a great devotee of the Supreme Person, Lord Viṣṇu, and directly realized Him.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The word *anusasmāra* is very significant. God consciousness is not imaginary or concocted. The devotee who is pure and advanced realizes God as He is. Mahārāja Pratīha did so, and due to his direct realization of Lord Viṣṇu, he propagated self-realization and became a preacher. A real preacher cannot be bogus; he must first of all realize Lord Viṣṇu as He is. As confirmed in *Bhagavad-gītā* (4.34), *upadekṣyanti te jñānaṁ jñāninas tattva-darśinaḥ:* “One who has seen the truth can impart knowledge.” The word *tattva-darśī* refers to one who has perfectly realized the Supreme Personality of Godhead. Such a person can become a *guru* and propound Vaiṣṇava philosophy all over the world. The paragon of bona fide preachers and *gurus* is King Pratīha.
+</details>
 </details>
 </details>
 
@@ -209,8 +279,6 @@ This prince taught the knowledge of Atman (to many) and, thereby becoming comple
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -241,9 +309,22 @@ _________________
 प्रतिहर्ता प्रस्तोता उद्गातेति त्रयो यज्ञ-निपुणाः सूनव आसन् । अजनिषातां जातौ॥५॥
 </details>
 
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 प्रतिहर्ता प्रस्तोता उद्गातेति त्रयो यज्ञ-निपुणाः सूनव आसन् ॥५॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*pratīhāt* — from King Pratīha; *suvarcalāyām* — in the womb of his wife, named Suvarcalā; *pratihartṛ*-*ādayaḥ* *trayaḥ* — the three sons Pratihartā, Prastotā and Udgātā; *āsan* — came into being; *ijyā*-*kovidāḥ* — who were all very expert in the ritualistic ceremonies of the *Vedas*; *sūnavaḥ* — sons; *pratihartuḥ* — from Pratihartā; *stutyām* — in the womb of Stutī, his wife; *aja*-*bhūmānau* — the two sons Aja and Bhūmā; *ajaniṣātām* — were brought into existence.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**In the womb of his wife Suvarcalā, Pratīha begot three sons, named Pratihartā, Prastotā and Udgātā. These three sons were very expert in performing Vedic rituals. Pratihartā begot two sons, named Aja and Bhūmā, in the womb of his wife, named Stutī.**
+</details>
 </details>
 </details>
 
@@ -255,8 +336,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -281,19 +360,9 @@ Udgitha was born of Bhuman by Rishikulya: on Devakulya Udgitha begot Prasthava. 
 अवरल्लि भूमान पत्नी ऋषिकुल्या ऎम्बुवळल्लि उद्गिथनू, अवन पत्नि देव कुल्यॆयिन्द प्रस्तावनू, प्रस्तावन पत्नी नियुत्सुविनल्लि विभु ऎम्ब पुत्रनु जनिसिदनु. विभुविन हॆण्डति रतिय उदरदल्लि पृथुषेण, षृथुषेणन पत्नी आकूतियिन्द नक्तनू, नक्तन पत्नी द्रुतियल्लि उदारकीर्ति शालियाद राजर्षिश्रेष्ठ गयन जन्मवायितु. इवनु जगत्तन्नु रक्षिसलु सत्त्वगुणवन्नु स्वीकरिसिरुव साक्षात् भगवान् विष्णुविन अंशनॆन्दु हेळलागुत्तदॆ. संयमादि अनेकगुणगळिन्द इवनन्नु महा पुरुषरल्लि परिगणिसुत्तारॆ. ॥6॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-प्रतीहात्सुवर्चलायां जातात्प्रतिहर्त्रादयः प्रतिहर्ता प्रस्तोता उद्गातेति । त्रयोऽपीज्याकोविदा यज्ञनिपुणाः सूनवः पुत्रा आसन् । तत्र प्रतिहर्तुः स्तुत्यां भार्यायामजभूमानावजो भूमेति च द्वौ पुत्रावजनिषाताम् उदभूतां, भूम्नोऽजानुजादृषिकुल्यायां भार्यायां उद्गिथाख्यः पुत्रः तत उद्गीथाद्देवकुल्यायां भार्यायां प्रस्तावाख्यः पुत्रः प्रस्तावाद्विप्रकुल्यायां भार्यायां विभुर्नाम हृदयजः पुत्र आसीद्विभो रत्यां भार्यायां पृथुसेनाख्यः पुत्रः तस्मात्पृथुसेनादाकूत्यां भार्यायां नक्तो नाम जज्ञे । ततः नक्ताद्गयो नाम द्रुतिपुत्रः द्रुतौ नक्तस्य भार्यायां पुत्र आसीदित्यर्थः । गयं विशिनष्टि । राजर्षीणां मध्ये श्रेष्ठः उदारश्रवा विपुलकीर्तिर्जगतो रिरक्षिषया रक्षितुमिच्छया गृहीतसत्त्वस्य उपात्तशुद्धसत्त्वमूर्तेर्भगवतो विष्णोः कला अंशभूतः सन्नात्मवत्त्वं प्रशस्तमनस्कत्वं तत्प्रभृतिना लक्षणेन गुणेन लक्ष्यतेऽनेनेति लक्षणो धर्मः महापुरुषत्वं प्राप्तः ॥ ५-६ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 हृदय-जः पुत्रः । जगतो रिरक्षिषया रक्षितुम् इच्छया गृहीतं सत्त्वं येन तस्य विष्णोः कलांशः सन् ॥६॥
-</details>
-
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-हृदय-जः पुत्रः । कला अंशांशः ॥६॥
 </details>
 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
@@ -305,6 +374,37 @@ Udgitha was born of Bhuman by Rishikulya: on Devakulya Udgitha begot Prasthava. 
 ९ ॥ यमिति ॥ सत्या यथार्थाः आशिषो यासां ताः यतः सतीः सत्यः पतिव्रताः । पूर्वसवर्णदीर्घ आर्षः । दक्षकन्याः श्रद्धामैत्रीदयाद्याः यं गयं सरिद्भिः सत्सरिज्जलैरभ्यषिञ्चन् । यस्य प्रजापालनानुशासनादिगुण एव वत्सस्तेन स्नुतम्धो यस्या गोरूपायाः सा धरा पृथिवी यस्य निराशिषो निष्कामस्यापि प्रजानामाशिषः सर्वान् कामान् दुदुहे प्रपूरयामास । तं गयं कः प्रतियातीति सर्वयच्छब्दानां पूर्वेणैव संबन्धः ।  
 १० ॥ छन्दांसीति ॥ यस्य
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+प्रतीहात्सुवर्चलायां जातात्प्रतिहर्त्रादयः प्रतिहर्ता प्रस्तोता उद्गातेति । त्रयोऽपीज्याकोविदा यज्ञनिपुणाः सूनवः पुत्रा आसन् । तत्र प्रतिहर्तुः स्तुत्यां भार्यायामजभूमानावजो भूमेति च द्वौ पुत्रावजनिषाताम् उदभूतां, भूम्नोऽजानुजादृषिकुल्यायां भार्यायां उद्गिथाख्यः पुत्रः तत उद्गीथाद्देवकुल्यायां भार्यायां प्रस्तावाख्यः पुत्रः प्रस्तावाद्विप्रकुल्यायां भार्यायां विभुर्नाम हृदयजः पुत्र आसीद्विभो रत्यां भार्यायां पृथुसेनाख्यः पुत्रः तस्मात्पृथुसेनादाकूत्यां भार्यायां नक्तो नाम जज्ञे । ततः नक्ताद्गयो नाम द्रुतिपुत्रः द्रुतौ नक्तस्य भार्यायां पुत्र आसीदित्यर्थः । गयं विशिनष्टि । राजर्षीणां मध्ये श्रेष्ठः उदारश्रवा विपुलकीर्तिर्जगतो रिरक्षिषया रक्षितुमिच्छया गृहीतसत्त्वस्य उपात्तशुद्धसत्त्वमूर्तेर्भगवतो विष्णोः कला अंशभूतः सन्नात्मवत्त्वं प्रशस्तमनस्कत्वं तत्प्रभृतिना लक्षणेन गुणेन लक्ष्यतेऽनेनेति लक्षणो धर्मः महापुरुषत्वं प्राप्तः ॥ ५-६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+हृदय-जः पुत्रः । कला अंशांशः ॥६॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*bhūmnaḥ* — from King Bhūmā; *ṛṣi*-*kulyāyām* — in the womb of his wife, named Ṛṣikulyā; *udgīthaḥ* — the son named Udgītha; *tataḥ* — again from King Udgītha; *prastāvaḥ* — the son named Prastāva; *deva*-*kulyāyām* — his wife, named Devakulyā; *prastāvāt* — from King Prastāva; *niyutsāyām* — in his wife, named Niyutsā; *hṛdaya*-*jaḥ* — the son; *āsīt* — was begotten; *vibhuḥ* — named Vibhu; *vibhoḥ* — from King Vibhu; *ratyām* — in his wife, named Ratī; *ca* — also; *pṛthu*-*ṣeṇaḥ* — named Pṛthuṣeṇa; *tasmāt* — from him (King Pṛthuṣeṇa); *naktaḥ* — a son named Nakta; *ākūtyām* — in his wife, named Ākūti; *jajñe* — was begotten; *naktāt* — from King Nakta; *druti*-*putraḥ* — a son in the womb of Druti; *gayaḥ* — named King Gaya; *rāja*-*ṛṣi*-*pravaraḥ* — most exalted among the saintly royal order; *udāra*-*śravāḥ* — famous as a very pious king; *ajāyata* — was born; *sākṣāt* *bhagavataḥ* — of the Supreme Personality of Godhead directly; *viṣṇoḥ* — of Lord Viṣṇu; *jagat*-*rirak*-*ṣiṣayā* — for the purpose of giving protection to the whole world; *gṛhīta* — who is conceived; *sattvasya* — in the *śuddha-sattva* qualities; *kalā*-*ātma*-*vattva*-*ādi* — of being a direct incarnation of the Lord; *lakṣaṇena* — by symptoms; *mahā*-*puruṣatām* — the chief quality of being the leader of the human society (exactly like the chief leader of all living beings, Lord Viṣṇu); *prāptaḥ* — achieved.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**In the womb of his wife, Ṛṣikulyā, King Bhūmā begot a son named Udgītha. From Udgītha’s wife, Devakulyā, a son named Prastāva was born, and Prastāva begot a son named Vibhu through his wife, Niyutsā. In the womb of his wife, Ratī, Vibhu begot a son named Pṛthuṣeṇa. Pṛthuṣeṇa begot a son named Nakta in the womb of his wife, named Ākūti. Nakta’s wife was Druti, and from her womb the great King Gaya was born. Gaya was very famous and pious; he was the best of saintly kings. Lord Viṣṇu and His expansions, who are meant to protect the universe, are always situated in the transcendental mode of goodness, known as viśuddha-sattva. Being the direct expansion of Lord Viṣṇu, King Gaya was also situated in the viśuddha-sattva. Because of this, Mahārāja Gaya was fully equipped with transcendental knowledge. Therefore he was called Mahāpuruṣa.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+From this verse it appears that the incarnations of God are various. Some are part and parcel of the direct expansions, and some are direct expansions of Lord Viṣṇu. A direct incarnation of the Supreme Personality of Godhead is called *aṁśa* or *svāṁśa,* whereas an incarnation from *aṁśa* is called *kalā.* Among the *kalās* there are the *vibhinnāṁśa-jīvas,* or living entities. These are counted among the *jīva-tattvas.* Those who come directly from Lord Viṣṇu are called *viṣṇu-tattva* and are sometimes designated as Mahāpuruṣa. Another name for Kṛṣṇa is Mahāpuruṣa, and a devotee is sometimes called *mahā-pauruṣika.*
+</details>
+</details>
 </details>
 
 #### श्लोक-७
@@ -315,8 +415,6 @@ Udgitha was born of Bhuman by Rishikulya: on Devakulya Udgitha begot Prasthava. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -345,11 +443,6 @@ _________________
 महाराजा गयनु प्रजॆगळ पालनॆ, पोषणॆ, रञ्जनॆगळन्नु माडुत्ता प्रीतियिन्द अवरन्नु लालिसुत्ता हागॆये अवरन्नु आळुत्ता, बगॆ-बगॆय यज्ञगळन्नु आचरिसुत्ता निष्काम भावदिन्द केवल भगवत्प्रीतिगागि तन्न धर्मगळन्नु आचरिसुत्तिद्दनु. इदरिन्द अवन ऎल्ल कर्मगळु सर्वश्रेष्ठ परमपुरुष परमात्म श्रीहरिगॆ अर्पितवागि परमार्थ रूपगळादुवु. ब्रह्मज्ञानिगळाद महापुरुषर चरणगळ सेवॆयिन्द अवनिगॆ भक्तियोगद प्राप्तियायितु. निरन्तर भगवच्चिन्तनदिन्द अवनु तन्न चित्तवन्नु शुद्धवागिसिकॊण्डु, देहादि अनात्मवस्तुगळल्लिरुव अहङ्कारवन्नु तॊरॆदु परब्रह्मात्मभावद अनुभववन्नु पडॆदनु. इदॆल्लवू आद बळिकवू अवनु निरभिमानियागि पृथिवियन्नु पालिसुत्तिद्दनु. ॥7॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-महापुरुषत्वमेवाह स वा इति । स वै गयः प्रजापरिपालनादिरूपेण स्वधर्मेण स्ववर्णधर्मेण तत्र पालनं भयात् पोषणमन्नपानादिना प्रीणनमर्थितप्रदानेन उपलालनं सुतवत् श्लाघनमनुशासनं दुर्मार्गान्निवारणं तथा इज्यादिना पञ्चमहायज्ञादिना स्वाश्रमधर्मेण च इज्याशब्दः पञ्चमहायज्ञपरः, आदिशब्दो विवेकविमोकादीनामपि संग्राहकः, चशब्द आत्मयाथात्म्यज्ञानयोगसमुच्चायकः । इत्यादिकमाश्रमधर्मं विशिनष्टि । भगवति ब्रह्मणि परावरे महापुरुषे सर्वात्मना समर्पितपरमार्थलक्षणेनेति भगवति ब्रह्मणीति भगवद्द्ब्रह्मशब्दयोरेकविषयत्वमुक्तं, भगवत्त्वं परावरत्वे हेतुः परे ब्रह्मादयोऽवरेऽवमा यस्मात्स परावरः तस्मिन् “यथा क्रतुरस्मिल्लोके पुरुषो भवति तथेतः प्रेत्य भवति” इति तत्क्रतुन्यायेनोपासितुर्महापुरुषत्वापादकं भगवदसाधारणमुपास्यं महापुरुषत्वमुक्तं, महापुरुष इति सर्वात्मना सर्वप्रकारेण कारणत्रयेणार्पितं समर्पितं परमार्थलक्षणं यत्फलस्वरूपं यस्मिंस्तेन अनभिसंहितफलत्वेनेत्यर्थः भगवत्परमार्थाभिलषितोऽर्थः फलमिति यावत् तल्लक्ष्यते येन सङ्गेनार्पितः परमार्थलक्षणः, सङ्गो यस्येति ममेदं कर्म न भवतीति तदित्युक्तसङ्गेनेति वार्थः । ब्रह्मविचरणानुसेवयापादितभगवद्भक्तियोगेनेत्यस्य तत्रायमर्थः-अर्पितपरमार्थलक्षणेन ओमित्यात्मानं युञ्जीतेत्युक्तविधात्मसमर्पणरूपशरणागतियोगाङ्गविशिष्टेनेति "तमेव शरणं गच्छ सर्वभावेन भारत ! मामेकं शरणं व्रज" इति भक्त्यङ्गतया शरणागतेः कर्तव्यताभिधानात् ब्रह्मविश्चरणानुसेवयापादितभगवद्भक्तियोगेनेत्यनेन भगवद्भक्तियोगोत्पत्तिः सत्सेवायतेत्युक्तं ब्रह्मविच्चरणानुसेवयेत्यनेन "देवमिवाचार्यमुपासीत, आचार्यवान् पुरुषो वेद, तद्विज्ञानार्थं स गुरुमेवाभिगच्छेत्" इत्यादिश्रुतिविहिताचार्यसम्बन्धोऽस्याभिहितः ब्रह्मविदित्यनेनाचार्यलक्षणयुक्तगुरुसमाश्रयणमस्य सूच्यते, स्वधर्मेणेत्यादिना ज्ञानकर्मयोगानुगृहीतेन न्यायसंयोगाङ्गकेन भक्तियोगेनेत्युक्तं भवति । उक्तविधेन भगवद्भक्तियोगेनाभीक्ष्णशः पुनः पुनः परिभाविता विशोधितात एव विशुद्धा मतिर्यस्य सः, अत एव उपरतमनात्म्यं देहात्मभ्रमो यस्य स निवृत्तदेहात्मभ्रम इत्यर्थः । आत्मेतरशरीरमनात्मा एवम्भूते स्वात्मनि उपलभ्यमानमन्तरात्मतया साक्षात्क्रियमाणं ब्रह्म तदेवात्मा परमात्मा तस्यानुभवो यस्य सः । यद्वा स्वान्तरात्मभूतब्रह्मैव परमात्मा तस्यानुभव उपलभ्यते येन तथोक्तः य आत्मनि तिष्ठन्निति प्रकारेण जीवात्मन्यवस्थितं परमात्मानमुपलभ्यमानमित्यर्थं । एवम्भूतोऽपि निरभिमान एव देहात्मभ्रमस्वतन्त्रात्मरहित एव इमां भूमिमजूगुपत् अरक्षत् इत्यर्थः ॥ ७ ॥
-</details>
-
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
 
 प्रियव्रतो गयश् चैव कर्म-देव समो गुणैः इति षाड्गुण्ये ॥७॥
@@ -360,6 +453,16 @@ _________________
 महा-पुरुषत्वम् एवाह—स वै इति । धर्मस् तस्य द्वि-विधः, अभिषक्तित्वात् प्रजा-पालनादिर् एकः, गृहस्थत्वाद् इज्यादिश् चापरः । द्वि-विधोऽपि भगवति सर्वात्मनार्पितः सन् परमार्थ-लक्षणस् तेन परिभाविता संस्कृताऽति-शुद्धा मतिर् यस्य । अत एवोपरतम् अनात्म्य-देहाद्य् अहं भावो यस्मिंस् तस्मिन्न् आत्मनि चित्ते स्वयम् एवोपलभ्यमाने ब्रह्मण्य् आत्मानुभवो यस्य तादृशोऽपि निरभिमान एवावनिम् अजूगुपत् पालयाम् आस ॥७॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+महापुरुषत्वमेवाह स वा इति । स वै गयः प्रजापरिपालनादिरूपेण स्वधर्मेण स्ववर्णधर्मेण तत्र पालनं भयात् पोषणमन्नपानादिना प्रीणनमर्थितप्रदानेन उपलालनं सुतवत् श्लाघनमनुशासनं दुर्मार्गान्निवारणं तथा इज्यादिना पञ्चमहायज्ञादिना स्वाश्रमधर्मेण च इज्याशब्दः पञ्चमहायज्ञपरः, आदिशब्दो विवेकविमोकादीनामपि संग्राहकः, चशब्द आत्मयाथात्म्यज्ञानयोगसमुच्चायकः । इत्यादिकमाश्रमधर्मं विशिनष्टि । भगवति ब्रह्मणि परावरे महापुरुषे सर्वात्मना समर्पितपरमार्थलक्षणेनेति भगवति ब्रह्मणीति भगवद्द्ब्रह्मशब्दयोरेकविषयत्वमुक्तं, भगवत्त्वं परावरत्वे हेतुः परे ब्रह्मादयोऽवरेऽवमा यस्मात्स परावरः तस्मिन् “यथा क्रतुरस्मिल्लोके पुरुषो भवति तथेतः प्रेत्य भवति” इति तत्क्रतुन्यायेनोपासितुर्महापुरुषत्वापादकं भगवदसाधारणमुपास्यं महापुरुषत्वमुक्तं, महापुरुष इति सर्वात्मना सर्वप्रकारेण कारणत्रयेणार्पितं समर्पितं परमार्थलक्षणं यत्फलस्वरूपं यस्मिंस्तेन अनभिसंहितफलत्वेनेत्यर्थः भगवत्परमार्थाभिलषितोऽर्थः फलमिति यावत् तल्लक्ष्यते येन सङ्गेनार्पितः परमार्थलक्षणः, सङ्गो यस्येति ममेदं कर्म न भवतीति तदित्युक्तसङ्गेनेति वार्थः । ब्रह्मविचरणानुसेवयापादितभगवद्भक्तियोगेनेत्यस्य तत्रायमर्थः-अर्पितपरमार्थलक्षणेन ओमित्यात्मानं युञ्जीतेत्युक्तविधात्मसमर्पणरूपशरणागतियोगाङ्गविशिष्टेनेति "तमेव शरणं गच्छ सर्वभावेन भारत ! मामेकं शरणं व्रज" इति भक्त्यङ्गतया शरणागतेः कर्तव्यताभिधानात् ब्रह्मविश्चरणानुसेवयापादितभगवद्भक्तियोगेनेत्यनेन भगवद्भक्तियोगोत्पत्तिः सत्सेवायतेत्युक्तं ब्रह्मविच्चरणानुसेवयेत्यनेन "देवमिवाचार्यमुपासीत, आचार्यवान् पुरुषो वेद, तद्विज्ञानार्थं स गुरुमेवाभिगच्छेत्" इत्यादिश्रुतिविहिताचार्यसम्बन्धोऽस्याभिहितः ब्रह्मविदित्यनेनाचार्यलक्षणयुक्तगुरुसमाश्रयणमस्य सूच्यते, स्वधर्मेणेत्यादिना ज्ञानकर्मयोगानुगृहीतेन न्यायसंयोगाङ्गकेन भक्तियोगेनेत्युक्तं भवति । उक्तविधेन भगवद्भक्तियोगेनाभीक्ष्णशः पुनः पुनः परिभाविता विशोधितात एव विशुद्धा मतिर्यस्य सः, अत एव उपरतमनात्म्यं देहात्मभ्रमो यस्य स निवृत्तदेहात्मभ्रम इत्यर्थः । आत्मेतरशरीरमनात्मा एवम्भूते स्वात्मनि उपलभ्यमानमन्तरात्मतया साक्षात्क्रियमाणं ब्रह्म तदेवात्मा परमात्मा तस्यानुभवो यस्य सः । यद्वा स्वान्तरात्मभूतब्रह्मैव परमात्मा तस्यानुभव उपलभ्यते येन तथोक्तः य आत्मनि तिष्ठन्निति प्रकारेण जीवात्मन्यवस्थितं परमात्मानमुपलभ्यमानमित्यर्थं । एवम्भूतोऽपि निरभिमान एव देहात्मभ्रमस्वतन्त्रात्मरहित एव इमां भूमिमजूगुपत् अरक्षत् इत्यर्थः ॥ ७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 स वै इति । उपलभ्यमाने ब्रह्मण्य् आत्मानुभवोऽप्य् अजूगुपद् इत्य् अन्वयः । तथापि गोपने हेतुः निरभिमान एव सन्न् इति ॥७॥
@@ -368,6 +471,22 @@ _________________
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 पालनं विपक्ष-विमर्दनादिना पोषणं वृत्ति-दानादिना अर्पितः सन् परमार्थ-लक्षणो भवति यः स्व-धर्मस् तेन परि सर्वतो-भावेन भाविता भाव-युक्ती-कृता विशुद्धा मतिर् यस्य सः । उपरतम् अनात्म्यं देहाद्य्-अहं-भावो यस्य सः ॥७॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*saḥ* — that King Gaya; *vai* — indeed; *sva*-*dharmeṇa* — by his own duty; *prajā*-*pālana* — of protecting the subjects; *poṣaṇa* — of maintaining them; *prīṇana* — of making them happy in all respects; *upalālana* — of treating them as sons; *anuśāsana* — of sometimes chastising them for their mistakes; *lakṣaṇena* — by the symptoms of a king; *ijyā*-*ādinā* — by performing the ritualistic ceremonies as recommended in the *Vedas*; *ca* — also; *bhagavati* — unto the Supreme Personality of Godhead, Viṣṇu; *mahā*-*puruṣe* — the chief of all living entities; *para*-*avare* — the source of all living entities, from the highest, Lord Brahmā, to the lowest, like the insignificant ants; *brahmaṇi* — unto Parabrahman, the Supreme Personality of Godhead, Vāsudeva; *sarva*-*ātmanā* — in all respects; *arpita* — of being surrendered; *parama*-*artha*-*lakṣaṇena* — with spiritual symptoms; *brahma*-*vit* — of self-realized, saintly devotees; *caraṇa*-*anusevayā* — by the service of the lotus feet; *āpādita* — achieved; *bhagavat*-*bhakti*-*yogena* — by the practice of devotional service to the Lord; *ca* — also; *abhīkṣṇaśaḥ* — continuously; *paribhāvita* — saturated; *ati*-*śuddha*-*matiḥ* — whose completely pure consciousness (full realization that the body and mind are separate from the soul); *uparata*-*anātmye* — wherein identification with material things was stopped; *ātmani* — in his own self; *svayam* — personally; *upalabhyamāna* — being realized; *brahma*-*ātma*-*anubhavaḥ* — perception of his own position as the Supreme Spirit; *api* — although; *nirabhimānaḥ* — without false prestige; *eva* — in this way; *avanim* — the whole world; *ajūgupat* — ruled strictly according to the Vedic principles.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**King Gaya gave full protection and security to the citizens so that their personal property would not be disturbed by undesirable elements. He also saw that there was sufficient food to feed all the citizens. \[This is called poṣaṇa.\] He would sometimes distribute gifts to the citizens to satisfy them. \[This is called prīṇana.\] He would sometimes call meetings and satisfy the citizens with sweet words. \[This is called upalālana.\] He would also give them good instructions on how to become first-class citizens. \[This is called anuśāsana.\] Such were the characteristics of King Gaya’s royal order. Besides all this, King Gaya was a householder who strictly observed the rules and regulations of household life. He performed sacrifices and was an unalloyed pure devotee of the Supreme Personality of Godhead. He was called Mahāpuruṣa because as a king he gave the citizens all facilities, and as a householder he executed all his duties so that at the end he became a strict devotee of the Supreme Lord. As a devotee, he was always ready to give respect to other devotees and to engage in the devotional service of the Lord. This is the bhakti-yoga process. Due to all these transcendental activities, King Gaya was always free from the bodily conception. He was full in Brahman realization, and consequently he was always jubilant. He did not experience material lamentation. Although he was perfect in all respects, he was not proud, nor was he anxious to rule the kingdom.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+As Lord Kṛṣṇa states in *Bhagavad-gītā,* when He descends to the earth, He has two types of business — to give protection to the faithful and annihilate the demons (*paritrāṇāya sādhūnāṁ vināśāya ca duṣkṛtām*). Since the king is the representative of the Supreme Personality of Godhead, he is sometimes called *nara-deva,* that is, the Lord as a human being. According to the Vedic injunctions, he is worshiped as God on the material platform. As a representative of the Supreme Lord, the king had the duty to protect the citizens in a perfect way so that they would not be anxious for food and protection and so that they would be jubilant. The king would supply everything for their benefit, and because of this he would levy taxes. If the king or government otherwise levies taxes on the citizens, he becomes responsible for the sinful activities of the citizens. In Kali-yuga, monarchy is abolished because the kings themselves are subjected to the influence of Kali-yuga. It is understood from the *Rāmāyaṇa* that when Bibhīṣaṇa became friends with Lord Rāmacandra, he promised that if by chance or will he broke the laws of friendship with Lord Rāmacandra, he would become a *brāhmaṇa* or a king in Kali-yuga. In this age, as Bibhīṣaṇa indicated, both *brāhmaṇas* and kings are in a wretched condition. Actually there are no kings or *brāhmaṇas* in this age, and due to their absence the whole world is in a chaotic condition and is always in distress. Compared to present standards, Mahārāja Gaya was a true representative of Lord Viṣṇu; therefore he was known as Mahāpuruṣa.
+</details>
 </details>
 </details>
 
@@ -400,14 +519,35 @@ O Scion of the Pandavas, this story is sung in celebration of his (glories) by t
 परीक्षिद्राजने! प्राचीन इतिहासवन्नु तिळिद महात्मरु राजर्षियाद गयन विषयदल्लि ई गाथॆयन्नु हेळिरुवरु ॥8॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तस्येति ॥ हे पाण्डवेय ! तस्य गयस्येमां गाथां माहात्म्यकथां पुराविदः उपगायन्ति ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 गयस्य माहात्म्यप्रतिपादिकां गाथामवतारयति । तस्येति । हे पाण्डवेय ! पुराविदः पूर्वकालिकवृत्तान्ताभिज्ञाः तस्य गयस्येमां माहात्म्यसूचिकां गाथामुपगायन्ति ॥ ८ ॥
 </details>
+</details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-तस्येति ॥ हे पाण्डवेय ! तस्य गयस्येमां गाथां माहात्म्यकथां पुराविदः उपगायन्ति ।
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tasya* — of King Gaya; *imām* — these; *gāthām* — poetic verses of glorification; *pāṇḍaveya* — O Mahārāja Parīkṣit; *purā*-*vidaḥ* — those learned in the historical events of the *Purāṇas*; *upagāyanti* — sing.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**My dear King Parīkṣit, those who are learned scholars in the histories of the Purāṇas eulogize and glorify King Gaya with the following verses.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The historical references to exalted kings serve as a good example for present rulers. Those who are ruling the world at the present moment should take lessons from King Gaya, King Yudhiṣṭhira and King Pṛthu and rule the citizens so that they will be happy. Presently the governments are levying taxes without improving the citizens in any cultural, religious, social or political way. According to the *Vedas,* this is not recommended.
+</details>
 </details>
 </details>
 
@@ -422,8 +562,6 @@ O Scion of the Pandavas, this story is sung in celebration of his (glories) by t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -446,19 +584,35 @@ O Scion of the Pandavas, this story is sung in celebration of his (glories) by t
 आहा! ई गय महाराजनिगॆ सत्कर्माचरणॆयल्लि साटियादवनु यारिद्दारॆ? अवनु साक्षात् भगवन्तन कलॆये आगिद्दनु. अवनन्नु बिट्टु बेरावनु ई रीतियल्लि यज्ञगळन्नु अनुष्ठान माडुवनु? प्रशस्तवाद मनस्सुळ्ळवनू, बहुज्ञनू, धर्मरक्षकनू, लक्ष्मिगॆ प्रीतिपात्रनू, साधुसमाजदल्लि शिरोमणियू, सत्पुरुषर निजवाद सेवकनू, बेरावनिरलु साध्य? ॥9॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-गाथामेवाह गयमिति पञ्चभिः । गयं नृपं कः पुमान् कर्मभिः प्रतियाति तत्सजातीयकर्मभिः कोऽपि पुमान्नानुकर्त्तु शक्नोतीत्यर्थः । तत्कृतं कर्म पुनरन्यः कर्तुं न प्रभवतीति यावत् । तत्र हेतुं वदन्प्रतियानाशक्यधर्मवत्तामाह । यज्वा यावच्छ्रुतिविहितयज्ञानुष्ठाता अभितो मानी सन् मानास्पदः बहुज्ञः वर्णाश्रमधर्माणां गोप्ता समागता, सम्प्राप्ता श्रीः सम्पद्येन यस्मिन्निति वा सप्तमी सदसः सभायाः पतिः सतां सेवकधान्यो भगवत्कलां गयमृते यं विना यज्वादिगुणाश्रयः कोऽपि नास्तीत्यर्थः । यद्वा । यज्वत्वादिगुणविशिष्टोऽपि भगवत्कलां गयमृते कोऽन्यः प्रतियातीत्यन्वयः । अस्मिन् पक्षे भगवत्कलात्वमेव प्रतियानशक्तो धर्मः ॥ ९ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 कर्मभिर् गयं कः प्रतियात्य् अनुकरोति न कोऽपि । अत्र हेतुः—यज्वादि-रूपो भगवत्-कलां गयम् ऋतेऽन्यः क इत्य् अनुषङ्गः । अभिमानी सर्वतो मानास्पदं मनस्वीति वा । समागता संप्राप्ता श्रीर् येन यम् इति वा । सतां सदसः सभायाः पतिः सतां सदसः सभायाः पतिः सतां सेवकः । यद् वा, यज्वादि-रूपोऽपि भगवत्-कलामृते गयं कोऽन्यः प्रतियातीत्य् अन्वयः ॥९॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+गाथामेवाह गयमिति पञ्चभिः । गयं नृपं कः पुमान् कर्मभिः प्रतियाति तत्सजातीयकर्मभिः कोऽपि पुमान्नानुकर्त्तु शक्नोतीत्यर्थः । तत्कृतं कर्म पुनरन्यः कर्तुं न प्रभवतीति यावत् । तत्र हेतुं वदन्प्रतियानाशक्यधर्मवत्तामाह । यज्वा यावच्छ्रुतिविहितयज्ञानुष्ठाता अभितो मानी सन् मानास्पदः बहुज्ञः वर्णाश्रमधर्माणां गोप्ता समागता, सम्प्राप्ता श्रीः सम्पद्येन यस्मिन्निति वा सप्तमी सदसः सभायाः पतिः सतां सेवकधान्यो भगवत्कलां गयमृते यं विना यज्वादिगुणाश्रयः कोऽपि नास्तीत्यर्थः । यद्वा । यज्वत्वादिगुणविशिष्टोऽपि भगवत्कलां गयमृते कोऽन्यः प्रतियातीत्यन्वयः । अस्मिन् पक्षे भगवत्कलात्वमेव प्रतियानशक्तो धर्मः ॥ ९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 प्रतियाति अनुकरोति । अभिमानी सर्वतो मानास्पदं मनस्वीति वा । सतां यत् सदस् तस्य पतिः भगवद्-अंशं विना कोऽन्यः यज्वादि-रूपोऽपि गयं प्रतियातीत्य् अन्वयः ॥९॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*gayam* — King Gaya; *nṛpaḥ* — king; *kaḥ* — who; *pratiyāti* — is a match for; *karmabhiḥ* — by his execution of ritualistic ceremonies; *yajvā* — who performed all sacrifices; *abhimānī* — so widely respected all over the world; *bahu*-*vit* — fully aware of the conclusion of Vedic literature; *dharma*-*goptā* — protector of the occupational duties of everyone; *samāgata*-*śrīḥ* — possessing all kinds of opulence; *sadasaḥ*-*patiḥ* *satām* — the dean of the assembly of great persons; *sat*-*sevakaḥ* — servant of the devotees; *anyaḥ* — anyone else; *bhagavat*-*kalām* — the plenary incarnation of the Supreme Personality of Godhead; *ṛte* — besides.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The great King Gaya used to perform all kinds of Vedic rituals. He was highly intelligent and expert in studying all the Vedic literatures. He maintained the religious principles and possessed all kinds of opulence. He was a leader among gentlemen and a servant of the devotees. He was a totally qualified plenary expansion of the Supreme Personality of Godhead. Therefore who could equal him in the performance of gigantic ritualistic ceremonies?**
+</details>
 </details>
 </details>
 
@@ -473,8 +627,6 @@ O Scion of the Pandavas, this story is sung in celebration of his (glories) by t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -500,19 +652,40 @@ O Scion of the Pandavas, this story is sung in celebration of his (glories) by t
 सत्य सङ्कल्पवुळ्ळ परमसाध्वियराद श्रद्धॆ, मैत्रि, दयॆ मुन्ताद दक्षकन्यॆयरु गङ्गादि नदिगळ सहित अति प्रसन्नतॆयिन्द अवनिगॆ अभिषेक माडिद्दरु. आतनु बयसदिद्दरू भूदेवियु आतन गुणगळिगॆ अधीनळागि आतन प्रजॆगळिगॆ आकळु तन्न करुविगॆ स्नेहदिन्द हालन्नु उणिसुवन्तॆ धन-रत्नादि ऎल्ल इष्टार्थ पदार्थगळन्नु हेरळ वागि कॊट्टिद्दळु. ॥10॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-सतीः सत्यः सत्या आशिषो यासां ताः दक्षकन्याः श्रद्धामैत्रीदयाकीर्तिश्रीस्मृतिमेधाधृतितितिक्षाक्षमाद्याः सरिद्भिः स्वतेजोभिः यमभ्यषिञ्चन् श्रेष्ठमकुर्वन् यस्य गयस्य निराशिषः निष्कामस्य प्रजानामाशिषः कामान् धरा दुदुहे । धरा कथम्भूता तस्य गुणा एव वत्सास्तैः स्तुतमूधो यस्याः सा ॥ १० ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 सतीः सत्यः । सत्या आशिषो यासां ताः । दक्ष-कन्याः श्रद्धा-मैत्री-दयेत्य्-आद्याः । निराशिषोऽपि यस्य प्रजानाम् आशिषः कामान् धरा दुदुहे । तस्य गुणा एव वत्सस् तेन स्नुत-मूधो यस्याः पृथिव्याः । यच् छब्दानां तम् गयं कः प्रतियातीति संबन्धः ॥१०॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+सतीः सत्यः सत्या आशिषो यासां ताः दक्षकन्याः श्रद्धामैत्रीदयाकीर्तिश्रीस्मृतिमेधाधृतितितिक्षाक्षमाद्याः सरिद्भिः स्वतेजोभिः यमभ्यषिञ्चन् श्रेष्ठमकुर्वन् यस्य गयस्य निराशिषः निष्कामस्य प्रजानामाशिषः कामान् धरा दुदुहे । धरा कथम्भूता तस्य गुणा एव वत्सास्तैः स्तुतमूधो यस्याः सा ॥ १० ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 सतीः सत्यः । दक्ष-कन्याः श्रद्धा-मैत्री-दयेत्य्-आद्याः सत्याशिषो श्रद्धा-मैत्री-दयाद्यास् ते सन्त्व् इति सत्या आशिषो यासां ताः । निराशिषो निष्कामस्यापि यस्य प्रजानाम् आशिषो धरा दुदुहे । गुणा एव वत्सस् तेन स्नुत-मूधो यस्याः सा ॥१०॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yam* — whom; *abhyaṣiñcan* — bathed; *parayā* — with great; *mudā* — satisfaction; *satīḥ* — all chaste and devoted to their husbands; *satya* — true; *āśiṣaḥ* — whose blessings; *dakṣa*-*kanyāḥ* — the daughters of King Dakṣa; *saridbhiḥ* — with sanctified water; *yasya* — whose; *prajānām* — of the citizens; *duduhe* — fulfilled; *dharā* — the planet earth; *āśiṣaḥ* — of all desires; *nirāśiṣaḥ* — although personally having no desire; *guṇa*-*vatsa*-*snuta*-*udhāḥ* — earth becoming like a cow whose udders flowed upon seeing Gaya’s qualities in ruling over the citizens.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**All the chaste and honest daughters of Mahārāja Dakṣa, such as Śraddhā, Maitrī and Dayā, whose blessings were always effective, bathed Mahārāja Gaya with sanctified water. Indeed, they were very satisfied with Mahārāja Gaya. The planet earth personified came as a cow, and, as though she saw her calf, she delivered milk profusely when she saw all the good qualities of Mahārāja Gaya. In other words, Mahārāja Gaya was able to derive all benefits from the earth and thus satisfy the desires of his citizens. However, he personally had no desire.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The earth over which Mahārāja Gaya ruled is compared to a cow. The good qualities whereby he maintained and ruled the citizens are compared to the calf. A cow delivers milk in the presence of her calf; similarly the cow, or earth, fulfilled the desires of Mahārāja Gaya, who was able to utilize all the resources of the earth to benefit his citizens. This was possible because he was bathed in sanctified water by the honest daughters of Dakṣa. Unless a king or ruler is blessed by authorities, he cannot rule the citizens very satisfactorily. Through the good qualities of the ruler, the citizens become very happy and well qualified.
+</details>
 </details>
 </details>
 
@@ -527,8 +700,6 @@ O Scion of the Pandavas, this story is sung in celebration of his (glories) by t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -558,19 +729,40 @@ _________________
 अवनिगॆ यावुदे कामनॆ इल्लदिद्दरू वेदोक्त कर्मगळु ऎल्ल रीतिय भोगगळन्नु कॊट्टिद्दवु. राजरुगळु युद्धदल्लि अवन बाणगळिन्द सत्कृतरागि नानारीतिय कप्प-काणिकॆगळन्नु कॊडुत्तिद्दरु. ब्राह्मणरु दक्षिणॆये मुन्ताद धर्मगळिन्द सन्तुष्टरागि तमगॆ परलोकदल्लि दॊरॆयबहुदाद धर्मफलद आरनॆय ऒन्दु भागवन्नु कॊट्टिद्दरु. ॥11॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-छन्दांसि च यस्य कामान्दुदुहुः नृपा युधि युद्धे प्रत्यञ्चिताः बाणैः प्रतिपूजिता बलिमाजह्ररर्पयामासुः तथा धर्मेण धर्मपरिपालनेन दक्षिणादिभिश्च प्रत्यञ्चिता विप्राः परेत्य लोकान्तरे आशिषां धर्मफलानां षष्ठमंशमाजह्रुः “पुण्यात्षड्भागमादत्ते राजा न्यायेन पालयन्” इति स्मृतेः ॥ ११ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 छन्दांसि वेदास् तद् विहित-कर्माणि च । दुदूहुर् दुदुहुः । युधि प्रत्यञ्चिता बाणैः प्रतिपूजिता नृपा यस्य बलिम् आजह्रुर् अर्पयाम् आसुः । धर्मेण पालनेन दक्षिणादिभिश् च यदा प्रत्यञ्चिता विप्रास् तदा परेत्य लोकान्तरे आशिषां धर्म-फलानाम् षष्ठम् अंशम् आजह्रुः । पुण्य-षड्-भागम् आदत्ते न्यायेन परिपालयन् इति स्मृतेः ॥११॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+छन्दांसि च यस्य कामान्दुदुहुः नृपा युधि युद्धे प्रत्यञ्चिताः बाणैः प्रतिपूजिता बलिमाजह्ररर्पयामासुः तथा धर्मेण धर्मपरिपालनेन दक्षिणादिभिश्च प्रत्यञ्चिता विप्राः परेत्य लोकान्तरे आशिषां धर्मफलानां षष्ठमंशमाजह्रुः “पुण्यात्षड्भागमादत्ते राजा न्यायेन पालयन्” इति स्मृतेः ॥ ११ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 युधि प्रत्यञ्चिता बाणैः प्रतिपूजिता नृपा बलिम् आजह्रुः । धर्मेण दक्षिणादिभिः प्रत्यञ्चिता विप्रा यद् यस्मै परेत्य लोकान्तरे आशिषां स्व-चरित-धर्म-फलानाम् षष्ठम् अंशम् आजह्रुः । पुण्यं षड् भागम् आदत्ते न्यायेन परिपालयन् इति स्मृतेः ॥११॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*chandāṁsi* — all the different parts of the *Vedas*; *akāmasya* — of one who has no desire for personal sense gratification; *ca* — also; *yasya* — whose; *kāmān* — all desirables; *dudūhuḥ* — yielded; *ājahruḥ* — offered; *atho* — thus; *balim* — presentation; *nṛpāḥ* — all the kings; *pratyañcitāḥ* — being satisfied by his fighting in opposition; *yudhi* — in the war; *dharmeṇa* — by religious principles; *viprāḥ* — all the *brāhmaṇas*; *yadā* — when; *āśiṣām* — of blessings; *ṣaṣṭham* *aṁśam* — one sixth; *paretya* — in the next life.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Although King Gaya had no personal desire for sense gratification, all his desires were fulfilled by virtue of his performance of Vedic rituals. All the kings with whom Mahārāja Gaya had to fight were forced to fight on religious principles. They were very satisfied with his fighting, and they would present all kinds of gifts to him. Similarly, all the brāhmaṇas in his kingdom were very satisfied with King Gaya’s munificent charities. Consequently the brāhmaṇas contributed a sixth of their pious activities for King Gaya’s benefit in the next life.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+As a *kṣatriya* or emperor, Mahārāja Gaya sometimes had to fight with subordinate kings to maintain his government, but the subordinate kings were not dissatisfied with him because they knew that he fought for religious principles. Consequently they accepted their subordination and offered all kinds of gifts to him. Similarly, the *brāhmaṇas* who performed Vedic rituals were so satisfied with the King that they very readily agreed to part with a sixth of their pious activities for his benefit in the next life. Thus the *brāhmaṇas* and *kṣatriyas* were all satisfied with Mahārāja Gaya because of his proper administration. In other words, Mahārāja Gaya satisfied the *kṣatriya* kings by his fighting and satisfied the *brāhmaṇas* by his charities. The *vaiśyas* were also encouraged by kind words and affectionate dealings, and due to Mahārāja Gaya’s constant sacrifices, the *śūdras* were satisfied by sumptuous food and charity. In this way Mahārāja Gaya kept all the citizens very satisfied. When *brāhmaṇas* and saintly persons are honored, they part with their pious activities, giving them to those who honor them and render them service. Therefore, as stated in *Bhagavad-gītā* (4.34), *tad viddhi praṇipātena paripraśnena sevayā:* one should try to approach a spiritual master submissively and render service unto him.
+</details>
 </details>
 </details>
 
@@ -585,8 +777,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -616,24 +806,45 @@ _________________
 अवन यज्ञदल्लि इन्द्रनु अत्यधिक सोमपानमाडि मत्तेरि होगिद्दनु. अवनु अत्यन्त श्रद्धॆयिन्दलू, परिशुद्धवाद निश्चलभक्तियिन्दलू समर्पणॆ माडिद यज्ञ फलवन्नु भगवान् यज्ञपुरुषनु साक्षात्तागि प्रकटगॊण्डु स्वीकरिसिद्दनु. ॥12॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-यस्य गयस्याध्वरे यज्ञे गयकर्तृके यज्ञ इत्यर्थः । मघोनीन्द्रे उरुः सोमपीथः यस्य तस्मिन् बहुसोमपानेऽत एव माद्यति मदं प्राप्नुवति सति उरुसोमपीथे इत्यध्वरस्य विशेषणं वा अध्वरात्मा यज्ञशरीरकः स भगवान् श्रद्धया विशुद्धो निष्कपटो योऽचलोऽन्तरायानुपहतो भक्तियोगस्तेन समर्पितमिज्याफलमाजहार भक्तियोगोपपादितं प्रतिरूपमिज्याफलमर्हणमिव प्रत्यक्षतः स्वीकृतवानित्यर्थः ॥ १२ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 उरु-सोम-पीथे बहु-सोम-पानेऽध्वरे मघोनि इन्द्रे माद्यति मदं प्राप्नुवति सति, श्रद्धया विशुद्धो योऽचलो भक्ति-योगः, तेन समर्पितम् इज्या-फलम् आजहार । अर्हणम् इव प्रत्यक्षतः स्वी-कृतवान् इत्य् अर्थः ॥१२॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+यस्येति ॥ उरुसोमपीथे बहुसोमपाने यस्याध्वरे मघोनि इन्द्रे माद्यति मदं प्राप्नुवति सति श्रद्धया विशुद्धो योऽचलो भक्तियोगस्तेन समर्पितमिज्याफलमध्वरात्मा यज्ञमूर्तिर्भगवानमाजहार प्रत्यत्ततोऽर्हणमिव स्वयं स्वीकृतवानित्यर्थः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+यस्य गयस्याध्वरे यज्ञे गयकर्तृके यज्ञ इत्यर्थः । मघोनीन्द्रे उरुः सोमपीथः यस्य तस्मिन् बहुसोमपानेऽत एव माद्यति मदं प्राप्नुवति सति उरुसोमपीथे इत्यध्वरस्य विशेषणं वा अध्वरात्मा यज्ञशरीरकः स भगवान् श्रद्धया विशुद्धो निष्कपटो योऽचलोऽन्तरायानुपहतो भक्तियोगस्तेन समर्पितमिज्याफलमाजहार भक्तियोगोपपादितं प्रतिरूपमिज्याफलमर्हणमिव प्रत्यक्षतः स्वीकृतवानित्यर्थः ॥ १२ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 उरु-सोम-पीथे बहु-सोम-पानेऽध्वरे मघोनि इन्द्रे माद्यति सति आजहार अर्हणम् इव प्रत्यक्षतः स्वीचकार ॥१२॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-यस्येति ॥ उरुसोमपीथे बहुसोमपाने यस्याध्वरे मघोनि इन्द्रे माद्यति मदं प्राप्नुवति सति श्रद्धया विशुद्धो योऽचलो भक्तियोगस्तेन समर्पितमिज्याफलमध्वरात्मा यज्ञमूर्तिर्भगवानमाजहार प्रत्यत्ततोऽर्हणमिव स्वयं स्वीकृतवानित्यर्थः ।
+*yasya* — of whom (King Gaya); *adhvare* — in his different sacrifices; *bhagavān* — the Supreme Personality of Godhead; *adhvara*-*ātmā* — the supreme enjoyer of all sacrifices, the *yajña-puruṣa*; *maghoni* — when King Indra; *mādyati* — intoxicated; *uru* — greatly; *soma*-*pīthe* — drinking the intoxicant called *soma*; *śraddhā* — by devotion; *viśuddha* — purified; *acala* — and steady; *bhakti*-*yoga* — by devotional service; *samarpita* — offered; *ijyā* — of worshiping; *phalam* — the result; *ājahāra* — accepted personally.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**In Mahārāja Gaya’s sacrifices, there was a great supply of the intoxicant known as soma. King Indra used to come and become intoxicated by drinking large quantities of soma-rasa. Also, the Supreme Personality of Godhead, Lord Viṣṇu \[the yajña-puruṣa\] also came and personally accepted all the sacrifices offered unto Him with pure and firm devotion in the sacrificial arena.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Mahārāja Gaya was so perfect that he satisfied all the demigods, who were headed by the heavenly King Indra. Lord Viṣṇu Himself also personally came to the sacrificial arena to accept the offerings. Although Mahārāja Gaya did not want them, he received all the blessings of the demigods and the Supreme Lord Himself.
+</details>
 </details>
 </details>
 
@@ -648,8 +859,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -675,15 +884,25 @@ _________________
 यारु तृप्तिगॊण्डरॆ ब्रह्मदेवरिन्द हिडिदु देवतॆगळू, मनुष्यरू, पशु-पक्षिगळू, वृक्षगळू हागू तृणदवरॆगिन समस्त जीविगळु आगले तृप्त वागुत्तवो, अन्तह विश्वात्मनाद श्रीहरियु नित्य तृप्तनागिद्दरू राजर्षिगयन यज्ञदल्लि तृप्तनागिद्दनु. अदरिन्द अवनिगॆ सरिसमानरादवरु बेरॆ व्यक्तियु हेगॆ इरबल्लनु? ॥13॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तदेव प्रपञ्चयति । बर्हिषि यज्ञे यत्प्रीणनाद्यस्य भगवतः प्रीणनादाचतुर्मुखं देवादि सद्यः प्रीयेत प्रीतं भवेत्-देवादीनां द्वन्द्वैक्यं कुतः हि यस्मात्स विश्वजीवः विश्वं जीवयतीति विश्वजीवः विश्वस्य प्राणभूतः एवम्भूतो भगवान् स्वयं प्रीतः निरतिशयप्रीतिविशिष्टः गयस्य प्रीतिमगात्प्राप्तः गयस्य प्रीतिविषयोऽभूदित्यर्थः । अदादिति पाठे स्वयं गयविषयकनिरतिशयप्रीतियुक्तो भगवान् तस्यापि स्वविषयां प्रीतिं प्रीयात्मिकां बुद्धिमदादित्यर्थः “प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः, ददामि बुद्धियोगं तं येन मामुपयान्ति ते, अदान्मे ज्ञानमैश्वर्यं स्वस्मिन् भावं च केशवः" इत्यादिवचनजातार्थोऽत्रानुसन्धेयः ॥ १३ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **यस्य** भगवतः **प्रीणनात्** । देवादीनां द्वन्द्वैक्यम् । तत् **सद्यः प्रीयेत** प्रीतिं गच्छेत् । **स विश्व-जीवः** सर्वान्तर्यामी **स्वयं प्रीत**-रूप एव **बर्हिषि** यज्ञे **गयस्य** । **ह** स्फुटं । **प्रीतिम् अगात्** तृप्तोऽस्मीति प्रत्यक्षं प्रीतिम् आविष्कृतवान् इत्य् अर्थः ॥१३॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+यदिति ॥ यत् यस्य भगवतः सर्वात्मनः प्रीणनात् आविरिञ्च्यात् ब्रह्माणमभिव्याप्य देवतिर्यगादि तृणान्तं सर्वं सद्यः प्रीयेत प्रीतिं गच्छेत् । सह विश्वं जीवयतीति विश्वजीवः सर्वान्तर्यामी स्वयं प्रीतः सर्वदा प्रसन्नचित्तोऽपि गयस्य बर्हिषि यज्ञे प्रीतिमगात् । हे राजंस्तव पूज्याऽहं
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तदेव प्रपञ्चयति । बर्हिषि यज्ञे यत्प्रीणनाद्यस्य भगवतः प्रीणनादाचतुर्मुखं देवादि सद्यः प्रीयेत प्रीतं भवेत्-देवादीनां द्वन्द्वैक्यं कुतः हि यस्मात्स विश्वजीवः विश्वं जीवयतीति विश्वजीवः विश्वस्य प्राणभूतः एवम्भूतो भगवान् स्वयं प्रीतः निरतिशयप्रीतिविशिष्टः गयस्य प्रीतिमगात्प्राप्तः गयस्य प्रीतिविषयोऽभूदित्यर्थः । अदादिति पाठे स्वयं गयविषयकनिरतिशयप्रीतियुक्तो भगवान् तस्यापि स्वविषयां प्रीतिं प्रीयात्मिकां बुद्धिमदादित्यर्थः “प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः, ददामि बुद्धियोगं तं येन मामुपयान्ति ते, अदान्मे ज्ञानमैश्वर्यं स्वस्मिन् भावं च केशवः" इत्यादिवचनजातार्थोऽत्रानुसन्धेयः ॥ १३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -695,9 +914,20 @@ _________________
 **यस्य** भगवतः** प्रीणनात् देवादिकं प्रीयेत** । [सह-विश्व-जीवः इति पाठे] स **विश्व-जीवैः** सहित एव **स्वयं प्रीति-**रूपः सन् तृप्तोऽस्मीति **प्रीतिम्** आविश्चकार ॥१३॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-यदिति ॥ यत् यस्य भगवतः सर्वात्मनः प्रीणनात् आविरिञ्च्यात् ब्रह्माणमभिव्याप्य देवतिर्यगादि तृणान्तं सर्वं सद्यः प्रीयेत प्रीतिं गच्छेत् । सह विश्वं जीवयतीति विश्वजीवः सर्वान्तर्यामी स्वयं प्रीतः सर्वदा प्रसन्नचित्तोऽपि गयस्य बर्हिषि यज्ञे प्रीतिमगात् । हे राजंस्तव पूज्याऽहं
+*yat*-*prīṇanāt* — because of pleasing the Supreme Personality of Godhead; *barhiṣi* — in the sacrificial arena; *deva*-*tiryak* — the demigods and lower animals; *manuṣya* — human society; *vīrut* — the plants and trees; *tṛṇam* — the grass; *ā*-*viriñcāt* — beginning from Lord Brahmā; *prīyeta* — becomes satisfied; *sadyaḥ* — immediately; *saḥ* — that Supreme Personality of Godhead; *ha* — indeed; *viśva*-*jīvaḥ* — maintains the living entities all over the universe; *prītaḥ* — although naturally satisfied; *svayam* — personally; *prītim* — satisfaction; *agāt* — he obtained; *gayasya* — of Mahārāja Gaya.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**When the Supreme Lord is pleased by a person’s actions, automatically all the demigods, human beings, animals, birds, bees, creepers, trees, grass and all other living entities, beginning with Lord Brahmā, are pleased. The Supreme Personality of Godhead is the Supersoul of everyone, and He is by nature fully pleased. Nonetheless, He came to the arena of Mahārāja Gaya and said, “I am fully pleased.”**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+It is explicitly stated herein that simply by satisfying the Supreme Personality of Godhead, one satisfies the demigods and all other living entities without differentiation. If one pours water on the root of a tree, all the branches, twigs, flowers and leaves are nourished. Although the Supreme Lord is self-satisfied, He was so pleased with the behavior of Mahārāja Gaya that He personally came to the sacrificial arena and said, “I am fully satisfied.” Who can compare to Mahārāja Gaya?
+</details>
 </details>
 </details>
 
@@ -709,8 +939,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -741,6 +969,19 @@ By Gayanti, Gaya had three sons, viz., Chitraratha, Sugati and Avarodhana; and C
 
 गयादिति ॥ द्वौ स्पष्टौ ।
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*gayāt* — from Mahārāja Gaya; *gayantyām* — in his wife, named Gayantī; *citra*-*rathaḥ* — named Citraratha; *sugatiḥ* — named Sugati; *avarodhanaḥ* — named Avarodhana; *iti* — thus; *trayaḥ* — three; *putrāḥ* — sons; *babhūvuḥ* — were born; *citrarathāt* — from Citraratha; *ūrṇāyām* — in the womb of Ūrṇā; *samrāṭ* — named Samrāṭ; *ajaniṣṭa* — was born; *tataḥ* — from him; *utkalāyām* — in his wife named Utkalā; *marīciḥ* — named Marīci; *marīceḥ* — from Marīci; *bindu*-*matyām* — in the womb of his wife Bindumatī; *bindum* — a son named Bindu; *ānudapadyata* — was born; *tasmāt* — from him; *saraghāyām* — in the womb of his wife Saraghā; *madhuḥ* — Madhu; *nāma* — named; *abhavat* — was born; *madhoḥ* — from Madhu; *sumanasi* — in the womb of his wife, Sumanā; *vīra*-*vrataḥ* — a son named Vīravrata; *tataḥ* — from Vīravrata; *bhojāyām* — in the womb of his wife Bhojā; *manthu*-*pramanthū* — two sons named Manthu and Pramanthu; *jajñāte* — were born; *manthoḥ* — from Manthu; *satyāyām* — in his wife, Satyā; *bhauvanaḥ* — a son named Bhauvana; *tataḥ* — from him; *dūṣaṇāyām* — in the womb of his wife Dūṣaṇā; *tvaṣṭā* — one son named Tvaṣṭā; *ajaniṣṭa* — was born; *tvaṣṭuḥ* — from Tvaṣṭā; *virocanāyām* — in his wife named Virocanā; *virajaḥ* — a son named Viraja; *virajasya* — of King Viraja; *śatajit*-*pravaram* — headed by Śatajit; *putra*-*śatam* — one hundred sons; *kanyā* — a daughter; *ca* — also; *viṣūcyām* — in his wife Viṣūcī; *kila* — indeed; *jātam* — took birth.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**In the womb of Gayantī, Mahārāja Gaya begot three sons, named Citraratha, Sugati and Avarodhana. In the womb of his wife Ūrṇā, Citraratha begot a son named Samrāṭ. The wife of Samrāṭ was Utkalā, and in her womb Samrāṭ begot a son named Marīci. In the womb of his wife Bindumatī, Marīci begot a son named Bindu. In the womb of his wife Saraghā, Bindu begot a son named Madhu. In the womb of his wife named Sumanā, Madhu begot a son named Vīravrata. In the womb of his wife Bhojā, Vīravrata begot two sons named Manthu and Pramanthu. In the womb of his wife Satyā, Manthu begot a son named Bhauvana, and in the womb of his wife Dūṣaṇā, Bhauvana begot a son named Tvaṣṭā. In the womb of his wife Virocanā, Tvaṣṭā begot a son named Viraja. The wife of Viraja was Viṣūcī, and in her womb Viraja begot one hundred sons and one daughter. Of all these sons, the son named Śatajit was predominant.**
+</details>
+</details>
 </details>
 
 #### श्लोक-१५
@@ -766,17 +1007,20 @@ By Gayanti, Gaya had three sons, viz., Chitraratha, Sugati and Avarodhana; and C
 सम्राट्के उत्कलासे मरीचि और मरीचिके बिन्दुमतीसे बिन्दुमान् नामक पुत्र हुआ। उसके सरघासे मधु, मधुके सुमनासे वीरव्रत और वीरव्रतके भोजासे मन्थु और प्रमन्थु नामके दो पुत्र हुए उनमेंसे मन्थुके सत्याके गर्भसे भौवन, भौवनके दूषणाके उदरसे त्वष्टा, त्वष्टाके विरोचनासे विरज और विरजके विषूची नामकी भार्यासे शतजित् आदि सौ पुत्र और एक कन्याका जन्म हुआ॥ १५॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं गयस्य महापुरुषतामुपपाद्य प्रस्तुतां सन्ततिमाह गयादिति । गयाज्जयन्त्यां भार्यायां चित्ररथादयः त्रयः पुत्रा बभूवुस्तेषां मध्ये चित्ररथादूर्जायां भार्यायां सम्राडाख्यः पुत्रोऽजनिष्ट उत्पन्नस्ततः सम्राजः उत्कलायां भार्यायां मरीचिः मरीचेर्बिन्दुमत्यां बिन्दुमान्पुत्र उत्पन्नः तस्माद्विन्दुमतः सुषेणायां भार्यायां मधुर्नामात्मजोऽभवत् मधोः सुमनसि भायार्यां त्वष्टा नाम पुत्रो जातः ततस्त्वष्टुर्विरोचनायां भार्यायां विरजोऽजायत जातः । विरजस्य विरजाद्विषूच्यां भार्यायां शतजित्प्रवरो मुख्यो यस्य तत्पुत्राणां शतं जातं कन्या च जाता । किलेति प्रसिद्धौ ॥ १४-१५ ॥
-</details>
-
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 अकामस्य कामनारहितस्यापि कामान् छन्दांसि वेदास्तद्विहितानि कर्माणि च दुदुहुः दुदुहुः । दैर्घ्यमार्षम् । अथो तथा युधि प्रत्यञ्चिताः बाणैः प्रतिपूजिता नृपाः यस्य बलिमाजहुः धनादिकर्मर्पयामासुः । तथा धर्मेण प्रजापालनदानादिलक्षणेन यदा विप्रादयः प्रजाः प्रत्यञ्चितास्तदा परेत्य लोकान्तरे आशिषां शुभकर्मफलानां षष्ठमंशमाजहुः । “पुण्यषड्भागमादत्ते न्यायेन परिपालयन् । ” इति स्मृतेः ।  
 तृप्तोऽस्मि प्रसन्नोऽस्मीत्युक्तवान् ।  
 १६ ॥ इति श्रीभागवते महापुराणे पञ्चमस्कन्धे पं० गङ्गासहायकृतायामन्वितार्थप्रकाशिकायां पञ्चदशोऽध्यायः ।  
 १६ ॥ उक्त इति ॥ त्यावदादित्यस्तपति प्रकाशयति तत्पर्यन्त इति यत्र च ज्योतिषां गणैर्नक्षत्रसमूहैः सह चन्द्रमा दृश्यते तावान् तत्पर्यन्तश्च भूमण्डलस्य आयामविशेषो विस्तारविशेषस्त्वयोक्तः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं गयस्य महापुरुषतामुपपाद्य प्रस्तुतां सन्ततिमाह गयादिति । गयाज्जयन्त्यां भार्यायां चित्ररथादयः त्रयः पुत्रा बभूवुस्तेषां मध्ये चित्ररथादूर्जायां भार्यायां सम्राडाख्यः पुत्रोऽजनिष्ट उत्पन्नस्ततः सम्राजः उत्कलायां भार्यायां मरीचिः मरीचेर्बिन्दुमत्यां बिन्दुमान्पुत्र उत्पन्नः तस्माद्विन्दुमतः सुषेणायां भार्यायां मधुर्नामात्मजोऽभवत् मधोः सुमनसि भायार्यां त्वष्टा नाम पुत्रो जातः ततस्त्वष्टुर्विरोचनायां भार्यायां विरजोऽजायत जातः । विरजस्य विरजाद्विषूच्यां भार्यायां शतजित्प्रवरो मुख्यो यस्य तत्पुत्राणां शतं जातं कन्या च जाता । किलेति प्रसिद्धौ ॥ १४-१५ ॥
+</details>
 </details>
 </details>
 
@@ -790,8 +1034,6 @@ By Gayanti, Gaya had three sons, viz., Chitraratha, Sugati and Avarodhana; and C
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau (vv. 15–16)</summary>
 
@@ -835,14 +1077,6 @@ _________________
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां पञ्चमस्कन्धे प्रियव्रतवंशानुकीर्तनं नाम पञ्चदशोऽध्यायः ॥15॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-प्रियव्रतसन्तानमुपसंहरति तत्रेति । तत्र प्रियव्रतसन्तानविषयेऽयं श्लोकः पठ्यते इति शेषः । चरमोद्भवः चरमस्य पुत्रशतस्य शतजिदादेः उद्भवः उद्भवत्यस्मादित्युद्भवः जनको विरजः इममुक्तं प्रैयव्रतं वंशं कीर्त्त्याऽलमकरोदलङ्कृतवान् यथा विष्णुरुपेन्द्रः सुरगणमिन्द्रादिदेवतावर्गमिति ॥ १६ ॥
-
-इति श्रीमद्भागवते महापुराणे पञ्चमस्कन्धे श्रीमद्वीरराघवाचार्य्यकृतभागवतचन्द्रचन्द्रिकायां पञ्चदशोऽध्यायः ॥ १५ ॥
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 कीर्त्या अतिशयेनालम् अकरोद् भूषितवान् ।
@@ -852,5 +1086,36 @@ _________________
 
 तत्रायं श्लोकः प्रयव्रतमिति ॥ चरमोध्द्भवः प्रियव्रतवंशे अन्ते जातो विरजः स्वकीयर्त्या पुण्ययशसा इमं प्रैयव्रतं वंशमत्यलमकरात् अतिशयेन भूषितवान् । यथा सुरोत्तमो विष्णुः स्वतेजसा विजयसम्पादनात्सुरगणमत्यलंकरोति तद्वत् ।  
 षोडशे मेरुद्र्ध्राब्जकर्णिकास्वाङ्गसंयुता ॥ जम्बूद्वीपे वर्णितोऽत्र त्रिंशद्गद्यमितिर्भवेत् (३०) ॥ द्वे (२) उवाचेति पादोना द्वापञ्चाशदनुष्टुभः (५३ ॥ । ) ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+प्रियव्रतसन्तानमुपसंहरति तत्रेति । तत्र प्रियव्रतसन्तानविषयेऽयं श्लोकः पठ्यते इति शेषः । चरमोद्भवः चरमस्य पुत्रशतस्य शतजिदादेः उद्भवः उद्भवत्यस्मादित्युद्भवः जनको विरजः इममुक्तं प्रैयव्रतं वंशं कीर्त्त्याऽलमकरोदलङ्कृतवान् यथा विष्णुरुपेन्द्रः सुरगणमिन्द्रादिदेवतावर्गमिति ॥ १६ ॥
+
+इति श्रीमद्भागवते महापुराणे पञ्चमस्कन्धे श्रीमद्वीरराघवाचार्य्यकृतभागवतचन्द्रचन्द्रिकायां पञ्चदशोऽध्यायः ॥ १५ ॥
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tatra* — in that connection; *ayam* *ślokaḥ* — there is this famous verse; *praiyavratam* — coming from King Priyavrata; *vaṁśam* — the dynasty; *imam* — this; *virajaḥ* — King Viraja; *carama*-*udbhavaḥ* — the source of one hundred sons (headed by Śatajit); *akarot* — decorated; *ati*-*alam* — very greatly; *kīrtyā* — by his reputation; *viṣṇuḥ* — Lord Viṣṇu, the Supreme Personality of Godhead; *sura*-*gaṇam* — the demigods; *yathā* — just as.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**There is a famous verse about King Viraja. “Because of his high qualities and wide fame, King Viraja became the jewel of the dynasty of King Priyavrata, just as Lord Viṣṇu, by His transcendental potency, decorates and blesses the demigods.”**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Within a garden, a flowering tree attains a good reputation because of its fragrant flowers. Similarly, if there is a famous man in a family, he is compared to a fragrant flower in a forest. Because of him, an entire family can become famous in history. Because Lord Kṛṣṇa took birth in the Yadu dynasty, the Yadu dynasty and the Yādavas have remained famous for all time. Because of King Viraja’s appearance, the family of Mahārāja Priyavrata has remained famous for all time.
+
+*Thus end the Bhaktivedanta purports of the Fifth Canto, Fifteenth Chapter, of the* Śrīmad-Bhāgavatam, entitled *“The Glories of the Descendants of King Priyavrata.”*
+</details>
 </details>
 </details>

@@ -14,6 +14,16 @@ title = "१९ पुंसवनव्रतकथनम्"
 
 Description of the Vrata called Pumsavana.
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Chapter Summary</summary>
+
+This chapter explains how Diti, Kaśyapa Muni’s wife, executed Kaśyapa Muni’s instructions on devotional service. During the first day of the bright fortnight of the moon in the month of Agrahāyaṇa (November-December), every woman, following in the footsteps of Diti and following the instructions of her own husband, should begin this *puṁsavana-vrata.* In the morning, after washing her teeth, bathing and thus becoming purified, she should hear about the birth mystery of the Maruts. Then, covering her body with a white dress and being properly ornamented, before breakfast she should worship Lord Viṣṇu and mother Lakṣmī, the goddess of fortune, Lord Viṣṇu’s wife, by glorifying Lord Viṣṇu for His mercy, patience, prowess, ability, greatness and other glories and for how He can bestow all mystic benedictions. While offering the Lord all paraphernalia for worship, such as ornaments, a sacred thread, scents, nice flowers, incense and water for bathing and washing His feet, hands and mouth, one should invite the Lord with this *mantra:* *oṁ namo bhagavate mahā-puruṣāya mahānubhāvāya mahāvibhūtipataye saha mahā-vibhūtibhir balim upaharāmi.* Then one should offer twelve oblations in the fire while chanting this *mantra:* *oṁ namo bhagavate mahā-puruṣāya mahāvibhūti-pataye svāhā.* One should offer obeisances while chanting this *mantra* ten times. Then one should chant the Lakṣmī-Nārāyaṇa *mantra.*
+
+If either a pregnant woman or her husband regularly discharges this devotional service, both of them will receive the result. After continuing this process for one full year, the chaste wife should fast on the *pūrṇimā,* the full-moon day, of Kārttika. On the following day, the husband should worship the Lord as before and then observe a festival by cooking nice food and distributing *prasāda* to the *brāhmaṇas.* Then, with the permission of the *brāhmaṇas,* the husband and wife should take *prasāda.* This chapter ends by glorifying the results of the *puṁsavana* function.
+</details>
+</details>
 </details>
 
 #### श्लोक-१
@@ -30,8 +40,6 @@ Description of the Vrata called Pumsavana.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -59,11 +67,6 @@ The king said:—O worshipful One, I wish to know (in detail) of the Vrata, call
 परीक्षितराजनु केळिदनु — भगवन्तरे! तावु ईग पुंसवनव्रतवन्नु वर्णिसिदिरि. इदरिन्द भगवान् विष्णुवु प्रसन्ननागुवनु ऎन्दू हेळिदिरि. ईग नानु अदर विधियन्नु तिळियलु बयसुत्तिद्देनॆ. दयमाडि तिळिसिरि. ॥1॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-किं भूयः कथयामीति प्रश्नार्थं चोदितः पृच्छति राजा - व्रतम् इति । हे ब्रह्मन् ! भवता यद् उदीरितं पुंसवनाख्यं व्रतं तस्य पुंसवनस्य प्रपञ्चम् इति शेषः । ज्ञातुम् इच्छामि येन पुंसवनेन तच् छ्रवणेन वा भगवान् प्रसीदति ॥ १ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 ऊनविंशे तु यत् प्रोक्तं कश्यपेन दितेर् व्रतम् ।
@@ -72,6 +75,16 @@ The king said:—O worshipful One, I wish to know (in detail) of the Vrata, call
 
 तस्य प्रकारम् इति शेषः ॥१॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+किं भूयः कथयामीति प्रश्नार्थं चोदितः पृच्छति राजा - व्रतम् इति । हे ब्रह्मन् ! भवता यद् उदीरितं पुंसवनाख्यं व्रतं तस्य पुंसवनस्य प्रपञ्चम् इति शेषः । ज्ञातुम् इच्छामि येन पुंसवनेन तच् छ्रवणेन वा भगवान् प्रसीदति ॥ १ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -85,6 +98,17 @@ The king said:—O worshipful One, I wish to know (in detail) of the Vrata, call
 तस्य प्रकारम् इति शेषः ॥१॥
 
 > —ओ)०(ओ—
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*rājā* *uvāca* — Mahārāja Parīkṣit said; *vratam* — the vow; *puṁsavanam* — called *puṁsavana*; *brahman* — O *brāhmaṇa*; *bhavatā* — by you; *yat* — which; *udīritam* — was spoken of; *tasya* — of that; *veditum* — to know; *icchāmi* — I want; *yena* — by which; *viṣṇuḥ* — Lord Viṣṇu; *prasīdati* — is pleased.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Mahārāja Parīkṣit said: My dear lord, you have already spoken about the puṁsavana vow. Now I want to hear about it in detail, for I understand that by observing this vow one can please the Supreme Lord, Viṣṇu.**
+</details>
 </details>
 </details>
 
@@ -105,8 +129,6 @@ The king said:—O worshipful One, I wish to know (in detail) of the Vrata, call
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -129,15 +151,26 @@ Sri Suka said:— With the commencement of the bright fortnight of Margasira (mo
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षिद्राजने! ई पुंसवनव्रतवु समस्त कामनॆगळन्नु ईडेरिसुवन्तहुदु. इदन्नु स्त्रीयरु तम्म-तम्म पतिगळ अनुमतियन्नु पडॆदु मार्गशिरमासद शुक्लपक्षद प्रतिपदॆयिन्द प्रारम्भिसबेकु.॥2॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवम् आपृष्टः स-प्रपञ्चं व्रतम् आह मुनिः - शुक्ले इत्य्-आदिना । मार्गशिरे मासि शुक्ले पक्षे कस्यञ्चिच् छुभतिथौ भर्तुर् अनुज्ञया योषिद् इदं वक्ष्यमाणं सार्वकामिकम् अभिलषित-सर्व-पुरुषार्थ-साधनं पुंसवनाख्यं व्रतम् आरभेत ॥ २ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 मार्गशिरे मासि शुक्ल-पक्षे । आदितः प्रतिपदि ॥२॥ अनुमन्त्र्य पृष्ट्वा । शुक्ला दन्ता यस्याः सा शुक्ल-दन्ती धौत-दन्ता । अलंकृता सती पूजयेत् ॥३॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+शुक्ले इति सार्द्धम् ॥ भर्तुरनुज्ञया आज्ञया मरुतां जन्म व्रतारम्भात्पूर्वं निशम्य श्रुत्वा ब्राह्मणाननुमन्त्र्य पृष्ट्वा च योषित् मार्गशिरे मासे "पिण्डं दद्याद्रयाशिरे । ” इत्यादावदन्तोऽपि शिरशब्दः आर्षो वा । शुक्ले पक्षे आदितः प्रतिपदि सार्वकामिकं सर्वकामप्रदमिदं व्रतमारभेत ।  
+इति श्रीकृष्णसेवार्थमन्वितार्थप्रकाशिकासु ॥ षष्ठस्कन्धस्योनविंशे व्यधाद्ब्रङ्गसहायकः ॥ इति श्रीमद्भागवते महापुराणे षष्ठस्कन्धेऽन्वितार्थप्रकाशिकामेकोनविंशोऽध्यायः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवम् आपृष्टः स-प्रपञ्चं व्रतम् आह मुनिः - शुक्ले इत्य्-आदिना । मार्गशिरे मासि शुक्ले पक्षे कस्यञ्चिच् छुभतिथौ भर्तुर् अनुज्ञया योषिद् इदं वक्ष्यमाणं सार्वकामिकम् अभिलषित-सर्व-पुरुषार्थ-साधनं पुंसवनाख्यं व्रतम् आरभेत ॥ २ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
@@ -146,10 +179,15 @@ Sri Suka said:— With the commencement of the bright fortnight of Margasira (mo
 > —ओ)०(ओ—
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-शुक्ले इति सार्द्धम् ॥ भर्तुरनुज्ञया आज्ञया मरुतां जन्म व्रतारम्भात्पूर्वं निशम्य श्रुत्वा ब्राह्मणाननुमन्त्र्य पृष्ट्वा च योषित् मार्गशिरे मासे "पिण्डं दद्याद्रयाशिरे । ” इत्यादावदन्तोऽपि शिरशब्दः आर्षो वा । शुक्ले पक्षे आदितः प्रतिपदि सार्वकामिकं सर्वकामप्रदमिदं व्रतमारभेत ।  
-इति श्रीकृष्णसेवार्थमन्वितार्थप्रकाशिकासु ॥ षष्ठस्कन्धस्योनविंशे व्यधाद्ब्रङ्गसहायकः ॥ इति श्रीमद्भागवते महापुराणे षष्ठस्कन्धेऽन्वितार्थप्रकाशिकामेकोनविंशोऽध्यायः ।
+*śrī*-*śukaḥ* *uvāca* — Śrī Śukadeva Gosvāmī said; *śukle* — bright; *mārgaśire* — during the month of November-December; *pakṣe* — during the fortnight; *yoṣit* — a woman; *bhartuḥ* — of the husband; *anujñayā* — with the permission; *ārabheta* — should begin; *vratam* — vow; *idam* — this; *sārva*-*kāmikam* — which fulfills all desires; *āditaḥ* — from the first day; *niśamya* — hearing; *marutām* — of the Maruts; *janma* — the birth; *brāhmaṇān* — the *brāhmaṇas*; *anumantrya* — taking instruction from; *ca* — and; *snātvā* — bathing; *śukla*-*datī* — having cleaned the teeth; *śukle* — white; *vasīta* — should put on; *alaṅkṛtā* — wearing ornaments; *ambare* — garments; *pūjayet* — should worship; *prātaḥ*-*āśāt* *prāk* — before breakfast; *bhagavantam* — the Supreme Personality of Godhead; *śriyā* *saha* — with the goddess of fortune.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śukadeva Gosvāmī said: On the first day of the bright fortnight of the month of Agrahāyaṇa \[November-December\], following the instructions of her husband, a woman should begin this regulative devotional service with a vow of penance, for it can fulfill all one’s desires. Before beginning the worship of Lord Viṣṇu, the woman should hear the story of how the Maruts were born. Under the instructions of qualified brāhmaṇas, in the morning she should wash her teeth, bathe, and dress herself with white cloth and ornaments, and before taking breakfast she should worship Lord Viṣṇu and Lakṣmī.**
+</details>
 </details>
 </details>
 
@@ -186,14 +224,17 @@ She should listen to the account of Maruts' birth and take the permission of bra
 मॊदलिगॆ मङ्गळकरवाद मरुद्गणर कथॆयन्नु केळि, ब्राह्मणरिन्द अप्पणॆ पडॆदु व्रतवन्नु प्रारम्भिसबेकु. प्रतिदिनवू बॆळिग्गॆ हल्लुगळन्नु उज्जितॊळॆदु, स्नानमाडि शुभ्रवाद वस्त्रालङ्कारगळन्नु धरिसबेकु. प्रातःकालदल्लि एनन्नू तिन्नदॆये भगवान् लक्ष्मीनारायणरन्नु पूजॆ माडबेकु. ॥3॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+स्नात्वेति ॥ शुक्लाः धौताः दन्ताः यस्याः सा शुक्लदती स्नात्वा शुक्ले अम्बरे वस्त्रे वसीत । ततश्चालंकृता सती प्रातराशात् प्रथमभोजनात् प्राक् श्रिया सह भगवन्तं पूजयेत् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तत्रादितः प्रथमं मरुतां जन्म उत्पत्तिं श्रुत्वा ब्राह्मणाननु मन्त्र्यानुज्ञाप्य तैर् अनुज्ञातेत्य् अर्थः । स्नात्वा शुक्लाः धौताः दन्ताः यस्याः सा धौतदन्तेत्य् अर्थः । अहते नूतने शुक्ले च अम्बरे वसित्वा प्रातराशात् प्राग् एव भगवन्तं श्रिया लक्ष्म्या सह स-लक्ष्मीं पूजयेत् ॥ ३ ॥
 </details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-स्नात्वेति ॥ शुक्लाः धौताः दन्ताः यस्याः सा शुक्लदती स्नात्वा शुक्ले अम्बरे वस्त्रे वसीत । ततश्चालंकृता सती प्रातराशात् प्रथमभोजनात् प्राक् श्रिया सह भगवन्तं पूजयेत् ।
 </details>
 </details>
 
@@ -206,8 +247,6 @@ She should listen to the account of Maruts' birth and take the permission of bra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -230,26 +269,9 @@ O Lord, Thou hast enough of everything; O Lord, perfect in everything to be desi
 बळिक भगवन्तनन्नु हीगॆ प्रार्थिसबेकु प्रभो! नीनु पूर्णकामनु. आद्दरिन्द निनगॆ यारिन्दलू एनन्नू कॊट्टु-कॊळ्ळुवुदिरुवुदिल्ल. नीनु समस्त विभूतिगळिगॆ स्वामियू, सकलसिद्धि स्वरूपनू आगिरुवॆ. नानु निनगॆ मत्तॆ-मत्तॆ नमस्करिसुत्तेनॆ. ॥4॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तावन्-नमस्कार-मन्त्रान् आह त्रिभिः - ते तुभ्यम् अलं पर्याप्तम् एव न किञ्चिद् अन्यैः कृत्यम् अस्ति तत्र हेतुः, हे पूर्ण-काम अवाप्त-समस्त-काम ! अत एव निरपेक्षाय ते तुभ्यं नमः । पूर्णकामत्वम् एव विशदयन्स् तं विशिनष्टि — महाविभूत्योर् नित्य-लीला-विभूत्योर् अधिपतये अत एव सकलास् सिद्धयः अभिलषितानि यस्मात् तस्मै ॥ ४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 आदौ तावन् नमस्कार-मन्त्रान् आह त्रिभिः । तुभ्यम् अलं पर्याप्तम् एव सर्वं न किञ्चिद् अन्यैः कृत्यम् अस्ति । अतः केवलं ते तुभ्यं नमोऽस्तु । पर्याप्तौ हेतवः—निरपेक्षाय, हे पूर्ण-काम महा-विभूति-पतये लक्ष्मी-पतये । सकलाः सिद्धयोऽणिमाद्या यस्मिंस् तस्मै ॥४॥
-</details>
-
-<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
-
-**ते तुभ्यम् अलं त्** आ**वद्-अर्थं नान्येन प्रयोजनम् अस्तीत्य् अर्थः ॥४॥**
-</details>
-
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-अलम् अतिशयेन तुभ्यं नम एवास्तु । देवान्तरं यथा निजैश्वर्य-सिद्ध्य्-अर्थं सेवकान् अपेक्षते तथा न त्वम् इत्य् आह—**निरपेक्षाय** स्वाभाविक-महैश्वर्यवत्त्वाद् इत्य् अर्थः । एवं **पूर्ण-कामायते** केन नैवेद्यादिना प्रीणयामि ? **महा-विभूति-पतये** तुभ्यं । कैः ? गृहोद्यान-गज-दासी-नृत्य-गीत-दुन्दुभि-घोष-वाद्यैः । एवं **सकल-सिद्धये** स्वर्गापवर्ग-प्रेमादि-सिद्धि-दात्रे तुभ्यं कर्म-ज्ञान-योग-भक्त्य्-आदि-साधन-गणैः कथं प्रीणयामि ? इति भावः ॥४॥
-
-> —ओ)०(ओ—
 </details>
 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
@@ -265,6 +287,51 @@ O Lord, Thou hast enough of everything; O Lord, perfect in everything to be desi
 ८ ॥ हविरिति अर्द्धम् ॥ हविःशेषमुपहारावशिष्टमनले द्वादशाहुतीर्जुहुयात् ।  
 ९ ॥ होममन्त्रमाह-ॐ इति ।
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तावन्-नमस्कार-मन्त्रान् आह त्रिभिः - ते तुभ्यम् अलं पर्याप्तम् एव न किञ्चिद् अन्यैः कृत्यम् अस्ति तत्र हेतुः, हे पूर्ण-काम अवाप्त-समस्त-काम ! अत एव निरपेक्षाय ते तुभ्यं नमः । पूर्णकामत्वम् एव विशदयन्स् तं विशिनष्टि — महाविभूत्योर् नित्य-लीला-विभूत्योर् अधिपतये अत एव सकलास् सिद्धयः अभिलषितानि यस्मात् तस्मै ॥ ४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+**ते तुभ्यम् अलं त्** आ**वद्-अर्थं नान्येन प्रयोजनम् अस्तीत्य् अर्थः ॥४॥**
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+अलम् अतिशयेन तुभ्यं नम एवास्तु । देवान्तरं यथा निजैश्वर्य-सिद्ध्य्-अर्थं सेवकान् अपेक्षते तथा न त्वम् इत्य् आह—**निरपेक्षाय** स्वाभाविक-महैश्वर्यवत्त्वाद् इत्य् अर्थः । एवं **पूर्ण-कामायते** केन नैवेद्यादिना प्रीणयामि ? **महा-विभूति-पतये** तुभ्यं । कैः ? गृहोद्यान-गज-दासी-नृत्य-गीत-दुन्दुभि-घोष-वाद्यैः । एवं **सकल-सिद्धये** स्वर्गापवर्ग-प्रेमादि-सिद्धि-दात्रे तुभ्यं कर्म-ज्ञान-योग-भक्त्य्-आदि-साधन-गणैः कथं प्रीणयामि ? इति भावः ॥४॥
+
+> —ओ)०(ओ—
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*alam* — enough; *te* — to You; *nirapekṣāya* — indifferent; *pūrṇa*-*kāma* — O Lord, whose desire is always fulfilled; *namaḥ* — obeisances; *astu* — may there be; *te* — unto You; *mahā*-*vibhūti* — of Lakṣmī; *pataye* — unto the husband; *namaḥ* — obeisances; *sakala*-*siddhaye* — unto the master of all mystic perfections.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**\[She should then pray to the Lord as follows.\] My dear Lord, You are full in all opulences, but I do not beg You for opulence. I simply offer my respectful obeisances unto You. You are the husband and master of Lakṣmīdevī, the goddess of fortune, who has all opulences. Therefore You are the master of all mystic yoga. I simply offer my obeisances unto You.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+A devotee knows how to appreciate the Supreme Personality of Godhead.
+
+*oṁ pūrṇam adaḥ pūrṇam idaṁ  
+pūrṇāt pūrṇam udacyate  
+pūrṇasya pūrṇam ādāya  
+pūrṇam evāvaśiṣyate*
+
+“The Personality of Godhead is perfect and complete, and because He is completely perfect, all emanations from Him, such as this phenomenal world, are perfectly equipped as complete wholes. Whatever is produced of the complete whole is also complete in itself. Because He is the complete whole, even though so many complete units emanate from Him, He remains the complete balance.” Therefore, to take shelter of the Supreme Lord is required. Whatever a devotee needs will be supplied by the complete Supreme Personality of Godhead (*teṣāṁ nityābhiyuktānāṁ yoga-kṣemaṁ vahāmy aham*). Therefore a pure devotee will not ask anything from the Lord. He simply offers the Lord his respectful obeisances, and the Lord is prepared to accept whatever the devotee can secure to worship Him, even *patraṁ puṣpaṁ phalaṁ toyam*a leaf, flower, fruit or water. There is no need to artificially exert oneself. It is better to be plain and simple and with respectful obeisances offer to the Lord whatever one can secure. The Lord is completely able to bless the devotee with all opulences.
+</details>
+</details>
 </details>
 
 #### श्लोक-५
@@ -276,8 +343,6 @@ O Lord, Thou hast enough of everything; O Lord, perfect in everything to be desi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -303,15 +368,25 @@ _________________
 ओ नन्न आराध्यदेवने! नीनु कृपॆ, विभूति, तेज, महिमॆ मत्तु वीर्य मुन्ताद सकलगुणगळिन्द नित्ययुक्तनागिरुवॆ. इवुगळिगॆ भगवॆन्दु हॆसरु. ई भगगळिन्द कूडिरुवुदरिन्द निन्नन्नु भगवन्तनॆन्दु हेळुत्तारॆ. नीनु सर्वशक्तनु. ॥5॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-हे ईश ! यथा यतः त्वं कृपादिभिः सर्वैर् गुण-गणैर् जुष्टः युक्तः ततस् त्वं भगवान् प्रभुर् असि तत्र कृपा स्वार्थानपेक्ष-पर-दुःख-निराचिकीर्षा भूतिर् ऐश्वर्यं तेजः पराभिभवन-सामर्थ्य महिमा लोकोत्तर-प्रभावः ओजो बलं सर्वैर् इत्य् अनेनान्ये सर्वज्ञत्व-सर्वशक्तित्वादयो गुणाः अभिप्रेताः ॥ ५ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 भो ईश ! यथा यथावत् । त्वं कृपादिभिर् जुष्टः । अन्यैश् च सत्य-सङ्कल्पत्वादिभिः सर्वैर् गुणैः । ततस् तस्मात् ॥५॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+यथेति ॥ हे ईश ! यतस्त्वं यथा यथावत्साकल्येन कृपया भूत्या श्रिया तेजसा ऐश्वर्येण महिना महिम्ना असङ्गत्यादिना ओजसा वीर्येण अन्यैश्च सत्यत्वानन्दत्वादिभिः सर्वैर्गुणैर्जुष्टः सेवितः परिपूर्णस्ततो हेतोर्भगवान् प्रभुः सर्वथा समर्थः सर्वपूज्यश्चासि ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+हे ईश ! यथा यतः त्वं कृपादिभिः सर्वैर् गुण-गणैर् जुष्टः युक्तः ततस् त्वं भगवान् प्रभुर् असि तत्र कृपा स्वार्थानपेक्ष-पर-दुःख-निराचिकीर्षा भूतिर् ऐश्वर्यं तेजः पराभिभवन-सामर्थ्य महिमा लोकोत्तर-प्रभावः ओजो बलं सर्वैर् इत्य् अनेनान्ये सर्वज्ञत्व-सर्वशक्तित्वादयो गुणाः अभिप्रेताः ॥ ५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
@@ -320,9 +395,20 @@ _________________
 > —ओ)०(ओ—
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-यथेति ॥ हे ईश ! यतस्त्वं यथा यथावत्साकल्येन कृपया भूत्या श्रिया तेजसा ऐश्वर्येण महिना महिम्ना असङ्गत्यादिना ओजसा वीर्येण अन्यैश्च सत्यत्वानन्दत्वादिभिः सर्वैर्गुणैर्जुष्टः सेवितः परिपूर्णस्ततो हेतोर्भगवान् प्रभुः सर्वथा समर्थः सर्वपूज्यश्चासि ।
+*yathā* — as; *tvam* — You; *kṛpayā* — with mercy; *bhūtyā* — with opulences; *tejasā* — with prowess; *mahima*-*ojasā* — with glory and strength; *juṣṭaḥ* — endowed; *īśa* — O my Lord; *guṇaiḥ* — with transcendental qualities; *sarvaiḥ* — all; *tataḥ* — therefore; *asi* — You are; *bhagavān* — the Supreme Personality of Godhead; *prabhuḥ* — the master.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O my Lord, because You are endowed with causeless mercy, all opulences, all prowess and all glories, strength and transcendental qualities, You are the Supreme Personality of Godhead, the master of everyone.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+In this verse the words *tato ’si bhagavān prabhuḥ* mean “Therefore You are the Supreme Personality of Godhead, the master of everyone.” The Supreme Personality of Godhead is endowed with all six opulences in full, and moreover He is extremely kind to His devotee. Although He is full in Himself, He nonetheless wants all the living entities to surrender unto Him so that they may engage in His service. Thus He becomes satisfied. Although He is full in Himself, He nonetheless becomes pleased when His devotee offers Him *patraṁ puṣpaṁ phalaṁ toyam* — a leaf, flower, fruit or water — in devotion. Sometimes the Lord, as the child of mother Yaśodā, requests His devotee for some food, as if He were very hungry. Sometimes He tells His devotee in a dream that His temple and His garden are now very old and that He cannot enjoy them very nicely. Thus He requests the devotee to repair them. Sometimes He is buried in the earth, and as if unable to come out Himself, He requests His devotee to rescue Him. Sometimes He requests His devotee to preach His glories all over the world, although He alone is quite competent to perform this task. Even though the Supreme Personality of Godhead is endowed with all possessions and is self-sufficient, He depends on His devotees. Therefore the relationship of the Lord with His devotees is extremely confidential. Only the devotee can perceive how the Lord, although full in Himself, depends on His devotee for some particular work. This is explained in *Bhagavad-gītā* (11.33), where the Lord tells Arjuna, *nimitta-mātraṁ bhava savyasācin:* “O Arjuna, merely be an instrument in the fight.” Lord Kṛṣṇa had the competence to win the Battle of Kurukṣetra, but nonetheless He induced His devotee Arjuna to fight and become the cause of victory. Śrī Caitanya Mahāprabhu was quite competent enough to spread His name and mission all over the world, but still He depended upon His devotee to do this work. Considering all these points, the most important aspect of the Supreme Lord’s self-sufficiency is that He depends on His devotees. This is called His causeless mercy. The devotee who has perceived this causeless mercy of the Supreme Personality of Godhead by realization can understand the master and the servant.
+</details>
 </details>
 </details>
 
@@ -335,8 +421,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -359,15 +443,20 @@ O Consort of Vishnu, of immense (wonderful) powers, possessed of the same charac
 मातॆ महालक्ष्मिये! नीनु भगवन्तन अर्धाङ्गिनियागिद्दु महामाया स्वरूपळागिद्दीयॆ. भगवन्तन सर्वगुणगळू निन्नल्लिवॆ. महाभाग्यवतियाद भगवतियॆ! जगन्मातॆये! नन्नल्लि प्रसन्नळागु. निनगॆ बारि-बारिगू नमस्कारगळु. ॥6॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-हे विष्णुपत्नि ! हे महा-माये महाश्चर्य-शक्ति-युक्ते ! लक्ष्यते ऽनयेति लक्षणा महा-पुरुष-चिह्न-भूतेत्य् अर्थः तथा महा-पुरुषस्य प्रिये, हे धामे, सर्व-लोक-सम्पद्-आश्रय-भूते, हे लोकानां मातः, ते तुभ्यं नमः ॥ ६ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 महा-पुरुषस्य परमेश्वरस्य लक्षणानि निरपेक्षत्वादीनि यस्यास् तस्याः सम्बोधनम् ॥६॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+हे विष्णुपत्नि ! हे महा-माये महाश्चर्य-शक्ति-युक्ते ! लक्ष्यते ऽनयेति लक्षणा महा-पुरुष-चिह्न-भूतेत्य् अर्थः तथा महा-पुरुषस्य प्रिये, हे धामे, सर्व-लोक-सम्पद्-आश्रय-भूते, हे लोकानां मातः, ते तुभ्यं नमः ॥ ६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -380,6 +469,22 @@ O Consort of Vishnu, of immense (wonderful) powers, possessed of the same charac
 
 > —ओ)०(ओ—
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*viṣṇu*-*patni* — O wife of Lord Viṣṇu; *mahā*-*māye* — O energy of Lord Viṣṇu; *mahā*-*puruṣa*-*lakṣaṇe* — possessing the qualities and opulences of Lord Viṣṇu; *prīyethāḥ* — kindly be pleased; *me* — upon me; *mahā*-*bhāge* — O goddess of fortune; *loka*-*mātaḥ* — O mother of the world; *namaḥ* — obeisances; *astu* — may there be; *te* — unto you.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**\[After profusely offering obeisances unto Lord Viṣṇu, the devotee should offer respectful obeisances unto mother Lakṣmī, the goddess of fortune, and pray as follows.\] O wife of Lord Viṣṇu, O internal energy of Lord Viṣṇu, you are as good as Lord Viṣṇu Himself, for you have all of His qualities and opulences. O goddess of fortune, please be kind to me. O mother of the entire world, I offer my respectful obeisances unto you.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The Lord has multifarious potencies (*parāsya śaktir vividhaiva śrūyate*). Since mother Lakṣmī, the goddess of fortune, is the Lord’s very precious potency, she is addressed here as *mahā-māye.* The word *māyā* means *śakti.* Lord Viṣṇu, the Supreme, cannot exhibit His power everywhere without His principal energy. It is said, *śakti śaktimān abheda:* the power and the powerful are identical. Therefore mother Lakṣmī, the goddess of fortune, is the constant companion of Lord Viṣṇu; they remain together constantly. One cannot keep Lakṣmī in one’s home without Lord Viṣṇu. To think that one can do so is very dangerous. To keep Lakṣmī, or the riches of the Lord, without the service of the Lord is always dangerous, for then Lakṣmī becomes the illusory energy. With Lord Viṣṇu, however, Lakṣmī is the spiritual energy.
+</details>
+</details>
 </details>
 
 #### श्लोक-७
@@ -390,8 +495,6 @@ O Consort of Vishnu, of immense (wonderful) powers, possessed of the same charac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -413,21 +516,42 @@ O Consort of Vishnu, of immense (wonderful) powers, possessed of the same charac
 परीक्षितने! हीगॆ स्तुतिमाडि एकाग्रचित्तदिन्द ‘ॐकार स्वरूपनू, महापुरुषनू, महानुभावनू, महाविभूतिगळिन्द कूडिरुव स्वामियू, आद श्रीभगवन्तनिगॆ हागू आतन महाविभूतिगळिगॆ नमस्कार माडि अवरिगॆ पूजोपहार सामग्रिगळन्नु समर्पिसुत्तेनॆ’ ऎम्ब मन्त्रद मूलक प्रतिदिनवू स्थिरवाद चित्तदिन्द भगवान् श्रीविष्णुवन्नु आवाहन, अर्घ्य, पाद्य, आचमन, स्नान, वस्त्र, यज्ञोपवीत, आभूषण, गन्ध, पुष्प, धूप, दीप, नैवेद्यगळे मुन्ताद उपचारगळिन्द पूजिसबेकु. ॥7॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-पूजामन्त्रम् आह – ॐ नम इति । भगवते पूर्ण-षाड्गुण्याय निरस्त-निखिल-दोषाय महा-पुरुषाय पुरुष-सूक्त-प्रतिपाद्य-माहात्म्य-युक्ताय महानुभावाय लोक-विलक्षण-प्रभावाय महा-विभूतेः महालक्ष्म्याः पतये विभूतिभिः सह स-पार्षदायेत्य् अर्थः, तुभ्यं बलिम् अर्घ्यादिकम् उपहरामि समर्पयामीत्य् अनेन मन्त्रेण अहरहः विष्णोर् आवाहनाद्य्-उपचारान् उपाहरेत् । तत्रोपस्पर्शनम् आचमनम् उपहारो नैवेद्यं हविः आदि-शब्देन तांबूल-नीराजनादिकं विवक्षितं शेषं भगवते निवेदितं हविर् अनले द्वादशाहुतीः जुहुयात् ॥ ७ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 पूजा-मन्त्रम् आह—ॐ नम इति ॥७॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+पूजामन्त्रम् आह – ॐ नम इति । भगवते पूर्ण-षाड्गुण्याय निरस्त-निखिल-दोषाय महा-पुरुषाय पुरुष-सूक्त-प्रतिपाद्य-माहात्म्य-युक्ताय महानुभावाय लोक-विलक्षण-प्रभावाय महा-विभूतेः महालक्ष्म्याः पतये विभूतिभिः सह स-पार्षदायेत्य् अर्थः, तुभ्यं बलिम् अर्घ्यादिकम् उपहरामि समर्पयामीत्य् अनेन मन्त्रेण अहरहः विष्णोर् आवाहनाद्य्-उपचारान् उपाहरेत् । तत्रोपस्पर्शनम् आचमनम् उपहारो नैवेद्यं हविः आदि-शब्देन तांबूल-नीराजनादिकं विवक्षितं शेषं भगवते निवेदितं हविर् अनले द्वादशाहुतीः जुहुयात् ॥ ७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 पूजा-मन्त्रम् आह—ॐ नम इति ॥७॥
 
 > —ओ)०(ओ—
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*om* — O my Lord; *namaḥ* — obeisances; *bhagavate* — unto the Supreme Personality of Godhead, full with six opulences; *mahā*-*puruṣāya* — the best of enjoyers; *mahā*-*anubhāvāya* — the most powerful; *mahā*-*vibhūti* — of the goddess of fortune; *pataye* — the husband; *saha* — with; *mahā*-*vibhūtibhiḥ* — associates; *balim* — presentations; *upaharāmi* — I am offering; *iti* — thus; *anena* — by this; *ahaḥ*-*ahaḥ* — every day; *mantreṇa* — *mantra*; *viṣṇoḥ* — of Lord Viṣṇu; *āvāhana* — invocations; *arghya*-*pādya*-*upasparśana* — water for washing the hands, feet and mouth; *snāna* — water for bathing; *vāsa* — garments; *upavīta* — a sacred thread; *vibhūṣaṇa* — ornaments; *gandha* — scents; *puṣpa* — flowers; *dhūpa* — incense; *dīpa* — lamps; *upahāra* — gifts; *ādi* — and so on; *upacārān* — presentations; *su*-*samāhitā* — with great attention; *upāharet* — she must offer.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**“My Lord Viṣṇu, full in six opulences, You are the best of all enjoyers and the most powerful. O husband of mother Lakṣmī, I offer my respectful obeisances unto You, who are accompanied by many associates, such as Viśvaksena. I offer all the paraphernalia for worshiping You.” One should chant this mantra every day with great attention while worshiping Lord Viṣṇu with all paraphernalia, such as water for washing His feet, hands and mouth and water for His bath. One must offer Him various presentations for His worship, such as garments, a sacred thread, ornaments, scents, flowers, incense and lamps.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+This *mantra* is very important. Anyone engaged in Deity worship should chant this *mantra,* as quoted above, beginning with *oṁ namo bhagavate mahā-puruṣāya.*
+</details>
 </details>
 </details>
 
@@ -440,8 +564,6 @@ O Consort of Vishnu, of immense (wonderful) powers, possessed of the same charac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -464,21 +586,37 @@ O Consort of Vishnu, of immense (wonderful) powers, possessed of the same charac
 उळिदिरुव नैवेद्यदिन्द ‘ॐ नमो भगवते महापुरुषाय महाविभूति पतये स्वाहा’ (महाविभूतिगळिगॆ अधिपतियाद भगवान् पुरुषोत्तमनिगॆ नमस्करिसुत्तेनॆ) ऎम्ब मन्त्रवन्नु हेळि अग्नियल्लि हन्नॆरडु आहुतिगळन्नु अर्पिसबेकु. ॥8॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तत्र मन्त्रम् आह - ॐ नम इति ॥ ८ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 हविः-शेषम् उपहारावशिष्टम् । होम-मन्त्रं दर्शयति—ॐ इति ॥८॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तत्र मन्त्रम् आह - ॐ नम इति ॥ ८ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 हविः-शेषम् उपहारावशिष्टम् ॥८॥
 
 > —ओ)०(ओ—
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*haviḥ*-*śeṣam* — remnants of the offering; *ca* — and; *juhuyāt* — one should offer; *anale* — in the fire; *dvādaśa* — twelve; *āhutīḥ* — oblations; *om* — O my Lord; *namaḥ* — obeisances; *bhagavate* — unto the Supreme Personality of Godhead; *mahā*-*puruṣāya* — the supreme enjoyer; *mahā*-*vibhūti* — of the goddess of fortune; *pataye* — the husband; *svāhā* — hail; *iti* — thus.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śukadeva Gosvāmī continued: After worshiping the Lord with all the paraphernalia mentioned above, one should chant the following mantra while offering twelve oblations of ghee on the sacred fire: oṁ namo bhagavate mahā-puruṣāya mahāvibhūti-pataye svāhā.**
+</details>
 </details>
 </details>
 
@@ -491,8 +629,6 @@ O Consort of Vishnu, of immense (wonderful) powers, possessed of the same charac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -518,14 +654,35 @@ _________________
 परीक्षिद्राजने! ऎल्ल बगॆय सम्पत्तुगळन्नु बयसुववनु प्रतिदिनवू भक्तिभावदिन्द भगवान् लक्ष्मीनारायणरन्नु पूजॆ माडबेकु. एकॆन्दरॆ, अवरिब्बरू समस्त अभिलाषॆगळन्नु ईडेरिसुववरु हागू श्रेष्ठतमराद वरदायकरु. ॥9॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+प्रकर्षेण भवन्त्याभ्याम् इति प्रभवौ ॥९-११॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 यदि सर्व-सम्पदः इच्छेत् कामयेच् चेदेवं श्रियं लक्ष्मीं विष्णुं च आशिषां प्रभवौ प्रभवन्त्य्-आभ्याम् इति प्रभवौ उभौ भक्त्या सम्यक् पूजयेत् ॥ ९ ॥
 </details>
+</details>
 
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-प्रकर्षेण भवन्त्याभ्याम् इति प्रभवौ ॥९-११॥
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śriyam* — the goddess of fortune; *viṣṇum* — Lord Viṣṇu; *ca* — and; *vara*-*dau* — the bestowers of benedictions; *āśiṣām* — of blessings; *prabhavau* — the sources; *ubhau* — both; *bhaktyā* — with devotion; *sampūjayet* — should worship; *nityam* — daily; *yadi* — if; *icchet* — desires; *sarva* — all; *sampadaḥ* — opulences.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**If one desires all opulences, his duty is to daily worship Lord Viṣṇu with His wife, Lakṣmī. With great devotion one should worship Him according to the above-mentioned process. Lord Viṣṇu and the goddess of fortune are an immensely powerful combination. They are the bestowers of all benedictions and the sources of all good fortune. Therefore the duty of everyone is to worship Lakṣmī-Nārāyaṇa.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Lakṣmī-Nārāyaṇa — Lord Viṣṇu and mother Lakṣmī — are always situated in everyone’s heart (*īśvaraḥ sarva-bhūtānāṁ hṛd-deśe ’rjuna tiṣṭhati*). However, because nondevotees do not realize that Lord Viṣṇu stays with His eternal consort, Lakṣmī, within the hearts of all living entities, they are not endowed with the opulence of Lord Viṣṇu. Unscrupulous men sometimes address a poor man as *daridra-nārāyaṇa,* or “poor Nārāyaṇa.” This is most unscientific. Lord Viṣṇu and Lakṣmī are always situated in everyone’s heart, but this does not mean that everyone is Nārāyaṇa, especially not those in poverty. This is a most abominable term to use in connection with Nārāyaṇa. Nārāyaṇa never becomes poor, and therefore He can never be called *daridra-nārāyaṇa.* Nārāyaṇa is certainly situated in everyone’s heart, but He is neither poor nor rich. Only unscrupulous persons who do not know the opulence of Nārāyaṇa try to afflict Him with poverty.
+</details>
 </details>
 </details>
 
@@ -563,14 +720,30 @@ _________________
 अनन्तर भक्तिभावदिन्द नम्रवागि श्रीभगवन्तनिगॆ साष्टाङ्ग नमस्कार माडबेकु. हिन्दॆ हेळिद मन्त्रवन्नु हत्तुबारि जपिसबेकु. मत्तॆ ई कॆळगिन स्तोत्रवन्नु पारायण माडबेकु. ॥10॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+प्रणमेदिति ॥ स्पष्टम् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 भक्त्या प्रह्वेण नम्रेण शिरसेति शेषः, चेतसा च दण्डवद् भूमौ प्रणमेत्, ततो मन्त्रम्, ओं नमो भगवते महानुभावाय महा-विभूति-पतये इति मन्त्रं दश-वारं जपेत् ततो वक्ष्यमाणं स्तोत्रम् उदीरयेत् पठेत् ॥ १० ॥
 </details>
+</details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-प्रणमेदिति ॥ स्पष्टम् ।
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*praṇamet* — should offer obeisances; *daṇḍa*-*vat* — like a stick; *bhūmau* — on the ground; *bhakti* — through devotion; *prahveṇa* — humble; *cetasā* — with a mind; *daśa*-*vāram* — ten times; *japet* — should utter; *mantram* — the *mantra*; *tataḥ* — then; *stotram* — prayer; *udīrayet* — should chant.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**One should offer obeisances unto the Lord with a mind humbled through devotion. While offering daṇḍavats by falling on the ground like a rod, one should chant the above mantra ten times. Then one should chant the following prayer.**
+</details>
 </details>
 </details>
 
@@ -583,8 +756,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -613,11 +784,6 @@ You are both Lords of the Universe, the highest (First) cause of the world; She 
 ओ लक्ष्मीनारायणरे! नीविब्बरू सर्वव्यापकरू हागू इडी जगत्तिगॆ मूलकारणरू आगिद्दीरि. आदरॆ निमगॆ बेरॊन्दु कारणविल्ल. भगवन्ता! मातॆ लक्ष्मियु निन्न मायाशक्तिये आगिरुवळु. अवळु स्वयं अव्यक्त प्रकृतियू आगिरुवळु. अवळन्नु दाटुवुदु अतिकष्टवु. ॥11॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तम् एवाह - युवाम् इति । युवां विश्वस्य विभू, विभुश् च विभ्वी च विभू, 'पुमान् स्त्रियत्य्' एकशेषः, जगतः परं कारणं स्वयं कारणान्तर-रहित-कारण-भूतौ इत्य् अर्थः । इयं लक्ष्मीः प्रकृतिः, "स्त्री-नाम्नी लक्ष्मीर् मैत्रेय" इत्य् उक्त-प्रकारेण प्रकृत्य्-आदि-स्त्री-नामक-पदार्थ-विभूति-मत्त्वात् प्रकृतिर् इत्य् उच्यते । प्रकृति-पुरुषादि-पदार्थानां स्त्री-पुंस्-आत्मकानां तयोर् विभूतित्व-वर्णनात्मकम् इदं स्तोत्रं विभूति-भूतां प्रकृतिं विशिनष्टि, सूक्ष्मा कारणावस्थायां निरतिशय-सूक्ष्मा दुरवबोध-स्वरूपा वा माया आश्चर्य-रूपा शक्तिः कार्योपयुक्ता भगवद्-अपृथक्-सिद्ध-विशेषण-भूता दुरत्यया भगवद्-अप्रपन्नैर् अनति-लङ्घ्या, कथं भगवद्-विभूति-भूतायाः प्रकृतेर् लक्ष्मी-विभूतित्वम् इति न शङ्कनीयं कृत्स्नस्य कार्य-कारणात्मकस्य जगत उभयोर् अपि विशेषणत्वात् ॥ ११ ॥
-</details>
-
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
 
 अन्तर्यामी तु यज्ञादेर् विष्णुर् इज्यादिना रमा ।
@@ -633,6 +799,21 @@ You are both Lords of the Universe, the highest (First) cause of the world; She 
 इज्या यज्ञाभिनिवर्तकः पुरुष-व्यापारो भावनाख्यः । क्रिया लौकिकी ॥१२॥ प्रत्ययो नाम-रूपयोः प्रकाशकः । अपाश्रयस् तयोर् आधारः ॥१३॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+युवामिति ॥ युवां विश्वस्य सर्वस्य जगतः विभू स्वामिनौ परं मुख्यं कारणं च युवामेव इयं लक्ष्मीरेव सूक्ष्मा दुर्ज्ञेया प्रकृतिः इयमेव दुरत्यया अनुल्लङ्घ्या मायारूपा शक्तिः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तम् एवाह - युवाम् इति । युवां विश्वस्य विभू, विभुश् च विभ्वी च विभू, 'पुमान् स्त्रियत्य्' एकशेषः, जगतः परं कारणं स्वयं कारणान्तर-रहित-कारण-भूतौ इत्य् अर्थः । इयं लक्ष्मीः प्रकृतिः, "स्त्री-नाम्नी लक्ष्मीर् मैत्रेय" इत्य् उक्त-प्रकारेण प्रकृत्य्-आदि-स्त्री-नामक-पदार्थ-विभूति-मत्त्वात् प्रकृतिर् इत्य् उच्यते । प्रकृति-पुरुषादि-पदार्थानां स्त्री-पुंस्-आत्मकानां तयोर् विभूतित्व-वर्णनात्मकम् इदं स्तोत्रं विभूति-भूतां प्रकृतिं विशिनष्टि, सूक्ष्मा कारणावस्थायां निरतिशय-सूक्ष्मा दुरवबोध-स्वरूपा वा माया आश्चर्य-रूपा शक्तिः कार्योपयुक्ता भगवद्-अपृथक्-सिद्ध-विशेषण-भूता दुरत्यया भगवद्-अप्रपन्नैर् अनति-लङ्घ्या, कथं भगवद्-विभूति-भूतायाः प्रकृतेर् लक्ष्मी-विभूतित्वम् इति न शङ्कनीयं कृत्स्नस्य कार्य-कारणात्मकस्य जगत उभयोर् अपि विशेषणत्वात् ॥ ११ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 युवाम् इति सार्धकम् । परात्परयोर् अपि तयोर् जगत्-कारणत्वे हेतुम् आह—इयं हीति । प्रकृतिर् निजांशाभासेनेति भावः ॥११॥**_तस्या इति । सात्वत-तन्त्रे—विष्णोस् तु त्रीणि रूपाणि इत्य् आदेः । तथैवाह—त्वम् इत्य्-आदि ॥१२-१३॥_**
@@ -640,9 +821,15 @@ You are both Lords of the Universe, the highest (First) cause of the world; She 
 > —ओ)०(ओ—
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-युवामिति ॥ युवां विश्वस्य सर्वस्य जगतः विभू स्वामिनौ परं मुख्यं कारणं च युवामेव इयं लक्ष्मीरेव सूक्ष्मा दुर्ज्ञेया प्रकृतिः इयमेव दुरत्यया अनुल्लङ्घ्या मायारूपा शक्तिः ।
+*yuvām* — both of you; *tu* — indeed; *viśvasya* — of the universe; *vibhū* — the proprietors; *jagataḥ* — of the universe; *kāraṇam* — the cause; *param* — supreme; *iyam* — this; *hi* — certainly; *prakṛtiḥ* — energy; *sūkṣmā* — difficult to understand; *māyā*-*śaktiḥ* — the internal energy; *duratyayā* — difficult to overcome.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**My Lord Viṣṇu and mother Lakṣmī, goddess of fortune, you are the proprietors of the entire creation. Indeed, you are the cause of the creation. Mother Lakṣmī is extremely difficult to understand because she is so powerful that the jurisdiction of her power is difficult to overcome. Mother Lakṣmī is represented in the material world as the external energy, but actually she is always the internal energy of the Lord.**
+</details>
 </details>
 </details>
 
@@ -680,14 +867,30 @@ _________________
 प्रभो! नीनु आ महामायॆय अधीश्वरनागिरुवॆ मत्तु नीनु स्वयं परमपुरुषनू आगिरुवॆ. नीनु समस्त यज्ञगळे आगिद्दु अवळु यज्ञ क्रियॆयागिरुवळु. नीनु फलद भोक्ता आगिद्दु, अवळु अदन्नु उत्पन्नगॊळिसुव क्रियॆयागिद्दाळॆ. ॥12॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तस्या इति ॥ तस्या प्रकृतेरधीश्वरः नियन्ता परः पुरुषः साक्षात्त्वमेव त्वं सर्वयज्ञमूर्त्तिः इयं लक्ष्मीः इज्या यज्ञनिर्वर्त्तकः पुरुषव्यापारो भावनारूपः इयं लौकिकी क्रिया भवान् फलभुग् जीवः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तस्याः प्रकृतेर् अधीश्वरस् त्वम् एव हे पुरुषोत्तम ! त्वम् एव सर्व-यज्ञः, इज्या त्व् इयम् लक्ष्मीः तत्र यज्ञः प्रधान-यागः, इज्या त्व् अङ्ग-भूता दीक्षणीयेष्ट्य् आदिका तथा स्मार्त्त-क्रिया च इयं लक्ष्मीर् एव तादात्म्यम् अत्र तत्-फल-प्रदातृत्वेन तद् आराध्यत्वेन च तद्-विभूतित्व-प्रयुक्तं, तद् एवाह - फलभुग् इति, त्वम् इयं लक्ष्मीश् च यज्ञियं यत् फलं चरु-पुरोडाशादिकं तद् भुङ्क्ते इति तथा यद् वा, क्रियेयं लक्ष्मीः फलभुक्, क्रिया-फल-भोक्ता तु त्वम् इति वान्वयः क्रिया लक्ष्म्याः विभूतिः, कर्ता तु त्वद्-विभूतिर् इत्य् अर्थः ॥ १२ ॥
 </details>
+</details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-तस्या इति ॥ तस्या प्रकृतेरधीश्वरः नियन्ता परः पुरुषः साक्षात्त्वमेव त्वं सर्वयज्ञमूर्त्तिः इयं लक्ष्मीः इज्या यज्ञनिर्वर्त्तकः पुरुषव्यापारो भावनारूपः इयं लौकिकी क्रिया भवान् फलभुग् जीवः ।
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tasyāḥ* — of her; *adhīśvaraḥ* — the master; *sākṣāt* — directly; *tvam* — You; *eva* — certainly; *puruṣaḥ* — the person; *paraḥ* — supreme; *tvam* — You; *sarva*-*yajñaḥ* — personified sacrifice; *ijyā* — worship; *iyam* — this (Lakṣmī); *kriyā* — activities; *iyam* — this; *phala*-*bhuk* — the enjoyer of the fruits; *bhavān* — You.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**My Lord, You are the master of energy, and therefore You are the Supreme Person. You are sacrifice \[yajña\] personified. Lakṣmī, the embodiment of spiritual activities, is the original form of worship offered unto You, whereas You are the enjoyer of all sacrifices.**
+</details>
 </details>
 </details>
 
@@ -724,16 +927,53 @@ This goddess is the manifestation of gunas, and Thou art the cause of manifestat
 तायिलक्ष्मियु मूरुगुणगळ अभिव्यक्तियादरॆ, नीनु अवुगळन्नु व्यक्तगॊळिसुववनू, अवुगळ भोक्तृवू आगिरुवॆ. नीनु समस्त प्राणिगळ आत्मनागिरुवॆ मत्तु लक्ष्मीदेवियु शरीर, इन्द्रियगळु हागू अन्तः करणवागिद्दाळॆ. मातॆयाद लक्ष्मीदेवियु नाम मत्तु रूपवागिद्दरॆ, नीनु नाम-रूप ऎरडर प्रकाशक हागू आधारनागिरुवॆ. ॥13॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तथा गुण-व्यक्तिर् इयं देवी लक्ष्मीः, या सर्व-वस्तु-गता गुणाभिव्यक्तिः सा लक्ष्मीः तद्-विभूतिर् इत्य् अर्थः । भोग्यत्व-भोगोपकरणत्वादि-गुणानां सर्व-वस्तु-गतानाम् अभिव्यञ्जकस् तु भवान् त्वद्-विभूतिर् इत्य् अर्थः तथा गुणभुग् भवान्, भुक्तिस् त्व् इयं देवी इत्य् अपि बोध्यम् त्वं सर्व-शरीरिणाम् आत्मा शरीरं यस्य तादृशः, सर्व-शरीरिणो जीवास् त्वद्-विभूति-भूताः, श्रीर् लक्ष्मीः सर्वेन्द्रिय-बुद्धि-रूपा तद्-विभूतिमती इत्य् अर्थः तथा नाम-रूपे भगवती लक्ष्मीः, प्रत्ययः नाम-रूप-विषयकः प्रकाशः, अपाश्रयः आधारः, नाम-रूपयोर् निर्वोढा च त्वम् इत्य् अर्थः ॥ १३ ॥
-</details>
-
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 गुणेति ॥ इयं देवी गुणानां व्यक्तिः भवांश्च गुणानां व्यञ्जकः कालः गुणभुक् विराट् त्वं हि सर्वशरीरी सर्वजीवरूपः आत्मा श्रीश्च शरीरेन्द्रियाशयरूपा । स्त्रीत्वमार्षम् ।
 
 नामेति अर्द्धम् ॥ नामरूपे भगवती लक्ष्मीः प्रत्ययो नामरूपयोः प्रकाशः अपाश्रयः तयोराधारश्च त्वम् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तथा गुण-व्यक्तिर् इयं देवी लक्ष्मीः, या सर्व-वस्तु-गता गुणाभिव्यक्तिः सा लक्ष्मीः तद्-विभूतिर् इत्य् अर्थः । भोग्यत्व-भोगोपकरणत्वादि-गुणानां सर्व-वस्तु-गतानाम् अभिव्यञ्जकस् तु भवान् त्वद्-विभूतिर् इत्य् अर्थः तथा गुणभुग् भवान्, भुक्तिस् त्व् इयं देवी इत्य् अपि बोध्यम् त्वं सर्व-शरीरिणाम् आत्मा शरीरं यस्य तादृशः, सर्व-शरीरिणो जीवास् त्वद्-विभूति-भूताः, श्रीर् लक्ष्मीः सर्वेन्द्रिय-बुद्धि-रूपा तद्-विभूतिमती इत्य् अर्थः तथा नाम-रूपे भगवती लक्ष्मीः, प्रत्ययः नाम-रूप-विषयकः प्रकाशः, अपाश्रयः आधारः, नाम-रूपयोर् निर्वोढा च त्वम् इत्य् अर्थः ॥ १३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*guṇa*-*vyaktiḥ* — the reservoir of qualities; *iyam* — this; *devī* — goddess; *vyañjakaḥ* — manifester; *guṇa*-*bhuk* — the enjoyer of the qualities; *bhavān* — You; *tvam* — You; *hi* — indeed; *sarva*-*śarīrī* *ātmā* — the Supersoul of all living entities; *śrīḥ* — the goddess of fortune; *śarīra* — the body; *indriya* — senses; *āśayāḥ* — and the mind; *nāma* — name; *rūpe* — and form; *bhagavatī* — Lakṣmī; *pratyayaḥ* — the cause of manifestation; *tvam* — You; *apāśrayaḥ* — the support.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Mother Lakṣmī, who is here, is the reservoir of all spiritual qualities, whereas You manifest and enjoy all these qualities. Indeed, You are actually the enjoyer of everything. You live as the Supersoul of all living entities, and the goddess of fortune is the form of their bodies, senses and minds. She also has a holy name and form, whereas You are the support of all such names and forms and the cause for their manifestation.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Madhvācārya, the *ācārya* of the Tattvavādīs, has described this verse in the following way: “Viṣṇu is described as *yajña* personified, and mother Lakṣmī is described as spiritual activities and the original form of worship. In fact, they represent spiritual activities and the Supersoul of all *yajña.* Lord Viṣṇu is the Supersoul even of Lakṣmīdevī, but no one can be the Supersoul of Lord Viṣṇu, for Lord Viṣṇu Himself is the spiritual Supersoul of everyone.”
+
+According to Madhvācārya, there are two *tattvas,* or factors. One is independent, and the other is dependent. The first *tattva* is the Supreme Lord, Viṣṇu, and the second is the *jīva-tattva.* Lakṣmīdevī, being dependent on Lord Viṣṇu, is sometimes counted among the *jīvas.* The Gauḍīya Vaiṣṇavas, however, describe Lakṣmīdevī in accordance with the following two verses from the *Prameya-ratnāvalī* of Baladeva Vidyābhūṣaṇa. The first verse is a quotation from the *Viṣṇu Purāṇa.*
+
+*nityaiva sā jagan-mātā  
+viṣṇoḥ śrīr anapāyinī  
+yathā sarva-gato viṣṇus  
+tathaiveyaṁ dvijottama*
+
+*viṣṇoḥ syuḥ śaktayas tisras  
+tāsu yā kīrtitā parā  
+saiva śrīs tad-abhinneti  
+prāha śiṣyān prabhur mahān*
+
+“O best of the *brāhmaṇas,* Lakṣmījī is the constant companion of the Supreme Personality of Godhead, Viṣṇu, and therefore she is called *anapāyinī.* She is the mother of all creation. As Lord Viṣṇu is all-pervading, His spiritual potency, mother Lakṣmī, is also all-pervading. Lord Viṣṇu has three principal potencies — internal, external and marginal. Śrī Caitanya Mahāprabhu has accepted *parā-śakti,* the spiritual energy of the Lord, as being identical with the Lord. Thus she is also included in the independent *viṣṇu-tattva.*”
+
+In the *Kānti-mālā* commentary on the *Prameya-ratnāvalī* there is this statement: *nanu kvacit nitya-mukta jīvatvaṁ lakṣmyāḥ svīkṛtaṁ, tatrāha-prāheti;* *nityaiveti padye sarva-vyāpti-kathanena kalākāṣṭhety ādi-padya-dvaye, śuddho ’pīty uktā ca mahāprabhunā svaśiṣyān prati lakṣmyā bhagavad-advaitam upadiṣṭam; kvacid yat tasyās tu dvaitam uktaṁ, tat tu tad-āviṣṭa-nitya-mukta jīvam ādāya saṅgatamas tu.* “Although some authoritative Vaiṣṇava disciplic successions count the goddess of fortune among the ever-liberated living entities (*jīvas*) in Vaikuṇṭha, Śrī Caitanya Mahāprabhu, in accordance with the statement in the *Viṣṇu Purāṇa,* has described Lakṣmī as being identical with the *viṣṇu-tattva.* The correct conclusion is that the descriptions of Lakṣmī as being different from Viṣṇu are stated when an eternally liberated living entity is imbued with the quality of Lakṣmī; they do not pertain to mother Lakṣmī, the eternal consort of Lord Viṣṇu.”
+</details>
 </details>
 </details>
 
@@ -746,8 +986,6 @@ This goddess is the manifestation of gunas, and Thou art the cause of manifestat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -770,6 +1008,13 @@ As truly as Thou art the most Supreme Being bestowing on the three worlds all bl
 प्रभो! निन्न कीर्तियु पवित्रवादुदु. नीविब्बरू मूरु लोकगळिगू वरदायकराद परमेश्वररागिरुविरि. आद्दरिन्द नन्न दॊड्ड-दॊड्ड आसॆ-आकाङ्क्षॆगळॆल्लवू निम्म कृपॆयिन्द ईडेरलि. ॥14॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+यथेति ॥ यथा युवां त्रिलोकस्य वरप्रदौ परमेष्ठिनौ परमेश्वरौ च तथा हे उत्तमश्लोक ! मे मम महाशिषः महान्तोऽपि मनोरथाः सत्याः सन्तु ।
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 परमेष्ठिनौ परमेश्वरौ ॥१४॥
@@ -777,9 +1022,15 @@ As truly as Thou art the most Supreme Being bestowing on the three worlds all bl
 > —ओ)०(ओ—
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-यथेति ॥ यथा युवां त्रिलोकस्य वरप्रदौ परमेष्ठिनौ परमेश्वरौ च तथा हे उत्तमश्लोक ! मे मम महाशिषः महान्तोऽपि मनोरथाः सत्याः सन्तु ।
+*yathā* — since; *yuvām* — both of you; *tri*-*lokasya* — of the three worlds; *vara*-*dau* — givers of benedictions; *parame*-*ṣṭhinau* — the supreme rulers; *tathā* — therefore; *me* — my; *uttama*-*śloka* — O Lord, who are praised with excellent verses; *santu* — may become; *satyāḥ* — fulfilled; *mahā*-*āśiṣaḥ* — great ambitions.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**You are both the supreme rulers and benedictors of the three worlds. Therefore, my Lord, Uttamaśloka, may my ambitions be fulfilled by Your grace.**
+</details>
 </details>
 </details>
 
@@ -792,8 +1043,6 @@ As truly as Thou art the most Supreme Being bestowing on the three worlds all bl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -816,18 +1065,6 @@ Having thus praised the generous Lord of Sri Lakshmi together with Lakshmi and h
 महाराज परीक्षितने! हीगॆ परम वरप्रदराद लक्ष्मीनारायणरन्नु स्तोत्रमाडि, नैवेद्यवन्नु तॆगॆदिट्टु, आचमन माडि देवदेवियरन्नु पूजिसबेकु. ॥15॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं तौ स्तुत्वा तयोर् उक्त-धर्म-वैशिष्ट्यवत्-प्रार्थनाया अपि सत्यत्वं प्रतिजानीते - यथेति । युवां यथा त्रि-लोकस्य वरदौ परमेष्ठिनौ च यथेदम् असत्यं न भवतीति भावः । हे उत्तम-श्लोक ! तथा ममाशिषः त्वद्-विषय-प्रार्थनाः सर्वाः सत्यास् सन्तु श्रिया लक्ष्म्या सह सहितं श्री-निवासं वर-प्रदम् इत्यम् अभिष्टूय तत आवाहित-भगवत्-सकाशाद् उपहरणम् अविशिष्टं पूजा-द्रव्यं निस्-सार्य अपनीय भगवते आचमनं समर्प्य सम्यक् पुनर् अर्चयेत् ॥ १४-१५॥
-</details>
-
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-तन् निःसार्य मिर्माल्यापसारणं कृत्वा ॥१५॥
-
-> —ओ)०(ओ—
-</details>
-
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 इतीति ॥ वरदं
@@ -841,6 +1078,34 @@ Having thus praised the generous Lord of Sri Lakshmi together with Lakshmi and h
 २३ ॥ अर्चेदित्यर्द्धम् ॥ एवं नियममास्थितः सन् देवं भक्त्या अहरहरर्चेत् ।  
 २४ ॥ उद्वास्येति ॥ देवं भगवन्तं स्वे धाम्नि उद्वास्य संहारमुद्रया विसर्ज्य तन्निवेदितमग्रत इति ण्यन्लोपे पञ्चमी । अग्रभागं यथोचितं विभज्य तत आत्मविशुद्ध्यर्थं तथा सर्वकामानाम् स्वयंमद्यात् ।  
 २५ ॥ एतेनेति ॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं तौ स्तुत्वा तयोर् उक्त-धर्म-वैशिष्ट्यवत्-प्रार्थनाया अपि सत्यत्वं प्रतिजानीते - यथेति । युवां यथा त्रि-लोकस्य वरदौ परमेष्ठिनौ च यथेदम् असत्यं न भवतीति भावः । हे उत्तम-श्लोक ! तथा ममाशिषः त्वद्-विषय-प्रार्थनाः सर्वाः सत्यास् सन्तु श्रिया लक्ष्म्या सह सहितं श्री-निवासं वर-प्रदम् इत्यम् अभिष्टूय तत आवाहित-भगवत्-सकाशाद् उपहरणम् अविशिष्टं पूजा-द्रव्यं निस्-सार्य अपनीय भगवते आचमनं समर्प्य सम्यक् पुनर् अर्चयेत् ॥ १४-१५॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+तन् निःसार्य मिर्माल्यापसारणं कृत्वा ॥१५॥
+
+> —ओ)०(ओ—
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*iti* — thus; *abhiṣṭūya* — offering prayers; *vara*-*dam* — who bestows benedictions; *śrī*-*nivāsam* — unto Lord Viṣṇu, the abode of the goddess of fortune; *śriyā* *saha* — with Lakṣmī; *tat* — then; *niḥsārya* — removing; *upaharaṇam* — the paraphernalia for worship; *dattvā* — after offering; *ācamanam* — water for washing the hands and mouth; *arcayet* — one should worship.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śrī Śukadeva Gosvāmī continued: Thus one should worship Lord Viṣṇu, who is known as Śrīnivāsa, along with mother Lakṣmī, the goddess of fortune, by offering prayers according to the process mentioned above. After removing all the paraphernalia of worship, one should offer them water to wash their hands and mouths, and then one should worship them again.**
+</details>
 </details>
 </details>
 
@@ -875,9 +1140,25 @@ Then with a heart submissive with devotion she should sing the praises of Hari; 
 अनन्तर भक्तिभरितवाद हृदयदिन्द भगवन्तनन्नु स्तुतिसुत्ता, यज्ञावशेषवन्नु मूसिनोडि पुनः भगवन्तनन्नु पूजिसबेकु. ॥16॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 ततः पुनः स्तोत्रेण स्तुवानाः स्तोत्रं कुर्वाणाः भक्ति-कृत-प्रह्वी-भावेन चेतसा यज्ञोच्छिष्टम् आघ्राय पुनर् अपि हरिम् अर्चयेत् ॥ १६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tataḥ* — then; *stuvīta* — one should praise; *stotreṇa* — with prayers; *bhakti* — with devotion; *prahveṇa* — humble; *cetasā* — with a mind; *yajña*-*ucchiṣṭam* — the remnants of sacrifice; *avaghrāya* — smelling; *punaḥ* — again; *abhyarcayet* — one should worship; *harim* — Lord Viṣṇu.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Thereafter, with devotion and humility, one should offer prayers to the Lord and mother Lakṣmī. Then one should smell the remnants of the food offered and then again worship the Lord and Lakṣmījī.**
+</details>
 </details>
 </details>
 
@@ -891,8 +1172,6 @@ Then with a heart submissive with devotion she should sing the praises of Hari; 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -916,14 +1195,35 @@ She should in great devotion bow to the husband regarding him as the Supreme Bei
 भगवन्तन पूजॆय बळिक तन्न पतियन्ने साक्षात् भगवन्तनॆन्दु तिळिदु परमप्रेमदिन्द अवन प्रियवाद वस्तुगळन्नु सेवारूपदल्लि समर्पिसबेकु. हागॆये तन्न पत्निगॆ प्रियवाद पदार्थगळन्नु तन्दु आकॆगॆ कॊडुवुदु मत्तु आकॆय सण्ण-पुट्ट ऎल्लरीतिय कॆलसगळन्नु माडिकॊडुवुदु पतिय कर्तव्यवागिदॆ. ॥17॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+महा-पुरुष-चेतसा ईश्वर-बुद्ध्योपनमेद् भजेत् । पतिश् च स्वयं प्रेम-शीलः सन् पत्न्याः कर्माणि बिभृयात्, तद्-अनुकूलो भवेद् इत्य् अर्थः ॥१७॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 महा-पुरुष-चेतसा ईश्वर-बुद्ध्या परया भक्त्या तैस् तैः प्रियैर् वस्तुभिश् च पतिम् उपनमेत् भजेत् पतिर् अपि भार्यायां स्वयं प्रेम-शीलस् सन् पत्न्याः कर्माणि सर्वाणि बिभृयात् पोषयेत्, उक्त-धर्मानुकूलो भवेद् इत्य् अर्थः ॥ १७ ॥
 </details>
+</details>
 
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-महा-पुरुष-चेतसा ईश्वर-बुद्ध्योपनमेद् भजेत् । पतिश् च स्वयं प्रेम-शीलः सन् पत्न्याः कर्माणि बिभृयात्, तद्-अनुकूलो भवेद् इत्य् अर्थः ॥१७॥
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*patim* — the husband; *ca* — and; *parayā* — supreme; *bhaktyā* — with devotion; *mahā*-*puruṣa*-*cetasā* — accepting as the Supreme Person; *priyaiḥ* — dear; *taiḥ* *taiḥ* — by those (offerings); *upanamet* — should worship; *prema*-*śīlaḥ* — being affectionate; *svayam* — himself; *patiḥ* — the husband; *bibhṛyāt* — should execute; *sarva*-*karmāṇi* — all activities; *patnyāḥ* — of the wife; *ucca*-*avacāni* — high and low; *ca* — also.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Accepting her husband as the representative of the Supreme Person, a wife should worship him with unalloyed devotion by offering him prasāda. The husband, being very pleased with his wife, should engage himself in the affairs of his family.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The family relationship of husband and wife should be established spiritually according to the process mentioned above.
+</details>
 </details>
 </details>
 
@@ -936,8 +1236,6 @@ She should in great devotion bow to the husband regarding him as the Supreme Bei
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -960,14 +1258,35 @@ Done even by either of the couple this is fruitful to both; if the wife is incap
 परीक्षितने! पति-पत्नियरल्लि यारादरॊब्बरु यावुदे कॆलस माडिदरॆ अदर फलवु इब्बरिगू उण्टागुवुदु. अदक्कागि पत्नियु अनिवार्य कारणदिन्द ई व्रतवन्नु माडलु अयोग्यळादाग पतिये एकाग्रचित्तदिन्द इदन्नु अनुष्ठानमाडबेकु. ॥18॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+यतो दम्-पत्योर् मध्ये एकतरेण कृतम् उभयोर् अपि भवति ॥१८॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 एवम् अन्योन्यानुकूल्ये कारणम् आह कृतम् इति । दम्पत्योर् अन्यतरेणापि कृतं कर्म उभयोर् अपि फलदं भवति, यतस् ततो ऽन्योन्यानुकूल्येन भाव्यम् इति भावः ॥ १८ ॥
 </details>
+</details>
 
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-यतो दम्-पत्योर् मध्ये एकतरेण कृतम् उभयोर् अपि भवति ॥१८॥
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*kṛtam* — executed; *ekatareṇa* — by one; *api* — even; *dam*-*patyoḥ* — of the wife and husband; *ubhayoḥ* — of both; *api* — still; *patnyām* — when the wife; *kuryāt* — he should execute; *anarhāyām* — is unable; *patiḥ* — the husband; *etat* — this; *samāhitaḥ* — with attention.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Between the husband and wife, one person is sufficient to execute this devotional service. Because of their good relationship, both of them will enjoy the result. Therefore if the wife is unable to execute this process, the husband should carefully do so, and the faithful wife will share the result.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The relationship between husband and wife is firmly established when the wife is faithful and the husband sincere. Then even if the wife, being weaker, is unable to execute devotional service with her husband, if she is chaste and sincere she shares half of her husband’s activities.
+</details>
 </details>
 </details>
 
@@ -981,8 +1300,6 @@ Done even by either of the couple this is fruitful to both; if the wife is incap
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1010,21 +1327,37 @@ _________________
 इदु भगवान् विष्णुविन व्रतवागिदॆ. इदन्नु माडलु नियमवन्नु स्वीकरिसिद बळिक नडुविनल्लि ऎन्दू बिडबारदु. ई नियमवन्नु स्वीकरिसिदवनु प्रतिदिनवू मालॆ, गन्ध, नैवेद्य, आभूषण मुन्तादवुगळिन्द भक्तिपूर्वकवागि ब्राह्मण-सुवासिनियरन्नु पूजिसि, भगवान् विष्णुवन्नू पूजिसबेकु. ॥19॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-अत एव पत्न्याम् अनर्हायाम् अशक्तायां सत्यां पतिर् एव एतद् व्रतं समाहितः समाहित-चित्तस् सन् कुर्यात्, पत्न्यशक्ता चेत् कर्तुं भर्ता कुर्याद् इत्य् अर्थः । विष्णोर् इदं व्रतं बिभ्रत् केनापि हेतुना न विहन्यात्, अन्तरितं न कुर्यात् विप्रान्, वीरवतीः, पुत्रवतीः, जीवत्-भर्तृकाश् च स्त्रियः स्रगादिभिः अहरहः एवं व्रतम् आस्थितः पुमान् अभ्यर्चयेत् ॥ १९ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 न विहन्यान् न विच्छिन्द्यात् ॥१९॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+अत एव पत्न्याम् अनर्हायाम् अशक्तायां सत्यां पतिर् एव एतद् व्रतं समाहितः समाहित-चित्तस् सन् कुर्यात्, पत्न्यशक्ता चेत् कर्तुं भर्ता कुर्याद् इत्य् अर्थः । विष्णोर् इदं व्रतं बिभ्रत् केनापि हेतुना न विहन्यात्, अन्तरितं न कुर्यात् विप्रान्, वीरवतीः, पुत्रवतीः, जीवत्-भर्तृकाश् च स्त्रियः स्रगादिभिः अहरहः एवं व्रतम् आस्थितः पुमान् अभ्यर्चयेत् ॥ १९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 न विहन्यान् न विच्छिन्द्यात् । अग्रत इति ल्यब्-लोपे पञ्चमी अग्र-भागं यथोचितं विभज्येत्य् अर्थः ॥१९॥
 
 > —ओ)०(ओ—
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*viṣṇoḥ* — of Lord Viṣṇu; *vratam* — vow; *idam* — this; *bibhrat* — executing; *na* — not; *vihanyāt* — should break; *kathañcana* — for any reason; *viprān* — the *brāhmaṇas*; *striyaḥ* — women; *vīra*-*vatīḥ* — who have their husband and sons; *srak* — with garlands; *gandha* — sandalwood; *bali* — offerings of food; *maṇḍanaiḥ* — and with ornaments; *arcet* — one should worship; *ahaḥ*-*ahaḥ* — daily; *bhaktyā* — with devotion; *devam* — Lord Viṣṇu; *niyamam* — the regulative principles; *āsthitā* — following; *udvāsya* — placing; *devam* — the Lord; *sve* — in His own; *dhāmni* — resting place; *tat* — to Him; *niveditam* — what was offered; *agrataḥ* — after dividing first among the others; *adyāt* — one should eat; *ātma*-*viśuddhi*-*artham* — for self-purification; *sarva*-*kāma* — all desires; *samṛddhaye* — for fulfilling.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**One should accept this viṣṇu-vrata, which is a vow in devotional service, and should not deviate from its execution to engage in anything else. By offering the remnants of prasāda, flower garlands, sandalwood pulp and ornaments, one should daily worship the brāhmaṇas and worship women who peacefully live with their husbands and children. Every day the wife must continue following the regulative principles to worship Lord Viṣṇu with great devotion. Thereafter, Lord Viṣṇu should be laid in His bed, and then one should take prasāda. In this way, husband and wife will be purified and will have all their desires fulfilled.**
+</details>
 </details>
 </details>
 
@@ -1037,8 +1370,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1064,14 +1395,17 @@ _________________
 अदादनन्तर श्रीभगवन्तनन्नु अवन धामक्कॆ बिजयमाडिसि उद्वासनॆ माडबेकु. बळिक आत्मशुद्धिगागि मत्तु समस्त अभिलाषॆगळ पूर्तिगागि मॊदले अवनिगॆ नैवेद्यमाडिद प्रसादवन्नु सेविसबेकु. ॥20॥
 </details>
 
+<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
+
+[^२८]: सर्व-काम-र्द्धये तथा।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 ततो देवं भगवन्तं स्वे धाम्नि स्वस्थाने हृदादाव् इत्य् अर्थः, उद्-वास्य अग्रतः तस्मै भगवते निवेदितं हविः आत्मनो विशुद्ध्य्-अर्थं सर्व-काम-प्राप्त्य्-अर्थं च अद्याद् अश्नीयात् ॥ २० ॥
 </details>
-
-<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
-
-[^२८]: सर्व-काम-र्द्धये तथा।
 </details>
 </details>
 
@@ -1084,8 +1418,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1108,21 +1440,37 @@ According to this course of worship she should observe the vow for twelve months
 साध्वियाद पत्नियु ई विधियन्तॆ हन्नॆरडु तिङ्गळकाल (ऒन्दु वर्ष) ई व्रतवन्नु आचरणॆ माडि कार्तिक मासद अमावास्यॆगॆ उद्यापन सम्बन्धी उपवास मत्तु पूजनादिगळन्नु माडबेकु. ॥21॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-अनेन उक्तेन पूजा-विधानेन द्वादशमासान् हायनं वत्सरं नीत्वा कार्तिके मासि चरमे अहनि उपचरेत् व्रतोद्यापनाङ्गम् उपचारं कुर्यात् । द्वादशमासान् इत्य् उक्ते कदाचित् तन्मध्ये मलमासे सति तेन सह द्वादशसङ्ख्यायां सत्यां शुद्धस्यैकस्य त्यागः स्यात्, हायनम् इत्य् उक्ते तन्मध्यपातिनस् तस्यापि प्रसङ्गः स्यात्, तद् उभयं वारयितुं द्वादशमासान् सम्वत्सरम् इत्य् उभयोर् ग्रहणम् ॥ २१ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 द्वादश-मासान् इत्य् उक्ते कदाचित् तन्-मध्ये मल-मासे सति, तेन सह द्वादश सङ्ख्यायां सत्यां शुद्धस्यैकस्य त्यागः स्यात् । हायनम् इत्य् उक्ते तन् मध्य-पतितस्य तस्यापि प्रसङ्गः स्यात् । तद् उभयं वारयितुम् उभयम् उक्तम् । उपचरेद् उपवसेत् ॥२१॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+अनेन उक्तेन पूजा-विधानेन द्वादशमासान् हायनं वत्सरं नीत्वा कार्तिके मासि चरमे अहनि उपचरेत् व्रतोद्यापनाङ्गम् उपचारं कुर्यात् । द्वादशमासान् इत्य् उक्ते कदाचित् तन्मध्ये मलमासे सति तेन सह द्वादशसङ्ख्यायां सत्यां शुद्धस्यैकस्य त्यागः स्यात्, हायनम् इत्य् उक्ते तन्मध्यपातिनस् तस्यापि प्रसङ्गः स्यात्, तद् उभयं वारयितुं द्वादशमासान् सम्वत्सरम् इत्य् उभयोर् ग्रहणम् ॥ २१ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 चरमेऽहनि पौर्णमास्याम् ॥२१॥
 
 > —ओ)०(ओ—
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*etena* — with this; *pūjā*-*vidhinā* — regulated worship; *māsān* *dvādaśa* — twelve months; *hāyanam* — a year; *nītvā* — after passing; *atha* — then; *uparamet* — should fast; *sādhvī* — the chaste wife; *kārtike* — in Kārttika; *carame* *ahani* — on the final day.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The chaste wife must perform such devotional service continuously for one year. After one year passes, she should fast on the full-moon day in the month of Kārttika \[October-November\].**
+</details>
 </details>
 </details>
 
@@ -1136,8 +1484,6 @@ According to this course of worship she should observe the vow for twelve months
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1161,11 +1507,6 @@ On the following morning she should make Achamana and worship Hari as before and
 अन्दु प्रातः कालवे स्नानमाडि हिन्दिनन्तॆ भगवान् विष्णुवन्नु पूजिसबेकु. अवळ पतियु पाकयज्ञद विधियन्तॆ तुप्पबॆरॆसिद पायसान्नदिन्द अग्नियल्लि हन्नॆरडु आहुतिगळन्नु कॊडबेकु. ॥22॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-उपचारम् एवाह - श्वोभूत इति । श्वोभूते प्रातः अप उपस्पृश्य स्नात्वा पूर्ववद् भगवन्तम् अभ्यर्च्य पयः-श्रुतेन पयसि क्षीरे पक्वेन चरुणा "श्रुतं पाकः" इति निपातितः श्रुत-शब्दः सह-सर्पिषा सर्पस् सहितेन पाक-यज्ञ-विधिना द्वादशैवाहुतीः पतिर् जुहुयात् ॥ २२ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 श्वो-भूते प्रभाते सति । पयसि शृतेन पक्वेन । पाक-यज्ञ-विधानेन पार्वण-स्थाली-पाक-विधानेन ॥२२॥
@@ -1174,6 +1515,27 @@ On the following morning she should make Achamana and worship Hari as before and
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 श्वोभूत इति सार्द्धम् ॥ श्वोभूते कृष्णप्रतिपदि अप उपस्पृश्य पूर्ववत् कृष्णमभ्यर्च्य पाकयज्ञविधानेन गृह्यसूत्रोक्तेन पयःशृतेन घृतपक्वेन सह सर्पिषा सघृतेन चरुणा पतिरेव द्वादशाहुतीर्जुहुयात् । एवकारः स्त्रिया होमेऽनधिकारं सूचयति ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+उपचारम् एवाह - श्वोभूत इति । श्वोभूते प्रातः अप उपस्पृश्य स्नात्वा पूर्ववद् भगवन्तम् अभ्यर्च्य पयः-श्रुतेन पयसि क्षीरे पक्वेन चरुणा "श्रुतं पाकः" इति निपातितः श्रुत-शब्दः सह-सर्पिषा सर्पस् सहितेन पाक-यज्ञ-विधिना द्वादशैवाहुतीः पतिर् जुहुयात् ॥ २२ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śvaḥ*-*bhūte* — on the following morning; *apaḥ* — water; *upaspṛśya* — contacting; *kṛṣṇam* — Lord Kṛṣṇa; *abhyarcya* — worshiping; *pūrva*-*vat* — as previously; *payaḥ*-*śṛtena* — with boiled milk; *juhuyāt* — one should offer; *caruṇā* — with an offering of sweetrice; *saha* — with; *sarpiṣā* — ghee; *pāka*-*yajña*-*vidhānena* — according to the injunctions of the *Gṛhya-sūtras*; *dvādaśa* — twelve; *eva* — indeed; *āhutīḥ* — oblations; *patiḥ* — the husband.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**On the morning of the next day, one should wash oneself, and after worshiping Lord Kṛṣṇa as before, one should cook as one cooks for festivals as stated in the Gṛhya-sūtras. Sweetrice should be cooked with ghee, and with this preparation the husband should offer oblations to the fire twelve times.**
+</details>
 </details>
 </details>
 
@@ -1208,14 +1570,30 @@ Having received the benediction which the delighted brahmins pronounce and devou
 इदाद बळिक ब्राह्मणरु प्रसन्नरागि आशीर्वादगळन्नू कॊट्टरॆ, बहळ आदरदिन्द तलॆतग्गिसि अवन्नु स्वीकरिसबेकु. भक्तिभावदिन्द अवर चरणगळल्लि तलॆयन्निट्टु अवर अनुज्ञॆयन्नु पडॆदु भोजनमाडबेकु.॥23॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+आशिष इति ॥ स्पष्टम् । प्रीतैरित्यनेन प्रथमतस्तेषां भोजनादिकं सूचितम् । क्वचित्पुस्तके तु "ब्राह्मणान् भोजयेद्भक्त्या स्रग्गन्धैर्द्वादशान्विशुः ॥ तेभ्यो दद्यात्तिलान् गाश्च सोदपात्रसमन्वितान् ॥ " इत्येकः श्लोकोऽधिकोऽस्ति ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 द्विजैस् समीरिताः प्रयुक्ताः आशिषः शिरसा धारयन् तेभ्यः प्रणम्य ततस् तद्-अनुज्ञया स्वयं भुञ्जीत ॥ २३ ॥
 </details>
+</details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-आशिष इति ॥ स्पष्टम् । प्रीतैरित्यनेन प्रथमतस्तेषां भोजनादिकं सूचितम् । क्वचित्पुस्तके तु "ब्राह्मणान् भोजयेद्भक्त्या स्रग्गन्धैर्द्वादशान्विशुः ॥ तेभ्यो दद्यात्तिलान् गाश्च सोदपात्रसमन्वितान् ॥ " इत्येकः श्लोकोऽधिकोऽस्ति ।
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*āśiṣaḥ* — blessings; *śirasā* — with the head; *ādāya* — accepting; *dvijaiḥ* — by the *brāhmaṇas*; *prītaiḥ* — who are pleased; *samīritāḥ* — spoken; *praṇamya* — after offering obeisances; *śirasā* — with the head; *bhaktyā* — with devotion; *bhuñjīta* — he should eat; *tat*-*anujñayā* — with their permission.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Thereafter, he should satisfy the brāhmaṇas. When the satisfied brāhmaṇas bestow their blessings, he should devotedly offer them respectful obeisances with his head, and with their permission he should take prasāda.**
+</details>
 </details>
 </details>
 
@@ -1228,8 +1606,6 @@ Having received the benediction which the delighted brahmins pronounce and devou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1255,15 +1631,25 @@ _________________
 मॊदलिगॆ आचार्यनिगॆ भोजन माडिसबेकु. बळिक मौनदिन्द बन्धु-बान्धवरॊन्दिगॆ तानु भोजन माडबेकु. इदादबळिक हवनमाडि मिक्किद तुप्पवन्नु बॆरॆसिद पायसान्नवन्नु पत्निगॆ कॊडबेकु. आ प्रसादवु स्त्रीयळिगॆ सत्पुत्रनन्नू, सौभाग्यवन्नू अनुग्रहिसुवुदु. ॥24॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-ततो बन्धुभिस् सह आचार्यम् अग्रतः पुरः कृत्वा उपवेश्य सु-प्रज-त्व-सौभगत्व-फलकं चरोर् हविः-शेषं पत्न्यै दद्यात् ॥ २४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 सुप्रजास्त्वं सत्-पुत्रत्वम् इत्य् अर्थः । तद् यतस् तं शेषम् ॥२४॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+आचार्यमिति ॥ बन्धुभिः सहितः वाग्यतः धृतमौनः आचार्यम् अग्रतः कृत्वा आचार्याज्ञापुरःसरं यथा भवति तथेत्यर्थः । सुप्रजस्त्वं सत्पुत्रकरं सुसौभगं सौभाग्यकरम् इति चरुविशेषणम् । चरोः शेषं पत्न्यै दद्यात् । यद्वा । तस्य सुप्रजस्त्वं सुसौभगं च स्यात् इति वाक्यान्तरम् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+ततो बन्धुभिस् सह आचार्यम् अग्रतः पुरः कृत्वा उपवेश्य सु-प्रज-त्व-सौभगत्व-फलकं चरोर् हविः-शेषं पत्न्यै दद्यात् ॥ २४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -1277,9 +1663,15 @@ _________________
 > —ओ)०(ओ—
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-आचार्यमिति ॥ बन्धुभिः सहितः वाग्यतः धृतमौनः आचार्यम् अग्रतः कृत्वा आचार्याज्ञापुरःसरं यथा भवति तथेत्यर्थः । सुप्रजस्त्वं सत्पुत्रकरं सुसौभगं सौभाग्यकरम् इति चरुविशेषणम् । चरोः शेषं पत्न्यै दद्यात् । यद्वा । तस्य सुप्रजस्त्वं सुसौभगं च स्यात् इति वाक्यान्तरम् ।
+*ācāryam* — the *ācārya*; *agrataḥ* — first of all; *kṛtvā* — receiving properly; *vāk*-*yataḥ* — controlling speech; *saha* — with; *bandhubhiḥ* — friends and relatives; *dadyāt* — he should give; *patnyai* — to the wife; *caroḥ* — of the oblation of sweetrice; *śeṣam* — the remnant; *su*-*prajāstvam* — which insures good progeny; *su*-*saubhagam* — which insures good fortune.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Before taking his meal, the husband must first seat the ācārya comfortably, and, along with his relatives and friends, should control his speech and offer prasāda to the guru. Then the wife should eat the remnants of the oblation of sweetrice cooked with ghee. Eating the remnants insures a learned, devoted son and all good fortune.**
+</details>
 </details>
 </details>
 
@@ -1294,8 +1686,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1323,10 +1713,20 @@ _________________
 परीक्षितने! भगवन्तन ई पुंसवनव्रतवन्नु विधिवत्तागि अनुष्ठान माडुव पुरुषनिगॆ इल्ले अवन अभीष्ट वस्तुवु दॊरॆयुत्तदॆ. स्त्रीयु ई व्रतवन्नु पालिसुवुदरिन्द सौभाग्य, सम्पत्तु, सन्तान, कीर्ति, मनॆ ऎल्लवू दॊरॆयुत्तदॆ हागू अवळ पतियु दीर्घायुवागुत्तानॆ. ॥25॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+एतदिति ॥ एतद्व्रतं विधिवच्चरित्वा कृत्वा विभोर्भगवतः सकाशादिहैव जन्मनि पुमान् अभीप्सितार्थं लभते । स्त्री तु एतदास्थाय कृत्वा सौभगं सौभाग्यं श्रियं प्रजां जीवतीति जीवः स चासौ पतिश्च तं जीवपतिं दीर्घजीविनं पतिं यशो गृहं च लभेत ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 एवं सविस्तरं व्रतम् उपवर्ण्य तद् अनुष्ठान-फलम् आह - एतद् इति । एतद् विभोः परमात्मनः व्रतं यथाविधि कृत्वा पुमान् इह लोके अभीप्सितार्थं लभते स्त्री तु तद् व्रतम् अनुष्ठाय सौभाग्य-सम्पत्-पुत्र-पति-दीर्घ-जीवन-कीर्ति-गृहान् लभते ॥ २५ ॥
 </details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
@@ -1335,9 +1735,20 @@ _________________
 > —ओ)०(ओ—
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-एतदिति ॥ एतद्व्रतं विधिवच्चरित्वा कृत्वा विभोर्भगवतः सकाशादिहैव जन्मनि पुमान् अभीप्सितार्थं लभते । स्त्री तु एतदास्थाय कृत्वा सौभगं सौभाग्यं श्रियं प्रजां जीवतीति जीवः स चासौ पतिश्च तं जीवपतिं दीर्घजीविनं पतिं यशो गृहं च लभेत ।
+*etat* — this; *caritvā* — performing; *vidhi*-*vat* — according to the injunctions of *śāstra*; *vratam* — vow; *vibhoḥ* — from the Lord; *abhīpsita* — desired; *artham* — object; *labhate* — gets; *pumān* — a man; *iha* — in this life; *strī* — a woman; *ca* — and; *etat* — this; *āsthāya* — performing; *labheta* — can get; *saubhagam* — good fortune; *śriyam* — opulence; *prajām* — progeny; *jīva*-*patim* — a husband with a long duration of life; *yaśaḥ* — good reputation; *gṛham* — home.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**If this vow or ritualistic ceremony is observed according to the description of śāstra, even in this life a man will be able to achieve all the benedictions he desires from the Lord. A wife who performs this ritualistic ceremony will surely receive good fortune, opulence, sons, a long-living husband, a good reputation and a good home.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+In Bengal even today if a woman lives for a long time with her husband, she is considered very fortunate. A woman generally desires a good husband, good children, a good home, prosperity, opulence and so on. As recommended in this verse, a woman will receive all these desirable benedictions, and a man will also be able to receive all benedictions, from the Supreme Personality of Godhead. Thus by performing this particular type of *vrata,* a man and a woman in Kṛṣṇa consciousness will be happy in this material world, and because of being Kṛṣṇa conscious they will be promoted to the spiritual world.
+</details>
 </details>
 </details>
 
@@ -1353,8 +1764,6 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-
-
 <details><summary>Subba Rau (vv. 26–27)</summary>
 
 An unmarried girl would obtain a husband possessed of every good feature and quality; a widow would get purified and pave her way to heaven; a mother who often loses her children will have children with long life and a woman, who finds no joy in the midst of her great wealth would gain happiness; and one of ugly form would obtain a very beautiful one; one subject to a great disease would be cured of it wholly and secure virility in the organs of sense and also action, a body perfect in all respects; and he who reads this at auspicious ceremonies produces boundless satisfaction to his divine Pitris.
@@ -1366,15 +1775,26 @@ An unmarried girl would obtain a husband possessed of every good feature and qua
 मृतप्रजा जीवसुता धनेश्वरी सुदुर्भगा सुभगा रूपमग्र्यम्॥ २६ ॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-अवीरा अलब्धभर्तृका कन्या तु एतद् व्रतम् आस्थाय समग्राणि लक्षणानि यस्य तं पतिं विन्देत लभेत यद् वा अवीरा विधवा तु हतं किल्बिषं यस्याः तां गतिं सद्-गतिं लभेत । मृता प्रजा पुत्रो यस्यास् सा जीवः सुतो यस्याः सा भवेत् तथा सु-दुर्भगा सौभाग्य-रहिता सु-भगा भवेत् ॥ २६ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 अवीरा विधवा । धनेश्वरी सत्य् अपि या सुदुर्भगा सा सुभगा भवति ॥२६॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+साध्वी एतेन पूजाविधिना द्वादशमासात्मकं हायनं संवत्सरं यस्मिन् वर्षे व्रतारम्भात्सप्तम्यन्तमधिमासो न पतति तमित्यर्थः ॥ नीत्वा अथो कार्तिके चरमेऽहनि पूर्णमास्यामुपचरेत् उपवसेत् ।  
+कन्या चेति सार्द्धम् ॥ एतच्चरित्वा कन्या समग्राणि लक्षणानि सद्गुणा यस्मिंस्तथाभूतं वरं पतिं लभेत । अवीरा पुत्रहीना विधवा च हतकिल्बिषां दोषवर्जितां वैकुण्ठादिप्राप्तिलक्षणां गतिं लभेत । हतकिल्बिषेति प्रथमान्तपाठो वा । मृतप्रजा या सा जीवसुता धनेश्वरी च भवति । सुदुर्भगा सुभगा भवति । विरूपा अग्र्यं श्रेष्ठं रूपं विन्देत् । आमयावी रोगी विरुजा विशिष्टया रुजा विमुच्यते । इन्द्रियैः सहितं कल्पं देहं च विन्देदिति शेषः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+अवीरा अलब्धभर्तृका कन्या तु एतद् व्रतम् आस्थाय समग्राणि लक्षणानि यस्य तं पतिं विन्देत लभेत यद् वा अवीरा विधवा तु हतं किल्बिषं यस्याः तां गतिं सद्-गतिं लभेत । मृता प्रजा पुत्रो यस्यास् सा जीवः सुतो यस्याः सा भवेत् तथा सु-दुर्भगा सौभाग्य-रहिता सु-भगा भवेत् ॥ २६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
@@ -1383,10 +1803,22 @@ An unmarried girl would obtain a husband possessed of every good feature and qua
 > —ओ)०(ओ—
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-साध्वी एतेन पूजाविधिना द्वादशमासात्मकं हायनं संवत्सरं यस्मिन् वर्षे व्रतारम्भात्सप्तम्यन्तमधिमासो न पतति तमित्यर्थः ॥ नीत्वा अथो कार्तिके चरमेऽहनि पूर्णमास्यामुपचरेत् उपवसेत् ।  
-कन्या चेति सार्द्धम् ॥ एतच्चरित्वा कन्या समग्राणि लक्षणानि सद्गुणा यस्मिंस्तथाभूतं वरं पतिं लभेत । अवीरा पुत्रहीना विधवा च हतकिल्बिषां दोषवर्जितां वैकुण्ठादिप्राप्तिलक्षणां गतिं लभेत । हतकिल्बिषेति प्रथमान्तपाठो वा । मृतप्रजा या सा जीवसुता धनेश्वरी च भवति । सुदुर्भगा सुभगा भवति । विरूपा अग्र्यं श्रेष्ठं रूपं विन्देत् । आमयावी रोगी विरुजा विशिष्टया रुजा विमुच्यते । इन्द्रियैः सहितं कल्पं देहं च विन्देदिति शेषः ।
+*kanyā* — an unmarried girl; *ca* — and; *vindeta* — can get; *samagralakṣaṇam* — possessing all good qualities; *patim* — a husband; *tu* — and; *avīrā* — a woman without a husband or son; *hata*-*kilbiṣām* — free from fault; *gatim* — the destination; *mṛta*-*prajā* — a woman whose children are dead; *jīva*-*sutā* — a woman whose child has a long duration of life; *dhana*-*īśvarī* — possessing wealth; *su*-*durbhagā* — unfortunate; *su*-*bhagā* — fortunate; *rūpam* — beauty; *agryam* — excellent; *vindet* — can get; *virūpā* — an ugly woman; *virujā* — from the disease; *vimucyate* — is freed; *yaḥ* — he who; *āmayā*-*vī* — a diseased man; *indriya*-*kalya*-*deham* — an able body; *etat* — this; *paṭhan* — reciting; *abhyudaye* *ca* *karmaṇi* — and in a sacrificial ceremony in which oblations are offered to the forefathers and demigods; *ananta* — unlimited; *tṛptiḥ* — satisfaction; *pitṛ*-*devatānām* — of the forefathers and demigods; *tuṣṭāḥ* — being pleased; *prayacchanti* — they bestow; *samasta* — all; *kāmān* — desires; *homa*-*avasāne* — on the completion of the ceremony; *huta*-*bhuk* — the enjoyer of the sacrifice; *śrī*-*hariḥ* — Lord Viṣṇu; *ca* — also; *rājan* — O King; *mahat* — great; *marutām* — of the Maruts; *janma* — birth; *puṇyam* — pious; *diteḥ* — of Diti; *vratam* — the vow; *ca* — also; *abhihitam* — explained; *mahat* — great; *te* — to you.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**If an unmarried girl observes this vrata, she will be able to get a very good husband. If a woman who is avīrā — who has no husband or son — executes this ritualistic ceremony, she can be promoted to the spiritual world. A woman whose children have died after birth can get a child with a long duration of life and also become very fortunate in possessing wealth. If a woman is unfortunate she will become fortunate, and if ugly she will become beautiful. By observing this vrata, a diseased man can gain relief from his disease and have an able body with which to work. If one recites this narration while offering oblations to the pitās and demigods, especially during the śrāddha ceremony, the demigods and inhabitants of Pitṛloka will be extremely pleased with him and bestow upon him the fulfillment of all desires. After one performs this ritualistic ceremony, Lord Viṣṇu and His wife, mother Lakṣmī, the goddess of fortune, are very pleased with him. O King Parīkṣit, now I have completely described how Diti performed this ceremony and had good children — the Maruts — and a happy life. I have tried to explain this to you as elaborately as possible.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+*Thus end the Bhaktivedanta purports of the Sixth Canto, Nineteenth Chapter, of the* Śrīmad-Bhāgavatam, *entitled “Performing the Puṁsavana Ritualistic Ceremony.”*
+
+END OF THE SIXTH CANTO
+</details>
 </details>
 </details>
 
@@ -1402,8 +1834,6 @@ An unmarried girl would obtain a husband possessed of every good feature and qua
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-
-
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 विन्देद् विरूपा विरुजा विमुच्यते य आमयावीन्द्रियकल्पदेहम्।  
@@ -1415,15 +1845,25 @@ An unmarried girl would obtain a husband possessed of every good feature and qua
 इस व्रतका अनुष्ठान करनेवाली कन्या समस्त शुभ लक्षणोंसे युक्त पति प्राप्त करती है और विधवा इस व्रतसे निष्पाप होकर वैकुण्ठमें जाती है। जिसके बच्चे मर जाते हों, वह स्त्री इसके प्रभावसे चिरायु पुत्र प्राप्त करती है। धनवती किन्तु अभागिनी स्त्रीको सौभाग्य प्राप्त होता है और कुरूपाको श्रेष्ठ रूप मिल जाता है। रोगी इस व्रतके प्रभावसे रोगमुक्त होकर बलिष्ठ शरीर और श्रेष्ठ इन्द्रियशक्ति प्राप्त कर लेता है। जो मनुष्य मांगलिक श्राद्धकर्मोंमें इसका पाठ करता है, उसके पितर और देवता अनन्त तृप्ति लाभ करते हैं॥ २६-२७॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-विरूपा ऽग्र्यं श्रेष्ठं रूपं विन्देत यः पुमान् आमयावी रोगी सन्न् एतद् व्रतं कृत्वा विरुजः नानाविध-रोगाद् विमुच्यते, इन्द्रिय-कल्प-देहं पटुतरेन्द्रिय-देहं विन्देत । एवम् एतद् व्रत-कल्पम् अभ्युदये कर्मणि पठन् यो वर्तते तस्य पितॄणां देवानां चानन्त-तृप्तिर् भवति ॥ २७ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 य आमयावी रोगी स विरुजा विशिष्टया रुजा विमुच्यते । इन्द्रियैः सहितं कल्यं देहं च विन्देदिति शेषः । पठन्यो वर्तेत तस्य पितॄणां देवतानां चानन्ता तृप्तिर् भवतीत्य् अर्थः ॥२७॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+एतदिति ॥ पठन्निति श्रवणादेरप्युपलक्षणम् । अभ्युदये यज्ञदानादिपितृदेवादिर्माणि य एतत् पाठादिपरो भवेत्तस्य पित्रादीनामनन्ता तृप्तिर्भवति । ते च तथैव हुतभुगादयः सन्तुष्टाः सन्तः होमावसाने कर्मसमाप्तौ
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+विरूपा ऽग्र्यं श्रेष्ठं रूपं विन्देत यः पुमान् आमयावी रोगी सन्न् एतद् व्रतं कृत्वा विरुजः नानाविध-रोगाद् विमुच्यते, इन्द्रिय-कल्प-देहं पटुतरेन्द्रिय-देहं विन्देत । एवम् एतद् व्रत-कल्पम् अभ्युदये कर्मणि पठन् यो वर्तते तस्य पितॄणां देवानां चानन्त-तृप्तिर् भवति ॥ २७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
@@ -1431,10 +1871,6 @@ An unmarried girl would obtain a husband possessed of every good feature and qua
 
 > —ओ)०(ओ—
 </details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-एतदिति ॥ पठन्निति श्रवणादेरप्युपलक्षणम् । अभ्युदये यज्ञदानादिपितृदेवादिर्माणि य एतत् पाठादिपरो भवेत्तस्य पित्रादीनामनन्ता तृप्तिर्भवति । ते च तथैव हुतभुगादयः सन्तुष्टाः सन्तः होमावसाने कर्मसमाप्तौ
 </details>
 </details>
 
@@ -1449,8 +1885,6 @@ An unmarried girl would obtain a husband possessed of every good feature and qua
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1502,6 +1936,22 @@ _________________
 आरनॆय स्कन्धवु सम्पूर्णवायितु.
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+उपसंहरति—राजन्न् इति । महत्पुण्यं जन्म महद्व्रतं च ॥२८॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+राजन्निति अर्द्धम् ॥ स्पष्टम् ।
+
+तस्मै समस्तकामान् प्रयच्छन्ति ।  
+लुभ्यन् भवन्मधुरिमानुभवाय कृष्णं न प्राप्नुवंस्तमहमेव न वञ्चितोऽस्मि ॥ शुच्याभमप्यशुचि मे नवनीतबुद्ध्या चेतो हरंस्त्वमपि वञ्चक वञ्चितोऽसि ।  
+॥ समाप्तोऽयं षष्ठस्कन्धः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 ते च पितरो देवाश् च तस्मै पठते सर्वान् कामान् प्रयच्छन्ति पितृ-दैवतयोर्-होमयोर् अवसाने साक्षाद् धरिः श्रीश् च हुतभुग् भवेत् ताव् अपि प्रसन्नौ भवेताम् इत्य् अर्थः । उक्तम् उपसंहरति - राजन्न् इति । हे राजन्, मरुतां महत्-पुण्यं जन्म तथा महत्-पुण्यं दितेर् व्रतं पुंसवनं च ते तुभ्यं मया अभिहितम् ॥ २८ ॥
@@ -1511,11 +1961,9 @@ _________________
 समाप्तोऽयं षष्ठ-स्कन्धः ॥ ६ ॥
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-उपसंहरति—राजन्न् इति । महत्पुण्यं जन्म महद्व्रतं च ॥२८॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
@@ -1536,13 +1984,5 @@ _________________
 
 ॥ ६.१९ ॥
 </details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-राजन्निति अर्द्धम् ॥ स्पष्टम् ।
-
-तस्मै समस्तकामान् प्रयच्छन्ति ।  
-लुभ्यन् भवन्मधुरिमानुभवाय कृष्णं न प्राप्नुवंस्तमहमेव न वञ्चितोऽस्मि ॥ शुच्याभमप्यशुचि मे नवनीतबुद्ध्या चेतो हरंस्त्वमपि वञ्चक वञ्चितोऽसि ।  
-॥ समाप्तोऽयं षष्ठस्कन्धः ।
 </details>
 </details>

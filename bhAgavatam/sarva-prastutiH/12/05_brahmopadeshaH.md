@@ -14,6 +14,16 @@ title = "०५ ब्रह्मोपदेशः"
 
 Sri Suka gives Parikshit precepts regarding Brahman and removes his fear of Taksha.
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Chapter Summary</summary>
+
+This chapter explains how King Parīkṣit’s fear of death from the snake-bird Takṣaka was averted by Śukadeva Gosvāmī’s brief instructions on the Absolute Truth.
+
+Having in the last chapter described the four processes of annihilation that act in this material world, Śrīla Śukadeva Gosvāmī now reminds Parīkṣit Mahārāja how he had previously, in the Third Canto, discussed the measurement of time and of the various millennia of universal history. During a single day of Lord Brahmā, constituting one thousand cycles of four ages, fourteen different Manus rule and die. Thus death is unavoidable for every embodied being, but the soul itself never dies, being entirely distinct from the material body. Śrī Śukadeva Gosvāmī then states that in *Śrīmad-Bhāgavatam* he has repeatedly chanted the glories of the Supreme Soul, Lord Śrī Hari, from whose satisfaction Brahmā takes birth and from whose anger Rudra is born. The idea “I will die” is simply the mentality of animals, because the soul does not undergo the bodily phases of previous nonexistence, birth, existence and death. When the body’s subtle mental covering is destroyed by transcendental knowledge, the soul within the body again exhibits his original identity. Just as the temporal existence of a lamp comes about by the combination of oil, the vessel, the wick and the fire, the material body comes about by the amalgamation of the three modes of nature. The material body appears at birth and displays life for some time. Finally, the combination of material modes dissolves, and the body undergoes death, a phenomenon similar to the extinguishing of a lamp. Śukadeva addresses the king, saying, “You should fix yourself in meditation upon Lord Vāsudeva, and thus the bite of the snake-bird will not affect you.”
+</details>
+</details>
 </details>
 
 #### श्लोक-१
@@ -30,8 +40,6 @@ Sri Suka gives Parikshit precepts regarding Brahman and removes his fear of Taks
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -55,11 +63,6 @@ Sri Suka said:—In this Purana at every step the omnipotent Hari, Atman of all,
 <details><summary>अनुवाद (कन्नड)</summary>
 
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — ऎलै परीक्षितने! ई श्रीमद्भागवत महापुराणदल्लि पदोपदिगॆ ऎल्लॆडॆ विश्वात्मनाद भगवान् श्रीहरिय सङ्कीर्तनॆये नडॆदिदॆ. ब्रह्म-रुद्रादिगळू श्रीहरियिन्द बेरॆयल्ल. अवनदे प्रसादलीलॆय मत्तु क्रोध लीलॆय अभिव्यक्तियागिदॆ. ॥1॥
-</details>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-एवं भागवत-संहितां संश्राव्य अथ स्मर्तव्यं प्राधान्येन प्रतिपाद्यं निष्कृष्य दर्शयन् देहात्म-याथात्म्य-विमर्शन-पूर्वकं स्वशरीरक-परब्रह्मानुसन्धान-निष्ठो ऽस्पृष्ट-लौकिक-दुःखो मुक्तो भविष्यसीत्य् आह पञ्चमेन — **अत्रेत्यादिना** । **अत्र** अस्यां संहितायां हरिराश्रित-बन्ध-हरो भगवान् **अनुवर्ण्यते**, ततः किम् अत इत्यत्र तस्यैव "कारणं तु ध्येयः" (अथर्वशिखा ३) इत्य् उक्त-रीत्या अवश्य-ध्येयत्व-ख्यापनाय सर्व-कारणत्वम् आह — **यस्येति** । यस्य हरेः, सो ऽनुवर्ण्यत इति सम्बन्धः ॥ १ ॥
 </details>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
@@ -141,6 +144,16 @@ Sri Suka said:—In this Purana at every step the omnipotent Hari, Atman of all,
 
 इत्यष्टादशाध्यायाः श्रीगीतायाः सर्वस्या भगवत्प्रोक्तत्वाभावेऽपि भगवत्प्रोक्तत्वमुच्यते, तथैव सप्रथमद्वादशस्य श्री-भागवतत्वं श्रीशुकदेवप्रोक्तत्वाभावेऽपि श्रीशुकप्रोक्तत्वञ्चेति समाधिः ॥१॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+एवं भागवत-संहितां संश्राव्य अथ स्मर्तव्यं प्राधान्येन प्रतिपाद्यं निष्कृष्य दर्शयन् देहात्म-याथात्म्य-विमर्शन-पूर्वकं स्वशरीरक-परब्रह्मानुसन्धान-निष्ठो ऽस्पृष्ट-लौकिक-दुःखो मुक्तो भविष्यसीत्य् आह पञ्चमेन — **अत्रेत्यादिना** । **अत्र** अस्यां संहितायां हरिराश्रित-बन्ध-हरो भगवान् **अनुवर्ण्यते**, ततः किम् अत इत्यत्र तस्यैव "कारणं तु ध्येयः" (अथर्वशिखा ३) इत्य् उक्त-रीत्या अवश्य-ध्येयत्व-ख्यापनाय सर्व-कारणत्वम् आह — **यस्येति** । यस्य हरेः, सो ऽनुवर्ण्यत इति सम्बन्धः ॥ १ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (परमात्म-सन्दर्भः १६)</summary>
 
@@ -275,6 +288,22 @@ Sri Suka said:—In this Purana at every step the omnipotent Hari, Atman of all,
 
 > **॥।**
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*śukaḥ* *uvāca* — Śrī Śukadeva Gosvāmī said; *atra* — in this *Śrīmad-Bhāgavatam*; *anuvarṇyate* — is elaborately described; *abhīkṣṇam* — repeatedly; *viśva*-*ātmā* — the soul of the entire universe; *bhagavān* — the Supreme Personality of Godhead; *hariḥ* — Lord Hari; *yasya* — of whom; *prasāda* — from the satisfaction; *jaḥ* — born; *brahmā* — Lord Brahmā; *rudraḥ* — Lord Śiva; *krodha* — from the anger; *samudbhavaḥ* — whose birth.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śukadeva Gosvāmī said: This Śrīmad-Bhāgavatam has elaborately described in various narrations the Supreme Soul of all that be — the Personality of Godhead, Hari — from whose satisfaction Brahmā is born and from whose anger Rudra takes birth.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Viśvanātha Cakravartī Ṭhākura has given a very elaborate summary of *Śrīmad-Bhāgavatam* in his commentary on this verse. The essence of the great *ācārya’s* statement is that unconditional loving surrender to the Supreme Lord, Kṛṣṇa, as described by Śukadeva Gosvāmī, is the highest perfection of life. The exclusive purpose of *Śrīmad-Bhāgavatam* is to convince the conditioned soul to execute such surrender to the Lord and go back home, back to Godhead.
+</details>
+</details>
 </details>
 
 #### श्लोक-२
@@ -286,8 +315,6 @@ Sri Suka said:—In this Purana at every step the omnipotent Hari, Atman of all,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -310,11 +337,6 @@ O king, rid thyself of the foolish notion natural to a brute that thou wilt die;
 राजेन्द्रने! ‘नानु सायुवॆ’ ऎम्ब पशुतुल्य अविवेक पूर्णवाद धारणॆयन्नु नीनु बिट्टुबिडु. शरीरवु मॊदलिगॆ इरलिल्ल हागू ईग हुट्टिदॆ, मत्तॆ पुनः नाशवादीतु. हागॆये नीनु मॊदलु इरलिल्ल, नीनु हुट्टिरुवॆ, नीनु सत्तुहोगुवॆ ऎम्ब मातू इल्ल. ॥2॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-निष्कृष्य त्याज्योपादेय-विभागम् आह — **त्वं त्विति** । अनासन्न-मरणानां तु सन्त्य् उपायाः, आसन्न-मरणस् त्वम् इति तु-शब्दाऽभिप्रायः । हे राजन् ! "मरिष्ये" इत्य् एवं-विधां **पशुबुद्धिं** अविवेकं **जहि**, अहम्-प्रत्यय-वेद्यस्याऽऽत्मनो नित्यत्वात् मरणाऽभावादिति भावः । तद् आह — **न जात इति** । न त्वं देहवत् प्राग् अभूतो ऽविद्यमानः अद्य न जातो नोत्पन्नः, नापि नङ्क्ष्यसि न मरिष्यसीत्य् अर्थः ॥ २ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 त्वं पुनः कृतार्थ एवेत्य् अनुस्मारयति—त्वं त्व् इति । **पशु-बुद्धिम्** अविवेकम् । यस्मान् **न नङ्क्ष्यसि** । कुतः ? इत्य् अत आह—न जात इति । यथा देहः प्राग् अभूत एवाद्य जातो नङ्क्ष्यति । न चैवं त्वं पूर्वं नाभूः, न चाद्य जातोऽस्य् अतो न नङ्क्ष्यसि ॥२॥
@@ -330,6 +352,21 @@ O king, rid thyself of the foolish notion natural to a brute that thou wilt die;
 
 इति भागवतश्रवणात्प्रागेव प्रतिज्ञातवतस् तस्य पशुबुद्धेः प्रसक्तिर् एव नास्तीत्यतस् तन्निवर्तको ज्ञानोपदेशं न राजानं प्रति सम्भवेत्कितुं ये पशुबुद्धयस्तानेव प्रति, तदपि राजन्न् इति सम्बोधनं तु तम् एव लक्ष्यीकृत्यान्यविषयकस्याप्युपदेशस्य वक्तुमौचित्यात्तस्यैव तच्छिष्यत्वात् यथा सर्वविषयकोप्युपदेशः श्रीगीतायामर्जुनं लक्ष्यीकृत्यैवोक्तः । विवेकमेवाह—न जात इति । यथा देहः प्रागभूत एवेदानीं जातो नङ्क्ष्यति, न तथा त्वं जातः नापि प्रागभूतो नाप्यद्य ङ्क्ष्यसि, त्वं जीवात्मा जडाद्युपाधेः पृथगेवासीति नायं भक्तिप्रतिकूलोर्थः ॥२॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+त्वमिति ॥ हे राजन् ! त्वं तु अहं मरिष्य इतीमां पशुबुद्धिं देहात्माविवेकरूपां जहि त्यज । मरिष्य इति तद् सन्धिश्चार्षः । यथा देहः प्राग्भूत एवाद्य जातो नङ्क्ष्यति च न चैवं त्वं पूर्वं नाभूः न चाद्य जातोऽसि । अतो न नङ्क्ष्यसि ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+निष्कृष्य त्याज्योपादेय-विभागम् आह — **त्वं त्विति** । अनासन्न-मरणानां तु सन्त्य् उपायाः, आसन्न-मरणस् त्वम् इति तु-शब्दाऽभिप्रायः । हे राजन् ! "मरिष्ये" इत्य् एवं-विधां **पशुबुद्धिं** अविवेकं **जहि**, अहम्-प्रत्यय-वेद्यस्याऽऽत्मनो नित्यत्वात् मरणाऽभावादिति भावः । तद् आह — **न जात इति** । न त्वं देहवत् प्राग् अभूतो ऽविद्यमानः अद्य न जातो नोत्पन्नः, नापि नङ्क्ष्यसि न मरिष्यसीत्य् अर्थः ॥ २ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -351,9 +388,29 @@ O king, rid thyself of the foolish notion natural to a brute that thou wilt die;
 > **॥।**
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-त्वमिति ॥ हे राजन् ! त्वं तु अहं मरिष्य इतीमां पशुबुद्धिं देहात्माविवेकरूपां जहि त्यज । मरिष्य इति तद् सन्धिश्चार्षः । यथा देहः प्राग्भूत एवाद्य जातो नङ्क्ष्यति च न चैवं त्वं पूर्वं नाभूः न चाद्य जातोऽसि । अतो न नङ्क्ष्यसि ।
+*tvam* — you; *tu* — but; *rājan* — O King; *mariṣye* — I am about to die; *iti* — thus thinking; *paśu*-*buddhim* — animalistic mentality; *imām* — this; *jahi* — give up; *na* — not; *jātaḥ* — born; *prāk* — previously; *abhūtaḥ* — nonexistent; *adya* — today; *deha*-*vat* — like the body; *tvam* — you; *na* *naṅkṣyasi* — will not be destroyed.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O King, give up the animalistic mentality of thinking, “I am going to die.” Unlike the body, you have not taken birth. There was not a time in the past when you did not exist, and you are not about to be destroyed.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+At the end of the First Canto (1.19.15) King Parīkṣit stated:
+
+*taṁ mopajātaṁ pratiyantu viprā  
+gaṅgā ca devī dhṛta-cittam īśe  
+dvijopasṛṣṭaḥ kuhakas takṣako vā  
+daśatv alaṁ gāyata viṣṇu-gāthāḥ*
+
+“O *brāhmaṇas,* just accept me as a completely surrendered soul, and let mother Ganges, the representative of the Lord, also accept me in that way, for I have already taken the lotus feet of the Lord into my heart. Let the snake-bird — or whatever magical thing the *brāhmaṇa* created — bite me at once. I only desire that you all continue singing the deeds of Lord Viṣṇu.”
+
+Even before hearing *Śrīmad-Bhāgavatam,* King Parīkṣit was a *mahā-bhāgavata,* a great and pure devotee of Lord Kṛṣṇa. There was actually no animalistic fear of death within the King, but for our sake Śukadeva Gosvāmī is speaking very strongly to his disciple, just as Lord Kṛṣṇa speaks strongly to Arjuna in *Bhagavad-gītā.*
+</details>
 </details>
 </details>
 
@@ -366,8 +423,6 @@ O king, rid thyself of the foolish notion natural to a brute that thou wilt die;
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -390,17 +445,6 @@ Thou dost not, having been once, (as father), take the form of a son or a grands
 बीजदिन्द वृक्ष, वृक्षदिन्द बीज उत्पत्तियागुत्तिरुवन्तॆये ऒन्दु देहदिन्द मत्तॊन्दु देह, मत्तॊन्दु देहदिन्द इन्नॊन्दु देह उत्पत्तियागुत्तदॆ. आदरॆ नीनादरो यावुदरिन्दलू उत्पन्ननादवनल्ल. मुन्दॆयू पुत्र-पौत्रगळ शरीर रूपदिन्द उत्पन्नवागलारॆ. अय्या! बॆङ्कियु कट्टिगॆयिन्द सर्वथा बेरॆयागिरुवन्तॆ, कट्टिगॆय उत्पत्ति-विनाशदिन्द हॊरतागिरुवन्तॆये नीनू शरीरादिगळिन्द पूर्णवागि बेरॆयागिरुवॆ. ॥3॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**भूत्वा** उत्पद्य पुनर् **बीजाङ्कुरवत्** **पुत्रपौत्रादिरूपवान् न भविष्यसि** । तत्र हेतुत्वेन विशिनष्टि — **देहाद् व्यतिरिक्त इति** । तत्र दृष्टान्तः — **यथानल इति**, काष्ठाद् इति शेषः । यथा काष्ठाद् अग्निर्व्यतिरिक्तस् तथेत्य् अर्थः ॥ ३ ॥
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-भूत्वा पुत्रपौत्रादिरूपवान् न च भविष्यसि न पुनर्जननं बीजाङ्कुरन्यायेन सन्तानोत्पादकश्च न भविष्यसीत्यर्थः यथाऽनलः काष्ठादिति शेषः ॥ ३ ॥
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 ननु बीजाद् अङ्कुर-वत् स्वस्मात् पुत्र-रूपेणापि स्वयम् एव भवति, यथाह श्रुतिः—
@@ -416,6 +460,27 @@ Thou dost not, having been once, (as father), take the form of a son or a grands
 
 अत्राक्षिपति—नन्व् इति । अङ्गादङ्गात्प्रत्येकं भिन्नाद्भिन्नादङ्गाद्भिन्नभिन्नमङ्गं भवतीत्यभिप्रायः । स त्वं शरदः वर्षाणां शतं जीवेत्यर्थः । तता पुत्रात् । योनियोनौ पौत्रप्रपौत्रादिजन्मनि पिता तत्तत्पुत्रेण पितृमान् पितृपङ्क्तिभाग्भवतीत्य् अर्थः । यतः पुत्रादयोऽपि तद्रूपा एवातो हेतोः । तेषु पुत्रादिषु । इति भाव इति—अजो नित्यः शाश्वतोऽयं पुराणः इत्य्-आदिश्रुतेरित्याशयः ॥३॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+ननु बीजाङ्कुरवत् स्वस्मात्पुत्ररूपेण स्वयमेव भवति “आत्मा वै पुत्रनामासि” इति श्रुतेः । ततः पुनरङ्कुराद्बीजमिव पौत्ररूपेणापि स्वयमेव वर्त्तते अतस्तेषु नश्यत्सु कथं न नङ्क्ष्यामीति चेत्तत्राह-नेति ॥ त्वं भूत्वा पुत्रपौत्रादिरूपवान् बीजाङ्कुरवन्न भविष्यसि यस्माद्देहादेर्व्यतिरिक्तस्त्वं देहाद्देह एव जायते न त्वात्मा । यथाऽनलः काष्ठाद्व्यतिरिक्तः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**भूत्वा** उत्पद्य पुनर् **बीजाङ्कुरवत्** **पुत्रपौत्रादिरूपवान् न भविष्यसि** । तत्र हेतुत्वेन विशिनष्टि — **देहाद् व्यतिरिक्त इति** । तत्र दृष्टान्तः — **यथानल इति**, काष्ठाद् इति शेषः । यथा काष्ठाद् अग्निर्व्यतिरिक्तस् तथेत्य् अर्थः ॥ ३ ॥
+</details>
+
+<details><summary>श्रीसुदर्शनसूरिः</summary>
+
+भूत्वा पुत्रपौत्रादिरूपवान् न च भविष्यसि न पुनर्जननं बीजाङ्कुरन्यायेन सन्तानोत्पादकश्च न भविष्यसीत्यर्थः यथाऽनलः काष्ठादिति शेषः ॥ ३ ॥
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -435,9 +500,20 @@ Thou dost not, having been once, (as father), take the form of a son or a grands
 > **॥।**
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-ननु बीजाङ्कुरवत् स्वस्मात्पुत्ररूपेण स्वयमेव भवति “आत्मा वै पुत्रनामासि” इति श्रुतेः । ततः पुनरङ्कुराद्बीजमिव पौत्ररूपेणापि स्वयमेव वर्त्तते अतस्तेषु नश्यत्सु कथं न नङ्क्ष्यामीति चेत्तत्राह-नेति ॥ त्वं भूत्वा पुत्रपौत्रादिरूपवान् बीजाङ्कुरवन्न भविष्यसि यस्माद्देहादेर्व्यतिरिक्तस्त्वं देहाद्देह एव जायते न त्वात्मा । यथाऽनलः काष्ठाद्व्यतिरिक्तः ।
+*na* *bhaviṣyasi* — you will not come into being; *bhūtvā* — becoming; *tvam* — you; *putra* — of children; *pautra* — grandchildren; *ādi* — and so on; *rūpa*-*vān* — assuming the forms; *bīja* — the seed; *aṅkura* — and the sprout; *vat* — like; *deha*-*ādeḥ* — from the material body and its paraphernalia; *vyatiriktaḥ* — distinct; *yathā* — as; *analaḥ* — the fire (from the wood).
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**You will not take birth again in the form of your sons and grandsons, like a sprout taking birth from a seed and then generating a new seed. Rather, you are entirely distinct from the material body and its paraphernalia, in the same way that fire is distinct from its fuel.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Sometimes one dreams of being reborn as the son of one’s son, in the hope of perpetually remaining in the same material family. As stated in the *śruti-mantra, pitā putreṇa pitṛmān yoni-yonau:* “A father has a father in his son, because he may take birth as his own grandson.” The purpose of *Śrīmad-Bhāgavatam* is spiritual liberation and not the foolish prolonging of the illusion of bodily identification. That is clearly stated in this verse.
+</details>
 </details>
 </details>
 
@@ -450,8 +526,6 @@ Thou dost not, having been once, (as father), take the form of a son or a grands
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -477,16 +551,6 @@ Just as in a state of dream a person sees himself beheaded, so also in the state
 स्वप्नदल्लि नन्न तलॆयु तुण्डागि नानु सत्तुहोगि नन्नन्नु जनरु स्मशानदल्लि सुट्टुहाकिदरु ऎन्दु काणुत्तदॆ. आदरॆ इवॆल्लवू शरीरद अवस्थॆगळे कण्डुबरुत्तवॆ, आत्मनदल्ल. नोडुववनु आ अवस्थॆगळिन्द पूर्णवागि अतीतनागिद्दु, जन्म-मृत्यु रहित शुद्ध-बुद्ध परमतत्त्व स्वरूपनागि इरुवनु. ॥4॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-स्वप्न-देहादिवज् जाग्रद्-देहाद् अप्य् आत्मा विलक्षण इत्याह — **स्वप्न इति** । **स्वप्ने यथा आत्मनः शिरश्छेदं स्वयं पश्यति**, एवं जागरणे ऽपि । तत्र यथा द्रष्टा छिद्यमानाद् देहाद् विलक्षण एवं जागरे ऽपीति भावः । **यस्मात्** तु **देहस्य पञ्चत्वादिकं** मरणादिकं पश्यति, **तत आत्मा** देहाद् विलक्षणः, अतो न जायत इति तथा, **अमरः** मरण-रहितश् च ॥ ४ ॥
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-स्वप्ने देहादप्यात्माविलक्षण इत्यर्थः ॥ ४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 जन्मादीनां देह-धर्मत्वं दृष्टान्तेन प्रपञ्चयति—स्वप्ने यथात्मनः शिरश् छेदं स्वयं पश्यति, एवं जागरणेऽपि । यस्माद् देहस्य पञ्चत्वादिकं पश्यति, ततस् तद्वद् एवात्मन इदं भ्रम-मात्रम् । वस्तुतश् चात्माजोऽमरश् चेत्य् अर्थः । तद् उक्तम्—
@@ -501,6 +565,26 @@ Just as in a state of dream a person sees himself beheaded, so also in the state
 तद्वदेव स्वप्नवदेव । आत्मन इदं पञ्चत्वादि । इत्य् अर्थ इति—यज्जन्यं तद्विनाशीति व्याप्तेर्देहस्यैव जन्यत्वान्मृत्युजन्मादि, आत्मनस्त्वजन्यत्वात्तन्नेति भावः । तद्देहस्य मरणादि । उक्तम् एकादशस्कन्धे । आत्मन इति श्लोकस् तु व्याख्यातचर एव । जन्माद्यवस्थावतो देहात्मनः पार्थक्यं दृष्टान्तेनाह—स्वप्न इति । न हि स्वशिरश्छेदं स्वयं पश्यति, अत आत्मा ततः पृथगेव तद्द्रष्टा, तथैव जागरेऽपि तस्मात्पृथग्भूत एवात्मनो देहस्य पञ्चत्वादि पश्यति, अतो हेतोरात्माजोऽमरो जन्ममृत्युहीन इति ॥४॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+स्वप्ने इति ॥ यथा स्वप्ने आत्मनः शिरश्छेदं पञ्चत्वादि मरणादि च स्वयं पश्यति तथा जागरणेऽपि देहस्यैव तत्पश्यति आत्मनस्तु भ्रमात्रात् । यस्मादेवं ततः आत्मा अजः अमरश्च ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+स्वप्न-देहादिवज् जाग्रद्-देहाद् अप्य् आत्मा विलक्षण इत्याह — **स्वप्न इति** । **स्वप्ने यथा आत्मनः शिरश्छेदं स्वयं पश्यति**, एवं जागरणे ऽपि । तत्र यथा द्रष्टा छिद्यमानाद् देहाद् विलक्षण एवं जागरे ऽपीति भावः । **यस्मात्** तु **देहस्य पञ्चत्वादिकं** मरणादिकं पश्यति, **तत आत्मा** देहाद् विलक्षणः, अतो न जायत इति तथा, **अमरः** मरण-रहितश् च ॥ ४ ॥
+</details>
+
+<details><summary>श्रीसुदर्शनसूरिः</summary>
+
+स्वप्ने देहादप्यात्माविलक्षण इत्यर्थः ॥ ४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 साधारणानाम् अपि तद्-आवेशोऽभूम एवेत्य् आह—स्वप्न इति पञ्चभिः ॥४॥
@@ -513,9 +597,15 @@ Just as in a state of dream a person sees himself beheaded, so also in the state
 > **॥।**
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-स्वप्ने इति ॥ यथा स्वप्ने आत्मनः शिरश्छेदं पञ्चत्वादि मरणादि च स्वयं पश्यति तथा जागरणेऽपि देहस्यैव तत्पश्यति आत्मनस्तु भ्रमात्रात् । यस्मादेवं ततः आत्मा अजः अमरश्च ।
+*svapne* — in a dream; *yathā* — as; *śiraḥ* — of one’s head; *chedam* — the cutting off; *pañcatva*-*ādi* — the condition of being composed of the five material elements, and other material conditions; *ātmanaḥ* — one’s own; *svayam* — oneself; *yasmāt* — because; *paśyati* — one sees; *dehasya* — of the body; *tataḥ* — therefore; *ātmā* — the soul; *hi* — certainly; *ajaḥ* — unborn; *amaraḥ* — immortal.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**In a dream one can see his own head being cut off and thus understand that his actual self is standing apart from the dream experience. Similarly, while awake one can see that his body is a product of the five material elements. Therefore it is to be understood that the actual self, the soul, is distinct from the body it observes and is unborn and immortal.**
+</details>
 </details>
 </details>
 
@@ -528,8 +618,6 @@ Just as in a state of dream a person sees himself beheaded, so also in the state
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -550,16 +638,6 @@ When a pot is broken the space enclosed by it is one with space in general; simi
 <details><summary>अनुवाद (कन्नड)</summary>
 
 घटवु ऒडॆदु होदाग आकाशवु मॊदलिद्दन्तॆ अखण्डवागिरुत्तदॆ. आदरॆ घटाकाशद निवृत्ति उण्टाद्दरिन्द अदु महाकाशदल्लि सेरिहोयितु ऎन्दु जनरिगॆ कण्डुबरुत्तदॆ. वास्तववागि अदु सेरिकॊण्डे इत्तु. हागॆये देहवु बिद्दु होदाग जीवनु ब्रह्मनागिबिट्टनु ऎन्दु कण्डुबरुत्तदॆ. वास्तववागि अवनु ब्रह्मनागिये इद्दनु. ॥5॥
-</details>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-अस्त्व् एवं, ततः किम् ? इत्यत्रैवं-विध-विवेक-युक्तस्य मुक्तिर् एव स्याद् इत्याह — **घट इति** । **यथाऽऽकाशः** घटोपहिताकाशो **घटे भिन्ने** सति **यथा पुरा** आकाशः स्यात् पूर्ववन् निरुपाधिक आकाशः स्याद्, **एवं जीवो ऽपि देहे मृते** परमात्मोपासनया निरवशेष-प्रकृति-सम्बन्ध-विगमे सति **ब्रह्म सम्पद्यते**, संशुद्धावस्थो भवतीत्य् अर्थः । ब्रह्म-शब्दो ऽत्र मुक्तात्म-वाची, "ब्रह्मभूयाय कल्पते" (भ.गी. १८.५३), "ब्रह्मणो हि प्रतिष्ठाऽहम्" (भ.गी. १४.२७) इति प्रयोगात् ॥ ५ ॥
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-यथा पुरा स्यात् निरुपाधिकः स्यात् एवं जीवो ब्रह्म सम्पद्यते परिशुद्धावस्थो भवतीत्यर्थः । ब्रह्मशब्दोऽत्र मुक्तात्मवाची 'ब्रह्मभूयाय कल्पते, ब्रह्मणो हि प्रतिष्ठाहम्' इति प्रयोगात् ॥ ५ ॥
 </details>
 
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
@@ -609,6 +687,26 @@ When a pot is broken the space enclosed by it is one with space in general; simi
 यथा पुरा तन्नाशात्पूर्वमप्याकाश एव, एवं जीवो देहे मृते निरुपाधिर्यथा पुनर्ब्रह्म सम्पद्यते, तथा पुरापि ब्रह्मैव सन्ब्रह्माप्येति इति श्रुतेः । तदप्यात्मनो लिङ्गशरीराध्यासो दुर्जरो यः सोऽयं ज्ञाने सति निवर्तते, इहैक्यात्मवादिनां दृष्टान्तम् आह घट इति । भिन्ने विदीर्णे । यथा पुरेति—घटोत्पत्तेः पूर्वं यथा महानाकाशस् तथा घटे भग्नपीत्य् अर्थः । एवं देहे मृते तत्त्वज्ञानेन लीने सति । अप्रकटार्थम् आह—यथेति । ननु देहात्पृथग्भूतो यथा जीवात्मा तथा परमात्मापि, तावुभावपि देहावृतौ दृश्येते, लिङ्गे भग्ने सत्युभावपि मुक्तौ स्याताम् इति कथं नोच्यते । अत्र परमात्मन आवरणं कालत्रयेऽपि नास्तीति सदृष्टान्तम् आह—घट इति, यथा पुरेति । घटे वर्तमानेऽपि आकाशः । आकाश एवानावृतस् तथा घटे भग्नपीत्य् अर्थः । आकाशस्य घटान्तर्-बहिर्-मध्येऽपि वर्तमानत्वाद् आकाशं घटः कथम् आवृणोत्व् इति भावः । एवं देहेऽमृते वर्तमानेऽपि अजीवो जीव-भिन्नः परमात्मा ब्रह्म सर्व-व्यापकः सन्न् एव सम्पद्यते विराजते ॥५॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+घट इति ॥ यथा घटे भिन्ने सति तदन्तर्वर्त्यवकाशः यथा पुरा घटोपाधेः पूर्वं यथा तथा आकाशः स्यात् । एवमात्मज्ञानेन देहे मृते लीने सति जीवः पुनर्ब्रह्म सम्पद्यते ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+अस्त्व् एवं, ततः किम् ? इत्यत्रैवं-विध-विवेक-युक्तस्य मुक्तिर् एव स्याद् इत्याह — **घट इति** । **यथाऽऽकाशः** घटोपहिताकाशो **घटे भिन्ने** सति **यथा पुरा** आकाशः स्यात् पूर्ववन् निरुपाधिक आकाशः स्याद्, **एवं जीवो ऽपि देहे मृते** परमात्मोपासनया निरवशेष-प्रकृति-सम्बन्ध-विगमे सति **ब्रह्म सम्पद्यते**, संशुद्धावस्थो भवतीत्य् अर्थः । ब्रह्म-शब्दो ऽत्र मुक्तात्म-वाची, "ब्रह्मभूयाय कल्पते" (भ.गी. १८.५३), "ब्रह्मणो हि प्रतिष्ठाऽहम्" (भ.गी. १४.२७) इति प्रयोगात् ॥ ५ ॥
+</details>
+
+<details><summary>श्रीसुदर्शनसूरिः</summary>
+
+यथा पुरा स्यात् निरुपाधिकः स्यात् एवं जीवो ब्रह्म सम्पद्यते परिशुद्धावस्थो भवतीत्यर्थः । ब्रह्मशब्दोऽत्र मुक्तात्मवाची 'ब्रह्मभूयाय कल्पते, ब्रह्मणो हि प्रतिष्ठाहम्' इति प्रयोगात् ॥ ५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 देह इति देह-द्वयम् इत्य् अर्थः । ब्रह्म-तत्त्वं[^४४] सम्पद्यते यथा-यथं प्राप्नोति । अत्रोपाधेः संयोग एव परित्यज्यते, न तु तस्य मिथ्यात्वं प्रतिपाद्यते[^४५] ॥५॥
@@ -630,9 +728,15 @@ When a pot is broken the space enclosed by it is one with space in general; simi
 > **॥।**
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-घट इति ॥ यथा घटे भिन्ने सति तदन्तर्वर्त्यवकाशः यथा पुरा घटोपाधेः पूर्वं यथा तथा आकाशः स्यात् । एवमात्मज्ञानेन देहे मृते लीने सति जीवः पुनर्ब्रह्म सम्पद्यते ।
+*ghaṭe* — a pot; *bhinne* — when it is broken; *ghaṭa*-*ākāśaḥ* — the sky within the pot; *ākāśaḥ* — sky; *syāt* — remains; *yathā* — as; *purā* — previously; *evam* — similarly; *dehe* — the body; *mṛte* — when it is given up, in the liberated condition; *jīvaḥ* — the individual soul; *brahma* — his spiritual status; *sampadyate* — attains; *punaḥ* — once again.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**When a pot is broken, the portion of sky within the pot remains as the element sky, just as before. In the same way, when the gross and subtle bodies die, the living entity within resumes his spiritual identity.**
+</details>
 </details>
 </details>
 
@@ -645,8 +749,6 @@ When a pot is broken the space enclosed by it is one with space in general; simi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -669,16 +771,6 @@ Manas (the mind) creates the body and its belongings for Atman and that mind cre
 मनस्से आत्मनिगागि शरीर, विषय मत्तु कर्मगळन्नु कल्पिसिकॊळ्ळुत्तदॆ. आ मनस्सन्नु मायॆ (अविद्यॆ) सृष्टिसुत्तदॆ. वास्तववागि मायॆये संसार चक्रदल्लि बीळुव कारणवागिदॆ. ॥6॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-कथम् अनादेर् बन्धस्य निवृत्तिर् इत्यत्रौपाधिकत्वादित्य् अभिप्रेत्य तद् उपपादयति — **मन इति** । **गुणान्** सत्त्वादि-गुणमयान् आत्मनो जीवस्य **देहान्** सृजति, मनसो देह-सृष्टि-हेतुत्वं पुण्य-पाप-द्वारेत्य् आह — **कर्माणीति** । **तन्मनः** कर्म **माया सृजते**, ततो माया-मनो-देह-कर्मभ्यो **जीवस्य संसृतिर्** भवति ॥ ६ ॥
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-मनः सृजतीति मनसो देहादिसृष्टिहेतुत्वं पुण्यपापद्वारेत्याह- कर्माणि चेति । माया प्रकृतिः ॥ ६ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 ज्ञानेन लयं भावयितुं माया-कृतम् आत्मनो देहाद्य्-उपाधि-संबन्ध-प्रकारम् आह—मन इति । मन आत्मनो देहादीन् सृजति । तच् च मनो माया सृजति । ततो मायाद्य्-उपाधि-समुदायाज् जीवस्य संसृतिः, न स्वतः ॥६॥
@@ -688,6 +780,32 @@ Manas (the mind) creates the body and its belongings for Atman and that mind cre
 
 स्वाप्न-देहवज् जागरेऽप्य् आत्मनो नाना-देहान् गुणान् कर्माणि च मन एव सङ्कल्पात्मकं सृजति कल्पयति । तन् मनः स्वाप्न-सङ्कल्पादिवन् माया सृजति, ततो जीवस्य संसृतिर् मायैवेत्य् अर्थः । यद् वा, मनः पूर्व-कर्म-प्रेरितं सद्-गुणान् सत्त्वादीन् सृजति पर्यायेण विभावयति, ततो गुण-मयानि विविधानि कर्माणि सृजति, ततः कर्मानुरूपान् देहान् सृजतीति भावः । ज्ञानेन लयं सम्भावयितुं माया-कृतम् आत्मनो देहाद्य्-उपाधि-सम्बन्ध-प्रकारम् आह—मन आत्मनो देहादीन् सृजति । तद् उक्तम्—यतो यतो धावति दैव-चोदितं मनो विकारात्मकम् [भा।पु। ९.४.५१] इत्य्-आदि । ततो मनो माया सृजति । ततो मायाद्युपाधिसमुदायात् ॥६॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+भगवान् हरिः । अत्र पुराणेऽभीक्ष्णमनुवर्ण्यते ।  
+मन इति ॥ मनः आत्मनो देहान् गुणान् कर्माणि च सृजति तच्च मनो मायां सृजति ततो मायाह्युपाधिसमुदायाजीवस्य  
+संसृतिर्भवति न स्वतः ।  
+७ ॥ न त्वात्मा जायते नश्यति वा ज्योतिर्वत् इत्याह-नेति ॥ एवं संसारो जायते नश्यति । तत्र स्थितोऽप्यात्मा न जायते न च नश्यति । य आत्मा व्यक्ताव्यक्त्तयोः स्थूलसूक्ष्मदेहयोः परः अन्यः स्वयंज्योतिः आकाश इव देहादेराधारः ध्रुवो निर्विकारः नास्त्यन्त उपमा च यस्य सोऽनन्तोपमः ततः व्याप्तः ।  
+८ ॥ एवमिति ॥ हे प्रभो ! वासुदेवानुचिन्तया युक्तस्त्वमनुमानगर्भिण्या बुद्ध्यादिप्रवर्त्तकत्वेन यदात्मनोऽनुमानं स एव गर्भस्तद्युक्तबुद्ध्या आत्मना स्वयमेव आत्मस्थं देहादिसङ्घातस्थमात्मानम् आमृश विविच्य पश्येत्यर्थः । बुद्ध्यादीनि प्रवर्त्तकसापेक्षाणि जडत्वात् चक्रादिवदित्याद्यनुमानम् ।  
+९ ॥ चोदित इति ॥ विप्रवाक्येन चोदितस्तक्षकस्त्वां न धक्ष्यति किंतु देहमेव । यतो मृत्यव मृत्युहेतवः कालादयो मृत्यूनां मृत्युमीश्वरं नोपधक्ष्यन्ति । अत आत्मना ईश्वरेणैकता प्राप्तं त्वां स न धक्ष्यन्तीत्याशयः ।  
+१० ॥ अहमिति युग्मम् ॥ योऽहं स परं
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+कथम् अनादेर् बन्धस्य निवृत्तिर् इत्यत्रौपाधिकत्वादित्य् अभिप्रेत्य तद् उपपादयति — **मन इति** । **गुणान्** सत्त्वादि-गुणमयान् आत्मनो जीवस्य **देहान्** सृजति, मनसो देह-सृष्टि-हेतुत्वं पुण्य-पाप-द्वारेत्य् आह — **कर्माणीति** । **तन्मनः** कर्म **माया सृजते**, ततो माया-मनो-देह-कर्मभ्यो **जीवस्य संसृतिर्** भवति ॥ ६ ॥
+</details>
+
+<details><summary>श्रीसुदर्शनसूरिः</summary>
+
+मनः सृजतीति मनसो देहादिसृष्टिहेतुत्वं पुण्यपापद्वारेत्याह- कर्माणि चेति । माया प्रकृतिः ॥ ६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -701,15 +819,15 @@ Manas (the mind) creates the body and its belongings for Atman and that mind cre
 > **॥।**
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-भगवान् हरिः । अत्र पुराणेऽभीक्ष्णमनुवर्ण्यते ।  
-मन इति ॥ मनः आत्मनो देहान् गुणान् कर्माणि च सृजति तच्च मनो मायां सृजति ततो मायाह्युपाधिसमुदायाजीवस्य  
-संसृतिर्भवति न स्वतः ।  
-७ ॥ न त्वात्मा जायते नश्यति वा ज्योतिर्वत् इत्याह-नेति ॥ एवं संसारो जायते नश्यति । तत्र स्थितोऽप्यात्मा न जायते न च नश्यति । य आत्मा व्यक्ताव्यक्त्तयोः स्थूलसूक्ष्मदेहयोः परः अन्यः स्वयंज्योतिः आकाश इव देहादेराधारः ध्रुवो निर्विकारः नास्त्यन्त उपमा च यस्य सोऽनन्तोपमः ततः व्याप्तः ।  
-८ ॥ एवमिति ॥ हे प्रभो ! वासुदेवानुचिन्तया युक्तस्त्वमनुमानगर्भिण्या बुद्ध्यादिप्रवर्त्तकत्वेन यदात्मनोऽनुमानं स एव गर्भस्तद्युक्तबुद्ध्या आत्मना स्वयमेव आत्मस्थं देहादिसङ्घातस्थमात्मानम् आमृश विविच्य पश्येत्यर्थः । बुद्ध्यादीनि प्रवर्त्तकसापेक्षाणि जडत्वात् चक्रादिवदित्याद्यनुमानम् ।  
-९ ॥ चोदित इति ॥ विप्रवाक्येन चोदितस्तक्षकस्त्वां न धक्ष्यति किंतु देहमेव । यतो मृत्यव मृत्युहेतवः कालादयो मृत्यूनां मृत्युमीश्वरं नोपधक्ष्यन्ति । अत आत्मना ईश्वरेणैकता प्राप्तं त्वां स न धक्ष्यन्तीत्याशयः ।  
-१० ॥ अहमिति युग्मम् ॥ योऽहं स परं
+*manaḥ* — the mind; *sṛjati* — produces; *vai* — indeed; *dehān* — the material bodies; *guṇān* — the qualities; *karmāṇi* — the activities; *ca* — and; *ātmanaḥ* — of the soul; *tat* — that; *manaḥ* — mind; *sṛjate* — produces; *māyā* — the illusory potency of the Supreme Lord; *tataḥ* — thus; *jīvasya* — of the individual living being; *saṁsṛtiḥ* — the material existence.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The material bodies, qualities and activities of the spirit soul are created by the material mind. That mind is itself created by the illusory potency of the Supreme Lord, and thus the soul assumes material existence.**
+</details>
 </details>
 </details>
 
@@ -723,8 +841,6 @@ Manas (the mind) creates the body and its belongings for Atman and that mind cre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -754,16 +870,6 @@ _________________
 ऎण्णॆ, ऎण्णॆयिडुव पात्रॆ, बत्ति मत्तु बॆङ्कि इवुगळ संयोगविरुवतनक दीपवु उरियुत्ता इरुत्तदॆ. हागॆये अवनन्तिरुव आत्मन सम्बन्धवु कर्म, मनस्सु, शरीर मत्तु अदरल्लि वासिसुव चैतन्याध्यासदॊन्दिगॆ इरुव तनक अवनिगॆ जन्म-मृत्युगळ संसारचक्रदल्लि अलॆयुत्ता इरबेकागुत्तदॆ मत्तु त्रिगुणगळ वृत्तिगळिन्द अवनिगॆ उत्पत्ति, स्थिति, नाश इवुगळिगॆ तुत्ताग बेकागुत्तदॆ. ॥7॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-एतद् एव सदृष्टान्तम् उपपादयति सार्धेन — **स्नेहेति** । दीपस्य ज्योतिषः, दीपत्वं ज्वाला-रूपः परिणामः, तत्र तैल-स्थानीयं कर्म, तद्-अधिष्ठान-स्थानीयं मनः, वर्ति-स्थानीयो देहः, अग्नि-संयोग-स्थानीयो देहात्माऽभिमानः, दीप-स्थानीयः संसार इति योज्यम् । एवं **भवः** संसारः **देहकृतः**, कर्मारब्ध-देहेन्द्रियावधि-भोग इत्य् अर्थः । अतो **रजःसत्त्वतमोवृत्त्या** गुण-त्रय-संसर्गाद् उपाधेर् आत्मनो जन्म-मरणादि, स्वतः तु तद्-रहितो ऽस्तीत्य् अर्थः ॥ ७ ॥
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-एवं देहकृतो भव इति कर्मारब्धदेहेन्द्रियावधिको भवति इत्यर्थः । रजः सत्त्वं तमोवृत्त्या गुणत्रयसंसर्गादात्मनो जन्ममरणादिः स्वतस्तु तद्विलक्षणो नित्य इत्यर्थः ॥ ७ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 यस्माद् उपाधि-निबन्धनो जीवस्य संसारोऽतस् तन्-नाशे जीवत्वं गच्छतीत्य् एतद् एव स-दृष्टान्तम् आह सार्धेन—स्नेहेति । **दीपस्य** ज्योतिषो **दीपत्वं** ज्वाला-रूपः परिणामः । तत्र तैल-स्थानीयं कर्म, तद्-**अधिष्ठान**-स्थानीयं मनः, **वर्ति**-स्थानीयो देहः, **अग्नि-संयोग**-स्थानीयश् चैतन्याध्यासः । दीप-स्थानीयं संसार इति योज्यम् । **देह-कृतो** देह-निबन्धनः । यद् वा, देह-कृतो मनसो न त्व् आत्मनः ॥७॥
@@ -773,6 +879,26 @@ _________________
 
 यस्मादुपाधिनिबन्धनो जीवस्य संसारोऽतस्तन्नाशो नश्यतीति सदृष्टान्तम् आह—ततरतावद् इत्य् अर्थः । तत्र दार्ष्टान्तिके । तदधिष्टानस्थानीयं तैलाधिष्टानशरावस्थानीयम् । देहनिबन्धनो देहाध्यासहेतुकः । देहाध्यासोऽपि मनस्तादात्म्यैवेत्याह—यद्वेति । देहकृतो देहसम्बन्धकृतः । भवः संसारः ॥७॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+स्नेहेति सार्द्धम् ॥ यावत्स्नेहः तैलादि अधिष्ठानं पात्रं वर्त्तिरग्नियरेतेषां संयोग ईयते प्रतीयते । ततः तावत् दीपस्य ज्योतिषः दीपत्वं दीपज्वालारूपः परिणामः एवं देहकृतो देहाद्यध्यासनिबन्धन एव भवः । तत्र तैलस्थानीयं कर्म तदधिष्ठानस्थानीयं मनः वर्त्तिस्थानीयो देहः अग्निसंयोगस्थानीयश्चैतन्याध्यासः दीपस्थानीयः संसार इत्यूह्यम् । अतो दीपवत्संसार एव रजआदिगुणवृत्त्या जायते विनश्यति च ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+एतद् एव सदृष्टान्तम् उपपादयति सार्धेन — **स्नेहेति** । दीपस्य ज्योतिषः, दीपत्वं ज्वाला-रूपः परिणामः, तत्र तैल-स्थानीयं कर्म, तद्-अधिष्ठान-स्थानीयं मनः, वर्ति-स्थानीयो देहः, अग्नि-संयोग-स्थानीयो देहात्माऽभिमानः, दीप-स्थानीयः संसार इति योज्यम् । एवं **भवः** संसारः **देहकृतः**, कर्मारब्ध-देहेन्द्रियावधि-भोग इत्य् अर्थः । अतो **रजःसत्त्वतमोवृत्त्या** गुण-त्रय-संसर्गाद् उपाधेर् आत्मनो जन्म-मरणादि, स्वतः तु तद्-रहितो ऽस्तीत्य् अर्थः ॥ ७ ॥
+</details>
+
+<details><summary>श्रीसुदर्शनसूरिः</summary>
+
+एवं देहकृतो भव इति कर्मारब्धदेहेन्द्रियावधिको भवति इत्यर्थः । रजः सत्त्वं तमोवृत्त्या गुणत्रयसंसर्गादात्मनो जन्ममरणादिः स्वतस्तु तद्विलक्षणो नित्य इत्यर्थः ॥ ७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -786,9 +912,15 @@ _________________
 > **॥।**
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-स्नेहेति सार्द्धम् ॥ यावत्स्नेहः तैलादि अधिष्ठानं पात्रं वर्त्तिरग्नियरेतेषां संयोग ईयते प्रतीयते । ततः तावत् दीपस्य ज्योतिषः दीपत्वं दीपज्वालारूपः परिणामः एवं देहकृतो देहाद्यध्यासनिबन्धन एव भवः । तत्र तैलस्थानीयं कर्म तदधिष्ठानस्थानीयं मनः वर्त्तिस्थानीयो देहः अग्निसंयोगस्थानीयश्चैतन्याध्यासः दीपस्थानीयः संसार इत्यूह्यम् । अतो दीपवत्संसार एव रजआदिगुणवृत्त्या जायते विनश्यति च ।
+*sneha* — of the oil; *adhiṣṭhāna* — the vessel; *varti* — the wick; *agni* — and the fire; *saṁyogaḥ* — the combination; *yāvat* — to which extent; *īyate* — is seen; *tāvat* — to that extent; *dīpasya* — of the lamp; *dīpatvam* — the status of functioning as a lamp; *evam* — similarly; *deha*-*kṛtaḥ* — due to the material body; *bhavaḥ* — material existence; *rajaḥ*-*sattva*-*tamaḥ* — of the modes of passion, goodness and ignorance; *vṛttyā* — by the action; *jāyate* — arises; *atha* — and; *vinaśyati* — is destroyed.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**A lamp functions as such only by the combination of its fuel, vessel, wick and fire. Similarly, material life, based on the soul’s identification with the body, is developed and destroyed by the workings of material goodness, passion and ignorance, which are the constituent elements of the body.**
+</details>
 </details>
 </details>
 
@@ -801,8 +933,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -825,16 +955,6 @@ There (in that combination) Atman does not perish; for He is a light Himself and
 आदरॆ दीप आरिहोदरू तत्त्व रूपवाद तेजस्सु नाशवागुवुदिल्ल. हागॆये प्रपञ्चद नाशवादरू स्वयं प्रकाश आत्मन नाशवागुवुदिल्ल. एकॆन्दरॆ, अदु कार्य कारणगळिन्द, व्यक्त-अव्यक्तगळिन्द अतीतवागिदॆ. अदु आकाशदन्तॆ ऎल्लर आधारवू, नित्यवू, निश्चलवू, अनन्तवू आगिदॆ. निजवागि आत्मन उपमॆ आत्मने आगिद्दानॆ. ॥8॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-तद् एवाह — **नेति** । **तत्र** देहे जायमाने नश्यति च सति **आत्मा** न जायते न नश्यति च । तत्र हेतुः — **व्यक्ताव्यक्तयोः परः**, व्यक्तं शरीरम् अव्यक्तं मूल-प्रकृतिः ताभ्यां परो ऽन्यः । तत्र हेतुः — **स्वयंज्योतिः**, स्वयंप्रकाशो विजातीयत्वादिति भावः । तत्र दृष्टान्तः — **आकाश इवेति** । यथा घटाद्युपाधेर् आकाशः परस् तद्-वद् **आधारः**, देहस्य धारकः, **अनन्तः** स्वभावतो ऽपरिच्छिन्नः, **अव्ययः** स्वरूपतो विकार-रहितः ॥ ८ ॥
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-परो जीवादन्यः ॥ ८ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 अतो दीपवत् संसार एव नश्यति, न त्व् आत्म ज्योतिर्वद् इत्य् आह—नेति । **न** तु **तत्र** प्रतीयमान आत्मा । कुतः ? इत्य् अत आह—य इति । **व्यक्ताव्यक्तयोः** स्थूल-सूक्ष्म-देहयोः **परो**ऽन्यः, यतः **स्वयं-ज्योतिः** । परत्वं प्रपञ्चयति—**आकाश इवेति** । **आधारो** देहादेः प्रपञ्चस्य । **ध्रुवो** निर्विकारः । नास्त्य् अन्त उपमा च यस्य सोऽ**नन्तोपमः **। ततो विभुः ॥८॥
@@ -845,11 +965,37 @@ There (in that combination) Atman does not perish; for He is a light Himself and
 यतो दीपस्थानीयः संसारोऽतो हेतः । तत्र देहे । अतो देहद्वयभिन्नत्वात् । आत्मानाशे हेतुः—य इति । य आत्मा । यद् वा, अनन्तेनाकाशेनोपमयित इत्यनन्तोपमः, आकाशो यथासङ्गस् तथेत्यर्थः । अनन्तं सुरवर्त्म खम् इत्य् अमरः । ततो व्यापकः, तनोतेः क्तः ॥८॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+तद् एवाह — **नेति** । **तत्र** देहे जायमाने नश्यति च सति **आत्मा** न जायते न नश्यति च । तत्र हेतुः — **व्यक्ताव्यक्तयोः परः**, व्यक्तं शरीरम् अव्यक्तं मूल-प्रकृतिः ताभ्यां परो ऽन्यः । तत्र हेतुः — **स्वयंज्योतिः**, स्वयंप्रकाशो विजातीयत्वादिति भावः । तत्र दृष्टान्तः — **आकाश इवेति** । यथा घटाद्युपाधेर् आकाशः परस् तद्-वद् **आधारः**, देहस्य धारकः, **अनन्तः** स्वभावतो ऽपरिच्छिन्नः, **अव्ययः** स्वरूपतो विकार-रहितः ॥ ८ ॥
+</details>
+
+<details><summary>श्रीसुदर्शनसूरिः</summary>
+
+परो जीवादन्यः ॥ ८ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 अतो दीपवत् संसार एव नश्यति, न त्व् आत्मा ज्योतिर्वद् इत्य् आह—नेति । न तु तत्र प्रतीयमान आत्मा । कुतः ? इत्य् अत आह—य इति । **व्यक्ताव्यक्तयोः परः** स्थूल-सूक्ष्म-देहाभ्याम् अन्यः, यतः **स्वयं-ज्योतिः** । अत एव हेतोः **आधारो** देहादि-प्रपञ्चस्य **ध्रुवो** निर्विकारः । नास्त्य् अन्त उपमा च यस्य सोऽ**नन्तोपमः** । पक्षे, यः खलु व्यक्ताव्यक्तयोः कार्य-कारणयोः परः कारण-रूपः परमात्मा, स तु आकाश इव सर्वाधार इत्य्-आदि ॥८॥
 
 > **॥।**
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*na* — not; *tatra* — there; *ātmā* — the soul; *svayam*-*jyotiḥ* — self-luminous; *yaḥ* — who; *vyakta*-*avyaktayoḥ* — from the manifest and the unmanifest (the gross and subtle bodies); *paraḥ* — different; *ākāśaḥ* — the sky; *iva* — as; *ca* — and; *ādhāraḥ* — the basis; *dhruvaḥ* — fixed; *ananta* — without end; *upamaḥ* — or comparison; *tataḥ* — thus.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The soul within the body is self-luminous and is separate from the visible gross body and invisible subtle body. It remains as the fixed basis of changing bodily existence, just as the ethereal sky is the unchanging background of material transformation. Therefore the soul is endless and without material comparison.**
+</details>
 </details>
 </details>
 
@@ -862,8 +1008,6 @@ There (in that combination) Atman does not perish; for He is a light Himself and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -886,11 +1030,6 @@ Do thou thus enquire after Atman present in the body by means of thy reasoning f
 ऎलै राजने! नीनु निन्न विशुद्धवू, विवेक पूर्णवू आद बुद्धियन्नु परमात्मन चिन्तनॆयिन्द तुम्बिकॊण्डु ताने-तन्नॊळगॆ स्थितनागि परमात्मन साक्षात्कारवन्नु माडिको. ॥9॥
 </details>
 
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-परमात्मानं जीवम् आत्मस्थं परमात्मस्थम् ॥ ९ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 अतस् त्वम् एवं चिन्तयेत्य् आह—एवम् इति । **आत्म-स्थं** देहाद्य्-उपाधि-स्थितम् । **आमृश** विचारय । **अनुमान-गर्भिण्या** द्रष्टृ-दृश्यान्वय-व्यतिरेक-युक्तया ॥९॥
@@ -903,9 +1042,30 @@ Do thou thus enquire after Atman present in the body by means of thy reasoning f
 किं च, आत्मा स्थायी, अवस्था-त्रय-साक्षित्वात्, परमात्मवत् देहो विनाशी आद्य्-अन्तयोर् अविद्यमानत्वात्, शुक्ति-रजतवत्, इत्य्-आद्य्-अन्वय-व्यतिरेकानुमान-सहकृतया बुद्ध्या । एवं वक्ष्यमाण-रीत्या । वासुदेवस्यानुचिन्ता तात्पर्येणावगतिर् यस्यां बुद्ध्यान्तया । यद् वा, बुद्ध्या श्रवणज-बोधेनानुमान-गर्भिण्या मनन-सहकृतेन वसन्त्य् अस्मिन्न् इति वासु अधिष्ठानं परं ब्रह्म, देवयतीति देवः सर्वावभासकः साक्षि-चिद्-आत्मा एव तद्-अनुचिन्तया निदिध्यासनेनावगत-स्वरूपं त्वां विप्र-वाक्येन चोदितस् तक्षको न धक्ष्यति न भस्मीकरिष्यति । न केवलं तक्षक एव त्वां न धक्ष्यत्य् अपि तु मृत्यु-हेतवोऽन्येऽपि सिंह-व्याघ्र-रोगादयो नोपधक्ष्यन्ति । तत्र हेतुः—मृत्यूनाम् अपि तेषाम् अपि मृत्युम् मारयन् मृत्युनान्तकम् इत्य् उक्तेः । तत्रापि हेतुः—ईश्वरं ज्ञान-बलेनावाप्तेश्वर-भावम् । अत्र हेतु-गर्भित-विशेषण-द्वयं प्रतीयते । स्वामि-चरणैर् अत्र हेतव इति बहुत्वं तु मृत्यवस् त्वां यतो नोपधक्ष्यन्ति इत्य् अपि हेतुत्वेनैवाभिप्रेतं देह-भिन्नत्वात् । बुद्ध्य्-आदि-प्रवर्तकत्वेन यदात्मनोऽनुमानं तद् एव गर्भे यस्य तद्-युक्तया तद्-व्यवसायवत्या, यथा बुद्ध्य्-आदीनि करणानि कर्तृ-प्रयोज्यानि करणत्वाद् वास्यादिवद् इति कर्ता चात्मैव स च वासुदेव एव, सर्वत्र लक्ष्यः । सकलम् इदम् अहं च वासुदेव इत्य् एवानुचिन्ता यस्यां तादृशया ॥९॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>श्रीसुदर्शनसूरिः</summary>
+
+परमात्मानं जीवम् आत्मस्थं परमात्मस्थम् ॥ ९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 पूर्वोक्तातिदेशेनोपदिशति—एवम् इति । **आत्मानम्** अन्तर्-भूत-भगवत्-पार्षद-भावात्मकम् **आत्मना** जीव-स्वरूपेण सह **आत्म-स्थं बुद्ध्यामृश** । कीदृश्या ? पूर्वोक्त्**आनुमान-गर्भिण्या**, तथा **वासुदेव**-स्थानुगत-**चिन्ता** यस्यां तया ॥९॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*evam* — in this way; *ātmānam* — your true self; *ātma*-*stham* — situated within the bodily covering; *ātmanā* — with your mind; *eva* — indeed; *āmṛśa* — consider carefully; *prabho* — O master of the self (King Parīkṣit); *buddhyā* — with intelligence; *anumāna*-*garbhiṇyā* — conceived by logic; *vāsudeva*-*anucintayā* — with meditation upon Lord Vāsudeva.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**My dear King, by constantly meditating upon the Supreme Lord, Vāsudeva, and by applying clear and logical intelligence, you should carefully consider your true self and how it is situated within the material body.**
+</details>
 </details>
 </details>
 
@@ -918,8 +1078,6 @@ Do thou thus enquire after Atman present in the body by means of thy reasoning f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -942,16 +1100,6 @@ Urged as he may be by the Brahmin's words Takshaka will not burn thee; the cause
 नोडु! नीनु मृत्युगळिगू मृत्युवागिरुवॆ. नीनु स्वतः ईश्वर नागिरुवॆ. ब्राह्मणन शापदिन्द प्रेरितनाद तक्षकनू निन्नन्नु भस्ममाडलारनु. अय्या! तक्षकन मातेनु, साक्षात् मृत्युवू हागू मृत्युगळ समूहगळू कूड निन्न बळियल्लि सुळियलारवु. ॥10॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-ततः किम् ? अत आह — **एवम् इति** । एवं-विधम् **आत्मस्थं** परमात्म-स्थं देह-स्थं वा **आत्मानम् आत्मनैवामृश** विचारय, प्रत्यक्षत्वाद् आत्मनैवेत्य् उक्तिः । **बुद्ध्यानुमानगर्भिण्या**, अनुमीयते ऽनेन सूक्ष्मार्थ इत्य् अनुमानं शास्त्रं तद्-गर्भिण्या शास्त्र-जन्य-ज्ञान-युक्तयेत्य् अर्थः । बुद्ध्या आत्म-विमर्शनात्मिक्या **वासुदेवानुचिन्तया** च, वासुदेवानुचिन्ता-रूपया बुद्ध्या वा उपलक्षितं त्वां विप्र-वाक्येन **प्रचोदितो ऽपि तक्षकः न धक्ष्यति** तव वेदनां न जनयिष्यतीत्य् अर्थः । **मृत्यव इति** । ईश्वरो हि मृत्यूनां मृत्युः, अतस् तं मृत्यवो मृत्यु-हेतवो **नोपधक्ष्यन्ति**, एवं तद्-भावम् अपीत्य् अभिप्रायः ॥ ९, १० ॥
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-न त्वां धक्ष्यति तव दाहवेदना भविष्यतीत्यर्थः । मृत्यव इति ईश्वरो मृत्युः मृत्युं तं यथा मृत्युर्धक्ष्यति एवं तद्भक्तानपि नेत्यर्थः ॥ १० ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 एवं च सति त्वां तक्षको न दहेद् इत्य् आह—चोदित इति । तत्र हेतवः—मृत्यव इति । मृत्यु-हेतवः ॥१०॥
@@ -961,6 +1109,21 @@ Urged as he may be by the Brahmin's words Takshaka will not burn thee; the cause
 
 त्वाम् आत्मानं देहात् पृथग्-भूतम् । तक्षकस्य का वार्ता स्वयं मृत्यवोऽपि मूर्तिमन्तः नहि वासुदेव-रूपं त्वां देहं तक्षकं च धक्ष्यन्ति स्वस्य स्वयं हननायोगात्, ब्रह्म-शापादीनां व्यर्थ-प्रायत्वाद् इति भावः ॥१०॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+ततः किम् ? अत आह — **एवम् इति** । एवं-विधम् **आत्मस्थं** परमात्म-स्थं देह-स्थं वा **आत्मानम् आत्मनैवामृश** विचारय, प्रत्यक्षत्वाद् आत्मनैवेत्य् उक्तिः । **बुद्ध्यानुमानगर्भिण्या**, अनुमीयते ऽनेन सूक्ष्मार्थ इत्य् अनुमानं शास्त्रं तद्-गर्भिण्या शास्त्र-जन्य-ज्ञान-युक्तयेत्य् अर्थः । बुद्ध्या आत्म-विमर्शनात्मिक्या **वासुदेवानुचिन्तया** च, वासुदेवानुचिन्ता-रूपया बुद्ध्या वा उपलक्षितं त्वां विप्र-वाक्येन **प्रचोदितो ऽपि तक्षकः न धक्ष्यति** तव वेदनां न जनयिष्यतीत्य् अर्थः । **मृत्यव इति** । ईश्वरो हि मृत्यूनां मृत्युः, अतस् तं मृत्यवो मृत्यु-हेतवो **नोपधक्ष्यन्ति**, एवं तद्-भावम् अपीत्य् अभिप्रायः ॥ ९, १० ॥
+</details>
+
+<details><summary>श्रीसुदर्शनसूरिः</summary>
+
+न त्वां धक्ष्यति तव दाहवेदना भविष्यतीत्यर्थः । मृत्यव इति ईश्वरो मृत्युः मृत्युं तं यथा मृत्युर्धक्ष्यति एवं तद्भक्तानपि नेत्यर्थः ॥ १० ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -972,6 +1135,22 @@ Urged as he may be by the Brahmin's words Takshaka will not burn thee; the cause
 **आत्म-स्थं** देहाद्य्-उपाधि-स्थितम् **आत्मना** मनसा **आमृश** विचारय, बुद्ध्य्-आदि-प्रवर्तकत्वेन यदात्मनोऽ**नुमानं** तद् एव **गर्भः**, तद्-युक्तया **बुद्ध्या** सद्-व्यवसायवत्या सह **वासुदेवस्यानुचिन्ता** यस्यां तया । त्वाम् आत्मानं देहात् पृथग्-भूतं तक्षकस्य का वार्ता, स्वयं मृत्यवोऽपि मूर्तिमन्तः । पक्षे, ईश्वरम् उपाधि-मुक्तत्वाद् देहाद्य्-अपर-तन्त्रं, मृत्यूनां भक्त्य्-अन्तरायाणां मृत्युं नाश-हेतुं, त्वां प्राप्य भक्त्य्-अन्तरा या ब्रह्म-शापाद्या एव, वैयर्थ्यान् नष्टा एव बभूवुर् इत्य् अर्थः ॥९-१०॥
 
 > **॥।**
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*coditaḥ* — sent; *vipra*-*vākyena* — by the words of the *brāhmaṇa*; *na* — not; *tvām* — you; *dhakṣyati* — will burn; *takṣakaḥ* — the snake-bird Takṣaka; *mṛtyavaḥ* — the agents of death personified; *na* *upadhakṣyanti* — cannot burn; *mṛtyūnām* — of these causes of death; *mṛtyum* — the very death; *īśvaram* — the master of the self.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The snake-bird Takṣaka, sent by the curse of the brāhmaṇa, will not burn your true self. The agents of death will never burn such a master of the self as you, for you have already conquered all dangers on your path back to Godhead.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Real death is the covering of one’s eternal Kṛṣṇa consciousness. For the soul, material illusion is just like death, but Parīkṣit Mahārāja had already destroyed all those dangers that threaten one’s spiritual life, such as lust, envy and fear. Śukadeva Gosvāmī here congratulates the great saintly king, who, as a pure devotee of Lord Kṛṣṇa homeward bound to the spiritual sky, was far beyond the reach of death.
+</details>
 </details>
 </details>
 
@@ -1009,6 +1188,8 @@ Urged as he may be by the Brahmin's words Takshaka will not burn thee; the cause
 ‘नाने सर्वाधिष्ठान परब्रह्मनागिरुवॆ’ हीगॆ नीनु अनुसन्धानमाडु. सर्वाधिष्ठान ब्रह्मनु नाने आगिद्देनॆ हीगॆ नीनु निन्न वास्तविकवाद एकरस अखण्ड स्वरूपदल्लि स्थितनागिबिडु. ॥11॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः [यान्त्रिकम्]</summary>
 
 **अहमिति** । "अहं ब्रह्म" इति "ब्रह्माहम्" इति च तात्पर्य-भेदेन विशेषण-प्रधानो विशेष्य-प्रधानश् च निर्देश-भेदः । **परं धाम** **परमं पदम्** इति च ब्रह्म-विशेषणं, परमं पदं परमं प्राप्यम् । **एवं** इत्थं **समीक्षन्** सन्दधानः **निष्कले** प्राकृत-शरीर-रहिते आत्मनि परमात्मन्य् **आत्मानं** प्रत्यगात्मानम् **आधाय** परमात्म-शेषतैकरसं ध्यात्वेत्य् अर्थः । यद्वा अनादि-मायाविद्यया जड-देहात्म-बुद्ध्यभिभूत-निज-स्वरूपं राजानं नित्यं श्रीभगवच्छेष-भूतम् आत्मानं देह-द्वय-विलक्षणं गुण-त्रयातीतं जड-विलक्षणं सदैव चेतनं नित्यं सदा परमात्म-स्वरूपाधीन-सत्ता-स्वरूपं विद्धीत्य् उपदिशति — "अहं ब्रह्म" इत्यादिना । धाम निरुपाधिक-चेतनं प्रकाश-बहुलं तेजोमयं ज्योतिः-स्वरूपं, परमं श्रेष्ठं जड-विलक्षणम्, अत एव जड-वर्गाद् अतिश्रेष्ठम् अपि पदं स्वरूपं यस्य तत्, अहं अहन्-तत्त्वं जीव-स्वरूपं ब्रह्म-परं प्रधानं श्रेष्ठं मान्यं पूज्यं सेव्यं यस्य तत्, अत एव ब्रह्माहं ब्रह्मणो ऽहं ब्रह्माहं, ब्रह्मणः परमात्मनः शेषिण एवाऽहं शेषो नान्यस्य, तद्-इतरस्य सर्वस्यापि चेतनाचेतनस्य शेष-रूपत्वादिति तदभिप्रायः । मम च शेषी ब्रह्मैव परमात्मैव नान्यः । तथा सति सर्वे ऽपि शेषिण एव स्युः, अतो न शेषस्य शेषीति ब्रह्म-व्यतिरिक्तस्य शेषिणो ऽभावाद् अहम् अपि ब्रह्मण एव शेषो नान्यस्येत्य् अवधारयति — "ब्रह्माहम्" इति । अतो देह-विगम-समये ऽपि "अहं ब्रह्मणः शेषभूतः" इत्य् अनुसन्धानवतो न भयं स्याद् इति भावः ॥ ११ ॥
@@ -1017,6 +1198,7 @@ Urged as he may be by the Brahmin's words Takshaka will not burn thee; the cause
 <details><summary>श्रीसुदर्शनसूरिः</summary>
 
 अहं ब्रह्मेति ब्रह्माहमिति च तात्पर्यभेदेन विशेषणप्रधानो विशेष्यप्रधानश्च निर्देशभेदः परं पदं परमप्राप्यम् ॥ ११ ॥
+</details>
 </details>
 </details>
 
@@ -1029,8 +1211,6 @@ Urged as he may be by the Brahmin's words Takshaka will not burn thee; the cause
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -1048,18 +1228,6 @@ Urged as he may be by the Brahmin's words Takshaka will not burn thee; the cause
 आ समयदल्लि तन्न विषद नालगॆयन्नु चाचुत्ता, नालगॆगळिन्द तुटियन्नु सवरुत्ता तक्षकनु बन्दु निन्न कालिगॆ कच्चिदरू निनगॆ अदावुदू तिळियदु. नीनु निन्न आत्मस्वरूपदल्लि नॆलॆसि ई शरीरवन्नु, हॆच्चेनु ई इडी विश्ववन्नू कूड निन्निन्द बेरॆयागि नोडलारॆ. अर्थात् नीनु ब्रह्म स्वरूपनागि बिडुवॆ. ॥12॥
 </details>
 
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**दशन्तमिति** । **विषाननैः** मुखैः **पादे लेलिहानम्** अतिशयेनाऽऽस्वादयन्तं **तक्षकं दशन्तम्** अपि **न द्रक्ष्यसि**, भगवत्-स्मृत्याह्लादे मग्नतया दुःखादि-हेतु-भूतम् अन्यन् न वेत्स्यसीत्य् अर्थः ॥ १२ ॥
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-न द्रक्ष्यसीति भगवत्स्मृत्यादितत्पदं न तथा दुःखादेर्हेतुभूतमन्यन्नवेत्स्यसीत्यर्थः ॥ १२ -१३ ॥  
-
-इति श्रीमद्भागवते महापुराणे द्वादशस्कन्धव्याख्याने श्रीसुदर्शनसूरिकृतशुकपक्षीये पञ्चमोऽध्यायः ॥ ५ ॥ 
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 विमर्श-प्रकारं दर्शयंस् तक्षकादर्शनं दर्शयति द्वाभ्याम्, योऽ**हं** स **ब्रह्मैव**, यद् **ब्रह्म** तद् **अहम्** एवेति **समीक्षन्** । तत्राहं ब्रह्मेति भावनया जीवस्य शोकादि-निवृत्तिः । ब्रह्माहम् इति भावनया च ब्रह्मणः पारोक्ष्य-निवृत्तिर् भवतीति व्यतिहारो दर्शितः। **निष्कले** निरुपाधौ । **आत्मनि** ब्रह्मणि ॥११॥
@@ -1071,6 +1239,23 @@ Urged as he may be by the Brahmin's words Takshaka will not burn thee; the cause
 
 परं धाम सर्वावभासकत्वेन देहेन्द्रियादि-धर्मैर् अस्पष्टञ्ज्योतिः स्वरूपम् । परमं सर्व-बाधावधित्वेन परमार्थं पदं पदनीयम् । तत्र विमर्श । आदिना भयादि-ग्रहः । पारोक्ष्य-निवृत्तिः साक्षात्कारः । परस्परीकरणं व्यतिहारः ॥ ओष्ठ-प्रान्तास्वादने च लेलिहानो भुजङ्गमे इत्य् अभिधानाद् अर्थान्तरम् आह—यद् वेति । निष्पेषः पेषणाभावाभीक्ष्ण्यापेषणकेषु च इत्य् अभिधानात् स-निष्पेषं पौनःपुन्येन सहितम् ॥११-१२॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**दशन्तमिति** । **विषाननैः** मुखैः **पादे लेलिहानम्** अतिशयेनाऽऽस्वादयन्तं **तक्षकं दशन्तम्** अपि **न द्रक्ष्यसि**, भगवत्-स्मृत्याह्लादे मग्नतया दुःखादि-हेतु-भूतम् अन्यन् न वेत्स्यसीत्य् अर्थः ॥ १२ ॥
+</details>
+
+<details><summary>श्रीसुदर्शनसूरिः</summary>
+
+न द्रक्ष्यसीति भगवत्स्मृत्यादितत्पदं न तथा दुःखादेर्हेतुभूतमन्यन्नवेत्स्यसीत्यर्थः ॥ १२ -१३ ॥  
+
+इति श्रीमद्भागवते महापुराणे द्वादशस्कन्धव्याख्याने श्रीसुदर्शनसूरिकृतशुकपक्षीये पञ्चमोऽध्यायः ॥ ५ ॥ 
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -1085,6 +1270,17 @@ Urged as he may be by the Brahmin's words Takshaka will not burn thee; the cause
 
 > **॥।**
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*aham* — I; *brahma* — the Absolute Truth; *param* — supreme; *dhāma* — the abode; *brahma* — the Absolute Truth; *aham* — I; *paramam* — the supreme; *padam* — destination; *evam* — thus; *samīkṣya* — considering; *ca* — and; *ātmānam* — yourself; *ātmani* — in the Supreme Self; *ādhāya* — placing; *niṣkale* — which is free from material designation; *daśantam* — biting; *takṣakam* — Takṣaka; *pāde* — upon your foot; *lelihānam* — the snake, licking his lips; *viṣa*-*ānanaiḥ* — with his mouth full of poison; *na* *drakṣyasi* — you will not even notice; *śarīram* — your body; *ca* — and; *viśvam* — the entire material world; *ca* — and; *pṛthak* — separate; *ātmanaḥ* — from the self.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**You should consider, “I am nondifferent from the Absolute Truth, the supreme abode, and that Absolute Truth, the supreme destination, is nondifferent from me.” Thus resigning yourself to the Supreme Soul, who is free from all material misidentifications, you will not even notice the snake-bird Takṣaka when he approaches with his poison-filled fangs and bites your foot. Nor will you see your dying body or the material world around you, because you will have realized yourself to be separate from them.**
+</details>
+</details>
 </details>
 
 #### श्लोक-१३
@@ -1096,8 +1292,6 @@ Urged as he may be by the Brahmin's words Takshaka will not burn thee; the cause
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1121,13 +1315,6 @@ O son, all this has been explained to thee which thyself enquiredest about. O ki
 <details><summary>अनुवाद (कन्नड)</summary>
 
 आत्म स्वरूपनाद राजने! विश्वात्मनाद भगवन्तन लीलॆगळ कुरितु नीनु प्रश्निसिदन्तॆ नानु अदर उत्तरवन्नु कॊट्टिरुवॆनु. ईग इन्नेनु केळलु बयसुवॆ? ॥13॥
-</details>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-अखिल-प्रश्नोत्तरं निगमयति — **एतद् इति** । हे तात हे नृप ! यद् यद् आत्मा यः पृष्टवांस् तत् सर्वं **ते कथितं**, कृतार्थता-परीक्षायै पृच्छति — **किं भूयः श्रोतुम् इच्छसीति** । भूयः पुनः ॥ १३ ॥
-
-इति श्री-मद्-भागवते द्वादश-स्कन्धे श्री-वीर-राघव-विदुषा लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां पञ्चमो ऽध्यायः ॥ ५ ॥
 </details>
 
 <details><summary>अनुवाद (समाप्ति)</summary>
@@ -1186,6 +1373,18 @@ O son, all this has been explained to thee which thyself enquiredest about. O ki
 इति श्रीमद्-भागवत-भावार्थ-दीपिका-प्रकाशे द्वादश-स्कन्धे पञ्चमोऽध्यायः ॥५॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+अखिल-प्रश्नोत्तरं निगमयति — **एतद् इति** । हे तात हे नृप ! यद् यद् आत्मा यः पृष्टवांस् तत् सर्वं **ते कथितं**, कृतार्थता-परीक्षायै पृच्छति — **किं भूयः श्रोतुम् इच्छसीति** । भूयः पुनः ॥ १३ ॥
+
+इति श्री-मद्-भागवते द्वादश-स्कन्धे श्री-वीर-राघव-विदुषा लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां पञ्चमो ऽध्यायः ॥ ५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 लीला-कथैक-रसिकस्य तस्य पूर्वोक्ते तु नातिरुचिम् आलक्ष्य तथोपसंहरति—एतत् त इति । ते तुभ्यम् एतत्, त्वं तु राजन् मरिष्येति [भा।पु। १२.५.२] इत्य्-आदिना कथितम् ।
@@ -1235,5 +1434,23 @@ O son, all this has been explained to thee which thyself enquiredest about. O ki
 **…**
 
 **(१२.६)**
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*etat* — this; *te* — to you; *kathitam* — narrated; *tāta* — my dear Parīkṣit; *yat* — which; *ātmā* — you; *pṛṣṭavān* — inquired; *nṛpa* — O King; *hareḥ* — of the Supreme Personality of Godhead; *viśva*-*ātmanaḥ* — of the Soul of the universe; *ceṣṭām* — the pastimes; *kim* — what; *bhūyaḥ* — further; *śrotum* — to hear; *icchasi* — do you wish.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Beloved King Parīkṣit, I have narrated to you the topics you originally inquired about — the pastimes of Lord Hari, the Supreme Soul of the universe. Now, what more do you wish to hear?**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+In his commentary on this text, Śrīla Jīva Gosvāmī has elaborately demonstrated, by citing many *Bhāgavatam* verses, the exalted devotional position of King Parīkṣit, who was fully determined to fix his mind upon Lord Kṛṣṇa and go back home, back to Godhead.
+
+*Thus end the purports of the humble servants of His Divine Grace A.C. Bhaktivedanta Swami Prabhupāda to the Twelfth Canto, Fifth Chapter, of the* Śrīmad-Bhāgavatam, *entitled “Śukadeva Gosvāmī’s Final Instructions to Mahārāja Parīkṣit.”*
+</details>
 </details>
 </details>

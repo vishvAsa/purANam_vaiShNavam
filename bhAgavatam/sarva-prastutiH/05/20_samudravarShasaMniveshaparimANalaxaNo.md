@@ -14,6 +14,26 @@ title = "२० समुद्रवर्षसंनिवेशपरिम�
 
 Description of the remaining six Dwipas.
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Chapter Summary</summary>
+
+In this chapter there is a description of various islands, beginning with Plakṣadvīpa, and the oceans that surround them. There is also a description of the location and dimensions of the mountain known as Lokāloka. The island of Plakṣadvīpa is twice as broad as Jambūdvīpa, which is surrounded by an ocean of salt water. The master of this island is Idhmajihva, one of the sons of Mahārāja Priyavrata. The island is divided into seven regions, each with a mountain and a large river.
+
+The second island is called Śālmalīdvīpa. It is surrounded by an ocean of liquor and is 3,200,000 miles wide, twice as wide as Plakṣadvīpa. The master of this island is Yajñabāhu, one of the sons of Mahārāja Priyavrata. Like Plakṣadvīpa, this island is also divided into seven regions, each with a mountain and a very large river. The inhabitants of this island worship the Supreme Personality of Godhead in the form of Candrātmā.
+
+The third island, which is surrounded by an ocean of clarified butter and is also divided into seven regions, is called Kuśadvīpa. Its master is Hiraṇyaretā, another son of Mahārāja Priyavrata, and its inhabitants worship the Supreme Personality of Godhead in the form of Agni, the fire-god. The width of this island is 6,400,000 miles, or, in other words, twice the width of Sālmalīdvīpa.
+
+The fourth island, Krauñcadvīpa, which is surrounded by an ocean of milk, is 12,800,000 miles wide and is also divided, like the others, into seven regions, each with a large mountain and a large river. The master of this island is Ghṛtapṛṣṭha, another son of Mahārāja Priyavrata. The inhabitants of this island worship the Supreme Personality of Godhead in the form of water.
+
+The fifth island, Śākadvīpa, which is 25,600,000 miles wide, is surrounded by an ocean of yogurt. Its master is Medhātithi, another son of Mahārāja Priyavrata. It is also divided into seven regions, each with a large mountain and a large river. Its inhabitants worship the Supreme Personality of Godhead in the form of Vāyu, air.
+
+The sixth island, Puṣkaradvīpa, which is twice as wide as the previous island, is surrounded by an ocean of clear water. Its master is Vītihotra, another son of Mahārāja Priyavrata. The island is divided in two by a large mountain named Mānasottara. The inhabitants of this island worship Svayambhū, another feature of the Supreme Personality of Godhead. Beyond Puṣkaradvīpa there are two islands, one always lit by the sunshine and the other always dark. Between them is a mountain called Lokāloka, which is situated one billion miles from the edge of the universe. Lord Nārāyaṇa, expanding His opulence, resides upon this mountain. The area beyond Lokāloka Mountain is called Aloka-varṣa, and beyond Aloka-varṣa is the pure destination of persons who desire liberation.
+
+Vertically, the sun-globe is situated just in the middle of the universe, in Antarikṣa, the space between Bhūrloka and Bhuvarloka. The distance between the sun and the circumference of Aṇḍa-golaka, the globe of the universe, is estimated to be twenty-five *koṭi yojanas* (two billion miles). Because the sun enters the universe and divides the sky, it is known as Mārtaṇḍa, and because it is produced from Hiraṇyagarbha, the body of the *mahat-tattva,* it is also called Hiraṇyagarbha.
+</details>
+</details>
 </details>
 
 #### श्लोक-१
@@ -32,8 +52,6 @@ Description of the remaining six Dwipas.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -55,16 +73,32 @@ Sri Suka said:— Hereafter Plaksha and other Dwipas are described severally in 
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — ऎलै राजेन्द्रने! इन्नु प्रमाण, लक्षण मत्तु स्थितिगनुसार प्लक्षवे मुन्ताद द्वीपगळ वर्षविभागगळन्नु वर्णिसलागुवुदु. ॥1॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं जम्बूद्वीपः सप्रपञ्चमुपवर्णितः । अथ प्लक्षादीनां द्वीपानामुपवर्णनं प्रतिजानीते शुकः । अतः परमिति । प्लक्षादीनां ये वर्षास्तेषां विभागः प्रमाणं परिमाणं लक्षणं तेषु वसतामायुरिन्द्रियोजःसहोबलबुद्धिविक्रमादीनां स्वभावतो वर्द्धकत्वरूपं संस्थानमनितरासाधारणाकारः एभिरुपवर्ण्यते ॥ १ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 विंशे प्लक्षादि-षड्-द्वीप-स्थितिम् आह सहार्णवैः ।
 
 लोकालोक-स्थितिश् चान्तर्-बहिर्-भागादि-मानतः ॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं जम्बूद्वीपः सप्रपञ्चमुपवर्णितः । अथ प्लक्षादीनां द्वीपानामुपवर्णनं प्रतिजानीते शुकः । अतः परमिति । प्लक्षादीनां ये वर्षास्तेषां विभागः प्रमाणं परिमाणं लक्षणं तेषु वसतामायुरिन्द्रियोजःसहोबलबुद्धिविक्रमादीनां स्वभावतो वर्द्धकत्वरूपं संस्थानमनितरासाधारणाकारः एभिरुपवर्ण्यते ॥ १ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*śukaḥ* *uvāca* — Śukadeva Gosvāmī said; *ataḥ* *param* — after this; *plakṣa*-*ādīnām* — of the island named Plakṣa and others; *pramāṇa*-*lakṣaṇa*-*saṁsthānataḥ* — from the angle of dimensions, particular characteristics and form; *varṣa*-*vibhāgaḥ* — the division of the island; *upavarṇyate* — is described.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The great sage Śukadeva Gosvāmī said: Hereafter I shall describe the dimensions, characteristics and forms of the six islands beginning with the island of Plakṣa.**
+</details>
 </details>
 </details>
 
@@ -76,8 +110,6 @@ Sri Suka said:— Hereafter Plaksha and other Dwipas are described severally in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -103,24 +135,40 @@ Just as the Jambudwipa is surrounded by the salt sea of the same dimensions as i
 मेरु पर्वतवु जम्बूद्वीप दिन्द सुत्तुवरिदन्तॆये जम्बूद्वीपवु तन्नष्टे अळतॆ-विस्तारगळुळ्ळ लवणसमुद्रदिन्द सुत्तु वरियल्पट्टिदॆ. कन्दकवु हॊरगिन उपवनगळिन्द बळसिकॊण्डिरुवन्तॆये लवणसमुद्रवू कूड तन्निन्द ऎरडरष्टु विस्तारवुळ्ळ प्लक्षद्वीपदिन्द सुत्तु वरियल्पट्टिदॆ. जम्बूद्वीपदल्लि ऎष्टु दॊड्ड नेरळॆ मरविरुवुदो इल्लि अष्टे विस्तारवुळ्ळ सुवर्ण मय प्लक्ष (बसरीमर) वृक्षविदॆ. अदरिन्दले इदर हॆसरु प्लक्ष द्वीपवॆन्दायितु. इल्लि एळु नालिगॆगळुळ्ळ अग्निदेवनु विराजिसुत्तिरुवनु. ई द्वीपद अधिपतियु प्रियव्रतपुत्र इध्वजिह्व महा राजनिद्दनु. अवनु इदन्नु एळुवर्षगळागि विङ्गडिसि, अवन्नु आया वर्षद हॆसरन्ने हॊन्दिद तन्न पुत्ररिगॆ ऒप्पिसि, तानु अध्यात्मयोगवन्नु आश्रयिसि मुक्तनादनु. ॥2॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तावत् प्लक्षद्वीपमुपवर्णयति । जम्बूद्वीप इत्यादिना जम्ब्वाख्येनेत्यन्तम् । दृष्टान्तार्थं यथा जम्बूद्वीपो यावद्विस्तारः लक्षयोजनविशालः । तावता लक्षयोजनविस्तीर्णेन क्षारोदधीना लवणसमुद्रेण परितो वेष्टित आवृतः यथा च मेरुर्द्वीपमध्यस्थो जम्ब्वाख्येन द्वीपेन परिवेष्टित इत्यनुषङ्गः । तथा लवणोदधिरपि ततः लवणोदधेर्द्विगुणविशालेन द्विलक्षयोजनविस्तीर्णेन प्लक्षाख्येन परितः अभितः क्षिप्तः आवृतो जम्बूद्वीपस्याप्यत्रत्यैः साकल्येनादृष्टत्वात् अप्रसिद्धत्वात् दृष्टान्तान्तरमाह । यथा परिखा बाह्योपवनेन परिक्षिप्तेति लिङ्गपरिणामेनानुषङ्गः, द्वीपमध्यस्थः प्लक्षो वृक्षः जम्बूप्रमाणः जम्बूवृक्षतुल्योच्छ्रायः द्वीपस्य आख्यातिराख्यानं यत् प्लक्षेति नामधेयं तत्कर आपादकः हिरण्मयः प्रकाशबहुलः उत्थित ऊर्ध्वं स्थितः यत्र यस्मिन् प्लक्षवृक्षमूले सप्त जिह्वाः ज्वाला यस्य तादृशोऽग्निरुपास्ते तिष्ठति तस्य द्वीपस्याधिपतिरित्यनेन चिरं तद्द्वीपाधिपत्यं कृतवानिति गम्यते । प्रियव्रतस्यात्मज आग्निध्रानुज इध्मजिह्वः तं प्लक्षद्वीपं सीमाबन्धनेन सप्तवर्षात्मकं विभज्य सप्तानां वर्षाणां नामानि तान्येव नामानि येषां तेभ्यः पुत्रेभ्यः सप्त वर्षाण्याकलय्य समर्प्य स्वयमात्मयोगेन भगवदुपासनात्मकभक्तियोगेनोपररामोपरतः संसारान्मुक्तोऽभूदित्यर्थः ॥ २ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 तावता लक्ष-विस्तारेण परिक्षिप्तः परिवेष्टितः उपास्ते तिष्ठति । आकलय्य समर्प्य ॥२॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तस्येति ॥ तस्य द्वीपस्य आकलय्य दत्त्वा ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तावत् प्लक्षद्वीपमुपवर्णयति । जम्बूद्वीप इत्यादिना जम्ब्वाख्येनेत्यन्तम् । दृष्टान्तार्थं यथा जम्बूद्वीपो यावद्विस्तारः लक्षयोजनविशालः । तावता लक्षयोजनविस्तीर्णेन क्षारोदधीना लवणसमुद्रेण परितो वेष्टित आवृतः यथा च मेरुर्द्वीपमध्यस्थो जम्ब्वाख्येन द्वीपेन परिवेष्टित इत्यनुषङ्गः । तथा लवणोदधिरपि ततः लवणोदधेर्द्विगुणविशालेन द्विलक्षयोजनविस्तीर्णेन प्लक्षाख्येन परितः अभितः क्षिप्तः आवृतो जम्बूद्वीपस्याप्यत्रत्यैः साकल्येनादृष्टत्वात् अप्रसिद्धत्वात् दृष्टान्तान्तरमाह । यथा परिखा बाह्योपवनेन परिक्षिप्तेति लिङ्गपरिणामेनानुषङ्गः, द्वीपमध्यस्थः प्लक्षो वृक्षः जम्बूप्रमाणः जम्बूवृक्षतुल्योच्छ्रायः द्वीपस्य आख्यातिराख्यानं यत् प्लक्षेति नामधेयं तत्कर आपादकः हिरण्मयः प्रकाशबहुलः उत्थित ऊर्ध्वं स्थितः यत्र यस्मिन् प्लक्षवृक्षमूले सप्त जिह्वाः ज्वाला यस्य तादृशोऽग्निरुपास्ते तिष्ठति तस्य द्वीपस्याधिपतिरित्यनेन चिरं तद्द्वीपाधिपत्यं कृतवानिति गम्यते । प्रियव्रतस्यात्मज आग्निध्रानुज इध्मजिह्वः तं प्लक्षद्वीपं सीमाबन्धनेन सप्तवर्षात्मकं विभज्य सप्तानां वर्षाणां नामानि तान्येव नामानि येषां तेभ्यः पुत्रेभ्यः सप्त वर्षाण्याकलय्य समर्प्य स्वयमात्मयोगेन भगवदुपासनात्मकभक्तियोगेनोपररामोपरतः संसारान्मुक्तोऽभूदित्यर्थः ॥ २ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 परिक्षिप्तः परिवेष्टितः । उप आधिक्येनास्ते । आकलय्य दत्त्वा ॥२॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-तस्येति ॥ तस्य द्वीपस्य आकलय्य दत्त्वा ।
+*jambū*-*dvīpaḥ* — Jambūdvīpa, the island named Jambū; *ayam* — this; *yāvat*-*pramāṇa*-*vistāraḥ* — as much as the measure of its width, namely 100,000 *yojanas* (one *yojana* equals eight miles); *tāvatā* — so much; *kṣāra*-*udadhinā* — by the ocean of salt water; *pariveṣṭitaḥ* — surrounded; *yathā* — just as; *meruḥ* — Sumeru Mountain; *jambū*-*ākhyena* — by the island named Jambū; *lavaṇa*-*udadhiḥ* — the ocean of salt water; *api* — certainly; *tataḥ* — thereafter; *dvi*-*guṇa*-*viśālena* — which is twice as wide; *plakṣa*-*ākhyena* — by the island named Plakṣa; *parikṣiptaḥ* — surrounded; *yathā* — like; *parikhā* — a moat; *bāhya* — external; *upavanena* — by a gardenlike forest; *plakṣaḥ* — a *plakṣa* tree; *jambū*-*pramāṇaḥ* — having the height of the *jambū* tree; *dvīpa*-*ākhyā*-*karaḥ* — causing the name of the island; *hiraṇmayaḥ* — magnificently splendorous; *utthitaḥ* — rising; *yatra* — where; *agniḥ* — a fire; *upāste* — is situated; *sapta*-*jihvaḥ* — having seven flames; *tasya* — of that island; *adhipatiḥ* — the king or master; *priyavrata*-*ātmajaḥ* — the son of King Priyavrata; *idhma*-*jihvaḥ* — named Idhmajihva; *svam* — own; *dvīpam* — island; *sapta* — seven; *varṣāṇi* — tracts of land; *vibhajya* — dividing into; *sapta*-*varṣa*-*nāmabhyaḥ* — for whom the seven tracts of land were named; *ātmajebhyaḥ* — to his own sons; *ākalayya* — offering; *svayam* — personally; *ātma*-*yogena* — by the devotional service of the Lord; *upararāma* — he retired from all material activities.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**As Sumeru Mountain is surrounded by Jambūdvīpa, Jambūdvīpa is also surrounded by an ocean of salt water. The breadth of Jambūdvīpa is 100,000 yojanas \[800,000 miles\], and the breadth of the saltwater ocean is the same. As a moat around a fort is sometimes surrounded by gardenlike forest, the saltwater ocean surrounding Jambūdvīpa is itself surrounded by Plakṣadvīpa. The breadth of Plakṣadvīpa is twice that of the saltwater ocean — in other words 200,000 yojanas \[1,600,000 miles\]. On Plakṣadvīpa there is a tree shining like gold and as tall as the jambū tree on Jambūdvīpa. At its root is a fire with seven flames. It is because this tree is a plakṣa tree that the island is called Plakṣadvīpa. Plakṣadvīpa was governed by Idhmajihva, one of the sons of Mahārāja Priyavrata. He endowed the seven islands with the names of his seven sons, divided the islands among the sons, and then retired from active life to engage in the devotional service of the Lord.**
+</details>
 </details>
 </details>
 
@@ -132,8 +180,6 @@ Just as the Jambudwipa is surrounded by the salt sea of the same dimensions as i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -158,24 +204,79 @@ Siva, Yavasa (Yasasya), Subhadra, Santa, Kshema, Amrita and Abhaya are the conti
 शिव, यवस, सुभद्र, शान्त, क्षेम, अमृत मत्तु अभय ऎम्बिवे आ एळु वर्षगळु. इवुगळल्लियू एळु पर्वतगळु हागू एळु नदिगळू प्रसिद्धवागिवॆ. ॥3॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-पुत्रनामानि वर्षाणि निर्दिशति शिवमित्यादिना । तान्पुत्रानाकलय्येति पूर्वेणान्वयः । तेषु वर्षेषु गिरयो नद्यश्च सप्त सप्तैवाभिज्ञाताः प्रसिद्धा आसन्नित्यर्थः । तावत्पर्वतान्नामभिर्निर्दिशति मणिकूट इति मेघमाल इत्यन्तेन । एते एव वर्षाणां मर्यादागिरय इत्याह । सेतुशैला इति । नदीर्निर्दिशति नामभिः अरुणेत्यादिना विश्वम्भरेत्यन्तेन । इतिशब्देनैतैरेव नामभिस्तत्र तत्र शिवादिवर्षे व्यवह्रियन्त इति सूच्यते । नदीर्विशिनष्टि महानद्य इति । स्वच्छत्वपवित्रत्वविस्तृतत्वादिमहागुणाश्रया इत्यर्थः ॥ ३ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 अभिज्ञाताः प्रसिद्धाः सप्तैव । अन्ये च पर्वता नद्यश् च सहस्रशः सन्तीत्य् अर्थः । मानसोत्तरस्य मण्डलाकारत्वोक्तेर् एतेषु प्लक्षादि-पञ्च-द्वीपेषु वर्षाद् रयस् तिर्यग् रेखाकाराः, उभयतोऽब्धि-स्पृश इति गम्यते । अन्यथा सप्तभिः सप्त-वर्ष-विभागासम्भवात् । वैष्णवे वर्षाणां पूर्वादि-क्रमोक्तेश् च ॥३॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+शिवमित्यादीनि सप्त वर्षनामानि पुत्रनामानि च तेषु सप्तद्वीपवर्षेषु गिरयो मर्यादापर्वता नद्यश्चाभिज्ञाताः प्रसिद्धाः सप्तैव अन्ये च पर्वता नद्यश्च सहस्रशः सन्तीत्यर्थः । सर्वेषां द्वीपानां मण्डलाकारत्वात् । पुष्करद्वीपे च मानसोत्तरेणैकैनेवाद्रिणा भागद्वयोक्तेर्मानसोत्तरोऽपि मण्डलाकारः अन्यथा एकेनाद्रिणा मण्डलाकारस्य विभागासम्भवः प्लक्षादिषु पञ्चसु द्वीपेषु तु तत्तद्वर्षविभाजकाः अद्रयस्तिर्यग्रेखाकारा उभयतोऽब्धि स्पृशन्तः सन्तीति ज्ञेयम् । अन्यथा सप्तभिः सप्तवर्षविभागासम्भवात् वैष्णवे वर्षाणां पूर्वादिमोक्तेश्च ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+पुत्रनामानि वर्षाणि निर्दिशति शिवमित्यादिना । तान्पुत्रानाकलय्येति पूर्वेणान्वयः । तेषु वर्षेषु गिरयो नद्यश्च सप्त सप्तैवाभिज्ञाताः प्रसिद्धा आसन्नित्यर्थः । तावत्पर्वतान्नामभिर्निर्दिशति मणिकूट इति मेघमाल इत्यन्तेन । एते एव वर्षाणां मर्यादागिरय इत्याह । सेतुशैला इति । नदीर्निर्दिशति नामभिः अरुणेत्यादिना विश्वम्भरेत्यन्तेन । इतिशब्देनैतैरेव नामभिस्तत्र तत्र शिवादिवर्षे व्यवह्रियन्त इति सूच्यते । नदीर्विशिनष्टि महानद्य इति । स्वच्छत्वपवित्रत्वविस्तृतत्वादिमहागुणाश्रया इत्यर्थः ॥ ३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 गिरयो हि वर्ष-सीमाभिव्यञ्जका उभयतोऽब्धिं स्पृशन्तस् तिर्यग् रेखाकाराः । हंसादयो ब्राह्मणादि-स्थानीयाः । विबुधोपम-सन्दर्शनं रूपं प्रजननम् अपत्योत्पादनं च येषां ते ॥३॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-शिवमित्यादीनि सप्त वर्षनामानि पुत्रनामानि च तेषु सप्तद्वीपवर्षेषु गिरयो मर्यादापर्वता नद्यश्चाभिज्ञाताः प्रसिद्धाः सप्तैव अन्ये च पर्वता नद्यश्च सहस्रशः सन्तीत्यर्थः । सर्वेषां द्वीपानां मण्डलाकारत्वात् । पुष्करद्वीपे च मानसोत्तरेणैकैनेवाद्रिणा भागद्वयोक्तेर्मानसोत्तरोऽपि मण्डलाकारः अन्यथा एकेनाद्रिणा मण्डलाकारस्य विभागासम्भवः प्लक्षादिषु पञ्चसु द्वीपेषु तु तत्तद्वर्षविभाजकाः अद्रयस्तिर्यग्रेखाकारा उभयतोऽब्धि स्पृशन्तः सन्तीति ज्ञेयम् । अन्यथा सप्तभिः सप्तवर्षविभागासम्भवात् वैष्णवे वर्षाणां पूर्वादिमोक्तेश्च ।
+*śivam* — Śiva; *yavasam* — Yavasa; *subhadram* — Subhadra; *śāntam* — Śānta; *kṣemam* — Kṣema; *amṛtam* — Amṛta; *abhayam* — Abhaya; *iti* — thus; *varṣāṇi* — the tracts of land according to the names of the seven sons; *teṣu* — in them; *girayaḥ* — mountains; *nadyaḥ* *ca* — and rivers; *sapta* — seven; *eva* — indeed; *abhijñātāḥ* — are known; *maṇi*-*kūṭaḥ* — Maṇikūṭa; *vajra*-*kūṭaḥ* — Vajrakūṭa; *indra*-*senaḥ* — Indrasena; *jyotiṣmān* — Jyotiṣmān; *suparṇaḥ* — Suparṇa; *hiraṇya*-*ṣṭhīvaḥ* — Hiraṇyaṣṭhīva; *megha*-*mālaḥ* — Meghamāla; *iti* — thus; *setu*-*śailāḥ* — the ranges of mountains marking the borders of the *varṣas*; *aruṇā* — Aruṇā; *nṛmṇā* — Nṛmṇā; *āṅgirasī* — Āṅgirasī; *sāvitrī* — Sāvitrī; *supta*-*bhātā* — Suptabhātā; *ṛtambharā* — Ṛtambharā; *satyambharā* — Satyambharā; *iti* — thus; *mahā*-*nadyaḥ* — very large rivers; *yāsām* — of which; *jala*-*upasparśana* — simply by touching the water; *vidhūta* — washed off; *rajaḥ*-*tamasaḥ* — whose modes of passion and ignorance; *haṁsa* — Haṁsa; *pataṅga* — Pataṅga; *ūrdhvāyana* — Ūrdhvāyana; *satyāṅga* — Satyāṅga; *saṁjñāḥ* — named; *catvāraḥ* — four; *varṇāḥ* — castes or divisions of men; *sahasra*-*āyuṣaḥ* — living for one thousand years; *vibudha*-*upama* — similar to the demigods; *sandarśana* — in having very beautiful forms; *prajananāḥ* — and in producing children; *svarga*-*dvāram* — the gateway to the heavenly planets; *trayyā* *vidyayā* — by performing ritualistic ceremonies according to Vedic principles; *bhagavantam* — the Supreme Personality of Godhead; *trayī*-*mayam* — established in the *Vedas*; *sūryam* *ātmānam* — the Supersoul, represented by the sun-god; *yajante* — they worship.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The seven islands \[varṣas\] are named according to the names of those seven sons — Śiva, Yavasa, Subhadra, Śānta, Kṣema, Amṛta and Abhaya. In those seven tracts of land, there are seven mountains and seven rivers. The mountains are named Maṇikūṭa, Vajrakūṭa, Indrasena, Jyotiṣmān, Suparṇa, Hiraṇyaṣṭhīva and Meghamāla, and the rivers are named Aruṇā, Nṛmṇā, Āṅgirasī, Sāvitrī, Suptabhātā, Ṛtambharā and Satyambharā. One can immediately be free from material contamination by touching or bathing in those rivers, and the four castes of people who live in Plakṣadvīpa — the Haṁsas, Pataṅgas, Ūrdhvāyanas and Satyāṅgas — purify themselves in that way. The inhabitants of Plakṣadvīpa live for one thousand years. They are beautiful like the demigods, and they also beget children like the demigods. By completely performing the ritualistic ceremonies mentioned in the Vedas and by worshiping the Supreme Personality of Godhead as represented by the sun-god, they attain the sun, which is a heavenly planet.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+According to general understanding, there are originally three deities — Lord Brahmā, Lord Viṣṇu and Lord Śiva — and people with a poor fund of knowledge consider Lord Viṣṇu no better than Lord Brahmā or Lord Śiva. This conclusion, however, is invalid. As stated in the *Vedas, iṣṭāpūrtaṁ bahudhā jāyamānaṁ viśvaṁ bibharti bhuvanasya nābhiḥ tad evāgnis tad vāyus tat sūryas tad u candramāḥ agniḥ sarvadaivataḥ.* This means that the Supreme Lord, who accepts and enjoys the results of Vedic ritualistic ceremonies (technically called *iṣṭāpūrta*), who maintains the entire creation, who supplies the necessities of all living entities (*eko bahūnāṁ yo vidadhāti kāmān*) and who is the central point of all creation, is Lord Viṣṇu. Lord Viṣṇu expands as the demigods known as Agni, Vāyu, Sūrya and Candra, who are simply parts and parcels of His body. Lord Kṛṣṇa says in *Śrīmad Bhagavad-gītā* (9.23):
+
+*ye ’py anya-devatā-bhaktā  
+yajante śraddhayānvitāḥ  
+te ’pi mām eva kaunteya  
+yajanty avidhi-pūrvakam*
+
+“Devotees who worship the demigods with firm faith worship Me also, but not according to regulative principles.” In other words, if one worships the demigods but does not understand the relationship between the demigods and the Supreme Personality of Godhead, his worship is irregular. Kṛṣṇa also says in *Bhagavad-gītā* (9.24), *ahaṁ hi sarva-yajñānāṁ bhoktā ca prabhur eva ca:* “I am the only enjoyer of ritualistic ceremonies.”
+
+It may be argued that the demigods are as important as Lord Viṣṇu because the names of the demigods are different names of Viṣṇu. This, however, is not a sound conclusion, for it is contradicted in the Vedic literatures. The *Vedas* declare:
+
+*candramā manaso jātaś cakṣoḥ sūryo ajāyata; śrotrādayaś ca prāṇaś ca mukhād agnir ajāyata; nārāyaṇād brahmā, nārāyaṇād rudro jāyate, nārāyaṇāt prajāpatiḥ jāyate, nārāyaṇād indro jāyate, nārāyaṇād aṣṭau vasavo jāyante, nārāyaṇād ekādaśa rudrā jāyante.*
+
+“The demigod of the moon, Candra, came from the mind of Nārāyaṇa, and the sun-god came from His eyes. The controlling deities of hearing and the life air came from Nārāyaṇa, and the controlling deity of fire was generated from His mouth. Prajāpati, Lord Brahmā, came from Nārāyaṇa, Indra came from Nārāyaṇa, and the eight Vasus, the eleven expansions of Lord Śiva and the twelve Ādityas also came from Nārāyaṇa.” In the *smṛti* Vedic literature it is also said:
+
+*brahmā śambhus tathaivārkaś  
+candramāś ca śatakratuḥ  
+evam ādyās tathaivānye  
+yuktā vaiṣṇava-tejasā*
+
+*jagat-kāryāvasāne tu  
+viyujyante ca tejasā  
+vitejaś ca te sarve  
+pañcatvam upayānti te*
+
+“Brahmā, Śambhu, Sūrya and Indra are all merely products of the power of the Supreme Personality of Godhead. This is also true of the many other demigods whose names are not mentioned here. When the cosmic manifestation is annihilated, these different expansions of Nārāyaṇa’s potencies will merge into Nārāyaṇa. In other words, all these demigods will die. Their living force will be withdrawn, and they will merge into Nārāyaṇa.”
+
+Therefore it should be concluded that Lord Viṣṇu, not Lord Brahmā or Lord Śiva, is the Supreme Personality of Godhead. As a government officer is sometimes accepted as the entire government although he is actually but a departmental manager, so the demigods, having achieved power of attorney from Viṣṇu, act on His behalf, although they are not as powerful as He. All the demigods must work under the orders of Viṣṇu. Therefore it is said, *ekale īśvara kṛṣṇa, āra saba bhṛtya.* The only master is Lord Kṛṣṇa, or Lord Viṣṇu, and all others are His obedient servants, who act exactly according to His orders. The distinction between Lord Viṣṇu and the demigods is also expressed in *Bhagavad-gītā* (9.25).
+
+*yānti deva-vratā devān  
+pitṝn yānti pitṛ-vratāḥ  
+bhūtāni yānti bhūtejyā  
+yānti mad-yājino ’pi mām*
+
+Those who worship the demigods go to the planets of the demigods, whereas the worshipers of Lord Kṛṣṇa and Lord Viṣṇu go to the planets in Vaikuṇṭha. These are the statements of the *smṛti.* Therefore the idea that Lord Viṣṇu is on the same level as the demigods is in contradiction to the *śāstras.* The demigods are not supreme. The supremacy of the demigods is dependent on the mercy of Lord Nārāyaṇa (Viṣṇu, or Kṛṣṇa).
+</details>
 </details>
 </details>
 
@@ -187,8 +288,6 @@ Siva, Yavasa (Yasasya), Subhadra, Santa, Kshema, Amrita and Abhaya are the conti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -220,11 +319,6 @@ _________________
 मणिकूट, वज्र कूट, इन्द्रसेन, ज्योतिष्मान्, सुपर्ण, हिरण्य ष्ठीव मत्तु मेघमाल ऎम्ब एळु मॆरॆयागिरुव पर्वतगळु. अरुणा, नृम्णा, आङ्गीरसी, सावित्री, सुप्रभाता, ऋतम्भरा हागू सत्यम्भरा ऎम्ब एळु महानदिगळु. अल्लि हंस, पतङ्ग, ऊर्ध्वायन, सत्याङ्क ऎम्ब नाल्कु वर्णगळिगॆ सेरिद जनरिद्दारॆ. इवरु मेलॆ हेळिद नदिगळल्लि स्नानमाडि इवर रजोगुण-तमोगुण कळॆदुकॊण्डवरागि साविर वर्षगळ आयुस्सुळ्ळवरागिद्दारॆ. इवर शरीरगळल्लि देवतॆगळन्तॆ बळलिकॆ, बॆवरु मुन्तादवुगळु इरुवुदिल्ल. सन्तानोत्पत्तियू अवरन्तॆये इरु त्तदॆ. इवरु त्रयी विद्यॆमूलक मूरू वेदगळल्लि वर्णिसिरुव स्वर्गद द्वारदन्तिरुव आत्मस्वरूप नाद भगवान् सूर्यनन्नु उपासिसुत्तारॆ. ॥4॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-पुनस्ता एव नदीर्विशिषस्तेषु प्लक्षद्वीपवर्षेषु चतुरो वर्णान्नामभिर्निर्दिशन्नेषामायुःपरिमाणमुपास्यञ्चाह । यासामिति । यासामरुणादिनदीनां जलस्योपस्पर्शेन स्नानपानादिना विधूतं रजस्तमश्च येषां ते चत्वारो वर्णाः हंसादिसंज्ञाः ब्राह्मणादिसंज्ञास्थानीया हंसादिसंज्ञाः सहस्रं वर्षाण्यायुरेषां ते यादृशाः विबुधोपमं संदर्शनं सौन्दर्यं येषां तानि प्रजननान्यपत्यानि येषामेवम्भूताः सन्तुस्त्रय्या विद्यया वेदविद्यया वेदोक्तकर्मयोगादिभिः तन्मूलस्मृत्याद्युक्तमार्गैश्च यथायोग्यं त्रयीमयम् ऋग्यजुरादिवेदप्रचुरं तद्धारकत्वात् तदध्यापयितृत्वात्तत्प्रतिपाद्यत्वाच्च तत्प्राचुर्यं बोध्यं सूर्यं सूर्यशरीरकमात्मानं परमात्मानं यजन्ते आराधयन्ति ॥ ४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 जलोपस्पर्शनेन विधूतं रजस् तमश् च येषाम् । हंसादयो ब्राह्मणादि-स्थानीयाः । विबुधोपमं सन्दर्शनं क्लम-स्वेदादि-रहितं रूपं प्रजननम् अपत्योत्पादनं च येषाम् ॥४॥
@@ -235,6 +329,14 @@ _________________
 मणीति द्वयम् ॥ स्पष्टम् ।
 
 यासामिति ॥ यासां नदीनां जलोपस्पर्शनस्नानादिना विधूतं निरस्तं रजस्तमश्च येषां ते सहस्रं वर्षसहस्रमायुर्येषां ते विबुधोपमं संदर्शनं क्ल्मस्वेदादिरहितं रूपं प्रजननम्पत्योत्पादनं च येषां ते हंसादयो ब्राह्मणादिस्थानीयाश्चत्वारो वर्णास्त्रिय्या वेदमय्यात्मिकया विद्यया स्वर्गद्वारं स्वर्गप्रदं त्रयीमयं वेदप्रतिपाद्यम् आत्मानमन्तर्यामिणं भगवन्तं सूर्य यजन्ते ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+पुनस्ता एव नदीर्विशिषस्तेषु प्लक्षद्वीपवर्षेषु चतुरो वर्णान्नामभिर्निर्दिशन्नेषामायुःपरिमाणमुपास्यञ्चाह । यासामिति । यासामरुणादिनदीनां जलस्योपस्पर्शेन स्नानपानादिना विधूतं रजस्तमश्च येषां ते चत्वारो वर्णाः हंसादिसंज्ञाः ब्राह्मणादिसंज्ञास्थानीया हंसादिसंज्ञाः सहस्रं वर्षाण्यायुरेषां ते यादृशाः विबुधोपमं संदर्शनं सौन्दर्यं येषां तानि प्रजननान्यपत्यानि येषामेवम्भूताः सन्तुस्त्रय्या विद्यया वेदविद्यया वेदोक्तकर्मयोगादिभिः तन्मूलस्मृत्याद्युक्तमार्गैश्च यथायोग्यं त्रयीमयम् ऋग्यजुरादिवेदप्रचुरं तद्धारकत्वात् तदध्यापयितृत्वात्तत्प्रतिपाद्यत्वाच्च तत्प्राचुर्यं बोध्यं सूर्यं सूर्यशरीरकमात्मानं परमात्मानं यजन्ते आराधयन्ति ॥ ४ ॥
+</details>
 </details>
 </details>
 
@@ -247,8 +349,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -271,19 +371,9 @@ _________________
 ‘सत्यक्कू (आचरणॆयल्लिरुव धर्म), ऋतक्कू (नियमरूपदल्लिरुव धर्म), वेदक्कू, अमृतक्कू, मृत्युविगू आत्मस्वरूपनाद पुराण पुरुषनाद, विष्णुस्वरूपियाद सूर्यभगवन्त नन्नु नावु शरणु हॊन्दुत्तेवॆ’ ऎन्दु आ सूर्य देवनन्नु स्तोत्रमाडुत्तारॆ. ॥5॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तेषां जप्यमानमन्त्रमाह प्रत्नस्येति । प्रत्नस्य पुराणस्यानादेर्जगत्कारणस्येति यावत् सत्यस्य निर्विकारस्य । प्रत्नस्येत्यनेन समष्टिजीवव्यावृत्तिः तस्य सादित्वात् । सत्यस्येत्यनेन व्यष्ट्यवस्थचेनाचेतनन्यावृत्तिः, तयोर्विकारित्वादृतस्य निरतिशयसुकृतस्य धर्माद्यर्वाचीनसुकृतफलप्रदस्येत्यर्थः ऋतस्य तदधीनत्वादुपचारान्तदभेदेन निर्देशः । ऋतशब्दो हि सुकृतफलपरः "ऋतं पिबन्तौ सुकृतस्य लोके" इति श्रौतप्रयोगात् । यद्वा ऋतशब्दः पुण्यस्य कर्मणो वाचकः, उपचारात्तदन्तरात्मतया तत्कारयितरि प्रयुज्यते, पुण्यस्य कर्मणः कारयितुरित्यर्थः । तत्कारयितृत्वञ्च श्रुतेः "एष एव साधु कर्म कारयति यमुन्निनीषति" इति ऋतशब्दो हि पुण्यस्य कर्मणोऽपि वाचकः "यथा पुण्वस्य कर्मणां दुराद्गन्धो वाति” इति पुण्यं कर्म प्रस्तुत्य तत्प्रतिसम्बन्धिनो पुण्यस्य कर्मण एवम् “अनृतादात्मानं जुगुप्सेत” इत्यनृतशब्देन निर्देशात्पुण्यस्य कर्मणः ऋतशब्दो वाचक इत्यवगम्यते । तथा अमृतस्य च मृत्योश्चेत्यमृतमृत्युशब्दावपि बन्धमोक्षवाचकौ उपचारात्तद्वन्तौ प्रयुक्तौ । भगवतश्च बन्धमोक्षहेतुत्वञ्च श्रुतम् “संसारमोक्षस्थितिबन्धहेतुः” इति “उतामृतत्वस्येशानो यदन्नेनातिरोहति” इति च, एवम्भूतस्य ब्रह्मणो विष्णोर्यद्रूपं शरीरभूतं तत्सूर्याख्यमात्मानं जीवविशेषमीमहि शरणं व्रजेम । प्रतर्दनविद्यान्यायेनात्र सूर्यजीवशरीरकपरमात्मोपासनमुक्तमित्यवमन्तव्यम् ॥ ५ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 विगीता अपि द्वीप-मन्त्रा व्याख्यायन्ते । प्रत्नस्य पुराण-पुरुषस्य । विष्णोर् यद् रूपं तं सूर्यम् ईमहि शरणं व्रजेम । कथं-भूतम् ? सत्यादीनाम् आत्मानम् अधिष्ठातारम् । तत्र सत्यम् अनुष्ठीयमानो धर्मः । ऋतं प्रमीयमाणो धर्मः । ब्रह्मणस् तद्-बोधकस्य वेदस्य । अमृतस्य शुभ-फलस्य मृत्योर् अशुभ-फलस्य ॥५॥
-</details>
-
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-प्रत्नस्य पुराण-पुरुषस्य मद्-रूपं तं सूर्यं ईमहि शरणं व्रजेम । कीदृशं ? सत्यादीनां आत्मानं अधिष्ठातारं, सत्यमनुष्ठीयमानो धर्मः । ऋतं प्रतीयमानो धर्मः । ब्रह्मणस् तद्-बोधकस्य वेदस्य । अमृतस्य शुभ-फलस्य मृत्योर् अशुभ-फलस्य ॥५॥
 </details>
 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
@@ -296,6 +386,77 @@ _________________
 १४ ॥ वर्षाण्याह--सुरोचनमिति ।  
 १६ ॥ पर्वतानाह-स्वरस इति ।  
 १७ ॥ नदीराह-
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तेषां जप्यमानमन्त्रमाह प्रत्नस्येति । प्रत्नस्य पुराणस्यानादेर्जगत्कारणस्येति यावत् सत्यस्य निर्विकारस्य । प्रत्नस्येत्यनेन समष्टिजीवव्यावृत्तिः तस्य सादित्वात् । सत्यस्येत्यनेन व्यष्ट्यवस्थचेनाचेतनन्यावृत्तिः, तयोर्विकारित्वादृतस्य निरतिशयसुकृतस्य धर्माद्यर्वाचीनसुकृतफलप्रदस्येत्यर्थः ऋतस्य तदधीनत्वादुपचारान्तदभेदेन निर्देशः । ऋतशब्दो हि सुकृतफलपरः "ऋतं पिबन्तौ सुकृतस्य लोके" इति श्रौतप्रयोगात् । यद्वा ऋतशब्दः पुण्यस्य कर्मणो वाचकः, उपचारात्तदन्तरात्मतया तत्कारयितरि प्रयुज्यते, पुण्यस्य कर्मणः कारयितुरित्यर्थः । तत्कारयितृत्वञ्च श्रुतेः "एष एव साधु कर्म कारयति यमुन्निनीषति" इति ऋतशब्दो हि पुण्यस्य कर्मणोऽपि वाचकः "यथा पुण्वस्य कर्मणां दुराद्गन्धो वाति” इति पुण्यं कर्म प्रस्तुत्य तत्प्रतिसम्बन्धिनो पुण्यस्य कर्मण एवम् “अनृतादात्मानं जुगुप्सेत” इत्यनृतशब्देन निर्देशात्पुण्यस्य कर्मणः ऋतशब्दो वाचक इत्यवगम्यते । तथा अमृतस्य च मृत्योश्चेत्यमृतमृत्युशब्दावपि बन्धमोक्षवाचकौ उपचारात्तद्वन्तौ प्रयुक्तौ । भगवतश्च बन्धमोक्षहेतुत्वञ्च श्रुतम् “संसारमोक्षस्थितिबन्धहेतुः” इति “उतामृतत्वस्येशानो यदन्नेनातिरोहति” इति च, एवम्भूतस्य ब्रह्मणो विष्णोर्यद्रूपं शरीरभूतं तत्सूर्याख्यमात्मानं जीवविशेषमीमहि शरणं व्रजेम । प्रतर्दनविद्यान्यायेनात्र सूर्यजीवशरीरकपरमात्मोपासनमुक्तमित्यवमन्तव्यम् ॥ ५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+प्रत्नस्य पुराण-पुरुषस्य मद्-रूपं तं सूर्यं ईमहि शरणं व्रजेम । कीदृशं ? सत्यादीनां आत्मानं अधिष्ठातारं, सत्यमनुष्ठीयमानो धर्मः । ऋतं प्रतीयमानो धर्मः । ब्रह्मणस् तद्-बोधकस्य वेदस्य । अमृतस्य शुभ-फलस्य मृत्योर् अशुभ-फलस्य ॥५॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*pratnasya* — of the oldest person; *viṣṇoḥ* — Lord Viṣṇu; *rūpam* — the form; *yat* — which; *satyasya* — of the Absolute Truth; *ṛtasya* — of *dharma*; *brahmaṇaḥ* — of the Supreme Brahman; *amṛtasya* — of the auspicious result; *ca* — and; *mṛtyoḥ* — of death (the inauspicious result); *ca* — and; *sūryam* — the demigod Sūrya; *ātmānam* — the Supersoul or origin of all souls; *īmahi* — we approach for shelter; *iti* — thus.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**\[This is the mantra by which the inhabitants of Plakṣadvīpa worship the Supreme Lord.\] Let us take shelter of the sun-god, who is a reflection of Lord Viṣṇu, the all-expanding Supreme Personality of Godhead, the oldest of all persons. Viṣṇu is the only worshipable Lord. He is the Vedas, He is religion, and He is the origin of all auspicious and inauspicious results.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Lord Viṣṇu is even the Supreme Lord of death, as confirmed in *Bhagavad-gītā* (*mṛtyuḥ sarva-haraś cāham*). There are two kinds of activity — auspicious and inauspicious — and both are controlled by Lord Viṣṇu. Inauspicious activities are said to be behind Lord Viṣṇu, whereas auspicious activities stand before Him. The auspicious and the inauspicious exist throughout the entire world, and Lord Viṣṇu is the controller of them both.
+
+In regard to this verse, Śrīla Madhvācārya says:
+
+*sūrya-somāgni-vārīśa-  
+vidhātṛṣu yathā-kramam  
+plakṣādi-dvīpa-saṁsthāsu  
+sthitaṁ harim upāsate*
+
+There are many lands, fields, mountains and oceans throughout the creation, and everywhere the Supreme Personality of Godhead is worshiped by His different names.
+
+Śrīla Vīrarāghava Ācārya explains this verse of *Śrīmad-Bhāgavatam* as follows. The original cause of the cosmic manifestation must be the oldest person and must therefore be beyond material transformations. He is the enjoyer of all auspicious activities and is the cause of conditional life and also liberation. The demigod Sūrya, who is categorized as a very powerful *jīva,* or living entity, is a representation of one of the parts of His body. We are naturally subordinate to powerful living entities, and therefore we can worship the various demigods as living beings who are powerful representatives of the Supreme Personality of Godhead. Although the worship of the sun-god is recommended in this *mantra,* He is worshiped not as the Supreme Personality of Godhead but as His powerful representative.
+
+In the *Kaṭha Upaniṣad* (1.3.1) it is said:
+
+*ṛtaṁ pibantau sukṛtasya loke  
+guhāṁ praviṣṭau parame parārdhe  
+chāyātapau brahmavido vadanti  
+pañcāgnayo ye ca tri-ṇāciketāḥ*
+
+“O Nāciketā, the expansions of Lord Viṣṇu as the tiny living entity and the Supersoul are both situated within the cave of the heart of this body. Having entered that cavity, the living entity, resting on the chief of the life airs, enjoys the results of activities, and the Supersoul, acting as witness enables him to enjoy them. Those who are well-versed in knowledge of Brahman and those householders who carefully follow the Vedic regulations say that the difference between the two is like the difference between a shadow and the sun.”
+
+In the *Śvetāśvatara Upaniṣad* (6.16) it is said:
+
+*sa viśvakṛd viśvavidātmayoniḥ  
+jñaḥ kālākāro guṇī sarvavid yaḥ  
+pradhāna-kṣetrajña-patir guṇeśaḥ  
+saṁsāra-mokṣa-sthiti-bandha-hetuḥ*
+
+“The Supreme Lord, the creator of this cosmic manifestation, knows every nook and corner of His creation. Although He is the cause of creation, there is no cause for His appearance. He is fully aware of everything. He is the Supersoul, the master of all transcendental qualities, and He is the master of this cosmic manifestation in regard to bondage to the conditional state of material existence and liberation from that bondage.”
+
+Similarly, in the *Taittirīya Upaniṣad* (2.8) it is said:
+
+*bhīṣāsmād vātaḥ pavate  
+bhīṣodeti sūryaḥ  
+bhīṣāsmād agniś candraś ca  
+mṛtyur dhāvati pañcamaḥ*
+
+“It is out of fear of the Supreme Brahman that the wind is blowing, out of fear of Him that the sun regularly rises and sets, and out of fear of Him that fire acts. It is only due to fear of Him that death and Indra, the King of heaven, perform their respective duties.”
+
+As described in this chapter, the inhabitants of the five islands beginning with Plakṣadvīpa worship the sun-god, the moon-god, the fire-god, the air-god and Lord Brahmā respectively. Although they engage in the worship of these five demigods, however, they actually worship Lord Viṣṇu, the Supersoul of all living entities, as indicated in this verse by the words *pratnasya viṣṇo rūpam.* Viṣṇu is *brahma, amṛta, mṛtyu* — the Supreme Brahman and the origin of everything, auspicious and inauspicious. He is situated in the heart of everyone, including all the demigods. As stated in *Bhagavad-gītā* (7.20), *kāmais tais tair hṛta-jñānāḥ prapadyante ’nya devatāḥ:* those whose minds are distorted by material desires surrender unto the demigods. People who are almost blind because of lusty desires are recommended to worship the demigods to have their material desires fulfilled, but actually those desires are not fulfilled by the material demigods. Whatever the demigods do is done with the sanction of Lord Viṣṇu. People who are too lusty worship various demigods instead of worshiping Lord Viṣṇu, the Supersoul of all living entities, but ultimately it is Lord Viṣṇu they worship because He is the Supersoul of all demigods.
+</details>
 </details>
 </details>
 
@@ -330,14 +491,30 @@ _________________
 प्लक्ष मुन्ताद ऐदु द्वीपगळल्लि ऎल्ल मनुष्यरिगू हुट्टिनिन्दले आयुस्सु, मनोबल, इन्द्रियबल, शारीरिकबल, बुद्धि, पराक्रम इवुगळु समानवागि सिद्ध वागिये इरुत्तवॆ. ॥6॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+सर्वेष्विति ॥ औत्पत्तिकी स्वाभाविकी अविशेषेण समानत्वेन ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 प्लक्षादिषु पञ्चसु द्वीपेषु अविशेषेण सामान्येन सर्वेषां पुरुषाणामायुरादिरूपा सिद्धिरौत्पत्तिकी जन्मसिद्धा वर्त्तते । अत्रेदमवगन्तव्यं मानसोत्तरगिरेर्मण्डलाकारत्वोक्तेरेवेषु प्लक्षादिषु पञ्चसु द्वीपेषु वर्षाद्रयस्तिर्यक्त्वाकारा उभयतोऽब्धिस्पृशः । अन्यथा सप्तभिः सप्तवर्षाणां विभागासम्भवाच्च श्रीवैष्णवे पुराणे वर्षाणां पूर्वादिक्रमेणोक्तेश्चेति ॥ ६ ॥
 </details>
+</details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-सर्वेष्विति ॥ औत्पत्तिकी स्वाभाविकी अविशेषेण समानत्वेन ।
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*plakṣa*-*ādiṣu* — in the islands headed by Plakṣa; *pañcasu* — five; *puruṣāṇām* — of the inhabitants; *āyuḥ* — long duration of life; *indriyam* — soundness of the senses; *ojaḥ* — bodily strength; *sahaḥ* — mental strength; *balam* — physical strength; *buddhiḥ* — intelligence; *vikramaḥ* — bravery; *iti* — thus; *ca* — also; *sarveṣām* — of all of them; *autpattikī* — inborn; *siddhiḥ* — perfection; *aviśeṣeṇa* — without distinction; *vartate* — exists.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O King, longevity, sensory prowess, physical and mental strength, intelligence and bravery are naturally and equally manifested in all the inhabitants of the five islands headed by Plakṣadvīpa.**
+</details>
 </details>
 </details>
 
@@ -349,8 +526,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -375,14 +550,30 @@ Plaksha is surrounded by the sea of sugarcane juice in extent equal to itself; s
 प्लक्षद्वीपवु तन्नष्टे विस्तारवुळ्ळ कब्बिनरसद समुद्रदिन्द सुत्तुवरियल्पट्टिदॆ. इवर मुन्दॆ अदक्कॆ ऎरडरष्टु विस्तारवाद शाल्मलीद्वीपविदॆ. इदु तन्नष्टे विस्तारवुळ्ळ मद्यद समुद्रदिन्द बळसल्पट्टिदॆ. ॥7॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 एवं प्लक्षद्वीपः सवर्षपर्वतनदीसवर्णाश्रमपुरुष उपवर्णितः, अथ तद्दृष्टान्तेन शाल्मलीद्वीपमनुवर्णयति प्लक्ष इति । यथा प्लक्षद्वीपः समानेन स्वतुल्यविशालेनेक्षुरसोदेन द्विलक्षयोजनविशालेनावृतस्तथा शाल्मलीद्वीपोऽपि द्विगुणविशालः प्लक्षद्वीपापेक्षया चतुर्लक्षयोजनविशाल इत्यर्थः । स्वमानेन चतुर्लक्षयोजनविशालेन सुरोदधिनाभितो वृत्तेनाकारेणावृतः परिवेष्टितः ॥ ७ ॥
 </details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 परिवृङ्क्त इति “वृजी वर्जने” रुधादिर् उदात्तेत आत्मनेपदम् आर्षं, पृथग् वर्तत  इत्य् अर्थः ॥७॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*plakṣaḥ* — the land known as Plakṣadvīpa; *sva*-*samānena* — equal in width; *ikṣu*-*rasa* — of sugarcane juice; *udena* — by an ocean; *āvṛtaḥ* — surrounded; *yathā* — just as; *tathā* — similarly; *dvīpaḥ* — another island; *api* — also; *śālmalaḥ* — known as Śālmala; *dvi*-*guṇa*-*viśālaḥ* — twice as big; *samānena* — equal in width; *surā*-*udena* — by an ocean of liquor; *āvṛtaḥ* — surrounded; *parivṛṅkte* — exists.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Plakṣadvīpa is surrounded by an ocean of sugarcane juice, equal in breadth to the island itself. Similarly, there is then another island — Sālmalīdvīpa — twice as broad as Plakṣadvīpa \[400,000 yojanas, or 3,200,000 miles\] and surrounded by an equally broad body of water called Surāsāgara, the ocean that tastes like liquor.**
+</details>
 </details>
 </details>
 
@@ -394,8 +585,6 @@ Plaksha is surrounded by the sea of sugarcane juice in extent equal to itself; s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -419,19 +608,35 @@ _________________
 प्लक्षद्वीपद बसरीमरदन्तॆ इदरल्लि शाल्मली (बूरुगद) वृक्षविदॆ. ई वृक्षवे तन्न वेदमय रॆक्कॆगळिन्द भगवन्तनन्नु स्तुतिसुव पक्षिराज गरुड देवर निवासस्थानवागिदॆ. इदे ई द्वीपद हॆसरिगॆ कारणवॆन्दु हेळुत्तारॆ. ॥8॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-यत्र द्वीपे शाल्मली प्लक्षद्वीपसमानविस्तारा आस्ते तां विशिनष्टि । यस्यां शाल्मल्यो वावकिलशब्दो निपातसमुदायः प्रसिद्धिद्योतकश्छन्दस्तुतः छन्दोभिः "सुपर्णोऽसि गरुत्मान् त्रिवृत्ते शिरो मायत्रं चक्षुः स्तोमः आत्मा साम ते तनू वामदेव्यं बृहद्रथन्तरे पक्षौ यज्ञायज्ञीयं पुच्छं छन्दांस्यङ्गानि धिष्णि प्रारिशिखा यंजूषि नाम” इत्यादिभिः छन्दोऽवयवत्वेन स्तूयते इति छन्दस्तुत् आर्षत्वात्कर्मणि क्विप्, तस्य छन्दसामक्षरेयत्तारूपपरिणामात्मकानां गायत्र्यादीनां तच्चक्षुराद्यवयवत्वं तेषां तच्चक्षुराद्यवयवदृष्ट्योपासननिबन्धनमित्यवगन्तव्यम् । यद्वा छन्दः सुपर्णोऽसीत्यादिरूपं स्तुत्यं यस्य गायत्र्याद्यवयवकत्वेन स्तावकं यस्येत्यर्थः । एवम्भूतस्य पतत्रिराजस्य पक्षिराजस्य गरुत्मतः सौपर्पास्य निलयनं नीडमाहुः विपश्चित इति शेषः, सा शाल्मली द्वीपहूतये हूतिर्व्यवहारः शाल्मलीद्वीप इति व्यवहारायेत्यर्थः, उपलभ्यते उपलक्ष्यते दृश्यत इत्यर्थः ॥ ८ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 सुपर्णोऽसि गरुत्मान् त्रि-वृत्ते शिरः इत्य्-आदि-श्रुतेश् छन्दोभिः स्वावयव-भूतैः श्री-विष्णुं स्तौतीति छन्दः स्तुत् तस्य गरुडस्य निलयनं स्थानम् । सा शाल्मली । द्वीपस्य हूतये व्यपदेशाय ॥८॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+यत्र द्वीपे शाल्मली प्लक्षद्वीपसमानविस्तारा आस्ते तां विशिनष्टि । यस्यां शाल्मल्यो वावकिलशब्दो निपातसमुदायः प्रसिद्धिद्योतकश्छन्दस्तुतः छन्दोभिः "सुपर्णोऽसि गरुत्मान् त्रिवृत्ते शिरो मायत्रं चक्षुः स्तोमः आत्मा साम ते तनू वामदेव्यं बृहद्रथन्तरे पक्षौ यज्ञायज्ञीयं पुच्छं छन्दांस्यङ्गानि धिष्णि प्रारिशिखा यंजूषि नाम” इत्यादिभिः छन्दोऽवयवत्वेन स्तूयते इति छन्दस्तुत् आर्षत्वात्कर्मणि क्विप्, तस्य छन्दसामक्षरेयत्तारूपपरिणामात्मकानां गायत्र्यादीनां तच्चक्षुराद्यवयवत्वं तेषां तच्चक्षुराद्यवयवदृष्ट्योपासननिबन्धनमित्यवगन्तव्यम् । यद्वा छन्दः सुपर्णोऽसीत्यादिरूपं स्तुत्यं यस्य गायत्र्याद्यवयवकत्वेन स्तावकं यस्येत्यर्थः । एवम्भूतस्य पतत्रिराजस्य पक्षिराजस्य गरुत्मतः सौपर्पास्य निलयनं नीडमाहुः विपश्चित इति शेषः, सा शाल्मली द्वीपहूतये हूतिर्व्यवहारः शाल्मलीद्वीप इति व्यवहारायेत्यर्थः, उपलभ्यते उपलक्ष्यते दृश्यत इत्यर्थः ॥ ८ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 सुपर्णोऽसि गरुत्मान् त्रि-वृत्ते शिरः इत्य्-आदि-श्रुतेश् छन्दोभिः स्वावयव-भूतैर् विष्णुं स्तौतीति छन्दस् तुत् तस्य । सा शाल्मली द्वीपस्य हूतये नाम्ने ॥८॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yatra* — where; *ha* *vai* — certainly; *śālmalī* — a *śālmalī* tree; *plakṣa*-*āyāmā* — as big as the *plakṣa* tree (one hundred *yojanas* broad and eleven hundred *yojanas* high); *yasyām* — in which; *vāva* *kila* — indeed; *nilayam* — rest or living place; *āhuḥ* — they say; *bhagavataḥ* — of the most powerful; *chandaḥ*-*stutaḥ* — who worships the Lord by Vedic prayers; *patattri*-*rājasya* — of Garuḍa, the carrier of Lord Viṣṇu; *sā* — that tree; *dvīpa*-*hūtaye* — for the name of the island; *upalakṣyate* — is distinguished.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**On Sālmalīdvīpa there is a śālmalī tree, from which the island takes its name. That tree is as broad and tall as the plakṣa tree — in other words 100 yojanas \[800 miles\] broad and 1,100 yojanas \[8,800 miles\] tall. Learned scholars say that this gigantic tree is the residence of Garuḍa, the king of all birds and carrier of Lord Viṣṇu. In that tree, Garuḍa offers Lord Viṣṇu his Vedic prayers.**
+</details>
 </details>
 </details>
 
@@ -466,11 +671,6 @@ _________________
 ई द्वीपक्कॆ अधिपतियागि प्रियव्रतपुत्र यज्ञबाहु महाराजनिद्दनु. अवनु इदन्नु सुलोचन, सौमनस्य, रमणक, देववर्ष, पारिभद्र, आप्यायन मत्तु अविज्ञात ऎम्ब एळु विभाग माडिदनु. इवुगळन्नु अदे हॆसरुळ्ळ तन्न पुत्ररिगॆ ऒप्पिसिकॊट्टिद्दनु. ॥9॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तस्य द्वीपस्य शाल्मलस्याधिपतिः चिरं कृताधिपत्यो यज्ञबाहुः प्रियव्रतस्यात्मनः सप्तभ्यः स्वसुतेभ्यः तन्नामानि स्वपुत्रतुल्यनामानि सप्त वर्षाणि व्यभजद्विभज्यादादित्यर्थः ॥ ९ ॥
-</details>
-
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 एवमिति ॥ यथा पूर्वः शाल्मलिद्वीपः स्वसमानेन सुरोदेनावृत एवं सुरोदाद्बहिस्ततो द्विगुणोऽष्टलक्षयोजनविस्तृतः कुशद्वीपोऽपि स्वसमानेनाष्टलक्षयोजनवितेतेन घृतोदेनावृतोऽस्ति ।
@@ -478,6 +678,27 @@ _________________
 यस्मिन्निति ॥ यस्मिन् द्वीपे तस्य द्वीपस्य आख्याकारः नामनिरुक्तिकरः अपरः द्वितीयः ज्वलनः अग्निरिव प्रकाश्यमानः देवकृतः परमेश्वरेण रचितः कुशस्तम्बः स्वशष्पाणां कोमलशिखानां रोचिषा दीप्त्या सर्वा दिशो विराजयति प्रकाशयति ।
 
 तद्दीपति ॥ वसुः वसुदानः दृढरुचिः नाभिगुप्तः स्तुत्यव्रतः विविक्तः वामदेव इति नामानि येषां तेभ्यः स्वपुत्रेभ्यो यथाभागं विभज्य विभागेन दत्त्वा स्वयं च तप आतिष्ठत तपः कर्तुं प्रतिज्ञातवान् । "प्राङः
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तस्य द्वीपस्य शाल्मलस्याधिपतिः चिरं कृताधिपत्यो यज्ञबाहुः प्रियव्रतस्यात्मनः सप्तभ्यः स्वसुतेभ्यः तन्नामानि स्वपुत्रतुल्यनामानि सप्त वर्षाणि व्यभजद्विभज्यादादित्यर्थः ॥ ९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tat*-*dvīpa*-*adhipatiḥ* — the master of that island; *priyavrata*-*ātmajaḥ* — the son of Mahārāja Priyavrata; *yajña*-*bāhuḥ* — named Yajñabāhu; *sva*-*sutebhyaḥ* — unto his sons; *saptabhyaḥ* — seven in number; *tat*-*nāmāni* — having names according to their names; *sapta*-*varṣāṇi* — seven tracts of land; *vyabhajat* — divided; *surocanam* — Surocana; *saumanasyam* — Saumanasya; *ramaṇakam* — Ramaṇaka; *deva*-*varṣam* — Deva-varṣa; *pāribhadram* — Pāribhadra; *āpyāyanam* — Āpyāyana; *avijñātam* — Avijñāta; *iti* — thus.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The son of Mahārāja Priyavrata named Yajñabāhu, the master of Sālmalīdvīpa, divided the island into seven tracts of land, which he gave to his seven sons. The names of those divisions, which correspond to the names of the sons, are Surocana, Saumanasya, Ramaṇaka, Deva-varṣa, Pāribhadra, Āpyāyana and Avijñāta.**
+</details>
 </details>
 </details>
 
@@ -513,11 +734,6 @@ In those continents, the continental mountains and rivers are known to be only s
 इदरल्लियू एळु वर्ष पर्वतगळू, एळु नदिगळू प्रसिद्धवागिवॆ. स्वरस, शतशृङ्ग, वामदेव, कुन्द, मुकुन्द, पुष्पवर्ष, हागू सहश्रुति इवु एळु पर्वतगळु हागू अनुमति, सिनीवालि, सरस्वति, कुहू, रजनी, नन्दा मत्तु राका ऎम्ब एळु नदिगळु. ॥10॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-पुत्राणां वर्षाणां च साधारणैर्नामभिर्वर्षाणि निर्दिशति सुरोचनमित्यादिना । तेषु सुरोचनादिषु वर्षेषु शैलाः सप्त नद्यश्च अभिज्ञाताः प्रसिद्धाः, अन्ये च शैला नद्यश्च सन्तीत्यर्थः । तावत्सप्त शैलानाह स्वरस इत्यादिना । सेतुशैलाः मर्यादागिरयः नदीराह । अनुमतिरित्यादिना ॥ १० ॥
-</details>
-
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 अनुमतिरिति ।  
@@ -528,6 +744,27 @@ In those continents, the continental mountains and rivers are known to be only s
 २८ ॥ तथेति ॥ द्विगुणः षोडशलक्षयोजनविततः स्वसमानेन क्षीरोदेन परित उपक्लृप्तो वेष्टितोऽस्तीति शेषः । वृत इति परत्रान्वेतव्यम् । यथा कुशद्वीपो घृतोदेन वृतः ।  
 ३० ॥ य इति ॥ गुहस्य कार्त्तिकेयस्य प्रहरणेन शक्तेण शक्तिरूपेण उन्मथिताः नितम्बाः तटभागाः कुञ्जानि च यस्य स तथाभूतोऽपि बिभयः विगतभयः स्पष्टं शेषम् ।  
 ३१ ॥ तस्मिन्निति ॥ स्वयं भगवान् ज्ञानी तस्या-
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+पुत्राणां वर्षाणां च साधारणैर्नामभिर्वर्षाणि निर्दिशति सुरोचनमित्यादिना । तेषु सुरोचनादिषु वर्षेषु शैलाः सप्त नद्यश्च अभिज्ञाताः प्रसिद्धाः, अन्ये च शैला नद्यश्च सन्तीत्यर्थः । तावत्सप्त शैलानाह स्वरस इत्यादिना । सेतुशैलाः मर्यादागिरयः नदीराह । अनुमतिरित्यादिना ॥ १० ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*teṣu* — in those tracts of land; *varṣa*-*adrayaḥ* — mountains; *nadyaḥ* *ca* — as well as rivers; *sapta* *eva* — seven in number; *abhijñātāḥ* — understood; *svarasaḥ* — Svarasa; *śata*-*śṛṅgaḥ* — Śataśṛṅga; *vāma*-*devaḥ* — Vāmadeva; *kundaḥ* — Kunda; *mukundaḥ* — Mukunda; *puṣpa*-*varṣaḥ* — Puṣpa-varṣa; *sahasra*-*śrutiḥ* — Sahasra-śruti; *iti* — thus; *anumatiḥ* — Anumati; *sinīvālī* — Sinīvālī; *sarasvatī* — Sarasvatī; *kuhū* — Kuhū; *rajanī* — Rajanī; *nandā* — Nandā; *rākā* — Rākā; *iti* — thus.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**In those tracts of land there are seven mountains — Svarasa, Śataśṛṅga, Vāmadeva, Kunda, Mukunda, Puṣpa-varṣa and Sahasra-śruti. There are also seven rivers — Anumati, Sinīvālī, Sarasvatī, Kuhū, Rajanī, Nandā and Rākā. They are still existing.**
+</details>
 </details>
 </details>
 
@@ -562,9 +799,25 @@ The peoples of those continents are known as Srutadhara, Viryadhara, Vasundhara 
 ई वर्षदल्लि श्रुतधर, वीर्यधर, वसुन्धर, इषन्धर ऎम्ब नाल्कु वर्णद जनरु वासिसुत्ता, वेदमय आत्मस्वरूपनाद भगवान् चन्द्रनन्नु वेदमन्त्रगळिन्द उपासनॆ माडुत्तारॆ. ॥11॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तद्वर्षपुरुषाणां चतुर्धा वर्णविभागं तेषामाराध्यं भगवद्रूपं जप्यमानमन्त्रञ्चाह तद्वर्षेत्यादिना । श्रुतधरादिशब्दाः संज्ञानामानि येषां ते बेदमयं वेदप्रचुरं भगवदात्मकं सोमाख्यं सोमाख्यमात्मानं जीवविशेषं वेदेन वेदेनोक्तेन तन्मूलस्मृत्याद्युक्तेन स्वस्ववर्णोचितस्वधर्मेण यजन्ते आराधयन्ति ॥ ११ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tat*-*varṣa*-*puruṣāḥ* — the residents of those tracts of land; *śrutadhara* — Śrutadhara; *vīryadhara* — Vīryadhara; *vasundhara* — Vasundhara; *iṣandhara* — Iṣandhara; *saṁjñāḥ* — known as; *bhagavantam* — the Supreme Personality of Godhead; *veda*-*mayam* — fully conversant with the Vedic knowledge; *somam* *ātmānam* — represented by the living entity known as Soma; *vedena* — by following the Vedic rules and regulations; *yajante* — they worship.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Strictly following the cult of varṇāśrama-dharma, the inhabitants of those islands, who are known as Śrutidharas, Vīryadharas, Vasundharas and Iṣandharas, all worship the expansion of the Supreme Personality of Godhead named Soma, the moon-god.**
+</details>
 </details>
 </details>
 
@@ -577,8 +830,6 @@ The peoples of those continents are known as Srutadhara, Viryadhara, Vasundhara 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -604,19 +855,35 @@ The peoples of those continents are known as Srutadhara, Viryadhara, Vasundhara 
 शुक्लपक्ष मत्तु कृष्णपक्षगळल्लि तन्न किरणगळिन्द विभागगैदु देवतॆगळिगॆ, पितृगळिगॆ हागू समस्त प्राणिगळिगॆ अन्नवन्नु कॊडुवन्तह आ चन्द्रदेवनु नमगॆ राज (रञ्जनॆ माडुवव) नागली ऎन्दु स्तुतिसुत्तारॆ. ॥12॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-खगोभिः स्वकिरणैः शुक्लकृष्णयोः पक्षयोः स पिढदेवेभ्योऽन्धमन्नं शुक्लपक्षे देवेभ्यः कृष्णे पितृभ्यश्चान्नं विभजन् स्वगोभिश्चन्द्रस्य शुक्लकृष्णपक्षविभाजकत्वाभावे उचितकाले पित्रादीनां स्वधास्वाहापूर्वकं हविर्दानमेव न स्यादिति भावः । यत एव पित्रादीनामप्यसाङ्कर्येणान्नस्य विभागेन प्रदापयिताऽतो नोऽस्माकं सर्वासां प्रजानां राजा चन्द्रः सोमः अमृतमस्तु सुखकरोऽस्त्विति यावत् ॥ १२ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 स्व-गोभिः स्व-रश्मिभिः । अन्धोऽन्नम् । सोमो नो राजा आस्तु आभिमुख्येन भवतु । ह्रस्व-पाठे त्व् अविवक्षया सन्ध्य्-अभावः ॥१२॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+खगोभिः स्वकिरणैः शुक्लकृष्णयोः पक्षयोः स पिढदेवेभ्योऽन्धमन्नं शुक्लपक्षे देवेभ्यः कृष्णे पितृभ्यश्चान्नं विभजन् स्वगोभिश्चन्द्रस्य शुक्लकृष्णपक्षविभाजकत्वाभावे उचितकाले पित्रादीनां स्वधास्वाहापूर्वकं हविर्दानमेव न स्यादिति भावः । यत एव पित्रादीनामप्यसाङ्कर्येणान्नस्य विभागेन प्रदापयिताऽतो नोऽस्माकं सर्वासां प्रजानां राजा चन्द्रः सोमः अमृतमस्तु सुखकरोऽस्त्विति यावत् ॥ १२ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 स्व-गोभिः स्व-रश्मिभिः । अन्धोऽन्नम् । सोमो नो राजा आस्तु आभिमुख्येनास्तु । ह्रस्व-पाठे त्व् अविवक्षया सन्ध्य्-अभावः ॥१२॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*sva*-*gobhiḥ* — by expansion of his own illuminating rays; *pitṛ*-*devebhyaḥ* — unto the *pitās* and the demigods; *vibhajan* — dividing; *kṛṣṇa*-*śuklayoḥ* — into the two fortnights, dark and light; *prajānām* — of the citizens; *sarvāsām* — of all; *rājā* — the king; *andhaḥ* — food grains; *somaḥ* — the moon-god; *naḥ* — toward us; *āstu* — let him remain favorable; *iti* — thus.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**\[The inhabitants of Śālmalīdvīpa worship the demigod of the moon in the following words.\] By his own rays, the moon-god has divided the month into two fortnights, known as śukla and kṛṣṇa, for the distribution of food grains to the pitās and the demigods. The demigod of the moon is he who divides time, and he is the king of all the residents of the universe. We therefore pray that he may remain our king and guide, and we offer him our respectful obeisances.**
+</details>
 </details>
 </details>
 
@@ -628,8 +895,6 @@ The peoples of those continents are known as Srutadhara, Viryadhara, Vasundhara 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -657,19 +922,40 @@ _________________
 इदे रीतियल्लि मद्यसमुद्रद मुन्दॆ अदक्कॆ ऎरडरष्टु विस्तारवुळ्ळ कुशद्वीपविदॆ. हिन्दॆ हेळिद द्वीपगळन्तॆ इदू कूड तन्नष्टे विस्तारवाद तुप्पद समुद्रदिन्द बळसल्पट्टिदॆ. इदरल्लि भगवन्तनु रचिसिद ऒन्दु दर्भॆय तॆण्डॆयिरुवुदरिन्दले इदक्कॆ कुशद्वीप ऎम्ब हॆसरायितु. इदु मत्तॊन्दु अग्निदेवनन्तॆ तन्न कोमल हुल्लुगळ कान्तियिन्द ऎल्ल दिक्कुगळन्नु बॆळगिसुत्तदॆ. ॥13॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं शाल्मलीद्वीप उपवर्णितः, अथैतद्दृष्टान्तेन कुशद्वीपमनुवर्णयति एवमिति । यथा पूर्वः शाल्मलः तथा कुशद्वीपोऽपि सुरोदधेर्बहिः द्विगुणमानेनाष्टलक्षयोजनविशालेन घृतोदधिना परिवेष्टितः स्वयमप्यष्टलक्षयोजनविशालः यस्मिन् कुशद्वीपे द्वीपस्य कुशद्वीपस्य व्यपदेशकरः अपरोऽग्निरिव प्रकाशबहुलः देवेन भगवता ब्रह्मणा निर्मितः स्वशष्पाणां स्वावयवानां कोमलतृणानां रोचिषा दिशो दश विराजयति प्रकाशयति ॥ १३ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 एवं सुरोदाद् बहिर्-घृतोदेनावृतः कुशद्वीप इत्य् अन्वयः । स्व-शष्पाणि स्व-कोमल-शिखास् तेषां रोचिषा ॥१३॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं शाल्मलीद्वीप उपवर्णितः, अथैतद्दृष्टान्तेन कुशद्वीपमनुवर्णयति एवमिति । यथा पूर्वः शाल्मलः तथा कुशद्वीपोऽपि सुरोदधेर्बहिः द्विगुणमानेनाष्टलक्षयोजनविशालेन घृतोदधिना परिवेष्टितः स्वयमप्यष्टलक्षयोजनविशालः यस्मिन् कुशद्वीपे द्वीपस्य कुशद्वीपस्य व्यपदेशकरः अपरोऽग्निरिव प्रकाशबहुलः देवेन भगवता ब्रह्मणा निर्मितः स्वशष्पाणां स्वावयवानां कोमलतृणानां रोचिषा दिशो दश विराजयति प्रकाशयति ॥ १३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 स्व-शष्पाणि स्व-कोमल-शिखास् तेषां रोचिषा ॥१३॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*evam* — thus; *surodāt* — from the ocean of liquor; *bahiḥ* — outside; *tat*-*dvi*-*guṇaḥ* — twice that; *samānena* — equal in width; *āvṛtaḥ* — surrounded; *ghṛta*-*udena* — an ocean of clarified butter; *yathā*-*pūrvaḥ* — as previously with Sālmalīdvīpa; *kuśa*-*dvīpa* — the island called Kuśadvīpa; *yasmin* — in which; *kuśa*-*stambaḥ* — *kuśa* grass; *deva*-*kṛtaḥ* — created by the supreme will of the Supreme Personality of Godhead; *tat*-*dvīpa*-*ākhyā*-*karaḥ* — giving the island its name; *jvalanaḥ* — fire; *iva* — like; *aparaḥ* — another; *sva*-*śaṣpa*-*rociṣā* — by the effulgence of the young sprouting grass; *diśaḥ* — all directions; *virājayati* — illuminates.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Outside the ocean of liquor is another island, known as Kuśadvīpa, which is 800,000 yojanas \[6,400,000 miles\] wide, twice as wide as the ocean of liquor. As Śālmalīdvīpa is surrounded by a liquor ocean, Kuśadvīpa is surrounded by an ocean of liquid ghee as broad as the island itself. On Kuśadvīpa there are clumps of kuśa grass, from which the island takes its name. This kuśa grass, which was created by the demigods by the will of the Supreme Lord, appears like a second form of fire, but with very mild and pleasing flames. Its young shoots illuminate all directions.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+From the descriptions in this verse, we can make an educated guess about the nature of the flames on the moon. Like the sun, the moon must also be full of flames because without flames there cannot be illumination. The flames on the moon, however, unlike those on the sun, must be mild and pleasing. This is our conviction. The modern theory that the moon is full of dust is not accepted in the verses of *Śrīmad-Bhāgavatam.* In regard to this verse, Śrīla Viśvanātha Cakravartī Ṭhākura says, *suśaṣpāṇi sukomala-śikhās teṣāṁ rociṣā:* the *kuśa* grass illuminates all directions, but its flames are very mild and pleasing. This gives some idea of the flames existing on the moon.
+</details>
 </details>
 </details>
 
@@ -710,9 +996,25 @@ _________________
 राजेन्द्रने! प्रियव्रतन पुत्र हिरण्यरेत महाराजनु ई द्वीपक्कॆ अधिपतियु. इवनु इदन्नु एळु विभाग गळागि विङ्गडिसि अवुगळन्नु तन्न एळु पुत्रराद वसु, वसुदान, दृढरुचि, नाभिगुप्त, स्तुत्यव्रत, विविक्त मत्तु वामदेव इवरिगॆ हञ्चिकॊट्टु तानु तपस्स न्नाचरिसलु हॊरटु होदनु. ॥14॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तस्य कुशद्वौषस्याधिपतिः हिरण्यरेतो नाम प्रियव्रतस्य पुत्रः स्वीयं सप्तभ्यः स्वपुत्रेभ्यो वस्वादिवर्षनामभ्यः यथाभागं विभज्य स्वयं तप आतिष्ठत तपसा युक्तोऽभूदित्यर्थः ॥ १४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tat*-*dvīpa*-*patiḥ* — the master of that island; *praiyavrataḥ* — the son of Mahārāja Priyavrata; *rājan* — O King; *hiraṇyaretā* — Hiraṇyaretā; *nāma* — named; *svam* — his own; *dvīpam* — island; *saptabhyaḥ* — unto seven; *sva*-*putrebhyaḥ* — his own sons; *yathā*-*bhāgam* — according to division; *vibhajya* — dividing; *svayam* — himself; *tapaḥ* *ātiṣṭhata* — engaged in austerities; *vasu* — unto Vasu; *vasudāna* — Vasudāna; *dṛḍharuci* — Dṛḍharuci; *nābhi*-*gupta* — Nābhigupta; *stutya*-*vrata* — Stutyavrata; *vivikta* — Vivikta; *vāma*-*deva* — Vāmadeva; *nāmabhyaḥ* — named.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O King, another son of Mahārāja Priyavrata, Hiraṇyaretā, was the king of this island. He divided it into seven parts, which he delivered to his seven sons according to the rights of inheritance. The King then retired from family life to engage in austerities. The names of those sons are Vasu, Vasudāna, Dṛḍharuci, Stutyavrata, Nābhigupta, Vivikta and Vāmadeva.**
+</details>
 </details>
 </details>
 
@@ -752,14 +1054,30 @@ In these continents the boundary mountains and rivers are distinctly known to be
 अवुगळ गडिगळन्नु निर्धरिसुव एळु पर्वतगळु मत्तु एळु नदिगळू इवॆ. चक्र, चतुःशृङ्ग, कपिल, चित्रकूट, देवानीक, ऊर्ध्वरोमा मत्तु द्रविण इवु एळु पर्वतगळू, रसकुल्या, मधुकुल्या, मित्र विन्दा, श्रुतविन्दा, देवगर्भा, घृतच्युता मत्तु मन्त्रमाला ऎम्ब एळु नदिगळु प्रसिद्धवागिवॆ. ॥15॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+नदीराह-रसकुल्येति ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 वर्षनाम्नः सप्तपुत्रान्निर्दिशति वस्वित्यादिना । वस्वादीनामितरेतरयोगद्वन्द्वः, तेषां वर्षेषु तत्तुल्यनामसीमागिरयः सप्त तथा नद्यश्च सप्त बभूवुः । शैलान्निर्दिशति चक्र इत्यादिना । सेतुशैला मर्यादागिरयः ॥ १५ ॥
 </details>
+</details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-नदीराह-रसकुल्येति ।
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*teṣām* — all those sons; *varṣeṣu* — in the tracts of land; *sīmā*-*girayaḥ* — border mountains; *nadyaḥ* *ca* — as well as rivers; *abhijñātāḥ* — known; *sapta* — seven; *sapta* — seven; *eva* — certainly; *cakraḥ* — Cakra; *catuḥ*-*śṛṅgaḥ* — Catuḥ-śṛṅga; *kapilaḥ* — Kapila; *citra*-*kūṭaḥ* — Citrakūṭa; *devānīkaḥ* — Devānīka; *ūrdhva*-*romā* — Ūrdhvaromā; *draviṇaḥ* — Draviṇa; *iti* — thus; *rasa*-*kulyā* — Ramakulyā; *madhu*-*kulyā* — Madhukulyā; *mitra*-*vindā* — Mitravindā; *śruta*-*vindā* — Śrutavindā; *deva*-*garbhā* — Devagarbhā; *ghṛta*-*cyutā* — Ghṛtacyutā; *mantra*-*mālā* — Mantramālā; *iti* — thus.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**In those seven islands there are seven boundary mountains, known as Cakra, Catuḥśṛṅga, Kapila, Citrakūṭa, Devānīka, Ūrdhvaromā and Draviṇa. There are also seven rivers, known as Ramakulyā, Madhukulyā, Mitravindā, Śrutavindā, Devagarbhā, Ghṛtacyutā and Mantramālā.**
+</details>
 </details>
 </details>
 
@@ -792,9 +1110,25 @@ With the waters of these rivers the inhabitants of Kusa Dwipa, known as Kusalasa
 ई नदिगळल्लि मिन्दु कुशद्वीप निवासिगळाद कुशल, कोविद, अभियुक्त हागू कुलकरॆम्ब नाल्कु वर्णद पुरुषरु अग्निस्वरूपनाद भगवान् श्रीहरियन्नु यज्ञादि कर्मकौशल्यदिन्द उपासनॆमाडि हीगॆ स्तुतिसुत्तारॆ. ॥6॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 नदीराह रसकुल्येत्यादिना । नदीर्घिशिनष्टि महानद्य इति । पुनर्नदीर्विशिषन् तद्द्वीपस्थानां पुरुषाणां चतुर्धा वर्णविभागं तेषामुपास्यं भगवद्रूपं जप्यमानं मन्त्रञ्चाह यासामिति । यासां रसकुल्यादिनदीनां पयोभिर्जलैर्विधूतमलाः कुशद्वीपो नीडः स्थानं येषां ते कुशलकोविदादिसंज्ञाः जातवेदसरूपिणं जातवेदा एवं जातवेदसः-प्रज्ञादित्वात् स्वार्थिकोऽण्प्रत्ययः, सः अग्निरेव रूपं शरीरं जातवेदसरूपं तदस्यास्तीति तथा तं भगवन्तं कर्मनैपुण्येन यजन्ते आराधयन्ति ॥ १६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yāsām* — of which; *payobhiḥ* — by the water; *kuśa*-*dvīpa*-*okasaḥ* — the inhabitants of the island known as Kuśadvīpa; *kuśala* — Kuśala; *kovida* — Kovida; *abhiyukta* — Abhiyukta; *kulaka* — Kulaka; *saṁjñāḥ* — named; *bhagavantam* — unto the Supreme Personality of Godhead; *jātaveda* — the demigod of fire; *sa*-*rūpiṇam* — manifesting the form; *karma*-*kauśalena* — by expertise in ritualistic ceremonies; *yajante* — they worship.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The inhabitants of the island of Kuśadvīpa are celebrated as the Kuśalas, Kovidas, Abhiyuktas and Kulakas. They are like the brāhmaṇas, kṣatriyas, vaiśyas and śūdras respectively. By bathing in the waters of those rivers, they all become purified. They are expert in performing ritualistic ceremonies according to the orders of the Vedic scriptures. Thus they worship the Lord in His aspect as the demigod of fire.**
+</details>
 </details>
 </details>
 
@@ -807,8 +1141,6 @@ With the waters of these rivers the inhabitants of Kusa Dwipa, known as Kusalasa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -834,14 +1166,35 @@ With the waters of these rivers the inhabitants of Kusa Dwipa, known as Kusalasa
 ऎलै अग्नि देवने! नीनु परब्रह्मनिगॆ साक्षात्तागि हविस्सन्नु मुट्टिसुववनागिरुवॆ. आद्दरिन्द श्रीभगवन्तनिगॆ अङ्गभूतराद देवतॆगळ कुरितु नावु माडुव यज्ञगळ मूलक श्रीहरिगॆ यज्ञपूजॆयु सन्तृप्ति युण्टागुवन्तॆ माडु. ॥17॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+हे जात-वेदः ! त्वं साक्षात् परस्य ब्रह्मणो हरेर् हव्य-वाड् असि । अतो देवानां यज्ञेन पुरुषं हरिम् एव यज । अङ्गानां नाम्ना दत्तम् अङ्गिने समर्पयेत्य् अर्थः ॥१७॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 हे जातवेदः ! त्वं साक्षात्परस्य ब्रह्मणोऽसि तदीयोऽसि तच्छरीरभूतोऽसीत्यर्थः । तथा हव्यवाडसि हव्यमिन्द्रादीनां भगवदात्मकानां यज्ञियं हव्यं वहति प्रापयति इन्द्राद्यन्तर्यामिणं भगवन्तं प्रतीति तथाभूतोऽसीत्यर्थः । अतो देवानां पुरुषस्य परमपुरुषस्याङ्गानां शरीरभूतानाम् "स आत्मा अङ्गान्यन्या देवताः” इति श्रुतेरात्मशब्दप्रतिसम्बन्धि अङ्ग शरीरमेवम्भूतानामिन्द्रादीनां सम्बन्धिनां भगवदात्मकेन्द्राद्याराधनभूतेन यज्ञेन तदन्तरात्मानं परमपुरुषं यज्ञमाराधय तत्प्रीतिं जनय, अङ्गेभ्यः समर्पितं हविरङ्गिने समर्पयेत्यर्थः ॥ १७ ॥
 </details>
+</details>
 
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-हे जात-वेदः ! त्वं साक्षात् परस्य ब्रह्मणो हरेर् हव्य-वाड् असि । अतो देवानां यज्ञेन पुरुषं हरिम् एव यज । अङ्गानां नाम्ना दत्तम् अङ्गिने समर्पयेत्य् अर्थः ॥१७॥
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*parasya* — of the Supreme; *brahmaṇaḥ* — Brahman; *sākṣāt* — directly; *jāta*-*vedaḥ* — O fire-god; *asi* — you are; *havyavāṭ* — the carrier of Vedic offerings of grains and ghee; *devānām* — of all the demigods; *puruṣa*-*aṅgānām* — who are limbs of the Supreme Person; *yajñena* — by performing the ritualistic sacrifices; *puruṣam* — to the Supreme Person; *yaja* — please carry oblations; *iti* — thus.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**\[This is the mantra by which the inhabitants of Kuśadvīpa worship the fire-god.\] O fire-god, you are a part of the Supreme Personality of Godhead, Hari, and you carry to Him all the offerings of sacrifices. Therefore we request you to offer to the Supreme Personality of Godhead the yajñic ingredients we are offering the demigods, for the Lord is the real enjoyer.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The demigods are servants who assist the Supreme Personality of Godhead. If one worships the demigods, the demigods, as servants of the Supreme, carry the sacrificial offerings to the Lord, like tax collectors collecting revenue from the citizens and bringing it to the government’s treasury. The demigods cannot accept the sacrificial offerings; they simply carry the offerings to the Supreme Personality of Godhead. As stated by Śrīla Viśvanātha Cakravartī Ṭhākura, *yasya prasādād bhagavat-prasādaḥ:* since the *guru* is a representative of the Supreme Personality of Godhead, he carries to the Lord whatever is offered to him. Similarly, all the demigods, as faithful servants of the Supreme Lord, hand over to the Supreme Lord whatever is offered to them in sacrificial performances. There is no fault in worshiping the demigods with this understanding, but to think that the demigods are independent of the Supreme Personality of Godhead and equal to Him is called *hṛta-jñāna,* a loss of intelligence (*kāmais tais tair hṛta jñānāḥ*). One who thinks that the demigods themselves are the actual benefactors is mistaken.
+</details>
 </details>
 </details>
 
@@ -853,8 +1206,6 @@ With the waters of these rivers the inhabitants of Kusa Dwipa, known as Kusalasa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -880,19 +1231,35 @@ _________________
 ऎलै राजने! मत्तॆ घृतसमुद्रद मुन्दॆ अदक्कॆ ऎरडरष्टु विस्तारवुळ्ळ क्रौञ्चद्वीपविदॆ. कुशद्वीपवु तुप्पद समुद्रदिन्द सुत्तुवरिदन्तॆ तन्नष्टे विस्तारवाद हालिन समुद्रदिन्द ई क्रौञ्चद्वीपवु सुत्तु वरियल्पट्टिदॆ. इल्लि क्रौञ्चवॆम्ब दॊड्ड पर्वतविदॆ. अदरिन्द इदर हॆसरु क्रौञ्चद्वीपवॆन्दायितु. ॥18॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एतद्द्वीपदृष्टान्तेन क्रौञ्चद्वीपमनुवर्णयति । तथेति यथा कुशद्वीपः घृतोदेन स्वसमविशालेन वेष्टितस्तथा कुशद्वीपाद्बहिः क्रौञ्चद्वीपोऽपि द्विगुणः कुशद्वीपाद द्विगुणः षोडशलक्षयोजनविशालः स्वमानेन षोडशलक्षयोजनविशालेन दधिमण्डोदेन मथितदधिसमानोदकेन समुद्रेणाभित उपक्लृप्तः परिवृतः यस्मिन् क्रौञ्चे द्वीपे द्वीपस्य नाम क्रौञ्च इति संज्ञा तन्निर्वर्तकः क्रौञ्चो नाम पर्वतश्रेष्ठः आस्ते ॥ १८ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 उपकॢप्तो वेष्टितः । यथा कुश-द्वीपो घृतोदेन वृतः ॥१८॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एतद्द्वीपदृष्टान्तेन क्रौञ्चद्वीपमनुवर्णयति । तथेति यथा कुशद्वीपः घृतोदेन स्वसमविशालेन वेष्टितस्तथा कुशद्वीपाद्बहिः क्रौञ्चद्वीपोऽपि द्विगुणः कुशद्वीपाद द्विगुणः षोडशलक्षयोजनविशालः स्वमानेन षोडशलक्षयोजनविशालेन दधिमण्डोदेन मथितदधिसमानोदकेन समुद्रेणाभित उपक्लृप्तः परिवृतः यस्मिन् क्रौञ्चे द्वीपे द्वीपस्य नाम क्रौञ्च इति संज्ञा तन्निर्वर्तकः क्रौञ्चो नाम पर्वतश्रेष्ठः आस्ते ॥ १८ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 उपकॢप्तो वेष्टितः । वृत इति परित्रान्वितम् ॥१८॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tathā* — so also; *ghṛta*-*udāt* — from the ocean of clarified butter; *bahiḥ* — outside; *krauñca*-*dvīpaḥ* — another island, known as Krauñcadvīpa; *dvi*-*guṇaḥ* — twice as big; *sva*-*mānena* — as the same measurement; *kṣīra*-*udena* — by an ocean of milk; *paritaḥ* — all around; *upakḷptaḥ* — surrounded; *vṛtaḥ* — surrounded; *yathā* — like; *kuśa*-*dvīpaḥ* — the island known as Kuśadvīpa; *ghṛta*-*udena* — by an ocean of clarified butter; *yasmin* — in which; *krauñcaḥ* *nāma* — named Krauñca; *parvata*-*rājaḥ* — a king of mountains; *dvīpa*-*nāma* — the name of the island; *nirvartakaḥ* — bringing about; *āste* — exists.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Outside the ocean of clarified butter is another island, known as Krauñcadvīpa, which has a width of 1,600,000 yojanas \[12,800,000 miles\], twice the width of the ocean of clarified butter. As Kuśadvīpa is surrounded by an ocean of clarified butter, Krauñcadvīpa is surrounded by an ocean of milk as broad as the island itself. On Krauñcadvīpa there is a great mountain known as Krauñca, from which the island takes its name.**
+</details>
 </details>
 </details>
 
@@ -904,8 +1271,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -927,19 +1292,35 @@ Though its meadow-ledges and bowers were greatly despoiled by the weapons of god
 ई पर्वतवु हिन्दॆ कार्तिकेयस्वामिय शक्त्यायुधदिन्द भेदिसल्पट्टु गायगॊळिसिद्दरू क्षीरसमुद्रदिन्द नॆनॆसल्पट्टु, वरुणदेवरिन्द रक्षणॆगॊण्डु निर्भयवायितु. ॥19॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-क्रौञ्चपर्वतं विशिनष्टि य इति । योऽसौ क्रौञ्चो गिरिः पूर्वं गुहस्य कार्तिकेयस्य प्रहरणेनायुधेन उन्मथिता नितम्बाः कुञ्जानि च यस्य तथाभूतः पश्चाद्दधिमण्डोदेनासिच्यमानः दधिमण्डोदे लीनः पश्चाद्भगवता वरुणेनाभिगुप्तः अभयप्रदानेनाभिरक्षितः निरस्तभयो बभूव ॥ १९ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 गुहस्य कार्तिकेयस्य प्रहरणेनायुधेनोन्मथिता नितम्बाः कुञ्जानि च यस्य ॥१९॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+क्रौञ्चपर्वतं विशिनष्टि य इति । योऽसौ क्रौञ्चो गिरिः पूर्वं गुहस्य कार्तिकेयस्य प्रहरणेनायुधेन उन्मथिता नितम्बाः कुञ्जानि च यस्य तथाभूतः पश्चाद्दधिमण्डोदेनासिच्यमानः दधिमण्डोदे लीनः पश्चाद्भगवता वरुणेनाभिगुप्तः अभयप्रदानेनाभिरक्षितः निरस्तभयो बभूव ॥ १९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 गुहः कार्तिकेयो विभयः विगत-भयः ॥१९॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yaḥ* — which; *asau* — that (mountain); *guha*-*praharaṇa* — by the weapons of Kārttikeya, the son of Lord Śiva; *unmathita* — shaken; *nitamba*-*kuñjaḥ* — whose trees and vegetables along the slopes; *api* — although; *kṣīra*-*udena* — by the Ocean of Milk; *āsicyamānaḥ* — being always bathed; *bhagavatā* — by the greatly powerful; *varuṇena* — the demigod known as Varuṇa; *abhiguptaḥ* — protected; *vibhayaḥ* *babhūva* — has become fearless.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Although the vegetables living on the slopes of Mount Krauñca were attacked and devastated by the weapons of Kārttikeya, the mountain has become fearless because it is always bathed on all sides by the Ocean of Milk and protected by Varuṇadeva.**
+</details>
 </details>
 </details>
 
@@ -951,8 +1332,6 @@ Though its meadow-ledges and bowers were greatly despoiled by the weapons of god
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -979,15 +1358,25 @@ Here also the (first) king is a son of Priyavrata known as Grithaprishta; he div
 प्रियव्रतन पुत्र महाराजा घृतपृष्ठनु इल्लिय अधिपतियु. अवनु महाज्ञानियागिद्दनु. अवनु इदन्नु एळु वर्षगळागि विङ्गडिसि अवुगळल्लि अदे हॆसरिन तन्न एळु पुत्ररन्नु उत्तराधिकारिगळागि नेमिसि तानु समस्त जीविगळिगॆ अन्तरात्मनागि परम मङ्गलमय कीर्तियुळ्ळ भगवान् श्रीहरिय अडिदावरॆगळन्नु शरणु हॊन्दिदनु. ॥20॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तस्मिन्नपि क्रौञ्चद्वीपेऽपि प्रियव्रतात्मजो घृतपृष्ठो नामाधिपतिः सप्तधा वर्षाणि विभज्य तेषु पुत्रतुल्यनामसु सप्तसु वर्षेषु रिक्थादान् दायादान् सप्त पुत्रान् वर्षाणामधिपतीन्निवेश्य प्रतिष्ठाप्य स्वयं परमकल्याणं निरतिशयमङ्गलरूपं यशो यस्य तस्यात्मभूतस्य स्वान्तरात्मनो भगवतः हरेर्बन्धहारिणश्चरणारविन्दं जगाम भक्त्या प्राप्तः ॥ २० ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 स्वयं भगवान् ज्ञानी । परम-कल्याणं यशो यस्य ॥२०॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+पुत्रानाह-आम इति ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तस्मिन्नपि क्रौञ्चद्वीपेऽपि प्रियव्रतात्मजो घृतपृष्ठो नामाधिपतिः सप्तधा वर्षाणि विभज्य तेषु पुत्रतुल्यनामसु सप्तसु वर्षेषु रिक्थादान् दायादान् सप्त पुत्रान् वर्षाणामधिपतीन्निवेश्य प्रतिष्ठाप्य स्वयं परमकल्याणं निरतिशयमङ्गलरूपं यशो यस्य तस्यात्मभूतस्य स्वान्तरात्मनो भगवतः हरेर्बन्धहारिणश्चरणारविन्दं जगाम भक्त्या प्राप्तः ॥ २० ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -999,9 +1388,15 @@ Here also the (first) king is a son of Priyavrata known as Grithaprishta; he div
 भगवान् उत्पत्त्य्-आदि-ज्ञानवान् ॥२०॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-पुत्रानाह-आम इति ।
+*tasmin* — in that island; *api* — also; *praiyavrataḥ* — the son of Mahārāja Priyavrata; *ghṛta*-*pṛṣṭhaḥ* — Ghṛtapṛṣṭha; *nāma* — named; *adhipatiḥ* — the king of that island; *sve* — his own; *dvīpe* — in the island; *varṣāṇi* — tracts of land; *sapta* — seven; *vibhajya* — dividing; *teṣu* — in each of them; *putra*-*nāmasu* — possessing the names of his sons; *sapta* — seven; *rikthā*-*dān* — sons; *varṣa*-*pān* — the masters of the *varṣas*; *niveśya* — appointing; *svayam* — himself; *bhagavān* — very powerful; *bhagavataḥ* — of the Supreme Personality of Godhead; *parama*-*kalyāṇa*-*yaśasaḥ* — whose glories are so auspicious; *ātma*-*bhūtasya* — the soul of all souls; *hareḥ* *caraṇa*-*aravindam* — the lotus feet of the Lord; *upajagāma* — took shelter at.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The ruler of this island was another son of Mahārāja Priyavrata. His name was Ghṛtapṛṣṭha, and he was a very learned scholar. He also divided his own island among his seven sons. After dividing the island into seven parts, named according to the names of his sons, Ghṛtapṛṣṭha Mahārāja completely retired from family life and took shelter at the lotus feet of the Lord, the soul of all souls, who has all auspicious qualities. Thus he attained perfection.**
+</details>
 </details>
 </details>
 
@@ -1044,14 +1439,30 @@ _________________
 आम, मधुरुह, मेघपृष्ठ, सुधामा, भ्राजिष्ठ, लोहितार्ण मत्तु वनस्पति ऎम्बुवरे घृतपृष्ठन एळु पुत्ररु. अवर वर्षगळल्लियू एळु पर्वत गळु मत्तु एळु नदिगळु हरियुत्तिद्दुवु. शुक्ल, वर्धमान, भोजन, उपबर्हिण, नन्द, नन्दन मत्तु सर्वतोभद्र ऎम्ब एळू पर्वतगळू; अभया, अमृतौघा, आर्यका, तीर्थवति, वृत्ति रूपवती, पवित्रवती हागू शुक्ला ऎम्ब एळु नदिगळु. ॥21॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+गिरीनाह-शुक्ल इति ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 घृतपृष्ठसुतानाह अमोघ इत्यादि । तेषाममोघादीनां यानि वर्षाण्यमोघादीनि तेषां गिरयो मर्यादागिरयः सप्त तथा नद्यः सप्तैवाभिज्ञाताः । अन्ये च ते ताश्च सन्तीति भावः । गिरीनाह शुक्ल इत्यादि । नदीराह अभयेत्यादिना ॥ २१ ॥
 </details>
+</details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-गिरीनाह-शुक्ल इति ।
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*āmaḥ* — Āma; *madhu*-*ruhaḥ* — Madhuruha; *megha*-*pṛṣṭhaḥ* — Meghapṛṣṭha; *sudhāmā* — Sudhāmā; *bhrājiṣṭhaḥ* — Bhrājiṣṭha; *lohitārṇaḥ* — Lohitārṇa; *vanaspatiḥ* — Vanaspati; *iti* — thus; *ghṛtapṛṣṭha*-*sutāḥ* — the sons of Ghṛtapṛṣṭha; *teṣām* — of those sons; *varṣa*-*girayaḥ* — boundary hills of the tracts of land; *sapta* — seven; *sapta* — seven; *eva* — also; *nadyaḥ* — rivers; *ca* — and; *abhikhyātāḥ* — celebrated; *śuklaḥ* *vardhamānaḥ* — Śukla and Vardhamāna; *bhojanaḥ* — Bhojana; *upabarhiṇaḥ* — Upabarhiṇa; *nandaḥ* — Nanda; *nandanaḥ* — Nandana; *sarvataḥ*-*bhadraḥ* — Sarvatobhadra; *iti* — thus; *abhayā* — Abhayā; *amṛtaughā* — Amṛtaughā; *āryakā* — Āryakā; *tīrthavatī* — Tīrthavatī; *rūpavatī* — Rūpavatī; *pavitravatī* — Pavitravatī; *śuklā* — Śuklā; *iti* — thus.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The sons of Mahārāja Ghṛtapṛṣṭha were named Āma, Madhuruha, Meghapṛṣṭha, Sudhāmā, Bhrājiṣṭha, Lohitārṇa and Vanaspati. In their island there are seven mountains, which indicate the boundaries of the seven tracts of land, and there are also seven rivers. The mountains are named Śukla, Vardhamāna, Bhojana, Upabarhiṇa, Nanda, Nandana and Sarvatobhadra. The rivers are named Abhayā, Amṛtaughā, Āryakā, Tīrthavatī, Rūpavatī, Pavitravatī and Śuklā.**
+</details>
 </details>
 </details>
 
@@ -1063,8 +1474,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1089,11 +1498,6 @@ Making use of the pure and hallowed waters of those rivers the peoples of these 
 अवुगळ पवित्रवू, निर्मलवू आद जलवन्नु सेविसुव पुरुष, ऋषभ, द्रविण मत्तु देवक ऎम्ब नाल्कु वर्णगळिगॆ सेरिद अल्लिय निवासिगळु नीरुतुम्बिद अञ्जलिगळिन्द नीरिन देवतॆयाद वरुणदेवरन्नु उपासनॆमाडुवरु. ॥22॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-ता विशिंषंस्तद्वर्षस्थानां चतुर्धा वर्णविभागं भजनीयं भगवद्रूपं मन्त्रं चाह यासामिति । यासामभयादीनां निर्मलं पवित्रमम्भ उपयुञ्जानाः स्नानाद्युपयुक्तं कुर्वाणा गुर्वादिचतुर्वर्णनामानः पुरुषाः आपोमयमप्शरीरकं देवं भगवन्तं पूर्णेनापामञ्जलिना जलाञ्जलिना आराधयन्त्यर्घादिप्रदानेनेति भावः ॥ २२ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 आपो-मयम् अम्मयम् ॥२१॥
@@ -1102,6 +1506,32 @@ Making use of the pure and hallowed waters of those rivers the peoples of these 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 यासामिति ॥ अमलं निर्मलं यासामम्भो जलमुपयुञ्जानाः सेवमानाः पुरुषादिसंज्ञका ब्राह्मणादिस्थानीया वर्षपुरुषाः आपोमयमम्मयम् । अत्र आपस्शब्दः सकारान्तः । देवं भगवन्तमपामपोभिः पूर्णेनाञ्जलिना यजन्ते पूजयन्ति ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+ता विशिंषंस्तद्वर्षस्थानां चतुर्धा वर्णविभागं भजनीयं भगवद्रूपं मन्त्रं चाह यासामिति । यासामभयादीनां निर्मलं पवित्रमम्भ उपयुञ्जानाः स्नानाद्युपयुक्तं कुर्वाणा गुर्वादिचतुर्वर्णनामानः पुरुषाः आपोमयमप्शरीरकं देवं भगवन्तं पूर्णेनापामञ्जलिना जलाञ्जलिना आराधयन्त्यर्घादिप्रदानेनेति भावः ॥ २२ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yāsām* — of all the rivers; *ambhaḥ* — the water; *pavitram* — very sanctified; *amalam* — very clean; *upayuñjānāḥ* — using; *puruṣa* — Puruṣa; *ṛṣabha* — Ṛṣabha; *draviṇa* — Draviṇa; *devaka* — Devaka; *saṁjñāḥ* — endowed with the names; *varṣa*-*puruṣāḥ* — the inhabitants of those *varṣas*; *āpaḥ*-*mayam* — Varuṇa, the lord of water; *devam* — as the worshipable deity; *apām* — of water; *pūrṇena* — with full; *añjalinā* — folded palms; *yajante* — do worship.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The inhabitants of Krauñcadvīpa are divided into four castes, called the Puruṣas, Ṛṣabhas, Draviṇas and Devakas. Using the waters of those sanctified rivers, they worship the Supreme Personality of Godhead by offering a palmful of water at the lotus feet of Varuṇa, the demigod who has a form of water.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Viśvanātha Cakravartī Ṭhākura says, *āpomayaḥ asmayam:* with joined palms the inhabitants of the various sections of Krauñcadvīpa offer the sanctified waters of the rivers to a deity made of stone or iron.
+</details>
 </details>
 </details>
 
@@ -1114,8 +1544,6 @@ Making use of the pure and hallowed waters of those rivers the peoples of these 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1141,24 +1569,54 @@ Making use of the pure and hallowed waters of those rivers the peoples of these 
 (अवरु ई मन्त्रदिन्द जलाधिपतियन्नु स्तुतिसुवरु) ऎलै जल देवतॆये! नीनु परम पुरुषनिन्द सामर्थ्यवन्नु पडॆदिद्दीयॆ. भूः भुवः सुवः ऎम्ब मूरु लोकगळन्नू पवित्रगॊळिसुत्तिरुवॆ. एकॆन्दरॆ, स्वाभाविकवागिये पापगळन्नु नाशमाडुववनागिरुवॆ. नावु नम्म शरीरगळिन्द निन्नन्नु स्पर्शिसुत्तेवॆ, नीनु नम्म अङ्गगळन्नु पवित्रगॊळिसु. ॥23॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-हे आपः ! यूयं पुरुषस्य भगवतो वीर्याः शक्तिरूपाः तदपृथक्सिद्धविशेषणभूतास्तच्छरीरभूता इति यावत् स्थ भवथ तथा भूर्भुवः स्वः इति भूरादिलोकत्रयं पुनन्त्यः पवित्रयन्त्यः स्थेत्यनुषङ्गः । यत एवमतः स्पृशताममीवघ्नीः पापहराः आत्मनो भुवः परमात्मन उत्पन्नाः ताः युष्मान् स्पृशत इति शेषः, नोऽस्मान् पुनन्तु भगवत्य इत्यर्थः । आत्मना भवमिति पाठे आत्मना देहेन स्पृशताममीवघ्नीर्युष्मान्स्पृशतां नोऽस्माकं भवं जन्म पुनन्त्वित्यर्थः ॥ २३ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 हे आपः ! पुरुष-वीर्या ईश्वराल् लब्ध-सामर्थ्याः स्थ भवथ । अत एव भूर् भुवः स्वस् त्रैलोक्यं पुनन्त्यस् ता भवत्यो नोऽस्माकं स्पृशतां स्पर्शनं कुर्वतां भुवः शरीराणि पुनन्तु । यत आत्मना स्वरूपेणैवामीव-घ्नीः पाप-हन्त्र्यः ॥२३॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+मन्त्रमाह-आप इति ॥ हे आपः ! पुरुषवीर्याः स्थ ईश्वरलब्धसामर्थ्याः भवथ अत एवात्मना स्वरूपेणैवाऽमीवघ्नीः पापहन्त्र्यः । पूर्वसवर्णदीर्घ आर्षः । भूर्भुवः स्वस्त्रैलोक्यान्पुनन्तीः पुनन्त्यः । पूर्वसवर्णदीर्घो नुम् चार्थः । ता यूयं नोऽस्माकं स्पृशतां स्पर्शनं कुर्वतां भुवः शरीराणि पुनीत । यद्वा ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+हे आपः ! यूयं पुरुषस्य भगवतो वीर्याः शक्तिरूपाः तदपृथक्सिद्धविशेषणभूतास्तच्छरीरभूता इति यावत् स्थ भवथ तथा भूर्भुवः स्वः इति भूरादिलोकत्रयं पुनन्त्यः पवित्रयन्त्यः स्थेत्यनुषङ्गः । यत एवमतः स्पृशताममीवघ्नीः पापहराः आत्मनो भुवः परमात्मन उत्पन्नाः ताः युष्मान् स्पृशत इति शेषः, नोऽस्मान् पुनन्तु भगवत्य इत्यर्थः । आत्मना भवमिति पाठे आत्मना देहेन स्पृशताममीवघ्नीर्युष्मान्स्पृशतां नोऽस्माकं भवं जन्म पुनन्त्वित्यर्थः ॥ २३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 हे आपः ! पुरुष-वीर्या ईश्वराल् लब्ध-सामर्थ्या भवथ । अत एव भूर् भुवः स्वस् त्रैलोक्यं पुनन्त्यस् ता यूयं नोऽस्माकं स्पृशतां स्पर्शनं कुर्वतां भुवः शरीराणि पुनीत, यत आत्मना स्वरूपेणैवामीव-घ्नीः पाप-हन्त्र्यः ॥२३॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-मन्त्रमाह-आप इति ॥ हे आपः ! पुरुषवीर्याः स्थ ईश्वरलब्धसामर्थ्याः भवथ अत एवात्मना स्वरूपेणैवाऽमीवघ्नीः पापहन्त्र्यः । पूर्वसवर्णदीर्घ आर्षः । भूर्भुवः स्वस्त्रैलोक्यान्पुनन्तीः पुनन्त्यः । पूर्वसवर्णदीर्घो नुम् चार्थः । ता यूयं नोऽस्माकं स्पृशतां स्पर्शनं कुर्वतां भुवः शरीराणि पुनीत । यद्वा ।
+*āpaḥ* — O water; *puruṣa*-*vīryāḥ* — endowed with the energy of the Supreme Personality of Godhead; *stha* — you are; *punantīḥ* — sanctifying; *bhūḥ* — of the planetary system known as Bhūḥ; *bhuvaḥ* — of the Bhuvaḥ planetary system; *suvaḥ* — of the Svaḥ planetary system; *tāḥ* — that water; *naḥ* — of us; *punīta* — purify; *amīva*-*ghnīḥ* — who destroys sin; *spṛśatām* — of those touching; *ātmanā* — by your constitutional position; *bhuvaḥ* — the bodies; *iti* — thus.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**\[The inhabitants of Krauñcadvīpa worship with this mantra.\] O water of the rivers, you have obtained energy from the Supreme Personality of Godhead. Therefore you purify the three planetary systems, known as Bhūloka, Bhuvarloka and Svarloka. By your constitutional nature, you take away sins, and that is why we are touching you. Kindly continue to purify us.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Kṛṣṇa says in *Bhagavad-gītā* (7.4):
+
+*bhūmir āpo ’nalo vāyuḥ  
+khaṁ mano buddhir eva ca  
+ahaṅkāra itīyaṁ me  
+bhinnā prakṛtir aṣṭadhā*
+
+“Earth, water, fire, air, ether, mind, intelligence and false ego — all together these eight comprise My separated material energies.”
+
+The energy of the Lord acts throughout the creation, just as heat and light, the energies of the sun, act within the universe and make everything work. The specific rivers mentioned in the *śāstras* are also energies of the Supreme Personality of Godhead, and people who regularly bathe in them are purified. It can actually be seen that many people are cured of diseases simply by bathing in the Ganges. Similarly, the inhabitants of Krauñcadvīpa purify themselves by bathing in the rivers there.
+</details>
 </details>
 </details>
 
@@ -1170,8 +1628,6 @@ Making use of the pure and hallowed waters of those rivers the peoples of these 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1196,24 +1652,9 @@ Similarly, beyond the sea of milk lies about the Sakadwipa thirty-two lakhs of y
 हीगॆये क्षीरसमुद्रदिन्द मुन्दॆ अदर नाल्कु कडॆगळल्लियू मूवत्तॆरडुलक्ष योजन विस्तारवुळ्ळ शाक द्वीपविदॆ. इदु तन्नष्टे विस्तारवाद मॊसरिन समुद्रदिन्द बळसिकॊण्डिदॆ. ई द्वीपदल्लि शाकवॆम्ब हॆसरिन महावृक्षवॊन्दुण्टु. ई क्षेत्रक्कॆ शाकद्वीपवॆम्ब हॆसरु बरलु ई वृक्षवे कारणवु. ई वृक्षवु अद्भुतवाद परिमळदिन्द घमघमि सुत्ता इडी द्वीपवन्नु तन्न सुवासनॆयिन्द तुम्बुत्तिदॆ. ॥24॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एतद्दृष्टान्तेन शाकद्वीपमनुवर्णयति । एवं यथा क्रौञ्चस्तथेत्यर्थः, दधिमण्डोदात्परतः बहिः उपवेशितः विन्यस्तः शाकद्वीपः द्वात्रिंशल्लक्षयोजनविशालः समानेन द्वात्रिंशलक्षयोजनविशालेन क्षीरोदधिना परिवेष्टितः यस्मिन् शाकद्वीपे शाकाख्यो महीरुहः स्वकीयस्य क्षेत्रस्य व्यपदेशकः नामनिर्वर्त्तकः आस्त इति शेषः । तं विशिनष्टि यस्येति । यस्य शाकस्य वृक्षस्य महासुरभिर्गन्धः निरतिशयसुगन्धः तं कृत्स्नं शाकद्वीपमनुवासयति सुरभीकरोति ॥ २४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 दध्नो मण्डं रसः स एवोदकं यस्य । यस्य पर्णान्य् अन्तः खर-स्पर्शानि बहिर् मृदु-स्पर्शानि स शाको नाम वृक्षः ॥२४॥
-</details>
-
-<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
-
-द्वीपम् अनुवासयति । तद्-द्वीप-स्थ-स्वाधार-खण्ड-विशेषम् इत्य् अर्थः । सर्वानुवासने त्व् अत्रापि तत् स्यात् ॥२४॥
-</details>
-
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-दध्नो मण्डं रस एव उदकं यस्य ॥२४॥
 </details>
 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
@@ -1229,6 +1670,37 @@ Similarly, beyond the sea of milk lies about the Sakadwipa thirty-two lakhs of y
 यस्मिन्निति ॥ स्वक्षेत्रव्यपदेशको द्वीपनामशिरुक्तिहेतुः शाको नाम वृक्षः । यस्य पर्णान्यन्तः खरस्पर्शानि बहिर्मृदुस्पर्शानि सोऽस्ति । स्पष्टं शेषम् ।
 
 यस्मिन्निति ॥ ज्वलनोऽग्निस्तच्छिखावदमलानां कनकपत्राणामयुतानामयुतानि यस्य तत् भगवतः कमलासनस्य ब्रह्मणः अध्यासनभूतं पुष्करं परिकल्पितम् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एतद्दृष्टान्तेन शाकद्वीपमनुवर्णयति । एवं यथा क्रौञ्चस्तथेत्यर्थः, दधिमण्डोदात्परतः बहिः उपवेशितः विन्यस्तः शाकद्वीपः द्वात्रिंशल्लक्षयोजनविशालः समानेन द्वात्रिंशलक्षयोजनविशालेन क्षीरोदधिना परिवेष्टितः यस्मिन् शाकद्वीपे शाकाख्यो महीरुहः स्वकीयस्य क्षेत्रस्य व्यपदेशकः नामनिर्वर्त्तकः आस्त इति शेषः । तं विशिनष्टि यस्येति । यस्य शाकस्य वृक्षस्य महासुरभिर्गन्धः निरतिशयसुगन्धः तं कृत्स्नं शाकद्वीपमनुवासयति सुरभीकरोति ॥ २४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+द्वीपम् अनुवासयति । तद्-द्वीप-स्थ-स्वाधार-खण्ड-विशेषम् इत्य् अर्थः । सर्वानुवासने त्व् अत्रापि तत् स्यात् ॥२४॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+दध्नो मण्डं रस एव उदकं यस्य ॥२४॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*evam* — thus; *purastāt* — beyond; *kṣīra*-*udāt* — from the Ocean of Milk; *paritaḥ* — all around; *upaveśitaḥ* — situated; *śāka*-*dvīpaḥ* — another island, known as Śākadvīpa; *dvā*-*triṁśat* — thirty-two; *lakṣa* — 100,000; *yojana* — *yojanas*; *āyāmaḥ* — whose measure; *samānena* — of equal length; *ca* — and; *dadhi*-*maṇḍa*-*udena* — by an ocean containing water resembling churned yogurt; *parītaḥ* — surrounded; *yasmin* — in which land; *śākaḥ* — *śāka*; *nāma* — named; *mahīruhaḥ* — a fig tree; *sva*-*kṣetra*-*vyapadeśakaḥ* — giving the island its name; *yasya* — of which; *ha* — indeed; *mahā*-*surabhi* — a greatly fragrant; *gandhaḥ* — aroma; *tam* *dvīpam* — that island; *anuvāsayati* — makes fragrant.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Outside the Ocean of Milk is another island, Śākadvīpa, which has a width of 3,200,000 yojanas \[25,600,000 miles\]. As Krauñcadvīpa is surrounded by its own ocean of milk, Śākadvīpa is surrounded by an ocean of churned yogurt as broad as the island itself. In Śākadvīpa there is a big śāka tree, from which the island takes its name. This tree is very fragrant. Indeed, it lends its scent to the entire island.**
+</details>
 </details>
 </details>
 
@@ -1265,14 +1737,30 @@ _________________
 इदर अधिपतियाद मेधातिथियू प्रियव्रतराजन पुत्रने. अवनू कूड तन्न ई द्वीपवन्नु एळु वर्षगळन्नागि विङ्गडिसि, अवुगळ आधिपत्यवन्नु आया द्वीपद हॆसरन्ने हॊन्दिरुव तन्न पुत्रराद पुरोजव, मनोजव, पवमान, धूम्रानीक, चित्ररेफ, बहुरूप मत्तु विश्वधार ऎम्ब एळु मन्दिगॆ ऒप्पिसिकॊट्टु तानु भगवान् अनन्तनल्लि दत्तचित्तनागि तपोवनक्कॆ तॆरळिदनु.॥25॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+यदिदि ॥ देवानामहोरात्राभ्यामुत्तरायणदक्षिणायनाभ्यामित्यर्थः । स्पष्टमन्यत् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तस्यापि शाकद्वीपस्याप्यधिपतिर्मेधातिथिर्नाम प्रियव्रतात्मज एव सोऽपि पुत्रतुल्यनामानि वर्षाणि विभज्य तेषु वर्षेष्वात्मजान् पुरोजवादिसंज्ञान्निधाय प्रतिष्ठाप्य स्वयमनन्तेऽपरिच्छिन्नानन्दस्वरूपे भगवत्यावेशिता निहिता मतिर्येन तादृशस्तपोवनं तपसो योग्यं वनं प्रविवेश तपसा सिद्धोऽभूदित्यर्थः॥ २५ ॥
 </details>
+</details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-यदिदि ॥ देवानामहोरात्राभ्यामुत्तरायणदक्षिणायनाभ्यामित्यर्थः । स्पष्टमन्यत् ।
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tasya* *api* — of that island also; *praiyavrataḥ* — a son of Mahārāja Priyavrata; *eva* — certainly; *adhipatiḥ* — the ruler; *nāmnā* — by the name; *medhā*-*tithiḥ* — Medhātithi; *saḥ* *api* — he also; *vibhajya* — dividing; *sapta* *varṣāṇi* — seven divisions of the island; *putra*-*nāmāni* — possessing the names of his sons; *teṣu* — in them; *sva*-*ātmajān* — his own sons; *purojava* — Purojava; *manojava* — Manojava; *pavamāna* — Pavamāna; *dhūmrānīka* — Dhūmrānīka; *citra*-*repha* — Citrarepha; *bahu*-*rūpa* — Bahurūpa; *viśvadhāra* — Viśvadhāra; *saṁjñān* — having as names; *nidhāpya* — establishing as; *adhipatīn* — the rulers; *svayam* — himself; *bhagavati* — in the Supreme Personality of Godhead; *anante* — in the unlimited; *āveśita*-*matiḥ* — whose mind was fully absorbed; *tapaḥ*-*vanam* — in the forest where meditation is performed; *praviveśa* — he entered.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The master of this island, also one of the sons of Priyavrata, was known as Medhātithi. He also divided his island into seven sections, named according to the names of his own sons, whom he made the kings of that island. The names of those sons are Purojava, Manojava, Pavamāna, Dhūmrānīka, Citrarepha, Bahurūpa and Viśvadhāra. After dividing the island and situating his sons as its rulers, Medhātithi personally retired, and to fix his mind completely upon the lotus feet of the Supreme Personality of Godhead, he entered a forest suitable for meditation.**
+</details>
 </details>
 </details>
 
@@ -1308,6 +1796,19 @@ Of these continents the rivers as well as the boundary mountains are only seven.
 
 ई वर्षगळल्लियू एळु पर्वतगळू, एळु नदिगळु इवॆ. ईशान, उरुशृङ्ग, बलभद्र, शतकेसर, सहस्र स्रोत, देवपाल मत्तु महानस ऎम्ब एळु गिरिगळु इदर ऎल्लॆयन्नु निर्धरिसुवुवु. अनघा, आयुर्दा, उभयपृष्टि, अपराजिता, पञ्चपदी, सहस्रश्रुति, हागू निजधृति ऎम्बिवे आ एळु महानदिगळु. ॥26॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*eteṣām* — of all these divisions; *varṣa*-*maryādā* — acting as the boundary limits; *girayaḥ* — the big hills; *nadyaḥ* *ca* — and the rivers also; *sapta* — seven; *sapta* — seven; *eva* — indeed; *īśānaḥ* — Īśāna; *uruśṛṅgaḥ* — Uruśṛṅga; *bala*-*bhadraḥ* — Balabhadra; *śata*-*kesaraḥ* — Śatakesara; *sahasra*-*srotaḥ* — Sahasrasrota; *deva*-*pālaḥ* — Devapāla; *mahānasaḥ* — Mahānasa; *iti* — thus; *anaghā* — Anaghā; *āyurdā* — Āyurdā; *ubhayaspṛṣṭiḥ* — Ubhayaspṛṣṭi; *aparājitā* — Aparājitā; *pañcapadī* — Pañcapadī; *sahasra*-*srutiḥ* — Sahasra-śruti; *nija*-*dhṛtiḥ* — Nijadhṛti; *iti* — thus.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**For these lands also, there are seven boundary mountains and seven rivers. The mountains are Īśāna, Uruśṛṅga, Balabhadra, Śatakesara, Sahasrasrota, Devapāla and Mahānasa. The rivers are Anaghā, Āyurdā, Ubhayaspṛṣṭi, Aparājitā, Pañcapadī, Sahasra-śruti and Nijadhṛti.**
+</details>
+</details>
 </details>
 
 #### श्लोक-२७
@@ -1318,8 +1819,6 @@ Of these continents the rivers as well as the boundary mountains are only seven.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1341,14 +1840,30 @@ The people of these continents are called Ritavratha, Satyavratha, Danavratha, a
 आ वर्षदल्लिरुव ऋतव्रत, सत्य व्रत, दानव्रत मत्तु अनुव्रतरॆम्ब नाल्कु वर्णदवरु. इवरु प्राणायामदिन्द तम्म रजो गुण-तमोगुणगळन्नु नीगिदवरागि वायुरूपी श्रीहरियन्नु आराधिसुत्तारॆ. ई मन्त्रवन्नु जपिसुत्ता अवरु श्रीहरियन्नु उपासनॆ माडुत्तारॆ. ॥27॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+आत्म-केतुभिः प्राणादि-वृत्तिभिः ॥२७॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 अथ शाकद्वीपवर्षविभागं पुत्रनामपूर्वकं पर्वतान्नदीश्चाह एतेषामिति । तेषु पुरोजवादिषु वर्षेषु सप्त सीमापर्वताः तथा नद्यश्च सप्तैवासन् । पर्वतान्नदीश्चाह ईशानः शृङ्ग इति । अनघेत्याभ्यां गद्याभ्याम् । तद्वर्षस्थाः पुरुषाः ऋतव्रतादिचतुर्वर्णात्मकाः वाय्वात्मकं वायुशरीरकं भगवन्तं परमसमाधिना निरतिशयध्यानयोगेन यजन्ते आराधयन्ति । कथम्भूताः सन्तः प्राणायामैरासमन्ताद्विधूतं निरस्तं रजस्तमश्च येषां तादृशाः सन्तः ॥ २६-२७ ॥
 </details>
+</details>
 
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-आत्म-केतुभिः प्राणादि-वृत्तिभिः ॥२७॥
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tat*-*varṣa*-*puruṣāḥ* — the inhabitants of those tracts of land; *ṛta*-*vrata* — Ṛtavrata; *satya*-*vrata* — Satyavrata; *dāna*-*vrata* — Dānavrata; *anuvrata* — Anuvrata; *nāmānaḥ* — having the four names; *bhagavantam* — the Supreme Personality of Godhead; *vāyu*-*ātmakam* — represented by the demigod Vāyu; *prāṇāyāma* — by the practice of regulating the airs within the body; *vidhūta* — cleansed away; *rajaḥ*-*tamasaḥ* — whose passion and ignorance; *parama* — sublime; *samādhinā* — by trance; *yajante* — they worship.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The inhabitants of those islands are also divided into four castes — Ṛtavrata, Satyavrata, Dānavrata and Anuvrata — which exactly resemble brāhmaṇa, kṣatriya, vaiśya and śūdra. They practice prāṇāyāma and mystic yoga, and in trance they worship the Supreme Lord in the form of Vāyu.**
+</details>
 </details>
 </details>
 
@@ -1361,8 +1876,6 @@ The people of these continents are called Ritavratha, Satyavratha, Danavratha, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1387,10 +1900,25 @@ _________________
 (और इस प्रकार उनकी स्तुति करते हैं—) ‘जो प्राणादि वृत्तिरूप अपनी ध्वजाओंके सहित प्राणियोंके भीतर प्रवेश करके उनका पालन करते हैं तथा सम्पूर्ण दृश्य जगत् जिनके अधीन है, वे साक्षात् अन्तर्यामी वायुभगवान् हमारी रक्षा करें’॥ २८॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+एव यस्य वशे स्फुटमेव सर्वं जगद्वर्त्तते स नोऽस्मान् पातु ।  
+एतदिति ॥ एतस्यात्मजौ सुतौ स तत्र वर्षपती नियुज्य संस्थाप्य स्वयं भगवत्कर्मणि  
+तत्परिचर्यायां शीलं यस्य स तथाभूत इत्येवं तत्सेवापरतयैवास्ते स्म । स्फुटमन्यत् ।  
+५२ ॥ इदमिति ॥ इदं च मन्त्रात्मकं पद्यमुदाहरन्ति जपन्ति । यत्तत्सृष्टिकर्तृत्वेन प्रसिद्धं कर्ममयं स्वधर्मनिष्ठः शतजन्मभिः पुमान् विरञ्चितामेतीति कर्मफलरूपं ब्रह्म लिङ्ग्यते प्राप्यते यस्मात्तत् एकस्मिन्नेव परमेश्वरे अन्तो निष्ठा यस्य तत् एकान्तम् अत एव वस्तुतः अद्वयं शान्तं लिङ्गं मूत्ति श्रेयोऽर्थी जनोऽर्चयेत् तस्मै भगवते नमः ।  
+५३ ॥ तत इति ॥ ततः शुद्धोदात् परस्तात् लोकः सूर्याद्यालोकवान् देशः अलोकस्तद्रहितो देशस्तयोरन्तराले मध्ये तयोर्विभागार्थं लोकालोकनामाचलः परितः अष्टसु दिक्षु मण्डलाकारतया उपक्षिप्तः परमेश्वरेण स्थापितोऽस्ति ।  
+५४ ॥ ततः परस्तादित्युक्तेस्तदेव कियताऽन्तरेणेत्यपेक्षायां तदन्तर्वर्तिनीं भूमिमाह - यावदिति ॥ यावन्मानसोत्तरमेवो̍रन्तरं मानसोत्तरमध्यान्मेरुमध्यन्तं स्थलं सार्द्धसप्तपञ्चाशल्लक्षोत्तरकोटिपरिमितं तावती भूः शुद्धोदात्परतोऽस्ति । तत्र प्राणिनोऽपि सन्ति । ततः परं लोकालोकसंलग्ना आदर्शवत्तोपमा दर्पणसदृशी काञ्चनी अन्याऽस्तीत्यन्वयः । ततः परं लोकालोकः पर्वत इत्यर्थः । अत्रान्येत्युक्ते कुतोऽन्येति प्रतियोग्यपेक्षातः या शुद्धोदात्परतः
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 यो वायुशरीरकः परमात्मान्तः प्रविश्य मुख्यप्राणरूपेणान्तः प्रविष्टः सन्नात्मनः स्वस्य चिह्नभूताभिः पञ्चभिः प्राणापानादिभिर्वृत्तिभिः “यः प्राणेन प्राणिति योऽपानेनापानिति" इत्यादिश्रुतिः भूतानि बिभर्ति स साक्षादीश्वरोऽन्तः प्रविश्य नियन्ता नः अस्मान् पातु यस्य प्राणशरीरकस्य भगवतः वशे इदं जगद्वर्तते भगवतो वायुशरीरकत्वादन्तर्यामीश्वरसामानाधिकरण्यम् ॥ २८ ॥
 </details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -1402,14 +1930,20 @@ _________________
 आत्म-केतुभिः प्राणादि-वृत्तिभिः ॥२८॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-एव यस्य वशे स्फुटमेव सर्वं जगद्वर्त्तते स नोऽस्मान् पातु ।  
-एतदिति ॥ एतस्यात्मजौ सुतौ स तत्र वर्षपती नियुज्य संस्थाप्य स्वयं भगवत्कर्मणि  
-तत्परिचर्यायां शीलं यस्य स तथाभूत इत्येवं तत्सेवापरतयैवास्ते स्म । स्फुटमन्यत् ।  
-५२ ॥ इदमिति ॥ इदं च मन्त्रात्मकं पद्यमुदाहरन्ति जपन्ति । यत्तत्सृष्टिकर्तृत्वेन प्रसिद्धं कर्ममयं स्वधर्मनिष्ठः शतजन्मभिः पुमान् विरञ्चितामेतीति कर्मफलरूपं ब्रह्म लिङ्ग्यते प्राप्यते यस्मात्तत् एकस्मिन्नेव परमेश्वरे अन्तो निष्ठा यस्य तत् एकान्तम् अत एव वस्तुतः अद्वयं शान्तं लिङ्गं मूत्ति श्रेयोऽर्थी जनोऽर्चयेत् तस्मै भगवते नमः ।  
-५३ ॥ तत इति ॥ ततः शुद्धोदात् परस्तात् लोकः सूर्याद्यालोकवान् देशः अलोकस्तद्रहितो देशस्तयोरन्तराले मध्ये तयोर्विभागार्थं लोकालोकनामाचलः परितः अष्टसु दिक्षु मण्डलाकारतया उपक्षिप्तः परमेश्वरेण स्थापितोऽस्ति ।  
-५४ ॥ ततः परस्तादित्युक्तेस्तदेव कियताऽन्तरेणेत्यपेक्षायां तदन्तर्वर्तिनीं भूमिमाह - यावदिति ॥ यावन्मानसोत्तरमेवो̍रन्तरं मानसोत्तरमध्यान्मेरुमध्यन्तं स्थलं सार्द्धसप्तपञ्चाशल्लक्षोत्तरकोटिपरिमितं तावती भूः शुद्धोदात्परतोऽस्ति । तत्र प्राणिनोऽपि सन्ति । ततः परं लोकालोकसंलग्ना आदर्शवत्तोपमा दर्पणसदृशी काञ्चनी अन्याऽस्तीत्यन्वयः । ततः परं लोकालोकः पर्वत इत्यर्थः । अत्रान्येत्युक्ते कुतोऽन्येति प्रतियोग्यपेक्षातः या शुद्धोदात्परतः
+*antaḥ*-*praviśya* — entering within; *bhūtāni* — all living entities; *yaḥ* — who; *bibharti* — maintains; *ātma*-*ketubhiḥ* — by the functions of the inner airs (*prāṇa, apāna,* etc.); *antaryāmī* — the Supersoul within; *īśvaraḥ* — the Supreme Person; *sākṣāt* — directly; *pātu* — please maintain; *naḥ* — us; *yat*-*vaśe* — under whose control; *sphuṭam* — the cosmic manifestation.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**\[The inhabitants of Śākadvīpa worship the Supreme Personality of Godhead in the form of Vāyu in the following words.\] O Supreme Person, situated as the Supersoul within the body, You direct the various actions of the different airs, such as prāṇa, and thus You maintain all living entities. O Lord, O Supersoul of everyone, O controller of the cosmic manifestation under whom everything exists, may You protect us from all dangers.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Through the mystic *yoga* practice called *prāṇāyāma,* the *yogī* controls the airs within the body to maintain the body in a healthy condition. In this way, the *yogī* comes to the point of trance and tries to see the Supersoul within the core of his heart. *Prāṇāyāma* is the means to attain *samādhi,* trance, in order to fully absorb oneself in seeing the Supreme Lord as *antaryāmī,* the Supersoul within the core of the heart.
+</details>
 </details>
 </details>
 
@@ -1421,8 +1955,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1449,19 +1981,35 @@ So also beyond the sea of curds lies Pushkara Dwipa, double in extent, surrounde
 हीगॆये मॊसरिन समुद्रद मुन्दॆ अदर नाल्कू कडॆगळल्लि अदक्कॆ ऎरडरष्टु विस्तारवुळ्ळ पुष्करद्वीपविदॆ. अदन्नु सुत्तलू अष्टे विस्तारवाद सिहिनीरिन समुद्रवु बळसिकॊण्डिदॆ. अल्लि लक्षान्तर सुवर्णमयवाद दळगळिन्द कूडिद अग्निशिखॆ यन्तॆ बॆळगुत्तिरुव ऒन्दु दॊड्ड कॆन्दावरॆ इदॆ. अदु ब्रह्मदेवर आसनवॆन्दु तिळियलागुत्तदॆ. (आ कमलदिन्दले आ द्वीपक्कॆ पुष्करद्वीपवॆम्ब हॆसरायितु). ॥29॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-अथ पुष्करद्वीपमनुवर्णयति एवमिति । क्षीरोदधेः परस्तात्पुष्करद्वीपः ततः शाकद्वीपाद् द्विगुणायामः द्विगुणविशालः चतुःषष्टिलक्षयोजनविशालः समन्ततश्चक्षुर्दिक्षु उपकल्पितः ईश्वरेणेति शेषः । यद्वा प्रियव्रतरथचरणनेमिनेति शेषः । स्वसमानविशालेन चतुःषष्टिलक्षयोजनविस्तीर्णेन शुद्धोदकेन शुद्धोदकसमुद्रेण बहिः समन्ततः पिहितः परिवृतः यस्मिन् पुष्करद्वीपे बृहद् विपुलं पुष्करं कमलं ज्वलनशिखावदमलानां प्रकाशमानानां कनकपत्राणामयुतानामयुतानि यस्य तद्भगवतः कमलासनस्य चर्तुमुखस्याध्यासनं परिकल्पितं तत्कर्णिकामध्यगतत्वेन तद्वर्षस्थाः पुरुषा चतुर्मुखमुपासत इत्यर्थः ॥ २९ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 ज्वलन-शिखावद्-अमलानां कनक-पत्राणाम् अयुतानाम् अयुतानि यस्य तत् ॥२९॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+अथ पुष्करद्वीपमनुवर्णयति एवमिति । क्षीरोदधेः परस्तात्पुष्करद्वीपः ततः शाकद्वीपाद् द्विगुणायामः द्विगुणविशालः चतुःषष्टिलक्षयोजनविशालः समन्ततश्चक्षुर्दिक्षु उपकल्पितः ईश्वरेणेति शेषः । यद्वा प्रियव्रतरथचरणनेमिनेति शेषः । स्वसमानविशालेन चतुःषष्टिलक्षयोजनविस्तीर्णेन शुद्धोदकेन शुद्धोदकसमुद्रेण बहिः समन्ततः पिहितः परिवृतः यस्मिन् पुष्करद्वीपे बृहद् विपुलं पुष्करं कमलं ज्वलनशिखावदमलानां प्रकाशमानानां कनकपत्राणामयुतानामयुतानि यस्य तद्भगवतः कमलासनस्य चर्तुमुखस्याध्यासनं परिकल्पितं तत्कर्णिकामध्यगतत्वेन तद्वर्षस्थाः पुरुषा चतुर्मुखमुपासत इत्यर्थः ॥ २९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 ज्वलनस्य तेजसः शिखाभिर् अमलानि यानि कनक-वर्णानि पत्राणि तेषां अयुतायुतं यस्य ॥२८॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*evam* *eva* — thus; *dadhi*-*maṇḍa*-*udāt* — the ocean of yogurt; *parataḥ* — beyond; *puṣkara*-*dvīpaḥ* — another island, named Puṣkaradvīpa; *tataḥ* — than that (Śākadvīpa); *dvi*-*guṇa*-*āyāmaḥ* — whose measurement is twice as great; *samantataḥ* — on all sides; *upakalpitaḥ* — surrounded; *samānena* — equal in width; *svādu*-*udakena* — possessing sweet water; *samudreṇa* — by an ocean; *bahiḥ* — outside; *āvṛtaḥ* — surrounded; *yasmin* — in which; *bṛhat* — very big; *puṣkaram* — lotus flower; *jvalana*-*śikhā* — like the flames of a blazing fire; *amala* — pure; *kanaka* — gold; *patra* — leaves; *ayuta*-*ayutam* — possessing 100,000,000; *bhagavataḥ* — greatly powerful; *kamala* *āsanasya* — of Lord Brahmā, whose sitting place is on the lotus flower; *adhyāsanam* — sitting place; *parikalpitam* — considered.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Outside the ocean of yogurt is another island, known as Puṣkaradvīpa, which is 6,400,000 yojanas \[51,200,000 miles\] wide, twice as wide as the ocean of yogurt. It is surrounded by an ocean of very tasteful water as broad as the island itself. On Puṣkaradvīpa there is a great lotus flower with 100,000,000 pure golden petals, as effulgent as the flames of fire. That lotus flower is considered the sitting place of Lord Brahmā, who is the most powerful living being and who is therefore sometimes called bhagavān.**
+</details>
 </details>
 </details>
 
@@ -1473,8 +2021,6 @@ So also beyond the sea of curds lies Pushkara Dwipa, double in extent, surrounde
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1504,19 +2050,40 @@ _________________
 अदर नट्टनडुवॆ पूर्व-पश्चिमगळ गडियन्नु निर्धरिसुव मानसोत्तरवॆम्ब ऒन्दे पर्वतविदॆ. इदु हत्तुसाविर योजन ऎत्तरवू, अष्टे उद्दवू इदॆ. अदर मेलॆ नाल्कू दिक्कुगळल्लियू क्रमवागि इन्द्रने मुन्ताद लोकपालर नाल्कु पुरगळिवॆ. आ पर्वतद मेल्गडॆयल्लि सञ्चरिसुव सूर्यदेवर रथद संवत्सरवॆम्ब चक्रवु देवतॆगळिगॆ हगलू-रात्रिगळॆनिसिद उत्तरायण मत्तु दक्षिणायनरूपवागि सदा सुत्तुत्तिरुत्तदॆ. ॥30॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-अस्मिन् द्वीपे मर्यादागिरिर्मानसोत्तरनामा एक एवेत्याह तद्द्वीपमध्य इति । पुष्करद्वीपमध्ये एक एव मानसोत्तराख्योऽयुतयोजनानि उच्छ्राय औन्नत्यमायामो विस्तारश्च यस्य सः अर्वाचीनपराचीनयोरन्तर्वर्त्तिबहिर्वर्तिनोर्वर्षयोर्मर्यादागिरिः यत्र मानसोत्तरे गिरौ चतसृषु दिक्षु इन्द्र आदिर्येषां तेषामिन्द्राग्निवरुणकुबेराणां लोकपालानां पुराणि सन्ति, यस्य मानसोत्तरगिरेः उपरि स्थितेन्द्रादिलोकपालपुरीणामुपरि मेरुं परिक्रमतः परितो भ्रमतः सूर्यरथस्य यच्चक्रं संवत्सरात्मकं तद्देवानामहोरात्राभ्यामुत्तरायणदक्षिणायनाभ्यां स्वावयवाभ्यां चक्रवत् लौकिकरथचक्रवत्परिभ्रमति ॥ ३० ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 देवानाम् अहो-रात्राभ्याम् उत्तर-दक्षिणायनाभ्याम् इत्य् अर्थः ॥३०॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+अस्मिन् द्वीपे मर्यादागिरिर्मानसोत्तरनामा एक एवेत्याह तद्द्वीपमध्य इति । पुष्करद्वीपमध्ये एक एव मानसोत्तराख्योऽयुतयोजनानि उच्छ्राय औन्नत्यमायामो विस्तारश्च यस्य सः अर्वाचीनपराचीनयोरन्तर्वर्त्तिबहिर्वर्तिनोर्वर्षयोर्मर्यादागिरिः यत्र मानसोत्तरे गिरौ चतसृषु दिक्षु इन्द्र आदिर्येषां तेषामिन्द्राग्निवरुणकुबेराणां लोकपालानां पुराणि सन्ति, यस्य मानसोत्तरगिरेः उपरि स्थितेन्द्रादिलोकपालपुरीणामुपरि मेरुं परिक्रमतः परितो भ्रमतः सूर्यरथस्य यच्चक्रं संवत्सरात्मकं तद्देवानामहोरात्राभ्यामुत्तरायणदक्षिणायनाभ्यां स्वावयवाभ्यां चक्रवत् लौकिकरथचक्रवत्परिभ्रमति ॥ ३० ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 तद्-द्वीप-मध्य इति मानसोत्तरस्य मण्डलाकारत्वात् तत्-पार्श्व-द्वय-वर्तिनी द्वे वर्से अपि मण्डलाकारे एव ज्ञेये इत्य् आह—अर्वाचीनेति । देवानां अहो-रात्राभ्याम् उत्तर-दक्षिणायनाभ्याम् इत्य् अर्थः ॥३०॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tat*-*dvīpa*-*madhye* — within that island; *mānasottara* — Mānasottara; *nāma* — named; *ekaḥ* — one; *eva* — indeed; *arvācīna* — on this side; *parācīna* — and beyond, or outside; *varṣayoḥ* — of tracts of land; *maryādā* — indicating the boundary; *acalaḥ* — a great mountain; *ayuta* — ten thousand; *yojana* — eight miles; *ucchrāya*-*āyāmaḥ* — whose height and width; *yatra* — where; *tu* — but; *catasṛṣu* — in the four; *dikṣu* — directions; *catvāri* — four; *purāṇi* — cities; *loka*-*pālānām* — of the directors of planetary systems; *indra*-*ādīnām* — headed by Indra; *yat* — of which; *upariṣṭāt* — on the top; *sūrya*-*rathasya* — of the chariot of the sun-god; *merum* — Meru Mountain; *paribhramataḥ* — while circumambulating; *saṁvatsara*-*ātmakam* — consisting of one *saṁvatsara*; *cakram* — wheel or orbit; *devānām* — of the demigods; *ahaḥ*-*rātrābhyām* — by the day and night; *paribhramati* — moves around.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**In the middle of that island is a great mountain named Mānasottara, which forms the boundary between the inner side and the outer side of the island. Its breadth and height are 10,000 yojanas \[80,000 miles\]. On that mountain, in the four directions, are the residential quarters of demigods such as Indra. In the chariot of the sun-god, the sun travels on the top of the mountain in an orbit called the Saṁvatsara, encircling Mount Meru. The sun’s path on the northern side is called Uttarāyaṇa, and its path on the southern side is called Dakṣiṇāyana. One side represents a day for the demigods, and the other represents their night.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The movement of the sun is confirmed in the *Brahma-saṁhitā* (5.52): *yasyājñāya bhramati saṁbhṛta-kāla-cakraḥ.* The sun orbits around Mount Sumeru, for six months on the northern side and for six months on the southern. This adds up to the duration of a day and night of the demigods in the upper planetary systems.
+</details>
 </details>
 </details>
 
@@ -1553,9 +2120,25 @@ _________________
 आ द्वीपक्कॆ अधिपतियागि प्रियव्रतपुत्रनाद वीतिहोत्र महाराजनू कूड तन्न पुत्रराद रमणक मत्तु धातकि ऎम्बुवरिगॆ ऎरडु वर्षगळ आधिपत्यवन्नु ऒप्पिसि तन्न अण्णन्दिरन्तॆ भगवत्सेवॆयल्ले तत्परनागिद्दानॆ. ॥31॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तस्य पुष्करद्वीपस्यापि पतिर्वीतिहोन्नाख्यः प्रियव्रतात्मज एव तस्य वीतिहोत्रस्यात्मजौ पुत्रौ रमणघातकाख्यौ रमणधातकयोर्वर्षयोः पतीकृत्वेत्यर्थः, अयं वीतिहोत्रः पूर्वजवन्मेधातिथिवद्भगवदाराधनरूपकर्मशील एवास्ते आसीदित्यर्थः ॥ ३१ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tat*-*dvīpasya* — of that island; *api* — also; *adhipatiḥ* — the ruler; *praiyavrataḥ* — a son of Mahārāja Priyavrata; *vītihotraḥ* *nāma* — named Vītihotra; *etasya* — of him; *ātma*-*jau* — unto the two sons; *ramaṇaka* — Ramaṇaka; *dhātaki* — and Dhātaki; *nāmānau* — having the names; *varṣa*-*patī* — the rulers of the two tracts of land; *niyujya* — appointing; *saḥ* *svayam* — himself; *pūrvaja*-*vat* — like his other brothers; *bhagavat*-*karma*-*śīlaḥ* — being absorbed in activities to satisfy the Supreme Personality of Godhead; *eva* — indeed; *āste* — remains.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The ruler of this island, the son of Mahārāja Priyavrata named Vītihotra, had two sons named Ramaṇaka and Dhātaki. He granted the two sides of the island to these two sons and then personally engaged himself in activities for the sake of the Supreme Personality of Godhead like his elder brother Medhātithi.**
+</details>
 </details>
 </details>
 
@@ -1567,8 +2150,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1590,15 +2171,25 @@ The inhabitants of these continents propitiate the Supreme Lord in the form of B
 अल्लिय निवासिगळु ब्रह्मरूपियाद श्रीभगवन्तनन्नु ब्रह्मलोकप्राप्तियन्नु माडिसुवन्तह कर्मगळिन्द आराधिसुत्ता ई मन्त्रजपदिन्द स्तुतिसुत्तारॆ ॥32॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तत्पुष्करद्वीपवर्षपुरुषाः ब्रह्मरूपिणं चतुर्मुखशरीरकं भगवन्तं कर्मणा कर्मयोगविशिष्टेन कर्मणा मनोव्यापाररूपेण भगवदुपासनयोगेन, कर्मशब्दो हि मनोव्यापाररूपोपासनायोगेऽपि वर्त्तते 'प्रकाशादिवच्चावैशेष्यं प्रकाशश्च कर्मण्यभ्यासात्' इति सौत्रप्रयोगात् प्रकाशादिवत् ज्ञानानन्दादिस्वरूपवन्मूर्त्तामूर्तप्रपञ्चविशिष्टताया अपि ब्रह्मगुणत्वाद्वैशेष्यं प्रतीयते "तद्धैतत्पश्यन्नृषिर्वामदेवः प्रतिपेदे अहं मनुरभवं सूर्यश्च" इत्यादिब्रह्मस्वरूपभूतप्रकाशानन्दादिवञ्च तेषां वामदेवादीनां संराधनात्मके कर्मण्यभ्यासादुपलभ्यते तद्वच्चाभ्यस्तसंराधनानां तेषां मूर्त्तामूर्त्तादिना विशिष्टत्वमप्यविशेषेण प्रतीयते इति तदर्थः । तथा च "वाचिकैः पक्षिमृगतां मानसैरन्त्यजातिताम् । शरीरजैः कर्मदोषैर्याति स्थावरतां नरः ॥" इति भगवतामनुनापि मानसैः कर्मदोषैरिति मनोव्यापारे कर्मशब्दः प्रयुक्तः । अकर्मण इति पाठे अकर्मणे कर्मबन्धनिरासाय कर्मणा स्वस्ववर्णोचितकर्मणेत्यर्थः ॥ ३२ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 ब्रह्म-रूपिणं कमलासन-मूर्तिम् । स-कर्मकेन ब्रह्म-सालोक्यादि-साधनेन ॥३२॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तदिति ॥ तद्वर्षाणां पुरुषाः सकर्मकेण अनेकजन्मानुष्ठितस्वकर्मसंस्कारपूर्वकेण ब्रह्मसालोक्यवादिसाधनेन कर्मणा ब्रह्मरूपिणं कमलासनमूर्त्तिमाराधयन्ति ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तत्पुष्करद्वीपवर्षपुरुषाः ब्रह्मरूपिणं चतुर्मुखशरीरकं भगवन्तं कर्मणा कर्मयोगविशिष्टेन कर्मणा मनोव्यापाररूपेण भगवदुपासनयोगेन, कर्मशब्दो हि मनोव्यापाररूपोपासनायोगेऽपि वर्त्तते 'प्रकाशादिवच्चावैशेष्यं प्रकाशश्च कर्मण्यभ्यासात्' इति सौत्रप्रयोगात् प्रकाशादिवत् ज्ञानानन्दादिस्वरूपवन्मूर्त्तामूर्तप्रपञ्चविशिष्टताया अपि ब्रह्मगुणत्वाद्वैशेष्यं प्रतीयते "तद्धैतत्पश्यन्नृषिर्वामदेवः प्रतिपेदे अहं मनुरभवं सूर्यश्च" इत्यादिब्रह्मस्वरूपभूतप्रकाशानन्दादिवञ्च तेषां वामदेवादीनां संराधनात्मके कर्मण्यभ्यासादुपलभ्यते तद्वच्चाभ्यस्तसंराधनानां तेषां मूर्त्तामूर्त्तादिना विशिष्टत्वमप्यविशेषेण प्रतीयते इति तदर्थः । तथा च "वाचिकैः पक्षिमृगतां मानसैरन्त्यजातिताम् । शरीरजैः कर्मदोषैर्याति स्थावरतां नरः ॥" इति भगवतामनुनापि मानसैः कर्मदोषैरिति मनोव्यापारे कर्मशब्दः प्रयुक्तः । अकर्मण इति पाठे अकर्मणे कर्मबन्धनिरासाय कर्मणा स्वस्ववर्णोचितकर्मणेत्यर्थः ॥ ३२ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -1610,9 +2201,15 @@ The inhabitants of these continents propitiate the Supreme Lord in the form of B
 स-कर्मकेण यतः कर्मणः कर्माण्य् एवोद्भवन्ति, न तु कर्म-क्षयः, तेन सकामेनेत्य् अर्थः ॥३२॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-तदिति ॥ तद्वर्षाणां पुरुषाः सकर्मकेण अनेकजन्मानुष्ठितस्वकर्मसंस्कारपूर्वकेण ब्रह्मसालोक्यवादिसाधनेन कर्मणा ब्रह्मरूपिणं कमलासनमूर्त्तिमाराधयन्ति ।
+*tat*-*varṣa*-*puruṣāḥ* — the inhabitants of that island; *bhagavantam* — the Supreme Personality of Godhead; *brahma*-*rūpiṇam* — exhibited as Lord Brahmā being seated on the lotus; *sa*-*karmakeṇa* — for fulfillment of material desires; *karmaṇā* — by performing ritualistic activities according to the *Vedas*; *ārādhayanti* — worship; *idam* — this; *ca* — and; *udāharanti* — they chant.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**For the fulfillment of material desires, the inhabitants of this tract of land worship the Supreme Personality of Godhead as represented by Lord Brahmā. They offer prayers to the Lord as follows.**
+</details>
 </details>
 </details>
 
@@ -1625,8 +2222,6 @@ The inhabitants of these continents propitiate the Supreme Lord in the form of B
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1649,15 +2244,20 @@ The inhabitants of these continents propitiate the Supreme Lord in the form of B
 कर्मफलस्वरूपनू, ब्रह्मस्वरूपवन्नु प्रकाशपडिसुववनू, ब्रह्म (वेद) प्रतिपाद्यनू, परब्रह्मवॊन्दरल्ले तत्परनू, अद्वितीयनू, सर्वरिन्द पूजितनू, शान्तस्वरूपियू आद भगवान् ब्रह्मदेवरिगॆ नमस्कारवु. ॥33॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-भेदेन वर्णाश्रमभेदेनोपलक्षितो जनः यद् ब्रह्मणः परस्य लिङ्गं शरीरभूतम् । यद्वा ब्रह्म देवस्तदेव लिङ्गं ज्ञापकं यस्य तद्ब्रह्मलिङ्ग वेदावबोध्यं कर्ममयं जगत्सृष्ट्यात्मककर्मप्रचुरमादिक्षेत्रज्ञत्वाद् ब्रह्मणः परमात्मनो लिङ्गं शरीरमर्चयेदाराधयेत् कथमद्वैतमिति क्रियाविशेषणं देवमनुष्यादिकार्यवर्गं प्रति ब्रह्मणः समष्टिरूपत्वात्कार्यकारणयोरभेदाध्यवसायादद्वैतं यथा भवति तथार्चयेदित्यर्थः। यच्चतुर्मुखरूपं केवलदेवावबोध्यं व्यष्टिसृष्ट्यात्मककर्मप्रचुरं ब्रह्मणः परस्य शरीरभूतमद्वैतं यथा तथार्चयेदिति यावत्, तथैकान्तमित्यपि क्रियाविशेषणमेकान्तमव्यभिचरितं यथा तथार्चयेदिति तस्मै भगवते हिरण्यगर्भाय ते नमः ॥ ३३ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 कर्म-मयं कर्म-फल-रूपम् । ब्रह्म लिङ्ग्यते यस्मात् । एकस्मिन्न् एव परमेश्वरेऽअन्तो निष्ठा यस्य तत्, अत एव वस्तुतोऽद्वैतम् ॥३३॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+भेदेन वर्णाश्रमभेदेनोपलक्षितो जनः यद् ब्रह्मणः परस्य लिङ्गं शरीरभूतम् । यद्वा ब्रह्म देवस्तदेव लिङ्गं ज्ञापकं यस्य तद्ब्रह्मलिङ्ग वेदावबोध्यं कर्ममयं जगत्सृष्ट्यात्मककर्मप्रचुरमादिक्षेत्रज्ञत्वाद् ब्रह्मणः परमात्मनो लिङ्गं शरीरमर्चयेदाराधयेत् कथमद्वैतमिति क्रियाविशेषणं देवमनुष्यादिकार्यवर्गं प्रति ब्रह्मणः समष्टिरूपत्वात्कार्यकारणयोरभेदाध्यवसायादद्वैतं यथा भवति तथार्चयेदित्यर्थः। यच्चतुर्मुखरूपं केवलदेवावबोध्यं व्यष्टिसृष्ट्यात्मककर्मप्रचुरं ब्रह्मणः परस्य शरीरभूतमद्वैतं यथा तथार्चयेदिति यावत्, तथैकान्तमित्यपि क्रियाविशेषणमेकान्तमव्यभिचरितं यथा तथार्चयेदिति तस्मै भगवते हिरण्यगर्भाय ते नमः ॥ ३३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -1667,6 +2267,22 @@ The inhabitants of these continents propitiate the Supreme Lord in the form of B
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 कर्म-मयं स्व-धर्म-निष्ठः शत-जन्मभिः पुमान् विरिञ्चताम् एति [भा।पु। ४.२४.२९] इत्य्-उक्तेः कर्म-प्राप्यं लिङ्गं मूर्तिं ब्रह्म लिङ्ग्यते ज्ञायते येन तत् । भेदेन सेव्य-सेवक-भावेन अर्चयेत् । एकस्मिन्न् एव परमेश्वरे अन्तो भक्ति-निष्ठा यस्य तत् । अत एवाद्वैतं, यो यच्-छ्रद्धः स एव सः [गीता १७.३] इति न्यायेन परमेश्वराद् अभिन्नम् ॥३३॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yat* — which; *tat* — that; *karma*-*mayam* — obtainable by the Vedic ritualistic system; *liṅgam* — the form; *brahma*-*liṅgam* — which makes known the Supreme Brahman; *janaḥ* — a person; *arcayet* — must worship; *ekāntam* — who has full faith in the one Supreme; *advayam* — nondifferent; *śāntam* — peaceful; *tasmai* — unto him; *bhagavate* — the most powerful; *namaḥ* — our respects; *iti* — thus.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Lord Brahmā is known as karma-maya, the form of ritualistic ceremonies, because by performing ritualistic ceremonies one may attain his position and because the Vedic ritualistic hymns become manifest from him. He is devoted to the Supreme Personality of Godhead without deviation, and therefore in one sense he is not different from the Lord. Nevertheless, he should be worshiped not as the monists worship him, but in duality. One should always remain a servitor of the Supreme Lord, the supreme worshipable Deity. We therefore offer our respectful obeisances unto Lord Brahmā, the form of manifest Vedic knowledge.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+In this verse, the word *karma-mayam* (“obtainable by the Vedic ritualistic system”) is significant. The *Vedas* say, *svadharma-niṣṭhaḥ śata janmabhiḥ pumān viriñcatām eti:* “One who strictly follows the principles of *varṇāśrama-dharma* for at least one hundred births will be rewarded with the post of Lord Brahmā.” It is also significant that although Lord Brahmā is extremely powerful, he never thinks himself one with the Supreme Personality of Godhead; he always knows that he is an eternal servitor of the Lord. Because the Lord and the servant are identical on the spiritual platform, Brahmā is herein addressed as *bhagavān.* Bhagavān is the Supreme Personality of Godhead, Kṛṣṇa, but if a devotee serves Him with full faith, the meaning of the Vedic literature is revealed to him. Therefore Brahmā is called *brahma-liṅga,* which indicates that his entire form consists of Vedic knowledge.
+</details>
 </details>
 </details>
 
@@ -1683,8 +2299,6 @@ The inhabitants of these continents propitiate the Supreme Lord in the form of B
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1706,19 +2320,35 @@ Rishabha said:— Beyond that sea of fresh water lies going round on all sides a
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षिद्राजने! आ सिहिनीरिनिन्दाचॆ लोकालोकवॆम्ब पर्वतविदॆ. अदु सूर्यन बॆळकुबीळुव प्रदेशगळिगू मत्तु बॆळकु बीळद कत्तलॆय प्रदेशगळिगू गडियागि मध्यभागदल्लिदॆ. ॥34॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं शुद्धोदधिपर्यन्तं सप्तद्वीपात्मकं भूमण्डलमनुवर्ण्याथ ततः परमनुवर्णयति तत इति । ततः शुद्धोदात्परस्ताद् बहिर्लोकालोकाख्यः पर्वत आस्ते इति शेषः, तस्य लोकालोक इति नाम्नि प्रवृत्तिनिमित्तमाह । यतो लोकालोकयोरन्तराले मध्ये उपकल्पितः ॥ ३४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 ततः शुद्धोदात् परस्तात् । लोकः सूर्याद्य्-आलोकवान् देशः अलोकस् तद् रहितस् तयोर् अन्तराले मध्ये । तयोर् विभागार्थम् इत्य् अर्थः ॥३४॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं शुद्धोदधिपर्यन्तं सप्तद्वीपात्मकं भूमण्डलमनुवर्ण्याथ ततः परमनुवर्णयति तत इति । ततः शुद्धोदात्परस्ताद् बहिर्लोकालोकाख्यः पर्वत आस्ते इति शेषः, तस्य लोकालोक इति नाम्नि प्रवृत्तिनिमित्तमाह । यतो लोकालोकयोरन्तराले मध्ये उपकल्पितः ॥ ३४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 ततः शुद्धोदात् लोकः सूर्याद्य्-आलोकवान् देशः, अलोकस् तद्-रहितः, तयोर् अन्तराले मध्ये । तयोर् विभागार्थम् इत्य् अर्थः । परितोऽष्ट-दिक्षु मण्डलाकारतयेत्य् अर्थः ॥३४॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tataḥ* — from that ocean of sweet drinking water; *parastāt* — beyond; *lokāloka*-*nāma* — named Lokāloka; *acalaḥ* — a mountain; *loka*-*alokayoḥ* *antarāle* — between the countries full of sunlight and those without sunlight; *paritaḥ* — all around; *upakṣiptaḥ* — exists.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Thereafter, beyond the ocean of sweet water and fully surrounding it, is a mountain named Lokāloka, which divides the countries that are full of sunlight from those not lit by the sun.**
+</details>
 </details>
 </details>
 
@@ -1730,8 +2360,6 @@ Rishabha said:— Beyond that sea of fresh water lies going round on all sides a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1765,9 +2393,22 @@ _________________
 अत्र च दश-कोटित्वं पूर्वोक्त-भूम्या सह द्रष्टव्यम् । सर्व-सत्त्व-परिहृतेति देव-व्यतिरेकेणेति विज्ञेयम्, देवानां क्रीडनार्थायेत्य् उक्तत्वात् ॥३५॥
 </details>
 
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 ततः परस्ताद् इत्य् उक्तं । तद् एव कियद् अन्तरं इत्य् अपेक्षायां आह—यावन् मानसोत्तर-मेर्वोर् अन्तरं मानसोत्तर-मध्यान् मेरु-मध्य-पर्यन्तं स्थलम् इत्य् अर्थः । सार्ध-सप्त-पञ्चाशल्-लक्षोत्तर-कोटि-योजन-परिमितं, तावती भूमिः शुद्धोदात् काञ्चनी, ततः परत्र लोकालोको वर्तत इत्य् अर्थः । सर्वैः सत्त्वैः प्राणि-मात्रैर् एव परिहृता त्यक्ता ॥३५॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yāvat* — as much as; *mānasottara*-*mervoḥ* *antaram* — the land between Mānasottara and Meru (beginning from the middle of Mount Sumeru); *tāvatī* — that much; *bhūmiḥ* — land; *kāñcanī* — made of gold; *anyā* — another; *ādarśa*-*tala*-*upamā* — whose surface is just like the surface of a mirror; *yasyām* — on which; *prahitaḥ* — dropped; *padārthaḥ* — a thing; *na* — not; *kathañcit* — in any way; *punaḥ* — again; *pratyupalabhyate* — is found; *tasmāt* — therefore; *sarva*-*sattva* — by all living entities; *parihṛtā* — abandoned; *āsīt* — was.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Beyond the ocean of sweet water is a tract of land as broad as the area between the middle of Mount Sumeru and the boundary of Mānasottara Mountain. In that tract of land there are many living beings. Beyond it, extending to Lokāloka Mountain, is another land, which is made of gold. Because of its golden surface, it reflects light like the surface of a mirror, and any physical article that falls on that land can never be perceived again. All living entities, therefore, have abandoned that golden land.**
+</details>
 </details>
 </details>
 
@@ -1779,8 +2420,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1807,14 +2446,27 @@ The name, Lokaloka, is due to the position of this mountain, between the regions
 नन्व् अन्तर्यामिणान्तः-स्थेनैव सर्वं कर्तुं शक्यं, किं तस्य बहिः समन्ताद् अवस्थानेन ? इत्य् आशङ्क्य तस्यार्थं स्वयम् एव व्याचष्टे । आत्मनो योग-मायया विरचिता या विविध-लोक-यात्रा, तस्या गोपीथाय रक्षणाय एष भगवान् एवं-भूतम् आकल्पं वेषं गतो लीलया प्राप्त इति समन्ताद् आस्त इत्य् अस्यार्थः ॥३६॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+लोकालोक इति ॥ यत् यस्मादनेन लोकालोकप्रदेशस्य मध्यवर्त्तिनाऽचलेन तद्व्यवस्थाप्यते । अयं लोकमयो देशः अयमलोकमयो देश इति व्यवहारः संपाद्यते तस्मादस्य लोकालोक इति समाख्याव्यपदेशः ।
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 समाख्या निरुक्तिः ।अनेन अन्तर्वर्तिना मध्य-वर्तिना सता लोकालोक-मयो देशः । अलोक आलोकाभाव-मयो देशः व्यवस्थाप्यते तुल्य-प्रमाणत्वेन ज्ञाप्यते ॥३६॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-लोकालोक इति ॥ यत् यस्मादनेन लोकालोकप्रदेशस्य मध्यवर्त्तिनाऽचलेन तद्व्यवस्थाप्यते । अयं लोकमयो देशः अयमलोकमयो देश इति व्यवहारः संपाद्यते तस्मादस्य लोकालोक इति समाख्याव्यपदेशः ।
+*loka* — with light (or with inhabitants); *alokaḥ* — without light (or without inhabitants); *iti* — in this way; *samākhyā* — designation; *yat* — which; *anena* — by this; *acalena* — mountain; *loka* — of the land inhabited by living entities; *alokasya* — and of the land not inhabited by living entities; *antarvartinā* — which is in the middle; *avasthāpyate* — is established.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Between the lands inhabited by living entities and those that are uninhabited stands the great mountain which separates the two and which is therefore celebrated as Lokāloka.**
+</details>
 </details>
 </details>
 
@@ -1826,8 +2478,6 @@ The name, Lokaloka, is due to the position of this mountain, between the regions
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1851,19 +2501,9 @@ _________________
 परमात्मनु इदन्नु मूरू लोकगळिगू हॊरगॆ अवुगळ नाल्कू कडॆगळ ऎल्लॆगळ रूपदल्लि स्थापिसिरुवनु. इदर ऒन्दु कडॆयिन्द-मूरु लोकगळन्नु प्रकाशित गॊळिसुव सूर्यनिन्द हिडिदु ध्रुवलोकदवरॆगिन समस्त ज्योतिमण्डलगळ किरणगळु मत्तॊन्दु कडॆगॆ होगदष्टु ई पर्वतवु ऎत्तर मत्तु उद्दविदॆ. ॥37॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-ननु ततः परस्तादित्युक्तं तदेव कियतान्तरेणेत्यपेक्षायां तदन्तर्वर्त्तिनीं भूमिमाह । मानसोत्तरमेर्वोरन्तराले मध्ये यावती भूमिरास्ते मेरोर्मध्यादारभ्य मानसोत्तरपर्यन्तं सार्द्धसप्तलक्षोत्तरसार्द्धकोटियोजनपरिमता भूमिरास्ते तावती भूमिः शुद्धोदात्परतोऽस्तीत्यर्थः । ततोऽन्यामेकोनचत्वारिंशल्लक्षोत्तराष्टकोटियोजनमितां भूमिमाह काञ्चनीति । काञ्चनी स्वर्णमयी आदर्शतलोपमा दर्पणोदरतुल्या निर्जना भूमिर्लोकालोकशुद्धोदध्योरन्तराले वर्तत इत्यर्थः । ततस्तां विशिनष्टि यस्यां लोकालोकान्तरालवर्तिन्यां सार्धसप्तलक्षोत्तरसार्द्धकोटियोजनात्मिकायां शुद्धोदाद बाह्याया भूमेः परस्ताद्विद्यमानायामेकोनचत्वारिंशल्लक्षोत्तराष्टकोटिपरिमितायां भूम्यां निहितः कश्चित्पदार्थः पुनर्नोपलभ्यते दर्पणोदरतुल्यत्वात्तस्या इति भावः । न हि दर्पणोदरे निहितमाषादिस्तिष्ठतीति लोकालोकाद्वाह्यमाह तस्मादिति । तस्माल्लोकालोकपर्वताद्बहिः सर्वैः सत्त्वैर्जन्तुभिः परिहृता रहिता आसीद् भूमिरित्यनुषङ्गः । अलोका भूमिरास्त इत्यर्थः, इदमेव हि पर्वतस्य लोकालोकसमाख्यायां निमित्तमित्याह लोकेत्यादिना । स्वपर्यन्ताया अन्तर्भूम्या लोकशब्दवाच्यत्वात्स्वस्माद्बाह्याया अलोकशब्दवाच्यत्वाच्चोभयोरन्तरालवर्तिनानेन पर्वतेन स्वनिष्ठान्तरालवर्त्तित्वेन धर्मेण हेतुना स्वस्मिल्लोकालोक इति समाख्या व्यवस्थाप्यते व्यवहृतसमाख्योऽयं पर्वतो भवतीत्यर्थः । पर्वतं विशिनष्टि स इति । लोकालोकः भूरादिलोकत्रयमन्तरमन्तर्गतं यस्य तस्मिन्विषये ईश्वरेण परिवृताकारेण निहित इत्यर्थः । गर्भस्थ लोकत्रयत्वेन लोकालोकयोर्मर्यादात्वेन चेश्वरेणायमचलो निहित इत्यर्थः । एतदेव प्रपञ्चयति यस्मादिति । सूर्यप्रभृतीनां ध्रुवपर्यन्तानां ज्योतिर्गणानां गभस्तयो मरीचयः त्रिलोकान् भूरादीनर्वाचीनानधःस्थान् वितन्वानाः समन्तात्प्रकाशयन्तो यस्माल्लोकालोकपर्वतरूपात्प्रतिबन्धात्कदाचिदपि पराचीनाः परितो व्याप्ताः पर्वताद् बहिः प्रकाशमाना भवितुं नोत्सहन्ते न शक्नुवन्ति तावदुन्नहनमौन्नत्यं तदनुरूप आयामो विस्तारश्च यस्य सः ध्रुवादप्युन्नतत्वाद् गर्भस्थत्रिलोकीत्वाच्च लोकालोकयोर्मर्यादारूपः इत्यर्द्धपर्वताद् बहिः सूर्यादिप्रकाशाद् बाह्य लोके आलोकस्तद्वान् लोकः आलोकरहितोऽलोक इति च लोकालोकशब्दयोः प्रवृत्तिनिमित्तमुक्तं भवति ॥ ३५-३७ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 लोक-त्रयस्यान्ते परितो मर्यादा-रूपो विहितः । यस्मात् प्रतिबन्धकात् । सूर्य आदिर् येषाम् । ध्रुवोऽपवर्गोऽन्तो येषाम् । आवितन्वानाः समन्तात् प्रकाशयन्तः परतो गन्तुं न शक्नुवन्ति तावद् उन्नहनम् उत्सेधस् तद्-अनुरूप आयामश् च विस्तारो यस्य । ध्रुवाद् अप्य् उच्छ्रितत्वात् त्रिलोकी-मर्यादा-भूत इत्य् अर्थः ॥३७॥
-</details>
-
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-लोक-त्रयं भूर्-भुवः-स्वस् तद्-अन्ते परितोऽष्ट-दिक्षु । तर्हि तस्य कियान् उच्छ्रायो विस्तारश् चेत्य् अपेक्षायां आह—यस्मात् प्रतिबन्धकाद् धेतोः सूर्यादीनां ध्रुवान्तानां गभस्तयः किरणास् त्रीन् लोकान् व्याप्य आवितन्वानाः समन्तात् प्रकाशं विस्तारयन्तः परतो गन्तुं न शक्नुवन्ति । तावन्तौ उन्नहनायामौ उच्छ्राय-विस्तारौ यस्य सः । ध्रुवाद् अप्य् उच्छ्रितत्वात् त्रिलोकी-मर्यादा-भूत इत्य् अर्थः ॥३७॥
 </details>
 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
@@ -1875,6 +2515,39 @@ _________________
 एतावानिति ॥ लोकविन्यासः लोकविस्तारो मानादिभिः सहितः कविभिर्विवेकिभिर्व्यासादिभिर्विचिन्तितो विचारेण निश्चित एतावान् ।  
 ६० ॥ तदिति ॥ तस्य लोकालोकस्योपरिष्टात् चतसृषु आशासु दिक्षु आत्मयोनिना स्वतःसिद्धेन जन्मादिविकाररहितेन सर्व-
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+ननु ततः परस्तादित्युक्तं तदेव कियतान्तरेणेत्यपेक्षायां तदन्तर्वर्त्तिनीं भूमिमाह । मानसोत्तरमेर्वोरन्तराले मध्ये यावती भूमिरास्ते मेरोर्मध्यादारभ्य मानसोत्तरपर्यन्तं सार्द्धसप्तलक्षोत्तरसार्द्धकोटियोजनपरिमता भूमिरास्ते तावती भूमिः शुद्धोदात्परतोऽस्तीत्यर्थः । ततोऽन्यामेकोनचत्वारिंशल्लक्षोत्तराष्टकोटियोजनमितां भूमिमाह काञ्चनीति । काञ्चनी स्वर्णमयी आदर्शतलोपमा दर्पणोदरतुल्या निर्जना भूमिर्लोकालोकशुद्धोदध्योरन्तराले वर्तत इत्यर्थः । ततस्तां विशिनष्टि यस्यां लोकालोकान्तरालवर्तिन्यां सार्धसप्तलक्षोत्तरसार्द्धकोटियोजनात्मिकायां शुद्धोदाद बाह्याया भूमेः परस्ताद्विद्यमानायामेकोनचत्वारिंशल्लक्षोत्तराष्टकोटिपरिमितायां भूम्यां निहितः कश्चित्पदार्थः पुनर्नोपलभ्यते दर्पणोदरतुल्यत्वात्तस्या इति भावः । न हि दर्पणोदरे निहितमाषादिस्तिष्ठतीति लोकालोकाद्वाह्यमाह तस्मादिति । तस्माल्लोकालोकपर्वताद्बहिः सर्वैः सत्त्वैर्जन्तुभिः परिहृता रहिता आसीद् भूमिरित्यनुषङ्गः । अलोका भूमिरास्त इत्यर्थः, इदमेव हि पर्वतस्य लोकालोकसमाख्यायां निमित्तमित्याह लोकेत्यादिना । स्वपर्यन्ताया अन्तर्भूम्या लोकशब्दवाच्यत्वात्स्वस्माद्बाह्याया अलोकशब्दवाच्यत्वाच्चोभयोरन्तरालवर्तिनानेन पर्वतेन स्वनिष्ठान्तरालवर्त्तित्वेन धर्मेण हेतुना स्वस्मिल्लोकालोक इति समाख्या व्यवस्थाप्यते व्यवहृतसमाख्योऽयं पर्वतो भवतीत्यर्थः । पर्वतं विशिनष्टि स इति । लोकालोकः भूरादिलोकत्रयमन्तरमन्तर्गतं यस्य तस्मिन्विषये ईश्वरेण परिवृताकारेण निहित इत्यर्थः । गर्भस्थ लोकत्रयत्वेन लोकालोकयोर्मर्यादात्वेन चेश्वरेणायमचलो निहित इत्यर्थः । एतदेव प्रपञ्चयति यस्मादिति । सूर्यप्रभृतीनां ध्रुवपर्यन्तानां ज्योतिर्गणानां गभस्तयो मरीचयः त्रिलोकान् भूरादीनर्वाचीनानधःस्थान् वितन्वानाः समन्तात्प्रकाशयन्तो यस्माल्लोकालोकपर्वतरूपात्प्रतिबन्धात्कदाचिदपि पराचीनाः परितो व्याप्ताः पर्वताद् बहिः प्रकाशमाना भवितुं नोत्सहन्ते न शक्नुवन्ति तावदुन्नहनमौन्नत्यं तदनुरूप आयामो विस्तारश्च यस्य सः ध्रुवादप्युन्नतत्वाद् गर्भस्थत्रिलोकीत्वाच्च लोकालोकयोर्मर्यादारूपः इत्यर्द्धपर्वताद् बहिः सूर्यादिप्रकाशाद् बाह्य लोके आलोकस्तद्वान् लोकः आलोकरहितोऽलोक इति च लोकालोकशब्दयोः प्रवृत्तिनिमित्तमुक्तं भवति ॥ ३५-३७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+लोक-त्रयं भूर्-भुवः-स्वस् तद्-अन्ते परितोऽष्ट-दिक्षु । तर्हि तस्य कियान् उच्छ्रायो विस्तारश् चेत्य् अपेक्षायां आह—यस्मात् प्रतिबन्धकाद् धेतोः सूर्यादीनां ध्रुवान्तानां गभस्तयः किरणास् त्रीन् लोकान् व्याप्य आवितन्वानाः समन्तात् प्रकाशं विस्तारयन्तः परतो गन्तुं न शक्नुवन्ति । तावन्तौ उन्नहनायामौ उच्छ्राय-विस्तारौ यस्य सः । ध्रुवाद् अप्य् उच्छ्रितत्वात् त्रिलोकी-मर्यादा-भूत इत्य् अर्थः ॥३७॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*saḥ* — that mountain; *loka*-*traya*-*ante* — at the end of the three *lokas* (Bhūrloka, Bhuvarloka and Svarloka); *paritaḥ* — all around; *īśvareṇa* — by the Supreme Personality of Godhead, Kṛṣṇa; *vihitaḥ* — created; *yasmāt* — from which; *sūrya*-*ādīnām* — of the sun planet; *dhruva*-*apavargāṇām* — up to Dhruvaloka and other, inferior luminaries; *jyotiḥ*-*gaṇānām* — of all the luminaries; *gabhastayaḥ* — the rays; *arvācīnān* — on this side; *trīn* — the three; *lokān* — planetary systems; *āvitanvānāḥ* — spreading throughout; *na* — not; *kadācit* — at any time; *parācīnāḥ* — beyond the jurisdiction of that mountain; *bhavitum* — to be; *utsahante* — are able; *tāvat* — that much; *unnahana*-*āyāmaḥ* — the measure of the height of the mountain.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**By the supreme will of Kṛṣṇa, the mountain known as Lokāloka has been installed as the outer border of the three worlds — Bhūrloka, Bhuvarloka and Svarloka — to control the rays of the sun throughout the universe. All the luminaries, from the sun up to Dhruvaloka, distribute their rays throughout the three worlds, but only within the boundary formed by this mountain. Because it is extremely high, extending even higher than Dhruvaloka, it blocks the rays of the luminaries, which therefore can never extend beyond it.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+When we speak of *loka-traya,* we refer to the three primary planetary systems — Bhūḥ, Bhuvaḥ and Svaḥ — into which the universe is divided. Surrounding these planetary systems are the eight directions, namely east, west, north, south, northeast, southeast, northwest and southwest. Lokāloka Mountain has been established as the outer boundary of all the *lokas* to distribute the rays of the sun and other luminaries equally throughout the universe.
+
+This vivid description of how the rays of the sun are distributed throughout the different planetary systems of the universe is very scientific. Śukadeva Gosvāmī described these universal affairs to Mahārāja Parīkṣit as he had heard about them from his predecessor. He explained these facts five thousand years ago, but the knowledge existed long, long before because Śukadeva Gosvāmī received it through disciplic succession. Because this knowledge is accepted through the disciplic succession, it is perfect. The history of modern scientific knowledge, on the contrary, does not go back more than a few hundred years. Therefore, even if modern scientists do not accept the other factual presentations of *Śrīmad-Bhāgavatam,* how can they deny the perfect astronomical calculations that existed long before they could imagine such things? There is so much information to gather from *Śrīmad-Bhāgavatam.* Modern scientists, however, have no information of other planetary systems and, indeed, are hardly conversant with the planet on which we are now living.
+</details>
+</details>
 </details>
 
 #### श्लोक-३८
@@ -1885,8 +2558,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1912,15 +2583,20 @@ _________________
 विद्वांसरु प्रमाण, लक्षण मत्तु स्थितिगनु सारवागि समस्त लोकगळ विस्तारवु इष्टे ऎन्दु निरूपिसिद्दारॆ. ई इडी भूगोळवु ऐवत्तु कोटि योजन विस्तारवागिदॆ. इदर नाल्कनॆय ऒन्दंश (हन्नॆरडुवरॆ कोटि योजन विस्तारवुळ्ळ) ई लोकालोक पर्वतविदॆ. ॥38॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तावदुन्नहनायाम इत्युक्तमौन्नत्यं कियद्योजनपरिमितमित्यपेक्षायां तद्वक्तुं तस्य कृत्स्नभूमण्डलपरिमितेः कथनापेक्षत्वात्तत्परिमाणमाह एतावानेवेति । लोकस्य कृत्स्नभूमण्डलस्य विन्यासः संस्थानमानादिभिरेतावानिति पञ्चाशत्कोटियोजनपरिमित इति कविभिः भूमण्डलयाथात्म्यविद्भिः चिन्तितः सम्यग् ज्ञातः । पर्वतस्यौन्नत्यपरिमितिमाह स त्विति । पञ्चाशत्कोटियोजनविस्तृतस्य भूगोलस्य यस्तुरीयो भागः सार्द्धद्वादशकोटियोजनात्मकः तत्परिमितौन्नत्यवान् तदनुगुणायामश्चेत्यर्थः ॥ ३८ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 सोऽयं तु लोकालोकाचलस् तुरीय-भागश् चतुर्थोऽंशः सार्ध-द्वादश-कोट्यः । मेरोर् एकत इति द्रष्टव्यम् ॥३८॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तावदुन्नहनायाम इत्युक्तमौन्नत्यं कियद्योजनपरिमितमित्यपेक्षायां तद्वक्तुं तस्य कृत्स्नभूमण्डलपरिमितेः कथनापेक्षत्वात्तत्परिमाणमाह एतावानेवेति । लोकस्य कृत्स्नभूमण्डलस्य विन्यासः संस्थानमानादिभिरेतावानिति पञ्चाशत्कोटियोजनपरिमित इति कविभिः भूमण्डलयाथात्म्यविद्भिः चिन्तितः सम्यग् ज्ञातः । पर्वतस्यौन्नत्यपरिमितिमाह स त्विति । पञ्चाशत्कोटियोजनविस्तृतस्य भूगोलस्य यस्तुरीयो भागः सार्द्धद्वादशकोटियोजनात्मकः तत्परिमितौन्नत्यवान् तदनुगुणायामश्चेत्यर्थः ॥ ३८ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
@@ -1930,6 +2606,24 @@ _________________
 > योऽन्तर्-विस्तार एतेन ह्य् अलोक-परिमाणं च व्याख्यातं यद् बहिर् लोकालोकाचलात् । [भा।पु। ५.२०.४२] इति ।
 
 एकतो लोकालोकः सार्ध-द्वादश-कोटि-योजन-प्रमाणः, अन्यतोऽपि स तथेत्य् एवं चतुस्त्रिंशोन-पञ्चाशत्-कोटि-योजन-प्रमाणा । भूः साब्धि-द्वीप-पर्वता ज्ञेया । अत एवाण्ड-गोलकात् सर्वतो दिक्षु सप्तदश-लक्ष-योजनावकाशे वर्तमाने सति पृथिव्याः शेष-नागेन धारणं दिग्-गजैश् च निश्चली-करणं सार्थकं भवेद् अन्यथा तु व्याख्यान्तरे पञ्चाशत्-कोटि-प्रमाणत्वाद् अण्ड-गोलक-लग्नत्वे तत्-तत्-सर्वम् अकिञ्चित्करं स्यात्, चाक्षुषे मन्वन्तरे चाकस्मात् मज्जनं श्री-वराह-देवेनोत्थापनं च दुर्घटं स्याद् इत्य्-आदिकं विवेचनीयम् ॥३८॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*etāvān* — this much; *loka*-*vinyāsaḥ* — the placing of the different planets; *māna* — with measurements; *lakṣaṇa* — symptoms; *saṁsthābhiḥ* — as well as with their different situations; *vicintitaḥ* — established by scientific calculations; *kavibhiḥ* — by learned scholars; *saḥ* — that; *tu* — but; *pañcāśat*-*koṭi* — 500,000,000 *yojanas*; *gaṇitasya* — which is measured at; *bhū*-*golasya* — of the planetary system known as Bhūgolaka; *turīya*-*bhāgaḥ* — one fourth; *ayam* — this; *lokāloka*-*acalaḥ* — the mountain known as Lokāloka.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Learned scholars who are free from mistakes, illusions and propensities to cheat have thus described the planetary systems and their particular symptoms, measurements and locations. With great deliberation, they have established the truth that the distance between Sumeru and the mountain known as Lokāloka is one fourth of the diameter of the universe — or, in other words, 125,000,000 yojanas \[1 billion miles\].**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Viśvanātha Cakravartī Ṭhākura has given accurate astronomical information about the location of Lokāloka Mountain, the movements of the sun globe and the distance between the sun and the circumference of the universe. However, the technical terms used in the astronomical calculations given by the *Jyotir Veda* are difficult to translate into English. Therefore to satisfy the reader, we may include the exact Sanskrit statement given by Śrīla Viśvanātha Cakravartī Ṭhākura, which records exact calculations regarding universal affairs.
+
+*sa tu lokālokas tu bhū-golakasya bhū-sambandhāṇḍa-golakasyety arthaḥ; sūryasy eva bhuvo ’py aṇḍa-golakayor madhya-vartitvāt kha-golam iva bhū-golam api pañcāśat-koṭi-yojana-pramāṇaṁ tasya turīya-bhāgaḥ sārdha-dvādaśa-koṭi-yojana-vistārocchrāya ity arthaḥ bhūs tu catus-triṁśal-lakṣonapañcāśat-koṭi-pramāṇā jñeyā; yathā meru-madhyān mānasottara-madhya-paryantaṁ sārdha-sapta-pañcāśal-lakṣottara-koṭi-yojana-pramāṇam; mānasottara-madhyāt svādūdaka-samudra-paryantaṁ ṣaṇ-ṇavati-lakṣa-yojana-pramāṇaṁ tataḥ kāñcanī-bhūmiḥ sārdha-sapta-pañcāśal-lakṣottara-koṭi-yojana-pramāṇā evam ekato meru-lokālokayor antarālam ekādaśa-śal-lakṣādhika-catuṣ-koṭi-parimitam anyato ’pi tathatyeto lokālokāl loka-paryantaṁ sthānaṁ dvāviṁśati-lakṣottarāṣṭa-koṭi-parimitaṁ lokālokād bahir apy ekataḥ etāvad eva anyato ’py etāvad eva yad vakṣyate, yo ’ntar-vistāra etena hy aloka-parimāṇaṁ ca vyākhyātaṁ yad-bahir lokālokācalād ity ekato lokālokaḥ sārdha-dvādaśa-koṭi-yojana-parimāṇaḥ anyato ’pi sa tathety evaṁ catus-triṁśal-lakṣonapañcāśat-koṭi-pramāṇā bhūḥ sābdhi-dvīpa-parvatā jñeyā; ata evāṇḍa-golakāt sarvato dikṣu sapta-daśa-lakṣa-yojanāvakāśe vartamāne sati pṛthivyāḥ śeṣa-nāgena dhāraṇaṁ dig-gajaiś ca niścalī-karaṇaṁ sārthakaṁ bhaved anyathā tu vyākhyāntare pañcāśat-koṭi-pramāṇatvād aṇḍa-golaka-lagnatve tat tat sarvam akiñcit-karaṁ syāt cākṣuṣe manvantare cākasmāt majjanaṁ śrī-varāha-devenotthāpanaṁ ca durghaṭaṁ syād ity adikaṁ vivecanīyam.*
+</details>
 </details>
 </details>
 
@@ -1941,8 +2635,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1967,19 +2659,35 @@ Beyond that, at the four cardinal points, four great elephants are stationed by 
 इदर मेलॆ नाल्कू दिक्कुगळल्लि समस्त जगत्तिगॆ गुरुवाद स्वयं भूब्रह्मदेवरु समस्त लोकगळ स्थितिगागि ऋषभ, पुष्कर चूड, वामन मत्तु अपराजित ऎम्ब नाल्कु गजराजरन्नु नियुक्तगॊळिसिरुवरु. ॥39॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तस्य लोकालोकस्य गिरेरुपरिष्टाचतसृष्वाशासु पूर्वादिषु दिक्षु अखिलजगद्गुरुणा आत्मयोनिना ब्रह्मणा ऋषभादिसंज्ञाश्चत्वारो द्विरदपतयः गजश्रेष्ठा ये निवेशितास्ते सकललोकानां स्थितिहेतवः क्षेमहेतवः आसते ॥ ३९ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 आशासु दिक्षु येऽधिनिवेशितास् ते आसते ॥३९॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तस्य लोकालोकस्य गिरेरुपरिष्टाचतसृष्वाशासु पूर्वादिषु दिक्षु अखिलजगद्गुरुणा आत्मयोनिना ब्रह्मणा ऋषभादिसंज्ञाश्चत्वारो द्विरदपतयः गजश्रेष्ठा ये निवेशितास्ते सकललोकानां स्थितिहेतवः क्षेमहेतवः आसते ॥ ३९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 येऽधिनिवेशितास् ते आसते ॥३९॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tat*-*upariṣṭāt* — on the top of Lokāloka Mountain; *catasṛṣu* *āśāsu* — in the four directions; *ātma*-*yoninā* — by Lord Brahmā; *akhila*-*jagad*-*guruṇā* — the spiritual master of the whole universe; *adhiniveśitāḥ* — established; *ye* — all those; *dvirada*-*patayaḥ* — the best of elephants; *ṛṣabhaḥ* — Ṛṣabha; *puṣkara*-*cūḍaḥ* — Puṣkaracūḍa; *vāmanaḥ* — Vāmana; *aparājitaḥ* — Aparājita; *iti* — thus; *sakala*-*loka*-*sthiti*-*hetavaḥ* — the causes of the maintenance of the different planets within the universe.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**On the top of Lokāloka Mountain are the four gaja-patis, the best of elephants, which were established in the four directions by Lord Brahmā, the supreme spiritual master of the entire universe. The names of those elephants are Ṛṣabha, Puṣkaracūḍa, Vāmana and Aparājita. They are responsible for maintaining the planetary systems of the universe.**
+</details>
 </details>
 </details>
 
@@ -1991,8 +2699,6 @@ Beyond that, at the four cardinal points, four great elephants are stationed by 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2023,6 +2729,15 @@ In order to infuse with the necessary and various forms of strength into these (
 तेषां दिग्-गजानां स्व-विभूतीनां स्वांश-भूतानां महेन्द्रादीनां च विविध-वीर्योपबृंहणाय सकल-लोक-स्वस्तये च भगवांस् तस्मिन्न् आस्ते इत्य् अन्वयः । किं कुर्वन्? आत्मनः स्वस्य यद् विशुद्धं सत्त्वं, तत् सन्धारयमाण आविष्कुर्वन् । कीदृशम् ? धर्म-ज्ञानादीन्य् अष्ट-महा-सिद्धयश् चोपलक्षणं यस्य तत् । दोर्-दण्डैर् उपलक्षितः सन् महा-विभूतेः परमैश्वर्यस्य पतित्वाद् एकयैव मूर्त्या समन्ताद् आस्ते ॥४०॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+स त्विति ॥ स त्वयं लोकविस्तारो मेरुमारम्यैकतो यावल्लोकालोकाचलस्तावत्साकल्येन पञ्चाशत्कोटियोजनगणितस्य भूगोलकस्य तुरीयभागः चतुर्थोऽङ्शः सार्द्धद्वादश कोटियोजन इत्यन्वयः । यद्वा । सोऽयं तु लोकालोकाचलः भूगोलकस्य भूसम्बन्ध्यण्डगोलकस्येत्यर्थः । सूर्यस्येव भुवोऽप्यण्डगोलकयोर्मध्यवर्त्तित्वात् खगोलमिव भूगोलमपि पञ्चाशत्कोटियोजनं तस्य तुरीयभाग इति । एवं लोकालोकाद्वहिरप्यण्डकटाहपर्यन्तं सार्द्धद्वादशकोटियोजनपरिमिता अलोकभूमिः । एवं तत्समानसूत्रे मेरुमारभ्यान्यतोऽप्यण्डकटाहपर्यन्तं पञ्चविंशतिकोटियोजनपरिमिता भूमिः तथा च समानसूत्रे सर्वत्र कटाहान्तात् कटाहान्तपर्यन्तं पञ्चाशत्कोटियोजनत्वं सिद्धम् । लोकालोकमानसोत्तरयोः प्रमाणं तु अत्र स्वनिकटभूप्रमाण एवान्तर्भूतंमतो न तस्य पृथग्गणनेति ज्ञेयम् ।
+
+तेषामिति ॥ परममहापुरुषः महाविभूतेः परमैश्वर्यस्य पतिः अन्तर्यामी भगवान्धर्मज्ञानादीनि भगशब्दवाच्यानि अणिमादयोऽष्ट महासिद्धयश्चोपलक्षणं यस्य तत् तथा निजानि स्वकीयानि वराणि श्रेष्ठानि आयुधानि सुदर्शनादीनि तैरुपशोभितैर्निजैर्दोर्दण्डैश्चोपलक्षितमात्मनः स्वस्य विशुद्धसत्त्वं रजस्तमोभ्याममिश्रविशुद्धसत्त्वात्मकं रूपं सन्धारयमाण आविष्कुर्वन् स्वपार्षदप्रवरैर्विष्वक्सेनादिभिः परिवारितः सर्वतः सेव्यमानो भगवान् तेषां दिग्गजानां तथा स्वविभूतीनां निजांशभूतानां लोकपालानां महेन्द्रादीनां च विविधवीर्योपवृंहणायानेकविधपराक्रमसिद्धये सकललोकानां स्वस्तये तस्मिन् लोकालोकाख्ये गिरिवरे एकयैव मूर्त्त्या समन्तादास्ते महाविभूतिपतित्वात् । अनेनैव तस्मिन् गिरावपि यथादिशमष्टलोकपालानार्माप पुर्यः सन्तीति ज्ञेयम् ।
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 तेषाम् इति धर्माद्य्-अष्ट-महा-सिद्धय उपलक्ष्यन्ते प्रकाश्यन्ते येन तत् ॥४०॥
@@ -2033,11 +2748,15 @@ In order to infuse with the necessary and various forms of strength into these (
 स्व-विभूतीनां स्वांश-भूतानां हस्तिनां उपबृंहणं वर्धनं तद्-अर्थं धर्माद्य्-उपलक्षयतीति तादृशं शुद्ध-सत्त्वं धारयमाणः सकल-लोक-स्वस्तये च ॥४०॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-स त्विति ॥ स त्वयं लोकविस्तारो मेरुमारम्यैकतो यावल्लोकालोकाचलस्तावत्साकल्येन पञ्चाशत्कोटियोजनगणितस्य भूगोलकस्य तुरीयभागः चतुर्थोऽङ्शः सार्द्धद्वादश कोटियोजन इत्यन्वयः । यद्वा । सोऽयं तु लोकालोकाचलः भूगोलकस्य भूसम्बन्ध्यण्डगोलकस्येत्यर्थः । सूर्यस्येव भुवोऽप्यण्डगोलकयोर्मध्यवर्त्तित्वात् खगोलमिव भूगोलमपि पञ्चाशत्कोटियोजनं तस्य तुरीयभाग इति । एवं लोकालोकाद्वहिरप्यण्डकटाहपर्यन्तं सार्द्धद्वादशकोटियोजनपरिमिता अलोकभूमिः । एवं तत्समानसूत्रे मेरुमारभ्यान्यतोऽप्यण्डकटाहपर्यन्तं पञ्चविंशतिकोटियोजनपरिमिता भूमिः तथा च समानसूत्रे सर्वत्र कटाहान्तात् कटाहान्तपर्यन्तं पञ्चाशत्कोटियोजनत्वं सिद्धम् । लोकालोकमानसोत्तरयोः प्रमाणं तु अत्र स्वनिकटभूप्रमाण एवान्तर्भूतंमतो न तस्य पृथग्गणनेति ज्ञेयम् ।
+*teṣām* — of all of them; *sva*-*vibhūtīnām* — who are his personal expansions and assistants; *loka*-*pālānām* — who are entrusted with looking after the universal affairs; *ca* — and; *vividha* — varieties; *vīrya*-*upabṛṁhaṇāya* — for expanding the powers; *bhagavān* — the Supreme Personality of Godhead; *parama*-*mahā*-*puruṣaḥ* — the foremost master of all kinds of opulence, the Supreme Personality of Godhead; *mahā*-*vibhūti*-*patiḥ* — the master of all inconceivable potencies; *antaryāmī* — the Supersoul; *ātmanaḥ* — of Himself; *viśuddha*-*sattvam* — having an existence without contamination by the material modes of nature; *dharma*-*jñāna*-*vairāgya* — of religion, pure knowledge and renunciation; *aiśvarya*-*ādi* — of all kinds of opulence; *aṣṭa* — eight; *mahā*-*siddhi* — and of great mystic perfections; *upalakṣaṇam* — having the characteristics; *viṣvaksena*-*ādibhiḥ* — by His expansion known as Viṣvaksena and others; *sva*-*pārṣada*-*pravaraiḥ* — the best of personal assistants; *parivāritaḥ* — surrounded; *nija* — His own; *vara*-*āyudha* — by different types of weapons; *upaśobhitaiḥ* — being decorated; *nija* — own; *bhuja*-*daṇḍaiḥ* — with stout arms; *sandhārayamāṇaḥ* — manifesting this form; *tasmin* — on that; *giri*-*vare* — great mountain; *samantāt* — all around; *sakala*-*loka*-*svastaye* — for the benefit of all the planetary systems; *āste* — exists.
+</details>
 
-तेषामिति ॥ परममहापुरुषः महाविभूतेः परमैश्वर्यस्य पतिः अन्तर्यामी भगवान्धर्मज्ञानादीनि भगशब्दवाच्यानि अणिमादयोऽष्ट महासिद्धयश्चोपलक्षणं यस्य तत् तथा निजानि स्वकीयानि वराणि श्रेष्ठानि आयुधानि सुदर्शनादीनि तैरुपशोभितैर्निजैर्दोर्दण्डैश्चोपलक्षितमात्मनः स्वस्य विशुद्धसत्त्वं रजस्तमोभ्याममिश्रविशुद्धसत्त्वात्मकं रूपं सन्धारयमाण आविष्कुर्वन् स्वपार्षदप्रवरैर्विष्वक्सेनादिभिः परिवारितः सर्वतः सेव्यमानो भगवान् तेषां दिग्गजानां तथा स्वविभूतीनां निजांशभूतानां लोकपालानां महेन्द्रादीनां च विविधवीर्योपवृंहणायानेकविधपराक्रमसिद्धये सकललोकानां स्वस्तये तस्मिन् लोकालोकाख्ये गिरिवरे एकयैव मूर्त्त्या समन्तादास्ते महाविभूतिपतित्वात् । अनेनैव तस्मिन् गिरावपि यथादिशमष्टलोकपालानार्माप पुर्यः सन्तीति ज्ञेयम् ।
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The Supreme Personality of Godhead is the master of all transcendental opulences and the master of the spiritual sky. He is the Supreme Person, Bhagavān, the Supersoul of everyone. The demigods, led by Indra, the King of heaven, are entrusted with seeing to the affairs of the material world. To benefit all living beings in all the varied planets and to increase the power of those elephants and of the demigods, the Lord manifests Himself on top of that mountain in a spiritual body, uncontaminated by the modes of material nature. Surrounded by His personal expansions and assistants like Viṣvaksena, He exhibits all His perfect opulences, such as religion and knowledge, and His mystic powers such as aṇimā, laghimā and mahimā. He is beautifully situated, and He is decorated by the different weapons in His four hands.**
+</details>
 </details>
 </details>
 
@@ -2049,8 +2768,6 @@ In order to infuse with the necessary and various forms of strength into these (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2076,15 +2793,25 @@ The meaning of this is that the glorious Lord appears in this form till the time
 हीगॆ तन्न योगमायॆयिन्द रचिसिद विविध लोकगळ व्यवस्थॆयन्नु सुरक्षितवागिडलु अवनु इदे लीलामयरूपदिन्द कल्पान्त्यद वरॆगॆ अल्लि ऎल्ल कडॆगळल्लि नॆलॆसिरुवनु. ॥41॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तेषां द्विरदपतीनां स्वांशभूतानामिन्द्रादिलोकपालानाञ्च नानाविधसामर्थ्याभिवृद्धये सकललोकस्वस्तये भगवान् तस्मिन्पर्वते आस्ते इत्यन्वयः । कथम्भूतः परमः सर्वोत्कृष्टः निरतिशयकल्याणगुणाश्रयः पुरुषः विभूतिद्वयाधिपतिः सर्वान्तरात्मा आत्मनः स्वस्य यद्विशुद्धं सत्वं तद्धारयमाणः शुद्धसत्त्वमयाकर्मवश्यं दिव्यमङ्गलविग्रहं बिभ्राण इत्यर्थः । कथम्भूतं शुद्धसत्त्वं धर्मादयः उपलक्षणानि दर्शनसाधनानि यस्य तद्धर्माद्युपलक्षणं तत्र धर्मो वर्णाश्रमोचितकर्मयोगः, ज्ञानं प्रकृतिविविक्तात्मज्ञानयोगः, वैराग्यमन्तर्बाह्येन्द्रियनियमः, ऐश्वर्यादयः अष्टौ सिद्धयः, अणिमादयो योगसिद्धयः एभिरुपलक्ष्यते कर्मयोगज्ञानयोगानुगृहीतेनाणिमाद्यष्टैश्वर्यसिद्धिपर्यन्तेनोपासनेनोपलक्ष्यमित्यर्थः, स्वपार्षदश्रेष्ठैर्विष्वक्सेनप्रभृतिभिः परिवृतः स्वकीयैः श्रेष्ठैश्चक्रादिभिरायुधैरुपशोभिताः दोषः भुजा दण्डाकारास्तैरुपलक्षितः तस्मिल्लोकालोके गिरिवरे सर्वत्र सकलजगतां स्वस्तय आस्ते इत्यर्थः । कियन्तं कालमास्त इत्यत्राह आकल्पमिति । एष भगवानात्ममायया विरचितो विविधो यो लोकः तस्य यात्रा जीवनं तस्या गोपीथाय रक्षणाय चाकल्पमेवम्भूतं वेषं लीलया प्राप्त आस्त इत्यर्थः । एवं जम्बूद्वीपादीनां परिमाणकथनेन शुद्धोदधिपर्यन्तभूमण्डलस्य मेरोर्मूलस्य मध्यादारभ्याभितः शुद्धोदधिपर्यन्तमृजुगमने पञ्चशतसहस्राधिकत्रिपञ्चाशल्लक्षान्तरकोटिद्वययोजनात्मकं परिमाणमुक्तं भवति । तथा चोक्तमन्यत्रापि "कोटिद्वयं त्रिपञ्चाशल्लक्षाणि च ततः परम् । पञ्चाशच्च सहस्राणि सप्तद्वीपाः ससागराः ॥ ततो हेममयी भूमिदेशकोट्यो वरानने ! देवानां क्रीडनाथाय लोकालोकस्ततः परम् ।” इति एवं शुद्धोदधेर्बाह्यायाः काञ्चनीभूमेर्गर्भभूतायाः परिमाणमपि यावन्मानसोत्तरमेर्वोरन्तरा तावती भूमिरित्यनेन सार्द्धसप्तलक्षोत्तरसार्द्धकोटियोजनात्मकमुक्तं, यद्यप्यादर्शभूमेर्विशिष्य परिमाणं नोक्तं तथापि कृत्स्नभूमण्डलस्य पञ्चाशत्कोटियोजनपरिमितत्वोक्तस्तत्र सप्तद्वीपससागरात्मकस्य परिमाणोक्तेरलोकस्य लोकसमानपरिमाणस्य वक्ष्यमाणत्वाच्च "ततो हेममयी भूमिर्देशकोट्यः” इति वचनान्तरानुरोधाच्च परिशेषादेकोनचत्वारिंशल्लक्षोत्तराष्टकोटियोजनात्मकं परिमाणं वेदितव्यं, हेमभूमेर्दशकोटियोजनपरिमितत्वकथनं पूर्वोक्तसार्द्धसप्तलक्षोत्तरसार्द्धकोटियोजनसङ्ख्यया पूर्वोक्तभूम्या सह किञ्चिदूनमस्तीत्यभिप्रायेणेति द्रष्टव्यम् ॥ ४०-४१ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 नन्व् अन्तर्यामिणान्तः-स्थेनैव सर्वं कर्तुं शक्यं किं तस्य बहिः समन्ताद् अवस्थानेन ? इत्य् आशङ्क्य तस्यार्थं स्वयम् एव व्याचष्टे । आत्मनो योग-मायया विरचिता या विविध-लोक-यात्रा तस्या गोपीथाय रक्षणाय एष भगवान् एवं-भूतम् आकल्पं वेषं गतो लीलया प्राप्त इति समन्ताद् आस्त इत्य् अस्यार्थः ॥४१॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+नन्वन्तर्यामिरूपेणैवैतत्कर्तुं शक्यं किं बहिः समन्तादवस्थानेनेत्याशङ्कयाह—आकल्पमिति ॥ आत्मनो योगमायया विरचिता या विविधा लोकयात्रा तस्या गोपीथाय रक्षणाय एष भगवान्
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तेषां द्विरदपतीनां स्वांशभूतानामिन्द्रादिलोकपालानाञ्च नानाविधसामर्थ्याभिवृद्धये सकललोकस्वस्तये भगवान् तस्मिन्पर्वते आस्ते इत्यन्वयः । कथम्भूतः परमः सर्वोत्कृष्टः निरतिशयकल्याणगुणाश्रयः पुरुषः विभूतिद्वयाधिपतिः सर्वान्तरात्मा आत्मनः स्वस्य यद्विशुद्धं सत्वं तद्धारयमाणः शुद्धसत्त्वमयाकर्मवश्यं दिव्यमङ्गलविग्रहं बिभ्राण इत्यर्थः । कथम्भूतं शुद्धसत्त्वं धर्मादयः उपलक्षणानि दर्शनसाधनानि यस्य तद्धर्माद्युपलक्षणं तत्र धर्मो वर्णाश्रमोचितकर्मयोगः, ज्ञानं प्रकृतिविविक्तात्मज्ञानयोगः, वैराग्यमन्तर्बाह्येन्द्रियनियमः, ऐश्वर्यादयः अष्टौ सिद्धयः, अणिमादयो योगसिद्धयः एभिरुपलक्ष्यते कर्मयोगज्ञानयोगानुगृहीतेनाणिमाद्यष्टैश्वर्यसिद्धिपर्यन्तेनोपासनेनोपलक्ष्यमित्यर्थः, स्वपार्षदश्रेष्ठैर्विष्वक्सेनप्रभृतिभिः परिवृतः स्वकीयैः श्रेष्ठैश्चक्रादिभिरायुधैरुपशोभिताः दोषः भुजा दण्डाकारास्तैरुपलक्षितः तस्मिल्लोकालोके गिरिवरे सर्वत्र सकलजगतां स्वस्तय आस्ते इत्यर्थः । कियन्तं कालमास्त इत्यत्राह आकल्पमिति । एष भगवानात्ममायया विरचितो विविधो यो लोकः तस्य यात्रा जीवनं तस्या गोपीथाय रक्षणाय चाकल्पमेवम्भूतं वेषं लीलया प्राप्त आस्त इत्यर्थः । एवं जम्बूद्वीपादीनां परिमाणकथनेन शुद्धोदधिपर्यन्तभूमण्डलस्य मेरोर्मूलस्य मध्यादारभ्याभितः शुद्धोदधिपर्यन्तमृजुगमने पञ्चशतसहस्राधिकत्रिपञ्चाशल्लक्षान्तरकोटिद्वययोजनात्मकं परिमाणमुक्तं भवति । तथा चोक्तमन्यत्रापि "कोटिद्वयं त्रिपञ्चाशल्लक्षाणि च ततः परम् । पञ्चाशच्च सहस्राणि सप्तद्वीपाः ससागराः ॥ ततो हेममयी भूमिदेशकोट्यो वरानने ! देवानां क्रीडनाथाय लोकालोकस्ततः परम् ।” इति एवं शुद्धोदधेर्बाह्यायाः काञ्चनीभूमेर्गर्भभूतायाः परिमाणमपि यावन्मानसोत्तरमेर्वोरन्तरा तावती भूमिरित्यनेन सार्द्धसप्तलक्षोत्तरसार्द्धकोटियोजनात्मकमुक्तं, यद्यप्यादर्शभूमेर्विशिष्य परिमाणं नोक्तं तथापि कृत्स्नभूमण्डलस्य पञ्चाशत्कोटियोजनपरिमितत्वोक्तस्तत्र सप्तद्वीपससागरात्मकस्य परिमाणोक्तेरलोकस्य लोकसमानपरिमाणस्य वक्ष्यमाणत्वाच्च "ततो हेममयी भूमिर्देशकोट्यः” इति वचनान्तरानुरोधाच्च परिशेषादेकोनचत्वारिंशल्लक्षोत्तराष्टकोटियोजनात्मकं परिमाणं वेदितव्यं, हेमभूमेर्दशकोटियोजनपरिमितत्वकथनं पूर्वोक्तसार्द्धसप्तलक्षोत्तरसार्द्धकोटियोजनसङ्ख्यया पूर्वोक्तभूम्या सह किञ्चिदूनमस्तीत्यभिप्रायेणेति द्रष्टव्यम् ॥ ४०-४१ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -2096,9 +2823,20 @@ The meaning of this is that the glorious Lord appears in this form till the time
 ननु किं तस्यैतावता प्रयासेनेत्य् अतः सकल-लोक-स्वस्तय इत्य् एतत् स्वयम् एव व्याचष्टे—आकल्पं कल्प-पर्यन्तं एवम् अनेन प्रकारेण गतः लोको लोकः प्रान्तः आकल्पं वेशं प्राप्त इति वा । आत्मनो योगमायया विरचिता या विविध-लोक-यात्रा तस्या गोपीथाय रक्षणाय, तस्यैव शक्त्या रचितं विश्वं स चेन् न पालयेत् तर्हि कः पालयेद् इति भावः ॥४१॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-नन्वन्तर्यामिरूपेणैवैतत्कर्तुं शक्यं किं बहिः समन्तादवस्थानेनेत्याशङ्कयाह—आकल्पमिति ॥ आत्मनो योगमायया विरचिता या विविधा लोकयात्रा तस्या गोपीथाय रक्षणाय एष भगवान्
+*ā*-*kalpam* — for the duration of the time of creation; *evam* — thus; *veṣam* — appearance; *gataḥ* — has accepted; *eṣaḥ* — this; *bhagavān* — the Supreme Personality of Godhead; *ātma*-*yoga*-*māyayā* — by His own spiritual potency; *viracita* — perfected; *vividha*-*loka*-*yātrā* — the livelihood of the various planetary systems; *gopīyāya* — just to maintain; *iti* — thus; *arthaḥ* — the purpose.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The various forms of the Supreme Personality of Godhead, such as Nārāyaṇa and Viṣṇu, are beautifully decorated with different weapons. The Lord exhibits those forms to maintain all the varied planets created by His personal potency, yoga-māyā.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+In *Bhagavad-gītā* (4.6) Lord Kṛṣṇa says, *sambhavāmy ātma-māyayā:* “I appear by My internal potency.” The word *ātma-māyā* refers to the Lord’s personal potency, *yoga-māyā.* After creating both the material world and spiritual world through *yoga-māyā,* the Supreme Personality of Godhead personally maintains them by expanding Himself in different categories as the Viṣṇu *mūrtis* and the demigods. He maintains the material creation from beginning to end, and He personally maintains the spiritual world.
+</details>
 </details>
 </details>
 
@@ -2110,8 +2848,6 @@ The meaning of this is that the glorious Lord appears in this form till the time
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2133,24 +2869,9 @@ By the extent within (as now described), the extent of Aloka outside Lokaloka ch
 लोकालोकद ऒळगिन भूभागद ऎष्टु विस्तार विदॆयो, अदरिन्द अदर हॊरगिन कत्तलॆय प्रदेशद विस्तारद व्याख्यॆयन्नु माडिदन्तायितु. अल्लिन्द आचॆगादरो केवल योगेश्वररे सञ्चरिसबल्लरु. ॥42॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं लोकालोकपर्यन्तस्य लोकस्य मेरोरारभ्य सार्द्धद्वादशकोटियोजनपरिमाणमुक्तमथालोकपरिमाणमाह अथेति । ननु हे राजन् ! तेन लोकालोकान्तर्वर्तिनः परिमाणकथनेन लोकालोकाद्बहिर्बाह्यो देशः तस्य लोकस्य परिमाणमपि व्याख्यातमलोकोऽपि लोकेन तुल्यपरिमाणः सार्द्धद्वादशकोटियोजनपरिमाण इत्यर्थः । अत्रेदमवगन्तव्यं पञ्चाशत्कोटियोजनात्मकभूमण्डले मेरुर्मध्ये वर्तते, तस्मादारभ्य चतुर्दिक्षु अण्डभित्तिपर्यन्तमृजुगमनेन पञ्चविंशतिकोटियोजनानि भवन्ति । दक्षिणाण्डभित्तिमारभ्योत्तरभित्तिपर्यन्तमृजुगमने तु पञ्चाशत्कोटियोजनानि भवन्ति एवं पश्चिमत आरभ्य पूर्वभित्तिपर्यन्तेऽपि द्रष्टव्यम् । तत्र मेरोरारभ्याण्डभित्तिपर्यन्ते पञ्चविंशतिकोटियोजनात्मके भूभागे जम्बूद्वीपविभागः पञ्चाशत्सहस्रयोजनात्मकः ततो लवणोदध्यादयः समुद्राः प्लक्षादयो द्वीपाश्च यथोक्तयोजनपरिमाणाः । एवं पञ्चाशत्सहस्रौत्तरपञ्चाशल्लक्षाधिककोटिद्वययोजनपरिमिता सप्तसागरसप्तद्वीपात्मिका भूमिः शुद्धोदधेर्बाह्यभूमिः सार्द्धसप्तलक्षोत्तरसार्द्धकोटियोजनपरिमिता बाह्या आदर्शभूमिरेकोनचत्वारिंशल्लक्षोत्तराष्टकोटियोजनपरिमिता, सङ्कलय्य गणनया सार्द्धद्वादशकोटियोजनानि भवन्ति । ततो लोकालोकात्परालोकभूमिः सार्द्धद्वादशकोटियोजनपरिमितेति तत्र न लोकानां सञ्चार इत्याह । ततः परस्तादिति । ततो लोकालोकाद्वहिर्विशुद्धां योगप्रभावविशुद्धां योगेश्वराणामेव गतिं सञ्चारमुदाहरन्ति कथयन्तीत्यर्थः । वस्तुतस्त्वत्र शुद्धोदधेः परस्तात्काञ्चनभूम्यतिरिक्ता भूमिर्न प्रतीयत एव किन्तु काञ्चन्या एव भूमेर्मेरुमानसोत्तरमध्यस्य भूपरिमाणं गम्यते । अत एव हि श्रीवैष्णवे पुराणे “स्वादूदकस्य परतः दृश्यते लोकसंस्थितिः । द्विगुणा काञ्चनी भूमिः सर्वजन्तुविवर्जिता” इति काञ्चनभूमिरेवोक्ता । अत एव हि “ततः काञ्चनभूमिस्तु दशकोट्यो वरानने !” इति वचनान्तरमप्युपपन्नं तत्रायमर्थः । अथालोकपरिमाणमाह अथेति । ननु योऽन्तर्विस्तारः लोकालोकपर्यन्तवर्त्तिनो भूमण्डलस्य विस्तारः कथित इति शेषः, एतेनान्तर्वर्तिनः परिमाणकथनेनालोकस्य लोकालोकपर्यन्ताद् बाह्यवर्त्तिनोऽपि परिमाणमाख्यातं कथितप्रायं पञ्चाशत्कोटियोजनपरिमिते भूमण्डले लोकालोकान्तर्वर्त्तिनो विस्तारे कथितेऽवशिष्टमलोकस्य परिमाणमपि कथितप्रायमेवेत्यर्थः । अत्रेदमवगन्तव्यं पञ्चाशत्कोटियोजनपरिमितं भूमण्डलं मेरोर्मूलमध्यादारभ्याभितश्चतुर्द्धाण्डगोलपर्यन्तं विभजनीयमेवं विभक्ताश्चत्वारो भागा अल्पमूला विपुलाग्रभागास्त्रिकोणाकारा भवन्ति यथा मेरोरारभ्य लवणोदधिविभक्ता भागाः । तत्रैकैकस्मिन्भागे मेरोरारभ्याण्डभित्तिपर्यन्तमृजुगमने पञ्चविंशतिकोटियोजनानि भवन्ति तेषामेव भागानामाद्यन्तभागयोः समीकरणेन गणनायां सार्द्धद्वादशकोटियोजनानि भवन्ति यथा च मेरोरारभ्य लवणोदधिपर्यन्तेषु चतुर्षु भागेष्वेकैकस्मिन् भागे मेरुमूलादारभ्य ऋजुगमनेन शुद्धोदधिपर्यन्तं पञ्चाधिकसहस्राधिकत्रिपञ्चाशल्लक्षोत्तरकोटिद्वययोजनात्मकः शुद्धोदादारभ्य लोकालोकपर्यन्तं सार्द्धसप्तलक्षोत्तरसार्द्धकोटियोजनपरिमितः लोकालोकादारभ्याण्डभित्तिपर्यन्तो लोकभाग एकोनचत्वारिंशल्लक्षाधिकाष्टकोटियोजनपरिमितः मिलित्वा सार्द्धद्वादशकोटियोजन एकैको भागो भवति । चतुर्णां भागानां मेलनेऽण्डभित्तेर्दक्षिणत आरभ्योत्तरभित्तिपर्यन्तमृजुगमने पञ्चाशत्कोटियोजनानि भवन्ति । एवं पाश्चात्यामण्डभित्तिमारभ्य पूर्वभित्तिपर्यन्तं गमनेऽपीति बोध्यम् । भागानां समीकारेण गणनायां त्वन्यदेव परिमाणं भवतीति अयमप्यपरो विशेषः । सार्द्धद्वादशकोट्यात्मके एकैकस्मिन् भागे योऽयं शुद्धोदधिपर्यन्तः पञ्चाशत्सहस्राधिकत्रिपञ्चलक्षोत्तरकोटिद्वययोजनपरिमित एकैको भागस्तस्मिन्नपि भागे मेरोर्मूलादारभ्य ऋजुगमने लवणोदधिपर्यन्तो जम्बूद्वीपविभागः पञ्चाशत्सहस्रयोजनपरिमितः, ततो लवणोदधिभागोऽपि ऋजुगमनेन लक्षयोजनपरिमितः ततः प्लक्षद्वीपो द्विलक्षयोजनात्मकः, तत इक्षुरससमुद्रोऽपि द्विलक्षयोजनात्मकः, एवं ततः शाल्मलादयो द्वीपाः सुरोदादयश्च समुद्राः चतुर्लक्षादिरूपयथोक्तपरिमाणा एव वेदितव्याः । एवं शुद्धोदधिपर्यन्तं सङ्कलय्य गणनायां पञ्चाधिकसहस्राधिकत्रिपञ्चाशल्लक्षोत्तरकोटिद्वययोजनात्मकोक्तसङ्ख्या सम्पन्ना भवतीति ततः “काञ्चनी भूमिः” सार्द्धसप्तलक्षोत्तरसार्द्धकोटियोजनपरिमिता ततो “द्विगुणा काञ्चनी भूमिः” इति तु श्रीविष्णुपुराणवचनं पूर्वोक्तशुद्धोदधिपर्यन्तया भूम्या सह षण्णवतिलक्षन्यूनद्विगुणेत्येव तात्पर्य्यकं दशकोट्य इति वचनान्तरं तु लोकादारभ्य पुनर्लोकालोकपर्यन्तमृजुगमनेन चतुर्द्दशलक्षोत्तरदशकोटियोजनप्रमिता भूमिर्भवतीत्येतदभिप्रायकं द्विगुणत्वदशकोटित्वकथनं न्यूनाधिकभागावनादृत्येत्यतो न विरोध इति । ततो लोकालोकाचलः ततोऽन्धकारभूमिः सा च पारिशेष्यादवशिष्टकोटियोजनपरिमिता, एवञ्च मेरोरारभ्य पञ्चविंशतिकोटियोजनानि भवन्तीति द्रष्टव्यम् ॥ ४२ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 अलोक-परिमाणं च मेरोर् एकतः सार्ध-द्वादश-कोट्यः ततो लोकालोकात् । अलोकाद् वा परस्तात् । विशुद्धां द्विज-पुत्रानयनेऽर्जुनस्य श्री-कृष्णेन प्रदर्शिताम् ॥४२॥
-</details>
-
-<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
-
-योऽन्तर् इति । लोकालोकस् तु लोकम् अलोकं चार्धेनार्धेन व्याप्य स्थितः, अतः काञ्चन्या भूमेः पर-भागम् आक्रान्तः शिव-तन्त्रे च—लोकालोकं ततः परम् इत्य् उक्तम् । अन्यथा ब्रह्माण्ड-गर्भस्य पञ्चाशत्-कोट्य्-अतिक्रमः स्याद् इति विषुद्धान्तर्-गतम् इति विशुद्ध-गति-हेतुत्वात् ॥४२॥
-</details>
-
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-अलोक-परिमाणं द्वाविंशति-लक्षोत्तरं कोट्य्-अष्टकं बहिः सर्व-दिक्षु योगेश्वराणां आवरणाष्टकं विभिद्य मुमुक्षूणां । यद् वा, नारदादीनां ॥४२॥
 </details>
 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
@@ -2163,6 +2884,37 @@ By the extent within (as now described), the extent of Aloka outside Lokaloka ch
 
 तत इति ॥ ततः अलोकात् परस्तात् योगेश्वराणामावरणाष्टकं भित्त्वा भगवत्पदं गन्तॄणां गतिं द्विजपुत्रानयनेऽर्जुनाय श्रीकृष्णेन प्रदर्शितां विशुद्धामेतां गतिं भागवतीमिति द्वितीयस्कन्धोक्तामुदाहरन्ति वृद्धाः कथयन्ति ।
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं लोकालोकपर्यन्तस्य लोकस्य मेरोरारभ्य सार्द्धद्वादशकोटियोजनपरिमाणमुक्तमथालोकपरिमाणमाह अथेति । ननु हे राजन् ! तेन लोकालोकान्तर्वर्तिनः परिमाणकथनेन लोकालोकाद्बहिर्बाह्यो देशः तस्य लोकस्य परिमाणमपि व्याख्यातमलोकोऽपि लोकेन तुल्यपरिमाणः सार्द्धद्वादशकोटियोजनपरिमाण इत्यर्थः । अत्रेदमवगन्तव्यं पञ्चाशत्कोटियोजनात्मकभूमण्डले मेरुर्मध्ये वर्तते, तस्मादारभ्य चतुर्दिक्षु अण्डभित्तिपर्यन्तमृजुगमनेन पञ्चविंशतिकोटियोजनानि भवन्ति । दक्षिणाण्डभित्तिमारभ्योत्तरभित्तिपर्यन्तमृजुगमने तु पञ्चाशत्कोटियोजनानि भवन्ति एवं पश्चिमत आरभ्य पूर्वभित्तिपर्यन्तेऽपि द्रष्टव्यम् । तत्र मेरोरारभ्याण्डभित्तिपर्यन्ते पञ्चविंशतिकोटियोजनात्मके भूभागे जम्बूद्वीपविभागः पञ्चाशत्सहस्रयोजनात्मकः ततो लवणोदध्यादयः समुद्राः प्लक्षादयो द्वीपाश्च यथोक्तयोजनपरिमाणाः । एवं पञ्चाशत्सहस्रौत्तरपञ्चाशल्लक्षाधिककोटिद्वययोजनपरिमिता सप्तसागरसप्तद्वीपात्मिका भूमिः शुद्धोदधेर्बाह्यभूमिः सार्द्धसप्तलक्षोत्तरसार्द्धकोटियोजनपरिमिता बाह्या आदर्शभूमिरेकोनचत्वारिंशल्लक्षोत्तराष्टकोटियोजनपरिमिता, सङ्कलय्य गणनया सार्द्धद्वादशकोटियोजनानि भवन्ति । ततो लोकालोकात्परालोकभूमिः सार्द्धद्वादशकोटियोजनपरिमितेति तत्र न लोकानां सञ्चार इत्याह । ततः परस्तादिति । ततो लोकालोकाद्वहिर्विशुद्धां योगप्रभावविशुद्धां योगेश्वराणामेव गतिं सञ्चारमुदाहरन्ति कथयन्तीत्यर्थः । वस्तुतस्त्वत्र शुद्धोदधेः परस्तात्काञ्चनभूम्यतिरिक्ता भूमिर्न प्रतीयत एव किन्तु काञ्चन्या एव भूमेर्मेरुमानसोत्तरमध्यस्य भूपरिमाणं गम्यते । अत एव हि श्रीवैष्णवे पुराणे “स्वादूदकस्य परतः दृश्यते लोकसंस्थितिः । द्विगुणा काञ्चनी भूमिः सर्वजन्तुविवर्जिता” इति काञ्चनभूमिरेवोक्ता । अत एव हि “ततः काञ्चनभूमिस्तु दशकोट्यो वरानने !” इति वचनान्तरमप्युपपन्नं तत्रायमर्थः । अथालोकपरिमाणमाह अथेति । ननु योऽन्तर्विस्तारः लोकालोकपर्यन्तवर्त्तिनो भूमण्डलस्य विस्तारः कथित इति शेषः, एतेनान्तर्वर्तिनः परिमाणकथनेनालोकस्य लोकालोकपर्यन्ताद् बाह्यवर्त्तिनोऽपि परिमाणमाख्यातं कथितप्रायं पञ्चाशत्कोटियोजनपरिमिते भूमण्डले लोकालोकान्तर्वर्त्तिनो विस्तारे कथितेऽवशिष्टमलोकस्य परिमाणमपि कथितप्रायमेवेत्यर्थः । अत्रेदमवगन्तव्यं पञ्चाशत्कोटियोजनपरिमितं भूमण्डलं मेरोर्मूलमध्यादारभ्याभितश्चतुर्द्धाण्डगोलपर्यन्तं विभजनीयमेवं विभक्ताश्चत्वारो भागा अल्पमूला विपुलाग्रभागास्त्रिकोणाकारा भवन्ति यथा मेरोरारभ्य लवणोदधिविभक्ता भागाः । तत्रैकैकस्मिन्भागे मेरोरारभ्याण्डभित्तिपर्यन्तमृजुगमने पञ्चविंशतिकोटियोजनानि भवन्ति तेषामेव भागानामाद्यन्तभागयोः समीकरणेन गणनायां सार्द्धद्वादशकोटियोजनानि भवन्ति यथा च मेरोरारभ्य लवणोदधिपर्यन्तेषु चतुर्षु भागेष्वेकैकस्मिन् भागे मेरुमूलादारभ्य ऋजुगमनेन शुद्धोदधिपर्यन्तं पञ्चाधिकसहस्राधिकत्रिपञ्चाशल्लक्षोत्तरकोटिद्वययोजनात्मकः शुद्धोदादारभ्य लोकालोकपर्यन्तं सार्द्धसप्तलक्षोत्तरसार्द्धकोटियोजनपरिमितः लोकालोकादारभ्याण्डभित्तिपर्यन्तो लोकभाग एकोनचत्वारिंशल्लक्षाधिकाष्टकोटियोजनपरिमितः मिलित्वा सार्द्धद्वादशकोटियोजन एकैको भागो भवति । चतुर्णां भागानां मेलनेऽण्डभित्तेर्दक्षिणत आरभ्योत्तरभित्तिपर्यन्तमृजुगमने पञ्चाशत्कोटियोजनानि भवन्ति । एवं पाश्चात्यामण्डभित्तिमारभ्य पूर्वभित्तिपर्यन्तं गमनेऽपीति बोध्यम् । भागानां समीकारेण गणनायां त्वन्यदेव परिमाणं भवतीति अयमप्यपरो विशेषः । सार्द्धद्वादशकोट्यात्मके एकैकस्मिन् भागे योऽयं शुद्धोदधिपर्यन्तः पञ्चाशत्सहस्राधिकत्रिपञ्चलक्षोत्तरकोटिद्वययोजनपरिमित एकैको भागस्तस्मिन्नपि भागे मेरोर्मूलादारभ्य ऋजुगमने लवणोदधिपर्यन्तो जम्बूद्वीपविभागः पञ्चाशत्सहस्रयोजनपरिमितः, ततो लवणोदधिभागोऽपि ऋजुगमनेन लक्षयोजनपरिमितः ततः प्लक्षद्वीपो द्विलक्षयोजनात्मकः, तत इक्षुरससमुद्रोऽपि द्विलक्षयोजनात्मकः, एवं ततः शाल्मलादयो द्वीपाः सुरोदादयश्च समुद्राः चतुर्लक्षादिरूपयथोक्तपरिमाणा एव वेदितव्याः । एवं शुद्धोदधिपर्यन्तं सङ्कलय्य गणनायां पञ्चाधिकसहस्राधिकत्रिपञ्चाशल्लक्षोत्तरकोटिद्वययोजनात्मकोक्तसङ्ख्या सम्पन्ना भवतीति ततः “काञ्चनी भूमिः” सार्द्धसप्तलक्षोत्तरसार्द्धकोटियोजनपरिमिता ततो “द्विगुणा काञ्चनी भूमिः” इति तु श्रीविष्णुपुराणवचनं पूर्वोक्तशुद्धोदधिपर्यन्तया भूम्या सह षण्णवतिलक्षन्यूनद्विगुणेत्येव तात्पर्य्यकं दशकोट्य इति वचनान्तरं तु लोकादारभ्य पुनर्लोकालोकपर्यन्तमृजुगमनेन चतुर्द्दशलक्षोत्तरदशकोटियोजनप्रमिता भूमिर्भवतीत्येतदभिप्रायकं द्विगुणत्वदशकोटित्वकथनं न्यूनाधिकभागावनादृत्येत्यतो न विरोध इति । ततो लोकालोकाचलः ततोऽन्धकारभूमिः सा च पारिशेष्यादवशिष्टकोटियोजनपरिमिता, एवञ्च मेरोरारभ्य पञ्चविंशतिकोटियोजनानि भवन्तीति द्रष्टव्यम् ॥ ४२ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+योऽन्तर् इति । लोकालोकस् तु लोकम् अलोकं चार्धेनार्धेन व्याप्य स्थितः, अतः काञ्चन्या भूमेः पर-भागम् आक्रान्तः शिव-तन्त्रे च—लोकालोकं ततः परम् इत्य् उक्तम् । अन्यथा ब्रह्माण्ड-गर्भस्य पञ्चाशत्-कोट्य्-अतिक्रमः स्याद् इति विषुद्धान्तर्-गतम् इति विशुद्ध-गति-हेतुत्वात् ॥४२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+अलोक-परिमाणं द्वाविंशति-लक्षोत्तरं कोट्य्-अष्टकं बहिः सर्व-दिक्षु योगेश्वराणां आवरणाष्टकं विभिद्य मुमुक्षूणां । यद् वा, नारदादीनां ॥४२॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yaḥ* — that which; *antaḥ*-*vistāraḥ* — the distance inside Lokāloka Mountain; *etena* — by this; *hi* — indeed; *aloka*-*parimāṇam* — the width of the tract of land known as Aloka-varṣa; *ca* — and; *vyākhyātam* — described; *yat* — which; *bahiḥ* — outside; *lokāloka*-*acalāt* — beyond Lokāloka Mountain; *tataḥ* — that; *parastāt* — beyond; *yogeśvara*-*gatim* — the path of Yogeśvara (Kṛṣṇa) in penetrating the coverings of the universe; *viśuddhām* — without material contamination; *udāharanti* — they say.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**My dear King, outside Lokāloka Mountain is the tract of land known as Aloka-varṣa, which extends for the same breadth as the area within the mountain — in other words, 125,000,000 yojanas \[one billion miles\]. Beyond Aloka-varṣa is the destination of those who aspire for liberation from the material world. It is beyond the jurisdiction of the material modes of nature, and therefore it is completely pure. Lord Kṛṣṇa took Arjuna through this place to bring back the sons of the brāhmaṇa.**
+</details>
+</details>
 </details>
 
 #### श्लोक-४३
@@ -2174,8 +2926,6 @@ By the extent within (as now described), the extent of Aloka outside Lokaloka ch
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2198,19 +2948,40 @@ The sun is in the middle of the great Egg of Universe, *i-e.*, at the point midw
 ऎलै राजने! स्वर्ग - पृथिविय नडुवॆ ब्रह्माण्डद केन्द्रवे सूर्यन स्थितियागिदॆ. सूर्य हागू ब्रह्माण्डगोलद नडुवॆ ऎल्ल कडॆयिन्द इप्पत्तैदु कोटि योजनगळ अन्तरविदॆ. ॥43॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं मेरुमध्यस्थमवधीकृत्य भूमण्डलस्य परिमाणमुक्तमथ ब्रह्माण्डस्य कियत्परिमाणकं वावधीकृत्य परिमातव्यमित्यपेक्षायामाह । अण्डमध्यगत इति । अण्डमध्यगतः अण्डमध्ये स्थितः सूर्यः यथा भूमण्डलस्य मध्ये मेरुः स्थितस्तद्वदित्यर्थः । किं तन्मध्यं यत्र स्थितः सूर्यस्तत्राह द्यावाभूम्योर्यदन्तरमिति । द्यावाभूम्योरूर्ध्वाधः कपालयोर्यदन्तरं मध्यस्थानमित्यर्थः । अनेन सूर्यमवधीकृत्याण्डस्य परिमाणं कार्यमेवेत्युक्तं भवति । सूर्याण्डभित्त्योर्मध्ये पञ्चविंशतिकोट्यः स्युरित्यर्थः । सूर्यमवधीकृत्याण्डभित्तिपर्यन्तमूर्ध्वमधस्तात्पार्श्वतश्च पञ्चविंशतिकोटियोजनानि भवन्तीत्यर्थः ॥ ४३ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 विस्तरेणोक्तं ब्रह्माण्ड-मानं सर्वतोऽपि निरूपयति--अण्ड-मध्य-गतः । किं तन्-मध्यं ? तद् आह—द्याव्-आभूम्योः पूर्वोत्तर-कपालयोर् यद् अन्तरं मध्य-स्थानम् । सर्वतः पञ्च-विंशति-कोट्यः ॥४३॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं मेरुमध्यस्थमवधीकृत्य भूमण्डलस्य परिमाणमुक्तमथ ब्रह्माण्डस्य कियत्परिमाणकं वावधीकृत्य परिमातव्यमित्यपेक्षायामाह । अण्डमध्यगत इति । अण्डमध्यगतः अण्डमध्ये स्थितः सूर्यः यथा भूमण्डलस्य मध्ये मेरुः स्थितस्तद्वदित्यर्थः । किं तन्मध्यं यत्र स्थितः सूर्यस्तत्राह द्यावाभूम्योर्यदन्तरमिति । द्यावाभूम्योरूर्ध्वाधः कपालयोर्यदन्तरं मध्यस्थानमित्यर्थः । अनेन सूर्यमवधीकृत्याण्डस्य परिमाणं कार्यमेवेत्युक्तं भवति । सूर्याण्डभित्त्योर्मध्ये पञ्चविंशतिकोट्यः स्युरित्यर्थः । सूर्यमवधीकृत्याण्डभित्तिपर्यन्तमूर्ध्वमधस्तात्पार्श्वतश्च पञ्चविंशतिकोटियोजनानि भवन्तीत्यर्थः ॥ ४३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 विस्तरेणोक्तं अण्ड-गोलक-मानं ऊर्ध्वाधोऽपि निरूपयति--अण्ड-मध्य-गतः । किं तन्-मध्यं ? तद् आह—द्याव्-आभूम्योः भुवर्लोक-भूर्लोकयोर् यन् मध्यम् । अतः सूर्यश् च अण्ड-गोलकं च तयोर् मध्ये सूर्याद् ऊर्ध्व-गोलक-पर्यन्तं यथा पञ्च-विंशति-कोट्यः तथा अधो-गोलक-पर्यन्तं चेत्य् अर्थः । उपपत्तिस् तूपरिष्टाद् व्याख्येया ॥४३॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*aṇḍa*-*madhya*-*gataḥ* — situated in the center of the universe; *sūryaḥ* — the sun globe; *dyāv*-*ābhūmyoḥ* — the two planetary systems Bhūrloka and Bhuvarloka; *yat* — which; *antaram* — in between; *sūrya* — of the sun; *aṇḍa*-*golayoḥ* — and the globe of the universe; *madhye* — in the middle; *koṭyaḥ* — groups of ten million; *syuḥ* — are; *pañca*-*viṁśatiḥ* — twenty-five.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The sun is situated \[vertically\] in the middle of the universe, in the area between Bhūrloka and Bhuvarloka, which is called antarikṣa, outer space. The distance between the sun and the circumference of the universe is twenty-five koṭi yojanas \[two billion miles\].**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The word *koṭi* means ten million, and a *yojana* is eight miles. The diameter of the universe is fifty *koṭi yojanas* (four billion miles). Therefore, since the sun is in the middle of the universe, the distance between the sun and the edge of the universe is calculated to be twenty-five *koṭi yojanas* (two billion miles).
+</details>
 </details>
 </details>
 
@@ -2222,8 +2993,6 @@ The sun is in the middle of the great Egg of Universe, *i-e.*, at the point midw
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2248,15 +3017,20 @@ _________________
 सूर्यनु ई मृत अर्थात् सत्तन्तॆ (अचेतन) इरुव अण्डदल्लि वैराजरूपदिन्द बॆळगुत्तिरुवुदरिन्दले इवन हॆसरु ‘मार्ताण्ड’वॆन्दायितु. इवनु हिरण्यमय (ज्योतिर्मय) ब्रह्माण्डदिन्द प्रकटनाद्दरिन्द इवनन्नु ‘हिरण्यगर्भ’ ऎन्दू हेळुत्तारॆ. ॥44॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-अण्डप्रसङ्गात्सूर्यचतुर्मुखादीनामण्डसम्बन्धादेव मार्तण्डहिरण्यगर्भादिनामवत्त्वमित्याह मृतेऽण्ड इति । मृते नश्वरे एतस्मिन्नण्डे यतः स्थितः ततोऽसौ सूर्यो मार्तण्ड उच्यते, मृतञ्च तदण्डं च मृताण्डं मृताण्डे भवः मार्ताण्डः-शकन्ध्वादित्वात्पररूपे मार्तण्ड इत्यपि साधुः, यद्यस्माद्धिरण्ये हिरण्यमये समुद्भवो यस्य स ब्रह्मा हिरण्यगर्भ इत्युच्यते । हिरण्याण्डस्य गर्भभूतत्वाद्धिरण्यगर्भ इत्युच्यते इत्यर्थः । यद्वा हिरण्यगर्भ इति सूर्यस्यैव कचिद्व्यपदेशनिर्वाहार्थमेव ॥ ४४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 अण्ड-मध्यावस्थाने कारणं तन्-नाम-निर्वचनेनाह । मृतेऽचेतने एष सूर्यो वैराज-रूपेण यस्मात् प्रविष्टः ॥४४॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+अण्डप्रसङ्गात्सूर्यचतुर्मुखादीनामण्डसम्बन्धादेव मार्तण्डहिरण्यगर्भादिनामवत्त्वमित्याह मृतेऽण्ड इति । मृते नश्वरे एतस्मिन्नण्डे यतः स्थितः ततोऽसौ सूर्यो मार्तण्ड उच्यते, मृतञ्च तदण्डं च मृताण्डं मृताण्डे भवः मार्ताण्डः-शकन्ध्वादित्वात्पररूपे मार्तण्ड इत्यपि साधुः, यद्यस्माद्धिरण्ये हिरण्यमये समुद्भवो यस्य स ब्रह्मा हिरण्यगर्भ इत्युच्यते । हिरण्याण्डस्य गर्भभूतत्वाद्धिरण्यगर्भ इत्युच्यते इत्यर्थः । यद्वा हिरण्यगर्भ इति सूर्यस्यैव कचिद्व्यपदेशनिर्वाहार्थमेव ॥ ४४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -2266,6 +3040,22 @@ _________________
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 अण्ड-मध्यावस्थाने कारणं तन्-नाम-निर्वचनेनाह—मृतेऽचेतने एष सूर्योऽभूत् प्रविष्टः, ततो मार्तण्डः । स एव कः ? इत्य् अत आह—हिरण्यगर्भः समष्टि-जीव-सूक्ष्मोपाधि-रूपः । यद् यत एष हिरण्याण्डस्य तदीय-स्थूल-देहस्य सम्भवः सम्यग् विद्यमानता ॥४४॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*mṛte* — dead; *aṇḍe* — in the globe; *eṣaḥ* — this; *etasmin* — in this; *yat* — which; *abhūt* — entered personally at the time of creation; *tataḥ* — from that; *mārtaṇḍa* — Mārtaṇḍa; *iti* — thus; *vyapadeśaḥ* — the designation; *hiraṇya*-*garbhaḥ* — known as Hiraṇyagarbha; *iti* — thus; *yat* — because; *hiraṇya*-*aṇḍa*-*samudbhavaḥ* — his material body was created from Hiraṇyagarbha.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The sun-god is also known as Vairāja, the total material body for all living entities. Because he entered this dull egg of the universe at the time of creation, he is also called Mārtaṇḍa. He is also known as Hiraṇyagarbha because he received his material body from Hiraṇyagarbha \[Lord Brahmā\].**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The post of Lord Brahmā is meant for very highly elevated, spiritually advanced living beings. When such living beings are unavailable, Lord Viṣṇu, the Supreme Personality of Godhead, expands Himself as Lord Brahmā. This takes place very rarely. Consequently there are two kinds of Brahmās. Sometimes Brahmā is an ordinary living entity, and at other times Brahmā is the Supreme Personality of Godhead. The Brahmā spoken of here is an ordinary living being. Whether Brahmā is the Supreme Personality of Godhead or an ordinary living being, he is known as Vairāja Brahmā and Hiraṇyagarbha Brahmā. Therefore the sun-god is also accepted as Vairāja Brahmā.
+</details>
 </details>
 </details>
 
@@ -2278,8 +3068,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2302,19 +3090,35 @@ By (the course of) the sun indeed are divided the cardinal points, the heavens, 
 सूर्यनिन्दले दिक्कु, आकाश, द्युलोक (अन्तरिक्ष), भूर्लोक, स्वर्ग मत्तु मोक्षद प्रदेश, नरक मत्तु रसातळ हागू ऎल्ल भागगळ विभागवागुत्तदॆ. ॥45॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-यदुक्तमण्डपरिमाणे सूर्यस्यावधित्वं तदेव न केवलं किन्तु दिगादिविभागेऽप्यवधित्वं सूर्यस्यास्तीत्याह सूर्येणेति । दिशः पूर्वादयः एवं खमन्तरिक्षं द्यौः स्वर्लोकः मही भूमिः भिदान्योऽपि विभागः स्वर्गापवर्गौ भोगमोक्षदेशौ नरकाः रसौकांसि अतलादीनि च सर्वशः कृत्स्नशः सूर्येणैव विभज्यन्ते ज्ञायन्त इत्यर्थः ॥ ४५ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 किं च, सूर्येणैव विभज्यन्ते दिशः । स्वम् अन्तरिक्षम् । भिदा अन्योऽपि विभागः । स्वर्गापवर्गौ भोग-मोक्ष-देशौ । रसौकांस्य् अतलादीनि ॥४५॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+यदुक्तमण्डपरिमाणे सूर्यस्यावधित्वं तदेव न केवलं किन्तु दिगादिविभागेऽप्यवधित्वं सूर्यस्यास्तीत्याह सूर्येणेति । दिशः पूर्वादयः एवं खमन्तरिक्षं द्यौः स्वर्लोकः मही भूमिः भिदान्योऽपि विभागः स्वर्गापवर्गौ भोगमोक्षदेशौ नरकाः रसौकांसि अतलादीनि च सर्वशः कृत्स्नशः सूर्येणैव विभज्यन्ते ज्ञायन्त इत्यर्थः ॥ ४५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 भिदा अन्योऽपि विभागः । स्वर्गापवर्गौ भोग-मोक्ष-देशौ । रसौकांस्य् अतलादीनि ॥४५॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*sūryeṇa* — by the sun-god within the sun planet; *hi* — indeed; *vibhajyante* — are divided; *diśaḥ* — the directions; *kham* — the sky; *dyauḥ* — the heavenly planets; *mahī* — the earthly planets; *bhidā* — other divisions; *svarga* — the heavenly planets; *apavargau* — and the places for liberation; *narakāḥ* — the hellish planets; *rasaukāṁsi* — such as Atala; *ca* — also; *sarvaśaḥ* — all.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O King, the sun-god and the sun planet divide all the directions of the universe. It is only because of the presence of the sun that we can understand what the sky, the higher planets, this world and the lower planets are. It is also only because of the sun that we can understand which places are for material enjoyment, which are for liberation, which are hellish and subterranean.**
+</details>
 </details>
 </details>
 
@@ -2327,8 +3131,6 @@ By (the course of) the sun indeed are divided the cardinal points, the heavens, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2368,6 +3170,13 @@ Of the gods, the lower animals, (birds and beasts), of men and serpents, of cree
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां पञ्चमस्कन्धे भुवनकोशवर्णने समुद्रवर्षसन्निवेशपरिमाणलक्षणो नाम विंशोऽध्यायः ॥20॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+उपासनार्थम् आह । देवादीनां सूर्य आत्मा दृग् ईश्वरो नेत्राधिष्ठाता च ॥४६॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 न केवलं दिगादिविभाजक एव सूर्यः किन्तु देवादीनां चक्षुरिन्द्रियाधिष्ठाता चेत्याह देवेति । आत्मा भगवदात्मकः सूर्यः देवादीनां सर्वेषां जीवनिकायानां जीवसमूहानां दृगीश्वरः दृगधिष्ठाता अगानां स्थावराणां वीरुधाञ्च चक्षुरिन्द्रियस्यानभिव्यक्तस्य भासकत्वाच्च चक्षुरिन्द्रियाधिष्ठातृत्वमप्युक्तम् ॥ ४६ ॥
@@ -2375,11 +3184,9 @@ Of the gods, the lower animals, (birds and beasts), of men and serpents, of cree
 इति श्रीमद्भागवते महापुराणे पञ्चमस्कन्धे श्रीमद्वीरराघवाचार्यकृतभागवतचंद्रचंद्रिकायां विंशोऽध्यायः ॥ २० ॥
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-उपासनार्थम् आह । देवादीनां सूर्य आत्मा दृग् ईश्वरो नेत्राधिष्ठाता च ॥४६॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
@@ -2399,5 +3206,23 @@ Of the gods, the lower animals, (birds and beasts), of men and serpents, of cree
 ॥ ५.२० ॥
 
 (५.२१)
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*deva* — of the demigods; *tiryak* — the lower animals; *manuṣyāṇām* — and the human beings; *sarīsṛpa* — the insects and the serpents; *sa*-*vīrudhām* — and the plants and trees; *sarva*-*jīva*-*nikāyānām* — of all groups of living entities; *sūryaḥ* — the sun-god; *ātmā* — the life and soul; *dṛk* — of the eyes; *īśvaraḥ* — the Personality of Godhead.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**All living entities, including demigods, human beings, animals, birds, insects, reptiles, creepers and trees, depend upon the heat and light given by the sun-god from the sun planet. Furthermore, it is because of the sun’s presence that all living entities can see, and therefore he is called dṛg-īśvara, the Personality of Godhead presiding over sight.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+In this regard, Śrīla Viśvanātha Cakravartī Ṭhākura says, *sūrya ātmā ātmatvenopāsyaḥ.* The actual life and soul of all living entities within this universe is the sun. He is therefore *upāsya,* worshipable. We worship the sun-god by chanting the Gāyatrī *mantra* (*om bhūr bhuvaḥ svaḥ tat savitur vareṇyaṁ bhargo devasya dhīmahi*). Sūrya is the life and soul of this universe, and there are innumerable universes for which a sun-god is the life and soul, just as the Supreme Personality of Godhead is the life and soul of the entire creation. We have information that Vairāja, Hiraṇyagarbha, entered the great, dull, material globe called the sun. This indicates that the theory held by so-called scientists that no one lives there is wrong. *Bhagavad-gītā* also says that Kṛṣṇa first instructed *Bhagavad-gītā* to the sun-god (*imaṁ vivasvate yogaṁ proktavān aham avyayam*). Therefore the sun is not vacant. It is inhabited by living entities, and the predominating deity is Vairāja, or Vivasvān. The difference between the sun and earth is that the sun is a fiery planet, but everyone there has a suitable body and can live there without difficulty.
+
+*Thus end the Bhaktivedanta purports of the Fifth Canto, Twentieth Chapter, of the* Śrīmad-Bhāgavatam, *entitled “Studying the Structure of the Universe.”*
+</details>
 </details>
 </details>

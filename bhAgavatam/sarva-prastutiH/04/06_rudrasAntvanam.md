@@ -40,8 +40,6 @@ title = "०६ रुद्रसान्त्वनम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-
-
 <details><summary>Subba Rau</summary>
 
 1—2. Thereupon all the hosts of the gods routed by the army of Rudra, with their bodies torn up with their weapons (Śūla, Paṭṭiśa, Nistriṃśa, Gadā, Parighā, and Mudgara) and overwhelmed with fear, went along with the priests and Sabhyas, bowed to Swayambhū, the four-faced Brahma, and informed him of it in all detail.
@@ -72,6 +70,8 @@ _________________
 आदिना भृग्वादिग्रहः । द्वितीयादिना श्मश्रुरोहादिग्रहः ॥ अथ दक्षयज्ञनाशानन्तरम् । रुद्रानीकैः शिवसैन्यैः ॥१॥
 </details>
 
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 अथेति युग्मकम् ॥१॥
@@ -82,6 +82,17 @@ _________________
 कैलास-वर्णनं षष्ठे तत्रत्य-बट-मूलगम् ।
 
 शिवं सह सुरैर् गत्वा स्तुत्वा प्रासादयद् विधिः ॥१॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*maitreyaḥ* *uvāca* — Maitreya said; *atha* — after this; *deva*-*gaṇāḥ* — the demigods; *sarve* — all; *rudra*-*anīkaiḥ* — by the soldiers of Lord Śiva; *parājitāḥ* — having been defeated; *śūla* — trident; *paṭṭiśa* — a sharp-edged spear; *nistriṁśa* — a sword; *gadā* — mace; *parigha* — an iron bludgeon; *mudgaraiḥ* — a hammerlike weapon; *sañchinna*-*bhinna*-*sarva*-*aṅgāḥ* — all the limbs wounded; *sa*-*ṛtvik*-*sabhyāḥ* — with all the priests and members of the sacrificial assembly; *bhaya*-*ākulāḥ* — with great fear; *svayambhuve* — unto Lord Brahmā; *namaskṛtya* — after offering obeisances; *kārtsnyena* — in detail; *etat* — the events of Dakṣa’s sacrifice; *nyavedayan* — reported.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**All the priests and other members of the sacrificial assembly and all the demigods, having been defeated by the soldiers of Lord Śiva and injured by weapons like tridents and swords, approached Lord Brahmā with great fear. After offering him obeisances, they began to speak in detail of all the events which had taken place.**
+</details>
 </details>
 </details>
 
@@ -96,8 +107,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -122,16 +131,6 @@ _________________
 श्रीमैत्रेयरु हेळुत्तारॆ — महात्मा विदुरने! ई विधवागि रुद्रदेवर सैनिकरिन्द पराजितराद देवतॆगळु त्रिशूल, पट्टिश, खड्ग, गदॆ, परिघ, मुद्गर मुन्ताद आयुधगळिन्द अङ्गाङ्गगळु छिन्न-भिन्नवागि नॊन्दु, यज्ञक्कॆ बन्दिद्द ऋत्विजरू, सदस्यरु हीगॆ ऎल्लरू भयग्रस्तरागि ब्रह्मदेवर बळिगॆ होगि नमस्कारमाडि अवर बळियल्लि ऎल्ल वृत्तान्तवन्नु निवेदिसिकॊण्डरु ॥1-2॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं दक्षाध्वरविनाश उक्तः । अथ पुनः तत्सन्धानप्रकारं विवक्षुस्तदुपोद्धातरूपं देवकृतरुद्रप्रसादनं वक्ष्यन् तावत् देवानां रुद्रपारिषदताडितानां स्वयम्भुवे विज्ञापनं वदन् तेन सह रुद्रसन्निधिं गता इत्याह मैत्रेयः - **अथेति** । अथ [^v1]दक्षयज्ञविनाशानन्तरं सर्त्विक्सभ्या ऋत्विग्भिः सभ्यैश्च सहिताः सर्वे देवगणाः रुद्रानीकैः रुद्रसैन्यैः कर्तृभिः शूलादिभिः साधनैः [^v2]सम्यक् छिन्नानि विदीर्णानि सर्वाणि अङ्गानि येषां ते । अत एव पराजिताः भयाकुलाः सन्तः स्वयम्भुवे चतुर्मुखाय नमस्कृत्य एतद्वृतं कार्त्स्न्येन न्यवेदयन् विज्ञापितवन्तः ॥ १, २ ॥
-
-[^v1]: W दक्षाध्वरवि
-
-[^v2]: A,B,T सञ्छिन्नानि
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 शूलादिभिः सञ्छिन्नानि त्रुटितानि भिन्नानि विदीर्णान्य् अङ्गानि येषाम् । सह ऋत्विग्भिः सभ्यैश् च वर्तमानाः ॥२॥
@@ -142,9 +141,25 @@ _________________
 स्वयंभुवे स्वयंभुवमनुकूलयितुम् इत्य् अर्थः । क्रियार्थोपपदस्य च कर्मणि स्थानिनः इति तुमुनो\ऽप्रयुक्तस्य कर्मणि चतुर्थी, न तु नमोयोगे । उपपदविभक्तेर्बलीयस्त्वाच्छान्दसी वा । एतद्वृत्तं कार्त्स्न्येन सामस्त्येन ॥२॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं दक्षाध्वरविनाश उक्तः । अथ पुनः तत्सन्धानप्रकारं विवक्षुस्तदुपोद्धातरूपं देवकृतरुद्रप्रसादनं वक्ष्यन् तावत् देवानां रुद्रपारिषदताडितानां स्वयम्भुवे विज्ञापनं वदन् तेन सह रुद्रसन्निधिं गता इत्याह मैत्रेयः - **अथेति** । अथ [^v1]दक्षयज्ञविनाशानन्तरं सर्त्विक्सभ्या ऋत्विग्भिः सभ्यैश्च सहिताः सर्वे देवगणाः रुद्रानीकैः रुद्रसैन्यैः कर्तृभिः शूलादिभिः साधनैः [^v2]सम्यक् छिन्नानि विदीर्णानि सर्वाणि अङ्गानि येषां ते । अत एव पराजिताः भयाकुलाः सन्तः स्वयम्भुवे चतुर्मुखाय नमस्कृत्य एतद्वृतं कार्त्स्न्येन न्यवेदयन् विज्ञापितवन्तः ॥ १, २ ॥
+
+[^v1]: W दक्षाध्वरवि
+
+[^v2]: A,B,T सञ्छिन्नानि
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 स्वयंभुवे स्वयम्भुवम् ॥२॥
+</details>
 </details>
 </details>
 
@@ -159,8 +174,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -186,11 +199,6 @@ Having already foreseen this, (both) the worshipful Brahma, born of the lotus, a
 यज्ञदल्लि हीगॆ उत्पातवागुवुदॆन्दु मॊदले तिळिदिद्द सर्वान्तर्यामि नारायणनू, ब्रह्मदेवरू आ यज्ञक्कॆ होगिरलिल्ल. ॥3॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-किं स्वयम्भुवे विज्ञापितवन्त इत्युच्यते । ब्रह्मापि दक्षाध्वरे आगतः तद्वृत्तं जानात्येव तत्राह - **उपलभ्येति** । अब्जसम्भवो भगवान् ब्रह्मा सर्वान्तरात्मा नारायणश्च पुरैवैतद्भाविदक्षाध्वरविनाशनमुपलभ्य ज्ञात्वा, भगवान् विश्वात्मेपि विशेषणाभ्यां तयोः सर्वज्ञत्वं सूचितं, तस्य दक्षस्याध्वरं प्रति नेयतुः न गतवन्तौ ॥ ३ ॥
-</details>
-
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
 
 त्रि-मूर्ति-गत-रूपेण नारायणो नाययौ ॥३॥
@@ -206,6 +214,16 @@ Having already foreseen this, (both) the worshipful Brahma, born of the lotus, a
 ननु अग्नौ वैष्णवं पुरोडाशं निर्वपति प्रजापतेन त्वद्-एतानि इति श्रुतस्तौ कथं नाहूतौ तत्र । किञ्चानाहूताग्रे तत्सन्धानादिप्रार्थनं च कथं युक्तम् इति चेदाहूतावपि तत्र न गतावित्य् आह---उपलभ्य ज्ञात्वा । समष्टिजीवत्वाद् ब्रह्मा परमात्मत्वान्नारायणश् च विश्वात्मेत्युभयोर्विशेषणम् । पुराज्ञाने हेत्वन्तरं च भगवानिति । एतदपि द्वयोर्विशेषणम् ॥३॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+किं स्वयम्भुवे विज्ञापितवन्त इत्युच्यते । ब्रह्मापि दक्षाध्वरे आगतः तद्वृत्तं जानात्येव तत्राह - **उपलभ्येति** । अब्जसम्भवो भगवान् ब्रह्मा सर्वान्तरात्मा नारायणश्च पुरैवैतद्भाविदक्षाध्वरविनाशनमुपलभ्य ज्ञात्वा, भगवान् विश्वात्मेपि विशेषणाभ्यां तयोः सर्वज्ञत्वं सूचितं, तस्य दक्षस्याध्वरं प्रति नेयतुः न गतवन्तौ ॥ ३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 समष्टि-जीवत्वात् ब्रह्मा परमात्मत्वान् नारायणो विश्वात्मा । कस्य नेयतुर् अध्वरम् इति चित्सुखः ॥३॥
@@ -214,6 +232,22 @@ Having already foreseen this, (both) the worshipful Brahma, born of the lotus, a
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 उपलभ्य सर्वज्ञतया ज्ञात्वा । कस्य दक्षस्य । नेयतुः न जग्मतुः ॥३॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*upalabhya* — knowing; *purā* — beforehand; *eva* — certainly; *etat* — all these events of Dakṣa’s sacrifice; *bhagavān* — the possessor of all opulences; *abja*-*sambhavaḥ* — born from a lotus flower (Lord Brahmā); *nārāyaṇaḥ* — Nārāyaṇa; *ca* — and; *viśva*-*ātmā* — the Supersoul of the entire universe; *na* — not; *kasya* — of Dakṣa; *adhvaram* — to the sacrifice; *īyatuḥ* — did go.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Both Lord Brahmā and Viṣṇu had already known that such events would occur in the sacrificial arena of Dakṣa, and knowing beforehand, they did not go to the sacrifice.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+As stated in *Bhagavad-gītā* (7.26), *vedāhaṁ samatītāni vartamānāni cārjuna.* The Lord says, “I know everything that has happened in the past and is going to happen in the future.” Lord Viṣṇu is omniscient, and He therefore knew what would happen at Dakṣa’s sacrificial arena. For this reason neither Nārāyaṇa nor Lord Brahmā attended the great sacrifice performed by Dakṣa.
+</details>
 </details>
 </details>
 
@@ -229,8 +263,6 @@ Having already foreseen this, (both) the worshipful Brahma, born of the lotus, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -267,6 +299,20 @@ _________________
 ईग देवतॆगळ बायिन्द अल्लिय ऎल्ल वृत्तान्तवन्नु केळिद ब्रह्मदेवरु हेळिदरु ऎलै देवतॆगळिरा! महासमर्थनू, तेजस्वियू आद पुरुषनिन्द ऒन्दु वेळॆ यावुदादरू अपराधवादरू अदर बदलागि अवरिगॆ अपराध माडिदवरिगॆ ऒळ्ळॆयदागुवुदिल्ल. ॥4॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+विभुर् ब्रह्मा । तेजीयस्य् अतितेजस्विनि पुरुषे कृतागसि सत्य् अपि स्वयं तत्र कृतागसा बुभूषताम् अपराधं कर्तुम् इच्छतां सा तथा बुभूषा तेषां क्षेमाय न भूयात् । प्रायेणेति लोकोक्तिः । न भवेद् एवेत्य् अर्थः ॥४॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+तत्र तेजस्विनि तथा बभूषा कृतागसां तेषां तेजस्विन्यपराधकृतवताम् । इत्यर्थं इति । प्रायेणत्यनेन कस्याचन्महदतिक्रमकर्तुर् अपि क्षेमो भवेद् इति न मन्तव्यम् इति भावः । हन्ति श्रेयांसि सर्वाणि पुंसो महदतिक्रमः इति श्रीदशमोक्तेः
+
+॥४॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 विभुः ब्रह्मा तद्देवैर्विनिवेदितमाकर्ण्य श्रुत्वा आह उवाच, उक्तिमेवाह - **तेजीयसीत्यादिना** । 
@@ -281,18 +327,9 @@ _________________
 इत्यर्थः ।  
 **प्रायेणेति** लोकोक्तिः ॥ ४ ॥
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-विभुर् ब्रह्मा । तेजीयस्य् अतितेजस्विनि पुरुषे कृतागसि सत्य् अपि स्वयं तत्र कृतागसा बुभूषताम् अपराधं कर्तुम् इच्छतां सा तथा बुभूषा तेषां क्षेमाय न भूयात् । प्रायेणेति लोकोक्तिः । न भवेद् एवेत्य् अर्थः ॥४॥
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-तत्र तेजस्विनि तथा बभूषा कृतागसां तेषां तेजस्विन्यपराधकृतवताम् । इत्यर्थं इति । प्रायेणत्यनेन कस्याचन्महदतिक्रमकर्तुर् अपि क्षेमो भवेद् इति न मन्तव्यम् इति भावः । हन्ति श्रेयांसि सर्वाणि पुंसो महदतिक्रमः इति श्रीदशमोक्तेः
-
-॥४॥
-</details>
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -302,6 +339,22 @@ _________________
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 विभुर् ब्रह्मा । तेजीयसि महात्मनि जने कृतागसि कृतम् आगोऽपराधो यस्य तयाभावे सति । क्षेमाय स्व-कल्याणाय बुभूषताम् जिजीविषतां तत्र क्षेमे विषये सा बुभूषा जिजीविषा मा भूयात् न भवतु । श्री-रुद्रे महा-तेजीयस्य् अपराध-विषयी-भूते सति अपराधिनां दक्षादीनां मृत-म्रियमाण-मरिष्यतां स्व-क्षेमाय विषय-भोगाद्य्-अर्थं जिजीविषतां सा जिजीविषा मा भवत्व् इत्य् अर्थः । दक्षादयोऽपराधिनो मिर्यन्तां नाम मा जीवन्तु, जीवित्वा पुनर् अप्य् अपराधं करिष्यतां तेषां जीवनेनालं, मरणम् एव वरम् इति भावः । भवतेः सत्तार्थत्वात् सत्तायाश् च जीवन-रूपत्वात् बुभूषा-जिजीविषयोस् तुल्यथार्थता ज्ञेया । प्राय-ग्रहणं तेषाम् एव मध्ये केषाञ्चिज् जीवित्वा अपराधम् अकरिष्यतां जिजीविषा जीवनं च भूयाद् इत्य् अर्थ-लाभाय ॥४॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tat* — the events related by the demigods and the others; *ākarṇya* — after hearing; *vibhuḥ* — Lord Brahmā; *prāha* — replied; *tejīyasi* — a great personality; *kṛta*-*āgasi* — has been offended; *kṣemāya* — for your happiness; *tatra* — in that way; *sā* — that; *bhūyāt* *na* — is not conducive; *prāyeṇa* — generally; *bubhūṣatām* — desire to exist.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**When Lord Brahmā heard everything from the demigods and the members who had attended the sacrifice, he replied: You cannot be happy in executing a sacrifice if you blaspheme a great personality and thereby offend his lotus feet. You cannot have happiness in that way.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Lord Brahmā explained to the demigods that although Dakṣa wanted to enjoy the results of fruitive sacrificial activities, it is not possible to enjoy when one offends a great personality like Lord Śiva. It was good for Dakṣa to have died in the fight because if he had lived he would have committed such offenses at the lotus feet of great personalities again and again. According to Manu’s law, when a person commits murder, punishment is beneficial for him because if he is not killed he might commit more and more murders and therefore be entangled in his future lives for having killed so many persons. Therefore the king’s punishment of a murderer is appropriate. lf those who are extremely offensive are killed by the grace of the Lord, that is good for them. In other words, Lord Brahmā explained to the demigods that it was good for Dakṣa to have been killed.
+</details>
 </details>
 </details>
 
@@ -316,8 +369,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -347,11 +398,6 @@ However, for having given offence to Rudra by excluding him from the sacrifice, 
 हागिरुवाग नीवादरो यज्ञदल्लि भगवान् शङ्करनिगॆ दॊरॆयबेकाद यज्ञभागवन्नु कॊडदॆ दॊड्ड अपराधवन्नॆसगिद्दीरि. आदरॆ परमेश्वरनु बेगनॆ प्रसन्ननागु ववनु. अदक्कागि नीवॆल्लरू शुद्धवाद मनस्सिनिन्द अवन पादगळन्नु हिडिदुकॊण्डु, अवनल्लि क्षमॆयन्नु याचिसिरि. ॥5॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-यद्यप्येवमथापि ये भवन्तो बर्हिषः यज्ञस्य भागभाजो भागं भजन्ति प्राप्नुवन्तीति तथा तान् **परादुः** बहिष्कृतवन्तः ते यूयं परिशुद्धचेतसा निष्कपटचित्तेन प्रगृहीताङ्घ्रित्पद्मं पादावुपसङ्गृह्येत्यर्थः । भवं रुद्रं प्रसादयध्वं, कथं पादोपसङ्ग्रहमात्रेण प्रसन्नो भवेत् तत्राह - क्षिप्रप्रासादं पादग्रहणस्याऽनतिक्रमणीयतामालोच्य आश्वनुग्रहकारिणमिति भावः ॥ ५ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 अथापि प्रसादयध्वं क्षमापयत । ये भवन्तो बर्हिषो यज्ञस्य भाग-भाजं परादुर् दूराद् एव खण्डितवन्तः । प्रगृहीताङ्घ्रि-पद्मं पादौ प्रगृह्येत्य् अर्थः॥५॥
@@ -362,14 +408,40 @@ However, for having given offence to Rudra by excluding him from the sacrifice, 
 अथापि यदि बुभूषथेत्य् अर्थः । इत्यर्थं इति । पादग्रहणमात्रेणैव स प्रसीदति तदन्तःकरणमहं जानामीति भावः । प्रणिपातप्रतीकारः संरंभो हि महात्मनाम् इत्य् उक्तेः । उष्णत्वमग्न्यातपसंनियोगाच्छैत्यं हि यत्सा प्रकृतिर्जलस्य इति न्यायात् । बर्हिर्यज्ञकुशाग्निषु इति धरणिः ॥५॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+अथापीति ॥ यद्यपि यूयं कृतकिल्बिषाः कृतापराधाः स्थ यतः ये यूयं बर्हिषो यज्ञस्य भागभाजं भवं परादुः दूरादेव खण्डिवन्तः । तत्र दक्षपक्षपातित्वाद्यद्यमप्यपराधीनः अथापि तथापि यूयं यदि बुभूषथ तदा क्षिप्रप्रसादं शिवं तत्प्रसादो दुष्करो नास्तीत्याशयः । प्रगृहीते अङ्घ्रिपद्मे यत्र कर्मणि पादौ प्रगृह्येत्यर्थः । शिवविशेषणं वा । जसन्तपाठे कर्तृविशेषणम् । परिशुद्धचेतसा प्रसादयध्वम् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+यद्यप्येवमथापि ये भवन्तो बर्हिषः यज्ञस्य भागभाजो भागं भजन्ति प्राप्नुवन्तीति तथा तान् **परादुः** बहिष्कृतवन्तः ते यूयं परिशुद्धचेतसा निष्कपटचित्तेन प्रगृहीताङ्घ्रित्पद्मं पादावुपसङ्गृह्येत्यर्थः । भवं रुद्रं प्रसादयध्वं, कथं पादोपसङ्ग्रहमात्रेण प्रसन्नो भवेत् तत्राह - क्षिप्रप्रासादं पादग्रहणस्याऽनतिक्रमणीयतामालोच्य आश्वनुग्रहकारिणमिति भावः ॥ ५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 तथापि यदि बुभूषथेत्य् अर्थः । कृत-किल्बिषा यूयं भवं परादुः दूराद् एव खण्डितवन्तः । न च तत्-प्रसादो दुष्कर इति वाच्यम् । प्रगृहीतेति अङ्घ्रि-पद्म-ग्रहण-मात्रेणैव स प्रसीदत्य् एवेति तद्-अन्तः-करणम् अहं जानाम्य् एवेति भावः ॥५॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-अथापीति ॥ यद्यपि यूयं कृतकिल्बिषाः कृतापराधाः स्थ यतः ये यूयं बर्हिषो यज्ञस्य भागभाजं भवं परादुः दूरादेव खण्डिवन्तः । तत्र दक्षपक्षपातित्वाद्यद्यमप्यपराधीनः अथापि तथापि यूयं यदि बुभूषथ तदा क्षिप्रप्रसादं शिवं तत्प्रसादो दुष्करो नास्तीत्याशयः । प्रगृहीते अङ्घ्रिपद्मे यत्र कर्मणि पादौ प्रगृह्येत्यर्थः । शिवविशेषणं वा । जसन्तपाठे कर्तृविशेषणम् । परिशुद्धचेतसा प्रसादयध्वम् ।
+*atha* *api* — still; *yūyam* — all of you; *kṛta*-*kilbiṣāḥ* — having committed offenses; *bhavam* — Lord Śiva; *ye* — all of you; *barhiṣaḥ* — of the sacrifice; *bhāga*-*bhājam* — entitled to a share; *parāduḥ* — have excluded; *prasādayadhvam* — all of you should satisfy; *pariśuddha*-*cetasā* — without mental reservations; *kṣipra*-*prasādam* — quick mercy; *pragṛhīta*-*aṅghri*-*padmam* — his lotus feet having been taken shelter of.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**You have excluded Lord Śiva from taking part in the sacrificial results, and therefore you are all offenders at his lotus feet. Still, if you go without mental reservations and surrender unto him and fall down at his lotus feet, he will be very pleased.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Lord Śiva is also called Āśutoṣa. *Āśu* means “very soon,” and *toṣa* means “to become satisfied.” The demigods were advised to go to Lord Śiva and beg his pardon, and because he is very easily pleased, it was certain that their purpose would be served. Lord Brahmā knew the mind of Lord Śiva very well, and he was confident that the demigods, who were offenders at his lotus feet, could mitigate their offenses by going to him and surrendering without reservation.
+</details>
 </details>
 </details>
 
@@ -384,8 +456,6 @@ However, for having given offence to Rudra by excluding him from the sacrifice, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -408,11 +478,6 @@ If you wish for the revival of the sacrificial course, do you make haste to beg 
 दक्षन दुर्वचन रूपवाद बाणगळिन्द अवन हृदय मॊदले नॊन्दित्तु. अदर जॊतॆगॆ प्रियपत्नियाद सतीदेविय वियोगवू उण्टायितु. आदुदरिन्द ई यज्ञवु पुनः प्रारम्भगॊण्डु पूर्णवाग बेकॆन्दु नीवॆल्ल बयसुविरादरॆ, मॊदलिगॆ नीवु बेगने होगि निम्म अपराधगळिगागि क्षमॆयन्नु बेडिकॊळ्ळि. हागेनादरू अवनु कुपितनागि बिट्टरॆ लोकपालकर सहित ई समस्त लोकगळु उळियुव सम्भवविल्ल. ॥6॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-अध्वरस्य यज्ञस्य जीवितं पुनस्सन्धानं आशासानाः प्रार्थयमानाः यूयं यस्मिन् रुद्रे कुपिते सति सपालः दिक्पालसहितो लोको नास्ति नश्येदित्यर्थः, तं दुरुक्तैः दक्षादीनां दुर्वाक्यैः हृदि विद्धं ताडितम् अधुना प्रियया भार्यया च विहीनं देवं भवमाशु क्षमापयध्वं प्रसादयध्वम् ॥ ६ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 अध्वरस्य जीवितं पुनः सन्धानं प्रार्थयमानाः सन्तः । यस्मिन् कुपिते सति स-पालो लोको न भवेन् नश्येद् इत्य् अर्थः ॥६॥
@@ -422,6 +487,21 @@ If you wish for the revival of the sacrificial course, do you make haste to beg 
 
 तस्य कोपेन सपाललोकस्यापि नाशसंभवादतस्तं तूर्णं प्रसादयध्वं, किं च तत्कोपे केवलं दक्षदुरुक्तिरे व न कारणम् अपि तु प्रियावियोगोपीतीतः शीघ्रं यतध्वम् इति भावः ॥६॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+आशासाना इति ॥ यस्मिन् शिवे कुपिते सति सपालः लोकः न भवेत् नश्येत् इत्यर्थः । तं प्रियया विहीनं दुरुक्तैर्दक्षस्य दुर्वचनैर्हृदि विद्धं देवं शिवम् अध्वरस्य यज्ञस्य जीवितं पुनः सन्धानम् आशासानाः इच्छन्तो यूयम् आशु शीघ्रं क्षमापयध्वमिति क्षमामाप्नोति क्षमापः तादृशं कुरुत । "तत्करोति" इति णिच् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+अध्वरस्य यज्ञस्य जीवितं पुनस्सन्धानं आशासानाः प्रार्थयमानाः यूयं यस्मिन् रुद्रे कुपिते सति सपालः दिक्पालसहितो लोको नास्ति नश्येदित्यर्थः, तं दुरुक्तैः दक्षादीनां दुर्वाक्यैः हृदि विद्धं ताडितम् अधुना प्रियया भार्यया च विहीनं देवं भवमाशु क्षमापयध्वं प्रसादयध्वम् ॥ ६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -433,9 +513,15 @@ If you wish for the revival of the sacrificial course, do you make haste to beg 
 यस्मिन् कुपिते सति स-पाल एव लोको न भवेत्, तं क्षमापयध्वम् । यूयम् अध्वरस्य जीवितं प्रार्थयमानाः ॥६॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-आशासाना इति ॥ यस्मिन् शिवे कुपिते सति सपालः लोकः न भवेत् नश्येत् इत्यर्थः । तं प्रियया विहीनं दुरुक्तैर्दक्षस्य दुर्वचनैर्हृदि विद्धं देवं शिवम् अध्वरस्य यज्ञस्य जीवितं पुनः सन्धानम् आशासानाः इच्छन्तो यूयम् आशु शीघ्रं क्षमापयध्वमिति क्षमामाप्नोति क्षमापः तादृशं कुरुत । "तत्करोति" इति णिच् ।
+*āśāsānāḥ* — wishing to ask; *jīvitam* — for the duration; *adhvarasya* — of the sacrifice; *lokaḥ* — all the planets; *sa*-*pālaḥ* — with their controllers; *kupite* — when angered; *na* — not; *yasmin* — whom; *tam* — that; *āśu* — at once; *devam* — Lord Śiva; *priyayā* — of his dear wife; *vihīnam* — having been deprived; *kṣamāpayadhvam* — beg his pardon; *hṛdi* — in his heart; *viddham* — very much afflicted; *duruktaiḥ* — by unkind words.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Lord Brahmā also advised them that Lord Śiva is so powerful that by his anger all the planets and their chief controllers can be destroyed immediately. Also, he said that Lord Śiva was especially sorry because he had recently lost his dear wife and was also very much afflicted by the unkind words of Dakṣa. Under the circumstances, Lord Brahmā suggested, it would behoove them to go at once and beg his pardon.**
+</details>
 </details>
 </details>
 
@@ -450,8 +536,6 @@ If you wish for the revival of the sacrificial course, do you make haste to beg 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -481,11 +565,6 @@ Neither I nor Yagna (Indra at the time) nor you nor the sages and others who hav
 भगवान् महारुद्रनु परम स्वतन्त्रनु. अवन तत्त्ववन्नू, शक्ति-सामर्थ्यगळन्नू, ऋषि-मुनिगळु, देवतॆगळु, यज्ञ स्वरूपी देवॆन्द्रनू, स्वतः नानू कूड अरियॆनु. हीगिरुवाग बेरॆयवर मातेनु? इन्तह स्थितियल्लि आतनन्नु शान्तगॊळिसुव उपायवन्नु यारु माडबल्लरु? ॥7॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-वयं तत्र गन्तुं बिभीमः, त्वमेव कञ्चिदुपायं चिन्तयेत्यत्र रुद्रं प्रस्तौति - **नाहमिति** । यस्य रुद्रस्य तत्त्वं याथात्म्यं बलवीर्ययोः प्रमाणमियत्तां च अहं न विद्याम्, यज्ञः इन्द्रः न च, न विद्यात् यूयं न च न विद्यात । तथा मुनयो येऽन्ये च देहधारिणोऽतीन्द्रियार्थदर्शिनो न विदुः, ब्रह्मदृष्ट्येदमुक्तं तस्यात्मनः परमात्मावेशावतारभूतस्य उपायं क्षमोपायं को विधित्सेत् न कोऽपि विधातुमिष्यादित्यर्थः । भवद्भिः पादोपसङ्ग्रहणमन्तरेणान्यः कः कमुपायं विधित्सेदिति भावः ॥ ७ ॥
-</details>
-
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
 
 यज्ञ इन्द्रः । यज्ञो यज्ञपतिस् त्व् इन्द्रः पुरुहूतः पुरुष्टुत इत्य् अभिधानम् । तस्यात्म-तन्त्रस्य तस्य विष्णोर् मनो-वशस्य ।
@@ -507,6 +586,25 @@ Neither I nor Yagna (Indra at the time) nor you nor the sages and others who hav
 यज्ञा यज्ञपतिस्त्विन्द्रः पुरुहूतः पुरुष्टुतः इति तीर्थोक्तेर्यज्ञपदमत्र न विष्णुपरं तस्य यः सर्वज्ञः सर्ववित् इति श्रुतेर्व्याकोपात् । तत्त्वं स्वरूपं बलवीर्येत्युपलक्षणं ज्ञानादीनाम् । यद्यपि यज्ञः स्वायंभुवमन्वन्तरेन्द्रः श्रीविष्णोरवतारः यज्ञाधिष्ठातृत्वेन तस्य प्राचीनबर्हिषो राज्ये षष्ठमन्वन्तरे\ऽपि स्थितेर् इति उक्तं स्वामिचरणैस्तदानीन्तन इन्द्र इति ॥७॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तुल्यार्थे ज्ञेये ।  
+ननु त्वमेव कमप्युपायं विधत्स्वेति चेत्तत्राह--नाहमिति ॥ आत्मतन्त्रस्य स्वाधीनस्य यस्य शिवस्य तत्त्वं यथार्थस्वरूपं ब्रह्मत्यं बलवीर्ययोरित्युपलक्षणम् । ज्ञानादिगुणानां प्रमाणं परिमाणमियत्तां चाहं ब्रह्मा न वेद्मि । यज्ञ इदानीन्तन इन्द्रो न वेत्ति । यूयं याज्ञिका वेदविदो देवादयश्च न वित्थ । येऽन्ये देहभाजो देहिनो मुनयश्च ते न विदुः । अतस्तस्मिन् क्रुद्धे सति कोऽस्मदादिसदृशोऽज्ञो जनः कमुपायं विधित्सेत् विधानं कर्तुमिच्छेत् । क उ पापमिति पाठे पापमपराधम् अत्र पूर्वं नाहमित्यादिभिः सह विदुरिति क्रियावयवभूतैर्वेदेत्यादिभिरन्वयस्ततः सद्युदितैस्तैविंदुरित्यनेन प्रथमपुरुषस्त्वार्ष एव । शेषं "नेमं विरिञ्च" इति दशमे द्रष्टव्यम् ।  
+८ ॥ कैलासं वर्णयति—जन्मेति ॥ जन्मना सिद्धकुलोत्पत्त्या ओषधिभिः तपसा मन्त्रैर्योगैश्चेति पञ्चधा सिद्धास्तैः नरैतरैर्देवैः जुष्टं सेवितं तथा किन्नरैर्गन्धर्वैः अप्सरोभिः सदा वृतं रम्यत्वेन विहारार्थमागतैस्तैः संकुलं कैलासं ययाविति सर्वत्रानुषङ्गः ।  
+९ ॥ नानेति युग्मम् ॥ नानाधातुभिर्विचित्रितैः नानाद्रुमलतागुल्माश्च येषु तैः नानामृगगणैरावृतैः नाना अमलानि प्रस्रवणानि येषु शृङ्गेषु तैः नाना कन्दराः सानवश्च येषु तैः नानामणिमयैः शृङ्गेर्हेतुभिः रमणैः कान्तैः सह विहरन्तीनां सिद्धयोषितां रमणं रतिप्रदम् ।  
+११ ॥ मयूरैत्यर्द्धम् ॥ मयूराणां केकाभिः स्वनैः अभिरुतं नादितं मदान्धैरलिविभिर्मूर्च्छितं मूर्छना रागगतिविशेषः तद्व्याप्तं कृतम् । यद्वा । मयूरकेका एवाभिरुतानि गृहस्थसंलापा यत्र मदान्धानांमलीनां गायकानामिव विमूर्च्छितानि रागस्वरालापमूर्छना यत्रेति । प्लावितैरिति ॥ रक्तकण्ठानां
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+वयं तत्र गन्तुं बिभीमः, त्वमेव कञ्चिदुपायं चिन्तयेत्यत्र रुद्रं प्रस्तौति - **नाहमिति** । यस्य रुद्रस्य तत्त्वं याथात्म्यं बलवीर्ययोः प्रमाणमियत्तां च अहं न विद्याम्, यज्ञः इन्द्रः न च, न विद्यात् यूयं न च न विद्यात । तथा मुनयो येऽन्ये च देहधारिणोऽतीन्द्रियार्थदर्शिनो न विदुः, ब्रह्मदृष्ट्येदमुक्तं तस्यात्मनः परमात्मावेशावतारभूतस्य उपायं क्षमोपायं को विधित्सेत् न कोऽपि विधातुमिष्यादित्यर्थः । भवद्भिः पादोपसङ्ग्रहणमन्तरेणान्यः कः कमुपायं विधित्सेदिति भावः ॥ ७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 यज्ञः स्वायम्भुव-मन्वन्तरेन्द्रः श्री-विष्णोर् आवेशावतारः यज्ञाधिष्ठातृत्वेन तस्य प्राचीनबर्हि-राज्ये षष्ठ-मन्वन्तरेऽपि स्थितेस् तथोक्तम् ॥७॥
@@ -517,13 +615,22 @@ Neither I nor Yagna (Indra at the time) nor you nor the sages and others who hav
 ननु त्वाम् एव वयं प्रपन्ना अतस् त्वम् एव कम् अप्य् उपायं विधत्स्वेति तत्राह---नाहं ब्रह्मापि न यज्ञः इदानीन्तन इन्द्रोऽपि न च यूयं याज्ञिको वेद-विदोऽपि यस्य तत्त्वं बल-वीर्ययोः प्रमाणम् इयत्तां च न विदुः ॥७॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-तुल्यार्थे ज्ञेये ।  
-ननु त्वमेव कमप्युपायं विधत्स्वेति चेत्तत्राह--नाहमिति ॥ आत्मतन्त्रस्य स्वाधीनस्य यस्य शिवस्य तत्त्वं यथार्थस्वरूपं ब्रह्मत्यं बलवीर्ययोरित्युपलक्षणम् । ज्ञानादिगुणानां प्रमाणं परिमाणमियत्तां चाहं ब्रह्मा न वेद्मि । यज्ञ इदानीन्तन इन्द्रो न वेत्ति । यूयं याज्ञिका वेदविदो देवादयश्च न वित्थ । येऽन्ये देहभाजो देहिनो मुनयश्च ते न विदुः । अतस्तस्मिन् क्रुद्धे सति कोऽस्मदादिसदृशोऽज्ञो जनः कमुपायं विधित्सेत् विधानं कर्तुमिच्छेत् । क उ पापमिति पाठे पापमपराधम् अत्र पूर्वं नाहमित्यादिभिः सह विदुरिति क्रियावयवभूतैर्वेदेत्यादिभिरन्वयस्ततः सद्युदितैस्तैविंदुरित्यनेन प्रथमपुरुषस्त्वार्ष एव । शेषं "नेमं विरिञ्च" इति दशमे द्रष्टव्यम् ।  
-८ ॥ कैलासं वर्णयति—जन्मेति ॥ जन्मना सिद्धकुलोत्पत्त्या ओषधिभिः तपसा मन्त्रैर्योगैश्चेति पञ्चधा सिद्धास्तैः नरैतरैर्देवैः जुष्टं सेवितं तथा किन्नरैर्गन्धर्वैः अप्सरोभिः सदा वृतं रम्यत्वेन विहारार्थमागतैस्तैः संकुलं कैलासं ययाविति सर्वत्रानुषङ्गः ।  
-९ ॥ नानेति युग्मम् ॥ नानाधातुभिर्विचित्रितैः नानाद्रुमलतागुल्माश्च येषु तैः नानामृगगणैरावृतैः नाना अमलानि प्रस्रवणानि येषु शृङ्गेषु तैः नाना कन्दराः सानवश्च येषु तैः नानामणिमयैः शृङ्गेर्हेतुभिः रमणैः कान्तैः सह विहरन्तीनां सिद्धयोषितां रमणं रतिप्रदम् ।  
-११ ॥ मयूरैत्यर्द्धम् ॥ मयूराणां केकाभिः स्वनैः अभिरुतं नादितं मदान्धैरलिविभिर्मूर्च्छितं मूर्छना रागगतिविशेषः तद्व्याप्तं कृतम् । यद्वा । मयूरकेका एवाभिरुतानि गृहस्थसंलापा यत्र मदान्धानांमलीनां गायकानामिव विमूर्च्छितानि रागस्वरालापमूर्छना यत्रेति । प्लावितैरिति ॥ रक्तकण्ठानां
+*na* — not; *aham* — I; *na* — nor; *yajñaḥ* — Indra; *na* — nor; *ca* — and; *yūyam* — all of you; *anye* — others; *ye* — who; *deha*-*bhājaḥ* — of those who bear material bodies; *munayaḥ* — the sages; *ca* — and; *tattvam* — the truth; *viduḥ* — know; *pramāṇam* — the extent; *bala*-*vīryayoḥ* — of the strength and power; *vā* — or; *yasya* — of Lord Śiva; *ātma*-*tantrasya* — of Lord Śiva, who is self-dependent; *kaḥ* — what; *upāyam* — means; *vidhitset* — should wish to devise.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Lord Brahmā said that no one — not even himself, Indra, all the members assembled in the sacrificial arena or all the sages — could know how powerful Lord Śiva is. Under the circumstances, who would dare to commit an offense at his lotus feet?**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+After Lord Brahmā advised the demigods to go to Lord Śiva and beg his pardon, it was suggested how he should be satisfied and how the matter should be placed before him. Brahmā also asserted that none of the conditioned souls, including himself and all the demigods, could know how to satisfy Lord Śiva. But he said, “It is known that he is very easily satisfied, so let us try to satisfy him by falling at his lotus feet.”
+
+Actually the position of the subordinate is always to surrender to the Supreme. That is the instruction of *Bhagavad-gītā.* The Lord asks everyone to give up all kinds of concocted occupations and simply surrender unto Him. That will protect the conditioned souls from all sinful reactions. Similarly, in this case Brahmā also suggested that they go and surrender unto the lotus feet of Lord Śiva, for since he is very kind and easily satisfied, this action would prove effective.
+</details>
 </details>
 </details>
 
@@ -538,8 +645,6 @@ Neither I nor Yagna (Indra at the time) nor you nor the sages and others who hav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -569,24 +674,45 @@ _________________
 ब्रह्मदेवरु अवरिगॆ हीगॆ हेळि देवतॆगळन्नू, प्रजापतिगळन्नू, पितृदेवतॆगळन्नू, जॊतॆयल्लि करॆदु कॊण्डु, तन्न लोकदिन्द भगवान् शङ्करन प्रियधामवाद पर्वतश्रेष्ठ कैलासक्कॆ होदरु. ॥8॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-सोऽजः ब्रह्मासुरान् प्रत्येवमादिश्याऽऽज्ञाप्य तैर्देवैः सप्रजापतिभिः पितृभिश्च सह स्वधिष्ण्यात् स्वस्थानात् पुरारेः प्रभो रुद्रस्य प्रियं निलयं स्थानभूतम् अद्रिश्रेष्ठं कैलासं प्रति ययौ ॥ ८ ॥
-</details>
-
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 मया सह गमने चैतेषां शिवः क्षिप्रं प्रसेत्स्यतीति महादयालोरजस्य कैलासयात्राम् आह---स इति ॥८॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+स इति ॥ सः अजः ब्रह्मा सुरानित्येवमादिश्योपदेशं कृत्वा सप्रजैशैः प्रजापतियुक्तैः पितृभिः समन्वितः सन् स्वधिष्ण्यात् स्वस्थानात् पुरद्विषः प्रभोः महादेवस्य प्रियं निलयं स्थानमद्रिप्रवरं पर्वतश्रेष्ठं कैलासं ययौ ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+सोऽजः ब्रह्मासुरान् प्रत्येवमादिश्याऽऽज्ञाप्य तैर्देवैः सप्रजापतिभिः पितृभिश्च सह स्वधिष्ण्यात् स्वस्थानात् पुरारेः प्रभो रुद्रस्य प्रियं निलयं स्थानभूतम् अद्रिश्रेष्ठं कैलासं प्रति ययौ ॥ ८ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 स इत्थम् इत्य्-आदि-चतुर्दशकम् ॥८॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-स इति ॥ सः अजः ब्रह्मा सुरानित्येवमादिश्योपदेशं कृत्वा सप्रजैशैः प्रजापतियुक्तैः पितृभिः समन्वितः सन् स्वधिष्ण्यात् स्वस्थानात् पुरद्विषः प्रभोः महादेवस्य प्रियं निलयं स्थानमद्रिप्रवरं पर्वतश्रेष्ठं कैलासं ययौ ।
+*saḥ* — he (Brahmā); *ittham* — thus; *ādiśya* — after instructing; *surān* — the demigods; *ajaḥ* — Lord Brahmā; *tu* — then; *taiḥ* — those; *samanvitaḥ* — followed; *pitṛbhiḥ* — by the Pitās; *sa*-*prajeśaiḥ* — along with the lords of the living entities; *yayau* — went; *sva*-*dhiṣṇyāt* — from his own place; *nilayam* — the abode; *pura*-*dviṣaḥ* — of Lord Śiva; *kailāsam* — Kailāsa; *adri*-*pravaram* — the best among mountains; *priyam* — dear; *prabhoḥ* — of the lord (Śiva).
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**After thus instructing all the demigods, the Pitās and the lords of the living entities, Lord Brahmā took them with him and left for the abode of Lord Śiva, known as the Kailāsa Hill.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The abode of Lord Śiva, which is known as Kailāsa, is described in the fourteen verses which follow.
+</details>
 </details>
 </details>
 
@@ -599,8 +725,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -626,13 +750,6 @@ Mount Kailāsa is frequented by the gods who have controlled the defects of mort
 आ कैलासद पवित्रतॆ, रमणीयतॆ अवर्णनीयवागित्तु. अदु औषधि-वनस्पतिगळु, तपस्सु, मन्त्र, योग मुन्ताद उपायगळिन्द मत्तु हुट्टि निन्दले सिद्धियन्नु पडॆदिरुव देवतॆगळु नित्यवू वासमाडुव दिव्यधामवु. किन्नररू, गन्धर्वरू, अप्सरॆयरू सदाकाल अल्लि नॆरॆदिरुत्तारॆ. ॥9॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-कैलासं वर्णयति - **जन्मौषधीत्यादि**भिश्चतुर्दशभिः । जन्मना ओषध्यादिभिश्च ये सिद्धाः तैः नरेतरैः देवयोनिभिः तत्र जन्मतः 
-सिद्धा ओषध्याद्यनपेक्षमेव सृष्टिवेलायामेव देवत्वेन सृष्टाः । ओषध्यादिसिद्धास्तु देवत्वसम्पादकौषध्याद्युपायैः देवत्वेन सिद्धाः । योगः रुद्रोपासनारूपयोगः । मन्त्रः यावज्जीवं शिवपञ्चाक्षर्यादिमन्त्रावृत्तिः । जुष्टं सेवितं, तथा च गीतं भगवता - "देवान् देवयजो यान्ति पितॄन् यान्ति पितृव्रताः” (भगी. 7-23) इति । तथा अप्सरोभिः किन्नरादिभिश्च सदा वृत्तम् ॥ ९ ॥
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 कैलासं वर्णयति---जन्माउषधीत्य्-आदि चतुर्दशभिः । नरेतरैः देवैर् जुष्टम् ॥९॥
@@ -655,9 +772,32 @@ Mount Kailāsa is frequented by the gods who have controlled the defects of mort
 योगेनाष्टाङ्गेन । एतैः सिद्धैर्नरेतरैर्दैवादिभिः ॥९॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+कैलासं वर्णयति - **जन्मौषधीत्यादि**भिश्चतुर्दशभिः । जन्मना ओषध्यादिभिश्च ये सिद्धाः तैः नरेतरैः देवयोनिभिः तत्र जन्मतः 
+सिद्धा ओषध्याद्यनपेक्षमेव सृष्टिवेलायामेव देवत्वेन सृष्टाः । ओषध्यादिसिद्धास्तु देवत्वसम्पादकौषध्याद्युपायैः देवत्वेन सिद्धाः । योगः रुद्रोपासनारूपयोगः । मन्त्रः यावज्जीवं शिवपञ्चाक्षर्यादिमन्त्रावृत्तिः । जुष्टं सेवितं, तथा च गीतं भगवता - "देवान् देवयजो यान्ति पितॄन् यान्ति पितृव्रताः” (भगी. 7-23) इति । तथा अप्सरोभिः किन्नरादिभिश्च सदा वृत्तम् ॥ ९ ॥
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 कैलासं वर्णयति---जन्माउषधीत्य्-आदि चतुर्दशभिः । नरेतरैः देवैः ॥९॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*janma* — birth; *auṣadhi* — herbs; *tapaḥ* — austerity; *mantra* — Vedic hymns; *yoga* — mystic *yoga* practices; *siddhaiḥ* — with perfected beings; *nara*-*itaraiḥ* — by demigods; *juṣṭam* — enjoyed; *kinnara*-*gandharvaiḥ* — by Kinnaras and Gandharvas; *apsarobhiḥ* — by Apsarās; *vṛtam* — full of; *sadā* — always.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The abode known as Kailāsa is full of different herbs and vegetables, and it is sanctified by Vedic hymns and mystic yoga practice. Thus the residents of that abode are demigods by birth and have all mystic powers. Besides them there are other human beings, who are known as Kinnaras and Gandharvas and are accompanied by their beautiful wives, who are known as Apsarās, or angels.**
+</details>
 </details>
 </details>
 
@@ -670,8 +810,6 @@ Mount Kailāsa is frequented by the gods who have controlled the defects of mort
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -697,11 +835,6 @@ With its summits composed of various gems variegated with different metallic ore
 अल्लि नानाधातुगळिन्द चित्र-विचित्रवागि वर्णरञ्जित विविध रत्नमयवागिरुव उन्नतवाद शिखरगळु कङ्गॊळिसुत्तवॆ. अवु बगॆ-बगॆय मर-बळ्ळि-पॊदॆगळिन्द कूडिद्दु अल्लि अनेक वन्य प्राणिगळु हिण्डु-हिण्डागि सञ्चरिसुत्तिवॆ. ॥10॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-शृङ्गैः शिखरैः रमणैः प्रियैस्सह विहरन्तीनां सिद्धानां या योषितः तासां रमणं रतिप्रदं, श्रृङ्गैः कथम्भूतैः ? नानाधातुभिर्गैरिकादिभिः विचित्रितैः नाना द्रुमाः लतागुल्मानि च येषु तैः ॥ १० ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 शृङ्गै रमणं रति-प्रदम् इत्य् उत्तरेणान्वयः । कथं-भूतैः ? नाना-धातुभिर् विचित्रितैः नाना-द्रुम-लता गुल्माश् च येषु ॥१०॥
@@ -712,9 +845,30 @@ With its summits composed of various gems variegated with different metallic ore
 मणयो मरकतादयः । धातवो हरितालादयः सुवर्णादयः । मृगाणां चमर्यादीनां गणाः समूहास्तैरावृतैर्वेष्टितैः ॥१०॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+शृङ्गैः शिखरैः रमणैः प्रियैस्सह विहरन्तीनां सिद्धानां या योषितः तासां रमणं रतिप्रदं, श्रृङ्गैः कथम्भूतैः ? नानाधातुभिर्गैरिकादिभिः विचित्रितैः नाना द्रुमाः लतागुल्मानि च येषु तैः ॥ १० ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 शृङ्गाणां पूर्वापरं विशेषण-द्वयं नाना-द्रुमेत्य् अस्य नाना-मृगेति विशेषाणम् ॥१०॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*nānā* — different kinds; *maṇi* — jewels; *mayaiḥ* — made of; *śṛṅgaiḥ* — with the peaks; *nānā*-*dhātu*-*vicitritaiḥ* — decorated with various minerals; *nānā* — various; *druma* — trees; *latā* — creepers; *gulmaiḥ* — plants; *nānā* — various; *mṛga*-*gaṇa* — by groups of deer; *āvṛtaiḥ* — inhabited by.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Kailāsa is full of mountains filled with all kinds of valuable jewels and minerals and surrounded by all varieties of valuable trees and plants. The top of the hill is nicely decorated by various types of deer.**
+</details>
 </details>
 </details>
 
@@ -727,8 +881,6 @@ With its summits composed of various gems variegated with different metallic ore
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -754,11 +906,6 @@ Adorned with numerous streams of crystal water and also with caves and heights, 
 तिळिनीरिनिन्द कूडिद अनेक जलप्रवाहगळु हरियुत्तिरुवुदरिन्द, तन्न ऎत्तरवाद शिखरगळिन्दलू, आळवाद कन्दकगळिन्दलू शोभिसुव आ पर्वतवु तम्म प्रियतमरॊन्दिगॆ विहरिसुत्तिरुव सिद्धर पत्नि यरिगॆ क्रीडास्थळवागिदॆ. ॥11॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-नाना अमलानि स्वच्छानि प्रस्रवणानि स्रोतांसि येषु, नाना कन्दराः सानूनि च येषु तैः ॥ ११ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 नाना अमलानि प्रस्रवणानि येषु । नाना कन्दराः सानवश् च येषु । रमणैः सह क्रीडन्तीनाम् ॥११॥
@@ -769,6 +916,16 @@ Adorned with numerous streams of crystal water and also with caves and heights, 
 निर्झरः प्रस्रवोंभसाम् इति हलायुधः । जलस्य नानात्वं मारकतादिस्थलसंपर्कात् । कर्दमराहित्येनामलत्वं न तु शौक्ल्येन तथात्वे नानात्वं, कन्दरा गुहा । सानवो नगोर्ध्वसमभूमागाः । रमणं रतिप्रदम् ॥११॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+नाना अमलानि स्वच्छानि प्रस्रवणानि स्रोतांसि येषु, नाना कन्दराः सानूनि च येषु तैः ॥ ११ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 नानामलेत्य्-आदि द्वयं तु पृथग् पृथग् एव ॥११॥
@@ -777,6 +934,17 @@ Adorned with numerous streams of crystal water and also with caves and heights, 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 रमणैः कान्तैः सह विहरन्तीनां सिद्ध-योषितां रमणं रति-प्रदम् ॥११॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*nānā* — various; *amala* — transparent; *prasravaṇaiḥ* — with waterfalls; *nānā* — various; *kandara* — caves; *sānubhiḥ* — with summits; *ramaṇam* — giving pleasure; *viharantīnām* — sporting; *ramaṇaiḥ* — with their lovers; *siddha*-*yoṣitām* — of the damsels of the mystics.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**There are many waterfalls, and in the mountains there are many beautiful caves in which the very beautiful wives of the mystics are found.**
+</details>
 </details>
 </details>
 
@@ -789,8 +957,6 @@ Adorned with numerous streams of crystal water and also with caves and heights, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -816,14 +982,6 @@ _________________
 अल्लि ऎल्लॆडॆ, कुणियुत्तिरुव नविलुगळ केकारवगळू, मदवेरिद दुम्बिगळ झेङ्कारगळु, कोगिलॆगळ पञ्चम इञ्चरगळ कूजनगळू, बेरॆ पक्षिगळ कलरवगळू प्रतिध्वनिसुत्तिद्दवु. ॥12॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तथा मयूराणां केकास्वनैः अभितः सर्वतः रुतं नादितम् । मदेन मकरन्दपानजनितमदेन अन्धैरलिभिः भृङ्गैः विमूर्च्छितं मूर्च्छनाख्यरागगीतिविशेषेण व्याप्तं रक्तकण्ठानां कोकिलानां प्लावितैः त्रिमात्रशब्दैः तथान्येषां पतत्रिणां [^v3]पक्षिणां च कूजितैः ॥ १२ ॥
-
-[^v3]: A,B,T omit V पक्षिणां
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 मयूराणां केकाभिः स्वनैर् नादितम् । मदान्धैर् अलिभिर् विमूर्छितं मूर्छना राग-गति-विशेषस् तद् व्याप्तं कृतम् । रक्त-कण्ठानां कोकिलानां प्लावितैः प्लुतत्वं नीतैः स्वरैः अन्येषां च पतत्त्रिणां कुजितैः ॥१२॥
@@ -834,9 +992,33 @@ _________________
 क्रमयुक्ताः स्वराः सप्त मूर्च्छना यत्र सा भवेत् । स्वरा निषादादयः । प्लुतत्वमुच्चैस्त्वम् । नीतैः प्रापितैः स्वरैश्चाभिरुतम् । यद् वा, मयूरकेकाभिः रुतं कृतशब्दम् । रलोपे दीर्घाभावो\ऽत्र छन्दोभङ्गभयात् गतो\ऽसौ पुनराजसु इतिवत् ॥१२॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तथा मयूराणां केकास्वनैः अभितः सर्वतः रुतं नादितम् । मदेन मकरन्दपानजनितमदेन अन्धैरलिभिः भृङ्गैः विमूर्च्छितं मूर्च्छनाख्यरागगीतिविशेषेण व्याप्तं रक्तकण्ठानां कोकिलानां प्लावितैः त्रिमात्रशब्दैः तथान्येषां पतत्रिणां [^v3]पक्षिणां च कूजितैः ॥ १२ ॥
+
+[^v3]: A,B,T omit V पक्षिणां
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 मयूराणां केका एव अभितो रुतानि गृहस्थानाम् इवोक्ति-प्रत्युक्ति-कोलाहलो यत्र तं मदान्धानाम् अलीनां गायकानाम् इव मूर्छितानि राग-स्वरालाप-मूर्च्छना, यत्र तं रक्त-कण्ठानां कोकिलानां पतत्रिणाम् अन्येषां च पक्षिणां प्लावितैः प्लुतत्वं नीतैः कुजितैः ॥१२॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*mayūra* — peacocks; *kekā* — with the cries; *abhirutam* — resounding; *mada* — by intoxication; *andha* — blinded; *ali* — by the bees; *vimūrcchitam* — resounded; *plāvitaiḥ* — with the singing; *rakta*-*kaṇṭhānām* — of the cuckoos; *kūjitaiḥ* — with the whispering; *ca* — and; *patattriṇām* — of other birds.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**On Kailāsa Hill there is always the rhythmical sound of the peacocks’ sweet vibrations and the bees’ humming. Cuckoos are always singing, and other birds whisper amongst themselves.**
+</details>
 </details>
 </details>
 
@@ -849,8 +1031,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -876,11 +1056,6 @@ By its trees that yielded every object of desire, it seemed to welcome the birds
 अल्लि ऎत्तरवागि बॆळॆदिरुव कल्पवृक्षगळु हक्कि मत्तु हारुव द्विजातिगळन्नु तम्म कॊम्बॆगळिन्द करॆयुत्तिरुवन्तॆयू, काडानॆगळ ओट दिन्द अवर बळिगॆ होगुत्तिरुवन्तॆयू, नदिगळ कल-कलध्वनियिन्द अवरन्नु मातनाडिसि करॆयु त्तिरुवन्तॆ कण्डुबरुत्तित्तु. ॥13॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-उद्धस्तैः उन्नतशाखैः, कामदुघैः द्रुमैश्च द्विजान् पक्षिण आह्वयन्तमिव स्थितम् । लोके हि हस्तमुत्क्षिप्य उच्चैस्स्वरेणाह्वानमर्थिनाम् । कामधुक् अद्रिश्च उत्क्षिप्तहस्ताकारैर्दुमैः पतत्त्रिणां स्वनैश्च तथा लक्ष्यत इत्यर्थः । व्रजद्भिर्मातङ्गैः गजैः व्रजन्तमिव । निर्झराणां ध्वनिभिः गृणन्तं भाषमाणमिव स्थितम् ॥ १३ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 उद्धस्तैर् उन्नत-शाखैर् द्रुमैर् द्विजान् पक्षिण आह्वयन्तम् इव । लोके हि हस्तम् उत्क्षिप्योच्चैः स्वरेणाऽऽह्वानम् अर्थिनां कुर्वन्ति । अद्रिश् चोत्क्षिप्त-हस्ताकारैर् द्रुमैस् तत् रत्य्-अपक्षिस्वनैश् च तथा लक्ष्यत इत्य् अर्थः । व्रजद्भिर् मातङ्गैर् व्रजन्तम् इव निर्झर-ध्वनिभिर् गृणन्तं भाषमाणम् इव ॥१३॥
@@ -891,14 +1066,35 @@ By its trees that yielded every object of desire, it seemed to welcome the birds
 इत्य् अर्थ इति । अत्र कैलासस्य तद्वासस्थानस्याप्यर्थिमनोरथपूरकत्वकथनेन शिवस्य तथात्वं तु कैमुत्यन्यायसिद्धम् इति ध्वनितम् ॥१३॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+व्रजन्तमित्यर्द्धम् ॥ व्रजद्भिर्मातङ्गैर्र्वजन्तमिव निर्झरध्वनिभिर्गृणन्तं भाषमाणमिव ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+उद्धस्तैः उन्नतशाखैः, कामदुघैः द्रुमैश्च द्विजान् पक्षिण आह्वयन्तमिव स्थितम् । लोके हि हस्तमुत्क्षिप्य उच्चैस्स्वरेणाह्वानमर्थिनाम् । कामधुक् अद्रिश्च उत्क्षिप्तहस्ताकारैर्दुमैः पतत्त्रिणां स्वनैश्च तथा लक्ष्यत इत्यर्थः । व्रजद्भिर्मातङ्गैः गजैः व्रजन्तमिव । निर्झराणां ध्वनिभिः गृणन्तं भाषमाणमिव स्थितम् ॥ १३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 उद्धस्तैर् उद्गतैर् हस्तैर् इव काम-दुघैर् द्रुमैर् द्विजान् पक्षिणोऽतिथीन् ब्राह्मणान् इव आह्वयन्तम् । व्रजद्भिर् मातङ्गैर् व्रजन्तम् इव गृणद्भिर् निर्झरैर् गृणन्तम् इव मधुरं भाषणम् ॥१३॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-व्रजन्तमित्यर्द्धम् ॥ व्रजद्भिर्मातङ्गैर्र्वजन्तमिव निर्झरध्वनिभिर्गृणन्तं भाषमाणमिव ।
+*āhvayantam* — calling; *iva* — as if; *ut*-*hastaiḥ* — with upraised hands (branches); *dvijān* — the birds; *kāma*-*dughaiḥ* — yielding desires; *drumaiḥ* — with trees; *vrajantam* — moving; *iva* — as if; *mātaṅgaiḥ* — by elephants; *gṛṇantam* — resounding; *iva* — as if; *nirjharaiḥ* — by the waterfalls.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**There are tall trees with straight branches that appear to call the sweet birds, and when herds of elephants pass through the hills, it appears that the Kailāsa Hill moves with them. When the waterfalls resound, it appears that Kailāsa Hill does also.**
+</details>
 </details>
 </details>
 
@@ -911,8 +1107,6 @@ By its trees that yielded every object of desire, it seemed to welcome the birds
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -930,24 +1124,40 @@ _________________
 मन्दार, पारिजात, सरल, तमाल, शाल, ताड़, कचनार, असन और अर्जुनके वृक्षोंसे वह पर्वत बड़ा ही सुहावना जान पड़ता है॥ १४॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-मन्दारादिभिर्वृक्षविशेषैः उपशोभितम् ॥ १४ ॥
-</details>
-
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 मन्दारैः पुष्पद्रुमैः । पारिभद्रैः । सरलैर्देवदारुभिः । तमालैस्तापिच्छैः । शालैः सर्जैः । तालैस्तृणराजैः । कोविदारैः कांचनारकैः । असनैः प्रियकपुष्पैः । अर्जुनैः ककुभैः ॥१४॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+मन्दारैरिति पञ्चकम् ॥ मन्दारपारिजातादिभिर्वृत्तैरुपशोभितं स्वर्णार्णैः सुवर्णवर्णैः शतपत्रैः पुष्पप्रधानगुल्मभेदैः वीरः करवीरः वेणुका एला जातिर्मांलती । वररेणुकेति वा पाठः । अन्यैश्च द्रुमजातिभिः अवान्तरभेदसामान्यैः अन्यैरिति पुंस्त्वमार्षम् । चूताम्रयोर्नीपकदम्बयोरवान्तरजातिभेदः । वेणुकीचकयोश्च सरन्ध्रनीरन्ध्रत्वाभ्यां स्फुटमन्यत् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+मन्दारादिभिर्वृक्षविशेषैः उपशोभितम् ॥ १४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 मण्डारादिभिर् मण्डितम् ॥१४॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-मन्दारैरिति पञ्चकम् ॥ मन्दारपारिजातादिभिर्वृत्तैरुपशोभितं स्वर्णार्णैः सुवर्णवर्णैः शतपत्रैः पुष्पप्रधानगुल्मभेदैः वीरः करवीरः वेणुका एला जातिर्मांलती । वररेणुकेति वा पाठः । अन्यैश्च द्रुमजातिभिः अवान्तरभेदसामान्यैः अन्यैरिति पुंस्त्वमार्षम् । चूताम्रयोर्नीपकदम्बयोरवान्तरजातिभेदः । वेणुकीचकयोश्च सरन्ध्रनीरन्ध्रत्वाभ्यां स्फुटमन्यत् ।
+*mandāraiḥ* — with *mandāras*; *pārijātaiḥ* — with *pārijātas*; *ca* — and; *saralaiḥ* — with *saralas*; *ca* — and; *upaśobhitam* — decorated; *tamālaiḥ* — with *tamāla* trees; *śāla*-*tālaiḥ* — with *śālas* and *tālas*; *ca* — and; *kovidāra*-*āsana*-*arjunaiḥ* — *kovidāras, āsanas* (*vijaya-sāras*) and *arjuna* trees (*kāñcanārakas*); *cūtaiḥ* — with *cūtas* (a species of mango); *kadambaiḥ* — with *kadambas*; *nīpaiḥ* — with *nīpas* (*dhūli-kadambas*); *ca* — and; *nāga*-*punnāga*-*campakaiḥ* — with *nāgas, punnāgas* and *campakas*; *pāṭala*-*aśoka*-*bakulaiḥ* — with *pāṭalas, aśokas* and *bakulas*; *kundaiḥ* — with *kundas*; *kurabakaiḥ* — with *kurabakas*; *api* — also.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The whole of Kailāsa Hill is decorated with various kinds of trees, of which the following names may be mentioned: mandāra, pārijāta, sarala, tamāla, tāla, kovidāra, āsana, arjuna, āmra-jāti \[mango\], kadamba, dhūli-kadamba, nāga, punnāga, campaka, pāṭala, aśoka, bakula, kunda and kurabaka. The entire hill is decorated with such trees, which produce flowers with fragrant aromas.**
+</details>
 </details>
 </details>
 
@@ -961,8 +1171,6 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-
-
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 चूतैः कदम्बै[^m20]र्नीपैश्च नागपुन्नागचम्पकैः।  
@@ -972,11 +1180,6 @@ _________________
 _________________
 चूतैः कदम्बैर्नीपैश्च नागपुन्नागचम्पकैः ।  
 पाटलाशोकबकुलैः कुन्दैः कुरबकैरपि ॥
-</details>
-
-<details><summary>वीरराघवः</summary>
-
-चूतैराम्रविशेषैः ॥ १५ ॥
 </details>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
@@ -989,9 +1192,20 @@ _________________
 नागो नागकेसरः । पुन्नागः सुरवल्लभः । कुरबकैस्तिलकैः ॥१५॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+चूतैराम्रविशेषैः ॥ १५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 चूताम्रयोर् नीप-कदम्बयोर् अप्य् अवान्तर-जाति-भेदः । वेणु-कीचकयोश् च नीरन्ध्र-सरन्ध्रत्वेन ॥१५॥
+</details>
 </details>
 </details>
 
@@ -1004,8 +1218,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -1032,11 +1244,6 @@ _________________
 आ रजतगिरियु रमणीयवाद मन्दार, पारिजात, सरळ, तमाल, साल, ताल, कोविदार, असन, अर्जुन, चूत, कदम्ब, नीप, नाग, पुन्नाग, चम्पक, पाटल, अशोक, बकुळ, कुन्द, कुरवक, स्वर्णवर्णद शतपत्र मुन्ताद वृक्षगळिन्दलू, एला, मालती, रेणुक, जाजि, कुब्जक, मल्लिका, माधवी मुन्ताद बळ्ळिगळिन्दलू, हॆच्चागि शोभिसुत्तित्तु. ॥14-16॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-स्वर्णशतपत्रैः सुवर्णवर्णैः कुशेशयैः कुन्दादिभिर्लताविशेषैश्च मण्डितम् । रेणुका एला, जातिर्मालती ॥ १६ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 स्वर्णार्णैः स्वर्ण-वर्णैः शत-पत्रैर् मण्डितम् । रेणुक-जातिभिर् इत्य् अत्र रेणुका एला । जातिर् मालती ॥१६॥
@@ -1047,6 +1254,16 @@ _________________
 वरः करवीरः । कुब्जकैः कुङ्कुमतरुभिः । माधवी वासन्ती । अत्र संस्कृताधिकारित्वात्पर्यायान्तरम् एवोक्तमपभ्रंशानां नानत्वात्तैर्बोधनस्याशक्यत्वात् ॥१६॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+स्वर्णशतपत्रैः सुवर्णवर्णैः कुशेशयैः कुन्दादिभिर्लताविशेषैश्च मण्डितम् । रेणुका एला, जातिर्मालती ॥ १६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 स्वर्णार्णेति । अर्णो वर्णः ॥१६॥
@@ -1055,6 +1272,17 @@ _________________
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 रेणुक-जातिभिर् इति रेणुका एला । जातिर् मालती ॥१६॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*svarṇārṇa* — golden-colored; *śata*-*patraiḥ* — with lotuses; *ca* — and; *vara*-*reṇuka*-*jātibhiḥ* — with *varas, reṇukas* and *mālatīs*; *kubjakaiḥ* — with *kubjakas*; *mallikābhiḥ* — with *mallikās*; *ca* — and; *mādhavībhiḥ* — with *mādhavīs*; *ca* — and; *maṇḍitam* — decorated.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**There are other trees also which decorate the hill, such as the golden lotus flower, the cinnamon tree, mālatī, kubja, mallikā and mādhavī.**
+</details>
 </details>
 </details>
 
@@ -1068,17 +1296,10 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-
-
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 पनसोदुम्बराश्वत्थप्लक्षन्यग्रोधहिङ्गुभिः।  
 भूर्जैरोषधिभिः पूगै राजपूगैश्च जम्बुभिः॥ १७ ॥
-</details>
-
-<details><summary>वीरराघवः</summary>
-
-पनसादिभिर्दुमैः ॥ १७ ॥
 </details>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
@@ -1086,9 +1307,30 @@ _________________
 पनसः प्रकाण्डोद्भूतमहाफलवृक्षविशेषः । उदुंबरो जन्तुफलः । अश्वत्थश्चलदलः । प्लक्षः पर्कटी । न्यग्रोधो बटः । हिङ्गू रामठवृक्षः । भूर्जैर्भूर्जपत्रैः । औषधीभिः सौभांजनादिवृक्षैः ॥१७॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+पनसादिभिर्दुमैः ॥ १७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 हिङ्गुर् अत्र कराञ्ज-तुल्यो वृक्ष-विशेषः ॥१७॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*panasa*-*udumbara*-*aśvattha*-*plakṣa*-*nyagrodha*-*hiṅgubhiḥ* — with *panasas* (jackfruit trees), *udumbaras, aśvatthas, plakṣas, nyagrodhas* and trees producing asafetida; *bhūrjaiḥ* — with *bhūrjas*; *oṣadhibhiḥ* — with betel-nut trees; *pūgaiḥ* — with *pūgas*; *rājapūgaiḥ* — with *rājapūgas*; *ca* — and; *jambubhiḥ* — with *jambus.*.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Kailāsa Hill is also decorated with such trees as kata, jackfruit, julara, banyan trees, plakṣas, nyagrodhas and trees producing asafetida. Also there are trees of betel nuts and bhūrja-patra, as well as rājapūga, blackberries and similar other trees.**
+</details>
 </details>
 </details>
 
@@ -1101,8 +1343,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -1129,14 +1369,6 @@ _________________
 पनस, औदुम्बर, अश्वत्थ, प्लक्ष, न्यग्रोध, हिङ्गु, भूर्ज, पूग, राजपूग, जम्बू, खर्जूर, आम्रातक, आम्र, प्रियाळु, मधुक, इङ्गुद, वेणु, कीचक मुन्ताद वृक्ष-औषधि-वनस्पतिगळिन्द नोडुववर कण्मनगळन्नु सॆळॆयुत्तित्तु. ॥17-18॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तथान्यैश्च द्रुमजातिभिः द्रमुसामान्यैः । वेणुकीचकैश्च राजितं मण्डितं, नीरन्ध्रसरन्ध्रत्वेन वेणुकीचकयोः भे[^v4]दः ॥ १८ ॥
-
-[^v4]: A,B,T add द्रुमजातिभिरित्यत्र जातिरवान्तरभेदसामान्यम् ।
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 द्रुम-जातिभिर् इत्य् अत्र जातिर् अवान्तर-भेद-सामान्वयम् ।
@@ -1145,6 +1377,30 @@ _________________
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 आम्रातकः विदुलः । प्रियालो राजादनम् । मधुको मधूकः । इङ्गुदी तापसतरुः । अवान्तरभेदसामान्यमवान्तरजातिः ॥१८॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तथान्यैश्च द्रुमजातिभिः द्रमुसामान्यैः । वेणुकीचकैश्च राजितं मण्डितं, नीरन्ध्रसरन्ध्रत्वेन वेणुकीचकयोः भे[^v4]दः ॥ १८ ॥
+
+[^v4]: A,B,T add द्रुमजातिभिरित्यत्र जातिरवान्तरभेदसामान्यम् ।
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*kharjūra*-*āmrātaka*-*āmra*-*ādyaiḥ* — with *kharjūras, āmrātakas, āmras* and others; *priyāla*-*madhuka*-*iṅgudaiḥ* — with *priyālas, madhukas* and *iṅgudas*; *druma*-*jātibhiḥ* — with varieties of trees; *anyaiḥ* — other; *ca* — and; *rājitam* — decorated; *veṇu*-*kīcakaiḥ* — with *veṇus* (bamboos) and *kīcakas* (hollow bamboos).
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**There are mango trees, priyāla, madhuka and iṅguda. Besides these there are other trees, like thin bamboos, kīcaka and varieties of other bamboo trees, all decorating the tract of Kailāsa Hill.**
+</details>
 </details>
 </details>
 
@@ -1157,8 +1413,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -1181,15 +1435,6 @@ _________________
 अदर सरोवरगळल्लि अरळि आडुत्तिरुव कुमुद, कन्नैदिलॆ, कल्हार, शतपत्र मुन्ताद कमल पुष्पकदम्बगळल्लि कुळितु हंस-सारस-कारण्ड मुन्ताद जलपक्षिगळु हिण्डु-हिण्डागि कलरवमाडुवुदरिन्द अवु शोभिसुत्तिद्दवु. ॥19॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-कुमुदादिसमृद्धिभिः शतपत्राणां स्वर्णवर्णा[^v5]नां ऋद्धिभिः राजितं, नलिनीषु सरस्सु कलं मधुरं यथा भवति तथा कूजद्भिः 
-खगबृन्दैः पक्षिसङ्घैरुपशोभितम् ॥ १९ ॥
-
-[^v5]: A,B,T add वनानां
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 कुमुदादि-समृद्धिभिर् हेतुभिर् नलिनीषु सरःसु कलं मधुरं यथा भवत्य् एवं कूजन्ति यानि पक्षि-वृन्दानि तैर् उपशोभितम् ॥१९॥
@@ -1200,14 +1445,39 @@ _________________
 कुमुदाद्याः कमलजातयस्ताभिः । वनर्द्धिभिर्जलसमृद्धिभिः । यद् वा, । कुमुदादिवनानां समूहानां समृद्धिभिराधिक्यैः वनं नपुंसकं नीरे समूहालयकानने इति कोशात् ॥१९॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+कुमुदेति ॥ कुमुदोत्पलादिसमृद्धिभिर्हेतुभिर्नलिनीषु सरःसु कलं मधुरं यथा भवति तथा कूजन्ति यानि खगानां
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+कुमुदादिसमृद्धिभिः शतपत्राणां स्वर्णवर्णा[^v5]नां ऋद्धिभिः राजितं, नलिनीषु सरस्सु कलं मधुरं यथा भवति तथा कूजद्भिः 
+खगबृन्दैः पक्षिसङ्घैरुपशोभितम् ॥ १९ ॥
+
+[^v5]: A,B,T add वनानां
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 नलिनीषु सरःसु ॥१९॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-कुमुदेति ॥ कुमुदोत्पलादिसमृद्धिभिर्हेतुभिर्नलिनीषु सरःसु कलं मधुरं यथा भवति तथा कूजन्ति यानि खगानां
+*kumuda* — *kumuda*; *utpala* — *utpala*; *kahlāra* — *kahlāra*; *śatapatra* — lotuses; *vana* — forest; *ṛddhibhiḥ* — being covered with; *nalinīṣu* — in the lakes; *kalam* — very sweetly; *kūjat* — whispering; *khaga* — of birds; *vṛnda* — groups; *upaśobhitam* — decorated with; *mṛgaiḥ* — with deer; *śākhā*-*mṛgaiḥ* — with monkeys; *kroḍaiḥ* — with boars; *mṛga*-*indraiḥ* — with lions; *ṛkṣa*-*śalyakaiḥ* — with *ṛkṣas* and *śalyakas*; *gavayaiḥ* — with forest cows; *śarabhaiḥ* — with forest asses; *vyāghraiḥ* — with tigers; *rurubhiḥ* — with small deer; *mahiṣa*-*ādibhiḥ* — with buffalo, etc.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**There are different kinds of lotus flowers, such as kumuda, utpala and śatapatra. The forest appears to be a decorated garden, and the small lakes are full of various kinds of birds who whisper very sweetly. There are many kinds of other animals also, like deer, monkeys, boars, lions, ṛkṣas, śalyakas, forest cows, forest asses, tigers, small deer, buffalo and many other animals, who are fully enjoying their lives.**
+</details>
 </details>
 </details>
 
@@ -1221,8 +1491,6 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-
-
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
 मृगैः शाखामृगैः क्रोडैर्मृगेन्द्रैर्ऋक्षशल्यकैः।  
@@ -1234,11 +1502,6 @@ _________________
 गवयैः शरभैर्व्याघ्रै रुरुभिर्महिषादिभिः ॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-मृगादिभिर्निर्जुष्टं निषेवितम् ॥ २० ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 मृगादिभिर् निर्जुष्टं निषेवितम् । पूर्वं मृग-गणाः शृङ्ग-विशेषणत्वेनोक्ता इदानीं स्वातन्त्र्येणेत्य् अपौनरुक्त्यम् ॥२०॥
@@ -1248,6 +1511,21 @@ _________________
 
 शाखामृगा वानराः । क्रोडा वराहाः । मृगेन्द्राः सिंहाः । ऋक्षा भल्लूकाः । शल्यकाः कण्टकबराहाः । गवया वनगावः । आदिना शरभादयो ग्राह्याः ॥२०॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+मृगैरिति ॥ मृगादिभिर्निर्जुष्टं सेवितं पूर्वं मृगगणाः शृङ्गविशेषणत्वेनोक्ताः इदानीं स्वातन्त्र्येणेत्यपौनरुक्त्यम् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+मृगादिभिर्निर्जुष्टं निषेवितम् ॥ २० ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -1266,10 +1544,6 @@ _________________
 
 नाभिः कस्तूरी-मृगः । कदली-समूहैः संरुद्धानि आवृतानि नलिनीनां पुलिनानि तैः श्रीः शोभा यत्र तम् ॥२०॥
 </details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-मृगैरिति ॥ मृगादिभिर्निर्जुष्टं सेवितं पूर्वं मृगगणाः शृङ्गविशेषणत्वेनोक्ताः इदानीं स्वातन्त्र्येणेत्यपौनरुक्त्यम् ।
 </details>
 </details>
 
@@ -1282,8 +1556,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau (vv. 20–21)</summary>
 
@@ -1309,11 +1581,6 @@ _________________
 कदलीषण्डसंरुद्ध नलिनीपुलिनश्रियम् ॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-कर्णौर्णैः गोकर्णाख्यैः ऊर्णामृगैः एकपदैः अश्वमुख्यैश्च, मृगनाभिभिः कस्तूरीमृगैश्च नितरां जुष्टं कदलीषण्डैः संरुद्धान्यावृतानि नलिनीनां कमलाकराणां पुलिनानि तैः श्रीः शोभा यस्मिन् तम् ॥ २१ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 नाभिभिः कस्तूरी-मृगैः कदली-षण्डैः संरुद्धान्यावृतानि नलिनीनां पुलिनानि तैः श्रीः शोभा यस्मिन् ॥२१॥
@@ -1324,9 +1591,30 @@ _________________
 शाखामृगा वानराः । क्रोडा वराहाः । मृगेन्द्राः सिंहाः । ऋक्षा भल्लूकाः । शल्यकाः कण्टकबराहाः । गवया वनगावः । आदिना शरभादयो ग्राह्याः ॥२१॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+कर्णौर्णैः गोकर्णाख्यैः ऊर्णामृगैः एकपदैः अश्वमुख्यैश्च, मृगनाभिभिः कस्तूरीमृगैश्च नितरां जुष्टं कदलीषण्डैः संरुद्धान्यावृतानि नलिनीनां कमलाकराणां पुलिनानि तैः श्रीः शोभा यस्मिन् तम् ॥ २१ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 पुण्यं तु चार्व् अपि इत्य् अमरः । चारुत्वं तत्र सौगन्धिक-प्रायम् एवेति तथा तैर् व्याख्यातम् । अतो मन्वन्तरान्तरेऽपि गङ्गाया आगमनं प्रकारान्तरेण ज्ञेयं मध्य-पद-लोपश् च ज्ञेयः ॥२१॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*karṇāntra* — by the *karṇāntra*; *ekapada* — the *ekapada*; *aśvāsyaiḥ* — by the *aśvāsya*; *nirjuṣṭam* — fully enjoyed; *vṛka*-*nābhibhiḥ* — by the *vṛka* and *nābhi,* or *kastūrī* deer; *kadalī* — of banana trees; *khaṇḍa* — with groups; *saṁruddha* — covered; *nalinī* — of small lakes filled with lotus flowers; *pulina* — with the sandy banks; *śriyam* — very beautiful.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**There are varieties of deer, such as karṇāntra, ekapada, aśvāsya, vṛka and kastūrī, the deer which bears musk. Besides the deer there are many banana trees which decorate the small hillside lakes very nicely.**
+</details>
 </details>
 </details>
 
@@ -1339,8 +1627,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1361,17 +1647,6 @@ It was surrounded by the Ganges whose waters are highly perfumed by Pārvati's a
 वहाँ जहाँ-तहाँ हरिन, वानर, सूअर, सिंह, रीछ, साही, नीलगाय, शरभ, बाघ, कृष्णमृग, भैंसे, कर्णान्त्र, एकपद, अश्वमुख, भेड़िये और कस्तूरी-मृग घूमते रहते हैं तथा वहाँके सरोवरोंके तट केलोंकी पंक्तियोंसे घिरे होनेके कारण बड़ी शोभा पाते हैं। उसके चारों ओर नन्दा नामकी नदी बहती है, जिसका पवित्र जल देवी सतीके स्नान करनेसे और भी पवित्र एवं सुगन्धित हो गया है। भगवान् भूतनाथके निवासस्थान उस कैलासपर्वतकी ऐसी रमणीयता देखकर देवताओंको बड़ा आश्चर्य हुआ॥ २०—२२॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-स्नानेन पुण्यकरं पुण्यसम्पाद[^v6]कम् उदकं यस्यां तया, सत्याः निर्मलया नन्दया गङ्ग[^v7]या परिवेष्टितम् । भूतेशस्य रुद्रस्य गिरिं 
-कैलासं विलोक्य देवाः विस्मयं ययुः प्रापुः ॥ २२ ॥
-
-[^v6]: A नम्
-
-[^v7]: W adds परीतं
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 नन्दया गङ्गया पर्यस्तं परिवेष्टितम् । सत्या भवान्याः स्नानेन पुण्यतरम् अति-सुगन्धम् उदकं यस्याम् ॥२२॥
@@ -1380,16 +1655,6 @@ It was surrounded by the Ganges whose waters are highly perfumed by Pārvati's a
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 पुण्यं धर्मे शोभने च सुगन्धे सुकृतौ जले इति कोशात् ॥२२॥
-</details>
-
-<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
-
-विलोक्येति सार्धकम् ॥२२॥
-</details>
-
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-नन्दया गङ्गया पर्यन्तं परिवेष्टितम् । सत्या रुद्राण्याः स्नानेन पुण्यतरम् उदकं यस्याः तया ॥२१॥
 </details>
 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
@@ -1404,6 +1669,48 @@ It was surrounded by the Ganges whose waters are highly perfumed by Pārvati's a
 
 विलोक्येत्यर्द्धम् ॥ एवंभूतमतिशयशोभायुक्तं भूतानामीशस्य महादेवस्य गिरिं कैलासं विलोक्य दृष्ट्वा विबुधाः देवाः विस्मयं ययुः ।
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+स्नानेन पुण्यकरं पुण्यसम्पाद[^v6]कम् उदकं यस्यां तया, सत्याः निर्मलया नन्दया गङ्ग[^v7]या परिवेष्टितम् । भूतेशस्य रुद्रस्य गिरिं 
+कैलासं विलोक्य देवाः विस्मयं ययुः प्रापुः ॥ २२ ॥
+
+[^v6]: A नम्
+
+[^v7]: W adds परीतं
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+विलोक्येति सार्धकम् ॥२२॥
+</details>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+नन्दया गङ्गया पर्यन्तं परिवेष्टितम् । सत्या रुद्राण्याः स्नानेन पुण्यतरम् उदकं यस्याः तया ॥२१॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*paryastam* — surrounded; *nandayā* — by the Nandā; *satyāḥ* — of Satī; *snāna* — by the bathing; *puṇya*-*tara* — especially favored; *udayā* — with water; *vilokya* — after seeing; *bhūta*-*īśa* — of Bhūteśa (the lord of the ghosts, Lord Śiva); *girim* — the mountain; *vibudhāḥ* — the demigods; *vismayam* — wonder; *yayuḥ* — obtained.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**There is a small lake named Alakanandā in which Satī used to take her bath, and that lake is especially auspicious. All the demigods, after seeing the specific beauty of Kailāsa Hill, were struck with wonder at the great opulence to be found there.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+According to the commentary called *Śrī-Bhāgavata-candra-candrikā,* the water in which Satī used to bathe was Ganges water. In other words, the Ganges flowed through the Kailāsa-parvata. There is every possibility of accepting such a statement because Ganges water also flows from the hair of Lord Śiva. Since Ganges water rests on the head of Lord Śiva and then flows to the other parts of the universe, it is quite possible that the water in which Satī bathed, which was certainly very nicely scented, was Ganges water.
+</details>
+</details>
 </details>
 
 #### श्लोक-२३
@@ -1415,8 +1722,6 @@ It was surrounded by the Ganges whose waters are highly perfumed by Pārvati's a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1442,13 +1747,6 @@ There they saw the famous and beautiful city of Alakā as well as the garden cal
 अल्लि अवरु अलका ऎम्ब रमणीयवाद नगरियन्नु मत्तु सुगन्धवन्नु हरडुव सौगन्धिकवॆम्ब कमलगळु अरळिरुव सौगन्धिक वनवन्नु नोडिदरु. ॥23॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-ते देवाः तत्र गिरौ तस्य रुद्रस्य अलकां नाम अलकेति प्रसिद्धां रमणीयां पुरीं सौगन्धिकाख्यं वनं चापि ददृशुः । 
-सौगन्धिकनाम्नोऽन्वर्थतामाह - यत्र वने सौगन्धिकं नाम पङ्कजं भवति । जातावेकवचनम् ॥ २३ ॥
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 तत्र गिरौ वनं च ददृशुः । यत्र वने तन्-नाम सौगन्धिकं पङ्कजं भवति । जाताव् एक-वचनम् ॥२३॥
@@ -1459,9 +1757,37 @@ There they saw the famous and beautiful city of Alakā as well as the garden cal
 पङ्कजानि सन्ति सौगन्धिकाख्यानि मानससरोवरीयकमलजातीनीत्य् अर्थः ॥२३॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+ते देवाः तत्र गिरौ तस्य रुद्रस्य अलकां नाम अलकेति प्रसिद्धां रमणीयां पुरीं सौगन्धिकाख्यं वनं चापि ददृशुः । 
+सौगन्धिकनाम्नोऽन्वर्थतामाह - यत्र वने सौगन्धिकं नाम पङ्कजं भवति । जातावेकवचनम् ॥ २३ ॥
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 तन्-नाम सौगन्धिकं नाम पङ्कजं भवति । जाताव् एक-वचनम् ॥२३॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*dadṛśuḥ* — saw; *tatra* — there (in Kailāsa); *te* — they (the demigods); *ramyām* — very attractive; *alakām* — Alakā; *nāma* — known as; *vai* — indeed; *purīm* — abode; *vanam* — forest; *saugandhikam* — Saugandhika; *ca* — and; *api* — even; *yatra* — in which place; *tat*-*nāma* — known by that name; *paṅkajam* — species of lotus flowers.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Thus the demigods saw the wonderfully beautiful region known as Alakā in the forest known as Saugandhika, which means “full of fragrance.” The forest is known as Saugandhika because of its abundance of lotus flowers.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Sometimes Alakā is known as Alakā-purī, which is also the name of the abode of Kuvera. Kuvera’s abode, however, cannot be seen from Kailāsa. Therefore the region of Alakā referred to here is different from the Alakā-purī of Kuvera. According to Vīrarāghava Ācārya, *alakā* means “uncommonly beautiful.” In the region of Alakā that the demigods saw, there is a type of lotus flower known as Saugandhika that distributes an especially fragrant scent.
+</details>
 </details>
 </details>
 
@@ -1474,8 +1800,6 @@ There they saw the famous and beautiful city of Alakā as well as the garden cal
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1498,14 +1822,6 @@ Along the outskirts of the city flow the two rivers Nandā and Alakanandā which
 आ नगरिय हॊरभागदल्लि तीर्थपादनाद श्रीहरिय चरणधूळिय संयोगदिन्द अत्यन्त पवित्रवागिरुव नन्दा मत्तु अलकनन्दा ऎम्ब ऎरडु नदिगळु हरियुत्तिवॆ. ॥24॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-पुरीं वर्णयति - **नन्दा** चेति चतुर्भिः । पुरः पुरात् [^v8]बाह्यतः बाह्ये नन्दा अलकनन्दा चेति द्वे सरितौ भवतः । सरितौ विशिनष्टि सार्धद्वयेन । तीर्थपादस्य हरेः पदाम्भोजरजसा अतीवात्यन्तं पावने भगवत्पदाम्भोजरजोयुक्तत्वात् अत्यन्तपावित्र्यकरे इत्यर्थः ॥ २४ ॥
-
-[^v8]: A,T omit बाह्यतः
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 पुरीं वर्णयति---नन्दा चेति चतुर्भिः । सरितौ पुरः पुराद् बाह्यतो भवतः । तीर्थ-पादस्य हरेः पादाम्भोज-रजसा ॥२४॥
@@ -1516,9 +1832,33 @@ Along the outskirts of the city flow the two rivers Nandā and Alakanandā which
 तीर्थौ तीर्थवत्पवित्रकरौ ध्यानार्चनादिना पादौ यस्य तस्य विष्णोः पदांभोजरजसा । एतेन भगीरथानयनात्पूर्वमप्यलकायां गङ्गासदृश्यौ नद्यावास्तां ते च भगीरथसङ्गमादतीव पावन्यावभूताम् इति ॥२४॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+पुरीं वर्णयति - **नन्दा** चेति चतुर्भिः । पुरः पुरात् [^v8]बाह्यतः बाह्ये नन्दा अलकनन्दा चेति द्वे सरितौ भवतः । सरितौ विशिनष्टि सार्धद्वयेन । तीर्थपादस्य हरेः पदाम्भोजरजसा अतीवात्यन्तं पावने भगवत्पदाम्भोजरजोयुक्तत्वात् अत्यन्तपावित्र्यकरे इत्यर्थः ॥ २४ ॥
+
+[^v8]: A,T omit बाह्यतः
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 पुरः पुराद् बाह्यतः सरितौ भवतः ॥२४॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*nandā* — the Nandā; *ca* — and; *alakanandā* — the Alakanandā; *ca* — and; *saritau* — two rivers; *bāhyataḥ* — outside; *puraḥ* — from the city; *tīrtha*-*pāda* — of the Supreme Personality of Godhead; *pada*-*ambhoja* — of the lotus feet; *rajasā* — by the dust; *atīva* — exceedingly; *pāvane* — sanctified.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**They also saw the two rivers named Nandā and Alakanandā. These two rivers are sanctified by the dust of the lotus feet of the Supreme Personality of Godhead, Govinda.**
+</details>
 </details>
 </details>
 
@@ -1531,8 +1871,6 @@ Along the outskirts of the city flow the two rivers Nandā and Alakanandā which
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1560,11 +1898,6 @@ _________________
 रतिविलासदिन्द आयासगॊण्ड देवतास्त्रीयरु तम्म निवास स्थानगळिन्द बन्दु आ नदिगळल्लि स्नामाडुत्ता, तम्म प्रियतमर मेलॆ नीरन्नॆरचुत्तिद्दरु. ॥25॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-हे क्षत्तः ! सुरस्त्रियः स्वधिष्ण्यतः स्वविमानेभ्यः अवरुह्य च रतिकर्शिताः विहारश्रान्ताः सत्यः ययोः सरितोर्विगाह्य स्वपुंसः स्वप्रियान् सिञ्चन्त्यः क्रीडन्ति जलक्रीडां कुर्वन्ति ॥ २५ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 ययोर् विगाह्य प्रविश्य क्रीडन्ति ॥२५॥
@@ -1575,9 +1908,39 @@ _________________
 ययोर्नन्दालकनन्दयोः । तयो रतिकर्शितद् एवस्त्रीपावनकर्तृत्वेन त्वाम् अपि पावयिष्यत इति मा दासीजत्वेनापावनशङ्कां कुर्वित्य् अभिप्रेत्याह---क्षत्तर् इति । त्वं तु व्यासोद्भूतत्त्वाच्छुद्ध एवेति भावः ॥२५॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+हे क्षत्तः ! सुरस्त्रियः स्वधिष्ण्यतः स्वविमानेभ्यः अवरुह्य च रतिकर्शिताः विहारश्रान्ताः सत्यः ययोः सरितोर्विगाह्य स्वपुंसः स्वप्रियान् सिञ्चन्त्यः क्रीडन्ति जलक्रीडां कुर्वन्ति ॥ २५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 ययोर् विगाह्य ॥२५॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yayoḥ* — in both of which (rivers); *sura*-*striyaḥ* — the celestial damsels along with their husbands; *kṣattaḥ* — O Vidura; *avaruhya* — descending; *sva*-*dhiṣṇyataḥ* — from their own airplanes; *krīḍanti* — they play; *puṁsaḥ* — their husbands; *siñcantyaḥ* — sprinkling with water; *vigāhya* — after entering (the water); *rati*-*karśitāḥ* — whose enjoyment has become diminished.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**My dear Kṣattā, Vidura, the celestial damsels come down to those rivers in their airplanes with their husbands, and after sexual enjoyment, they enter the water and enjoy sprinkling their husbands with water.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+It is understood that even the damsels of the heavenly planets are polluted by thoughts of sex enjoyment, and therefore they come in airplanes to bathe in the rivers Nandā and Alakanandā. It is significant that these rivers, Nandā and Alakanandā, are sanctified by the dust of the lotus feet of the Supreme Personality of Godhead. In other words, just as the Ganges is sacred because its water emanates from the toes of the Supreme Personality of Godhead, Nārāyaṇa, so whenever water or anything is in touch with devotional service to the Supreme Personality of Godhead, it is purified and spiritualized. The rules and regulations of devotional service are based on this principle: anything in touch with the lotus feet of the Lord is immediately freed from all material contamination.
+
+The damsels of the heavenly planets, polluted by thoughts of sex life, come down to bathe in the sanctified rivers and enjoy sprinkling water on their husbands. Two words are very significant in this connection. *Rati-karśitāḥ* means that the damsels become morose after sex enjoyment. Although they accept sex enjoyment as a bodily demand, afterwards they are not happy.
+
+Another significant point is that Lord Govinda, the Supreme Personality of Godhead, is described here as Tīrthapāda. *Tīrtha* means “sanctified place,” and *pāda* means “the lotus feet of the Lord.” People go to a sanctified place to free themselves from all sinful reactions. In other words, those who are devoted to the lotus feet of the Supreme Personality of Godhead, Kṛṣṇa, automatically become sanctified. The Lord’s lotus feet are called *tīrtha-pāda* because under their protection there are hundreds and thousands of saintly persons who sanctify the sacred places of pilgrimage. Śrīla Narottama dāsa Ṭhākura, a great *ācārya* of the Gauḍīya Vaiṣṇava *sampradāya,* advises us not to travel to different places of pilgrimage. Undoubtedly it is troublesome to go from one place to another, but one who is intelligent can take shelter of the lotus feet of Govinda and thereby be automatically sanctified as the result of his pilgrimage. Anyone who is fixed in the service of the lotus feet of Govinda is called *tīrtha-pāda;* he does not need to travel on various pilgrimages, for he can enjoy all the benefits of such travel simply by engaging in the service of the lotus feet of the Lord. Such a pure devotee, who has implicit faith in the lotus feet of the Lord, can create sacred places in any part of the world where he decides to remain: *tīrthī-kurvanti tīrthāni* (*Bhāg.* 1.13.10). The places are sanctified due to the presence of pure devotees; any place automatically becomes a place of pilgrimage if either the Lord or His pure devotee remains or resides there. In other words, such a pure devotee, who is engaged one hundred percent in the service of the Lord, can remain anywhere in the universe, and that part of the universe immediately becomes a sacred place where he can peacefully render service to the Lord as the Lord desires.
+</details>
 </details>
 </details>
 
@@ -1590,8 +1953,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1617,11 +1978,6 @@ And in these two rivers, the elephants who are not thirsty themselves drink and 
 स्नानमाडुवाग अवर स्तनगळ मेलिन केसरिय लेपवु तॊळॆदुहोद्दरिन्द आ नदिय नीरु हळदि यागुत्तित्तु. आ केसरमिश्रित नीरन्नु गन्धद आसॆयिन्द आनॆगळु बायारिकॆ इल्लदिद्दरू कुडियुत्ता, जॊतॆय हॆण्णानॆगळिगू कुडिसुत्तिद्दवु. ॥26॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-ययोः सरितोरम्भः वितृषोऽपि विगततृष्णा अपि गजाः गजीः करिणीः अम्भः पाययन्तः पानं कारयन्तः पिबन्ति । तत्र हेतुः - तासां सुरस्त्रीणां स्नानेन विश्रष्टं गलितं यन्नवं कुङ्कुमं तेन पिञ्जरं पीतवर्णम् ॥ २६ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 ययोर् अम्भो विगत-तृषोऽपि गजाः पिबन्ति । तत्र हेतुः---तासां सुर-स्त्रीणां स्नानेन विभ्रष्टं गलितं यन् नवं कुङ्कुमं तेन पिञ्जरं पीत-वर्णम् । गजीः करिणीः ॥२६॥
@@ -1632,9 +1988,30 @@ And in these two rivers, the elephants who are not thirsty themselves drink and 
 तत्र पाने कुङ्कुमसङ्गात्सुगन्धं सुवर्णं च वारि दृष्ट्वा पानलोलुपा आसन्न् इत्य् अर्थः ॥२६॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+ययोः सरितोरम्भः वितृषोऽपि विगततृष्णा अपि गजाः गजीः करिणीः अम्भः पाययन्तः पानं कारयन्तः पिबन्ति । तत्र हेतुः - तासां सुरस्त्रीणां स्नानेन विश्रष्टं गलितं यन्नवं कुङ्कुमं तेन पिञ्जरं पीतवर्णम् ॥ २६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 ययोर् अम्भो गजा विगत-तृषोऽपि पिबन्ति । तत्र हेतुः---तासां सुर-स्त्रीणां स्नानेन विभ्रष्टैर् नव-कुङ्कुमैः पिञ्जरं पीत-वर्णम् सुगन्धं च ॥२६॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yayoḥ* — in both of which rivers; *tat*-*snāna* — by the bathing of them (the damsels of the heavenly planets); *vibhraṣṭa* — fallen off; *nava* — fresh; *kuṅkuma* — with *kuṅkuma* powder; *piñjaram* — yellow; *vitṛṣaḥ* — not being thirsty; *api* — even; *pibanti* — drink; *ambhaḥ* — the water; *pāyayantaḥ* — causing to drink; *gajāḥ* — the elephants; *gajīḥ* — the female elephants.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**After the damsels of the heavenly planets bathe in the water, it becomes yellowish and fragrant due to the kuṅkuma from their bodies. Thus the elephants come to bathe there with their wives, the she-elephants, and they also drink the water, although they are not thirsty.**
+</details>
 </details>
 </details>
 
@@ -1647,8 +2024,6 @@ And in these two rivers, the elephants who are not thirsty themselves drink and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1676,11 +2051,6 @@ _________________
 अलकानगरिय मेलॆ चिन्न, बॆळ्ळि मत्तु बहुमूल्य मणिगळिन्द खचितवाद नूरारु विमानगळु विराजिसुत्तिवॆ. अवुगळल्लि अनेक यक्षपत्नियरु वासमाडुत्तिद्दरु. इवुगळ कारण आ विशालनगरियु मिञ्चु-मोडगळिन्द आवरिसल्पट्टिरुव आकाशदन्तॆ मॆरॆयुत्तिदॆ. ॥27॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-पुनः पुरीं विशिनष्टि - **तारेति** । तारं रूप्यं तारादिमयविमानानां शतैः सङ्कुलां पुण्यजनैः यातुधानैः तेषां स्त्रीभिश्च जुष्टां, तत्र दृष्टान्त: - तडिद्भिः मेघैः सहितं खमाकाशं यथेति । तत्र विमानानि - खमिव, पुण्यजनाः मेघा इव, तत्स्त्रियः तडित इव ॥ २७ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 तारं रूप्यम् । तारादि-मय-विमानानां शतैः सङ्कुलाम् । तडिद्भिः स्त्रीणां, घनैर् विमानानां, खेन पुर्याः सादृश्यम् ॥२७॥
@@ -1690,6 +2060,21 @@ _________________
 
 तारं रूप्ये न ना ताम्रे मौक्तिकात्युच्चशब्दयोः इति । महारत्नानि हीरकादीनि । सङ्कुलां व्याप्ताम् । पुण्यजना यक्षाः ॥२७॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तारेति ॥ तारं रूप्यं मुक्ता वा हेम सुवर्णं महारत्नानि माणिक्यादीनि तन्मयानां विमानानां शतैः संकुलां व्याप्तां पुण्यजना यक्षास्तेषां स्त्रीभिर्जुष्टां निषेवितां यथा सतडिद्घनं तडिद्भिर्घनैश्च सहितं खं शोभते तथा शोभिताम् । तडिद्भिः स्त्रीणां घनैर्विमानानामाकाशेन पुर्याः सादृश्यं ज्ञेयम् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+पुनः पुरीं विशिनष्टि - **तारेति** । तारं रूप्यं तारादिमयविमानानां शतैः सङ्कुलां पुण्यजनैः यातुधानैः तेषां स्त्रीभिश्च जुष्टां, तत्र दृष्टान्त: - तडिद्भिः मेघैः सहितं खमाकाशं यथेति । तत्र विमानानि - खमिव, पुण्यजनाः मेघा इव, तत्स्त्रियः तडित इव ॥ २७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -1701,9 +2086,20 @@ _________________
 तारो मुक्ता तडिद्भिः स्त्रीणां, घनैर् विमानानां, खेन पुर्याः सादृश्यम् ॥२७॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-तारेति ॥ तारं रूप्यं मुक्ता वा हेम सुवर्णं महारत्नानि माणिक्यादीनि तन्मयानां विमानानां शतैः संकुलां व्याप्तां पुण्यजना यक्षास्तेषां स्त्रीभिर्जुष्टां निषेवितां यथा सतडिद्घनं तडिद्भिर्घनैश्च सहितं खं शोभते तथा शोभिताम् । तडिद्भिः स्त्रीणां घनैर्विमानानामाकाशेन पुर्याः सादृश्यं ज्ञेयम् ।
+*tāra*-*hema* — of pearls and gold; *mahā*-*ratna* — valuable jewels; *vimāna* — of airplanes; *śata* — with hundreds; *saṅkulām* — crowded; *juṣṭām* — occupied, enjoyed; *puṇyajana*-*strībhiḥ* — by the wives of the Yakṣas; *yathā* — as; *kham* — the sky; *sa*-*taḍit*-*ghanam* — with the lightning and the clouds.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The airplanes of the heavenly denizens are bedecked with pearls, gold and many valuable jewels. The heavenly denizens are compared to clouds in the sky decorated with occasional flashes of electric lightning.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The airplanes described in this verse are different from the airplanes of which we have experience. In the *Śrīmad-Bhāgavatam* and all the Vedic literatures, there are many descriptions of *vimāna,* which means “airplanes.” On different planets there are different kinds of airplanes. On this gross planet earth, there are airplanes run by machine, but on other planets the airplanes are run not by machine but by mantric hymns. They are also used especially for enjoyment by the denizens of the heavenly planets so that they can go from one planet to another. On other planets which are called Siddhalokas, the denizens can travel from one planet to another without airplanes. The beautiful airplanes from the heavenly planets are compared here to the sky because they fly in the sky; the passengers are compared to the clouds. The beautiful damsels, the wives of the denizens of the heavenly planets, are compared to lightning. In summation, the airplanes with their passengers which came from higher planets to Kailāsa were very pleasant to look at.
+</details>
 </details>
 </details>
 
@@ -1716,8 +2112,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1743,6 +2137,18 @@ _________________
 यक्षराज कुबेरन राजधानियाद आ अलकापुरियन्नु हिन्दॆ हाकि देवतॆगळु सौगन्धिकवनक्कॆ बन्दरु. अदु बण्ण-बण्णद हण्णु-हूवु मत्तु पत्रॆगळिन्द कूडिद अनेक कल्पवृक्षगळिन्द सुशोभितवागित्तु. ॥28॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+यक्षेश्वर-पुरीं हित्वाऽतिक्रम्य तद् वनं च दृष्ट्वा ते देवा आराद् दूराद् वटं ददृशुर् इति चतुर्थेनान्वयः । कथं-भूतं वनम् ? चित्राणि माल्यानि फलानि छदाश् च पत्राणि येषु तैर् द्रुमैर् हृद्यं सुख-करम् ॥२८॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+हित्वेति चतुष्कम् ॥ एवंभूतां यक्षेश्वरस्य कुबेरस्य पुरीं हित्वा अतिक्रम्य तदतिरम्यत्वेन प्रसिद्धं सौगन्धिकं वनं च दृष्ट्वा ते देवादय आरात् दूरात् वटं ददृशुरिति चतुर्थेनान्वयः । तद्वनं वर्णयति । चित्राणि माल्यानि पुष्पाणि फलानि च्छदाः पर्णानि च येषु तैरेत एव कामदुघैर्हद्यं मनोहरम् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 एवम्भूतां यक्षेश्वरस्य कुबेरस्य पुरीमलकां हित्वा अतिक्रम्य तत्सौगन्धिकाख्यं वनं च दृष्ट्वा ते देवाः आरात् वटं ददृशुरिति चतुर्थेनान्वयः । कथम्भूतं वनम् ? चित्राणि माल्यानि मालायोग्यानि [^v9]पुष्पाकिसलयादीनि [^v10]परिच्छदानि क्रीडोपकरणानि येषु तैः, कामान् वर्षद्भिः द्रुमैः हृद्यं मनोहरम् ॥ २८ ॥
@@ -1752,20 +2158,29 @@ _________________
 [^v10]: फलच्छदानि इत्यस्य स्थाने परिच्छदानि इति वीरराघवसम्मतः पाठः
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-यक्षेश्वर-पुरीं हित्वाऽतिक्रम्य तद् वनं च दृष्ट्वा ते देवा आराद् दूराद् वटं ददृशुर् इति चतुर्थेनान्वयः । कथं-भूतं वनम् ? चित्राणि माल्यानि फलानि छदाश् च पत्राणि येषु तैर् द्रुमैर् हृद्यं सुख-करम् ॥२८॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 यक्षेश्वर-पुरीं वनं च हित्वा अतिक्रम्य ते देवा आराद् दूराद् वटं ददृशुर् इत्य् अन्वयः ॥२८॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-हित्वेति चतुष्कम् ॥ एवंभूतां यक्षेश्वरस्य कुबेरस्य पुरीं हित्वा अतिक्रम्य तदतिरम्यत्वेन प्रसिद्धं सौगन्धिकं वनं च दृष्ट्वा ते देवादय आरात् दूरात् वटं ददृशुरिति चतुर्थेनान्वयः । तद्वनं वर्णयति । चित्राणि माल्यानि पुष्पाणि फलानि च्छदाः पर्णानि च येषु तैरेत एव कामदुघैर्हद्यं मनोहरम् ।
+*hitvā* — passing over; *yakṣa*-*īśvara* — the lord of the Yakṣas (Kuvera); *purīm* — the abode; *vanam* — the forest; *saugandhikam* — named Saugandhika; *ca* — and; *tat* — that; *drumaiḥ* — with trees; *kāma*-*dughaiḥ* — yielding desires; *hṛdyam* — attractive; *citra* — variegated; *mālya* — flowers; *phala* — fruits; *chadaiḥ* — leaves.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**While traveling, the demigods passed over the forest known as Saugandhika, which is full of varieties of flowers, fruits and desire trees. While passing over the forest, they also saw the regions of Yakṣeśvara.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Yakṣeśvara is also known as Kuvera, and he is the treasurer of the demigods. In the descriptions of him in Vedic literature, it is stated that he is fabulously rich. It appears from these verses that Kailāsa is situated near the residential quarters of Kuvera. It is also stated here that the forest was full of desire trees. In *Brahma-saṁhitā* we learn about the desire tree which is found in the spiritual world, especially in Kṛṣṇaloka, the abode of Lord Kṛṣṇa. We learn here that such desire trees are also found in Kailāsa, the residence of Lord Śiva, by the grace of Kṛṣṇa. It thus appears that Kailāsa has a special significance; it is almost like the residence of Lord Kṛṣṇa.
+</details>
 </details>
 </details>
 
@@ -1778,8 +2193,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -1800,13 +2213,6 @@ _________________
 अदरल्लि कोगिलॆये मुन्ताद पक्षिगळ कलरववु मत्तु दुम्बिगळ झेङ्कारगळु ऎल्लॆडॆ केळि बरुत्तिद्दवु. राजहंसद परम प्रिय कमलकुसुमगळिन्द सुशोभितवाद अनेक सरोवरगळु इद्दवु. ॥29॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-रक्तकण्ठखगानां कोकिलपक्षिणाम् अनीकस्य समूहस्य स्वरैर्मण्डिताः षट्पदा यस्मिन्, कलहंसानां कुलस्य प्रेष्ठं खरदण्डानि 
-पद्मानि तैर्युक्ताः जलाशया यस्मिन् ॥ २९ ॥
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 रक्त-कण्ठ-खगानाम् अनीकस्य स्वरैर् मण्डिताः षट्-पदाः षट्-पद-स्वरा यस्मिन् । कल-हंसानां कुलस्य प्रेष्ठम् । खर-दण्डानि पद्मानि तैर् युक्ता जलाशया यस्मिन् ॥२९॥
@@ -1817,14 +2223,42 @@ _________________
 अलकान्तः प्रवेशे तद्वैचित्र्यदर्शनेन तत्स्थेन जनसंल्लापेन कालक्षेपे छिन्नदक्षदेहेन यज्ञानुसन्धानं दुष्करं स्याद् इति धिया तां पुरीं तद्वनञ्च हित्वा बहिरे व गच्छन्तस्ते देवा इति । माल्यानि पुष्पाणि । छदाः पत्राणि ॥२८-२९॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+रक्तकण्ठखगानां कोकिलानामनकस्य समूहस्य स्वरैर्मण्डिताः षट्पदा यस्मिन् कलहंसानां कुलस्य समूहस्य प्रेष्ठानि खरदण्डानि पद्मानि येषु ते जलाशयाः कासारादयो यत्र ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+रक्तकण्ठखगानां कोकिलपक्षिणाम् अनीकस्य समूहस्य स्वरैर्मण्डिताः षट्पदा यस्मिन्, कलहंसानां कुलस्य प्रेष्ठं खरदण्डानि 
+पद्मानि तैर्युक्ताः जलाशया यस्मिन् ॥ २९ ॥
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 रक्त-कण्ठ-खगानाम् अनीकस्य स्वरैर् मण्डिताः षट्-पदाः षट्-पद-स्वरा यस्मिन् । कल-हंस-कुल-प्रेष्ठानि खर-दण्डानि पद्मानि येषु ते जलाशया यस्मिंस् तत् ॥२९॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-रक्तकण्ठखगानां कोकिलानामनकस्य समूहस्य स्वरैर्मण्डिताः षट्पदा यस्मिन् कलहंसानां कुलस्य समूहस्य प्रेष्ठानि खरदण्डानि पद्मानि येषु ते जलाशयाः कासारादयो यत्र ।
+*rakta* — reddish; *kaṇṭha* — necks; *khaga*-*anīka* — of many birds; *svara* — with the sweet sounds; *maṇḍita* — decorated; *ṣaṭ*-*padam* — bees; *kalahaṁsa*-*kula* — of groups of swans; *preṣṭham* — very dear; *khara*-*daṇḍa* — lotus flowers; *jala*-*āśayam* — lakes.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**In that celestial forest there were many birds whose necks were colored reddish and whose sweet sounds mixed with the humming of the bees. The lakes were abundantly decorated with crying swans as well as strong-stemmed lotus flowers.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The beauty of the forest was intensified by the presence of various lakes. It is described herein that the lakes were decorated with lotus flowers and with swans who played and sang with the birds and the humming bees. Considering all these attributes, one can imagine how beautiful this spot was and how much the demigods passing through enjoyed the atmosphere. There are many paths and beautiful spots created by man on this planet earth, but none of them can surpass those of Kailāsa, as they are described in these verses.
+</details>
 </details>
 </details>
 
@@ -1837,8 +2271,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -1863,14 +2295,6 @@ _________________
 आ वनवु काडानॆगळु उज्जिद्दरिन्द विशेषवागि गन्धवन्नु सूसुव हरिचन्दन वृक्षगळन्नु हाय्दु बीसुव सुगन्धितवायुवु यक्षपत्नियर मनस्सिनल्लि विशेषवागि मदवन्नेरिसुत्तित्तु. ॥30॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-वनगजैः स[^v11]ङ्घृष्टा हरिचन्दनद्रुमाः तत्सम्बन्धिना वायुना पुण्यजनस्त्रीणां मनः अधि अधिकं मुहुरुन्मदयत् परवशीकुर्वत् ॥ ३० ॥
-
-[^v11]: W ङ्यु
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 वन-कुञ्जरैः सङ्घृष्टा ये हरि-चन्दन-द्रुमास् तत्-सम्बन्धिना वायुना पुण्य-जन-स्त्रीणां मनः अधि अधिकम् उन्मथयत् ॥३०॥
@@ -1881,14 +2305,43 @@ _________________
 सङ्घृष्टाः कण्डूतिवारणार्थम् । उन्मथयद्विलोडयत् ॥३०॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+वनकुञ्जरैः स्वकण्डूनिरासार्थं संघृष्टानां हरिचन्दनवृक्षाणां रजोगन्धविमिश्रेण वायुना अधि अधिकं यथा भवति तथा पुण्यजनस्त्रीणां मुहुर्वारं वारं मन उन्मथयत् क्षोभयत् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+वनगजैः स[^v11]ङ्घृष्टा हरिचन्दनद्रुमाः तत्सम्बन्धिना वायुना पुण्यजनस्त्रीणां मनः अधि अधिकं मुहुरुन्मदयत् परवशीकुर्वत् ॥ ३० ॥
+
+[^v11]: W ङ्यु
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 अधि अधिकं मन उन्मथयत् कामोद्दीपकत्वात् इति भावः ॥३०॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-वनकुञ्जरैः स्वकण्डूनिरासार्थं संघृष्टानां हरिचन्दनवृक्षाणां रजोगन्धविमिश्रेण वायुना अधि अधिकं यथा भवति तथा पुण्यजनस्त्रीणां मुहुर्वारं वारं मन उन्मथयत् क्षोभयत् ।
+*vana*-*kuñjara* — by wild elephants; *saṅghṛṣṭa* — rubbed against; *haricandana* — the sandalwood trees; *vāyunā* — by the breeze; *adhi* — further; *puṇyajana*-*strīṇām* — of the wives of the Yakṣas; *muhuḥ* — again and again; *unmathayat* — agitating; *manaḥ* — the minds.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**All these atmospheric influences unsettled the forest elephants who flocked together in the sandalwood forest, and the blowing wind agitated the minds of the damsels there for further sexual enjoyment.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Whenever there is a nice atmosphere in the material world, immediately there is an awakening of the sexual appetite in the minds of materialistic persons. This tendency is present everywhere within this material world, not only on this earth but in higher planetary systems as well. In complete contrast with the influence of this atmosphere on the minds of the living entities within the material world is the description of the spiritual world. The women there are hundreds and thousands of times more beautiful than the women here in this material world, and the spiritual atmosphere is also many times better. Yet despite the pleasant atmosphere, the minds of the denizens do not become agitated because in the spiritual world, the Vaikuṇṭha planets, the spiritualistic minds of the inhabitants are so much absorbed in the spiritual vibration of chanting the glories of the Lord that such enjoyment could not be surpassed by any other enjoyment, even sex, which is the culmination of all pleasure in the material world. In other words, in the Vaikuṇṭha world, in spite of its better atmosphere and facilities, there is no impetus for sex life. As stated in *Bhagavad-gītā* (2.59), *paraṁ dṛṣṭvā nivartate:* the inhabitants of Vaikuṇṭha are so spiritually enlightened that in the presence of such spirituality sex life is insignificant.
+</details>
 </details>
 </details>
 
@@ -1901,8 +2354,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -1929,11 +2380,6 @@ _________________
 वैडूर्य मणि गळिन्द रचितवाद सोपानगळिन्द कूडि, कमल पुष्पगळ समूहवु अरळिनिन्तिद्द अनेक पुष्करिणिगळु अल्लि शोभिसुत्तिद्दुवु. किम्पुरुषरु आयास परिहारक्कागि हागू मनोविनोदगळिगागि अल्लिगॆ बन्दिद्दरु. इन्तह वनशोभॆयन्नु दिट्टिसुत्ता देवतॆगळु स्वल्प मुन्दॆ होदाग अवरिगॆ सनिहदल्ले ऒन्दु विशाल वाद वटवृक्ष गोचरिसितु. ॥31॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-वैद्यैर्मणिभिः कृतानि कल्पितानि सोपानानि यासु उत्पलानां माला पङ्क्तयो यासु ताः । आर्षत्वात् व्यत्ययेन द्वितीया । वाप्यः किम्पुरुषैर्व्याप्ताः यस्मिन् वने सन्ति तद्वनं दृष्ट्वा । यद्वा वाप्य इति व्यत्ययात्प्रथमा, वनं वापीश्च दृष्ट्वा आरात् समीपे वटं ते देवाः ददृशुः ॥ ३१ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 यत्र चोत्पल-मालिन्यो वाप्यस् तत् किंपुरुषैः प्राप्तं वनं दृष्ट्वा । पाठान्तरे किंपुरुषैः प्राप्ता वापीश् च दृष्ट्वेत्य् अर्थः ॥३१॥
@@ -1944,14 +2390,35 @@ _________________
 यत्र च वने । पाठान्तरे प्राप्ता इति पाठे । इत्य् अर्थ इति । द्वितीयार्थेयं प्रथमेति भावः । किंपुरुषा देवयोन्यवान्तरभेदः ॥३१॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+वैदूर्यैः वैदूर्यमणिभिः कृतानि रचितानि सोपानानि अवतरणसाधनानि
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+वैद्यैर्मणिभिः कृतानि कल्पितानि सोपानानि यासु उत्पलानां माला पङ्क्तयो यासु ताः । आर्षत्वात् व्यत्ययेन द्वितीया । वाप्यः किम्पुरुषैर्व्याप्ताः यस्मिन् वने सन्ति तद्वनं दृष्ट्वा । यद्वा वाप्य इति व्यत्ययात्प्रथमा, वनं वापीश्च दृष्ट्वा आरात् समीपे वटं ते देवाः ददृशुः ॥ ३१ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 वाप्यो वापीश् च दृष्ट्वा किंपुरुषैः प्राप्ता । प्राप्तम् इति पाठे वन-विशेषणम् ॥३१॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-वैदूर्यैः वैदूर्यमणिभिः कृतानि रचितानि सोपानानि अवतरणसाधनानि
+*vaidūrya*-*kṛta* — made of *vaidūrya*; *sopānāḥ* — staircases; *vāpyaḥ* — lakes; *utpala* — of lotus flowers; *mālinīḥ* — containing rows; *prāptam* — inhabited; *kimpuruṣaiḥ* — by the Kimpuruṣas; *dṛṣṭvā* — after seeing; *te* — those demigods; *ārāt* — not far away; *dadṛśuḥ* — saw; *vaṭam* — a banyan tree.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**They also saw that the bathing ghāṭas and their staircases were made of vaidūrya-maṇi. The water was full of lotus flowers. Passing by such lakes, the demigods reached a place where there was a great banyan tree.**
+</details>
 </details>
 </details>
 
@@ -1964,8 +2431,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1991,15 +2456,6 @@ It was one hundred Yojanas in height; and its branches were each seventy-five Yo
 आ अद्भुतवाद वटवृक्षवु नूरु योजनगळष्टु ऎत्तरवागित्तु. अदर कॊम्बॆगळु ऎप्पत्तैदु योजन हरडि कॊण्डिद्दवु. अदर सुत्तलू निरन्तर नॆरळु आवरिसिद्दु, तापवु लवलेशवू इल्लदॆ तम्पिन नॆलॆ यागित्तु. आ वृक्षदल्लि ऒन्दु गूडू इरलिल्ल. ॥32॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-वटं विशिनष्टि - **स इति** । स वटः योजनशतमुत्सेधः [^v12]उच्छ्रायो यस्य पादोनैः सर्वतः पञ्चसप्ततियोजनप्रमाणैर्विटपैः शाखाभिश्च 
-आयतो विस्तृतः पर्यक् परितः कृता अचला निश्चला छाया येन । निर्गतं नीडं कुलायं यस्मात् तापेन सूर्याद्यातपेन रहितः ॥ ३२ ॥
-
-[^v12]: A,B,T उच्छ्रयो
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 योजन-शतम् उत्सेध उच्छ्रायो यस्य । पादोनैः सर्वतः पञ्च-सप्तति-योजन-प्रमाणैर् विटपैः शाखाभिर् आयतो विस्तृतः । पर्यक् सर्वतः कृता अचला छाया येन । निर्गतं नीडं यस्मात् ॥३२॥
@@ -2010,11 +2466,6 @@ It was one hundred Yojanas in height; and its branches were each seventy-five Yo
 स वटः । नीडं स्यानकुलाययोः । निश्चयेन स्तुते पक्षिगृहे\ऽपि इति निरुक्तिः । तापेति । शीतस्याप्युपलक्षणं शीतोष्णरहित इत्य् अर्थः । पक्षिवासरहितत्वादनुपद्रवश् च ॥३२॥
 </details>
 
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-योजन-शतम् उत्सेध उच्छ्रायो यस्य सः । पादोनैः सर्वतः पञ्च-सप्तति-योजन-प्रमाण-विटपैः शाखाभिर् आयतो विस्तृतः । पर्यक् सर्वतः कृता अचला छाया येन सः । निर्नीडः पक्षि-वास-रहितत्वाद् अनुपद्रवः ॥३२॥
-</details>
-
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 तृड्विरहिता अपि गजाः गजीः हस्तिनीः पाययन्तः स्वयं पिबन्ति ।  
@@ -2022,6 +2473,41 @@ It was one hundred Yojanas in height; and its branches were each seventy-five Yo
 स इति ॥ स वटो योजनशतमुत्सेध उच्चतिर्यस्य स तथा योजनशतापेक्षया पादश्चतुर्थांशः पञ्चविंशति योजनानि तैरूनैः सर्वतः पञ्चसप्ततियोजनप्रमाणैर्विटपैः शाखाभिरायतो विस्तृतः अत एव पर्यकृता अचला छाया यस्य सूर्यादिचक्रे चलत्यपि तच्छाया न चलतीत्यलौकिकप्रभावः । निर्गतानि नीडानि पक्षिस्यानानि यस्मात्स तथा तेन निर्मलता निरुपद्रवता च दर्शिता । अचलच्छायत्वेनैव तापवर्जितः ।  
 ३३ ॥ शिवं विशिनष्टि-सनन्दाद्यैरिति पञ्चभिः ॥ संशान्तः षडूर्मिरहितः पूर्णानन्द एव विग्रहः स्वरूपं यस्य तमत एव शान्तैः रागादिरहितैः महासिद्धैः सनन्दाद्यैस्तथा गुह्यकानां यक्षाणां रक्षसां च भर्त्रा पालकेन स्वस्य सख्या कुबेरेण चोपास्यमानं ददृशुरित्यस्यैव क्रियापदस्य पञ्चस्वपि द्वितीयान्तैः संवन्धः ।  
 ३४ ॥ विद्या उपासना तपश्चित्तैकाग्र्यं योगः अष्टाङ्गः तेषां पन्थानं मार्गमास्थितमनुतिष्ठन्तम् । तस्य लोकस्य अधीश्वर तमिति वा पाठः । विश्वस्य सुहृदं वात्सल्यादिति
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+वटं विशिनष्टि - **स इति** । स वटः योजनशतमुत्सेधः [^v12]उच्छ्रायो यस्य पादोनैः सर्वतः पञ्चसप्ततियोजनप्रमाणैर्विटपैः शाखाभिश्च 
+आयतो विस्तृतः पर्यक् परितः कृता अचला निश्चला छाया येन । निर्गतं नीडं कुलायं यस्मात् तापेन सूर्याद्यातपेन रहितः ॥ ३२ ॥
+
+[^v12]: A,B,T उच्छ्रयो
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+योजन-शतम् उत्सेध उच्छ्रायो यस्य सः । पादोनैः सर्वतः पञ्च-सप्तति-योजन-प्रमाण-विटपैः शाखाभिर् आयतो विस्तृतः । पर्यक् सर्वतः कृता अचला छाया येन सः । निर्नीडः पक्षि-वास-रहितत्वाद् अनुपद्रवः ॥३२॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*saḥ* — that banyan tree; *yojana*-*śata* — one hundred *yojanas* (eight hundred miles); *utsedhaḥ* — height; *pāda*-*ūna* — less by a quarter (six hundred miles); *viṭapa* — by the branches; *āyataḥ* — spread out; *paryak* — all around; *kṛta* — made; *acala* — unshaken; *chāyaḥ* — the shadow; *nirnīḍaḥ* — without bird nests; *tāpa*-*varjitaḥ* — without heat.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**That banyan tree was eight hundred miles high, and its branches spread over six hundred miles around. The tree cast a fine shade which permanently cooled the temperature, yet there was no noise of birds.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Generally, in every tree there are bird nests, and the birds congregate in the evening and create noise. But it appears that this banyan tree was devoid of nests, and therefore it was calm, quiet and peaceful. There were no disturbances from noise or heat, and therefore this place was just suitable for meditation.
+</details>
 </details>
 </details>
 
@@ -2034,8 +2520,6 @@ It was one hundred Yojanas in height; and its branches were each seventy-five Yo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2063,14 +2547,6 @@ _________________
 महायोगमयवू, मुमुक्षुगळिगॆ आश्रयवू आद आ वृक्षद कॆळगॆ विराजिसुत्तिद्द भगवान् शङ्करनन्नु देवतॆगळु नोडिदरु. अवनु साक्षात् क्रोधवन्नु तॊरॆद कालनन्तॆ बॆळगुत्तिद्दनु. ॥33॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-महायोगमये महायोगो भगवदुपासनायोगः तत्प्रचुरे महायोगनि[^v13]ष्ठपुरुषप्राचुर्यात् तत्स्थानस्य महायोगमयत्वम् । मुमुक्षवः अज्ञानान्मोक्तुमिच्छवः, जिज्ञासव इति यावत् । तेषां शरणे आश्रये तस्मिन् वटमूले आसीनमुपविष्टं त्यक्तामर्षो योऽन्तकस्तत्तुल्यं शिवं सुराः ददृशुः ॥ ३३ ॥
-
-[^v13]: A,B,T ष्ठा
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 मुमुक्षूणां शरणे आश्रये । त्यक्ताम् अर्षो योऽन्तकस् तत् तुल्यम् ॥३३॥
@@ -2080,6 +2556,24 @@ _________________
 
 तस्मिन्वटे सामीपिकाधारे सप्तमी । महायोगानां सनकानां प्राचुर्यं यत्र तस्मिंस् तथा दक्षकृतापराधस्मृत्यैवेत्युक्तम् ॥३३॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तस्मिन्निति ॥ सुराः महायोगमये अणिमादिसिद्धिप्रदे मुमुक्षूणां शरण आश्रयभूते तस्मिन् वटे । सामीप्ये सप्तमी । वटस्याधोदेशे आसीनं त्यक्तार्मर्षमन्तकमिव शिवं ददृशुः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+महायोगमये महायोगो भगवदुपासनायोगः तत्प्रचुरे महायोगनि[^v13]ष्ठपुरुषप्राचुर्यात् तत्स्थानस्य महायोगमयत्वम् । मुमुक्षवः अज्ञानान्मोक्तुमिच्छवः, जिज्ञासव इति यावत् । तेषां शरणे आश्रये तस्मिन् वटमूले आसीनमुपविष्टं त्यक्तामर्षो योऽन्तकस्तत्तुल्यं शिवं सुराः ददृशुः ॥ ३३ ॥
+
+[^v13]: A,B,T ष्ठा
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -2091,9 +2585,22 @@ _________________
 अन्तकम् इवेति तस्मिन् कृतस्यापराधस्य स्मृत्या, त्यक्तामर्षम् इवेति तद् अपि स्वेषु क्रोध-रहितम् इव ॥३३॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-तस्मिन्निति ॥ सुराः महायोगमये अणिमादिसिद्धिप्रदे मुमुक्षूणां शरण आश्रयभूते तस्मिन् वटे । सामीप्ये सप्तमी । वटस्याधोदेशे आसीनं त्यक्तार्मर्षमन्तकमिव शिवं ददृशुः ।
+*tasmin* — under that tree; *mahā*-*yoga*-*maye* — having many sages engaged in meditation on the Supreme; *mumukṣu* — of those who desire liberation; *śaraṇe* — the shelter; *surāḥ* — the demigods; *dadṛśuḥ* — saw; *śivam* — Lord Śiva; *āsīnam* — seated; *tyakta*-*amarṣam* — having given up anger; *iva* — as; *antakam* — eternal time.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The demigods saw Lord Śiva sitting under that tree, which was competent to give perfection to mystic yogīs and deliver all people. As grave as time eternal, he appeared to have given up all anger.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+In this verse the word *mahā-yogamaye* is very significant. *Yoga* means meditation on the Supreme Personality of Godhead, and *mahā-yoga* means those who engage in the devotional service of Viṣṇu. Meditation means remembering, *smaraṇam.* There are nine different kinds of devotional service, of which *smaraṇam* is one process; the *yogī* remembers the form of Viṣṇu within his heart. Thus there were many devotees engaged in meditation on Lord Viṣṇu under the big banyan tree.
+
+The Sanskrit word *mahā* is derived from the affix *mahat.* This affix is used when there is a great number or quantity, so *mahā-yoga* indicates that there were many great *yogīs* and devotees meditating on the form of Lord Viṣṇu. Generally such meditators are desirous of liberation from material bondage, and they are promoted to the spiritual world, to one of the Vaikuṇṭhas. Liberation means freedom from material bondage or nescience. In the material world we are suffering life after life because of our bodily identification, and liberation is freedom from that miserable condition of life.
+</details>
 </details>
 </details>
 
@@ -2106,8 +2613,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2135,15 +2640,20 @@ _________________
 भगवान् भूतनाथन अङ्गाङ्गगळु तुम्बा प्रशान्तवागिद्दवु. सनन्दनादि शान्त सिद्धगणरु मत्तु गॆळॆयनाद यक्षपतियाद कुबेरनु स्वामिय सेवॆ माडुत्तिद्दरु. ॥34॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-शिवं विशिनष्टि - **सनन्दाद्यैरिति** पञ्चभिः । महासिद्धैः शान्तैः सनन्दाद्यैः गुह्यकरक्षसां भर्त्रा प्रभुणा सख्या वैश्रवणेन च उपास्यमानं सेव्यमानं संशान्तविग्रहं निर्वैरं कृतापराधेषु देवेष्वपि कृपालुमित्यर्थः ॥ ३४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 तं विशिनष्टि---सनन्दनाद्यैर् इति पञ्चभिः । सख्या कुवेरेणोपास्यमानम् ॥३४॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+शिवं विशिनष्टि - **सनन्दाद्यैरिति** पञ्चभिः । महासिद्धैः शान्तैः सनन्दाद्यैः गुह्यकरक्षसां भर्त्रा प्रभुणा सख्या वैश्रवणेन च उपास्यमानं सेव्यमानं संशान्तविग्रहं निर्वैरं कृतापराधेषु देवेष्वपि कृपालुमित्यर्थः ॥ ३४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -2153,6 +2663,22 @@ _________________
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 सिद्धैर् उपास्यमानं सख्या कुवेरेण च ॥३४॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*sanandana*-*ādyaiḥ* — the four Kumāras, headed by Sanandana; *mahā*-*siddhaiḥ* — liberated souls; *śāntaiḥ* — saintly; *saṁśānta*-*vigraham* — the grave and saintly Lord Śiva; *upāsyamānam* — was being praised; *sakhyā* — by Kuvera; *ca* — and; *bhartrā* — by the master; *guhyaka*-*rakṣasām* — of the Guhyakas and the Rākṣasas.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Lord Śiva sat there, surrounded by saintly persons like Kuvera, the master of the Guhyakas, and the four Kumāras, who were already liberated souls. Lord Śiva was grave and saintly.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The personalities sitting with Lord Śiva are significant because the four Kumāras were liberated from birth. It may be remembered that after their birth these Kumāras were requested by their father to get married and beget children in order to increase the population of the newly created universe. But they refused, and at that time Lord Brahmā was angry. In that angry mood, Rudra, or Lord Śiva, was born. Thus they were intimately related. Kuvera, the treasurer of the demigods, is fabulously rich. Thus Lord Śiva’s association with the Kumāras and Kuvera indicates that he has all transcendental and material opulences. Actually, he is the qualitative incarnation of the Supreme Lord; therefore his position is very exalted.
+</details>
 </details>
 </details>
 
@@ -2165,8 +2691,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2194,14 +2718,6 @@ They saw the great Lord of the world, the friend of the universe; practising Up�
 जगत्पतियाद महादेवनु जगत्तिगॆ मित्रनागि, वात्सल्यदिन्द ऎल्लरिगू कल्याणवन्नुण्टुमाडुववनु. लोक हितक्कागिये अवनु उपासनॆ, तपस्सु मत्तु समाधिगळे मुन्ताद योग साधनॆगळन्नु आचरिसुत्तिद्दनु. ॥35॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-विद्या ज्ञानयोगः, तपः कर्मयोगः ताभ्यां युक्तो [^v14]यो योगपथः भगवद्भक्तिमार्गः तमास्थितं ज्ञानकर्मानुगृहीतभगवद्भक्तियोगनिष्ठमित्यर्थः । अधीश्वरं जितेन्द्रियम् । विश्वसुहृदं “चराचराणि सर्वाणि भूतानि भगवद्वपुः” अतः तदानुकूल्यं मे स्यात् इत्युक्तरीत्या विश्वानुकूलम् । अत एव वात्सल्यात् लोकानां मङ्गलं क्षेममेव चरन्तं कुर्वन्तम् ॥ ३५ ॥
-
-[^v14]: A,B,T omit यो
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 **विद्या** उपासना, **तपश्** चित्तैकाग्र्यं **योगः** समाधिस् तेषां **पन्थानं** प्रवर्तन-द्वारा । **लोकस्य मङ्गलं** हितं तपो-वात्सल्यात् स्नेहाद् आचरन्तम् ॥३५॥
@@ -2212,9 +2728,40 @@ They saw the great Lord of the world, the friend of the universe; practising Up�
 तं शिवम् । सनन्दः सनन्दनः ॥३४-३५॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+विद्या ज्ञानयोगः, तपः कर्मयोगः ताभ्यां युक्तो [^v14]यो योगपथः भगवद्भक्तिमार्गः तमास्थितं ज्ञानकर्मानुगृहीतभगवद्भक्तियोगनिष्ठमित्यर्थः । अधीश्वरं जितेन्द्रियम् । विश्वसुहृदं “चराचराणि सर्वाणि भूतानि भगवद्वपुः” अतः तदानुकूल्यं मे स्यात् इत्युक्तरीत्या विश्वानुकूलम् । अत एव वात्सल्यात् लोकानां मङ्गलं क्षेममेव चरन्तं कुर्वन्तम् ॥ ३५ ॥
+
+[^v14]: A,B,T omit यो
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 विद्या-तपो-योगानां पन्थानाम् । प्रवर्तन-द्वारा आस्थितम् आश्रितं लोक-मङ्गलं तपश् चरन्तम् ॥३५॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*vidyā* — knowledge; *tapaḥ* — austerity; *yoga*-*patham* — the path of devotional service; *āsthitam* — situated; *tam* — him (Lord Śiva); *adhīśvaram* — the master of the senses; *carantam* — performing (austerity, etc.); *viśva*-*suhṛdam* — the friend of the whole world; *vātsalyāt* — out of full affection; *loka*-*maṅgalam* — auspicious for everyone.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The demigods saw Lord Śiva situated in his perfection as the master of the senses, knowledge, fruitive activities and the path of achieving perfection. He was the friend of the entire world, and by virtue of his full affection for everyone, he was very auspicious.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Lord Śiva is full of wisdom and *tapasya,* austerity. One who knows the modes of work is understood to be situated on the path of devotional service to the Supreme Personality of Godhead. One cannot serve the Supreme Personality of Godhead unless one has achieved full perfectional knowledge in the ways and means of performing devotional service.
+
+Lord Śiva is described here as *adhīśvara.* *Īśvara* means “controller,” and *adhīśvara* means particularly “controller of the senses.” Generally our materially contaminated senses are apt to engage in sense gratificatory activities, but when a person is elevated by wisdom and austerity, the senses then become purified, and they become engaged in the service of the Supreme Personality of Godhead. Lord Śiva is the emblem of such perfection, and therefore in the scriptures it is said, *vaiṣṇavānāṁ yathā śambhuḥ:* Lord Śiva is a Vaiṣṇava. Lord Śiva, by his actions within this material world, teaches all conditioned souls how to engage in devotional service twenty-four hours a day. Therefore he is described here as *loka-maṅgala,* good fortune personified for all conditioned souls.
+</details>
 </details>
 </details>
 
@@ -2227,8 +2774,6 @@ They saw the great Lord of the world, the friend of the universe; practising Up�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -2249,14 +2794,6 @@ They saw the great Lord of the world, the friend of the universe; practising Up�
 भगवन्तनु सञ्जॆय मोडदन्तॆ बॆळगुत्तिद्दु, तन्न देहदल्लि तपस्विगळिगॆ इष्ट चिह्नॆगळाद भस्म, योगदण्ड, मृगचर्मवन्नू, तलॆयल्लि चन्द्रकलॆ यन्नू धरिसिद्दनु. ॥36॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-सन्ध्याभ्ररुचा रक्तवर्णेन अङ्गेन [^v15]तापसानामिष्टं भस्मादि लिङ्गं चन्द्ररेखां च बिभ्रतम् ॥ ३६ ॥
-
-[^v15]: A,B,T तापसाभीष्टं
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 सन्ध्याभ्र-रुचा रक्त-वर्णेनाङ्गेन भस्मादि-लिङ्गं चन्द्र-लेखां च बिभ्रतम् ॥३६॥
@@ -2266,6 +2803,24 @@ They saw the great Lord of the world, the friend of the universe; practising Up�
 
 लिङ्गं चिह्नं लिङ्गं शेफसि बेषे च चिह्ने बुद्ध्यादिसंहतौ इति यादवः ॥३६॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+स्वतः शुक्लवर्णत्वेऽपि अस्मधारणेन सन्ध्याभ्रवद्रुक् कान्तिर्यस्य तेनाङ्गेन तापसानाभीष्टं भस्मदण्डजटाजिनरूपं लिङ्गं चिह्नं चन्द्रलेखां च विभ्रतम् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+सन्ध्याभ्ररुचा रक्तवर्णेन अङ्गेन [^v15]तापसानामिष्टं भस्मादि लिङ्गं चन्द्ररेखां च बिभ्रतम् ॥ ३६ ॥
+
+[^v15]: A,B,T तापसाभीष्टं
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -2277,9 +2832,20 @@ They saw the great Lord of the world, the friend of the universe; practising Up�
 तापसानां शैवानां सन्धाभ्र-रुचा रक्त-वर्णेनाङ्गेन ॥३६॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-स्वतः शुक्लवर्णत्वेऽपि अस्मधारणेन सन्ध्याभ्रवद्रुक् कान्तिर्यस्य तेनाङ्गेन तापसानाभीष्टं भस्मदण्डजटाजिनरूपं लिङ्गं चिह्नं चन्द्रलेखां च विभ्रतम् ।
+*liṅgam* — symptom; *ca* — and; *tāpasa*-*abhīṣṭam* — desired by Śaivite ascetics; *bhasma* — ashes; *daṇḍa* — staff; *jaṭā* — matted hair; *ajinam* — antelope skin; *aṅgena* — with his body; *sandhyā*-*ābhra* — reddish; *rucā* — colored; *candra*-*lekhām* — the crest of a half-moon; *ca* — and; *bibhratam* — bearing.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**He was seated on a deerskin and was practicing all forms of austerity. Because his body was smeared with ashes, he looked like an evening cloud. On his hair was the sign of a half-moon, a symbolic representation.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Lord Śiva’s symptoms of austerity are not exactly those of a Vaiṣṇava. Lord Śiva is certainly the number one Vaiṣṇava, but he exhibits a feature for a particular class of men who cannot follow the Vaiṣṇava principles. The Śaivites, the devotees of Lord Śiva, generally dress like Lord Śiva, and sometimes they indulge in smoking and taking intoxicants. Such practices are never accepted by the followers of Vaiṣṇava rituals.
+</details>
 </details>
 </details>
 
@@ -2292,8 +2858,6 @@ They saw the great Lord of the world, the friend of the universe; practising Up�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2316,13 +2880,6 @@ They saw him seated on a mat of Darbha grass and expounding the truth of Brahman
 दर्भॆय आसनदल्लि विराजिसुत्तिद्द प्रभु दक्षिणामूर्तियु श्रोतृगळ नडुवॆ प्रश्निसुत्तिद्द नारदमहर्षिगळिगॆ सनातन परब्रह्मवन्नु कुरितु उपदेशिसुत्तिद्दनु. ॥37॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-दर्भमय्यां बृस्यां ब्रुवन्तोऽस्यां सीदन्तीति बृसी, पृषोदरादित्वात् साधुः, आस्तरणविशेषः तस्यामुपविष्टं पृच्छते नारदाय 
-सतामन्येषां सनन्दनादीनां शृण्वतां सतां सनातनं ब्रह्म परमात्मानं प्रणवं वा प्रवोचन्तम् ॥ ३७ ॥
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 व्रतिनाम् आसनं बृसी तस्याम् । ब्रह्म प्रवोचन्तम् ॥३७॥
@@ -2332,6 +2889,23 @@ They saw him seated on a mat of Darbha grass and expounding the truth of Brahman
 
 ब्रह्म वेदं सतां शृण्वतां सनकादीनां मध्ये नारदस्य भक्तत्वाच्छ्रैष्ट्यम् । वेदस्यापि प्रायो भक्तिप्रतिपादकत्वम् एवेति ज्ञेयम् ॥३७॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+दर्भमय्यां बृस्यां यतियोग्ये आसन उपविष्टम् अन्येषां सतां सनन्दादीनां शृण्वतां मध्ये पृच्छते नारदाय सनातनं ब्रह्म वेदतत्त्वं प्रवोचन्तम् उपदिशन्तम् । उमार्षः । "किन्न वोचस्यसद्बुत्ते" इतिवत्कल्पितो वोचधातुः । एतेन परमगुरुत्वं श्रीरुद्रस्य दर्शितम् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+दर्भमय्यां बृस्यां ब्रुवन्तोऽस्यां सीदन्तीति बृसी, पृषोदरादित्वात् साधुः, आस्तरणविशेषः तस्यामुपविष्टं पृच्छते नारदाय 
+सतामन्येषां सनन्दनादीनां शृण्वतां सतां सनातनं ब्रह्म परमात्मानं प्रणवं वा प्रवोचन्तम् ॥ ३७ ॥
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -2343,9 +2917,20 @@ They saw him seated on a mat of Darbha grass and expounding the truth of Brahman
 व्रतिनाम् आसनं वृषी तस्याम् उपविष्टं ब्रह्म वेदं शृण्वतां सनन्दनादीनां सनन्दनाद्यैर् इति पूर्वोक्तेः षष्ठ्य्-अन्तत्वात् तेष्व् अपि नारदस्य श्रैष्ठ्यं, तस्य भक्तत्वात् । तत्-प्रष्टव्यस्य वेदस्यापि प्रायो भक्ति-पदार्थकत्वं ज्ञेयम् ॥३७॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-दर्भमय्यां बृस्यां यतियोग्ये आसन उपविष्टम् अन्येषां सतां सनन्दादीनां शृण्वतां मध्ये पृच्छते नारदाय सनातनं ब्रह्म वेदतत्त्वं प्रवोचन्तम् उपदिशन्तम् । उमार्षः । "किन्न वोचस्यसद्बुत्ते" इतिवत्कल्पितो वोचधातुः । एतेन परमगुरुत्वं श्रीरुद्रस्य दर्शितम् ।
+*upaviṣṭam* — seated; *darbha*-*mayyām* — made of *darbha,* straw; *bṛsyām* — on a mattress; *brahma* — the Absolute Truth; *sanātanam* — the eternal; *nāradāya* — unto Nārada; *pravocantam* — speaking; *pṛcchate* — asking; *śṛṇvatām* — listening; *satām* — of the great sages.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**He was seated on a straw mattress and speaking to all present, including the great sage Nārada, to whom he specifically spoke about the Absolute Truth.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The lord was sitting on a mattress of straw because such a sitting place is accepted by persons who are practicing austerities to gain understanding of the Absolute Truth. In this verse it is specifically mentioned that he was speaking to the great sage Nārada, a celebrated devotee. Nārada was asking Lord Śiva about devotional service, and Śiva, being the topmost Vaiṣṇava, was instructing him. In other words, Lord Śiva and Nārada were discussing the knowledge of the *Veda,* but it is to be understood that the subject matter was devotional service. Another point in this connection is that Lord Śiva is the supreme instructor and the great sage Nārada is the supreme audience. Therefore the supreme subject matter of Vedic knowledge is *bhakti,* or devotional service.
+</details>
 </details>
 </details>
 
@@ -2358,8 +2943,6 @@ They saw him seated on a mat of Darbha grass and expounding the truth of Brahman
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2392,16 +2975,6 @@ Resting his lotus-like left foot on the right thigh and the left arm on the left
 * तर्जनीको अँगूठेसे जोड़कर अन्य अँगुलियोंको आपसमें मिलाकर फैला देनेसे जो बन्ध सिद्ध होता है, उसे ‘तर्कमुद्रा’ कहते हैं। इसका नाम ज्ञानमुद्रा भी है।
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-सव्यं पादं दक्षिणे ऊरौ कृत्वा विन्यस्य जानुनि सव्ये सव्यबाहुं कृत्वा दक्षिणे बाहुप्रकोष्ठे मणिबन्धस्थाने अक्षमालां कृत्वा दक्षिणहस्तकृतया तर्कमुद्रयोपलक्षितमासीनमित्यर्थः । तदुक्तं योगशास्त्रे - "एकं पादमथैकस्मिन् विन्यसेदूरुसंस्थितम् । इतरस्मिन् तथा बाहुं वीरासनमिदं स्मृतम् ॥" (रुद्रमामलम्) तर्कमुद्रा चोक्ता - “तर्जन्यङ्गुष्ठयोर्म[^v16]ध्यं मिथः [^v17]संयोज्यचाङ्गुलीः । प्रसार्य बन्धनं प्राहुस्तर्कमुद्रेति मान्त्रिकाः ॥” इति ॥ ३८ ॥
-
-[^v16]: W ध्ये
-
-[^v17]: A,B,T संयुज्य
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 सव्यं पाद-पद्मं दक्षिणे ऊरौ कृत्वा विन्यस्य जानुनि न सव्ये बाहुं कृत्वा दक्षिण-बाहु-प्रकोष्टे मणि-बन्ध-स्थाने अक्ष-मालां च कृत्वा दक्षिण-हस्त-कृतया तर्क-मुद्रयोपलक्षितम् आसीनम् इत्य् अर्थः । तद् उक्तं योग-शास्त्रे---
@@ -2414,6 +2987,26 @@ Resting his lotus-like left foot on the right thigh and the left arm on the left
 > तर्जन्य्-अङ्गुष्ठयोर् अग्रे मिथः संयोज्य चाङ्गुलीः । >
 > प्रसार्य बन्धनं प्राहुस् तर्क-मुद्रेति मान्त्रिकाः ॥ इति ।
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+दक्षिण ऊरौ सव्यं पादपद्मं कृत्वा विन्यस्य तथा सव्ये जानुनि च सव्यं बाहुं कृत्वा दक्षिणबाहुप्रकोष्ठे कराग्रे मणिवन्धस्थाने अक्षमालां कृत्वा दक्षिणहस्तस्थितया तर्कमुद्रया उपलक्षितमासीनमित्यन्वयः । अत्र वीरासनं प्रदर्शितम् । तदुक्तं योगशास्त्रे- "एकं पादमथैकस्मिन् विन्यसेदूरुसंस्थितम् ॥ इतरंस्मिस्तथा बाहुं वीरासनमिदं स्मृतम् ॥ " तर्कमुद्रा च प्रदर्शिता - "तर्जन्यङ्गुष्ठयोरग्रे मिथः संयोज्य चाङ्गुलीः ॥ प्रसार्य बन्धनं प्राहूस्तर्कमुद्रेति मान्त्रिकाः ॥ " ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+सव्यं पादं दक्षिणे ऊरौ कृत्वा विन्यस्य जानुनि सव्ये सव्यबाहुं कृत्वा दक्षिणे बाहुप्रकोष्ठे मणिबन्धस्थाने अक्षमालां कृत्वा दक्षिणहस्तकृतया तर्कमुद्रयोपलक्षितमासीनमित्यर्थः । तदुक्तं योगशास्त्रे - "एकं पादमथैकस्मिन् विन्यसेदूरुसंस्थितम् । इतरस्मिन् तथा बाहुं वीरासनमिदं स्मृतम् ॥" (रुद्रमामलम्) तर्कमुद्रा चोक्ता - “तर्जन्यङ्गुष्ठयोर्म[^v16]ध्यं मिथः [^v17]संयोज्यचाङ्गुलीः । प्रसार्य बन्धनं प्राहुस्तर्कमुद्रेति मान्त्रिकाः ॥” इति ॥ ३८ ॥
+
+[^v16]: W ध्ये
+
+[^v17]: A,B,T संयुज्य
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -2433,9 +3026,20 @@ Resting his lotus-like left foot on the right thigh and the left arm on the left
 > प्रसार्य बन्धनं प्राहुस् तर्क-मुद्रेति मान्त्रिकाः ॥ इति ॥३८॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-दक्षिण ऊरौ सव्यं पादपद्मं कृत्वा विन्यस्य तथा सव्ये जानुनि च सव्यं बाहुं कृत्वा दक्षिणबाहुप्रकोष्ठे कराग्रे मणिवन्धस्थाने अक्षमालां कृत्वा दक्षिणहस्तस्थितया तर्कमुद्रया उपलक्षितमासीनमित्यन्वयः । अत्र वीरासनं प्रदर्शितम् । तदुक्तं योगशास्त्रे- "एकं पादमथैकस्मिन् विन्यसेदूरुसंस्थितम् ॥ इतरंस्मिस्तथा बाहुं वीरासनमिदं स्मृतम् ॥ " तर्कमुद्रा च प्रदर्शिता - "तर्जन्यङ्गुष्ठयोरग्रे मिथः संयोज्य चाङ्गुलीः ॥ प्रसार्य बन्धनं प्राहूस्तर्कमुद्रेति मान्त्रिकाः ॥ " ।
+*kṛtvā* — having placed; *ūrau* — thigh; *dakṣiṇe* — at the right; *savyam* — the left; *pāda*-*padmam* — lotus feet; *ca* — and; *jānuni* — on his knee; *bāhum* — hand; *prakoṣṭhe* — in the end of the right hand; *akṣa*-*mālām* — *rudrākṣa* beads; *āsīnam* — sitting; *tarka*-*mudrayā* — with the *mudrā* of argument.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**His left leg was placed on his right thigh, and his left hand was placed on his left thigh. \[This sitting posture is called vīrāsana.\] In his right hand he held rudrākṣa beads, and his finger was in the mode of argument.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The sitting posture described herein is called *vīrāsana* according to the system of *aṣṭāṅga-yoga* performances. In the performance of *yoga* there are eight divisions, such as *yama* and *niyama* — controlling, following the rules and regulations, then practicing the sitting postures, etc. Besides *vīrāsana* there are other sitting postures, such as *padmāsana* and *siddhāsana.* Practice of these *āsanas* without elevating oneself to the position of realizing the Supersoul, Viṣṇu, is not the perfectional stage of *yoga.* Lord Śiva is called *yogīśvara,* the master of all *yogīs,* and Kṛṣṇa is called *yogeśvara.* *Yogīśvara* indicates that no one can surpass the *yoga* practice of Lord Śiva, and *yogeśvara* indicates that no one can surpass the yogic perfection of Kṛṣṇa. Another significant word is *tarka-mudrā.* This indicates that the fingers are opened and the second finger is raised, along with the arm, to impress the audience with some subject matter. This is actually a symbolic representation.
+</details>
 </details>
 </details>
 
@@ -2450,8 +3054,6 @@ Resting his lotus-like left foot on the right thigh and the left arm on the left
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2489,11 +3091,6 @@ _________________
 अवनु योग पट्टवन्नु आश्रयिसि एकाग्रचित्तदिन्द ब्रह्म समाधिय सुखवन्नु अनुभविसुत्तिद्दनु. लोकपालर सहित समस्त मुनिगळु मननशीलरल्लि सर्वश्रेष्ठ भगवान् शङ्करनिगॆ कैजोडिसि प्रणाममाडिदरु. ॥39॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तं ब्रह्मनिर्वाणसमाधिम् आनन्दरूपब्रह्म विषयसमाधिमाश्रितं योगकक्ष्यां योगपथं व्युपाश्रितं विशेषेणोपाश्रितं मुनीनामाद्यं मुख्यं मुनिं गिरिशं लोकपालसहिता मुनयः बद्धाञ्जलयः प्रणेमुः नमस्कृतवन्तः ॥ ३९ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 ब्रह्म-निर्वाणं ब्रह्मानन्दस् तत्र समाधिर् ऐकाग्र्यं तम् आश्रितम् । योग-कक्षतां योग-पट्तं च वाम-जानु-दृढीकरणार्थं विशेषेणोपाश्र्तवन्तम् । मनन-शीला मनवस् तेषाम् आद्यं मुख्यम् ॥३९॥
@@ -2503,6 +3100,21 @@ _________________
 
 इत्य् अर्थ इति । एतेन वीरासनमुक्तम् इति भावः, तत्तथा । तर्कमुद्रा च तत्रैवोक्ता ॥३८-३९॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तमिति ॥ ब्रह्मनिर्वाणं ब्रह्मानन्दस्तत्र समाधिश्चित्तैकाग्र्यं तमाश्रितं तथा योगकक्षां योगपट्टिकां च जानुदृढीकरणार्थं विशेषेणोपाश्रितवन्तं मनूनां मननशीलानामाद्यं मुख्यं मनुं तं गिरिशं लोकपालैरिन्द्रादिभिः सहिताः मुनयः प्राञ्जलयः रचिताञ्जलिपुटाः सन्तः प्रणेमुः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तं ब्रह्मनिर्वाणसमाधिम् आनन्दरूपब्रह्म विषयसमाधिमाश्रितं योगकक्ष्यां योगपथं व्युपाश्रितं विशेषेणोपाश्रितं मुनीनामाद्यं मुख्यं मुनिं गिरिशं लोकपालसहिता मुनयः बद्धाञ्जलयः प्रणेमुः नमस्कृतवन्तः ॥ ३९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
@@ -2515,9 +3127,24 @@ _________________
 इति प्रह्लादोक्तेर् अधोक्षजालम्बनं वा तत्र समाधिं चित्तैकाग्र्यम् आश्रितम् । योग-कक्षां वाम-जानु-दृढी-करणार्थं योग-पट्टं च विशेषेणोपाश्रितम् । मनूनां मनन-शीलानाम् आद्यं मुखम् ॥३९॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-तमिति ॥ ब्रह्मनिर्वाणं ब्रह्मानन्दस्तत्र समाधिश्चित्तैकाग्र्यं तमाश्रितं तथा योगकक्षां योगपट्टिकां च जानुदृढीकरणार्थं विशेषेणोपाश्रितवन्तं मनूनां मननशीलानामाद्यं मुख्यं मनुं तं गिरिशं लोकपालैरिन्द्रादिभिः सहिताः मुनयः प्राञ्जलयः रचिताञ्जलिपुटाः सन्तः प्रणेमुः ।
+*tam* — him (Lord Śiva); *brahma*-*nirvāṇa* — in *brahmānanda*; *samādhim* — in trance; *āśritam* — absorbed; *vyupāśritam* — leaning on; *giriśam* — Lord Śiva; *yoga*-*kakṣām* — having his left knee firmly fixed with a knotted cloth; *sa*-*loka*-*pālāḥ* — along with the demigods (headed by Indra); *munayaḥ* — the sages; *manūnām* — of all thinkers; *ādyam* — the chief; *manum* — thinker; *prāñjalayaḥ* — with folded palms; *praṇemuḥ* — offered respectful obeisances.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**All the sages and demigods, headed by Indra, offered their respectful obeisances unto Lord Śiva with folded hands. Lord Śiva was dressed in saffron garments and absorbed in trance, thus appearing to be the foremost of all sages.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+In this verse the word *brahmānanda* is significant. This *brahmānanda,* or *brahma-nirvāṇa,* is explained by Prahlāda Mahārāja. When one is completely absorbed in the *adhokṣaja,* the Supreme Personality of Godhead, who is beyond the sense perception of materialistic persons, one is situated in *brahmānanda.*
+
+It is impossible to conceive of the existence, name, form, quality and pastimes of the Supreme Personality of Godhead because He is transcendentally situated beyond the conception of materialistic persons. Because materialists cannot imagine or conceive of the Supreme Personality of Godhead, they may think that God is dead, but factually He is always existing in His *sac-cid-ānanda-vigraha,* His eternal form. Constant meditation concentrated on the form of the Lord is called *samādhi* — ecstasy or trance. *Samādhi* means particularly concentrated attention, so one who has achieved the qualification of always meditating on the Personality of Godhead is to be understood to be always in trance and enjoying *brahma-nirvāṇa,* or *brahmānanda.* Lord Śiva exhibited those symptoms, and therefore it is stated that he was absorbed in *brahmānanda.*
+
+Another significant word is *yoga-kakṣām.* *Yoga-kakṣā* is the sitting posture in which the left thigh is fixed under one’s tightly knotted saffron-colored garment. Also the words *manūnām ādyam* are significant here because they mean a philosopher, or one who is thoughtful and can think very nicely. Such a man is called *manu.* Lord Śiva is described in this verse as the chief of all thinkers. Lord Śiva, of course, does not engage in useless mental speculation, but as stated in the previous verse, he is always thoughtful regarding how to deliver the demons from their fallen condition of life. It is said that during the advent of Lord Caitanya, Sadāśiva appeared as Advaita Prabhu, and Advaita Prabhu’s chief concern was to elevate the fallen conditioned souls to the platform of devotional service to Lord Kṛṣṇa. Since people were engaged in useless occupations which would continue their material existence, Lord Śiva, in the form of Lord Advaita, appealed to the Supreme Lord to appear as Lord Caitanya to deliver these illusioned souls. Actually Lord Caitanya appeared on the request of Lord Advaita. Similarly, Lord Śiva has a *sampradāya,* the Rudra *sampradāya.* He is always thinking about the deliverance of the fallen souls, as exhibited by Lord Advaita Prabhu.
+</details>
 </details>
 </details>
 
@@ -2532,8 +3159,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2569,14 +3194,6 @@ _________________
 यद्यपि समस्त देवता और दैत्योंके अधिपति भी श्रीमहादेवजीके चरणकमलोंकी वन्दना करते हैं, तथापि वे श्रीब्रह्माजीको अपने स्थानपर आया देख तुरंत खड़े हो गये और जैसे वामनावतारमें परमपूज्य विष्णुभगवान् कश्यपजीकी वन्दना करते हैं, उसी प्रकार सिर झुकाकर उन्हें प्रणाम किया॥ ४०॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-स तु गिरिशः सुरासुरेशैः अभिवन्दितौ अङ्घ्री यस्य तमागतमात्मयोनिं ब्रह्माणमुपलभ्य ज्ञात्वा तस्मै, ब्रह्मणे उत्थायेति पाठान्तरं, तदा आसनादुत्थाय शिरसा अभिवन्दनं प्रणामं चक्रे, महत्तमो विष्णुः वामनरूपः यथा । कस्य कश्यप[^v18]प्रजापतेः । यद्वा कस्य चतुर्मुखस्याभिवन्दनं चक्रे । कस्य रुद्राभिवन्द्यत्वं सदृष्टान्तमाह - महत्तम इति । विष्णुर्यथा रुद्रस्य महत्तमः पूज्यः तथा कोऽपीत्यर्थः ॥ ४० ॥
-
-[^v18]: A,B,T फ्स्य प्र
-
-</details>
-
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
 
 महत्तमस् तेजस्वितमोऽर्कस्य सकाशाद् अपि ।
@@ -2595,6 +3212,29 @@ _________________
 स शिवः । आत्मयोनिं ब्रह्माणं यथैव कस्य ब्रह्मणो जनकत्वाद्विष्णुरर्हत्तमः पूज्यतमस् तथा रुद्रस्य ब्रह्मेत्य् अर्थः ॥४०॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+कृपायुक्तस्नेहाल्लोकस्य मङ्गलभूतं विद्यादिकं चरन्तमनुतिष्ठन्तम् ।  
+स इति ॥ सुरासुरेश्वरैरभिवन्दितौ अंघ्री यस्य तादृशोऽपि स  
+शिवः आत्मयोनिं ब्रह्माणमागतमुपलभ्य दृष्ट्वा यथार्हत्तमः पूज्यतमोऽपि विष्णुः श्रीवामनमूर्त्तिः कस्य प्रजापतेः कश्यपस्य अभिनन्दनं करोति तथा स्वासनादुत्थाय शिरसाऽभिवन्दनं चक्रे ।  
+४१ ॥ तत्र शैवमतमाश्रित्याह-जाने इति ॥ शैवाः खलु भगवत्प्रकृतिपुरुषान् सदाशिवशक्तिशिवरूपत्वेन मन्यन्ते ततश्चायमर्थः । त्वां विश्वस्य प्राकृताप्राकृतस्य सर्वस्य जगतः ईशं सदाशिवरूपं जाने तथा शक्तेः शिवस्य चेत्यनयोः प्राकृतप्रपञ्चस्य योनिबीजभूतयोर्मातृपितृस्थानीययोः परं जाने । तथा यत्तत्प्रसिद्धं निरन्तरं निर्भेदं ब्रह्म तदपि त्वामेवाहं जाने ।  
+४२ ॥ त्वमेवेति ॥ हे भगवन् ! स्वरूपयोः स्वांशभूतयोः सरूपयोरिति पाठे शिवस्य स्वांशत्वात् शक्तेस्त्वच्छायारूपत्वात्समानरूपयोः शिवशक्त्योरन्तः स्थितः क्रीडन् ऊर्णपटः ऊर्णनाभिः कीटो यथा सहायान्तरं विनैव ऊर्णां सृजति तत्र विहरति संहरति च तथा त्वमेवैतद्विश्वं सृजसि पासि अत्सि संहरसि ।  
+४३ ॥ त्वमेवेति ॥ धर्ममर्थं च दोग्धी या वेदत्रयी तस्या अभिपत्तये संरक्षणाय । यद्वा । हे धर्मार्थदुघ ! धर्मार्थामभिपत्तये
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+स तु गिरिशः सुरासुरेशैः अभिवन्दितौ अङ्घ्री यस्य तमागतमात्मयोनिं ब्रह्माणमुपलभ्य ज्ञात्वा तस्मै, ब्रह्मणे उत्थायेति पाठान्तरं, तदा आसनादुत्थाय शिरसा अभिवन्दनं प्रणामं चक्रे, महत्तमो विष्णुः वामनरूपः यथा । कस्य कश्यप[^v18]प्रजापतेः । यद्वा कस्य चतुर्मुखस्याभिवन्दनं चक्रे । कस्य रुद्राभिवन्द्यत्वं सदृष्टान्तमाह - महत्तम इति । विष्णुर्यथा रुद्रस्य महत्तमः पूज्यः तथा कोऽपीत्यर्थः ॥ ४० ॥
+
+[^v18]: A,B,T फ्स्य प्र
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 स तूपलभ्येति सार्धकम् । ब्रह्मणः प्रकटेन वन्दनेन सत्त्वं विशुद्धम् इत्य् अस्य तथा व्याख्यानं प्रकटीकृतम् ॥४०॥
@@ -2605,14 +3245,20 @@ _________________
 अभिवन्दनम् अर्थात् तस्यात्म-योनेश् चक्रे, अर्हत्तमः यद्यप् स्वतः पूज्यस् तद् अपि तस्य पितृत्वाद् इति भावः । यथा विष्णुर् वामनः कस्य कश्यप-प्रजापतेः ॥४०॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-कृपायुक्तस्नेहाल्लोकस्य मङ्गलभूतं विद्यादिकं चरन्तमनुतिष्ठन्तम् ।  
-स इति ॥ सुरासुरेश्वरैरभिवन्दितौ अंघ्री यस्य तादृशोऽपि स  
-शिवः आत्मयोनिं ब्रह्माणमागतमुपलभ्य दृष्ट्वा यथार्हत्तमः पूज्यतमोऽपि विष्णुः श्रीवामनमूर्त्तिः कस्य प्रजापतेः कश्यपस्य अभिनन्दनं करोति तथा स्वासनादुत्थाय शिरसाऽभिवन्दनं चक्रे ।  
-४१ ॥ तत्र शैवमतमाश्रित्याह-जाने इति ॥ शैवाः खलु भगवत्प्रकृतिपुरुषान् सदाशिवशक्तिशिवरूपत्वेन मन्यन्ते ततश्चायमर्थः । त्वां विश्वस्य प्राकृताप्राकृतस्य सर्वस्य जगतः ईशं सदाशिवरूपं जाने तथा शक्तेः शिवस्य चेत्यनयोः प्राकृतप्रपञ्चस्य योनिबीजभूतयोर्मातृपितृस्थानीययोः परं जाने । तथा यत्तत्प्रसिद्धं निरन्तरं निर्भेदं ब्रह्म तदपि त्वामेवाहं जाने ।  
-४२ ॥ त्वमेवेति ॥ हे भगवन् ! स्वरूपयोः स्वांशभूतयोः सरूपयोरिति पाठे शिवस्य स्वांशत्वात् शक्तेस्त्वच्छायारूपत्वात्समानरूपयोः शिवशक्त्योरन्तः स्थितः क्रीडन् ऊर्णपटः ऊर्णनाभिः कीटो यथा सहायान्तरं विनैव ऊर्णां सृजति तत्र विहरति संहरति च तथा त्वमेवैतद्विश्वं सृजसि पासि अत्सि संहरसि ।  
-४३ ॥ त्वमेवेति ॥ धर्ममर्थं च दोग्धी या वेदत्रयी तस्या अभिपत्तये संरक्षणाय । यद्वा । हे धर्मार्थदुघ ! धर्मार्थामभिपत्तये
+*saḥ* — Lord Śiva; *tu* — but; *upalabhya* — seeing; *āgatam* — had arrived; *ātma*-*yonim* — Lord Brahmā; *sura*-*asura*-*īśaiḥ* — by the best of the demigods and demons; *abhivandita*-*aṅghriḥ* — whose feet are worshiped; *utthāya* — standing up; *cakre* — made; *śirasā* — with his head; *abhivandanam* — respectful; *arhattamaḥ* — Vāmanadeva; *kasya* — of Kaśyapa; *yathā* *eva* — just as; *viṣṇuḥ* — Viṣṇu.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Lord Śiva’s lotus feet were worshiped by both the demigods and demons, but still, in spite of his exalted position, as soon as he saw that Lord Brahmā was there among all the other demigods, he immediately stood up and offered him respect by bowing down and touching his lotus feet, just as Vāmanadeva offered His respectful obeisances to Kaśyapa Muni.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Kaśyapa Muni was in the category of the living entities, but he had a transcendental son, Vāmanadeva, who was an incarnation of Viṣṇu. Thus although Lord Viṣṇu is the Supreme Personality of Godhead, He offered His respects to Kaśyapa Muni. Similarly, when Lord Kṛṣṇa was a child He used to offer His respectful obeisances to His mother and father, Nanda and Yaśodā. Also, at the Battle of Kurukṣetra, Lord Kṛṣṇa touched the feet of Mahārāja Yudhiṣṭhira because the King was His elder. It appears, then, that the Personality of Godhead, Lord Śiva and other devotees, in spite of their being situated in exalted positions, instructed by practical example how to offer obeisances to their superiors. Lord Śiva offered his respectful obeisances to Brahmā because Brahmā was his father, just as Kaśyapa Muni was the father of Vāmana.
+</details>
 </details>
 </details>
 
@@ -2627,8 +3273,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2651,11 +3295,6 @@ So also all the Siddhas and the great Rishis (seated) around Siva thereafter wor
 हागॆये शिवन सुत्तलू कुळितिद्द महर्षिसहितराद सिद्धगणगळू ब्रह्मदेवरिगॆ ऎद्दु प्रणाममाडिदरु. ऎल्लरू नमस्कारमाडिद बळिक ब्रह्मदेवरु तनगॆ नमस्कारमाडिद्द भगवान् चन्द्रशेखरनिगॆ नगुत्ता हीगॆन्दरु.॥41॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-नीललोहितं रुद्रं येऽपरे सिद्धगणा अनुवर्तन्ते तैर्महर्षिभिः सह नमस्कृतः आत्मभूः ब्रह्मा कृतप्रणामं कृतः चतुर्मुखविषयः प्रणामो येन तं शशाङ्कशेखरम् । कृतप्रणाम इति प्रथमान्तपाठे रुद्रेण कृतप्रणामः प्राह ॥ ४१ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 महर्षिभिः सहिता ये नील-लोहितम् अनुवर्तन्ते तेऽपि तस्मै वन्दनं चक्रुः । एवं सर्वैर् नमस्कृतः प्राह । कृतः प्रणामो देवैर् यस्मै तम् ॥४१॥
@@ -2665,6 +3304,21 @@ So also all the Siddhas and the great Rishis (seated) around Siva thereafter wor
 
 ते\ऽपरे\ऽपि । तस्मै ब्रह्मणे । तथा रुद्रवत् । वन्दनं नतिम् ॥४१॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तथेति ॥ तथा अपरे ये महर्षिभिः सहिताः सिद्धगणाः नीललोहितं भवमनु अनुवर्त्तिनस्तत्र समन्तात् सर्वतो वर्त्तन्ते तेऽपि तस्मै प्रणामं कृतवन्तः इति शेषः । एवं तैरनमस्कृतः आत्मभूः ब्रह्मा देवादीनामपराधस्मरणेन तेषां लज्जोत्पादनार्थं प्रहसन्नुपहासमिव कुर्वन् देवैः कृतः प्रणामो यस्मै तं शशाङ्कशेखरं शिवं प्राह स्म ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+नीललोहितं रुद्रं येऽपरे सिद्धगणा अनुवर्तन्ते तैर्महर्षिभिः सह नमस्कृतः आत्मभूः ब्रह्मा कृतप्रणामं कृतः चतुर्मुखविषयः प्रणामो येन तं शशाङ्कशेखरम् । कृतप्रणाम इति प्रथमान्तपाठे रुद्रेण कृतप्रणामः प्राह ॥ ४१ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -2676,9 +3330,20 @@ So also all the Siddhas and the great Rishis (seated) around Siva thereafter wor
 महर्षिभिः सहिता ये नारदादयो नील-लोहितम् अनुवर्तन्ते स्म, तेऽपि तस्य वन्दनं चक्रुः । एवं नमस्कृतो ब्रह्मा कृत-प्रणामो देवैर् यस्मै तम् शिवम् । इवेत्य् अनेनान्तर्-भयाद् बहिर् एव मुख-प्रसादः प्रकाशित इत्य् उक्तम् ॥४१॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-तथेति ॥ तथा अपरे ये महर्षिभिः सहिताः सिद्धगणाः नीललोहितं भवमनु अनुवर्त्तिनस्तत्र समन्तात् सर्वतो वर्त्तन्ते तेऽपि तस्मै प्रणामं कृतवन्तः इति शेषः । एवं तैरनमस्कृतः आत्मभूः ब्रह्मा देवादीनामपराधस्मरणेन तेषां लज्जोत्पादनार्थं प्रहसन्नुपहासमिव कुर्वन् देवैः कृतः प्रणामो यस्मै तं शशाङ्कशेखरं शिवं प्राह स्म ।
+*tathā* — so; *apare* — the others; *siddha*-*gaṇāḥ* — the Siddhas; *mahā*-*ṛṣibhiḥ* — along with the great sages; *ye* — who; *vai* — indeed; *samantāt* — from all sides; *anu* — after; *nīlalohitam* — Lord Śiva; *namaskṛtaḥ* — making obeisances; *prāha* — said; *śaśāṅka*-*śekharam* — to Lord Śiva; *kṛta*-*praṇāmam* — having made obeisances; *prahasan* — smiling; *iva* — as; *ātmabhūḥ* — Lord Brahmā.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**All the sages who were sitting with Lord Śiva, such as Nārada and others, also offered their respectful obeisances to Lord Brahmā. After being so worshiped, Lord Brahmā, smiling, began to speak to Lord Śiva.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Lord Brahmā was smiling because he knew that Lord Śiva is not only easily satisfied but easily irritated as well. He was afraid that Lord Śiva might be in an angry mood because he had lost his wife and had been insulted by Dakṣa. In order to conceal this fear, he smiled and addressed Lord Śiva as follows.
+</details>
 </details>
 </details>
 
@@ -2696,8 +3361,6 @@ So also all the Siddhas and the great Rishis (seated) around Siva thereafter wor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2725,18 +3388,6 @@ _________________
 ब्रह्मदेवरु हेळुत्तारॆ — ओ देवदेवा! नीनु इडी जगत्तिगॆ क्षेत्र मत्तु बीजगळागिरुव प्रकृति हागू पुरुष इवरिब्बरिगू परनागि एकरसनागि रुव शाश्वत परब्रह्मने आगिद्दीयॆ ऎम्बुदन्नु नानु बल्लॆनु. ॥42॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-रुद्रस्य भगवदात्मकत्वात् तदावेशावतारत्वाच्च रुद्रं ब्रह्म[^v19]णा सामानाधिकरण्येन निर्दिशन् य[^v20]न्निष्कृष्टस्य ब्रह्मणोऽसाधारणं प्रकृतिपुरुषशरीरकत्वजगत्कारणत्वधर्ममर्यादास्थापकत्वानुग्रहीतृत्वनिग्रहीतृत्वादि तत्सर्वं रुद्रप्रशंसायै रुद्ररूपेणाऽवस्थितस्य ब्रह्मण आह - **जाने त्वा**मित्यादिभिश्चतुर्भिः । हे ईश ! रुद्र ! विश्वस्य कृत्स्नस्य चिदचिदात्मकस्य जगतः यो[^v21]निबीजयोः योनिबीजभूतयोः क्षेत्रे बीजवत् प्रकृतौ पुरुषस्य मिलितत्त्वात् तयोः योनिबीजशब्दाभ्यां निर्देशः शक्तेर्ब्रह्मण अपृथक्सिद्धविशेषणभूतायाः त्रिगुणात्मिकायाः प्रकृतेः तथा शिवस्य "निर्वाणमय एवायमात्मा" इत्यादि श्रुत्या प्रत्यगात्मनः सुखरूपत्वाभिधानात् जीवस्य शिवशब्देन निर्देशः, तस्य च यत्परं विलक्षणं "तस्य परमाम्रेडितम्" (अष्टा. 8-1-2) इति निर्देशान्न परशब्देन योगे “अन्यारादितरर्त्तेदिक्शब्द-" (अष्टा. 2-3-29) इत्यादिना पञ्चमी । प्रकृतिपुरुषाभ्यां स्वरूपतः स्वभावतश्च विलक्षणमित्यर्थः । तद्यन्निरन्तरं निर्भेदं तत्प्रकृतिपुरुषान्तरात्मतयाऽवस्थितमपि निरस्तनिखिलहेयत्वेन समस्तकल्याणगुणात्मकत्वेन च एकरूपमित्यर्थः । यद्वा निरन्तरम् अन्तरं विच्छेदः तस्मान्निर्गतं सर्वानुस्यूतं सर्वान्तरात्मतयाऽवस्थितमिति यावत् । अथवा कार्त्स्न्येन ज्ञानस्वरूपं न तु प्रदेशभेदेन जडमित्यर्थः । तद्ब्रह्म त्वां जाने इदञ्च सामानाधिकरण्यं शरीरात्मभावनिबन्धनमावेशावतारत्व निबन्धनं च न तु तादात्म्यनिबन्धनम् । "एतौ द्वौ विबुधश्रेष्ठौ प्रसादक्रोधसम्भवौ । मया दर्शितपन्थानौ सृष्टिसंहारकारकौ" (भार. 12-328-17) "सृष्टिं ततः करिष्यामि त्वामाविश्य प्रजापते ।” (विध. पु. 68-52) "नारायणाद्रुद्रो जायते” (नारा.उ.) “अनपहतपाप्मा वा अहमस्मि" इत्यादिभिः कार्यत्वकर्मवश्यत्वाद्यभिधानेन रुद्रादेः जीवत्वनिश्चयात् तादात्म्यासम्भवात् । अत एव "भवांस्तु पुंसः परमस्य मायया दुरन्तयाऽस्पृष्टमतिः समस्तदृक्" (भाग. 4-6-49) इति व्यतिरेकेण निर्देक्ष्यति ॥ ४२ ॥
-
-[^v19]: A,B,T णः
-
-[^v20]: A,B,T यन्निकृ
-
-[^v21]: A,B,T omit योनिबीजयोः
-
-</details>
-
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
 
 अन्तर्याम्य्-अपेक्षया शक्तेः शिवस्य च परम् इति ।
@@ -2756,6 +3407,28 @@ _________________
 तत्र विश्वेशत्वे । तथापीशत्वे\ऽपि ॥४२॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+त्वमिति ॥ हे मङ्गल ! त्वमेव मङ्गलानां शुभानां कर्तुः कामिनः स्वः स्वर्गादिलोकं निष्कामस्य परं पदं सायुज्यादिमोक्षं वा तनुषे विस्तारयसि ददासीत्यर्थः । तथा अमङ्गलानां पापकर्मणां कर्तुश्चोल्वणं घोरं तमिस्रं नरकं तनुषे । केनचित् प्रबलेन निमित्तेन तदेव तस्मिन्नेव कर्मणि कस्यचित् फलविपर्ययोऽपि भवति । यथा दक्षस्य पुण्यकर्तुरपि तमिस्रम् अजामिलस्य पापकर्तुरपि अपवर्गः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+रुद्रस्य भगवदात्मकत्वात् तदावेशावतारत्वाच्च रुद्रं ब्रह्म[^v19]णा सामानाधिकरण्येन निर्दिशन् य[^v20]न्निष्कृष्टस्य ब्रह्मणोऽसाधारणं प्रकृतिपुरुषशरीरकत्वजगत्कारणत्वधर्ममर्यादास्थापकत्वानुग्रहीतृत्वनिग्रहीतृत्वादि तत्सर्वं रुद्रप्रशंसायै रुद्ररूपेणाऽवस्थितस्य ब्रह्मण आह - **जाने त्वा**मित्यादिभिश्चतुर्भिः । हे ईश ! रुद्र ! विश्वस्य कृत्स्नस्य चिदचिदात्मकस्य जगतः यो[^v21]निबीजयोः योनिबीजभूतयोः क्षेत्रे बीजवत् प्रकृतौ पुरुषस्य मिलितत्त्वात् तयोः योनिबीजशब्दाभ्यां निर्देशः शक्तेर्ब्रह्मण अपृथक्सिद्धविशेषणभूतायाः त्रिगुणात्मिकायाः प्रकृतेः तथा शिवस्य "निर्वाणमय एवायमात्मा" इत्यादि श्रुत्या प्रत्यगात्मनः सुखरूपत्वाभिधानात् जीवस्य शिवशब्देन निर्देशः, तस्य च यत्परं विलक्षणं "तस्य परमाम्रेडितम्" (अष्टा. 8-1-2) इति निर्देशान्न परशब्देन योगे “अन्यारादितरर्त्तेदिक्शब्द-" (अष्टा. 2-3-29) इत्यादिना पञ्चमी । प्रकृतिपुरुषाभ्यां स्वरूपतः स्वभावतश्च विलक्षणमित्यर्थः । तद्यन्निरन्तरं निर्भेदं तत्प्रकृतिपुरुषान्तरात्मतयाऽवस्थितमपि निरस्तनिखिलहेयत्वेन समस्तकल्याणगुणात्मकत्वेन च एकरूपमित्यर्थः । यद्वा निरन्तरम् अन्तरं विच्छेदः तस्मान्निर्गतं सर्वानुस्यूतं सर्वान्तरात्मतयाऽवस्थितमिति यावत् । अथवा कार्त्स्न्येन ज्ञानस्वरूपं न तु प्रदेशभेदेन जडमित्यर्थः । तद्ब्रह्म त्वां जाने इदञ्च सामानाधिकरण्यं शरीरात्मभावनिबन्धनमावेशावतारत्व निबन्धनं च न तु तादात्म्यनिबन्धनम् । "एतौ द्वौ विबुधश्रेष्ठौ प्रसादक्रोधसम्भवौ । मया दर्शितपन्थानौ सृष्टिसंहारकारकौ" (भार. 12-328-17) "सृष्टिं ततः करिष्यामि त्वामाविश्य प्रजापते ।” (विध. पु. 68-52) "नारायणाद्रुद्रो जायते” (नारा.उ.) “अनपहतपाप्मा वा अहमस्मि" इत्यादिभिः कार्यत्वकर्मवश्यत्वाद्यभिधानेन रुद्रादेः जीवत्वनिश्चयात् तादात्म्यासम्भवात् । अत एव "भवांस्तु पुंसः परमस्य मायया दुरन्तयाऽस्पृष्टमतिः समस्तदृक्" (भाग. 4-6-49) इति व्यतिरेकेण निर्देक्ष्यति ॥ ४२ ॥
+
+[^v19]: A,B,T णः
+
+[^v20]: A,B,T यन्निकृ
+
+[^v21]: A,B,T omit योनिबीजयोः
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 तत्र शैव-मतम् आश्रित्य सर्व-परत्वेन स्तौति---जाने इति । शैवाः खलु भगवत्-प्रकृति-पुरुषान् सदा-शिव-रूपत्वेन मन्यन्ते । ततश् चायम् अर्थः---त्वां विश्वस्य प्राकृताऽप्राकृत-लक्षणस्य सर्वस्यैवेशं सदा-शिव-रूपं जाने । यतो जगतः प्राकृत-प्रपञ्चस्य योनि-बीजयोः परं जाने । योनि-बीजे एव क्रमेण व्यनक्ति शक्तेः शिवस्य चेति । तत्र केचिन् निर्भेदं ब्रह्म परम-कारणत्वेन यन् मन्यन्ते तच् च त्वाम् एव जाने इत्य् आह---यत् तद् इति ॥४२॥
@@ -2766,9 +3439,20 @@ _________________
 यद्यपि त्वं मां प्रणमसि, तद् अपि परमेश्वरेणैक्यात् तवैश्वर्यम् अधिकम् इति शैव-मतम् आश्रित्य् आह---जाने इति । शैवाः खलु भगवत्-प्रकृति-पुरुषान् सदा-शिव-रूपत्वेन मन्यन्ते । ततश् चायम् अर्थः---त्वां विश्वस्य प्राकृताप्राकृत-लक्षणस्य सर्वस्येशं सदा-शिव-रूपं जाने । यतो जगतः प्राकृत-प्रपञ्चस्य योनि-बीजयोः परं जाने । योनि-बीजे एव क्रमेण व्यनक्ति---शक्तेः शिवस्य चेति यत् प्रसिद्धं निरन्तरं निर्भेदं ब्रह्म, तद् अपि त्वाम् एव जाने ॥४२॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-त्वमिति ॥ हे मङ्गल ! त्वमेव मङ्गलानां शुभानां कर्तुः कामिनः स्वः स्वर्गादिलोकं निष्कामस्य परं पदं सायुज्यादिमोक्षं वा तनुषे विस्तारयसि ददासीत्यर्थः । तथा अमङ्गलानां पापकर्मणां कर्तुश्चोल्वणं घोरं तमिस्रं नरकं तनुषे । केनचित् प्रबलेन निमित्तेन तदेव तस्मिन्नेव कर्मणि कस्यचित् फलविपर्ययोऽपि भवति । यथा दक्षस्य पुण्यकर्तुरपि तमिस्रम् अजामिलस्य पापकर्तुरपि अपवर्गः ।
+*brahmā* *uvāca* — Lord Brahmā said; *jāne* — I know; *tvām* — you (Lord Śiva); *īśam* — the controller; *viśvasya* — of the entire material manifestation; *jagataḥ* — of the cosmic manifestation; *yoni*-*bījayoḥ* — of both the mother and father; *śakteḥ* — of potency; *śivasya* — of Śiva; *ca* — and; *param* — the Supreme; *yat* — which; *tat* — that; *brahma* — without change; *nirantaram* — with no material qualities.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Lord Brahmā said: My dear Lord Śiva, I know that you are the controller of the entire material manifestation, the combination father and mother of the cosmic manifestation, and the Supreme Brahman beyond the cosmic manifestation as well. I know you in that way.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Although Lord Brahmā had received very respectful obeisances from Lord Śiva, he knew that Lord Śiva was in a more exalted position than himself. Lord Śiva’s position is described in *Brahma-saṁhitā:* there is no difference between Lord Viṣṇu and Lord Śiva in their original positions, but still Lord Śiva is different from Lord Viṣṇu. The example is given that the milk in yogurt is not different from the original milk from which it was made.
+</details>
 </details>
 </details>
 
@@ -2781,8 +3465,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2814,18 +3496,6 @@ _________________
 भगवन्! आप मकड़ीके समान ही अपने स्वरूपभूत शिव-शक्तिके रूपमें क्रीडा करते हुए लीलासे ही संसारकी रचना, पालन और संहार करते रहते हैं॥ ४३॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं ब्रह्मसामानाधिकरण्येन रुद्रं निर्दिश्य ब्रह्मदृष्ट्या तस्य चिदचिच्छरीरकत्वं सृष्ट्यादिकर्तृत्वं चाह - **त्वमिति** । हे भगवन् ! स्वांशयोः स्वस्य तव अंशयोः शिवशक्त्योः प्रकृतिपुरुषयोः । अत्र विशिष्टवस्त्वेकदेशत्वरूपमंशत्वं विवक्षितं, न तु विशेष्यवस्त्वेकदेशत्वम् । प्रकृतिपुरुषयोः विकाररूपमेतज्जगत्त्वमेव "सर्वं खल्विदं ब्रह्म" (छान्दो. उ. 3-14-1) इतिवत् सामानाधिकरण्यमिदं शरीरात्मभावनिबन्धनमेव । कथम् ? रुद्राख्यजीवविशेषस्य कृत्स्नं प्रपञ्चं प्रति आत्मत्वं जगतश्च शरीरत्वं, कथञ्चित् शरीरात्मसम्भवेऽपि शरीरवाचिपदस्य शरीरिवाचकेन कथं सामानाधिकरण्यमिति चेदुच्यते । न ह्यत्र रुद्राख्यजीवविशेषस्यात्मत्वं जगतस्तच्छरीरत्वं चोच्यते, किन्तु ब्रह्मविदामहंत्वमादिशब्दा अहंत्वमादिबुद्धयश्च ब्रह्मपर्यन्ताः । “तद्धैतत्पश्यन् ऋषिर्वामदेवः प्रतिपेदे अहं मनुरभवं सूर्यश्च (बृह. उ. 1-4-10) कक्षीवानृषिश्च विप्रश्चास्मि त्वं वा अहमस्मि भगवो देवते अहं वै त्वमसि भगवो देवते तद्योऽहं योऽसौ सोऽहम् अहं हरिः सर्वमिदं जनार्दनः" इत्यादि श्रुतिस्मृतिभिः तथा प्रतीतेः । एवं चात्र प्रस्तोतुश्चतुर्मुखस्य ब्रह्मविदग्रेसरत्वेन तत्प्रयुक्ता अहंत्वमादिशब्दाः तद्बुद्धयश्च ब्रह्मपर्यन्ता इति रुद्रस्य भगवदात्मकत्वेन तत्पर्यन्तत्वमवगम्य ब्रह्मसामानाधिकरण्येन स निर्दिष्ट इति, विशेष्यभूतस्य ब्रह्मणः कृत्स्नचिदचिदन्तरात्मत्वं तयोः शरीरत्वं च 
-युक्तमेव एवमपि कथमात्मवाचिना शरीरवाचिशब्दस्य सामानाधिकरण्यमिति चेत् गवादिशब्दानां जातिगुणादिमात्रपरतया व्युत्पन्नानां 
-शुक्लो गौरित्यादिषु व्यक्तिगुण्यादिपर्यन्तत्वमन्तरेणाऽपर्यवसन्नानां यथा व्यक्त्यादिपर्यन्तत्वेन सामानाधिकरण्यम् । एवं जातिगुणादिवत् शरीरस्यापृथक्सिद्धविशेषणत्वात् तद्वाचिमात्रपरतया लोके व्युत्पन्नः सः शरीरिपर्यन्तमभिधत्ते "आत्मा देवो जातः” इतिवत् तस्यात्मवाचिना सामानाधिकरण्यमुपपन्नमेव । न च व्यक्तेराक्षेपाल्लक्षणया वा गौः शुक्लः इत्यादि प्रयोगोपपत्तिः अपृथक्सिद्धविशेषणवाचिशब्दत्वस्य लक्षणादिप्रतिबन्धकत्वाद्, अन्यथा जात्याकृतिगोत्वगुणादिशब्दानामपि लक्षणादिना गोत्वं शुक्लमित्यादि प्रयोगापत्तेः । नन्वेवं जात्यादिशब्दानामप्यपृथक्सिद्धविशेषणवाचिनां व्यक्त्यादिपर्यन्तपर्यवसानेन सामानाधिकरण्यापत्तिरिति चेत् मै[^v22]वम् । नियतिनिष्कर्षवाचिनां कदाचिदपि विशेषपर्यन्तत्वाभावस्य भाष्यादिषूक्तत्वात् । अत एव शरीरदेहादिशब्दानां कदाचिदपि नात्मवाचिना सामानाधिकरण्यमिति भाष्यादिषु विस्तरः । कृत्स्नचिदचिदात्मकप्रपञ्चशरीरकस्त्वं क्रीडन्नेव विश्वं सृजसि पासि रक्षसि अत्सि संहरसि, क्रीडन्नित्यनेन जगद्व्यापारो भगवतो लीलेत्युक्तम् । ऊर्णप[^v23]दः ऊर्णनाभिर्यथेति दृष्टान्तः । “यथोर्णनाभिः सृजते गृह्णते च” (मुण्ड.उ. 1-1-7) इति श्रुतिप्रसिद्धः ॥ ४३ ॥
-
-[^v22]: A,B,T न।
-
-[^v23]: A,B,T पटः
-
-</details>
-
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
 
 तद्-वशत्वात् स्वरूपं तु विष्णोः सर्वम् उदीर्यते ।
@@ -2847,6 +3517,23 @@ _________________
 अत्राक्षिपति---नन्व् इति । एतदीशत्वे ब्रह्मत्वं विरुद्धं मायाशबलेशस्य तद्रहितब्रह्मत्वं तेजस्तिमिरैकत्रस्थितिवन्न सङ्गच्छते\ऽतो विरुद्धम् । अतस्तयोः तदभिन्नाभिन्नस्य तदभिन्नत्वनियमात् इति न्यायेन तदभिन्नत्वात् । तथा हि-तच्छब्देन ब्रह्म तदभिन्न ईशस्तदभिन्नौ प्रकृतिपुरुषौ तयोस्तदभिन्नत्वं ब्रह्माभिन्नत्वम् एवेत्य् अर्थः । शिवशक्त्योरित्यधिकरणे सप्तमी । तत्र क्रीडन्न् इत्य् अर्थः । यद् वा, द्वितीयार्थे षष्ठी । ते क्रीडन् क्रीडयिष्यन्न् इत्य् अर्थः । तृतीयार्थे षष्ठीति चक्रवर्ती । ताभ्यां क्रीडन्न् इत्य् अर्थः ॥४३॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं ब्रह्मसामानाधिकरण्येन रुद्रं निर्दिश्य ब्रह्मदृष्ट्या तस्य चिदचिच्छरीरकत्वं सृष्ट्यादिकर्तृत्वं चाह - **त्वमिति** । हे भगवन् ! स्वांशयोः स्वस्य तव अंशयोः शिवशक्त्योः प्रकृतिपुरुषयोः । अत्र विशिष्टवस्त्वेकदेशत्वरूपमंशत्वं विवक्षितं, न तु विशेष्यवस्त्वेकदेशत्वम् । प्रकृतिपुरुषयोः विकाररूपमेतज्जगत्त्वमेव "सर्वं खल्विदं ब्रह्म" (छान्दो. उ. 3-14-1) इतिवत् सामानाधिकरण्यमिदं शरीरात्मभावनिबन्धनमेव । कथम् ? रुद्राख्यजीवविशेषस्य कृत्स्नं प्रपञ्चं प्रति आत्मत्वं जगतश्च शरीरत्वं, कथञ्चित् शरीरात्मसम्भवेऽपि शरीरवाचिपदस्य शरीरिवाचकेन कथं सामानाधिकरण्यमिति चेदुच्यते । न ह्यत्र रुद्राख्यजीवविशेषस्यात्मत्वं जगतस्तच्छरीरत्वं चोच्यते, किन्तु ब्रह्मविदामहंत्वमादिशब्दा अहंत्वमादिबुद्धयश्च ब्रह्मपर्यन्ताः । “तद्धैतत्पश्यन् ऋषिर्वामदेवः प्रतिपेदे अहं मनुरभवं सूर्यश्च (बृह. उ. 1-4-10) कक्षीवानृषिश्च विप्रश्चास्मि त्वं वा अहमस्मि भगवो देवते अहं वै त्वमसि भगवो देवते तद्योऽहं योऽसौ सोऽहम् अहं हरिः सर्वमिदं जनार्दनः" इत्यादि श्रुतिस्मृतिभिः तथा प्रतीतेः । एवं चात्र प्रस्तोतुश्चतुर्मुखस्य ब्रह्मविदग्रेसरत्वेन तत्प्रयुक्ता अहंत्वमादिशब्दाः तद्बुद्धयश्च ब्रह्मपर्यन्ता इति रुद्रस्य भगवदात्मकत्वेन तत्पर्यन्तत्वमवगम्य ब्रह्मसामानाधिकरण्येन स निर्दिष्ट इति, विशेष्यभूतस्य ब्रह्मणः कृत्स्नचिदचिदन्तरात्मत्वं तयोः शरीरत्वं च 
+युक्तमेव एवमपि कथमात्मवाचिना शरीरवाचिशब्दस्य सामानाधिकरण्यमिति चेत् गवादिशब्दानां जातिगुणादिमात्रपरतया व्युत्पन्नानां 
+शुक्लो गौरित्यादिषु व्यक्तिगुण्यादिपर्यन्तत्वमन्तरेणाऽपर्यवसन्नानां यथा व्यक्त्यादिपर्यन्तत्वेन सामानाधिकरण्यम् । एवं जातिगुणादिवत् शरीरस्यापृथक्सिद्धविशेषणत्वात् तद्वाचिमात्रपरतया लोके व्युत्पन्नः सः शरीरिपर्यन्तमभिधत्ते "आत्मा देवो जातः” इतिवत् तस्यात्मवाचिना सामानाधिकरण्यमुपपन्नमेव । न च व्यक्तेराक्षेपाल्लक्षणया वा गौः शुक्लः इत्यादि प्रयोगोपपत्तिः अपृथक्सिद्धविशेषणवाचिशब्दत्वस्य लक्षणादिप्रतिबन्धकत्वाद्, अन्यथा जात्याकृतिगोत्वगुणादिशब्दानामपि लक्षणादिना गोत्वं शुक्लमित्यादि प्रयोगापत्तेः । नन्वेवं जात्यादिशब्दानामप्यपृथक्सिद्धविशेषणवाचिनां व्यक्त्यादिपर्यन्तपर्यवसानेन सामानाधिकरण्यापत्तिरिति चेत् मै[^v22]वम् । नियतिनिष्कर्षवाचिनां कदाचिदपि विशेषपर्यन्तत्वाभावस्य भाष्यादिषूक्तत्वात् । अत एव शरीरदेहादिशब्दानां कदाचिदपि नात्मवाचिना सामानाधिकरण्यमिति भाष्यादिषु विस्तरः । कृत्स्नचिदचिदात्मकप्रपञ्चशरीरकस्त्वं क्रीडन्नेव विश्वं सृजसि पासि रक्षसि अत्सि संहरसि, क्रीडन्नित्यनेन जगद्व्यापारो भगवतो लीलेत्युक्तम् । ऊर्णप[^v23]दः ऊर्णनाभिर्यथेति दृष्टान्तः । “यथोर्णनाभिः सृजते गृह्णते च” (मुण्ड.उ. 1-1-7) इति श्रुतिप्रसिद्धः ॥ ४३ ॥
+
+[^v22]: A,B,T न।
+
+[^v23]: A,B,T पटः
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 शिव-शक्त्योर् इति शिव-शक्ती निमित्ती-कृत्येत्य् अर्थः ॥४३॥
@@ -2855,6 +3542,22 @@ _________________
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 शिव-शक्त्योः पुरुष-प्रकृत्योः स्वरूपयोः स्वांशयोर् इति पाठे शिवस्य स्वांशत्वात् शक्तेस् तच्-छाया-रूपत्वात् तत्-समान-रूपयोः । तृतीयार्थे षष्ठी ताभ्याम् विश्वं सृजसि ॥४३॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tvam* — you; *eva* — certainly; *bhagavan* — O my lord; *etat* — this; *śiva*-*śaktyoḥ* — being situated in your auspicious energy; *svarūpayoḥ* — by your personal expansion; *viśvam* — this universe; *sṛjasi* — create; *pāsi* — maintain; *atsi* — annihilate; *krīḍan* — working; *ūrṇa*-*paṭaḥ* — spider’s web; *yathā* — just like.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**My dear lord, you create this cosmic manifestation, maintain it, and annihilate it by expansion of your personality, exactly as a spider creates, maintains and winds up its web.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+In this verse the word *śiva-śakti* is significant. *Śiva* means “auspicious,” and *śakti* means “energy.” There are many types of energies of the Supreme Lord, and all of them are auspicious. Brahmā, Viṣṇu and Maheśvara are called *guṇa-avatāras,* or incarnations of material qualities. In the material world we compare these different incarnations from different angles of vision, but since all of them are expansions of the supreme auspicious, all of them are auspicious, although sometimes we consider one quality of nature to be higher or lower than another. The mode of ignorance, or *tamo-guṇa,* is considered very much lower than the others, but in the higher sense it is also auspicious. The example may be given herein that the government has both an educational department and criminal department. An outsider may consider the criminal department inauspicious, but from the government’s point of view it is as important as the education department, and therefore the government finances both departments equally, without discrimination.
+</details>
 </details>
 </details>
 
@@ -2869,8 +3572,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2898,11 +3599,6 @@ O God, the source of Dharma and Artha (righteousness and wealth), it was by Thee
 धर्मवन्नू अर्थवन्नू दॊरकिसिकॊडुव वेदगळ रक्षणॆगागि दक्षनन्नु निमित्तवन्नागिसिकॊण्डु यज्ञवन्नु प्रकटपडिसिदवनू नीने. नियमनिष्ठराद ब्राह्मणरु श्रद्धॆयिन्द पालिसुत्तिरुव वर्णाश्रमगळ मर्यादॆगळन्नु नॆलॆगॊळिसिदवनू नीने आगिरुवॆ. ॥44॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं परब्रह्मदृष्ट्या चिदचिच्छरीरकत्वं सृष्ट्यादिकारणत्वमभिधाय पुनस्तद्दृष्ट्या प्रकृताध्वरसन्धित्सोत्पादनाय पुरुषार्थावबोधिशास्त्रप्रवर्तकत्वं धर्ममर्यादापालकत्वं चाह - **त्वमेवेति** । धर्मार्थधुक् धर्मार्थौ दोग्धीति धर्मार्थधुक् धर्मादिप्रपूरकस्त्वमेव अभिपत्तये पुरुषार्थाऽवाप्तये दक्षेण समर्थेन सूत्रेण सूचितेन शास्त्रेण अध्वरं ससर्जिथ सृष्टवानसि । पुरुषार्थसाधनभूतधर्मार्थसम्पादनोपायावबोधिशास्त्रप्रवर्तकस्त्वमेवेत्यर्थः । सेतवो वर्णाश्रमधर्ममर्यादाश्च त्वयैव अवसिता निबद्धाः । के ते सेतवः ? येऽवसिता इत्यत्राह - यान् सेतून् धृतव्रता व्रतनिष्ठाः सन्तो ब्राह्मणाः श्रद्दधते श्रद्धापूर्वकमनुतिष्ठन्ति ॥ ४४ ॥
-</details>
-
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
 
 अभिपत्तये प्रतीकाराय । सूत्रेण दोष-सूचकेन ॥४४॥
@@ -2918,6 +3614,16 @@ O God, the source of Dharma and Artha (righteousness and wealth), it was by Thee
 अभिपूर्वपदे रक्षणार्थानुपलब्धेराह---यद्वेति । अभिपत्तिपदेन धर्माद्यन्वयस्तु प्रसङ्गबलेनैवेत्याह---तत्प्राप्तये धर्मादिप्राप्तये । सूत्रं स्यात्तन्तुशास्त्रयोः इति निरुक्त्युक्तेः । सूत्रपदस्यार्थद्वयवाचकत्वादाह---निर्णीता इति वेति । तथा च सूत्रेण तन्तुना वस्त्रम् इव निबद्धाः सूत्रेण निर्णीता इति विवेकः । अतो दक्षवधे सति संप्रति धर्मप्रवर्तकस्याभावाद्धर्मस्य लोपे लोकस्य दुर्गतिः स्याद् इति भावः ॥४४॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं परब्रह्मदृष्ट्या चिदचिच्छरीरकत्वं सृष्ट्यादिकारणत्वमभिधाय पुनस्तद्दृष्ट्या प्रकृताध्वरसन्धित्सोत्पादनाय पुरुषार्थावबोधिशास्त्रप्रवर्तकत्वं धर्ममर्यादापालकत्वं चाह - **त्वमेवेति** । धर्मार्थधुक् धर्मार्थौ दोग्धीति धर्मार्थधुक् धर्मादिप्रपूरकस्त्वमेव अभिपत्तये पुरुषार्थाऽवाप्तये दक्षेण समर्थेन सूत्रेण सूचितेन शास्त्रेण अध्वरं ससर्जिथ सृष्टवानसि । पुरुषार्थसाधनभूतधर्मार्थसम्पादनोपायावबोधिशास्त्रप्रवर्तकस्त्वमेवेत्यर्थः । सेतवो वर्णाश्रमधर्ममर्यादाश्च त्वयैव अवसिता निबद्धाः । के ते सेतवः ? येऽवसिता इत्यत्राह - यान् सेतून् धृतव्रता व्रतनिष्ठाः सन्तो ब्राह्मणाः श्रद्दधते श्रद्धापूर्वकमनुतिष्ठन्ति ॥ ४४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 त्वम् इत्य् अस्य टीकायां निबद्धा इत्य् अत्र सूत्रेण तन्तुना निर्णीता इति सूत्रेण शास्त्र-विशेष-रूपेणेति ज्ञेयम् ॥४४॥
@@ -2926,6 +3632,22 @@ O God, the source of Dharma and Artha (righteousness and wealth), it was by Thee
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 हे धर्मार्थ-दुघ ! अभिपत्तये धर्म-रूपार्थस्य प्रवर्तनाय दक्षेण दक्ष-रूप-सूत्रेण अध्वर-रूपं वस्त्रं तन्तुवाय इव त्वं ससर्जिथ, तथा लोके सेतवो वर्णाश्रम-धर्म-मर्यादाश् च त्वयैवावसिता निर्णीता । अतो दक्ष-वधे सति सम्प्रति धर्म-प्रवर्तकस्याभावात् धर्मस्य लोपे लोकस्य दुर्गतिः स्याद् इति भावः ॥४४॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tvam* — Your Lordship; *eva* — certainly; *dharma*-*artha*-*dugha* — benefit derived from religion and economic development; *abhipattaye* — for their protection; *dakṣeṇa* — by Dakṣa; *sūtreṇa* — making him the cause; *sasarjitha* — created; *adhvaram* — sacrifices; *tvayā* — by you; *eva* — certainly; *loke* — in this world; *avasitāḥ* — regulated; *ca* — and; *setavaḥ* — respect for the *varṇāśrama* institution; *yān* — which; *brāhmaṇāḥ* — the *brāhmaṇas*; *śraddadhate* — respect very much; *dhṛta*-*vratāḥ* — taking it as a vow.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**My dear lord, Your Lordship has introduced the system of sacrifices through the agency of Dakṣa, and thus one may derive the benefits of religious activities and economic development. Under your regulative principles, the institution of the four varṇās and āśramas is respected. The brāhmaṇas therefore vow to follow this system strictly.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The Vedic system of *varṇa* and *āśrama* is never to be neglected, for these divisions are created by the Supreme Lord Himself for the upkeep of social and religious order in human society. The *brāhmaṇas,* as the intelligent class of men in society, must vow to steadily respect this regulative principle. The tendency in this Age of Kali to make a classless society and not observe the principles of *varṇa* and *āśrama* is a manifestation of an impossible dream. Destruction of the social and spiritual orders will not bring fulfillment of the idea of a classless society. One should strictly observe the principles of *varṇa* and *āśrama* for the satisfaction of the creator, for it is stated in the *Bhagavad-gītā* by Lord Kṛṣṇa that the four orders of the social system — *brāhmaṇas, kṣatriyas, vaiśyas* and *śūdras* — are His creation. They should act according to the regulative principles of this institution and satisfy the Lord, just as different parts of the body all engage in the service of the whole. The whole is the Supreme Personality of Godhead in His *virāṭ-rūpa,* or universal form. The *brāhmaṇas, kṣatriyas, vaiśyas* and *śūdras* are respectively the mouth, arms, abdomen and legs of the universal form of the Lord. As long as they are engaged in the service of the complete whole, their position is secure; otherwise they fall down from their respective positions and become degraded.
+</details>
 </details>
 </details>
 
@@ -2940,8 +3662,6 @@ O God, the source of Dharma and Artha (righteousness and wealth), it was by Thee
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2979,11 +3699,6 @@ _________________
 मङ्गळमय महेश्वरने! नीनु शुभकर्मगळन्नु माडुववरिगॆ स्वर्गलोकवन्नु अथवा मोक्षवन्नु करुणिसुत्तिरुवॆ हागू अमङ्गळ पापकर्मगळन्नु माडुववरिगॆ घोर नरकदल्लि कॆडहुवॆ. हागिरुवागलू कॆल-कॆलव्यक्तिगळिगॆ ई कर्मगळ फलगळु विपरीत हेगागुत्तदॆ? ॥45॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-पुनर्ब्रह्मदृष्ट्यैव सर्वकर्मकारयिता तत्तत्फलप्रदश्च त्वमेवेत्याह- **त्वमिति** । हे मङ्गल ! शिव ! लोके मङ्गलानां कुशलानां कर्मणां कर्तुः कर्त्रे इत्यर्थः । स्वः स्वर्गं परं मोक्षं वा तनुषे प्रददासि, अभिसंहितफलकर्मणां कर्तुः स्वर्गम्, अनभिसंहितफलकर्मणां कर्तुस्तु मोक्षं तनुष इत्यर्थः । अमङ्गलानामकुशलानां कर्मणां कर्तुरुल्बणं तमिस्रं निरयं तनुषे । विपर्ययः अमङ्गलानां कर्मणां कर्तुः कस्यचिदपि स्वर्गमोक्षप्राप्तिरूपः विपर्ययः केन केन हेतुना भवेत् न केनापीत्यर्थः । अतस्तदेव तत्कृतं फलमेव भवति न तद्विपर्यय इत्यर्थः ॥ ४५ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 सर्व-कर्म-फल-दातापि त्वम् एवेत्य् आह---हे मङ्गल ! मङ्गलानां शुभानां कर्मणां कर्तुः स्वः स्वर्गं परं मोक्षं वा तनुषे । अमङ्गलानाम् अशुभानां कर्माणां कर्तुश् च तमिस्रं नरकं तनुषे । तत्र केन हेतुना ? तद् एव तस्मिन्न् एव कस्यचिद् विपर्ययो भवति ॥४५॥
@@ -2994,6 +3709,16 @@ _________________
 हे मङ्गल कल्याण-रूप । तत्र शुभाशुभयोर्मध्ये । तस्मिन्नेव शुभाशुभकर्मण्येव । यथा पुण्यकर्तुर्दक्षादेस्तमिस्रं पापं कर्तुरजामिलादेरपवर्ग इति त्वं पृच्छ्यसे इति भावः । तीर्थस्तु-नायं नियमो द्रढीयान्विपर्ययदर्शनादित्याक्षिप्य समादधौ । केनचिद्भक्तद्वेषादिना हेतुना कस्यचिद् एव धर्मादेः फलविपर्ययः स्यान्न तु सर्वस्येत्यज्ञानां धर्मसूक्ष्मत्वज्ञानं दुर्लभम् इति भावः ॥४५॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+पुनर्ब्रह्मदृष्ट्यैव सर्वकर्मकारयिता तत्तत्फलप्रदश्च त्वमेवेत्याह- **त्वमिति** । हे मङ्गल ! शिव ! लोके मङ्गलानां कुशलानां कर्मणां कर्तुः कर्त्रे इत्यर्थः । स्वः स्वर्गं परं मोक्षं वा तनुषे प्रददासि, अभिसंहितफलकर्मणां कर्तुः स्वर्गम्, अनभिसंहितफलकर्मणां कर्तुस्तु मोक्षं तनुष इत्यर्थः । अमङ्गलानामकुशलानां कर्मणां कर्तुरुल्बणं तमिस्रं निरयं तनुषे । विपर्ययः अमङ्गलानां कर्मणां कर्तुः कस्यचिदपि स्वर्गमोक्षप्राप्तिरूपः विपर्ययः केन केन हेतुना भवेत् न केनापीत्यर्थः । अतस्तदेव तत्कृतं फलमेव भवति न तद्विपर्यय इत्यर्थः ॥ ४५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 विपर्ययः केनेत्य् अत्र महापराध-महद्-उपासन-स्वभावेनेति तत्त्वं ज्ञेयम् । वक्ष्यते च---कुर्व् अध्वरस्य \[भा।पु। ४.६.५०\] इत्य्-आदिना तद् एवेत्य् अत्र तु देवेति पुण्यारण्य-पाठान्तरम् ॥४५॥
@@ -3002,6 +3727,31 @@ _________________
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 कर्म-फल-दातापि त्वम् एवेत्य् आह---त्वम् इति । मङ्गलानां पुण्यानां कर्तुः स्वः स्वर्ग-लोकं तनुषे परं मोक्षं वा । अमङ्गलानाम् पापानां कर्तुस् तमिस्रं नरकम् । तद् एव तत्रैव केन हेतुना कस्यचिद् विपर्ययो भवेत् ? पुण्य-कर्तुर् अपि दक्षादेस् तमिस्रं, पाप-कर्तुर् अप्य् अजामिलादेर् अपवर्ग इति त्वं पृच्छसे इति भावः ॥४५॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tvam* — Your Lordship; *karmaṇām* — of the prescribed duties; *maṅgala* — O most auspicious; *maṅgalānām* — of the auspicious; *kartuḥ* — of the performer; *sva*-*lokam* — respective higher planetary systems; *tanuṣe* — expand; *svaḥ* — heavenly planets; *param* — transcendental world; *vā* — or; *amaṅgalānām* — of the inauspicious; *ca* — and; *tamisram* — the name of a particular hell; *ulbaṇam* — ghastly; *viparyayaḥ* — the opposite; *kena* — why; *tat* *eva* — certainly that; *kasyacit* — for someone.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O most auspicious lord, you have ordained the heavenly planets, the spiritual Vaikuṇṭha planets and the impersonal Brahman sphere as the respective destinations of the performers of auspicious activities. Similarly, for others, who are miscreants, you have destined different kinds of hells which are horrible and ghastly. Yet sometimes it is found that their destinations are just the opposite. It is very difficult to ascertain the cause of this.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The Supreme Personality of Godhead is called the supreme will. It is by the supreme will that everything is happening. It is said, therefore, that not a blade of grass moves without the supreme will. Generally it is prescribed that performers of pious activities are promoted to the higher planetary systems, devotees are promoted to the Vaikuṇṭhas, or spiritual worlds, and impersonal speculators are promoted to the impersonal Brahman effulgence; but it sometimes so happens that a miscreant like Ajāmila is immediately promoted to the Vaikuṇṭhaloka simply by chanting the name of Nārāyaṇa. Although when Ajāmila uttered this vibration he intended to call his son Nārāyaṇa, Lord Nārāyaṇa took it seriously and immediately gave him promotion to Vaikuṇṭhaloka, despite his background, which was full of sinful activities. Similarly King Dakṣa was always engaged in the pious activities of performing sacrifices, yet simply because of creating a little misunderstanding with Lord Śiva, he was severely taken to task. The conclusion, therefore, is that the supreme will is the ultimate judgment; no one can argue upon this. A pure devotee therefore submits in all circumstances to the supreme will of the Lord, accepting it as all-auspicious.
+
+*tat te ’nukampāṁ susamīkṣamāṇo  
+bhuñjāna evātma-kṛtaṁ vipākam  
+hṛd-vāg-vapurbhir vidadhan namas te  
+jīveta yo mukti-pade sa dāya-bhāk*
+
+(*Bhāg.* 10.14.8)
+
+The purport of this verse is that when a devotee is in a calamitous condition he takes it as a benediction of the Supreme Lord and takes responsibility himself for his past misdeeds. In such a condition, he offers still more devotional service and is not disturbed. One who lives in such a disposition of mind, engaged in devotional service, is the most eligible candidate for promotion to the spiritual world. In other words, such a devotee’s claim for promotion to the spiritual world is assured in all circumstances.
+</details>
 </details>
 </details>
 
@@ -3016,8 +3766,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3043,18 +3791,6 @@ Anger cannot generally overpower those righteous souls who have devoted their he
 निन्न चरणारविन्दगळल्लि तम्मन्नु अर्पिसिकॊण्ड महानुभावरु समस्त प्राणिगळल्लि निन्नन्ने नोडुत्तारॆ हागू समस्त जीवरन्नु अभेददृष्टियिन्द आत्मनल्ले नोडुत्तारॆ. अन्तहवरु पशुगळन्तॆ क्रोधक्कॆ वशरागुवुदिल्ल. ॥46॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं ब्रह्मदृष्ट्या रुद्रं प्रस्तूय तस्य प्रसादोत्पिपादयिषया सतां रोषो न युक्त इति कैमुत्य[^v24]नयेनाह - **न वा** इति । त्वच्चरणे [^v25]समर्पितः आत्मा चित्तं येषां सर्वेषु भूतेषु तव द्वितीयार्थे षष्ठी त्वामित्यर्थः । अत्र त्वां त्वमिति पदद्वयं ब्रह्मपर्यन्तं भगवच्चरणारविन्दसमर्पितचित्तानां सर्वाणि भूतानि भगवदात्मकतया पश्यतामित्यर्थः । भूतानि चात्मनि परमात्मनि अ[^v26]पृथक् अपृभक्सिद्धानि दिदृक्षतां द्रष्टुमिच्छतां पश्यतामित्यर्थः । सर्वभूतानां भगवच्छरीरतया तदपृथक्सिद्धत्वेन पश्यतामित्यर्थः । एवम्भूतानां सताम्, अत्रापि द्वितीयार्थे षष्ठी । सतः वै अनर्थकारित्वेन प्रसिद्धः, रोषः नाभिभवेत् अभिभूतान्न कुर्यात् यथा पशुं मूर्खमभिभवेत्, अतस्तव रोषो न युक्त इति किमु वक्तव्यमिति भावः ॥ ४६ ॥
-
-[^v24]: A,T न्या
-
-[^v25]: A,B,T अर्पितम्
-
-[^v26]: A,B,T omit अपृथक्
-
-</details>
-
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
 
 तव त्वाम् । चतुर्षु षष्ठीति सूत्रात् ।
@@ -3075,6 +3811,28 @@ Anger cannot generally overpower those righteous souls who have devoted their he
 अत्र यज्ञनाशे । चक्रवर्ती तु-मम रोषप्रसादावेव तत्र हेतू इति चेन्मैवं तव प्रसाद एव भवेन्न तु रोष इति कैमुत्यन्यायेनाह---आत्मनि परमात्मनि त्वयि । यद् वा, आत्मनि स्वस्मिन्नपृथग्भेदेन स्वस्मिन्सुखदुःखे इव भूतान्यपि सुखदुःखवन्ति दिदृक्षतां द्रष्टुमिच्छताम् एव किमुत पश्यताम् इति पशव एव रोषवन्तो भवन्ति न तु सन्तः । प्रायेणेति जयविजयविषयकरोषवतां सनकादीनाम् इव दक्षविषयकस्तव रोष आत्मारामस्याप्यभूद् इति सूचयति ॥४६॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+न वा इति ॥ सतां त्वच्चरणे अर्पितः स्थिरीकृत आत्मा मनो यैस्तेषां सर्वेषु भूतेषु स्थावरजङ्गमेषु त्वात्मानमभितो व्यापकलया पश्यतां भूतानि चात्मनि त्वयि स्वस्मिन् वा अपृथग्दिदृक्षतां पश्यतां भेददर्शनरहितानामित्यर्थः । अत्रेच्छारूपः सन्नप्रत्ययार्थो न विवक्षितः । यद्वा । द्रष्टुमिच्छतामेव किं पुनः पश्यतां शता चार्षः । एवं भूतानां सतां द्वितीयार्थे षष्ठी । यथा पशुं रोषोऽभिभवति इति वैधर्म्ये दृष्टान्तः तथा प्रायेण रोषो नैवाभिभवेत् स्वं वशीकृत्यानुचितं न कारयेत् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं ब्रह्मदृष्ट्या रुद्रं प्रस्तूय तस्य प्रसादोत्पिपादयिषया सतां रोषो न युक्त इति कैमुत्य[^v24]नयेनाह - **न वा** इति । त्वच्चरणे [^v25]समर्पितः आत्मा चित्तं येषां सर्वेषु भूतेषु तव द्वितीयार्थे षष्ठी त्वामित्यर्थः । अत्र त्वां त्वमिति पदद्वयं ब्रह्मपर्यन्तं भगवच्चरणारविन्दसमर्पितचित्तानां सर्वाणि भूतानि भगवदात्मकतया पश्यतामित्यर्थः । भूतानि चात्मनि परमात्मनि अ[^v26]पृथक् अपृभक्सिद्धानि दिदृक्षतां द्रष्टुमिच्छतां पश्यतामित्यर्थः । सर्वभूतानां भगवच्छरीरतया तदपृथक्सिद्धत्वेन पश्यतामित्यर्थः । एवम्भूतानां सताम्, अत्रापि द्वितीयार्थे षष्ठी । सतः वै अनर्थकारित्वेन प्रसिद्धः, रोषः नाभिभवेत् अभिभूतान्न कुर्यात् यथा पशुं मूर्खमभिभवेत्, अतस्तव रोषो न युक्त इति किमु वक्तव्यमिति भावः ॥ ४६ ॥
+
+[^v24]: A,T न्या
+
+[^v25]: A,B,T अर्पितम्
+
+[^v26]: A,B,T omit अपृथक्
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 न वै इति । आत्मनि परमात्मनि त्वयि अनन्यत्वेन पश्यताम् ॥४६॥
@@ -3085,9 +3843,20 @@ Anger cannot generally overpower those righteous souls who have devoted their he
 त्वत्-कोपोऽत्र हेतुर् इत्य् असंभावितम् इति कैमुत्य-न्यायेनाह । न वै सतां सतः रोषोऽभिभवेत् । तव त्वाम् । द्वितीयार्थे षष्ठ्यौ । पशुम् अज्ञं यथाऽभिभवति तद्वत् ॥४६॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-न वा इति ॥ सतां त्वच्चरणे अर्पितः स्थिरीकृत आत्मा मनो यैस्तेषां सर्वेषु भूतेषु स्थावरजङ्गमेषु त्वात्मानमभितो व्यापकलया पश्यतां भूतानि चात्मनि त्वयि स्वस्मिन् वा अपृथग्दिदृक्षतां पश्यतां भेददर्शनरहितानामित्यर्थः । अत्रेच्छारूपः सन्नप्रत्ययार्थो न विवक्षितः । यद्वा । द्रष्टुमिच्छतामेव किं पुनः पश्यतां शता चार्षः । एवं भूतानां सतां द्वितीयार्थे षष्ठी । यथा पशुं रोषोऽभिभवति इति वैधर्म्ये दृष्टान्तः तथा प्रायेण रोषो नैवाभिभवेत् स्वं वशीकृत्यानुचितं न कारयेत् ।
+*na* — not; *vai* — but; *satām* — of the devotees; *tvat*-*caraṇa*-*arpita*-*ātmanām* — of those who are completely surrendered at your lotus feet; *bhūteṣu* — among living entities; *sarveṣu* — all varieties; *abhipaśyatām* — perfectly seeing; *tava* — your; *bhūtāni* — living entities; *ca* — and; *ātmani* — in the Supreme; *apṛthak* — nondifferent; *didṛkṣatām* — those who see like that; *prāyeṇa* — almost always; *roṣaḥ* — anger; *abhibhavet* — takes place; *yathā* — exactly like; *paśum* — the animals.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**My dear Lord, devotees who have fully dedicated their lives unto your lotus feet certainly observe your presence as Paramātmā in each and every being, and as such they do not differentiate between one living being and another. Such persons treat all living entities equally. They never become overwhelmed by anger like animals, who can see nothing without differentiation.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+When the Supreme Personality of Godhead becomes angry or kills a demon, materially this may appear unfavorable, but spiritually it is a blissful blessing upon him. Therefore pure devotees do not make any distinction between the Lord’s anger and His blessings. They see both with reference to the Lord’s behavior with others and themselves. A devotee does not find fault with the behavior of the Lord in any circumstances.
+</details>
 </details>
 </details>
 
@@ -3103,8 +3872,6 @@ Anger cannot generally overpower those righteous souls who have devoted their he
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3131,11 +3898,6 @@ Those who see difference fix their eye on Karma and being possessed of a corrupt
 भेद बुद्धि इरुव कारण कर्मगळल्ले आसक्तराद जनर नियत्तु सरियिरुवुदिल्ल. बेरॆयवर उन्नतियन्नु नोडि हगलु-रात्रि अवर मनस्सु कुदियुत्ता इरुत्तदॆ. मर्मभेदियाद तम्म दुर्वचनगळिन्द इतरर मनस्सन्नु नोयिसुत्तिरुव इन्तह अज्ञानिगळन्नू कूड निन्नन्तहवरु कॊल्लुवुदु उचितवागलारदु. एकॆन्दरॆ, आ बडपायिगळादरो विधियिन्दले मरणक्कॆ तुत्तादवरु. ॥47॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-कृतापराधेष्वपि महान्तः कृपावन्तो भवन्ति । अतः कृतापराधमपि दक्षम् अनुग्रहीतुमर्हसीत्याह त्रिभिः । पृथग्दृशः अब्रह्मात्मकस्वतन्त्रवस्तुदर्शिनः देवमनुष्यदेहात्माभिमानभिन्नधियो वा कर्मण्येव दृष्टिः येषां, दुष्ट आशयोऽन्तःकरणं येषाम्, अनिशं परेषामुदयेन सम्पदा अर्पिता हृदि रुक् व्यथा येषाम् । अरुन्तुदा मर्मच्छेत्तारः दुरुक्तैः परान् तुदन्ति व्यथयन्ति तान् एवम्भूतान् दैवेनैव वधो येषां तान्, भवद्विधो निरुपमकरुणः मा वधीत् मा हन्यात् ॥ ४७ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 अतो ये पृथग्-धियो भेद-दृशोऽतः कर्मण्य् एव दृष्टिर् येषाम् । दुष्ट आशयो येषाम् । परेषाम् उदयेन सम्पदा अर्पिता हृदि रुग् येषाम् । अरुन्तुदा मर्म-भेत्तारः । दैवेनैव वधो येषां तान् भवद्-विधो निरुपमः साधुर् मावधीन् न हन्यात् ॥४७॥
@@ -3145,6 +3907,25 @@ Those who see difference fix their eye on Karma and being possessed of a corrupt
 
 अतो विज्ञानां रोषाभावात् । अतो भेददर्शित्वात् । युष्मत्कोपविषयीभूतत्वे तेषां कदाप्युद्धारो न भावीति भावः ॥४७॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तत्प्राप्तये दक्षरुपेण सूत्रेण निमित्तभूतेन तन्तुवाय इव त्वमेवाध्वरं वस्त्रस्थानीयं ससर्जिथ प्रवर्त्तितवानसि । सर्वे सेतवो वर्णाश्रममर्यादाः त्वयैव लोकेऽवसिताः निबद्धाः यान् धृतव्रताः सन्तो ब्राह्मणाः श्रद्दधते श्रद्धयाऽनुतिष्ठन्ति । अतो दक्षवधे सति सम्प्रति धर्मप्रवर्त्तकस्थान्यस्याभावात् धर्मलोपे लोकस्य दुर्गतिः स्यात् ।  
+पृथगिति ॥ पृथग्धियः भेददर्शिनः कर्मण्येव नतु भगवति दृक् बुद्धिर्येषां ते दुराशया मलिनचित्ताः परेषां समृद्ध्यानाम्  
+उदयेन समृद्ध्या अनिशं सततम् अर्पिता हृदि रुक् पीडा येषां ते अरुन्तुदाः मर्मतोदिनः जनाः परान् अन्यान् दुरुक्तैः वितुदन्ति अतिव्यथयन्ति । अतो दैवेन स्वप्रारब्धकर्मणैव वधो येषां तान् भवद्विधो निरुपमः साधुः माऽवधीत् न हन्यात् समर्थोऽप्युपेक्षेत ।  
+४८ ॥ भवांस्त्विति ॥ हे प्रभो ! भवांस्तु परमस्र्य पुंसः भगवतो दुरन्तया अचिन्त्यप्रभावया मायया अस्पृष्टमतिः अमोहितचित्तः अत एव समस्तदृक् सर्वज्ञः अतस्तया मायया हृतात्मसु मोहितचित्तेषु अत एव अनुकर्म कर्मस्वेवासक्तं चेतो येषां तेषु दक्षादिषु इह अपराधेन विनाशे जातेऽप्यनुग्रहं कर्तुमर्हसि ।  
+४९ ॥ कुर्विति ॥ भो मनो ! त्वया हतस्य वीरभद्रादिद्वारा विनाशितस्य अत एव मध्ये विनाशितत्वादसमाप्तस्य प्रजापतिदक्षस्याध्वरस्योद्धरणं सर्वाङ्गसम्पत्त्या प्रवर्त्तनेन समाप्तिं कुरु । यत्र यस्मिन् यज्ञे कुयज्वनः कुयज्वानः असूयादिदोषयुक्ता याज्ञिकाः दीर्घाभाव आर्षः । भागिनो भागार्हस्यापि तव भागं न ददुः । येन त्वया मखो निनीयते फलेन संयोज्यते
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+कृतापराधेष्वपि महान्तः कृपावन्तो भवन्ति । अतः कृतापराधमपि दक्षम् अनुग्रहीतुमर्हसीत्याह त्रिभिः । पृथग्दृशः अब्रह्मात्मकस्वतन्त्रवस्तुदर्शिनः देवमनुष्यदेहात्माभिमानभिन्नधियो वा कर्मण्येव दृष्टिः येषां, दुष्ट आशयोऽन्तःकरणं येषाम्, अनिशं परेषामुदयेन सम्पदा अर्पिता हृदि रुक् व्यथा येषाम् । अरुन्तुदा मर्मच्छेत्तारः दुरुक्तैः परान् तुदन्ति व्यथयन्ति तान् एवम्भूतान् दैवेनैव वधो येषां तान्, भवद्विधो निरुपमकरुणः मा वधीत् मा हन्यात् ॥ ४७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -3156,13 +3937,29 @@ Those who see difference fix their eye on Karma and being possessed of a corrupt
 नन्व् असत्सु रोष-हेतुक-समुचित-शान्ति-प्रदानेन विना कृतानाम् आगसां फलाप्राप्त्या सर्व एवासन्तो भवेयुस् तत्राह---पृथग्-धिय इति । परोदयेन पर-सम्पद्-दृष्ट्या अरुन्तुदा मर्म-भेत्तारः । दैवेनैव वधो येषाम् इति स्वापराधेनैव ते दक्षादयो मरिष्यन्ति, तान् मा वधीर् इति युष्मत्-कोप-विषयीभूतत्वे तेषां कदाप्य् उद्धारो न भावीति भावः ॥४७॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-तत्प्राप्तये दक्षरुपेण सूत्रेण निमित्तभूतेन तन्तुवाय इव त्वमेवाध्वरं वस्त्रस्थानीयं ससर्जिथ प्रवर्त्तितवानसि । सर्वे सेतवो वर्णाश्रममर्यादाः त्वयैव लोकेऽवसिताः निबद्धाः यान् धृतव्रताः सन्तो ब्राह्मणाः श्रद्दधते श्रद्धयाऽनुतिष्ठन्ति । अतो दक्षवधे सति सम्प्रति धर्मप्रवर्त्तकस्थान्यस्याभावात् धर्मलोपे लोकस्य दुर्गतिः स्यात् ।  
-पृथगिति ॥ पृथग्धियः भेददर्शिनः कर्मण्येव नतु भगवति दृक् बुद्धिर्येषां ते दुराशया मलिनचित्ताः परेषां समृद्ध्यानाम्  
-उदयेन समृद्ध्या अनिशं सततम् अर्पिता हृदि रुक् पीडा येषां ते अरुन्तुदाः मर्मतोदिनः जनाः परान् अन्यान् दुरुक्तैः वितुदन्ति अतिव्यथयन्ति । अतो दैवेन स्वप्रारब्धकर्मणैव वधो येषां तान् भवद्विधो निरुपमः साधुः माऽवधीत् न हन्यात् समर्थोऽप्युपेक्षेत ।  
-४८ ॥ भवांस्त्विति ॥ हे प्रभो ! भवांस्तु परमस्र्य पुंसः भगवतो दुरन्तया अचिन्त्यप्रभावया मायया अस्पृष्टमतिः अमोहितचित्तः अत एव समस्तदृक् सर्वज्ञः अतस्तया मायया हृतात्मसु मोहितचित्तेषु अत एव अनुकर्म कर्मस्वेवासक्तं चेतो येषां तेषु दक्षादिषु इह अपराधेन विनाशे जातेऽप्यनुग्रहं कर्तुमर्हसि ।  
-४९ ॥ कुर्विति ॥ भो मनो ! त्वया हतस्य वीरभद्रादिद्वारा विनाशितस्य अत एव मध्ये विनाशितत्वादसमाप्तस्य प्रजापतिदक्षस्याध्वरस्योद्धरणं सर्वाङ्गसम्पत्त्या प्रवर्त्तनेन समाप्तिं कुरु । यत्र यस्मिन् यज्ञे कुयज्वनः कुयज्वानः असूयादिदोषयुक्ता याज्ञिकाः दीर्घाभाव आर्षः । भागिनो भागार्हस्यापि तव भागं न ददुः । येन त्वया मखो निनीयते फलेन संयोज्यते
+*pṛthak* — differently; *dhiyaḥ* — those who are thinking; *karma* — fruitive activities; *dṛśaḥ* — observer; *durāśayāḥ* — mean-minded; *para*-*udayena* — by others’ flourishing condition; *arpita* — given up; *hṛt* — heart; *rujaḥ* — anger; *aniśam* — always; *parān* — others; *duruktaiḥ* — harsh words; *vitudanti* — gives pain; *aruntudāḥ* — by piercing words; *tān* — unto them; *mā* — not; *avadhīt* — kill; *daiva* — by providence; *vadhān* — already killed; *bhavat* — you; *vidhaḥ* — like.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Persons who observe everything with differentiation, who are simply attached to fruitive activities, who are mean-minded, who are always pained to see the flourishing condition of others and who thus give distress to them by uttering harsh and piercing words have already been killed by providence. Thus there is no need for them to be killed again by an exalted personality like you.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Persons who are materialistic and always engaged in fruitive activities for material profit cannot endure seeing the flourishing life of others. Except for a few persons in Kṛṣṇa consciousness, the entire world is full of such envious persons, who are perpetually full of anxieties because they are attached to the material body and are without self-realization. Since their hearts are always filled with anxiety, it is understood that they have already been killed by providence. Thus Lord Śiva, as a self-realized Vaiṣṇava, was advised not to kill Dakṣa. A Vaiṣṇava is described as *para-duḥkha-duḥkhī* because although he is never distressed in any condition of life, he is distressed to see others in a distressed condition. Vaiṣṇavas, therefore, should not try to kill by any action of the body or mind but should try to revive the Kṛṣṇa consciousness of others out of compassion for them. The Kṛṣṇa consciousness movement has been started to deliver the envious persons of the world from the clutches of *māyā,* and even though devotees are sometimes put into trouble, they push on the Kṛṣṇa consciousness movement in all tolerance. Lord Caitanya advises:
+
+*tṛṇād api sunīcena  
+taror api sahiṣṇunā  
+amāninā mānadena  
+kīrtanīyaḥ sadā hariḥ*
+
+“One can chant the holy name of the Lord in a humble state of mind, thinking himself lower than the straw in the street. One should be more tolerant than the tree, devoid of all sense of false prestige and ready to offer all respects to others. In such a state of mind one can chant the holy name of the Lord constantly.” (*Śikṣāṣṭaka* 3)
+
+A Vaiṣṇava should follow the examples of such Vaiṣṇavas as Haridāsa Ṭhākura, Nityānanda Prabhu and also Lord Jesus Christ. There is no need to kill anyone who has already been killed. But it should be noted herewith that a Vaiṣṇava should not tolerate the blaspheming of Viṣṇu or Vaiṣṇavas, although he should tolerate personal insults to himself.
+</details>
 </details>
 </details>
 
@@ -3177,8 +3974,6 @@ Those who see difference fix their eye on Karma and being possessed of a corrupt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3212,17 +4007,6 @@ _________________
 देवदेवा! भगवान् पद्मनाभन प्रबल मायॆयिन्द मोहितनागि यारादरू भेदबुद्धियन्नु तोरिदरू साधु- सत्पुरुषरु तम्म परदुःखकातर स्वभावदिन्दागि अवर मेलॆ कृपॆयन्ने माडुत्तारॆ. दैववशदिन्द एनादरू नडॆदु होदरॆ ‘इदॆल्ल कर्मगळ फल’वॆन्दु अदन्नु तडॆयुव प्रयत्न माडुवुदिल्ल. ॥48॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-प्रत्युत साधूनां वृत्तमालोच्यानुग्रहमेव कर्तुमर्हसीत्याह - यस्मिन् देशे यदा काले दुर्लङ्घ्यया [^v27]दुरत्ययया पुष्करनाभस्य पद्मनाभस्य भ[^v28]गवतः मायया मुष्टधियः मोहितचित्ताः पृथग्दृशो भवन्ति ज्ञानैकाकारतया एकरूपेप्यात्मनि देवमनुष्यादिभेददर्शिनः, तथाऽब्रह्मात्मकत्वदर्शिनश्च भवन्तीत्यर्थः । तत्रापराधिषु साधवो ह्यनुकम्पया अनन्तरमेव परदुःखासहिष्णुतया चित्तप्रकम्पेन कृपां कुर्वन्ति, न त्वक्रमम् अप्रियं कुतः ? दैवबलात् कृतेऽर्थे मम दैवम् एवम्भूतं कोऽत्रापराधः तेषामिति मत्वा कृपामेव 
-कृर्वन्तीत्यर्थः ॥ ४८ ॥
-
-[^v27]: A,B,T omit दुरत्ययया
-
-[^v28]: A,B,T omit भगवतः
-
-</details>
-
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
 
 यदा यस्मात् ।
@@ -3244,6 +4028,27 @@ _________________
 > उपकारं कर्तुम् इच्छा कृपेत्याहुर्मनीषिणः ॥ इति तीर्थः ॥४८॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+यस्मिन्निति ॥ दुरन्तया प्रवलया पुष्करनाभस्य भगवतो मायया स्पृष्टा व्याप्ता धीर्येषां ते जनाः यस्मिन् देशे यदा काले पृथग्दृशः भेददर्शिनो भवन्ति भेददृष्ट्या साधूनामपराधं कुर्वन्ति । तत्र देशे काले च दैवबलात् प्रारब्धवशात् कृतेऽपराधरूपेऽर्थे ममैव दैवमेवंभूतं कोऽत्रापराध्यस्तेषामिति मन्यमानाः साधवः अनुकम्पया दयया कृपां क्षमापूर्वकमुपकारमेव कुर्वन्ति नतु क्रमं तन्नाशार्थं पराक्रमं कुर्वन्ति ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+प्रत्युत साधूनां वृत्तमालोच्यानुग्रहमेव कर्तुमर्हसीत्याह - यस्मिन् देशे यदा काले दुर्लङ्घ्यया [^v27]दुरत्ययया पुष्करनाभस्य पद्मनाभस्य भ[^v28]गवतः मायया मुष्टधियः मोहितचित्ताः पृथग्दृशो भवन्ति ज्ञानैकाकारतया एकरूपेप्यात्मनि देवमनुष्यादिभेददर्शिनः, तथाऽब्रह्मात्मकत्वदर्शिनश्च भवन्तीत्यर्थः । तत्रापराधिषु साधवो ह्यनुकम्पया अनन्तरमेव परदुःखासहिष्णुतया चित्तप्रकम्पेन कृपां कुर्वन्ति, न त्वक्रमम् अप्रियं कुतः ? दैवबलात् कृतेऽर्थे मम दैवम् एवम्भूतं कोऽत्रापराधः तेषामिति मत्वा कृपामेव 
+कृर्वन्तीत्यर्थः ॥ ४८ ॥
+
+[^v27]: A,B,T omit दुरत्ययया
+
+[^v28]: A,B,T omit भगवतः
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 ननु पुष्करनाभ एवेश्वरः, अहं तु तद्-भक्त एव । तत्राह---यस्मिन्न् इति द्वाभ्याम् । साधारणा अपि साधवः भगवत्-पक्षे तेषां पृथग्-दृशाम् एव दैव-बलाद् इति ज्ञेयम् ॥४८॥
@@ -3254,9 +4059,20 @@ _________________
 सर्व-सहन-शीला अपि साधवः पर-दुःखासहिष्णवः स्युर् अतस् ते स्वापराधिनोऽपि दयन्त एवेत्य् आह---यस्मिन् देशे यदा वा काले स्पृष्ट-धियोऽभिभूत-बुद्धयः कुर्वन्ति, दुष्कृतम् इति शेषः । तत्र तेषु अनुकम्पया कृपालुत्व-स्वभावेन कृपाम् एव कुर्वन्ति, न तु तेषु दैवेनैव बलात्कृते दुःख-दानार्थं बलात्कारे कृते सति, क्रमं पराक्रमम् ॥४८॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-यस्मिन्निति ॥ दुरन्तया प्रवलया पुष्करनाभस्य भगवतो मायया स्पृष्टा व्याप्ता धीर्येषां ते जनाः यस्मिन् देशे यदा काले पृथग्दृशः भेददर्शिनो भवन्ति भेददृष्ट्या साधूनामपराधं कुर्वन्ति । तत्र देशे काले च दैवबलात् प्रारब्धवशात् कृतेऽपराधरूपेऽर्थे ममैव दैवमेवंभूतं कोऽत्रापराध्यस्तेषामिति मन्यमानाः साधवः अनुकम्पया दयया कृपां क्षमापूर्वकमुपकारमेव कुर्वन्ति नतु क्रमं तन्नाशार्थं पराक्रमं कुर्वन्ति ।
+*yasmin* — in some place; *yadā* — when; *puṣkara*-*nābha*-*māyayā* — by the illusory energy of Puṣkaranābha, the Supreme Personality of Godhead; *durantayā* — insurmountable; *spṛṣṭa*-*dhiyaḥ* — bewildered; *pṛthak*-*dṛśaḥ* — the same persons who see differently; *kurvanti* — do; *tatra* — there; *hi* — certainly; *anukampayā* — out of compassion; *kṛpām* — mercy; *na* — never; *sādhavaḥ* — saintly persons; *daiva*-*balāt* — by providence; *kṛte* — being done; *kramam* — prowess.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**My dear lord, if in some places materialists, who are already bewildered by the insurmountable illusory energy of the Supreme Godhead, sometimes commit offenses, a saintly person, with compassion, does not take this seriously. Knowing that they commit offenses because they are overpowered by the illusory energy, he does not show his prowess to counteract them.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+It is said that the beauty of a *tapasvī,* or saintly person, is forgiveness. There are many instances in the spiritual history of the world in which many saintly persons, although unnecessarily harassed, did not take action, although they could have done so. Parīkṣit Mahārāja, for example, was unnecessarily cursed by a *brāhmaṇa* boy, and this was very much regretted by the boy’s father, but Parīkṣit Mahārāja accepted the curse and agreed to die within a week as the *brāhmaṇa* boy desired. Parīkṣit Mahārāja was the emperor and was full in power both spiritually and materially, but out of compassion and out of respect for the *brāhmaṇa* community, he did not counteract the action of the *brāhmaṇa* boy but agreed to die within seven days. Because it was desired by Kṛṣṇa that Parīkṣit Mahārāja agree to the punishment so that the instruction of *Śrīmad-Bhāgavatam* would thus be revealed to the world, Parīkṣit Mahārāja was advised not to take action. A Vaiṣṇava is personally tolerant for the benefit of others. When he does not show his prowess, this does not mean that he is lacking in strength; rather, it indicates that he is tolerant for the welfare of the entire human society.
+</details>
 </details>
 </details>
 
@@ -3271,8 +4087,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3304,11 +4118,6 @@ _________________
 प्रभुवे! नीनु सर्वज्ञनागिरुवॆ. परमपुरुष भगवन्तन दुस्तर मायॆयु निन्न बुद्धियन्नु स्पर्शिसलारदु. आद्दरिन्द यार चित्तवु मायॆगॆ वशवागि कर्म मार्गदल्लि आसक्तवागिदॆयो, अवनिन्द अपराध नडॆदु होदरू कूड अवन मेलॆ नीनु कृपॆयन्ने तोरबेकु. ॥49॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-अतो भवान् परमस्य पुंसः परमपुरुषस्य दुरन्तया मायया अस्पृष्टमतिः भगवत्प्रपन्नत्वेन अमोहितबुद्धिः, अत एव समस्तदृक् सर्वार्थदर्शी तथा मायया हतात्मसु मोहितचित्तेषु अत एव अनुकर्मचेतस्सु कर्मानुगुणचित्तवृत्तिषु सापराधजनेषु अनुग्रहं कर्तुमर्हसि हे प्रभो ! समर्थ ! ॥ ४९ ॥
-</details>
-
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
 
 > मायया विष्ण्व्-अधीनया बन्धक-शक्त्या । >
@@ -3326,6 +4135,16 @@ _________________
 तव तु साधुचूडामणेः कोपो न संभवेद् इत्य् आह---भवांस्त्व् इति । अतो मायास्पृष्टमतित्वात् । समस्तदृक् तेषामपराधफलं महादुःखं पश्यस्येवेति भावः । अत एव मायाहतात्मत्वाद् एव । एते खलु मायया हतबुद्धयः कथं विवेकं लभन्तां नानाकर्मग्रस्तमनसः कथं वा साधून्पश्यन्त्वित्यत एतेषु मम दथैवोचितेति विचार्यानुग्रहं कर्तुमर्हसीति भावः ॥४९॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+अतो भवान् परमस्य पुंसः परमपुरुषस्य दुरन्तया मायया अस्पृष्टमतिः भगवत्प्रपन्नत्वेन अमोहितबुद्धिः, अत एव समस्तदृक् सर्वार्थदर्शी तथा मायया हतात्मसु मोहितचित्तेषु अत एव अनुकर्मचेतस्सु कर्मानुगुणचित्तवृत्तिषु सापराधजनेषु अनुग्रहं कर्तुमर्हसि हे प्रभो ! समर्थ ! ॥ ४९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 तु-शब्दस् तेभ्यो वैशिष्ट्य-बोधकः । अर्हसि त्वम् इति शेषः ॥४९॥
@@ -3334,6 +4153,36 @@ _________________
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 तव तु साधु-चूडामणेः कोपो नैव सम्भवेद् इत्य् आह---भवांस् त्व् इति । अस्पृष्ट-मतिः, अतः समस्त-दृक् तेषाम् अपराध-फलं महा-दुःखं पश्यस्य् एवेति भावः । तेष्व् अनुग्रह-प्रकारम् आह---तया हतात्मस्व् इति अनुकर्म-चेतःस्व् इति तस्मिन्न् इति । एते खलु मायया हत-बुद्धयः । कथं विवेकं लभन्तां नाना-कर्म-ग्रस्त-मनसः ? कथं वा साधून् पश्यन्त्व् इत्य् अत एतेषु मम दयैवोचितेति ॥४९॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*bhavān* — Your Lordship; *tu* — but; *puṁsaḥ* — of the person; *paramasya* — the supreme; *māyayā* — by the material energy; *durantayā* — of great potency; *aspṛṣṭa* — unaffected; *matiḥ* — intelligence; *samasta*-*dṛk* — seer or knower of everything; *tayā* — by the same illusory energy; *hata*-*ātmasu* — bewildered at heart; *anukarma*-*cetaḥsu* — whose hearts are attracted by fruitive activities; *anugraham* — mercy; *kartum* — to do; *iha* — in this case; *arhasi* — desire; *prabho* — O lord.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**My dear lord, you are never bewildered by the formidable influence of the illusory energy of the Supreme Personality of Godhead. Therefore you are omniscient and should be merciful and compassionate toward those who are bewildered by the same illusory energy and are very much attached to fruitive activities.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+A Vaiṣṇava is never bewildered by the influence of the external energy because he is engaged in the transcendental loving service of the Lord. The Lord states in *Bhagavad-gītā* (7.14):
+
+*daivī hy eṣā guṇa-mayī  
+mama māyā duratyayā  
+mām eva ye prapadyante  
+māyām etāṁ taranti te*
+
+“My divine energy consisting of the three modes of material nature is difficult to overcome. But those who have surrendered unto Me can easily cross beyond it.” A Vaiṣṇava should take care of those who are bewildered by this *māyā* instead of becoming angry with them, because without a Vaiṣṇava’s mercy they have no way to get out of the clutches of *māyā.* Those who have been condemned by *māyā* are rescued by the mercy of devotees:
+
+*vāñchā-kalpatarubhyaś ca  
+kṛpā-sindhubhya eva ca  
+patitānāṁ pāvanebhyo  
+vaiṣṇavebhyo namo namaḥ*
+
+“I offer my respectful obeisances unto all the Vaiṣṇava devotees of the Lord. They are just like desire trees who can fulfill the desires of everyone, and they are full of compassion for the fallen conditioned souls.” Those who are under the influence of the illusory energy are attracted to fruitive activities, but a Vaiṣṇava preacher attracts their hearts to the Supreme Personality of Godhead, Śrī Kṛṣṇa.
+</details>
 </details>
 </details>
 
@@ -3348,8 +4197,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3385,14 +4232,6 @@ _________________
 भगवन्ता! नीने ऎल्लक्कू मुलनादवनु. ऎल्ल यज्ञगळन्नु पूर्णगॊळिसुववनू नीने आगिरुवॆ. यज्ञभागवन्नु पडॆयुव पूर्ण अधिकार निनगिदॆ. आदरू ई दक्षयज्ञद बुद्धिहीनराद याजकरु निनगॆ यज्ञद हविर्भागवन्नु कॊडलिल्ल. इदरिन्दले अदु ध्वंसवायितु. ईग नीनु अपूर्णवागिरुव यज्ञवन्नु पूर्णगॊळिसुव कृपॆयन्नु माडबेकु. ॥50॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं सामान्येनोक्त्वा प्रस्तुतमाह - **कुर्विति** त्रिभिः । हे मनो ! रुद्र ! त्वया हतस्य अत एव असमाप्तस्य प्रजापतेः दक्षस्य अध्वरस्योद्धरणं पुनरुद्धारं कुरु कु[^v29]र्याः कुयाज्ञिकस्य दक्षस्य यत्राध्वरे भागिनः भागार्हस्य तव भागं न ददुः, येन त्वया हेतुना मखो न नीयते न समाप्यते । निनीयते इति पाठान्तरम् । तदा किमर्थमध्वरोद्धरणाय मां प्रार्थयसे इत्यत्राह - मखो येन त्वया हेतुना निनीयते समाप्यते, यदपचारात् मखो विनष्टः पुनस्तस्यैव भवतोऽनुग्रहात् मखः समापनीय इति भावः ॥ ५० ॥
-
-[^v29]: A,B,T add कस्य
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 एवं सामान्येनोक्त्वा प्रस्तुतम् आह---कुर्व् इति त्रिभिः । त्वया हतस्य, अत एव **असमा**प्तस्य प्रजापतेर् अध्वरस्य । हे मनो ! यत्र अध्वरे कु-याज्ञिकाः भागिनोऽपि तव भागं न ददुः । भागार्हत्वम् आह---येन त्वया मखो निनीयते फलं प्राप्यते ॥५०॥
@@ -3403,6 +4242,19 @@ _________________
 तर्हि संप्रति किं कर्त्तव्यं तद् ब्रूहीति प्रस्तुतम् आह---कुर्व् इति । अत एव त्वया हतत्वाद् एव । हे मनो मननशील मन्त्रमूर्ते वा मनुर्मन्त्रे च मनने स्वायंभवप्रभृतिषु इति धरणिः । मन्त्रैरे व मखसिद्धिरस्ति ते च त्वन्मूर्तिभूता अत उक्तं येन त्वयेति स्वामिचरणैः । यागो\ऽमन्त्रो\ऽदक्षिणश् च न फलं दास्यति क्वचित् इति पुराणात् ॥५०॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं सामान्येनोक्त्वा प्रस्तुतमाह - **कुर्विति** त्रिभिः । हे मनो ! रुद्र ! त्वया हतस्य अत एव असमाप्तस्य प्रजापतेः दक्षस्य अध्वरस्योद्धरणं पुनरुद्धारं कुरु कु[^v29]र्याः कुयाज्ञिकस्य दक्षस्य यत्राध्वरे भागिनः भागार्हस्य तव भागं न ददुः, येन त्वया हेतुना मखो न नीयते न समाप्यते । निनीयते इति पाठान्तरम् । तदा किमर्थमध्वरोद्धरणाय मां प्रार्थयसे इत्यत्राह - मखो येन त्वया हेतुना निनीयते समाप्यते, यदपचारात् मखो विनष्टः पुनस्तस्यैव भवतोऽनुग्रहात् मखः समापनीय इति भावः ॥ ५० ॥
+
+[^v29]: A,B,T add कस्य
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 कुयाजिन इति क्वचित् कुस्पर्धिन इति चित्सुखः ॥५०॥
@@ -3411,6 +4263,17 @@ _________________
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 तर्हि सम्प्रति किं कर्तव्यं तद् ब्रूहीत्य् अत आह---कुर्व् इति । त्वया हतस्य अत एव **असमा**प्तस्य प्रजापतेर् अध्वरस्य । हे मनो ! यत्र अध्वरे भागिनोऽपि तव भागं न ददुः, येन फल-दात्रा त्वया मखो निनीयते फलं प्राप्यते ॥५०॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*kuru* — just execute; *adhvarasya* — of the sacrifice; *uddharaṇam* — complete regularly; *hatasya* — killed; *bhoḥ* — O; *tvayā* — by you; *asamāptasya* — of the unfinished sacrifice; *mano* — O Lord Śiva; *prajāpateḥ* — of Mahārāja Dakṣa; *na* — not; *yatra* — where; *bhāgam* — share; *tava* — your; *bhāginaḥ* — deserving to take the share; *daduḥ* — did not give; *ku*-*yājinaḥ* — bad priests; *yena* — by the bestower; *makhaḥ* — sacrifice; *ninīyate* — gets the result.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**My dear Lord Śiva, you are a shareholder of a portion of the sacrifice, and you are the giver of the result. The bad priests did not deliver your share, and therefore you destroyed everything, and the sacrifice remains unfinished. Now you can do the needful and take your rightful share.**
+</details>
 </details>
 </details>
 
@@ -3423,8 +4286,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3447,11 +4308,6 @@ Let by your grace this sacrificer Daksha come back to life; let Bhṛigu recover
 प्रभो! निन्न अनुग्रहदिन्द यज्ञद यजमाननाद दक्षनु जीवन्तनागलि. भगदेवतॆगॆ कण्णुगळु बरलि. भृगुमहर्षिगळिगॆ गड्ड-मीसॆगळु बरलि. पूषादेवतॆगॆ मॊदलिनन्तॆ हल्लुगळु मूडलि. ॥51॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-अयं यजमानो दक्षः जीवतात् जीवतु, भगः अक्षिणी प्रपद्येत प्राप्नुयात् ॥ ५१ ॥
-</details>
-
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 यजमान-सद्भावे यागो द्वारः संभवति तस्य मया हतत्वात् कथं नष्टाक्षाद्य्-अवयवानां स्व-भाग-निरीक्षणं कथं चायुधाश्मभिर् भग्न-गात्राणाम् ऋत्विजां च होमाङ्गत्वम् इत्य् आशङ्क्य त्वद्-अनुग्रह-सुधा-समुद्र-मग्नाः सर्वे संपन्ना भवन्त्व् इत्य् आह---**जीवताद्** इति ॥५१॥
@@ -3460,6 +4316,27 @@ Let by your grace this sacrificer Daksha come back to life; let Bhṛigu recover
 
 
 *न कतमेन व्याख्यातम्।*
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+अयं यजमानो दक्षः जीवतात् जीवतु, भगः अक्षिणी प्रपद्येत प्राप्नुयात् ॥ ५१ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*jīvatāt* — let him be alive; *yajamānaḥ* — the performer of the sacrifice (Dakṣa); *ayam* — this; *prapadyeta* — let him get back; *akṣiṇī* — by the eyes; *bhagaḥ* — Bhagadeva; *bhṛgoḥ* — of the sage Bhṛgu; *śmaśrūṇi* — mustache; *rohantu* — may grow again; *pūṣṇaḥ* — of Pūṣādeva; *dantāḥ* — the chain of teeth; *ca* — and; *pūrva*-*vat* — like before.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**My dear lord, by your mercy the performer of the sacrifice \[King Dakṣa\] may get back his life, Bhaga may get back his eyes, Bhṛgu his mustache, and Pūṣā his teeth.**
+</details>
 </details>
 </details>
 
@@ -3472,8 +4349,6 @@ Let by your grace this sacrificer Daksha come back to life; let Bhṛigu recover
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3499,11 +4374,6 @@ O Rudra, being now taken into your favour, let the state of health soon return t
 रुद्रदेवने! अस्त्र-शस्त्रगळिन्द मत्तु कल्लुमळॆयिन्द देवतॆगळ, ऋत्विजरगाय गॊण्ड अङ्गाङ्गगळॆल्लवू निन्न अनुग्रहदिन्द सरियागलि. ॥52॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-आयुधैः अश्मभिश्च भयग्रात्राणाम् ऋत्विजां देवानां च पुनर्भवता अनुगृहीतानां हे मन्यो ! अनातुरम् आरोग्यमाशु अस्तु ॥ ५२ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 हे मन्यो ! अनातुरम् आरोग्यम् अस्तु ॥५२॥
@@ -3512,6 +4382,27 @@ O Rudra, being now taken into your favour, let the state of health soon return t
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 हे मन्यो मूर्ते । एतत्समाप्तिं विना तवैवाङ्गभङ्गो नान्यस्येत्यभिप्रायः ॥५२॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+आयुधैः अश्मभिश्च भयग्रात्राणाम् ऋत्विजां देवानां च पुनर्भवता अनुगृहीतानां हे मन्यो ! अनातुरम् आरोग्यमाशु अस्तु ॥ ५२ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*devānām* — of the demigods; *bhagna*-*gātrāṇām* — whose limbs are badly broken; *ṛtvijām* — of the priests; *ca* — and; *āyudha*-*aśmabhiḥ* — by weapons and by stones; *bhavatā* — by you; *anugṛhītānām* — being favored; *āśu* — at once; *manyo* — O Lord Śiva (in an angry mood); *astu* — let there be; *anāturam* — recovery from injuries.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O Lord Śiva, may the demigods and the priests whose limbs have been broken by your soldiers recover from the injuries by your grace.**
+</details>
 </details>
 </details>
 
@@ -3524,8 +4415,6 @@ O Rudra, being now taken into your favour, let the state of health soon return t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -3555,18 +4444,6 @@ O Rudra, being now taken into your favour, let the state of health soon return t
 
 आरनॆय अध्यायवु मुगियितु. ॥6॥  
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां चतुर्थस्कन्धे रुद्रसान्त्वनं नाम षष्ठोऽध्यायः ॥6॥
-</details>
-
-<details><summary>वीरराघवः</summary>
-
-भागश्च तवास्त्वित्याह - **एष** इति । हे रुद्र ! यावदित्यर्थे यदित्यव्ययम् । अध्वरस्य यदुच्छिष्टः यज्ञे कृते यावानवशिष्टो[^v30]ऽर्थः तावानेष तव भागोऽस्तु । हे रुद्र ! यज्ञहन् ! अद्य अधुना [^v31]ते तव भागेन यज्ञः कल्प्यतां सङ्कल्प्यताम् ॥ ५३ ॥
-
-[^v30]: A,B,T ष्टार्थः
-
-[^v31]: A,B,T तनैव भा
-
-इति श्रीमद्भागवते चतुर्थस्कन्धे श्रीवीरराघवविदुषा लिखितायां भागवत चन्द्रचन्द्रिकायां व्याख्यायां षष्ठोऽध्यायः ॥ ६ ॥ 
-
 </details>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
@@ -3637,6 +4514,23 @@ O Rudra, being now taken into your favour, let the state of health soon return t
 इति श्रीमद्-भागवत-भावार्थ-दीपिका-प्रकाशे चतुर्थ-स्कन्धे षष्टो\ऽध्यायः ॥६॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+भागश्च तवास्त्वित्याह - **एष** इति । हे रुद्र ! यावदित्यर्थे यदित्यव्ययम् । अध्वरस्य यदुच्छिष्टः यज्ञे कृते यावानवशिष्टो[^v30]ऽर्थः तावानेष तव भागोऽस्तु । हे रुद्र ! यज्ञहन् ! अद्य अधुना [^v31]ते तव भागेन यज्ञः कल्प्यतां सङ्कल्प्यताम् ॥ ५३ ॥
+
+[^v30]: A,B,T ष्टार्थः
+
+[^v31]: A,B,T तनैव भा
+
+इति श्रीमद्भागवते चतुर्थस्कन्धे श्रीवीरराघवविदुषा लिखितायां भागवत चन्द्रचन्द्रिकायां व्याख्यायां षष्ठोऽध्यायः ॥ ६ ॥ 
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 एष ते भागोऽस्तु यद् उच्छिष्टः उत्कृष्टः शिष्टोऽवशिष्टोऽर्थः, तेन ते भागेन यज्ञः कल्पतां सम्पद्यताम् ॥५३॥
@@ -3663,5 +4557,29 @@ O Rudra, being now taken into your favour, let the state of health soon return t
 
 
 **(४.७)**
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*eṣaḥ* — this; *te* — your; *rudra* — O Lord Śiva; *bhāgaḥ* — portion; *astu* — let it be; *yat* — whatever; *ucchiṣṭaḥ* — is the remainder; *adhvarasya* — of the sacrifice; *vai* — indeed; *yajñaḥ* — the sacrifice; *te* — your; *rudra* — O Rudra; *bhāgena* — by the portion; *kalpatām* — may be completed; *adya* — today; *yajña*-*han* — O destroyer of the sacrifice.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O destroyer of the sacrifice, please take your portion of the sacrifice and let the sacrifice be completed by your grace.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+A sacrifice is a ceremony performed to please the Supreme Personality of Godhead. In the *Śrīmad-Bhāgavatam,* First Canto, Second Chapter, it is stated that everyone should try to understand whether the Supreme Personality of Godhead is satisfied by his activity. In other words, the aim of our activities should be to satisfy the Supreme Personality of Godhead. Just as in an office it is the duty of the worker to see that the proprietor or the master is satisfied, so everyone’s duty is to see whether the Supreme Personality of Godhead is satisfied by one’s activity. Activities to satisfy the Supreme Godhead are prescribed in the Vedic literature, and execution of such activities is called *yajña.* In other words, acting on behalf of the Supreme Lord is called *yajña.* One should know very well that any activity besides *yajña* is the cause of material bondage. That is explained in *Bhagavad-gītā* (3.9): *yajñārthāt karmaṇo ’nyatra loko ’yaṁ karma-bandhanaḥ.* *Karma-bandhanaḥ* means that if we do not work for the satisfaction of the Supreme Lord, Viṣṇu, then the reaction of our work will bind us. One should not work for his own sense gratification. Everyone should work for the satisfaction of God. That is called *yajña.*
+
+After the *yajña* was performed by Dakṣa, all the demigods expected *prasāda,* the remnants of foodstuffs offered to Viṣṇu. Lord Śiva is one of the demigods, so naturally he also expected his share of the *prasāda* from the *yajña.* But Dakṣa, out of his envy of Lord Śiva, neither invited Śiva to participate in the *yajña* nor gave him his share after the offering. But after the destruction of the *yajña* arena by the followers of Lord Śiva, Lord Brahmā pacified him and assured him that he would get his share of *prasāda.* Thus he was requested to rectify whatever destruction was caused by his followers.
+
+In *Bhagavad-gītā* (3.11) it is said that all the demigods are satisfied when one performs *yajña.* Because the demigods expect *prasāda* from *yajñas, yajña* must be performed. Those who engage in sense gratificatory, materialistic activities must perform *yajña;* otherwise they will be implicated. Thus Dakṣa, being the father of mankind, was performing *yajña,* and Lord Śiva expected his share. But since Śiva was not invited, there was trouble. By the mediation of Lord Brahmā, however, everything was settled satisfactorily.
+
+The performance of *yajña* is a very difficult task because all the demigods must be invited to participate in the *yajña.* In this Kali-yuga it is not possible to perform such costly sacrifices, nor is it possible to invite the demigods to participate. Therefore in this age it is recommended, *yajñaiḥ saṅkīrtana-prāyair yajanti hi sumedhasaḥ* (*Bhāg.* 11.5.32). Those who are intelligent should know that in the Kali-yuga there is no possibility of performing the Vedic sacrifices. But unless one pleases the demigods, there will be no regulated seasonal activities or rainfall. Everything is controlled by the demigods. Under the circumstances, in this age, in order to keep the balance of social peace and prosperity, all intelligent men should execute the performance of *saṅkīrtana-yajña* by chanting the holy names Hare Kṛṣṇa, Hare Kṛṣṇa, Kṛṣṇa Kṛṣṇa, Hare Hare/ Hare Rāma, Hare Rāma, Rāma Rāma, Hare Hare. One should invite people, chant Hare Kṛṣṇa, and then distribute *prasāda.* This *yajña* will satisfy all the demigods, and thus there will be peace and prosperity in the world. Another difficulty in performing the Vedic rituals is that if one fails to satisfy even one demigod out of the many hundreds of thousands of demigods, just as Dakṣa failed to satisfy Lord Śiva, there will be disaster. But in this age the performance of sacrifice has been simplified: one can chant Hare Kṛṣṇa, and by pleasing Kṛṣṇa one can satisfy all the demigods automatically.
+
+*Thus end the Bhaktivedanta purports of the Fourth Canto, Sixth Chapter, of the* Śrīmad-Bhāgavatam, *entitled “Brahmā Satisfies Lord Śiva.”*
+</details>
 </details>
 </details>

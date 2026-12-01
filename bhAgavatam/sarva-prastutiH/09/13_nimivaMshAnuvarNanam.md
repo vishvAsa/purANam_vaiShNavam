@@ -14,6 +14,20 @@ title = "१३ निमिवंशानुवर्णनम्"
 
 The story of Nimi and his line.
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Chapter Summary</summary>
+
+This chapter describes the dynasty in which the great and learned scholar Janaka was born. This is the dynasty of Mahārāja Nimi, who is said to have been the son of Ikṣvāku.
+
+When Mahārāja Nimi began performing great sacrifices, he appointed Vasiṣṭha to be chief priest, but Vasiṣṭha refused, for he had already agreed to be priest in performing a *yajña* for Lord Indra. Vasiṣṭha therefore requested Mahārāja Nimi to wait until Lord Indra’s sacrifice was finished, but Mahārāja Nimi did not wait. He thought, “Life is very short, so there is no need to wait.” He therefore appointed another priest to perform the *yajña.* Vasiṣṭha was very angry at King Nimi and cursed him, saying, “May your body fall down.” Cursed in that way, Mahārāja Nimi also became very angry and retaliated by saying, “May your body also fall down.” As a result of this cursing and countercursing, both of them died. After this incident, Vasiṣṭha took birth again, begotten by Mitra and Varuṇa, who were agitated by Urvaśī.
+
+The priests who were engaged in the sacrifice for King Nimi preserved Nimi’s body in fragrant chemicals. When the sacrifice was over, the priests prayed for Nimi’s life to all the demigods who had come to the arena of *yajña,* but Mahārāja Nimi refused to take birth again in a material body because he considered the material body obnoxious. The great sages then churned Nimi’s body, and as a result of this churning, Janaka was born.
+
+The son of Janaka was Udāvasu, and the son of Udāvasu was Nandivardhana. The son of Nandivardhana was Suketu, and his descendants continued as follows: Devarāta, Bṛhadratha, Mahāvīrya, Sudhṛti, Dhṛṣṭaketu, Haryaśva, Maru, Pratīpaka, Kṛtaratha, Devamīḍha, Viśruta, Mahādhṛti, Kṛtirāta, Mahāromā, Svarṇaromā, Hrasvaromā and Śīradhvaja. All these sons appeared in the dynasty one after another. From Śīradhvaja, mother Sītādevī was born. Śīradhvaja’s son was Kuśadhvaja, and the son of Kuśadhvaja was Dharmadhvaja. The sons of Dharmadhvaja were Kṛtadhvaja and Mitadhvaja. The son of Kṛtadhvaja was Keśidhvaja, and the son of Mitadhvaja was Khāṇḍikya. Keśidhvaja was a self-realized soul, and his son was Bhānumān, whose descendants were as follows: Śatadyumna, Śuci, Sanadvāja, Ūrjaketu, Aja, Purujit, Ariṣṭanemi, Śrutāyu, Supārśvaka, Citraratha, Kṣemādhi, Samaratha, Satyaratha, Upaguru, Upagupta, Vasvananta, Yuyudha, Subhāṣaṇa, Śruta, Jaya, Vijaya, Ṛta, Śunaka, Vītahavya, Dhṛti, Bahulāśva, Kṛti and Mahāvaśī. All of these sons were great self-controlled personalities. This completes the list of the entire dynasty.
+</details>
+</details>
 </details>
 
 #### श्लोक-१
@@ -30,8 +44,6 @@ The story of Nimi and his line.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -57,11 +69,6 @@ _________________
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — ऎलै परीक्षितने! इक्ष्वाकुविगॆ निमि ऎम्ब पुत्रनिद्दनु. अवनु यज्ञवन्नु प्रारम्भिसि महर्षि वसिष्ठरन्नु ऋत्विजरन्नागि वरण माडिदनु. वसिष्ठरु हेळिदरु राजने! इन्द्रनु तन्न यज्ञक्कागि नन्नन्नु मॊदले वरणमाडिरुवनु. ॥1॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं "क्षुवतस्तु मनोर्जज्ञे इक्ष्वाकुर्-घ्राणतः सुतः । तस्य पुत्र-शत-ज्येष्ठा विकुक्षिनिमिदण्डकाः॥" (भाग ९-६-४) इत्य् उपक्रान्तानाम् इक्ष्वाकु-सुतानां विकुक्षेर् वंशः कथितः अथ निमेर् वंशं विवक्षुस् तावन् निमेर् औरसः पुत्रो नाभूद् इति दर्शयितुं तत्-कथाम् आह - निमिर् इत्य्-आदिना अराजक-भयम् इत्य् अतः प्राक्तनेन । इक्ष्वाकोस् तनयो निमिः कदाचित् सत्रम् आरभ्य वसिष्ठम् ऋत्विजम् अवृत, "त्वम् ऋत्विक् भवेति" वसिष्ठम् उवाचेत्य् अर्थः । ततः स वसिष्ठः "भो हे निमे! प्राक् त्वद्-वरणात् प्रागेव अहं शक्रेण वृतो ऽस्मि ॥ १ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 इक्ष्वाकोर् एव पुत्रस्य निमेर् वंशस् त्रयोदशे ।
@@ -70,6 +77,16 @@ _________________
 
 निमेर् औरसः पुत्रो नाभूद् इति दर्शयन् कथाम् आह**---**निमिर् इत्य् एकादशभिः । सत्रम् आरभ्य वसिष्ठम् ऋत्विजम् अवृत वव्रे ॥१॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं "क्षुवतस्तु मनोर्जज्ञे इक्ष्वाकुर्-घ्राणतः सुतः । तस्य पुत्र-शत-ज्येष्ठा विकुक्षिनिमिदण्डकाः॥" (भाग ९-६-४) इत्य् उपक्रान्तानाम् इक्ष्वाकु-सुतानां विकुक्षेर् वंशः कथितः अथ निमेर् वंशं विवक्षुस् तावन् निमेर् औरसः पुत्रो नाभूद् इति दर्शयितुं तत्-कथाम् आह - निमिर् इत्य्-आदिना अराजक-भयम् इत्य् अतः प्राक्तनेन । इक्ष्वाकोस् तनयो निमिः कदाचित् सत्रम् आरभ्य वसिष्ठम् ऋत्विजम् अवृत, "त्वम् ऋत्विक् भवेति" वसिष्ठम् उवाचेत्य् अर्थः । ततः स वसिष्ठः "भो हे निमे! प्राक् त्वद्-वरणात् प्रागेव अहं शक्रेण वृतो ऽस्मि ॥ १ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -82,6 +99,17 @@ _________________
 
 समार्पितः सूर्य-वंशो विष्णु-वैष्णव-सङ्कथ ॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*śukaḥ* *uvāca* — Śrī Śukadeva Gosvāmī said; *nimiḥ* — King Nimi; *ikṣvāku*-*tanayaḥ* — the son of Mahārāja Ikṣvāku; *vasiṣṭham* — the great sage Vasiṣṭha; *avṛta* — appointed; *ṛtvijam* — the chief priest of the sacrifice; *ārabhya* — beginning; *satram* — the sacrifice; *saḥ* — he, Vasiṣṭha; *api* — also; *āha* — said; *śakreṇa* — by Lord Indra; *prāk* — before; *vṛtaḥ* *asmi* — I was appointed; *bhoḥ* — O Mahārāja Nimi.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śrīla Śukadeva Gosvāmī said: After beginning sacrifices, Mahārāja Nimi, the son of Ikṣvāku, requested the great sage Vasiṣṭha to take the post of chief priest. At that time, Vasiṣṭha replied, “My dear Mahārāja Nimi, I have already accepted the same post in a sacrifice begun by Lord Indra.”**
+</details>
+</details>
 </details>
 
 #### श्लोक-२
@@ -93,8 +121,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -120,25 +146,41 @@ _________________
 अवन यज्ञवन्नु पूरैसि नानु निन्न बळिगॆ बरुवॆनु. अल्लियवरॆगॆ नन्न प्रतीक्षॆ माडु. ई मातन्नु केळि निमिराजनु मौनवागिद्दनु. वसिष्ठरु इन्द्रनिन्द यज्ञवन्नु माडिसलु हॊरटु होदरु. ॥2॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-अतस् तं शक्रस्य मखं निर्वर्त्य निष्पाद्य कारयित्वेत्य् अर्थः । आगमिष्यामि तावत्-पर्यन्तं त्वं प्रतिपालय प्रतीक्षस्वेत्य् आह - ततो गृह-पतिः निमिः तूष्णीम् आसीत् किञ्चिद् अप्य् अवदंस् तस्थौ । ततः स वसिष्ठः शक्रस्य मखम् अकरोत् ॥ २ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 तं शक्रस्य मखं निर्वर्त्य । प्रतिपालय प्रतीक्षस्वेति गृह-पतिर् निमिः ॥२॥
-</details>
-
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-प्रतिपालय प्रतीक्षस्वेति गृह-पतिर् निमिः ॥२॥
 </details>
 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 तमिति ॥ तं शक्रमखं निर्वर्त्य समाप्याहमागमिष्यामि तावत्पर्यन्तं त्वं प्रतिपालय यज्ञानुष्ठानप्रतिरोधं कृत्वा मां प्रतीक्षस्वेति चाह स्मेति पूर्वस्यानुषङ्गः । ततो गृहपतिर्निमिस्तूष्णीमासीत् । स वसिष्ठोऽपि इन्द्रस्य मखमकरोत् ।  
 सहस्रशिरस इति ॥ सहस्रं शिरांसि यस्य तस्य पुंसो गर्भोदके शयानस्य श्रीनारायणस्य नाभिरैव हृदस्तस्मिन्नेव यदुत्पन्नं सरोरुहं जगदात्मकं पद्मं तस्माज्जातस्य धातुश्चतुर्मुखस्य सुतोऽत्रिरासीत् । स च गुणैः सत्यादिभिः पितृसम आसीत् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+अतस् तं शक्रस्य मखं निर्वर्त्य निष्पाद्य कारयित्वेत्य् अर्थः । आगमिष्यामि तावत्-पर्यन्तं त्वं प्रतिपालय प्रतीक्षस्वेत्य् आह - ततो गृह-पतिः निमिः तूष्णीम् आसीत् किञ्चिद् अप्य् अवदंस् तस्थौ । ततः स वसिष्ठः शक्रस्य मखम् अकरोत् ॥ २ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+प्रतिपालय प्रतीक्षस्वेति गृह-पतिर् निमिः ॥२॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tam* — that sacrifice; *nirvartya* — after finishing; *āgamiṣyāmi* — I shall come back; *tāvat* — until that time; *mām* — me (Vasiṣṭha); *pratipālaya* — wait for; *tūṣṇīm* — silent; *āsīt* — remained; *gṛha*-*patiḥ* — Mahārāja Nimi; *saḥ* — he, Vasiṣṭha; *api* — also; *indrasya* — of Lord Indra; *akarot* — executed; *makham* — the sacrifice.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**“I shall return here after finishing the yajña for Indra. Kindly wait for me until then.” Mahārāja Nimi remained silent, and Vasiṣṭha began to perform the sacrifice for Lord Indra.**
+</details>
 </details>
 </details>
 
@@ -151,8 +193,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -178,6 +218,19 @@ Nimi, a wise man, thought life was transient and proceeded with his sacrifice wi
 जीवनवु क्षणभङ्गुरवादुदरिन्द वसिष्ठरिगागि कायुवुदु उचितवल्लवॆन्दु भाविसिद निमियु वसिष्ठरु बरुव मॊदले बेरॆ ऋत्विजरन्नु आह्वानिसि यज्ञवन्नु प्रारम्भिसिदनु. ॥3॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+इदं जीवितं चलम् अस्थिरं विद्वान् ॥३॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+निमिरिति ॥ इदं जीवितं चलमनित्यं विद्वान् जानन् आत्मवान् विवेकी निमिश्च यावद्गुरुर्वसिष्ठो नागतस्तावदन्यैरेव ऋत्विग्भिः सत्रमारभत ।  
+तस्येति ॥ तस्यात्रेर्दृग्भ्यः आनन्दाश्रुभ्यः अमृतमयः सोमश्चन्द्रः पुत्रोऽभवत् । दृश इति पाठे तु नेत्रादित्यर्थः । "अत्रेः
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तदा निमिर् आत्मवान् प्रकृति-पुरुषेश्वर-याथात्म्य-वित् अत एव इदं जीवितं चलम् अनित्यं जानन्, छलम् इति पाठे इदं गुरोर् वचः आर्त्विज्याकरणे मिथ्या-हेतुं जानन्नेत्य् अर्थः । यावद् गुरुर् वसिष्ठो नागतः [^v1]तावद् एव अन्यैः ऋत्विग्भिः सत्रम् आरब्धवान् ॥ ३ ॥
@@ -185,21 +238,29 @@ Nimi, a wise man, thought life was transient and proceeded with his sacrifice wi
 [^v1]: A,B तावदन्थै
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-इदं जीवितं चलम् अस्थिरं विद्वान् ॥३॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 इदं जीवितं चलम् अस्थिरं विद्वान् यत आत्मवान् सुबुद्धिः ॥३॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-निमिरिति ॥ इदं जीवितं चलमनित्यं विद्वान् जानन् आत्मवान् विवेकी निमिश्च यावद्गुरुर्वसिष्ठो नागतस्तावदन्यैरेव ऋत्विग्भिः सत्रमारभत ।  
-तस्येति ॥ तस्यात्रेर्दृग्भ्यः आनन्दाश्रुभ्यः अमृतमयः सोमश्चन्द्रः पुत्रोऽभवत् । दृश इति पाठे तु नेत्रादित्यर्थः । "अत्रेः
+*nimiḥ* — Mahārāja Nimi; *calam* — flickering, subject to end at any moment; *idam* — this (life); *vidvān* — being completely aware of this fact; *satram* — the sacrifice; *ārabhata* — inaugurated; *ātmavān* — self-realized person; *ṛtvigbhiḥ* — by priests; *aparaiḥ* — other than Vasiṣṭha; *tāvat* — for the time being; *na* — not; *āgamat* — returned; *yāvatā* — so long; *guruḥ* — his spiritual master (Vasiṣṭha).
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Mahārāja Nimi, being a self-realized soul, considered that this life is flickering. Therefore, instead of waiting long for Vasiṣṭha, he began performing the sacrifice with other priests.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Cāṇakya Paṇḍita says, *śarīraṁ kṣaṇa-vidhvāṁsi kalpānta-sthāyino guṇāḥ:* “The duration of one’s life in the material world may end at any moment, but if within this life one does something worthy, that qualification is depicted in history eternally.” Here is a great personality, Mahārāja Nimi, who knew this fact. In the human form of life one should perform activities in such a way that at the end he goes back home, back to Godhead. This is self-realization.
+</details>
 </details>
 </details>
 
@@ -212,8 +273,6 @@ Nimi, a wise man, thought life was transient and proceeded with his sacrifice wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -241,22 +300,9 @@ _________________
 गुरु वसिष्ठरु इन्द्रन यज्ञवन्नु मुगिसि मरळिदाग तन्न शिष्यनाद निमियु नन्न मातन्नु मन्निसदॆ यज्ञवन्नु प्रारम्भिसिरुवुदन्नु नोडिदरु. अदरिन्द अवरु कोपगॊण्डु ‘तन्नन्ने महापण्डितनॆन्दु भाविसिकॊण्डिरुव निन्न शरीरवु बिद्दुहोगलि’ ऎन्दु शापवन्नित्तरु.॥4॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**शिष्य** इति । ततो गुरुर् वसिष्ठः शक्रस्य मखं निर्वर्त्त्य् आगतः शिष्यस्य निमेर् व्यतिक्रमं [^v2]गुरु-वाक्यातिक्रमं[^v2] वीक्ष्याऽशपत्, किम् इति? पण्डितम् आत्मानं मन्यत इति तथा, तस्य निमेर् देहः पततां वियुज्यताम् इति । निमे इति पाठे, हे निमे! पण्डित-मानिनस् तव देहः पतताम् इत्य् अर्थः ॥ ४ ॥
-
-[^v2]: T,W omit
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 इन्द्रस्य मखं निर्वर्त्यागतो गुरुः शिष्यस्य व्यतिक्रमम् अन्यायं वीक्ष्य निमेर् देहः पतत्व् इत्य् अशपत् ॥४॥
-</details>
-
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-निर्वर्त्य शक्रस्य मखं निष्पाद्य आगतः शिष्यस्य निमेर् व्यतिक्रमम् स्वस्यानपेक्षाम् ॥४॥
 </details>
 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
@@ -273,6 +319,35 @@ _________________
 ८ ॥ यस्येति ॥ मुनयो विवेकिनो वियोगभयकातराः देहयोगे सति तद्वियोगस्य मरणस्यावश्यंभावित्वात्ततो भीताः सन्तः यस्य देहस्य योगं सम्बन्धं न वाञ्छन्ति किंतु हरति देहसंयोगवियोगादिसंसारदुःखमिति तथाभूता मेधा यस्य तस्य भगवतश्चरणारविन्दमेव देहयोगादिनिवृत्त्यर्थं भजन्ति ।  
 ९ ॥ देहमिति ॥ दुःखादिनिमित्तभूतं देहमहं नावरुरुत्से अवरोद्धुं ग्रहीतुं नेच्छामि । यतो देहग्रहणात् अस्य देहिनः सर्वत्र मृत्युरेवेति न कुत्रापि
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**शिष्य** इति । ततो गुरुर् वसिष्ठः शक्रस्य मखं निर्वर्त्त्य् आगतः शिष्यस्य निमेर् व्यतिक्रमं [^v2]गुरु-वाक्यातिक्रमं[^v2] वीक्ष्याऽशपत्, किम् इति? पण्डितम् आत्मानं मन्यत इति तथा, तस्य निमेर् देहः पततां वियुज्यताम् इति । निमे इति पाठे, हे निमे! पण्डित-मानिनस् तव देहः पतताम् इत्य् अर्थः ॥ ४ ॥
+
+[^v2]: T,W omit
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+निर्वर्त्य शक्रस्य मखं निष्पाद्य आगतः शिष्यस्य निमेर् व्यतिक्रमम् स्वस्यानपेक्षाम् ॥४॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śiṣya*-*vyatikramam* — the disciple’s deviation from the order of the *guru*; *vīkṣya* — observing; *tam* — the performance of *yajña* by Indra; *nirvartya* — after finishing; *āgataḥ* — when he returned; *guruḥ* — Vasiṣṭha Muni; *aśapat* — he cursed Nimi Mahārāja; *patatāt* — may it fall down; *dehaḥ* — the material body; *nimeḥ* — of Mahārāja Nimi; *paṇḍita*-*māninaḥ* — who considers himself so learned (as to disobey the order of his spiritual master).
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**After completing the sacrificial performance for King Indra, the spiritual master Vasiṣṭha returned and found that his disciple Mahārāja Nimi had disobeyed his instructions. Thus Vasiṣṭha cursed him, saying, “May the material body of Nimi, who considers himself learned, immediately fall.”**
+</details>
+</details>
 </details>
 
 #### श्लोक-५
@@ -284,8 +359,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -313,14 +386,35 @@ _________________
 निमिय दृष्टियिन्द वसिष्ठरित्त शापवु धर्मक्कॆ विरोधवागित्तु. ई कारणदिन्द अवनू वसिष्ठरिगॆ शापवन्नित्तनु ‘लोभपरवशनागि धर्मवन्नु आदरिसदे इरुवुदरिन्द निन्न शरीरवू बिद्दुहोगलि.’ ॥5॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 **निमिर्** इति । तद् आकर्ण्य निमिर् अपि धर्मानुवर्त्तिने गुरवे वसिष्ठाय प्रतिशापं ददौ, किम् इति? वित्त-लोभाद् धर्मम् अजानतः तवापि देहः पतताम् इति ॥ ५ ॥
 </details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 अधर्म-वर्तिने लोभात् इन्द्रतो मत्तोऽपि दक्षिणाकाङ्क्षा-रूपात् ॥५॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*nimiḥ* — Mahārāja Nimi; *pratidadau* *śāpam* — countercursed; *gurave* — unto his spiritual master, Vasiṣṭha; *adharma*-*vartine* — who was induced to irreligious principles (because he cursed his offenseless disciple); *tava* — of you; *api* — also; *patatāt* — let it fall; *dehaḥ* — the body; *lobhāt* — because of greed; *dharmam* — religious principles; *ajānataḥ* — not knowing.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**For unnecessarily cursing him when he had committed no offense, Mahārāja Nimi countercursed his spiritual master. “For the sake of getting contributions from the King of heaven,” he said, “you have lost your religious intelligence. Therefore I pronounce this curse: your body also will fall.”**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The religious principle for a *brāhmaṇa* is that he should not be greedy at all. In this case, however, for the sake of more lucrative remunerations from the King of heaven, Vasiṣṭha neglected Mahārāja Nimi’s request on this planet, and when Nimi performed the sacrifices with other priests, Vasiṣṭha unnecessarily cursed him. When one is infected by contaminated activities, his power, material or spiritual, reduces. Although Vasiṣṭha was the spiritual master of Mahārāja Nimi, because of his greed he became fallen.
+</details>
 </details>
 </details>
 
@@ -333,8 +427,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -362,6 +454,18 @@ _________________
 हीगॆ शापवन्नित्तु आत्मविद्यानिपुण नाद निमियु देहत्यागमाडिदनु. परीक्षितने! इत्त नन्न वृद्ध प्रपितामहराद वसिष्ठरू कूड तन्न शरीरवन्नु त्यजिसि, मित्रावरुणर पुत्ररागि ऊर्वशिय गर्भदल्लि जन्मताळिदरु. ॥6॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+उर्वशी-दर्शनात् स्कन्नं रेतस् ताभ्यां कुम्भे निषिक्तं तस्मात् प्रपितामहो वसिष्ठो जज्ञे । तद् आह---मित्रा-वरुणयोर् इति । तथा च श्रुतिः---कुम्भे रेतः सिषिचतुः समानम्\[ऋ।वे। ७.३३.२४\] इति ॥६॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+इतीति । इतत्थ्वेवमुक्त्वा अध्यात्मकोविदः आत्मविद्यायां निपुणः निमिः स्वदेहमुत्ससर्ज तत्याज । तथा अस्मत्प्रपितामहो वसिष्ठोऽपि त्यक्तदेहः पुनर्मित्रावरुणयोः पुत्रतया उर्वश्यां जज्ञे । उर्वशीदर्शनात् स्कन्नं रेतस्ताभ्यां कुम्भे निषिक्तं तस्मात् कुम्भाजज्ञ इत्यर्थः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 **इतीति** । इतीत्थं वदन् निमिर् अध्यात्म-कोविदः स्वं देहं तत्याज तथा अस्मत्-प्रपितामहः वसिष्ठो ऽपि त्यक्त-देहः पुनर् मित्रावरुणयो ऊर्वशी-दर्शनात् स्कन्न-वीर्ययोस् तस्यां जज्ञे अत्रोर्वशी-दर्शनान् मित्रावरुणयोः स्कन्नं रेतः ताभ्यां तत्-कुम्भे निषिक्तं तस्माज् जज्ञे अस्मत्-प्रपितामह इतीतिहासो ऽनुसन्धेयः[^v3] ॥ ६ ॥
@@ -369,20 +473,29 @@ _________________
 [^v3]: A,B add इति भाव
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-उर्वशी-दर्शनात् स्कन्नं रेतस् ताभ्यां कुम्भे निषिक्तं तस्मात् प्रपितामहो वसिष्ठो जज्ञे । तद् आह---मित्रा-वरुणयोर् इति । तथा च श्रुतिः---कुम्भे रेतः सिषिचतुः समानम्\[ऋ।वे। ७.३३.२४\] इति ॥६॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 प्रपितामहो वशिष्ठः देहं त्यक्त्वा, मित्रावरुणयोर् जज्ञे इति ऊर्वशी-दर्शनतस् तदीय-रेतसः कुम्भ-निहिताद् इत्य् अर्थः । तथा च श्रुतिः---कुम्भे रेतः सिषिचतुः समानम्\[ऋ।वे। ७.३३.२४\] इति ॥६॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-इतीति । इतत्थ्वेवमुक्त्वा अध्यात्मकोविदः आत्मविद्यायां निपुणः निमिः स्वदेहमुत्ससर्ज तत्याज । तथा अस्मत्प्रपितामहो वसिष्ठोऽपि त्यक्तदेहः पुनर्मित्रावरुणयोः पुत्रतया उर्वश्यां जज्ञे । उर्वशीदर्शनात् स्कन्नं रेतस्ताभ्यां कुम्भे निषिक्तं तस्मात् कुम्भाजज्ञ इत्यर्थः ।
+*iti* — thus; *utsasarja* — gave up; *svam* — his own; *deham* — body; *nimiḥ* — Mahārāja Nimi; *adhyātma*-*kovidaḥ* — fully conversant with spiritual knowledge; *mitrā*-*varuṇayoḥ* — from the semen of Mitra and Varuṇa (discharged from seeing the beauty of Urvaśī); *jajñe* — was born; *urvaśyām* — through Urvaśī, a prostitute of the heavenly kingdom; *prapitāmahaḥ* — Vasiṣṭha, who was known as the great-grandfather.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**After saying this, Mahārāja Nimi, who was expert in the science of spiritual knowledge, gave up his body. Vasiṣṭha, the great-grandfather, gave up his body also, but through the semen discharged by Mitra and Varuṇa when they saw Urvaśī, he was born again.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Mitra and Varuṇa chanced to meet Urvaśī, the most beautiful prostitute of the heavenly kingdom, and they became lusty. Because they were great saints, they tried to control their lust, but they could not do so, and thus they discharged semen. This semen was kept carefully in a waterpot, and Vasiṣṭha was born from it.
+</details>
 </details>
 </details>
 
@@ -395,8 +508,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -419,6 +530,8 @@ The great sages preserved his (Nimi’s) body in balms and when the sacrifice wa
 निमिराजन यज्ञक्कॆ बन्दिरुव श्रेष्ठमुनिगळु राजन शरीरवन्नु सुगन्धित वस्तुगळल्लि इरिसिदरु. सत्रयागवु मुगिदु देवतॆगळु आगमिसिदाग ऋत्विजरॆल्लरू सेरि देवतॆगळन्नु प्रार्थिसिदरु. ॥7॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 अथ तं त्यक्तं निमेर् देहं सुगन्धि-वस्तुषु परिमल-द्रव्येषु गन्ध-तैलेषु निधाय मुनि-सत्तमा ऋत्विजः [^v4]सत्र-यागे सति । अथानन्तरं तत्र समागतान् देवान् ऊचुः ॥ ७ ॥
@@ -426,10 +539,24 @@ The great sages preserved his (Nimi’s) body in balms and when the sacrifice wa
 [^v4]: A,B सत्रे
 
 </details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 तद्-देहं निमि-शरीरम् ॥७॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*gandha*-*vastuṣu* — in things very fragrant; *tat*-*deham* — the body of Mahārāja Nimi; *nidhāya* — having preserved; *muni*-*sattamāḥ* — all the great sages gathered there; *samāpte* *satra*-*yāge* — at the end of the sacrifice known by the name Satra; *ca* — also; *devān* — to all the demigods; *ūcuḥ* — requested or spoke; *samāgatān* — who were assembled there.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**During the performance of the yajña, the body relinquished by Mahārāja Nimi was preserved in fragrant substances, and at the end of the Satra-yāga the great saints and brāhmaṇas made the following request to all the demigods assembled there.**
+</details>
 </details>
 </details>
 
@@ -442,8 +569,6 @@ The great sages preserved his (Nimi’s) body in balms and when the sacrifice wa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -466,6 +591,13 @@ The great sages preserved his (Nimi’s) body in balms and when the sacrifice wa
 महानुभावरे! नीवॆल्ल समर्थरागिद्दीरि. नीवु ई यागदिन्द प्रसन्नरागिरुविरादरॆ निमिराजन शरीरवु पुनः जीवितवागलि. ‘हागॆये आगलि’ ऎन्दु देवतॆगळु हेळिदाग निमियु हेळिदनु ‘ननगॆ पुनः देहद बन्धनबेकागिल्ल. ॥8॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+यदि प्रसन्नाः प्रभवः समर्थाश् चेत्, तर्हि जीवत्व् इत्य् ऊचुः ॥८॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 **राज्ञ** इति । किम् इति? यदि यूयं प्रभवः जीवयितुं समर्थाः प्रसन्नाश् च तर्हि राज्ञो निमेर् अयं देहो जीवत्व् इति । ततो देवैस् तथेति जीवत्व् अयं देह इत्य् उक्ते सति निमिः प्राह, तद् एव आह - माभूद् इत्य्-आदिना विदेह उष्यताम् इत्य् अतः प्राक्तनेन । देह-बन्धनं देह-योगः पुनर् मम माभूत् ॥ ८ ॥
@@ -473,11 +605,9 @@ The great sages preserved his (Nimi’s) body in balms and when the sacrifice wa
 [^v4]: T,W omits किमिति ।
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-यदि प्रसन्नाः प्रभवः समर्थाश् चेत्, तर्हि जीवत्व् इत्य् ऊचुः ॥८॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -487,6 +617,22 @@ The great sages preserved his (Nimi’s) body in balms and when the sacrifice wa
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 यदि प्रसन्नाः प्रभवः समर्थाश् च, तर्हि जीवत्व् इत्य् ऊचुः । तथेति देवैर् उक्ते सति ॥८॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*rājñaḥ* — of the King; *jīvatu* — may again be enlivened; *dehaḥ* *ayam* — this body (now preserved); *prasannāḥ* — very much pleased; *prabhavaḥ* — all able to do it; *yadi* — if; *tathā* — let it be so; *iti* — thus; *ukte* — when it was replied (by the demigods); *nimiḥ* — Mahārāja Nimi; *prāha* — said; *mā* *bhūt* — do not do it; *me* — my; *deha*-*bandhanam* — imprisonment again in a material body.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**“If you are satisfied with this sacrifice and if you are actually able to do so, kindly bring Mahārāja Nimi back to life in this body.” The demigods said yes to this request by the sages, but Mahārāja Nimi said, “Please do not imprison me again in a material body.”**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The demigods are in a position many times higher than that of human beings. Therefore, although the great saints and sages were also powerful *brāhmaṇas,* they requested the demigods to revive Mahārāja Nimi’s body, which had been preserved in various perfumed balms. One should not think that the demigods are powerful only in enjoying the senses; they are also powerful in such deeds as bringing life back to a dead body. There are many similar instances in the Vedic literature. For example, according to the history of Sāvitrī and Satyavān, Satyavān died and was being taken away by Yamarāja, but on the request of his wife, Sāvitrī, Satyavān was revived in the same body. This is an important fact about the power of the demigods.
+</details>
 </details>
 </details>
 
@@ -499,8 +645,6 @@ The great sages preserved his (Nimi’s) body in balms and when the sacrifice wa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -523,15 +667,20 @@ The great sages preserved his (Nimi’s) body in balms and when the sacrifice wa
 विचारशीलराद मुनिगळु तम्म बुद्धियन्नु पूर्णवागि भगवन्तनल्ले तॊडगिसुवरु. अवन चरणकमलगळन्ने भजिसुत्तारॆ. ऒन्दल्ल ऒन्दुदिन ई शरीरवु खण्डितवागि बिद्दुहोगुवुदु. ई भयदिन्दागि अवरु ई शरीरद संयोगवन्नु ऎन्दिगू बयसुवुदिल्ल. अवरादरो मुक्तरागलु बयसुत्तिरुवरु. ॥9॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तत्र हेतुं वदन्न् आह — **यस्येति** । मुनयो वियोग-भय-कातराः देह-योगे सति पुनर्-वियोगः स्यात् अतो वियोग-भय-दुःखोदर्कत्वात् पूर्वं यस्य देहस्य योगं न वाञ्छन्तीत्य् अर्थः किन्तु हरि-मेधसो भगवतः चरणाम्भोजम् एव भजन्ते । हरिर् आश्रितानां संसृति-बन्धं हरतीति तथा, स चासौ मेधास् तेषाम् इष्ट-प्रापणानिष्ट-परिहारोपयुक्त-ज्ञानवान् तस्य ॥ ९ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 यस्य देहस्य योगं न वाञ्छन्ति, अपि तु मोक्षायैव भजन्ति ॥९॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तत्र हेतुं वदन्न् आह — **यस्येति** । मुनयो वियोग-भय-कातराः देह-योगे सति पुनर्-वियोगः स्यात् अतो वियोग-भय-दुःखोदर्कत्वात् पूर्वं यस्य देहस्य योगं न वाञ्छन्तीत्य् अर्थः किन्तु हरि-मेधसो भगवतः चरणाम्भोजम् एव भजन्ते । हरिर् आश्रितानां संसृति-बन्धं हरतीति तथा, स चासौ मेधास् तेषाम् इष्ट-प्रापणानिष्ट-परिहारोपयुक्त-ज्ञानवान् तस्य ॥ ९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -543,6 +692,46 @@ The great sages preserved his (Nimi’s) body in balms and when the sacrifice wa
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 भजन्तीति देहाभावे चरणाम्भोज-भजनासम्भवान् मम भगवत्-पार्षद-देहोऽस्त्व् इति प्रार्था-रूपो गूढो ध्वनिः ॥९॥ नावरुरुत्से न धर्तुम् इच्छामि । उदके उदकेऽपि । उदके जल-चराद् अन्यस्मात् अन्यत्र स्थले स्वभावाच् च मृत्युर् इत्य् अर्थः ॥१०॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yasya* — with the body; *yogam* — contact; *na* — do not; *vāñchanti* — *jñānīs* desire; *viyoga*-*bhaya*-*kātarāḥ* — being afraid of giving up the body again; *bhajanti* — offer transcendental loving service; *caraṇa*-*ambhojam* — to the lotus feet of the Lord; *munayaḥ* — great saintly persons; *hari*-*medhasaḥ* — whose intelligence is always absorbed in thoughts of Hari, the Supreme Personality of Godhead.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Mahārāja Nimi continued: Māyāvādīs generally want freedom from accepting a material body because they fear having to give it up again. But devotees whose intelligence is always filled with the service of the Lord are unafraid. Indeed, they take advantage of the body to render transcendental loving service.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Mahārāja Nimi did not want to accept a material body, which would be a cause of bondage; because he was a devotee, he wanted a body by which he could render devotional service to the Lord. Śrīla Bhaktivinoda Ṭhākura sings:
+
+*janmāobi more icchā yadi tora  
+bhakta-gṛhe jani janma ha-u mora  
+kīṭa-janma ha-u yathā tuyā dāsa*
+
+“My Lord, if You want me to take birth and accept a material body again, kindly do me this favor: allow me to take birth in the home of Your servant, Your devotee. I do not mind being born there even as an insignificant creature like an insect.” Śrī Caitanya Mahāprabhu also said:
+
+*na dhanaṁ na janaṁ na sundarīṁ  
+kavitāṁ vā jagadīśa kāmaye  
+mama janmani janmanīśvare  
+bhavatād bhaktir ahaitukī tvayi*
+
+“O Lord of the universe, I do not desire material wealth, materialistic followers, a beautiful wife or fruitive activities described in flowery language. All I want, life after life, is unmotivated devotional service to You.” (*Śikṣāṣṭaka* 4) By saying “life after life” (*janmani janmani*), the Lord referred not to an ordinary birth but a birth in which to remember the lotus feet of the Lord. Such a body is desirable. A devotee does not think like *yogīs* and *jñānīs,* who want to refuse a material body and become one with the impersonal Brahman effulgence. A devotee does not like this idea. On the contrary, he will accept any body, material or spiritual, for he wants to serve the Lord. This is real liberation.
+
+If one has a strong desire to serve the Lord, even if he accepts a material body, there is no cause of anxiety, since a devotee, even in a material body, is a liberated soul. This is confirmed by Śrīla Rūpa Gosvāmī:
+
+*īhā yasya harer dāsye  
+karmaṇā manasā girā  
+nikhilāsv apy avasthāsu  
+jīvan-muktaḥ sa ucyate*
+
+“A person acting in Kṛṣṇa consciousness (or, in other words, in the service of Kṛṣṇa) with his body, mind, intelligence and words is a liberated person even within the material world, although he may be engaged in many so-called material activities.” The desire to serve the Lord establishes one as liberated in any condition of life, whether in a spiritual body or a material body. In a spiritual body the devotee becomes a direct associate of the Lord, but even though a devotee may superficially appear to be in a material body, he is always liberated and is engaged in the same duties of service to the Lord as a devotee in Vaikuṇṭhaloka. There is no distinction. It is said, *sādhur jīvo vā maro vā.* Whether a devotee is alive or dead, his only concern is to serve the Lord. *Tyaktvā dehaṁ punar janma naiti mām eti.* When he gives up his body, he goes directly to become an associate of the Lord and serve Him, although he does the same thing even in a material body in the material world.
+
+For a devotee there is no pain, pleasure or material perfection. One may argue that at the time of death a devotee also suffers because of giving up his material body. But in this connection the example may be given that a cat carries a mouse in its mouth and also carries a kitten in its mouth. Both the mouse and the kitten are carried in the same mouth, but the perception of the mouse is different from that of the kitten. When a devotee gives up his body (*tyaktvā deham*), he is ready to go back home, back to Godhead. Thus his perception is certainly different from that of a person being taken away by Yamarāja for punishment. A person whose intelligence is always concentrated upon the service of the Lord is unafraid of accepting a material body, whereas a nondevotee, having no engagement in the service of the Lord, is very much afraid of accepting a material body or giving up his present one. Therefore, we should follow the instruction of Caitanya Mahāprabhu: *mama janmani janmanīśvare bhavatād bhaktir ahaitukī tvayi.* It doesn’t matter whether we accept a material body or a spiritual body; our only ambition should be to serve the Supreme Personality of Godhead.
+</details>
 </details>
 </details>
 
@@ -584,9 +773,39 @@ _________________
 आद्दरिन्द नानु ईग दुःख, शोक, भयक्कॆ मूलकारणवाद ई शरीरवन्नु धरिसलु बयसुवुदिल्ल. नीरिनल्लिरुव मीनिगॆ ऎल्लॆडॆ मृत्यु भयवे इरुवन्तॆ ई शरीरक्कू ऎल्लॆडॆ मृत्युवे मृत्युविदॆ.’ ॥10॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 **देहम्** इति । अतो ऽहं दुःखादि-निमित्त-भूतं देहं नावरुत्से अवरोद्धुं ग्रहीतुं नेच्छामि यतो देहस्यावरोधाद् अस्य देहिनः सर्वदा पुनः पुनर् इति भावः, मृत्युर् अनुवर्त्तत इति शेषः । यथोदके वसतां मत्स्यानां मृत्युः पौनःपुन्येन तद्वद् इत्य् अर्थः ॥ १० ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*deham* — a material body; *na* — not; *avarurutse* — desire to accept; *aham* — I; *duḥkha*-*śoka*-*bhaya*-*āvaham* — which is the cause of all kinds of distress, lamentation and fear; *sarvatra* — always and everywhere within this universe; *asya* — of the living entities who have accepted material bodies; *yataḥ* — because; *mṛtyuḥ* — death; *matsyānām* — of the fish; *udake* — living within the water; *yathā* — like.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**I do not wish to accept a material body, for such a body is the source of all distress, lamentation and fear, everywhere in the universe, just as it is for a fish in the water, which lives always in anxiety because of fear of death.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The material body, whether in the higher or lower planetary system, is destined to die. In the lower planetary system or lower species of life one may die soon, and in the higher planets or higher species one may live for a long, long time, but death is inevitable. This fact should be understood. In the human form of life one should take the opportunity to put an end to birth, death, old age and disease by performing *tapasya.* This is the aim of human civilization: to stop the repetition of birth and death, which is called *mṛtyu-saṁsāra-vartmani.* This can be done only when one is Kṛṣṇa conscious, or has achieved the service of the lotus feet of the Lord. Otherwise one must rot in this material world and accept a material body subject to birth, death, old age and disease.
+
+The example given here is that water is a very nice place for a fish, but the fish is never free from anxiety about death, since big fish are always eager to eat the small fish. *Phalgūni tatra mahatām:* all living entities are eaten by bigger living entities. This is the way of material nature.
+
+*ahastāni sahastānām  
+apadāni catuṣ-padām  
+phalgūni tatra mahatāṁ  
+jīvo jīvasya jīvanam*
+
+“Those who are devoid of hands are prey for those who have hands; those devoid of legs are prey for the four-legged. The weak are the subsistence of the strong, and the general rule holds that one living being is food for another.” (*Bhāg.* 1.13.47) The Supreme Personality of Godhead has created the material world in such a way that one living entity is food for another. Thus there is a struggle for existence, but although we speak of survival of the fittest, no one can escape death without becoming a devotee of the Lord. *Hariṁ vinā naiva sṛtiṁ taranti:* one cannot escape the cycle of birth and death without becoming a devotee. This is also confirmed in *Bhagavad-gītā* (9.3). *Aprāpya māṁ nivartante mṛtyu-saṁsāra-vartmani.* One who does not attain shelter at the lotus feet of Kṛṣṇa must certainly wander up and down within the cycle of birth and death.
+</details>
 </details>
 </details>
 
@@ -604,8 +823,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -628,6 +845,18 @@ The gods said:— Without body do thou freely live in the eyes of embodied creat
 देवतॆगळु हेळिदरु — मुनिगळे! निमिराजनु तन्न इच्छॆयन्तॆ शरीररहितनागि प्राणिगळ कण्णुगळल्लि नॆलसलि. अवनु अल्लिद्दुकॊण्डु सूक्ष्मशरीरदिन्द भगवन्तनन्नु ध्यानमाडलि. रॆप्पॆगळु मुच्चि तॆरॆयुवुदरिन्द अवन अस्तित्वद अरिवु उण्टागुवुदु. ॥11॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+निमिर् विदेह एव सन्न् उष्यतां वसतु । कामं यथेच्छम् । एवं सति युष्माभिः प्रार्थितं जीवितम् अस्य भविष्यति न च देह-बन्ध इति भावः । स चाध्यात्म-संस्थितो लोचनयोः स्थितः सन्न् उन्मेषण-निमेषाभ्यां तत् प्रवर्तकत्वेन लक्षितो वर्तत इति शेषः ॥११॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+विदेहेति ॥ एवमुक्ता देवा ऊचुः । निमिर्विदेह एव सन् शरीरिणां लोचनेषु कामं यथेष्टमुष्यतां वसतु । भाव आर्षो लोट् । एवं सति युष्माभिः प्रार्थितमस्य जीवितमनेनोक्तो देहसम्बन्धाभावश्च भविष्यति इति भावः । स च निमिरध्यात्मसंस्थितो लोचनयोः स्थितः सन्नुन्मेषणनिमेषाभ्यां तत्प्रवर्तकत्वेन लक्षितोऽवर्त्तत इति शेषः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 इत्थम् उक्ता देवा ऊचुः — **विदेह इति** । तद् एव आह — निमिर् विदेह एव सन् अध्यात्म-संस्थितः सूक्ष्म-देह-स्थितिमान् कामं यथेच्छं शरीरिणां लोचनेषून्मेषनिमेषाभ्यां लक्षितः तत्-प्रवर्तकत्वेन सूचितः उष्यतां [^v5]स्थीयताम्, एवञ्च युष्माभिः प्रार्थितम् अस्य जीवितम् अपि भविष्यति, न च स्थूल-देह-सम्बन्ध इति भावः ॥ ११ ॥
@@ -635,11 +864,9 @@ The gods said:— Without body do thou freely live in the eyes of embodied creat
 [^v5]: T,W omits य्थीयताम्
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-निमिर् विदेह एव सन्न् उष्यतां वसतु । कामं यथेच्छम् । एवं सति युष्माभिः प्रार्थितं जीवितम् अस्य भविष्यति न च देह-बन्ध इति भावः । स चाध्यात्म-संस्थितो लोचनयोः स्थितः सन्न् उन्मेषण-निमेषाभ्यां तत् प्रवर्तकत्वेन लक्षितो वर्तत इति शेषः ॥११॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -651,9 +878,22 @@ The gods said:— Without body do thou freely live in the eyes of embodied creat
 देवा ऊचुर् इति । देहो जीवत्व् इति मुनीनां प्रार्थितं न जीवत्व् इति राज्ञः पार्षद-देहो भवत्व् इति तृतीय-प्रार्थितस्य दातुम् अशक्यत्वाद् उभयम् एव दित्सन्त ऊचुर् इत्य् अर्थः । निमिर् विदेह एव उष्यतां वसतु, लक्षितो ज्ञातः सन् लोचनेषु अध्यात्म-संस्थित इत्य् आभ्याम् जीवितं देह-बन्धाभावश् चेत्य् उभय-प्रार्थितं सेत्स्यतीति भावः ॥११॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-विदेहेति ॥ एवमुक्ता देवा ऊचुः । निमिर्विदेह एव सन् शरीरिणां लोचनेषु कामं यथेष्टमुष्यतां वसतु । भाव आर्षो लोट् । एवं सति युष्माभिः प्रार्थितमस्य जीवितमनेनोक्तो देहसम्बन्धाभावश्च भविष्यति इति भावः । स च निमिरध्यात्मसंस्थितो लोचनयोः स्थितः सन्नुन्मेषणनिमेषाभ्यां तत्प्रवर्तकत्वेन लक्षितोऽवर्त्तत इति शेषः ।
+*devāḥ* *ūcuḥ* — the demigods said; *videhaḥ* — without any material body; *uṣyatām* — you live; *kāmam* — as you like; *locaneṣu* — in the vision; *śarīriṇām* — of those who have material bodies; *unmeṣaṇa*-*nimeṣābhyām* — become manifest and unmanifest as you desire; *lakṣitaḥ* — being seen; *adhyātma*-*saṁsthitaḥ* — situated in a spiritual body.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The demigods said: Let Mahārāja Nimi live without a material body. Let him live in a spiritual body as a personal associate of the Supreme Personality of Godhead, and, according to his desire, let him be manifest or unmanifest to common materially embodied people.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The demigods wanted Mahārāja Nimi to come to life, but Mahārāja Nimi did not want to accept another material body. Under the circumstances, the demigods, having been requested by the saintly persons, gave him the benediction that he would be able to stay in his spiritual body. There are two kinds of spiritual bodies, as generally understood by common men. The term “spiritual body” is sometimes taken to refer to a ghostly body. An impious man who dies after sinful activities is sometimes condemned so that he cannot possess a gross material body of five material elements, but must live in a subtle body of mind, intelligence and ego. However, as explained in *Bhagavad-gītā,* devotees can give up the material body and attain a spiritual body free from all material tinges, gross and subtle (*tyaktvā dehaṁ punar janma naiti mām eti so ’rjuna*). Thus the demigods gave King Nimi the benediction that he would be able to stay in a purely spiritual body, free from all gross and subtle material contamination.
+
+The Supreme Personality of Godhead can be seen or unseen according to His own transcendental desire; similarly, a devotee, being *jīvan-mukta,* can be seen or not, as he chooses. As stated in *Bhagavad-gītā,* *nāhaṁ prakāśaḥ sarvasya yoga-māyā-samāvṛtaḥ:* the Supreme Personality of Godhead, Kṛṣṇa, is not manifest to everyone and anyone. To the common man He is unseen. *Ataḥ śrī-kṛṣṇa-nāmādi na bhaved grāhyam indriyaiḥ:* Kṛṣṇa and His name, fame, qualities and paraphernalia cannot be materially understood. Unless one is advanced in spiritual life (*sevonmukhe hi jihvādau*), one cannot see Kṛṣṇa. Therefore the ability to see Kṛṣṇa depends on Kṛṣṇa’s mercy. The same privilege of being seen or unseen according to one’s own desire was given to Mahārāja Nimi. Thus he lived in his original, spiritual body as an associate of the Supreme Personality of Godhead.
+</details>
 </details>
 </details>
 
@@ -666,8 +906,6 @@ The gods said:— Without body do thou freely live in the eyes of embodied creat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -693,24 +931,45 @@ _________________
 इदाद बळिक राजनु इल्लदिद्दाग जनरल्लि अराजकतॆ हरडिकॊण्डीतु ऎन्दु योचिसिद महर्षिगळु निमि राजन शरीरवन्नु कडॆदरु. अदरिन्द ओर्व कुमारनु हुट्टिदनु. ॥12॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तद् एवं मृताद् अपि निमेर् देहाद् वंश-प्रवृत्तिं दर्शयति — **अराजक-भयम्** इति । नृणाम् अराजकत्व-निमित्तं भयं मन्यमानाः सम्भावयन्तो ये महर्षयो निमेर् देहं ममन्थुः मथितवन्तः ततः कुमारः समजायत ॥ १२ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 तद् एव मृताद् अपि निमेर् देहाद् वंश-प्रवृत्तिं दर्शयति---अराजक-भयम् इति ॥१२॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+अराजकेति ॥ नृणामराजकत्वनिमित्तं भयं मन्यमानाः सम्भावयन्तो महर्षयः सर्वथा राजोत्पादने समर्था निमेर्देहं ममन्थुस्ततः कुमारः समजायत ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तद् एवं मृताद् अपि निमेर् देहाद् वंश-प्रवृत्तिं दर्शयति — **अराजक-भयम्** इति । नृणाम् अराजकत्व-निमित्तं भयं मन्यमानाः सम्भावयन्तो ये महर्षयो निमेर् देहं ममन्थुः मथितवन्तः ततः कुमारः समजायत ॥ १२ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 अराजक इति । ततः स्व-वाक्यं चाव्यर्थं ते चक्रुर् इति भावः ॥१२॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-अराजकेति ॥ नृणामराजकत्वनिमित्तं भयं मन्यमानाः सम्भावयन्तो महर्षयः सर्वथा राजोत्पादने समर्था निमेर्देहं ममन्थुस्ततः कुमारः समजायत ।
+*arājaka*-*bhayam* — due to fear of the danger of an unregulated government; *nṝṇām* — for the people in general; *manyamānāḥ* — considering this situation; *mahā*-*ṛṣayaḥ* — the great sages; *deham* — the body; *mamanthuḥ* — churned; *sma* — in the past; *nimeḥ* — of Mahārāja Nimi; *kumāraḥ* — one son; *samajāyata* — was thus born.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Thereafter, to save the people from the danger of an unregulated government, the sages churned Mahārāja Nimi’s material body, from which, as a result, a son was born.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+*Arājaka-bhayam.* If the government is unsteady and unregulated, there is danger of fear for the people. At the present moment this danger always exists because of government by the people. Here we can see that the great sages got a son from Nimi’s material body to guide the citizens properly, for such guidance is the duty of a *kṣatriya* king. A *kṣatriya* is one who saves the citizens from being injured. In the so-called people’s government there is no trained *kṣatriya* king; as soon as someone strong accumulates votes, he becomes the minister or president, without training from the learned *brāhmaṇas* expert in the *śāstras.* Indeed, we see that in some countries the government changes from party to party, and therefore the men in charge of the government are more eager to protect their position than to see that the citizens are happy. The Vedic civilization prefers monarchy. People liked the government of Lord Rāmacandra, the government of Mahārāja Yudhiṣṭhira and the governments of Mahārāja Parīkṣit, Mahārāja Ambarīṣa and Mahārāja Prahlāda. There are many instances of excellent government under a monarch. Gradually the democratic government is becoming unfit for the needs of the people, and therefore some parties are trying to elect a dictator. A dictatorship is the same as a monarchy, but without a trained leader. Actually people will be happy when a trained leader, whether a monarch or a dictator, takes control of the government and rules the people according to the standard regulations of the authorized scriptures.
+</details>
 </details>
 </details>
 
@@ -723,8 +982,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -752,24 +1009,40 @@ _________________
 असाधारणवाद रीतियल्लि हुट्टिद कारण जनकनॆन्दू, प्राणविल्लद देहदिन्द हुट्टिद्दरिन्द विदेहनॆन्दू, शरीर मन्थनदिन्द हुट्टिदनाद्दरिन्द मिथिलनॆन्दू आ कुमारनन्नु जनरु करॆदरु. इवने मिथिलापुरियन्नु निर्मिसिदनु. ॥13॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तस्यान्वर्थानि त्रीणि नामान्य् आह — **जननाद्** इति । जननाद् अनितर-साधारण-जन्मनो निमित्ताज् जनक-पदाभिधेयो बभूव; यद् वा स्व-देह-द्वारा जनयितृत्वाज् जनकः विदेहतः जीव-वियुक्त-देहाज् जातत्वाद् विदेहाख्यः । मन्थनाज् जातत्वान् मिथिलः येन मिथिल-शब्दाभिधेयेन निर्मितत्वात् पुर्य् अपि मिथिलाख्या बभूवेत्य् अर्थः ॥ १३ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 तस्यान्वर्थानि त्रीणि नामान्य् आह---जन्मनासाधारणेन । जन एव जनकः । यद् वा, स्व-देह-द्वारा जनकत्वात् स निमिर् जनकोऽभूद् इत्य् अर्थः । मिथिला येन निर्मिता इत्य् अनेन व्युत्पत्त्य् अन्तरम् अर्थाद् उक्तम् ॥१३॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+जन्मनेति ॥ जन्मना असाधारणेन स जन एव जनकोऽभूत् । यद्वा । जन्मना अग्रे वंशोत्पादनेन स जनक शब्दाभिधेयोऽभवत् । विदेहो निमित्तदंशजत्वात् स एव वैदेहशब्दवाच्योऽभूत् । यतो मथनाज्जातोऽतो मिथिलशब्दवाच्योऽभूत् । येन मिथिला पुरी निर्मिता अतोऽपि सः मिथिलोऽभूदिति व्युत्पत्त्यन्तरम् । यद्वा । मिथिलेन निर्मितत्वात् पुरी अपि मिथिलाख्या जातेत्यर्थः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तस्यान्वर्थानि त्रीणि नामान्य् आह — **जननाद्** इति । जननाद् अनितर-साधारण-जन्मनो निमित्ताज् जनक-पदाभिधेयो बभूव; यद् वा स्व-देह-द्वारा जनयितृत्वाज् जनकः विदेहतः जीव-वियुक्त-देहाज् जातत्वाद् विदेहाख्यः । मन्थनाज् जातत्वान् मिथिलः येन मिथिल-शब्दाभिधेयेन निर्मितत्वात् पुर्य् अपि मिथिलाख्या बभूवेत्य् अर्थः ॥ १३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 जन्मना असाधारणेन जायत इति जनकः ॥१३॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-जन्मनेति ॥ जन्मना असाधारणेन स जन एव जनकोऽभूत् । यद्वा । जन्मना अग्रे वंशोत्पादनेन स जनक शब्दाभिधेयोऽभवत् । विदेहो निमित्तदंशजत्वात् स एव वैदेहशब्दवाच्योऽभूत् । यतो मथनाज्जातोऽतो मिथिलशब्दवाच्योऽभूत् । येन मिथिला पुरी निर्मिता अतोऽपि सः मिथिलोऽभूदिति व्युत्पत्त्यन्तरम् । यद्वा । मिथिलेन निर्मितत्वात् पुरी अपि मिथिलाख्या जातेत्यर्थः ।
+*janmanā* — by birth; *janakaḥ* — born uncommonly, not by the usual process; *saḥ* — he; *abhūt* — became; *vaidehaḥ* — also known as Vaideha; *tu* — but; *videha*-*jaḥ* — because of being born from the body of Mahārāja Nimi, who had left his material body; *mithilaḥ* — he also became known as Mithila; *mathanāt* — because of being born from the churning of his father’s body; *jātaḥ* — thus born; *mithilā* — the kingdom called Mithilā; *yena* — by whom (Janaka); *nirmitā* — was constructed.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Because he was born in an unusual way, the son was called Janaka, and because he was born from the dead body of his father, he was known as Vaideha. Because he was born from the churning of his father’s material body, he was known as Mithila, and because he constructed a city as King Mithila, the city was called Mithilā.**
+</details>
 </details>
 </details>
 
@@ -797,6 +1070,14 @@ His son was Udavasu whose son was Nandivardhana; his son Suketu (Sukesa) and his
 
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तस्मादिति ॥ तस्मान्मिथिलादुदावसुर्जातः । तस्य नन्दिवर्द्धनः पुत्रोऽभूत् । ततः सुकेतोऽभूत् । तस्यापि हे महीपते ! देवरातः पुत्रोऽभूत् ।  
+चतुर्दशादसमाप्ति सोमवंशो निगद्यते ॥ यस्मिन्नैलादयो भूपाः श्लोकास्तत्र खमार्गणाः (५०) । तावत्योऽनुष्टुभो (५०)ऽप्यत्रोवाचवाक्यचतुष्टयम् (४) ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 **तस्माद्** इति । तस्मान् मिथिलाद् उदावसुर् व्यजायतेत्य् अनुषङ्गः । तस्योदावसोर् नन्दि-वर्द्धनः पुत्रो बभूव, ततो नन्दि-वर्द्धनात् सुकेशस् तस्यापि [^v6]सुकेशस्यापि[^v6] देवरातः पुत्रः, हे महीपते! ॥ १४ ॥
@@ -804,11 +1085,19 @@ His son was Udavasu whose son was Nandivardhana; his son Suketu (Sukesa) and his
 [^v6]: A,B omits
 
 </details>
+</details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-तस्मादिति ॥ तस्मान्मिथिलादुदावसुर्जातः । तस्य नन्दिवर्द्धनः पुत्रोऽभूत् । ततः सुकेतोऽभूत् । तस्यापि हे महीपते ! देवरातः पुत्रोऽभूत् ।  
-चतुर्दशादसमाप्ति सोमवंशो निगद्यते ॥ यस्मिन्नैलादयो भूपाः श्लोकास्तत्र खमार्गणाः (५०) । तावत्योऽनुष्टुभो (५०)ऽप्यत्रोवाचवाक्यचतुष्टयम् (४) ।
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tasmāt* — from Mithila; *udāvasuḥ* — a son named Udāvasu; *tasya* — of him (Udāvasu); *putraḥ* — son; *abhūt* — was born; *nandivardhanaḥ* — Nandivardhana; *tataḥ* — from him (Nandivardhana); *suketuḥ* — a son named Suketu; *tasya* — of him (Suketu); *api* — also; *devarātaḥ* — a son named Devarāta; *mahīpate* — O King Parīkṣit.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O King Parīkṣit, from Mithila came a son named Udāvasu; from Udāvasu, Nandivardhana; from Nandivardhana, Suketu; and from Suketu, Devarāta.**
+</details>
 </details>
 </details>
 
@@ -821,8 +1110,6 @@ His son was Udavasu whose son was Nandivardhana; his son Suketu (Sukesa) and his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -850,19 +1137,9 @@ Of the last was born Brihadratha of great power, father of Sudhrit; of Sudhrit, 
 परीक्षितने! जनकनिगॆ उदावसुवॆम्ब पुत्रनु हुट्टिदनु. अवनिगॆ नन्दिवर्धननु हुट्टिदनु. नन्दिवर्धननिन्द सुकेतु, अवनिगॆ देवरात, देवरातनिगॆ बृहद्रथ, बृहद्रथनिगॆ महावीर्य, महावीर्यनिगॆ सुधृति, सुधृतियिन्द धृष्टकेतु, धृष्टकेतुविनिन्द हर्यश्व, अवनिगॆ मरु ऎम्ब पुत्रनु हुट्टिदनु. ॥14-15॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**तस्माद्** देवरातात् बृहद्रथः तस्य बृहद्रथस्य महावीर्यः । तत्-पुत्रं वदन् तं विशिनष्टि — सुहृत्-पितेति । सुहृदः पुत्रस्य पितेत्य् अर्थः । पुत्रो सुहृदः धृष्ट-केतुः अथ धृष्टकेतोर् हर्यश्वः, ततो हर्यश्वान् मरुः ॥ १५ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 सुधृत् सुधृतिस् तस्य पिता ॥१५॥
-</details>
-
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-सुधृतेः पिता सुधृत्-पिता ॥१५॥
 </details>
 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
@@ -875,6 +1152,32 @@ Of the last was born Brihadratha of great power, father of Sudhrit; of Sudhrit, 
 १९ ॥ कृतेति ॥ कृतध्वजात्केशिध्वजो जातः । मितध्वजात्तु खाण्डिक्यः पुत्रो जातः । हे राजन् ! कृतध्वजसुतः केशिध्वजः आत्मविद्यायां विशारदो निपुणो जातः ।  
 २० ॥ खाण्डिक्य इति ॥ खाण्डिक्यस्तु कर्मतत्त्वज्ञः कर्मविद्यायां निपुणः स च केशिध्वजाद्भीतः सन्  
 अथेति ॥ हे राजन् ! अथ अग्रे मया कथ्यमानः पावनः पवित्र्यकरः सोमस्य वंशः त्वया श्रूयताम् । यस्मिन् सोमवंशे पुण्या पावनी कीर्त्तिर्येशो येषां ते तथाभूता ऐलादयो भूपाः कीर्त्यन्ते ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**तस्माद्** देवरातात् बृहद्रथः तस्य बृहद्रथस्य महावीर्यः । तत्-पुत्रं वदन् तं विशिनष्टि — सुहृत्-पितेति । सुहृदः पुत्रस्य पितेत्य् अर्थः । पुत्रो सुहृदः धृष्ट-केतुः अथ धृष्टकेतोर् हर्यश्वः, ततो हर्यश्वान् मरुः ॥ १५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+सुधृतेः पिता सुधृत्-पिता ॥१५॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tasmāt* — from Devarāta; *bṛhadrathaḥ* — a son named Bṛhadratha; *tasya* — of him (Bṛhadratha); *mahāvīryaḥ* — a son named Mahāvīrya; *sudhṛt*-*pitā* — he became the father of King Sudhṛti; *sudhṛteḥ* — from Sudhṛti; *dhṛṣṭaketuḥ* — a son named Dhṛṣṭaketu; *vai* — indeed; *haryaśvaḥ* — his son was Haryaśva; *atha* — thereafter; *maruḥ* — Maru; *tataḥ* — thereafter.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**From Devarāta came a son named Bṛhadratha and from Bṛhadratha a son named Mahāvīrya, who became the father of Sudhṛti. The son of Sudhṛti was known as Dhṛṣṭaketu, and from Dhṛṣṭaketu came Haryaśva. From Haryaśva came a son named Maru.**
+</details>
 </details>
 </details>
 
@@ -920,6 +1223,13 @@ _________________
 मरुविनिन्द प्रतीपक, प्रतीपकनिन्द कृतिरथ, कृतिरथनिन्द देवमीढ, देवमीढनिन्द विश्रुत, विश्रुतनिन्द महाधृतिय जन्मवायितु. ॥16॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+मरोरिति ॥ मरोः पुत्रः प्रतोपकः । प्रदीपक इत्यपि पाठः । तस्मात्कृतरथो जातः । यतः कृतरथाद्देवमीढो जातः । तस्य सुतो विश्रुतः । अथ तस्मात् महाधृतिः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 मरोः पुत्रः प्रति[^v7]न्धकः । तस्मात् प्र[^v8]तिन्धकात् कृत-रथो जातः तं विशिंषन् तत्-पुत्रम् आह — यतः कृत-रथाद् एवमीढो जात इत्य् अनुषङ्गः, तस्य देवमीढस्य सुतो विधृतः, अथ विधृतान् महाधृतिः ॥ १६ ॥
@@ -929,10 +1239,19 @@ _________________
 [^v8]: A तीपका
 
 </details>
+</details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-मरोरिति ॥ मरोः पुत्रः प्रतोपकः । प्रदीपक इत्यपि पाठः । तस्मात्कृतरथो जातः । यतः कृतरथाद्देवमीढो जातः । तस्य सुतो विश्रुतः । अथ तस्मात् महाधृतिः ।
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*maroḥ* — of Maru; *pratīpakaḥ* — a son named Pratīpaka; *tasmāt* — from Pratīpaka; *jātaḥ* — was born; *kṛtarathaḥ* — a son named Kṛtaratha; *yataḥ* — and from Kṛtaratha; *devamīḍhaḥ* — Devamīḍha; *tasya* — of Devamīḍha; *putraḥ* — a son; *viśrutaḥ* — Viśruta; *atha* — from him; *mahādhṛtiḥ* — a son named Mahādhṛti.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The son of Maru was Pratīpaka, and the son of Pratīpaka was Kṛtaratha. From Kṛtaratha came Devamīḍha; from Devamīḍha, Viśruta; and from Viśruta, Mahādhṛti.**
+</details>
 </details>
 </details>
 
@@ -970,9 +1289,25 @@ His son was Kritirata whose son was Maharoman;. his son Svarnaroman who begot Hr
 महाधृतिगॆ कृतिरात, कृतिरातनिगॆ महारोमा, महारोमनिगॆ स्वर्णरोमा, स्वर्णरोमनिगॆ ह्रस्वरोमनु मगनादनु. ॥17॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 ततो महाधृतेः कृतिरातः तस्मात् कृतिरातान् महारोमा जातः, तत्-सुतो महारोम्णस् सुतः स्वर्णरोमा तस्य स्वर्णरोम्णः ह्रस्वरोमा व्यजायत ॥ १७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*kṛtirātaḥ* — Kṛtirāta; *tataḥ* — from Mahādhṛti; *tasmāt* — from Kṛtirāta; *mahāromā* — a son named Mahāromā; *ca* — also; *tat*-*sutaḥ* — his son; *svarṇaromā* — Svarṇaromā; *sutaḥ* *tasya* — his son; *hrasvaromā* — Hrasvaromā; *vyajāyata* — were all born.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**From Mahādhṛti was born a son named Kṛtirāta, from Kṛtirāta was born Mahāromā, from Mahāromā came a son named Svarṇaromā, and from Svarṇaromā came Hrasvaromā.**
+</details>
 </details>
 </details>
 
@@ -985,8 +1320,6 @@ His son was Kritirata whose son was Maharoman;. his son Svarnaroman who begot Hr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -1004,14 +1337,30 @@ His son was Kritirata whose son was Maharoman;. his son Svarnaroman who begot Hr
 इदे ह्रस्वरोमन पुत्र सीरध्वज महाराजनागिद्दनु. अवनु यज्ञक्कागि नॆलवन्नु ऊळुत्तिरुवाग नेगिलिन तुदियिन्दागि भूमियिन्द सीतॆयु जन्मताळिदळु. इदरिन्द इवन हॆसरु सीरध्वजनॆन्दायितु. ॥18॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 ततो ह्रस्वरोम्णः सीर-ध्वजो जज्ञे तस्मिन् सीर-ध्वज-शब्द-प्रवृत्तौ निमित्तम् आह — यतो ह्रस्वरोमस्य यज्ञार्थं महीं भुवं कर्षतः कर्षयतस् सतः सीराल्-लाङ्गलाग्रात् सीता दाशरथेर् भार्या पूर्वं भूयिष्ठा सती जाता प्रादुर्भूता तस्मान् निमित्तात् ह्रस्वरोमा सीर-ध्वज-शब्दाभिधेयो बभूव, सीर एव ध्वजवत् ख्याति-हेतुर् यस्य स सीर-ध्वजः ॥ १८ ॥
 </details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 कर्षतो यस्य सीता राम-पत्नी शीराग्रतो लाङ्गलाग्रतो जाता तस्माद् एव हेतोः शीर एव ध्वजः कीर्ति-व्यञ्जको यस्य सः ॥१८॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tataḥ* — from Hrasvaromā; *śīradhvajaḥ* — a son named Śīradhvaja; *jajñe* — was born; *yajña*-*artham* — for performing sacrifices; *karṣataḥ* — while plowing the field; *mahīm* — the earth; *sītā* — mother Sītā, the wife of Lord Rāmacandra; *śīra*-*agrataḥ* — from the front portion of the plow; *jātā* — was born; *tasmāt* — therefore; *śīradhvajaḥ* — was known as Śīradhvaja; *smṛtaḥ* — celebrated.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**From Hrasvaromā came a son named Śīradhvaja \[also called Janaka\]. When Śīradhvaja was plowing a field, from the front of his plow \[śīra\] appeared a daughter named Sītādevī, who later became the wife of Lord Rāmacandra. Thus he was known as Śīradhvaja.**
+</details>
 </details>
 </details>
 
@@ -1046,9 +1395,25 @@ His son was Kusadhvaja and his son Dharmadhvaja. The latter had two sons named K
 सीरध्वजनिगॆ कुशध्वज, कुशध्वजनिगॆ धर्मध्वज, धर्मध्वजनिगॆ कृतध्वज मत्तु मितध्वजरॆम्ब इब्बरु पुत्ररादरु. ॥19॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तस्य सीर-ध्वजस्य पुत्रः कुश-ध्वजः ततः कुश-ध्वजात् धर्म-ध्वजः पुत्रः । हे नृप! धर्म-ध्वजस्य द्वौ पुत्रौ, तौ च कृत-ध्वज-मित-ध्वजाख्यौ ॥ १९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*kuśadhvajaḥ* — Kuśadhvaja; *tasya* — of Śīradhvaja; *putraḥ* — son; *tataḥ* — from him; *dharmadhvajaḥ* — Dharmadhvaja; *nṛpaḥ* — the king; *dharmadhvajasya* — from this Dharmadhvaja; *dvau* — two; *putrau* — sons; *kṛtadhvaja*-*mitadhvajau* — Kṛtadhvaja and Mitadhvaja.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The son of Śīradhvaja was Kuśadhvaja, and the son of Kuśadhvaja was King Dharmadhvaja, who had two sons, namely Kṛtadhvaja and Mitadhvaja.**
+</details>
 </details>
 </details>
 
@@ -1061,8 +1426,6 @@ His son was Kusadhvaja and his son Dharmadhvaja. The latter had two sons named K
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1085,6 +1448,13 @@ His son was Kusadhvaja and his son Dharmadhvaja. The latter had two sons named K
 कृतध्वजनिगॆ केशिध्वज मत्तु मितध्वजनिगॆ खाण्डिक्य हुट्टिद्दनु. केशिध्वजनु आत्मविद्यॆयल्लि महाप्रवीणनागिद्दनु. ॥20॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तस्य केशिध्वजस्य भानुमान् ॥२१॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तत्र कृत-ध्वजात् केशि-ध्व[^v9]जः मित-ध्वजा[^v10]त् तु खाण्डिक्यो जातः , हे राजन्! कृत-ध्वज-सुतः केशि-ध्वजो ब्रह्म-विद्यायां प्रवीणः ॥ २० ॥
@@ -1094,15 +1464,24 @@ His son was Kusadhvaja and his son Dharmadhvaja. The latter had two sons named K
 [^v10]: A,B त्
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-तस्य केशिध्वजस्य भानुमान् ॥२१॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 द्रुतः पलायितः । तस्य केशिध्वजस्य भानुमान् । तत् तस्य ॥२१॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*kṛtadhvajāt* — from Kṛtadhvaja; *keśidhvajaḥ* — a son named Keśidhvaja; *khāṇḍikyaḥ* *tu* — also a son named Khāṇḍikya; *mitadhvajāt* — from Mitadhvaja; *kṛtadhvaja*-*sutaḥ* — the son of Kṛtadhvaja; *rājan* — O King; *ātma*-*vidyā*-*viśāradaḥ* — expert in transcendental science; *khāṇḍikyaḥ* — King Khāṇḍikya; *karma*-*tattva*-*jñaḥ* — expert in Vedic ritualistic ceremonies; *bhītaḥ* — fearing; *keśidhvajāt* — because of Keśidhvaja; *drutaḥ* — he fled; *bhānumān* — Bhānumān; *tasya* — of Keśidhvaja; *putraḥ* — son; *abhūt* — there was; *śatadyumnaḥ* — Śatadyumna; *tu* — but; *tat*-*sutaḥ* — the son of Bhānumān.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O Mahārāja Parīkṣit, the son of Kṛtadhvaja was Keśidhvaja, and the son of Mitadhvaja was Khāṇḍikya. The son of Kṛtadhvaja was expert in spiritual knowledge, and the son of Mitadhvaja was expert in Vedic ritualistic ceremonies. Khāṇḍikya fled in fear of Keśidhvaja. The son of Keśidhvaja was Bhānumān, and the son of Bhānumān was Śatadyumna.**
+</details>
 </details>
 </details>
 
@@ -1144,12 +1523,15 @@ _________________
 खाण्डिक्यनु कर्मकाण्डद मर्मज्ञनागिद्दनु. अवनु केशिध्वजनिन्द भयगॊण्डु ओडिहोदनु. केशिध्वजन पुत्र भानुमान्, भानुमन्तनिगॆ शतद्युम्न मग हुट्टिदनु. ॥21॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 खाण्डिक्यस् तु कर्म-योग-याथात्म्य-वित्, स च केशि-ध्वजात् भीतो गतः तस्य केशि-ध्वजस्य सुतो भानुमान् [^v11]पुत्रो बभूव, तत्-सुतो भानुमत्-सुतः शतद्युम्नः ॥ २१ ॥
 
 [^v11]: W omit पुत्र
 
+</details>
 </details>
 </details>
 
@@ -1162,8 +1544,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1185,11 +1565,6 @@ _________________
 ऊर्ध्वकेतुः सनद्वाजादजोऽथ पुरुजित्सुतः ॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तस्मात् शतद्युम्नात् शुचिस् तनयो ऽभूत् ततः शुचेः सनद्वाजो ऽभवत् सनद्वाजाद् ऊर्ध्व-केतुः, अथोर्ध्वकेतोर् अजः स च पुरुजित् सुतो यस्य तथाभूतः ॥ २१-२२ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 तत् तस्मात् सुपार्श्वकः ॥२२॥
@@ -1198,6 +1573,27 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 शुचिरिति ॥ तस्य तनयः शुचिः तस्मात्सन्नद्वाजोऽभूत् । ततः सन्नद्वाजादूर्ध्वकेतुः । अथ तस्मादजः तस्य पुरुजित् सुतः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तस्मात् शतद्युम्नात् शुचिस् तनयो ऽभूत् ततः शुचेः सनद्वाजो ऽभवत् सनद्वाजाद् ऊर्ध्व-केतुः, अथोर्ध्वकेतोर् अजः स च पुरुजित् सुतो यस्य तथाभूतः ॥ २१-२२ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śuciḥ* — Śuci; *tu* — but; *tanayaḥ* — a son; *tasmāt* — from him; *sanadvājaḥ* — Sanadvāja; *sutaḥ* — a son; *abhavat* — was born; *ūrjaketuḥ* — Ūrjaketu; *sanadvājāt* — from Sanadvāja; *ajaḥ* — Aja; *atha* — thereafter; *purujit* — Purujit; *sutaḥ* — a son.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The son of Śatadyumna was named Śuci. From Śuci, Sanadvāja was born, and from Sanadvāja came a son named Ūrjaketu. The son of Ūrjaketu was Aja, and the son of Aja was Purujit.**
+</details>
 </details>
 </details>
 
@@ -1239,16 +1635,32 @@ _________________
 शतद्युम्ननिन्द शुचि, शुचियिन्द सनद्वाज, सनद्वाजनिन्द ऊर्ध्वकेतु, ऊर्ध्वकेतुविनिन्द अज, अजनिन्द पुरुजित्, पुरुजित्तुविनिन्द अरिष्टनेमि, अरिष्टनेमियिन्द श्रुतायु, श्रुतायुविनिन्द सुपार्श्वक, सुपार्श्वकनिन्द चित्ररथ, चित्ररथनिन्द मिथिलापति क्षेमधिय जन्मवायितु. ॥22-23॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तस्यापि पुरुजितो ऽपि सुतो ऽरिष्टनेमिः तस्य श्रुतायुस् तस्य पार्श्वगः ततः पार्श्वगाच् चित्र-रथः तस्य चित्र-रथस्य क्षेमाद्रिः स च मिथिलाधिपः, इदं पूर्वेषाम् अपि विशेषणम् ॥ २३ ॥
-</details>
-
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 अरिष्टेति ॥ तस्य पुरुजितोऽपि सुतोऽरिष्टनेमिः तस्यापि श्रुतायुः ततः सुपार्श्वकः ततश्चित्ररथः तस्य सुतः क्षेमधिः मिथिलाधिपः । इदं पूर्वेषामपि विशेषणम् ।
 
 तस्मादिति ॥ तस्मात् क्षेमधेः हेमरथः सुतो जातः । समरस इति पाठान्तरम् । तस्य सुतः सत्यरथः ततस्तस्मात् उपगुरुर्रासीत् । तस्मादुपगुप्तः आसीत् । स चाग्निसम्भवः अग्नेरंशात्सम्भूतः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तस्यापि पुरुजितो ऽपि सुतो ऽरिष्टनेमिः तस्य श्रुतायुस् तस्य पार्श्वगः ततः पार्श्वगाच् चित्र-रथः तस्य चित्र-रथस्य क्षेमाद्रिः स च मिथिलाधिपः, इदं पूर्वेषाम् अपि विशेषणम् ॥ २३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*ariṣṭanemiḥ* — Ariṣṭanemi; *tasya* *api* — of Purujit also; *śrutāyuḥ* — a son named Śrutāyu; *tat* — and from him; *supārśvakaḥ* — Supārśvaka; *tataḥ* — from Supārśvaka; *citrarathaḥ* — Citraratha; *yasya* — of whom (Citraratha); *kṣemādhiḥ* — Kṣemādhi; *mithilā*-*adhipaḥ* — became the king of Mithilā.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The son of Purujit was Ariṣṭanemi, and his son was Śrutāyu. Śrutāyu begot a son named Supārśvaka, and Supārśvaka begot Citraratha. The son of Citraratha was Kṣemādhi, who became the king of Mithilā.**
+</details>
 </details>
 </details>
 
@@ -1261,8 +1673,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1294,19 +1704,35 @@ _________________
 क्षेमधियिन्द समरथ, समरथनिन्द सत्यरथ, सत्यरथनिन्द उपगुरु, उपगुरुविनिन्द उपगुप्तनॆम्ब पुत्रनादनु. इवनु अग्निय अंशनागिद्दनु. ॥24॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तस्मात् क्षेमाद्रेः हेम-रथस् सुतः तस्मात् कृत्यरथः तस्माद् उपगुरुर् आसीत् तस्माद् उपगुरोर् उपगुप्तः स चाऽग्नि-सम्भवः अग्नेर् अंशात् सम्भूतः ॥ २४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 अग्नि-संभवोऽग्नेर् अंशात् संभूतः ॥२४॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तस्मात् क्षेमाद्रेः हेम-रथस् सुतः तस्मात् कृत्यरथः तस्माद् उपगुरुर् आसीत् तस्माद् उपगुरोर् उपगुप्तः स चाऽग्नि-सम्भवः अग्नेर् अंशात् सम्भूतः ॥ २४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 अग्नि-संभवोऽग्न्य्-अंश-संभूतः ॥२४॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tasmāt* — from Kṣemādhi; *samarathaḥ* — a son named Samaratha; *tasya* — from Samaratha; *sutaḥ* — son; *satyarathaḥ* — Satyaratha; *tataḥ* — from him (Satyaratha); *āsīt* — was born; *upaguruḥ* — Upaguru; *tasmāt* — from him; *upaguptaḥ* — Upagupta; *agni*-*sambhavaḥ* — a partial expansion of the demigod Agni.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The son of Kṣemādhi was Samaratha, and his son was Satyaratha. The son of Satyaratha was Upaguru, and the son of Upaguru was Upagupta, a partial expansion of the fire-god.**
+</details>
 </details>
 </details>
 
@@ -1319,8 +1745,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1358,11 +1782,6 @@ _________________
 उपगुप्तनिन्द वस्वनन्त, वस्वनन्तनिन्द युयुध, युयुधनिन्द सुभाषण, सुभाषणनिन्द श्रुत, श्रुतनिन्द जय, जयनिन्द विजय, विजयनिन्द ऋतनॆम्ब पुत्रनु हुट्टिदनु. ॥25॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तत उपगुप्ताच् छ्वसनः पुत्रो ऽभवत् ततः सुवर्चाः यत् यस्मात् सुभाषणो जज्ञे ततः सुभाषणाच् श्रुतो जज्ञे,  तस्माच् श्रुतात् जयः तस्माज् जयाद् विजयः अस्य विजयस्य सुतो धृतः, व्रतः इति पाठान्तरम् ॥ २५ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 यद् यस्मात् सुभाषणः ॥२५॥
@@ -1371,6 +1790,27 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 श्वसन इति ॥ अथ तत उपगुप्तात् श्वसनः । वस्वनन्त इति पाठान्तरम् । तत्पुत्रः सुवर्चाः । युयुध इति पाठान्तरम् । यत् यस्मात् सुभाषणो जज्ञे । ततः श्रुतः ततो जयः तस्माद्विजयः अस्मात् धृतः सुतो जातः । ऋत इति पाठान्तरम् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तत उपगुप्ताच् छ्वसनः पुत्रो ऽभवत् ततः सुवर्चाः यत् यस्मात् सुभाषणो जज्ञे ततः सुभाषणाच् श्रुतो जज्ञे,  तस्माच् श्रुतात् जयः तस्माज् जयाद् विजयः अस्य विजयस्य सुतो धृतः, व्रतः इति पाठान्तरम् ॥ २५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*vasvanantaḥ* — Vasvananta; *atha* — thereafter (the son of Upagupta); *tat*-*putraḥ* — his son; *yuyudhaḥ* — by the name Yuyudha; *yat* — from Yuyudha; *subhāṣaṇaḥ* — a son named Subhāṣaṇa; *śrutaḥ* *tataḥ* — and the son of Subhāṣaṇa was Śruta; *jayaḥ* *tasmāt* — the son of Śruta was Jaya; *vijayaḥ* — a son named Vijaya; *asmāt* — from Jaya; *ṛtaḥ* — Ṛta; *sutaḥ* — a son.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The son of Upagupta was Vasvananta, the son of Vasvananta was Yuyudha, the son of Yuyudha was Subhāṣaṇa, and the son of Subhāṣaṇa was Śruta. The son of Śruta was Jaya, from whom there came Vijaya. The son of Vijaya was Ṛta.**
+</details>
 </details>
 </details>
 
@@ -1418,14 +1858,30 @@ _________________
 ऋतनिगॆ शुनक, शुनकनिगॆ वीतहव्य, वीतहव्य निन्द धृति, धृतियिन्द बहुलाश्व, बहुलाश्वनिन्द कृति, कृतिगॆ महावशी ऎम्ब पुत्रनु जनिसिदनु. ॥26॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+शुनक इति ॥ तस्य शुनकः सुतो जज्ञे । ततो वीतिहव्यः ततो धृतिः धृतेः पुत्रो बहुलाश्वः । विपुलाश्व इति पाठान्तरम् । तस्य कृतिः तस्य महावशी जज्ञे ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तत्-सुतो व्रत-सुतः शुनकः, अनघ इति पाठान्तरं, ततो वीतिहव्यः ततश् च धृतिः, धृतेर् विपुलाश्वः, तस्य कृतिः, तस्य कृतेः महावशी जज्ञे ॥ २६ ॥
 </details>
+</details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-शुनक इति ॥ तस्य शुनकः सुतो जज्ञे । ततो वीतिहव्यः ततो धृतिः धृतेः पुत्रो बहुलाश्वः । विपुलाश्व इति पाठान्तरम् । तस्य कृतिः तस्य महावशी जज्ञे ।
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śunakaḥ* — Śunaka; *tat*-*sutaḥ* — the son of Ṛta; *jajñe* — was born; *vītahavyaḥ* — Vītahavya; *dhṛtiḥ* — Dhṛti; *tataḥ* — the son of Vītahavya; *bahulāśvaḥ* — Bahulāśva; *dhṛteḥ* — from Dhṛti; *tasya* — his son; *kṛtiḥ* — Kṛti; *asya* — of Kṛti; *mahāvaśī* — there was a son named Mahāvaśī.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The son of Ṛta was Śunaka, the son of Śunaka was Vītahavya, the son of Vītahavya was Dhṛti, and the son of Dhṛti was Bahulāśva. The son of Bahulāśva was Kṛti, and his son was Mahāvaśī.**
+</details>
 </details>
 </details>
 
@@ -1438,8 +1894,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1465,14 +1919,6 @@ These are indeed, O king, princes of Mithlia, all versed in the lore relating to
 परीक्षितने! इवरॆल्लरू मिथिलन वंशदल्लि हुट्टिद्दरिन्द मैथिलरॆन्दु करॆसिकॊण्डरु. इवरॆल्लरू आत्मज्ञानदिन्द सम्पन्नरागिद्दु, गृहस्थाश्रमदल्ले इद्दु सुख-दुःखादि द्वन्द्वगळिन्द मुक्तरागिद्दरु. याज्ञवल्क्यादि महा-महा योगेश्वरर महान् कृपॆयु इवर मेलॆ इत्तु. ॥27॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-हे राजन्! एते कथिता मैथिलाः मिथिल-वंशजाः आत्म-विद्यायां विशारदाः, योगीश्वर-प्रसादेन, भगवत्-प्रसादेन, गृहेषु वसन्तो ऽपि द्वन्द्वैः सुख-दुःखादिभिर् विमुक्ताः बभूवुः ॥ २७ ॥
-
-इति श्रीमद्-भागवते नवम-स्कन्धे श्री-वीर-राघव-विदुषा लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां त्रयोदशो ऽध्यायः ॥ १३ ॥
-
-</details>
-
 <details><summary>अनुवाद (समाप्ति)</summary>
 
 इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां नवमस्कन्धे निमिवंशानुवर्णनं नाम त्रयोदशोऽध्यायः॥ १३ ॥
@@ -1492,5 +1938,48 @@ These are indeed, O king, princes of Mithlia, all versed in the lore relating to
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 एते इति ॥ हे राजन् ! एते पूर्वोक्ता मिथिला मिथिलवंशजा राजानो योगेश्वराणां याज्ञवल्क्यादीनां प्रसादेन प्रीत्योपदेशेन आत्मविद्यायां विशारदा निपुणाः । अत एव गृहे स्थिता अपि द्वन्द्वैर्दुःखसुखहर्षशोकादिभिः विमुक्ता एव जाताः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+हे राजन्! एते कथिता मैथिलाः मिथिल-वंशजाः आत्म-विद्यायां विशारदाः, योगीश्वर-प्रसादेन, भगवत्-प्रसादेन, गृहेषु वसन्तो ऽपि द्वन्द्वैः सुख-दुःखादिभिर् विमुक्ताः बभूवुः ॥ २७ ॥
+
+इति श्रीमद्-भागवते नवम-स्कन्धे श्री-वीर-राघव-विदुषा लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां त्रयोदशो ऽध्यायः ॥ १३ ॥
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*ete* — all of them; *vai* — indeed; *maithilāḥ* — the descendants of Mithila; *rājan* — O King; *ātma*-*vidyā*-*viśāradāḥ* — expert in spiritual knowledge; *yogeśvara*-*prasādena* — by the grace of Yogeśvara, the Supreme Personality of Godhead, Kṛṣṇa; *dvandvaiḥ* *muktāḥ* — they were all freed from the duality of the material world; *gṛheṣu* *api* — even though staying at home.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śukadeva Gosvāmī said: My dear King Parīkṣit, all the kings of the dynasty of Mithila were completely in knowledge of their spiritual identity. Therefore, even though staying at home, they were liberated from the duality of material existence.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+This material world is called *dvaita,* or duality. The *Caitanya-caritāmṛta* (*Antya* 4.176) says:
+
+*‘dvaite’ bhadrābhadra-jñāna, saba — ‘manodharma’  
+‘ei bhāla, ei manda,’ — ei saba ‘bhrama’*
+
+In the world of duality — that is to say, in the material world — so-called goodness and badness are both the same. Therefore, in this world, to distinguish between good and bad, happiness and distress, is meaningless because they are both mental concoctions (*manodharma*). Because everything here is miserable and troublesome, to create an artificial situation and pretend it to be full of happiness is simply illusion. The liberated person, being above the influence of the three modes of material nature, is unaffected by such dualities in all circumstances. He remains Kṛṣṇa conscious by tolerating so-called happiness and distress. This is also confirmed in *Bhagavad-gītā* (2.14):
+
+*mātrā-sparśās tu kaunteya  
+śītoṣṇa-sukha-duḥkhadāḥ  
+āgamāpāyino ’nityās  
+tāṁs titikṣasva bhārata*
+
+“O son of Kuntī, the nonpermanent appearance of happiness and distress, and their disappearance in due course, are like the appearance and disappearance of winter and summer seasons. They arise from sense perception, O scion of Bharata, and one must learn to tolerate them without being disturbed.” Those who are liberated, being on the transcendental platform of rendering service to the Lord, do not care about so-called happiness and distress. They know that these are like changing seasons, which are perceivable by contact with the material body. Happiness and distress come and go. Therefore a *paṇḍita,* a learned man, is not concerned with them. As it is said, *gatāsūn agatāsūṁś ca nānuśocanti paṇḍitāḥ.* The body is dead from the very beginning because it is a lump of matter. It has no feelings of happiness and distress. Because the soul within the body is in the bodily concept of life, he suffers happiness and distress, but these come and go. It is understood herewith that the kings born in the dynasty of Mithila were all liberated persons, unaffected by the so-called happiness and distress of this world.
+
+*Thus end the Bhaktivedanta purports of the Ninth Canto, Thirteenth Chapter, of the* Śrīmad-Bhāgavatam, *entitled “The Dynasty of Mahārāja Nimi.”*
+</details>
 </details>
 </details>

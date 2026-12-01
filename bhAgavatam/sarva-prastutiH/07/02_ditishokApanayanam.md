@@ -14,6 +14,20 @@ title = "०२ दितिशोकापनयनम्"
 
 Narada begins to tell how Sri Narasimha put an end to Hiranyakasipu. Hiranyakasipu consoles his mother and the wife of Hiranyaksha who was killed by the Lord as Sri Varaha. Yama's conversation with Suyagna's relations when he died. The story of the hunter and the two birds.
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Chapter Summary</summary>
+
+As described in this chapter, after the annihilation of Hiraṇyākṣa, Hiraṇyākṣa’s sons and his brother Hiraṇyakaśipu were very much aggrieved. Hiraṇyakaśipu reacted very sinfully by trying to diminish the religious activities of people in general. However, he instructed his nephews about a history just to diminish their aggrievement.
+
+When the Supreme Personality of Godhead appeared as the boar and killed Hiraṇyakaśipu’s brother Hiraṇyākṣa, Hiraṇyakaśipu was very much aggrieved. In anger, he accused the Supreme Personality of Godhead of being partial to His devotees and derided the Lord’s appearance as Varāha to kill his brother. He began to agitate all the demons and Rākṣasas and disturb the ritualistic ceremonies of the peaceful sages and other inhabitants of earth. For want of the performance of *yajña,* sacrifice, the demigods began wandering unseen on earth.
+
+After finishing the ritualistic funeral ceremonies of his brother, Hiraṇyakaśipu began speaking to his nephews, quoting from the *śāstras* about the truth of life. To pacify them, he spoke as follows: “My dear nephews, for heroes to die before the enemy is glorious. According to their different fruitive activities, living entities come together within this material world and are again separated by the laws of nature. We should always know, however, that the spirit soul, which is different from the body, is eternal, inadjustable, pure, all-pervading and aware of everything. When bound by the material energy, the soul takes birth in higher or lower species of life according to varying association and in this way receives various types of bodies in which to suffer or enjoy. One’s affliction by the conditions of material existence is the cause of happiness and distress; there are no other causes, and one should not be aggrieved upon seeing the superficial actions of *karma.*”
+
+Hiraṇyakaśipu then related a historical incident concerning a King Suyajña who resided in the country named Uśīnara. When the King was killed, his queens, overwhelmed with grief, received instructions, which Hiraṇyakaśipu quoted to his nephews. Hiraṇyakaśipu related an account of a *kuliṅga* bird pierced by the arrow of a hunter while lamenting for his wife, who had also been shot by the same hunter. By narrating these stories, Hiraṇyakaśipu pacified his nephews and other relatives and relieved them of lamentation. Thus having been pacified, Diti and Ruṣābhānu, Hiraṇyakaśipu’s mother and sister-in-law, engaged their minds in spiritual understanding.
+</details>
+</details>
 </details>
 
 #### श्लोक-१
@@ -30,8 +44,6 @@ Narada begins to tell how Sri Narasimha put an end to Hiranyakasipu. Hiranyakasi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -54,6 +66,23 @@ Narada said:— When his brother was thus (through partiality to the gods) slain
 नारदरु हेळिदरु — युधिष्ठिरने! भगवन्तनु वराहावतारवन्नु ताळि हिरण्याक्षनन्नु वधिसिदनु. तम्मनु ई विधवागि कॊल्लल्पट्टाग हिरण्यकशिपु क्रोधदिन्द उरिदॆद्दु, शोकदिन्द सन्तप्तनादनु. ॥1॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+द्वितीये विष्णु-रोषेण लोकं विप्लाव्य दानवैः ।
+
+तद्-धत-भ्रातृ-पुत्रादीन् इतिहासैर् असान्त्वयत् ॥
+
+भगवद्-द्वेष एव तद्-द्वेषेऽपि कारणम् इत्य् आशयेनाह—भ्रातरीत्य्-आदिना। एवं देव-पक्ष-पातेन ॥१॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+द्वितीये भ्रातृशोकार्तौ दैत्यो लोकान् विनाशयन् ॥ असान्त्वयत्स्वमात्रादीन् श्लोकाः सार्द्धा द्विशण्मिताः ( ६० ॥ ) ॥ उवाचपञ्चकं ( ५ ) प्रोक्तमष्टषष्टिरनुष्टुभः ( ६८ ) ।  
+आहेति ॥ रुषा घूर्णः प्रकम्पि-
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 एवं तयोः केशवात्मत्वविद्वेषविस्तर बुभुत्सुना पृष्टो भगवान्नारद आह-**भ्रातरीति** । एवं देवपक्षपातिना क्रोडमूर्तिना वराहरूपिणा भगवता भ्रातरि हिरण्याक्षे विनिहते सति, हे राजन् ! [^v1]रोषेण शुचा शोकेन च [^v2]अर्पितो व्याप्तैः[^v2] पर्यतप्यत् [^v3]परितापञ्चकार[^v3] ॥ १ ॥
@@ -65,15 +94,9 @@ Narada said:— When his brother was thus (through partiality to the gods) slain
 [^v3]: W omits
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-द्वितीये विष्णु-रोषेण लोकं विप्लाव्य दानवैः ।
-
-तद्-धत-भ्रातृ-पुत्रादीन् इतिहासैर् असान्त्वयत् ॥
-
-भगवद्-द्वेष एव तद्-द्वेषेऽपि कारणम् इत्य् आशयेनाह—भ्रातरीत्य्-आदिना। एवं देव-पक्ष-पातेन ॥१॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -89,10 +112,20 @@ Narada said:— When his brother was thus (through partiality to the gods) slain
 भगवद्-द्वेष एव प्रह्लाद-द्वेषेऽपि कारणम् अभूद् इति वक्तुं प्रथमतो भगवद्-द्वेषम् एव स-हेतुकम् आह—भ्रातर्य् एवम् इत्य्-आदिना ॥१॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-द्वितीये भ्रातृशोकार्तौ दैत्यो लोकान् विनाशयन् ॥ असान्त्वयत्स्वमात्रादीन् श्लोकाः सार्द्धा द्विशण्मिताः ( ६० ॥ ) ॥ उवाचपञ्चकं ( ५ ) प्रोक्तमष्टषष्टिरनुष्टुभः ( ६८ ) ।  
-आहेति ॥ रुषा घूर्णः प्रकम्पि-
+*śrī*-*nāradaḥ* *uvāca* — Śrī Nārada Muni said; *bhrātari* — when the brother (Hiraṇyākṣa); *evam* — thus; *vinihate* — was killed; *hariṇā* — by Hari; *kroḍa*-*mūrtinā* — in the form of the boar, Varāha; *hiraṇyakaśipuḥ* — Hiraṇyakaśipu; *rājan* — O King; *paryatapyat* — was afflicted; *ruṣā* — by anger; *śucā* — by grief.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śrī Nārada Muni said: My dear King Yudhiṣṭhira, when Lord Viṣṇu, in the form of Varāha, the boar, killed Hiraṇyākṣa, Hiraṇyākṣa’s brother Hiraṇyakaśipu was extremely angry and began to lament.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Yudhiṣṭhira had inquired from Nārada Muni why Hiraṇyakaśipu was so envious of his own son Prahlāda. Nārada Muni began narrating the story by explaining how Hiraṇyakaśipu had become a staunch enemy of Lord Viṣṇu.
+</details>
 </details>
 </details>
 
@@ -105,8 +138,6 @@ Narada said:— When his brother was thus (through partiality to the gods) slain
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -134,6 +165,13 @@ And, full of rage, biting his lips, fixing in the hazy sky his eyes burning with
 सिट्टिनिन्द नडुगुत्ता पदे-पदे अवुडु गळन्नु कच्चिकॊळ्ळतॊडगिदनु. कोपदिन्द उरियु त्तिद्द कण्णुगळ उरिय हॊगॆयिन्द बूदुबण्णवन्नु हॊन्दिद आकाशद कडॆगॆ नोडुत्ता हेळ तॊडगिदनु. ॥2॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+कोपेन उत् अतिशयेन ज्वलद्भ्याम् कोपाग्नि-धूमेनैव धूम्रम् अम्बरं निरीक्षमाणः ॥२॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 इदं वक्ष्यमाण[^v4]माह च । कथम्भूत आह तत्राऽऽह, रुषा पूर्णः अत एव सन्दष्टः दशनच्छदः अधरो येन कोपेन उदतिशयेन ज्वलद्भ्यां चक्षुर्भ्यां धूम्रमम्बरं आकाशं कोपाग्निधूमेनैव धूम्रमम्बरं निरीक्षमाणः ॥ २ ॥
@@ -141,15 +179,29 @@ And, full of rage, biting his lips, fixing in the hazy sky his eyes burning with
 [^v4]: W मुवाच
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-कोपेन उत् अतिशयेन ज्वलद्भ्याम् कोपाग्नि-धूमेनैव धूम्रम् अम्बरं निरीक्षमाणः ॥२॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 अम्बरं निरीक्षन्न् इति हरेर् निवासं वैकुण्ठं हरिं च स्व-हस्तेनैव ध्वंसयामीति भावः । धूम्रम् इति चक्षुर्-अग्न्योर् धूम-व्याप्तत्वाद् इति भावः ॥२॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*āha* — said; *ca* — and; *idam* — this; *ruṣā* — with anger; *pūrṇaḥ* — full; *sandaṣṭa* — bitten; *daśana*-*chadaḥ* — whose lips; *kopa*-*ujjvaladbhyām* — blazing with anger; *cakṣurbhyām* — with eyes; *nirīkṣan* — looking over; *dhūmram* — smoky; *ambaram* — the sky.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Filled with rage and biting his lips, Hiraṇyakaśipu gazed at the sky with eyes that blazed in anger, making the whole sky smoky. Thus he began to speak.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+As usual, the demon is envious of the Supreme Personality of Godhead and inimical toward Him. These were Hiraṇyakaśipu’s external bodily features as he considered how to kill Lord Viṣṇu and devastate His kingdom, Vaikuṇṭhaloka.
+</details>
 </details>
 </details>
 
@@ -162,8 +214,6 @@ And, full of rage, biting his lips, fixing in the hazy sky his eyes burning with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -179,22 +229,9 @@ _________________
 शूलमुद्यम्य सदसि दानवानिदमब्रवीत् ॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-करालदंष्ट्राभिः भयङ्करदंष्ट्राभिः युक्तया उग्रया दृष्ट्या दुष्प्रेक्ष्यं दुर्निरीक्ष्यं भ्रुकुटीयुक्तं मुखं यस्य सदसि सभायां शूलमुद्यम्य उद्धृत्य [^v5]अनेन स्वसामर्थ्यं सूचि[^v5]तम् । दानवान्प्रति इदमुवाच ॥ ३ ॥
-
-[^v5]: W omits
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 कराल-दंष्ट्राभिर् युक्त-योगया दृष्ट्या । दुष्प्रेक्ष्यं भ्रु-कुटी-युक्तं मुखं यस्य सः ॥३॥
-</details>
-
-<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
-
-आह चेदम् इति यद् उक्तं तद् एव विशिनष्टि—करालेति । भो भो इति युग्मकम् ॥३॥
 </details>
 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
@@ -209,6 +246,35 @@ _________________
 ५ ॥ सपत्नैरिति ॥ क्षुद्रैः तुच्छैः स्वयमकिञ्चित्करैः सपत्नः शत्रुभिर्देवैः कर्तृभिः समेनापि हरिणा उपधावनैः सेवनैर्निमित्तभूतैः स्वपार्ष्णिग्राहेण तत्सहायीभूतेन हरिणा प्रयोजककर्त्रा दयितः सुहृत् आज्ञानुसारी मे मम भ्राता घातितः ।  
 ६ ॥ तस्येति युग्मम् ॥ त्यक्तः स्वभावः समत्वं येन तस्य घृणेः शोच्यस्य मायया वनौकसः पशुवपुस्य भजन्तं भजमानस्य अत एव बालस्य इव अस्थिरात्मनः अन्यवस्थितचित्तस्य अतः मम शूलेन भिन्ना ग्रीवा यस्य तस्य विष्णोर्भूरिणा रुधिरेण रुधिरप्रियं मे भ्रातरं तर्पयिष्ये तर्पयिष्यामि तेन च गतव्यथैः भविष्यामि । वस्तुतः घृणेः शुद्धतेजोरूपस्यापि मायया वराहरूपस्य भक्तवात्सल्याख्यकस्वभावस्येत्यादिमच्छूलाद्भिन्ना पृथग्भूता ग्रीवा यस्य शूलस्य तत्र प्रवेशासम्भवात् रुधिरेण भगवदङ्गरागकुङ्कुमेन निर्माल्यभूतेन भ्रातरं भगवद्भक्तं  
 तृतीये तपसा तुष्टे हिरण्यकशिपोर्विधिः ॥ तस्मै वरानदात्तत्र श्लोका नवगुणा ( ३९ ) मताः ॥ चत्वार्युवाचेति चैकचत्वारिंशदनुष्टुभः ( ४१ ) ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+करालदंष्ट्राभिः भयङ्करदंष्ट्राभिः युक्तया उग्रया दृष्ट्या दुष्प्रेक्ष्यं दुर्निरीक्ष्यं भ्रुकुटीयुक्तं मुखं यस्य सदसि सभायां शूलमुद्यम्य उद्धृत्य [^v5]अनेन स्वसामर्थ्यं सूचि[^v5]तम् । दानवान्प्रति इदमुवाच ॥ ३ ॥
+
+[^v5]: W omits
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
+
+आह चेदम् इति यद् उक्तं तद् एव विशिनष्टि—करालेति । भो भो इति युग्मकम् ॥३॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*karāla*-*daṁṣṭra* — with terrible teeth; *ugra*-*dṛṣṭyā* — and fierce glance; *duṣprekṣya* — horrible to see; *bhru*-*kuṭī* — with frowning eyebrows; *mukhaḥ* — whose face; *śūlam* — trident; *udyamya* — raising; *sadasi* — in the assembly; *dānavān* — to the demons; *idam* — this; *abravīt* — spoke.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Exhibiting his terrible teeth, fierce glance and frowning eyebrows, terrible to see, he took up his weapon, a trident, and thus began speaking to his associates, the assembled demons.**
+</details>
 </details>
 </details>
 
@@ -236,9 +302,25 @@ _________________
 शतबाहो हयग्रीव नमुचे पाक इल्वल ॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तदेवाह **भो भो** इति । सामान्येन तावत्सम्बोधनं भो भो दानवा दैतेयाश्चेति, विशेषतः सम्बोधनं द्विमूर्धन्नित्यादिना ॥ ४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*bhoḥ* — O; *bhoḥ* — O; *dānava*-*daiteyāḥ* — Dānavas and Daityas; *dvi*-*mūrdhan* — Dvimūrdha (two-headed); *tri*-*akṣa* — Tryakṣa (three-eyed); *śambara* — Śambara; *śata*-*bāho* — Śatabāhu (hundred-armed); *hayagrīva* — Hayagrīva (horse-headed); *namuce* — Namuci; *pāka* — Pāka; *ilvala* — Ilvala; *vipracitte* — Vipracitti; *mama* — my; *vacaḥ* — words; *puloman* — Puloma; *śakuna* — Śakuna; *ādayaḥ* — and others; *śṛṇuta* — just hear; *anantaram* — after that; *sarve* — all; *kriyatām* — let it be done; *āśu* — quickly; *mā* — do not; *ciram* — delay.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O Dānavas and Daityas! O Dvimūrdha, Tryakṣa, Śambara and Śatabāhu! O Hayagrīva, Namuci, Pāka and Ilvala! O Vipracitti, Puloman, Śakuna and other demons! All of you, kindly hear me attentively and then act according to my words without delay.**
+</details>
 </details>
 </details>
 
@@ -271,6 +353,14 @@ _________________
 आग विकराळवाद कोरॆदाडॆगळिन्द, बॆङ्कियन्नु उगुळुत्तिद्द उग्रवाद दृष्टियिन्द हागू गण्टुगट्टिद हुब्बुगळिन्द भीकरवागि काणुत्तिद्द अवन मुखवन्नु नोडलागुत्तिरलिल्ल. तुम्बिद सभॆयल्लि त्रिशूलवन्नॆत्ति अवनु द्विमूर्धा, त्य्रक्ष, शम्बर, शतबाहु, हयग्रीव, नमूचि, पाक, इल्वल, विप्रचित्ति, पुलोमा मत्तु शकुन मुन्तादवरन्नु सम्बोधिसुत्ता ऎलै दैत्य-दानवरे! नीवॆल्लरू ई नन्न मातन्नु केळिरि. अनन्तर नानु हेळिदन्तॆये माडिरि. ॥3-5॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+भो भो इति युग्मम् ॥ भो भो दानवदैतेयाः इत्यादय शकुनादयश्च ! यूयं सर्वे मम वचः शृणुत । ततः अनन्तरमाशु शीघ्रमेव कुरुत चिरं विलम्बं मा कुरुत ।  
+हिरण्येति ॥ हे राजन् !
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 [^v6]एते सर्वे यूयं प्रथमं मम वचः शृणुत । ततः श्रव[^v7]णसमनन्तरमेव मदुक्तमाशु युष्माभिः क्रियतां चिरं विलम्बं मा कुरुत ॥ ५ ॥
@@ -280,11 +370,6 @@ _________________
 [^v7]: A,B,T णान
 
 </details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-भो भो इति युग्मम् ॥ भो भो दानवदैतेयाः इत्यादय शकुनादयश्च ! यूयं सर्वे मम वचः शृणुत । ततः अनन्तरमाशु शीघ्रमेव कुरुत चिरं विलम्बं मा कुरुत ।  
-हिरण्येति ॥ हे राजन् !
 </details>
 </details>
 
@@ -297,8 +382,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -321,19 +404,40 @@ _________________
 क्षुद्रराद नन्न शत्रुगळु नन्न परम प्रियनू, हितैषियू आद तम्मनन्नु विष्णुविनिन्द कॊल्लिसिरु वुदु निमगॆल्ल तिळिदे इदॆ. आ विष्णुवु देवतॆगळिगॆ, दैत्यरिगॆ समाननागिद्दरू देवतॆगळु महाप्रयत्न माडि आतनन्नु ऒलिसिकॊण्डु तम्म पक्षदवनन्नागिसि कॊण्डरु. ॥6॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-किं तत्तत्राह-**सपत्नैरिति** । समेन देवासुरवर्गयोः समेनाऽपि उपधावनैः अनुवर्तमानैः पार्ष्णिग्राहेण पृष्ठोपोद्वलकेन देवानां सहायभूतेनेत्यर्थः । हरिणा प्रयोज्यकर्त्रा मत्सपत्नैः प्रयोजककर्तृभिः क्षुद्रैः अल्पबलैः देवैः प्रियः सुहृच्च मे भ्राता हिरण्याक्षो घार्तितः ॥ ६ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 समेनाप्य् उपधावनैर् भजनैर् निमित्त-भूतैः पार्ष्णि-ग्राहेण सता ॥६॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+किं तत्तत्राह-**सपत्नैरिति** । समेन देवासुरवर्गयोः समेनाऽपि उपधावनैः अनुवर्तमानैः पार्ष्णिग्राहेण पृष्ठोपोद्वलकेन देवानां सहायभूतेनेत्यर्थः । हरिणा प्रयोज्यकर्त्रा मत्सपत्नैः प्रयोजककर्तृभिः क्षुद्रैः अल्पबलैः देवैः प्रियः सुहृच्च मे भ्राता हिरण्याक्षो घार्तितः ॥ ६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 समेनापीति । यद्यपि स हरिः सर्वत्र समस् तद् अपि उपधावनैर् उपासनैर् निमित्त-भूतैः पार्ष्णि-ग्राहेण लोभ-वशाद् देव-पक्ष-पाती वृत्त इत्य् अर्थः ॥६॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*sapatnaiḥ* — by the enemies\*; *ghātitaḥ* — killed; *kṣudraiḥ* — insignificant in power; *bhrātā* — brother; *me* — my; *dayitaḥ* — very dear; *suhṛt* — well-wisher; *pārṣṇi*-*grāheṇa* — attacking from the rear; *hariṇā* — by the Supreme Personality of Godhead; *samena* — equal to everyone (both the demigods and demons); *api* — although; *upadhāvanaiḥ* — by the worshipers, the demigods.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**My insignificant enemies the demigods have combined to kill my very dear and obedient well-wisher, my brother Hiraṇyākṣa. Although the Supreme Lord, Viṣṇu, is always equal to both of us — namely, the demigods and the demons — this time, being devoutly worshiped by the demigods, He has taken their side and helped them kill Hiraṇyākṣa.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+As stated in *Bhagavad-gītā* (9.29), *samo ’haṁ sarva-bhūteṣu:* the Lord is equal to all living entities. Since the demigods and demons are both living entities, how is it possible that the Lord was partial to one class of living beings and opposed to another? Actually it is not possible for the Lord to be partial. Nonetheless, since the demigods, the devotees, always strictly follow the Supreme Lord’s orders, because of sincerity they are victorious over the demons, who know that the Supreme Lord is Viṣṇu but do not follow His instructions. Because of constantly remembering the Supreme Personality of Godhead, Viṣṇu, the demons generally attain *sāyujya-mukti* after death. The demon Hiraṇyakaśipu accused the Lord of being partial because the demigods worshiped Him, but in fact the Lord, like the government, is not partial at all. The government is not partial to any citizen, but if a citizen is law-abiding he receives abundant opportunities from the state laws to live peacefully and fulfill his real interests.
+</details>
 </details>
 </details>
 
@@ -346,8 +450,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau (vv. 7–8)</summary>
 
@@ -370,15 +472,20 @@ _________________
 ई विष्णुवु मॊदलु तुम्बा शुद्धनू, पक्षपातरहितनू आगिद्दनु. आदरॆ ईग मायॆयिन्द वराहवे मुन्ताद रूपगळन्नु धरिस तॊडगिरुवनु मत्तु तन्न स्वभावदिन्द च्युत नागिरुवनु. मक्कळन्तॆ अवन सेवॆ माडिदवर कडॆगॆ होगुत्तानॆ. अवन चित्तवु स्थिरवागिल्ल. ॥7॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तस्य हरेः -कथम्भूतस्य घृणेः सूर्यवत्तेजोमयविग्रहस्यापि मायावनौकसः मायोपात्तवराहरूपस्य अत एव त्यक्तः स्वभावो येन तस्य, देवतारूपत्यागादिति भावः । भजन्तं स्वमनुवर्तमानं भजमानस्य अनुवर्तमानस्य बालस्येवास्थिरात्मनः अव्यवस्थितचित्तस्य ॥ ७ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 एवं त्यक्तः स्वभावः समत्वं येन तस्य । घृणेः शुद्ध-तेजो-मयस्यापि मायया वनौकसो वराह-रूपस्य सतः । अस्थिरात्मनोऽव्यवस्थित-चित्तस्य। कुतः ? यो यो भजति तं तं भजमानस्यानुसरतः ॥७॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तस्य हरेः -कथम्भूतस्य घृणेः सूर्यवत्तेजोमयविग्रहस्यापि मायावनौकसः मायोपात्तवराहरूपस्य अत एव त्यक्तः स्वभावो येन तस्य, देवतारूपत्यागादिति भावः । भजन्तं स्वमनुवर्तमानं भजमानस्य अनुवर्तमानस्य बालस्येवास्थिरात्मनः अव्यवस्थितचित्तस्य ॥ ७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -393,6 +500,35 @@ _________________
 
 किं च, भजन्तं जन-मात्रम् एव भजमानस्य बालस्येव एकेनैव खण्ड-लड्डुकेन वशीकृतस्येत्य् अर्थः । वस्तुतस् तु तस्य भक्त-वात्सल्याद् एव त्यक्तेत्य्-आदि-विशेषण-पञ्चकं भवति । तच् च तस्य भूषणम् एव, न तु दूषणम् इति भावः । घृणेः शुद्ध-तेजो-मयस्यापि मायया कृपया इत्य्-आदि योज्यम् ॥७॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tasya* — of Him (the Supreme Personality of Godhead); *tyakta*-*svabhāvasya* — who has given up His natural position (of being equal to everyone); *ghṛṇeḥ* — most abominable; *māyā* — under the influence of the illusory energy; *vana*-*okasaḥ* — behaving exactly like an animal in the jungle; *bhajantam* — unto the devotee engaged in devotional service; *bhajamānasya* — being worshiped; *bālasya* — a child; *iva* — like; *asthira*-*ātmanaḥ* — who is always restless and changing; *mat* — my; *śūla* — by the trident; *bhinna* — separated; *grīvasya* — whose neck; *bhūriṇā* — profuse; *rudhireṇa* — by blood; *vai* — indeed; *asṛk*-*priyam* — who was fond of blood; *tarpayiṣye* — I shall please; *bhrātaram* — brother; *me* — my; *gata*-*vyathaḥ* — becoming peaceful myself.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The Supreme Personality of Godhead has given up His natural tendency of equality toward the demons and demigods. Although He is the Supreme Person, now, influenced by māyā, He has assumed the form of a boar to please His devotees, the demigods, just as a restless child leans toward someone. I shall therefore sever Lord Viṣṇu’s head from His trunk by my trident, and with the profuse blood from His body I shall please my brother Hiraṇyākṣa, who was so fond of sucking blood. Thus shall I too be peaceful.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The defect of the demoniac mentality is expressed in this verse very clearly. Hiraṇyakaśipu thought that Viṣṇu also becomes partial, like a child whose mind is not steady or resolute. The Lord can change His mind at any time, Hiraṇyakaśipu thought, and therefore His words and activities are like those of children. Actually, because the demons are ordinary human beings, their minds change, and being materially conditioned, they think that the Supreme Personality of Godhead is conditioned also. As the Lord says in *Bhagavad-gītā* (9.11), *avajānanti māṁ mūḍhā mānuṣīṁ tanum āśritam:* “Fools deride Me when I descend in a human form.”
+
+Demons always think that Viṣṇu can be killed. Therefore, being absorbed in thoughts of Viṣṇu’s form to kill Him, at least they have the opportunity to think of Viṣṇu unfavorably. Although they are not devotees, their thinking of Viṣṇu is effective, and thus they generally attain *sāyujya-mukti.* Because the demons consider the Supreme Lord an ordinary living being, they think that they can kill Lord Viṣṇu as one might kill an ordinary person. Another fact disclosed herein is that demons are very much fond of sucking blood. Indeed, all of them are meat-eaters and bloodsuckers.
+
+Hiraṇyakaśipu accused the Supreme Lord of having a restless mind like that of a small child who can be induced to do anything if simply offered some cakes and *lāḍḍus.* Indirectly, this indicates the true position of the Supreme Personality of Godhead, who says in *Bhagavad-gītā* (9.26):
+
+*patraṁ puṣpaṁ phalaṁ toyaṁ  
+yo me bhaktyā prayacchati  
+tad ahaṁ bhakty-upahṛtam  
+aśnāmi prayatātmanaḥ*
+
+“If one offers Me with love and devotion a leaf, a flower, fruit or water, I will accept it.” The Lord accepts the offerings of devotees because of their transcendental love. Because they are in love with the Supreme Lord, they do not eat anything without offering it first to the Lord. The Lord does not hanker for a small leaf or flower; He has enough to eat. Indeed, He is feeding all living entities. Nonetheless, because He is very merciful and is *bhakta-vatsala,* very favorable to the devotees, He certainly eats whatever they offer Him with love and devotion. This quality should not be misjudged to be childish. The highest quality of the Supreme Lord is that He is *bhakta-vatsala;* in other words, He is always extremely pleased with His devotees. As for the word *māyā,* when used in reference to the dealings of the Supreme Personality of Godhead and His devotees, this word means “affection.” The actions of the Lord to favor His devotees are not disqualifications but signs of His natural affection.
+
+As for *rudhira,* or the blood of Lord Viṣṇu, since there is no possibility of severing Lord Viṣṇu’s head from His body, there is no question of blood. But the garland that decorates Viṣṇu’s body is as red as blood. When the demons achieve *sāyujya-mukti* and leave behind their sinful activities, they are blessed by Viṣṇu’s garland, which is red like blood. After attaining *sāyujya-mukti,* the demons are sometimes promoted to the Vaikuṇṭha world, where they receive the reward of the Lord’s garland *prasāda.*
+</details>
+</details>
 </details>
 
 #### श्लोक-८
@@ -404,8 +540,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -426,19 +560,25 @@ _________________
 ईग नानु नन्न ई शूलदिन्द अवन कत्तन्नु कत्तरिसि हाकुवॆनु. अवन रक्तद धारॆयिन्द रुधिरप्रेमि याद नन्न तम्मनिगॆ तर्पणवन्नु कॊडुवॆनु. आगले नन्न हृदयद व्यथॆयु शान्तवादीतु. ॥8॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवम्भूतस्य हरर्मम शूलेन भिन्ना ग्रीवा यस्य तस्य भूरिणा रुधिरेण रुधिरप्रियं मम भ्रातरं गतव्यथोऽहं यावत्तर्पयिष्ये तावद्यूयं भुवं यातेत्यन्वयः ॥ ८ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 तस्य रुधिरेण यावत् तर्पयिष्यामि तावद् यूयं भुवं यातेति तृतीयेनान्वयः ॥८॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवम्भूतस्य हरर्मम शूलेन भिन्ना ग्रीवा यस्य तस्य भूरिणा रुधिरेण रुधिरप्रियं मम भ्रातरं गतव्यथोऽहं यावत्तर्पयिष्ये तावद्यूयं भुवं यातेत्यन्वयः ॥ ८ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 मच्-छूलाद् भिन्ना पृथग्-भूता ग्रीवा यस्येति प्राकृतस्य मच्-छूलस्य तत्र प्रवेशोऽपि न सम्भवेद् इति भावः । कुङ्कुमं रुधिरं प्रोक्तम् इत्य् अभिधानात् रुधिरेण तद्-अङ्ग-राग-कुङ्कुमेन रुधिर-प्रियं तन्-निर्माल्य-कुङ्कुम-प्रिय-मद्-भ्रातुर् भक्तत्वाद् इति भावः ॥८॥
+</details>
 </details>
 </details>
 
@@ -451,8 +591,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -478,24 +616,45 @@ _________________
 आ मायावि शत्रुवु नाशवादाग बेरु कडिदाग मरद टॊङ्गॆगळु ऒणगि होगुवन्तॆ ऎल्ल देवतॆगळु तावागिये ऒणगिहोगुवरु. एकॆन्दरॆ, अवर जीवनवु विष्णुवे आगिरुवनु. ॥9॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-ननु देवैः तद्वधः कारितः । अतस्ते किं न हन्यन्ते ? तत्राह-**तस्मिन्निति** । अस्माकमहिते शत्रौ कूटे देवानामाश्रये तस्मिन् विष्णौ नष्टे सति यथा वनस्पतौ छिन्नं मूलं यस्य तस्मिन् सति शाखाः शुष्यन्ति, तद्वद्विष्णुरेव प्राणो जीवनहेतुः येषां ते, दिवौकसः देवाः स्वयमेव नङ्क्ष्यन्ति अतः तन्नाशाय न पृथग्यत्रः कार्य इति भावः ॥ ९ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 ननु देवैस् तद् वधः कारितोऽस्ते किं न हन्यन्ते ? तत्राह—तस्मिन् हरौ कूटे कपटे । अहिते प्रतिपक्षे । कूटम् ईहितं यस्येति वा । नष्टेऽदृष्टे सति देवाः शुष्यन्ति स्वयम् एव नाशं यास्यान्ति । कुतः ? विष्णुर् एव प्राणो येषां ते । यथा कृत्त-मूले वृक्षे शाखाः स्वयं शुष्यन्ति तद्वत् ॥९॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तस्मिन्निति ॥ कूटं दुर्ज्ञानं समीहितं चरितं यस्य तस्मिन् महामायाविनि कूटे कपटवति अहिते शत्राविति वा तस्मिन्नष्टे विष्णुरेव प्राणा जीवनं येषां ते दिवौकसो देवाः शुष्यन्ति स्वयमेव नाशं यास्यन्ति । यथा वनस्पतौ कृत्तमूले सति विटपाः स्वयमेव शुष्यन्ति तथेति । वस्तुतः कूटेषु कपटेष्वपि ईहितं कृपायुक्तं चेष्टितं यस्य तस्मिन् विष्णौ नष्टे अदृश्ये सति इत्यादि ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+ननु देवैः तद्वधः कारितः । अतस्ते किं न हन्यन्ते ? तत्राह-**तस्मिन्निति** । अस्माकमहिते शत्रौ कूटे देवानामाश्रये तस्मिन् विष्णौ नष्टे सति यथा वनस्पतौ छिन्नं मूलं यस्य तस्मिन् सति शाखाः शुष्यन्ति, तद्वद्विष्णुरेव प्राणो जीवनहेतुः येषां ते, दिवौकसः देवाः स्वयमेव नङ्क्ष्यन्ति अतः तन्नाशाय न पृथग्यत्रः कार्य इति भावः ॥ ९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 कूटेऽहिते कपट-चेष्टिते वस्तुतस् तु कूटेषु कपटिष्व् अपि मद्-विधेषु ईहितं युद्ध-चेष्टा यस्य तस्मिन्न् इत्य् अहो मम भाग्यम् इति भावः । देवानां तु सौभाग्यं कियद् वर्णनीयम् । ते तु तद्-एक-प्राणा एवेत्य् आह—तस्मिन् नष्टे दैवात् कदाचिद् दृष्टे नशेर-दर्शनार्थत्वात् छिन्न-मूले वनस्पतौ यथा विटपाः शुष्यन्ति तथा शुष्यन्ति ते विष्णुर् एव प्राणं येषां ते, किं वा, विष्णोर् अपि प्राण-तुल्यास् ते परम-धन्या एवेति भावः ॥९॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-तस्मिन्निति ॥ कूटं दुर्ज्ञानं समीहितं चरितं यस्य तस्मिन् महामायाविनि कूटे कपटवति अहिते शत्राविति वा तस्मिन्नष्टे विष्णुरेव प्राणा जीवनं येषां ते दिवौकसो देवाः शुष्यन्ति स्वयमेव नाशं यास्यन्ति । यथा वनस्पतौ कृत्तमूले सति विटपाः स्वयमेव शुष्यन्ति तथेति । वस्तुतः कूटेषु कपटेष्वपि ईहितं कृपायुक्तं चेष्टितं यस्य तस्मिन् विष्णौ नष्टे अदृश्ये सति इत्यादि ।
+*tasmin* — when He; *kūṭe* — the most deceitful; *ahite* — enemy; *naṣṭe* — is finished; *kṛtta*-*mūle* — having its roots cut off; *vanas*-*patau* — a tree; *viṭapāḥ* — the branches and leaves; *iva* — like; *śuṣyanti* — dry up; *viṣṇu*-*prāṇāḥ* — whose life is Lord Viṣṇu; *diva*-*okasaḥ* — the demigods.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**When the root of a tree is cut and the tree falls down, its branches and twigs automatically dry up. Similarly, when I have killed this diplomatic Viṣṇu, the demigods, for whom Lord Viṣṇu is the life and soul, will lose the source of their life and wither away.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The difference between the demigods and the demons is here explained. The demigods always follow the instructions of the Supreme Personality of Godhead, whereas the demons simply plan to disturb or kill Him. Nevertheless, sometimes the demons very much appreciate the full dependence of the demigods upon the mercy of the Lord. This is indirect glorification of the demigods by the demons.
+</details>
 </details>
 </details>
 
@@ -508,8 +667,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -539,6 +696,18 @@ _________________
 अदक्कागि नीवॆल्ल ईगले भूमिगॆ होगिरि. अल्लि ब्राह्मणर मत्तु क्षत्रियर सङ्ख्यॆयु तुम्बा बॆळॆदिदॆ. अल्लि तपस्सु, यज्ञ, स्वाध्याय, व्रत, दानादि शुभकर्मगळन्नु माडुत्तिरुव जनरॆल्लरन्नु कॊन्दुहाकिबिडिरि. ॥10॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तपो-यज्ञादि-युक्तान् सूदयध्वं घातयत ॥१०॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तावदिति ॥ यावदहमेतत्कुर्या तावद्ययं विप्रक्षत्रसमेधितां भुवं यात । तत्र च तपोयज्ञादियुक्तान् जनान् सूदयध्वं घातयत ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 यावत्तर्पयिष्ये तावद्यूयं ब्रह्मक्षत्रकुलाभ्यां समेधितां ब्रह्मक्षत्रबहुलामित्यर्थः । भुवं पृथिवीं यात । [^v8]गत्वा किं कर्तव्यम् ? तत्राह-सूदयध्वमिति । तप आदीनां द्वन्द्वे ततो मत्वर्थीय इनिः तप आदिभिः युक्तान् सूदयध्वं घातयत ॥ १० ॥
@@ -546,11 +715,9 @@ _________________
 [^v8]: A,T यात्वा
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-तपो-यज्ञादि-युक्तान् सूदयध्वं घातयत ॥१०॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -562,9 +729,35 @@ _________________
 ब्रह्म-क्षत्राभ्याम् तपो-बल-प्रभावाभ्याम् सम्यग् एधितां वर्धितां भुवं यात । किम्-अर्थम् ? सूतयध्वं घाटयध्वम् ॥१०॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-तावदिति ॥ यावदहमेतत्कुर्या तावद्ययं विप्रक्षत्रसमेधितां भुवं यात । तत्र च तपोयज्ञादियुक्तान् जनान् सूदयध्वं घातयत ।
+*tāvat* — as long as (I am engaged in the matter of killing Viṣṇu); *yāta* — go; *bhuvam* — to the planet earth; *yūyam* — all of you; *brahma*-*kṣatra* — of the *brāhmaṇas* and *kṣatriyas*; *samedhitām* — made prosperous by the activities (brahminical culture and Vedic government); *sūdayadhvam* — just destroy; *tapaḥ* — the performers of austerities; *yajña* — sacrifices; *svādhyāya* — study of Vedic knowledge; *vrata* — the regulative vows; *dāninaḥ* — and those giving charity.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**While I am engaged in the business of killing Lord Viṣṇu, go down to the planet earth, which is flourishing due to brahminical culture and a kṣatriya government. These people engage in austerity, sacrifice, Vedic study, regulative vows, and charity. Destroy all the people thus engaged!**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Hiraṇyakaśipu’s main purpose was to disturb the demigods. He planned first to kill Lord Viṣṇu so that with Lord Viṣṇu’s death the demigods would automatically weaken and die. Another of his plans was to disturb the residents of the planet earth. The peace and prosperity of the residents of earth, and all the other planets, were maintained by the *brāhmaṇas* and *kṣatriyas.* The Lord says in *Bhagavad-gītā* (4.13), *cātur-varṇyaṁ mayā sṛṣṭaṁ guṇa-karma-vibhāgaśaḥ:* “According to the three modes of material nature and the work ascribed to them, the four divisions of human society were created by Me.” On all the planets there are different types of residents, but the Lord recommends, referring especially to the planet earth, which is inhabited by human beings, that society be divided into four *varṇas* — *brāhmaṇa, kṣatriya, vaiśya* and *śūdra.* Before the advent of Lord Kṛṣṇa on this earth, it is understood that the earth was managed by the *brāhmaṇas* and *kṣatriyas.* The duty of the *brāhmaṇas* is to cultivate *śamaḥ* (peacefulness), *damaḥ* (self-control), *titikṣā* (tolerance), *satyam* (truthfulness), *śaucam* (cleanliness) and *ārjavam* (simplicity), and then to advise the *kṣatriya* kings how to rule the country or planet. Following the instructions of the *brāhmaṇas,* the *kṣatriyas* should engage the populace in austerity, sacrifices, Vedic study and adherence to the rules and regulations established by Vedic principles. They should also arrange for charity to be given to the *brāhmaṇas, sannyāsīs* and temples. This is the godly arrangement of brahminical culture.
+
+People are inclined to offer *yajña* because unless sacrifices are offered there will be insufficient rain (*yajñād bhavati parjanyaḥ*), which will hamper agricultural activities (*parjanyād anna-sambhavaḥ*). By introducing brahminical culture, therefore, a *kṣatriya* government should engage people in performing *yajña,* studying the *Vedas* and giving charity. Thus the people will receive their necessities for life very easily, and there will be no disturbances in society. In this regard, Lord Kṛṣṇa says in *Bhagavad-gītā* (3.12):
+
+*iṣṭān bhogān hi vo devā  
+dāsyante yajña-bhāvitāḥ  
+tair dattān apradāyaibhyo  
+yo bhuṅkte stena eva saḥ*
+
+“In charge of the various necessities of life, the demigods, being satisfied by the performance of *yajña* \[sacrifice\], supply all necessities to man. But he who enjoys these gifts, without offering them to the demigods in return, is certainly a thief.”
+
+The demigods are authorized supplying agents who act on behalf of the Supreme Personality of Godhead, Viṣṇu. Therefore, they must be satisfied by the performance of prescribed *yajñas.* In the *Vedas,* there are different kinds of *yajñas* prescribed for different kinds of demigods, but all are ultimately offered to the Supreme Personality of Godhead. For one who cannot understand what the Personality of Godhead is, sacrifice to the demigods is recommended. According to the different material qualities of the persons concerned, different types of *yajñas* are recommended in the *Vedas.* Worship of different demigods is also on the same basis — namely, according to different qualities. For example, the meat-eaters are recommended to worship the goddess Kālī, the ghastly form of material nature, and before the goddess the sacrifice of animals is recommended. But for those in the mode of goodness, the transcendental worship of Viṣṇu is recommended. Ultimately, all *yajñas* are meant for gradual promotion to the transcendental position. For ordinary men, at least five *yajñas,* known as *pañca-mahāyajña,* are necessary.
+
+One should know, however, that all the necessities of life that human society requires are supplied by the demigod agents of the Lord. No one can manufacture anything. Consider, for example, all the eatables of human society. These eatables include grains, fruits, vegetables, milk and sugar for persons in the mode of goodness, and also eatables for the nonvegetarians, such as meats, none of which can be manufactured by men. Then again, take for example, heat, light, water and air, which are also necessities of life — none of them can be manufactured by human society. Without the Supreme Lord, there can be no profuse sunlight, moonlight, rainfall or breeze, without which no one can live. Obviously, our life is dependent on supplies from the Lord. Even for our manufacturing enterprises, we require so many raw materials like metal, sulphur, mercury, manganese and so many essentials — all of which are supplied by the agents of the Lord, with the purpose that we should make proper use of them to keep ourselves fit and healthy for the purpose of self-realization, leading to the ultimate goal of life, namely, liberation from the material struggle for existence. This aim of life is attained by performance of *yajñas.* If we forget the purpose of human life and simply take supplies from the agents of the Lord for sense gratification and become more and more entangled in material existence, which is not the purpose of creation, certainly we become thieves, and therefore we are punished by the laws of material nature. A society of thieves can never be happy, for they have no aim in life. The gross materialist thieves have no ultimate goal of life. They are simply directed to sense gratification; nor do they have knowledge of how to perform *yajñas.* Lord Caitanya, however, inaugurated the easiest performance of *yajña,* namely the *saṅkīrtana-yajña,* which can be performed by anyone in the world who accepts the principles of Kṛṣṇa consciousness.
+
+Hiraṇyakaśipu planned to kill the inhabitants of earth so that *yajña* would stop and the demigods, being disturbed, would die automatically when Lord Viṣṇu, the *yajñeśvara,* was killed. These were the demoniac plans of Hiraṇyakaśipu, who was expert in such activities.
+</details>
 </details>
 </details>
 
@@ -577,8 +770,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -604,11 +795,6 @@ Vishnu has His root in the religious performances of Brahmins. He is Sacrifice a
 द्विजर धर्म-कर्मगळे विष्णुविन मूलवागिदॆ. एकॆन्दरॆ, यज्ञ मत्तु धर्मवे अवन स्वरूपवागिदॆ. देवतॆगळु, ऋषि गळु, पितृगळु, समस्त प्राणिगळु मत्तु धर्म इवुगळिगॆल्ल आतने परमाश्रयनागिद्दानॆ. ॥11॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-ननु तैः किमपराद्धम् ? तत्राह-**विष्णुरिति** । द्विजानां क्रियामूलो यो यज्ञः स एव धर्मस्तन्मयस्तदाकृतिः पुमान् विष्णुर्द्विजक्रिया मूल इति भिन्नपदत्वे द्विजानां क्रिया स्मार्ती मूलं यस्य श्रौतयज्ञरूपधर्ममयश्चेत्यर्थः । पुमान् श्रौतस्मार्तधर्मशरीरक इत्यर्थः । तथा देवर्षिपितृभूतानां धर्मः देवाद्युद्देश्यको यो धर्मस्तस्य च परायणं परमआश्रयः निर्वाहकः देवाद्युद्देश्यको यो धर्मस्तदाश्रय इत्यर्थः । द्विजेषु तत्तत्कर्तृकयज्ञादिधर्मेषु च विनाशितेषु शरीरविनाशेन विष्णुरपि विनाशितो भवति तद्विनाशे चाश्रयविनाशादाश्रिते धर्मे विनष्टे सति यज्ञधर्मीयचरुपुरोडाशादिहविर्भागादिरूपजीविकाया अभावाद्देवादयोऽपि स्वयमेव विनष्टा भवन्तीति भावः ॥ ११ ॥
-</details>
-
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
 
 विप्रयज्ञादि-मूलं तु हरिर् इत्य् आसुरं मतम् ।
@@ -622,9 +808,49 @@ Vishnu has His root in the religious performances of Brahmins. He is Sacrifice a
 ननु तैः किम् अपराद्धम् ? तत्राह—विष्णुर् इति । द्विजानां क्रिया अनुष्ठानं मूलं यस्य सः । यतोऽसौ यज्ञो धर्म-मयश् च । देवादीनां परायणं परम आश्रयः । अतो यज्ञ-रूपस्य विष्णोर् मूलत्वान् माम् अनादृत्य तद् आश्रयणाच् च ते वध्या इति भावः ॥११॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+ननु तैः किमपराद्धम् ? तत्राह-**विष्णुरिति** । द्विजानां क्रियामूलो यो यज्ञः स एव धर्मस्तन्मयस्तदाकृतिः पुमान् विष्णुर्द्विजक्रिया मूल इति भिन्नपदत्वे द्विजानां क्रिया स्मार्ती मूलं यस्य श्रौतयज्ञरूपधर्ममयश्चेत्यर्थः । पुमान् श्रौतस्मार्तधर्मशरीरक इत्यर्थः । तथा देवर्षिपितृभूतानां धर्मः देवाद्युद्देश्यको यो धर्मस्तस्य च परायणं परमआश्रयः निर्वाहकः देवाद्युद्देश्यको यो धर्मस्तदाश्रय इत्यर्थः । द्विजेषु तत्तत्कर्तृकयज्ञादिधर्मेषु च विनाशितेषु शरीरविनाशेन विष्णुरपि विनाशितो भवति तद्विनाशे चाश्रयविनाशादाश्रिते धर्मे विनष्टे सति यज्ञधर्मीयचरुपुरोडाशादिहविर्भागादिरूपजीविकाया अभावाद्देवादयोऽपि स्वयमेव विनष्टा भवन्तीति भावः ॥ ११ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 यतस् तेषां नाशे सति विष्णुः स्वयम् एव नङ्क्ष्यतीत्य् आह—विष्णुर् इति । द्विजानां नाशे सति तत्-क्रिया-लोपात् विष्णोर् मूलोत्खातः यज्ञस्य धर्मस्य च नाशः, तत्-स्वरूपस्य नाशो भावी । किं च, देव-र्ष्य्-आदीनां परायणं परम आश्रय इति देव-र्ष्य्-आदीनां वधे तच्-छोकाद् अपि मरिष्यतीति भावः ॥११॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*viṣṇuḥ* — Lord Viṣṇu, the Supreme Personality of Godhead; *dvija* — of the *brāhmaṇas* and *kṣatriyas*; *kriyā*-*mūlaḥ* — whose root is the performance of *yajña* and the ritualistic ceremonies mentioned in the *Vedas*; *yajñaḥ* — personified *yajña* (Lord Viṣṇu, who is known as the *yajña-puruṣa*); *dharma*-*mayaḥ* — full of religious principles; *pumān* — the Supreme Person; *deva*-*ṛṣi* — of the demigods and great *ṛṣis* like Vyāsadeva and Nārada; *pitṛ* — of the forefathers; *bhūtānām* — and of all other living entities; *dharmasya* — of the religious principles; *ca* — also; *parāyaṇam* — the shelter.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The basic principle of brahminical culture is to satisfy Lord Viṣṇu, the personification of sacrificial and ritualistic ceremonies. Lord Viṣṇu is the personified reservoir of all religious principles, and He is the shelter of all the demigods, the great pitās, and the people in general. When the brāhmaṇas are killed, no one will exist to encourage the kṣatriyas to perform yajñas, and thus the demigods, not being appeased by yajña, will automatically die.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Since Viṣṇu is the central point of brahminical culture, Hiraṇyakaśipu’s plan was to kill Viṣṇu, for if Viṣṇu were killed, naturally the brahminical culture would also be lost. With brahminical culture lost, *yajña* would no longer be performed, and for want of *yajña* the regular distribution of rainfall would cease (*yajñād bhavati parjanyaḥ*). Thus there would be disturbances all over the world, and naturally the demigods would be defeated. From this verse we get a clear indication of how human society is disturbed when the Vedic Āryan civilization is killed and the Vedic ritualistic ceremonies performed by the *brāhmaṇas* are stopped. *Kalau śūdra-sambhavaḥ:* because the population of the modern world consists mostly of *śūdras,* the brahminical culture is now lost and is extremely difficult to reestablish in a proper way. Therefore Lord Caitanya has recommended the chanting of the holy name of the Lord, which will revive brahminical culture very easily.
+
+*harer nāma harer nāma  
+harer nāmaiva kevalam  
+kalau nāsty eva nāsty eva  
+nāsty eva gatir anyathā*
+
+Because of the increment in demoniac population, people have lost brahminical culture. Nor is there a *kṣatriya* government. Instead, the government is a democracy in which any *śūdra* can be voted into taking up the governmental reigns and capture the power to rule. Because of the poisonous effects of Kali-yuga, the *śāstra* (*Bhāg.* 12.2.13) says, *dasyu-prāyeṣu rājasu:* the government will adopt the policies of *dasyus,* or plunderers. Thus there will be no instructions from the *brāhmaṇas,* and even if there are brahminical instructions, there will be no *kṣatriya* rulers who can follow them. Aside from Satya-yuga, even formerly, in the days when demons were flourishing, Hiraṇyakaśipu planned to destroy the brahminical culture and the *kṣatriya* government and thus create chaos all over the world. Although in Satya-yuga this plan was very difficult to execute, in Kali-yuga, which is full of *śūdras* and demons, the brahminical culture is lost and can be revived only by the chanting of the *mahā-mantra.* Therefore the Kṛṣṇa consciousness movement, or the Hare Kṛṣṇa movement, has been inaugurated to revive brahminical culture very easily so that people may become happy and peaceful in this life and prepare for elevation in the next. In this regard, Śrīla Madhvācārya quotes this verse from the *Brahmāṇḍa Purāṇa:*
+
+*vipra-yajñādi-mūlaṁ tu  
+harir ity āsuraṁ matam  
+harir eva hi sarvasya  
+mūlaṁ samyaṅ mato nṛpa*
+
+“O King, the demons think that Hari, Lord Viṣṇu, exists because of the *brāhmaṇas* and *yajña,* but factually Hari is the cause of everything including the *brāhmaṇas* and *yajña.*” Therefore, through the popularizing of *hari-kīrtana,* or the *saṅkīrtana* movement, the brahminical culture and *kṣatriya* government will automatically come back, and people will be extremely happy.
+</details>
 </details>
 </details>
 
@@ -637,8 +863,6 @@ Vishnu has His root in the religious performances of Brahmins. He is Sacrifice a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -661,24 +885,47 @@ Wherever there are Brahmins, kine, Vedas, Varnas and Asramas (properly observed)
 ब्राह्मणरु, गोवुगळु, वेदगळु, वर्णाश्रम मत्तु धर्म-कर्मगळु ऎल्लॆल्लिरुववो, अल्लिगॆ होगि अवॆल्लवन्नु हाळुगॆडविरि, सुट्टु हाकिरि. ॥12॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तस्माद्यत्र यत्र देशे ब्राह्मणादयो वर्तन्ते तं तं जनपदं देशं यात गच्छत सन्दीपयत दहत वृश्चत लुनीत ॥ १२ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 तस्मात् परमं मन्त्रं शृणुतेत्य् आह—यत्र यत्रेति । सन्दीपयत दहत। वृश्चत आजीव्यानां वृक्षाणां छेदं कुरुत ॥१२॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+यत्रेति ॥ यत्र यत्र द्विजादयः सन्ति तं तं जनपदं देशं यात तं तं च सन्दी अचोर्न्स् पयत दहत वृश्चत छेदं कुरुत । यज्ञोपयोगिवृक्षानिति शेषः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तस्माद्यत्र यत्र देशे ब्राह्मणादयो वर्तन्ते तं तं जनपदं देशं यात गच्छत सन्दीपयत दहत वृश्चत लुनीत ॥ १२ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 सन्दीपयत दहतेति जनपदस्य दाहे तद्-वासिनां तेषां स्वत एव दाह-सिद्धेः । वृश्चत तद् उपजीव्य-वृक्षाणां छेदं कुरुत ॥१२॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-यत्रेति ॥ यत्र यत्र द्विजादयः सन्ति तं तं जनपदं देशं यात तं तं च सन्दी अचोर्न्स् पयत दहत वृश्चत छेदं कुरुत । यज्ञोपयोगिवृक्षानिति शेषः ।
+*yatra* *yatra* — wherever; *dvijāḥ* — the *brāhmaṇas*; *gāvaḥ* — the protected cows; *vedāḥ* — the Vedic culture; *varṇa*-*āśrama* — of the Āryan civilization of four *varṇas* and four *āśramas*; *kriyāḥ* — the activities; *tam* *tam* — that; *jana*-*padam* — to the city or town; *yāta* — go; *sandīpayata* — set fire; *vṛścata* — cut down (all the trees).
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Immediately go wherever there is good protection for the cows and brāhmaṇas and wherever the Vedas are studied in terms of the varṇāśrama principles. Set fire to those places and cut from the roots the trees there, which are the source of life.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The picture of a proper human civilization is indirectly described here. In a perfect human civilization there must be a class of men fully trained as perfect *brāhmaṇas.* Similarly, there must be *kṣatriyas* to rule the country very nicely according to the injunctions of the *śāstras,* and there must be *vaiśyas* who can protect the cows. The word *gāvaḥ* indicates that cows should be given protection. Because the Vedic civilization is lost, cows are not protected, but instead indiscriminately killed in slaughterhouses. Such are the acts of demons. Therefore this is a demoniac civilization. The *varṇāśrama-dharma* mentioned here is essential for human civilization. Unless there is a *brāhmaṇa* to guide, a *kṣatriya* to rule perfectly, and a perfect *vaiśya* to produce food and protect the cows, how will people live peacefully? It is impossible.
+
+Another point is that trees also should be given protection. During its lifetime, a tree should not be cut for industrial enterprises. In Kali-yuga, trees are indiscriminately and unnecessarily cut for industry, in particular for paper mills that manufacture a profuse quantity of paper for the publication of demoniac propaganda, nonsensical literature, huge quantities of newspapers and many other paper products. This is a sign of a demoniac civilization. The cutting of trees is prohibited unless necessary for the service of Lord Viṣṇu. *Yajñārthāt karmaṇo ’nyatra loko’yaṁ karma-bandhanaḥ:* “Work done as a sacrifice for Lord Viṣṇu must be performed, otherwise work binds one to this material world.” But if the paper mills stop producing paper, one may argue, how can our ISKCON literature be published? The answer is that the paper mills should manufacture paper only for the publication of ISKCON literature because ISKCON literature is published for the service of Lord Viṣṇu. This literature clarifies our relationship with Lord Viṣṇu, and therefore the publication of ISKCON literature is the performance of *yajña.* *Yajñārthāt karmaṇo ’nyatra loko ’yaṁ karma-bandhanaḥ. Yajña* must be performed, as indicated by the superior authorities. The cutting of trees simply to manufacture paper for the publication of unwanted literature is the greatest sinful act.
+</details>
 </details>
 </details>
 
@@ -691,8 +938,6 @@ Wherever there are Brahmins, kine, Vedas, Varnas and Asramas (properly observed)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -720,19 +965,40 @@ _________________
 दैत्यरादरो स्वभावदिन्दले बेरॆ जनरिगॆ कष्टकॊट्टु अदरिन्द सुखपडुवरु. दैत्य राज हिरण्यकशिपुविन आज्ञॆयन्नु अवरु बहळ आदरदिन्द तलॆतग्गिसिकॊण्डु स्वीकरिसि, अदरन्तॆ जनतॆयन्नु नाशपडिस तॊडगिदरु. ॥13॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+इतीति ॥ कदनप्रियाः हिंसाविहारास्ते दानवाः आदृताः सादरा इत्येवंभूतं स्वभर्तुर्निर्देशं स्वाम्याज्यां शिरसा आदाय अङ्गीकृत्य तथा तदाज्ञानुसारेणैव प्रजानां कदनं हिंसनं विदधुः चक्रुः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 इतीत्थं भर्तुर्हिरण्यकशिपोः निर्देशमाज्ञां आदृता आदरयुक्ताः शिरसा आदाय स्वीकृत्य कदनप्रियाकदनं भूतद्रोहस्तद्दुःखं वा तदेव प्रियं येषां ते दानवा दैतेयाश्च प्रजानां कदनं चक्रुः ॥ १३ ॥
 </details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 कदनं कष्टम् ॥१३॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-इतीति ॥ कदनप्रियाः हिंसाविहारास्ते दानवाः आदृताः सादरा इत्येवंभूतं स्वभर्तुर्निर्देशं स्वाम्याज्यां शिरसा आदाय अङ्गीकृत्य तथा तदाज्ञानुसारेणैव प्रजानां कदनं हिंसनं विदधुः चक्रुः ।
+*iti* — thus; *te* — they; *bhartṛ* — of the master; *nirdeśam* — the direction; *ādāya* — receiving; *śirasā* — with their heads; *ādṛtāḥ* — respecting; *tathā* — so also; *prajānām* — of all the citizens; *kadanam* — persecution; *vidadhuḥ* — executed; *kadana*-*priyāḥ* — who are expert in persecuting others.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Thus the demons, being fond of disastrous activities, took Hiraṇyakaśipu’s instructions on their heads with great respect and offered him obeisances. According to his directions, they engaged in envious activities directed against all living beings.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The followers of demoniac principles, as described here, are thoroughly envious of the general populace. In the present day, scientific advancement exemplifies such envy. The discovery of nuclear energy has been disastrous to people in general because demons all over the world are manufacturing nuclear weapons. The word *kadana-priyāḥ* is very significant in this regard. The demoniac persons who want to kill the Vedic culture are extremely envious of the feeble citizens, and they act in such a way that ultimately their discoveries will be inauspicious for everyone (*jagato ’hitāḥ*). The Sixteenth Chapter of *Bhagavad-gītā* fully explains how the demons engage in sinful activities for the destruction of the populace.
+</details>
 </details>
 </details>
 
@@ -745,8 +1011,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -774,24 +1038,9 @@ _________________
 अवरु नगरगळन्नु, हळ्ळिगळन्नु हसुगळ हट्टिगळन्नु, तोटगळन्नु, हॊल-गद्दॆगळन्नु, विहार स्थळगळन्नु, ऋषिगळ आश्रमगळन्नु, रत्नादिगळ गणिगळन्नु, रैतर वासस्थानगळन्नु, तप्पलुगळल्लिद्द हळ्ळिगळन्नु श्रीमन्तर बडावणॆगळन्नु, व्यापारिगळ केन्द्रगळन्नु, दॊड्ड-दॊड्ड ऊरुगळन्नु सुट्टुहाकिदरु. ॥14॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-कदनक्रियामेव प्रपञ्चयति-**पुरेति** । तत्र पुरं हट्टादिमत्, ग्रामस्तद्रहितः, व्रजो गवां वासः, उद्यानं कृत्रिमं वनं, क्षेत्रं व्रीह्यादेः, आरामः अकृत्रिमं वनं, आश्रमं ऋषीणां स्थानं, आकरो रत्नानां वासः, खेटः कर्षकग्रामः, [^v9]खर्पटा गिरिद्रोण्याश्रयो ग्रामः, घोष आभीराणां वासः, प[^v10]त्तनं राजधानी एतानि केचिद्ददहुः अग्निप्रक्षेपेण दग्धवन्तः ॥ १४ ॥
-
-[^v9]: A,B,T र्व
-
-[^v10]: W ट्ट
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 पुरं हट्टादिमत् । ग्रामस् तद्-रहितः । व्रजो गवां वासः । उद्यानं कृत्रिमं वनम् । क्षेत्रं व्रीह्य्-आदेः । आरामोऽकृत्रिमं वनम् । आश्रमः ऋषीणां स्थानम् । आकरो रत्नादीनाम् । खेटः कृषीवलानां वासः । खर्वटो गिरि-द्रोण्य्-आश्रयो ग्रामः । घोष आभीराणां वासः । पत्तनं राज-धानी ।
-</details>
-
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-पुरं हट्टादिमत् । ग्रामस् तद्-रहितः । व्रजो गवां वासः । उद्यानं पुष्प-प्रधानम् वनम् । क्षेत्रं व्रीह्य्-आदेः । आरामः फल-प्रधानं वनम् । आश्रमः ऋषीणां स्थानम् । आकरो रत्नादीनाम् । खेटः कृषीवलानां वासः । खर्वटो गिरि-द्रोण्य्-आश्रयो ग्रामः । घोष आभीराणां वासः । पत्तनं राज-धानी ॥१४॥
 </details>
 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
@@ -803,6 +1052,49 @@ _________________
 १६ ॥ हिरण्येति ॥ भ्रातृमरणदुःखितो हिरण्यकशिपुः सम्परेतस्य मृतस्य भ्रातुः कटोदकं प्रेताय प्रदेयमुदकम् आदिपदाच्छाद्धादिकं च कृत्वा भ्रातृपुत्रान्सान्त्वयत् । अलुक्समासाभाव आर्षः । ऽलोकेऽपि प्रजावती भ्रातृजायेतत्यादौ प्रयुज्यते ।  
 १७ ॥ शकुनिमिति युग्मम् ॥ रुषा युक्तः देशकालज्ञः जनेश्वरः हिरण्यकशिपुः हे जनेश्वरेति संबुद्धयन्तं वा । श्लक्ष्णया मधुरया गिरा शकुन्यादीन् भ्रातृपुत्रान् भ्रातुं तन्नाम्नीं तेषां मातरं स्वजननीं दितिं च इदमाह स्म ।  
 १९ ॥ अम्ब्वेति ॥ हे अम्बाम्ब ! हे मात: ! हे वधूओतृभार्ये !
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+कदनक्रियामेव प्रपञ्चयति-**पुरेति** । तत्र पुरं हट्टादिमत्, ग्रामस्तद्रहितः, व्रजो गवां वासः, उद्यानं कृत्रिमं वनं, क्षेत्रं व्रीह्यादेः, आरामः अकृत्रिमं वनं, आश्रमं ऋषीणां स्थानं, आकरो रत्नानां वासः, खेटः कर्षकग्रामः, [^v9]खर्पटा गिरिद्रोण्याश्रयो ग्रामः, घोष आभीराणां वासः, प[^v10]त्तनं राजधानी एतानि केचिद्ददहुः अग्निप्रक्षेपेण दग्धवन्तः ॥ १४ ॥
+
+[^v9]: A,B,T र्व
+
+[^v10]: W ट्ट
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+पुरं हट्टादिमत् । ग्रामस् तद्-रहितः । व्रजो गवां वासः । उद्यानं पुष्प-प्रधानम् वनम् । क्षेत्रं व्रीह्य्-आदेः । आरामः फल-प्रधानं वनम् । आश्रमः ऋषीणां स्थानम् । आकरो रत्नादीनाम् । खेटः कृषीवलानां वासः । खर्वटो गिरि-द्रोण्य्-आश्रयो ग्रामः । घोष आभीराणां वासः । पत्तनं राज-धानी ॥१४॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*pura* — cities and towns; *grāma* — villages; *vraja* — pasturing grounds; *udyāna* — gardens; *kṣetra* — agricultural fields; *ārāma* — natural forests; *āśrama* — hermitages of saintly persons; *ākarān* — and mines (that produce valuable metals to maintain brahminical culture); *kheṭa* — farm villages; *kharvaṭa* — mountain villages; *ghoṣān* — the little villages of cowherds; *ca* — and; *dadahuḥ* — they burned; *pattanāni* — the capitals; *ca* — also.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The demons set fire to the cities, villages, pasturing grounds, cowpens, gardens, agricultural fields and natural forests. They burned the hermitages of the saintly persons, the important mines that produced valuable metals, the residential quarters of the agriculturalists, the mountain villages, and the villages of the cow protectors, the cowherd men. They also burned the government capitals.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The word *udyāna* refers to places where trees are especially grown to produce fruits and flowers, which are most important for human civilization. Kṛṣṇa says in *Bhagavad-gītā* (9.26):
+
+*patraṁ puṣpaṁ phalaṁ toyaṁ  
+yo me bhaktyā prayacchati  
+tad ahaṁ bhakty-upahṛtam  
+aśnāmi prayatātmanaḥ*
+
+“If one offers Me with love and devotion a leaf, a flower, fruit or water, I will accept it.” Fruits and flowers are very much pleasing to the Lord. If one wants to please the Supreme Personality of Godhead, he can simply offer fruits and flowers, and the Lord will be pleased to accept them. Our only duty is to please the Supreme Godhead (*saṁsiddhir hari-toṣaṇam*). Whatever we do and whatever our occupation, our main purpose should be to please the Supreme Lord. All the paraphernalia mentioned in this verse is especially meant for the satisfaction of the Lord, not the satisfaction of one’s senses. The government — indeed, the entire society — should be structured in such a way that everyone can be trained to satisfy the Supreme Personality of Godhead. But unfortunately, especially in this age, *na te viduḥ svārtha-gatiṁ hi viṣṇum:* people do not know that the highest goal of human life is to please Lord Viṣṇu. On the contrary, like demons, they simply plan to kill Viṣṇu and be happy by sense gratification.
+</details>
 </details>
 </details>
 
@@ -816,8 +1108,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -846,6 +1136,18 @@ With spades some knocked down dams and bridges, ramparts and towers, and some ot
 कॆलवु दैत्यरु अगॆयुव शस्त्रगळिन्द दॊड्ड-दॊड्ड सेतुवॆगळन्नु, कोटॆगोडॆगळन्नु, नगरद्वारगळन्नु ऒडॆदु हाकिदरु. मत्तॆ कॆलवरु कॊडलिगळिन्द हूवु-हण्णु बिट्टिद्द, सॊम्पागि बॆळॆद मरगळन्नु कडिदु हाकिदरु. कॆलवरु उरियुव कॊळ्ळिगळिन्द जनर मनॆगळिगॆ बॆङ्कियिट्टरु. ॥15॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+खनित्रैः खनन-साधनैः । आजीव्यान् उपजीव्यान् जम्ब्व्-आम्रक-पित्थादीन् शरणानि गृहान् ॥१५॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+केचिदिति सार्द्धम् ॥ केचित् खनित्रैः खननसाधनैः सेत्वादीन्बिभिदुः । केचित्परशुपाणयः आजीव्यान् उपजीव्यान् आम्रपनसादीन् वृक्षान् चिच्छिदुः । प्रादहन्नित्यर्द्धम् । अन्ये तु ज्वलितोल्मुकैः प्रज्वलितकाष्ठैः प्रजानां शरणानि गृहान् प्रादहन् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 केचित्खनित्रैः खननसाधनैः सेतून् प्राकारान् गोपुरां[^v11]श्च बिभिदुः तत्र सेतवो जलब[^v12]न्धनार्थ निर्मितास्तटाकादयः, केचिच्च परशुः पाणौ येषां ते आजीव्यान् उपजीव्यान् फलिनश्चूतादिवृक्षांश्च चिच्छिदुः, अन्ये च शरणानि गृहान् प्रादहन् प्रदग्धवन्तः, केचिच्चोल्मुकैः सांगारकाष्ठैः प्रजानां जनानां (प्रजाः जनाः) जज्वलुः ॥ १५ ॥
@@ -855,20 +1157,29 @@ With spades some knocked down dams and bridges, ramparts and towers, and some ot
 [^v12]: A,B,T न्धार्थ
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-खनित्रैः खनन-साधनैः । आजीव्यान् उपजीव्यान् जम्ब्व्-आम्रक-पित्थादीन् शरणानि गृहान् ॥१५॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 प्रादहन्न् इत्य् अर्धकम् ॥१५॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-केचिदिति सार्द्धम् ॥ केचित् खनित्रैः खननसाधनैः सेत्वादीन्बिभिदुः । केचित्परशुपाणयः आजीव्यान् उपजीव्यान् आम्रपनसादीन् वृक्षान् चिच्छिदुः । प्रादहन्नित्यर्द्धम् । अन्ये तु ज्वलितोल्मुकैः प्रज्वलितकाष्ठैः प्रजानां शरणानि गृहान् प्रादहन् ।
+*kecit* — some of the demons; *khanitraiḥ* — with digging instruments; *bibhiduḥ* — broke to pieces; *setu* — bridges; *prākāra* — protective walls; *gopurān* — city gates; *ājīvyān* — the source of livelihood; *cicchiduḥ* — cut down; *vṛkṣān* — trees; *kecit* — some; *paraśu*-*pāṇayaḥ* — taking axes in hand; *prādahan* — burned down; *śaraṇāni* — the dwellings; *eke* — other demons; *prajānām* — of the citizens; *jvalita* — blazing; *ulmukaiḥ* — with firebrands.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Some of the demons took digging instruments and broke down the bridges, the protective walls and the gates \[gopuras\] of the cities. Some took axes and began cutting the important trees that produced mango, jackfruit and other sources of food. Some of the demons took firebrands and set fire to the residential quarters of the citizens.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The cutting of trees is generally prohibited. In particular, trees that produce nice fruit for the maintenance of human society should not be cut. In different countries there are different types of fruit trees. In India the mango and jackfruit trees are prominent, and in other places there are mango trees, jackfruit trees, coconut trees and berry trees. Any tree that produces nice fruit for the maintenance of the people should not be cut at all. This is a śāstric injunction.
+</details>
 </details>
 </details>
 
@@ -881,8 +1192,6 @@ With spades some knocked down dams and bridges, ramparts and towers, and some ot
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -905,15 +1214,20 @@ When the world was thus constantly harassed by the followers of the great Daitya
 हीगॆ दैत्यरु निरपराधिगळाद जनरिगॆ तुम्बा पीडॆयन्नु कॊडतॊडगिदरु. आग देवतॆगळु स्वर्गवन्नु बिट्टु मारुवेष धरिसि अडगिसिकॊण्डु पृथिवियल्लि सञ्चरिसुत्तिद्दरु. ॥16॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं दैत्येन्द्रस्य हिरण्यकशिपोरनुचरैः मुहुर्मुहुः लोके विप्रकृते उपद्रुते सति सर्वे देवाः स्वर्ग परित्यज्य असुरैः अलक्षिताः तत्र तत्र भुवि प्रदेशे विचेरुः जग्मुः ॥ १६ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 विप्रकृते उपद्रुते । यज्ञ-भागानाम् अभावाद् दिवं परिज्या-लक्षिताः सन्तो भुवि चेरुः ॥१६॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं दैत्येन्द्रस्य हिरण्यकशिपोरनुचरैः मुहुर्मुहुः लोके विप्रकृते उपद्रुते सति सर्वे देवाः स्वर्ग परित्यज्य असुरैः अलक्षिताः तत्र तत्र भुवि प्रदेशे विचेरुः जग्मुः ॥ १६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -923,6 +1237,22 @@ When the world was thus constantly harassed by the followers of the great Daitya
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 विप्रकृते उपद्रुते । यज्ञ-भागानाम् अभावाद् दिवं परिज्त्यज्य ॥१६॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*evam* — thus; *viprakṛte* — being disturbed; *loke* — when all the people; *daitya*-*indra*-*anucaraiḥ* — by the followers of Hiraṇyakaśipu, the King of the Daityas; *muhuḥ* — again and again; *divam* — the heavenly planets; *devāḥ* — the demigods; *parityajya* — giving up; *bhuvi* — on the planet earth; *ceruḥ* — wandered (to see the extent of the disturbances); *alakṣitāḥ* — unseen by the demons.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Thus disturbed again and again by the unnatural occurrences caused by the followers of Hiraṇyakaśipu, all the people had to cease the activities of Vedic culture. Not receiving the results of yajña, the demigods also became disturbed. They left their residential quarters in the heavenly planets and, unobserved by the demons, began wandering on the planet earth to see the disasters.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+As stated in *Bhagavad-gītā,* the performance of *yajña* brings reciprocal good fortune for both the human beings and the demigods. When the performances of *yajña* were stopped by the disturbances of the demons, the demigods were naturally bereft of the results of *yajña* and hampered in executing their respective duties. Therefore they came down to the planet earth to see how people had become disturbed and to consider what to do.
+</details>
 </details>
 </details>
 
@@ -935,8 +1265,6 @@ When the world was thus constantly harassed by the followers of the great Daitya
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau (vv. 17–19)</summary>
 
@@ -952,6 +1280,13 @@ Having lamented the deceased brother, Hiranyakasipu poured oblations of water an
 
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तद् एवं प्रजानां कदनं दानवेषु कुर्वत्सु स्वयं स्वर्ग-राज्यादि साधयितुं तपस् तप्तु-कामः प्रथमं यत् कृतवांस् तद् आह—हिरण्यकशिपुर् इत्य्-आदिना । कटोदकं प्रेताय प्रदेयम् उदकम् । आदि-शब्दात् प्रेत-श्राद्धादिकम् ॥१७॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 ततो दुःखितो हिरण्यकशिपुः सम्परेतस्य मृतस्य भ्रातुः [^v13]हिरण्याक्षस्य[^v13] करोदकादीनि प्रेतोद्देशेन करेण हस्तेन देयं सलिलं जलं करोदकं तत्प्रभृतीनि प्रेतोद्देशेन कर्तव्यानि कृत्वा भ्रातुः हिरण्याक्षस्य पुत्रान् असान्त्वयत् ॥ १७ ॥
@@ -959,15 +1294,24 @@ Having lamented the deceased brother, Hiranyakasipu poured oblations of water an
 [^v13]: W omits
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-तद् एवं प्रजानां कदनं दानवेषु कुर्वत्सु स्वयं स्वर्ग-राज्यादि साधयितुं तपस् तप्तु-कामः प्रथमं यत् कृतवांस् तद् आह—हिरण्यकशिपुर् इत्य्-आदिना । कटोदकं प्रेताय प्रदेयम् उदकम् । आदि-शब्दात् प्रेत-श्राद्धादिकम् ॥१७॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 कटोदकं प्रेताय प्रदेयम् उदकम् । आदि-शब्दात् प्रेत-श्राद्धां च ॥१७॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*hiraṇyakaśipuḥ* — Hiraṇyakaśipu; *bhrātuḥ* — of the brother; *samparetasya* — deceased; *duḥkhitaḥ* — being very much distressed; *kṛtvā* — performing; *kaṭodaka*-*ādīni* — ceremonies observed after a death; *bhrātṛ*-*putrān* — the sons of his brother; *asāntvayat* — pacified.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**After performing the ritualistic observances for the death of his brother, Hiraṇyakaśipu, being extremely unhappy, tried to pacify his nephews.**
+</details>
 </details>
 </details>
 
@@ -1006,9 +1350,25 @@ _________________
 युधिष्ठिरने! तम्मन मरणदिन्द हिरण्य कशिपुविगॆ भारी दुःखवागित्तु. हिरण्याक्षन अन्त्येष्टि क्रियॆगळाद बळिक, अवन मक्कळाद शकुनि, शम्बर, दृष्ट, भूतसन्तापन, वृक, कालनाभ, महानाभ, हरिश्मश्रु मत्तु उत्कच ऎम्बुवरिगॆ सान्त्वन हेळिदनु. ॥17-18॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 भ्रातुः पुत्रानुद्दिशति-**शकुनिमिति** ॥ १८ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śakunim* — Śakuni; *śambaram* — Śambara; *dhṛṣṭim* — Dhṛṣṭi; *bhūtasantāpanam* — Bhūtasantāpana; *vṛkam* — Vṛka; *kālanābham* — Kālanābha; *mahānābham* — Mahānābha; *hariśmaśrum* — Hariśmaśru; *atha* — as well as; *utkacam* — Utkaca; *tat*-*mātaram* — their mother; *ruṣābhānum* — Ruṣābhānu; *ditim* — Diti; *ca* — and; *jananīm* — his own mother; *girā* — by words; *ślakṣṇayā* — very sweet; *deśa*-*kāla*-*jñaḥ* — who was expert in understanding the time and situation; *idam* — this; *āha* — said; *jana*-*īśvara* — O King.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O King, Hiraṇyakaśipu was extremely angry, but since he was a great politician, he knew how to act according to the time and situation. With sweet words he began pacifying his nephews, whose names were Śakuni, Śambara, Dhṛṣṭi, Bhūtasantāpana, Vṛka, Kālanābha, Mahānābha, Hariśmaśru and Utkaca. He also consoled their mother, his sister-in-law, Ruṣābhānu, as well as his own mother, Diti. He spoke to them all as follows.**
+</details>
 </details>
 </details>
 
@@ -1045,9 +1405,12 @@ _________________
 अवर तायियाद रुषाभानुवन्नू मत्तु तन्न तायियाद दितिदेवियन्नु देशकालक्कनुसारवागि मधुरवाणियिन्द सन्तैसुत्ता हीगॆन्दनु ॥19॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तथा देशकालाभिज्ञोऽसुरेश्वरो हिरण्यकशिपुस्तेषां शकुन्यादीनां मातरं रुषद्भानुं स्वमातरं दितिञ्च श्लक्ष्णया मृद्व्या निपुणया वा गिरा इदं वक्ष्यमाणमाह ॥ १९ ॥
+</details>
 </details>
 </details>
 
@@ -1065,8 +1428,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1092,6 +1453,13 @@ _________________
 हिरण्यकशिपु हेळिदनु — नन्न प्रीतिय ताये! सॊसॆये! पुत्ररे! नीवॆल्लरू महावीरनाद हिरण्याक्षन कुरितु स्वल्पवू शोकपडबारदु. एकॆन्दरॆ, रणरङ्गदल्लि शत्रुविनॊडनॆ होराडुत्ता प्राणत्याग माडुवुदे वीरपुरुषनु बयसुव श्लाघ्यवाद मरणवु. ॥20॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+हे वधूर् इति भ्रातुर् भार्यां संबोधयति ॥२०॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तदेवाह-**अम्बाम्बे**त्यादिना, यावदध्याय समाप्ति । अम्बाम्बेति दितेः सम्बोधनम्, हे वधूरिति भ्रातु[^v14]र्भार्यायाः, हे पुत्रा इति तत्पुत्राणाम्, वीरं हिरण्याक्षं प्रति शोचितुं यूयं नार्हथ कुतो यतो रिपोरभिमुखे शूराणां वधः श्लाघ्यः प्रशस्तः ईप्सितः प्रशस्तत्वेनाभिमत इत्यर्थः ॥ २० ॥
@@ -1099,10 +1467,19 @@ _________________
 [^v14]: W तृभ्रा
 
 </details>
+</details>
 
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-हे वधूर् इति भ्रातुर् भार्यां संबोधयति ॥२०॥
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*hiraṇyakaśipuḥ* *uvāca* — Hiraṇyakaśipu said; *amba* *amba* — my mother, my mother; *he* — O; *vadhūḥ* — my sister-in-law; *putrāḥ* — O sons of my brother; *vīram* — the hero; *mā* — not; *arhatha* — you deserve; *śocitum* — to lament about; *ripoḥ* — of the enemy; *abhimukhe* — in front; *ślāghyaḥ* — glorious; *śūrāṇām* — of those who are actually great; *vadhaḥ* — killing; *īpsitaḥ* — desired.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Hiraṇyakaśipu said: My dear mother, sister-in-law and nephews, you should not lament for the death of the great hero, for a hero’s death in front of his enemy is glorious and desirable.**
+</details>
 </details>
 </details>
 
@@ -1115,8 +1492,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1142,15 +1517,25 @@ Here elements (beings) meet together as travellers do in a water-shed (an inn), 
 देविये! अरवट्टिगॆयल्लि अनेक जनरु ऒन्दागुत्तारॆ. आदरॆ कॊञ्चकाल मात्र जॊतॆयल्लिद्दु अगलिहोगुत्तारॆ. हागॆये तम्म कर्मगळनुसार दैवसङ्कल्पदिन्द ई जगत्तिनल्लि ऒन्दागुत्तारॆ अगलुत्ता इरुत्तारॆ. ॥21॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-भवतु नाम तस्य वधः श्लाघ्यः तथापि अस्माकं तावद्वन्धुर्गत एवेत्यत्राह-**भूतानामिति** । इह संसारे भृतानां संवासः सहावस्थानं प्रपायामिव प्रपिबन्त्यस्यामितिप्रपा, पान्थानां पिपासूनां जलादिपानेन विश्रान्त्यर्थ धार्मिकैर्निर्मिता शाला, तस्यां यथा पान्थानां सहावस्थांनं अस्थिरं तद्वदिह भूतानामपीत्यर्थः । अस्थिरत्वे हेतुं वदन् भूतानि विशिनष्टि, स्वकर्मभिः हेतुभिः दैवेन तत्तज्जीवकर्मानुगणं प्रवृत्तेनेश्वरेणेत्यर्थः । एकत्र नीतानां संयोजितानां पुनरन्यत्र उन्नीतानां वियोजितानाम् ॥ २१ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 भवतु नाम तस्य श्लाघ्यो वधः । तथाप्य् अस्माकं तावद् बन्धुर् गत एव ? इति चेत्, तत्राह—भूतानाम् इति । दैवेन प्राचीन-कर्मणा एकत्र नीतानां संयोजितानां पुनश् च स्वैः स्वैः कर्मभिर् उन्नीतानां वियोजितानाम् ॥२१॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+भूतानामिति ॥ हे सुव्रते मातः ! प्रपायां पानीयशालायां भूतानां यथा संवासः अध्रुवस्तथा इह संसारे स्वकर्मभिर्द्वारभूतैः कृत्वा दैवेनेश्वरेण एकत्र नीतानां संयोजितानां पुनश्च उन्नीतानां वियोजितानां मातृपुत्रादीनामपि सहवासः अध्रुव एव ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+भवतु नाम तस्य वधः श्लाघ्यः तथापि अस्माकं तावद्वन्धुर्गत एवेत्यत्राह-**भूतानामिति** । इह संसारे भृतानां संवासः सहावस्थानं प्रपायामिव प्रपिबन्त्यस्यामितिप्रपा, पान्थानां पिपासूनां जलादिपानेन विश्रान्त्यर्थ धार्मिकैर्निर्मिता शाला, तस्यां यथा पान्थानां सहावस्थांनं अस्थिरं तद्वदिह भूतानामपीत्यर्थः । अस्थिरत्वे हेतुं वदन् भूतानि विशिनष्टि, स्वकर्मभिः हेतुभिः दैवेन तत्तज्जीवकर्मानुगणं प्रवृत्तेनेश्वरेणेत्यर्थः । एकत्र नीतानां संयोजितानां पुनरन्यत्र उन्नीतानां वियोजितानाम् ॥ २१ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -1162,9 +1547,34 @@ Here elements (beings) meet together as travellers do in a water-shed (an inn), 
 बन्धु-विच्छेद-दुःखं चैवं भावनया निर्वाप्यताम् इत्य् आह—भूतानाम् इति । प्रपायां पाणीय-शालायाम् उन्नीतानां पुनर् वियोजितानाम् ॥२१॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-भूतानामिति ॥ हे सुव्रते मातः ! प्रपायां पानीयशालायां भूतानां यथा संवासः अध्रुवस्तथा इह संसारे स्वकर्मभिर्द्वारभूतैः कृत्वा दैवेनेश्वरेण एकत्र नीतानां संयोजितानां पुनश्च उन्नीतानां वियोजितानां मातृपुत्रादीनामपि सहवासः अध्रुव एव ।
+*bhūtānām* — of all living entities; *iha* — in this material world; *saṁvāsaḥ* — the living together; *prapāyām* — in a place for drinking cold water; *iva* — like; *su*-*vrate* — O my gentle mother; *daivena* — by the superior arrangement; *ekatra* — in one place; *nītānām* — of those brought; *unnītānām* — of those led apart; *sva*-*karmabhiḥ* — by their own reactions.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**My dear mother, in a restaurant or place for drinking cold water, many travelers are brought together, and after drinking water they continue to their respective destinations. Similarly, living entities join together in a family, and later, as a result of their own actions, they are led apart to their destinations.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+*prakṛteḥ kriyamāṇāni  
+guṇaiḥ karmāṇi sarvaśaḥ  
+ahaṅkāra-vimūḍhātmā  
+kartāham iti manyate*
+
+“The bewildered soul, under the influence of the three modes of material nature, thinks himself the doer of activities, which are in actuality carried out by nature.” (Bg. 3.27) All living entities act exactly according to the directions of *prakṛti,* material nature, because in the material world we are fully under a higher control. All the living entities in this material world have come here only because they wanted to be equal to Kṛṣṇa in enjoyment and have thus been sent here to be conditioned by material nature in different degrees. In the material world a so-called family is a combination of several persons in one home to fulfill the terms of their imprisonment. As criminal prisoners scatter as soon as their terms are over and they are released, all of us who have temporarily assembled as family members will continue to our respective destinations. Another example given is that family members are like straws carried together by the waves of a river. Sometimes such straws mix together in whirlpools, and later, dispersed again by the same waves, they float alone in the water.
+
+Although Hiraṇyakaśipu was a demon, he had Vedic knowledge and understanding. Thus the advice given to his family members — his sister-in-law, mother and nephews — was quite sound. The demons are considered highly elevated in knowledge, but because they do not use their good intelligence for the service of the Lord, they are called demons. The demigods, however, act very intelligently to satisfy the Supreme Personality of Godhead. This is confirmed in *Śrīmad-Bhāgavatam* (1.2.13) as follows:
+
+*ataḥ pumbhir dvija-śreṣṭhā  
+varṇāśrama-vibhāgaśaḥ  
+svanuṣṭhitasya dharmasya  
+saṁsiddhir hari-toṣaṇam*
+
+“O best among the twice-born, it is therefore concluded that the highest perfection one can achieve, by discharging his prescribed duties \[*dharma*\] according to caste divisions and orders of life, is to please the Lord Hari.” To become a demigod or to become godly, whatever one’s occupation, one must satisfy the Supreme Personality of Godhead.
+</details>
 </details>
 </details>
 
@@ -1177,8 +1587,6 @@ Here elements (beings) meet together as travellers do in a water-shed (an inn), 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1201,11 +1609,6 @@ Atman is eternal, undecaying, pure, present everywhere, all-knowing, the cause o
 वास्तववागि आत्मनु नित्यनू, अविनाशियू, शुद्धनू, सर्वगतनू, सर्वज्ञनू, देह-इन्द्रियगळिन्द बेरॆये आगिरुवनु. अवनु तन्न अविद्यॆयिन्दले देहादिगळ सृष्टिगैदु भोगगळिगॆ साधनवाद सूक्ष्मशरीरवन्नु स्वीकरिसुत्तानॆ. ॥22॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-ननु जीवतामेव संयोगवियोगौ प्रपादिषु दृष्टौ, कथं पुनरजीवितोऽत्रैव दग्धस्य तत्र तत्र संयोगवियोगौ ? इत्यत्राह-**नित्य इति** । देहस्यास्थिरत्वेऽप्यात्मनः स्थिरत्वात् तत्तत्कर्मायत्तशरीरत्यागोपादानाभ्यां तैस्तैः संयोगवियोगौ उपपन्नाविति भावः । तदेतदुपपाद्यते, आत्मा नित्यस्तत्र हेतुरव्ययः विनाशाद्यवस्थारहितः, तत्कुतः ? शुद्धः प्रकृतिपरिणामानाश्रयस्वरूपः प्रकृतिपरिणामो हि प्रकृतिगतः तत्कुतः परदेहाद्विलक्षणः, तत्कुतः सर्ववित् देहेन्द्रियमनः प्राणादीनां वित् अजडत्वेन देहाद्विलक्षण इति भावः । कथमेकदेशस्थः सर्व वेत्ति ? तत्राह-सर्वगः स्वधर्मभूतज्ञानद्वारा कृत्स्नदेहादिव्यापीति भावः । स्वतः एवम्भूतोऽप्यसावात्मा मायया स्वसम्बन्धिविचित्रपुण्य पापात्मककर्मणा गुणान् सत्त्वादीन् विसृजन् कर्मानुरूपं क्षोभयन्नित्यर्थः । आत्मनः स्वस्य कर्मफलभोगार्थमिति शेषः । लिङ्गं शरीरं धत्ते बिभर्ति गुणक्षोभस्य कर्मानुगुणत्वात् कर्मणः स्वात्मनः कर्तृत्वात् गुणवसर्गेऽपि कर्तृत्वमुक्तम्-गुणान्विसृजन्निति । उक्तविधोप्यनादिपुण्यपापात्मककर्मफलभोगाय तदनुगुणपरिणामसत्त्वादिगुणपरिणामात्मकं देहं बिभर्ति इत्यर्थः । तथा च तस्य तत्र तत्र कर्मायत्तदेहसौलभ्यात्तत्प्रयुक्तावेकस्यैव संयोगवियोगौ सम्भवत इति भावः ॥ २२ ॥
-</details>
-
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
 
 धत्तेऽसाव् आत्मनो लिङ्गं जीव मन-आदि नामाधारं ब्रह्म ॥२२॥
@@ -1215,6 +1618,21 @@ Atman is eternal, undecaying, pure, present everywhere, all-knowing, the cause o
 
 एवं लौकिक-दृष्ट्या शोकं निवार्य तत्त्व-दृष्ट्या वारयति—नित्य इति । आत्मा नित्यो मृत्यु-शून्यः । अव्ययोऽपक्षय-शून्यः । शुद्धो निर्मलः । सर्व-गतः सर्व-वित् सर्व-ज्ञश् च । सर्वत्र हेतुः, परो देहादि-व्यतिरिक्तः । अतो मृत इति कृश इति मलिन इति वियुक्त इत्य् अज्ञ इति च मत्वा शोको न कार्य इत्य् अर्थः । कथं तर्हि तस्य संसारः ? तत्राह—धत्त इति । आत्मनो मयया स्वाविद्यया लिङ्गं मूर्तीर् धत्ते । गुणान् उच्चा-वचान् देहान् सुख-दुःखादीन् वा विशेषेण सृजन् स्वी-कुर्वन् । लिङ्ग-शरीरोपाधिः संसार इत्य् अर्थः ॥२२॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+नित्य इति ॥ आत्मा नित्यः मृत्युशून्यः अव्ययः अपक्षयशून्यः शुद्धः निर्मलः रागादिविडादिमलरहितः सर्वगः सर्ववित् परः देहादिभ्यः अन्यः अतः मृत इति कृश इति मलिन इति वियुक्त इति अज्ञ इति च मत्वा शोको न कार्यः । कथं तर्हि तस्य संसारस्तत्राह । धत्ते इति । असौ आत्मनो मायया अविद्यया शक्त्या मोहितः गुणान् तत्तद्विषयान् सुखादीन् वा विसृजन् सम्पादयन् लिङ्गं मूर्तीः धत्ते । देहेन्द्रियान्तःकरणेषु ममाहमित्यध्यासं करोति । लिङ्गशरीरोपाधिः संसार इत्यर्थः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+ननु जीवतामेव संयोगवियोगौ प्रपादिषु दृष्टौ, कथं पुनरजीवितोऽत्रैव दग्धस्य तत्र तत्र संयोगवियोगौ ? इत्यत्राह-**नित्य इति** । देहस्यास्थिरत्वेऽप्यात्मनः स्थिरत्वात् तत्तत्कर्मायत्तशरीरत्यागोपादानाभ्यां तैस्तैः संयोगवियोगौ उपपन्नाविति भावः । तदेतदुपपाद्यते, आत्मा नित्यस्तत्र हेतुरव्ययः विनाशाद्यवस्थारहितः, तत्कुतः ? शुद्धः प्रकृतिपरिणामानाश्रयस्वरूपः प्रकृतिपरिणामो हि प्रकृतिगतः तत्कुतः परदेहाद्विलक्षणः, तत्कुतः सर्ववित् देहेन्द्रियमनः प्राणादीनां वित् अजडत्वेन देहाद्विलक्षण इति भावः । कथमेकदेशस्थः सर्व वेत्ति ? तत्राह-सर्वगः स्वधर्मभूतज्ञानद्वारा कृत्स्नदेहादिव्यापीति भावः । स्वतः एवम्भूतोऽप्यसावात्मा मायया स्वसम्बन्धिविचित्रपुण्य पापात्मककर्मणा गुणान् सत्त्वादीन् विसृजन् कर्मानुरूपं क्षोभयन्नित्यर्थः । आत्मनः स्वस्य कर्मफलभोगार्थमिति शेषः । लिङ्गं शरीरं धत्ते बिभर्ति गुणक्षोभस्य कर्मानुगुणत्वात् कर्मणः स्वात्मनः कर्तृत्वात् गुणवसर्गेऽपि कर्तृत्वमुक्तम्-गुणान्विसृजन्निति । उक्तविधोप्यनादिपुण्यपापात्मककर्मफलभोगाय तदनुगुणपरिणामसत्त्वादिगुणपरिणामात्मकं देहं बिभर्ति इत्यर्थः । तथा च तस्य तत्र तत्र कर्मायत्तदेहसौलभ्यात्तत्प्रयुक्तावेकस्यैव संयोगवियोगौ सम्भवत इति भावः ॥ २२ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -1226,9 +1644,27 @@ Atman is eternal, undecaying, pure, present everywhere, all-knowing, the cause o
 युष्मत्-प्रबोधार्थम् उक्तम् इदं लोक-दृष्ट्या, तद्-दृष्ट्या तु हिरण्याक्षः खल्व् आत्मैव, न तु देहः तस्यात्मनश् च स्वरूपं शृणुतेत्य् आह—नित्यो मृत्यु-रहितः । अव्ययोऽपक्षय-शून्यः । शुद्धो निर्मलः । सर्व-गत इतीश्वर-धर्मोक्ति-जीवेऽप्य् असुर-स्वभावात् । वस्तुतस् तु सर्वं लोकं गच्छतीति सः, सर्वं सुख-दुःखादिकं विन्दतीति सः । परो देहादि-व्यतिरिक्तः । असाव् आत्मा आत्मनः स्वस्य लिङ्गं देहं मयया स्वाविद्यया धत्ते । किम्-अर्थम् ? गुणान् उच्चा-वचान् स्थूल-देहान् विशेषेण सृजन् स्वीकुर्वन्, तथा तत्-पदावृत्त्या विसृजन् स्थूल-देहान् स्वीकर्तुं त्यक्तुं चेत्य् अर्थः ॥२२॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-नित्य इति ॥ आत्मा नित्यः मृत्युशून्यः अव्ययः अपक्षयशून्यः शुद्धः निर्मलः रागादिविडादिमलरहितः सर्वगः सर्ववित् परः देहादिभ्यः अन्यः अतः मृत इति कृश इति मलिन इति वियुक्त इति अज्ञ इति च मत्वा शोको न कार्यः । कथं तर्हि तस्य संसारस्तत्राह । धत्ते इति । असौ आत्मनो मायया अविद्यया शक्त्या मोहितः गुणान् तत्तद्विषयान् सुखादीन् वा विसृजन् सम्पादयन् लिङ्गं मूर्तीः धत्ते । देहेन्द्रियान्तःकरणेषु ममाहमित्यध्यासं करोति । लिङ्गशरीरोपाधिः संसार इत्यर्थः ।
+*nityaḥ* — eternal; *ātmā* — spirit soul; *avyayaḥ* — inexhaustible; *śuddhaḥ* — with no material tinge; *sarva*-*gaḥ* — qualified to go anywhere in the material or spiritual worlds; *sarva*-*vit* — full of knowledge; *paraḥ* — transcendental to material conditions; *dhatte* — accepts; *asau* — that *ātmā,* or living being; *ātmanaḥ* — of the self; *liṅgam* — a body; *māyayā* — by the material energy; *visṛjan* — creating; *guṇān* — various material qualities.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The spirit soul, the living entity, has no death, for he is eternal and inexhaustible. Being free from material contamination, he can go anywhere in the material or spiritual worlds. He is fully aware and completely different from the material body, but because of being misled by misuse of his slight independence, he is obliged to accept subtle and gross bodies created by the material energy and thus be subjected to so-called material happiness and distress. Therefore, no one should lament for the passing of the spirit soul from the body.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Hiraṇyakaśipu very intelligently described the position of the soul. The soul is never the body, but is always completely different from the body. Being eternal and inexhaustible, the soul has no death, but when the same pure soul desires to enjoy the material world independently, he is placed under the conditions of material nature and must therefore accept a certain type of body and suffer the pains and pleasures thereof. This is also described by Kṛṣṇa in *Bhagavad-gītā* (13.22). *Kāraṇaṁ guṇa-saṅgo ’sya sad-asad-yoni janmasu:* the living entity is born in different families or species of life because of being infected by the modes of material nature. When conditioned by material nature, the living entity must accept a certain type of body, which is offered by nature under the direction of the Supreme Lord.
+
+*īśvaraḥ sarva-bhūtānāṁ  
+hṛd-deśe ’rjuna tiṣṭhati  
+bhrāmayan sarva-bhūtāni  
+yantrārūḍhāni māyayā*
+
+“The Supreme Lord is situated in everyone’s heart, O Arjuna, and is directing the wanderings of all living entities, who are seated as on a machine, made of the material energy.” (Bg. 18.61) The body is just like a machine, and according to the living entity’s *karma,* he is offered a particular type of machine to move here and there under the control of material nature. This continues until he surrenders to the Supreme Personality of Godhead (*mām eva ye prapadyante māyām etāṁ taranti te*). Until he surrenders, the conditioned soul is carried from life to life by the arrangement of material nature.
+</details>
 </details>
 </details>
 
@@ -1241,8 +1677,6 @@ Atman is eternal, undecaying, pure, present everywhere, all-knowing, the cause o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1258,6 +1692,18 @@ Just as, when water is running, trees are seen to run, and when the eye is swimm
 
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+एतत् स-दृष्टान्तः प्रपञ्चयति—यथेति चतुर्भिः । तरवः प्रतिबिम्बिताः । उपाधि-धर्मा उपहिते भवन्तीति दृष्टान्तम् उक्त्वा ग्राहक-धर्मा ग्राह्ये भवन्तीति दृष्टान्तम् आह—चक्षुषेति ॥२३॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+यथेति ॥ उपाधिधर्मा उपहिते भवन्तीति रीत्या यथाऽम्भसा प्रचलता हेतुभूतेन तत्र प्रतिबिम्बितास्तरवोऽपि चला इव लक्ष्यन्ते वस्तुतस्तरूणां तीरस्थत्वेनाध्यासमन्तरेण जलसंबन्धाभावात् । यथा च ग्राहकधर्मा ग्राह्ये भवन्तीति रीत्या भ्राम्यमाणेण
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 ननु नायमात्मा देहाद्विलक्षणः किन्तु स एव यतो देवोऽहं मनुष्योऽहमिति देहाद्यभेदेन प्रतीयते तत्राह-**यथेति** । देवोऽहमित्यादिप्रतीतिः भ्रान्तिरूपा न प्रमितिरूपेति भावः । तदेवोपपादयति-यथेति । यथा प्रचलता अम्भसा उदकेनोपधिना तरवो वृक्षा अपि चला इव कम्पमाना इव दृश्यन्ते यथा च भ्राम्यमाणेन चक्षुषा [^v15]भूमिरपि चलतीव दृश्यते, यथा तरुभूम्यादिचलनप्रतीतिः भ्रान्तिरूपेत्यर्थः ॥ २३ ॥
@@ -1265,20 +1711,34 @@ Just as, when water is running, trees are seen to run, and when the eye is swimm
 [^v15]: A,B,T भूरपि
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-एतत् स-दृष्टान्तः प्रपञ्चयति—यथेति चतुर्भिः । तरवः प्रतिबिम्बिताः । उपाधि-धर्मा उपहिते भवन्तीति दृष्टान्तम् उक्त्वा ग्राहक-धर्मा ग्राह्ये भवन्तीति दृष्टान्तम् आह—चक्षुषेति ॥२३॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 एवं यल्-लिङ्गं धत्ते तस्मात् सूक्ष्म-देहाद् अप्य् आत्मा भिन्न एवेति दृष्टान्ताभ्याम् आह—यथा अन्तस्य प्रचलता हेतुना अम्भःसु प्रतिबिम्बितान्तरवोऽपि चला इवेक्षन्ते, न तु चला अम्भोभ्यस् तेषां भिन्नत्वात् । एवम् एव लिङ्ग-धर्माः शोक-मोहादयस् तद्-उपहिते आत्मन्य् अपि प्रतीयन्ते, न त्व् आत्मा शोक-मोहाद् इमान् तस्माल् लिङ्गाद् भिन्नत्वाद् इत्य् अर्थः । एवम् उपाधि-धर्मा उपहिते भवन्तीग्ति दृष्टान्तम् उक्त्वा ग्राहक-धर्मा ग्राह्ये भवन्तीति दृष्टान्तम् आह—चक्षुषेति । भ्राम्यमाणेन भ्रमि-दोषाक्रम्यमाणेन चलती भ्रमतीव यथा भूताविष्टः पुरुषो भूत-ग्राह्ये उच्यते ॥२३॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-यथेति ॥ उपाधिधर्मा उपहिते भवन्तीति रीत्या यथाऽम्भसा प्रचलता हेतुभूतेन तत्र प्रतिबिम्बितास्तरवोऽपि चला इव लक्ष्यन्ते वस्तुतस्तरूणां तीरस्थत्वेनाध्यासमन्तरेण जलसंबन्धाभावात् । यथा च ग्राहकधर्मा ग्राह्ये भवन्तीति रीत्या भ्राम्यमाणेण
+*yathā* — just as; *ambhasā* — by water; *pracalatā* — moving; *taravaḥ* — the trees (on the bank of the river); *api* — also; *calāḥ* — moving; *iva* — as if; *cakṣuṣā* — by the eye; *bhrāmyamāṇena* — moving; *dṛśyate* — is seen; *calatī* — moving; *iva* — as if; *bhūḥ* — the ground.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Because of the movements of the water, the trees on the bank of a river, when reflected on the water, seem to move. Similarly, when the eyes move because of some mental derangement, the land appears to move also.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Sometimes, because of mental derangement, the land appears to be moving. A drunkard, for example, or a person with heart disease, sometimes feels that the land is moving. Similarly, the reflections of trees in a flowing river also appear to move. These are the actions of *māyā.* Actually the living entity does not move (*sthāṇur acalo ’yam*). The living entity does not take birth or accept death, but because of the transient subtle and gross bodies, the living entity appears to move from one place to another or be dead and gone forever. As the great Bengali Vaiṣṇava poet, Jagadānanda Paṇḍita, has said:
+
+*piśācī pāile yena mati-cchanna haya  
+māyā-grasta jīvera haya se bhāva udaya*
+
+According to this statement from the *Prema-vivarta,* when a living entity is conditioned by material nature, he is exactly like a person haunted by a ghost. One should therefore understand the fixed position of the spirit soul and how he is carried away by the waves of material nature to different bodies and different situations under lamentation and hankering. One achieves the success of life when he understands the constitutional position of his self and is undisturbed by the conditions created by material nature (*prakṛteḥ kriyamāṇāni guṇaiḥ karmāṇi sarvaśaḥ*).
+</details>
 </details>
 </details>
 
@@ -1291,8 +1751,6 @@ Just as, when water is running, trees are seen to run, and when the eye is swimm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1315,15 +1773,6 @@ So also the mind set agoing by the gunas, the *Absolute being* seems to be activ
 अल्लाडुत्तिरुव नीरिनल्लि प्रतिबिम्बिसुव मरगळू अल्लाडुत्तिरुवन्तॆ काणुत्तवॆ. तिरुगुत्तिरुव कण्णुगळॊन्दिगॆ इडी पृथ्वियु तिरुगिदन्तॆ कण्डुबरुत्तदॆ. कल्याणिये! हागॆये विषयगळ कारणदिन्द मनस्सु अलॆयतॊडगुत्तदॆ मत्तु निजवागि निर्विकारनागिद्दरू मनस्सिनन्तॆ आत्मनू अलॆयुत्तिरुवन्तॆ तिळियुत्तदॆ. अवनिगॆ स्थूल हागू सूक्ष्म शरीरगळॊन्दिगॆ यावुदे सम्बन्ध विल्लदिद्दरू अवनु सम्बन्धपट्टवनन्तॆ तिळिदु बरुत्तानॆ. ॥23-24॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं तथा हे भद्रे, गुणैः सत्त्वादिगुणपरिणामात्मकैः देहेन्द्रियादिभिः सह, मनसि भ्राम्यमाणे व्यापृतवति, यद्वा, गुणैः शब्दा[^v16]दिभिः विषयैः हेतुभिः, तदर्थमित्यर्थः । मनसि भ्राम्यमाणे देहं विषयीकुर्वति सति पुमान् जीवः स्वयमविकलोऽपि निरवयवोऽपि देहाद्भिन्नोऽपीत्यर्थः । तत्साम्यतां देहतुल्यतां याति देवोऽहं मनुष्योऽहं इति देहरूपेणात्मानं प्रत्येति इत्यर्थः । तत्तां यातीत्यनुक्त्वा तत्साम्यतां यातीति वदतोऽयमभिप्रायः । देवोऽहं मनुष्योऽहं इति देहाकारमात्मानं मन्यमानस्याऽपि कदाचित्तद्व्यतिरेक प्रतिपत्तिरस्त्येवेति, तदेव विशदयति-अलिङ्गो लिङ्गवानिवेति । लिङ्गाच्छरीरादन्यः अलिङ्गः आत्मा लिङ्गवानिवात्मानं प्रत्येति ममेदं शरीरं इत्येवंरूपेण लिङ्गप्रतिसम्बन्धीवात्मानं प्रत्येतीत्यर्थः । ममेदं शरीरमिति शरीराद्व्यतिरिक्तत्वेनात्मनः प्रतीतावपि देहात्मभ्रान्तिमतां तत्प्रतीतेः 
-अस्फुटत्वद्योतनाय लिङ्गवानिवेति इवशब्दः प्रयुक्तः । अयं भावः, यद्यात्मनो देहाकारत्वेन प्रतीतिः प्रमितिरूपा स्यात्तर्हि तद्भिन्नत्वेन प्रतीतिः भ्रान्तिरूपा स्यात्, तच्चायुक्तम्, शरीरप्रतिभासदशायां तदप्रतीतिदशायां च सुषुप्त्यादौ अहमर्थस्यात्मनोऽनुवृत्तत्वेन प्रतीयमानत्वादिति ॥ २४ ॥
-
-[^v16]: A,B,T दिवि
-
-</details>
-
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
 
 लिङ्गवान् इव जीव इव ।
@@ -1344,11 +1793,6 @@ So also the mind set agoing by the gunas, the *Absolute being* seems to be activ
 अविकलः परिपूर्ण एव । तत् साम्यताम्, मनः-समताम् इत्य् अर्थः ।
 </details>
 
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-एवं देहाविष्ट आत्मा देह-ग्राह्यो देह-धर्माक्रान्त उच्यते इत्य् अर्थः । एवम् अविकलः शुद्ध एवात्मा तत्-साम्यतां मनः-समतां मनो-धर्म-ग्राहित्वम् ॥२४॥
-</details>
-
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 ह्रस्वाभाव आर्षः । हे पुत्राः ! वीरं हिरण्याक्षं शोचितुं नार्हथ । यतो रिपोरभिमुखे शूराणां यो वधः स श्लाघ्यः । अतः ईप्सितः इष्ट एव ।  
@@ -1357,6 +1801,50 @@ So also the mind set agoing by the gunas, the *Absolute being* seems to be activ
 २६ ॥ अत्रेति ॥ अत्र विषये शोकहेतुं विना वृथैवायं शोक इत्यस्मिन्नर्थेऽपि यमस्य प्रेतस्य मृतस्य बान्धवाः तेषां च संवादरूपमिमं पुरातनमितिहासं पुराविवद उदाहरन्ति वर्णयन्ति तं मया उच्यमानं निबोध ।  
 २७ ॥ उशीनरेष्विति ॥ उशीनरेषु देशेषु सुयज्ञ इति नाम्ना विश्रुतः प्रसिद्धः राजा अभूत् । सच युद्धे सपत्नैः शत्रुभिः निहतस्तं च ज्ञातयः सपिण्डा उपासत तत्समीपे आवृत्य स्थिताः ।  
 २८ ॥ विशीर्णेति युग्मम् ॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं तथा हे भद्रे, गुणैः सत्त्वादिगुणपरिणामात्मकैः देहेन्द्रियादिभिः सह, मनसि भ्राम्यमाणे व्यापृतवति, यद्वा, गुणैः शब्दा[^v16]दिभिः विषयैः हेतुभिः, तदर्थमित्यर्थः । मनसि भ्राम्यमाणे देहं विषयीकुर्वति सति पुमान् जीवः स्वयमविकलोऽपि निरवयवोऽपि देहाद्भिन्नोऽपीत्यर्थः । तत्साम्यतां देहतुल्यतां याति देवोऽहं मनुष्योऽहं इति देहरूपेणात्मानं प्रत्येति इत्यर्थः । तत्तां यातीत्यनुक्त्वा तत्साम्यतां यातीति वदतोऽयमभिप्रायः । देवोऽहं मनुष्योऽहं इति देहाकारमात्मानं मन्यमानस्याऽपि कदाचित्तद्व्यतिरेक प्रतिपत्तिरस्त्येवेति, तदेव विशदयति-अलिङ्गो लिङ्गवानिवेति । लिङ्गाच्छरीरादन्यः अलिङ्गः आत्मा लिङ्गवानिवात्मानं प्रत्येति ममेदं शरीरं इत्येवंरूपेण लिङ्गप्रतिसम्बन्धीवात्मानं प्रत्येतीत्यर्थः । ममेदं शरीरमिति शरीराद्व्यतिरिक्तत्वेनात्मनः प्रतीतावपि देहात्मभ्रान्तिमतां तत्प्रतीतेः 
+अस्फुटत्वद्योतनाय लिङ्गवानिवेति इवशब्दः प्रयुक्तः । अयं भावः, यद्यात्मनो देहाकारत्वेन प्रतीतिः प्रमितिरूपा स्यात्तर्हि तद्भिन्नत्वेन प्रतीतिः भ्रान्तिरूपा स्यात्, तच्चायुक्तम्, शरीरप्रतिभासदशायां तदप्रतीतिदशायां च सुषुप्त्यादौ अहमर्थस्यात्मनोऽनुवृत्तत्वेन प्रतीयमानत्वादिति ॥ २४ ॥
+
+[^v16]: A,B,T दिवि
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+एवं देहाविष्ट आत्मा देह-ग्राह्यो देह-धर्माक्रान्त उच्यते इत्य् अर्थः । एवम् अविकलः शुद्ध एवात्मा तत्-साम्यतां मनः-समतां मनो-धर्म-ग्राहित्वम् ॥२४॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*evam* — in this way; *guṇaiḥ* — by the modes of material nature; *bhrāmyamāṇe* — when shaken; *manasi* — the mind; *avikalaḥ* — changeless; *pumān* — the living entity; *yāti* — approaches; *tat*-*sāmyatām* — the same condition of agitation as the mind; *bhadre* — O my gentle mother; *hi* — indeed; *aliṅgaḥ* — without a subtle or gross body; *liṅga*-*vān* — possessing a material body; *iva* — as if.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**In the same way, O my gentle mother, when the mind is agitated by the movements of the modes of material nature, the living entity, although freed from all the different phases of the subtle and gross bodies, thinks that he has changed from one condition to another.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+As stated in *Śrīmad-Bhāgavatam* (10.84.13):
+
+*yasyātma-buddhiḥ kuṇape tri-dhātuke  
+sva-dhīḥ kalatrādiṣu bhauma-ijya-dhīḥ  
+yat-tīrtha-buddhiḥ salile na karhicij  
+janeṣv abhijñeṣu sa eva go-kharaḥ*
+
+“A human being who identifies the body made of three elements as the self, who considers the by-products of the body to be his kinsmen, who considers the land of his birth worshipable, and who goes to a place of pilgrimage simply to bathe rather than to meet men of transcendental knowledge there, is to be considered like a cow or an ass.” Although Hiraṇyakaśipu was a great demon, he was not as foolish as the population of the modern world. Hiraṇyakaśipu had clear knowledge of the spirit soul and the subtle and gross bodies, but now we are so degraded that everyone, including the exalted scientists, philosophers and other leaders, is under the bodily conception of life, which is condemned in the *śāstras.* *Sa eva go-kharaḥ:* such persons are nothing but cows and asses.
+
+Hiraṇyakaśipu advised his family members that although the gross body of his brother Hiraṇyākṣa was dead and they were aggrieved because of this, they should not lament for the great soul of Hiraṇyākṣa, who had already attained his next destination. *Ātmā,* the spirit soul, is always unchanged (*avikalaḥ pumān*). We are spirit souls, but when carried away by mental activities (*manodharma*), we suffer from so-called material conditions of life. This generally happens to nondevotees. *Harāv abhaktasya kuto mahad-guṇāḥ:* nondevotees may possess exalted material qualities, but because they are foolish they have no good qualifications. The designations of the conditioned soul in the material world are decorations of the dead body. The conditioned soul has no information of the spirit and its exalted existence beyond the effects of the material condition.
+</details>
 </details>
 </details>
 
@@ -1369,8 +1857,6 @@ So also the mind set agoing by the gunas, the *Absolute being* seems to be activ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau (vv. 25–26)</summary>
 
@@ -1400,6 +1886,18 @@ _________________
 ऎल्ल विधदिन्द शरीररहित आत्मनन्नु शरीरवॆन्दु तिळियुवुदे अज्ञानवागिदॆ. इदरिन्दले प्रिय अथवा अप्रिय वस्तुगळु ऒन्दागुवुदु मत्तु अगलुवुदु उण्टागुत्तदॆ. इदरिन्दले कर्मगळॊन्दिगॆ सम्बन्ध उण्टाद कारण संसारदल्लि अलॆदाडबेकागुत्तदॆ. ॥25॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+लिङ्ग-भावना देहाभिमानः । एष आत्मनो विपर्यषोऽन्यथा-भावः । तम् एवाह—प्रियैर् वियोगोऽप्रियैर् योगश् च । कर्म च संसृतिश् च नाना-गर्भेषु प्रवेषः ॥२५॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+एष इति युग्मम् ॥ अलिङ्गे लिङ्गादिव्यतिरेकेऽपि लिङ्गभावना देहादावहंममाध्यासः स एष एवात्मनो जीवस्य विपर्यासः अन्यथाभावः । एवं विपर्यासादेव एव प्रियैर्योगो भवति सर्वत्र शेषः । प्रियैर्वियोगश्च चकारादप्रियैर्योगः प्रियैर्वियोगश्च नानाविधं कर्म च संसृतिः स्वर्गरनरकादिगमनं सम्भवो जन्मविनाशो मरणं विविधः शोकश्च तत्त्वज्ञैः स्मृतः अविवेकः देहादिव्यतिरिक्तात्मा ज्ञानं चिन्ता तत्त्वपदार्थानुध्यानं कदाचिद्विवेके जातेऽपि पुनस्तस्यास्मृतिः अनुनुसन्धानं चेति ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 एवं देहाद्विलक्षणस्य नित्यस्य आत्मनः कर्मपरिपाकानुगुणसत्त्वादिगुणपरिणामरूप देहसम्बन्धस्तदनुध्याननिमित्तस्तदभिन्नत्व प्रत्ययश्च भ्रमरूप इत्युक्तम् । अथ यथा देहसम्बन्धः तदनुध्याननिमित्ततदभेदभ्रमश्च यथा कर्ममूलकः एवं सुखदुःखादिकमपि सर्व कर्म मूलकमेवेत्याह-**एष इति** । अलिङ्गे लिङ्गादन्यस्मिन् शरीराद्भिन्ने आत्मनि लिङ्गभावना देहत्वेनानुध्यानं देवोऽहमित्यादि देहाभेदप्रतीतिरित्येष आत्मनाो विपर्यय अन्यथा प्रतीतिः कर्मसंसृतिः कर्मकृतसंसारो [^v17]भवतीत्यर्थः[^v17] । एवं प्रियाप्रियैरिष्टानिष्टवस्तुभिर्योगो वियोगश्च सुखदुः[^v18]खस्वरूप इत्यर्थः ॥ २५ ॥
@@ -1409,11 +1907,9 @@ _________________
 [^v18]: W ख इ
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-लिङ्ग-भावना देहाभिमानः । एष आत्मनो विपर्यषोऽन्यथा-भावः । तम् एवाह—प्रियैर् वियोगोऽप्रियैर् योगश् च । कर्म च संसृतिश् च नाना-गर्भेषु प्रवेषः ॥२५॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
@@ -1425,9 +1921,15 @@ _________________
 अलिङ्गेऽप्य् आत्मनि लिङ्ग-भावना देहाभिमानः । एष एवात्मनो विपर्यषो विपर्ययः, तस्माद् विपर्यासाद् एवात्मन एष प्रियाप्रियैर् योगो वियोगश् च । च-काराद् विपरीतश् च अप्रियैर् योगः प्रियैर् वियोगश् च । कर्म च संसृतिश् च नाना-गर्भेषु प्रवेषः ॥२४॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-एष इति युग्मम् ॥ अलिङ्गे लिङ्गादिव्यतिरेकेऽपि लिङ्गभावना देहादावहंममाध्यासः स एष एवात्मनो जीवस्य विपर्यासः अन्यथाभावः । एवं विपर्यासादेव एव प्रियैर्योगो भवति सर्वत्र शेषः । प्रियैर्वियोगश्च चकारादप्रियैर्योगः प्रियैर्वियोगश्च नानाविधं कर्म च संसृतिः स्वर्गरनरकादिगमनं सम्भवो जन्मविनाशो मरणं विविधः शोकश्च तत्त्वज्ञैः स्मृतः अविवेकः देहादिव्यतिरिक्तात्मा ज्ञानं चिन्ता तत्त्वपदार्थानुध्यानं कदाचिद्विवेके जातेऽपि पुनस्तस्यास्मृतिः अनुनुसन्धानं चेति ।
+*eṣaḥ* — this; *ātma*-*viparyāsaḥ* — bewilderment of the living being; *hi* — indeed; *aliṅge* — in that which does not possess a material body; *liṅga*-*bhāvanā* — accepting the material body to be the self; *eṣaḥ* — this; *priya* — with those who are very dear; *apriyaiḥ* — and with those who are not dear (enemies, those not in the family, etc.); *yogaḥ* — connection; *viyogaḥ* — separation; *karma* — the fruits of action; *saṁsṛtiḥ* — the material condition of life; *sambhavaḥ* — accepting birth; *ca* — and; *vināśaḥ* — accepting death; *ca* — and; *śokaḥ* — lamentation; *ca* — and; *vividhaḥ* — varieties; *smṛtaḥ* — mentioned in scripture; *avivekaḥ* — lack of discrimination; *ca* — and; *cintā* — anxiety; *ca* — also; *viveka* — of proper discrimination; *asmṛtiḥ* — forgetfulness; *eva* — indeed; *ca* — also.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**In his bewildered state, the living entity, accepting the body and mind to be the self, considers some people to be his kinsmen and others to be outsiders. Because of this misconception, he suffers. Indeed, the accumulation of such concocted material ideas is the cause of suffering and so-called happiness in the material world. The conditioned soul thus situated must take birth in different species and work in various types of consciousness, thus creating new bodies. This continued material life is called saṁsāra. Birth, death, lamentation, foolishness and anxiety are due to such material considerations. Thus we sometimes come to a proper understanding and sometimes fall again to a wrong conception of life.**
+</details>
 </details>
 </details>
 
@@ -1440,8 +1942,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -1462,11 +1962,6 @@ _________________
 जन्म, मृत्यु, अनेक प्रकारद शोकगळु, अविवेक, चिन्तॆ, विवेकद विस्मृति इवॆल्लवुगळ कारण अज्ञानवे आगिदॆ. ॥26॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-सम्भवः उत्पत्तिः विनाशो मरणं नानाविधः शोकः अविवेकः चिदचिदीश्वरयाथात्म्याविवेचनं चिन्ता विषयानुध्यानं विवेकस्यास्मृतिः क्वचिदाप्तोपदेशादिना जातस्यापि विवेकस्याननुसन्धानञ्चेत्येष सर्वोऽपि कर्मसंसृतिरेव कर्मकृतसंसाररूप एव स्मृतः ॥ २६ ॥
-</details>
-
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
 
 विवेक-स्मृतिः अविवेक एव विवेकत्व-भ्रान्तिः ।
@@ -1481,9 +1976,20 @@ _________________
 ततश् च संभव उत्पत्तिः । विवेकस्यास्मृतिर् अननुसङ्घानम् ॥२६॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+सम्भवः उत्पत्तिः विनाशो मरणं नानाविधः शोकः अविवेकः चिदचिदीश्वरयाथात्म्याविवेचनं चिन्ता विषयानुध्यानं विवेकस्यास्मृतिः क्वचिदाप्तोपदेशादिना जातस्यापि विवेकस्याननुसन्धानञ्चेत्येष सर्वोऽपि कर्मसंसृतिरेव कर्मकृतसंसाररूप एव स्मृतः ॥ २६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 विवेकस्य सतोऽप्य् अस्मृति-स्फूर्तिः ॥२६॥
+</details>
 </details>
 </details>
 
@@ -1496,8 +2002,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1520,6 +2024,13 @@ In illustration of this very point there is the following account handed down fr
 ई विषयदल्लि महात्मरु ऒन्दु प्राचीनवाद इतिहासवन्नु हेळुत्तिरुत्तारॆ. आ इतिहासवु सत्तिरुव मनुष्यन सम्बन्धिगळॊन्दिगॆ यमराजन मातुकतॆयागिदॆ. नीवॆल्लरू गमन कॊट्टु केळिरि. ॥27॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अत्रापि शोक-हेतुं विना वृथैवायं शोक इत्य् अस्मिन्न् अर्थे । प्रेतस्य मृतस्य कस्यचिद् ये बन्धवस् तेषां च संवादं शृणुत ॥२७॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 अत्र शोकनिमित्तमन्तरेणापि यः शोकः स व्यर्थ एवेत्यस्मिन्नर्थे इतिहासमप्युदाहरन्ति तत्त्वविदः । इतिहासं विशिनष्टि - पुरातनं न त्वाधुनिककपोलपरिकल्पितं यमस्य प्रेतबन्धूनां च संवादरूपं तमितिहासं निबोधत [^v19]मत्तः शृणुत ॥ २७ ॥
@@ -1527,15 +2038,29 @@ In illustration of this very point there is the following account handed down fr
 [^v19]: A,B,T omit मत्त
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-अत्रापि शोक-हेतुं विना वृथैवायं शोक इत्य् अस्मिन्न् अर्थे । प्रेतस्य मृतस्य कस्यचिद् ये बन्धवस् तेषां च संवादं शृणुत ॥२७॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 अत्रापि अशोच्यस्यापि शोक इतिहासम् अपि । प्रेतस्य मृतस्य ये बन्धवः, तेषां च ॥२७॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*atra* — in this connection; *api* — indeed; *udāharanti* — they cite; *imam* — this; *itihāsam* — history; *purātanam* — very old; *yamasya* — of Yamarāja, the superintendent of death, who gives judgment after death; *preta*-*bandhūnām* — of the friends of a dead man; *saṁvādam* — discussion; *tam* — that; *nibodhata* — try to understand.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**In this regard, an example is given from an old history. This involves a discourse between Yamarāja and the friends of a dead person. Please hear it attentively.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The words *itihāsaṁ purātanam* mean “an old history.” The *Purāṇas* are not chronologically recorded, but the incidents mentioned in the *Purāṇas* are actual histories of bygone ages. *Śrīmad-Bhāgavatam* is the *Mahā-purāṇa,* the essence of all the *Purāṇas.* The Māyāvādī scholars do not accept the *Purāṇas,* but Śrīla Madhvācārya and all other authorities accept them as the authoritative histories of the world.
+</details>
 </details>
 </details>
 
@@ -1548,8 +2073,6 @@ In illustration of this very point there is the following account handed down fr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1572,14 +2095,30 @@ In the country of Usinaras there was a celebrated king called Suyajna; he was sl
 उशीनर देशदल्लि ऒब्ब कीर्तिशालियागिद्द राजनिद्दनु. अवन हॆसरु सुयज्ञ. काळगदल्लि अवनन्नु शत्रुगळु कॊन्दुहाकिदरु. आग अवन बन्धु-बान्धवरु अवनन्नु सुत्तुवरॆदु कुळितु गोळाडुत्तिद्दरु. ॥28॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+उपासत तत्-समीपे आवृत्य स्थिताः ॥२८॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 इतिहासमेवाह- **उशीनरेष्वित्यादिना** । उशीनरेषु देशेषु सुयज्ञ इति प्रसिद्धः कश्चिद्राजा बभूव । स च सपनैः शत्रुभिर्युद्धे निहतः तं निहतं ज्ञातयः सपिण्डाः उपासत परिवृत्योपविविशुः ॥ २८ ॥
 </details>
+</details>
 
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-उपासत तत्-समीपे आवृत्य स्थिताः ॥२८॥
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*uśīnareṣu* — in the state known as Uśīnara; *abhūt* — there was; *rājā* — a king; *suyajñaḥ* — Suyajña; *iti* — thus; *viśrutaḥ* — celebrated; *sapatnaiḥ* — by enemies; *nihataḥ* — killed; *yuddhe* — in war; *jñātayaḥ* — the kinsmen; *tam* — him; *upāsata* — sat around.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**In the state known as Uśīnara there was a celebrated king named Suyajña. When the King was killed in battle by his enemies, his kinsmen sat down around the dead body and began to lament the death of their friend.**
+</details>
 </details>
 </details>
 
@@ -1593,8 +2132,6 @@ In the country of Usinaras there was a celebrated king called Suyajna; he was sl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-
-
 <details><summary>Subba Rau (vv. 29–30)</summary>
 
 He lay on the battle-field with his armour set with jewels shattered, his ornaments and wreaths fallen in disorder, his heart pierced through with arrows, his body stained with blood, his hair dishevelled, eyes blown out, biting his lips in anger, with his face covered with dust, his weapons and arms being broken.
@@ -1606,14 +2143,35 @@ He lay on the battle-field with his armour set with jewels shattered, his orname
 शरनिर्भिन्नहृदयं शयानमसृगाविलम्॥ २९ ॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+विशीर्णं रत्न-मयं कवचं यस्य । विभ्रष्टान्य् आभरणानि स्रजश् च यस्य । शरेण निर्भिन्नं हृदयं यस्य । असृजा रक्तेनाविलं लिप्तम् ॥२९॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 कथम्भूतं विशीर्णं रत्नमयं कवचं यस्य, विभ्रष्टान्याभरणानि स्रक्च यस्माच्छरैर्नितरां भिन्नं हृदयं यस्य, असृजा रुधिरेण आविलं व्याप्तम् ॥ २९ ॥
 </details>
+</details>
 
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-विशीर्णं रत्न-मयं कवचं यस्य । विभ्रष्टान्य् आभरणानि स्रजश् च यस्य । शरेण निर्भिन्नं हृदयं यस्य । असृजा रक्तेनाविलं लिप्तम् ॥२९॥
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*viśīrṇa* — scattered here and there; *ratna* — made of jewels; *kavacam* — protective armor; *vibhraṣṭa* — fallen off; *ābharaṇa* — ornaments; *srajam* — garlands; *śara*-*nirbhinna* — pierced by arrows; *hṛdayam* — the heart; *śayānam* — lying down; *asṛk*-*āvilam* — smeared with blood; *prakīrṇa*-*keśam* — his hair loosened and scattered; *dhvasta*-*akṣam* — his eyes obscured; *rabhasā* — with anger; *daṣṭa* — bitten; *dacchadam* — his lips; *rajaḥ*-*kuṇṭha* — covered with dust; *mukha*-*ambhojam* — his face, which had formerly resembled a lotus flower; *chinna* — cut off; *āyudha*-*bhujam* — his arms and weapons; *mṛdhe* — on the battlefield; *uśīnara*-*indram* — the master of the state of Uśīnara; *vidhinā* — by providence; *tathā* — thus; *kṛtam* — forced into this position; *patim* — the husband; *mahiṣyaḥ* — the queens; *prasamīkṣya* — seeing; *duḥkhitāḥ* — very much aggrieved; *hatāḥ* — killed; *sma* — certainly; *nātha* — O husband; *iti* — thus; *karaiḥ* — with the hands; *uraḥ* — the breast; *bhṛśam* — constantly; *ghnantyaḥ* — pounding; *muhuḥ* — again and again; *tat*-*padayoḥ* — at the feet of the King; *upāpatan* — fell down.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**His golden, bejeweled armor smashed, his ornaments and garlands fallen from their places, his hair scattered and his eyes lusterless, the slain King lay on the battlefield, his entire body smeared with blood, his heart pierced by the arrows of the enemy. When he died he had wanted to show his prowess, and thus he had bitten his lips, and his teeth remained in that position. His beautiful lotuslike face was now black and covered with dust from the battlefield. His arms, with his sword and other weapons, were cut and broken. When the queens of the King of Uśīnara saw their husband lying in that position, they began crying, “O lord, now that you have been killed, we also have been killed.” Repeating these words again and again, they fell down, pounding their breasts, at the feet of the dead King.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+As stated here, *rabhasā daṣṭa-dacchadam:* the dead King, while fighting in anger, bit his lips to show his prowess, but nonetheless he was killed by providence (*vidhinā*). This proves that we are controlled by higher authorities; our personal power or endeavor is not always supreme. We must therefore accept the position offered to us by the order of the Supreme.
+</details>
 </details>
 </details>
 
@@ -1626,8 +2184,6 @@ He lay on the battle-field with his armour set with jewels shattered, his orname
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -1654,19 +2210,25 @@ _________________
 राजन रत्नखचितवाद कवचवु हरिदु चिन्दियागित्तु. भूषणगळू, मालॆगळू चॆल्लापिल्लियागिद्दवु. बाणगळिन्द अवन ऎदॆयु सीळिहोगित्तु. रक्तदिन्द शरीरवु तॊय्दु होगित्तु. कूदलु कॆदरित्तु. कण्णुगळु कुसिदुहोगिद्दवु. कोपदिन्द हल्लुगळु तुटिगळन्नु कच्चिकॊण्डिद्दवु. कमलदन्तिद्द मुखवु धूळिनिन्द मुच्चिहोगित्तु. युद्धदल्लि अवन शस्त्रगळु, बाहुगळु तुण्डागिद्दवु. ॥29-30॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-प्रकीर्णाः केशा यस्य, स्तब्धे निश्चले अक्षिणी यस्य, संरम्भेण क्षोभेण दष्टो दच्छदः दन्तच्छदः ओष्ठो येन, रजसा कुण्ठमावृतं मुखाम्भोजं यस्य, मृधे युद्धे छिन्नमायुधं भुजञ्च यस्य तम् ॥ ३० ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 प्रकीर्णाः केशा यस्य । ध्वस्ते अक्षिणी यस्य । रभसा संरम्भेण दष्टो दच्-छद ओष्ठो येन । रजसा कुण्ठम् आवृतं मुखाम्भोजं यस्य । छिन्नम् आयुधं भुजश् च यस्य ॥३०॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+प्रकीर्णाः केशा यस्य, स्तब्धे निश्चले अक्षिणी यस्य, संरम्भेण क्षोभेण दष्टो दच्छदः दन्तच्छदः ओष्ठो येन, रजसा कुण्ठमावृतं मुखाम्भोजं यस्य, मृधे युद्धे छिन्नमायुधं भुजञ्च यस्य तम् ॥ ३० ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 रभसा क्रोधेन दष्टो दच्छदोऽधरे येन तम् ॥३०॥
+</details>
 </details>
 </details>
 
@@ -1681,8 +2243,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1705,24 +2265,30 @@ His queens saw the Lord of Usinaras, their consort, so dealt with by Fate and in
 विधिवशदिन्द तम्म पतिगॆ ऒदगिद ई अवस्थॆयन्नु कण्डु उशीनर नरेशन राणियरिगॆ भारी दुःखवायितु. अवरु हा नाथा! निर्भाग्यराद नावु सत्तॆवु. कॆट्टॆवु! ऎन्दु मत्तॆ-मत्तॆ गोळाडुत्ता, ऎदॆयन्नु बडिदुकॊण्डु तम्म पतिय पादगळ बळि कुसिदुबिद्दरु. ॥31॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-विधिना दैवेनैवं कृतमुक्तदशां प्रापितम् उशीनरेन्द्रं पतिं भर्तारं प्रसमीक्ष्य तत्पत्न्यः अतीव दुःखिताः । हे नाथ! वयं हताः स्मेति वदन्त्यः करैः पाणिभिः भृशं नितरामुरो मुहुर्मुहुर्घ्नन्त्यः तस्य भर्तुः पदयोश्चरणयो रुपापतन् समीपे समन्तादापतन् ॥ ३१ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 तस्य पदयोर् उप समीपे आसमन्ताद् अपतन् ॥३१॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+उशीनरेति ॥ उशीनराणां देशानामिन्द्रं स्वपतिं भर्तारं विधिना प्रारब्धेन कर्मणा तथाकृतं प्राणादिरहितं कृतं प्रसमीक्ष्य तन्महिष्यो दुःखिताः सत्यो हे नाथ ! त्वयि निहते वयमपि हताः स्मेति वदन्त्यः मुहुः करैरुरो भृशं घ्नन्त्यः सत्यः । नुमार्थः । तस्य राज्ञः पदयोः समीपे आसमन्तात् अपतन् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+विधिना दैवेनैवं कृतमुक्तदशां प्रापितम् उशीनरेन्द्रं पतिं भर्तारं प्रसमीक्ष्य तत्पत्न्यः अतीव दुःखिताः । हे नाथ! वयं हताः स्मेति वदन्त्यः करैः पाणिभिः भृशं नितरामुरो मुहुर्मुहुर्घ्नन्त्यः तस्य भर्तुः पदयोश्चरणयो रुपापतन् समीपे समन्तादापतन् ॥ ३१ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 तत्-क्षण एव सपत्नैः शस्त्र-हतत्वात् तथाभूतत्वेनैव मृत्वापि स्थितम् इत्य् अर्थः ॥३१॥।
 </details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-उशीनरेति ॥ उशीनराणां देशानामिन्द्रं स्वपतिं भर्तारं विधिना प्रारब्धेन कर्मणा तथाकृतं प्राणादिरहितं कृतं प्रसमीक्ष्य तन्महिष्यो दुःखिताः सत्यो हे नाथ ! त्वयि निहते वयमपि हताः स्मेति वदन्त्यः मुहुः करैरुरो भृशं घ्नन्त्यः सत्यः । नुमार्थः । तस्य राज्ञः पदयोः समीपे आसमन्तात् अपतन् ।
 </details>
 </details>
 
@@ -1766,14 +2332,30 @@ _________________
 हागॆ गट्टियागि अळुत्तिरुवाग स्तनगळिगॆ लेपिसिकॊण्ड कुङ्कुम-केसरियॊन्दिगॆ बॆरॆत अवर कण्णीरधारॆगळु कॆम्पागि प्रियकरन पादपद्मगळन्नु नॆनॆसिदवु. अवर तलॆगूदलु, आभरणगळॆल्ल अस्तव्यस्तवागिद्दवु. अवर आ करुणाजनकवाद विलापवन्नु केळिदवरॆल्ल दुःखपरवशरागुत्तिद्दरु. ॥32॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+रुदन्त्य इति ॥ उच्चैः अतिशयेन रुदन्त्यः । नुमार्थः । कुचेषु निपातेन तत्कुङ्कुमेनारुणैरस्रैः दयितस्य प्रियस्य राज्ञोऽङ्घ्रिपङ्कजं सिञ्चन्त्यः विस्रस्ताः केशा आभरणानि च यासां ताः नृणां प्राणिनां शुचं शोकं सृजन्त्य आक्रन्दनया आक्रोशेन विलेपिरे विलापं चक्रुः । तडार्थः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तत उच्चैस्स्वरेण रुदन्त्यः कुचकुङ्कुमेनारुणैः कुचयोः पतित्वा ततः प्रस्रवद्धिरिति भावः । अस्त्रैः शोकजलबिन्दुभिः दयितस्य पत्युरङ्घ्रिपङ्कजं सिञ्चन्त्यः विभ्रष्टाः केशाः आभरणानि च यासां ताः शृण्वतां नृणामपि शुचं सृजन्त्यः उत्पादयन्त्यः आक्रन्दनया रोदनेन सह विलेपिरे विलापं चक्रुः ॥ ३२ ॥
 </details>
+</details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-रुदन्त्य इति ॥ उच्चैः अतिशयेन रुदन्त्यः । नुमार्थः । कुचेषु निपातेन तत्कुङ्कुमेनारुणैरस्रैः दयितस्य प्रियस्य राज्ञोऽङ्घ्रिपङ्कजं सिञ्चन्त्यः विस्रस्ताः केशा आभरणानि च यासां ताः नृणां प्राणिनां शुचं शोकं सृजन्त्य आक्रन्दनया आक्रोशेन विलेपिरे विलापं चक्रुः । तडार्थः ।
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*rudatyaḥ* — crying; *uccaiḥ* — very loudly; *dayita* — of their beloved husband; *aṅghri*-*paṅkajam* — the lotus feet; *siñcantyaḥ* — moistening; *asraiḥ* — with tears; *kuca*-*kuṅkuma*-*aruṇaiḥ* — which were red from the *kuṅkuma* covering their breasts; *visrasta* — scattered; *keśa* — hair; *ābharaṇāḥ* — and ornaments; *śucam* — grief; *nṛṇām* — of the people in general; *sṛjantyaḥ* — creating; *ākrandanayā* — by crying very pitiably; *vilepire* — began to lament.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**As the queens loudly cried, their tears glided down their breasts, becoming reddened by kuṅkuma powder, and fell upon the lotus feet of their husband. Their hair became disarrayed, their ornaments fell, and in a way that evoked sympathy from the hearts of others, the queens began lamenting their husband’s death.**
+</details>
 </details>
 </details>
 
@@ -1788,8 +2370,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau (vv. 33–34)</summary>
 
@@ -1825,6 +2405,18 @@ _________________
 अय्यो! विधियु ऎन्तह निष्करुणियु! आतने ईग निन्नन्नु नम्म कण्णुगळिन्द मरॆमाचिद्दानॆ. प्रियने! प्रभो! हिन्दॆ नीनु उशीनर देशवासिगळिगॆल्लरिगू जीवन दातनागिद्दॆ. आदरॆ ईग निन्न जीवनवन्ने कळॆदुकॊण्डु नम्म दुःखवन्ने हॆच्चिसुत्तिरुवॆ. ॥33॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+विलापम् एवाह—अहो इति द्वाभ्याम् । अकरुणत्वम् एवाहुः, येन विधात्रा दृशाम् अगोचरां दशां भवान् प्रणीतो गमितः, तेन विधात्रा त्वम् अधुना शुचां विवर्धनः कृतोऽसीत्य् अन्वयः ॥३३॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+अहो इति ॥ हे प्रभो ! अहो आश्चर्यं पुरा येन विधात्रा ब्रह्मणा पुण्यवानुशीनराणां तद्वासिप्राणिनां वृत्तिदः वृत्तिप्रदानपूर्वकपालनेन सुखदः कृत आसीत् । अधुना तेन एवाकरुणेन सता भवान्
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 विलापमेवाह-अहो इति द्वाभ्याम् । [^v20]नः अस्माकं प्रभो ! हे भर्तः! अकरुणेन निष्कृपेण विधात्रा ब्रह्मणा दृगगोचरां दशां भवान्नीतो गमितः नः दृशामगोचरां द[^v21]शां अव[^v22]स्थां प्रणीत इति वान्वयः । येन विधात्रा पुरा उशीनराणां तद्देशोद्भवानां जनानां वृत्तिदः जीव[^v23]नप्रदः कृतो भवानधुना तेनैव विधात्रा शुचां शोकानां विवर्धनः कृतोऽसि ॥ ३३ ॥
@@ -1838,20 +2430,24 @@ _________________
 [^v23]: W नद
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-विलापम् एवाह—अहो इति द्वाभ्याम् । अकरुणत्वम् एवाहुः, येन विधात्रा दृशाम् अगोचरां दशां भवान् प्रणीतो गमितः, तेन विधात्रा त्वम् अधुना शुचां विवर्धनः कृतोऽसीत्य् अन्वयः ॥३३॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 विलापम् आह—अहो इति । प्रणीतो गमितो येन विधात्रा तेन अधुना उशीनराणां शुचां विवर्धनः कृतोऽसि ॥३३॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-अहो इति ॥ हे प्रभो ! अहो आश्चर्यं पुरा येन विधात्रा ब्रह्मणा पुण्यवानुशीनराणां तद्वासिप्राणिनां वृत्तिदः वृत्तिप्रदानपूर्वकपालनेन सुखदः कृत आसीत् । अधुना तेन एवाकरुणेन सता भवान्
+*aho* — alas; *vidhātrā* — by providence; *akaruṇena* — who is merciless; *naḥ* — our; *prabho* — O lord; *bhavān* — Your Lordship; *praṇītaḥ* — taken away; *dṛk* — of sight; *agocarām* — beyond the range; *daśām* — to a state; *uśīnarāṇām* — to the inhabitants of the state of Uśīnara; *asi* — you were; *vṛtti*-*daḥ* — giving livelihood; *purā* — formerly; *kṛtaḥ* — finished; *adhunā* — now; *yena* — by whom; *śucām* — of lamentation; *vivardhanaḥ* — increasing.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O lord, you have now been removed by cruel providence to a state beyond our sight. You had previously sustained the livelihood of the inhabitants of Uśīnara, and thus they were happy, but your condition now is the cause of their unhappiness.**
+</details>
 </details>
 </details>
 
@@ -1866,8 +2462,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -1892,19 +2486,9 @@ _________________
 पतिदेवा! नीनु नम्मन्नु तुम्बा प्रीतिसुत्तिद्दॆ. नम्म अत्यल्पवाद सेवॆयन्ने बहुदॊड्डदॆन्दु तिळियुत्तिद्दॆ. अय्यो! ईग नीनिल्लदॆ नावु बदुकुवुदॆन्तु? नावु निन्न पादगळ सेवकियरल्लवे! वीरवरने! नीनु होदल्लिगॆ बरलु नमगू अप्पणॆयन्नु कॊडु. ॥34॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-हे महीपते ! सुहृत्तमेन कृतज्ञेन च त्वया विना ते तव सम्बन्धिन्यो वयं कथं स्याम कथं जीवेमेत्यर्थः । अतस्त्वं यत्र यास्यसि तत्रैव, हे वीर ! तव पादयोः शुश्रूषतीनां सेवां कर्तुं इच्छन्तीनां अस्माकम् अनुयानं सहगमनं दिश देहि ॥ ३४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 हे मही-पते ! त्वया सुहृत्तमेन विना वयं कथं स्याम भवेम ? जीवेमेत्य् अर्थः । अतो हे वीर ! यत्र त्वं यास्यसि, तत्र तेऽनुयानम् अनुगमनं तव पादयोः शुश्रूषां कुर्वतीनाम् अस्माकं दिश देहि ॥३४॥
-</details>
-
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-यत्र त्वं यासि, तत्र तेऽनुयानम् अनुगमनं तव पादयोः शुश्रूषणार्थं दिश देहि, वयम् अपि म्रियामहे इत्य् अर्थः ॥३४॥
 </details>
 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
@@ -1915,6 +2499,37 @@ _________________
 ३५ ॥ तत्रेति ॥ प्रेतबन्धूनां परिदेवितं रोदनं स्वपुर्यामिवाश्रुत्य श्रुत्वा बालको भूत्वा पुण्याहष्टबलात् यमः स्वयमेव तत्रोपागतः सन् ह स्फुटं तान् बन्धूनाह स्म । बालको भूत्वेत्यनेन अतिशोकेऽपि बालस्य वचने शुश्रूषासंभवात् चमत्कारकत्वाच्च ।  
 ३६ ॥ अहो इति ॥ अहो वयसा अधिकानां प्रौढानां लोकस्य विधिं जन्ममरणादिप्रकारं विपश्यतामप्यमीषां प्रेतबन्धूनामाश्चर्यजनको विमोहः । यतः इमे स्वयं तेन मृतेन राज्ञा सह समानो मृत्युल्क्षणो धर्मो येषां ते तथाभूता अपि यत्र यस्मात् अव्यक्तानमनुष्यदेहः आगतस्तत्रैव प्रलयं गतस्तमपार्थं व्यथमेव शोचन्ति । अवश्यंभाविनि अर्थे प्रतीकाराभावाद्यर्थः शोक इत्याशयः । उक्तं च गीतासु । "अव्यक्तादीनि भूतानि" इत्यादि ।  
 ३७ ॥ अहो इति ॥ अहो
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+हे महीपते ! सुहृत्तमेन कृतज्ञेन च त्वया विना ते तव सम्बन्धिन्यो वयं कथं स्याम कथं जीवेमेत्यर्थः । अतस्त्वं यत्र यास्यसि तत्रैव, हे वीर ! तव पादयोः शुश्रूषतीनां सेवां कर्तुं इच्छन्तीनां अस्माकम् अनुयानं सहगमनं दिश देहि ॥ ३४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+यत्र त्वं यासि, तत्र तेऽनुयानम् अनुगमनं तव पादयोः शुश्रूषणार्थं दिश देहि, वयम् अपि म्रियामहे इत्य् अर्थः ॥३४॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tvayā* — you; *kṛtajñena* — a most grateful personality; *vayam* — we; *mahī*-*pate* — O King; *katham* — how; *vinā* — without; *syāma* — shall exist; *suhṛt*-*tamena* — the best of our friends; *te* — of you; *tatra* — there; *anuyānam* — the following; *tava* — of you; *vīra* — O hero; *pādayoḥ* — of the lotus feet; *śuśrūṣatīnām* — of those engaging in the service; *diśa* — please order; *yatra* — where; *yāsyasi* — you will go.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O King, O hero, you were a very grateful husband and the most sincere friend of all of us. How shall we exist without you? O hero, wherever you are going, please direct us there so that we may follow in your footsteps and engage again in your service. Let us go along with you!**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Formerly, a *kṣatriya* king was generally the husband of many wives, and after the death of the king, especially in the battlefield, all the queens would agree to accept *saha-māraṇa,* dying with the husband who was their life. When Pāṇḍu Mahārāja, the father of the Pāṇḍavas, died, his two wives — namely, the mother of Yudhiṣṭhira, Bhīma and Arjuna and the mother of Nakula and Sahadeva — were both ready to die in the fire with their husband. Later, after a compromise was arranged, Kuntī stayed alive to care for the little children, and the other wife, Mādrī, was allowed to die with her husband. This system of *saha-māraṇa* continued in India even until the time of British rule, but later it was discouraged, since the attitude of wives gradually changed with the advancement of Kali-yuga. Thus the system of *saha-māraṇa* has practically been abolished. Nevertheless, within the past fifty years I have seen the wife of a medical practitioner voluntarily accept death immediately when her husband died. Both the husband and wife were taken in procession in the mourning cart. Such intense love of a chaste wife for her husband is a special case.
+</details>
 </details>
 </details>
 
@@ -1927,8 +2542,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1954,24 +2567,47 @@ When taking possession of their dead husband, they thus poured out their wailing
 अवरॆल्लरू तम्म पतिय शववन्नु अप्पिकॊण्डु हीगॆ विलापिसुत्तिद्दरु. आ शववन्नु दहन संस्कारक्कागि अल्लिन्द ऎत्तिकॊण्डु होगलु अवरु इष्टपडुत्तिरलिल्ल. अष्टरल्लि सूर्यास्तवायितु. ॥35॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं मृतं पतिं परिगृह्य विलपन्तीनां निर्हारं दाहार्थ नयनमनिच्छन्तीनां सतीनां अर्कः सूर्यः अस्तं अस्ताचलं प्रति सन्न्यवर्तत सन्निकृष्टो बभूव ॥ ३५ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 निर्हारं दाहार्थं नयनम् अनिच्छन्तीनाम् । अस्तम् अस्ताचलं प्रति ॥३५॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+एवमिति ॥ मृतं पतिं परिगृह्य एवं विलपतीनाम् । नुमभाव आर्षः । निर्हारं तस्य दाह्वाय नयनमनिच्छतीनामेव तासाम् अर्कः अस्तमस्ताचलं प्रति सन्न्यवर्तत संग्राप्तः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं मृतं पतिं परिगृह्य विलपन्तीनां निर्हारं दाहार्थ नयनमनिच्छन्तीनां सतीनां अर्कः सूर्यः अस्तं अस्ताचलं प्रति सन्न्यवर्तत सन्निकृष्टो बभूव ॥ ३५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 निर्हारं दाहार्थं नयनम् । अस्तम् अस्ताचलं प्राप्तो न्यवर्तत चलनान् निवृत्तो विश्रान्तवान् इत्य् अर्थः ॥३५॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-एवमिति ॥ मृतं पतिं परिगृह्य एवं विलपतीनाम् । नुमभाव आर्षः । निर्हारं तस्य दाह्वाय नयनमनिच्छतीनामेव तासाम् अर्कः अस्तमस्ताचलं प्रति सन्न्यवर्तत संग्राप्तः ।
+*evam* — thus; *vilapatīnām* — of the lamenting queens; *vai* — indeed; *parigṛhya* — taking on their laps; *mṛtam* — the dead; *patim* — husband; *anicchatīnām* — not desiring; *nirhāram* — the carrying out of the body for the funeral ceremony; *arkaḥ* — the sun; *astam* — the setting position; *sannyavartata* — passed away.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The time was appropriate for the body to be burned, but the queens, not allowing it to be taken away, continued lamenting for the dead body, which they kept on their laps. In the meantime, the sun completed its movements for setting in the west.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+According to the Vedic system, if a person dies during the daytime it is customary for his funeral ceremony to be performed before the sun sets, regardless of whether he is burned or buried, and if he dies at night the funeral must be completed before the next sunrise. Apparently the queens continued lamenting for the dead body, the lump of matter, and would not allow it to be taken away for burning. This illustrates the strong grip of illusion among foolish persons who consider the body the self. Women are generally considered less intelligent. Because of ignorance only, the queens thought of the dead body as their husband and somehow or other thought that if the body were kept their husband would remain with them. Such a conception of the self is certainly for *go-khara* — cows and asses. We have actually seen that sometimes when a cow’s calf has died the milkman cheats the cow by presenting before her the dead body of her calf. Thus the cow, who would not otherwise allow milking, licks the dead body of the calf and allows herself to be milked. This substantiates the description of the *śāstra* that a foolish man in the bodily concept of life is like a cow. Not only do foolish men and women consider the body the self, but we have even seen that the dead body of a so-called *yogī* was kept for days by his disciples, who thought that their *guru* was in *samādhi.* When decomposition began and a bad smell unfortunately began to overwhelm the yogic power, the disciples allowed the dead body of the so-called *yogī* to be burned. Thus the bodily concept of life is extremely strong among foolish persons, who are compared to cows and asses. Nowadays, great scientists are trying to freeze dead bodies so that in the future these frozen bodies may again be brought to life. The incident narrated by Hiraṇyakaśipu from history must have taken place millions of years ago because Hiraṇyakaśipu lived millions of years ago and was even then quoting from history. Thus the incident occurred before Hiraṇyakaśipu’s lifetime, but the same ignorance in the bodily concept of life is still prevalent, not only among laymen but even among scientists who think they will be able to revive frozen corpses.
+
+Apparently the queens did not want to deliver the dead body for burning because they were afraid of dying with the dead body of their husband.
+</details>
 </details>
 </details>
 
@@ -1984,8 +2620,6 @@ When taking possession of their dead husband, they thus poured out their wailing
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2011,6 +2645,13 @@ When taking possession of their dead husband, they thus poured out their wailing
 आग उशीनर राजन सम्बन्धिगळु माडिद विलापवन्नु केळिद यमराजनु स्वयं बालकन वेषदिन्द अल्लिगॆ बन्दु आ जनरन्नु कुरितु हीगॆन्दनु ॥36॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+परिदेवितं रोदनं स्व-पुर्याम् एव स्थित आश्रुत्य श्रुत्व तत्र स्वयम् एवोपागतो यमो बालको भूत्वा तान् आह—अहो इत्य्-आदिना ॥३६॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 प्रेतस्य मृतस्य ये बन्धवस्तेषां परिदेवितं रोदनमाश्रुत्य स्वपुर्यामेव श्रुत्वा भगवान् यमः स्वयमेव बालको भूत्वा तत्राक्रन्दनस्थाने समुपागतस्तानाह, [^v24]हेत्याश्चर्ये[^v24] ॥ ३६ ॥
@@ -2018,15 +2659,29 @@ When taking possession of their dead husband, they thus poured out their wailing
 [^v24]: W omits
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-परिदेवितं रोदनं स्व-पुर्याम् एव स्थित आश्रुत्य श्रुत्व तत्र स्वयम् एवोपागतो यमो बालको भूत्वा तान् आह—अहो इत्य्-आदिना ॥३६॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 स्वयम् उपागत इति । पुण्यवज् जीवानां निर्हारान्त एव यम-पुर-गमनं प्रायः सम्भवतीति केचित् । तासाम् एव मध्ये कस्याश्चित् वैष्णव-स्त्रियस् तत्-समीपात् यम-दूतैर् नेतुम् अशक्यत्वात् तत्-सामीप्य-दूरीकरणार्थं स्वयं यम एवागत इत्य् अन्ये प्राहुः । बालको भूत्वेत्य् अन्येषां तत्र प्रवेशासामर्थ्यात् बाल-भाषितस्य मधुरत्वात् तत्-कर्तृक-तत्त्व-कथनस्यातिविस्मयावहत्वात् तत्त्व-जिघृक्षोत्पादन-समर्थत्वाच् च ॥३६॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tatra* — there; *ha* — certainly; *preta*-*bandhūnām* — of the friends and relatives of the dead King; *āśrutya* — hearing; *paridevitam* — the loud lamentation (so loud that it could be heard from the planet of Yamarāja); *āha* — said; *tān* — unto them (the lamenting queens); *bālakaḥ* — a boy; *bhūtvā* — becoming; *yamaḥ* — Yamarāja, the superintendent of death; *svayam* — personally; *upāgataḥ* — after coming.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**While the queens were lamenting for the dead body of the King, their loud cries were heard even from the abode of Yamarāja. Assuming the body of a boy, Yamarāja personally approached the relatives of the dead body and advised them as follows.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Sometimes the living entity is forced to give up his body and enter another one according to the judgment of Yamarāja. It is difficult, however, for the conditioned soul to enter another body unless the present dead body is annihilated through cremation or some other means. The living being has attachment for the present body and does not want to enter another, and thus in the interim he remains a ghost. If a living being who has already left his body has been pious, Yamarāja, just to give him relief, will give him another body. Since the living being in the body of the King had some attachment to his body, he was hovering as a ghost, and therefore Yamarāja, as a special consideration, approached the lamenting relatives to instruct them personally. Yamarāja approached them as a child because a child is not restricted but is granted admittance anywhere, even to the palace of a king. Besides this, the child was speaking philosophy. People are very much interested in hearing philosophy when it is spoken by a child.
+</details>
 </details>
 </details>
 
@@ -2046,8 +2701,6 @@ When taking possession of their dead husband, they thus poured out their wailing
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2079,14 +2732,6 @@ _________________
 यमराजनु हेळिदनु — आहा! इदेनिदु! वयस्सिनल्लि इष्टु दॊड्डवरागि लोकदल्लि जनर बदुकु-सावुगळन्नु दिननित्यवू नोडुत्तिद्दरू इवरु हीगॆ मोहक्कॆ ऒळगागिद्दारल्ल! अरे! ई मनुष्यनु ऎल्लिन्द बन्दिद्दनो अल्लिगॆ हॊरटु होदनु. ई जनरू कूड ऒन्दल्ल ऒन्दु दिन अल्लिगे होगलेबेकु. आदरू हीगेकॆ व्यर्थवागि इष्टु शोकपडुत्तिद्दारॆ? ॥37॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तदेवाह-**अहो** इत्यादिना । अहो इत्याश्चर्ये । किं तत् यद्वयसा मत्तः अधिकानामपि लोकविधिं जन्ममरणादिलोकपरिपाटीं पश्यतामप्यमीषां प्रेतबन्धूनां [^v25]विमोहः विशिष्टो मोह इत्येतत् विमोहमेवाह-यत्र भवि सम्भवः उत्पत्तिः तत्रैव गतं पुनस्तत्रैव लीनं मनुष्यं प्रति स्वयं सधर्माः मृतेन तुल्यं जन्ममरणादिभाजोऽपि अपार्थं मुधा शोचन्ति ॥ ३७ ॥
-
-[^v25]: A,B,T omit विमोहः
-
-</details>
-
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
 
 यत्रोद्भवस् तत्र-गतम् अदर्शनं गतम् ।
@@ -2109,6 +2754,19 @@ _________________
 किं च, स्वयम् अपि स-धर्माः मृतेन सह समानो मृत्यु-लक्षणो धर्मो येषां तथा-भूता अपि ॥३७॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तदेवाह-**अहो** इत्यादिना । अहो इत्याश्चर्ये । किं तत् यद्वयसा मत्तः अधिकानामपि लोकविधिं जन्ममरणादिलोकपरिपाटीं पश्यतामप्यमीषां प्रेतबन्धूनां [^v25]विमोहः विशिष्टो मोह इत्येतत् विमोहमेवाह-यत्र भवि सम्भवः उत्पत्तिः तत्रैव गतं पुनस्तत्रैव लीनं मनुष्यं प्रति स्वयं सधर्माः मृतेन तुल्यं जन्ममरणादिभाजोऽपि अपार्थं मुधा शोचन्ति ॥ ३७ ॥
+
+[^v25]: A,B,T omit विमोहः
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 यत्र यस्माद् अव्यक्तात् । तद् उक्तम् गीतासु—
@@ -2116,6 +2774,35 @@ _________________
 
 > अव्यक्तादीनि भूतानि व्यक्त-मध्यानि भारत ।   
 > अव्यक्त-निधनान्य् एव तत्र का परिदेवना ॥ [गीता २.२८] इति ॥३७॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*yamaḥ* *uvāca* — Śrī Yamarāja said; *aho* — alas; *amīṣām* — of these; *vayasā* — by age; *adhikānām* — of those advanced; *vipaśyatām* — seeing every day; *loka*-*vidhim* — the law of nature (that everyone dies); *vimohaḥ* — the bewilderment; *yatra* — from where; *āgataḥ* — came; *tatra* — there; *gatam* — returned; *manuṣyam* — the man; *svayam* — themselves; *sa*-*dharmāḥ* — similar in nature (prone to die); *api* — although; *śocanti* — they lament; *apārtham* — uselessly.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śrī Yamarāja said: Alas, how amazing it is! These persons, who are older than me, have full experience that hundreds and thousands of living entities have taken birth and died. Thus they should understand that they also are apt to die, yet still they are bewildered. The conditioned soul comes from an unknown place and returns after death to that same unknown place. There is no exception to this rule, which is conducted by material nature. Knowing this, why do they uselessly lament?**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The Lord says in *Bhagavad-gītā* (2.28):
+
+*avyaktādīni bhūtāni  
+vyakta-madhyāni bhārata  
+avyakta-nidhanāny eva  
+tatra kā paridevanā*
+
+“All created beings are unmanifest in their beginning, manifest in their interim state, and unmanifest again when they are annihilated. So what need is there for lamentation?”
+
+Accepting that there are two classes of philosophers, one believing in the existence of the soul and the other not believing in its existence, there is no cause for lamentation in either case. Nonbelievers in the existence of the soul are called atheists by followers of Vedic wisdom. Yet even if for argument’s sake we accept the atheistic theory, there is still no cause for lamentation. Apart from the separate existence of the soul, the material elements remain unmanifested before creation. From this subtle state of unmanifestation comes manifestation, just as from ether, air is generated; from air, fire is generated; from fire, water is generated; and from water, earth becomes manifested. From the earth, many varieties of manifestations take place. For example, a big skyscraper is manifested from the earth. When it is dismantled, the manifestation becomes again unmanifested and remains as atoms in the ultimate stage. The law of conservation of energy remains, but in the course of time things are manifested and unmanifested — that is the difference. Then what cause is there for lamentation, in either manifestation or unmanifestation? Somehow or other, even in the unmanifested stage, things are not lost. Both at the beginning and at the end, all elements remain unmanifested, and this does not make any real material difference.
+
+If we accept the Vedic conclusion as stated in the *Bhagavad-gītā* (*antavanta ime dehāḥ*) that these material bodies are perishable in due course of time (*nityasyoktāḥ śarīriṇaḥ*) but that the soul is eternal, then we must remember always that the body is like a dress; therefore why lament the changing of a dress? The material body has no factual existence in relation to the eternal soul. It is something like a dream. In a dream we may think of flying in the sky or sitting on a chariot as a king, but when we wake up we can see that we are neither in the sky nor seated on the chariot. The Vedic wisdom encourages self-realization on the basis of the nonexistence of the material body. Therefore, in either case, whether one believes in the existence of the soul or one does not believe in the existence of the soul, there is no cause for lamentation for loss of the body.
+
+In the *Mahābhārata* it is said, *adarśanād ihāyātaḥ punaś cādarśanaṁ gataḥ.* This statement could support the theory of the atheistic scientist that the child in the womb of the mother has no life but is simply a lump of matter. To follow this theory, if the lump of matter is aborted by a surgical operation, no life is killed; the body of a child is like a tumor, and if a tumor is operated upon and thrown away, no sin is involved. The same argument could be put forward in regard to the King and his queens. The body of the King was manifested from an unmanifested source, and again it became unmanifested from manifestation. Since the manifestation exists only in the middle — between the two points of unmanifestation — why should one cry for the body manifested in the interim?
+</details>
 </details>
 </details>
 
@@ -2130,8 +2817,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2154,19 +2839,40 @@ Oh! Really blessed we are that abandoned by parents we are not anxious; we are n
 निमगिन्तलू नाने ऎष्टो पालु श्रेष्ठनु. एकॆन्दरॆ, तन्दॆ-तायिगळु तॊरॆदुबिट्टिद्दरू, देहदिन्द दुर्बलनागिद्दरू नानु ऎळ्ळष्टू चिन्तॆपडुत्तिल्ल. तोळवे मुन्ताद क्रूरमृगगळु नन्नन्नु एनू माडलारवु. तायिय गर्भदल्लिद्दाग यारु रक्षिसिद्दनो अवने ई जीवनदल्लियू नन्नन्नु रक्षिसुत्ता इरुत्तानॆ. ॥38॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-न्यूनवयस्का अपि वयमेवाहो धन्याः श्रेष्ठाः, कुतः ? यतः पितृभ्यां मातापितृभ्यां त्यक्ता अपि वयं न विचिन्तयामः चिन्तां न कुर्मः । अबला दुर्बला अपि बाला अपीति वा वृकादिभिरभक्ष्यमाणा वयम्, तत्र हेतुः, यो हि गर्भे रक्षति जन्मनः पश्चादपि स एव हि ईश्वरो रक्षिता रक्षिष्यति ॥ ३८ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 अबला दुर्बला अपि वृकादिभिर् अभक्ष्यमाणा वयं न विचिन्तयामः । तत्र हेतुः, यो गर्भे रक्षति स एव सर्वत्र रक्षिता ॥३८॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+न्यूनवयस्का अपि वयमेवाहो धन्याः श्रेष्ठाः, कुतः ? यतः पितृभ्यां मातापितृभ्यां त्यक्ता अपि वयं न विचिन्तयामः चिन्तां न कुर्मः । अबला दुर्बला अपि बाला अपीति वा वृकादिभिरभक्ष्यमाणा वयम्, तत्र हेतुः, यो हि गर्भे रक्षति जन्मनः पश्चादपि स एव हि ईश्वरो रक्षिता रक्षिष्यति ॥ ३८ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 अस्माकम् अत्यल्प-वयसाम् अपि यो विवेकः सोऽप्य् एषां नास्तीति साश्चर्यम् आह—अहो इति ॥३८॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*aho* — alas; *vayam* — we; *dhanya*-*tamāḥ* — most fortunate; *yat* — because; *atra* — at the present moment; *tyaktāḥ* — left alone, without protection; *pitṛbhyām* — by both father and mother; *na* — not; *vicintayāmaḥ* — worry; *abhakṣyamāṇāḥ* — not being eaten; *abalāḥ* — very weak; *vṛka*-*ādibhiḥ* — by tigers and other ferocious animals; *saḥ* — He (the Supreme Personality of Godhead); *rakṣitā* — will protect; *rakṣati* — has protected; *yaḥ* — who; *hi* — indeed; *garbhe* — within the womb.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**It is wonderful that these elderly women do not have a higher sense of life than we do. Indeed, we are most fortunate, for although we are children and have been left to struggle in material life, unprotected by father and mother, and although we are very weak, we have not been vanquished or eaten by ferocious animals. Thus we have a firm belief that the Supreme Personality of Godhead, who has given us protection even in the womb of the mother, will protect us everywhere.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+As stated in *Bhagavad-gītā* (18.61), *īśvaraḥ sarva-bhūtānāṁ hṛd-deśe ’rjuna tiṣṭhati:* the Lord is present in the core of everyone’s heart. Thus the Lord gives protection to everyone and gives the different types of bodies the living entity wants to enjoy. Everything is done by the order of the Supreme Personality of Godhead. Therefore one should not lament the birth and death of a living being, which have been arranged by the Supreme Lord. Lord Kṛṣṇa says in *Bhagavad-gītā* (15.15), *sarvasya cāhaṁ hṛdi sanniviṣṭo mattaḥ smṛtir jñānam apohanaṁ ca:* “I am seated in everyone’s heart, and from Me come remembrance, knowledge and forgetfulness.” One must act according to the direction of the Lord within the heart, but because the conditioned soul wants to act independently, the Lord gives him the facility to act and experience the reactions. The Lord says, *sarva-dharmān parityajya mām ekaṁ śaraṇaṁ vraja:* “Give up all other duties and simply surrender unto Me.” One who does not abide by the orders of the Supreme Personality of Godhead is given the facility to enjoy this material world. Instead of restricting him, the Lord gives the conditioned soul the opportunity to enjoy so that by mature experience, after many, many births (*bahūnāṁ janmanām ante*), he will understand that surrender to the lotus feet of Vāsudeva is the only duty of all living beings.
+</details>
 </details>
 </details>
 
@@ -2181,8 +2887,6 @@ Oh! Really blessed we are that abandoned by parents we are not anxious; we are n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2207,15 +2911,25 @@ To the undecaying Lord who at His will creates this, who alone protects it and a
 देवियरे! तन्न इच्छामात्रदिन्द ई जगत्तन्नु रचिसि, रक्षिसि, लयगॊळिसुव परमेश्वरनिगॆ ई जगत्तु ऒन्दु आटद बॊम्बॆयन्तॆ इदॆ. ई चराचर जगत्तन्नु निग्रहिसलिक्कू, अनुग्रहिसलिक्कू अवनॊब्बने समर्थनु. ॥39॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-कोऽसौ रक्षिता ? तत्राह-**य** इति । य ईश्वरः स्वेच्छयैव न तु कर्मणा इदं कृत्स्नं जगत्सृजति, तर्हि सोप्यस्मदादिवत्किं जन्ममरणादिभाक् ? नेत्याह-अव्ययः अपक्षयादिविकाररहितः कर्मायत्तप्राकृतदेहरहित इत्यर्थः । यश्च स्वेन सृष्टं जगद्रक्षति यश्च स्वेन रक्षितं जगत्पुनरवलुम्पते संहरति तर्ह्येवंविध ईश्वरः कर्मवश्य इवेत्थं किमर्थ करोति ? तत्राह-हे अबलाः । तस्यैवं जगदुत्पत्यादिकर्तुरीशितुरीश्वरस्यान्तरात्मतया अवस्थितस्य चराचरात्मकमिदं जगत् क्रीडनं क्रीडापरिकरं जगद्व्यापारस्तस्य क्रीडारूप इति भावः । अत एव निग्रहसङ्ग्रहयोः निग्रहानुग्रहयोः प्रभुः समर्थः ॥ ३९ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 ननु तस्य रक्षणे किं प्रयोजनं न किञ्चिद् अपि, किन्तु क्रीडैव केवलम् इत्य् आह—य इति । य ईशः इदं विश्वं सृजति रक्षत्य् अवलुम्पते संहरति च । भो अबलाः ! तस्येशितुश् चराचरं क्रीडा-साधनम् आहुः—अतः स एव निग्रहे संहारे सङ्ग्रहे पालने च प्रभुः ॥३९॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+य इति ॥ हे अबलाः ! यः अव्ययः ईशः स्वेच्छयैवेदं विश्वं सृजति य एव विश्वं रक्षति यश्च विश्वमवलुम्पते उपसंहरति तस्येशितुरिदं चराचरं क्रीडनं क्रीडासाधनं तत्त्वविद आहुरिति । अतः स एव प्राणिनां निग्रहे संहारे संग्रहे पालने च प्रभुः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+कोऽसौ रक्षिता ? तत्राह-**य** इति । य ईश्वरः स्वेच्छयैव न तु कर्मणा इदं कृत्स्नं जगत्सृजति, तर्हि सोप्यस्मदादिवत्किं जन्ममरणादिभाक् ? नेत्याह-अव्ययः अपक्षयादिविकाररहितः कर्मायत्तप्राकृतदेहरहित इत्यर्थः । यश्च स्वेन सृष्टं जगद्रक्षति यश्च स्वेन रक्षितं जगत्पुनरवलुम्पते संहरति तर्ह्येवंविध ईश्वरः कर्मवश्य इवेत्थं किमर्थ करोति ? तत्राह-हे अबलाः । तस्यैवं जगदुत्पत्यादिकर्तुरीशितुरीश्वरस्यान्तरात्मतया अवस्थितस्य चराचरात्मकमिदं जगत् क्रीडनं क्रीडापरिकरं जगद्व्यापारस्तस्य क्रीडारूप इति भावः । अत एव निग्रहसङ्ग्रहयोः निग्रहानुग्रहयोः प्रभुः समर्थः ॥ ३९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
@@ -2226,9 +2940,20 @@ To the undecaying Lord who at His will creates this, who alone protects it and a
 नन्व् एवं सृज्यादिकं किम्-अर्थं करोति ? तत्राह—अबलाः । चराचरं तस्य क्रीडनम् एवाहुः । निग्रहे संहारे, सङ्ग्रहे पालने च स एव प्रभव-शीलः ॥३९॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-य इति ॥ हे अबलाः ! यः अव्ययः ईशः स्वेच्छयैवेदं विश्वं सृजति य एव विश्वं रक्षति यश्च विश्वमवलुम्पते उपसंहरति तस्येशितुरिदं चराचरं क्रीडनं क्रीडासाधनं तत्त्वविद आहुरिति । अतः स एव प्राणिनां निग्रहे संहारे संग्रहे पालने च प्रभुः ।
+*yaḥ* — who; *icchayā* — by His will (without being forced by anyone); *īśaḥ* — the supreme controller; *sṛjati* — creates; *idam* — this (material world); *avyayaḥ* — remaining as He is (not having lost His own existence because of having created so many material manifestations); *yaḥ* — who; *eva* — indeed; *rakṣati* — maintains; *avalumpate* — annihilates; *ca* — also; *yaḥ* — who; *tasya* — of Him; *abalāḥ* — O poor women; *krīḍanam* — the playing; *āhuḥ* — they say; *īśituḥ* — of the Supreme Personality of Godhead; *cara*-*acaram* — moving and not moving; *nigraha* — in destruction; *saṅgrahe* — or in protection; *prabhuḥ* — fully able.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The boy addressed the women: O weak women! Only by the will of the Supreme Personality of Godhead, who is never diminished, is the entire world created, maintained and again annihilated. This is the verdict of the Vedic knowledge. This material creation, consisting of the moving and nonmoving, is exactly like His plaything. Being the Supreme Lord, He is completely competent to destroy and protect.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+In this regard the queens might argue, “If our husband was protected by the Supreme Personality of Godhead when in the womb, why has he not been given protection now?” To this question the answer is, *ya icchayeśaḥ sṛjatīdam avyayo ya eva rakṣaty avalumpate ca yaḥ.* One cannot argue with the activities of the Supreme Personality of Godhead. The Lord is always free, and therefore He can protect and can also annihilate. He is not our order carrier; whatever He likes He will do. Therefore He is the Supreme Lord. The Lord does not create this material world at anyone’s request, and therefore He can annihilate everything merely by His will. That is His supremacy. If one argues, “Why does He act in this way?” the answer is that He can do so because He is supreme. No one can question His activities. If one argues, “What is the purpose of this sinful creation and annihilation?” the answer is that to prove His omnipotence He can do anything, and no one can question Him. If He were answerable to us concerning why He does something and why He does not, His supremacy would be curtailed.
+</details>
 </details>
 </details>
 
@@ -2243,8 +2968,6 @@ To the undecaying Lord who at His will creates this, who alone protects it and a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2276,24 +2999,45 @@ _________________
 अदृष्टवु अनुकूलवागिद्दरॆ रस्तॆयल्लि कळॆदुहोद वस्तुवू हागॆये बिद्दिरुत्तदॆ. आदरॆ अदे अदृष्टवु प्रतिकूलवादरॆ मनॆयॊळगॆ पॆट्टिगॆयॊळगॆ जोपानवागि इट्टिरुव वस्तुवू कळॆदु होगुवुदु. जीवियु यार आसरॆयिल्लदॆये दैवद दयादृष्टियिन्द काडिनल्लियू अनेक दिनगळवरॆगॆ बदुकिर बल्लनु. आदरॆ दैववु विपरीतवादाग मनॆयल्लि सुरक्षितनागिद्दरू सत्तु होगुत्तानॆ. ॥40॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-प्रभुत्वमेवान्वयव्यतिरेकाभ्यां दर्शयति **पथीति** । यथा पथिच्युतं विस्रस्तमपि दिष्टेन दैवेन ईश्वरेण रक्षितमनुगृहीतं सत् तिष्ठति पुनर्लब्धं भवतीत्यर्थः । गृहे स्थितमपि तेन दिष्टेन विहतं सद्विनश्यति । एवमरण्ये अनाथः रक्षकान्तररहितोऽपि तेन दिष्टेन ईक्षितो जीवति तत्सङ्कल्पेन जीवति । गृहे गुप्तोऽप्यस्य हतो अनेनोपेक्षितो न जीवति किन्तु विनश्यत्येव ॥ ४० ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 प्रभुत्वम् एवान्वय-व्यतिरेकाभ्यां दर्शयति—पथीति । दिष्टेन दैवेन ईश्वरेण रक्षितं तेनेश्वरेण विहतम् उपेक्षितम् । अस्य हतस् तेनोपेक्षितः ॥४०॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+पथीति ॥ पथि जनसङ्घदृष्टिपातसंभवस्थलेऽपि मार्गे च्युतं वस्तु यदि दिष्टेन दैवेन परमेश्वरेण रक्षितं तदा तत्रैव तिष्ठति कस्यापि दृष्टिविषयो न भवति । केनापि नापह्नियते पुनरन्वेषणसमये स्वामिना लभ्यते च । तद्विहतं तेनेश्वरैण प्राणिदुरदृष्टानुसारेण तिरोहितं भवत्विति चिन्तितं चेत्तदा गृहेऽलक्ष्यस्थाने स्थितं सुगुप्तमपि यत्नतः पाल्यमानमपि विनश्यति अदृष्टं भवति स्वामिना न लभ्यते । मात्रा व्यभिचारिण्या व्यभिचारप्राकट्यभिया वने प्रक्षिप्तः अत एवानाथः रक्षकहीनोऽपि तदीक्षितः तेनेश्वरेणायं जीवत्विति कृपादृष्टयेक्षितश्चेत्तदा येन केनाप्युपलभ्य रक्षितो जीवत्येव । अस्य हतः अनेन ईश्वरेणायं म्रियतामिति विचारितश्चेत्तदा गृहेऽपि स्वजनैरौषधमन्त्राद्यनेकोपायैर्गुप्तो रक्षितोऽपि नैव जीवति ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+प्रभुत्वमेवान्वयव्यतिरेकाभ्यां दर्शयति **पथीति** । यथा पथिच्युतं विस्रस्तमपि दिष्टेन दैवेन ईश्वरेण रक्षितमनुगृहीतं सत् तिष्ठति पुनर्लब्धं भवतीत्यर्थः । गृहे स्थितमपि तेन दिष्टेन विहतं सद्विनश्यति । एवमरण्ये अनाथः रक्षकान्तररहितोऽपि तेन दिष्टेन ईक्षितो जीवति तत्सङ्कल्पेन जीवति । गृहे गुप्तोऽप्यस्य हतो अनेनोपेक्षितो न जीवति किन्तु विनश्यत्येव ॥ ४० ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 प्रभुत्वम् एवान्वय-व्यतिरेकाभ्यां दर्शयति—पथीति । दिष्टेन दैवेन ईश्वरेणेत्य् अर्थः । तेनेश्वरेण विहतम्, तेन ईक्षितः अवेक्षितोऽन्येनापि रक्ष्यत इत्य् अर्थः । अस्य हतः अनेनोपेक्षितः, अन्येनापि हन्यत इत्य् अर्थः ॥४०॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-पथीति ॥ पथि जनसङ्घदृष्टिपातसंभवस्थलेऽपि मार्गे च्युतं वस्तु यदि दिष्टेन दैवेन परमेश्वरेण रक्षितं तदा तत्रैव तिष्ठति कस्यापि दृष्टिविषयो न भवति । केनापि नापह्नियते पुनरन्वेषणसमये स्वामिना लभ्यते च । तद्विहतं तेनेश्वरैण प्राणिदुरदृष्टानुसारेण तिरोहितं भवत्विति चिन्तितं चेत्तदा गृहेऽलक्ष्यस्थाने स्थितं सुगुप्तमपि यत्नतः पाल्यमानमपि विनश्यति अदृष्टं भवति स्वामिना न लभ्यते । मात्रा व्यभिचारिण्या व्यभिचारप्राकट्यभिया वने प्रक्षिप्तः अत एवानाथः रक्षकहीनोऽपि तदीक्षितः तेनेश्वरेणायं जीवत्विति कृपादृष्टयेक्षितश्चेत्तदा येन केनाप्युपलभ्य रक्षितो जीवत्येव । अस्य हतः अनेन ईश्वरेणायं म्रियतामिति विचारितश्चेत्तदा गृहेऽपि स्वजनैरौषधमन्त्राद्यनेकोपायैर्गुप्तो रक्षितोऽपि नैव जीवति ।
+*pathi* — on the public road; *cyutam* — some possession dropped; *tiṣṭhati* — it remains; *diṣṭa*-*rakṣitam* — protected by destiny; *gṛhe* — at home; *sthitam* — although situated; *tat*-*vihatam* — struck by the will of the Supreme; *vinaśyati* — it is lost; *jīvati* — remains alive; *anāthaḥ* *api* — although without a protector; *tat*-*īkṣitaḥ* — being protected by the Lord; *vane* — in the forest; *gṛhe* — at home; *abhiguptaḥ* — well hidden and protected; *asya* — of this one; *hataḥ* — struck; *na* — not; *jīvati* — lives.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Sometimes one loses his money on a public street, where everyone can see it, and yet his money is protected by destiny and not seen by others. Thus the man who lost it gets it back. On the other hand, if the Lord does not give protection, even money maintained very securely at home is lost. If the Supreme Lord gives one protection, even though one has no protector and is in the jungle, one remains alive, whereas a person well protected at home by relatives and others sometimes dies, no one being able to protect him.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+These are examples of the supremacy of the Lord. Our plans to protect or annihilate do not act, but whatever He thinks of doing actually happens. The examples given in this regard are practical. Everyone has had such practical experiences, and there are also many other clear examples. For instance, Prahlāda Mahārāja said that a child is certainly dependent on his father and mother, but in spite of their presence, the child is harassed in many ways. Sometimes, in spite of a supply of good medicine and an experienced physician, a patient does not survive. Therefore, since everything is dependent on the free will of the Supreme Personality of Godhead, our only duty is to surrender unto Him and seek His protection.
+</details>
 </details>
 </details>
 
@@ -2308,8 +3052,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2337,11 +3079,6 @@ _________________
 राणियरे! ऎल्ल प्राणिगळ मृत्युवु तम्म पूर्व जन्मगळ कर्मवासनॆगनुसारवागि समयक्कॆ सरियागि आगुत्तदॆ मत्तु अदक्कनुसारवे अवन जन्मवू उण्टागुत्तदॆ. आदरॆ आत्मनु शरीरदिन्द अत्यन्त भिन्ननागिद्दानॆ. अदक्कागि अवनु शरीरद ल्लिद्दरू अवर जन्म-मृत्यु मुन्ताद धर्मगळु आतनन्नु मुट्टलारवु. ॥41॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-किं तर्हि अयमीश्वरोऽपि विषमः ? नेत्याह-**भूतानीति** । सर्वाणि भूतानि देवमनुष्यादीनि तैस्तैः निजयोनिकर्मभिः स्वस्वजातिप्राप्तिनिमित्तकर्मभिः काले निजयोनिकर्मपरिपाककाले भवन्ति पुनस्तत्कर्मक्षयेन भवन्ति देवमनुष्यादिभूतानां भावाभावौ तत्तत्कर्मानुगुणप्रवृत्तेश्वरायत्तौ, इति न तस्य वैषम्यमिति भावः । ननु, मास्तु वैषम्यं तस्यापि तु अन्तरात्मतयाऽवस्थितः स्वानर्थरूपं संसारं स्वयमेवोपपादयन् किमयमज्ञः ? नेत्याह-नेति । तत्र प्रकृतौ देवादिशरीरे जीवान्तरात्मतया स्थितोऽप्यात्मा परमात्मा न बध्यते न संसरतीत्यर्थः । हेति विस्मये । देहे स्थितस्याप्येकस्य न बन्धः अन्यतरस्य तु बन्धः इति विस्मयः, इतरस्य बन्धमेवाह-तस्याः प्रकृतेः गुणैः देवोऽहं स्थूलोऽहं इत्यादिरूपप्रतीतिविषयैः देहगतदेवत्वमनुष्यत्वादिभिः देहात्मभ्रमादिभिरित्यर्थः । अन्यतमो देहेन्द्रियादीनां अन्यतमो जीव इह परमात्मनोऽपीति च बोध्यम् । निबद्ध्यते निबद्धो भवति संसरतीत्यर्थः । यद्वा, गुणैः शब्दादिभिर्विषयैः हेतुभिः तद्भोगहेतुभूतेषु वस्तुषु निबध्यत इत्यर्थः । तद्भोग एव हि तस्य संसृतौ कारणमिति भावः । तथा च श्रुतिः “तयोरन्यः पिप्पलं स्वाद्वत्ति अनश्नन्नन्योऽभिचाकशीति” (मुण्ड. उ. 3-1-1) ॥ ४१ ॥
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१६]: ह्य् आत्मा
@@ -2357,17 +3094,43 @@ _________________
 तद् एवम् आत्मनो जन्म-मरणादिकम् अङ्गी-कृत्येश्वराधीनत्वान् न शोकः कार्य इत्य् उक्तम्, इदानीं तु देहानाम् एव जन्मादि, न त्व् आत्मन इत्य् आह—भूतानीति त्रिभिः । भूतानि देहाः निज-योनिः स्व-कारण-भूतं लिङ्ग-शरीरं तन्-निमित्तैः कर्मभिर् भवन्ति जायन्ते, न भवन्ति नश्यन्ति च । सर्वशो देवादि-देहा अपि । तत्र ह तदा प्रकृतौ देहे स्थितोऽप्य् आत्मा तस्याः प्रकृतेर् गुणैर् देह-धर्मैर् जन्मादिभिर् न निबध्यते न युज्यते । यतोऽन्यतमो देहाद् अत्यन्त-विलक्षणः ॥४१॥
 </details>
 
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-ननु तर्हि तस्मिन् ईश्वरे वैषम्यं प्रसक्तं कस्याप्य् अपेक्षणात् कस्याप्य् उपेक्षणाद् इति तत्राह—भूतानि मनुष्य-पश्व्-आदि-देहाः निज-निज-योनि-कारण-भूतैः कर्मभिस् तैस् तैर् अनेन कर्मणा गौर् भवत्य् अनेन कर्मणा शूकरो भवत्य् एवं शास्त्र-प्रसिद्धैर् भवन्ति उत्पद्यन्ते, न भवन्ति काले नश्यन्ति च । सर्वशः सर्वाण्य् एव तत्र ह स्पष्टं प्रकृतौ देहे स्थितोऽप्य् आत्मा परमात्मा अन्यतमः पृथग्-भूत एवातस् तस्या गुणैर् देह-धर्मैर् जन्मादिभिर् न निबध्यते, केवलं तत्-तत्-कृत-शुभाशुभ-कर्म-फलं स्व-सन्निधान-मात्रेण जीवयतीत्य् एतद् एव तस्यापेक्षणम् उपेक्षणं चेति भावः ॥४१॥
-</details>
-
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 वयं बाला अपि धन्यतमाः विचारसामर्थ्येनैतदपेक्षया कृतार्थाः । यत् यस्माद्रक्षकत्वेनाभिमताभ्यां मातृपितृभ्यामत्र दुःखार्णवे संसारे त्यक्ताः अबलाः दुर्बला अपि वृकादिभिरभक्ष्यमाणा वयम् अपि को वाऽस्मान् रक्षिष्यतीति न विचिन्तयामः । यतः योऽतिसंकटे गर्भे रक्षति स एव सर्वत्र रक्षिता ।  
 भूतानीति ॥ सर्वेशः सर्वाण्येव देवतिर्यङ्नरादिरूपाणि  
 भूतानि शरीराणि निजयोनिः स्वकारणभूतलिङ्गशरीरं तन्निमित्तैः कर्मभिः कस्मिंश्चित्काले भवन्ति जायन्ते कर्मसमाप्तौ च न भवन्ति विनश्यन्ति च । तत्र सर्वप्राणिशरीरे प्रकृतौ प्रकृतिकार्यभूते स्थितोऽपि तत्राप्यम् आत्मा तस्याः प्रकृतेर्गुणैर्देहधर्मैर्जननेभिः न निबध्यते यतोऽन्यतमः देहादत्यन्तविलक्षणः ।  
 ४२ ॥ पृथगवस्थानाभावेऽपि भिन्नत्वे दृष्टान्तः-यथेति ॥ यथाऽनलो दारुतः पृथगवस्थानदशायां प्रतीत्य विषयोऽपि दारुष्ववस्थितो दाहकत्वेन प्रकाशकत्वेन च ततो भिन्न एव ईयते प्रतीयते । यथा च वायुरप्रत्यक्षोऽपि देहगतः प्राणादिरूप उदरनासिकादिचेष्टया भिन्नः स्थित इति प्रतीयते । यथा च नभः सर्वगतमपि न सज्जते कापि सङ्गं न प्राप्नोति तथा पुमान् पुरुषः सर्वेषां गुणानां देहेन्द्रियादीनामाश्रयभूतोऽपि तेभ्वा-
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+किं तर्हि अयमीश्वरोऽपि विषमः ? नेत्याह-**भूतानीति** । सर्वाणि भूतानि देवमनुष्यादीनि तैस्तैः निजयोनिकर्मभिः स्वस्वजातिप्राप्तिनिमित्तकर्मभिः काले निजयोनिकर्मपरिपाककाले भवन्ति पुनस्तत्कर्मक्षयेन भवन्ति देवमनुष्यादिभूतानां भावाभावौ तत्तत्कर्मानुगुणप्रवृत्तेश्वरायत्तौ, इति न तस्य वैषम्यमिति भावः । ननु, मास्तु वैषम्यं तस्यापि तु अन्तरात्मतयाऽवस्थितः स्वानर्थरूपं संसारं स्वयमेवोपपादयन् किमयमज्ञः ? नेत्याह-नेति । तत्र प्रकृतौ देवादिशरीरे जीवान्तरात्मतया स्थितोऽप्यात्मा परमात्मा न बध्यते न संसरतीत्यर्थः । हेति विस्मये । देहे स्थितस्याप्येकस्य न बन्धः अन्यतरस्य तु बन्धः इति विस्मयः, इतरस्य बन्धमेवाह-तस्याः प्रकृतेः गुणैः देवोऽहं स्थूलोऽहं इत्यादिरूपप्रतीतिविषयैः देहगतदेवत्वमनुष्यत्वादिभिः देहात्मभ्रमादिभिरित्यर्थः । अन्यतमो देहेन्द्रियादीनां अन्यतमो जीव इह परमात्मनोऽपीति च बोध्यम् । निबद्ध्यते निबद्धो भवति संसरतीत्यर्थः । यद्वा, गुणैः शब्दादिभिर्विषयैः हेतुभिः तद्भोगहेतुभूतेषु वस्तुषु निबध्यत इत्यर्थः । तद्भोग एव हि तस्य संसृतौ कारणमिति भावः । तथा च श्रुतिः “तयोरन्यः पिप्पलं स्वाद्वत्ति अनश्नन्नन्योऽभिचाकशीति” (मुण्ड. उ. 3-1-1) ॥ ४१ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+ननु तर्हि तस्मिन् ईश्वरे वैषम्यं प्रसक्तं कस्याप्य् अपेक्षणात् कस्याप्य् उपेक्षणाद् इति तत्राह—भूतानि मनुष्य-पश्व्-आदि-देहाः निज-निज-योनि-कारण-भूतैः कर्मभिस् तैस् तैर् अनेन कर्मणा गौर् भवत्य् अनेन कर्मणा शूकरो भवत्य् एवं शास्त्र-प्रसिद्धैर् भवन्ति उत्पद्यन्ते, न भवन्ति काले नश्यन्ति च । सर्वशः सर्वाण्य् एव तत्र ह स्पष्टं प्रकृतौ देहे स्थितोऽप्य् आत्मा परमात्मा अन्यतमः पृथग्-भूत एवातस् तस्या गुणैर् देह-धर्मैर् जन्मादिभिर् न निबध्यते, केवलं तत्-तत्-कृत-शुभाशुभ-कर्म-फलं स्व-सन्निधान-मात्रेण जीवयतीत्य् एतद् एव तस्यापेक्षणम् उपेक्षणं चेति भावः ॥४१॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*bhūtāni* — all the bodies of the living entities; *taiḥ* *taiḥ* — their own respective; *nija*-*yoni* — causing their own bodies; *karmabhiḥ* — by past activities; *bhavanti* — appear; *kāle* — in due course of time; *na* *bhavanti* — disappear; *sarvaśaḥ* — in all respects; *na* — not; *tatra* — there; *ha* — indeed; *ātmā* — the soul; *prakṛtau* — within this material world; *api* — although; *sthitaḥ* — situated; *tasyāḥ* — of her (the material energy); *guṇaiḥ* — by different modes; *anya*-*tamaḥ* — most different; *hi* — indeed; *badhyate* — is bound.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Every conditioned soul receives a different type of body according to his work, and when the engagement is finished the body is finished. Although the spirit soul is situated in subtle and gross material bodies in different forms of life, he is not bound by them, for he is always understood to be completely different from the manifested body.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Here it is very plainly explained that God is not responsible for the living entity’s accepting different types of bodies. One has to accept a body according to the laws of nature and one’s own *karma.* Therefore the Vedic injunction is that a person engaged in material activities should be given directions by which he can intelligently apply his activities to the service of the Lord to become free from the material bondage of repeated birth and death (*sva-karmaṇā tam abhyarcya siddhiṁ vindati mānavaḥ*). The Lord is always ready to give directions. Indeed, His directions are elaborately given in *Bhagavad-gītā.* If we take advantage of these directions, then in spite of our being conditioned by the laws of material nature, we shall become free to attain our original constitution (*mām eva ye prapadyante māyām etāṁ taranti te*). We should have firm faith that the Lord is supreme and that if we surrender to Him, He will take charge of us and indicate how we can get out of material life and return home, back to Godhead. Without such surrender, one is obliged to accept a certain type of body according to his *karma,* sometimes as an animal, sometimes a demigod and so on. Although the body is obtained and lost in due course of time, the spirit soul does not actually mix with the body, but is subjugated by the particular modes of nature with which he is sinfully associated. Spiritual education changes one’s consciousness so that one simply carries out the orders of the Supreme Lord and becomes free from the influence of the modes of material nature.
+</details>
 </details>
 </details>
 
@@ -2382,8 +3145,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2413,6 +3174,18 @@ _________________
 मनुष्यनु तन्न मनॆयन्नु तन्निन्द बेरॆ वस्तुवॆन्दू, ऒन्दु मण्णिन पदार्थवॆन्दू तिळियुवन्तॆये ई शरीरवु बेरॆ यागिद्दु, मण्णिनदे आगिदॆ. मोहवशदिन्द अवनु इदन्नु तन्नदॆन्दु तिळिदिरुत्तानॆ. गुळ्ळॆगळे मुन्तादवुगळु नीरिन विकारवु. मडकॆये मुन्तादवु मण्णिन विकारवु. ऒडवॆ मुन्तादवुगळु चिन्नद विकारवु इवु आगाग उण्टागुत्तवॆ, रूपान्तर वागुत्तवॆ हागू नाशवागुत्तवॆ. हागॆये ई मूरर विकारदिन्दले उण्टाद ई शरीरवू कूड आगाग उण्टागुत्ता-कॆडुत्ता इरुत्तदॆ. ॥42॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+नन्व् अहं कृशः स्थूल इत्य्-आदौ वैलक्षण्यं न प्रतीयते ? तत्राह—इदम् इति । इदं शरीरं मोह-जम् अविवेकाद् आत्मत्वेन जातम् । वस्तुतस् तु पृथग् एव । यत ईयते दृश्यते भौतिकं च यथा गृहम् इत्य् अन्वयः । अत्रैवं प्रयोगः, द्रष्टुर् अभौतिकाच् च पुरुषाच् छरीरं भिन्नम् । दृश्यत्वाद् भौतिकत्वाच् च । यथात्यन्ताविवेकिन आत्मत्वेनाभिमतम् अपि गृहं ततः पृथक् तद्वद् इति । भौतिकत्वानुमानं विवृण्वन्न् आत्मनो जन्माद्य्-अभवम् उपसंहरति । यथ औदकैः परमाणुभिर् जातो बुद्-बुदादिर् यथा च पार्थिवैर् जातो घटादिर् यथा च तैजसैर् जातः कुण्डलादिर् विनश्यति तथा तैर् एव त्रि-विधैः परमाणुभिर् जातो जनो देह एव विकृतः परिणतः सन्विनश्यति । न त्व् आत्मेत्य् अर्थः ॥४२॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+ननु अहं कृशः स्थूल इत्यादि कथं प्रतीयते- इदमिति ॥ इदं देवमनुष्यादिशरीरं पुरुषस्य जीवस्य मोहजमविवेकादात्मत्वेन ज्ञातं तच्च भौतिकम् अतः शरीरं जीवात्पृथगीयते अनुमीयते । यथा गृहं गृहस्वामिनः पृथक् दृश्यते तथेत्यर्थः । तथा च प्रयोगः । अहहित्यात्मत्वेनाभिमतमपि शरीरं द्रष्टुरभौतिकान्च पुरुषाद्भिन्नं दृश्यत्वात् भौतिकत्वाच्च यथायतन्तावि हुर्तिन्ग् विवेकिन आत्मत्वेनाभिमतमपि गृहं ततः गृहात् गृही पृथक् तद्वदिति विनाशित्वात् अपि देहः आत्मनः पृथक् इत्याह । यथेति । यथा औदकैः परमाणुभिः जातो बुद्धदादिर्यथा च पार्थिवैर्जातो घटादिः यथा च तैजसैर्जातः कुण्डलादिर्विनश्यति तथा तैरेव त्रिविधैः परमाणुभिरुपादानभूतैः कालेन निमित्तेन जातो जनो देहो विकृतः कालेनैव परिणतः सन् विनश्यति न त्वात्मेत्यन्वयः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 एवं सर्वभूतानां उत्पत्तिलयादेः तत्तत्कर्मानुगणप्रवृत्तेश्वरायत्तत्वात् न शोकः कार्य इत्यभिधाय इदानीं देहस्य विनाशस्वभावत्वादात्मनस्तु तद्विपरीतरूपत्वादुभावपि न शोकविषयाविति वक्तुं तावद्देहात्मनोः परस्पर वैलक्षण्यमाह-**इदमिति** द्वाभ्याम् । इदं परिदृश्यमानं राजादिशरीरं पुरुषस्य जीवस्य मोहजमविद्यासञ्चितकर्मकृतं पुरुषस्य मोहजं इदं शरीरम् इति व्यतिरेकनिर्देशेन देहात्मनोः परस्परभेदो दर्शितः । तत्र देहस्य अनात्मत्वं दृष्टान्तेनाह- यथा गृहं गृहिणः पृथक् भिन्नं तथा भौतिकं भूतसंघातपरिणाममिदं शरीरमपि पृथक् शरीरिणो भिन्नमीयते अवगम्यत इत्यर्थः । यथा गृहस्य गृहिस्वरूपत्वमत्यन्तासम्भावितं तद्वत् देहस्य देहिस्वरूपत्वमिति दृष्टान्ताभिप्रायः । एवं गृहदृष्टान्तेन जीवाद्देहस्य भेद उक्तः, तेनैव दृष्टान्तेन देहस्य विनाशिस्वभावत्वं चाह-तथेति । यथा मृत्काष्ठादिविकारात्मकं गृहं कालेन विनश्यति तथा औदकैः पार्थिवैः तैजसैश्चेदं वायवीयाकाशीययोरप्युपलक्षणम् । उदकादीनामंशैः कालेन तत्तद्देवादिजातिप्राप्तिनिमित्तकर्म[^v25]फलपरिपाककालेनेत्यर्थः । जातो जनो देहः जन्मनः पश्चादपि विकृतः बाल्ययौवनस्थविरत्वादिभिः अवस्थाभिः विकारं प्राप्तः पुनः स्वारम्भककर्मविनाशकाले विनश्यति ॥ ४२ ॥
@@ -2420,20 +3193,29 @@ _________________
 [^v25]: W omits फल
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-नन्व् अहं कृशः स्थूल इत्य्-आदौ वैलक्षण्यं न प्रतीयते ? तत्राह—इदम् इति । इदं शरीरं मोह-जम् अविवेकाद् आत्मत्वेन जातम् । वस्तुतस् तु पृथग् एव । यत ईयते दृश्यते भौतिकं च यथा गृहम् इत्य् अन्वयः । अत्रैवं प्रयोगः, द्रष्टुर् अभौतिकाच् च पुरुषाच् छरीरं भिन्नम् । दृश्यत्वाद् भौतिकत्वाच् च । यथात्यन्ताविवेकिन आत्मत्वेनाभिमतम् अपि गृहं ततः पृथक् तद्वद् इति । भौतिकत्वानुमानं विवृण्वन्न् आत्मनो जन्माद्य्-अभवम् उपसंहरति । यथ औदकैः परमाणुभिर् जातो बुद्-बुदादिर् यथा च पार्थिवैर् जातो घटादिर् यथा च तैजसैर् जातः कुण्डलादिर् विनश्यति तथा तैर् एव त्रि-विधैः परमाणुभिर् जातो जनो देह एव विकृतः परिणतः सन्विनश्यति । न त्व् आत्मेत्य् अर्थः ॥४२॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 तस्यान्यतमत्वम् उपपादयति—इदम् इति । मोहजम् पुरुषस्य जीवस्य मोहाद् एव जातम्, अत्रस्थात् परमात्मनः पृथग् एव यथा भौतिकं भित्ति-द्वारादिमद्-गृहं गृहस्थ-पुरुषात् पृथग् ईयते । पार्थक्यं तद् एवोपपादयति—यथा औदकैः परमाणुभिर् बुद्बुदादिः पार्थैवैर् घटादिः तैजसैः कुण्डलादिर् जायते नश्यति च, तथा तैर् एव त्रिविधैः परमाणुभिर् जातो जनो देह एव विकृतः परिणतः सन् विनश्यति, न त्व् आत्मेत्य् अर्थः ॥४२॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-ननु अहं कृशः स्थूल इत्यादि कथं प्रतीयते- इदमिति ॥ इदं देवमनुष्यादिशरीरं पुरुषस्य जीवस्य मोहजमविवेकादात्मत्वेन ज्ञातं तच्च भौतिकम् अतः शरीरं जीवात्पृथगीयते अनुमीयते । यथा गृहं गृहस्वामिनः पृथक् दृश्यते तथेत्यर्थः । तथा च प्रयोगः । अहहित्यात्मत्वेनाभिमतमपि शरीरं द्रष्टुरभौतिकान्च पुरुषाद्भिन्नं दृश्यत्वात् भौतिकत्वाच्च यथायतन्तावि हुर्तिन्ग् विवेकिन आत्मत्वेनाभिमतमपि गृहं ततः गृहात् गृही पृथक् तद्वदिति विनाशित्वात् अपि देहः आत्मनः पृथक् इत्याह । यथेति । यथा औदकैः परमाणुभिः जातो बुद्धदादिर्यथा च पार्थिवैर्जातो घटादिः यथा च तैजसैर्जातः कुण्डलादिर्विनश्यति तथा तैरेव त्रिविधैः परमाणुभिरुपादानभूतैः कालेन निमित्तेन जातो जनो देहो विकृतः कालेनैव परिणतः सन् विनश्यति न त्वात्मेत्यन्वयः ।
+*idam* — this; *śarīram* — body; *puruṣasya* — of the conditioned soul; *moha*-*jam* — born of ignorance; *yathā* — just as; *pṛthak* — separate; *bhautikam* — material; *īyate* — is seen; *gṛham* — a house; *yathā* — just as; *udakaiḥ* — with water; *pārthiva* — with earth; *taijasaiḥ* — and with fire; *janaḥ* — the conditioned soul; *kālena* — in due course of time; *jātaḥ* — born; *vikṛtaḥ* — transformed; *vinaśyati* — is vanquished.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Just as a householder, although different from the identity of his house, thinks his house to be identical with him, so the conditioned soul, due to ignorance, accepts the body to be himself, although the body is actually different from the soul. This body is obtained through a combination of portions of earth, water and fire, and when the earth, water and fire are transformed in the course of time, the body is vanquished. The soul has nothing to do with this creation and dissolution of the body.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+We transmigrate from one body to another in bodies that are products of our illusion, but as spirit souls we always exist separately from material, conditional life. The example given here is that a house or car is always different from its owner, but because of attachment the conditioned soul thinks it to be identical with him. A car or house is actually made of material elements; as long as the material elements combine together properly, the car or house exists, and when they are disassembled the house or the car is disassembled. The spirit soul, however, always remains as he is.
+</details>
 </details>
 </details>
 
@@ -2448,8 +3230,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2475,18 +3255,6 @@ Just as fire in the fuel is seen to differ from it, the breath in the body remai
 कट्टिगॆयल्लि अडगिरुव व्यापक अग्नियु स्पष्टवागि अदरिन्द बेरॆये आगिदॆ. शरीरदल्लिद्दरू वायुविगॆ अदरॊन्दिगॆ याव सम्बन्धवू इल्ल. आकाशवु ऎल्लकडॆ ऒन्दे रीतियिन्द इद्दरू यार गुण-दोषगळिन्दलू लिप्तवागुवुदिल्ल. हागॆये समस्त देहेन्द्रियगळल्लि इरुत्तिरुव मत्तु अवुगळ आश्रयनाद आत्मनू कूड अवुगळिन्द बेरॆयागि निर्लिप्तने आगिद्दानॆ. ॥43॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-अथात्मनो देहाद्भेदं सदृष्टान्तमाह-**यथेति** । यथाऽनलोऽग्निर्दारुषु स्थितो भिन्न ईयते दारुगतहस्वत्वदीर्घत्वकुटिलत्वादिधर्मरहितस्तेभ्ये भिन्न एव दृश्यते । यथा च देहगतोऽप्यनिलः ततः पृथगेव दृश्यते यथा च नभः [^v26]सर्वगतं सर्वत्र व्याप्तमपि न सज्जते सर्वगतधर्मैः न सम्बध्नाति तथा सर्वगुणाश्रयः सत्त्वादिसर्वगुण परिणामरूपदेहेन्द्रियाश्रयोऽपि पुमान् जीवः परः गुणेभ्यः [^v27]परः देहाद्भिन्नः [^v28]इत्यर्थः । देहगतजन्ममरणादिभिः अविकृतस्तस्माद्विलक्षणत्वेनावतिष्ठत इत्यर्थः । अविभागेनावस्थितस्याऽपि तद्गतधर्मस्पर्शे आद्यं निदर्शनं, विजातीयस्यापि सहावस्थाने द्वितीयं तृतीयं तु तदवस्थानेऽपि पुनस्तद्वतधर्मास्पर्श इति भेदः ॥ ४३ ॥
-
-[^v26]: A,B,T omit सर्वगतं
-
-[^v27]: A,B,T omit परः
-
-[^v28]: A,B,T omit इत्यर्थः
-
-</details>
-
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
 
 देह-दारु-गतौ प्राण-वह्नी सर्व-गतं नभः ।
@@ -2501,9 +3269,42 @@ Just as fire in the fuel is seen to differ from it, the breath in the body remai
 पृथग् अवस्थानाभावेऽपि भिन्नत्वे दृष्टान्त-द्वयम् आह—यथेति । यथाऽनलो दारुष्व् अवस्थितोऽपि दाहकत्वेन प्रकाशकत्वेन भिन्न एव प्रतीयते । यथा च देह-गतोऽप्य् अनिलो मुख-नासिकादिषु पृथक् स्थित एव प्रतीयते । देह-स्थत्वेऽप्य् आत्मनस् तद्-धर्म-योगाभावे दृष्टान्तम् आह—यथा नभो न सज्जते क्वापि सङ्गं न प्राप्नोति तथा पुमान् अपि सर्वेषां गुणानां देहेन्द्रियादीनाम् आश्रयस् तेष्व् आश्रितो वा परः पृथग् एवेत्य् अर्थः ॥४३॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+अथात्मनो देहाद्भेदं सदृष्टान्तमाह-**यथेति** । यथाऽनलोऽग्निर्दारुषु स्थितो भिन्न ईयते दारुगतहस्वत्वदीर्घत्वकुटिलत्वादिधर्मरहितस्तेभ्ये भिन्न एव दृश्यते । यथा च देहगतोऽप्यनिलः ततः पृथगेव दृश्यते यथा च नभः [^v26]सर्वगतं सर्वत्र व्याप्तमपि न सज्जते सर्वगतधर्मैः न सम्बध्नाति तथा सर्वगुणाश्रयः सत्त्वादिसर्वगुण परिणामरूपदेहेन्द्रियाश्रयोऽपि पुमान् जीवः परः गुणेभ्यः [^v27]परः देहाद्भिन्नः [^v28]इत्यर्थः । देहगतजन्ममरणादिभिः अविकृतस्तस्माद्विलक्षणत्वेनावतिष्ठत इत्यर्थः । अविभागेनावस्थितस्याऽपि तद्गतधर्मस्पर्शे आद्यं निदर्शनं, विजातीयस्यापि सहावस्थाने द्वितीयं तृतीयं तु तदवस्थानेऽपि पुनस्तद्वतधर्मास्पर्श इति भेदः ॥ ४३ ॥
+
+[^v26]: A,B,T omit सर्वगतं
+
+[^v27]: A,B,T omit परः
+
+[^v28]: A,B,T omit इत्यर्थः
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 पृथग् अवस्थानाभावेऽपि भिन्नत्वे दृष्टान्तम् आह—यथानलो दारुष्व् अवस्थितोऽपि दाहकत्वेन प्रकाशकत्वेन भिन्न एव प्रतीयते । यथा च देह-गतोऽनिलो नासिकादिषु पृथक् स्थितोऽपि प्रतीयते । देह-स्थत्वेऽप्य् आत्मनस् तद्-धर्म-योगाभावे दृष्टान्तम् आह—यथा नभो न सज्जते क्वापि सङ्गं न प्राप्नोति, तथा पुमान् अपि सर्वेषां गुणानां देहेन्द्रियादीनाम् आश्रयः, तेष्व् आश्रितो वा परः पृथग् एवेत्य् अर्थः। अतस् तेन परमेश्वरेणापेक्षितम् इमं स्व-कर्म-वशात् मृतं पतिं कथं नेक्षध्वे इति भावः॥४३॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yathā* — just as; *analaḥ* — the fire; *dāruṣu* — in wood; *bhinnaḥ* — separate; *īyate* — is perceived; *yathā* — just as; *anilaḥ* — the air; *deha*-*gataḥ* — within the body; *pṛthak* — separate; *sthitaḥ* — situated; *yathā* — just as; *nabhaḥ* — the sky; *sarva*-*gatam* — all-pervading; *na* — not; *sajjate* — mix; *tathā* — similarly; *pumān* — the living entity; *sarva*-*guṇa*-*āśrayaḥ* — although now the shelter of the modes of material nature; *paraḥ* — transcendental to material contamination.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**As fire, although situated in wood, is perceived to be different from the wood, as air, although situated within the mouth and nostrils, is perceived to be separate, and as the sky, although all-pervading, never mixes with anything, so the living entity, although now encaged within the material body, of which it is the source, is separate from it.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+In *Bhagavad-gītā* the Supreme Personality of Godhead has explained that the material energy and spiritual energy both emanate from Him. The material energy is described as *me bhinnā prakṛtir aṣṭadhā,* the eight separated energies of the Lord. But although the eight gross and subtle material energies — namely, earth, water, fire, air, ether, mind, intelligence and false ego — are stated to be *bhinnā,* separate from the Lord, actually they are not. As fire appears separate from wood and as the air flowing through the nostrils and mouth of the body appear separate from the body, so the Paramātmā, the Supreme Personality of Godhead, appears separate from the living being but is actually separate and not separate simultaneously. This is the philosophy of *acintya-bhedābheda-tattva* propounded by Śrī Caitanya Mahāprabhu. According to the reactions of *karma,* the living being appears separate from the Supreme Personality of Godhead, but actually he is very intimately related with the Lord. Consequently, even though we now seem neglected by the Lord, He is actually always alert to our activities. Under all circumstances, therefore, we should simply depend on the supremacy of the Supreme Personality of Godhead and thus revive our intimate relationship with Him. We must depend upon the authority and control of the Supreme Personality of Godhead.
+</details>
 </details>
 </details>
 
@@ -2516,8 +3317,6 @@ Just as fire in the fuel is seen to differ from it, the breath in the body remai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2543,24 +3342,45 @@ _________________
 मूर्खरे! यारिगागि नीवॆल्लरू शोक माडुत्तिरुविरो आ सुयज्ञवॆम्ब शरीरवादरो निम्म मुन्दॆये बिद्दिदॆ. नीवॆल्लरू नोडुत्ता इद्दीरि. इदरल्लि याव केळुववनु मत्तु माताडु ववनु इद्दनो अवनादरो ऎन्दिगू यारिगू काणुत्तिरलिल्ल. मत्तॆ इन्दू कूड काणिसि कॊळ्ळुवुदिल्ल. हागादरॆ शोकवेकॆ? ॥44॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं देहात्मनोः परस्परविलक्षणस्वरूपयोरभिहितयोरप्यतीव देहात्मभ्रान्त्याऽनुशोचतां शोकमपनेतुं कः शोकविषय इत्याशङ्क्य प्रतिक्षिपति-**सुयज्ञ** इति । हे मूढ ! भवत्पक्षे यमनुशोचथ सोऽयं सुयज्ञः शेते युष्माभिः शोच्यः सुयज्ञः शेते विद्यत एव किमर्थं शोक इति भावः । ननु, भवत्पक्षे शयान एव हि सुयज्ञ इति शङ्कार्थस्तत्प्रतिक्षिपति-य इति । यः श्रोता भवद्विलापश्रवणक्षमो यश्चानुवक्ता प्रतिवचनक्षमश्च स इह कर्हिचिदपि चिरं सुसूक्ष्मं निरीक्षमाणोऽपि न दृश्यते शयानो देह एव सुयज्ञश्चेद्भवद्विलपितं किमिति न शृणोति न प्रति वक्तीत्यर्थः ॥ ४४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 किं च, हे मूढाः ! यम् अनुशोचथ, सोऽयं युष्मद्-भर्ता सुयज्ञः शेते । किम् इति शोचथ । नन्व् एताव् अन्तं कालम् असौ शृणोत्य् अनन्तरं प्रतिवक्ति च । इदानीं तस्यादर्शनान् मृत इति शोचामेति चेत्, स तु शोच्यो न भवति । प्राग् अपि तस्यादर्शनाद् इत्य् आह—यः श्रोतेति ॥४४॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+सुयज्ञ इति ॥ हे मूढाः ! यमनुशोचथ स सुयज्ञोऽयं ननु शेत एव न त्वन्यत्र गतोऽतः किमनुशोचथ । नन्वतः प्रागसौ शृणोति उच्चरयति स्म च न त्वधुना । ततोऽयं मृत इति शोचाम इति चेत् यस्तु शरीरी पूर्वं श्रोता यश्च अनुवक्ता उत्तरदाता स तु इह लोके कर्हिचिदपि प्रागपि न दृश्येत दृश्यो नासीदेवेत्यर्थः । यस्तु दृश्यो देहः स इदानीमपि दृश्यते । अतः इदानीमपि शोकोऽनुचितः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं देहात्मनोः परस्परविलक्षणस्वरूपयोरभिहितयोरप्यतीव देहात्मभ्रान्त्याऽनुशोचतां शोकमपनेतुं कः शोकविषय इत्याशङ्क्य प्रतिक्षिपति-**सुयज्ञ** इति । हे मूढ ! भवत्पक्षे यमनुशोचथ सोऽयं सुयज्ञः शेते युष्माभिः शोच्यः सुयज्ञः शेते विद्यत एव किमर्थं शोक इति भावः । ननु, भवत्पक्षे शयान एव हि सुयज्ञ इति शङ्कार्थस्तत्प्रतिक्षिपति-य इति । यः श्रोता भवद्विलापश्रवणक्षमो यश्चानुवक्ता प्रतिवचनक्षमश्च स इह कर्हिचिदपि चिरं सुसूक्ष्मं निरीक्षमाणोऽपि न दृश्यते शयानो देह एव सुयज्ञश्चेद्भवद्विलपितं किमिति न शृणोति न प्रति वक्तीत्यर्थः ॥ ४४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 नन्व् अयं राजा सङ्ग्राम-लब्ध-पराजयः सम्प्रति शेते कथम् इमम् उपेक्ष्य निःस्नेहा भवितुं शक्नुमः ? तत्राह—सुयज्ञ इति । नन्व् अस्मद्-विलापम् एतावन्तं कालम् असाव् अशृणोद् अन्ववोचच् च, तत्राह—य इति । कर्हिचित् प्राग् अपि सदृश्यो नासीद् एवेत्य् अर्थः । यस् तु दृश्यः स इदानीम् अपि दृश्यते देह इति भावः ॥४४॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-सुयज्ञ इति ॥ हे मूढाः ! यमनुशोचथ स सुयज्ञोऽयं ननु शेत एव न त्वन्यत्र गतोऽतः किमनुशोचथ । नन्वतः प्रागसौ शृणोति उच्चरयति स्म च न त्वधुना । ततोऽयं मृत इति शोचाम इति चेत् यस्तु शरीरी पूर्वं श्रोता यश्च अनुवक्ता उत्तरदाता स तु इह लोके कर्हिचिदपि प्रागपि न दृश्येत दृश्यो नासीदेवेत्यर्थः । यस्तु दृश्यो देहः स इदानीमपि दृश्यते । अतः इदानीमपि शोकोऽनुचितः ।
+*suyajñaḥ* — the king named Suyajña; *nanu* — indeed; *ayam* — this; *śete* — lies; *mūḍhāḥ* — O foolish people; *yam* — whom; *anuśocatha* — you cry for; *yaḥ* — he who; *śrotā* — the hearer; *yaḥ* — he who; *anuvaktā* — the speaker; *iha* — in this world; *saḥ* — he; *na* — not; *dṛśyeta* — is visible; *karhicit* — at any time.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Yamarāja continued: O lamenters, you are all fools! The person named Suyajña, for whom you lament, is still lying before you and has not gone anywhere. Then what is the cause for your lamentation? Previously he heard you and replied to you, but now, not finding him, you are lamenting. This is contradictory behavior, for you have never actually seen the person within the body who heard you and replied. There is no need for your lamentation, for the body you have always seen is lying here.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+This instruction by Yamarāja in the form of a boy is understandable even for a common man. A common man who considers the body the self is certainly comparable to an animal (*yasyātma-buddhiḥ kuṇape tri-dhātuke … sa eva go-kharaḥ*). But even a common man can understand that after death a person is gone. Although the body is still there, a dead man’s relatives lament that the person has gone away, for a common man sees the body but cannot see the soul. As described in *Bhagavad-gītā,* *dehino ’smin yathā dehe:* the soul, the proprietor of the body, is within. After death, when the breath within the nostrils has stopped, one can understand that the person within the body, who was hearing and replying, has now gone. Therefore, in effect, the common man concludes that actually the spirit soul was different from the body and has now gone away. Thus even a common man, coming to his senses, can know that the real person who was within the body and was hearing and replying was never seen. For that which was never seen, what is the need of lamentation?
+</details>
 </details>
 </details>
 
@@ -2573,8 +3393,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2602,11 +3420,6 @@ _________________
 <details><summary>अनुवाद (कन्नड)</summary>
 
 (‘इदरॊळगॆ मातनाडुत्तिद्दवनु मत्तु केळुत्तिद्दवनु प्राणनु. अवनु इदन्नु बिट्टु होदनु’ ऎन्दु हेळुविरो? अदु सरियल्ल. एकॆन्दरॆ, गाढ निद्रॆय समयदल्लि प्राणनु इद्दरू आतनु मात नाडुवुदिल्ल, केळुवुदू इल्ल.) शरीरदल्लि ऎल्ल इन्द्रियगळ चेष्टॆगळिगू कारणवागिरुव याव महाप्राणवुण्टो, अदु मुख्यवागिद्दरू केळु वुदु मत्तु मातनाडुवुदु आ प्राणवल्ल. एकॆन्दरॆ अदु जडवागिदॆ. देह मत्तु इन्द्रियगळ मूलक ऎल्ल पदार्थगळन्नू दर्शिसुत्तिरुव, ऎल्लदक्कू साक्षियागिरुव याव आत्मवुण्टो अदु शरीर मत्तु प्राण इवॆरडक्किन्तलू बेरॆयादुदु. ॥45॥
-</details>
-
-<details><summary>वीरराघवः</summary>
-
-मुख्यः प्राणोऽपि श्रवणप्रतिवचनक्षमो न स्यात् किम्पुनर्देहो न क्षम इत्याह-**नेति** । मुख्योऽप्यसुः प्राणो वा न श्रोता न भवद्विलपितस्य श्रोता नाऽप्यनुवक्ता किं पुनर्देह इत्यर्थः । ननु श्रोतारं प्रतिवक्तारं प्रत्येवानुशोचाम इत्यत्राह-यस्त्विति । यस्त्विन्द्रियवान् श्रवणप्रतिवचनादिसाधनश्रोत्रवागादीन्द्रिययुक्तः सत्वात्मा इह शरीरे प्राणदेहाभ्यामन्य एवाऽऽसीत् स तु तत् तेभ्यो देहेभ्यः अन्य एव सन्नित्यर्थः ॥ ४५ ॥
 </details>
 
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
@@ -2650,6 +3463,21 @@ _________________
 ननु मुख-नासिका-सञ्चारी प्राणः श्रोता वक्ता च दृष्ट एवेति चेन् नासौ श्रोता वक्ता वा अचेतनत्वाद् इत्य् आह—न श्रोतेति । महान् सर्वेन्द्रिय-चेष्टा-हेतुः, अत एव मुख्यः । प्राणो वै मुख्यः इति श्रुतेः । कस् तर्हि श्रोता वक्ता च ? तत्राह—यस् त्व् इह देहेन्द्रियैस् तत्-तद्-अर्थ-द्रष्टा आत्मा, स तु प्राण-देहाभ्याम् अचेतनाभ्याम् अन्य एव स-चेतनः ॥४५॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+ननु प्राण एव श्रोता वक्ता चेत्याह-नेति ॥ महान् सर्वेन्द्रियप्रवृत्तिहेतुत्वात् अत एव तेषु मुख्यः "प्राणो वै मुख्यः" इति श्रुतेः । असुः प्राणोऽप्यत्र शरीरे न श्रोता नानुवक्ता अचेतनत्वादिति भावः । कस्तर्हि श्रोता वक्ता च तत्राह । इह देहे यस्त्विन्द्रियवान् तत्तदिन्द्रियैस्तत्तदर्थद्रष्टा श्रोता वक्ता आत्मा स तु प्राणदेहयोः प्राणदेहेन्द्रियादिभ्योऽन्य एव चेतनत्वादित्यर्थः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+मुख्यः प्राणोऽपि श्रवणप्रतिवचनक्षमो न स्यात् किम्पुनर्देहो न क्षम इत्याह-**नेति** । मुख्योऽप्यसुः प्राणो वा न श्रोता न भवद्विलपितस्य श्रोता नाऽप्यनुवक्ता किं पुनर्देह इत्यर्थः । ननु श्रोतारं प्रतिवक्तारं प्रत्येवानुशोचाम इत्यत्राह-यस्त्विति । यस्त्विन्द्रियवान् श्रवणप्रतिवचनादिसाधनश्रोत्रवागादीन्द्रिययुक्तः सत्वात्मा इह शरीरे प्राणदेहाभ्यामन्य एवाऽऽसीत् स तु तत् तेभ्यो देहेभ्यः अन्य एव सन्नित्यर्थः ॥ ४५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 भूतेन्द्रियेति । विविधं भवतीति विभूः स्व-तेजसा सर्व-स्वरूपत्वेनोपासितस्य भगवतस् तेजसा अनाद्य्-अविद्या-युक्तस्य पुरुषस्यात्म-वेदनम् स्वतो न सम्भवाद् अन्यस् तत्त्वज्ञो ज्ञानदो भवेत् [भा।पु। ११.२२.१०] इति श्री-भगवद्-वाक्यात् ॥४५॥
@@ -2660,9 +3488,20 @@ _________________
 ननु यावत् प्राणः स्थितस् तावद् एव श्रोतृत्व-वक्ट्र्त्वे दृष्टे, न तु प्राणे गते सतीत्य् अतः प्राण् एव श्रोता वक्तेति तत्राह—नेति । मुख्योऽपि प्राणः वै मुख्यः इति श्रुतेः । महान् सर्वेन्द्रिय-चेष्टा-हेतुर् अपि न श्रोता वक्ता, अचेतनत्वाद् इति भावः । कस् तर्हि श्रोता वक्ता च ? तत्राह—यस् त्व् इह इन्द्रियवान् देहेन्द्रियादिमत्त्वेन प्रतीत आत्मा जीवः, स च प्राण-देहयोः प्राण-देहेन्द्रियादिभ्योऽन्य एव स चेतनः ॥४५॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-ननु प्राण एव श्रोता वक्ता चेत्याह-नेति ॥ महान् सर्वेन्द्रियप्रवृत्तिहेतुत्वात् अत एव तेषु मुख्यः "प्राणो वै मुख्यः" इति श्रुतेः । असुः प्राणोऽप्यत्र शरीरे न श्रोता नानुवक्ता अचेतनत्वादिति भावः । कस्तर्हि श्रोता वक्ता च तत्राह । इह देहे यस्त्विन्द्रियवान् तत्तदिन्द्रियैस्तत्तदर्थद्रष्टा श्रोता वक्ता आत्मा स तु प्राणदेहयोः प्राणदेहेन्द्रियादिभ्योऽन्य एव चेतनत्वादित्यर्थः ।
+*na* — not; *śrotā* — the listener; *na* — not; *anuvaktā* — the speaker; *ayam* — this; *mukhyaḥ* — chief; *api* — although; *atra* — in this body; *mahān* — the great; *asuḥ* — life air; *yaḥ* — he who; *tu* — but; *iha* — in this body; *indriya*-*vān* — possessing all the sense organs; *ātmā* — the soul; *saḥ* — he; *ca* — and; *anyaḥ* — different; *prāṇa*-*dehayoḥ* — from the life air and the material body.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**In the body the most important substance is the life air, but that also is neither the listener nor the speaker. Beyond even the life air, the soul also can do nothing, for the Supersoul is actually the director, in cooperation with the individual soul. The Supersoul conducting the activities of the body is different from the body and living force.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The Supreme Personality of Godhead distinctly says in *Bhagavad-gītā* (15.15), *sarvasya cāhaṁ hṛdi sanniviṣṭo mattaḥ smṛtir jñānam apohanaṁ ca:* “I am seated in everyone’s heart, and from Me come remembrance, knowledge and forgetfulness.” Although the *ātmā,* or soul, is present in every material body (*dehino ’smin yathā dehe*), he is not actually the chief person acting through the senses, mind and so on. The soul can merely act in cooperation with the Supersoul because it is the Supersoul who gives him directions to act or not to act (*mattaḥ smṛtir jñānam apohanaṁ ca*). One cannot act without His sanction, for the Supersoul is *upadraṣṭā* and *anumantā,* the witness and sanctioner. One who studies carefully, under the direction of a bona fide spiritual master, can understand the real knowledge that the Supreme Personality of Godhead is actually the conductor of all the activities of the individual soul, and the controller of their results as well. Although the individual soul possesses the *indriyas,* or senses, he is not actually the proprietor, for the proprietor is the Supersoul. Consequently the Supersoul is called Hṛṣīkeśa, and the individual soul is advised by the direction of the Supersoul to surrender to Him and thus be happy (*sarva-dharmān parityajya mām ekaṁ śaraṇaṁ vraja*). Thus he can become immortal and be transferred to the spiritual kingdom, where he will achieve the highest success of an eternal, blissful life of knowledge. In conclusion, the individual soul is different from the body, senses, living force and the airs within the body, and above him is the Supersoul, who gives the individual soul all facilities. The individual soul who renders everything to the Supersoul lives very happily within the body.
+</details>
 </details>
 </details>
 
@@ -2675,8 +3514,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -2694,24 +3531,54 @@ _________________
 ई आत्मनु व्यापकनागिद्दानॆ, आदरॆ परिच्छिन्ननल्ल. आदरू पञ्चभूत, इन्द्रिय मत्तु मनस्सुगळिन्द कूडिद देव, मनुष्य, पशु, पक्षि इत्यादि उच्च-नीच शरीरगळन्नु धरिसुत्तानॆ मत्तु तन्न विवेकदिन्द मुक्तनू आगुवनु. वास्तववागि अवनु इवॆल्लवुगळिन्द बेरॆये आगिद्दानॆ. ॥46॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-स्वेन तेजसा ज्ञानेनोपलक्षितां भूतैः पृथिव्यादिभिः इन्द्रियैः ज्ञानकर्मोभयेन्द्रियैः मनसा च लिङ्ग्यन्ते लक्ष्यन्ते इति तथा तान् उच्चावचान् उत्कृष्टापकृष्टान् देहान् भजति बिभर्ति उत्सृजति त्यजति च । अपि हीत्यनुभवं प्रमाणयति । इन्द्रियवानात्मा देहत्याग तदुपादानशीलः शयानमिमं देहं त्यक्त्वा गत इति सोऽपि इदानीं न शोच्यत इति भावः ॥ ४६ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 ननु चेतनत्वेऽन्यत्वे च तस्याहं कृशः स्थूलः काणो बधिर इत्य्-आदि-देह-धर्मोपलब्धिः कुतः ? तत्राह—भूतेन्द्रिय-मनोभिर् लिङ्ग्यन्ते लक्ष्यन्त इति तथा तान् देहांस् तेभ्योऽन्य एव भजत्य् अहम् इति मन्यते । तर्हि कथं मोक्षः ? तत्राह—तच् च भजनं स्वेन तेजसा विवेक-बलेनोत्सृजत्य् अपि । हीत्य् अनुभवं प्रमाणयति ॥४६॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+कथं तर्हि कृश इत्यादिदेहधर्मोपाधिस्तत्राह-भूतेति ॥ हि यस्मादयं देहादिभ्योऽन्यस्तस्मादेव भूतेन्द्रियमनोभिर्लिङ्ग्यन्ते लक्ष्यन्त इति तथा तान् उच्चावचान् उत्कृष्टनिकृष्टान् देवतिर्यगादिरूपान् देहान् भजति स्वीकरोति । भोगावसाने उत्सृजति त्यजति च । कदाचित् तच्चापि देहस्वीकारपरित्यागादिसंसरणमपि स्वेन तेजसा विवेकबलेन उत्सृजति हीत्यनुभवं प्रमाणयति ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+स्वेन तेजसा ज्ञानेनोपलक्षितां भूतैः पृथिव्यादिभिः इन्द्रियैः ज्ञानकर्मोभयेन्द्रियैः मनसा च लिङ्ग्यन्ते लक्ष्यन्ते इति तथा तान् उच्चावचान् उत्कृष्टापकृष्टान् देहान् भजति बिभर्ति उत्सृजति त्यजति च । अपि हीत्यनुभवं प्रमाणयति । इन्द्रियवानात्मा देहत्याग तदुपादानशीलः शयानमिमं देहं त्यक्त्वा गत इति सोऽपि इदानीं न शोच्यत इति भावः ॥ ४६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 तर्हि स सम्प्रति कुत्र गत्वा किं करोति ? इति तत्राह—भूतं प्राप्तम् इन्द्रिय-मनो-रूपं लिङ्गं सूक्ष्म-देहो येषु तान् स्थूल-देहान् भजति प्राप्नोति त्यजति च यथेमं देहं प्राप्योदसृजद् इति भावः । किं च, स्वेन तेजसा भाग्य-लब्ध-ज्ञान-बलेन तच् चापि लिङ्ग-देहम् अपि कदाचिद् उत्सृजति ॥४६॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-कथं तर्हि कृश इत्यादिदेहधर्मोपाधिस्तत्राह-भूतेति ॥ हि यस्मादयं देहादिभ्योऽन्यस्तस्मादेव भूतेन्द्रियमनोभिर्लिङ्ग्यन्ते लक्ष्यन्त इति तथा तान् उच्चावचान् उत्कृष्टनिकृष्टान् देवतिर्यगादिरूपान् देहान् भजति स्वीकरोति । भोगावसाने उत्सृजति त्यजति च । कदाचित् तच्चापि देहस्वीकारपरित्यागादिसंसरणमपि स्वेन तेजसा विवेकबलेन उत्सृजति हीत्यनुभवं प्रमाणयति ।
+*bhūta* — by the five material elements; *indriya* — the ten senses; *manaḥ* — and the mind; *liṅgān* — characterized; *dehān* — gross material bodies; *ucca*-*avacān* — high class and low class; *vibhuḥ* — the individual soul, which is the lord of the body and senses; *bhajati* — achieves; *utsṛjati* — gives up; *hi* — indeed; *anyaḥ* — being different; *tat* — that; *ca* — also; *api* — indeed; *svena* — by his own; *tejasā* — power of advanced knowledge.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The five material elements, the ten senses and the mind all combine to form the various parts of the gross and subtle bodies. The living entity comes in contact with his material bodies, whether high or low, and later gives them up by his personal prowess. This strength can be perceived in a living entity’s personal power to possess different types of bodies.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The conditioned soul has knowledge, and if he wants to fully utilize the gross and subtle bodies for his real advancement in life, he can do so. It is therefore said here that by his high intelligence (*svena tejasā*), by the superior power of superior knowledge achieved from the right source — the spiritual master, or *ācārya* — he can give up his conditional life in a material body and return home, back to Godhead. However, if he wants to keep himself in the darkness of this material world, he can do so. The Lord confirms this as follows in *Bhagavad-gītā* (9.25):
+
+*yānti deva-vratā devān  
+pitṝn yānti pitṛ-vratāḥ  
+bhūtāni yānti bhūtejyā  
+yānti mad-yājino ’pi mām*
+
+“Those who worship the demigods will take birth among the demigods; those who worship ghosts and spirits will take birth among such beings; those who worship ancestors go to the ancestors; and those who worship Me will live with Me.”
+
+The human form of body is valuable. One can use this body to go to the higher planetary systems, to Pitṛloka, or he can remain in this lower planetary system, but if one tries he can also return home, back to Godhead. This prowess is given by the Supreme Personality of Godhead as the Supersoul. Therefore the Lord says, *mattaḥ smṛtir jñānam apohanaṁ ca:* “From Me come remembrance, knowledge and forgetfulness.” If one wants to receive real knowledge from the Supreme Personality of Godhead, one can become free from bondage to repeated acceptance of material bodies. If one takes to the devotional service of the Lord and surrenders unto Him, the Lord is prepared to give one directions by which to return home, back to Godhead, but if one foolishly wants to keep himself in darkness, he can continue in a life of material existence.
+</details>
 </details>
 </details>
 
@@ -2724,8 +3591,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2751,11 +3616,6 @@ As long as Atman is beset with the subtle body (i.e., has attachments to it), Ka
 अवनु पञ्चप्राण, पञ्च कर्मेन्द्रिय, पञ्चज्ञानेन्द्रिय, बुद्धि मत्तु मनस्सु ई हदिनेळु तत्त्वगळिन्द उण्टाद लिङ्ग शरीरदॊन्दिगॆ कूडिकॊण्डिरुव तनक कर्मगळिन्द बन्धितवागिरुत्तानॆ. ई बन्धनदिन्दले मायॆयिन्द उण्टागुव मोह मत्तु क्लेशगळु यावागलू अवन बॆन्नुहत्तिरुत्तवॆ. ॥47॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-ननु अस्माकमुपभोग्यमिमं देहमन्तरेणाऽपि हेतुं त्यक्त्वा गत इत्यनुशोचामस्तत्राह-**तावदिति** । यावन्निबन्धनं देहसम्बन्धकारणं कर्म पुण्यापुण्यात्मकं कर्म वर्तते ताल्लिङ्गान्वितः देहेनान्वितो भवति । आत्मा तत एव देहान्वयादेव हेतोः विपर्ययो देहात्मभ्रान्तिः ततः क्लेशः इत्येवंरूपो मायायोगः प्रकृतसम्बन्धरूपसंसृतिरनुवर्तते, अयं भावः- सति देहसम्बन्धनिमित्ते कर्माणि देहेनान्वयः तस्मिंश्च सति ममायं पतिरहमस्य भार्या इत्याद्यात्मको देहात्मभ्रमः । तस्मिंश्च सति क्लेशः तत्र निदानस्य कर्मण एव निवृत्तत्वान्नास्यात्मनः पुनः शयानदेहसम्बन्धस्यैवाभावान्निर्हेतुको व्यर्थश्च शोकः । देहसम्बन्धावहकर्मनिवृत्तिरेव च देहोत्सर्गे हेतुरिति ॥ ४७ ॥
-</details>
-
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
 
 आत्मा परमात्मा । कर्म-बन्धनो जीवः । ततः परमात्मनो विपरीतः ॥४७॥
@@ -2766,11 +3626,6 @@ As long as Atman is beset with the subtle body (i.e., has attachments to it), Ka
 ननु विवेकानन्तरम् अप्य् आहारादि-कर्मसु प्रवृत्तेर् बन्धः स्याद् एवेत्य् अत आह—यावद् इति । यावल् लिङ्ग-शरीरेणान्वितस् तद् अभिमानवान् आत्मा भवति तावद् एव तस्य तत् कर्म निबन्धनं बन्ध-हेतुर् भवति, ततो विपर्ययो देह-धर्म-भाक्त्वं, ततः क्लेशश् चानुवर्तते, न तु लिङ्गाभिमाने निवृत्तेऽपि । यतोऽयं माया-योगो विपर्ययादिः । मायया युज्यत इति तथा । न परमार्थ इत्य् अर्थः ॥४७॥
 </details>
 
-<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-लिङ्ग-देह-त्यागे सत्य् एव कर्म-बन्धान् मुच्यते नान्यथा इत्य् आह—यावद् इति ॥४७॥
-</details>
-
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 श्रितो वा ततः परः पृथगेवेत्यर्थः ।  
@@ -2779,6 +3634,37 @@ As long as Atman is beset with the subtle body (i.e., has attachments to it), Ka
 ४८ ॥ अथेति ॥ अथ तस्माच्छोकस्यानर्थहेतुत्वादित्यर्थः । इह संसारे तद्विदः तत्त्वज्ञाः पण्डिताः नित्यमात्मानमनित्यं देहं वा नैव शोचन्ति । आत्मा तु नित्य एवातो नैव शोकार्य अविनाशित्वात् । देहाद्यस्त्वनित्या नश्वरस्वभावा एव शोचतां शोचद्भिरपि तेषां स्वभावो नश्वरत्वमन्यथा कर्तुं नैव शक्यते इति शोको वृथेति । यद्वा । ननूपदेष्टारोऽपि शोचन्तो दृश्यन्ते तत्राह । नान्यथेति । ज्ञानदार्ढ्याभावात् शोचतां स्वभावो न निवर्त्तते ।  
 ४९ ॥ लुब्धक इति ॥ ईश्वरेण पक्षिणामन्तको नाशको निर्मितः कश्चित् लुब्धको विपिने वने यत्र पक्षिणोऽपश्यत्तत्र तत्र जालं वितत्य विस्तार्य तान् मांसादिभिः प्रलोभयन् विदधे । विशेषेण धृतवानित्यन्वयः । प्रलोभनमिति पाठे प्रलोभनं विदधे कृतवानित्यर्थः ।  
 ५० ॥ कुलिङ्गेति ॥ तत्र वने विचरन् सन् कुलिङ्गः
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+ननु अस्माकमुपभोग्यमिमं देहमन्तरेणाऽपि हेतुं त्यक्त्वा गत इत्यनुशोचामस्तत्राह-**तावदिति** । यावन्निबन्धनं देहसम्बन्धकारणं कर्म पुण्यापुण्यात्मकं कर्म वर्तते ताल्लिङ्गान्वितः देहेनान्वितो भवति । आत्मा तत एव देहान्वयादेव हेतोः विपर्ययो देहात्मभ्रान्तिः ततः क्लेशः इत्येवंरूपो मायायोगः प्रकृतसम्बन्धरूपसंसृतिरनुवर्तते, अयं भावः- सति देहसम्बन्धनिमित्ते कर्माणि देहेनान्वयः तस्मिंश्च सति ममायं पतिरहमस्य भार्या इत्याद्यात्मको देहात्मभ्रमः । तस्मिंश्च सति क्लेशः तत्र निदानस्य कर्मण एव निवृत्तत्वान्नास्यात्मनः पुनः शयानदेहसम्बन्धस्यैवाभावान्निर्हेतुको व्यर्थश्च शोकः । देहसम्बन्धावहकर्मनिवृत्तिरेव च देहोत्सर्गे हेतुरिति ॥ ४७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+लिङ्ग-देह-त्यागे सत्य् एव कर्म-बन्धान् मुच्यते नान्यथा इत्य् आह—यावद् इति ॥४७॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yāvat* — as long as; *liṅga*-*anvitaḥ* — covered by the subtle body; *hi* — indeed; *ātmā* — the soul; *tāvat* — that long; *karma* — of fruitive activities; *nibandhanam* — bondage; *tataḥ* — from that; *viparyayaḥ* — reversal (wrongly thinking the body to be the self); *kleśaḥ* — misery; *māyā*-*yogaḥ* — a strong relationship with the external, illusory energy; *anuvartate* — follows.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**As long as the spirit soul is covered by the subtle body, consisting of the mind, intelligence and false ego, he is bound to the results of his fruitive activities. Because of this covering, the spirit soul is connected with the material energy and must accordingly suffer material conditions and reversals, continually, life after life.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The living entity is bound by the subtle body, consisting of the mind, intelligence and false ego. At the time of death, therefore, the position of the mind becomes the cause for the next body. As confirmed in *Bhagavad-gītā* (8.6), *yaṁ yaṁ vāpi smaran bhāvaṁ tyajaty ante kalevaram:* at the time of death the mind sets the criteria for the spirit soul’s being carried to another type of body. If a living being resists the dictation of the mind and engages the mind in the loving service of the Lord, the mind cannot degrade him. The duty of all human beings, therefore, is to keep the mind always engaged at the lotus feet of the Lord (*sa vai manaḥ kṛṣṇa-padāravindayoḥ*). When the mind is engaged at the lotus feet of Kṛṣṇa, the intelligence is purified, and then the intelligence gets inspiration from the Supersoul (*dadāmi buddhi-yogaṁ tam*). Thus the living entity makes progress toward liberation from material bondage. The individual living soul is subject to the laws of fruitive activity, but the Supersoul, Paramātmā, is not affected by the fruitive activities of the individual soul. As confirmed in the Vedic *Upaniṣad,* the Paramātmā and the *jīvātmā,* who are likened to two birds, are sitting in the body. The *jīvātmā* is enjoying or suffering by eating the fruits of the bodily activities, but the Paramātmā, who is free from such bondage, witnesses and sanctions the activities of the individual soul as the individual soul desires.
+</details>
 </details>
 </details>
 
@@ -2791,8 +3677,6 @@ As long as Atman is beset with the subtle body (i.e., has attachments to it), Ka
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2818,14 +3702,6 @@ It is a false (an ill-founded) attachment (notion) to think the gunas or their e
 प्रकृतिय गुणगळु मत्तु अवुगळिन्द उण्टाद वस्तुगळन्नु परमार्थवॆन्दु तिळियुवुदु अथवा हेळुवुदु व्यर्थवाद दुराग्रहवागिदॆ. मनोरथ, समयद कल्पनॆ मत्तु स्वप्नदल्लि कण्डुबरुव वस्तुगळन्तॆ इन्द्रियगळिन्द ग्रहिसलागुवुदॆल्लवू मिथ्यॆये आगिदॆ. ॥48॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-देहस्योपभोग्यत्वं प्रतिक्षिपति **वितथेति** । अयमभिनिवेशोऽभिमानो वितथो व्यर्थः, देहादेः अपुरुषार्थरूपत्वादिति भावः । कोऽसावभिनिवेशः ? यद्गुणेषु सत्त्वादिगुणपरिणामात्मकेषु देहादिषु तदुपभोग्येषु शब्दादिषु चार्थदृग्वचः प्रयोजनत्वदर्शनवचने इत्येषः देहादिषूपभोग्यत्वज्ञानं तद्व्यवहारश्चेत्यभिमानो व्यर्थः । वैतथ्यमेव दृष्टान्तमुखेन विशदयति-यथेति । यथा मनोरथरूपः स्वाप्नः स्वप्नद्रष्टृकर्मानुगुणमनोवृत्तिरूपः सङ्कल्पविकल्पात्मक स्वप्नानुगुणतयेश्वरसृष्टपदार्थः मृषा अनित्यः स्वप्नकालमात्रावस्थायी तथा सर्वमैन्द्रियिकं बाह्येन्द्रियविषयं शब्दादिकमपि मृषा अनित्यः अनित्यत्वादपुरुषार्थः स्वप्नद्रष्ट्रेकानुभाव्यतत्कालमात्रावस्थायिपदार्थसृष्टिनिमित्तकर्मानुगुणमीश्वरसृष्टं स्वाप्नं पदार्थ प्रतीव जाग्रदवस्थानुभाव्यसर्वेन्द्रियगम्यभोक्तृदृष्ट समानकालिकपदार्थं प्रत्युपभोग्यत्वाद्यभिमानो व्यर्थः, अनित्यत्वेनापुरुषार्थरूपत्वादिति भावः । मृषाशब्दस्यानित्यत्ववाचित्वं "अथ नित्यमनित्यञ्च" (भाग 7-2-49) इत्यनन्तरग्रन्थादवगम्यते । “अनाशी परमार्थश्च प्राज्ञैरभ्युपगम्यते" (विष्णु.पु.2-14-24) इति । पराशर[^v29]वचनाच्च परमार्थानाश्यादि शब्दानामनाशिपरत्वमवगम्यते ॥ ४८ ॥
-
-[^v29]: A,B,T रोक्तेश्च
-
-</details>
-
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
 
 मृषा वृथा स्वप्न-दृष्ट-वित्तादिवत् । लोपाभिमानी जीवस् तु स्वरूपानुभवी न च ।
@@ -2841,14 +3717,45 @@ It is a false (an ill-founded) attachment (notion) to think the gunas or their e
 ननु सुख-दुःखादीनां तत् साधनानां च सत्यत्व-प्रतीतेः कुतो माया-मयत्वम् । तथा च बहवो वादिनः सत्यत्वम् एव वदन्ति तत्राह—वितथेति । वितथो मिथ्याभूतोऽयम् अभिनिवेशः । कोऽसौ ? गुनेषु तत् कार्त्येषु सुख-दुःखादिष्व् अर्थः परमार्थः इति दृक् वचश् चेति यत् । स कुत इत्य् अत आह—यथेति ॥४८॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+वितथेति ॥ गुणेषु गुणकार्येषु विषयजन्यसुखादिषु यदर्थः परमार्थ इति दृग् दृष्टिः वचः "अपामसोमममृता अभूमाष्मरोभिर्विहिराम" इत्यादिवचनं च तदयं वितथो निष्फलो मिथ्यैवाभिनिवेशः अभिमानं यथा जाग्रदवस्थायां मनोरथप्राप्तराज्यादिसुखं यथा स्वप्नावस्थायां प्राप्तस्त्रीसंभोगादिसुखं च यथा मृषा वस्त्वभावेऽपि तदारोपितत्वात् तथा सर्वमेवैन्द्रिकमिन्द्रियजन्यं सुखादिकं मृषेति ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+देहस्योपभोग्यत्वं प्रतिक्षिपति **वितथेति** । अयमभिनिवेशोऽभिमानो वितथो व्यर्थः, देहादेः अपुरुषार्थरूपत्वादिति भावः । कोऽसावभिनिवेशः ? यद्गुणेषु सत्त्वादिगुणपरिणामात्मकेषु देहादिषु तदुपभोग्येषु शब्दादिषु चार्थदृग्वचः प्रयोजनत्वदर्शनवचने इत्येषः देहादिषूपभोग्यत्वज्ञानं तद्व्यवहारश्चेत्यभिमानो व्यर्थः । वैतथ्यमेव दृष्टान्तमुखेन विशदयति-यथेति । यथा मनोरथरूपः स्वाप्नः स्वप्नद्रष्टृकर्मानुगुणमनोवृत्तिरूपः सङ्कल्पविकल्पात्मक स्वप्नानुगुणतयेश्वरसृष्टपदार्थः मृषा अनित्यः स्वप्नकालमात्रावस्थायी तथा सर्वमैन्द्रियिकं बाह्येन्द्रियविषयं शब्दादिकमपि मृषा अनित्यः अनित्यत्वादपुरुषार्थः स्वप्नद्रष्ट्रेकानुभाव्यतत्कालमात्रावस्थायिपदार्थसृष्टिनिमित्तकर्मानुगुणमीश्वरसृष्टं स्वाप्नं पदार्थ प्रतीव जाग्रदवस्थानुभाव्यसर्वेन्द्रियगम्यभोक्तृदृष्ट समानकालिकपदार्थं प्रत्युपभोग्यत्वाद्यभिमानो व्यर्थः, अनित्यत्वेनापुरुषार्थरूपत्वादिति भावः । मृषाशब्दस्यानित्यत्ववाचित्वं "अथ नित्यमनित्यञ्च" (भाग 7-2-49) इत्यनन्तरग्रन्थादवगम्यते । “अनाशी परमार्थश्च प्राज्ञैरभ्युपगम्यते" (विष्णु.पु.2-14-24) इति । पराशर[^v29]वचनाच्च परमार्थानाश्यादि शब्दानामनाशिपरत्वमवगम्यते ॥ ४८ ॥
+
+[^v29]: A,B,T रोक्तेश्च
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 अथ नित्यं मीमांसकानां मते, अनित्यं नश्वरं सत्यम् इति साङ्ख्यानां मते । ननु तद् अपि न वयं प्रबुद्ध्यामहे इति तत्राह—नान्यथेति ॥४८॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-वितथेति ॥ गुणेषु गुणकार्येषु विषयजन्यसुखादिषु यदर्थः परमार्थ इति दृग् दृष्टिः वचः "अपामसोमममृता अभूमाष्मरोभिर्विहिराम" इत्यादिवचनं च तदयं वितथो निष्फलो मिथ्यैवाभिनिवेशः अभिमानं यथा जाग्रदवस्थायां मनोरथप्राप्तराज्यादिसुखं यथा स्वप्नावस्थायां प्राप्तस्त्रीसंभोगादिसुखं च यथा मृषा वस्त्वभावेऽपि तदारोपितत्वात् तथा सर्वमेवैन्द्रिकमिन्द्रियजन्यं सुखादिकं मृषेति ।
+*vitatha* — fruitless; *abhiniveśaḥ* — the conception; *ayam* — this; *yat* — which; *guṇeṣu* — in the modes of material nature; *artha* — as a fact; *dṛk*-*vacaḥ* — the seeing and talking of; *yathā* — just as; *manorathaḥ* — a mental concoction (daydream); *svapnaḥ* — a dream; *sarvam* — everything; *aindriyakam* — produced by the senses; *mṛṣā* — false.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**It is fruitless to see and talk of the material modes of nature and their resultant so-called happiness and distress as if they were factual. When the mind wanders during the day and a man begins to think himself extremely important, or when he dreams at night and sees a beautiful woman enjoying with him, these are merely false dreams. Similarly, the happiness and distress caused by the material senses should be understood to be meaningless.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The happiness and distress derived from the activities of the material senses are not actual happiness and distress. Therefore *Bhagavad-gītā* speaks of happiness that is transcendental to the material conception of life (*sukham ātyantikaṁ yat tad buddhi-grāhyam atīndriyam*). When our senses are purified of material contamination, they become *atīndriya,* transcendental senses, and when the transcendental senses are engaged in the service of the master of the senses, Hṛṣīkeśa, one can derive real transcendental pleasure. Whatever distress or happiness we manufacture by mental concoction through the subtle mind has no reality, but is simply a mental concoction. One should therefore not imagine so-called happiness through mental concoction. Rather, the best course is to engage the mind in the service of the Lord, Hṛṣīkeśa, and thus feel real blissful life.
+
+There is a Vedic statement *apāma-somam amṛtā abhūma apsarobhir viharāma.* With reference to such a conception, one wants to go to the heavenly planets to enjoy with the young girls there and drink *soma-rasa.* Such imaginary pleasure, however, has no value. As confirmed in *Bhagavad-gītā* (7.23), *antavat tu phalaṁ teṣāṁ tad bhavaty alpa-medhasām:* “Men of small intelligence worship the demigods, and their fruits are limited and temporary.” Even if by fruitive activity or worship of the demigods one is elevated to the higher planetary systems for sense enjoyment, his situation is condemned in *Bhagavad-gītā* as *antavat,* perishable. The happiness one enjoys in this way is like the pleasure of embracing a young woman in a dream; for some time it may be pleasing, but actually the basic principle is false. The mental concoctions of happiness and distress in this material world are compared to dreams because of their falseness. All thoughts of obtaining happiness by using the material senses have a false background and therefore have no meaning.
+</details>
 </details>
 </details>
 
@@ -2861,8 +3768,6 @@ It is a false (an ill-founded) attachment (notion) to think the gunas or their e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2892,19 +3797,47 @@ _________________
 अदक्कागि शरीर मत्तु आत्मन तत्त्ववन्नरित मनुष्यनु अनित्यशरीरक्कागलि, आत्मनिगागली शोकिसुवुदिल्ल. आदरॆ ज्ञानवु दृढवागदिरुव कारण शोकिसुत्तिरुववर स्वभाववन्नु बदलिसुवुदु अतिकष्ट. ॥49॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं देहात्मनोरुभयोरपि शोकाविषयत्वमुक्तम्, सहेतुकमुपसंहरति- **अथेति** । अथ हे अबलाः ! नित्यमात्मानं अनित्यं देहं प्रत्यपि तद्विदः देहात्मयाथात्म्यविदो न शोचन्ति । कुतः ? इतिशब्दो हेत्वर्थकः, यस्मात्स्वभावः वस्तुनः स्वाभाविको धर्मः शोचतामपि शोचद्भिरप्यन्यथा कर्तुं न शक्यते । न ह्यात्मनः स्वाभाविकं नित्यत्वमपनीय अनित्यत्वं केनचिच्छोकाद्युपायेनापादयितुं शक्यं, न वा देहस्य अनित्यत्वमपनुद्य नित्यत्वम्, न हि वह्नेरौष्ण्यापनयेन शैत्यमापादयितुं शक्यमिति भावः ॥ ४९ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 उपसंहरति—अथेति । अथ तस्मात् । नित्यम् आत्मानम् अनित्यं देहं वा तद्-विदो नित्यम् अनित्यं च जानन्तो न शोचन्ति । नन्व् एवम् उपदेष्टारोऽपि शोचन्तो दृश्यन्ते ? तत्राह—नान्यथेति । ज्ञान-दार्ढ्याभावात् स्वभावो न निवर्तत इत्य् अर्थः ॥४९॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं देहात्मनोरुभयोरपि शोकाविषयत्वमुक्तम्, सहेतुकमुपसंहरति- **अथेति** । अथ हे अबलाः ! नित्यमात्मानं अनित्यं देहं प्रत्यपि तद्विदः देहात्मयाथात्म्यविदो न शोचन्ति । कुतः ? इतिशब्दो हेत्वर्थकः, यस्मात्स्वभावः वस्तुनः स्वाभाविको धर्मः शोचतामपि शोचद्भिरप्यन्यथा कर्तुं न शक्यते । न ह्यात्मनः स्वाभाविकं नित्यत्वमपनीय अनित्यत्वं केनचिच्छोकाद्युपायेनापादयितुं शक्यं, न वा देहस्य अनित्यत्वमपनुद्य नित्यत्वम्, न हि वह्नेरौष्ण्यापनयेन शैत्यमापादयितुं शक्यमिति भावः ॥ ४९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 अथ नित्यं मीमांसकानां मते, अनित्यं नश्वरं सत्यम् इति साङ्ख्यानां मते । ननु तद् अपि न वयं प्रबुद्ध्यामहे इति तत्राह—नान्यथेति ॥४९॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*atha* — therefore; *nityam* — the eternal spirit soul; *anityam* — the temporary material body; *vā* — or; *na* — not; *iha* — in this world; *śocanti* — they lament for; *tat*-*vidaḥ* — those who are advanced in knowledge of the body and soul; *na* — not; *anyathā* — otherwise; *śakyate* — is able; *kartum* — to do; *sva*-*bhāvaḥ* — the nature; *śocatām* — of those prone to lamentation; *iti* — thus.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Those who have full knowledge of self-realization, who know very well that the spirit soul is eternal whereas the body is perishable, are not overwhelmed by lamentation. But persons who lack knowledge of self-realization certainly lament. Therefore it is difficult to educate a person in illusion.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+According to the *mīmāṁsā* philosophers, everything is eternal, *nitya,* and according to the Sāṅkhya philosophers everything is *mithyā,* or *anitya* — impermanent. Nonetheless, without real knowledge of *ātmā,* the soul, such philosophers must be bewildered and must continue to lament as *śūdras.* Śrīla Śukadeva Gosvāmī therefore said to Parīkṣit Mahārāja:
+
+*śrotavyādīni rājendra  
+nṛṇāṁ santi sahasraśaḥ  
+apaśyatām ātma-tattvaṁ  
+gṛheṣu gṛha-medhinām*
+
+“Those who are materially engrossed, being blind to knowledge of the ultimate truth, have many subjects for hearing in human society, O Emperor.” (*Bhāg.* 2.1.2) For ordinary persons engaged in material activities there are many, many subject matters to understand because such persons do not understand self-realization. One must therefore be educated in self-realization so that under any circumstances in life he will remain steady in his vows.
+</details>
 </details>
 </details>
 
@@ -2917,8 +3850,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2946,19 +3877,40 @@ _________________
 ऒन्दु अरण्यदल्लि ओर्व बेटॆगारनिद्दनु. अवनु अरण्यद हक्किगळ पालिगॆ विधियु सृष्टिसि कळिसिद यमने आगिद्दनु. अल्लल्लि बलॆयन्नु बीसि हक्किगळिगॆ आहारद आसॆतोरिसि बलॆयल्लि सिक्किसिकॊळ्ळुत्तिद्दनु. ॥50॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-यदुक्तं 'स्वयं सधर्मा अपि शोचन्ति" (भाग 7-2-37) इति तत्र दृष्टान्ततयेतिहासं प्रस्तौति **लुब्धक** इति । कश्चिल्लुब्धको व्याधः पक्षिणामन्तकः मृत्युः निर्मितः ईश्वरेण मृत्युत्वेन निर्मितः, अत एव स तत्र तत्र जालं वितत्य पक्षिणां प्रलोभनं वञ्चकं विदधे कृतवान् ॥ ५० ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 स्वयं स्व-धर्मा अपीति यद् उक्तं तत्रेतिहासम् आह—लुब्धक इत्य्-आदिना। पक्षिणाम् अन्तक ईश्वरेण निर्मितः सन् यत्र यत्र ते तत्र तत्र तान् कणादिभिः प्रलोभयन् जालं विस्तार्य विशेषेण धृतवान् । पाठान्तरे तेषाम् आमिषादिभिः प्रलोभनं कृतवान् इत्य् अर्थः ॥५०॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+यदुक्तं 'स्वयं सधर्मा अपि शोचन्ति" (भाग 7-2-37) इति तत्र दृष्टान्ततयेतिहासं प्रस्तौति **लुब्धक** इति । कश्चिल्लुब्धको व्याधः पक्षिणामन्तकः मृत्युः निर्मितः ईश्वरेण मृत्युत्वेन निर्मितः, अत एव स तत्र तत्र जालं वितत्य पक्षिणां प्रलोभनं वञ्चकं विदधे कृतवान् ॥ ५० ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 शोक-स्वभाववत्त्वेऽनर्थ इत्य् अत्रेतिहासम् आह—लुब्धक इत्य्-आदिना । निर्मित ईश्वरेणेत्य् अर्थः । विदधे पक्षिणो विशेषेण दधार । प्रलोभनम् इति पाठे आमिषादिभिः प्रलोभनं कृतवान् इत्य् अर्थः ॥५०॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*lubdhakaḥ* — hunter; *vipine* — in the forest; *kaścit* — some; *pakṣiṇām* — of birds; *nirmitaḥ* — appointed; *antakaḥ* — killer; *vitatya* — spreading; *jālam* — a net; *vidadhe* — captured; *tatra* *tatra* — here and there; *pralobhayan* — luring with food.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**There was once a hunter who lured birds with food and captured them after spreading a net. He lived as if appointed by death personified as the killer of the birds.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+This is another incident from the histories.
+</details>
 </details>
 </details>
 
@@ -2971,8 +3923,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2995,19 +3945,35 @@ There a pair of Kulinga birds (these live upon luscious roots) was found on its 
 ऒन्दुदिन अवनु ऒन्दु कुलिङ्गपक्षिय जोडियु काळु तिन्नुत्तिरुवुदन्नु नोडिदनु. अवुगळल्लि अवनु हॆण्णुहक्कियन्नु शीघ्रवागि बलॆयल्लि हिडिदु बिट्टनु. ॥51॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं लुब्धको प्रलोभयति सति तत्र समीपे कुलिङ्गयोः पक्षिणोः मिथुनं द्वन्द्वं सञ्चरत्सत् लुब्धकेनादृश्यत तयोः स्त्रीपुंसयोः मध्ये कुलिङ्गी स्त्री सहसा वञ्चनोपायेन लुब्धकेन प्रलोभिता बभूव ॥ ५१ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 कुलिङ्गः कन्द-भक्षी पक्षि-विशेषः । कुलिङ्गयोर् मिथुनम् ॥५१॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं लुब्धको प्रलोभयति सति तत्र समीपे कुलिङ्गयोः पक्षिणोः मिथुनं द्वन्द्वं सञ्चरत्सत् लुब्धकेनादृश्यत तयोः स्त्रीपुंसयोः मध्ये कुलिङ्गी स्त्री सहसा वञ्चनोपायेन लुब्धकेन प्रलोभिता बभूव ॥ ५१ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
 
 तयोर् इति । हे महिष्यः ॥५१॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*kuliṅga*-*mithunam* — a pair of (male and female) birds known as *kuliṅga*; *tatra* — there (where the hunter was hunting); *vicarat* — wandering; *samadṛśyata* — he saw; *tayoḥ* — of the pair; *kuliṅgī* — the female bird; *sahasā* — suddenly; *lubdhakena* — by the hunter; *pralobhitā* — allured.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**While wandering in the forest, the hunter saw a pair of kuliṅga birds. Of the two, the female was captivated by the hunter’s lure.**
+</details>
 </details>
 </details>
 
@@ -3021,8 +3987,6 @@ There a pair of Kulinga birds (these live upon luscious roots) was found on its 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3060,6 +4024,18 @@ _________________
 अदु कालवशदिन्द बलॆयल्लि सिक्किहाकिकॊण्डु ऒद्डाड तॊडगितु. तन्न मडदिय आ विपत्तन्नु कण्डु गण्डुहक्किगॆ अपारवाद शोकवुण्टायितु. आ बडपायिगॆ अदन्नु बिडिसलागदिद्दरू, स्नेहवशदिन्द आ हॆण्णु पक्षिगागि विलापिसतॊडगितु. ॥52॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+शिचस् तन्त्र्यां जालस्य सूत्रेऽसज्जत बन्धं प्राप । ताम् आपन्नाम् आपदं प्राप्ताम् (दृष्ट्वा कुलिङ्गः पक्षि तां मोचयितुम् अकल्पः सन् पर्यदेव-यद्-वृक्ष-शाखाम् आश्रित्य विलापं चकार) ॥५२॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+कुलिङ्ग इति ॥ तां कुलिङ्गीं तथा आपन्नाम् आपदं प्राप्ताम् अत एव कृपणां दीनां निरीक्ष्य कुलिङ्गो भृशदुःखितस्तां मोचयितुम् अकल्पः असमर्थः कृपणो दीनश्च स्नेहात्पर्यदेवयत् विलापं कृतवान् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 सा महिषी कुलिङ्गभार्या कालवशा सती शिचस्तन्त्यां जालसूत्रे असज्जत लग्ना बभूव । अथ ततस्तां आपन्नां आपदं प्राप्तां दीनां कर्मानुगुणेन कालेन यन्त्रितां शिचस्तन्त्याम् आसञ्जितां महिषी भार्या कुलुङ्गी वीक्ष्य कुलिङ्गः पुमान् स्नेहादतीव दुःखितोऽकल्पो विमोचनेऽदक्षः अत एव केवलं स्वयमप्यातुरः दीनस्सन् [^v30]कृपणं दीनं यथा तथा[^v30] पर्यदेवयत् परितस्तप्तो बभूव ॥ ५२ ॥
@@ -3067,20 +4043,24 @@ _________________
 [^v30]: W omits
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-शिचस् तन्त्र्यां जालस्य सूत्रेऽसज्जत बन्धं प्राप । ताम् आपन्नाम् आपदं प्राप्ताम् (दृष्ट्वा कुलिङ्गः पक्षि तां मोचयितुम् अकल्पः सन् पर्यदेव-यद्-वृक्ष-शाखाम् आश्रित्य विलापं चकार) ॥५२॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 सिचस् तन्त्र्यां जालस्य सूत्रे । हे महिष्यः ! ॥५२॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-कुलिङ्ग इति ॥ तां कुलिङ्गीं तथा आपन्नाम् आपदं प्राप्ताम् अत एव कृपणां दीनां निरीक्ष्य कुलिङ्गो भृशदुःखितस्तां मोचयितुम् अकल्पः असमर्थः कृपणो दीनश्च स्नेहात्पर्यदेवयत् विलापं कृतवान् ।
+*sā* — the female bird; *asajjata* — trapped; *sicaḥ* — of the net; *tantryām* — in the rope; *mahiṣyaḥ* — O queens; *kāla*-*yantritā* — being forced by time; *kuliṅgaḥ* — the male *kuliṅga* bird; *tām* — her; *tathā* — in that condition; *āpannām* — captured; *nirīkṣya* — seeing; *bhṛśa*-*duḥkhitaḥ* — very unhappy; *snehāt* — out of affection; *akalpaḥ* — unable to do anything; *kṛpaṇaḥ* — the poor bird; *kṛpaṇām* — the poor wife; *paryadevayat* — began to lament for.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**O queens of Suyajña, the male kuliṅga bird, seeing his wife put into the greatest danger in the grip of Providence, became very unhappy. Because of affection, the poor bird, being unable to release her, began to lament for his wife.**
+</details>
 </details>
 </details>
 
@@ -3093,8 +4073,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3122,6 +4100,18 @@ _________________
 ई विधातनु ऎल्लवन्नू माडबल्लनु, आदरॆ इवनु अत्यन्त निर्दयियु! नन्न सहचरियु मॊदलनॆयदागि हॆङ्गसु, ऎरडनॆयदागि भाग्यहीननाद नन्न कुरितु शोकिसुत्ता तुम्बा दीनतॆयिन्द ऒद्दाडुत्तिरुवळु. ई बडपायियन्नु हीगॆ विपत्तिगॆ तळ्ळि आ विधिगॆ एनु प्रयोजन? ॥53॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+आकरुणया सर्वतोऽनुकम्प्यया स्त्रिया किं करिष्यति ? ॥५३॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+अहो इति ॥ देवो ब्रह्मा यमो वा अतीव अकरुणः कृपाहीन इत्यर्थः । यतः विभुः महानपि आ सर्वतः करुणयाऽनुकम्पया । यद्वा । करुणया मयि कृपावत्या कृपणं दीनं मा मामनुशोचन्त्या दीनया स्त्रिया किं करिष्यति ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तदेवाह-**अहो** इति [^v31]त्रिभिः। अहो देवो विधाता अकरुणो निर्घृणः, अकरुणत्वमेवाविष्करोति-स्त्रिया आकरुणयेति छेदः । अकरुणया सर्वतोऽनुकम्प्यया स्त्रिया मम भार्यया नितरां कृपणं दीनं मां प्रत्यनुशोचन्त्या दीनया कुलिङ्ग्या विभुर्देवः किं करिष्यति, न किमपि तस्य प्रयोजनम्, किन्तु मय्यकारुण्येन मां वियोज्य स्त्रियं नीतवान् इति भावः ॥ ५३ ॥
@@ -3129,20 +4119,24 @@ _________________
 [^v31]: W omits त्रिभिः
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-आकरुणया सर्वतोऽनुकम्प्यया स्त्रिया किं करिष्यति ? ॥५३॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 देवो विधाता करुणया मयि कृपावत्या ॥५३॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-अहो इति ॥ देवो ब्रह्मा यमो वा अतीव अकरुणः कृपाहीन इत्यर्थः । यतः विभुः महानपि आ सर्वतः करुणयाऽनुकम्पया । यद्वा । करुणया मयि कृपावत्या कृपणं दीनं मा मामनुशोचन्त्या दीनया स्त्रिया किं करिष्यति ।
+*aho* — alas; *akaruṇaḥ* — most unkind; *devaḥ* — providence; *striyā* — with my wife; *ākaruṇayā* — who is fully compassionate; *vibhuḥ* — the Supreme Lord; *kṛpaṇam* — poor; *mām* — me; *anuśocantyā* — lamenting for; *dīnayā* — poor; *kim* — what; *kariṣyati* — shall do.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Alas, how merciless is Providence! My wife, unable to be helped by anyone, is in such an awkward position and lamenting for me. What will Providence gain by taking away this poor bird? What will be the profit?**
+</details>
 </details>
 </details>
 
@@ -3155,8 +4149,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3184,15 +4176,6 @@ _________________
 हागॆ कारणविल्लदॆ कष्टकॊडुवुदे ईतन इच्छॆ इद्दरॆ नन्नन्ने ऎत्तिकॊण्डु होगली. इवळिल्लदॆ नन्न ई दीनतॆ, दुःखदिन्द तुम्बिरुव विधुर जीवनदिन्द एनु माडलि? ॥54॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-यतो मय्यकरुणो देवस्ततो मामपि कामं यथेष्टं नयतु आत्मनोऽर्धेन मम किं प्रयोजनम् ? एकस्मिन्मयि 
-अर्धं भार्याख्यं नष्टम् अवशिष्टेनार्धेन न किमपि प्रयोजनमस्तीत्यर्थः । अर्धं विशिनष्टि, दीनेन कृपणेन दुःखं यथा भवति तथा जीवता प्राणान्धारयता विधुरायुषा विधुरं भार्यारहितमायुः यस्य तेन भार्याशून्यजीवितयुक्तेनेत्यर्थः । [^v32]अनेनेति निःस्पृहत्वमुक्तम्, कार्योपयोगित्वाभावादिति भावः[^v32] ॥ ५४ ॥
-
-[^v32]: W omits
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 आत्मनो देहस्यार्धेन । अनेन विधुरायुषा भार्याशून्य-जीवितेन दुःखं यथा भवत्य् एवं जीवता किं मे प्रयोजनम् ? अतो माम् अपि कामं नयत्व् इत्य् अन्वयः ॥५४॥
@@ -3201,6 +4184,31 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 काममिति ॥ यदि मम भार्या नयति तदा स देवो मामपि कामं यथेष्टं नयतु । यतः आत्मनो देहास्यार्द्धभागस्य पत्नीरूपस्य नीतत्वादवशिष्टेनाईनानेन मम देहेन विधुरायुषा भार्याशून्यजीवितेन अत एव दीनेन अत एव दुःखं यथा भवति तथा जीवता मे मया लोके किं प्रयोजनम् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+यतो मय्यकरुणो देवस्ततो मामपि कामं यथेष्टं नयतु आत्मनोऽर्धेन मम किं प्रयोजनम् ? एकस्मिन्मयि 
+अर्धं भार्याख्यं नष्टम् अवशिष्टेनार्धेन न किमपि प्रयोजनमस्तीत्यर्थः । अर्धं विशिनष्टि, दीनेन कृपणेन दुःखं यथा भवति तथा जीवता प्राणान्धारयता विधुरायुषा विधुरं भार्यारहितमायुः यस्य तेन भार्याशून्यजीवितयुक्तेनेत्यर्थः । [^v32]अनेनेति निःस्पृहत्वमुक्तम्, कार्योपयोगित्वाभावादिति भावः[^v32] ॥ ५४ ॥
+
+[^v32]: W omits
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*kāmam* — as He likes; *nayatu* — let Him take away; *mām* — me; *devaḥ* — the Supreme Lord; *kim* — what use; *ardhena* — with half; *ātmanaḥ* — of the body; *hi* — indeed; *me* — my; *dīnena* — poor; *jīvatā* — living; *duḥkham* — in suffering; *anena* — this; *vidhura*-*āyuṣā* — having a lifetime full of affliction.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**If unkind Providence takes away my wife, who is half my body, why should He not take me also? What is the use of my living with half of my body, bereaved by loss of my wife? What shall I gain in this way?**
+</details>
 </details>
 </details>
 
@@ -3213,8 +4221,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3240,14 +4246,6 @@ How could I support those motherless unfledged young ones? They—the poor young
 इन्नू नन्न मरिगळ रॆक्कॆगळे बलितिल्ल. ई मडदियु सत्तु होदरॆ तब्बलिगळाद आ मक्कळन्नु नानु हेगॆ साकलि? अय्यो पाप! गूडिनल्लि आ नन्न मरिगळु तायिय दारियन्ने ऎदुरु नोडुत्तिरबहुदु. ॥55॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-किञ्च, अजातौ पक्षौ येषां तान्, मात्रा हीनान् रहितान् [^v33]शाबकान् कथमहं बिभर्मि पुष्णामि, किञ्च मे मम प्रजाः नीडे मातरं प्रतीक्षन्ते ॥ ५५ ॥
-
-[^v33]: A,B,T बालकान्
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 जाताः पक्षा येषां तान् बालकान् कथं बिभर्मि पुष्यामि । मन्द-भाग्या मे प्रजा मातरं प्रतीक्षन्ते ॥५५॥
@@ -3256,6 +4254,37 @@ How could I support those motherless unfledged young ones? They—the poor young
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 कथं त्विति ॥ तुः पादपूर्त्तौ । ये से प्रजाः पुत्राः मृतमातृत्वान्मन्दभाग्या नीडे स्थिताः आहारार्थं मातरं प्रतीक्षन्ते । न जाताः पक्षाः येषां तान्मातृहीनानहं कथं बिभर्मि पुष्णामि ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+किञ्च, अजातौ पक्षौ येषां तान्, मात्रा हीनान् रहितान् [^v33]शाबकान् कथमहं बिभर्मि पुष्णामि, किञ्च मे मम प्रजाः नीडे मातरं प्रतीक्षन्ते ॥ ५५ ॥
+
+[^v33]: A,B,T बालकान्
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*katham* — how; *tu* — but; *ajāta*-*pakṣān* — who have not grown wings to fly; *tān* — them; *mātṛ*-*hīnān* — bereft of their mother; *bibharmi* — shall maintain; *aham* — I; *manda*-*bhāgyāḥ* — very unfortunate; *pratīkṣante* — they await; *nīḍe* — in the nest; *me* — my; *mātaram* — their mother; *prajāḥ* — baby birds.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The unfortunate baby birds, bereft of their mother, are waiting in the nest for her to feed them. They are still very small and have not yet grown their wings. How shall I be able to maintain them?**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The bird is lamenting for the mother of his children because the mother naturally maintains and cares for the children. Yamarāja, however, in the guise of a small boy, has already explained that although his mother left him uncared for and wandering in the forest, the tigers and other ferocious animals had not eaten him. The real fact is that if the Supreme Personality of Godhead protects one, even though one be motherless and fatherless, one can be maintained by the good will of the Lord. Otherwise, if the Supreme Lord does not give one protection, one must suffer in spite of the presence of his father and mother. Another example is that sometimes a patient dies in spite of a good physician and good medicine. Thus without the protection of the Lord one cannot live, with or without parents.
+
+Another point in this verse is that fathers and mothers have protective feelings for their children even in bird and beast society, not to speak of human society. Kali-yuga, however, is so degraded that a father and mother even kill their children in the womb on the plea of their scientific knowledge that within the womb the child has no life. Prestigious medical practitioners give this opinion, and therefore the father and mother of this day kill their children within the womb. How degraded human society has become! Their scientific knowledge is so advanced that they think that within the egg and the embryo there is no life. Now these so-called scientists are receiving Nobel Prizes for advancing the theory of chemical evolution. But if chemical combinations are the source of life, why don’t the scientists manufacture something like an egg through chemistry and put it in an incubator so that a chicken will come out? What is their answer? With their scientific knowledge they are unable to create even an egg. Such scientists are described in *Bhagavad-gītā* as *māyayāpahṛta-jñānāḥ,* fools whose real knowledge has been taken away. They are not men of knowledge, but they pose as scientists and philosophers, although their so-called theoretical knowledge cannot produce practical results.
+</details>
 </details>
 </details>
 
@@ -3270,8 +4299,6 @@ How could I support those motherless unfledged young ones? They—the poor young
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3301,11 +4328,6 @@ On separation from his beloved the Kulinga was from a distance lamenting thus in
 हीगॆ आ पक्षियु बहळ विधदिन्द विलापिस तॊडगितु. तन्न सङ्गातिय वियोगदिन्द अदु शोकदल्लि मुळुगिहोगित्तु. कण्णीरिनिन्द अदर कण्ठ बिगिदुहोगित्तु. अष्टरल्लि कालनिन्द प्रेरितनाद अल्ले अडगिकॊण्डिद्द आ बेटॆगारनु अदर मेलॆ बलवाद बाणवन्नु बिट्टु अदु अल्ले सत्तु उरुळु वन्तॆ माडिदनु. ॥56॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं प्रियाया वियोगेनातुरं दुःखितं अतो विशेषेण रुदन्तम् अश्रुकण्ठमश्रुपूर्णकण्ठं तं कुलिङ्गं स एव शाकुनिकः शकुनीन् हन्तीति शाकुनिकः लुब्धकः, आरात्समीपे निलीनः तिरोहितस्सन् कालेन कर्मानुगुणेन प्रहितः प्रेरितः शरेण विव्याथ ताडितवान् ॥ ५६ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 शाकुनिकः पक्षि-हन्ता । विलीनः सन् ॥५६॥
@@ -3323,6 +4345,27 @@ On separation from his beloved the Kulinga was from a distance lamenting thus in
 ६२ ॥ इतीति ॥ सस्नुषा स्नुषया हिरण्याक्षस्त्रिया सहिता । स्पष्टमन्यत् ।  
 ६३ ॥ इति श्रीभागवते महापुराणे सप्तमस्कन्धेऽन्वितार्थप्रकाशिकायां द्वितीयोऽध्यायः ।
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं प्रियाया वियोगेनातुरं दुःखितं अतो विशेषेण रुदन्तम् अश्रुकण्ठमश्रुपूर्णकण्ठं तं कुलिङ्गं स एव शाकुनिकः शकुनीन् हन्तीति शाकुनिकः लुब्धकः, आरात्समीपे निलीनः तिरोहितस्सन् कालेन कर्मानुगुणेन प्रहितः प्रेरितः शरेण विव्याथ ताडितवान् ॥ ५६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*evam* — thus; *kuliṅgam* — the bird; *vilapantam* — while lamenting; *ārāt* — from a distance; *priyā*-*viyoga* — because of the loss of his wife; *āturam* — very aggrieved; *aśru*-*kaṇṭham* — with tears in the eyes; *saḥ* — he (that hunter); *eva* — indeed; *tam* — him (the male bird); *śākunikaḥ* — who could kill even a vulture; *śareṇa* — by an arrow; *vivyādha* — pierced; *kāla*-*prahitaḥ* — being moved by time; *vilīnaḥ* — hidden.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Because of the loss of his wife, the kuliṅga bird lamented with tears in his eyes. Meanwhile, following the dictations of mature time, the hunter, who was very carefully hidden in the distance, released his arrow, which pierced the body of the kuliṅga bird and killed him.**
+</details>
+</details>
 </details>
 
 #### श्लोक-५७
@@ -3334,8 +4377,6 @@ On separation from his beloved the Kulinga was from a distance lamenting thus in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3358,11 +4399,6 @@ Thus you are devoid of sense and do not see your own peril; you will not recover
 मूर्खराद राणियरे! निम्मदू इदे स्थितियागुवुदु. निम्म मृत्युवु निमगॆ कण्डुबरुत्तिल्ल. अदक्कागि गोळाडुत्तिरुविरि! नीवुगळु हीगॆ नूरु वर्षगळवरॆगॆ शोकदिन्द ऎदॆबडिदुकॊण्डरू इवनन्नु पडॆयलारिरि. ॥57॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवमितिहासं प्रस्तुत्य प्रकृतोपयोगित्वेनोपसंहरति- **एवमिति** । एवं यथा कुलिङ्गस्तथा यूयमप्यात्मापायं स्वमृत्युमपश्यन्त्यः अनालोचयन्त्योऽत एव अबुद्धयः विवेकशून्याः वर्षशतैरपि शोचन्त्यः एनं पतिं न प्राप्स्यथ ॥ ५७ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 आत्मापायं स्व-मृत्युम् ॥५७॥
@@ -3371,6 +4407,39 @@ Thus you are devoid of sense and do not see your own peril; you will not recover
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 एवमिति ॥ हे अबुद्धयः अज्ञाः ! एवं कुलिङ्गवत् यूयमपि आत्मापायं स्वमृत्युमपश्यन्त्यः अननुसंदधत्यः पतिं शोचन्त्यो वर्षशतैरप्येनं न प्राप्स्यथ किंतु मृत्युमेव प्राप्स्यथ ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवमितिहासं प्रस्तुत्य प्रकृतोपयोगित्वेनोपसंहरति- **एवमिति** । एवं यथा कुलिङ्गस्तथा यूयमप्यात्मापायं स्वमृत्युमपश्यन्त्यः अनालोचयन्त्योऽत एव अबुद्धयः विवेकशून्याः वर्षशतैरपि शोचन्त्यः एनं पतिं न प्राप्स्यथ ॥ ५७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*evam* — thus; *yūyam* — you; *apaśyantyaḥ* — not seeing; *ātma*-*apāyam* — own death; *abuddhayaḥ* — O ignorant ones; *na* — not; *enam* — him; *prāpsyatha* — you will obtain; *śocantyaḥ* — lamenting for; *patim* — your husband; *varṣa*-*śataiḥ* — for a hundred years; *api* — even.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Thus Yamarāja, in the guise of a small boy, told all the queens: You are all so foolish that you lament but do not see your own death. Afflicted by a poor fund of knowledge, you do not know that even if you lament for your dead husband for hundreds of years, you will never get him back alive, and in the meantime your lives will be finished.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Yamarāja once asked Mahārāja Yudhiṣṭhira, “What is the most wonderful thing within this world?” Mahārāja Yudhiṣṭhira replied (*Mahābhārata, Vana-parva* 313.116):
+
+*ahany ahani bhūtāni  
+gacchantīha yamālayam  
+śeṣāḥ sthāvaram icchanti  
+kim āścaryam ataḥ paraṁ*
+
+Hundreds and thousands of living entities meet death at every moment, but a foolish living being nonetheless thinks himself deathless and does not prepare for death. This is the most wonderful thing in this world. Everyone has to die because everyone is fully under the control of material nature, yet everyone thinks that he is independent, that whatever he likes he can do, that he will never meet death but live forever, and so on. So-called scientists are making various plans by which living entities in the future can live forever, but while they are thus pursuing such scientific knowledge, Yamarāja, in due course of time, will take them away from their business of so-called research.
+</details>
 </details>
 </details>
 
@@ -3384,8 +4453,6 @@ Thus you are devoid of sense and do not see your own peril; you will not recover
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3412,11 +4479,6 @@ _________________
 हिरण्यकशिपु हेळिदनु — आ चिक्क हुडुगन इन्तह ज्ञानपूर्ण मातुगळन्नु केळि ऎल्लरू आश्चर्य चकितरादरु. उशीनर नरेशन बन्धु-बान्धवरू हागू हॆण्डिरुगळू समस्त संसारवू मत्तु सुख-दुःखगळु अनित्यवागि मिथ्यॆयागिवॆ ऎम्ब मातन्नु अरितुकॊण्डरु. ॥58॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं प्रेतबन्धुयमसंवादरूपमितिहासं प्रस्तुत्य उपसंहरति दैत्य **बाल** इति द्वाभ्याम् । एवं इत्थं बाले प्रवदति सति सर्वे ज्ञातयः सुयज्ञस्य सपिण्डाः विस्मितं चेतो येषां ते अयथोत्थितं अपुरुषार्थत्वेनाप्रतीतं किन्तु पुरुषार्थत्वेन विपरीतरूपेण प्रतीतं सर्वं देहादिकमनित्यमस्थिरमपुरुषार्थरूपं मेनिरै निश्चितवन्तः इत्यर्थः ॥ ५८ ॥
-</details>
-
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
 
 अहं ममाभिमानादित्व-यथोत्थम् अनित्यकम् ।
@@ -3434,9 +4496,47 @@ _________________
 **क्रम-सन्दर्भः- _न व्याख्यातम्।_**
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं प्रेतबन्धुयमसंवादरूपमितिहासं प्रस्तुत्य उपसंहरति दैत्य **बाल** इति द्वाभ्याम् । एवं इत्थं बाले प्रवदति सति सर्वे ज्ञातयः सुयज्ञस्य सपिण्डाः विस्मितं चेतो येषां ते अयथोत्थितं अपुरुषार्थत्वेनाप्रतीतं किन्तु पुरुषार्थत्वेन विपरीतरूपेण प्रतीतं सर्वं देहादिकमनित्यमस्थिरमपुरुषार्थरूपं मेनिरै निश्चितवन्तः इत्यर्थः ॥ ५८ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 सर्वं जगद् अनित्यं यतो यथोत्थितं येन प्रकारेणोत्थितं, तथा न तिष्ठतीत्य् अर्थः ॥५८॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*hiraṇyakaśipuḥ* *uvāca* — Śrī Hiraṇyakaśipu said; *bāle* — while Yamarāja in the form of a boy; *evam* — thus; *pravadati* — was speaking very philosophically; *sarve* — all; *vismita* — struck with wonder; *cetasaḥ* — their hearts; *jñātayaḥ* — the relatives; *menire* — they thought; *sarvam* — everything material; *anityam* — temporary; *ayathā*-*utthitam* — arisen from temporary phenomena.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Hiraṇyakaśipu said: While Yamarāja, in the form of a small boy, was instructing all the relatives surrounding the dead body of Suyajña, everyone was struck with wonder by his philosophical words. They could understand that everything material is temporary, not continuing to exist.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+This is confirmed in *Bhagavad-gītā* (2.18). *Antavanta ime dehā nityasyoktāḥ śarīriṇaḥ:* the body is perishable, but the soul within the body is imperishable. Therefore the duty of those advanced in knowledge in human society is to study the constitutional position of the imperishable soul and not waste the valuable time of human life in merely maintaining the body and not considering life’s real responsibility. Every human being should try to understand how the spirit soul can be happy and where he can attain an eternal, blissful life of knowledge. Human beings are meant to study these subject matters, not to be absorbed in caring for the temporary body, which is sure to change. No one knows whether he will receive a human body again; there is no guarantee, for according to one’s work one may get any body, from that of a demigod to that of a dog. In this regard, Śrīla Madhvācārya comments:
+
+*ahaṁ mamābhimānādi-  
+tva-yathottham anityakam  
+mahadādi yathotthaṁ ca  
+nityā cāpi yathotthitā*
+
+*asvatantraiva prakṛtiḥ  
+sva-tantro nitya eva ca  
+yathārtha-bhūtaś ca para  
+eka eva janārdanaḥ*
+
+Only Janārdana, the Supreme Personality of Godhead, is ever existing, but His creation, the material world, is temporary. Therefore everyone who is captivated by the material energy and absorbed in thinking “I am this body, and everything belonging to this body is mine” is in illusion. One should think only of being eternally a part of Janārdana, and one’s endeavor in this material world, especially in this human form of life, should be to attain the association of Janārdana by going back home, back to Godhead.
+</details>
 </details>
 </details>
 
@@ -3449,8 +4549,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3473,16 +4571,32 @@ Having thus expounded the truth, God Yama vanished out of sight at the very spot
 यमराजनु ई आख्यानवन्नु हेळि अल्ले अन्तर्धाननादनु. बन्धु-बान्धवरू कूड सुयज्ञन अन्त्येष्टिक्रियॆगळन्नु नडॆसिदरु. ॥59॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-यमस्त्वेतदुक्तमुपाख्याय कथयित्वा तत्रैवाऽन्तर्दधे । ततो ज्ञातयः सुयज्ञस्य यत्कर्तव्यं साम्परायिकं मृतोद्देशेन कर्तव्यं कर्म तत् चक्रुः ॥ ५९ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 साम्परायिकं पर-लोक-कृत्यम् ॥५९॥
 
 **क्रम-सन्दर्भः, विश्वनाथः- _न व्याख्यातम्।_**
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+यमस्त्वेतदुक्तमुपाख्याय कथयित्वा तत्रैवाऽन्तर्दधे । ततो ज्ञातयः सुयज्ञस्य यत्कर्तव्यं साम्परायिकं मृतोद्देशेन कर्तव्यं कर्म तत् चक्रुः ॥ ५९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*yamaḥ* — Yamarāja in the form of a boy; *etat* — this; *upākhyāya* — instructing; *tatra* — there; *eva* — indeed; *antaradhīyata* — disappeared; *jñātayaḥ* — the relatives; *hi* — indeed; *suyajñasya* — of King Suyajña; *cakruḥ* — performed; *yat* — which is; *sāmparāyikam* — the funeral ceremony.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**After instructing all the foolish relatives of Suyajña, Yamarāja, in the form of a boy, disappeared from their vision. Then the relatives of King Suyajña performed the ritualistic funeral ceremonies.**
+</details>
 </details>
 </details>
 
@@ -3496,8 +4610,6 @@ Having thus expounded the truth, God Yama vanished out of sight at the very spot
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3531,15 +4643,6 @@ _________________
 अदक्कागि नीवुगळू तनगागि अथवा इतररिगागि शोक माडबेडिरि. ई प्रपञ्चदल्लि आत्मनु यारु मत्तु आतनिन्द भिन्ननादवनु यारु? स्वकीयनु यारु परकीयनु यारु? प्राणिगळिगॆ अज्ञानदिन्दले ई तन्नवरु-परकीयरु ऎम्ब दुराग्रहवु उण्टागिदॆ. अज्ञानवल्लदॆ ई भेद-बुद्धिगॆ बेरॆ यावुदे कारणविल्ल. ॥60॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवमितिहासमुपसंहृत्य तत्फलितार्थमुपदिशन्नुपसंहरति- **तत** इति । यतो देहात्मनोरेवंविधस्स्वभावोऽतो हिरण्याक्षादिरूपं परमन्यमात्मानं स्वं प्रति वा यूयं मा शोचत, अहो मां विहाय स गत स्तं विहायाऽहं कथं जीवामीत्येवं स्वं परं प्रति वा माशोचतेत्यर्थः । स्वः पर इर्त्याभनिवेशोऽभिमानो यस्मात्तेनाज्ञानेन अनाद्यज्ञानमूलकेन कर्मणा विना देहिनां कः परः को वाऽऽत्मा, कश्च [^v34]स्वकीयः पारक्यो वा स्वपरविभागाः स्वीयपरकीयविभागाश्च 
-सर्वोऽप्यनाद्यविद्यामूलककर्मायत्तदेहसम्बन्धप्रयुक्तदेहात्माभिमानप्रयुक्त औपाधिकः, आत्मनस्तु केनाऽपि प्रकारेण स्वाभाविकसम्बन्धः शोकहेतुर्न विद्यते अतो मा शोचत इत्यभिप्रायः ॥ ६० ॥
-
-[^v34]: W स्वीयः
-
-</details>
-
 <details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
 
 क आत्मा कः पर इति देहाद्य्-अपेक्षया ।
@@ -3561,9 +4664,60 @@ _________________
 **क्रम-सन्दर्भः- _न व्याख्यातम्।_**
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवमितिहासमुपसंहृत्य तत्फलितार्थमुपदिशन्नुपसंहरति- **तत** इति । यतो देहात्मनोरेवंविधस्स्वभावोऽतो हिरण्याक्षादिरूपं परमन्यमात्मानं स्वं प्रति वा यूयं मा शोचत, अहो मां विहाय स गत स्तं विहायाऽहं कथं जीवामीत्येवं स्वं परं प्रति वा माशोचतेत्यर्थः । स्वः पर इर्त्याभनिवेशोऽभिमानो यस्मात्तेनाज्ञानेन अनाद्यज्ञानमूलकेन कर्मणा विना देहिनां कः परः को वाऽऽत्मा, कश्च [^v34]स्वकीयः पारक्यो वा स्वपरविभागाः स्वीयपरकीयविभागाश्च 
+सर्वोऽप्यनाद्यविद्यामूलककर्मायत्तदेहसम्बन्धप्रयुक्तदेहात्माभिमानप्रयुक्त औपाधिकः, आत्मनस्तु केनाऽपि प्रकारेण स्वाभाविकसम्बन्धः शोकहेतुर्न विद्यते अतो मा शोचत इत्यभिप्रायः ॥ ६० ॥
+
+[^v34]: W स्वीयः
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 स्वश् च पर इत्य् अभिनिवेश एवाज्ञानं तेन विना ॥६०॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*ataḥ* — therefore; *śocata* — lament for; *mā* — do not; *yūyam* — all of you; *param* — another; *ca* — and; *ātmānam* — yourself; *eva* — certainly; *vā* — or; *kaḥ* — who; *ātmā* — self; *kaḥ* — who; *paraḥ* — other; *vā* — or; *atra* — in this material world; *svīyaḥ* — one’s own; *pārakyaḥ* — for others; *eva* — indeed; *vā* — or; *sva*-*para*-*abhiniveśena* — consisting of absorption in the bodily concept of oneself and others; *vinā* — besides; *ajñānena* — the lack of knowledge; *dehinām* — of all the embodied living entities.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Therefore none of you should be aggrieved for the loss of the body — whether your own or those of others. Only in ignorance does one make bodily distinctions, thinking “Who am I? Who are the others? What is mine? What is for others?”**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+In this material world, the conception of self-preservation is the first law of nature. According to this conception, one should be interested in his personal safety and should then consider society, friendship, love, nationality, community and so on, which have all developed because of the bodily conception of life and a lack of knowledge of the spirit soul. This is called *ajñāna.* As long as human society is in darkness and ignorance, men will continue to make huge arrangements in the bodily conception of life. This is described by Prahlāda Mahārāja as *bharam.* In the materialistic conception, modern civilization makes enormous arrangements for huge roads, houses, mills and factories, and this is man’s conception of the advancement of civilization. People do not know, however, that at any time they themselves may be kicked out of the scene and forced to accept bodies that have nothing to do with these enormous houses, palaces, roads and automobiles. Therefore when Arjuna was thinking in terms of his bodily relationships with his kinsmen, Kṛṣṇa immediately chastised him, saying, *kutas tvā kaśmalam idaṁ viṣame samupasthitam anārya-juṣṭam:* “This bodily conception of life is befitting the *anāryas,* the non-Āryans, who are not advanced in knowledge.” An Āryan civilization is a civilization advanced in spiritual knowledge. Not merely by stamping oneself an Āryan does one become an Āryan. To keep oneself in the deepest darkness concerning spiritual knowledge and at the same time claim to be an Āryan is a non-Āryan position. In this connection, Śrīla Madhvācārya quotes as follows from the *Brahma-vaivarta Purāṇa:*
+
+*ka ātmā kaḥ para iti dehādy-apekṣayā*
+
+*na hi dehādir ātmā syān  
+na ca śatrur udīritaḥ  
+ato daihika-vṛddhau vā  
+kṣaye vā kiṁ prayojanam*
+
+*yas tu deha-gato jīvaḥ  
+sa hi nāśaṁ na gacchati  
+tataḥ śatru-vivṛddhau ca  
+sva-nāśe śocanaṁ kutaḥ*
+
+*dehādi-vyatiriktau tu  
+jīveśau pratijānatā  
+ata ātma-vivṛddhis tu  
+vāsudeve ratiḥ sthirā  
+śatru-nāśas tathājñāna-  
+nāśo nānyaḥ kathañcana*
+
+The purport is that as long as we are in this human form of body, our duty is to understand the soul within the body. The body is not the self; we are different from the body, and therefore there is no question of friends, enemies or responsibilities in terms of the bodily conception of life. One should not be very anxious about the body’s changing from childhood to boyhood, from boyhood to old age and then to apparent annihilation. Rather, one should be very seriously concerned about the soul within the body and how to release the soul from the material clutches. The living entity within the body is never annihilated; therefore one should surely know that whether one has many friends or many enemies, his friends cannot help him, and his enemies cannot do him any harm. One should know that he is a spirit soul (*ahaṁ brahmāsmi*) and that the constitutional position of the soul is unaffected by the changes of the body. In all circumstances, everyone, as a spirit soul, must be a devotee of Lord Viṣṇu and should not be concerned with bodily relationships, whether with friends or with enemies. One should know that neither we ourselves nor our enemies in the bodily conception of life are ever killed.
+</details>
 </details>
 </details>
 
@@ -3581,8 +4735,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3616,6 +4768,13 @@ Narada said:—Having heard these words of the great Daitya, Diti with her daugh
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां सप्तम स्कन्धे दितिशोकापनयनं नाम द्वितीयोऽध्यायः ॥2॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+स-स्नुषा स्नुषा-सहिता ॥६१॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 उपरितनं दैत्यस्य वृत्तान्तं वक्तुं तावद्वाक्यमुपसंहरन् दितेरवस्थितिप्रकारमाह भगवान् नारदः- **इतीति** । इतीत्थं दैत्यपतेर्हिरण्यकशिपोर्वाक्यमाकर्ण्य स्नुषया पुत्रस्य भार्यया सहितादितिः क्षणमात्रेण पुत्रशोकं त्यक्त्वा तत्त्वे देहात्मयाथात्म्ये चित्तमधारयत् तत्त्वचिन्तनपरा बभूवेत्यर्थः ॥ ६१ ॥
@@ -3624,9 +4783,25 @@ Narada said:—Having heard these words of the great Daitya, Diti with her daugh
 व्याख्यायां द्वितीयोऽध्यायः ॥ २ ॥
 
 </details>
+</details>
 
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-स-स्नुषा स्नुषा-सहिता ॥६१॥
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*nāradaḥ* *uvāca* — Śrī Nārada Muni said; *iti* — thus; *daitya*-*pateḥ* — of the King of the demons; *vākyam* — the speech; *ditiḥ* — Diti, the mother of Hiraṇyakaśipu and Hiraṇyākṣa; *ākarṇya* — hearing; *sa*-*snuṣā* — with the wife of Hiraṇyākṣa; *putra*-*śokam* — the great bereavement for her son, Hiraṇyākṣa; *kṣaṇāt* — immediately; *tyaktvā* — giving up; *tattve* — in the real philosophy of life; *cittam* — heart; *adhārayat* — engaged.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śrī Nārada Muni continued: Diti, the mother of Hiraṇyakaśipu and Hiraṇyākṣa, heard the instructions of Hiraṇyakaśipu along with her daughter-in-law, Ruṣābhānu, Hiraṇyākṣa’s wife. She then forgot her grief over her son’s death and thus engaged her mind and attention in understanding the real philosophy of life.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+When a relative dies one certainly becomes very much interested in philosophy, but when the funeral ceremony is over one again becomes attentive to materialism. Even Daityas, who are materialistic persons, sometimes think of philosophy when some relative meets death. The technical term for this attitude of the materialistic person is *śmaśāna-vairāgya,* or detachment in a cemetery or place of cremation. As confirmed in *Bhagavad-gītā,* four classes of men receive an understanding of spiritual life and God — *ārta* (the distressed), *jijñāsu* (the inquisitive), *arthārthī* (one who desires material gains) and *jñānī* (one who is searching for knowledge). Especially when one is very much distressed by material conditions, one becomes interested in God. Therefore Kuntīdevī said in her prayers to Kṛṣṇa that she preferred distress to a happy mood of life. In the material world, one who is happy forgets Kṛṣṇa, or God, but sometimes, if one is actually pious but in distress, he remembers Kṛṣṇa. Queen Kuntīdevī therefore preferred distress because it is an opportunity for remembering Kṛṣṇa. When Kṛṣṇa was leaving Kuntīdevī for His own country, Kuntīdevī regretfully said that she was better off in distress because Kṛṣṇa was always present, whereas now that the Pāṇḍavas were situated in their kingdom, Kṛṣṇa was going away. For a devotee, distress is an opportunity to remember the Supreme Personality of Godhead constantly.
+
+*Thus end the Bhaktivedanta purports of the Seventh Canto, Second Chapter, of the* Śrīmad-Bhāgavatam, *entitled “Hiraṇyakaśipu, King of the Demons.”*
+</details>
 </details>
 </details>

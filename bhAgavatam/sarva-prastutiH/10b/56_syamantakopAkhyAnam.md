@@ -5,8 +5,6 @@ title = "५६ स्यमन्तकोपाख्यानम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-
-
 <details><summary>भागसूचना</summary>
 
 स्यमन्तकमणिकी कथा, जाम्बवती और सत्यभामाके साथ श्रीकृष्णका विवाह
@@ -20,6 +18,28 @@ title = "५६ स्यमन्तकोपाख्यानम्"
 <details><summary>Subba Rau - विषयः</summary>
 
 The story of the Syamantaka jewel which Jambavan presents it to Krishna along with his daughter. Krishna marries Satyabhama.
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Chapter Summary</summary>
+
+This chapter describes how Lord Kṛṣṇa recovered the Syamantaka jewel to allay false accusations against Him and married the daughters of Jāmbavān and Satrājit. By enacting the pastime involving the Syamantaka jewel, the Lord demonstrated the futility of material wealth.
+
+When Śukadeva Gosvāmī mentioned that King Satrājit offended Lord Kṛṣṇa on account of the Syamantaka jewel, King Parīkṣit became curious to hear the details of this incident. Thus Śukadeva Gosvāmī narrated the story.
+
+King Satrājit received the Syamantaka gem by the grace of his best well-wisher, the sun-god, Sūrya. After fastening the gem to a chain, which he then hung around his neck, Satrājit traveled to Dvārakā. The residents, thinking he was the sun-god himself, went to Kṛṣṇa and told Him that Lord Sūrya had come to take His audience. But Kṛṣṇa replied that the man who had come was not Sūrya but King Satrājit, who looked extremely effulgent because he was wearing the Syamantaka jewel.
+
+In Dvārakā Satrājit installed the precious stone on a special altar in his home. Every day the gem produced a large quantity of gold, and it had the additional power of assuring that wherever it was properly worshiped no calamity could occur.
+
+On one occasion Lord Śrī Kṛṣṇa requested Satrājit to give the gem to the King of the Yadus, Ugrasena. But Satrājit refused, obsessed as he was with greed. Shortly thereafter Satrājit’s brother Prasena left the city to hunt on horseback, wearing the Syamantaka jewel on his neck. On the road a lion killed Prasena and took the jewel away to a mountain cave, where the king of the bears, Jāmbavān, happened to be living. Jāmbavān killed the lion and gave the jewel to his son to play with.
+
+When King Satrājit’s brother did not return, the King presumed that Śrī Kṛṣṇa had killed him for the Syamantaka gem. Lord Kṛṣṇa heard about this rumor circulating among the general populace, and to clear His name He went with some of the citizens to find Prasena. Following his path, they eventually found his body and that of his horse lying on the road. Further on they saw the body of the lion Jāmbavān had killed. Lord Kṛṣṇa told the citizens to remain outside the cave while He went in to investigate.
+
+The Lord entered Jāmbavān’s cave and saw the Syamantaka jewel lying next to a child. But when Kṛṣṇa tried to take the jewel, the child’s nurse cried out in alarm, bringing Jāmbavān quickly to the scene. Jāmbavān considered Kṛṣṇa an ordinary man and began fighting with Him. For twenty-eight days continuously the two fought, until finally Jāmbavān grew weak from the Lord’s blows. Now understanding that Kṛṣṇa was the Supreme Personality of Godhead, Jāmbavān began to praise Him. The Lord touched Jāmbavān with His lotus hand, dispelling his fear, and then explained everything about the jewel. With great devotion Jāmbavān gladly presented the Syamantaka jewel to the Lord, together with his unmarried daughter, Jāmbavatī.
+
+Meanwhile Lord Kṛṣṇa’s companions, having waited twelve days for Kṛṣṇa to come out of the cave, returned to Dvārakā despondent. All of Kṛṣṇa’s friends and family members became extremely sorrowful and began regularly worshiping Goddess Durgā to assure the Lord’s safe return. Even as they performed this worship, Lord Kṛṣṇa entered the city in the company of His new wife. He summoned Satrājit to the royal assembly and, after recounting to him the entire story of the Syamantaka jewel’s recovery, gave the jewel back to him. Satrājit accepted the jewel, but with great shame and remorse. He went back to his home, and there he decided to offer Lord Kṛṣṇa not only the jewel but also his daughter so as to atone for the offense he had committed against the Lord’s lotus feet. Śrī Kṛṣṇa accepted the hand of Satrājit’s daughter, Satyabhāmā, who was endowed with all divine qualities. But the jewel He refused, returning it to King Satrājit.
+</details>
 </details>
 </details>
 
@@ -40,8 +60,6 @@ The story of the Syamantaka jewel which Jambavan presents it to Krishna along wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -67,11 +85,6 @@ Sri Suka said:— Satrajit who had offended Krishna, tried of his own accord to 
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — ऎलै परीक्षितने सत्राजितनु श्रीकृष्णन मेलॆ मिथ्यापवादवन्नु हॊरिसिद्दनु. मत्तॆ आ अपराधदिन्द मुक्तनागलु अवनु तानागिये स्यमन्तक मणियॊडनॆ तन्न मगळाद सत्यभामॆयन्नु श्रीकृष्णनिगॆ विवाहमाडि कॊट्टनु. ॥1॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-अथ सत्य-भामा-जाम्बवत्योर् विवाहं वर्णयितु-कामस् तद्-विस्तर-पिपृच्छिषाम् उत्पादयितुम् आह - **सत्राजित** इति । सत्राजित् इत्य् अकारान्तः, क्वचित्-तकारान्तो ऽपि अन्वयानुसारेण द्रष्टव्यः । तत्राऽकारान्तः कर्तरि क्तान्तः सत्रेणाऽऽसमन्ताज् जितः जितवान् सर्वोत्कर्षेण वर्तितवान् इति तथा । स च तावत् कृतं किल्बिषम् अपराधो येन तथाभूतः स्यमन्तकाख्येन मणिना सह स्व-तनयां सत्य-भामां कृष्णायोद्यम्योद्धृत्य ददौ ॥ १ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 षट्पञ्चाशत्तमे मिथ्याभियोगे मणिम् आहरत् ।
@@ -89,6 +102,16 @@ Sri Suka said:— Satrajit who had offended Krishna, tried of his own accord to 
 
 मिथ्याभियोगे मिथ्याभिशापे । निष्ठां सुस्थितिम् । स्यमन्तो मणि- विशेषः । प्रस्तावः स्तवने प्रोक्तं प्रकृते वस्तुनि इति निरुक्तिः । सत्रेण हिरण्यादि-दान-लक्षण-तपसा सूर्ये स्थितं मणिम् आजितवान् अतः सत्राजिद् इति नाम । अ-कारान्त-पक्षे तु मन्त्रे सदादाने न केनापि जित इत्य् अर्थः । यज्ञ-भेदे सदादाने शत्रम् आच्छादने वने इति यादवः । तच्-छान्तये\ऽपराध-निवृत्त्य्-अर्थं स्वयम् उद्यमं कृत्वा याचनादि-पर-प्रेरणाम् अन्तरेण । कृष्णाय सर्व-चित्ताकर्षकीय इति तस्याः पूर्व-रागो\ऽसूचि ॥१॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+अथ सत्य-भामा-जाम्बवत्योर् विवाहं वर्णयितु-कामस् तद्-विस्तर-पिपृच्छिषाम् उत्पादयितुम् आह - **सत्राजित** इति । सत्राजित् इत्य् अकारान्तः, क्वचित्-तकारान्तो ऽपि अन्वयानुसारेण द्रष्टव्यः । तत्राऽकारान्तः कर्तरि क्तान्तः सत्रेणाऽऽसमन्ताज् जितः जितवान् सर्वोत्कर्षेण वर्तितवान् इति तथा । स च तावत् कृतं किल्बिषम् अपराधो येन तथाभूतः स्यमन्तकाख्येन मणिना सह स्व-तनयां सत्य-भामां कृष्णायोद्यम्योद्धृत्य ददौ ॥ १ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (लघु-वैष्णव-तोषणी)</summary>
 
@@ -108,6 +131,17 @@ Sri Suka said:— Satrajit who had offended Krishna, tried of his own accord to 
 
 सत्राजित इत्य् अ-कारान्तः, क्वचित् त-कारान्तश् च द्रष्टव्यः ॥१॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*śukaḥ* *uvāca* — Śukadeva Gosvāmī said; *satrājitaḥ* — King Satrājit; *sva* — his own; *tanayām* — daughter; *kṛṣṇāya* — to Lord Kṛṣṇa; *kṛta* — having committed; *kilbiṣaḥ* — offense; *syamantakena* — known as Syamantaka; *maṇinā* — together with the jewel; *svayam* — personally; *udyamya* — striving; *dattavān* — he gave.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śukadeva Gosvāmī said: Having offended Lord Kṛṣṇa, Satrājit tried as best he could to atone by presenting Him with his daughter and the Syamantaka jewel.**
+</details>
+</details>
 </details>
 
 #### श्लोक-२
@@ -126,8 +160,6 @@ Sri Suka said:— Satrajit who had offended Krishna, tried of his own accord to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -150,15 +182,20 @@ The king said:— O sage, what was the wrong that Satrajit had done to Krishna? 
 परीक्षिद्राजनु केळिदनु — पूज्यरे! सत्राजितनु श्रीकृष्णनिगॆ याव अपराधवन्नु माडिद्दनु? अवनिगॆ स्यमन्तकमणियु हेगॆ दॊरकित्तु. तन्न कन्यॆयन्नु श्रीकृष्णनिगॆ एकॆ मदुवॆ माडि कॊट्टनु? ॥2॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तत्र लब्ध-प्रश्नो ऽवसरः पृच्छति राजा - **सत्राजित** इति । हे ब्रह्मन्, तावत् सत्राजित् किं किल्बिषम् अपराधम् अकरोत्, तस्य सत्राजितस्य स्यमन्तकः कुतः कस्माल् लब्धः । कस्माद् धेतोः सुता च हरेर् हरये दत्ता ॥ २ ॥
-</details>
-
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 तस्य सत्राजितः । कुतः प्राप्त इति शेषः । हरेर् इति चतुर्थी विषये षष्ठी, नातीच्छया दानात् ॥२॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तत्र लब्ध-प्रश्नो ऽवसरः पृच्छति राजा - **सत्राजित** इति । हे ब्रह्मन्, तावत् सत्राजित् किं किल्बिषम् अपराधम् अकरोत्, तस्य सत्राजितस्य स्यमन्तकः कुतः कस्माल् लब्धः । कस्माद् धेतोः सुता च हरेर् हरये दत्ता ॥ २ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -173,6 +210,17 @@ The king said:— O sage, what was the wrong that Satrajit had done to Krishna? 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 हरेः हरये ॥२॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*śrī*-*rājā* — the King (Parīkṣit Mahārāja); *uvāca* — said; *satrājitaḥ* — Satrājit; *kim* — what; *akarot* — committed; *brahman* — O *brāhmaṇa*; *kṛṣṇasya* — against Lord Kṛṣṇa; *kilbiṣaḥ* — offense; *syamantakaḥ* — the Syamantaka jewel; *kutaḥ* — from where; *tasya* — his; *kasmāt* — why; *dattā* — given; *sutā* — his daughter; *hareḥ* — to Lord Hari.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Mahārāja Parīkṣit inquired: O brāhmaṇa, what did King Satrājit do to offend Lord Kṛṣṇa? Where did he get the Syamantaka jewel, and why did he give his daughter to the Supreme Lord?**
+</details>
 </details>
 </details>
 
@@ -193,8 +241,6 @@ The king said:— O sage, what was the wrong that Satrajit had done to Krishna? 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -220,11 +266,6 @@ Sri Suka said— Surya was a great friend to his own votary Satrajit and was so 
 <details><summary>अनुवाद (कन्नड)</summary>
 
 श्रीशुकमहामुनिगळु हेळिदरु — परीक्षित महाराज! सत्राजितनु सूर्यन परमभक्तनागिद्दनु. सूर्यदेवनु अवन भक्तिगॆ ऒलिदु अवन परम मित्रनू आदनु. सूर्यनारायणने प्रसन्ननागि प्रीतियिन्द अवनिगॆ स्यमन्तकमणियन्नु अनुग्रहिसिद्दनु. ॥3॥
-</details>
-
-<details><summary>वीरराघवः</summary>
-
-इति पृष्टः सविस्तरम् अनुवर्णयितुं तावद् उपोद्धातम् आह **आसीद् इति** । सत्राजिताख्यः कश्चिद् राजा सदा परमः सूर्य-भक्तः आसीत् । सूर्यस् तुष्टः, भक्त्येति शेषः । तस्मै सत्राजिताय स्यमन्तकाख्यं मणिं ददौ ॥ ३ ॥
 </details>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
@@ -254,6 +295,21 @@ Sri Suka said— Surya was a great friend to his own votary Satrajit and was so 
 
 लोकान् उद्भासयस्य् एतान् येन इति सत्राजितो\ऽज्ञानमयोक्तिर् एव । तस्य स्वासाधारण-तेजसैव प्रकाशकत्वं, न तु मणि-तेजसेति, अन्यथा तद्-दानोत्तरं जगदान्ध्य-प्रसङ्गः स्याद् इति भावः । किं च, मणि-दानम् अपि---हरिः सुदर्शन-चक्रं समुत्पाद्य स्व-चक्रतः इति मार्कण्डेयोक्त-न्यायेनैव, न हि स्वासाधारणं देवालङ्करणं मनुष्येण धर्तुं शक्यत इति ज्ञेयम् ॥३॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+आसीदिति ॥ भक्तस्य सत्राजितः परमः पूज्यः स्वाम्यपि सूर्यः प्रीतः प्रियः स्निग्धः सखा इव आसीत् । स च सूर्यस्तद्भक्त्या सन्तुष्टस्तस्मै सत्राजिताय स्यमन्तकाख्यं मणिं प्रादात् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+इति पृष्टः सविस्तरम् अनुवर्णयितुं तावद् उपोद्धातम् आह **आसीद् इति** । सत्राजिताख्यः कश्चिद् राजा सदा परमः सूर्य-भक्तः आसीत् । सूर्यस् तुष्टः, भक्त्येति शेषः । तस्मै सत्राजिताय स्यमन्तकाख्यं मणिं ददौ ॥ ३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -288,9 +344,15 @@ Sri Suka said— Surya was a great friend to his own votary Satrajit and was so 
 भक्तस्य सत्राजितः सूर्यः स्वाम्य् अपि प्रीतः सखा प्रिय-सख आसीद् इत्य् अर्थः ॥३॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-आसीदिति ॥ भक्तस्य सत्राजितः परमः पूज्यः स्वाम्यपि सूर्यः प्रीतः प्रियः स्निग्धः सखा इव आसीत् । स च सूर्यस्तद्भक्त्या सन्तुष्टस्तस्मै सत्राजिताय स्यमन्तकाख्यं मणिं प्रादात् ।
+*śrī*-*śukaḥ* *uvāca* — Śukadeva Gosvāmī said; *āsīt* — was; *satrājitaḥ* — of Satrājit; *sūryaḥ* — the sun-god; *bhaktasya* — who was his devotee; *paramaḥ* — the best; *sakhā* — well-wishing friend; *prītaḥ* — affectionate; *tasmai* — to him; *maṇim* — the jewel; *prādāt* — gave; *saḥ* — he; *ca* — and; *tuṣṭaḥ* — satisfied; *syamantakam* — named Syamantaka.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śukadeva Gosvāmī said: Sūrya, the sun-god, felt great affection for his devotee Satrājit. Acting as his greatest friend, the demigod gave him the jewel called Syamantaka as a token of his satisfaction.**
+</details>
 </details>
 </details>
 
@@ -305,8 +367,6 @@ Sri Suka said— Surya was a great friend to his own votary Satrajit and was so 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -329,11 +389,6 @@ With that jewel about his neck, brilliant like the sun, he entered Dwaraka, O ki
 सुत्राजितनु आ मणियन्नु कॊरळिनल्लि धरिसि सूर्यनन्तॆये प्रकाशिसुत्तिद्दनु. परीक्षितने! सत्राजितनु द्वारकॆगॆ बन्दाग अत्यन्त तेजस्सिनिन्दागि अवनन्नु गुरुतिसहोदरु. ॥4॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-स सत्राजितस् तं मणिं कण्ठे बिभ्राणः रविर् इव भ्राजमानः हे राजन्, मणि-तेजसा अनुपलक्षित-शरीरो द्वारकां प्रविष्टः ॥ ४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 नोपलक्षितः सत्राजितो\ऽसाव् इत्य् अविज्ञातः ॥४॥ दीव्यते क्रीडते । सूर्यो\ऽयम् इति शङ्किताः सन्तः कथयामासुर् इति ॥५॥
@@ -343,6 +398,21 @@ With that jewel about his neck, brilliant like the sun, he entered Dwaraka, O ki
 
 स सत्राजित् । तं मणिम् ॥४॥ तं मणि-ग्रीवं सत्राजितम् । मुष्ट-दृष्टयो हत-दृष्टयः । अक्ष-क्रीडा हि नर-विडम्बनम् एव लोक-चमत्कारायेति ध्येयम् ॥५॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+स इति ॥ हे राजन् ! स च सत्राजितः तं मणिं कण्ठे बिभ्रत् तचेजसा रविरिव भ्राजमानः प्रकाशमान अत एव नोपलक्षितः सत्राजित इत्यज्ञात एव द्वारकां प्रविष्टः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+स सत्राजितस् तं मणिं कण्ठे बिभ्राणः रविर् इव भ्राजमानः हे राजन्, मणि-तेजसा अनुपलक्षित-शरीरो द्वारकां प्रविष्टः ॥ ४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -359,9 +429,15 @@ With that jewel about his neck, brilliant like the sun, he entered Dwaraka, O ki
 नोपलक्षितः सत्राजितोऽसाव् इत्य् अविज्ञातः ॥४-५॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-स इति ॥ हे राजन् ! स च सत्राजितः तं मणिं कण्ठे बिभ्रत् तचेजसा रविरिव भ्राजमानः प्रकाशमान अत एव नोपलक्षितः सत्राजित इत्यज्ञात एव द्वारकां प्रविष्टः ।
+*saḥ* — he, King Satrājit; *tam* — that; *bibhrat* — wearing; *maṇim* — jewel; *kaṇṭhe* — on his neck; *bhrājamānaḥ* — shining brilliantly; *yathā* — like; *raviḥ* — the sun; *praviṣṭaḥ* — having entered; *dvārakām* — the city of Dvārakā; *rājan* — O King (Parīkṣit); *tejasā* — because of the effulgence; *na* — not; *upalakṣitaḥ* — recognized.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Wearing the jewel on his neck, Satrājit entered Dvārakā. He shone as brightly as the sun itself, O King, and thus he went unrecognized because of the jewel’s effulgence.**
+</details>
 </details>
 </details>
 
@@ -398,14 +474,30 @@ Those who saw him from a distance had their eyes dazed with the splendour and to
 दूरदिन्दले अवनन्नु नोडि जनरिगॆ कण्णु कत्तलॆबन्तु. साक्षात् सूर्यनारायणने बन्दिरबहुदे? ऎन्दु जनरु तिळिदरु. अवरॆल्लरू ई विषयवन्नु पगडॆयाडुत्तिद्द श्रीकृष्णनिगॆ हेळिदरु. ॥5॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तमिति ॥ तं प्रविष्टं सत्राजितं द्वारकावासिनो जना दूरादेव विलोक्य तस्य तेजसा मुष्टा अभिभूता दृष्टयो येषां ते सूर्योऽयमिति शङ्किताः सन्तः अक्षैर्दीव्यते क्रीडते भगवते श्रीकृष्णाय शशंसुः कथयामासुः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 तं प्रविष्टम् अवलोक्य जनाः दूराद् एव तस्य तेजसा मुष्टा अपहृता अभिभूताः दृष्टयो येषां ते सूर्यो ऽयम् इति शङ्कितास् सन्तः अक्षैर् दीव्यते क्रीडां कुर्वाणाय भगवते श्री-कृष्णाय शशंसुः कथयामासुः ॥ ५ ॥
 </details>
+</details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>गौडीय-टीकाः</summary>
 
-तमिति ॥ तं प्रविष्टं सत्राजितं द्वारकावासिनो जना दूरादेव विलोक्य तस्य तेजसा मुष्टा अभिभूता दृष्टयो येषां ते सूर्योऽयमिति शङ्किताः सन्तः अक्षैर्दीव्यते क्रीडते भगवते श्रीकृष्णाय शशंसुः कथयामासुः ।
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tam* — him; *vilokya* — seeing; *janāḥ* — the people; *dūrāt* — from some distance; *tejasā* — by his effulgence; *muṣṭa* — stolen; *dṛṣṭayaḥ* — their ability to see; *dīvyate* — who was playing; *akṣaiḥ* — with dice; *bhagavate* — to the Supreme Lord, Śrī Kṛṣṇa; *śaśaṁsuḥ* — they reported; *sūrya* — the sun-god; *śaṅkitāḥ* — presuming him.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**As the people looked at Satrājit from a distance, his brilliance blinded them. They presumed he was the sun-god, Sūrya, and went to tell Lord Kṛṣṇa, who was at that time playing at dice.**
+</details>
 </details>
 </details>
 
@@ -421,8 +513,6 @@ Those who saw him from a distance had their eyes dazed with the splendour and to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau (vv. 6–7)</summary>
 
@@ -445,11 +535,6 @@ Those who saw him from a distance had their eyes dazed with the splendour and to
 शङ्ख-चक्र गदाधरनाद नारायणने! कमलाक्षने! दामोदरने! यदुवंश शिरोमणियाद गोविन्दने! निनगॆ नमस्कार माडुत्तेवॆ. ॥6॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-नमस्कर्तुम् आगतं सूर्यं सम्भाव्य भक्त्य्-उद्रेकेण भगवन्तं सम्बोधयन्ति नारायणेति ॥ ६ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 सूर्यं नमस्कारार्थमागतं कल्पियत्वोद्रिक्तभक्तीनां सम्बोधनानि नारायणेत्यादीनि ॥६॥
@@ -459,6 +544,21 @@ Those who saw him from a distance had their eyes dazed with the splendour and to
 
 देवा अप्येतद्दर्शनार्थं भूमावायान्त्यतो\ऽयम् एव सर्वेश्वर इति हेतोरत्यन्तसञ्जातभक्तीनां द्वारकावासिनाम् इत्य् अर्थः । नारायण सर्वादिकारण । दामोदरेति भक्ताभीष्टदानार्थमकार्यम् अपि करोतीत्याशयवती संबुद्धिः । सामान्यतस्ता कन्वरूपैश्वर्यलीलाभिः स्तुवन्ति पदद्वयेन । नारायण हे सर्वजीवाश्रयत्वात्सर्वपरमस्वरूपैश्वर्य, तादृशत्वाद् एव लीलयापि दुष्टशिक्षयैव षङ्खादिधर । अथ विशेषतो गोकुलप्रकाशितप्रेमवश्यत्वलीलाभिः स्तुवन्ति---पदत्रयेण । दामोदर स्वजनवश्यतयोदरेङ्गीकृतदामबन्धन । हे अरविन्दाक्ष परमसुन्दरेत्य् अर्थः । हे गोविन्द गोचारणोपलक्षिततत्तन्महालीलाप्रकाशक । एवं तत्रतत्र प्रायो निगूढ एव त्वं संप्रति तु कृपाभरस् तव किं वर्ण्य इत्याशयेनाहुः---हे यदुनन्दनेति । यदूनानन्दयन्सभामध्ये साक्षाद्भासीति भावः ॥६॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+नारायणेति ॥ सूर्यं नमस्कारार्थमागतं मत्वोद्रिक्तभक्तीनां सम्बोधनानि हे नारायणेत्यादीनि ते तुभ्यं नमोऽस्तु ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+नमस्कर्तुम् आगतं सूर्यं सम्भाव्य भक्त्य्-उद्रेकेण भगवन्तं सम्बोधयन्ति नारायणेति ॥ ६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -475,9 +575,15 @@ Those who saw him from a distance had their eyes dazed with the splendour and to
 द्यूत-क्रीडाविष्टं भगवन्तं नाम-कीर्तनैर् अवधारयन्ति---नारायणेति ॥६॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-नारायणेति ॥ सूर्यं नमस्कारार्थमागतं मत्वोद्रिक्तभक्तीनां सम्बोधनानि हे नारायणेत्यादीनि ते तुभ्यं नमोऽस्तु ।
+*nārāyaṇa* — O Lord Nārāyaṇa; *namaḥ* — obeisances; *te* — unto; *astu* — may there be; *śaṅkha* — of the conchshell; *cakra* — disc; *gadā* — and club; *dhara* — O holder; *dāmodara* — O Lord Dāmodara; *aravinda*-*akṣa* — O lotus-eyed one; *govinda* — O Lord Govinda; *yadu*-*nandana* — O darling son of the Yadus.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**\[The residents of Dvārakā said:\] Obeisances unto You, O Nārāyaṇa, O holder of the conch, disc and club, O lotus-eyed Dāmodara, O Govinda, O cherished descendant of Yadu!**
+</details>
 </details>
 </details>
 
@@ -492,8 +598,6 @@ Those who saw him from a distance had their eyes dazed with the splendour and to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>मूलम् (गोरक्षपुरम्)</summary>
 
@@ -516,16 +620,6 @@ Those who saw him from a distance had their eyes dazed with the splendour and to
 जगदीश्वरने! इदो नोडु. कॊरैसुव तन्न किरणगळिन्द मनुष्यर दृष्टिगळन्ने अपहरिसुत्ता प्रचण्डरश्मियाद भगवान् सूर्यनारायणनु निन्नन्नु सन्दर्शिसलु आगमिसिद्दानॆ. ॥7॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**एष** इति । एष इत्य् आगच्छतो रूप-प्रदर्शन-परं, [^v1]सविता सूर्यस् त्वां द्रष्टुम् इच्छुः । हे जगत्-पते, आयाति । कथम्-भूतः? तिग्मास् [^v2]तीक्ष्णाः गावो रश्मयो यस्य सः गभस्ति-चक्रेण रश्मि-जालेन नृणां चक्षूंषि मुष्णन् प्रतिघ्नन् ॥ ७ ॥
-
-[^v1]: K,T,W omit सविता
-
-[^v2]: B तीव्राः
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 गभस्तिचक्रेण रश्मिजालेन मुष्णन्प्रतिघ्नन् तिग्मास्तीक्ष्णा गावो रश्मयो यस्य सः ॥७॥
@@ -535,6 +629,26 @@ Those who saw him from a distance had their eyes dazed with the splendour and to
 
 दग्दष्टिदोधिती इत्य्-आदिना गोपदं रश्मिवाचकमप्य् उक्तम् । अतो हे जगत्पते त्वां दिदृक्षुरायाति । अल्पदर्शने\ऽस्य दूरतो\ऽपि स्वतः सिद्धत्वेन नाति सुखदत्वेन चा स्पृहणीयत्वात् । त्वद्दर्शनस्य तु त्वदुपासनयैव साध्यत्वेन सर्वोद्ध्वसुखदत्वेन च परमस्पृहणीयत्वाद् इति भावः । ननु नैष सूर्य इत्य् आशङ्क्य तल्-लक्षणमाहुः---मुष्णन्निति, यतस्तिग्मगुः ॥७॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+एष इति ॥ हे जगत्पते ! गभस्तिचक्रेण रश्मिसमूहेन नृणां चक्षूंषि मुष्णन् प्रतिघ्नन् तिग्मास्तीक्ष्णाः दुःसहा गावो रश्मयो यस्य स त्वां दिदृक्षुः द्रष्टुमिच्छुः एष सविता सूर्यः आयाति ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**एष** इति । एष इत्य् आगच्छतो रूप-प्रदर्शन-परं, [^v1]सविता सूर्यस् त्वां द्रष्टुम् इच्छुः । हे जगत्-पते, आयाति । कथम्-भूतः? तिग्मास् [^v2]तीक्ष्णाः गावो रश्मयो यस्य सः गभस्ति-चक्रेण रश्मि-जालेन नृणां चक्षूंषि मुष्णन् प्रतिघ्नन् ॥ ७ ॥
+
+[^v1]: K,T,W omit सविता
+
+[^v2]: B तीव्राः
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -551,9 +665,15 @@ Those who saw him from a distance had their eyes dazed with the splendour and to
 गभस्ति-चक्रेण किरण-जालेन ॥७॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-एष इति ॥ हे जगत्पते ! गभस्तिचक्रेण रश्मिसमूहेन नृणां चक्षूंषि मुष्णन् प्रतिघ्नन् तिग्मास्तीक्ष्णाः दुःसहा गावो रश्मयो यस्य स त्वां दिदृक्षुः द्रष्टुमिच्छुः एष सविता सूर्यः आयाति ।
+*eṣaḥ* — this; *āyāti* — comes; *savitā* — the sun-god; *tvām* — You; *didṛkṣuḥ* — wanting to see; *jagat*-*pate* — O Lord of the universe; *muṣṇan* — stealing; *gabhasti* — of his rays; *cakreṇa* — with the circle; *nṛṇām* — of men; *cakṣūṁṣi* — the eyes; *tigma* — intense; *guḥ* — whose radiation.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Lord Savitā has come to see You, O Lord of the universe. He is blinding everyone’s eyes with his intensely effulgent rays.**
+</details>
 </details>
 </details>
 
@@ -568,8 +688,6 @@ Those who saw him from a distance had their eyes dazed with the splendour and to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -597,11 +715,6 @@ Those who saw him from a distance had their eyes dazed with the splendour and to
 समस्त श्रेष्ठदेवतॆगळु मूरु लोकगळल्लियू निन्नन्नु हॊन्दुव मार्गवन्नु हुडुकुत्तले इद्दारॆ. आदरॆ नीनु अवरिगॆ सिगुवुदिल्ल. नीनु यादवरल्लि निगूढनागिरुवॆनॆन्दु तिळिदु सूर्यनारायणने निन्न दर्शनक्कागि बरुत्तिद्दानॆ. ॥8॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-न चैतद् अघटमानम् इत्य् आहुः - **अन्विच्छन्ति हीति** । विबुधर्षभा देव-श्रेष्ठास् त्रिलोक्यां तव मार्गम् अन्विच्छन्ति अन्वेषयन्ति, त्वं यद्-रूप-गुण-कर्मकः तथाभूतं त्वां द्रष्टुम् इच्छन्तीत्य् अर्थः । अतो ऽधुना यदुषु गूढं गृहीत-यदु-वेषं त्वां ज्ञात्वा हे प्रभो, अजः सूर्यः आयाति ॥ ८ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 न चेदम् अघटमानम् इत्य् आहुः---नन्व् इति । अन्विच्छन्ति मृगयन्ते अजः सूर्यः ॥८॥
@@ -613,6 +726,21 @@ Those who saw him from a distance had their eyes dazed with the splendour and to
 
 भविष्योत्तरोक्तेरजशब्दः सूर्ये\ऽपि प्रयुज्यते । त्रिलोक्यों ये विबुधर्षभा ब्रह्मादयस्ते सर्वे मार्गं प्राप्त्युपायम् एवान्विच्छन्ति, प्राप्तिस् तु दूरे । ननु निश्चये । एवं गूढम् अपि त्वामद्याधुना यदुषु साक्षाद्वर्तमानं ज्ञात्वा कुतो\ऽपि भाग्यान्निश्चित्य । ननु ब्रह्मादयश्चेदन्विच्छन्ति सूर्यः कस्तत्राहुः---अजः द्वादशात्मत्वेन विश्चैकात्मा, तदधिष्ठानत्वेन तदभेदेनोपास्यो वा, अयमनादित्वान्न जायत इत्यजो वेदो वा, त्रयीमय इत्य् अर्थः । अतो\ऽसौ तु विशेषत इति भावः । प्रभो\ऽस्मदीश्वर । अहो भाग्यं त्वदीयानामस्माकम् इति भावः ॥८॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+ऽ नन्विति ॥ ननु निश्चितम् विबुधर्षभाः देवश्रेष्ठाः ब्रह्मादयस्त्रिलोक्यां तव मार्गं पदवोमन्विच्छन्ति अन्वेषयन्ति । अतोऽधुना यदुषु गूढं गृहीतयुदुवेषं ज्ञात्वा हे
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+न चैतद् अघटमानम् इत्य् आहुः - **अन्विच्छन्ति हीति** । विबुधर्षभा देव-श्रेष्ठास् त्रिलोक्यां तव मार्गम् अन्विच्छन्ति अन्वेषयन्ति, त्वं यद्-रूप-गुण-कर्मकः तथाभूतं त्वां द्रष्टुम् इच्छन्तीत्य् अर्थः । अतो ऽधुना यदुषु गूढं गृहीत-यदु-वेषं त्वां ज्ञात्वा हे प्रभो, अजः सूर्यः आयाति ॥ ८ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -629,9 +757,15 @@ Those who saw him from a distance had their eyes dazed with the splendour and to
 मनुष्यं मां सूर्यो देवः किं दिदृक्षते ? इति मा वादीर् इत्य् आह---ननु निश्चितं अन्वेषयन्ति अजः सूर्यः ॥८-१०॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-ऽ नन्विति ॥ ननु निश्चितम् विबुधर्षभाः देवश्रेष्ठाः ब्रह्मादयस्त्रिलोक्यां तव मार्गं पदवोमन्विच्छन्ति अन्वेषयन्ति । अतोऽधुना यदुषु गूढं गृहीतयुदुवेषं ज्ञात्वा हे
+*nanu* — certainly; *anvicchanti* — they seek out; *te* — Your; *mārgam* — path; *tri*-*lokyām* — in all the three worlds; *vibudha* — of the wise demigods; *ṛṣabhāḥ* — the most exalted; *yñātvā* — knowing; *adya* — now; *gūḍham* — disguised; *yaduṣu* — among the Yadus; *draṣṭum* — to see; *tvām* — You; *yāti* — comes; *ajaḥ* — the unborn (sun-god); *prabho* — O Lord.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The most exalted demigods in the three worlds are certainly anxious to seek You out, O Lord, now that You have hidden Yourself among the Yadu dynasty. Thus the unborn sun-god has come to see You here.**
+</details>
 </details>
 </details>
 
@@ -651,8 +785,6 @@ Those who saw him from a distance had their eyes dazed with the splendour and to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -675,14 +807,6 @@ Sri Suka said:—Hearing the words of the boys, Krishna of lotus eyes laughed lo
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! तिळिवळिकॆयिल्लद जनर ई मातन्नु केळि नसुनगुत्ता कमलाक्षनाद श्रीकृष्णनु हेळिदनु - बन्धुगळे! इवनु सूर्यदेवनल्ल. सूर्यमणियन्नु धरिसिद्दरिन्द सत्राजितनु हीगॆ प्रकाशमाननागिद्दानॆ. ॥9॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**निशम्येति** । बालानाम् आगच्छतो याथात्म्यानभिज्ञानां वचनम् आकर्ण्य प्रहस्याऽऽह[^v3] - नासाव् इति । असाव् आगच्छन् देवो रविस् सूर्यः, किन्तु सत्राजित् । कुतस् तस्येदृशं तेज इत्य् अतो विशिनष्टि मणिना स्यमन्तकेन ज्वलन् विद्योतमान आयाति ॥ ९ ॥
-
-[^v3]: B adds उक्तिमाह
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 बालानाम् अज्ञानां वचनम् ज्वलन् विद्योतमानः ॥९॥
@@ -692,6 +816,27 @@ Sri Suka said:—Hearing the words of the boys, Krishna of lotus eyes laughed lo
 
 बालो\ऽज्ञे दुर्बले शिशौ इति कोशात् । प्रहस्य स्मित्वा । प्रेति प्रारम्भे । तत एवेषद्दृष्टिप्रसारणाभिप्रायेणोक्तम्---अम्बुजलोचन इति । अतः प्रकर्षेण स्मितावलोकनादिनाह---देव इति । देवो\ऽपि कश्चिन्न भवति किन्तु मनुष्य एव, तत्रापि सत्राजिद् इति । अत्र श्रीमत्कौस्तुभे विद्यमाने\ऽपि श्री-भगवत्-तत्तदिच्छानुसारेण प्रकाशाद् इति ज्ञेयम् । बालानाम् इति असूर्ये सूर्यबुद्धेः श्री-कृष्णे चैतावन्तं कालमीश्वरत्वानवगमात्, सूर्यागमन-मात्रसंभावनया कोलाहलाच् च ॥९॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+स्यमन्तको मणिः कुतः प्राप्तः । तेन हरेः हरये कस्माद्धेतोः सुता दत्ता ।  
+प्रभो ! अजः सूर्यस्त्वां द्रष्टुमायाति ।  
+निशम्येति ॥ वालानामागच्छतस्तत्त्वजानतां वचनं निशम्य श्रुत्वाऽम्बुजलोचनः श्रीकृष्णः प्रहस्य प्राह स्म । असौ रविर्देवो न भवति किं तु स्यमन्तकेन मणिना ज्वलन् विद्योतमानः सत्राजित् अस्ति । तदा भगवदिच्छया भगवत्कण्ठकौस्तुभप्रकाशसंवरणमभूत् ।  
+१० ॥ दिने इत्यर्द्धम् ॥ हे प्रभो राजन् ! स मणिः दिने दिने अष्टौ स्वर्णभारान् सृजति । "चतुर्भिर्व्रीहिभिर्गुञ्जा गुञ्जाः पञ्च पशं पणान् ॥ अष्टौ धरणमष्टौ तान् कर्षं तांश्चतुरः पलम् ॥ तुलां पलशतं प्राहुरितिः स्याद्विंशतिस्तुलाः । ” अत्राष्टगुञ्जो माषो द्वादशमापस्तोलश्चतुर्विंशतितोलः शेटकश्चत्वारिंशच्छेटको मणक इति महाराष्ट्रादिदेशीयप्राकृतमानरीत्याऽमरसिंहमतेन पणमणकः सप्तत्रिंशच्छेटकाः अष्टादश तोलका अष्टौ मापाश्चेति भारप्रमाणम् । स्वामिमते तु सप्तविंशतिर्मणका एकत्रिशच्छेटकास्तोलद्वयमष्टौ मापाश्चेति । काशीनाथः एवमशीतितोलकात्मकशेटकेन साम्प्रतिकाङ्गरेजादीरीतिः कल्प्या । दुर्भिक्षेति ॥ अभ्यर्चितो मणियंन्नास्ते तत्र दुर्भिक्षोऽनावृष्टिप्रयुक्तोऽन्नाद्यलाभः मारी बहूनां जनानां नित्यमकालमृत्युः अरिष्टं ग्रहादिपीडा सर्पाः आधिर्मनःपीडा व्याधयो रोगा अशुभाश्चान्येऽपि दुःखहेतोः मायिनो दैत्यादयश्चोराश्च न
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**निशम्येति** । बालानाम् आगच्छतो याथात्म्यानभिज्ञानां वचनम् आकर्ण्य प्रहस्याऽऽह[^v3] - नासाव् इति । असाव् आगच्छन् देवो रविस् सूर्यः, किन्तु सत्राजित् । कुतस् तस्येदृशं तेज इत्य् अतो विशिनष्टि मणिना स्यमन्तकेन ज्वलन् विद्योतमान आयाति ॥ ९ ॥
+
+[^v3]: B adds उक्तिमाह
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -708,12 +853,15 @@ Sri Suka said:—Hearing the words of the boys, Krishna of lotus eyes laughed lo
 प्रहस्य प्र इति प्रारम्भे स्मित्वेत्य् अर्थः ॥९॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-स्यमन्तको मणिः कुतः प्राप्तः । तेन हरेः हरये कस्माद्धेतोः सुता दत्ता ।  
-प्रभो ! अजः सूर्यस्त्वां द्रष्टुमायाति ।  
-निशम्येति ॥ वालानामागच्छतस्तत्त्वजानतां वचनं निशम्य श्रुत्वाऽम्बुजलोचनः श्रीकृष्णः प्रहस्य प्राह स्म । असौ रविर्देवो न भवति किं तु स्यमन्तकेन मणिना ज्वलन् विद्योतमानः सत्राजित् अस्ति । तदा भगवदिच्छया भगवत्कण्ठकौस्तुभप्रकाशसंवरणमभूत् ।  
-१० ॥ दिने इत्यर्द्धम् ॥ हे प्रभो राजन् ! स मणिः दिने दिने अष्टौ स्वर्णभारान् सृजति । "चतुर्भिर्व्रीहिभिर्गुञ्जा गुञ्जाः पञ्च पशं पणान् ॥ अष्टौ धरणमष्टौ तान् कर्षं तांश्चतुरः पलम् ॥ तुलां पलशतं प्राहुरितिः स्याद्विंशतिस्तुलाः । ” अत्राष्टगुञ्जो माषो द्वादशमापस्तोलश्चतुर्विंशतितोलः शेटकश्चत्वारिंशच्छेटको मणक इति महाराष्ट्रादिदेशीयप्राकृतमानरीत्याऽमरसिंहमतेन पणमणकः सप्तत्रिंशच्छेटकाः अष्टादश तोलका अष्टौ मापाश्चेति भारप्रमाणम् । स्वामिमते तु सप्तविंशतिर्मणका एकत्रिशच्छेटकास्तोलद्वयमष्टौ मापाश्चेति । काशीनाथः एवमशीतितोलकात्मकशेटकेन साम्प्रतिकाङ्गरेजादीरीतिः कल्प्या । दुर्भिक्षेति ॥ अभ्यर्चितो मणियंन्नास्ते तत्र दुर्भिक्षोऽनावृष्टिप्रयुक्तोऽन्नाद्यलाभः मारी बहूनां जनानां नित्यमकालमृत्युः अरिष्टं ग्रहादिपीडा सर्पाः आधिर्मनःपीडा व्याधयो रोगा अशुभाश्चान्येऽपि दुःखहेतोः मायिनो दैत्यादयश्चोराश्च न
+*śrī*-*śukaḥ* *uvāca* — Śukadeva Gosvāmī said; *niśamya* — hearing; *bāla* — childish; *vacanam* — these words; *prahasya* — smiling broadly; *ambuja* — lotuslike; *locanaḥ* — He whose eyes; *prāha* — said; *na* — not; *asau* — this person; *raviḥ* *devaḥ* — the sun-god; *satrājit* — King Satrājit; *maṇinā* — because of his jewel; *jvalan* — glowing.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Śukadeva Gosvāmī continued: Hearing these innocent words, the lotus-eyed Lord smiled broadly and said, “This is not the sun-god, Ravi, but rather Satrājit, who is glowing because of his jewel.”**
+</details>
 </details>
 </details>
 
@@ -736,8 +884,6 @@ Sri Suka said:—Hearing the words of the boys, Krishna of lotus eyes laughed lo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -763,14 +909,6 @@ Satrajit entered his splendid mansion which was decorated with auspicious things
 बळिक सत्राजितनु समृद्धवाद तन्न मनॆयॊळगॆ प्रवेशिसिदनु. अवन शुभागमनक्कागि मनॆयल्लि मङ्गळोत्सववन्नु आचरिसिदरु. अवनु ब्राह्मणर मूलक स्यमन्तकमणियन्नु देवर मनॆयल्लि प्रतिष्ठापिसिदनु. ॥10॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-कीदृशस् तस्य मणेः प्रभाव इति जिज्ञासुं राजानं प्रत्याह मुनिः - **सत्राजिद् इति** । अस्य 'सूर्याल् लब्ध-मणिः' इत्य्-आदिः । श्रीमान् भाग्यवान् सत्राजित् कृतानि कौतुकेनोत्सवेन मङ्गलानि यस्मिंस् तत् स्व-गृहं प्रविश्य [^v4]देव-सदने[^v4] विप्रैः प्रयोज्य-कर्तृभिर् मणिं न्यवेशयत् ॥ १० ॥
-
-[^v4]: B देवतागृहे
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 कृतानि कौतुकेनोत्सवेन मङ्गलानि यस्मिस्तत् विप्रैः कृत्वा ॥१०॥
@@ -780,6 +918,24 @@ Satrajit entered his splendid mansion which was decorated with auspicious things
 
 गृहान्तर्गते देवागारे न्यवेशयत्प्रतिष्ठापयामास । श्रीमत् श्रीद्वारकान्तर्वर्तित्वेन स्वत एव संपद्युक्तम् । देवसदने निजेष्टदेवसूर्याचस्थाने । विप्रैः प्रयोज्यकतृभिः । न्यवेशयदुत्तमपीठे पूजार्थं स्थापयामास ॥१०॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+सत्राजिदिति ॥ कृतं कौतुकेन मङ्गलं यस्मिन् अत एव श्रीमत्स्वगृहं सत्राजित् प्रविश्य विप्रैः प्रयोज्यकर्तृभिः कृत्वा देवसदने स्वेष्टदेवसूर्यमन्दिरे मणिं न्यवेशयत् पीठे स्थापितवान् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+कीदृशस् तस्य मणेः प्रभाव इति जिज्ञासुं राजानं प्रत्याह मुनिः - **सत्राजिद् इति** । अस्य 'सूर्याल् लब्ध-मणिः' इत्य्-आदिः । श्रीमान् भाग्यवान् सत्राजित् कृतानि कौतुकेनोत्सवेन मङ्गलानि यस्मिंस् तत् स्व-गृहं प्रविश्य [^v4]देव-सदने[^v4] विप्रैः प्रयोज्य-कर्तृभिर् मणिं न्यवेशयत् ॥ १० ॥
+
+[^v4]: B देवतागृहे
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (लघु-वैष्णव-तोषणी)</summary>
 
@@ -796,9 +952,15 @@ Satrajit entered his splendid mansion which was decorated with auspicious things
 सत्रम् इति कौस्तुभस्य श्री-भगवत्-तदिच्छानुरूपा मर्यादा प्रकाशादतिशयो योज्यम् ॥ १०-४५
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-सत्राजिदिति ॥ कृतं कौतुकेन मङ्गलं यस्मिन् अत एव श्रीमत्स्वगृहं सत्राजित् प्रविश्य विप्रैः प्रयोज्यकर्तृभिः कृत्वा देवसदने स्वेष्टदेवसूर्यमन्दिरे मणिं न्यवेशयत् पीठे स्थापितवान् ।
+*satrājit* — Satrājit; *sva* — his; *gṛham* — home; *śrīmat* — opulent; *kṛta* — (where there were) executed; *kautuka* — with festivity; *maṅgalam* — auspicious rituals; *praviśya* — entering; *deva*-*sadane* — in the temple room; *maṇim* — the jewel; *vipraiḥ* — by learned *brāhmaṇas*; *nyaveśayat* — he had installed.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**King Satrājit entered his opulent home, festively executing auspicious rituals. He had qualified brāhmaṇas install the Syamantaka jewel in the house’s temple room.**
+</details>
 </details>
 </details>
 
@@ -816,8 +978,6 @@ Satrajit entered his splendid mansion which was decorated with auspicious things
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -854,20 +1014,6 @@ Every day, it yields gold weighing eight bharas (cwts), O king: where the jewel 
 राजेन्द्रने! आ मणियु अनुदिनवू ऎण्टु भारगळष्टु चिन्नवन्नु कॊडुत्तित्तु. आ मणियु पूजिसल्पडुत्तिद्द प्रदेशदल्लि दुर्भिक्ष्य, महामारि, ग्रहपीडॆ, सर्पभय, मानसिक मत्तु शारीरिकवाद रोगगळु, माट-मन्त्रगळ उपद्रव इन्तह अशुभ प्रसङ्गगळु यावुवू इरुत्तिरलिल्ल. ॥11॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-स च मणिर् हि प्रभो राजन्, प्रतिदिनम् अष्टौ स्वर्ण-भारान् सृजति असूत, भारः प्रमाण-विशेषः । तथा हि - 
-
-> "चतुर्भिर् व्रीहिभिर् गुञ्जं गुञ्जान् पञ्च पणं पणान् । अष्टौ धरणम् अष्टौ तान् कर्षं तांश् चतुरः पलम् । तुलां पल-शतं प्राहुर् भारः स्याद् विंशतिस् तुलाः ।"  
-
-इति ॥ किञ् च, दुर्भिक्षेति । मारी नामाकाल-मृत्युः । अरिष्टम् अभद्रम् । [^v5]अशुभाः दुःख-हेतवः, आधिः मनः-पीडा, व्याधयो रोगाः । मायिनो वञ्चकाश् चोरा इति यावत् । यस्मिन् राज्ये स मणिर् अर्चितः स्यात् तत्र कदाचिद् अपि दुर्भिक्षादयो न सन्ति [^v6]स्म ॥ ११ ॥
-
-[^v5]: B omits अशुभाः
-
-[^v6]: B omits स्म
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 भार-प्रमाणं च ।
@@ -896,6 +1042,25 @@ Every day, it yields gold weighing eight bharas (cwts), O king: where the jewel 
 तच्चाग्रे व्यक्तं भावि ॥११॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+स च मणिर् हि प्रभो राजन्, प्रतिदिनम् अष्टौ स्वर्ण-भारान् सृजति असूत, भारः प्रमाण-विशेषः । तथा हि - 
+
+> "चतुर्भिर् व्रीहिभिर् गुञ्जं गुञ्जान् पञ्च पणं पणान् । अष्टौ धरणम् अष्टौ तान् कर्षं तांश् चतुरः पलम् । तुलां पल-शतं प्राहुर् भारः स्याद् विंशतिस् तुलाः ।"  
+
+इति ॥ किञ् च, दुर्भिक्षेति । मारी नामाकाल-मृत्युः । अरिष्टम् अभद्रम् । [^v5]अशुभाः दुःख-हेतवः, आधिः मनः-पीडा, व्याधयो रोगाः । मायिनो वञ्चकाश् चोरा इति यावत् । यस्मिन् राज्ये स मणिर् अर्चितः स्यात् तत्र कदाचिद् अपि दुर्भिक्षादयो न सन्ति [^v6]स्म ॥ ११ ॥
+
+[^v5]: B omits अशुभाः
+
+[^v6]: B omits स्म
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
 हे प्रभो ! इति श्री-भगवद्भक्तानां भवादृशाम् अपि तादृक् सामर्थ्य भात्येवेति भावः । मायिनो राक्षसादयो दुष्टजना वा, अभितो\ऽच्चितः सन्निति, अन्यथा तु नैव, अथवा अनिष्टं करोतीत्य् अर्थः । तच्चाग्रे व्यक्तं भावि ॥११॥
@@ -916,6 +1081,31 @@ Every day, it yields gold weighing eight bharas (cwts), O king: where the jewel 
 
 मारी अकालमृत्युः ॥११॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*dine* *dine* — day after day; *svarṇa* — of gold; *bhārān* — *bhāras* (a measure of weight); *aṣṭau* — eight; *saḥ* — it; *sṛjati* — would produce; *prabho* — O master (Parīkṣit Mahārāja); *durbhikṣa* — famine; *māri* — untimely deaths; *ariṣṭāni* — catastrophes; *sarpa* — snake (bites); *ādhi* — mental disorders; *vyādhayaḥ* — diseases; *aśubhāḥ* — inauspicious; *na* *santi* — there are none; *māyinaḥ* — cheaters; *tatra* — there; *yatra* — where; *āste* — it is present; *abhyarcitaḥ* — properly worshiped; *maṇiḥ* — the gem.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Each day the gem would produce eight bhāras of gold, my dear Prabhu, and the place in which it was kept and properly worshiped would be free of calamities such as famine or untimely death, and also of evils like snake bites, mental and physical disorders and the presence of deceitful persons.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Śrīdhara Svāmī gives the following śāstric reference concerning the *bhāra:*
+
+*caturbhir vrīhibhir guñjāṁ  
+guñjāḥ pañca paṇaṁ paṇān  
+aṣṭau dharaṇam aṣṭau ca  
+karṣaṁ tāṁś caturaḥ palam  
+tulāṁ pala-śataṁ prāhur  
+bhāraḥ syād viṁśatis tulāḥ*
+
+“Four rice grains are called one *guñjā;* five *guñjās,* one *paṇa;* eight *paṇas,* one *karṣa;* four *karṣas,* one *pala;* and one hundred *palas,* one *tulā.* Twenty *tulās* make up one *bhāra.*” Since there are about 3,700 grains of rice in an ounce, the Syamantaka jewel was producing approximately 170 pounds of gold every day.
+</details>
+</details>
 </details>
 
 #### श्लोक-१२
@@ -929,8 +1119,6 @@ Every day, it yields gold weighing eight bharas (cwts), O king: where the jewel 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -955,6 +1143,18 @@ _________________
 एक बार भगवान् श्रीकृष्णने प्रसंगवश कहा—‘सत्राजित्! तुम अपनी मणि राजा उग्रसेनको दे दो।’ परन्तु वह इतना अर्थलोलुप—लोभी था कि भगवान‍्की आज्ञाका उल्लंघन होगा, इसका कुछ भी विचार न करके उसे अस्वीकार कर दिया॥ १२॥
 </details>
 
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+कापि कदाचित् । अनेन भगवत्यसमर्थ्य स्वयमग्रभोजिनः सर्वानिष्टनिर्वतकम् अप्य् अनिष्टहेतुर् एव भवतीति सूचितम् ॥१२॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+स सत्राजित् । मणि प्रति । यदुराजायोग्रसेनाय दातुम् । शौरिणा कृष्णेन । अतर्कयत् प्राकाशयत् । तर्क---प्रकाशपृच्छकारणभाषासु चौरादिकः । यदुराजायोग्रसेनार्थं राजैकयोग्यत्वात्, न त्वात्मार्थं तत्र निरपेक्षत्वात् । कुत्रापि याचित एव न तु भेदादिना जिघृक्षितः । शौरिणेति शूरयशोविस्तारकस्य तस्य तद्योग्यम् एवेति भावः । अर्थे धन एव न तु धर्मादौ कामुकः । अत एव श्री-भगवद्याञ्चाभङ्गेन दोषमविचारयन् । अयम्भावः--उत्तमद्रव्यत्वेन प्राक् स्वयम् एवोद्यम्य दातुं योग्यं, तत्रापि तेन साक्षाद्याचितम् अपि नादात्, अतो महानर्थः फलिष्यति, तञ्चापश्यन् । एवशब्देन वारंवारम् अपि याचनायामदानं द्योत्यते । प्रशब्देन यदा याच्यते तदा तेनाप्युपयुज्यताम् इति किञ्चित्स्वीकारमिषेण वञ्चना च ज्ञाप्यते ॥१२॥
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 क्वाऽपि कदाचित् यदु-राजायोग्र-सेनार्थं शौरिणा मणिं [^v7]प्रति याचितो ऽपि स सत्राजित् अर्थ-कामुकः, हेतु-गर्भम् इदम् । तत्त्वात्, [^v8]याच्ञा-भङ्गं[^v8] याच्ञा-वैयर्थ्यम् अविचारयन्[^v9] नैव ददौ ॥ १२ ॥
@@ -966,16 +1166,9 @@ _________________
 [^v9]: B,T,W add एव
 
 </details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-कापि कदाचित् । अनेन भगवत्यसमर्थ्य स्वयमग्रभोजिनः सर्वानिष्टनिर्वतकम् अप्य् अनिष्टहेतुर् एव भवतीति सूचितम् ॥१२॥
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-स सत्राजित् । मणि प्रति । यदुराजायोग्रसेनाय दातुम् । शौरिणा कृष्णेन । अतर्कयत् प्राकाशयत् । तर्क---प्रकाशपृच्छकारणभाषासु चौरादिकः । यदुराजायोग्रसेनार्थं राजैकयोग्यत्वात्, न त्वात्मार्थं तत्र निरपेक्षत्वात् । कुत्रापि याचित एव न तु भेदादिना जिघृक्षितः । शौरिणेति शूरयशोविस्तारकस्य तस्य तद्योग्यम् एवेति भावः । अर्थे धन एव न तु धर्मादौ कामुकः । अत एव श्री-भगवद्याञ्चाभङ्गेन दोषमविचारयन् । अयम्भावः--उत्तमद्रव्यत्वेन प्राक् स्वयम् एवोद्यम्य दातुं योग्यं, तत्रापि तेन साक्षाद्याचितम् अपि नादात्, अतो महानर्थः फलिष्यति, तञ्चापश्यन् । एवशब्देन वारंवारम् अपि याचनायामदानं द्योत्यते । प्रशब्देन यदा याच्यते तदा तेनाप्युपयुज्यताम् इति किञ्चित्स्वीकारमिषेण वञ्चना च ज्ञाप्यते ॥१२॥
-</details>
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -990,6 +1183,17 @@ _________________
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 यदुराज उग्रसेनस् तद्-अर्थं यात्राभङ्गम् अतर्कयन् भगवद्यात्राभङ्गेन दोषमविचारयन् भगवत्यसमर्प्य स्वयमग्रभोजिनः सर्वानिष्टनिवर्तकम् अपि वस् तु सर्वानिष्टहेतुर्भवति । किम्पुनः स्वयं प्रार्थयमानेऽपि तस्मिनसमर्प्येति सूचितम् ॥१२॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*saḥ* — he, Satrājit; *yācitaḥ* — requested; *maṇim* — the gem; *kva* *api* — on one occasion; *yadu*-*rājāya* — for the king of the Yadus, Ugrasena; *śauriṇā* — by Lord Kṛṣṇa; *na* — not; *eva* — indeed; *artha* — after wealth; *kāmukaḥ* — greedy; *prādāt* — gave; *yācñā* — of the request; *bhaṅgam* — the transgression; *atarkayan* — not considering.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**On one occasion Lord Kṛṣṇa requested Satrājit to give the jewel to the Yadu king, Ugrasena, but Satrājit was so greedy that he refused. He gave no thought to the seriousness of the offense he committed by denying the Lord’s request.**
+</details>
 </details>
 </details>
 
@@ -1006,8 +1210,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1033,11 +1235,6 @@ _________________
 ऒम्मॆ भगवान् श्रीकृष्णनु प्रसङ्गवशात् सत्राजितनिगॆ हेळिदनु - ‘नीनु निन्न ई मणियन्नु रक्षणॆय दृष्टियिन्द उग्रसेन महाराजनिगॆ कॊट्टुबिडु.’ आदरॆ अर्थलुब्धनागिद्द सत्राजितनु भगवन्तन आज्ञॆय उल्लङ्घनॆ यादीतॆन्दू याव विचारवन्नु माडदॆ मणियन्नु महाराजनिगॆ कॊडलिल्ल.॥12-13॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-एवं स्थिते, महती प्रभा दीप्तिर् यस्य तं मणिम् एकदा प्रसेनः सत्राजिद्-भ्राता कण्ठे प्रतिमुच्य बद्ध्वा अश्वम् आरुह्य वने मृगयां व्यचरत् ॥ १३ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 तद् एव दर्शयितुम् आह । तमेकदेति । प्रतिमुच्य बद्धा । प्रसेनः सत्राजिद्भ्राता ॥१३॥
@@ -1047,6 +1244,21 @@ _________________
 
 तद् एवानिष्टहेतुत्वम् । प्रतिमुच्य प्रतिपूर्वो मुचिर्वन्धने । स च श्री-भगवद्वञ्चनार्थम् एव प्रसेनाय ददाव् इति । तद्-उक्तं वैष्णबेसत्राजितो\ऽप्य् अच्युतो मां याचिष्यतीत्यवगम्य रत्नलोभात्स्वभ्रात्रे प्रसेनाय तद्रत्नमदाद् इति । अत एव प्रसेनः सर्वतो\ऽप्रतीत्या स्वरक्षणार्थं च तं स्वर्णसंपुटाद्याच्छन्नं कन्ठ एवं प्रतिमुच्य तत्प्रभावज्ञ एकाक्यपि वनादौ गच्छतीति भावः ॥१३॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तदेव दर्शयितुमाह-तमिति ॥ महती प्रभा दीप्तिर्यस्य तं मणिमेकदा प्रसेनः सत्राजिद्भ्राता कण्ठे प्रतिमुच्य बद्ध्वा हयमारुह्य वने मृगयां व्यचरत् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+एवं स्थिते, महती प्रभा दीप्तिर् यस्य तं मणिम् एकदा प्रसेनः सत्राजिद्-भ्राता कण्ठे प्रतिमुच्य बद्ध्वा अश्वम् आरुह्य वने मृगयां व्यचरत् ॥ १३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1063,9 +1275,20 @@ _________________
 प्रतिमुच्य बद्धा ॥१३॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-तदेव दर्शयितुमाह-तमिति ॥ महती प्रभा दीप्तिर्यस्य तं मणिमेकदा प्रसेनः सत्राजिद्भ्राता कण्ठे प्रतिमुच्य बद्ध्वा हयमारुह्य वने मृगयां व्यचरत् ।
+*tam* — that; *ekadā* — once; *maṇim* — the jewel; *kaṇṭhe* — on his neck; *pratimucya* — fixing; *mahā* — greatly; *prabham* — effulgent; *prasenaḥ* — Prasena (the brother of Satrājit); *hayam* — a horse; *āruhya* — mounting; *mṛgāyām* — for hunting; *vyacarat* — went about; *vane* — in the forest.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Once Satrājit’s brother, Prasena, having hung the brilliant jewel about his neck, mounted a horse and went hunting in the forest.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The inauspicious result of Satrājit’s refusal of Lord Kṛṣṇa’s request is about to manifest.
+</details>
 </details>
 </details>
 
@@ -1080,8 +1303,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1109,11 +1330,6 @@ _________________
 ऒन्दु दिन सत्राजितन तम्मनाद प्रसेननु आ परम प्रकाशमय मणियन्नु कॊरळल्लि धरिसिकॊण्डु कुदुरॆयन्नेरि बेटॆयाडुत्ता काडिनल्लि सञ्चरिसुत्तिद्दनु. ॥14॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-तदा कश्चित् केसरी सिंहः साश्वं प्रसेनं हत्वा मणिम् आच्छिद्याऽऽकृष्य गृहीत्वा गिरिम् प्रविशन् आत्मानं दृष्टवता मणिम् इच्छता जाम्बवता ऋक्ष-राजेन हतः ॥ १४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 आच्छिद्य आकृष्य गृहीत्वा ॥१४-१५ ॥
@@ -1123,6 +1339,21 @@ _________________
 
 जाम्बवता ऋक्षराजेन । हत्वेति हिंस्रस्वभावत्वात् । महामणिमाच्छिद्येति महाधनस्वभावत्वात्, मूषिकादौ दृश्यते ॥१४॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+प्रसेनेमिति ॥ कश्चन केसरी सिंहः सहयं प्रसेनं हत्वा मणिमाच्छिद्य आकृष्यं गृहीत्वा गिरिं प्रविशन् मणिमिच्छता जाम्बवता ऋक्षराजेन निहतः । सिंहेन मणिग्रहणं चोत्तमद्रव्यस्वाभाव्यात् मूषकादौ स्वर्णादिहरणदर्शनात् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तदा कश्चित् केसरी सिंहः साश्वं प्रसेनं हत्वा मणिम् आच्छिद्याऽऽकृष्य गृहीत्वा गिरिम् प्रविशन् आत्मानं दृष्टवता मणिम् इच्छता जाम्बवता ऋक्ष-राजेन हतः ॥ १४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1139,9 +1370,15 @@ _________________
 अच्छिद्य आकृष्य ॥१४-१५॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-प्रसेनेमिति ॥ कश्चन केसरी सिंहः सहयं प्रसेनं हत्वा मणिमाच्छिद्य आकृष्यं गृहीत्वा गिरिं प्रविशन् मणिमिच्छता जाम्बवता ऋक्षराजेन निहतः । सिंहेन मणिग्रहणं चोत्तमद्रव्यस्वाभाव्यात् मूषकादौ स्वर्णादिहरणदर्शनात् ।
+*prasenam* — Prasena; *sa* — along with; *hayam* — his horse; *hatvā* — killing; *maṇim* — the jewel; *ācchidya* — seizing; *keśarī* — a lion; *girim* — (a cave in) a mountain; *viśan* — entering; *jāmbavatā* — by Jāmbavān, the king of the bears; *nihataḥ* — killed; *maṇim* — the jewel; *icchatā* — who wanted.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**A lion killed Prasena and his horse and took the jewel. But when the lion entered a mountain cave he was killed by Jāmbavān, who wanted the jewel.**
+</details>
 </details>
 </details>
 
@@ -1158,8 +1395,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1182,15 +1417,25 @@ And Jambavan used that Jewel as a toy for his child. Not finding his brother, Sa
 अल्लि ऒन्दु सिंहवु कुदुरॆ सहितवागि प्रसेननन्नु कॊन्दु आ मणियन्नु कित्तुकॊण्डितु. अदु इन्नेनु मणियॊडनॆ गुहॆयन्नु प्रवेशिसबेकॆन्नुवष्टरल्लि ऋक्षराजनाद जाम्बवन्तनु मणिगागि आ सिंहवन्नु कॊन्दु हाकिदनु. ॥15॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-सो ऽपि जाम्बवान् अपि बिले स्व-निवास-भूते गिरि-बिले तं मणिं स्व-कुमारस्य क्रीडनकं क्रीडा-साधनं चक्रे । भ्राता सत्राजित् भ्रातरं प्रसेनं मणिश् चाऽपश्यन् पर्यतप्यत परितप्याऽऽहेत्य् अर्थः ॥ १५ ॥
-</details>
-
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 सो\ऽपि जाम्ववान् अपि क्रीडनकं क्रीडासाधनम् । सोपीत्य् अर्धकम् । कुमारस्य बिले गुहान्तर्वर्तमानस्य सुकुमाराख्यस्य स्वपुत्रस्य क्रीडनकं बालक्रीडासाधनं चक्रे । अपश्यन्न् इति सार्धकम् । प्रायो वितर्के । तेन प्रभुत्वे\ऽपि या प्रार्थना कृता तस्या भङ्गाद् एव पर्यतप्यतेति भावः ॥१५॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+स इति ॥ स जाम्बवानपि बिले स्वनिवासस्थाने गिरिकन्दरायां तं मणिं कुमारस्य कुमारारव्यस्येति तोषिणी । क्रीडनकं क्रीडासाधनं चक्रे । तदा भ्राता सत्राजित् भ्रातरं समणि प्रसेनमपश्यन् पर्यतप्यत ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+सो ऽपि जाम्बवान् अपि बिले स्व-निवास-भूते गिरि-बिले तं मणिं स्व-कुमारस्य क्रीडनकं क्रीडा-साधनं चक्रे । भ्राता सत्राजित् भ्रातरं प्रसेनं मणिश् चाऽपश्यन् पर्यतप्यत परितप्याऽऽहेत्य् अर्थः ॥ १५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1207,9 +1452,15 @@ And Jambavan used that Jewel as a toy for his child. Not finding his brother, Sa
 आच्छिद्य आकृष्य ॥१४-१५॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-स इति ॥ स जाम्बवानपि बिले स्वनिवासस्थाने गिरिकन्दरायां तं मणिं कुमारस्य कुमारारव्यस्येति तोषिणी । क्रीडनकं क्रीडासाधनं चक्रे । तदा भ्राता सत्राजित् भ्रातरं समणि प्रसेनमपश्यन् पर्यतप्यत ।
+*saḥ* — he, Jāmbavān; *api* — moreover; *cakre* — made; *kumārasya* — for his child; *maṇim* — the jewel; *krīḍanakam* — a toy; *bile* — in the cave; *apaśyan* — not seeing; *bhrātaram* — his brother; *bhrātā* — the brother; *satrājit* — Satrājit; *paryatapyata* — became deeply troubled.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Within the cave Jāmbavān let his young son have the Syamantaka jewel as a toy to play with. Meanwhile Satrājit, not seeing his brother return, became deeply troubled.**
+</details>
 </details>
 </details>
 
@@ -1225,8 +1476,6 @@ And Jambavan used that Jewel as a toy for his child. Not finding his brother, Sa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1253,11 +1502,6 @@ And Jambavan used that Jewel as a toy for his child. Not finding his brother, Sa
 इदु (कर्णाकर्णिकॆयागि) श्रीकृष्णन किविगू बित्तु. सुळ्ळु अपवादवु तन्न मेलॆ बन्दिरुवुदन्नु तिळिदाग श्रीकृष्णनु अपवाददिन्द पारागलु हलवारु नागरीकरॊडनॆ प्रसेननन्नु हुडुकलु वनक्कॆ हॊरटनु.॥16॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-उक्तिम् एवाऽऽह - **प्राय** इति । मणिः ग्रीवायां यस्य सः मम भ्राता वनं प्रति गतः, तत्र प्रायो बहुधा, ध्रुवम् इति यावत्, श्री-कृष्णेनैव हतः । इत्य् एतद् वचो जनः श्रुत्वा कर्णे कर्णे ऽजपत् उपांश्व् अवोचत् ॥ १६ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 अजपन्नुपांशु अवोचन् ॥ १६-२२
@@ -1267,6 +1511,21 @@ And Jambavan used that Jewel as a toy for his child. Not finding his brother, Sa
 
 तत् सत्राजिद्वचनम् । उपांशु नीचैः यथा कथनसमये\ऽन्यो न शृणुयाद् इत्य् अर्थः । जनास्तदनुवर्तिन एव नागरिका न तु सर्वे, प्रथमस्कन्धे तेषां परमभक्तिवर्णनात् नताः स्म ते नाथ पदारविंदम् इत्य्-आदिभिः ॥१६॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+प्राय इति ॥ पूर्वं कृष्णेन मणियाचितः मया च न दत्तः । इदानीं मणिग्रीवायां यस्य तथाभूत एव मम भ्राता वनं गतः । अतो मणिलोभेन प्रायः ध्रुवं कृष्णेनैव निहतः । इत्येवंभूतं तस्य सत्राजितो वचः श्रुत्वा द्वारकावासिनो दुर्वासनावन्तः केचित् जनाः कर्णे कर्णे अजपन् उपांश्ववोचन् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+उक्तिम् एवाऽऽह - **प्राय** इति । मणिः ग्रीवायां यस्य सः मम भ्राता वनं प्रति गतः, तत्र प्रायो बहुधा, ध्रुवम् इति यावत्, श्री-कृष्णेनैव हतः । इत्य् एतद् वचो जनः श्रुत्वा कर्णे कर्णे ऽजपत् उपांश्व् अवोचत् ॥ १६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1283,9 +1542,15 @@ And Jambavan used that Jewel as a toy for his child. Not finding his brother, Sa
 जनास्तत्सवासनादुष्टा एव अजपन् उपांश्ववोचन् ॥१६-१९॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-प्राय इति ॥ पूर्वं कृष्णेन मणियाचितः मया च न दत्तः । इदानीं मणिग्रीवायां यस्य तथाभूत एव मम भ्राता वनं गतः । अतो मणिलोभेन प्रायः ध्रुवं कृष्णेनैव निहतः । इत्येवंभूतं तस्य सत्राजितो वचः श्रुत्वा द्वारकावासिनो दुर्वासनावन्तः केचित् जनाः कर्णे कर्णे अजपन् उपांश्ववोचन् ।
+*prāyaḥ* — probably; *kṛṣṇena* — by Kṛṣṇa; *nihataḥ* — killed; *maṇi* — the jewel; *grīvaḥ* — wearing on his neck; *vanam* — to the forest; *gataḥ* — gone; *bhrātā* — brother; *mama* — my; *iti* — thus saying; *tat* — that; *śrutvā* — hearing; *karṇe* *karṇe* — in one another’s ears; *ajapan* — whispered; *janāḥ* — the people.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**He said, “Kṛṣṇa probably killed my brother, who went to the forest wearing the jewel on his neck.” The general populace heard this accusation and began whispering it in one another’s ears.**
+</details>
 </details>
 </details>
 
@@ -1301,8 +1566,6 @@ And Jambavan used that Jewel as a toy for his child. Not finding his brother, Sa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1320,24 +1583,9 @@ On hearing of that, the Almighty Krishna wanted to wipe off the stain of bad nam
 जब भगवान् श्रीकृष्णने सुना कि यह कलंकका टीका मेरे ही सिर लगाया गया है, तब वे उसे धो-बहानेके उद्देश्यसे नगरके कुछ सभ्य पुरुषोंको साथ लेकर प्रसेनको ढूँढ़नेके लिये वनमें गये॥ १७॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-क्रमेण भगवान् अपि तद् वच आकर्ण्य आत्मनि स्वस्मिन् दुर्यशो-लिप्तं, भावे क्तः, दुर्यशो-लेपं प्रमार्ष्टुम् अपोहितुं नागरैर् जनैस् सह प्रसेन-पदवीम् अन्वपद्यत अन्वगच्छत् ॥ १७ ॥
-</details>
-
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 लिप्तं लग्नम् । मार्ष्टुं शोधयितुं, द्रष्टुम् इति यावत् । भगवान् सर्वसद्यशोयुक्तः । लोकपरम्परया उद्धवमुखेन श्रुत्वा । नागरैस्तैर् एवानुव्रजत् ॥१७॥
-</details>
-
-<details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
-
-भगवान् सर्वसद्यशोयुक्तः, उप श्रीमदुद्धवादिमुखेन समीपे श्रुत्वा नागरैर् अन्वपद्यत अन्वव्रजत् ॥१७॥
-</details>
-
-<details><summary>जीव-गोस्वामी (लघु-वैष्णव-तोषणी)</summary>
-
-भगवान् सकलसद्यशोयुक्तः उपश्रुत्य लोकपरम्परया श्रीमदुद्धवादिमुखेन श्रुत्वा नागरैस्तैर् एवान्वव्रजत् ॥१७॥
 </details>
 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
@@ -1350,6 +1598,37 @@ On hearing of that, the Almighty Krishna wanted to wipe off the stain of bad nam
 २० ॥ तमिति ॥ अपूर्वं अदृष्टपूर्वं नरं तं कृष्णं दृष्ट्वा भीतवत् धात्री तन्माता हरेर्मणिजिहीर्षामालक्ष्य चुक्रोश । तत्तस्या आक्रोशवचनं श्रुत्वा क्रुद्धो बलिनां वरः जाम्बवान् अभ्यद्रवत् अभ्याजगाम ।  
 २१ ॥ स इति ॥ स वै प्रसिद्धो जाम्बवान् कुपितः सन् नानुभाववित् तत्प्रभावमजानन् प्राकृतं लौकिकं पुरुषं मत्वा आत्मनः स्वामिना तेन भगवता सह युयुधे । जरासन्धादिभिरल्पबलैर्यूद्धं सुखं क्वापि नाभूदतः समबलेन स्वभृत्येन युयुत्सोर्भगवतो लीलयैवेदं युद्धम् ।  
 २२ ॥ द्वन्द्वेति युग्मम् ॥ विजिगीषतोः विजेतुमिच्छतोः । आर्षः शता । उभयोस्तयोः आयुधैर्गदादिभिः अश्मभिः पाषाणैः द्रुमैः दोर्भिर्रुजैः वज्रस्य निष्पेषो निर्घातस्तद्वत्परुषैर्निष्ठुरैः इतरेतरयोर्मुष्टि-
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+क्रमेण भगवान् अपि तद् वच आकर्ण्य आत्मनि स्वस्मिन् दुर्यशो-लिप्तं, भावे क्तः, दुर्यशो-लेपं प्रमार्ष्टुम् अपोहितुं नागरैर् जनैस् सह प्रसेन-पदवीम् अन्वपद्यत अन्वगच्छत् ॥ १७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
+
+भगवान् सर्वसद्यशोयुक्तः, उप श्रीमदुद्धवादिमुखेन समीपे श्रुत्वा नागरैर् अन्वपद्यत अन्वव्रजत् ॥१७॥
+</details>
+
+<details><summary>जीव-गोस्वामी (लघु-वैष्णव-तोषणी)</summary>
+
+भगवान् सकलसद्यशोयुक्तः उपश्रुत्य लोकपरम्परया श्रीमदुद्धवादिमुखेन श्रुत्वा नागरैस्तैर् एवान्वव्रजत् ॥१७॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*bhagavān* — the Supreme Lord, Kṛṣṇa; *tat* — that; *upaśrutya* — coming to hear; *duryaśaḥ* — infamy; *liptam* — smeared; *ātmani* — upon Himself; *mārṣṭum* — in order to clean away; *prasena*-*padavīm* — the path taken by Prasena; *anvapadyata* — He followed; *nāgaraiḥ* — together with people of the city.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**When Lord Kṛṣṇa heard this rumor, He wanted to remove the stain on His reputation. So He took some of Dvārakā’s citizens with Him and set out to retrace Prasena’s path.**
+</details>
 </details>
 </details>
 
@@ -1364,8 +1643,6 @@ On hearing of that, the Almighty Krishna wanted to wipe off the stain of bad nam
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1386,6 +1663,13 @@ These citizens first saw Prasena and his horse killed by a lion in the forest an
 वहाँ खोजते-खोजते लोगोंने देखा कि घोर जंगलमें सिंहने प्रसेन और उसके घोड़ेको मार डाला है। जब वे लोग सिंहके पैरोंका चिह्न देखते हुए आगे बढ़े, तब उन लोगोंने यह भी देखा कि पर्वतपर एक रीछने सिंहको भी मार डाला है॥ १८॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+हतमिति ॥ वने केसरिणा हतं प्रसेनमधं च दृष्ट्वा तं केसरिणं चाद्रिपृष्ठे ऋक्षवन्नाम्नोऽद्रेरुपरि ऋक्षेण जाम्बवता निहतं जना ददृशुः । जनास्तत्रेत्यपवादशुद्धिः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 **हतम् इति** । [^v10]तं केसरिणञ् चाऽद्रि-पृष्ठे ऋक्षेण जाम्बवता निहतं ददृशुः ॥ १८ ॥
@@ -1393,6 +1677,9 @@ These citizens first saw Prasena and his horse killed by a lion in the forest an
 [^v10]: B omits तं
 
 </details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1404,9 +1691,15 @@ These citizens first saw Prasena and his horse killed by a lion in the forest an
 विशेषेण साक्षात्तल्-लक्षणनिर्धारणेनेक्षित्वा तं केसरिणं अद्रेऋक्षवतः पृष्ठे उपरि जनास्त एव ददृशुरित्यपवादतो विशुद्धिस्ततो\ऽभूद् इति भावः ॥१८॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-हतमिति ॥ वने केसरिणा हतं प्रसेनमधं च दृष्ट्वा तं केसरिणं चाद्रिपृष्ठे ऋक्षवन्नाम्नोऽद्रेरुपरि ऋक्षेण जाम्बवता निहतं जना ददृशुः । जनास्तत्रेत्यपवादशुद्धिः ।
+*hatam* — killed; *prasenam* — Prasena; *aśvam* — his horse; *ca* — and; *vīkṣya* — seeing; *keśariṇā* — by a lion; *vane* — in the forest; *tam* — that (lion); *ca* — also; *adri* — of a mountain; *pṛṣṭhe* — on the side; *nihatam* — killed; *ṛkṣeṇa* — by Ṛkṣa (Jāmbavān); *dadṛśuḥ* — they saw; *janāḥ* — the people.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**In the forest they found Prasena and his horse, both killed by the lion. Further on they found the lion dead on a mountainside, slain by Ṛkṣa \[Jāmbavān\].**
+</details>
 </details>
 </details>
 
@@ -1421,8 +1714,6 @@ These citizens first saw Prasena and his horse killed by a lion in the forest an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1445,15 +1736,20 @@ And approaching the fearful cave of the great bear filled with dense (blinding) 
 आ करडिय कालुगळ गुरुतन्नु अनुसरिसि ऒन्दु गुहाद्वारक्कॆ बन्दाग श्रीकृष्णनु जनरॆल्लरन्नु अल्लॆ निल्लिसि ऒब्बण्टिगनागि आ घोर अन्धकारदिन्द तुम्बिद ऋक्षराजन भयङ्कर गुहॆयन्नु प्रवेशिसिदनु. ॥19॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**ऋक्ष-राज-बिलम् इति** । ततस् तत्र बिल-द्वारे प्रजाः नागराञ् जनान् अवस्थाप्य भगवान् एको ऽसहाय एव तद् बिलं प्रविवेश ॥ १९ ॥
-</details>
-
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 तं केसरिणम् । अद्रेऋक्षवतः । पृष्ट उपरि । जनास्त एव ददृशुरित्यपवादतो विशुद्धिस्ततो\ऽभूद् इति भावः ॥ बिलं वासस्थानं गुहाम् बिलं छिद्रे गुहायां च पुमानुच्चैःश्रवोहये इति मेदिनी । तथापि सत्राजितलेपणाद्यर्थरत्नमादातुमृक्षपदान्यनुगच्छंस्तं बिलं प्राप्त इति प्राह--ऋक्षेति । अन्धेनान्धीकारकेण तत ऋक्षसम्बन्धित्वाच् च भयानकमत एवं बहिर्बिलद्वारे प्रजा नागरजनानवस्थाप्य, यतो भगवान् परमदयादिगुणसागर इत्य् अर्थः ॥१९॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**ऋक्ष-राज-बिलम् इति** । ततस् तत्र बिल-द्वारे प्रजाः नागराञ् जनान् अवस्थाप्य भगवान् एको ऽसहाय एव तद् बिलं प्रविवेश ॥ १९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1463,6 +1759,17 @@ And approaching the fearful cave of the great bear filled with dense (blinding) 
 <details><summary>जीव-गोस्वामी (लघु-वैष्णव-तोषणी)</summary>
 
 तथापि विशेषतः सत्राजितहेपनाद्यर्थं रत्नमादातुमृक्षपदान्यनुगच्छंस्तं बिलं प्राप्त इत्य् आह---ऋक्षेति । अन्धेन अन्धीकारकेण तत ऋक्षसम्बन्धित्वाच् च भयानकम् अत एव बहिर्बिलद्वारे प्रजाः नागरजनानावस्थाप्य यतो भगवान् षरमदयादिगुणसागर इत्य् अर्थः ॥१९॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*ṛkṣa*-*rāja* — of the king of the bears; *bilam* — the cave; *bhīmam* — terrifying; *andhena* *tamasā* — by blinding darkness; *āvṛtam* — covered; *ekaḥ* — alone; *viveśa* — entered; *bhagavān* — the Supreme Lord; *avasthāpya* — stationing; *bahiḥ* — outside; *prajāḥ* — the citizens.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The Lord stationed His subjects outside the terrifying, pitch-dark cave of the king of the bears, and then He entered alone.**
+</details>
 </details>
 </details>
 
@@ -1477,8 +1784,6 @@ And approaching the fearful cave of the great bear filled with dense (blinding) 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1501,11 +1806,6 @@ There he found the excellent Jewel used as a toy for the child: Krishna intendin
 अल्लि आ श्रेष्ठवाद मणियु मगुविन आटिकॆयागिरुवुदन्नु नोडिद भगवन्तनु अदन्नु तॆगॆदुकॊण्डु होगुव इच्छॆयिन्द आ मगुविन हत्तिर होगि निन्तनु. ॥20॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**तत्रेति** । तत्र बिले क्रीडनकं क्रीडा-साधनं यथा तथा कृतं मणि-श्रेष्ठं दृष्ट्वा हर्तुं कृता निश्चिता मतिर् येन सः, तस्मिन् अर्भक-समीपे अवतस्थे ॥ २० ॥
-</details>
-
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 तत्र बिले । बालस्य क्रीडनकं कृतम् । तद्-उक्तं हरि-वंशे---
@@ -1516,6 +1816,16 @@ There he found the excellent Jewel used as a toy for the child: Krishna intendin
 
 इत्य् एवं वदन्ती धात्री बालं क्रीडयतीति । अयम् एव श्लोको धर्मशास्त्रतिथिनिर्णये भाद्रसितचतुर्थीचन्द्रदर्शनदोषशान्तये एकविंशत्यावृत्त्या पठनीयत्वेनोक्तः । तस्मिन्बिले । अर्भकान्तिके बालसमीपे । तत्र बिले । हन्तुं छलेन ग्रहीतुम् । अवतस्थे\ऽवसरप्रतीक्षां चक्रे ॥२०॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**तत्रेति** । तत्र बिले क्रीडनकं क्रीडा-साधनं यथा तथा कृतं मणि-श्रेष्ठं दृष्ट्वा हर्तुं कृता निश्चिता मतिर् येन सः, तस्मिन् अर्भक-समीपे अवतस्थे ॥ २० ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1531,6 +1841,17 @@ There he found the excellent Jewel used as a toy for the child: Krishna intendin
 
 बालस्य क्रीडनः यतस् तथा-भूतं ज्ञात्वा ॥२०॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tatra* — there; *dṛṣṭvā* — seeing; *maṇi*-*preṣṭham* — the most precious of jewels; *bāla* — of a child; *krīḍanakam* — the plaything; *kṛtam* — made; *hartum* — to take it away; *kṛta*-*matiḥ* — deciding; *tasmin* — there; *avatasthe* — He placed Himself; *arbhaka*-*antike* — near the child.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**There Lord Kṛṣṇa saw that the most precious of jewels had been made into a child’s plaything. Determined to take it away, He approached the child.**
+</details>
+</details>
 </details>
 
 #### श्लोक-२१
@@ -1544,8 +1865,6 @@ There he found the excellent Jewel used as a toy for the child: Krishna intendin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1568,15 +1887,20 @@ Seeing that extra-ordinary person the nurse (its mother) screamed in terror: hea
 आ गुहॆयल्लि अपरिचितनाद मनुष्यनॊब्बनन्नु कण्डु आ मगुविन साकु तायियु भयगॊण्डु गट्टियागि किरुचिकॊण्डळु. आकॆय कूगन्नु केळि महाबलिष्ठनाद ऋक्षराज जाम्बवन्तनु कोपगॊण्डु अल्लिगॆ धाविसि बन्दनु. ॥21॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**तम् इति** । तम् उपस्थितम् अदृष्ट-पूर्वं नरं दृष्ट्वा भीतवद् धात्री उपमाता चुक्रोश । तच्-छ्रुत्वेति तद् आक्रोशनम्, अभ्यद्रवत् अभ्यधावत् ॥ २१ ॥
-</details>
-
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 तं श्री-कृष्णम् । अपूर्वमदृष्टपूर्वम् । यद् वा, ---ओ\ऽकारः पूर्वो यस्य नाम्नस्तमच्युतमनन्तं वेत्य् अर्थः । धात्र्युपमाता माता वा धात्री जनन्यामलकी वसुमत्युपमातृषु इति मेदिनी । तद् धात्र्याक्रोशवचः । बलिनां वरो रामरावणयुद्धे\ऽपि युद्धे तृप्तत्वात् । नरं तत्राप्यपूर्वं वीर्यशोभादिभिर् अद्भुतम् । वतिप्रयोग आगङ्तुकतया शङ्कास्पदत्वे\ऽपि सौम्यदर्शनत्वेनातिभयानुत्थानात् । अभ्यद्रवद्वेगेनागतः । वस्तुतस् तु न भीता तद्दर्शनस्वाभावेनैवोनन्दोदयाद् इति विश्वनाथः ॥२१॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**तम् इति** । तम् उपस्थितम् अदृष्ट-पूर्वं नरं दृष्ट्वा भीतवद् धात्री उपमाता चुक्रोश । तच्-छ्रुत्वेति तद् आक्रोशनम्, अभ्यद्रवत् अभ्यधावत् ॥ २१ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>श्रीनाथ-चक्रवर्ती (चैतन्य-मत-मञ्जुषा)</summary>
 
@@ -1607,6 +1931,17 @@ Seeing that extra-ordinary person the nurse (its mother) screamed in terror: hea
 
 भीतवच्चुक्रोशेति हरेर् जिहीर्षाम् एवालक्ष्येत्य् अर्थः । वस्तुतस् तु न भीता । तद्दर्शनस्वभावेनैवानन्दोदयात् ॥२१॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tam* — that; *apūrvam* — never before (seen); *naram* — person; *dṛṣṭvā* — seeing; *dhātrī* — the nurse; *cukrośa* — cried out; *bhīta*-*vat* — afraid; *tat* — that; *śrutvā* — hearing; *abhyadravat* — ran toward; *kruddhaḥ* — angry; *jāmbavān* — Jāmbavān; *balinām* — of the strong; *varaḥ* — the best.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The child’s nurse cried out in fear upon seeing that extraordinary person standing before them. Jāmbavān, strongest of the strong, heard her cries and angrily ran toward the Lord.**
+</details>
+</details>
 </details>
 
 #### श्लोक-२२
@@ -1620,8 +1955,6 @@ Seeing that extra-ordinary person the nurse (its mother) screamed in terror: hea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1644,15 +1977,20 @@ Indeed, in his rage failing to perceive His greatness, Jambavan thought Him to b
 परीक्षितने! अत्यन्त क्रुद्धनागिद्द जाम्बवन्तनु आग भगवन्तन महिमॆ, प्रभाव इवुगळन्नु तिळियदे होदनु. अवनन्नु ऒब्ब साधारणनॆन्दु तिळिदु जाम्बवन्तनु तन्न स्वामियाद श्रीकृष्णनॊडनॆ युद्धमाडतॊडगिदनु. ॥22॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-स वै जाम्बवान् नाऽनुभाववित् भगवत्-प्रभावम् अजानन् अत एव तं केवलं प्राकृतं लौकिकं पुरुषम् एव मत्वा आत्मनः स्वस्य स्वामिनाऽपि तेन भगवता सह युयुधे अयुध्यत ॥ २२ ॥
-</details>
-
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 स जांबवान् । तेन श्री-कृष्णेन । स्वामिनेति पूर्वावताराभिप्रायेण । प्राकृतं मत्वा कुपित इति । केशिचाणूरकंसजरासन्धादिभिर् अल्पबलैर् भगवतो युद्धसुखं कापि नाभूदतः समवलेन स्वभृत्येन तेन सह युयुत्सोभङ्गवतो युद्धसुखसिद्ध्यर्थम् एव तद्भक्ताय जांबवते पूर्वं रावणसेनाभिर् अपि सम्यग्वीररससुखमप्राप्तवते तत्सुखपूर्तिदानार्थं लीलाशक्त्या योगमायाद्वारा भक्तम् अपि जांबवन्तं प्रति तन्माधुर्यावरणं ज्ञेयम् ॥२२॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+स वै जाम्बवान् नाऽनुभाववित् भगवत्-प्रभावम् अजानन् अत एव तं केवलं प्राकृतं लौकिकं पुरुषम् एव मत्वा आत्मनः स्वस्य स्वामिनाऽपि तेन भगवता सह युयुधे अयुध्यत ॥ २२ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1668,6 +2006,22 @@ Indeed, in his rage failing to perceive His greatness, Jambavan thought Him to b
 
 प्राकृतं मत्वा कुपित इति केशिचाणूरकंसजरासन्धादिभिर् अल्पबलैर् भगवतो युद्धसुखं क्वापि नाभूद् अतः समबलेन स्वभृत्येन तेन सह युयुत्सोर्भगवतो युद्धसुखसिद्ध्यर्थम् एव तद्भक्ताय जाम्बवतेऽपि पूर्वं रावणसेनाभिर् अपि सम्यग्वीररससुखमप्राप्तवते तत्सुखपूर्तिदानार्थं लीलाशक्त्या योगमायाद्वारा भक्तम् अपि जाम्बवतं प्रति तन्माधुर्यावरणं ज्ञेयम् ॥२२॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*saḥ* — he; *vai* — indeed; *bhagavatā* — with the Lord; *tena* — with Him; *yuyudhe* — fought; *svāmīnā* — master; *ātmanaḥ* — his own; *puruṣam* — a person; *prākṛtam* — mundane; *matvā* — thinking Him; *kupitaḥ* — angry; *na* — not; *anubhāva* — of His position; *vit* — aware.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Unaware of His true position and thinking Him an ordinary man, Jāmbavān angrily began fighting with the Supreme Lord, his master.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+The words *puruṣaṁ prākṛtaṁ matvā,* “thinking Him a mundane person,” are very significant. So-called Vedic scholars, including most Western ones, enjoy translating the word *puruṣam* as “man” even when the word refers to Lord Kṛṣṇa, and thus their unauthorized translations of Vedic literature are tainted by their materialistic conceptions of the Godhead. However, here it is clearly stated that it was because Jāmbavān misunderstood the Lord’s position that he considered Him *prākṛta-puruṣa,* “a mundane person.” In other words, the Lord is actually *puruṣottama,* “the ultimate transcendental person.”
+</details>
+</details>
 </details>
 
 #### श्लोक-२३
@@ -1681,8 +2035,6 @@ Indeed, in his rage failing to perceive His greatness, Jambavan thought Him to b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1705,11 +2057,6 @@ As between two eagles for pieces of flesh, a fierce combat raged between the two
 मांसद आसॆयिन्द ऎरडु गिडुग पक्षिगळु कादाडुवन्तॆये विजयाभिलाषिगळागि श्रीकृष्णनु मत्तु जाम्बवन्तनु परस्पर घोरवाद युद्धदल्लि तॊडगिदरु. मॊदलिगॆ अवरु अस्त्र-शस्त्रगळिन्द प्रहरिसिदरॆ, मत्तॆ शिलॆगळिन्द, बळिक वृक्षगळिन्द कादाडुत्तिद्दरु. कॊनॆगॆ अवरल्लि बाहुयुद्ध प्रारम्भवायितु. ॥23॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**द्वन्द्व-युद्धम् इति** । विजिगीषतोर् जेतुम् इच्छतोर् दोर्भिर् भुजैर् यथा क्रव्यार्थे आमिषार्थे श्येनयोर् युद्धं भवति तद्वत् ॥ २३ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 क्रव्यार्थे आमिषार्थ ॥२३॥
@@ -1719,6 +2066,16 @@ As between two eagles for pieces of flesh, a fierce combat raged between the two
 
 क्रव्यं मांसपिशाचयोः इति कोशात् । द्वन्द्वेति युग्मकम् । तद्वन्द्वयुद्धमष्टाविंशाहमासीद् इत्य् अन्वयः । सुतुमुलमत्यन्तसङ्कुल, हननविरामरहितम् इत्य् अर्थः । यता विशेषतो जिगीषतोः । अत्र भगवतो लीलाकौतुकाज्जिगीषा, जांबवतश् च महाबलिष्ठत्वाभिमानाद् इति ज्ञेयम् । दोर्भिर् इति प्रत्य् एक् अभुजद्वयात् ॥२३॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**द्वन्द्व-युद्धम् इति** । विजिगीषतोर् जेतुम् इच्छतोर् दोर्भिर् भुजैर् यथा क्रव्यार्थे आमिषार्थे श्येनयोर् युद्धं भवति तद्वत् ॥ २३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1734,6 +2091,17 @@ As between two eagles for pieces of flesh, a fierce combat raged between the two
 
 क्रव्यार्थे आमिषार्थे ॥२३॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*dvandva* — paired; *yuddham* — the fight; *su*-*tumulam* — very furious; *ubhayoḥ* — between the two of them; *vijigīṣatoḥ* — who both were striving to win; *āyudha* — with weapons; *aśma* — stones; *drumaiḥ* — and trees; *dorbhiḥ* — with their arms; *kravya* — carrion; *arthe* — for the sake; *śyenayoḥ* — between two hawks; *iva* — as if.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The two fought furiously in single combat, each determined to win. Contending against each other with various weapons and then with stones, tree trunks and finally their bare arms, they struggled like two hawks battling over a piece of flesh.**
+</details>
+</details>
 </details>
 
 #### श्लोक-२४
@@ -1747,8 +2115,6 @@ As between two eagles for pieces of flesh, a fierce combat raged between the two
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1771,11 +2137,6 @@ The combat lasted for twenty-eight days without a pause, day and night, as they 
 परीक्षितने! वज्राघातदन्तॆ कठोर मुष्ठिगळिन्द परस्परवागि हॊडॆयुत्ता इप्पत्तॆण्टु दिनगळवरॆगॆ अविश्रान्तवागि हगलु-रात्रि युद्धमाडिदरु. ॥24॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**आसीद् इति** । इतरेतरयोर् अन्योन्ययोर् मुष्टिभिर् वज्र-निष्पेषो वज्र-निर्घातस् तद्वत् निष्ठुरैस् तद् द्वन्द्व-युद्धम्, न विद्यते विश्रमो यस्मिन् तद् यथा तथा अहर्-निशम् अष्टा-विंशति-दिनान्य् आसीत् ॥ २४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 अष्टाविंशाहम् अष्ट च विंशतिश्चाहानि दिनानि यस्मिस्तदष्टाविंशाहम् । विंशतिशब्दे । तिलोप आर्षः । वज्रस्य निष्पेषोनिर्घातस्तद्वत्परुषनिष्ठुरैः ॥२४॥
@@ -1786,9 +2147,35 @@ The combat lasted for twenty-eight days without a pause, day and night, as they 
 तत् द्वन्द्वयुद्धम् । अविश्रमं निरन्तरम् । इतरेतरमुष्टिभिश्चेति च शब्द अध्याहार्यः । बहुदिनयुद्धेनायुधानां क्षयाज्जयासिद्ध्या तेष्वनादराद्वा ॥२४॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**आसीद् इति** । इतरेतरयोर् अन्योन्ययोर् मुष्टिभिर् वज्र-निष्पेषो वज्र-निर्घातस् तद्वत् निष्ठुरैस् तद् द्वन्द्व-युद्धम्, न विद्यते विश्रमो यस्मिन् तद् यथा तथा अहर्-निशम् अष्टा-विंशति-दिनान्य् आसीत् ॥ २४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 अष्टविंशाहम् इत्य् आर्षं अष्टविंशतिदिनानि व्याप्य रात्रिष्व् अपि युद्धप्राप्त्यर्थम् आह---अहर्निशम् इति । तत्रापि क्षण-मात्रस्यापि विश्रामस्याभावार्थम् आह---अविश्रमम् इति निष्पेषो निर्यातः ॥२४॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*āsīt* — was; *tat* — that; *aṣṭā*-*viṁśa* — twenty-eight; *aham* — days; *itara*-*itara* — with one another’s; *muṣṭibhiḥ* — fists; *vajra* — of lightning; *niṣpeṣa* — like the blows; *paruṣaiḥ* — hard; *aviśramam* — without pause; *ahaḥ*-*niśam* — day and night.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The fight went on without rest for twenty-eight days, the two opponents striking each other with their fists, which fell like the cracking blows of lightning.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Viśvanātha Cakravartī points out that the fight continued day and night without intermission.
+</details>
 </details>
 </details>
 
@@ -1803,8 +2190,6 @@ The combat lasted for twenty-eight days without a pause, day and night, as they 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1830,11 +2215,6 @@ Having his joints crushed and dislocated by the blows of Krishna's fists, Jambav
 कॊनॆगॆ भगवान् श्रीकृष्णन वज्रमुष्ठिय एटुगळिन्द जाम्बवन्तन शरीरद मूळॆगळु सडिलगॊण्डवु. अङ्गाङ्गवॆल्लवू शिथिलवायितु. उत्साहवु उडुगितु. मै बॆवतु कॊण्डितु. आग अवनु अत्यन्त विस्मितनागि श्रीकृष्णनल्लि हेळिदनु. ॥25॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**श्री-कृष्णेति** । श्री-कृष्णस्य मुष्टीनां निघातैर् निष्पातैर् निष्पिष्टानि विश्लथान्य् अङ्गानि ऊरुणि बन्धनानि सन्धि-स्थानानि यस्य सः अत एव क्षीण-बलः अत एव स्विन्नं प्रस्वेद-युक्तं गात्रं यस्य सः । कदाऽपि मद् बल-विनाशो न दृष्टः । अहो! अधुना मृत-प्रायो ऽभवम् इत्य्-एवम् अतीव विस्मितः ॥ २५ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 श्री-कृष्णस्य मुष्टीनां विनिष्पातैर् आघातैर् निष्पिष्टानि श्लथान्यङ्गानामुरूणि बन्धनानि सन्धिस्थानानि यस्य सः ॥२५॥
@@ -1844,6 +2224,21 @@ Having his joints crushed and dislocated by the blows of Krishna's fists, Jambav
 
 तं श्री-कृष्णम् । मत्तो\ऽधिकबलः को\ऽयम् इति हेतोरतीव विस्मितः । विशब्दनिःशब्दाभ्याम् ऊरुशब्देन च मर्मप्रहारो\ऽद्योति । अतोवेति रघुनाथे\ऽपि प्रकटतादृशशक्त्यदृष्टेः ॥२५॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+कृष्णेति ॥ कृष्णस्य मुष्टीनां विनिष्पातैः आघातैर्निष्पिष्टानि श्लथानि अङ्गानाम् ऊरूणि बन्धनानि सन्धिस्थानानि यस्य सः अत एव क्षीणं सत्त्वं बलं धैर्यं च यस्य सः अत एव स्विन्नं प्रस्वेदयुक्तं गात्रं यस्य सः अतः । एव कदापि मम बलक्षयो न दृष्टः । स इदानीं कथं जात इत्यतीव विस्मितः आश्चर्यं प्राप्तश्च तं कृष्णमाह स्म ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**श्री-कृष्णेति** । श्री-कृष्णस्य मुष्टीनां निघातैर् निष्पातैर् निष्पिष्टानि विश्लथान्य् अङ्गानि ऊरुणि बन्धनानि सन्धि-स्थानानि यस्य सः अत एव क्षीण-बलः अत एव स्विन्नं प्रस्वेद-युक्तं गात्रं यस्य सः । कदाऽपि मद् बल-विनाशो न दृष्टः । अहो! अधुना मृत-प्रायो ऽभवम् इत्य्-एवम् अतीव विस्मितः ॥ २५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1860,9 +2255,15 @@ Having his joints crushed and dislocated by the blows of Krishna's fists, Jambav
 निस्पिष्टानि अङ्गानाम् उरूणि बन्धनानि सन्धिस्थानानि यस्य सः । मदधिकोबलो मत्प्रभुं श्रीरामं विना नान्य इति प्राचीननिर्धारादयं किं स एवेत्य् अतिविस्मितः सन् विमृश्य निश्चित्य् आह ॥२५॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-कृष्णेति ॥ कृष्णस्य मुष्टीनां विनिष्पातैः आघातैर्निष्पिष्टानि श्लथानि अङ्गानाम् ऊरूणि बन्धनानि सन्धिस्थानानि यस्य सः अत एव क्षीणं सत्त्वं बलं धैर्यं च यस्य सः अत एव स्विन्नं प्रस्वेदयुक्तं गात्रं यस्य सः अतः । एव कदापि मम बलक्षयो न दृष्टः । स इदानीं कथं जात इत्यतीव विस्मितः आश्चर्यं प्राप्तश्च तं कृष्णमाह स्म ।
+*kṛṣṇa*-*muṣṭi* — of Lord Kṛṣṇa’s fists; *viniṣpāta* — by the blows; *niṣpiṣṭa* — pummeled; *aṅga* — of whose body; *uru* — huge; *bandhanaḥ* — the muscles; *kṣīṇa* — diminished; *sattvaḥ* — whose strength; *svinna* — perspiring; *gātraḥ* — whose limbs; *tam* — to Him; *āha* — he spoke; *atīva* — extremely; *vismitaḥ* — astonished.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**His bulging muscles pummeled by the blows of Lord Kṛṣṇa’s fists, his strength faltering and his limbs perspiring, Jāmbavān, greatly astonished, finally spoke to the Lord.**
+</details>
 </details>
 </details>
 
@@ -1878,8 +2279,6 @@ Having his joints crushed and dislocated by the blows of Krishna's fists, Jambav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1902,16 +2301,6 @@ _________________
 ‘प्रभो! मैं जान गया। आप ही समस्त प्राणियोंके स्वामी, रक्षक, पुराणपुरुष भगवान् विष्णु हैं। आप ही सबके प्राण, इन्द्रियबल, मनोबल और शरीरबल हैं॥ २६॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-ततो विमृशन् तङ् कृष्णम् आह - उक्तिम् एवाऽऽह **जाने** इति त्रिभिः । त्वां जाने, कथम्-भूतम्? ओजः प्रवृत्ति-सामर्थ्यम्, सहो वेगः, बलं धारण-सामर्थ्यं, प्राणादीनान् निर्वाहकम् इत्य् अर्थः । पुराण-पुरुषं जगत्-कारण-पुरुषं प्रभ-विष्णुं जगद्-रूपेण प्रभवन-शीलं, समर्थी-भवन-शीलं वा कारणत्वोपयुक्त-सार्वज्ञ्य-सार्वशक्त्य्-आदि-युक्तम् इत्य् अर्थः । अधीश्वरं सर्वान्तरात्मानम् । तत्र देवता-विशेष-निर्धारणाय विष्णुम् इति ॥ २६ ॥
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः [यान्त्रिकम्]</summary>
-
-**ओजः** प्रवृत्ति-सामर्थ्यं, **सहो** वेगः, **बलं** धारण-सामर्थ्यं प्राणादीनां निर्वाहकम् इत्य् अर्थः ॥ २६ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 लोके को वायं मत्तो बलीयानिति विस्मितः सन्विमृश्याह---जान इति । सर्वभूतानां यः प्राणस् तत्र यदोजः सहो बलं च इन्द्रियहृदयदेहबलानि तत्सर्वं त्वम् इत्य् अहं जाने कथं तथात्वमत आह, विष्णुम् इत्य् -आदि ॥२६॥
@@ -1923,6 +2312,26 @@ _________________
 ---महाबलिष्ठतामनुभूयादौ परमशक्तिकत्वेनैव स्तौति---जान इति ।
 ज्ञानगोचरीकुर्वन्नस्मि । कथं तदाह---सर्वेति । प्राणादीनां तच्छक्त्य् एक् अविभवत्वादभेदोपचार इति व्यष्ट्यन्तर्यामिपुरुषत्वं दर्शितम्, विष्णु तत्तत्सर्वव्यापकम् इति समष्टी, पुराणपुरुषम् इति प्रकृतौ च, प्रभविष्णं ततो\ऽपि महाप्रभावम् इति परमव्योमाधिपत्यम्, अधीश्वरं सर्वोपरीशनशीलम् इति स्वयं भगवत्त्वम् इति ॥२६॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+जाने इति ॥ त्वां सर्वभूतानां यः प्राणः ओज इन्द्रियशक्तिः सहः अंतःकरणशक्तिः बलं शरीरसामर्थ्यं तत्सर्वं त्वमित्यहं जाने । अतः विष्णुं व्यापकं सर्वपालकं च पुराणपुरुषमिति सर्वस्रष्टारं निमित्तकारणमित्यर्थः । प्रभविष्णुं प्रभवनशीलम् । उपादानम् अधीश्वरं सर्वनियन्तारं सर्वोपसंहारकर्तारं च त्वां जाने ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+ततो विमृशन् तङ् कृष्णम् आह - उक्तिम् एवाऽऽह **जाने** इति त्रिभिः । त्वां जाने, कथम्-भूतम्? ओजः प्रवृत्ति-सामर्थ्यम्, सहो वेगः, बलं धारण-सामर्थ्यं, प्राणादीनान् निर्वाहकम् इत्य् अर्थः । पुराण-पुरुषं जगत्-कारण-पुरुषं प्रभ-विष्णुं जगद्-रूपेण प्रभवन-शीलं, समर्थी-भवन-शीलं वा कारणत्वोपयुक्त-सार्वज्ञ्य-सार्वशक्त्य्-आदि-युक्तम् इत्य् अर्थः । अधीश्वरं सर्वान्तरात्मानम् । तत्र देवता-विशेष-निर्धारणाय विष्णुम् इति ॥ २६ ॥
+</details>
+
+<details><summary>श्रीसुदर्शनसूरिः [यान्त्रिकम्]</summary>
+
+**ओजः** प्रवृत्ति-सामर्थ्यं, **सहो** वेगः, **बलं** धारण-सामर्थ्यं प्राणादीनां निर्वाहकम् इत्य् अर्थः ॥ २६ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -1939,9 +2348,15 @@ _________________
 सर्वभूतानामनन्तकोटिब्रह्माण्डवर्तिनां यः प्राण एकत्रैव पुञ्जीभूतो यदि स्यात् तद्विशेषश् च ओजः सहो बलम् पृथक् पृथग् इन्द्रियमनोदेहसामर्थ्यं च यद्येकीकृतं भवेत्, तद् अपि तद्विभूतित्वात्त्वाम् एवाहं जाने इत्यत एकस्य भूतस्य मम बलेन त्वद्बलं पतङ्गेन गरुड इव कथं वार्यताम् इति भावः । विष्णुं सर्वव्यापकं अहन्तु व्याप्य एकः पुराण पुरुषमहम् अर्वाचीनपुरुषः प्रभविष्णुम् अहं प्रभावहीनः अधीश्वरम् अहमीशितव्यः ॥२६॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-जाने इति ॥ त्वां सर्वभूतानां यः प्राणः ओज इन्द्रियशक्तिः सहः अंतःकरणशक्तिः बलं शरीरसामर्थ्यं तत्सर्वं त्वमित्यहं जाने । अतः विष्णुं व्यापकं सर्वपालकं च पुराणपुरुषमिति सर्वस्रष्टारं निमित्तकारणमित्यर्थः । प्रभविष्णुं प्रभवनशीलम् । उपादानम् अधीश्वरं सर्वनियन्तारं सर्वोपसंहारकर्तारं च त्वां जाने ।
+*jāne* — I know; *tvām* — You (to be); *sarva* — of all; *bhūtānām* — living beings; *prāṇaḥ* — the life air; *ojaḥ* — the sensory strength; *sahaḥ* — the mental strength; *balam* — the physical strength; *viṣṇum* — Lord Viṣṇu; *purāṇa* — primeval; *puruṣam* — the Supreme Person; *prabhaviṣṇum* — all-powerful; *adhīśvaram* — the supreme controller.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**\[Jāmbavān said:\] I know now that You are the life air and the sensory, mental and bodily strength of all living beings. You are Lord Viṣṇu, the original person, the supreme, all-powerful controller.**
+</details>
 </details>
 </details>
 
@@ -1956,8 +2371,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -1990,14 +2403,6 @@ _________________
 प्रभो! नीने समस्त प्राणिगळ स्वामियू, रक्षकनू, पुराणपुरुष भगवान् श्रीविष्णुवे आगिरुवॆ ऎम्बुदन्नु नानु तिळिदुकॊण्डॆ. नीने ऎल्लर प्राण, इन्द्रियबल, मनोबल मत्तु शरीर बलवू आगिरुवॆ. ॥26॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-पुराण-पुरुषत्वे हेतुं वदन् विशिनष्टि - **त्वं हीति** । विश्व-सृजां महदादि-पृथिव्यन्तानां तत्त्वानां स्रष्टा । अनेन निमित्त-कारणत्वम् उक्तम् । उपादानत्वम् आह - सृज्यानां महदादीनां यत् सत् उपादान-कारणं तद् अपि त्वम् एव । उपादानत्व-प्रयुक्तं सार्वात्म्यम् आह - काल इति । कलयतां परिच्छिन्दतां सर्वं स्व-वशीकुर्वताम् इति यावत् । तेषां [^v11]य ईशः प्रभुः कालः सो ऽपि त्वम् एव, तच्-शरीरक इत्य् अर्थः । तथा आत्मनां जीवानां परमात्मा अन्तः प्रविश्य प्रशासनेन धर्ता व्याप्य-गत-दोषैर् अस्पृष्टश् च जीव-शरीरकश् चेत्य् अर्थः ॥ २७ ॥
-
-[^v11]: K,W omit यः
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 पुराणत्वे हेतुः त्वं हीति स्रष्टा निमित्तम् यच् च सदुपादानम् अतः पुराणम् प्रभविष्णुत्वे हेतुः काल इति अधीश्वरस्त्वम् अप्य् अत एवेत्य् आह---ईशः पर इति । न च तटस्थ इत्य् आह आत्मनामात्मेति ॥२७॥
@@ -2007,6 +2412,28 @@ _________________
 
 तद् एवाह---त्वं हीति । अतो भिन्ननिमित्तोपादानरूपत्वात् । अत एव कालरूपत्वाद् एव । तच् च परेशत्वादि न तटस्थ । पृथग् नेत्य् आह---आत्मेति । आत्मनां चेतना नामात्मा स्वरूपभूतः एको देवः सर्वभूतेषु गूढः इत्य्-आदिश्रुतेः । विश्वसृजां ब्रह्मादीनाम् अपि स्रष्टाहं तु ब्रह्मसृष्टः, तैः सृष्टानां विश्वेषां यत्सत्कारणं तत्त्वम् एव न तु ते विश्वस्रष्टारो\ऽपि ब्रह्मादयो\ऽपि विश्वस्य कारणमतः पिष्टपेषणन्यायेनैव ते विश्वस्रष्टार इति भावः । अत एवोक्तं ब्रह्मणा---सृजां सृजामि सृष्टो\ऽहम्\ऽ इत्य्-आदि । कलयतां संहर्तॄणामन्तकादीनाम् अपि कालः संहर्ता । ईशस् तत्र समर्थः । अहं त्वन्तकसंहार्यस् तथात्मनां जीवानां पर आत्माहं त्वेको जीब एव ॥२७॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+भिबोर्देर् इति अविश्रमं न विद्यते विश्रामो यस्मिंस्तत् अहर्निशम् अष्टाविंशाहम् अष्टाविंशतिदिनपर्यन्तम् । तिशब्दलोप आर्षः । सुतुमुलम् असङ्कुचितं घोरं द्वन्द्वयुद्धम् आसीत् । क्रव्यार्थे मांसार्थे यथा श्येनयोर्युद्धं भवति तथाऽनयोरपि मण्यर्थे युद्धमभूत् ।  
+त्वमिति ॥ त्वं हि विश्वसृजां महदादीनां ब्रह्मादीनां च स्रष्टा निमित्तं सृज्यानां महदादीनां यत् सत् परमार्थभूतम् उपादानं तच्च त्वं कलयतां  
+नियामकानां नाशकानांमपि ईशो नियन्त्रादिरूपः कालः त्वं तथा आत्मनां जीवानामपि आत्मा उपादानं परः असङ्गश्च ।  
+२८ ॥ इतीति युग्मम् ॥ हे महाराज ! इत्येवं विज्ञातं विज्ञानं चिदानन्दरूपं स्वतत्त्वं येन तं भक्तमृक्षराजानम् । टजभाव आर्षः । अच्युतः अरविन्दाक्षो भगवान् देवकीसुतः परया कृपया तत्पीडानिवृत्त्यर्थं शङ्करेण सुखकरेण पाणिना तमभिमृश्य संस्पृश्य मेघध्वनिवद् गम्भीरया गिरा वाचा व्याजहार उक्तवान् ।  
+३० ॥ मणीति ॥ हे ऋक्षपते ! वयं बहवः मणिहेतोः बिलं बिलद्वारं प्राप्ताः । तत्राहमेकः अमुना मणिना हेतुना आत्मनो मम यो मिथ्याभिशापः मिथ्यापवादः प्रसक्तस्तममुनैव प्रमृजन् प्रमाष्टुम् इहान्तर्बिलं प्राप्त इति शेषः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+पुराण-पुरुषत्वे हेतुं वदन् विशिनष्टि - **त्वं हीति** । विश्व-सृजां महदादि-पृथिव्यन्तानां तत्त्वानां स्रष्टा । अनेन निमित्त-कारणत्वम् उक्तम् । उपादानत्वम् आह - सृज्यानां महदादीनां यत् सत् उपादान-कारणं तद् अपि त्वम् एव । उपादानत्व-प्रयुक्तं सार्वात्म्यम् आह - काल इति । कलयतां परिच्छिन्दतां सर्वं स्व-वशीकुर्वताम् इति यावत् । तेषां [^v11]य ईशः प्रभुः कालः सो ऽपि त्वम् एव, तच्-शरीरक इत्य् अर्थः । तथा आत्मनां जीवानां परमात्मा अन्तः प्रविश्य प्रशासनेन धर्ता व्याप्य-गत-दोषैर् अस्पृष्टश् च जीव-शरीरकश् चेत्य् अर्थः ॥ २७ ॥
+
+[^v11]: K,W omit यः
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2023,13 +2450,20 @@ _________________
 विश्वसृजां ब्रह्मादीनाम् अपि स्रष्टा अहन्तु ब्रह्मसृष्टः तैः सृष्टानाम् अपि विश्वेषां यत् सत् कारणं तत् त्वम् एव न तु ते विश्वस्रष्टारो\ऽपि ब्रह्मादयो\ऽपि विश्वस्य कारणमतः पिष्टपेषन्यायेनैव ते विश्वस्रष्टार इति भावः । कलयतां संहर्तॄणामन्तकादीनाम् अपि कालः संहर्त ईशस् तत्र समर्थः अहं त्वन्तकसंहार्यः तथा आत्मनां जीवानां पर आत्मा अन्त्वेको जीव एव ॥२७॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-भिबोर्देर् इति अविश्रमं न विद्यते विश्रामो यस्मिंस्तत् अहर्निशम् अष्टाविंशाहम् अष्टाविंशतिदिनपर्यन्तम् । तिशब्दलोप आर्षः । सुतुमुलम् असङ्कुचितं घोरं द्वन्द्वयुद्धम् आसीत् । क्रव्यार्थे मांसार्थे यथा श्येनयोर्युद्धं भवति तथाऽनयोरपि मण्यर्थे युद्धमभूत् ।  
-त्वमिति ॥ त्वं हि विश्वसृजां महदादीनां ब्रह्मादीनां च स्रष्टा निमित्तं सृज्यानां महदादीनां यत् सत् परमार्थभूतम् उपादानं तच्च त्वं कलयतां  
-नियामकानां नाशकानांमपि ईशो नियन्त्रादिरूपः कालः त्वं तथा आत्मनां जीवानामपि आत्मा उपादानं परः असङ्गश्च ।  
-२८ ॥ इतीति युग्मम् ॥ हे महाराज ! इत्येवं विज्ञातं विज्ञानं चिदानन्दरूपं स्वतत्त्वं येन तं भक्तमृक्षराजानम् । टजभाव आर्षः । अच्युतः अरविन्दाक्षो भगवान् देवकीसुतः परया कृपया तत्पीडानिवृत्त्यर्थं शङ्करेण सुखकरेण पाणिना तमभिमृश्य संस्पृश्य मेघध्वनिवद् गम्भीरया गिरा वाचा व्याजहार उक्तवान् ।  
-३० ॥ मणीति ॥ हे ऋक्षपते ! वयं बहवः मणिहेतोः बिलं बिलद्वारं प्राप्ताः । तत्राहमेकः अमुना मणिना हेतुना आत्मनो मम यो मिथ्याभिशापः मिथ्यापवादः प्रसक्तस्तममुनैव प्रमृजन् प्रमाष्टुम् इहान्तर्बिलं प्राप्त इति शेषः ।
+*tvam* — You; *hi* — indeed; *viśva* — of the universe; *sṛjām* — of the creators; *sraṣṭā* — the creator; *sṛṣṭānām* — of created entities; *api* — also; *yat* — which; *ca* — and; *sat* — underlying substance; *kālaḥ* — the subduer; *kalayatām* — of subduers; *īśaḥ* — the Supreme Lord; *paraḥ* *ātmā* — the Supreme Soul; *tathā* — also; *ātmanām* — of all souls.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**You are the ultimate creator of all creators of the universe, and of everything created You are the underlying substance. You are the subduer of all subduers, the Supreme Lord and Supreme Soul of all souls.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+As Lord Kapila states in the *Śrīmad-Bhāgavatam* (3.25.42): *mṛtyuś carati mad-bhayāt.* “Death himself moves about out of fear of Me.”
+</details>
 </details>
 </details>
 
@@ -2044,8 +2478,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2071,11 +2503,6 @@ _________________
 प्रभो! नीनु निन्न कण्णुगळ स्वल्पवे क्रोधभावदिन्द समुद्रद कडॆगॆ नोडिदाग समुद्रदॊळगॆ वासिसुव तिमिङ्गिलगळू, मॊसळॆगळू, दॊड्ड-दॊड्ड मीनुगळू तल्लणिसि हॊदुवु मत्तु समुद्रराजनु निनगॆ दारिकॊट्टनु. आग नीनु अदर मेलॆ सेतुवन्नु निर्मिसि सुन्दर यशस्सन्नु स्थापिसि लङ्कॆयन्नु ध्वंसगॊळिसुत्ता निन्न बाणगळु राक्षसर तलॆगळन्नु कडि-कडिदु भूमिगॆ उरुळिसुत्तिद्दुदु नन्न स्मरणॆगॆ बरुत्ता इदॆ. (खण्डितवागियू नीनु नन्न स्वामियाद श्रीरामने ईग श्रीकृष्णनागि अवतरिसिरुवॆ.) ॥28॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-यत एवम्-भूतस्, ततो ममेष्ट-दैवतं श्री-रघुनाथ एव त्वम् इत्य् आह - **यस्येति** । यस्य रघु-पतेर् ईषद्-उत्कलितः उद्दीपितो यो रोषस् तेन ये कटाक्ष-मोक्षास् तैः क्षुभिताः नक्रा ग्राहाः तिमिङ्गिला महा-मत्स्याश् च यस्मिन् सो ऽब्धिः वर्त्म-मार्गम् अदिशत् दत्तवान्, येन स्व-यशसा, अध्ययनेन वसतीतिवद् हेत्व्-अर्थे तृतीया । स्व-कीर्त्यर्थं सेतुः कृतो निर्मितः । येन च लङ्कोज्ज्वलिता दग्धा । यस्य चेषुभिः क्षतानि छिन्नानि रक्षसो दश-कण्ठस्य शिरांसि भुवि पेतुः स त्वम् इति जानेत्य् अन्वयः ॥ २८ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 यत एवंभूतो\ऽतो ममेष्टदैवतं रघुनाथ एवं त्वम् इत्य् आह, यस्येति । ईषदुत्कलित उद्दीपितो यो रोषस् तेन ये कटाक्षमोक्षास्तैः क्षुभिता नक्रा ग्राहास्तिमिङ्गिला महामत्स्याश् च यस्मिन् सो\ऽव्धिर्वर्त्म मार्गमादिशद्दत्तवांस् तथा\ऽपि तस्मिन् येन त्वया स्वयश एव सेतुः कृतः उज्ज्वलिता च दग्धा यस्येषुभिः क्षतानि छिन्नानि रक्षसो दशग्रीवस्य शिरांसि भुवि पेतुः स एव त्वम् इति जाने ॥२८॥
@@ -2085,6 +2512,21 @@ _________________
 
 एवम् भूतः पूर्वोक्तविशिष्टो\ऽतो हेतोः कटाक्षमोक्षा नेत्रान्तपाताः । तिमिः शत-योजनो मत्स्यस्तं गिलतीति तथा । तथापि मार्गप्रदाने कृते\ऽपि । येन रामेण । तस्मिन्नब्धौ । स्वयशः तद्धेतुभूतस्तद्रूपो वा । उद्देश्यगतत्वाल्लिङ्गमविवक्षितमजहल्लिङ्गत्वात्समासे\ऽपि लिङ्गविपर्ययाभावः । रक्षसो रावणस्यान्येषां वा ॥२८॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+यस्येति ॥ यस्य तव ईषदुकलित उद्दीपतो यो रोषस्तेन ये कटाक्षमोक्षास्तैः क्षुभिता नक्रा ग्राहास्तिमिङ्गिला महामत्स्याश्च यस्मिन्सोऽब्धिः समुद्रो यस्मै तुभ्यं वर्त्म मार्गमादिशत् दत्तवान् । तथापि स्वयशोरूपः तस्मिन्समुद्रे येन त्वया सेतुः कृतः । येन च लङ्का उज्ज्वलिता दाहिता यस्य चेषुभिः क्षतानि छिन्नानि रक्षसां रावणादीनां शिरांसि भुवि पेतुः स मम स्वामी श्रीरघुनाथ एव त्वम् । अतो मपापराधं क्षमस्व कर्तव्यां सेवां चादिश ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+यत एवम्-भूतस्, ततो ममेष्ट-दैवतं श्री-रघुनाथ एव त्वम् इत्य् आह - **यस्येति** । यस्य रघु-पतेर् ईषद्-उत्कलितः उद्दीपितो यो रोषस् तेन ये कटाक्ष-मोक्षास् तैः क्षुभिताः नक्रा ग्राहाः तिमिङ्गिला महा-मत्स्याश् च यस्मिन् सो ऽब्धिः वर्त्म-मार्गम् अदिशत् दत्तवान्, येन स्व-यशसा, अध्ययनेन वसतीतिवद् हेत्व्-अर्थे तृतीया । स्व-कीर्त्यर्थं सेतुः कृतो निर्मितः । येन च लङ्कोज्ज्वलिता दग्धा । यस्य चेषुभिः क्षतानि छिन्नानि रक्षसो दश-कण्ठस्य शिरांसि भुवि पेतुः स त्वम् इति जानेत्य् अन्वयः ॥ २८ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2101,9 +2543,15 @@ _________________
 ईषदुत्कलित उद्दीपितो यो रोषस् तेन ये कटाक्षमोक्षस्तैः क्षुभिता नक्रास्तिमिङ्गिलाश् च यस्मिन् सो\ऽब्धिः वर्म अदिशत् ददौ तथापि तस्मिन् येन स्वयश एव सेतुः कृतः उत्कर्षेण ज्वलिता दग्धा येन इषुभिः क्षतानि स एव मत्प्रभुस्त्वम् इति जाने ॥२८॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-यस्येति ॥ यस्य तव ईषदुकलित उद्दीपतो यो रोषस्तेन ये कटाक्षमोक्षास्तैः क्षुभिता नक्रा ग्राहास्तिमिङ्गिला महामत्स्याश्च यस्मिन्सोऽब्धिः समुद्रो यस्मै तुभ्यं वर्त्म मार्गमादिशत् दत्तवान् । तथापि स्वयशोरूपः तस्मिन्समुद्रे येन त्वया सेतुः कृतः । येन च लङ्का उज्ज्वलिता दाहिता यस्य चेषुभिः क्षतानि छिन्नानि रक्षसां रावणादीनां शिरांसि भुवि पेतुः स मम स्वामी श्रीरघुनाथ एव त्वम् । अतो मपापराधं क्षमस्व कर्तव्यां सेवां चादिश ।
+*yasya* — whose; *īṣat* — slightly; *utkalita* — manifested; *roṣa* — from the anger; *kaṭā*-*akṣa* — of sidelong glances; *mokṣaiḥ* — because of the release; *vartma* — a way; *ādiśat* — showed; *kṣubhita* — agitated; *nakra* — (in which) the crocodiles; *timiṅgalaḥ* — and huge *timiṅgila* fish; *abdhiḥ* — the ocean; *setuḥ* — a bridge; *kṛtaḥ* — made; *sva* — His own; *yaśaḥ* — fame; *ujjvalitā* — set ablaze; *ca* — and; *laṅkā* — the city of Laṅkā; *rakṣaḥ* — of the demon (Rāvaṇa); *śirāṁsi* — the heads; *bhuvi* — to the ground; *petuḥ* — fell; *iṣu* — by whose arrows; *kṣatāni* — cut off.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**You are He who impelled the ocean to give way when His sidelong glances, slightly manifesting His anger, disturbed the crocodiles and timiṅgila fish within the watery depths. You are He who built a great bridge to establish His fame, who burned down the city of Laṅkā, and whose arrows severed the heads of Rāvaṇa, which then fell to the ground.**
+</details>
 </details>
 </details>
 
@@ -2120,8 +2568,6 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-
-
 <details><summary>Subba Rau</summary>
 
 To the great bear (Jambavan) who had thus attained the required insight into the truth, O king, the Almighty Achyuta, son of Devaki, spoke.
@@ -2131,11 +2577,6 @@ To the great bear (Jambavan) who had thus attained the required insight into the
 
 इति विज्ञातविज्ञानमृक्षराजानमच्युतः।  
 व्याजहार महाराज भगवान् देवकीसुतः॥ २९ ॥
-</details>
-
-<details><summary>वीरराघवः</summary>
-
-**इतीति** । इत्थं विज्ञातं विज्ञानं विज्ञेयं येन, तम् ऋक्ष-राजानम्, अनित्यत्वाद् आर्षत्वाद् वा "राजाहः" (अष्टा. ४-५-९१) इति समासान्ताभावः । व्याजहारोवाच ॥ २९ ॥
 </details>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
@@ -2149,6 +2590,16 @@ To the great bear (Jambavan) who had thus attained the required insight into the
 
 तमृक्षराजम् । शङ्करेण सुखकरेण । अरविन्दाक्ष इति---प्रसन्न स्निग्धदृष्ट्यावलोकयन्न् इति भावः । तत्र विज्ञानम् इत्य् अत्र करणपक्षे पूर्ववरप्रदानादि ज्ञेयं, कर्मपक्षे विज्ञातं विशेषादनुभूतं विज्ञानं स्ववैभवं भगवत्तत्त्वं वा येन ॥३०॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**इतीति** । इत्थं विज्ञातं विज्ञानं विज्ञेयं येन, तम् ऋक्ष-राजानम्, अनित्यत्वाद् आर्षत्वाद् वा "राजाहः" (अष्टा. ४-५-९१) इति समासान्ताभावः । व्याजहारोवाच ॥ २९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2167,6 +2618,17 @@ To the great bear (Jambavan) who had thus attained the required insight into the
 विज्ञातं स्वयम् एवानुभूतं विशिष्टज्ञानं भगवत्तत्वं येन तम् ऋक्षराजं शङ्करेण पाणिना स्पृष्ट्वेति । भक्तस्य तस्य अङ्गव्यथा उपशमिता ॥२९॥
 
 वयं बहव एव बिलं प्राप्तास्तत्राहमिह प्रविष्ट इति शेषः प्रमृजन् प्रमार्ष्टुम् ॥३०॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*iti* — thus; *vijñāta*-*vijñānam* — who had understood the truth; *ṛkṣa* — of the bears; *rājānam* — to the king; *acyutaḥ* — Lord Kṛṣṇa; *vyājahāra* — spoke; *mahā*-*rāja* — O King (Parīkṣit); *bhagavān* — the Supreme Lord; *devakī*-*suraḥ* — the son of Devakī; *abhimṛśya* — touching; *aravinda*-*akṣaḥ* — lotus-eyed; *pāṇinā* — with His hand; *śam* — auspiciousness; *kareṇa* — which bestows; *tam* — to him; *kṛpayā* — with compassion; *parayā* — great; *bhaktam* — to His devotee; *megha* — like a cloud; *gambhīrayā* — deep; *girā* — in a voice.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**\[Śukadeva Gosvāmī continued:\] O King, Lord Kṛṣṇa then addressed the king of the bears, who had understood the truth. The lotus-eyed Personality of Godhead, the son of Devakī, touched Jāmbavān with His hand, which bestows all blessings, and spoke to His devotee with sublime compassion, His grave voice deeply resounding like a cloud.**
+</details>
 </details>
 </details>
 
@@ -2210,12 +2672,15 @@ Sri Krishna touched him with His soothing hand, in infinite mercy and in accents
 परीक्षितने! ऋक्षराजनाद जाम्बवन्तनु भगवन्तनन्नु गुरुतिसिकॊण्डाग कमलनयन श्रीकृष्णनु तन्न परम कल्याणकारवाद, शीतलवाद कर कमलगळिन्द अवन शरीरवन्नु नेवरिसिदनु. बळिक श्रीकृष्णनु भक्तन विषयदल्लि परमकृपॆयन्नु तोरुत्ता, प्रेमपूर्णवाद गम्भीर वाणियिन्द भक्तनाद जाम्बवन्तनलि हेळिदनु. ॥29-30॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 कथम् इत्य् अत आह - **अभिमृश्येति** । शङ्करेण [^v12]सुखकरेण[^v12] पाणिना भक्तं तम् ऋक्ष-राजम् अभितः संस्पृश्य परया निरतिशयया कृपयोपलक्षितः मेघ-ध्वनिवद् गम्भीरया गिरा प्राह ॥ ३० ॥
 
 [^v12]: K,W omit
 
+</details>
 </details>
 </details>
 
@@ -2230,8 +2695,6 @@ Sri Krishna touched him with His soothing hand, in infinite mercy and in accents
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2252,16 +2715,6 @@ O king of bears, we came to this cave in quest of the jewel, in order to wipe of
 <details><summary>अनुवाद (कन्नड)</summary>
 
 ऋक्षराजनाद जाम्बवन्तने! नानु मणिगागिये निन्न ई गुहॆगॆ बन्दिरुवॆनु. ई मणियिन्दागि नन्न मेलॆ बन्दिरुव सुळ्ळु अपवादवन्नु होगलाडिसलु बयसुत्तेनॆ. ॥31॥
-</details>
-
-<details><summary>वीरराघवः</summary>
-
-[^v13]उक्तिम् एवाऽऽह[^v13] - मणि-हेतोर् इति । हे ऋक्ष-पते! मण्य्-अर्थम् इह बिलं प्रति वयम् आगताः । अवाप्त-समस्त-कामस्य तव किं मणि[^v14]नेत्य् अत आह[^v14] - मिथ्येति । अमुना मणिना हेतुना आत्मनो मम यो मिथ्याभिशापः मिथ्यापवादः प्रसक्तः, तम् अमुना मणिनैव विमृजन्, "लक्षण-हेत्वोः" (अष्टा ३-२-१२६) इति शत्रादेशः । विमार्ष्टुम् अपनेतुम् इति यावत् । विमृजन्न् अहम् आगत इति शब्द-योजना ॥ ३१ ॥
-
-[^v13]: W omits
-
-[^v14]: K,W नेत्याह
-
 </details>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
@@ -2292,6 +2745,21 @@ O king of bears, we came to this cave in quest of the jewel, in order to wipe of
 ननु स एव तद्दिने कथं चन्द्रो दर्शनार्होनेति चेदाह---भाद्रसितचतुर्थ्यां पङ्कस्खलितं गणेशं दृष्ट्वा चन्द्रो जहास । तं च गणेशो यस्त्वामद्य द्रक्ष्यति स मिथ्याभिशप्तो भविष्यतीति शशाप । अतस्तद्दिने दर्शनानर्हतां चन्द्रो\ऽवापेति सति तद्दर्शने तद्दिन इष्टकाप्रक्षेपादिना कस्माच्चिद्गालीग्रहणादि कुर्यात्तेनापि तद्दोषान्तिर् इत्य् उक्तं पुराणान्तर इत्यलमतिप्रसङ्गेन ॥३१॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+[^v13]उक्तिम् एवाऽऽह[^v13] - मणि-हेतोर् इति । हे ऋक्ष-पते! मण्य्-अर्थम् इह बिलं प्रति वयम् आगताः । अवाप्त-समस्त-कामस्य तव किं मणि[^v14]नेत्य् अत आह[^v14] - मिथ्येति । अमुना मणिना हेतुना आत्मनो मम यो मिथ्याभिशापः मिथ्यापवादः प्रसक्तः, तम् अमुना मणिनैव विमृजन्, "लक्षण-हेत्वोः" (अष्टा ३-२-१२६) इति शत्रादेशः । विमार्ष्टुम् अपनेतुम् इति यावत् । विमृजन्न् अहम् आगत इति शब्द-योजना ॥ ३१ ॥
+
+[^v13]: W omits
+
+[^v14]: K,W नेत्याह
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
 इदं पर्वते देशे वा, अमुना अनेन मणिना प्रकर्षेण मृजन्नित्येनं नीत्वैतत्स्वामिने दातुमिच्छामीति भावः ॥३१॥
@@ -2306,6 +2774,17 @@ O king of bears, we came to this cave in quest of the jewel, in order to wipe of
 
 मणिना सह ॥३१-३५॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*maṇi* — the jewel; *hetoḥ* — because of; *iha* — here; *prāptāḥ* — have come; *vayam* — we; *ṛkṣa*-*pate* — O lord of the bears; *bilam* — to the cave; *mithyā* — false; *abhiśāpam* — the accusation; *pramṛjan* — to dispel; *ātmanaḥ* — against Myself; *maṇinā* — with the jewel; *amunā* — this.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**\[Lord Kṛṣṇa said:\] It is for this jewel, O lord of the bears, that we have come to your cave. I intend to use the jewel to disprove the false accusations against Me.**
+</details>
+</details>
 </details>
 
 #### श्लोक-३२
@@ -2319,8 +2798,6 @@ O king of bears, we came to this cave in quest of the jewel, in order to wipe of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2348,16 +2825,6 @@ Thus spoken to, Jambavan gladly offered to Krishna by way of worship his daughte
 भगवन्तनु हीगॆ हेळिदाग जाम्बवन्तनु अत्यन्त आनन्ददिन्द अवनन्नु पूजिसि, तन्न कन्यॆयाद जाम्बवतियन्नु मणियॊन्दिगॆ श्रीकृष्णन चरणगळल्लि समर्पिसिदनु. ॥32॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**इतीति** । इत्थम् उक्तः स जाम्बवान् [^v15]स मणिना[^v15] मणिना सह स प्रसिद्धः जाम्बवान् [^v16]मणिना सहेति वा[^v16] जाम्बवतीम् उपायनार्थं श्री-कृष्णाय समर्पयामास ॥ ३२ ॥
-
-[^v15]: K,W omit
-
-[^v16]: K,W omit
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 सहमणिना समर्पयामास ॥ ३२-३४ ॥
@@ -2374,6 +2841,21 @@ Thus spoken to, Jambavan gladly offered to Krishna by way of worship his daughte
 शङ्करमस्त्यस्मिन्न् इति शङ्करस् तेन पाणिना हस्तेनाभिमृश्य मर्दयित्वेत्य् अर्थः । तस्मै तुष्टेन भगवता वरं वरयेत्य् उक्तम्, तेन चोक्तम्---चक्रेण मे मृत्यु कारयेति । ततश् च रत्नग्रहणकन्योद्वाहानन्तरं तथैव कृतं भगवतेति, अन्यथाभिस्पृश्येत्येवं ब्रूयान्न त्वभिमृश्येति । स्वामिति---नरकन्यारूपत्वे\ऽपि तदीयत्वबोधनार्थम्, ऋक्षत्वे\ऽपि देवपुत्रतया नानारूपधृत्या तत्संभवात् । जांबवतीम् इति तस्य स्नेहाधिक्यतया तन्नाम्नैव ख्याताम् । माथुरहरि-वंशे चेदमाख्यानमस्तीति श्रूयते---पूर्वं श्रीरामावतार एव कन्येयं जातासीत्तस्मा एव जांबवान्दातुम् ऐच्छत् । स चोचे-एकपत्नीव्रतधरे\ऽस्मिन्नवतारे ममैतन्न घटत इति श्री-कृष्णावतारे घटिष्यते, किन्तु बहुदिनं तपस्यां कुरु, ततः स श्रीगोवर्धने चिरं तपस्तप्त्वा तमभीष्टं प्रापेति ॥३२॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**इतीति** । इत्थम् उक्तः स जाम्बवान् [^v15]स मणिना[^v15] मणिना सह स प्रसिद्धः जाम्बवान् [^v16]मणिना सहेति वा[^v16] जाम्बवतीम् उपायनार्थं श्री-कृष्णाय समर्पयामास ॥ ३२ ॥
+
+[^v15]: K,W omit
+
+[^v16]: K,W omit
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
 स्वाम् इति नारीरूपत्वे\ऽपि तदीयत्वबोधनार्थ ऋक्षत्वे\ऽपि देवपुत्रतया तत्सम्भवात्, कन्यामपरिणायितां जाम्बवतीम् इति तस्य स्नेहभरविषयतया तन्नाम्नैव ख्याताम् । किं वा, तेनैव तथाकृत-तत्सञ्ज्ञकाम् इत्य् अर्थः । केचित्तु पुराणान्तरप्रसिद्धा गन्धर्वकन्येति वदन्ति, उपजहार दास्येन बलितया समर्पयामास ॥३२॥
@@ -2382,6 +2864,17 @@ Thus spoken to, Jambavan gladly offered to Krishna by way of worship his daughte
 <details><summary>जीव-गोस्वामी (लघु-वैष्णव-तोषणी)</summary>
 
 स्वाम् इति नरकन्यारूपत्वे\ऽपि तदीयत्वबोधनार्थम् ऋक्षत्वे\ऽपि देवपुत्रतया नानारूपधृत्या तत्सम्भवात् कन्यामपरिणायितां जाम्बवतीम् इति तस्य स्नेह भरविषयतया तन्नाम्नैव ख्यातं माथुर हरि-वंशे चेदमाख्यानमस्तीति श्रूयते पूर्वं श्रीरामचन्द्रावतार एवं कन्येयं जातासीत् तस्मा एव जाम्बवान् दातुम् ऐच्छत् स चोक्तवान् एकपत्नी ब्रतधरे ममैतदवतारे न घटत इति श्री-कृष्णावतारे घटेत किन्तु बहुदिनं तपस्यां कुरु ततश् च तत्स्मृत्वा कालान्तरे चिरं श्रीगोवर्धने तपस्तप्त्वा तमभीष्टं प्रापेति ॥३२॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*iti* — thus; *uktaḥ* — addressed; *svām* — his; *duhitaram* — daughter; *kanyām* — maiden; *jāmbavatīm* — named Jāmbavatī; *mudā* — happily; *arhaṇa*-*artham* — as a respectful offering; *saḥ* — he; *maṇinā* — with the jewel; *kṛṣṇāya* — to Lord Kṛṣṇa; *upajahāra* *ha* — presented.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Thus addressed, Jāmbavān happily honored Lord Kṛṣṇa by offering Him his maiden daughter, Jāmbavatī, together with the jewel.**
+</details>
 </details>
 </details>
 
@@ -2397,8 +2890,6 @@ Thus spoken to, Jambavan gladly offered to Krishna by way of worship his daughte
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2424,6 +2915,18 @@ His followers left at the mouth of the cave waited for twelve days and seeing th
 गुहॆय बागिलल्लि श्रीकृष्णनु बरुवुदन्ने निरीक्षिसुत्ता निन्तिद्द पुरजनरु हन्नॆरडु दिवसगळवरॆगॆ कादिद्दरु. ऒळहोद शौरियु गुहॆयिन्द हॊरगॆ बारदिरलु अतिदुःखितरागि द्वारकॆगॆ हिन्दिरुगिदरु. ॥33॥
 </details>
 
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+प्रतीक्ष्य विलद्वारे स्थित्वा । शौरेरिति---वसुदेवादीनां मय्यत्र प्रविष्टे दुःखं स्यादतस् तत्र विलम्बो न घटत इति भावः । जनाः सत्राजिन्नागरिकाः । कृष्णे\ऽत्यन्तप्रेमा\ऽभावाब्विलप्रवेशमकृत्वैव पुरं ययुः ॥३३॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+अदृष्ट्वेति ॥ जना द्वादशाहानि प्रतीक्ष्यापि बिलं प्रविष्टस्य शौरेः कृष्णस्य निर्गममदृष्ट्वा दुःखिताः सन्तः स्वपुरं द्वारकां ययुः ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
 <details><summary>वीरराघवः</summary>
 
 **अदृष्ट्वेति** । बिलं प्रविष्टस्य शौरेः पुनर् निर्ग[^v17]मनम् अदृष्ट्वा द्वाः स्थाः जना द्वादश-दिनानि प्रतीक्ष्य दुःखिताः पुरं द्वारकां जग्मुः ॥ ३३ ॥
@@ -2431,11 +2934,9 @@ His followers left at the mouth of the cave waited for twelve days and seeing th
 [^v17]: K,W ममदृ
 
 </details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-प्रतीक्ष्य विलद्वारे स्थित्वा । शौरेरिति---वसुदेवादीनां मय्यत्र प्रविष्टे दुःखं स्यादतस् तत्र विलम्बो न घटत इति भावः । जनाः सत्राजिन्नागरिकाः । कृष्णे\ऽत्यन्तप्रेमा\ऽभावाब्विलप्रवेशमकृत्वैव पुरं ययुः ॥३३॥
 </details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2447,9 +2948,15 @@ His followers left at the mouth of the cave waited for twelve days and seeing th
 शौरेर् इति श्रीवसुदेवाद्यपेक्षया तत्र विलम्बो न सम्भवेत् इत्यभिप्रायेणेति भावः । जनास्ते सत्राजिन्नागराः अतो द्वारकावासिस्वाभाव्येन दुःखिता अपि सन्तो नात्यन्तरङ्गत्वात् स्वीयम् एव पुरं ययुः न तु तद्विलम् इत्य् अर्थः ॥३३॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-अदृष्ट्वेति ॥ जना द्वादशाहानि प्रतीक्ष्यापि बिलं प्रविष्टस्य शौरेः कृष्णस्य निर्गममदृष्ट्वा दुःखिताः सन्तः स्वपुरं द्वारकां ययुः ।
+*adṛṣṭvā* — not seeing; *nirgamam* — the exit; *śaureḥ* — of Lord Kṛṣṇa; *praviṣṭasya* — who had gone inside; *bilam* — the cave; *janaḥ* — the people; *pratīkṣya* — after waiting; *dvādaśa* — twelve; *ahāni* — days; *duḥkhitāḥ* — unhappy; *sva* — their; *puram* — to the city; *yayuḥ* — went.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**After Lord Śauri had entered the cave, the people of Dvārakā who had accompanied Him had waited twelve days without seeing Him come out again. Finally they had given up and returned to their city in great sorrow.**
+</details>
 </details>
 </details>
 
@@ -2464,8 +2971,6 @@ His followers left at the mouth of the cave waited for twelve days and seeing th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2488,15 +2993,25 @@ When they heard of the news, Devaki, Queen Rukmini and Vasudeva, His friends, we
 हन्नॆरडु दिवसगळु कळॆदरू श्रीकृष्णनु गुहॆयिन्द हॊरक्कॆ बारदिरुवुदन्नु तिळिद तायियाद देवकीदेवि, तन्दॆयाद वसुदेव, रुक्मिणी, सुहृदरु, ज्ञाति बान्धवरु - ऎल्लरू बहळवागि दुःखिसिदरु. ॥34॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**निशम्येति** । देवक्य्-आदयो बिलाद् अनिर्गतं कृष्णं श्रुत्वा अशोचन् ॥ ३४ ॥
-</details>
-
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 अशोचन् शोकसन्तप्ता आसन् ॥३४॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+निशम्येति ॥ तेषां मुखात् कृष्णं बिलादनिर्गतं निशम्य देवी देवकी रुक्मिणी आनकदुन्दुभिः सुहृदः ज्ञातयश्च अशोचन् ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**निशम्येति** । देवक्य्-आदयो बिलाद् अनिर्गतं कृष्णं श्रुत्वा अशोचन् ॥ ३४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2508,9 +3023,15 @@ When they heard of the news, Devaki, Queen Rukmini and Vasudeva, His friends, we
 देवीत्युभयत्र सम्बन्धः परमपूज्येत्य् अर्थः । तच् च परम-प्रेमाधिक्यात् परमशक्तिरूपत्वाच् च आनकेत्यादौ प्रेम्ण ऊनोनतयानुक्रमः सुहृदः सम्बधिनः सखायो वा ॥३४॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-निशम्येति ॥ तेषां मुखात् कृष्णं बिलादनिर्गतं निशम्य देवी देवकी रुक्मिणी आनकदुन्दुभिः सुहृदः ज्ञातयश्च अशोचन् ।
+*niśamya* — hearing; *devakī* — Devakī; *devī* *rukmiṇī* — the divine Rukmiṇī; *ānakadundubhiḥ* — Vasudeva; *suhṛdaḥ* — friends; *jñātayaḥ* — relatives; *aśocan* — they lamented; *bilāt* — from the cave; *kṛṣṇam* — Kṛṣṇa; *anirgatam* — not come out.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**When Devakī, Rukmiṇī-devī, Vasudeva and the Lord’s other relatives and friends heard that He had not come out of the cave, they all lamented.**
+</details>
 </details>
 </details>
 
@@ -2525,8 +3046,6 @@ When they heard of the news, Devaki, Queen Rukmini and Vasudeva, His friends, we
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2552,11 +3071,6 @@ The citizens of Dwaraka were also sorry; they blamed Satrajit and worshipped Dur
 द्वारकावासिगळॆल्लरू अत्यन्त दुःखितरागि सत्राजितनन्नु शपिसतॊडगिदरु. भगवान् श्रीकृष्णनु क्षेमदिन्द बेगबरलॆन्दु महामायॆयाद दुर्गादेवियन्नु प्रार्थिसुत्ता, उपासनॆ माडिदरु. ॥35॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-ते दुःखितास् सन्तः सत्राजितं शपन्तः कृष्ण-प्राप्तये महा-मायां दुर्गाम् उपतस्थुः अभजन् ॥ ३५ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 श्री-कृष्णप्राप्तये चन्द्रभागां नाम दुर्गमभजन् ॥३५॥
@@ -2573,6 +3087,21 @@ The citizens of Dwaraka were also sorry; they blamed Satrajit and worshipped Dur
 दुर्गे स्मृता हरसि भीतिमशेषजन्तोः इति मार्कण्डेयाच् च । उपतस्थुर् इति भगवद्बल्लीलावेशाद् एव । उपलब्धये शीघ्रं प्राप्तये ॥३५॥
 </details>
 
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+सत्राजितमिति ॥ दुःखिता द्वारकौकसः द्वारकावासिनो प्रियतमयं दुरात्मेति सत्राजितं शपन्तः कृष्णोपलब्धये महामायां भगवच्छक्तिं चन्द्राभागां नाम दुर्गामुपतस्थुः आराधयामासुः । तडभाव आर्षः । आशिषासव इति पाठे असव इति हरेर्विशेषणम् । प्राणतुल्य इत्यर्थः । स्वामिनस्तु आसव इति चिच्छिदुः । असव इन्द्रियाणि तेषां श्रेष्ठ इति ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+ते दुःखितास् सन्तः सत्राजितं शपन्तः कृष्ण-प्राप्तये महा-मायां दुर्गाम् उपतस्थुः अभजन् ॥ ३५ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
 ते देवक्यादयः श्री-कृष्णैक जीवना वा, सर्वे जनाः कृष्णस्याखण्डानन्दघनमूर्तेः, उप समीपे अचिराद् एव लब्धये, महामायाम् इति तत्र तस्याः सामर्थ्य सम्भावयति, भगवत एव शक्तिविशेषरूपत्वात् ॥३५॥
@@ -2583,9 +3112,15 @@ The citizens of Dwaraka were also sorry; they blamed Satrajit and worshipped Dur
 उपतस्थुरित च भगवद्वल्लौकिकलीलावेशाद् एव उपलब्धये अचिराद् एव प्राप्तये ॥३५॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-सत्राजितमिति ॥ दुःखिता द्वारकौकसः द्वारकावासिनो प्रियतमयं दुरात्मेति सत्राजितं शपन्तः कृष्णोपलब्धये महामायां भगवच्छक्तिं चन्द्राभागां नाम दुर्गामुपतस्थुः आराधयामासुः । तडभाव आर्षः । आशिषासव इति पाठे असव इति हरेर्विशेषणम् । प्राणतुल्य इत्यर्थः । स्वामिनस्तु आसव इति चिच्छिदुः । असव इन्द्रियाणि तेषां श्रेष्ठ इति ।
+*satrājitam* — Satrājit; *śapantaḥ* — cursing; *te* — they; *duḥkhitāḥ* — sorrowful; *dvārakā*-*okasaḥ* — the residents of Dvārakā; *upatasthuḥ* — worshiped; *candrabhāgām* — Candrabhāgā; *durgām* — Durgā; *kṛṣṇa*-*upalabdhaye* — in order to obtain Kṛṣṇa.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Cursing Satrājit, the sorrowful residents of Dvārakā approached the Durgā deity named Candrabhāgā and prayed to her for Kṛṣṇa’s return.**
+</details>
 </details>
 </details>
 
@@ -2600,8 +3135,6 @@ The citizens of Dwaraka were also sorry; they blamed Satrajit and worshipped Dur
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2631,14 +3164,6 @@ _________________
 अवर उपासनॆयिन्द दुर्गादेवियु प्रसन्नळागि अवरिगॆ आशीर्वादवन्नु कॊट्टळु. अदे समयदल्लि अवर नडुवॆये स्यमन्तकमणि मत्तु नववधू जाम्बवतियॊन्दिगॆ सफल मनोरथनाद श्रीकृष्णनु प्रकटनागि ऎल्लरन्नु सन्तोष गॊळिसिदनु. ॥36॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**तेषाम् इति** । स च कृष्णस् तेषां प्रादुर् बभूव । कदा? तस्या देव्या उपस्थानात्, तया तान् प्रति आदिष्टा आशिषः श्री-कृष्णं द्रक्ष्यथेत्य्-एवं-विधाः येषां तेषां सताम्, कथम्-भूतः? सिद्धः साधितो ऽर्थः मण्य्-आनयन-रूपं[^v18] प्रयोजनं यस्य सः । सदारः जाम्बवती-सहितः अत एव हर्षयन् ॥ ३६ ॥
-
-[^v18]: K,W प
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 स च कृष्णस्तेषां प्रादुर्बभूव आसव इति पाठे असव इंद्रियाणि तेषां प्रेष्ठ इत्य् अर्थः । कदा देव्या उपस्थानात् तया तान्प्रति आदिष्टा दत्ता या आशीः कृष्णं द्रक्ष्यथेति तया सहैव ॥३६॥
@@ -2648,6 +3173,24 @@ _________________
 
 तेषां देवीमुपतिष्ठतां मध्ये । आशिषासवः इति पाठे । इत्य् अर्थ इति---यथा प्रियेण धनेनापीन्द्रियाणि रक्षन्ति तद्दानेन च न ददति लक्षं ते दास्यामि निजमेकनेत्रं देहि इति श्रुत्वापि धनमगृहीत्वा तन्न ददति प्रेष्ठत्वात्, तद्वद्वारकावासिनां श्री-कृष्णो\ऽपीति भावः । कदा प्रादुर्बभूवेति चेदाह---देव्या इति । तया देव्या । तान् सेवम् आनान् । तयाशिषा । सहैव तत्क्षणम् एव । सिद्धार्थः मणिसहितः । देव्या प्रत्यक्षीभूय प्रत्यदिष्टा दत्ता या आशीः कृष्ण आगतप्रायः इति । तया आशिषा सहैव । असव इति हरेर् विशेषणम् । असवः प्राणतुल्यः पुंसि भूम्न्यसवः प्राणाः इत्य् अमरः । सिद्धो\ऽर्थो मण्यानयनजांबवदनुग्रहश्रीजांबवती परिग्रहसत्राजितक्षेपणादिरूपो लीलाप्रयोजनं यस्य स तथा ॥३६॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तेषामिति ॥ तेषां द्वारकावासिनां देव्या उपस्थानात् आराधनावत्या तानप्रत्यादिष्टा दत्ता या आशीः कृष्णं द्रक्ष्यथेति तया सह झटित्येव सिद्धार्थो लब्धमणिः सदारो जाम्बतीसहितो हर्षयन् हरिः प्रादुर्बभूव ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**तेषाम् इति** । स च कृष्णस् तेषां प्रादुर् बभूव । कदा? तस्या देव्या उपस्थानात्, तया तान् प्रति आदिष्टा आशिषः श्री-कृष्णं द्रक्ष्यथेत्य्-एवं-विधाः येषां तेषां सताम्, कथम्-भूतः? सिद्धः साधितो ऽर्थः मण्य्-आनयन-रूपं[^v18] प्रयोजनं यस्य सः । सदारः जाम्बवती-सहितः अत एव हर्षयन् ॥ ३६ ॥
+
+[^v18]: K,W प
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>श्रीनाथ-चक्रवर्ती (चैतन्य-मत-मञ्जुषा)</summary>
 
@@ -2671,9 +3214,15 @@ _________________
 देव्या प्रत्यादिष्टा प्रत्यक्षीभूय दत्ता या आशीः कृष्ण आयात-प्राय इति तया सहैव आशिषासव इति पाठे असव इति हरेर् विशेषणम् प्राणतुल्य इत्य् अर्थः ॥३६॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-तेषामिति ॥ तेषां द्वारकावासिनां देव्या उपस्थानात् आराधनावत्या तानप्रत्यादिष्टा दत्ता या आशीः कृष्णं द्रक्ष्यथेति तया सह झटित्येव सिद्धार्थो लब्धमणिः सदारो जाम्बतीसहितो हर्षयन् हरिः प्रादुर्बभूव ।
+*teṣām* — to them; *tu* — but; *devī* — of the demigoddess; *upasthānāt* — after the worship; *pratyādiṣṭa* — granted in response; *āśiṣāḥ* — benediction; *saḥ* — He; *ca* — and; *prādurbabhūva* — appeared; *siddha* — having achieved; *arthaḥ* — His purpose; *sa*-*dāraḥ* — together with His wife; *harṣayan* — creating joy; *hariḥ* — Lord Kṛṣṇa.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**When the citizens had finished worshiping the demigoddess, she spoke to them in response, promising to grant their request. Just then Lord Kṛṣṇa, who had achieved His purpose, appeared before them in the company of His new wife, filling them with joy.**
+</details>
 </details>
 </details>
 
@@ -2688,8 +3237,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2715,11 +3262,6 @@ On seeing Krishna as one recovered from death, now returned with a wife and the 
 स्यमन्तक मणियन्नु कॊरळिनल्लि धरिसिकॊण्ड भगवान् श्रीकृष्णनु पत्नियॊन्दिगॆ बन्दिरुवुदन्नु कण्डु सत्तवनु मरळि बदुकि बन्दन्तॆ द्वारकावासिगळॆल्लरू परमानन्ददल्लि मुळुगि होदरु. ॥37॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**उपलभ्येति** । यथा लोके जनाः मृतं बन्धुं पुनर् आगतम् उपलभन्ते तद्वत् हृषीकेशं, तत्राऽपि पत्न्या सहितं मणिर् ग्रीवायां यस्य तम् उपलभ्य सर्वे जात-महोत्सवा आसन् ॥ ३७ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 लोके जनाः कथञ्चिन् मृतं बन्धु पुनर् आगतम् उपलभन्ते तद्वद् उपलभ्य सर्वे जात-महोत्सवा आसन्न् इति ॥ ३७-३८ ॥
@@ -2729,6 +3271,26 @@ On seeing Krishna as one recovered from death, now returned with a wife and the 
 
 अत्र मृतम् इवेति लुप्तोपमा बोध्या । यद् वा, मृतेर् मृतिस्थानादागतं मृतं तद्धिताणो वैकल्पिकणित्त्वादृद्ध्यभाव इतो लोपे च रूपम् । हृषीकाणामीशं तमन्तरेणाचेतनत्वप्रायाभिप्रायेण । मणिग्रीवम् इति स्वभक्तेन जांबवता स्वकन्यादानसमये ग्रीवायां मणिधारणात् ॥३७॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+इतीति ॥ इति ॥ भगवता उक्तः स जाम्बवान् अर्हणार्थं मणिना सह जाम्बवत्याख्यां कन्यां स्वां दुहितरं मुदा कृष्णायोपजहार ह समर्पयामास । जाम्बवती च श्रीरामावतार एव जाताऽऽसीत् । श्रीरामाय दित्सिताऽप्येकपत्नीव्रतेन तेनास्वीकृता चिरं तपस्तप्त्वाएदानीं तं प्रापेति पुराणान्तरे ।  
+उपलभ्येति ॥ लोके यथा मृतं बन्धुं पुनरागतमुपलभ्य जना जातमहोत्सवा भवन्ति तथा पत्न्या सहागतं मणिग्रीवं हृषीकेशं श्रीकृष्णमुपलभ्य सर्वे द्वारकावासिनो जना जातमहोत्सवा आसन् ।  
+३८ ॥ स चेति ॥ स चं सत्राजितः स्वेन पाप्मना भगवदाज्ञोल्लङ्घनमिथ्यापवादापादनरूपेणातिव्रीडितः अत एवावाङ्मुखः अनुतप्यमानः रत्नं गृहीत्वा ततः राजसभातः स्वभवनमभ्यगमत् ।  
+३९ ॥ स इति अर्द्धम् । स सत्राजित् तदेवाघं स्वकृतापराधम् अनुध्यायन् बलवता भगवता बलवद्भिर्भवत्पक्षगैर्र्वा सह यो विग्रहो विरोधस्तेनाकुलोऽभूदिति शेषः ।  
+४० ॥ कथमिति सार्द्धम् ॥ अहम् आत्मरजः स्वापराधं कथं मृजामि कथमपनयामि । श आर्षः । अच्युतः कृष्णः कथं वा प्रसीदेत् प्रसन्नो भवेत् । किं कृत्वा कस्मिन् कृते मह्यं मम साधु भद्रं स्यात् । समानकर्तृकताभावः सोढव्यः । अदीर्घदर्शनम् अग्रिमफलानभिज्ञं क्षुद्रं कृपणं मूढं मन्दमतिं द्रविणलोलुपं वित्तसक्तं मां जनो वा यथा न शपेत् न निन्देत् तथा किं कार्यम् ।  
+४१ ॥ दास्य इति ॥ तस्मै कृष्णाय
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**उपलभ्येति** । यथा लोके जनाः मृतं बन्धुं पुनर् आगतम् उपलभन्ते तद्वत् हृषीकेशं, तत्राऽपि पत्न्या सहितं मणिर् ग्रीवायां यस्य तम् उपलभ्य सर्वे जात-महोत्सवा आसन् ॥ ३७ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2750,14 +3312,20 @@ On seeing Krishna as one recovered from death, now returned with a wife and the 
 मणिग्रीवम् इति स्वभक्तेन जाम्बबता स्वकन्यासम्प्रदानसमये ग्रीवाय मणिधारणात् ॥ ३७-३८ ॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-इतीति ॥ इति ॥ भगवता उक्तः स जाम्बवान् अर्हणार्थं मणिना सह जाम्बवत्याख्यां कन्यां स्वां दुहितरं मुदा कृष्णायोपजहार ह समर्पयामास । जाम्बवती च श्रीरामावतार एव जाताऽऽसीत् । श्रीरामाय दित्सिताऽप्येकपत्नीव्रतेन तेनास्वीकृता चिरं तपस्तप्त्वाएदानीं तं प्रापेति पुराणान्तरे ।  
-उपलभ्येति ॥ लोके यथा मृतं बन्धुं पुनरागतमुपलभ्य जना जातमहोत्सवा भवन्ति तथा पत्न्या सहागतं मणिग्रीवं हृषीकेशं श्रीकृष्णमुपलभ्य सर्वे द्वारकावासिनो जना जातमहोत्सवा आसन् ।  
-३८ ॥ स चेति ॥ स चं सत्राजितः स्वेन पाप्मना भगवदाज्ञोल्लङ्घनमिथ्यापवादापादनरूपेणातिव्रीडितः अत एवावाङ्मुखः अनुतप्यमानः रत्नं गृहीत्वा ततः राजसभातः स्वभवनमभ्यगमत् ।  
-३९ ॥ स इति अर्द्धम् । स सत्राजित् तदेवाघं स्वकृतापराधम् अनुध्यायन् बलवता भगवता बलवद्भिर्भवत्पक्षगैर्र्वा सह यो विग्रहो विरोधस्तेनाकुलोऽभूदिति शेषः ।  
-४० ॥ कथमिति सार्द्धम् ॥ अहम् आत्मरजः स्वापराधं कथं मृजामि कथमपनयामि । श आर्षः । अच्युतः कृष्णः कथं वा प्रसीदेत् प्रसन्नो भवेत् । किं कृत्वा कस्मिन् कृते मह्यं मम साधु भद्रं स्यात् । समानकर्तृकताभावः सोढव्यः । अदीर्घदर्शनम् अग्रिमफलानभिज्ञं क्षुद्रं कृपणं मूढं मन्दमतिं द्रविणलोलुपं वित्तसक्तं मां जनो वा यथा न शपेत् न निन्देत् तथा किं कार्यम् ।  
-४१ ॥ दास्य इति ॥ तस्मै कृष्णाय
+*upalabhya* — recognizing; *hṛṣīkeśam* — the Lord of the senses; *mṛtam* — someone dead; *punaḥ* — again; *iva* — as if; *āgatam* — come; *saha* — with; *patnyā* — a wife; *maṇi* — the jewel; *grīvam* — on His neck; *sarve* — all of them; *jāta* — aroused; *mahā* — great; *utsavāḥ* — rejoicing.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Seeing Lord Hṛṣīkeśa return as if from death, accompanied by His new wife and wearing the Syamantaka jewel on His neck, all the people were roused to jubilation.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+According to Śrīla Viśvanātha Cakravartī, Jāmbavān had placed the jewel on the Lord’s neck when he had presented his daughter in marriage.
+</details>
 </details>
 </details>
 
@@ -2772,8 +3340,6 @@ On seeing Krishna as one recovered from death, now returned with a wife and the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2796,15 +3362,25 @@ He sent for Satrajit and in the court, in the presence of the king, the Almighty
 भगवान् श्रीकृष्णनु सत्राजितनन्नु उग्रसेन महाराजर राजसभॆगॆ करॆसिदनु हागू मणियु हेगॆ प्राप्तवायितॆम्ब ऎल्ल कथॆयन्नू ऎल्लरॆदुरिगॆ हेळि आ मणियन्नु सत्राजितनिगॆ ऒप्पिसिदनु. ॥38॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**सत्राजितम् इति** । राज्ञ उग्र-सेनस्य सन्निधौ प्राप्तिं मणि-लाभ-प्रकारम् आख्याय तस्मै सत्राजिते मणिं न्यवेदयद् अर्पयामास ॥ ३८ ॥
-</details>
-
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 प्राप्तिं महायुद्धद्वारा । तस्मै सत्राजिते । पूर्वमुग्रसेनार्थं प्रार्थिते\ऽपि तस्मिस्तस्य लिप्साराहित्यबोधनाय न्यवेदयदर्पयामास । यतो भगवान् सर्वेश्वर्यपूर्णतया तदादिषु नैरपेक्ष्याद् इति भावः ॥३८॥
 </details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+सत्राजितमिति ॥ भगवान् श्रीकृष्णः सभायां राज्ञ उग्रसेनस्य सन्निधौ सत्राजितं समाहूय प्राप्तिं मणिप्राप्तिप्रकारं चाख्याय तस्मै सत्राजिते मणिं न्यवेदयत् अपयामास ।
+</details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**सत्राजितम् इति** । राज्ञ उग्र-सेनस्य सन्निधौ प्राप्तिं मणि-लाभ-प्रकारम् आख्याय तस्मै सत्राजिते मणिं न्यवेदयद् अर्पयामास ॥ ३८ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>श्रीनाथ-चक्रवर्ती (चैतन्य-मत-मञ्जुषा)</summary>
 
@@ -2821,9 +3397,15 @@ He sent for Satrajit and in the court, in the presence of the king, the Almighty
 सम्यगाप्तजनप्रेषणादिना आहूय, सभामध्ये तत्र च राज्ञ उग्रसेनस्य राज्ञां वा सन्निधाव् इति मिथ्यापवादमार्जनार्थं सर्वलोकप्रहर्षणार्थं च सर्वप्रजासु तद्वृत्तप्रख्यापनाय । तथा स्वयं प्रागुग्रसेनार्थं प्रायते\ऽपि तस्मिस्तस्य लिप्साराहित्यबोधनार्थम् इति न्यवेदयदर्पयामास, यतो भगवान् सर्वैश्वर्यपूर्णतया तस्मिन् नैरपेक्ष्याद् इति भावः ॥३८॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+<details><summary>अभय-चरणः - Synonyms</summary>
 
-सत्राजितमिति ॥ भगवान् श्रीकृष्णः सभायां राज्ञ उग्रसेनस्य सन्निधौ सत्राजितं समाहूय प्राप्तिं मणिप्राप्तिप्रकारं चाख्याय तस्मै सत्राजिते मणिं न्यवेदयत् अपयामास ।
+*satrājitam* — Satrājit; *samāhūya* — calling; *sabhāyām* — into the royal assembly; *rāja* — of the King (Ugrasena); *sannidhau* — in the presence; *prāptim* — the recovery; *ca* — and; *ākhyāya* — announcing; *bhagavān* — the Supreme Lord; *maṇim* — the jewel; *tasmai* — to him; *nyavedayat* — presented.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Lord Kṛṣṇa summoned Satrājit to the royal assembly. There, in the presence of King Ugrasena, Kṛṣṇa announced the recovery of the jewel and then formally presented it to Satrājit.**
+</details>
 </details>
 </details>
 
@@ -2839,8 +3421,6 @@ He sent for Satrajit and in the court, in the presence of the king, the Almighty
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2868,11 +3448,6 @@ In great astonishment he received the jewel, with his head cast down, and return
 इदरिन्द सत्राजितनु अत्यन्त लज्जितनागि मणियन्नेनो तॆगॆदुकॊण्डनु; आदरॆ अवन कत्तु ऎल्लरॆदुरिगॆ बागिहोयितु. तन्न अपराधदिन्द अवनिगॆ पश्चात्ताप उण्टागि हेगो मनॆयन्नु सेरिकॊण्डनु. ॥39॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**स चेति** । स्वेन पाप्मना याच्ञा-वैकल्यकरण-मिथ्यापवादापादनादि-रूपेणानुतप्यमानः स्व-गृहं जगाम ॥ ३९ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 पाप्मनापराधेनानुतप्यमानः ॥३९॥
@@ -2882,6 +3457,16 @@ In great astonishment he received the jewel, with his head cast down, and return
 
 स च सत्राजित् । अयाङमुखो\ऽधोमुखः । ततः कृष्णात् । रत्नं मणिम् । अपराधेन मिथ्याभिशापकथनरूपेण । अनुतप्यमानः पश्चात्तापं कुर्वन् ॥३९॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**स चेति** । स्वेन पाप्मना याच्ञा-वैकल्यकरण-मिथ्यापवादापादनादि-रूपेणानुतप्यमानः स्व-गृहं जगाम ॥ ३९ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (लघु-वैष्णव-तोषणी)</summary>
 
@@ -2897,6 +3482,17 @@ In great astonishment he received the jewel, with his head cast down, and return
 
 अनुतप्यमानो\ऽनुतपम् ॥३९॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*saḥ* — he, Satrājit; *ca* — and; *ati* — extremely; *vrīḍitaḥ* — ashamed; *ratnam* — the gem; *gṛhītvā* — taking; *avāk* — downward; *mukhaḥ* — his face; *tataḥ* — from there; *anutapyamānaḥ* — feeling remorse; *bhavanam* — to his home; *agamat* — went; *svena* — with his own; *pāpmanā* — sinful behavior.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Hanging his head in great shame, Satrājit took the gem and returned home, all the while feeling remorse for his sinful behavior.**
+</details>
+</details>
 </details>
 
 #### श्लोक-४०
@@ -2910,8 +3506,6 @@ In great astonishment he received the jewel, with his head cast down, and return
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -2937,11 +3531,6 @@ Brooding over his own sinful act and perpelxed with the great conflict at his he
 अवन मनस्सिनल्लि निरन्तरवागि तन्न अपराधवु कुणियुत्तित्तु. जॊतॆगॆ बलिष्ठरॊन्दिगॆ उण्टाद विरोधदिन्दागि भय-भीतनू आदनु. ‘नानु नन्न अपराधवन्नु हेगॆ कळॆदुकॊळ्ळलि? भगवान् श्रीकृष्णनु नन्न मेलॆ हेगॆ प्रसन्ननादानु?’ ऎम्बुदागि सदा योचिसुत्ता इद्दनु. ॥40॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-स सत्राजित् तम् एवार्थम् अपराध-रूपम् अनुचिन्तयन् । अघम् इति च पाठः । बलवता भगवता सह यो विग्रहो विरोधः तेनाऽऽकुलश् च, चिन्तयामासेति शेषः । चिन्ता-प्रकारम् एवाह - कथम् इति सार्धेन । आत्म-रजः स्वापराधं मृजाम्य् अपनयामि, कथं वा अच्युतः प्रसन्नो भवेत्? ॥ ४० ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 अघं दोषम् आत्मनो रजोमलमपराधम् इति ॥४०॥
@@ -2951,6 +3540,16 @@ Brooding over his own sinful act and perpelxed with the great conflict at his he
 
 स सत्राजित् । तद् एव मिथ्योक्तिलक्षणम् । बलवता श्री-भगवत्-आ तदीयैर् बलवद्भिर् वा विग्रहो मिथ्यापवादोत्थापनेन विरोधस्तेनाकुलश्चिन्तातो\ऽभूत् ॥४०॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+स सत्राजित् तम् एवार्थम् अपराध-रूपम् अनुचिन्तयन् । अघम् इति च पाठः । बलवता भगवता सह यो विग्रहो विरोधः तेनाऽऽकुलश् च, चिन्तयामासेति शेषः । चिन्ता-प्रकारम् एवाह - कथम् इति सार्धेन । आत्म-रजः स्वापराधं मृजाम्य् अपनयामि, कथं वा अच्युतः प्रसन्नो भवेत्? ॥ ४० ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -2968,6 +3567,17 @@ Brooding over his own sinful act and perpelxed with the great conflict at his he
 
 बलवद्भिर् भगवदीयैः सह बिग्रहः विरोधस्तेनाकुलो\ऽभूत् । अनुध्यानम् आह---कथम् इति साद्ध दुयेन ॥ ४०-४४ ॥
 </details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*saḥ* — he; *anudhyāyan* — pondering over; *tat* — that; *eva* — indeed; *agham* — offense; *bala*-*vat* — with those who are powerful; *vigraha* — about a conflict; *ākulaḥ* — worried; *katham* — how; *mṛjāmi* — will I cleanse; *ātma* — of myself; *rajaḥ* — the contamination; *prasīdet* — may become satisfied; *vā* — or; *acyutaḥ* — Lord Kṛṣṇa; *katham* — how; *kim* — what; *kṛtvā* — doing; *sādhu* — good; *mahyam* — for me; *syāt* — there may be; *na* *śapet* — may not curse; *vā* — or; *janaḥ* — the people; *yathā* — so as; *adīrgha* — short-ranged; *darśanam* — whose vision; *kṣudram* — petty; *mūḍham* — befooled; *draviṇa* — after wealth; *lolupam* — avaricious; *dāsye* — I will give; *duhitaram* — my daughter; *tasmai* — to Him; *strī* — of women; *ratnam* — the jewel; *ratnam* — the jewel; *eva* *ca* — as well; *upāyaḥ* — means; *ayam* — this; *samīcīnaḥ* — effective; *tasya* — His; *śāntiḥ* — pacification; *na* — not; *ca* — and; *anyathā* — otherwise.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Pondering over his grievous offense and worried about the possibility of conflict with the Lord’s mighty devotees, King Satrājit thought, “How can I cleanse myself of my contamination, and how may Lord Acyuta become satisfied with me? What can I do to regain my good fortune and avoid being cursed by the populace for being so short-sighted, miserly, foolish and avaricious? I shall give my daughter, the jewel of all women, to the Lord, together with the Syamantaka jewel. That, indeed, is the only proper way to pacify Him.”**
+</details>
+</details>
 </details>
 
 #### श्लोक-४१
@@ -2981,8 +3591,6 @@ Brooding over his own sinful act and perpelxed with the great conflict at his he
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3008,11 +3616,6 @@ Brooding over his own sinful act and perpelxed with the great conflict at his he
 नन्न श्रेयस्सु उण्टागि, जनरु नन्नन्नु निन्दिसदे इरुवन्तह याव कार्यवन्नु माडलि? निजवागि नानु मुन्दालोचनॆयिल्लदॆ क्षुद्रनागिद्देनॆ. धन लोभदिन्द नानु बहुदॊड्ड मूढतनद कार्यवन्नु माडिबिट्टॆनल्ल! ॥41॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-किं कृत्वा, कस्मिन् कर्मणि कृते इत्य् अर्थः । साधु भद्रम् स्यात् । कथञ् च मां जनो न शपेत् । मां धिक् । अहं निन्द्येत्य् अर्थः । तत्र हेतुं वदन्न् आत्मानं विशिनष्टि, अदीर्घ-दर्शिनं दूर-विचारानभिज्ञं मूढं मन्द-मतिं, वित्तैकासक्तम् ॥ ४१ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 किं कृत्वा कस्मिन् कृते इत्य् अर्थः । साधु भद्रम् । अदीर्घदर्शनमविचारकं माम् । क्षुद्रं कृपणं मूढं मण्दमतिम् ॥४१॥
@@ -3022,6 +3625,16 @@ Brooding over his own sinful act and perpelxed with the great conflict at his he
 
 इत्य् अर्थ इति---उभयोर् अव्ययत्वाद्यथेच्छमर्थ इति भावः । मह्यं मम । अविचारकं भविष्यज्ञानहीनम् । अनुध्यानम् आह---सार्धद्वयेन ॥४१॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+किं कृत्वा, कस्मिन् कर्मणि कृते इत्य् अर्थः । साधु भद्रम् स्यात् । कथञ् च मां जनो न शपेत् । मां धिक् । अहं निन्द्येत्य् अर्थः । तत्र हेतुं वदन्न् आत्मानं विशिनष्टि, अदीर्घ-दर्शिनं दूर-विचारानभिज्ञं मूढं मन्द-मतिं, वित्तैकासक्तम् ॥ ४१ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -3033,6 +3646,7 @@ Brooding over his own sinful act and perpelxed with the great conflict at his he
 अनुध्यानम् एवाह---कथम् इत्य्
 -आदिसार्धद्वयेन । तत्र प्रथमं सार्धकम् अच्युतः स्वभावाद्
 अच्युतत्वेन तत्सञ्ज्ञः जनः सर्वलोकः शापयोग्यतामनुध्यायति---अदीर्घेति । माम् इति शेषः । तत्र तावदेतादृशं रत्नं मर्त्यैर् अस्माभिर् ग्राह्यम् एव नेत्य् आह---अदीर्घेति, लब्धं च श्री-भगवत्-य् एव समर्पयितुं योग्यम् इत्य् आह---क्षुद्रम् इति । हन्त तेन स्वयं प्राथिते\ऽपि तस्मिन् विमुखो\ऽभवं आपतिते चानर्थे तम् एवादूषयम् इत्य् आह---मूढम् इति । सर्वत्र हेतुः द्रविणलोलुपम् इति ॥४१॥
+</details>
 </details>
 </details>
 
@@ -3047,8 +3661,6 @@ Brooding over his own sinful act and perpelxed with the great conflict at his he
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3074,14 +3686,6 @@ _________________
 ईग नानु रमणियर रत्नदन्तिरुव नन्न कन्यॆयाद सत्यभामॆयन्नु स्यमन्तक मणियॊन्दिगॆ श्रीकृष्णनिगॆ कॊट्टु बिडुत्तेनॆ. समीचीनवाद ई उपायदिन्द नन्न अपराधवु परिहारवागुत्तदॆ. इदल्लदॆ बेरॆ उपायवे इल्ल. ॥42॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-इत्थं विचार्य निश्चिनोति । **दास्ये** इति । स्त्री-रत्नं दुहितरं, रत्नं स्यमन्तकञ् च कृष्णाय [^v19]दास्ये दास्यामि । अन्यथा यदि न दास्ये इत्य् अर्थः, तस्य कृष्णस्य शान्तिश् चित्त-समाधिर् न भवेत् ॥ ४२ ॥
-
-[^v19]: W omits दास्ये
-
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 एवं ध्यायन्नुपायं निश्चिनोति---दास्य इति । स्त्रीरत्नं दुहितरं तावद्दास्यामि तदनन्तरं पारिबर्हत्वेन रत्नमपीति ॥ ४२-४३ ॥
@@ -3092,6 +3696,19 @@ _________________
 एवम् उक्त-रीत्या । तावदादौ । तस्य अपराधस्य, कृष्णस्य, वा । ननु त्वद्दुहित्रा कथं तस्य प्रसादः स्याद्येन शान्तिर्भवेदित्यत आह---स्त्रीरत्नम् इति । रत्नं च स्यमन्तकम् । तस्याच्युतस्य । शान्तिश् च दुःखोपशमः । किं वा-मदपराधस्य शान्तिरुपशमः, अन्यथा मरणादिनापि प्रकारेण नैव शान्तिः ॥ ४२॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+इत्थं विचार्य निश्चिनोति । **दास्ये** इति । स्त्री-रत्नं दुहितरं, रत्नं स्यमन्तकञ् च कृष्णाय [^v19]दास्ये दास्यामि । अन्यथा यदि न दास्ये इत्य् अर्थः, तस्य कृष्णस्य शान्तिश् चित्त-समाधिर् न भवेत् ॥ ४२ ॥
+
+[^v19]: W omits दास्ये
+
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
 ननु त्वद्दुहित्रा कथं तस्य प्रसादः स्यात्, येन शान्तिर्भवेदित्यत आह---स्त्रीरत्नम् इति । रत्नं च स्यमन्तकम्, तस्याच्युतस्य शान्तिः सुखम् । किं वा, तस्य मदपराधस्य शान्तिरुपशमः, अन्यथा अन्येन मरणादिनापि प्रकारेण नैव शान्तिः ॥४२॥
@@ -3100,6 +3717,7 @@ _________________
 <details><summary>जीव-गोस्वामी (लघु-वैष्णव-तोषणी)</summary>
 
 ननु, त्वद्दुहित्रा कथं तस्य प्रसादः स्याद्येन शान्तिर्भवेदित्यत आह---स्त्रीरत्नम् इति । रत्नं च स्यमन्तकं तस्याच्युतस्य शान्तिश् च दुःखोपशमः किं वा तस्य मदपराधस्य शान्तिरुपशमः अन्यथान्येन मरणादिनापि प्रकारेण नैव शान्तिः ॥४२॥
+</details>
 </details>
 </details>
 
@@ -3114,8 +3732,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3141,15 +3757,20 @@ Having thus considered and decided, Satrajit himself moved in the matter and pre
 सत्राजितनु तन्न विवेक बुद्धियिन्द हीगॆ निश्चयिसि कार्यप्रवृत्तनादनु. तन्न कन्यामणियन्नु मत्तु स्यमन्तक मणियन्नु कॊण्डुहोगि श्रीकृष्णनिगॆ अर्पिसि बिट्टनु. ॥43॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**एवम् इति** । बुद्ध्या व्यवसितः निश्चिन्वन् शुभां शुभ-लक्षणां स्व-सुतां सत्य-भामां मणिं स्यमन्तकञ् च उद्यम्योद्धृत्यादाय वा कृष्णाय समर्पयामास ॥ ४३ ॥
-</details>
-
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 एवम् इति । स्वसुतां सत्यभामाम् । एतावल्लीलापरिपाटीफलं मुख्यमेतद् एवेत्य् आह---एवं कथम् इत्य् -आदिप्रकारेण । वसितः कृतनिश् च यः । शुभां सर्वोत्तमाम् । श्रीवसुदेवादिषु प्रार्थनयोद्यमं कृत्वा उपजहार ददौ ॥ ४३ ॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**एवम् इति** । बुद्ध्या व्यवसितः निश्चिन्वन् शुभां शुभ-लक्षणां स्व-सुतां सत्य-भामां मणिं स्यमन्तकञ् च उद्यम्योद्धृत्यादाय वा कृष्णाय समर्पयामास ॥ ४३ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -3159,6 +3780,17 @@ Having thus considered and decided, Satrajit himself moved in the matter and pre
 <details><summary>जीव-गोस्वामी (लघु-वैष्णव-तोषणी)</summary>
 
 एतावल्लीलापरिपाटीफलम् मख्यमेतद् एवेत्या---एवम् इ कथम् इत्य् -आदिप्रकारेण व्यवसितः कृतनिश्चयः शुभ सर्वथोत्तमं श्रीवसुदेवादिषु प्रार्थनयोद्यमं कृत्वा उपजहार स इत्य् अत्रोपजहार हेति पाठः कचित् ॥ ४३ ॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*evam* — thus; *vyavasitaḥ* — fixing his determination; *buddhyā* — by use of intelligence; *satrājit* — King Satrājit; *sva* — his own; *sutām* — daughter; *śubhām* — fair; *maṇim* — the jewel; *ca* — and; *svayam* — himself; *udyamya* — endeavoring; *kṛṣṇāya* — to Lord Kṛṣṇa; *upajahāra* *ha* — presented.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**Having thus intelligently made up his mind, King Satrājit personally arranged to present Lord Kṛṣṇa with his fair daughter and the Syamantaka jewel.**
+</details>
 </details>
 </details>
 
@@ -3173,8 +3805,6 @@ Having thus considered and decided, Satrajit himself moved in the matter and pre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3200,11 +3830,6 @@ _________________
 शील-स्वभाव, सौन्दर्य, औदार्य मॊदलाद सद्गुणगळिन्द सम्पन्नळागिद्द सत्यभामॆयु नमगॆ सिगलि ऎन्दु बहळष्टु जनरु आशिसुत्तिद्दरु हागू बेडिकॆयन्नू मुन्दिट्टिद्दरु. आदरॆ ईग भगवान् श्रीकृष्णनु विधिपूर्वकवागि आकॆय पाणिग्रहण माडिदनु. ॥44॥
 </details>
 
-<details><summary>वीरराघवः</summary>
-
-**ताम् इति** । उपयेमे विवाहितवान् । कथम्-भूतां, बहुभिः कृतवर्म-शत-धन्व्-आदिभिर् याचितां, रूपादिभिर् अन्वितां च । तत्र रूपं सौष्ठवं, शीलं सुस्व-भावः, गुणाः म्रदिम-करुणादयः ॥ ४४ ॥
-</details>
-
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 बहुभिः कृतवर्मादिभिः ॥४४॥
@@ -3215,6 +3840,16 @@ _________________
 उपये मे विवाहितवान् । सत्यभामाख्यां यथाविध्युपयेम इति जांबवतीम् अपि गृहमानीयोपयेमे, किन्तु तद्वत्पितृकुलाभावान्न तदीयोचित क्रियेति भावः । तस्या वैशिष्ट्यम् आह---बहुभिर् इति । तत्र हेतुः---शीलं सुस्वभावः, शीलरूपयोर् औदार्यं महत्त्वं, तेन तदनुगतैर् अन्यैर् विनयादिगुणैश्चान्विताम् । बहुभिर् इति वक्ष्यमाणस्य कृतवर्मादिभिर् वैरस्य कारणं ध्वनितम् ॥४४॥
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**ताम् इति** । उपयेमे विवाहितवान् । कथम्-भूतां, बहुभिः कृतवर्म-शत-धन्व्-आदिभिर् याचितां, रूपादिभिर् अन्वितां च । तत्र रूपं सौष्ठवं, शीलं सुस्व-भावः, गुणाः म्रदिम-करुणादयः ॥ ४४ ॥
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
+
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
 सत्यभामाख्याम्, भगवानशेषैश्वर्ययुक्तः, अत एव तां यथाविध्युपयेमे, अनेन श्रीजाम्बवत्या विवाहः, त्वरया द्वारकागमनात् । यद् वा, तत्प्रीतये तद्विलान्तर् एव शीघ्रविवाहेन श्रीदेवक्याद्यभावाद् यथाविधि न सम्पन्न इति सूच्यते । तस्यां श्री-भगवद्द्योग्यतां प्रदर्शयन्माहात्म्यम् आह---बहुभिर् इति । तत्र हेतुः---शीलेति, औदार्यं वदान्यत्वम् । यद् वा, शीलरूपयोर् औदार्यं महत्त्वम्, तेन गुणैश्चान्यैर् अन्विताम्, बहुभिर् याचिताम् इति दक्ष्यमाणस्य कृतवर्मादिभिः सह वैरस्य कारणम् अपि ध्वनितम् ॥४४॥
@@ -3223,6 +3858,22 @@ _________________
 <details><summary>जीव-गोस्वामी (लघु-वैष्णव-तोषणी)</summary>
 
 सत्यभामाख्यां यथा विध्यपयेम इति जाम्बवतीम् अपि गृहमानीयोपयेमे किम् तु पितृकुलाभान्न तदीयोचितक्रियेति भावः । तस्य वैशिष्ट्यमप्याह---बहुभिर् इति । तत्र हेतुः शीलं सुस्वभावः शीलरूपयोर् औदार्य महत्त्वं तेन तदनुगतैर् गुणैश्चान्यैर् अन्वितां बहुभिर् याचिताम् इति बक्ष्यमाणस्य कृतवर्मादिभिः सह वैरस्य कारणम् अपि ध्वनितम् ॥४४॥
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*tām* — she; *satyabhāmām* — Satyabhāmā; *bhagavān* — the Lord; *upayeme* — married; *yathā*-*vidhi* — by proper rituals; *bahubhiḥ* — by many men; *yācitām* — asked for; *śīla* — of fine character; *rūpa* — beauty; *audārya* — and magnanimity; *guṇa* — with the qualities; *anvitām* — endowed.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The Lord married Satyabhāmā in proper religious fashion. Possessed of excellent behavior, along with beauty, broad-mindedness and all other good qualities, she had been sought by many men.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Śrīla Śrīdhara Svāmī explains that men such as Kṛtavarmā had sought the hand of Satyabhāmā.
+</details>
 </details>
 </details>
 
@@ -3237,8 +3888,6 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-
 
 <details><summary>Subba Rau</summary>
 
@@ -3268,24 +3917,6 @@ _________________
 परीक्षितने! भगवान् श्रीकृष्णनु सत्राजितनिगॆ हेळिदनु- ‘नानु ई स्यमन्तकमणियन्नु तॆगॆदुकॊळ्ळुवुदिल्ल. नीनु सूर्य भगवन्तन भक्तनागिरुवॆ. आद्दरिन्द अदु निन्न बळियल्ले इरलि. नावादरो अदर फलक्कॆ अर्थात् अदरिन्द दॊरकुव चिन्नक्कॆ, अधिकारिगळागिद्देवॆ. अदन्नष्टु नमगॆ कॊडुत्ता बा. ॥45॥
 </details>
 
-
-<details><summary>वीरराघवः</summary>
-
-**भगवान् इति** । उक्तिम् एवाऽऽह न मणिम् इति । हे नृप सत्राजित्! मणिं न प्रतीच्छामः । न प्रतिगृह्णीमः । किन् तु स्त्री-रत्नम् एव प्रतीच्छामः । देव-भक्तस्य [^v20]सवितृ-भक्तस्य[^v20] तवैव मणिर् आस्तां तिष्ठतु, वयं तु केवलं फल-भागिनः दुर्भिक्षादि-शान्ति-रूप-फल-भागिनः । यद् वा, तवाऽपुत्रत्वात् त्वदीयन् धनम् अस्माकम् एवेत्य् अन्ततः फल-भागिन इत्य् अर्थः ॥ ४५ ॥
-
-[^v20]: W omits
-
-इति श्रीमद्-भागवते दशम-स्कन्धे उत्तरार्धे श्री-वीर-राघव-विदुषा लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां षट्-पञ्चाशो ऽध्यायः ॥ ५६ ॥
-
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-( अवधिः अन्तः आशिषाम् आज्ञाष्टसिद्धीनाम् ) फलभागिनः दुर्भिक्षादिशन्तिफलभागिनः ॥ २७-४५ ॥  
-
-इति श्रीमद्भागवतव्याख्याने दशमस्कन्धे श्रीसुदर्शनसूरिकृतशुकपक्षीये पञ्चषष्टाशत्तमोऽध्यायः ॥ ५६ ॥ 
-</details>
-
 <details><summary>अनुवाद (समाप्ति)</summary>
 
 इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां दशमस्कन्धे उत्तरार्धे स्यमन्तकोपाख्याने षट्पञ्चाशत्तमोऽध्यायः॥ ५६ ॥
@@ -3307,6 +3938,28 @@ _________________
 
 कटाक्ष इति---न हि देवभक्ता असत्यवादिनो\ऽतिलुब्धाश् च सन्तीति भावः । हरि-वंशे तु तस्य पुत्रा ये उक्तास्तदन्तसूचनायोक्तम्---वयं च फलभागिन इति, कल्पान्तरापेक्षा हरिवंशोक्तिः । वयमिति---बलदेवाद्यपेक्षयास्माकं को\ऽपि न गृह्णीयाद् इत्य् अर्थः । हे नृपेति---नेनैव निजजनान्पालयेति कटाक्षः । फलभागिन इति भवतो मणिना यत्फलं दृष्टमदृष्टं वा श्रेयो भवेत्तत्परमान्तरङ्गत्वादस्मास्वपि पर्यवस्येद् इति वाक्यार्थः ॥४५॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+**भगवान् इति** । उक्तिम् एवाऽऽह न मणिम् इति । हे नृप सत्राजित्! मणिं न प्रतीच्छामः । न प्रतिगृह्णीमः । किन् तु स्त्री-रत्नम् एव प्रतीच्छामः । देव-भक्तस्य [^v20]सवितृ-भक्तस्य[^v20] तवैव मणिर् आस्तां तिष्ठतु, वयं तु केवलं फल-भागिनः दुर्भिक्षादि-शान्ति-रूप-फल-भागिनः । यद् वा, तवाऽपुत्रत्वात् त्वदीयन् धनम् अस्माकम् एवेत्य् अन्ततः फल-भागिन इत्य् अर्थः ॥ ४५ ॥
+
+[^v20]: W omits
+
+इति श्रीमद्-भागवते दशम-स्कन्धे उत्तरार्धे श्री-वीर-राघव-विदुषा लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां षट्-पञ्चाशो ऽध्यायः ॥ ५६ ॥
+
+</details>
+
+<details><summary>श्रीसुदर्शनसूरिः</summary>
+
+( अवधिः अन्तः आशिषाम् आज्ञाष्टसिद्धीनाम् ) फलभागिनः दुर्भिक्षादिशन्तिफलभागिनः ॥ २७-४५ ॥  
+
+इति श्रीमद्भागवतव्याख्याने दशमस्कन्धे श्रीसुदर्शनसूरिकृतशुकपक्षीये पञ्चषष्टाशत्तमोऽध्यायः ॥ ५६ ॥ 
+</details>
+</details>
+
+<details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
 
@@ -3336,5 +3989,23 @@ _________________
 ॥५६॥
 
 (१०.५७)
+</details>
+
+<details><summary>अभय-चरणः - Synonyms</summary>
+
+*bhagavān* — the Supreme Lord; *āha* — said; *na* — not; *maṇim* — the jewel; *pratīcchāmaḥ* — desire back; *vayam* — We; *nṛpa* — O King; *tava* — yours; *āstām* — let it remain; *deva* — of the demigod (the sun-god Sūrya); *bhaktasya* — the devotee’s; *vayam* — We; *ca* — also; *phala* — of its fruits; *bhāginaḥ* — enjoyers.
+</details>
+
+<details><summary>अभय-चरणः - Translation</summary>
+
+**The Supreme Personality of Godhead told Satrājit: We do not care to take this jewel back, O King. You are the sun-god’s devotee, so let it stay in your possession. Thus We will also enjoy its benefits.**
+</details>
+
+<details><summary>अभय-चरणः - Purport</summary>
+
+Satrājit should have worshiped Lord Kṛṣṇa, the Supreme God. Thus there is certainly a touch of irony in Lord Kṛṣṇa’s saying “After all, you are a devotee of the sun-god.” Furthermore, Kṛṣṇa had already acquired Satrājit’s greatest treasure, the pure and beautiful Satyabhāmā.
+
+*Thus end the purports of the humble servants of His Divine Grace A.C. Bhaktivedanta Swami Prabhupāda to the Tenth Canto, Fifty-sixth Chapter, of the* Śrīmad-Bhāgavatam, *entitled “The Syamantaka Jewel.”*
+</details>
 </details>
 </details>
