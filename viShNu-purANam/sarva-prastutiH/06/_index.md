@@ -6,12 +6,7 @@ title = "+०६"
 
 <details><summary>AN Narasimhan - अवतारिका</summary>
 
-\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*
-**Classes Started on : 15 August 2018**
-
-Sri Vishnu Puraanam – Amsha 6 *Sri Krishnaya Parabrahmane Namaha **Sreemathe Ramanujaya Namaha **Asmad Guruparamparaayai Namaha* 
-Amsha 6
- 
+*Sri Krishnaya Parabrahmane Namaha **Sreemathe Ramanujaya Namaha **Asmad Guruparamparaayai Namaha* 
 
 Offering our *pranaamams* to all the *Bhaagavataas* in this *Satsanga*. 
 
