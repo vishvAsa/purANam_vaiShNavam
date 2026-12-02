@@ -30,10 +30,10 @@ unicode_script = "devanagari"
 त्वमेव विद्या द्रविणं त्वमेव  
 त्वमेव सर्वं मम देवदेव॥
 </details>
-</details>
 
 <details><summary>Misc Detail</summary>
 
 अनुवादक —श्रीमुनिलाल गुप्त  
 गीता सेवा ट्रस्ट
+</details>
 </details>
