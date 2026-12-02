@@ -1191,16 +1191,9 @@ He also had information of Krishna’s plans and in fear and in his anxiety to s
 
 <details><summary>माध्व-टीकाः</summary>
 
-<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
-
-एतदेव निवृणोति– यत् त्वयेति ॥ ३३–३४ ॥
-</details>
-
 <details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
 
 प्राणपरीप्सया जीवनेच्छया ॥ १५ ॥
-
-हे सहस्राक्ष साध्वसाधु वा यत्कृतं तत् त्वयाऽनया शच्या कृतमेव । तदुद्बोधनेनागतत्वात्तव । अत्र यत्सर्वं कृतं तन्मया सत्ययैव कृतम् । एतयोर्मध्ये आर्या का द्वे अपि बालिशे बाले इति भावः । विचारणा नास्तीत्यप्यान्तरङ्गिको भावोऽवसेयः ॥३४॥
 </details>
 </details>
 
@@ -1411,19 +1404,6 @@ He also had information of Krishna’s plans and in fear and in his anxiety to s
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 अपीतो मृतः अप्ययशत्दस्यामरणार्थकत्वात् । श्रिया त्याजितस्त्यक्तः । यद् वा, हत इह यत् द्वेषात् स्वविषयकाद्धेतोः कंसः श्रिया त्याजितः सप्तदशानां संयुगानां समहारस्तस्मात् ॥१३॥
-</details>
-</details>
-
-<details><summary>माध्व-टीकाः</summary>
-
-<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
-
-परिचितां प्रागभ्यस्ताम् ॥ २६–३० ॥
-</details>
-
-<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
-
-चिन्तितवता चैवं निरणायीत्याह– तीर्थव्याजेनेति ॥ २६ ॥
 </details>
 </details>
 
@@ -1893,22 +1873,16 @@ The term *nyasya,* “leaving in the care of,” implies Śatadhanvā now believ
 <details><summary>विजयध्वजः (पद-रत्नावली)</summary>
 
 शतयोजनगं शतयोजनगमनसमर्थम् ॥ २४ ॥
-
-गरुडो ध्वजो यस्य स तथा तं रथम् ॥ २५ ॥
 </details>
 
 <details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
 
 शतधन्वा तेनाप्यक्रूरेणापि । महामणिं तस्मिन्नक्रूरे न्यस्य शतयोजन-मेकस्मिन्नह्नि । अश्वमारुह्य ययौ । व्रतार्के आरुह्य वडवां वेगान्ममार वडवा तदेति । तथा महाभारततात्पर्यनिर्णये आरुह्य चाश्वामित्युक्तेश्च । अत्राश्वमित्युक्तिः पुंवच्छक्तियुक्त्येति मन्तव्यम् । ‘पुल्लिङ्गेनोच्यते स्त्री च पुंवच्छक्तिमती यत’ इत्यादेः ॥ २४ ॥
-
-गरुडो ध्वजे यस्य तम् । गुरुः श्वशुरः पञ्चमो गुरुरित्युक्तेः । श्वशुरद्रोहवन्तम् ॥ २५ ॥
 </details>
 
 <details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
 
 तस्मिन् अक्रूरे । न्यस्य स्थाप्य ॥ २४ ॥
-
-गुरुः श्वश्रुरः । तद्द्रुहं तद्धन्तारम् ॥ २५ ॥
 </details>
 </details>
 
@@ -1996,6 +1970,24 @@ O king; Rama and Krishna, mounted Garuda-bannered chariot drawn by very swift ho
 <details><summary>अभय-चरणः - Translation</summary>
 
 **My dear King, Kṛṣṇa and Balarāma mounted Kṛṣṇa’s chariot, which flew the flag of Garuḍa and was yoked with tremendously swift horses, and pursued Their elder’s murderer.**
+</details>
+</details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+गरुडो ध्वजो यस्य स तथा तं रथम् ॥ २५ ॥
+</details>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+गरुडो ध्वजे यस्य तम् । गुरुः श्वशुरः पञ्चमो गुरुरित्युक्तेः । श्वशुरद्रोहवन्तम् ॥ २५ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+गुरुः श्वश्रुरः । तद्द्रुहं तद्धन्तारम् ॥ २५ ॥
 </details>
 </details>
 
@@ -2695,8 +2687,6 @@ In the city of Mithila the Lord Balarama spent some years, highly esteemed by th
 <details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
 
 तस्यां मिथिलायां समाः संवत्सरान्पञ्च । अविश्वासात्स तु सक्रोध एव ययौ विदेहानवसत्पञ्च चाब्दानिति श्रीमदुक्तेः । काले हरिविरसताविरहसमये ततो बलाद्गदां तद्विद्यां धार्तराष्ट्रः सुयोधनोऽशिक्षदशिक्षतोपादत्त ॥ ३२ ॥
-
-हरसे चेत्सद्यस्तत्फलं हरणफलमनुभोक्ष्यसि ॥३२॥
 </details>
 
 <details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
@@ -2796,14 +2786,7 @@ Naturally Queen Satyabhāmā was pleased to hear that her father’s murderer ha
 
 <details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
 
-प्राज्ञोऽप्यज्ञवत्पृच्छति– किमर्थमिति ॥ तावपि तथैवाहतुरित्याह ॥ इत्युक्ताविति ॥ २६ ॥
-
 प्रियायाः प्रियकृत् ॥ ३३ ॥
-</details>
-
-<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
-
-विश्वेन वायुना वन्दितौ ॥ २६ ॥
 </details>
 </details>
 
@@ -3532,8 +3515,6 @@ Since Lord Kṛṣṇa is the supreme controller, it was obviously by His will t
 
 <details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
 
-रणे केचिद्भटा अरीन्प्रति समापेतुर् अपतन् । निद्रया द्रावयन्त्या समापेतुरपतन्निति वा । अभिसस्रुरभ्यसरन् ॥ २१ ॥
-
 इति वृद्धानां वचः श्रुत्वा नैतावदेवारिष्टावाप्तौ कारणं किन्तु मणिगमनं तथा मय्यवञ्चके वञ्चकतामतिरग्रजस्येत्यादिकं चेति । दूतै रामाक्रूरौ समानीय आकारयित्वा पूर्वमक्रूराकारणं चेत्पुनः कृष्णो रहस्येवं बोधयामासेति बलः सन्दिह्येतेति रामाक्रूरावित्युक्त्या प्राग्राम आजगाम ग्राममनन्तरमक्रूर इति चागतितरतमता ध्वन्यते ॥ ४१ ॥
 </details>
 
@@ -3543,10 +3524,6 @@ Since Lord Kṛṣṇa is the supreme controller, it was obviously by His will t
 </details>
 
 <details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
-
-केचित् समापेतुः पतिताः । केचिच्च आत्तप्रहरणाः स्वीकृता युधाः
-
-॥ २१ ॥
 
 इति वृद्धवचः श्रुत्वा । एतावद् अक्रूरप्रवास एव । इह अरिष्ट-दर्शनादौ । न कारणम् । किं तु मणेः रामस्य गमनं च कारणमिति मत्वा ॥ ४१ ॥
 </details>
@@ -4283,24 +4260,6 @@ _________________
 <details><summary>अभय-चरणः - Purport</summary>
 
 We can see in this chapter how a valuable jewel caused so much intrigue, violence and suffering. This is certainly a good lesson for those who desire a trouble-free spiritual life.
-</details>
-</details>
-
-<details><summary>माध्व-टीकाः</summary>
-
-<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
-
-सूर्यसुतो यमः ॥ ४१ ॥
-</details>
-
-<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
-
-युगक्षये प्रलयकाले सूर्यसुतो यमो दण्डमिवादाय ॥ ४२ ॥
-</details>
-
-<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
-
-तडित्प्रभेव प्रभा यस्य तम् । युगक्षये युगावसाने । सूर्यसुतो यमः ॥
 </details>
 </details>
 

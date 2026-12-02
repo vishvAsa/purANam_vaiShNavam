@@ -580,14 +580,6 @@ In reference to the word *jitaḥ,* “conquered,” the words *tanu-vāṅ-mano
 </details>
 </details>
 
-<details><summary>माध्व-टीकाः</summary>
-
-<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
-
-तान् षोडश शरांस्त्रिभिः पतत्त्रिभिरेकेन षट् द्वाभ्यां पञ्चकं पञ्चकमिति विवेकः ॥ ९ ॥
-</details>
-</details>
-
 <details><summary>वाल्लभ-टीकाः</summary>
 
 <details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
@@ -3190,29 +3182,6 @@ As stated in the Vedic literature, *sarvaṁ khalv idaṁ brahma:* everything th
 </details>
 </details>
 
-<details><summary>माध्व-टीकाः</summary>
-
-<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
-
-(सराजन्यम्) राजसैन्यसहितम् । दृष्टं दर्शनकौतुकं स्वप्नकौतुकं येन स तथा । स्वप्ने कौतुकं दृष्ट्वा कौतूहलबुद्धिर्भवति तथा बाणसम्पदं दृष्टवानित्यर्थः । ‘दर्शनं चक्षुषि स्वप्ने बुद्धिशास्त्रोपलब्धिषु’ इति ॥ १२–१४ ॥
-</details>
-
-<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
-
-दर्शनेन कौतुकं येन पदार्थेन स दृष्टो येन स तम् । कदाऽप्यदृष्टं दृष्टवन्तमिति यावत् । जाग्रद्दशायां कदाप्यदृष्टं दृष्टं दर्शनस्य स्वप्नस्य तत्सम्बन्धि कौतुक-मिवाद्भुतं येनेति वा । दर्शनं नयनस्वप्नबुद्धिधर्मोपलब्धिष्विति विश्वः ॥ १२ ॥
-</details>
-
-<details><summary>सत्याभिनवतीर्थः (दुर्घट-भाव-दीपिका)</summary>
-
-दृष्टदर्शनकौतुकमित्यस्य दृष्टानि द्रष्टव्यकौतुकानि येन तमित्यर्थः । एतेन दृष्टकौतुकमित्यनेन पूर्णत्वाद् दर्शनेत्येतव्द्यर्थमिति चोद्यं परास्तम् । दर्शनेति ल्युट् कर्मणीति स्वीकृत्य दर्शनशब्देन दृष्टकौतुकानां द्रष्टव्यत्वमुच्यत इत्यभ्युपगमात् ॥ १२ ॥
-</details>
-
-<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
-
-सराजन्यं राजभिः सहितम् । अर्हणैर् वस्त्रालङ्कारादिभिः । अर्हयामास पूजयामास । दृष्टानि दर्शनकौतुकानि नयनानन्दकराणि मृगपक्षिमल्लादियुद्धानि वारस्त्रीनर्तना-दीनि च येन तम् ॥ १२ ॥
-</details>
-</details>
-
 <details><summary>वाल्लभ-टीकाः</summary>
 
 <details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
@@ -4469,19 +4438,6 @@ To be trapped in a world in which all things are born and die is certainly a fea
 </details>
 </details>
 
-<details><summary>माध्व-टीकाः</summary>
-
-<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
-
-आहवे युद्धे ॥ १० ॥
-</details>
-
-<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
-
-सुरराजानं त्रिंशत्सङ्ख्या बाणाः ॥ १० ॥
-</details>
-</details>
-
 <details><summary>वाल्लभ-टीकाः</summary>
 
 <details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
@@ -5544,24 +5500,6 @@ Unlimited and wonderful are the merit and fortune of the people of Nandagopas of
 <details><summary>अभय-चरणः - Purport</summary>
 
 This translation is quoted from Śrīla Prabhupāda’s *Caitanya-caritāmṛta, Madhya-līlā,* Chapter Six, text 149.
-</details>
-</details>
-
-<details><summary>माध्व-टीकाः</summary>
-
-<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
-
-सम्यक् प्रीतपुरुषैः । महती विद्या शास्त्रविषया येषां ते तथा तैः ॥
-</details>
-
-<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
-
-महाविद्यैर्बहुज्ञैर् यैरसन्तुष्टैः सेनागमनसमयेऽन्वीयमानस्तैरेव सन्तुष्टै-र्महावित् सर्वज्ञोऽन्वीयमान इति वा ॥ ८ ॥
-</details>
-
-<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
-
-महत्यो विद्या वेदशास्त्रादिरूपा येषां तैः ॥ ८ ॥
 </details>
 </details>
 

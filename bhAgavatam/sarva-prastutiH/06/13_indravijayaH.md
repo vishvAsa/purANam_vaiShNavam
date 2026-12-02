@@ -162,7 +162,6 @@ Thereupon the Gods, Rishis, Pitris and Bhutas, Diti's sons, the attendants of th
 प्रतिजग्मुः स्वधिष्ण्यानि ब्रह्मेशेन्द्रादयस्ततः॥ २ ॥
 
 [^m2]: प्रा. पा. - नुगाश्च ये ।
-
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -265,12 +264,11 @@ The king said:— O sage, I like to know why Indra (alone) did not (the cause of
 
 <details><summary>मूलम्</summary>
 
-इन्द्रस्यानिर्वृतेर्हेतुं श्रोतुमिच्छामि भो मुने।  
+इन्द्रस्यानिर्वृतेर्हेतुं श्रोतुमिच्छामि भो मुने।
 येनासन् सुखिनो देवा हरेर्दुःखं कुतोऽभवत्॥ ३ ॥
 _________________
-इन्द्रस्यानिर्वृतेर्हेतुं श्रोतुमिच्छामि भो मुने ।  
-येनासन्सुखिनो देवा हरेर्दुःखं कुतोभवत् ॥  
-परीक्षितनु केळिदनु — मुनिवर्यरे! इन्द्रनॊब्बनिगॆ मात्र आग अप्रसन्नतॆयुण्टागलु कारणवेनु? वृत्रासुरन वधॆयिन्द ऎल्ल देवतॆगळु सुखपट्टिरुवाग इन्द्रनॊब्बनिगॆ एकॆ दुःखवुण्टायितु? इदन्नु केळलु नानु बयसुवॆनु. दयविट्टु तिळिसबेकु. ॥3॥
+इन्द्रस्यानिर्वृतेर्हेतुं श्रोतुमिच्छामि भो मुने ।
+येनासन्सुखिनो देवा हरेर्दुःखं कुतोभवत् ॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -341,6 +339,11 @@ One may be a *brāhmaṇa* in terms of his culture and family and may be expert 
 <details><summary>हिन्दी</summary>
 
 राजा परीक्षित् ने पूछा—भगवन्! मैं देवराज इन्द्रकी अप्रसन्नताका कारण सुनना चाहता हूँ। जब वृत्रासुरके वधसे सभी देवता सुखी हुए , तब इन्द्रको दुःख होनेका क्या कारण था?॥ ३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+परीक्षितनु केळिदनु — मुनिवर्यरे! इन्द्रनॊब्बनिगॆ मात्र आग अप्रसन्नतॆयुण्टागलु कारणवेनु? वृत्रासुरन वधॆयिन्द ऎल्ल देवतॆगळु सुखपट्टिरुवाग इन्द्रनॊब्बनिगॆ एकॆ दुःखवुण्टायितु? इदन्नु केळलु नानु बयसुवॆनु. दयविट्टु तिळिसबेकु. ॥3॥
 </details>
 </details>
 </details>
@@ -976,7 +979,6 @@ Thereby Indra felt much pain at heart and he could find no ease of mind: no good
 ह्रीमन्तं वाच्यतां प्राप्तं सुखयन्त्यपि नो गुणाः॥ ११ ॥
 
 [^m5]: प्रा. पा. - अथेन्द्रः ।
-
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1756,7 +1758,6 @@ Now when the extensive Aswamedha sacrifice was being performed by Indra with the
 नीतस्तेनैव शून्याय नीहार इव भानुना॥ २० ॥
 
 [^m8]: प्रा. पा. - पापः क्षयं नृपः ।
-
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2017,7 +2018,6 @@ Wise people would do well always to read this account of Indra and listen to it 
 [^m9]: प्रा. पा. - णि ते तु धन्याः ।
 
 [^m10]: प्रा. पा. — घनाशनं ।
-
 </details>
 
 <details><summary>रामानुजीयाः</summary>

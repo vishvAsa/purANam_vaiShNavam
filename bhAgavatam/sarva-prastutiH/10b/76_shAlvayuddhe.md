@@ -871,6 +871,19 @@ This hater of Krishna met in the city of Kundina Rukmin and other kings and held
 **Śālva besieged the city with a large army, O best of the Bharatas, decimating the outlying parks and gardens, the mansions along with their observatories, towering gateways and surrounding walls, and also the public recreational areas. From his excellent airship he threw down a torrent of weapons, including stones, tree trunks, thunderbolts, snakes and hailstones. A fierce whirlwind arose and blanketed all directions with dust.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+सम्प्रहारप्रकारमाह– पुरीमिति ॥ अट्टालोऽट्टः । तोलिका वीथिकागृह-पङ्क्तिमध्यपद्धतिरित्यर्थः ॥ ४ ॥
+</details>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+उपवनानि तथोद्यानानि तोलिकाः प्रतोलिका बभञ्ज ॥ ४ ॥
+</details>
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -949,19 +962,6 @@ _________________
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 **तोलिका** भित्तिः । **विहारान्** क्रीडा-स्थानानि । **स** साल्वः । ततश् च **विमान**-श्रेष्ठात् सौभात् ॥१०॥
-</details>
-</details>
-
-<details><summary>माध्व-टीकाः</summary>
-
-<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
-
-सम्प्रहारप्रकारमाह– पुरीमिति ॥ अट्टालोऽट्टः । तोलिका वीथिकागृह-पङ्क्तिमध्यपद्धतिरित्यर्थः ॥ ४ ॥
-</details>
-
-<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
-
-उपवनानि तथोद्यानानि तोलिकाः प्रतोलिका बभञ्ज ॥ ४ ॥
 </details>
 </details>
 
@@ -1144,14 +1144,10 @@ There fell rocks, (Hills), trees, thunder-bolts, serpents, showers of sand: fear
 
 <details><summary>विजयध्वजः (पद-रत्नावली)</summary>
 
-चञ्चुकोट्या तुण्डकोट्या ॥ ४१–४२ ॥
-
 शं सुखम् ॥ ६ ॥
 </details>
 
 <details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
-
-पन्नगरिपुरिति तदलङ्कृतिकृदिति ध्वन्यते । द्वाभ्यां पद्भ्यां पक्षाभ्यां च चञ्चुकोट्या तत्प्रान्तेन तं वृषं मर्दयामास ॥ ४१ ॥
 
 इत्येवं नगरी द्वारावत्यर्द्यमाना शं नाभ्यपद्यत तदन्तर्गतो लोकः शं नाभ्यपद्यतेत्यर्थः । त्रिपुरेणेत्येकवचनेन कदाचित्त्रयाणामप्येकीभावविवक्षया । मही तत्स्था जनाः ॥ ६ ॥
 </details>
@@ -2517,21 +2513,12 @@ The son of Daruka, the charioteer, knowing his duty, carried away Pradyumna, van
 
 <details><summary>विजयध्वजः (पद-रत्नावली)</summary>
 
-कामपालो बलभद्रः । जत्रुणि वक्षःस्कन्धयोर्मध्ये । शङ्खे स्कन्धमूले ।
-
 ‘रथिनि प्राणसन्दिग्धे सारथी रथमाहरेत् । जीवयेद् युद्धतः साधु युद्धकर्मविशारदः ॥’ इति युद्धधर्मवित् ॥ २१ ॥
 </details>
 
 <details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
 
-कामपालो हलायुधो जत्रुणि गलतले । सन्धी तस्यैव जत्रूणीत्यमरः । अंसे स्कन्धे भुजयोः । शङ्खे चेति पाठे शङ्खो निध्यन्तरे कम्बुललाटास्थिनखेषु चेति विश्वाद् ललाटास्थिषु वा नखेषु वेत्यर्थः । ऊराविति चेदुत्सङ्ग इत्यर्थः । जानौ जानुनि जायते । वृसनिजनि चरीति अप् । जनिवध्योश्चेति न प्रवर्तते । उणित्यनुबन्धद्वयसामर्थ्यात् । जानुर् अर्धर्चादिः । आस्त्रियामिति त्रिभिः सम्बध्यंते । रात्रौ जानुर्दिवाभानुरित्यादेः । जठरे उदरे वक्षस्युरसि । एकैकस्थानेऽनेकशः प्रजहार ॥ ५६ ॥
-
 द्युमतो गदया । शीर्णं वक्षस्थलं यस्य तम् । ‘सारथी रथिनं रक्षेत्’ इति धर्मवित् । नवीनस्य यन्तुरयं धर्मः कथमिति कथयेति कथयति– दारुकात्मज इति । परम्परातः सारथ्यं कुलकलितमिति भावः । रणात्तदङ्गणादपोवाहापनिनाय ॥ २१ ॥
-</details>
-
-<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
-
-कामपालो बलभद्रः । जत्रुणि कण्ठपश्चाद्भागे । अंसे स्कन्धे ॥५६॥
 </details>
 </details>
 
@@ -2625,8 +2612,6 @@ Krishna's son recovered his senses in an hour and said to the charioteer, "Ah! I
 <details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
 
 कार्ष्णिः कृष्णसुतः ॥ २२ ॥
-
-दिवसात्यये आसन्ने ॥ ३४ ॥
 </details>
 </details>
 

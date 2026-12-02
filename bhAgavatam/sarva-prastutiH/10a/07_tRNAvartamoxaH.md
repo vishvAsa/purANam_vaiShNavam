@@ -176,22 +176,16 @@ But Parīkṣit Mahārāja specifically mentions that the wonderful activities o
 <details><summary>विजयध्वजः (पद-रत्नावली)</summary>
 
 कर्णरम्याणि श्रोत्रसुखजनकानि । मनोज्ञानि मनःप्रीतिजनकानि ॥ २ ॥
-
-घर्घरां गम्भीराम् । ‘गाम्भीयर्ेे नूपरारावे घर्घरः समुदाहृतः’ इति । अशरीरिणी शरीरहीनां दैवीमित्यर्थः ॥ ४–७ ॥
 </details>
 
 <details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
 
 येनयेनेति पदमेकम् । येनेत्येकपदस्य स्थाने समुदितादेशः । विस्तृतं चैतत् ‘सर्वस्य द्वेसूत्रशेखरतत्त्वसुबोधिन्योर्बोध्यम् । कर्णरम्याणि श्रोतृश्रोत्रसुखकराणि । नीतिगाथादीनि तथा भवन्तीत्यत आह ॥ मनोज्ञानीति ॥ मनःप्रीतिसम्पादकान्यपि न सर्वाधिकारिसाधारण्येन तत्रादर इति कर्णरम्याणीति । यानि यानि भगवान्हरिरीश्वरः कर्माणि सत्यव्रतादिरक्षणादीनि तानि तान्यपि नः श्रोतॄणामुक्तरूपाणि भवन्ति ॥ २ ॥
-
-ततः । हे राम । भवता जरासुतो न वध्यो रणात्सुखी निवर्तस्वेति स्फुटमन्तरिक्षे घनघोषघर्घरां तद्वद्गम्भीराम् । गाम्भीर्ये नूपुरारावे घर्घरः समुदाहृत इति घर्घरस्तु चलद्वारि वारिदध्वान इति विश्वः । घनघोषाज्जायमानो घर्घरो गलज्जलारावस्तद्व-द्विद्यमानामिति वा । विशदा च सा अशरीरिणी च तां वायुसम्बन्धिनीम् । वैशद्यं चार्थ-प्रतिभासो यथा भवेच्छ्रुतवतां तथेति मन्तव्यम् । विशदवत् क्षीरमाधुर्यवन्मधुरा च साऽशरीरिणी च तामिति । विशदं क्षीरमाधुर्यमित्युक्तेः । वाणीं शुश्रावाशृृणोत् ॥ ४ ॥
 </details>
 
 <details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
 
 एवमित्यनेन सूचितमाहात्म्यान्तरे जातजिज्ञासू राजा पृच्छति ॥ येन येनेति ॥ कर्णरम्याणि श्रोत्रसुखकराणि, शब्दतः । अर्थतस्तु मनोज्ञानि मनःप्रीतिकराणि चरितानि । भगवान् येन येनावतारेण करोति तानि नो ऽस्मानुद्दिश्यैव अस्मत्प्रयोजनार्थमेव करोति नान्यथा । नः कर्णरम्याणीति वा ॥ २ ॥
-
-घनघोष इव मेघध्वनिरिव घर्घरां गम्भीराम् । गाम्भीर्ये नूपुरारावे घर्घरः समुदाहृत इति च । अशरीरिणीम् । वाणीं शुश्राव ॥ ४ ॥
 </details>
 </details>
 
@@ -440,19 +434,11 @@ Mahārāja Parīkṣit requested Śukadeva Gosvāmī to narrate other childhood 
 <details><summary>विजयध्वजः (पद-रत्नावली)</summary>
 
 तोकाचरितं बालचरितम् । अनुरुन्धतो ऽनुसृत्य चेष्टतः ॥ ४ ॥
-
-गृहाद् बहिः शिशोर्निष्क्रमणारव्यसंस्कारस् तत्सम्बन्धि औत्थानिकं तस्मिन् कौतुके उत्सवे य आप्लवो मङ्गलस्नपनं यस्मिन् सस् तस्मिन् दिवसे । जन्मर्क्षं रोहिण्याख्यकृष्ण-जन्मनक्षत्रं तद्योगेऽपि जाते सति समवेतयोषितां सम्मिलितललनानां मध्ये सती प्रशस्तकर्मा यशोदा वादित्रादिभिः सह सूनोरभिषेचनं चकार ॥ ६ ॥
 </details>
 
 <details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
 
 फलितमभिलपति । मानुषं तद्वदविद्वद्विदितमासाद्य प्राप्य तज्जातिं गोपाल-जातिमनुरुन्धतोऽनुकुर्वतः । कारुण्याद्भक्तकृपापारवश्येन । कृष्णस्य तोकाचरितं गतम् । अन्यदपि यत्सर्वपापप्रणाशनं विस्तरेण वक्तुमर्हसि योग्यो भवसि । तत्र तत्र प्रभो त्वं दयालुरसीति । स्याद्दयालुः कारुणिक इत्यमरः । स्पृहिगृहिपतिदयीत्यालुच् ॥ ४, ५ ॥
-
-औत्थानिककौतुकाप्लवे उत्थानं शिशोरङ्गपरिवर्तनं तत्कालिकं कौतुकं कुलपरम्परागतमङ्गलं तन्निमित्तको य आप्लवः स्नपनं तस्मिन्कर्तव्ये । ‘‘कौतुकं चाभिलाषे स्यादुत्सवे नर्महर्षयोः । परम्परासमायातमङ्गले च कुतूहले । विवाहसूत्रगीतादिभोगकामेषु च स्मृतम्’’ । इति विश्वाद्योग्यार्थोऽपि ज्ञेयः । तत्रापि जन्मर्क्ष्यं रोहिणीनक्षत्रं तद्योगेऽपि जाते सति । समवेतयोषितां मिलितललनानां मध्ये सती स्वयं विद्यमाना नन्दस्य पत्नी । वादित्रगीतैः सहिताश्च ते द्विजेषु ये मन्त्रवाचकास्तैर्द्विजाश्च ते मन्त्रवाचकाश्चेति वा तैः सह सूनोरभिषेचनं चकार तैः कारयामासेति वा । समवेतयोषितामुत्थापनकौतुकाप्लव इति च पाठः । कदाचिद्दिन आप्लव इतस्ततः प्लुतिस्तस्मिन्निति वा । क्रमनिम्नमहीभागकविप्लुतिखगाः प्लव इति यादवः । इति व्याकर्तारः
-
-॥ ६ ॥
-
-रे समसमरे तिष्ठ तिष्ठेति चाब्रवीत् ॥ ५ ॥
 </details>
 
 <details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
@@ -460,10 +446,6 @@ Mahārāja Parīkṣit requested Śukadeva Gosvāmī to narrate other childhood 
 प्रकृतमनुसरति ॥ अथेति ॥ अथ तोकाचरितं बाललीलाम् । मानुषं मानुषवत्प्रतीतम् । तज्जातिं मानुषजातिम् । अनुरुन्धतो ऽनुकुर्वतः ॥ ४ ॥
 
 उक्तस्य पुनर्वचनं किमर्थमित्यत उक्तम् ॥ विस्तरेणेति ॥ विस्तरेण कथने किं प्रयोजनमित्यत उक्तम् ॥ कारुण्यात्करुणयैवेति ॥ करुणापि निर्निमित्तं कथं स्यादित्यत उक्तम् ॥ दयालुस्त्वमिति ॥ स्वत एव कृपालुत्वान्न निमित्तापेक्षेति भावः ॥ ५ ॥
-
-जन्मर्क्षस्य योगो यस्मिन् तस्मिन् । कदाचित् कालविशेषे । समवेतानां योषिताम् । उत्थापनकौतुकाप्लवे । उत्थापनकौतुकस्य बहिर्निष्क्रामणोत्सवस्य आप्लवे व्याप्तौ सत्याम् । यद्वा उत्थापनम् उत्थितिः शिशोर् अङ्गपरिवर्तनम् । तस्य यत्कौतुकम् उत्सवस् तत्र करणीये आप्लवे अभिषेके अभ्यङ्ग इति यावत् तदर्थं समवेतयोषितां मध्ये । सती यशोदा । वादित्राणि वाद्यानि । गीतानि स्त्रीभिः कृतानि तैर् मन्त्रवाचकैर्द्विजैश्च सह सूनोः कृष्णस्य अभिषेचनं चकारेति सम्बन्धः
-
-॥ ६ ॥
 </details>
 </details>
 
@@ -579,6 +561,28 @@ Sri Suka said:—On a certain day, on the occasion of the customary festivity at
 <details><summary>अभय-चरणः - Purport</summary>
 
 There is no question of overpopulation or of children’s being a burden for their parents in a Vedic society. Such a society is so well organized and people are so advanced in spiritual consciousness that childbirth is never regarded as a burden or a botheration. The more a child grows, the more his parents become jubilant, and the child’s attempts to turn over are also a source of jubilation. Even before the child is born, when the mother is pregnant, many recommended ritualistic ceremonies are performed. For example, when the child has been within the womb for three months and for seven months, there is a ceremony the mother observes by eating with neighboring children. This ceremony is called *svāda-bhakṣaṇa.* Similarly, before the birth of the child there is the *garbhādhāna* ceremony. In Vedic civilization, childbirth or pregnancy is never regarded as a burden; rather, it is a cause for jubilation. In contrast, people in modern civilization do not like pregnancy or childbirth, and when there is a child, they sometimes kill it. We can just consider how human society has fallen since the inauguration of Kali-yuga. Although people still claim to be civilized, at the present moment there is actually no human civilization, but only an assembly of two-legged animals.
+</details>
+</details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+गृहाद् बहिः शिशोर्निष्क्रमणारव्यसंस्कारस् तत्सम्बन्धि औत्थानिकं तस्मिन् कौतुके उत्सवे य आप्लवो मङ्गलस्नपनं यस्मिन् सस् तस्मिन् दिवसे । जन्मर्क्षं रोहिण्याख्यकृष्ण-जन्मनक्षत्रं तद्योगेऽपि जाते सति समवेतयोषितां सम्मिलितललनानां मध्ये सती प्रशस्तकर्मा यशोदा वादित्रादिभिः सह सूनोरभिषेचनं चकार ॥ ६ ॥
+</details>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+औत्थानिककौतुकाप्लवे उत्थानं शिशोरङ्गपरिवर्तनं तत्कालिकं कौतुकं कुलपरम्परागतमङ्गलं तन्निमित्तको य आप्लवः स्नपनं तस्मिन्कर्तव्ये । ‘‘कौतुकं चाभिलाषे स्यादुत्सवे नर्महर्षयोः । परम्परासमायातमङ्गले च कुतूहले । विवाहसूत्रगीतादिभोगकामेषु च स्मृतम्’’ । इति विश्वाद्योग्यार्थोऽपि ज्ञेयः । तत्रापि जन्मर्क्ष्यं रोहिणीनक्षत्रं तद्योगेऽपि जाते सति । समवेतयोषितां मिलितललनानां मध्ये सती स्वयं विद्यमाना नन्दस्य पत्नी । वादित्रगीतैः सहिताश्च ते द्विजेषु ये मन्त्रवाचकास्तैर्द्विजाश्च ते मन्त्रवाचकाश्चेति वा तैः सह सूनोरभिषेचनं चकार तैः कारयामासेति वा । समवेतयोषितामुत्थापनकौतुकाप्लव इति च पाठः । कदाचिद्दिन आप्लव इतस्ततः प्लुतिस्तस्मिन्निति वा । क्रमनिम्नमहीभागकविप्लुतिखगाः प्लव इति यादवः । इति व्याकर्तारः
+
+॥ ६ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+जन्मर्क्षस्य योगो यस्मिन् तस्मिन् । कदाचित् कालविशेषे । समवेतानां योषिताम् । उत्थापनकौतुकाप्लवे । उत्थापनकौतुकस्य बहिर्निष्क्रामणोत्सवस्य आप्लवे व्याप्तौ सत्याम् । यद्वा उत्थापनम् उत्थितिः शिशोर् अङ्गपरिवर्तनम् । तस्य यत्कौतुकम् उत्सवस् तत्र करणीये आप्लवे अभिषेके अभ्यङ्ग इति यावत् तदर्थं समवेतयोषितां मध्ये । सती यशोदा । वादित्राणि वाद्यानि । गीतानि स्त्रीभिः कृतानि तैर् मन्त्रवाचकैर्द्विजैश्च सह सूनोः कृष्णस्य अभिषेचनं चकारेति सम्बन्धः
+
+॥ ६ ॥
 </details>
 </details>
 
@@ -857,8 +861,6 @@ Kṛṣṇa had been placed underneath a household handcart, but this handcart w
 <details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
 
 औत्थानिकौत्सुक्यमना औत्थानिके प्रारब्धाङ्गपरिवर्तनव्यापारे औत्सुक्य-मुत्सुकता यस्य तत्तन्मनो यस्याः सा शान्ता । मनस्विनी प्रशस्तचित्ता । समागतान्व्रजौकसः स्त्रीपुंसान्पूजयती पूजयन्ती सभाजयन्ती सा सुतस्य रुदितं रोदनं नैवाृणोन्नैव शुश्राव यदा तदा स्तनार्थी रुदंश्चरणावुदक्षिपदुद्धृत्याक्षिपत् । अनुनये कर्तव्ये सतीत्यपि सूचयति वैकारः । यस्य सुतस्य वैरुदितम् । विगतं रुदितं रोदनं यस्य स विरुदितस्तस्य भावो वैरुदितं कदाऽप्यरोदमानो तातस्य रुदितं न वै अशृणोदित्यपि योजयन्ति ॥ ८ ॥
-
-दिव्यैरिति सर्वान्वयि ॥ ५ ॥
 </details>
 
 <details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
@@ -1031,8 +1033,6 @@ The *Vaiṣṇava-toṣaṇī* remarks that although the handcart was higher tha
 शयानस्य स्वाधस्ताच्छिशोः । अल्पकावत्यणू । प्रवालो वल्लकी दण्डे विद्रुमे वनपल्लव इति विश्वान्नवपल्लववन्मृदू वा । प्रवालवद्विद्रुमवद्रक्तौ च तौ मृदू चेति वा । तौ च तावङ्घ्री ताभ्यां हतं ताडितम् । अनो विध्वस्तानि नाना नानाविधरसा येषु कुप्येषु तदितरभाजनेष्विति । विध्वस्तानि नानारसकुप्यभाजनानि यस्मिंस्तत् । व्यत्यस्तौ चक्रं चाक्षश्च शकटसम्बन्धी दारुविशेषः स यस्य तत् । विभिन्नः कूबरो युगन्धरो यस्य तत् । व्यत्यस्तचक्राक्षं च तद्विभिन्नकूबरं च तत्सत् । व्यवर्तत विपर्यस्तमभूत् । राजसूयादिनिपातितः कुप्यशब्दः । ताभ्यां यदन्यत्कुप्यम् । कूबरस्तु इत्युभयतश्चामरः । अनः समाविश्य दितेः सुतोऽसौ स्थितः प्रतीपाय हरेः सुपापः । क्षित्यो नसिस्थः शकटाक्षनामा विष्णुं स नीत्वा सहितः पपात । ममार चाश्वित्यादि श्रीमदुक्तेर्विशेषोऽवसेयः
 
 ॥ ९ ॥
-
-ततः परस्परं सत्करानन्तरम् ॥ ६ ॥
 </details>
 
 <details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
@@ -1040,8 +1040,6 @@ The *Vaiṣṇava-toṣaṇī* remarks that although the handcart was higher tha
 अथ पादोत्क्षेपणानन्तरम् । शयानस्य शिशोः । अल्पकौ प्रवालवन् नवकिसलयवन् मृदू यौ अङ्घ्री चरणौ ताभ्यां हतं ताडितम् । अनः शकटम् । व्यवर्तत वि विपरीतं यथा तथा अवर्तत । अधोमुखमभूदित्यर्थः । कीदृशं सत् । विध्वस्तानि इतस्ततो विक्षेपेण नष्टानि नानारसपूर्णानि कुप्यानि कांश्यादिनिर्मितानि भाजनानि यस्य तत् । व्यत्यस्ताश् चक्राक्षाश् चक्रे अक्षश्च चक्रयोः प्रोतो दारुविशेषः । ते यस्य । तच्च तद् विभिन्नो भग्नः कूबरो युगन्धरो यस्य तादृशं सदित्यर्थः ॥ ९ ॥
 
 दृष्ट्वा यशोदाप्रमुखा व्रजस्त्रिय औत्थानिके कर्मणि याः समागताः ।
-
-अन्योन्यपूजां चक्रतुः । आभाष्य सम्बोध्य ॥ ६ ॥
 </details>
 </details>
 
@@ -4042,15 +4040,6 @@ The demon fell flat from the sky, and Kṛṣṇa was playing on his chest very 
 <details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
 
 तस्य मृतस्य तृणावर्तस्योपरि लम्बमानं स्वस्तिमन्तं क्षेमवन्तम् । विहायसाऽऽकाशेन । पुरुषादेन नीतं रक्षसा नीतं मृत्युमुखात्प्रमुक्तं कृष्णमादाय मात्रे प्रतिहृत्य दत्वा विस्मिता अहो क्षेमो जात इत्याश्चर्यवत्योऽभूवन् । पुरुषादात्तृणावर्तादानीतं स्वेच्छयागतमिति यावत् । पुरुषाच्चामावानीव प्राणी च तेनेतस्तमिति वा ॥ ३२ ॥
-
-गोप्यो गोपा नन्दमुख्याः पुनः कृष्णं लब्ध्वाऽतीव मोदं प्रापुः । किल वार्ता । स एष बालो रक्षसा निवृत्तिं गमितः पुनरभ्यगादहोऽद्भुतं बत ॥ ३३ ॥
-
-साधु सम्यक् त्वं शक्तोऽसि । अतस्त इदं मदङ्गताडनं युक्तं न्याय्यमिति चाब्रवीत् । अनेनायं मम शयोऽधुनापि शीतलो जात इवेत्येव समये उपकारं विस्मृत्यायात इति हास इति ज्ञेयम् । न्यायसंयुक्तयोर्युक्तमिति यादवः ॥ ५ ॥
-</details>
-
-<details><summary>सत्याभिनवतीर्थः (दुर्घट-भाव-दीपिका)</summary>
-
-हरिः कृष्णो देवराजेन क्षुरप्रेण वक्षसि विद्धः सन् प्रहस्य । हे शक्र । त्वं साधुशक्रोऽसि सम्यक् शक्तोऽस्यतस्ते तव मद्वक्षसि क्षुरप्रेण ताडनं युक्तमित्य-ब्रवीच्चेति । एतेन साधुशक्तोऽसीति वक्तव्यं साधुशक्रोऽसीति कथनमयुक्तमिति शङ्का परास्ता । शुक्लकेशावित्यस्मात्कर्तरि रप्रत्यये शक्र इति रूपं निष्पन्नमित्यभ्युपेत्य साधुशक्रोऽसीत्यस्य साधुशक्तोऽसीत्यर्थस्योक्तत्वात् ॥ ५ ॥
 </details>
 
 <details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
@@ -4164,6 +4153,14 @@ Oh! what wonder! He carried away by the Rakshasa, almost lost, is got back! the 
 Kṛṣṇa conscious life means innocent devotional life, and a *sādhu* is one who is fully devoted to Kṛṣṇa. As confirmed by Kṛṣṇa in *Bhagavad-gītā* (9.30), *bhajate māṁ ananya-bhāk sādhur eva sa mantavyaḥ:* anyone fully attached to Kṛṣṇa is a *sādhu.* Nanda Mahārāja and the *gopīs* and other cowherd men could not understand that Kṛṣṇa was the Supreme Personality of Godhead playing as a human child and that His life was not in danger under any circumstances. Rather, because of their intense parental love for Kṛṣṇa, they thought that Kṛṣṇa was an innocent child and had been saved by the Supreme Lord.
 
 In the material world, because of intense lust and desire for enjoyment, one becomes implicated in sinful life more and more (*kāma eṣa krodha eṣa rajo-guṇa-samudbhavaḥ*). Therefore the quality of fear is one of the aspects of material life (*āhāra-nidrā-bhaya-maithunaṁ ca*). But if one becomes Kṛṣṇa conscious, the process of devotional service, *śravaṇaṁ kīrtanam,* diminishes one’s polluted life of material existence, and one is purified and protected by the Supreme Personality of Godhead. *śṛṇvatāṁ sva-kathāḥ kṛṣṇaḥ puṇya-śravaṇa-kīrtanaḥ*. In devotional life, one has faith in this process. Such faith is one of the six kinds of surrender. *Rakṣiṣyatīti viśvāsaḥ* (*Hari-bhakti-vilāsa* 11.676). One of the processes of surrender is that one should simply depend on Kṛṣṇa, convinced that He will give one all protection. That Kṛṣṇa will protect His devotee is a fact, and Nanda Mahārāja and the other inhabitants of Vṛndāvana accepted this very simply, although they did not know that the Supreme Lord Himself was present before them. There have been many instances in which a devotee like Prahlāda Mahārāja or Dhruva Mahārāja has been put in difficulty even by his father but has been saved under all circumstances. Therefore our only business is to become Kṛṣṇa conscious and depend fully on Kṛṣṇa for all protection.
+</details>
+</details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+गोप्यो गोपा नन्दमुख्याः पुनः कृष्णं लब्ध्वाऽतीव मोदं प्रापुः । किल वार्ता । स एष बालो रक्षसा निवृत्तिं गमितः पुनरभ्यगादहोऽद्भुतं बत ॥ ३३ ॥
 </details>
 </details>
 
@@ -4332,8 +4329,6 @@ Nanda Mahārāja confirmed that by pious activities one can become a *sādhu* so
 बहिर्वेदि च यद्दानं तद्दत्तमभिधीयते ॥
 
 इतीष्टदत्ते । भूतसौहृदं प्राणिमात्रसुहृद्भावः । यः सम्परेत इव विद्यमानः पुनर्बालकः स्वबन्धून्प्रणयंस्तोषयन्नुपस्थितः । दिष्ट्या सुखम् ॥ ३४ ॥
-
-बहुशो बहुवारम् । नन्दगोपोऽद्भुतानि दृष्ट्वा विस्मितः सन्वसुदेववचो भूयो मानयामास ॥ ३५ ॥
 </details>
 
 <details><summary>सत्याभिनवतीर्थः (दुर्घट-भाव-दीपिका)</summary>
@@ -4350,8 +4345,6 @@ Nanda Mahārāja confirmed that by pious activities one can become a *sādhu* so
 यो हिंस्रः हिंसाशीलः । स्वपापेन विहिंसितो भवति । साधुः समत्वेन गुणेन । नो ऽस्माभिश् चीर्णं तपः किं जातीयं स्यात् । अधोक्षजार्चनम् । अधःकृता अक्षजा इन्द्रियवृत्तयो येन सस् तस्य । मनआदीन्द्रियागोचरस्येत्यर्थः । हरेरर्चनं वा । किमु । पूर्तम् अन्नदानादि । इष्टं यजनम् । भूतसौहृदं भूतेष्वनिमित्तोपकारकरणं वा । किमु किं जातीयं स्यात् । कुतः । यतो यो बालकः स्वबन्धून् प्रणयन् हर्षयन् दिष्ट्या आनन्देन उपस्थितो अत इत्यर्थः
 
 ॥ ३४ ॥
-
-मानयामास श्लाघयामास ॥ ३५ ॥
 </details>
 </details>
 
@@ -4442,6 +4435,19 @@ On observing (from day to day) these wonderful events of frequent occurrence at 
 <details><summary>अभय-चरणः - Translation</summary>
 
 **Having seen all these incidents in Bṛhadvana, Nanda Mahārāja became more and more astonished, and he remembered the words spoken to him by Vasudeva in Mathurā.**
+</details>
+</details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+बहुशो बहुवारम् । नन्दगोपोऽद्भुतानि दृष्ट्वा विस्मितः सन्वसुदेववचो भूयो मानयामास ॥ ३५ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+मानयामास श्लाघयामास ॥ ३५ ॥
 </details>
 </details>
 

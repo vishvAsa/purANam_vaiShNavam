@@ -560,7 +560,6 @@ There again, impelled by his passion for the vicious habits of drink, food, sexu
 [^m9]तत्र च क्वचिदातपोदकनिभान् विषयानुपधावति पानभोजनव्यवायादिव्यसनलोलुपः॥ ६ ॥
 
 [^m9]: प्राचीने पाठे 'तत्र च' पाठो न ।
-
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1267,7 +1266,7 @@ When no food could be got even for himself by harassing strangers, he proceeds i
 
 यदा तु परबाधयान्ध आत्मने नोपनमति तदा हि पितृपुत्रबर्हिष्मतः पितृपुत्रान् वा स खलु भक्षयति॥ १४ ॥
 _________________
-यदा तु परबाधयान्ध आत्मने नोपनमति तदा हि पितृपुत्रबर्हिष्मतः पितृपुत्रान्वा स खलु भक्षयति ॥ बेरॆयवरन्नु तॊन्दरॆगॆ गुरि पडिसिद्दरिन्द अवनिगॆ अन्नवू सिगदिद्दाग, अवनु तन्न तन्दॆ-मक्कळल्लि अथवा बन्धुगळल्लि हुल्लुकड्डियष्टु द्रव्यवु कण्डुबन्दरॆ तन्दॆ-मक्कळन्नादरू पीडिसि अदन्नु कसिदुकॊळ्ळलु सिद्धनागुत्तानॆ. ॥
+यदा तु परबाधयान्ध आत्मने नोपनमति तदा हि पितृपुत्रबर्हिष्मतः पितृपुत्रान्वा स खलु भक्षयति ॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1332,6 +1331,11 @@ Once we actually saw a distressed man steal ornaments from his daughter just to 
 <details><summary>हिन्दी</summary>
 
 जब दूसरोंको सतानेसे उसे अन्न भी नहीं मिलता, तब वह अपने सगे पिता-पुत्रोंको अथवा पिता या पुत्र आदिका एक तिनका भी जिनके पास देखता है, उनको फाड़ खानेके लिये तैयार हो जाता है॥ १४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+बेरॆयवरन्नु तॊन्दरॆगॆ गुरि पडिसिद्दरिन्द अवनिगॆ अन्नवू सिगदिद्दाग, अवनु तन्न तन्दॆ-मक्कळल्लि अथवा बन्धुगळल्लि हुल्लुकड्डियष्टु द्रव्यवु कण्डुबन्दरॆ तन्दॆ-मक्कळन्नादरू पीडिसि अदन्नु कसिदुकॊळ्ळलु सिद्धनागुत्तानॆ. ॥
 </details>
 </details>
 </details>
@@ -1443,7 +1447,6 @@ Now of his wealth most beloved of him, his life itself, he is deprived by the an
 क्वचित्कालविषमितराजकुलरक्षसापहृतप्रियतमधनासुः प्रमृ[^m12]तक इव विगतजीवलक्षण आस्ते॥ १६ ॥
 
 [^m12]: मूत इव ।
-
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1711,7 +1714,6 @@ Sometimes all his energy (courage) being sapped by the insupportable fire in his
 क्वचिच्च दुःसहेन कायाभ्यन्तरवह्निना गृहीतसा[^m13]रः स्वकुटुम्बाय क्रुध्यति॥ १९ ॥
 
 [^m13]: गृहीतगतसारः ।
-
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -3245,7 +3247,6 @@ Sometimes, when his fortune becomes slender and he so destitute as to want a bed
 [^m23]: शनादिकामभोग्यविहीनो ।
 
 [^m24]: लब्धमनोरथस्तस्यादानेऽव ।
-
 </details>
 
 <details><summary>शाङ्करादि</summary>
@@ -3382,7 +3383,6 @@ On this road of Samsara rendered impassable with various difficulties and obstac
 [^m27]: विरसन् रुदन्नदन् संह ।
 
 [^m28]: मुह्यमानः ।
-
 </details>
 
 <details><summary>शाङ्करादि</summary>
@@ -3540,7 +3540,6 @@ Even pious kings who constantly perform sacrifices and have vanquished the eleph
 यदपि दिगिभजयिनो यज्विनो ये वै राजर्षयः किं तु परं मृधे शयीरन्नस्यामेव ममेय[^m30]मिति कृतवैरानुबन्धायां विसृज्य स्वयमुपसंहृताः॥ ४० ॥
 
 [^m30]: ममेदमिति कृतवैरानुबन्धा विसृज्य ।
-
 </details>
 
 <details><summary>शाङ्करादि</summary>

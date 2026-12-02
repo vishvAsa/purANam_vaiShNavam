@@ -278,6 +278,21 @@ Next followed a shower of impurities caused by Balvala, all over the sacrificial
 **The immense demon resembled a mass of black carbon. His topknot and beard were like molten copper, and his face had horrible fangs and furrowed eyebrows. Upon seeing him, Lord Balarāma thought of His club, which tears to pieces His enemies’ armies, and His plow weapon, which punishes the demons. Thus summoned, His two weapons appeared before Him at once.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+तप्तताम्रवत् प्रकाशमानाभिः शिखाश्मश्रुदंष्ट्रोग्रभ्रुकुटीभिर्युक्तं मुखं यस्य स तथा तम् । शिखा च श्मश्रूणि च दंष्ट्रे च उग्रभ्रुकुटी च शिखाश्मश्रुदंष्ट्रोग्रभ्रुकुट्यः । उग्रा भ्रुकुटी उग्रभ्रुकुटी ॥ ३ ॥
+</details>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+भिन्नो योऽञ्जनचयः कज्जलजालं तेनोपमा यस्य तम् । तप्तताम्रव-त्प्रकाशमानः शिखाश्मश्रुभिः सहिते च ते दंष्ट्रे चोग्रभृकुटी चेत्येताभिर्युक्तं मुखं यस्य तम्
+
+॥ ३ ॥
+</details>
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -339,20 +354,7 @@ _________________
 
 <details><summary>माध्व-टीकाः</summary>
 
-<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
-
-धूर्जटिः शङ्करः ॥ ४३–४६ ॥
-
-तप्तताम्रवत् प्रकाशमानाभिः शिखाश्मश्रुदंष्ट्रोग्रभ्रुकुटीभिर्युक्तं मुखं यस्य स तथा तम् । शिखा च श्मश्रूणि च दंष्ट्रे च उग्रभ्रुकुटी च शिखाश्मश्रुदंष्ट्रोग्रभ्रुकुट्यः । उग्रा भ्रुकुटी उग्रभ्रुकुटी ॥ ३ ॥
-</details>
-
 <details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
-
-निशितं सशाणीकृतम् ॥ ४३ ॥
-
-भिन्नो योऽञ्जनचयः कज्जलजालं तेनोपमा यस्य तम् । तप्तताम्रव-त्प्रकाशमानः शिखाश्मश्रुभिः सहिते च ते दंष्ट्रे चोग्रभृकुटी चेत्येताभिर्युक्तं मुखं यस्य तम्
-
-॥ ३ ॥
 
 रामो मुसलं सस्मार । अनेन तीर्थसार्थस्नायिनो मम किमायुधेनेति त्यक्त्वाऽऽयात इति ध्वन्यते । एकेन मुसलेन किं कुशलं स्यादित्यतस्तत्स्वभावमावेदयति– परसैन्यविमर्दनमिति । दैत्यदमनं हलं च सस्मार । तौ हलमुसलौ स्मृतौ तूर्णमुपतस्थतुः
 
@@ -435,6 +437,14 @@ With the point of his plough he Bala drew down Balvala (Palvala) who was walking
 <details><summary>अभय-चरणः - Translation</summary>
 
 **With the tip of His plow Lord Balarāma caught hold of the demon Balvala as he flew through the sky, and with His club the Lord angrily struck that harasser of brāhmaṇas on the head.**
+</details>
+</details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+गगनेचरं ब्रह्मद्रुहं ब्रह्मभ्यो ब्राह्मणेभ्यो द्रुह्यतीति स तं बल्वलं हलाग्रेणाकृष्य मुसलेन मूर्ध्न्यहनत् । बलनिर्भिन्नं ललाटं यस्य स वज्रहतः शैलः पर्वतो यथा तथाऽपतत् ॥ ५,६ ॥
 </details>
 </details>
 </details>
@@ -523,14 +533,6 @@ _________________
 <details><summary>अभय-चरणः - Purport</summary>
 
 According to the *ācāryas,* the demon appeared reddish with blood, like a mountain red with oxide.
-</details>
-</details>
-
-<details><summary>माध्व-टीकाः</summary>
-
-<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
-
-गगनेचरं ब्रह्मद्रुहं ब्रह्मभ्यो ब्राह्मणेभ्यो द्रुह्यतीति स तं बल्वलं हलाग्रेणाकृष्य मुसलेन मूर्ध्न्यहनत् । बलनिर्भिन्नं ललाटं यस्य स वज्रहतः शैलः पर्वतो यथा तथाऽपतत् ॥ ५,६ ॥
 </details>
 </details>
 
@@ -2035,23 +2037,12 @@ Balarama, the delight of Yadus, went to Kurukshetra with the hope of stopping Bh
 
 <details><summary>विजयध्वजः (पद-रत्नावली)</summary>
 
-नरवाहनो वैश्रवणः ॥ ४५–४६ ॥
-
 विशसनं युद्धम् ॥ २४ ॥
 </details>
 
 <details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
 
-रणसंविग्ना एतद्युद्धभीताः ॥ ५८ ॥
-
-नरवाहनः कुबेरः । चतुर्भिः पुरुषैरूढां शिबिकामारुह्येत्यन्वयः ॥ ४५ ॥
-
 स बलो गदाभ्यां युध्यतोरधुनायोधनं कुर्वतो रणं वारयिष्यंस्तदभि-प्रायवान्विशसनं कुरुक्षेत्रं रणधरणिं वा जगाम ॥ २४ ॥
-</details>
-
-<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
-
-रणे संविग्ना निर्विण्णाः ॥ ५८ ॥
 </details>
 </details>
 
