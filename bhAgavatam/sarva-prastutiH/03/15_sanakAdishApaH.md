@@ -1216,7 +1216,7 @@ The material world is full of cares and anxieties. In any one of the planets, be
 
 <details><summary>विजयध्वजः (पद-रत्नावली)</summary>
 
-ततः किम् ? अत्राह– त इति ॥ विकुण्ठाख्यं निलयं गृहम् । नितरां लीयतेऽ-स्मिन् सर्वमिति ॥ १३ ॥
+ततः किम् ? अत्राह– त इति ॥ विकुण्ठाख्यं निलयं गृहम् । नितरां लीयते’-स्मिन् सर्वमिति ॥ १३ ॥
 </details>
 
 <details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>

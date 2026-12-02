@@ -3560,7 +3560,7 @@ Hearing of that discomfort of His people and noticing the cause of their fear, H
 
 <details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
 
-जनवैक्लव्यं श्रुत्वा स्वानां च साध्वसं च दृष्ट्वा मा भैष्ठाहमविताऽ-स्मीति धरणीशः प्रहस्याह ॥ ५१ ॥
+जनवैक्लव्यं श्रुत्वा स्वानां च साध्वसं च दृष्ट्वा मा भैष्ठाहमविता’-स्मीति धरणीशः प्रहस्याह ॥ ५१ ॥
 </details>
 </details>
 
