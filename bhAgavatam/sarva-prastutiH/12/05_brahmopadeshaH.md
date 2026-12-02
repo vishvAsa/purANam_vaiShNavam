@@ -39,6 +39,11 @@ Sri Suka gives Parikshit precepts regarding Brahman and removes his fear of Taks
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:—In this Purana at every step the omnipotent Hari, Atman of all, is sung in devotion, of whose cheerfulness (graciousness) Brahma was born and of whose anger Rudra.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत्रानुवर्ण्यतेऽभीक्ष्णं [^m1]विश्वात्मा[^m1] भगवान् हरिः।  
@@ -289,11 +294,6 @@ Sri Suka gives Parikshit precepts regarding Brahman and removes his fear of Taks
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — ऎलै परीक्षितने! ई श्रीमद्भागवत महापुराणदल्लि पदोपदिगॆ ऎल्लॆडॆ विश्वात्मनाद भगवान् श्रीहरिय सङ्कीर्तनॆये नडॆदिदॆ. ब्रह्म-रुद्रादिगळू श्रीहरियिन्द बेरॆयल्ल. अवनदे प्रसादलीलॆय मत्तु क्रोध लीलॆय अभिव्यक्तियागिदॆ. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:—In this Purana at every step the omnipotent Hari, Atman of all, is sung in devotion, of whose cheerfulness (graciousness) Brahma was born and of whose anger Rudra.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -303,6 +303,11 @@ Sri Suka said:—In this Purana at every step the omnipotent Hari, Atman of all,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O king, rid thyself of the foolish notion natural to a brute that thou wilt die; unlike the body, thou wast before, thou art now and thou wilt not perish.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -407,11 +412,6 @@ Even before hearing *Śrīmad-Bhāgavatam,* King Parīkṣit was a *mahā-bhāga
 राजेन्द्रने! ‘नानु सायुवॆ’ ऎम्ब पशुतुल्य अविवेक पूर्णवाद धारणॆयन्नु नीनु बिट्टुबिडु. शरीरवु मॊदलिगॆ इरलिल्ल हागू ईग हुट्टिदॆ, मत्तॆ पुनः नाशवादीतु. हागॆये नीनु मॊदलु इरलिल्ल, नीनु हुट्टिरुवॆ, नीनु सत्तुहोगुवॆ ऎम्ब मातू इल्ल. ॥2॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O king, rid thyself of the foolish notion natural to a brute that thou wilt die; unlike the body, thou wast before, thou art now and thou wilt not perish.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -421,6 +421,11 @@ O king, rid thyself of the foolish notion natural to a brute that thou wilt die;
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thou dost not, having been once, (as father), take the form of a son or a grandson or anything like it, or like the seed and the tree; but thou art quite distinct from the body and the like just as fire is distinct from fuel and other things with which it is associated.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -535,11 +540,6 @@ Sometimes one dreams of being reborn as the son of one’s son, in the hope of p
 बीजदिन्द वृक्ष, वृक्षदिन्द बीज उत्पत्तियागुत्तिरुवन्तॆये ऒन्दु देहदिन्द मत्तॊन्दु देह, मत्तॊन्दु देहदिन्द इन्नॊन्दु देह उत्पत्तियागुत्तदॆ. आदरॆ नीनादरो यावुदरिन्दलू उत्पन्ननादवनल्ल. मुन्दॆयू पुत्र-पौत्रगळ शरीर रूपदिन्द उत्पन्नवागलारॆ. अय्या! बॆङ्कियु कट्टिगॆयिन्द सर्वथा बेरॆयागिरुवन्तॆ, कट्टिगॆय उत्पत्ति-विनाशदिन्द हॊरतागिरुवन्तॆये नीनू शरीरादिगळिन्द पूर्णवागि बेरॆयागिरुवॆ. ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thou dost not, having been once, (as father), take the form of a son or a grandson or anything like it, or like the seed and the tree; but thou art quite distinct from the body and the like just as fire is distinct from fuel and other things with which it is associated.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -549,6 +549,11 @@ Thou dost not, having been once, (as father), take the form of a son or a grands
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Just as in a state of dream a person sees himself beheaded, so also in the state of wakefulness he observes the death of the body and other conditions; and therefore Atman or the soul is unborn and undying (by nature).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -651,11 +656,6 @@ Thou dost not, having been once, (as father), take the form of a son or a grands
 स्वप्नदल्लि नन्न तलॆयु तुण्डागि नानु सत्तुहोगि नन्नन्नु जनरु स्मशानदल्लि सुट्टुहाकिदरु ऎन्दु काणुत्तदॆ. आदरॆ इवॆल्लवू शरीरद अवस्थॆगळे कण्डुबरुत्तवॆ, आत्मनदल्ल. नोडुववनु आ अवस्थॆगळिन्द पूर्णवागि अतीतनागिद्दु, जन्म-मृत्यु रहित शुद्ध-बुद्ध परमतत्त्व स्वरूपनागि इरुवनु. ॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Just as in a state of dream a person sees himself beheaded, so also in the state of wakefulness he observes the death of the body and other conditions; and therefore Atman or the soul is unborn and undying (by nature).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -665,6 +665,11 @@ Just as in a state of dream a person sees himself beheaded, so also in the state
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When a pot is broken the space enclosed by it is one with space in general; similarly when the body is dead the soul becomes one with Brahman.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -798,11 +803,6 @@ Just as in a state of dream a person sees himself beheaded, so also in the state
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-When a pot is broken the space enclosed by it is one with space in general; similarly when the body is dead the soul becomes one with Brahman.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^३९]: मध्व-पाठे अयं श्लोकः १२.४.४९-साङ्ख्यिकः।
@@ -818,6 +818,11 @@ When a pot is broken the space enclosed by it is one with space in general; simi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Manas (the mind) creates the body and its belongings for Atman and that mind creates Maya; thence (under the conditions of Maya and its products), proceeds the Samsara or the mundane life of Jivas.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -920,11 +925,6 @@ When a pot is broken the space enclosed by it is one with space in general; simi
 मनस्से आत्मनिगागि शरीर, विषय मत्तु कर्मगळन्नु कल्पिसिकॊळ्ळुत्तदॆ. आ मनस्सन्नु मायॆ (अविद्यॆ) सृष्टिसुत्तदॆ. वास्तववागि मायॆये संसार चक्रदल्लि बीळुव कारणवागिदॆ. ॥6॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Manas (the mind) creates the body and its belongings for Atman and that mind creates Maya; thence (under the conditions of Maya and its products), proceeds the Samsara or the mundane life of Jivas.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -935,6 +935,11 @@ Manas (the mind) creates the body and its belongings for Atman and that mind cre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+As long as there exists the relation of fire to the wick which is charged with oil, a light is light; similarly the Samsara or the mundane life depends on the body (or the mind). [Karma is oil, the mind is the receptacle, body is the wick, its relation to spiritual being is the contact with fire].
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1043,11 +1048,6 @@ _________________
 ऎण्णॆ, ऎण्णॆयिडुव पात्रॆ, बत्ति मत्तु बॆङ्कि इवुगळ संयोगविरुवतनक दीपवु उरियुत्ता इरुत्तदॆ. हागॆये अवनन्तिरुव आत्मन सम्बन्धवु कर्म, मनस्सु, शरीर मत्तु अदरल्लि वासिसुव चैतन्याध्यासदॊन्दिगॆ इरुव तनक अवनिगॆ जन्म-मृत्युगळ संसारचक्रदल्लि अलॆयुत्ता इरबेकागुत्तदॆ मत्तु त्रिगुणगळ वृत्तिगळिन्द अवनिगॆ उत्पत्ति, स्थिति, नाश इवुगळिगॆ तुत्ताग बेकागुत्तदॆ. ॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-As long as there exists the relation of fire to the wick which is charged with oil, a light is light; similarly the Samsara or the mundane life depends on the body (or the mind). [Karma is oil, the mind is the receptacle, body is the wick, its relation to spiritual being is the contact with fire].
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1057,6 +1057,11 @@ As long as there exists the relation of fire to the wick which is charged with o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+There (in that combination) Atman does not perish; for He is a light Himself and distinct from the subtle and gross universe He is the support, like the sky, of every thing, subject to no change and is without limits or another like him, (without a second) hence He is Omnipresent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1143,11 +1148,6 @@ As long as there exists the relation of fire to the wick which is charged with o
 आदरॆ दीप आरिहोदरू तत्त्व रूपवाद तेजस्सु नाशवागुवुदिल्ल. हागॆये प्रपञ्चद नाशवादरू स्वयं प्रकाश आत्मन नाशवागुवुदिल्ल. एकॆन्दरॆ, अदु कार्य कारणगळिन्द, व्यक्त-अव्यक्तगळिन्द अतीतवागिदॆ. अदु आकाशदन्तॆ ऎल्लर आधारवू, नित्यवू, निश्चलवू, अनन्तवू आगिदॆ. निजवागि आत्मन उपमॆ आत्मने आगिद्दानॆ. ॥8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-There (in that combination) Atman does not perish; for He is a light Himself and distinct from the subtle and gross universe He is the support, like the sky, of every thing, subject to no change and is without limits or another like him, (without a second) hence He is Omnipresent.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1157,6 +1157,11 @@ There (in that combination) Atman does not perish; for He is a light Himself and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Do thou thus enquire after Atman present in the body by means of thy reasoning faculty and meditation on Vasudeva.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1238,11 +1243,6 @@ There (in that combination) Atman does not perish; for He is a light Himself and
 ऎलै राजने! नीनु निन्न विशुद्धवू, विवेक पूर्णवू आद बुद्धियन्नु परमात्मन चिन्तनॆयिन्द तुम्बिकॊण्डु ताने-तन्नॊळगॆ स्थितनागि परमात्मन साक्षात्कारवन्नु माडिको. ॥9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Do thou thus enquire after Atman present in the body by means of thy reasoning faculty and meditation on Vasudeva.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1252,6 +1252,11 @@ Do thou thus enquire after Atman present in the body by means of thy reasoning f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Urged as he may be by the Brahmin's words Takshaka will not burn thee; the causes of death (deadly things) cannot do harm to the Supreme Ruler who is death to all that are agents of Death.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1350,11 +1355,6 @@ Real death is the covering of one’s eternal Kṛṣṇa consciousness. For the
 नोडु! नीनु मृत्युगळिगू मृत्युवागिरुवॆ. नीनु स्वतः ईश्वर नागिरुवॆ. ब्राह्मणन शापदिन्द प्रेरितनाद तक्षकनू निन्नन्नु भस्ममाडलारनु. अय्या! तक्षकन मातेनु, साक्षात् मृत्युवू हागू मृत्युगळ समूहगळू कूड निन्न बळियल्लि सुळियलारवु. ॥10॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Urged as he may be by the Brahmin's words Takshaka will not burn thee; the causes of death (deadly things) cannot do harm to the Supreme Ruler who is death to all that are agents of Death.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1364,6 +1364,11 @@ Urged as he may be by the Brahmin's words Takshaka will not burn thee; the cause
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 11–12)</summary>
+
+'I am Brahman, the Supreme abode or support, Brahman the highest goal to be reached am I'. Having thus realised and having placed thyself in the unconditioned Atman, thou wilt see neither Takshaka biting thee at foot or his licking with his poisonous tongues nor the body nor the world, as having an existence separate from Atman.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1406,11 +1411,6 @@ Urged as he may be by the Brahmin's words Takshaka will not burn thee; the cause
 
 ‘नाने सर्वाधिष्ठान परब्रह्मनागिरुवॆ’ हीगॆ नीनु अनुसन्धानमाडु. सर्वाधिष्ठान ब्रह्मनु नाने आगिद्देनॆ हीगॆ नीनु निन्न वास्तविकवाद एकरस अखण्ड स्वरूपदल्लि स्थितनागिबिडु. ॥11॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 11–12)</summary>
-
-'I am Brahman, the Supreme abode or support, Brahman the highest goal to be reached am I'. Having thus realised and having placed thyself in the unconditioned Atman, thou wilt see neither Takshaka biting thee at foot or his licking with his poisonous tongues nor the body nor the world, as having an existence separate from Atman.
 </details>
 </details>
 
@@ -1533,6 +1533,11 @@ Urged as he may be by the Brahmin's words Takshaka will not burn thee; the cause
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O son, all this has been explained to thee which thyself enquiredest about. O king regarding the work of Hari, the Atman. And what else dost thou wish to be told of?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1731,10 +1736,5 @@ In his commentary on this text, Śrīla Jīva Gosvāmī has elaborately demonstr
 ऐदनॆय अध्यायवु मुगियितु. ॥5॥  
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां द्वादश स्कन्धे ब्रह्मोपदेशो नाम पञ्चमोऽध्यायः ॥5॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-O son, all this has been explained to thee which thyself enquiredest about. O king regarding the work of Hari, the Atman. And what else dost thou wish to be told of?
 </details>
 </details>

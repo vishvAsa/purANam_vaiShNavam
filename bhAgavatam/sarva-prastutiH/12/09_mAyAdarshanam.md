@@ -41,6 +41,11 @@ The Lord shows to Markandeya what Pralaya is.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Suta said:— Thus praised by the highly talented Sage Markandeya, the glorious Lord Narayana, the friend of Nara (Audisesha), was pleased to speak to him of the Bhrigu family thus:—
+</details>
+
 <details><summary>मूलम्</summary>
 
 संस्तुतो भगवानित्थं मार्कण्डेयेन धीमता।  
@@ -127,11 +132,6 @@ The Lord shows to Markandeya what Pralaya is.
 सूतपुराणिकरु हेळुत्तारॆ — ज्ञानसम्पन्नराद मार्कण्डेयरु हीगॆ स्तुतिसिदाग भगवान् नर- नारायणरु प्रसन्नरागि मुनिगॆ हीगॆन्दरु. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Suta said:— Thus praised by the highly talented Sage Markandeya, the glorious Lord Narayana, the friend of Nara (Audisesha), was pleased to speak to him of the Bhrigu family thus:—
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -146,6 +146,11 @@ Suta said:— Thus praised by the highly talented Sage Markandeya, the glorious 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The glorious Lord said:— O foremost one among Brahmin sages. thou hast secured the perfect attainment, through concentration of Atman (mind) and through unswerving and unfailing devotion to Me and tapas, Vedic study and self-discipline.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -228,11 +233,6 @@ Suta said:— Thus praised by the highly talented Sage Markandeya, the glorious 
 श्रीभगवान् नारायणनु हेळिदनु — सन्मान्य ब्रह्मर्षि शिरोमणिये! नीनु चित्तद एकाग्रतॆ, तपस्सु, स्वाध्याय, संयम मत्तु नन्न अनन्य भक्तियिन्द सिद्धनॆनिसिरुवॆ. ॥2॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The glorious Lord said:— O foremost one among Brahmin sages. thou hast secured the perfect attainment, through concentration of Atman (mind) and through unswerving and unfailing devotion to Me and tapas, Vedic study and self-discipline.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -242,6 +242,11 @@ The glorious Lord said:— O foremost one among Brahmin sages. thou hast secured
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+We are highly pleased with thee for thy very austere mode of life. May thou be happy! Receive the boon thou desirest from (me) the Supreme Lord of those that confer boons.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -336,11 +341,6 @@ The glorious Lord said:— O foremost one among Brahmin sages. thou hast secured
 निन्न ई आजीवन ब्रह्मचर्यॆनिष्ठॆयन्नु नोडि नावु निन्न मेलॆ बहळ प्रसन्नरागिरुवॆवु. निनगॆ मङ्गळवागलि! समस्त वर कॊडुववरिगॆल्ल स्वामियाद नम्मिन्द निनगॆ अभीष्टवाद वरवन्नु केळिकॊ. ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-We are highly pleased with thee for thy very austere mode of life. May thou be happy! Receive the boon thou desirest from (me) the Supreme Lord of those that confer boons.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -355,6 +355,11 @@ We are highly pleased with thee for thy very austere mode of life. May thou be h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Sage said:— Most illustrious is Thy Supreme nature, O Ruler of the gods, that removest the greif of those that devoutly resort to Thy feet, O Achyuta; the greatest boon has been conferred (on me) by this that Thou hast been so gracious as to reveal Thyself unto us (unto my vision).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -446,11 +451,6 @@ We are highly pleased with thee for thy very austere mode of life. May thou be h
 मार्कण्डेय मुनिगळु हेळिदरु — देव देव! शरणागत भयहारियाद अच्युतने! निनगॆ जयवागलि, जयवागलि. नीनु कृपॆगैदु निन्न मनोहर स्वरूपद दर्शन कॊट्टिरुवॆयल्ल, इदे वरवु ननगॆ साकु. ॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Sage said:— Most illustrious is Thy Supreme nature, O Ruler of the gods, that removest the greif of those that devoutly resort to Thy feet, O Achyuta; the greatest boon has been conferred (on me) by this that Thou hast been so gracious as to reveal Thyself unto us (unto my vision).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -460,6 +460,11 @@ The Sage said:— Most illustrious is Thy Supreme nature, O Ruler of the gods, t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+(For), Even Brahma and others feel that they are accomplished of their purpose even when they have only in their mind ripe with Yoga (meditation), a vision of Thy glorious lotus-like feet. Thou, that glorious Supreme Lord, hast shown Thyself to My naked eyes .
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -556,11 +561,6 @@ Mārkaṇḍeya Ṛṣi points out that exalted demigods like Lord Brahmā achie
 ब्रह्मरुद्ररे मॊदलाद महादेवतॆगळु योगसाधनॆयिन्द एकाग्रवाद मनस्सिनिन्द निन्न परमसुन्दर श्रीचरणारविन्दगळन्नु दर्शन पडॆदु कृतार्थरागुवरल्ल! ॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-(For), Even Brahma and others feel that they are accomplished of their purpose even when they have only in their mind ripe with Yoga (meditation), a vision of Thy glorious lotus-like feet. Thou, that glorious Supreme Lord, hast shown Thyself to My naked eyes .
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -570,6 +570,11 @@ Mārkaṇḍeya Ṛṣi points out that exalted demigods like Lord Brahmā achie
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+However, O Lord of charming eyes like unto lotus petals, the crown jewel to those of hallowed renown, I would like to witness Thy maya (power) by which the world including its protectors experiences Thy differentiation of the thing.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -674,11 +679,6 @@ A conditioned soul sees the material world to be constituted of independent, sep
 पुण्यश्लोक शिरोमणिये! पुण्डरीकाक्षने! हीगिद्दरू निन्न आज्ञॆयन्तॆ नानु वरवन्नु बेडुत्तेनॆ. यावुदरिन्द मोहितरागि ऎल्ल लोक पालरु अद्वितीय ब्रह्मनल्लि अनेक प्रकारद भेद-विभेदगळन्नु नोडुत्तारो अन्तह निन्न वैष्णवी मायॆयन्नु नोडबेकॆन्दु बयसुत्तिद्देनॆ. ॥6॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-However, O Lord of charming eyes like unto lotus petals, the crown jewel to those of hallowed renown, I would like to witness Thy maya (power) by which the world including its protectors experiences Thy differentiation of the thing.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -693,6 +693,11 @@ However, O Lord of charming eyes like unto lotus petals, the crown jewel to thos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Suta said:— Thus highly sung and worshipped by the sage, the Omnipotent Lord said, “Yes. Thou wilt see” and smiled and retired to the hermitage of Badari.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -788,11 +793,6 @@ The words *bhagavān* and *īśvara* in this verse refer to the Supreme Lord in 
 सूतपुराणिकरु हेळुत्तारॆ — शौनकादिगळे! मार्कण्डेयरु ई प्रकारवागि भगवान् नर-नारायणरन्नु स्तुतिसि पूजिसि अवर इच्छॆगनुसारवाद वरवन्नु केळिदाग, अवरु मुगुळ्ळक्कु - ‘सरि, हागॆये आगलि!’ ऎन्दु हेळि तम्म बदरिकाश्रमक्कॆ हॊरटु होदरु. ॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Suta said:— Thus highly sung and worshipped by the sage, the Omnipotent Lord said, “Yes. Thou wilt see” and smiled and retired to the hermitage of Badari.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -802,6 +802,11 @@ Suta said:— Thus highly sung and worshipped by the sage, the Omnipotent Lord s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 8–9)</summary>
+
+Thinking of the same event, the sage remained in his own hermitage, and Agni, Surya, Chandra, Water, Earth, Air, the Sky, and self and everywhere and worshipped Him with the things of the mind-stuff; sometimes, he even forgot worshipping, when immersed in the flood of loving devotion.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -877,11 +882,6 @@ It is apparent from these verses that Mārkaṇḍeya Ṛṣi was a great devote
 
 तमेव मायादर्शनरूप कदा द्रक्ष्यामीति चिन्तयन्अग्न्यादिषु सर्वत्र च हरिं ध्यायन् भावद्रव्यैः मनोमयैर्गन्धपुष्पनैवेद्यादिभिः पूजासाधनैरपूजयदिति द्वयोरन्वयः। क्वचित् कदाचित्तु प्रेमप्रसरेण प्रेमप्रवाहाधिक्येन सम्प्लुतो व्याप्तः सस्ता पूजामपि विसस्मार विस्मृतवान्॥८॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 8–9)</summary>
-
-Thinking of the same event, the sage remained in his own hermitage, and Agni, Surya, Chandra, Water, Earth, Air, the Sky, and self and everywhere and worshipped Him with the things of the mind-stuff; sometimes, he even forgot worshipping, when immersed in the flood of loving devotion.
 </details>
 </details>
 
@@ -968,6 +968,11 @@ Thinking of the same event, the sage remained in his own hermitage, and Agni, Su
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+O foremost one of the Bhrigu race, on a certain day the sage was sitting on the bank of the Pushpabhadra; it was the time of sunset; O Brahmin, a violent wind began to blow.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्यैकदा भृगुश्रेष्ठ [^m8]पुष्पभद्रातटे[^m8] मुनेः।  
@@ -1046,11 +1051,6 @@ Thinking of the same event, the sage remained in his own hermitage, and Agni, Su
 ऎलै भृगुश्रेष्ठनाद शौनकने! ऒन्दु दिन सन्ध्या समयदल्लि पुष्पभद्रानदिय तीरदल्लि मार्कण्डेय मुनिगळु भगवन्तन उपासनॆयल्लि तन्मयरागिद्दाग ऒम्मिन्दॊम्मॆगॆ भयङ्करवाद चण्डमारुत बीसतॊडगितु. ॥10॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O foremost one of the Bhrigu race, on a certain day the sage was sitting on the bank of the Pushpabhadra; it was the time of sunset; O Brahmin, a violent wind began to blow.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1062,6 +1062,11 @@ O foremost one of the Bhrigu race, on a certain day the sage was sitting on the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Following close upon the violent and hissing blasts, terrific clouds gathered, attended with strokes of lightning and roars of thunder and let fall volleys of rain, as stou tas the wheel of a cart (as stout as an axle tree).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1146,11 +1151,6 @@ O foremost one of the Bhrigu race, on a certain day the sage was sitting on the 
 आग चण्डमारुतदिन्दागि भीकरवाद शब्दवागुत्तिद्दाग आकाशदल्लि कार्मोडगळु कविदवु. कोल्मिञ्चुगळु काणिसिकॊण्डु भयङ्करवाद मेघगर्जनॆयॊन्दिगॆ रथद नॊगदष्टु दप्पवाद जलधारॆगळु सुरियतॊडगिदवु.॥11॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Following close upon the violent and hissing blasts, terrific clouds gathered, attended with strokes of lightning and roars of thunder and let fall volleys of rain, as stou tas the wheel of a cart (as stout as an axle tree).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1162,6 +1162,11 @@ Following close upon the violent and hissing blasts, terrific clouds gathered, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then were seen the four oceans overflowing on all sides and swallowing up the earth and with terrible whirlpools and roars of current and formidable alligators and with waves tossed high by the violent winds.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1245,11 +1250,6 @@ _________________
 इष्टे अल्ल, नाल्कू कडॆगळिन्द भूमियन्नु नुङ्गिहाकुव उक्केरिद कडलुगळु मार्कण्डेयरिगॆ काणिसिकॊण्डवु. बिरुगाळियु वेगदिन्द समुद्रदल्लि दॊड्ड-दॊड्ड अलॆगळु उद्भविसि उब्बि बरतॊडगिदवु. अवुगळल्लि भीकरवाद मॊसळॆगळू, भयङ्करवाद सुळिगळू, भीकरवाद भोर्गरॆतगळू गोचरिसिदवु. ॥12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then were seen the four oceans overflowing on all sides and swallowing up the earth and with terrible whirlpools and roars of current and formidable alligators and with waves tossed high by the violent winds.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1261,6 +1261,11 @@ Then were seen the four oceans overflowing on all sides and swallowing up the ea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+To see the four-fold universe of creatures along with himself, subjected to fear on waters flowing in and out and rising to the skies, by the severe rays of the Sun and strokes of lightning and to see the whole earth flooded with waters, the sage was troubled at heart.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1355,11 +1360,6 @@ Here the word *catur-vidham* refers to the four sources of birth for conditioned
 आग ऒळगॆ-हॊरगॆ ऎल्लॆडॆ नीरे नीरु कण्डु बरुत्तित्तु. आ जलराशियल्लि पृथिविये अल्ल, स्वर्गवु मुळुगि होगुवन्तॆ अनिसुत्तित्तु. मेलिन्द अत्यन्त वेगवागि चण्डमारुत बीसुत्तिद्दु, गुडुगु सिडिलु बडियुत्तित्तु. अदरिन्द समस्त जगत्तु कङ्गॆट्टितु. ई जल-प्रळयदिन्द इडी पृथिवियु मुळुगिहोयितु. उद्भिज्ज, स्वेदज, अण्डज, जरायुज ऎम्ब नाल्कु प्रकारद जीविगळु हागू स्वतः अवरू तळमळगॊण्डरु. मार्कं डेयरु ई भीकर दृश्यवन्नु नोडि अत्यन्त भयगॊण्डरु. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-To see the four-fold universe of creatures along with himself, subjected to fear on waters flowing in and out and rising to the skies, by the severe rays of the Sun and strokes of lightning and to see the whole earth flooded with waters, the sage was troubled at heart.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1371,6 +1371,11 @@ To see the four-fold universe of creatures along with himself, subjected to fear
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When he was thus looking on (in dismay), the boundless sea terrible with waves and with its waters violently tossed by the tempestuous gales and being filled by the raining clouds, made the whole earth look as if it were on a level with Dwipas, Varshas and mountains.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1462,11 +1467,6 @@ _________________
 अवर इदिरिगे प्रळय समुद्रदल्लि भयङ्कर अलॆगळु एळुत्तिद्दवु. चण्डमारुतवु नीरन्नु अल्लोलकल्लोल माडुत्तित्तु. प्रळयकालद मेघगळु नीरन्नु सुरिसि समुद्रवन्नु तुम्बुत्तिद्दवु. द्वीप, वर्ष मत्तु पर्वतगळ सहित इडी पृथिवियन्नु समुद्रवु मुळुगिसि बिट्टिरुवुदन्नु अवरु नोडिदरु. ॥14॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When he was thus looking on (in dismay), the boundless sea terrible with waves and with its waters violently tossed by the tempestuous gales and being filled by the raining clouds, made the whole earth look as if it were on a level with Dwipas, Varshas and mountains.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1478,6 +1478,11 @@ When he was thus looking on (in dismay), the boundless sea terrible with waves a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Heaven and earth, the celestial regions, hosts of luminaries (planets) with all their occupants, the three worlds with all the directions were under one flood. That great sage alone was left living and he with his matted hair hanging about wandered about like a dunce and a blind man.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1578,11 +1583,6 @@ When he was thus looking on (in dismay), the boundless sea terrible with waves a
 भूमि, अन्तरिक्ष, स्वर्ग, ज्योतिर्मण्डल (ग्रह, नक्षत्र गळॊन्दिगॆ) मत्तु दिक्कुगळ सहित मूरु लोकगळू नीरिनल्लि मुळुगिहोदुवु. आ समयदल्लि एकमात्र महामुनि मार्कण्डेयरु उळिदिद्दरु. आ समयदल्लि अवरु हुच्चरन्तागि, कुरुडरन्तॆ जटॆगळन्नु कॆदरिकॊण्डु अल्लिन्दिल्लिगॆ ओडुत्ता तन्न प्राणगळन्नु उळिसिकॊळ्ळलु हॆणगाडुत्तिद्दरु. ॥15॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Heaven and earth, the celestial regions, hosts of luminaries (planets) with all their occupants, the three worlds with all the directions were under one flood. That great sage alone was left living and he with his matted hair hanging about wandered about like a dunce and a blind man.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1594,6 +1594,11 @@ Heaven and earth, the celestial regions, hosts of luminaries (planets) with all 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Severely pinched with hunger and thirst, assailed by alligators and whales, beaten by gales and waves enveloped in endless darkness, wandering about, he could not make out the directions, or the sky or the earth and was overcome with fatigue.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1682,11 +1687,6 @@ Heaven and earth, the celestial regions, hosts of luminaries (planets) with all 
 हसिवु-बायारिकॆगळिन्द कङ्गॆट्ट अवर कडॆगॆ कॆलवु कडॆगळिन्द मॊसळॆगळु, कॆलवु कडॆगळिन्द दॊड्ड-दॊड्ड मीनु, तिमिङ्गलगळु नुग्गि बरुत्तिद्दवु. कॆलवु कडॆगळिन्द गाळिय हॊडॆत बीळुत्तिद्दरॆ, कॆलवु कडॆगळिन्द नुग्गिद अलॆगळ एटुगळिन्द गायगॊण्डरु. हीगॆ अल्लि-इल्लि अलॆयुत्ता अवरु अपार अज्ञानान्धकारदल्लि मुळुगिदरु. अवरिगॆ भूम्याकाशद ज्ञानवू इरदे बळलि बॆण्डागि ऎच्चरदप्पिदरु. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Severely pinched with hunger and thirst, assailed by alligators and whales, beaten by gales and waves enveloped in endless darkness, wandering about, he could not make out the directions, or the sky or the earth and was overcome with fatigue.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1696,6 +1696,11 @@ Severely pinched with hunger and thirst, assailed by alligators and whales, beat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Now he fell into a great whirlpool, now he was tossed by whimsical waves; somewhere he was being eaten (bitten) by aquatic animals which fought with one another in trying to grasp him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1788,11 +1793,6 @@ _________________
 अवरु कॆलवॊम्मॆ भारी सुळियल्लि सिक्किकॊण्डरॆ, कॆलवॊम्मॆ तरङ्गगळ एटिनिन्द कङ्गालागुत्तिद्दरु. कॆलवॊम्मॆ जल जन्तुगळु परस्पर कादाडुत्तिद्दाग इवरु अकस्मात्तागि अवुगळ नडुवॆ सिक्किहाकिकॊळ्ळुत्तिद्दरु. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Now he fell into a great whirlpool, now he was tossed by whimsical waves; somewhere he was being eaten (bitten) by aquatic animals which fought with one another in trying to grasp him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1802,6 +1802,11 @@ Now he fell into a great whirlpool, now he was tossed by whimsical waves; somewh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Here he remains cast in grief, there he is in a sensless state and somewhere again he experiences pain, pleasure or fear. Somewhere else he is about to lose his life, or, he is afflicted with diseases aud other painful states.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1852,11 +1857,6 @@ Now he fell into a great whirlpool, now he was tossed by whimsical waves; somewh
 कॆलवॊम्मॆ शोकग्रस्तरादरॆ, कॆलवॊम्मॆ मोहग्रस्तरागुत्तिद्दरु. कॆलवॊम्मॆ दुःखवे दुःखगळु ऎदुरागुत्तिद्दवु. कॆलवॊम्मॆ स्वल्पवू सुखसिगदॆ होगुत्तित्तु. कॆलवॊम्मॆ भयगॊण्डु सत्तन्तागि नानाविधद रोग-रुजिनगळु काडुत्तिद्दवु. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Here he remains cast in grief, there he is in a sensless state and somewhere again he experiences pain, pleasure or fear. Somewhere else he is about to lose his life, or, he is afflicted with diseases aud other painful states.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1866,6 +1866,11 @@ Here he remains cast in grief, there he is in a sensless state and somewhere aga
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+There lapsed away millions upon millions of years as he wandered about enveloped in Sri Vishnu's Maya. 20: In his wanderings he once came up to a young banyan tree that grew on an elevated point of the earth, adorned with fruits and tender shoots.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1939,11 +1944,6 @@ Here he remains cast in grief, there he is in a sensless state and somewhere aga
 
 हीगॆ मार्कण्डेय मुनियु भगवान् विष्णुविन मायॆयिन्द मोहितरागिद्दरु. आ प्रळय समुद्रदल्लि अलॆयुत्ता-अलॆयुत्ता नूरारु साविर, लक्ष, कोट्यान्तर वर्षगळे कळॆदुहोदुवु. ॥19॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-There lapsed away millions upon millions of years as he wandered about enveloped in Sri Vishnu's Maya. 20: In his wanderings he once came up to a young banyan tree that grew on an elevated point of the earth, adorned with fruits and tender shoots.
 </details>
 </details>
 
@@ -2053,6 +2053,11 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+On a north-east branch and on a leaf thereof he saw an infant in the lying posture and seeming, by its glorious lustre, to swallow up all darkness.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रागुत्तरस्यां शाखायां तस्यापि ददृशे शिशुम्।  
@@ -2133,11 +2138,6 @@ _________________
 आ आलद मरद ईशान्यद मूलॆयल्लि ऒन्दु कॊम्बॆयल्लि ऎलॆगळ दॊन्नॆयॊन्दरल्लि चॆलुवाद ऒन्दु हसुगूसु मलगिरुवुदन्नु अवरु नोडिदरु. आ शिशुविन शरीरदिन्द उज्वलवाद कान्तियु हॊरहॊम्मुत्तिद्दु अदर सुत्तलिन अन्धकारवु मायवागित्तु. ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On a north-east branch and on a leaf thereof he saw an infant in the lying posture and seeming, by its glorious lustre, to swallow up all darkness.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2147,6 +2147,11 @@ On a north-east branch and on a leaf thereof he saw an infant in the lying postu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The child was of dark emerald hue, charming with his lotus-like face, neck like unto Sankha, broad chest, well shaped nose and bewitching eyebrows.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2221,11 +2226,6 @@ The young child was the Supreme Personality of Godhead. According to Śrīla Vi�
 आ शिशुवु मरकत मणियन्तॆ श्यामलवर्णवागिद्दु, मुखकमलदिन्द सौन्दर्यसम्पत्तु पसरिसित्तु. शङ्खवन्नु होलुव सिरिकण्ठ, विशालवाद वक्षःस्थळ, गिळिय कॊक्किनन्तॆ सुन्दरवाद मूगु, मनोहरवाद हुब्बुगळिन्द कङ्गॊळिसुत्तित्तु. ॥22॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The child was of dark emerald hue, charming with his lotus-like face, neck like unto Sankha, broad chest, well shaped nose and bewitching eyebrows.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2235,6 +2235,11 @@ The child was of dark emerald hue, charming with his lotus-like face, neck like 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The child looked splendid with its ringlets of hair moved to and fro by its own breaths, with red flowers set on the ears which were beautiful like sankhas or conches and with his milk-like bright smiles rendered somewhat rosy with the crimson of his lips like unto coral beads.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2304,11 +2309,6 @@ The child was of dark emerald hue, charming with his lotus-like face, neck like 
 गुङ्गुरु-गुङ्गुराद कप्पाद केशराशियु गल्ल-हणॆय मेलॆ नर्तिसुत्तिद्दवु. कॆलवॊम्मॆ उसिराटद गाळियिन्द अलुगाडुत्तिद्दवु. शङ्खदन्तॆ तिरुवुगळिद्द किविगळल्लि दाळिम्बॆय कॆम्पाद हूवुगळु शोभिसुत्तिद्दवु. हवळदन्तिरुव कॆम्पाद तुटिगळ कान्तियिन्द अमृतदन्तॆ बॆळ्ळगिरुव मुगुळ्नगु रङ्गेरित्तु. ॥23॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The child looked splendid with its ringlets of hair moved to and fro by its own breaths, with red flowers set on the ears which were beautiful like sankhas or conches and with his milk-like bright smiles rendered somewhat rosy with the crimson of his lips like unto coral beads.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2318,6 +2318,11 @@ The child looked splendid with its ringlets of hair moved to and fro by its own 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The ends of his eyes were reddish like the interior of the lotus and its smiles and looks captivated one's heart; his tender belly about the deep navel which seemed uneasy with the folds which rose and fell with its breaths.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2392,11 +2397,6 @@ _________________
 तावरॆय ऒळभागदन्तॆ कॆम्पाद कडॆ गण्णुगळु, हृद्यवाद हुसिनगॆ मत्तु नोटगळु, सुन्दरवाद सुळि हॊक्कळु, त्रिवळिगळिन्द कूडिद अरळि ऎलॆयन्तॆ इद्द तॆळुवाद उदरवु उसिराटदिन्द अलगुत्तित्तु. ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The ends of his eyes were reddish like the interior of the lotus and its smiles and looks captivated one's heart; his tender belly about the deep navel which seemed uneasy with the folds which rose and fell with its breaths.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2406,6 +2406,11 @@ The ends of his eyes were reddish like the interior of the lotus and its smiles 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The great sage was astonished to see the child that with its hands of charming fingers, took hold of its own lotus-like foot and placed it in its mouth and sucked it.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2487,11 +2492,6 @@ The ends of his eyes were reddish like the interior of the lotus and its smiles 
 आ शिशुवु कमनीय कोमलवाद बॆरळुगळिन्द ऒप्पुत्तिद्द ऎरडू करकमलगळिन्द ऒन्दु चरणवन्नु ऎत्तिहिडिदु आ कालिन हॆब्बॆरळन्नु बायल्लिट्टुकॊण्डु चप्परिसुत्तित्तु. ई दिव्य दृश्यवन्नु कण्डु मार्कण्डेय मुनिगळु अच्चरियिन्द बॆक्कसबॆरगादरु. ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The great sage was astonished to see the child that with its hands of charming fingers, took hold of its own lotus-like foot and placed it in its mouth and sucked it.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2503,6 +2503,11 @@ The great sage was astonished to see the child that with its hands of charming f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+At the very sight of the (wonderful) child, the sage got over all his fatigues (felt himself completely refreshed and full of new vigour) and in his joy, the lotus of his heart and eyes blossomed (as it were); his hair stood on end; he was filled with awe to see the wonderful form (nature) and still he proceeded to (approached) the child to make his enquiries of it.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2596,11 +2601,6 @@ Mārkaṇḍeya wanted to ask the child about His identity and therefore approac
 शौनकरे! आ दिव्य शिशुवन्नु दर्शिसुत्तले मार्कण्डेयन बळलिकॆयॆल्ल मायवायितु. परमानन्ददिन्द अवर हृदयकमल मत्तु नेत्रकमलगळु अरळिकॊण्डवु. देहवॆल्ल रोमाञ्चित वायितु. परमाद्भुतवाद आ ऎळॆगूसिन अमृतमय भाववन्नु नोडि अवर मनस्सिनल्लि - ‘ई मगु यारु?’ ऎम्ब अनेक शङ्कॆगळु उण्टागि, आ शिशुविन बळिये केळिबिडोणवॆन्दु मुन्दॆ सरिदरु. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-At the very sight of the (wonderful) child, the sage got over all his fatigues (felt himself completely refreshed and full of new vigour) and in his joy, the lotus of his heart and eyes blossomed (as it were); his hair stood on end; he was filled with awe to see the wonderful form (nature) and still he proceeded to (approached) the child to make his enquiries of it.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2612,6 +2612,11 @@ At the very sight of the (wonderful) child, the sage got over all his fatigues (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+At once by a breath of the child the sage of Bhrigu race was inhaled (withdrawn) into its body, even like a tiny mosquito.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2705,11 +2710,6 @@ _________________
 मार्कण्डेयरु इन्नेनु अदर समीपक्कॆ तलुपुवष्टरल्लि अदर उसिरिनॊन्दिगॆ मुनियु सॊळ्ळॆयन्तॆ अदर शरीरदॊळगॆ सॆळॆयल्पट्टरु. शिशुविन हॊट्टॆयॊळगॆ सेरिद अवरु अल्लि प्रळयक्कॆ मॊदलिद्दन्तह समग्र सृष्टियन्नु नोडिदरु. ई विचित्र दृश्यवन्नु नोडिद अवरु आश्चर्य चकितरादरु. मोहवशदिन्द यावुदन्नू योचिसदादरु. ॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-At once by a breath of the child the sage of Bhrigu race was inhaled (withdrawn) into its body, even like a tiny mosquito.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2721,6 +2721,11 @@ At once by a breath of the child the sage of Bhrigu race was inhaled (withdrawn)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+There he was astonishd to see the sky, the horizon, the hosts of stars and constellations, the mountains and seas, the several Dwipas and varshas and the cardinal points, the gods and their enemies, forests, countries, cities, mining fields, villages, pastoral habitations, hermitages and different Varnas (orders of men) engaged in their respective duties.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2786,11 +2791,6 @@ At once by a breath of the child the sage of Bhrigu race was inhaled (withdrawn)
 कृत्स्नशो दर्शन प्रपञ्चयति—खमित्यादिना। खमन्तरिक्षम् भगणान् नक्षत्रगणान् ककुभो दिशः पुराणि च आकारांश्च। खेटान् कर्षकग्रामान् आश्रमाश्च वर्णांश्च तेषा वृत्तीश्चेत्यर्थः॥२८॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-There he was astonishd to see the sky, the horizon, the hosts of stars and constellations, the mountains and seas, the several Dwipas and varshas and the cardinal points, the gods and their enemies, forests, countries, cities, mining fields, villages, pastoral habitations, hermitages and different Varnas (orders of men) engaged in their respective duties.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2802,6 +2802,11 @@ There he was astonishd to see the sky, the horizon, the hosts of stars and const
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Further he observed the (five) great Bhutas and their products, the time with its various divisions as yugas, kalpas, and every thing else that may be known or spoken of—in short, the whole Universe made to shine, as it were, a reality (as revealed to the view in broad daylight).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2882,11 +2887,6 @@ There he was astonishd to see the sky, the horizon, the hosts of stars and const
 अवरु आ शिशुविन उदरदल्लि आकाश, अन्तरिक्ष, ज्योतिमण्डल, पर्वत, समुद्र, द्वीप, वर्ष, दिक्कुगळु, देवतॆगळु, दैत्यरु, वन, देश, नदिगळु, नगर, गणिगळु, रैतर ऊरुगळु, गॊल्लरु वासिसुव केरिगळु, आश्रमगळु, वर्णगळु, अवर आचार-व्यवहार, पञ्चमहाभूतगळु, भूतगळिन्द उण्टाद प्राणिगळ शरीरगळु हागू पदार्थगळु, अनेकयुगगळु, कल्पगळ भेदगळिन्द कूडिद काल मुन्तादवॆल्लवन्नू नोडिदरु. केवल इष्टे अल्ल ; याव देश, वस्तु, कालगळ मूलक जगत्तिन व्यवहारगळु नडॆयुत्तिवॆयो अदॆल्लवन्नू कण्डरु. हॆच्चेनु हेळलि? समस्त विश्ववु सत्यवागि इरुवन्तॆ अवरिगॆ अल्लि कण्डु बन्तु. ॥28-29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Further he observed the (five) great Bhutas and their products, the time with its various divisions as yugas, kalpas, and every thing else that may be known or spoken of—in short, the whole Universe made to shine, as it were, a reality (as revealed to the view in broad daylight).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2898,6 +2898,11 @@ Further he observed the (five) great Bhutas and their products, the time with it
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+There also he saw the Himalayas, that river Pushpavaha, his own hermitage and the Rishis; while thus witnessing the whole Universe he was by a breath of the child expelled and fell back into the sea of deluge.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2982,11 +2987,6 @@ _________________
 हिमालय पर्वत, पुष्पभद्रानदि, अदर दडदल्लिरुव तन्न आश्रम मत्तु वासिसुव ऋषिगळन्नु कूड मार्कण्डेयरु प्रत्यक्षवागि कण्डरु. हीगॆ समस्त विश्ववन्नु नोडु-नोडुत्ता इरुवागले आ दिव्य शिशुविन श्वासद मूलक हॊरगॆ बन्दु पुनः प्रळयद समुद्रदल्लि बिद्दरु. ॥30॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-There also he saw the Himalayas, that river Pushpavaha, his own hermitage and the Rishis; while thus witnessing the whole Universe he was by a breath of the child expelled and fell back into the sea of deluge.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2998,6 +2998,11 @@ There also he saw the Himalayas, that river Pushpavaha, his own hermitage and th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+There again he saw the banyan growing on the summit of the earth and the child that was lying on one of its leaves and found himself made the object of side-long glances and the loving nectarlike smiles of the child.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3075,11 +3080,6 @@ There also he saw the Himalayas, that river Pushpavaha, his own hermitage and th
 मत्तॆ अवरु समुद्रद मध्यद दिण्णॆयल्लिद्द अदे आलद मर मॊदलिद्दन्तॆ इरुवुदन्नु हागू अदर ऎलॆय मेलॆ मलगिद्द शिशुवन्नु नोडिदरु. अदर तुटिगळल्लि प्रेमामृतदिन्द तुम्बिद मन्दवाद मुगुळ्नगॆ इद्दु, तन्न प्रेमपूर्ण नोटदिन्द अदु मार्कण्डेयन कडॆगॆ नोडुत्तित्तु. ॥31॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-There again he saw the banyan growing on the summit of the earth and the child that was lying on one of its leaves and found himself made the object of side-long glances and the loving nectarlike smiles of the child.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3089,6 +3089,11 @@ There again he saw the banyan growing on the summit of the earth and the child t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then seeing the child that, through his eyes, had taken a firm seat in his heart and in his bewildered state of mind he proceeded to embrace Adhokshaja (the Almighty).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3158,11 +3163,6 @@ There again he saw the banyan growing on the summit of the earth and the child t
 ईग मार्कण्डेय मुनियु शिशुरूपदिन्द क्रीडिसुत्तिद्द कण्णुगळ मूलक मॊदले हृदयदल्लि विराजमाननागिद्द इन्द्रियातीतनाद भगवन्तनन्नु आलिङ्गिसिकॊळ्ळलु अत्यन्त परिश्रमदिन्द मुन्दक्कॆ सरिदरु. ॥32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then seeing the child that, through his eyes, had taken a firm seat in his heart and in his bewildered state of mind he proceeded to embrace Adhokshaja (the Almighty).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3172,6 +3172,11 @@ Then seeing the child that, through his eyes, had taken a firm seat in his heart
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus at that moment, the Almighty Lord, the absolute master, in the fullest sense, of yoga, one that dwells in every heart vanished out of the sage's, sight, like a sportful creation of an ungodly person (like a desire of a poor man.)
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3262,11 +3267,6 @@ _________________
 आदरॆ शौनकरे! भगवन्तनु केवल योगिगळिगे अल्ल, साक्षात् योगक्कू, स्वामि मत्तु ऎल्लर हृदयगळल्लि वासवागिरुवनु. ईग मार्कण्डेय मुनिगळु अवन बळिगॆ तलुपुवष्टरल्लि कूडले अन्तर्धान हॊन्दिदनु. महर्षिगळ उद्देशवु दुरदृष्टशालियाद दरिद्रन प्रयत्नदन्तॆ व्यर्थवागि बिट्टितु. ॥33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus at that moment, the Almighty Lord, the absolute master, in the fullest sense, of yoga, one that dwells in every heart vanished out of the sage's, sight, like a sportful creation of an ungodly person (like a desire of a poor man.)
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3276,6 +3276,11 @@ Thus at that moment, the Almighty Lord, the absolute master, in the fullest sens
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Following Him, the banyan, the world-encompassing flood of water—all vanished in a moment and the sage found himself in his own hermitage as before.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3391,10 +3396,5 @@ Thus at that moment, the Almighty Lord, the absolute master, in the fullest sens
 
 इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां द्वादशस्कन्धे मायादर्शनं नाम नवमोऽध्यायः॥ ९॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Following Him, the banyan, the world-encompassing flood of water—all vanished in a moment and the sage found himself in his own hermitage as before.
 </details>
 </details>

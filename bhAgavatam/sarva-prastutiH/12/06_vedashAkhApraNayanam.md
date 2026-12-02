@@ -48,6 +48,11 @@ Takshaka attacks Parikshit. Janamejaya's serpent sacrifice. Sri Vyasa classifies
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Suta said:— Having heard this as told by the sage, son of Vyasa, equal unto one who is Omniscient, having approached his feet and bowed to him with his head bent down, that Parikshit who owes his life to Sri Krishna, said to him as follows.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एतन्निशम्य मुनिनाभिहितं परीक्षिद्  
@@ -148,11 +153,6 @@ According to Śrīla Viśvanātha Cakravartī Ṭhākura, some of the sages pres
 सूतपुराणिकरु हेळुत्तारॆ — शौनकादि ऋषिगळिरा! व्यासनन्दन श्रीशुकमुनिगळु समस्त चराचर जगत्तन्नु तन्न आत्मन रूपदल्लि अनुभविसुत्ता, व्यवहारदल्लि ऎल्लर कुरितु समदृष्टियन्निरिसुवरु. भगवन्तनल्लि शरणागतनू, अवनिन्द रक्षितनाद राजर्षि परीक्षितनु अवर समग्र उपदेशवन्नु मनस्सिट्टु श्रवणिसिदनु. ईग अवनु तलॆ तग्गिसिकॊण्डु अवर चरणगळ बळिगॆ सारि अञ्जलि बद्धनागि अवरल्लि इन्तु प्रार्थिसिदनु. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Suta said:— Having heard this as told by the sage, son of Vyasa, equal unto one who is Omniscient, having approached his feet and bowed to him with his head bent down, that Parikshit who owes his life to Sri Krishna, said to him as follows.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -167,6 +167,11 @@ Suta said:— Having heard this as told by the sage, son of Vyasa, equal unto on
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+King said:— My purpose is accomplished (I have earned my wisdom). I am blessed by thy gracious self, because I have been directly (in the most direct manner) told of Hari who has no beginning or end.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -254,11 +259,6 @@ Suta said:— Having heard this as told by the sage, son of Vyasa, equal unto on
 परीक्षिद्राजनु हेळिदनु — महात्मरे! करुणासिन्धुगळाद तावु नन्न मेलॆ कृपॆदोरि अनादि अनन्तनू, एकरसनू, सत्यस्वरूपनू आद भगवान् श्रीहरिय स्वरूप मत्तु लीलॆगळन्नु ननगॆ वर्णिसि हेळिदिरि. ईग तम्म कृपॆयिन्द नन्न मेलॆ परमा नुग्रहवायितु. नानु कृतकृत्यनादॆनु. ॥2॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-King said:— My purpose is accomplished (I have earned my wisdom). I am blessed by thy gracious self, because I have been directly (in the most direct manner) told of Hari who has no beginning or end.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -268,6 +268,11 @@ King said:— My purpose is accomplished (I have earned my wisdom). I am blessed
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+I do not think it a matter for great wonder that great men whose mind and heart are given to Hari, are always gracious unto the ignorant suffering from misery and to creatures in general.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -362,11 +367,6 @@ King said:— My purpose is accomplished (I have earned my wisdom). I am blessed
 प्रपञ्चद प्राणिगळु तम्म स्वार्थ मत्तु परमार्थद ज्ञानदिन्द शून्यरागि अनेक विधवाद दुःखदावानलदिन्द बेयुत्तिरुवरु. अन्तहवर मेलॆ भगवन्मय महात्मर अनुग्रहवागुवुदु इदेनो हॊसदल्ल, अथवा आश्चर्यवू इल्ल. इदादरो अवरिगॆ स्वाभाविकवे आगिदॆ. ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-I do not think it a matter for great wonder that great men whose mind and heart are given to Hari, are always gracious unto the ignorant suffering from misery and to creatures in general.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -376,6 +376,11 @@ I do not think it a matter for great wonder that great men whose mind and heart 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+We have heard from thy lips this collection of the Purana in which the most glorious Vishnu is described.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -465,11 +470,6 @@ I do not think it a matter for great wonder that great men whose mind and heart 
 नानु मत्तु नन्नॊन्दिगॆ इन्नू अनेक जनरु तम्म मुखारविन्ददिन्द ई श्रीमद्भागवत महापुराणवन्नु श्रवणिसिदॆवु. ई पुराणदल्लि हॆज्जॆ- हॆज्जॆगॆ-दॊड्ड-दॊड्ड आत्मारामराद महात्मरु हाडुत्ता रमिसुत्तिरुव भगवान् श्रीहरिय स्वरूप मत्तु लीलॆगळ वर्णनॆयिदॆ. ॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-We have heard from thy lips this collection of the Purana in which the most glorious Vishnu is described.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -479,6 +479,11 @@ We have heard from thy lips this collection of the Purana in which the most glor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O worshipful one, I am not afraid of Takshaka and others, that cause death; I have entered (settled) my mind on Para Brahman who has no corporeal body, and is the one asylum: thou hast shown me the way to fearlessness.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -598,11 +603,6 @@ We have heard from thy lips this collection of the Purana in which the most glor
 ओ भगवन्तरे! तावु ननगॆ अभयपदद, ब्रह्म मत्तु आत्मन एकतॆय साक्षात्कारवन्नु माडिसिदिरि. ईग नानु परमशान्ति स्वरूप परब्रह्मनल्लि नॆलॆसिरुवॆनु. ईग ननगॆ तक्षकने आदियागि यावुदे मृत्युविनिन्द अथवा गुम्पु-गुम्पाद मृत्युगळिन्दलू भयविल्ल. नानु अभयनागिरुवॆनु. ॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O worshipful one, I am not afraid of Takshaka and others, that cause death; I have entered (settled) my mind on Para Brahman who has no corporeal body, and is the one asylum: thou hast shown me the way to fearlessness.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -612,6 +612,11 @@ O worshipful one, I am not afraid of Takshaka and others, that cause death; I ha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Give me permission; I shall observe perfect silence in contemplating Adhokshaja; having devoted to the Supreme Deity the heart that is rid of desires and other kindred tendencies, I (shall) lay down my life.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -701,11 +706,6 @@ O worshipful one, I am not afraid of Takshaka and others, that cause death; I ha
 ब्रह्मर्षि श्रेष्ठरे! इन्नु नानु मातन्नु निल्लिसि मौनवहिसि, काम संस्कारगळिन्द रहितवाद चित्तवन्नु इन्द्रियातीत परमात्मन स्वरूपदल्लि विलीनगॊळिसि नन्न प्राणगळन्नु तॊरॆदु बिडुवॆनु. इदक्कॆ अनुमतियन्नु अनुग्रहिसिरि. ॥6॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Give me permission; I shall observe perfect silence in contemplating Adhokshaja; having devoted to the Supreme Deity the heart that is rid of desires and other kindred tendencies, I (shall) lay down my life.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -715,6 +715,11 @@ Give me permission; I shall observe perfect silence in contemplating Adhokshaja;
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+(By thy grace) my nescience (nescience investing me as well as the effect of it) has been removed through firm insight into Gnana and Vignana, and by thee has been shown the highest nature of the Almighty Lord, the safest asylum.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -809,11 +814,6 @@ Give me permission; I shall observe perfect silence in contemplating Adhokshaja;
 तावु उपदेशिसिद ज्ञान मत्तु विज्ञानगळल्लि नॆलॆसिद्दरिन्द नन्न अज्ञानवॆल्लवू तॊलगि होयितु. अत्यन्त कल्याणमयवाद भगवन्तन पदवन्नु तावु ननगॆ तोरिसिकॊट्टिरुविरि. ॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-(By thy grace) my nescience (nescience investing me as well as the effect of it) has been removed through firm insight into Gnana and Vignana, and by thee has been shown the highest nature of the Almighty Lord, the safest asylum.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -828,6 +828,11 @@ Give me permission; I shall observe perfect silence in contemplating Adhokshaja;
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Suta said:— Thus addressed and worshipped by the king, and having taken leave of him, the son of Badarayana went away along with the ascetics.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -889,11 +894,6 @@ Give me permission; I shall observe perfect silence in contemplating Adhokshaja;
 सूतपुराणिकरु हेळुत्तारॆ — शौनकादि ऋषिगळिरा! हीगॆ अरिकॆमाडिकॊण्डु आ राजश्रेष्ठनु श्रीशुकमहामुनियन्नु प्रेमदिन्द पूजिसिदनु. अवरु राजनिन्द बीळ्कॊण्डु जॊतॆयल्लि बन्द त्यागी महात्मरु, सन्न्यासिगळॊन्दिगॆ अल्लिन्द हॊरटु होदरु. ॥8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Suta said:— Thus addressed and worshipped by the king, and having taken leave of him, the son of Badarayana went away along with the ascetics.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -903,6 +903,11 @@ Suta said:— Thus addressed and worshipped by the king, and having taken leave 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+By force of reason Parikshit fixed his mind firmly on the inner light (Pratyagatman) and contemplated the Supreme Being, remaining motionless like a dead tree (a wooden post).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -987,11 +992,6 @@ Suta said:— Thus addressed and worshipped by the king, and having taken leave 
 राजर्षि परीक्षितनू कूड तन्न अन्तरात्मनन्नु परमात्मनल्लि नॆलॆगॊळिसि ध्यानमग्ननादनु. प्राणवृत्तियन्नु निल्लिसि मरद दिम्मियन्तॆ निश्चेष्टनादनु. ॥9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-By force of reason Parikshit fixed his mind firmly on the inner light (Pratyagatman) and contemplated the Supreme Being, remaining motionless like a dead tree (a wooden post).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1001,6 +1001,11 @@ By force of reason Parikshit fixed his mind firmly on the inner light (Pratyagat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On the bank of the Ganga he sat down facing north on sacred grass of which the ends were turned towards the east, absorbed into Brahman, the great yogin rid of all attachment and free from all doubts.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1090,11 +1095,6 @@ _________________
 अवनु गङ्गानदिय तीरदल्लि पूर्वाग्रवाद दर्भॆगळ मेलॆ उत्तराभिमुखनागि कुळितुकॊण्डिद्दनु. सर्वसङ्गरहितनागि ऎल्ल संशयगळन्नु कळॆदुकॊण्डिद्द आ महायोगियु ब्रह्मस्वरूपदल्लि प्रतिष्ठितनागिबिट्टनु. ॥10॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On the bank of the Ganga he sat down facing north on sacred grass of which the ends were turned towards the east, absorbed into Brahman, the great yogin rid of all attachment and free from all doubts.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1104,6 +1104,11 @@ On the bank of the Ganga he sat down facing north on sacred grass of which the e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O sages, Takshaka sent by the indignant son of the brahmin, intent on killing the king, met on his way the brahmin Kasyapa.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1197,11 +1202,6 @@ On the bank of the Ganga he sat down facing north on sacred grass of which the e
 शौनकादि ऋषिगळिरा! क्रोधदिन्द शापकॊट्टिद्द मुनिकुमार शृङ्गियिन्द प्रेरितनाद तक्षकनु राजर्षि परीक्षितनन्नु कॊन्दुहाकुव उद्देशदिन्द आतन बळिगॆ बरुत्तिरुवाग दारियलि कश्यपनॆम्ब ब्राह्मणनन्नु नोडिदनु. ॥11॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O sages, Takshaka sent by the indignant son of the brahmin, intent on killing the king, met on his way the brahmin Kasyapa.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1211,6 +1211,11 @@ O sages, Takshaka sent by the indignant son of the brahmin, intent on killing th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With money he propitiated that Brahmin capable of curing all poison and sent him back; he himself capable of assuming any form went in the guise of a brahmin and bit the king.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1282,11 +1287,6 @@ Kaśyapa could counteract the poison of Takṣaka and demonstrated this power by
 आ ब्राह्मण नादरो सर्पविषवन्नु होगलाडिसुव चिकित्सॆयल्लि अत्यन्त निपुणनागिद्दनु. तक्षकनु अवनिगॆ तुम्बा हणवन्नु कॊट्टु आतनु राजन बळिगॆ बरदन्तॆ हिन्दिरुगिसिबिट्टनु. इष्टबन्द रूपवन्नु धरिसुव सामर्थ्यवुळ्ळ आ सर्पवु ब्राह्मणन वेषदल्लि अडगिकॊण्डु परीक्षिद्राजन बळिगॆ बन्दु कच्चिबिट्टितु. ॥12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With money he propitiated that Brahmin capable of curing all poison and sent him back; he himself capable of assuming any form went in the guise of a brahmin and bit the king.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1296,6 +1296,11 @@ With money he propitiated that Brahmin capable of curing all poison and sent him
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In a moment, all creatures looking on, the body of the saintly king absorbed in Brahman was reduced to ashes by the fire of snake-poison.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1375,11 +1380,6 @@ With money he propitiated that Brahmin capable of curing all poison and sent him
 राजर्षि परीक्षितनु तक्षकनु कच्चुव मॊदले परब्रह्मनल्लि स्थितनागिद्दनु. ईग तक्षकन विषाग्नियिन्द अवन शरीरवु ऎल्लरू नोडुत्तिरुवन्तॆ सुट्टु बूदियायितु. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-In a moment, all creatures looking on, the body of the saintly king absorbed in Brahman was reduced to ashes by the fire of snake-poison.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1389,6 +1389,11 @@ In a moment, all creatures looking on, the body of the saintly king absorbed in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Very very loud was the outcry on the earth, in the sky, in all directions (at the wonderful occurence); astounded at it were all the gods, Asuras and men.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1458,11 +1463,6 @@ In a moment, all creatures looking on, the body of the saintly king absorbed in 
 आग भूमि, आकाश मत्तु ऎल्ल दिक्कुगळल्लि गट्टियाद हाहाकारवु केळिबन्तु. देवतॆगळु, असुररु, मनुष्यरु मॊदलाद ऎल्लरू परीक्षितन ई परगतियन्नु नोडि विस्मितरादरु. ॥14॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Very very loud was the outcry on the earth, in the sky, in all directions (at the wonderful occurence); astounded at it were all the gods, Asuras and men.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1472,6 +1472,11 @@ Very very loud was the outcry on the earth, in the sky, in all directions (at th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The celestial drums were sounded, Gandharvas and Apsaras women sang, showers of flowers were sent down by the gods who applauded the occurence.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1525,11 +1530,6 @@ Although lamenting at first, all learned persons, including the demigods, soon r
 देव दुन्दुभिगळु तावागि मॊळगिदवु. गन्धर्वाप्सरॆयरु हाडतॊडगिदरु. देवतॆगळु साधु-साधु भले! भले! ऎन्दु हॊगळुत्ता पुष्पवृष्टियन्नु सुरिसिदरु. ॥15॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The celestial drums were sounded, Gandharvas and Apsaras women sang, showers of flowers were sent down by the gods who applauded the occurence.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1539,6 +1539,11 @@ The celestial drums were sounded, Gandharvas and Apsaras women sang, showers of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Janmejaya heard that his father was consumed by Takshaka; and, enraged at it, he offered the Nagas in the prescribed manner into the fire with the help of brahmin priests.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1625,11 +1630,6 @@ The celestial drums were sounded, Gandharvas and Apsaras women sang, showers of 
 तन्न तन्दॆयन्नु तक्षकनु कच्चिकॊन्दनॆम्बुदन्नु केळि परीक्षितपुत्रनाद जनमेजयनिगॆ मितिमीरिद कोपवुण्टायितु. अवनु ब्राह्मणरॊन्दिगॆ विधिपूर्वक सर्पगळन्नु अग्निकुण्डदल्लि हवन माडतॊडगिदनु. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Janmejaya heard that his father was consumed by Takshaka; and, enraged at it, he offered the Nagas in the prescribed manner into the fire with the help of brahmin priests.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1639,6 +1639,11 @@ Janmejaya heard that his father was consumed by Takshaka; and, enraged at it, he
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On seeing great serpents burnt in the raging fire of serpent-sacrifice and overcome with fear, Takshaka sought refuge with Indra.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1703,11 +1708,6 @@ Janmejaya heard that his father was consumed by Takshaka; and, enraged at it, he
 जनमेजयन सर्पयागद प्रज्वलित अग्नियल्लि दॊड्ड-दॊड्ड महासर्पगळु भस्मवागुवुदन्नु कण्ड तक्षकनु अत्यन्त भयगॊण्डु देवेन्द्रनल्लि शरणादनु. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On seeing great serpents burnt in the raging fire of serpent-sacrifice and overcome with fear, Takshaka sought refuge with Indra.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1717,6 +1717,11 @@ On seeing great serpents burnt in the raging fire of serpent-sacrifice and overc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The king, son of Parikshit, not seeing Takshaka there, asked the brahmins why that most wicked serpent Takshaka did not come and fall into the fire.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1782,11 +1787,6 @@ _________________
 बहळष्टु सर्पगळु भस्मवादरू तक्षकनु बारदिरुवुदन्नु नोडि जनमेजयराजनु - ‘ब्राह्मणश्रेष्ठरे! सर्पाधमनाद तक्षकनु इन्नू अग्नियल्लि बिद्दु एकॆ भस्मवागुत्तिल्ल?’ ऎन्दु केळिदनु. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The king, son of Parikshit, not seeing Takshaka there, asked the brahmins why that most wicked serpent Takshaka did not come and fall into the fire.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1796,6 +1796,11 @@ The king, son of Parikshit, not seeing Takshaka there, asked the brahmins why th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"O great king, Indra protects him as his refugee; being stopped by him that serpent does not fall into the fire", said the Brahmins.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1865,11 +1870,6 @@ The king, son of Parikshit, not seeing Takshaka there, asked the brahmins why th
 ब्राह्मणरॆन्दरु — राजेन्द्रने! तक्षकनु ईग इन्द्रनल्लि शरणागिद्दानॆ. आद्दरिन्द देवेन्द्रनु अवनन्नु रक्षिसुत्तिरुवनु. अवने तक्षकनन्नु तडॆदु हिडिदिरुवुदरिन्द अवनु बॆङ्कियल्लि बन्दु बीळुत्तिल्ल. ॥19॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"O great king, Indra protects him as his refugee; being stopped by him that serpent does not fall into the fire", said the Brahmins.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1879,6 +1879,11 @@ The king, son of Parikshit, not seeing Takshaka there, asked the brahmins why th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The highly intelligent son of Parikshit heard their answer thus given and said to the priests, "O Brahmins, why do you not invoke Takshaka along with Indra to fall into the fire?"
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1961,11 +1966,6 @@ _________________
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-The highly intelligent son of Parikshit heard their answer thus given and said to the priests, "O Brahmins, why do you not invoke Takshaka along with Indra to fall into the fire?"
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^४९]: पात्यताम् इति पाठान्तरम्।
@@ -1979,6 +1979,11 @@ The highly intelligent son of Parikshit heard their answer thus given and said t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thereupon the Brahmins (priests) invoked Takshaka along with Indra in the course of the sacrifice thus, "Takshaka, soon fall down here with Indra, the lord of Maruts (gods)"
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2084,11 +2089,6 @@ The highly intelligent son of Parikshit heard their answer thus given and said t
 जनमेजयन मातन्नु केळि ‘ऎलै तक्षकने! नीनु मरुद्गणर सहचरनाद इन्द्रनॊन्दिगॆ ई अग्नियल्लि बन्दु बीळुववनागु’ ऎन्दु ब्राह्मणरु आ यज्ञदल्लि इन्द्रनॊन्दिगॆ तक्षकनन्नु अग्निकुण्डक्कॆ आह्वानिसिदरु. ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thereupon the Brahmins (priests) invoked Takshaka along with Indra in the course of the sacrifice thus, "Takshaka, soon fall down here with Indra, the lord of Maruts (gods)"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2098,6 +2098,11 @@ Thereupon the Brahmins (priests) invoked Takshaka along with Indra in the course
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+By the force of such invocations uttered by Brahmin priests Indra was made to move from his seat along with his car; and Takshaka and he were in a state of perplexity.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2174,11 +2179,6 @@ Thereupon the Brahmins (priests) invoked Takshaka along with Indra in the course
 ब्राह्मणरु हीगॆ आकर्षणमन्त्रवन्नु पठिसिदाग देवेन्द्रनु तन्न स्थानदिन्द विचलितनादनु. तक्षकनॊन्दिगॆ विमानदल्लि कुळित इन्द्रनु गाबरिगॊण्डनु. अवन विमानवु तलॆकॆळगागि गिर-गिरनॆ सुत्ततॊडगितु. ॥22॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-By the force of such invocations uttered by Brahmin priests Indra was made to move from his seat along with his car; and Takshaka and he were in a state of perplexity.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2188,6 +2188,11 @@ By the force of such invocations uttered by Brahmin priests Indra was made to mo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+As Indra with Takshaka and his car was falling down through the sky, Brihaspati of Angiras race observed it and said to the king thus:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2272,11 +2277,6 @@ By the force of such invocations uttered by Brahmin priests Indra was made to mo
 आकाशदिन्द देवेन्द्रन विमानवु तक्षकनॊन्दिगॆ अग्निकुण्डक्कॆ बीळुत्तिरुवुदन्नु कण्डु अङ्गीरसर पुत्र बृहस्पतिगळु जनमेजय राजनल्लि हेळिदरु - ॥23॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-As Indra with Takshaka and his car was falling down through the sky, Brihaspati of Angiras race observed it and said to the king thus:
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2286,6 +2286,11 @@ As Indra with Takshaka and his car was falling down through the sky, Brihaspati 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O Lord of men, this king of serpents cannot (is not fit to be) be killed by thee; for he has drunk of nectar and he is free from old age and death.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2355,11 +2360,6 @@ As Indra with Takshaka and his car was falling down through the sky, Brihaspati 
 ऎलै राजने! सर्पराजनाद तक्षकनन्नु कॊन्दुहाकुवुदु निनगॆ योग्यवाद कॆलसवल्ल. इदु अमृत कुडिदिदॆ. अदक्कागि अदु अजरवू अमरवू आगिदॆ. ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O Lord of men, this king of serpents cannot (is not fit to be) be killed by thee; for he has drunk of nectar and he is free from old age and death.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2369,6 +2369,11 @@ O Lord of men, this king of serpents cannot (is not fit to be) be killed by thee
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Life and death of a creature, its attainment to its goal—all depend upon its own action; therefore, O king, there is no other who is the cause of happiness or misery.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2456,11 +2461,6 @@ Although King Parīkṣit apparently died by the bite of Takṣaka, it was Lord 
 राजेन्द्रने! जगत्तिन प्राणिगळु तम्म तम्म कर्मक्कनुसारवे जीवन, मरण हागू मरणोत्तर गतियन्नु पडॆयुत्तारॆ. कर्मवल्लदॆ बेरॆ यारू यारिगू सुख-दुःखगळन्नु कॊडलाररु. ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Life and death of a creature, its attainment to its goal—all depend upon its own action; therefore, O king, there is no other who is the cause of happiness or misery.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2470,6 +2470,11 @@ Life and death of a creature, its attainment to its goal—all depend upon its o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O king, when a creature meets death through the agency of serpents, thieves, fire, lightning, hunger, thirst, diseases and the like, it experiences only the fruit of that karma or action which has begun to bear its consequence.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2551,11 +2556,6 @@ According to Śrīla Viśvanātha Cakravartī Ṭhākura, King Parīkṣit obvio
 जनमेजयने! अनेक जनर सावु हावु, बॆङ्कि, सिडिलु मुन्तादवुगळिन्द हागू हसिवु-बायारिकॆगळिन्द, रोगादिनिमित्तवागि आगुत्ता इरुत्तदॆ. आदरॆ इदु हेळलिक्कागि मात्रवागिदॆ. निजवागियादरो ऎल्ल प्राणिगळु तम्म प्रारब्धकर्मवन्ने अनुभविसुत्तारॆ. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O king, when a creature meets death through the agency of serpents, thieves, fire, lightning, hunger, thirst, diseases and the like, it experiences only the fruit of that karma or action which has begun to bear its consequence.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2565,6 +2565,11 @@ O king, when a creature meets death through the agency of serpents, thieves, fir
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Therefore this sacrifice of punishment may, O king, be put a stop to; innocent serpents have been burnt: creatures indeed enjoy what is ordained according to past Karma.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2656,11 +2661,6 @@ Bṛhaspati here admits that although the snakes appeared to be innocent, by the
 राजने! नीनु बहळष्टु निरपराधि हावुगळन्नु सुट्टुबिट्टॆ. ई अभिचार यज्ञद फलवु केवल प्राणिगळ हिंसॆये आगिदॆ. अदक्कागि इदन्नु निल्लिसिबिडु. एकॆन्दरॆ, जगत्तिन समस्त प्राणिगळु तम्म-तम्म प्रारब्धकर्मगळन्ने भोगिसुत्ता इरुवरु. ॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Therefore this sacrifice of punishment may, O king, be put a stop to; innocent serpents have been burnt: creatures indeed enjoy what is ordained according to past Karma.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -2675,6 +2675,11 @@ Therefore this sacrifice of punishment may, O king, be put a stop to; innocent s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Suta said:—Thus advised the king respected the words of the great sage and said he would do so. Having stopped the Serpent sacrifice he duly worshipped Brihaspati.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2758,11 +2763,6 @@ Therefore this sacrifice of punishment may, O king, be put a stop to; innocent s
 सूतपुराणिकरु हेळुत्तारॆ — शौनकादि ऋषिगळे! महर्षि बृहस्पतिगळ मातन्नु सम्मानिसुत्ता जनमेजयनु ‘तम्म अप्पणॆयन्नु शिरसावहिसुवॆनु’ ऎन्दु हेळि सर्पयागवन्नु निल्लिसिबिट्टनु हागू देवगुरु बृहस्पत्याचार्यरन्नु विध्युक्तवागि पूजिसिदनु. ॥28॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Suta said:—Thus advised the king respected the words of the great sage and said he would do so. Having stopped the Serpent sacrifice he duly worshipped Brihaspati.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2772,6 +2772,11 @@ Suta said:—Thus advised the king respected the words of the great sage and sai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+This is indeed the great unknowable power of Vishnu of incomprehensible nature; and under this insuperable Maya, beings who are amsas of Vishnu do wrong to beings, under the force of anger and other passions.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2861,11 +2866,6 @@ The illusory energy of Lord Viṣṇu is so powerful that even the illustrious s
 ऋषिगळे! (यावुदरिन्द विद्वान् ब्राह्मणनिगॆ क्रोध बन्तो, राजनिगॆ शपिसिदनो, मृत्यु सम्भविसितो, जनमेजयनिगॆ सिट्टु बन्दु सर्पयाग माडि सर्पगळु कॊल्लल्पट्टवो) इदॆल्लवू आ भगवन्तन विष्णुमायॆये आगिदॆ. इदु अनिर्वच नीयवाद्दरिन्द भगवन्तन स्वरूपभूतनाद जीवनु क्रोधादिगुण वृत्तिगळिन्द शरीरदल्लि मोहितनागि होगुत्तानॆ. ऒब्बरु मत्तॊब्बरिगॆ दुःखवन्नु कॊडुत्ता, अनुभविसुत्ता इरुत्तारॆ. तम्म स्वप्रयत्नदिन्द इवन्नु निवृत्तगॊळिसलारनु. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-This is indeed the great unknowable power of Vishnu of incomprehensible nature; and under this insuperable Maya, beings who are amsas of Vishnu do wrong to beings, under the force of anger and other passions.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2877,6 +2877,11 @@ This is indeed the great unknowable power of Vishnu of incomprehensible nature; 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 30–31)</summary>
+
+That in relation to which Maya, existing in imagination as ‘this man is full of hypocrisy’, is not found to fearlessly exist in the frequent discourse on Atman of those who have investigated into the nature of Atman (but is shown to exist somehow like one in great fear without producing any effect on it); that in relation to which various disputations depending upon Maya do not exist and even the mind capable of various thoughts is inoperative—that in relation to which does not exist Jiva constituted of Ahankara, beset with the three, viz., (1) action, (2) instruments of motion and (3) the final good (fruit) to be secured by both (action and instruments); that in relation to which are absent the interrupting and the interrupted—*that* is the true nature of Atman; and the contemplatist should get himself rid of the waves of Ahankara and other mental aberrations and make himself happy.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3008,11 +3013,6 @@ tasmai namo ’nanta-guṇāya bhūmne*
 (भगवान् विष्णुविन स्वरूपवन्नु निश्चयिसिकॊण्डु अवन भजनॆ माडुवुदरिन्दले मायॆयिन्द निवृत्ति यागुत्तदॆ. अदक्कागि अदर स्वरूपद निरूपणॆयन्नु केळु -) ‘ई मायॆयु कपटवुळ्ळद्दु, दम्भाचारवुळ्ळद्दु.’ आत्मज्ञरु आत्मचर्चॆमाडलु तॊडगिदाग अदु भयगॊण्डन्तॆ मोहादिगळन्नु उण्टु माडुवुदिल्ल. आदरॆ सांसारिक जनरिगॆ ई मायॆयु तुम्बा तॊन्दरॆ उण्टुमाडुत्तदॆ. मायॆय विषयदल्लि मतभेदविद्दरू माया पति परमात्मनल्लि मतभेदगळिल्ल. मायॆयु परमात्मन मुन्दॆ हॆदरिकॊण्डे इरुत्तदॆ. आ भगवन्तनल्लि सङ्कल्प - विकल्पगळन्नु उण्टु माडुव मनस्सु इरुवुदिल्ल. ॥30॥
 </details>
 </details>
-
-<details><summary>Subba Rau (vv. 30–31)</summary>
-
-That in relation to which Maya, existing in imagination as ‘this man is full of hypocrisy’, is not found to fearlessly exist in the frequent discourse on Atman of those who have investigated into the nature of Atman (but is shown to exist somehow like one in great fear without producing any effect on it); that in relation to which various disputations depending upon Maya do not exist and even the mind capable of various thoughts is inoperative—that in relation to which does not exist Jiva constituted of Ahankara, beset with the three, viz., (1) action, (2) instruments of motion and (3) the final good (fruit) to be secured by both (action and instruments); that in relation to which are absent the interrupting and the interrupted—*that* is the true nature of Atman; and the contemplatist should get himself rid of the waves of Ahankara and other mental aberrations and make himself happy.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3127,6 +3127,11 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+“That supreme nature is the description of Vishnu”,—say they who have no attachment to, and are therefore seeking to cast off, everything other than Atman, which after examining its true nature they reject; for they are rid of Ahankara in respect of the body and other things and they have by means of contemplation and other endeavours embraced *it* and by force of concentration have realised Atman as the supreme Truth.
+</details>
+
 <details><summary>मूलम्</summary>
 
 परं पदं वैष्णवमामनन्ति तद्  
@@ -3227,11 +3232,6 @@ The words *yan neti netīty atad-utsisṛkṣavaḥ* indicate the process of neg
 मुमुक्षुवू, विचारशीलनू आद पुरुषनु परमपदवल्लदॆ इतर वस्तुगळन्नु परित्यजिसि, ‘नेति-नेति’य मूलक अवुगळन्नु निषेधमाडि, यावुदर ऎन्दिगू निषेधवागुवुदिल्लवो, त्यजिसलागुवुदिल्लवो आ भगवान् विष्णुविन परमपदवन्नु पडॆदुकॊळ्ळुवनु. ई मातु ऎल्ल महात्मरु हागू श्रुतिगळु ऒम्मतवागि स्वीकरिसिद्दारॆ. तन्न चित्तवन्नु एकाग्रगॊळिसुववरु अन्तःकरणद अशुद्धिगळन्नु, अनात्मभावगळन्नु ऎन्दॆन्दिगू इल्लवागिसिकॊण्डु अनन्य भक्तिभावदिन्द कूडिद हृदयदिन्द आ परमपदवन्नु आलिङ्गिसिकॊळ्ळुवरु हागू अदरल्ले ऒन्दागि होगुवरु. ॥32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“That supreme nature is the description of Vishnu”,—say they who have no attachment to, and are therefore seeking to cast off, everything other than Atman, which after examining its true nature they reject; for they are rid of Ahankara in respect of the body and other things and they have by means of contemplation and other endeavours embraced *it* and by force of concentration have realised Atman as the supreme Truth.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3241,6 +3241,11 @@ The words *yan neti netīty atad-utsisṛkṣavaḥ* indicate the process of neg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+They indeed grasp this (aforesaid) supreme nature of Vishnu, who are not touched by the evil notion of ‘I and mine’ with reference to the body and the house.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3339,11 +3344,6 @@ The words *yan neti netīty atad-utsisṛkṣavaḥ* indicate the process of neg
 विष्णुभगवन्तन इदे वास्तविक स्वरूपवागिदॆ. इदे अवन परमपदवागिदॆ. यार अन्तःकरणदल्लि शरीरद कुरितु अहम्भावविल्लवो, अदर सम्बन्धवाद गृहादि पदार्थगळल्लि ममतॆयिल्लवो अवरिगॆ इदर प्राप्तियागुत्तदॆ. निजवागि जगत्तिन वस्तुगळल्लि नानु नन्नदु इदे दॊड्ड तप्पु आगिदॆ. ॥33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-They indeed grasp this (aforesaid) supreme nature of Vishnu, who are not touched by the evil notion of ‘I and mine’ with reference to the body and the house.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3353,6 +3353,11 @@ They indeed grasp this (aforesaid) supreme nature of Vishnu, who are not touched
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+One should be indifferent to hypercritical disputations, should not disregard any body; and for the sake of this body enmity should not be cherished towards any one.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3481,11 +3486,6 @@ _________________
 शौनकादिगळे! ई परमपदद बयकॆ इरुववरु इतरर कटुवचनगळन्नु सहिसिकॊळ्ळबेकु. बेरॆ यार अपमानवन्नु माडबारदु. ई क्षण भङ्गुरवाद शरीरदल्लि अहन्तॆ-ममतॆयिन्दागि यावुदे प्राणियल्लि वैरभावविरिसबारदु. ॥34॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-One should be indifferent to hypercritical disputations, should not disregard any body; and for the sake of this body enmity should not be cherished towards any one.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3495,6 +3495,11 @@ One should be indifferent to hypercritical disputations, should not disregard an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Salutation to that glorious Krishna - Dvaipayana Vyasa, by the virtue of contemplating whose lotus-like feet I studied this Samhita (the whole of this Purana).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3540,11 +3545,6 @@ One should be indifferent to hypercritical disputations, should not disregard an
 अनन्त ज्ञानसम्पन्ननाद भगवान् श्रीकृष्णन चरण कमलगळ ध्यानदिन्दले नानु ई श्रीमद्भागवत महापुराणवन्नु अध्ययन माडिदॆ. नानीग अवनिगॆ नमस्कारमाडि ई पुराणवन्नु मुगिसुत्तेनॆ. ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Salutation to that glorious Krishna - Dvaipayana Vyasa, by the virtue of contemplating whose lotus-like feet I studied this Samhita (the whole of this Purana).
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -3559,6 +3559,11 @@ Salutation to that glorious Krishna - Dvaipayana Vyasa, by the virtue of contemp
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Saunaka said:— Into how many branches were the Vedas divided by Paila and other Vedic teachers of high glory, the disciples of Sri Vyasa? O gentle one, be pleased to tell us of this.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3646,11 +3651,6 @@ _________________
 शौनकरु केळिदरु — साधुशिरोमणिगळाद सूतरे! वेदव्यासर शिष्यराद पैलरे मुन्ताद महर्षिगळु दॊड्ड महात्मरू वेदगळ आचार्यरू आगिद्दरु. अवरु ऎष्टु प्रकारदिन्द वेदगळन्नु विभजिसिदरु? इदन्नु दयमाडि नमगॆ हेळिरि. ॥36॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Saunaka said:— Into how many branches were the Vedas divided by Paila and other Vedic teachers of high glory, the disciples of Sri Vyasa? O gentle one, be pleased to tell us of this.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -3665,6 +3665,11 @@ Saunaka said:— Into how many branches were the Vedas divided by Paila and othe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Suta said:— O sage, a certain sound rose from the space in the heart of Brahman, the Highest, when he was in a mood of contemplation. The same sound is even now perceived when the sense of hearing is shut (when the ears are closed by the hand).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3759,11 +3764,6 @@ Because *Śrīmad-Bhāgavatam* is the supreme Vedic literature, the sages headed
 सूतपुराणिकरु हेळिदरु — महर्षिगळे! परमेष्ठि ब्रह्मदेवरु हिन्दिन सृष्टिय ज्ञानवन्नु सम्पादिसलिक्कागि एकाग्रचित्तरादाग अवर हृदयाकाशदिन्द कण्ठ, तालु मुन्ताद स्थानगळ सङ्घर्ष दिन्दरहितवाद ऒन्दु अत्यन्त विलक्षणवाद अनाहतनादवु प्रकटगॊण्डितु. जीवियु तन्न मनो वृत्तिगळन्नु तडॆदुकॊण्डाग आ अनाहतनादवन्नु अनुभविसुत्तानॆ. ॥37॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Suta said:— O sage, a certain sound rose from the space in the heart of Brahman, the Highest, when he was in a mood of contemplation. The same sound is even now perceived when the sense of hearing is shut (when the ears are closed by the hand).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3773,6 +3773,11 @@ Suta said:— O sage, a certain sound rose from the space in the heart of Brahma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+By contemplating that sound yogins do, O sage, rid their mind of all its impurity in the form of substance, activity and the correlatives and thereby attain to that state from which they do not return to Samsara. [The substance is Adhibhuta, i.e. the great material principle; activity is Adhyatma i. e. what relates to the body; correlated are the Adhidaiva, i.e. presiding deities].
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3870,11 +3875,6 @@ Suta said:— O sage, a certain sound rose from the space in the heart of Brahma
 शौनकरे! महा-महा योगिगळु अदे अनाहतवन्नु उपासिसुत्तारॆ. अदर प्रभावदिन्द अन्तःकरणद द्रव्य (अधिभूत), क्रियॆ (अध्यात्म) मत्तु कारक (अधिदैव) रूपवाद मलवन्नु नाशपडिसिकॊण्डु अवरु जन्म-मृत्यु रूपवाद संसारचक्रविल्लद परमगतिरूपवाद मोक्षवन्नु पडॆदुकॊळ्ळुवरु. ॥38॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-By contemplating that sound yogins do, O sage, rid their mind of all its impurity in the form of substance, activity and the correlatives and thereby attain to that state from which they do not return to Samsara. [The substance is Adhibhuta, i.e. the great material principle; activity is Adhyatma i. e. what relates to the body; correlated are the Adhidaiva, i.e. presiding deities].
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3884,6 +3884,11 @@ By contemplating that sound yogins do, O sage, rid their mind of all its impurit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then arose from Avyakta the sacred syllable of three letters shining by itself and it has become the special mark of the Perfect Being, Paramatman.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3976,11 +3981,6 @@ _________________
 अदे अनाहतनाददिन्द ‘अ’कार, ‘उ’कार मत्तु ‘म’कार रूपवाद मूरु मात्रॆगळिन्द कूडिद ॐकारवु प्रकटवायितु. ई ॐकारद शक्तियिन्दले प्रकृतियु अव्यक्तदिन्द व्यक्तरूपदल्लि परिणितवागुत्तदॆ. ॐकारवु स्वयं अव्यक्तवू, अनादियू आगिदॆ. परमात्म स्वरूपविरुवुदरिन्द स्वयम्प्रकाशवू आगिदॆ. याव परमवस्तुवन्नु भगवन्त, ब्रह्म अथवा परमात्मनॆन्दे हेळलागुत्तदो अवन स्वरूपद बोधवू ॐकारद मूलकवे आगुवुदु. ॥39॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then arose from Avyakta the sacred syllable of three letters shining by itself and it has become the special mark of the Perfect Being, Paramatman.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3990,6 +3990,11 @@ Then arose from Avyakta the sacred syllable of three letters shining by itself a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He is Paramatman who hears this sound even when the sense of hearing is closed against external objects and his conscious nature remains the same even when all the senses are suspended and by that sacred syllable is produced the great speech (Vedas), and it is evolved into an audible thing in the space of Atman's heart,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4091,11 +4096,6 @@ The senses of a sleeping person do not function until he has awakened. Therefore
 श्रवणेन्द्रीय शक्तियु लुप्तवादागलू ई ॐकारवन्नु - समस्त अर्थगळन्नु प्रकाशितगॊळिसुव स्फोट तत्त्ववन्नु यारु केळुवनो मत्तु सुषुप्ति हागू समाधि अवस्थॆयल्लि ऎल्लदर अभाववन्नु तिळियुवनो अदे परमात्मन विशुद्ध स्वरूपवागिदॆ. आ ॐकारवे परमात्मनिन्द हृदयाकाशदल्लि प्रकटवागि वेदरूपवाद वाणियन्नु प्रकटगॊळिसुत्तदॆ. ॥40॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He is Paramatman who hears this sound even when the sense of hearing is closed against external objects and his conscious nature remains the same even when all the senses are suspended and by that sacred syllable is produced the great speech (Vedas), and it is evolved into an audible thing in the space of Atman's heart,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4105,6 +4105,11 @@ He is Paramatman who hears this sound even when the sense of hearing is closed a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The sacred syllable comprehensively describes the Perfect Being, i.e. Paramatman to whom it is essentially related; it is the eternal seed from which all the Vedas, Mantras and Upanishads have evolved.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4153,11 +4158,6 @@ He is Paramatman who hears this sound even when the sense of hearing is closed a
 ॐकारवु तन्न आश्रयनाद परमात्म परब्रह्मन साक्षात् वाचकवागिदॆ. ॐकारवे समस्त मन्त्र, उपनिषत् मत्तु वेदगळ सनातन बीजवागिदॆ. ॥41॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The sacred syllable comprehensively describes the Perfect Being, i.e. Paramatman to whom it is essentially related; it is the eternal seed from which all the Vedas, Mantras and Upanishads have evolved.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4167,6 +4167,11 @@ The sacred syllable comprehensively describes the Perfect Being, i.e. Paramatman
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O best of Bhrigu race, three indeed are the letters that are comprised in it, A and others. Quality (Satva, Rajas and Tamas) names (Rig, Yajus and Sama) and substance (the three worlds known as Bhur, Bhuva, Svah), wakeful and other states are conveyed by them.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4264,11 +4269,6 @@ _________________
 शौनकरे! ॐकारदल्लि ‘अ’ ‘उ’ ‘म’ ऎम्ब मूरु वर्णगळिवॆ. इदे मूरु वर्णगळु सत्त्व, रज, तम ऎम्ब त्रिगुणगळु, ऋक्, यजुः, साम ऎम्ब मूरु हॆसरुगळु, भूः भुवः, स्वः ई मूरु अर्थगळु, जाग्रत्, स्वप्न, सुषुप्ति ऎम्ब मूरु वृत्तिगळु ई मूरु मूरु सङ्ख्यॆयुळ्ळ भावगळन्नु धरिसुत्तदॆ. ॥42॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O best of Bhrigu race, three indeed are the letters that are comprised in it, A and others. Quality (Satva, Rajas and Tamas) names (Rig, Yajus and Sama) and substance (the three worlds known as Bhur, Bhuva, Svah), wakeful and other states are conveyed by them.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4278,6 +4278,11 @@ O best of Bhrigu race, three indeed are the letters that are comprised in it, A 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Out of those letters the worshipful Lotus-born Brahma created the Alphabet which comprises semi-vowels, aspirants, vowels, mutes, short and long letters.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4377,11 +4382,6 @@ O best of Bhrigu race, three indeed are the letters that are comprised in it, A 
 अनन्तर भगवान् ब्रह्मदेवरु ॐकारदिन्दले अन्तस्थ (य, र, ल, व) ऊष्म (श, ष, स, ह) स्वर (अ दिन्द औ वरॆगॆ), स्पर्श (क दिन्द म वरॆगॆ) मत्तु ह्रस्व-दीर्घ मुन्ताद लक्षणगळुळ्ळ वर्णमालॆयन्नु रचिसिदरु. ॥43॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Out of those letters the worshipful Lotus-born Brahma created the Alphabet which comprises semi-vowels, aspirants, vowels, mutes, short and long letters.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4391,6 +4391,11 @@ Out of those letters the worshipful Lotus-born Brahma created the Alphabet which
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With this alphabet Brahma gave expression to the four Vedas, through his four faces together with Vyahritis and the sacred syllable for the purpose of being used in sacrificial observances.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4442,11 +4447,6 @@ _________________
 तेनैवाक्षरसमुदायेन विभुर्ब्रह्मा चतुर्भिर्वदनैश्चातुर्होत्रविवक्षया चत्वारो होत्रोपलक्षिता ऋत्विजश्चतुर्होतारस्तैरनुष्ठेय होत्राध्वर्यवादिक कर्म चातुर्होत्र तद्विवक्षया सव्याहृतिकान्सोङ्काराश्च चतुरो वेदान् असृजदिति पूर्वेणान्वयः॥४४॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With this alphabet Brahma gave expression to the four Vedas, through his four faces together with Vyahritis and the sacred syllable for the purpose of being used in sacrificial observances.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4456,6 +4456,11 @@ With this alphabet Brahma gave expression to the four Vedas, through his four fa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He taught them to his sons and made them well-versed in the utterance of the Vedas and they became teachers of righteousness, and taught the same in turn to their sons.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4540,11 +4545,6 @@ With this alphabet Brahma gave expression to the four Vedas, through his four fa
 अदे वर्णमालॆय मूलक तन्न नाल्कु मुखगळिन्द होता, अध्वर्यु, उद्गातृ, ब्रह्मा ऎम्ब नाल्कु मन्दि ऋत्विजर कर्मगळन्नु तिळिसुवुदक्कागि ॐकार मत्तु व्याहृतिगळॊन्दिगॆ ऋग्वेद, यजुर्वेद, सामवेद, अथर्ववेद - ई नाल्कु वेदगळन्नु प्रकटिसिदरु. तन्न पुत्रराद महर्षि मरीचिये मॊदलादवरु वेदाध्ययनदल्लि कुशलरॆन्दु तिळिदु अवरिगॆ वेदगळन्नु उपदेशिसिदरु. अवरॆल्लरू धर्मवन्नु उपदेश माडुवुदरल्लि निपुणरादाग अवरु तम्म पुत्ररिगॆ वेदगळन्नु अध्ययन माडिसिदरु. ॥44-45॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He taught them to his sons and made them well-versed in the utterance of the Vedas and they became teachers of righteousness, and taught the same in turn to their sons.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4554,6 +4554,11 @@ He taught them to his sons and made them well-versed in the utterance of the Ved
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+And those Vedas came to be regularly handed down by their disciples of strict discipline and vows; therefore in all the four Ages they were distinctly studied and at the commencement of Dwapara age they were rearranged by the great sages.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4641,11 +4646,6 @@ He taught them to his sons and made them well-versed in the utterance of the Ved
 अनन्तर अवरे नैष्ठिक ब्रह्मचारिगळाद तम्म शिष्य-प्रशिष्यर मूलक नाल्कु युगगळल्लियू सम्प्रदाय परम्परॆयिन्द वेदगळु रक्षिसल्पट्टवु. द्वापर युगद अन्त्यदल्लि महर्षिगळु ई वेदगळन्नु विभागमाडिदरु. ॥46॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-And those Vedas came to be regularly handed down by their disciples of strict discipline and vows; therefore in all the four Ages they were distinctly studied and at the commencement of Dwapara age they were rearranged by the great sages.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4655,6 +4655,11 @@ And those Vedas came to be regularly handed down by their disciples of strict di
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Directed by Achyuta present in their heart, those Brahmin sages divided the Vedas into very many branches, seeing that men have only a short life to live, very little energy, and are endowed with poor intellect under the force of time.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4734,11 +4739,6 @@ And those Vedas came to be regularly handed down by their disciples of strict di
 कालद प्रभावदिन्द जनर आयुस्सु, शक्ति, बुद्धि क्षीणिसिरुवुदन्नु नोडिद ब्रहर्षिगळु हृदयदल्लि बॆळगुत्तिद्द परमात्मन प्रेरणॆयिन्द वेदगळन्नु अनेक विभाग माडिदरु.॥47॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Directed by Achyuta present in their heart, those Brahmin sages divided the Vedas into very many branches, seeing that men have only a short life to live, very little energy, and are endowed with poor intellect under the force of time.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4748,6 +4748,11 @@ Directed by Achyuta present in their heart, those Brahmin sages divided the Veda
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+During this Manvantara also, O sage, the Almighty Protector of the world was prayed to by Brahma and other protectors of the world for protecting righteousness on the earth.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4804,11 +4809,6 @@ _________________
 एव सामान्यतो वेदविभागक्रममुक्त्वा वैवस्वतमन्वन्तरे तद्विशेषतो निरूपयितुमाह—अस्मिन्नपीति॥४८॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-During this Manvantara also, O sage, the Almighty Protector of the world was prayed to by Brahma and other protectors of the world for protecting righteousness on the earth.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4818,6 +4818,11 @@ During this Manvantara also, O sage, the Almighty Protector of the world was pra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Almighty Lord revealed Himself exhibiting but a ray of His ray as the son of Satyavati and Parasara, O fortunate one, and He divided the Veda into four great branches.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4887,11 +4892,6 @@ During this Manvantara also, O sage, the Almighty Protector of the world was pra
 महानुभावराद शौनकरे! ई वैवस्वत मन्वन्तरदल्लियू ब्रह्मरुद्रादि लोकपालकर प्रार्थनॆयन्तॆ विश्वकर्तनाद भगवन्तनु धर्म रक्षणॆगागि पराशर महर्षियिन्द सत्यवति देविय गर्भदिन्द तन्न अंशांश कलारूपदिन्द कृष्णद्वैपायनर रूपदल्लि अवतरिसि ई युगदल्लि वेदगळन्नु नाल्कु विभागगळन्नागि माडिदरु. ॥48-49॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Almighty Lord revealed Himself exhibiting but a ray of His ray as the son of Satyavati and Parasara, O fortunate one, and He divided the Veda into four great branches.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4901,6 +4901,11 @@ The Almighty Lord revealed Himself exhibiting but a ray of His ray as the son of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+As precious stones may be assorted into heaps of the same kind, He classified the sections of the Vedas as Rig, Atharva, Yajus and Saman and formed four Samhitas or collections of mantras.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4977,11 +4982,6 @@ When Lord Brahmā first spoke the four *Vedas* with his four mouths, the *mantra
 चातुर्विध्यमेवाह—ऋगिति। ऋगादिमन्त्राणा राशीन् वर्गशस्तत्तत्प्रकरणभेदैरुद्धृत्य तैर्मन्त्रैश्वतस्रऋगादिसहिताश्चक्रे। उद्धारे दृष्टान्तमाह—मणिगणा इवेति। यथानेकविधमणिराशेर्मणिगणाः पद्मरागादयो विविच्योद्धियन्ते तद्वदित्यर्थः॥५०॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-As precious stones may be assorted into heaps of the same kind, He classified the sections of the Vedas as Rig, Atharva, Yajus and Saman and formed four Samhitas or collections of mantras.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4991,6 +4991,11 @@ As precious stones may be assorted into heaps of the same kind, He classified th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Almighty Lord of vast wisdom called His four disciples and to each of them gave one of the Samhitas, O sage.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5065,11 +5070,6 @@ As precious stones may be assorted into heaps of the same kind, He classified th
 मणिगळ समूहदिन्द बेरॆ-बेरॆ जातिय मणिगळन्नु विङ्गडिसुवन्तॆये महामतिगळाद भगवान् वेदव्यासरु मन्त्र समुदाय वन्नु बेरॆ-बेरॆ प्रकरणगळिगनु सारवागि मन्त्रगळन्नु सङ्ग्रहिसि अवुगळिन्द ऋक्, यजुः, साम, अथर्वगळॆम्ब नाल्कु संहितॆगळन्नु रचिसिदरु हागू तन्न नाल्कु शिष्यरन्नु करॆदु प्रतियॊब्बनिगॆ ऒन्दॊन्दु संहितॆयन्नु उपदेशिसिदरु. ॥50-51॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Almighty Lord of vast wisdom called His four disciples and to each of them gave one of the Samhitas, O sage.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5079,6 +5079,11 @@ The Almighty Lord of vast wisdom called His four disciples and to each of them g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He gave the first collection of the Rigveda to sage Paila; and to Vaisampayana the collection of Yajurveda which is also called Nigada or Prose.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5132,11 +5137,6 @@ _________________
 ऋक्समुदायरूपत्वाद्बह्वृचाख्याम्। नितरा प्रश्लेषेण गद्यमानत्वान्निगदाख्याम्॥५२॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He gave the first collection of the Rigveda to sage Paila; and to Vaisampayana the collection of Yajurveda which is also called Nigada or Prose.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5146,6 +5146,11 @@ He gave the first collection of the Rigveda to sage Paila; and to Vaisampayana t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He taught Sama Samhita to Jaimini as also the collection called Chandoga; and the Atharva Samhita, also called Angiras Samhita, to Sumantu his own pupil.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5212,11 +5217,6 @@ He gave the first collection of the Rigveda to sage Paila; and to Vaisampayana t
 अवरु ‘बह्वच’वॆम्ब ऋग्वेद संहितॆयन्नु पैलनिगू, ‘निगद’ ऎम्ब ऎरडनॆय यजुः संहितॆयन्नु वैशम्पायननिगू, सामश्रुतिगळ ‘छन्दोग’ संहितॆयन्नु जैमिनिगू, ‘अर्थर्वाङ्गिरस’ संहितॆयन्नु सुमन्तुविगू अध्ययन माडिसिदरु. ॥52-53॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He taught Sama Samhita to Jaimini as also the collection called Chandoga; and the Atharva Samhita, also called Angiras Samhita, to Sumantu his own pupil.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5226,6 +5226,11 @@ He taught Sama Samhita to Jaimini as also the collection called Chandoga; and th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 54–56)</summary>
+
+Sage Paila (divided his Samhita collection into two branches and) taught them to Indra Pramiti and Bashkala, the latter disciple divided the Samhita taught to him into four branches and O Bhargava, taught them respectively to Bodhya, Yagnavalkya, Parasara and Agnimitra; so also Indra Pramiti possessed of self-control taught his portion to the sage Kavi of the Manduka family, the disciple of the last was Devamitra who taught it to Saubhari and others.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5291,11 +5296,6 @@ According to Śrīla Śrīdhara Svāmī, Māṇḍūkeya was the son of Indrapra
 
 तत्रऋग्वेदशाखाविभागमाह— पैल इति। पैलो मुनिःस्वा सहिता द्वेधा विभज्य इन्द्रप्रमितये बाष्कलाय च ऊचे॥५४॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 54–56)</summary>
-
-Sage Paila (divided his Samhita collection into two branches and) taught them to Indra Pramiti and Bashkala, the latter disciple divided the Samhita taught to him into four branches and O Bhargava, taught them respectively to Bodhya, Yagnavalkya, Parasara and Agnimitra; so also Indra Pramiti possessed of self-control taught his portion to the sage Kavi of the Manduka family, the disciple of the last was Devamitra who taught it to Saubhari and others.
 </details>
 </details>
 
@@ -5420,6 +5420,11 @@ Sage Paila (divided his Samhita collection into two branches and) taught them to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Sakalya, son of Mandukeya, divided his Samhita into five branches and entrusted them to Vatsya, Udgala, Saleeya, Ghokalya and Sisira.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत्सुतः शाकल्यः स्वां संहितां पञ्चधा [^m10]व्यभजत्[^m10]।  
@@ -5491,11 +5496,6 @@ Sage Paila (divided his Samhita collection into two branches and) taught them to
 माण्डूकेयन पुत्रनाद शाकल्यनु तन्न संहितॆयन्नु ऐदु विभागमाडि अदन्नु वात्स्य, मुद्गल, शालीय, गोखल्य मत्तु शिशिर ऎम्ब शिष्यरिगॆ हेळिकॊट्टनु. ॥57॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sakalya, son of Mandukeya, divided his Samhita into five branches and entrusted them to Vatsya, Udgala, Saleeya, Ghokalya and Sisira.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5505,6 +5505,11 @@ Sakalya, son of Mandukeya, divided his Samhita into five branches and entrusted 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sakalya's disciple, sage Jatukarnya, taught his portion together with its Nirukta to Balaka, Paija, Vaitala and Viraja.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5584,11 +5589,6 @@ Sakalya, son of Mandukeya, divided his Samhita into five branches and entrusted 
 शाकल्यन इन्नोर्व शिष्यनाद जातूकर्ण्य ऎम्ब मुनियु तन्न संहितॆयन्नु मूरु विभागमाडि अदर सम्बन्धी निरुक्तदॊन्दिगॆ तन्न शिष्यराद बलाक, पैज, वैताल मत्तु विरज ऎम्बुवरिगॆ हेळिकॊट्टनु. ॥58॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sakalya's disciple, sage Jatukarnya, taught his portion together with its Nirukta to Balaka, Paija, Vaitala and Viraja.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5598,6 +5598,11 @@ Sakalya's disciple, sage Jatukarnya, taught his portion together with its Nirukt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Bashkala's son made a collection from the different branches and called it Valakhilya Samhita; and that was learnt and preserved by Balayani, Bhajya and Kasara.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5692,11 +5697,6 @@ According to Śrīla Śrīdhara Svāmī, Vālāyani, Bhajya and Kāśāra belong
 बाष्कलन पुत्रनाद बाष्ककलियु ऎल्ल शाखॆगळिन्द ऒन्दु ‘वालखिल्य’ ऎम्ब शाखॆयन्नु रचिसिदरु. अदन्नु बालायनि, भज्य हागू कासारनु अध्ययन माडिदरु. ॥59॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Bashkala's son made a collection from the different branches and called it Valakhilya Samhita; and that was learnt and preserved by Balayani, Bhajya and Kasara.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5706,6 +5706,11 @@ Bashkala's son made a collection from the different branches and called it Valak
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+These indeed are the several branches of the Rigveda followers and they are preserved and maintained by these several Brahmin sages; he who listens to this classification of the Vedas becomes cleansed of all sin.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5785,11 +5790,6 @@ _________________
 ई महर्षिगळ पूर्वोक्त सम्प्रदायदन्तॆ ऋग्वेद सम्बन्धि बह्वच शाखॆयन्नु धरिसिकॊण्डरु. ई वेदगळ विभाजनद इतिहासवन्नु श्रवणिसुव मनुष्यनु समस्त पापगळिन्द बिडुगडॆ हॊन्दुवनु. ॥60॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-These indeed are the several branches of the Rigveda followers and they are preserved and maintained by these several Brahmin sages; he who listens to this classification of the Vedas becomes cleansed of all sin.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5799,6 +5799,11 @@ These indeed are the several branches of the Rigveda followers and they are pres
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+As is well known, the disciples of Vaisampayana were Charakadhvaryavas; they were called Charakas, because they observed a vow (penance) which their preceptor had to observe and which was in expiation of the sin of Brahmahatya.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5883,11 +5888,6 @@ These indeed are the several branches of the Rigveda followers and they are pres
 शौनकरे! वैशम्पायनरिगॆ चरकाध्वर्यु ऎम्ब कॆलवु शिष्यरिद्दरु. इवरु तम्म गुरुगळ ब्रह्महत्या जनित पापद प्रायश्चित्तक्कागि ऒन्दु व्रतानुष्ठान माडिदरु. अदरिन्द अवरिगॆ चरकाध्वर्यु ऎम्ब नामधेयवायितु. ॥61॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-As is well known, the disciples of Vaisampayana were Charakadhvaryavas; they were called Charakas, because they observed a vow (penance) which their preceptor had to observe and which was in expiation of the sin of Brahmahatya.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5897,6 +5897,11 @@ As is well known, the disciples of Vaisampayana were Charakadhvaryavas; they wer
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+And his disciple Yagnavalkya says (said), "O worshipful one, of what account is it that these poor spirits observe the vow; I shall observe it in the manner in which nobody else can."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5981,11 +5986,6 @@ As is well known, the disciples of Vaisampayana were Charakadhvaryavas; they wer
 वैशम्पायनर ओर्व शिष्यनाद याज्ञवल्क्यमुनिगळु तम्म गुरुगळिगॆ हेळिदरु - भगवान् आचार्यरे! ई चरकाध्वर्यु ब्राह्मणरु अल्पशक्तियुळ्ळवरु. इवर व्रतपालनॆयिन्द लाभवु अष्टकष्टॆ. नानु तम्म प्रायश्चित्तक्कागि, अत्यन्त कठिणवाद तपस्सन्नु माडुवॆनु. ॥62॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-And his disciple Yagnavalkya says (said), "O worshipful one, of what account is it that these poor spirits observe the vow; I shall observe it in the manner in which nobody else can."
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5995,6 +5995,11 @@ And his disciple Yagnavalkya says (said), "O worshipful one, of what account is 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus spoken to, the preceptor was offended and said, 'get away; enough with thee (I don't want thee) that art a disciple disposed to despise wise brahmins; at once give up all that thou hast learnt from me’.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6092,11 +6097,6 @@ And his disciple Yagnavalkya says (said), "O worshipful one, of what account is 
 याज्ञवल्क्यर ई मातन्नु केळिद वैशम्पायनरिगॆ सिट्टु बन्दु हेळिदरु - साकु, साकु! सुम्मनिरु! ब्राह्मणरन्नु अपमान माडुव निन्नन्तह शिष्यर आवश्यकतॆ ननगिल्ल. नोडु; इन्दिनवरॆगॆ नन्निन्द अध्ययन माडिद्दॆल्लवन्नु ईगिन्दीगले त्यागमाडि इल्लिन्द हॊरटु होगु. ॥63॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus spoken to, the preceptor was offended and said, 'get away; enough with thee (I don't want thee) that art a disciple disposed to despise wise brahmins; at once give up all that thou hast learnt from me’.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6106,6 +6106,11 @@ Thus spoken to, the preceptor was offended and said, 'get away; enough with thee
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thereupon Yajnavalkya, son of Devarata, vomited forth the collection of Yajus and departed from him; then the other sages had a direct revelation of those collections of Yajurveda portions.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6147,11 +6152,6 @@ Thus spoken to, the preceptor was offended and said, 'get away; enough with thee
 सोऽपि देवरातसुतोयाज्ञवल्क्यः यजुषा गण छर्दित्वा उद्गीर्य ततः स्थानात् गत। अथानन्तर तान् मुनयोददृशुः॥६४॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thereupon Yajnavalkya, son of Devarata, vomited forth the collection of Yajus and departed from him; then the other sages had a direct revelation of those collections of Yajurveda portions.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6161,6 +6161,11 @@ Thereupon Yajnavalkya, son of Devarata, vomited forth the collection of Yajus an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+These sages assumed the form of Tittira birds and received those portions of the Yajurveda, because they were very eager to possess them; therefore the beautiful branches of the Yajurveda came to be called Taittiriya.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6245,11 +6250,6 @@ According to Śrīla Śrīdhara Svāmī, it is improper for a *brāhmaṇa* to c
 देवरातर पुत्रराद याज्ञवल्क्यरु गुरुगळु हीगॆ अप्पणॆकॊडुत्तले अवरिन्द कलित यजुर्वेदवन्नु वान्तिमाडि अल्लिन्द हॊरटु होदरु. याज्ञवल्क्यरिन्द वान्ति माडिद यजुर्वेदद मन्त्रसमूहवन्नु कण्डु कॆलवु ऋषिगळिगॆ अदन्नु ग्रहिसबेकॆम्ब आसॆयुण्टायितु. आदरॆ ब्राह्मणरागिद्दु वमनमाडिद मन्त्रगळन्नु हेगॆ ग्रहिसुवुदु ऎन्दु योचिसि अवरु तित्तरि पक्षिगळागि आ संहितॆयन्नु सेविसिदरु. इदरिन्द यजुर्वेदद परम रमणीयवाद आ शाखॆयु तैत्तरीय ऎम्बुदागि प्रसिद्धवायितु. ॥64-65॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-These sages assumed the form of Tittira birds and received those portions of the Yajurveda, because they were very eager to possess them; therefore the beautiful branches of the Yajurveda came to be called Taittiriya.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6259,6 +6259,11 @@ These sages assumed the form of Tittira birds and received those portions of the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then Yagnavalkya worshipped and extolled the god Surya, master of the Vedas, for the purpose of acquiring the Vedic portions not known to his preceptor Vaisampayana.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6353,11 +6358,6 @@ These sages assumed the form of Tittira birds and received those portions of the
 शौनकरे! आग याज्ञवल्क्यरु नन्न गुरुगळ बळियू इल्लदन्तह श्रुतिगळन्नु पडॆदुकॊळ्ळबेकॆन्दु योचिसिदरु. अदक्कॆ अवरु सूर्य नारायणन उपस्थान माडतॊडगिदरु. ॥66॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then Yagnavalkya worshipped and extolled the god Surya, master of the Vedas, for the purpose of acquiring the Vedic portions not known to his preceptor Vaisampayana.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -6371,6 +6371,11 @@ Then Yagnavalkya worshipped and extolled the god Surya, master of the Vedas, for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Yajnavalkya said:— I bow to the glorious Aditya who in the form of Atman abides in all beings [seated in the very heart of the four classes of creatures from Brahma to a clump of grass] and in the form of time about them and like Akasa surrounds them on the outside, who is yet one not separated or distanced by conditions and who supports (maintains) the progress of the world by withdrawing water and sending down showers of rain through years which are made of parts called Kshana, Lava, and Nimesha.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6475,11 +6480,6 @@ This prayer is not offered to the sun-god as an independent or autonomous entity
 याज्ञवल्क्यरु हीगॆ स्तोत्रमाडुत्तारॆ — ॐकार स्वरूपनाद भगवन्तनाद आदित्यनिगॆ नमस्कार माडुत्तेनॆ. नीनु सम्पूर्ण जगत्तिगॆ आत्मनू, काल स्वरूपनू आगिरुवॆ. ब्रह्मनिन्द हिडिदु तृणदवरॆगॆ इरुव जरायुज, अण्डज, स्वेदज, उद्भिज्ज ऎम्ब नाल्कु प्रकार प्राणिगळॆल्लर हृदयाकाशदल्लि मत्तु हॊरगॆ आकाशदन्तॆ व्यापिसिकॊण्डिद्दरू नीनु उपाधिगळ धर्मगळिन्द असङ्गनागिरुव अद्वितीय भगवन्तनागिरुवॆ. नीने क्षण, लव, निमेष मुन्ताद अवयवगळिन्द सङ्घटित संवत्सरगळ मूलक हागू नीरिन आकर्षण-विकर्षण, आदान-प्रदानद मूलक समस्त लोकगळ जीवन यात्रॆयन्नु नडॆसुत्तिरुवॆ. ॥67॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Yajnavalkya said:— I bow to the glorious Aditya who in the form of Atman abides in all beings [seated in the very heart of the four classes of creatures from Brahma to a clump of grass] and in the form of time about them and like Akasa surrounds them on the outside, who is yet one not separated or distanced by conditions and who supports (maintains) the progress of the world by withdrawing water and sending down showers of rain through years which are made of parts called Kshana, Lava, and Nimesha.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6488,6 +6488,11 @@ Yajnavalkya said:— I bow to the glorious Aditya who in the form of Atman abide
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O great God. O Maker, we devoutly contemplate (the) yonder glowing sphere that warms (the world), O God that burnest out the miseries brought on by unrighteous activities as well as ignorance which is their seed, in the case of those that, according to Vedic Rules, worship Thee thrice every day in due time;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6577,11 +6582,6 @@ _________________
 प्रभुवे! नीनु समस्त देवतॆगळल्लि श्रेष्ठनागिरुवॆ. प्रतिनित्य मूरु हॊत्तुगळल्लि वेदविधियिन्द निन्नन्नु उपासनॆ माडुववर समस्त पापगळन्नू, दुःखगळन्नू बीजसहित नीनु भस्ममाडिबिडुत्तीयॆ. सूर्यदेवने! नीने ऎल्ल सृष्टिय मूलकारणनू, समस्त ऐश्वर्यगळ ऒडॆयनू आगिरुवॆ. अदक्कागि नानु निन्न ई तेजोमय मण्डलवन्नु पूर्ण एकाग्रतॆयिन्द ध्यानिसुत्तेनॆ. ॥68॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O great God. O Maker, we devoutly contemplate (the) yonder glowing sphere that warms (the world), O God that burnest out the miseries brought on by unrighteous activities as well as ignorance which is their seed, in the case of those that, according to Vedic Rules, worship Thee thrice every day in due time;
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6590,6 +6590,11 @@ O great God. O Maker, we devoutly contemplate (the) yonder glowing sphere that w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+—Thee who art indeed the very Antaryamin directing the mind, the senses, and the vital breaths (Pranas) of all the mobile and immobile creatures that exist on Thy support, as well as (all) the unintelligent existence.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6676,11 +6681,6 @@ O great God. O Maker, we devoutly contemplate (the) yonder glowing sphere that w
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-—Thee who art indeed the very Antaryamin directing the mind, the senses, and the vital breaths (Pranas) of all the mobile and immobile creatures that exist on Thy support, as well as (all) the unintelligent existence.
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * ६७, ६८, ६९—इन तीनों वाक्योंद्वारा क्रमशः गायत्रीमन्त्रके ‘तत्सवितुर्वरेण्यम्,’ ‘भर्गो देवस्य धीमहि’ और ‘धियो यो नः प्रचोदयात् ’—इन तीन चरणोंकी व्याख्या करते हुए भगवान् सूर्यकी स्तुति की गयी है।
@@ -6693,6 +6693,11 @@ O great God. O Maker, we devoutly contemplate (the) yonder glowing sphere that w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+And it is Thou that, O most gracious Lord, seeing this world swallowed by the diabolic *Ajagara* (Boa-constructor) of Darkness, of formidable jaws, and deprived, like unto one dead, of all vitality, hast through compassion roused it with but a glance of Thine and every day and every time makest it keep to the course of performing its own duties, (the high road to) the highest good, and goest about like a king who instils fear into the wicked.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6768,11 +6773,6 @@ According to Vedic culture, the three higher classes of society (the intellectua
 ई लोकवु प्रतिदिनवू कग्गत्तलॆयॆम्ब हॆब्बाविन विकराळ बायिगॆ सिलुकि अचेतनवागि शवदन्तॆ आगिबिडुवुदु. परम करणास्वरूपनाद नीनु अदर मेलॆ कृपॆदोरि इदन्नु दृष्टिमात्रदिन्द सचेतनवागिसि बिडुत्तीयॆ. समय-समयदल्लि परमकल्याण साधनवाद धर्मानुष्ठानदल्लि तॊडगिसि आत्माभिमुखवागिसुवॆ. राजनादवनु दुष्टरन्नु भयपडिसुत्ता तन्न राज्यदल्लि सञ्चरिसु वन्तॆये नीनू चोररु-जाररु मुन्ताद दुष्टरन्नु भयपडिसुत्ता सञ्चारमाडुत्तिरुवॆ. ॥70॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-And it is Thou that, O most gracious Lord, seeing this world swallowed by the diabolic *Ajagara* (Boa-constructor) of Darkness, of formidable jaws, and deprived, like unto one dead, of all vitality, hast through compassion roused it with but a glance of Thine and every day and every time makest it keep to the course of performing its own duties, (the high road to) the highest good, and goest about like a king who instils fear into the wicked.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6781,6 +6781,11 @@ And it is Thou that, O most gracious Lord, seeing this world swallowed by the di
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On all sides at every point, Thou art waited upon by the Protectors of the several cardinal points, with presents in both their hands folded like a lotus bud.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6846,11 +6851,6 @@ And it is Thou that, O most gracious Lord, seeing this world swallowed by the di
 नाल्कू दिक्कुगळल्लियू ऎल्ल दिक्पालकरु तम्म-तम्म स्थानदल्लि कमलद मॊग्गिनन्तिरुव तम्म अञ्जलिगळिन्द निनगॆ काणिकॆगळन्नु समर्पिसुत्तारॆ. ॥71॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On all sides at every point, Thou art waited upon by the Protectors of the several cardinal points, with presents in both their hands folded like a lotus bud.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6859,6 +6859,11 @@ On all sides at every point, Thou art waited upon by the Protectors of the sever
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Therefore, O glorious God, I worship Thy lotus-like feet praised and worshipped by the Rulers of the three worlds, for the purpose of (initiation into) those portions which are not, in fact, properly known to others.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6944,11 +6949,6 @@ On all sides at every point, Thou art waited upon by the Protectors of the sever
 भगवन्तने! निन्न ऎरडु अडिदावरॆगळू मूरु लोकगळिगू गुरुगळन्तॆ इरुव महात्मरिन्द वन्दितवागिवॆ. ननगॆ इल्लियवरॆगॆ यारिगू दॊरॆयदिरुव यजुर्वेदवु दॊरॆयलि. अदक्कागि नानु निन्न चरणकमल युगळगळल्लि शरणु बन्दिरुवॆनु. ॥72॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Therefore, O glorious God, I worship Thy lotus-like feet praised and worshipped by the Rulers of the three worlds, for the purpose of (initiation into) those portions which are not, in fact, properly known to others.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -6963,6 +6963,11 @@ Therefore, O glorious God, I worship Thy lotus-like feet praised and worshipped 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Suta said:—Having been prayed to and pleased with him, the glorious Lord Hari (the god Surya) assumed the form of a horse and taught the sage such portions of Yajur-Veda as were not properly known to any other.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7037,11 +7042,6 @@ Therefore, O glorious God, I worship Thy lotus-like feet praised and worshipped 
 सूतपुराणिकरु हेळुत्तारॆ — शौनकादि ऋषिगळिरा! याज्ञवल्क्य मुनिगळु भगवान् सूर्यनन्नु ई प्रकारवागि स्तुतिसिदाग, अवनु प्रसन्ननागि अवरॆदुरिगॆ अश्वरूपदिन्द प्रकटनागि अवनिगॆ यजुर्वेद मन्त्रगळन्नु उपदेशिसिदनु. अवु अन्दिनवरॆगॆ यारिगू दॊरॆतिरलिल्ल. ॥73॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Suta said:—Having been prayed to and pleased with him, the glorious Lord Hari (the god Surya) assumed the form of a horse and taught the sage such portions of Yajur-Veda as were not properly known to any other.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7051,6 +7051,11 @@ Suta said:—Having been prayed to and pleased with him, the glorious Lord Hari 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The powerful sage divided them into fifteen branches, each comprising hundreds of Yajus-sentences; and Kanva, Madhyandina and others learnt those branches called Vajasani (so called because they were evolved in great rapidity by Surya in the form of a horse through His manes).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7138,11 +7143,6 @@ Suta said:—Having been prayed to and pleased with him, the glorious Lord Hari 
 अनन्तर याज्ञवल्क्य मुनिगळु यजुर्वेदद असङ्ख्य मन्त्रगळिन्द अदर हदिनैदु शाखॆगळन्नु रचिसिदरु. अवु वाजसनेय शाखॆयॆन्दु प्रसिद्धवागिदॆ. अवन्नु कण्व, माध्यन्दिन मॊदलाद ऋषिगळु ग्रहणमाडिदरु. ॥74॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The powerful sage divided them into fifteen branches, each comprising hundreds of Yajus-sentences; and Kanva, Madhyandina and others learnt those branches called Vajasani (so called because they were evolved in great rapidity by Surya in the form of a horse through His manes).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7152,6 +7152,11 @@ The powerful sage divided them into fifteen branches, each comprising hundreds o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Jaimini, who belonged to the Sama Veda, had a son called Sumantu who was also a Rishi and who (in his turn) had a son called (Sutanvan); and to each of these two, a separate branch was taught.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7235,11 +7240,6 @@ The powerful sage divided them into fifteen branches, each comprising hundreds o
 महर्षिगळाद श्रीकृष्णद्वैपायनरु जैमिनि मुनिगॆ सामसंहितॆयन्नु अध्ययन माडिसिद्दरॆन्दु नानु मॊदलु निमगॆ हेळिद्दॆ. अवनु पुत्रनाद सुमन्तुविगॆ, पौत्रनाद सुन्वन्तरिगॆ ऒन्दॊन्दु संहितॆयन्नु हेळि कॊट्टनु. ॥75॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Jaimini, who belonged to the Sama Veda, had a son called Sumantu who was also a Rishi and who (in his turn) had a son called (Sutanvan); and to each of these two, a separate branch was taught.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7249,6 +7249,11 @@ Jaimini, who belonged to the Sama Veda, had a son called Sumantu who was also a 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 76–77)</summary>
+
+Further there was a Jaimini's disciple, Sukarma by name, possessed of vast intelligence, who made the tree of Sama Veda grow into a thousand branches; then a Brahmin called Hiranyabha Kausalya and Paushyanji disciples of Sukarma, learned the whole collection of Samans; also another disciple belonging to Avanti country acquired it with full knowledge of Brahman.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7333,11 +7338,6 @@ Jaimini, who belonged to the Sama Veda, had a son called Sumantu who was also a 
 जैमिनि मुनिगळिगॆ ओर्व महापुरुषनाद सुकर्मा ऎम्ब शिष्यनिद्दनु. ऒन्दु मरक्कॆ अनेक कॊम्बॆगळिरुवन्तॆये सुकर्मनु सामवेदक्कॆ ऒन्दु साविर संहितॆगळन्नु रचिसिदनु. ॥76॥
 </details>
 </details>
-
-<details><summary>Subba Rau (vv. 76–77)</summary>
-
-Further there was a Jaimini's disciple, Sukarma by name, possessed of vast intelligence, who made the tree of Sama Veda grow into a thousand branches; then a Brahmin called Hiranyabha Kausalya and Paushyanji disciples of Sukarma, learned the whole collection of Samans; also another disciple belonging to Avanti country acquired it with full knowledge of Brahman.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7394,6 +7394,11 @@ Further there was a Jaimini's disciple, Sukarma by name, possessed of vast intel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The northern disciples versed in Sama Veda were indeed five hundred, who learnt as many branches as they were in number; there were also disciples of Paushyanji, Avantya and Hiranyabha; some call these eastern disciples.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7479,11 +7484,6 @@ Further there was a Jaimini's disciple, Sukarma by name, possessed of vast intel
 पौष्यञ्जि मत्तु आवन्त्यरिगॆ ऐदुनूरु शिष्यरिद्दरु. अवरु उत्तर देशनिवासिगळाद्दरिन्द औदीच्य सामवेदिगळॆनिसिदरु. इवरन्नु प्राच्यसामवेदिगळॆन्दू हेळुत्तारॆ. अवरु ऒन्दॊन्दु संहितॆयन्नु अध्ययन माडिदरु. ॥78॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The northern disciples versed in Sama Veda were indeed five hundred, who learnt as many branches as they were in number; there were also disciples of Paushyanji, Avantya and Hiranyabha; some call these eastern disciples.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7493,6 +7493,11 @@ The northern disciples versed in Sama Veda were indeed five hundred, who learnt 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Laugakshi, Mangali, Kulya, Kusida, Kukshi, these five disciples of Paushyanji learnt each a hundred branches of the Samhita.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7577,11 +7582,6 @@ The northern disciples versed in Sama Veda were indeed five hundred, who learnt 
 पौष्यञ्जिगॆ लौगाक्षि, माङ्गलि, कुल्य, कुसीद मत्तु कुक्षि मॊदलाद इन्नू शिष्यरिद्दरु. इवरल्लि प्रतियॊब्बनू नूरु-नूरु संहितॆगळन्नु अध्ययन माडिदरु. ॥79॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Laugakshi, Mangali, Kulya, Kusida, Kukshi, these five disciples of Paushyanji learnt each a hundred branches of the Samhita.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7591,6 +7591,11 @@ Laugakshi, Mangali, Kulya, Kusida, Kukshi, these five disciples of Paushyanji le
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Krita, a disciple of Hiranyanabha, taught twenty-four branches to his disciples and Avantya possessed of self-control became the teacher of the remaining branches.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7695,10 +7700,5 @@ Laugakshi, Mangali, Kulya, Kusida, Kukshi, these five disciples of Paushyanji le
 आरनॆय अध्यायवु मुगियितु. ॥6॥  
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां द्वादश स्कन्धे वेदशाखाप्रणयनं नाम षष्ठोऽध्यायः ॥6॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Krita, a disciple of Hiranyanabha, taught twenty-four branches to his disciples and Avantya possessed of self-control became the teacher of the remaining branches.
 </details>
 </details>

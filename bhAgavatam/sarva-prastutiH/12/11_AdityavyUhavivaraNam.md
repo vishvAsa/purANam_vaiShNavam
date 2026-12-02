@@ -37,6 +37,11 @@ The Mahapurusha described for the purpose of worship. Also how the Sun different
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Saunaka said:— Now again we request you to discourse upon the following subject, as you are the foremost one among those that are versed in many things. O great devotee of the Lord, thou hast known the secret of the conclusions of all the different systems of thought.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथेममर्थं पृच्छामो भवन्तं बहुवित्तमम्।  
@@ -127,11 +132,6 @@ The Mahapurusha described for the purpose of worship. Also how the Sun different
 शौनकरु केळिदरु — सूतपुराणिकरे! नीवु भगवन्तन परमभक्तरू मत्तु विषयगळन्नु बल्ल शिरोमणिगळू आगिरुविरि. नावुगळु समस्त शास्त्रगळ सिद्धान्तद कुरितु तम्मल्लि ऒन्दु विशेषवाद प्रश्नॆयन्नु केळबेकॆन्दिद्देवॆ. एकॆन्दरॆ, नीवु अवुगळ मर्मज्ञरागिरुविरि. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Saunaka said:— Now again we request you to discourse upon the following subject, as you are the foremost one among those that are versed in many things. O great devotee of the Lord, thou hast known the secret of the conclusions of all the different systems of thought.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -141,6 +141,11 @@ Saunaka said:— Now again we request you to discourse upon the following subjec
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 2–3)</summary>
+
+When treating of Meditation and course of worship, the able teachers (authors) of Tantras speak of the Lord of Sri, who is pure consciousness, as endowed with the several members of the body (hands, feet etc.,), waited upon by attendants like Garuda, as armed with weapons and adorned with jewels and ornaments—O Suta, be pleased to tell us what principles are considered to constitute them and how this conception has arisen. May thou be blessed! Please tell us who are eager to listen to the course of active worship, with a thorough and practical knowledge of which a mortal may become an immortal (attain Moksha).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -213,11 +218,6 @@ Saunaka said:— Now again we request you to discourse upon the following subjec
 
 प्रष्टव्यमाह—तान्त्रिका इति। केवलस्य शुद्धसत्त्वमयदिव्यविग्रहस्य श्रियः पतेः परिचर्याया पूजाया तान्त्रिकाः तन्त्रमार्गेणभगवदाराधनपराः यथैव थेन प्रकारेण यैश्चतत्त्वैःअङ्गानि पाणिपादादीनि उपाङ्गानि गरुडादीनि आयुधानि सुदर्शनादीनि आकल्पाः कौस्तुभादिभूषणानि तेषा द्वन्द्वैक्य तत्कल्पयन्ति कल्पनया ध्यायन्ति॥२॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 2–3)</summary>
-
-When treating of Meditation and course of worship, the able teachers (authors) of Tantras speak of the Lord of Sri, who is pure consciousness, as endowed with the several members of the body (hands, feet etc.,), waited upon by attendants like Garuda, as armed with weapons and adorned with jewels and ornaments—O Suta, be pleased to tell us what principles are considered to constitute them and how this conception has arisen. May thou be blessed! Please tell us who are eager to listen to the course of active worship, with a thorough and practical knowledge of which a mortal may become an immortal (attain Moksha).
 </details>
 
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
@@ -314,6 +314,11 @@ When treating of Meditation and course of worship, the able teachers (authors) o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Suta said:— I first bow to my preceptors. I shall speak on (the subject of) the various forms which Vishnu exhibits (though generally beyond the range of thought and speech) and which are spoken of by Brahma and other preceptors in the light of the Vedas and Tantras.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^m3]याः प्रोक्ता वेदतन्त्राभ्याम्[^m3]आचार्यैः पद्मजादिभिः॥ ४ ॥
@@ -401,11 +406,6 @@ When treating of Meditation and course of worship, the able teachers (authors) o
 सूतपुराणिकरु हेळिदरु — शौनकादिगळे! ब्रह्मादि आचार्यरु, वेदगळु मत्तु पाञ्चरात्रवे मुन्ताद आगम ग्रन्थगळु वर्णिसिद भगवन्तन विभूतिगळन्नु श्रीसद्गुरुगळ चरणगळिगॆ नमस्करिसि निमगॆ हेळुत्तेनॆ. ॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Suta said:— I first bow to my preceptors. I shall speak on (the subject of) the various forms which Vishnu exhibits (though generally beyond the range of thought and speech) and which are spoken of by Brahma and other preceptors in the light of the Vedas and Tantras.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -415,6 +415,11 @@ Suta said:— I first bow to my preceptors. I shall speak on (the subject of) th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Out of Prakriti and other principles, nine in number, is created the Virat form consisting of the modifications (the eleven Indriyas and the five Bhutas) and in the Virat with the Intelligent principle (Chetana) pervading it, these three worlds make their appearance.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -519,11 +524,6 @@ The nine basic elements of creation are *prakṛti, sūtra, mahat-tattva,* false
 भगवन्तन विराट्रूपदल्लि कण्डुबरुव चेतनाधिष्ठित त्रिलोकगळु - प्रकृति, सूत्रात्म, महत्तत्व, अहङ्कार मत्तु पञ्चतन्मात्रॆगळु ई ऒम्भत्तु तत्त्वगळॊन्दिगू, हन्नॊन्दु इन्द्रियगळु मत्तु पञ्चभूतगळु - ई हदिनारु विकारगळिन्दलू उण्टागिदॆ. ॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Out of Prakriti and other principles, nine in number, is created the Virat form consisting of the modifications (the eleven Indriyas and the five Bhutas) and in the Virat with the Intelligent principle (Chetana) pervading it, these three worlds make their appearance.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -533,6 +533,11 @@ Out of Prakriti and other principles, nine in number, is created the Virat form 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+This is called the Purusha form or the Virat form, filled with the presence of the Supreme Being. The Earth makes the feet, heavens the head; the mid-air region is the navel; the sun the eyes; Vayu the nostrils; the cardinal points the ears, of the Lord.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -628,11 +633,6 @@ Out of Prakriti and other principles, nine in number, is created the Virat form 
 इदु भगवन्तनदे पुरुषरूपवागिदॆ. पृथिविये इदर चरणगळु, स्वर्गवे मस्तक, अन्तरिक्षवे नाभियु, सूर्यने नेत्रगळु, वायुवे मूगु, दिशॆगळे किविगळागिवॆ. ॥6॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-This is called the Purusha form or the Virat form, filled with the presence of the Supreme Being. The Earth makes the feet, heavens the head; the mid-air region is the navel; the sun the eyes; Vayu the nostrils; the cardinal points the ears, of the Lord.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -642,6 +642,11 @@ This is called the Purusha form or the Virat form, filled with the presence of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Prajapati, the organ of generation; Apana of the Lord the agent of death; the protectors of the world are His arms; Chandra is the mind; Yama the brows.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -713,11 +718,6 @@ This is called the Purusha form or the Virat form, filled with the presence of t
 प्रजापतिये लिङ्ग, मृत्युवे गुद, लोक पालकरे भुजगळु, चन्द्रने मनस्सु, यमने हुब्बुगळागिवॆ. ॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Prajapati, the organ of generation; Apana of the Lord the agent of death; the protectors of the world are His arms; Chandra is the mind; Yama the brows.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -727,6 +727,11 @@ Prajapati, the organ of generation; Apana of the Lord the agent of death; the pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Shyness is the upper lip; and covetousness the lower; moonlight forms the teeth; illusion is the smile; the vegetable kingdom forms the hair on the body: and the clouds are the locks on the head of the Perfect Being.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -814,11 +819,6 @@ Various aspects of material creation, such as the earth, the sun and the trees, 
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Shyness is the upper lip; and covetousness the lower; moonlight forms the teeth; illusion is the smile; the vegetable kingdom forms the hair on the body: and the clouds are the locks on the head of the Perfect Being.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^६७]: स्मयो हासः । भ्रमो भ्रम-हेतुर् माया ।
@@ -832,6 +832,11 @@ Shyness is the upper lip; and covetousness the lower; moonlight forms the teeth;
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Indeed according as the individual man's body is (ideally) constituted of dimensions and properties, the dimensions and proportions of the personality of the Supreme Being is to be conceived with reference to arrangements of the regions of the Universe.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -918,11 +923,6 @@ Shyness is the upper lip; and covetousness the lower; moonlight forms the teeth;
 शौनकरे! इन्नु अवन देहद प्रमाणवन्नु हेळुवुदादरॆ व्यष्टि पुरुषनिगॆ आया अवयवगळिगॆ तक्कन्तॆ ऎष्टु प्रमाणविदॆयो ई समष्टि पुरुषनिगू तन्न आया अवयवगळिगॆ तक्कन्तॆ अष्टे प्रमाणविरुवुदु. ॥9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Indeed according as the individual man's body is (ideally) constituted of dimensions and properties, the dimensions and proportions of the personality of the Supreme Being is to be conceived with reference to arrangements of the regions of the Universe.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -932,6 +932,11 @@ Indeed according as the individual man's body is (ideally) constituted of dimens
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Unborn Lord wears (exhibits) the spiritual light, viz., Jiva under the name of Kaustubha and the pervading light therof is the well-known Srivatsa on His bosom.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1001,11 +1006,6 @@ Indeed according as the individual man's body is (ideally) constituted of dimens
 साक्षात् भगवन्तनु हुट्टिल्लदवनु. अवनु कौस्तुभमणिय नॆपदिन्द जीव-चैतन्यरूपवाद आत्मज्योतियन्ने धरिसिरुवनु. अवन सर्वव्यापिनि प्रभॆयन्ने वक्षःस्थळदल्लि श्रीवत्सरूपदिन्द धरिसिरुवनु. ॥10॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Unborn Lord wears (exhibits) the spiritual light, viz., Jiva under the name of Kaustubha and the pervading light therof is the well-known Srivatsa on His bosom.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1015,6 +1015,11 @@ The Unborn Lord wears (exhibits) the spiritual light, viz., Jiva under the name 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+As Vanamala He wears only His own Maya, or, Prakriti constituted of various gunas (qualities); the whole extent of Vedic verses as the purple robe: and the sacred syllable of three vowels as the sacred thread.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1118,11 +1123,6 @@ The Unborn Lord wears (exhibits) the spiritual light, viz., Jiva under the name 
 अवनु तन्न सत्त्व, मुन्ताद गुणगळुळ्ळ मायॆयन्ने वनमालॆय रूपदिन्द, छन्दगळन्ने पीताम्बर रूपदल्लि, अ+उ+म् ई मूरु मात्रॆगळ प्रणववन्ने यज्ञोपवीतरूपदल्लि धरिसिरुवनु. ॥11॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-As Vanamala He wears only His own Maya, or, Prakriti constituted of various gunas (qualities); the whole extent of Vedic verses as the purple robe: and the sacred syllable of three vowels as the sacred thread.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1132,6 +1132,11 @@ As Vanamala He wears only His own Maya, or, Prakriti constituted of various guna
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Blessed Lord wears the Sankhya and Yoga principles as His ear-rings and as His crown the supreme place of Brahman which promises protection to all the worlds.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1207,11 +1212,6 @@ _________________
 देवाधिदेवनाद भगवन्तनु साङ्ख्य मत्तु योग रूपवाद मकरकुण्डलगळन्नु हागू ऎल्ल लोकगळिगॆ अभयवन्नु नीडुवन्तह ब्रह्मलोकवन्ने मुकुटवन्नागि धरिसिरुवनु. ॥12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Blessed Lord wears the Sankhya and Yoga principles as His ear-rings and as His crown the supreme place of Brahman which promises protection to all the worlds.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1221,6 +1221,11 @@ The Blessed Lord wears the Sankhya and Yoga principles as His ear-rings and as H
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He makes His seat the unmanifest Prakriti called also Ananta and Satva guna which forms His seat and which includes Dharma, Jnana (righteousness, wisdom) is here spoken of as the lotus.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1308,11 +1313,6 @@ The Blessed Lord wears the Sankhya and Yoga principles as His ear-rings and as H
 मूल प्रकृतिये अवनु विराजमाननागुव शय्यॆयु, धर्म ज्ञानादिगळिन्द कूडिद सत्त्वगुणवे अवन नाभिकमल रूपदिन्द वर्णितवागिदॆ. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He makes His seat the unmanifest Prakriti called also Ananta and Satva guna which forms His seat and which includes Dharma, Jnana (righteousness, wisdom) is here spoken of as the lotus.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1322,6 +1322,11 @@ He makes His seat the unmanifest Prakriti called also Ananta and Satva guna whic
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 14–15)</summary>
+
+He weilds Gada which is nothing but the principle of Mukhyaprana constituted of energy, endurance, and strength: the excellent Sankha which is the principle of water and Sudarsana (chakra) which is the principle of power (fire); the sword the principle of the sky and clear like it: the shield made of Tamas: the horny bow which is Time and the quivers which consist of the principle of Karma (righteous action).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1408,11 +1413,6 @@ _________________
 
 अवनु मन, इन्द्रिय मत्तु शरीर सम्बन्धि शक्तिगळिन्द कूडिद प्राणतत्त्वरूपवाद कौमोदकीगदॆयन्नु, जल तत्त्वरूपवाद पाञ्चजन्य शङ्खवन्नु, तेजस्तत्त्व रूपवाद सुदर्शनवन्नु धरिसिरुवनु. ॥14॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 14–15)</summary>
-
-He weilds Gada which is nothing but the principle of Mukhyaprana constituted of energy, endurance, and strength: the excellent Sankha which is the principle of water and Sudarsana (chakra) which is the principle of power (fire); the sword the principle of the sky and clear like it: the shield made of Tamas: the horny bow which is Time and the quivers which consist of the principle of Karma (righteous action).
 </details>
 </details>
 
@@ -1501,6 +1501,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+They (the wise) say that the Indriyas (i.e., the organs of sense and action) are the shafts: the active mind is the chariot: the manifestation of this (the chariot) is His visible form; and the activities of conferring boons and affording protection are exhibited by the position of the hands indicating them.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1609,11 +1614,6 @@ All activity is ultimately aimed at the supreme perfection of life, and this per
 इन्द्रियगळन्नु भगवन्तन बाणगळ रूपदल्लि हेळलागिदॆ. क्रियाशक्तियिन्द कूडिद मनस्से रथवु. तन्मात्रॆगळे रथद हॊरगिन भाग. वरमुद्रॆ, अभय मुद्रॆये मुन्ताद अवन मुद्रॆगळु क्रियाशीलतॆयागिवॆ. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-They (the wise) say that the Indriyas (i.e., the organs of sense and action) are the shafts: the active mind is the chariot: the manifestation of this (the chariot) is His visible form; and the activities of conferring boons and affording protection are exhibited by the position of the hands indicating them.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1623,6 +1623,11 @@ They (the wise) say that the Indriyas (i.e., the organs of sense and action) are
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The spot or shrine where the Lord's worship is performed must be contemplated as the Sun's sphere, or the inner Agni's sphere: the preceptor's gift of the mantras as the act of consecration which makes one eligible for the course of worship: and that act of worshipping as the means of getting oneself rid of all sin.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1779,11 +1784,6 @@ One should meditate on the fiery sun globe as a place where God is worshiped. Lo
 सूर्यमण्डल अथवा अग्नि मण्डलवे भगवन्तन पूजॆय स्थानवागिदॆ. अन्तः करणद शुद्धिये मन्त्रदीक्षॆ. तन्न सर्वपापगळन्नु नाशपडिसुवुदे भगवन्तन पूजॆ. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The spot or shrine where the Lord's worship is performed must be contemplated as the Sun's sphere, or the inner Agni's sphere: the preceptor's gift of the mantras as the act of consecration which makes one eligible for the course of worship: and that act of worshipping as the means of getting oneself rid of all sin.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1793,6 +1793,11 @@ The spot or shrine where the Lord's worship is performed must be contemplated as
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The glorious Lord holds in His hand a sportful lotus which is, in a concrete form, the meaning of Bhaga in the epithet Bhagavan: Dharma and glory have taken the form of the Chowri and the fan.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1860,11 +1865,6 @@ The spot or shrine where the Lord's worship is performed must be contemplated as
 पूर्वमासनपद्ममुक्तमथ हस्तकमलमाह—भगवानिति। भगशब्दार्थमैश्वर्यादिषाड्गुण्य लीलाकमल बिभ्राणो भवति॥१८॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The glorious Lord holds in His hand a sportful lotus which is, in a concrete form, the meaning of Bhaga in the epithet Bhagavan: Dharma and glory have taken the form of the Chowri and the fan.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1874,6 +1874,13 @@ The glorious Lord holds in His hand a sportful lotus which is, in a concrete for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The fearless abode of Vaikuntha forms the Umbrella, O Brahmins: the Veda of three divisions, viz., Rig, Yajus and Saman is in the form of Garuda that bears Yajna (Vishnu), the Perfect Person. D. Note. The Lotus is Sri, the presiding deity of Satva guna. 16. The active mind etc. V. The active mind is the chariot of the Supreme Being (the attachment of the body as Atman is the chariot). His manifestation partly through His images are the objects and are the purposes of the several senses. D. The chariot or the form of Hari is Prithivi; His manifestations are the five objects of the senses. The objects of the five physical organs are the physical activities. 17. V. The seat in the form of a Lotus, the deities presiding over the sacrificial ground, the consecration of the sacrificer, the process of sprinkling and the like, the act of worshipping the Lord, the deity presiding over the preceding two forms, the worship as well as the deity leading to the removal of evils besetting one. D. The place of worship of Hari should be Chakrabja and other consecrated spots; the purification which results from the Lord's presence in the body is the real consecration of the man and the worship of the Lord is the way to getting rid of all besetting evils.
+
+Abode. V. & D. The deity presiding over it. 20. The inseparable and glorious Lakshmi is directly the power (Sakti) of Hari: Vishvaksena is the concrete form of the Pancharatra and other Tantras or Agamas and is the well-known chief of the attendants. Nanda and others, eight in number, who are guards at the entrance are indeed Hari's own attributes of Anima and others.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1969,13 +1976,6 @@ The glorious Lord holds in His hand a sportful lotus which is, in a concrete for
 
 ब्राह्मणरे! भगवन्तनु करकमलदल्लि - समग्र ऐश्वर्य, धर्म, यश, लक्ष्मी, ज्ञान मत्तु वैराग्य ई आरु पदार्थवे धरिसिरुव लीलाकमलवु, धर्म मत्तु यशवन्नु क्रमशः चामरगळु, बीसणिगॆ मत्तु निर्भय धामवाद वैकुण्ठवे आतन छत्रवु. अन्तर्यामि परमात्मनन्नु हॊत्तिरुव गरुडने मूरु वेदगळु. ॥18-19॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-The fearless abode of Vaikuntha forms the Umbrella, O Brahmins: the Veda of three divisions, viz., Rig, Yajus and Saman is in the form of Garuda that bears Yajna (Vishnu), the Perfect Person. D. Note. The Lotus is Sri, the presiding deity of Satva guna. 16. The active mind etc. V. The active mind is the chariot of the Supreme Being (the attachment of the body as Atman is the chariot). His manifestation partly through His images are the objects and are the purposes of the several senses. D. The chariot or the form of Hari is Prithivi; His manifestations are the five objects of the senses. The objects of the five physical organs are the physical activities. 17. V. The seat in the form of a Lotus, the deities presiding over the sacrificial ground, the consecration of the sacrificer, the process of sprinkling and the like, the act of worshipping the Lord, the deity presiding over the preceding two forms, the worship as well as the deity leading to the removal of evils besetting one. D. The place of worship of Hari should be Chakrabja and other consecrated spots; the purification which results from the Lord's presence in the body is the real consecration of the man and the worship of the Lord is the way to getting rid of all besetting evils.
-
-Abode. V. & D. The deity presiding over it. 20. The inseparable and glorious Lakshmi is directly the power (Sakti) of Hari: Vishvaksena is the concrete form of the Pancharatra and other Tantras or Agamas and is the well-known chief of the attendants. Nanda and others, eight in number, who are guards at the entrance are indeed Hari's own attributes of Anima and others.
 </details>
 </details>
 
@@ -2165,6 +2165,11 @@ The *Padma Purāṇa* (256.9-21) lists eighteen doorkeepers of the Lord: Nanda, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+The Perfect Person, Sri Narayana Himself, is in four forms, (known as) Vasudeva, Sankarshana, Pradyumna and Anirudha. Thus He is said to be in a group-form (for the purpose of worship and contemplation).
+</details>
+
 <details><summary>मूलम्</summary>
 
 वासुदेवः सङ्कर्षणः प्रद्युम्नः पुरुषः स्वयम्।  
@@ -2258,11 +2263,6 @@ _________________
 शौनकरे! साक्षात् भगवन्तने वासुदेव, सङ्कर्षण, प्रद्युम्न, अनिरुद्ध, ऎम्ब नाल्कु मूर्तिगळागि नॆलॆसिरुवनु. अदक्कागि अवनन्नु चतुर्व्यॆहरूपदिन्द हेळलागुत्तदॆ. ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Perfect Person, Sri Narayana Himself, is in four forms, (known as) Vasudeva, Sankarshana, Pradyumna and Anirudha. Thus He is said to be in a group-form (for the purpose of worship and contemplation).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2272,6 +2272,11 @@ The Perfect Person, Sri Narayana Himself, is in four forms, (known as) Vasudeva,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+(In the body) He the glorious Lord is contemplated as Visva, Taijasa, Prajna, and the fourth (Vasudeva), the forms by which He directs the functions in relation to the external objects, the mind, the ignorance or wrong notions due to them, and the wisdom that simply watches over them.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2350,11 +2355,6 @@ The Perfect Person, Sri Narayana Himself, is in four forms, (known as) Vasudeva,
 अवने जाग्रदवस्थॆय अभिमानि ‘विश्व’नागि शब्द, स्पर्श मॊदलाद बाह्य विषयगळन्नु ग्रहिसुत्तानॆ. अवने स्वप्नावस्थॆय अभिमानि ‘त्रैजस’नागि बाह्य विषयगळिल्लदॆये मनस्सिनल्ले अनेक विषयगळन्नु नोडुत्ता ग्रहिसुत्ता इरुत्तानॆ. अवने सुषुप्ति - अवस्थॆय अभिमानि ‘प्राज्ञ’नागि विषय मत्तु मनस्सिन संस्कारगळिन्द कूडि अज्ञानदिन्द मुच्चिहोगुत्तानॆ. अवने ऎल्लर साक्षि ‘तुरीय’नागि समस्त ज्ञानगळ अधिष्ठाननागि इरुत्तानॆ. ॥22॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-(In the body) He the glorious Lord is contemplated as Visva, Taijasa, Prajna, and the fourth (Vasudeva), the forms by which He directs the functions in relation to the external objects, the mind, the ignorance or wrong notions due to them, and the wisdom that simply watches over them.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2364,6 +2364,11 @@ The Perfect Person, Sri Narayana Himself, is in four forms, (known as) Vasudeva,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With these members of the body, attendants, weapons and ornaments, the glorious Lord who is in four forms as Vasudeva, Sankarshana, etc., has also these forms (Visva, Taijasa etc.) and still He is the same Almighty Ruler and glorious Lord Hari.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2468,11 +2473,6 @@ The Lord’s spiritual body, weapons, ornaments and associates are all pure tran
 हीगॆ अङ्ग-उपाङ्ग, आयुध, भूषणगळिन्द कूडि हागू वासुवेव, सङ्कर्षण, प्रद्युम्न, अनिरुद्ध ई नाल्कु मूर्तिगळ रूपदल्लि प्रकटनागि सर्वशक्तनाद भगवान् श्रीहरियॆ क्रमशः विश्व, तैजस, प्राज्ञ, तुरीय रूपगळिन्द प्रकाशितनागुत्तानॆ. ॥23॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With these members of the body, attendants, weapons and ornaments, the glorious Lord who is in four forms as Vasudeva, Sankarshana, etc., has also these forms (Visva, Taijasa etc.) and still He is the same Almighty Ruler and glorious Lord Hari.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2484,6 +2484,11 @@ With these members of the body, attendants, weapons and ornaments, the glorious 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O great Brahmin, this is that glorious Lord who is the source of the Veda, the Perfect and Unlimited consciousness, Perfect in His absolute and glorious powers: by means of His own Maya He creates, destroys, or protects this Universe: and because He is said to do all these, He is spoken of as different agents (Brahma, Rudra, Vishnu) though He is of unclouded consciousness: for by His devotees He is realised as nothing but Atman.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2595,11 +2600,6 @@ With these members of the body, attendants, weapons and ornaments, the glorious 
 शौनकरे! सर्वस्वरूपनाद भगवन्तने वेदगळ मूलकारणनागिद्दानॆ. अवनु स्वयम्प्रकाश हागू तन्न महिमॆयिन्द परिपूर्णनागिद्दानॆ. तन्न मायॆयिन्द ब्रह्मादि रूपगळिन्द हागू नामगळिन्द ई विश्वद सृष्टि, स्थिति, संहारगळन्नु नडॆसुत्ता इरुत्तानॆ. इवॆल्ल कर्मगळिन्द, नामगळिन्द अवन ज्ञानवु ऎन्दू मुच्चिहोगुवुदिल्ल. शास्त्रगळल्लि भिन्न-भिन्न नामगळिन्द अवनु वर्णितनागिद्दरू अवश्यवागि अवनु तन्न भक्तरिगॆ आत्म स्वरूपदिन्दले प्राप्तनागुत्तानॆ. ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O great Brahmin, this is that glorious Lord who is the source of the Veda, the Perfect and Unlimited consciousness, Perfect in His absolute and glorious powers: by means of His own Maya He creates, destroys, or protects this Universe: and because He is said to do all these, He is spoken of as different agents (Brahma, Rudra, Vishnu) though He is of unclouded consciousness: for by His devotees He is realised as nothing but Atman.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2611,6 +2611,11 @@ O great Brahmin, this is that glorious Lord who is the source of the Veda, the P
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Krishna! O friend of Arjuna! foremost among the Vrishnis! O Fire to the bamboos of those Kshatriyas or Rulers that really harass this world, O Lord of that energy which cannot at all be reduced or used up: O Govinda, whose purifying glory is sung by Gopa women in companies, by Thy devotees such as Narada, whose name is auspicious to hear, may Thou be pleased to protect Thy devoted servants!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2729,11 +2734,6 @@ _________________
 सच्चिदानन्द स्वरूपनाद श्रीकृष्णने! नीनु अर्जुन सखनागिरुवॆ. नीनु यदुवंशशिरोमणिय रूपदल्लि अवतरिसि पृथिविय द्रोहिराजरन्नु भस्ममाडिदॆ. निन्न पराक्रमवु यावागलू एकरसवे आगिरुत्तदॆ. व्रजद गोपियरु मत्तु नारदादि प्रेमिभक्तरु निरन्तरवागि निन्न पवित्र कीर्तियन्नु गायन माडुत्ता इरुत्तारॆ. गोविन्दने! निन्न नाम-गुणगळ, लीलॆगळ श्रवणदिन्दले जीविय मङ्गलवागुत्तदॆ. नावॆल्लरू निन्न सेवकरागिद्दु, नीनु दयमाडि नम्मन्नु रक्षिसु. ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Krishna! O friend of Arjuna! foremost among the Vrishnis! O Fire to the bamboos of those Kshatriyas or Rulers that really harass this world, O Lord of that energy which cannot at all be reduced or used up: O Govinda, whose purifying glory is sung by Gopa women in companies, by Thy devotees such as Narada, whose name is auspicious to hear, may Thou be pleased to protect Thy devoted servants!
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2743,6 +2743,11 @@ Sri Krishna! O friend of Arjuna! foremost among the Vrishnis! O Fire to the bamb
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He who rises betimes and silently and with concentration of mind repeats this hymn of the Almighty Lord, (is sure to) realise Brahman abiding in His own heart.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2853,11 +2858,6 @@ Sri Krishna! O friend of Arjuna! foremost among the Vrishnis! O Fire to the bamb
 पुरुषोत्तम भगवन्तन चिह्नॆगळाद अङ्ग, उपाङ्ग, आयुधादिगळ ई वर्णनॆयन्नु भगवन्तनल्लि नॆट्ट मनस्सिनिन्द, पवित्रनागि, प्रातः कालदल्लि पठिसुववनिगॆ ऎल्लर हृदयदल्लि नॆलॆसिरुव ब्रह्म स्वरूप परमात्मन ज्ञानवु उण्टागुवुदु. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He who rises betimes and silently and with concentration of mind repeats this hymn of the Almighty Lord, (is sure to) realise Brahman abiding in His own heart.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -2872,6 +2872,11 @@ He who rises betimes and silently and with concentration of mind repeats this hy
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 27–28)</summary>
+
+Saunaka said:—What the worshipful Suka described to the listening Parikshit (as) the group of seven, in relation to Surya that changes every month—of their names and functions along with their ruling deities and of Hari’s group-forms as the in-dwellers of Surya—be pleased to tell us who are earnest about knowing (the same).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2973,11 +2978,6 @@ The personalities related with the sun are of seven categories. In the course of
 एवं वासुदेवादिव्यूह श्रवणेन स्मारितान्। ऋषयो गन्धर्वाप्सरसो नागा ग्रामण्यो यातुधाना देवा इत्येकैकशो गणाः सप्तचतुर्दशमासि मासि भगवन्त सूर्यमात्मान नाना नामानं पृथक्कर्मभिर्द्वन्द्वश उपासत इति पञ्चमस्कन्धे सङ्क्षेपतःप्रदर्शितान् विस्तरतो बुभुत्सुः पृच्छति— शुक इति॥२७॥
 </details>
 </details>
-
-<details><summary>Subba Rau (vv. 27–28)</summary>
-
-Saunaka said:—What the worshipful Suka described to the listening Parikshit (as) the group of seven, in relation to Surya that changes every month—of their names and functions along with their ruling deities and of Hari’s group-forms as the in-dwellers of Surya—be pleased to tell us who are earnest about knowing (the same).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3041,6 +3041,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Suta said:—Through the beginningless Maya of Vishnu, who is Atman in all embodied creatures, this Surya who maintains the course and life of the world is created and as such, he is making his progress through it.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3124,11 +3129,6 @@ _________________
 सूतपुराणिकरु हेळतॊडगिदरु — समस्त प्राणिगळ आत्मनु भगवान् विष्णुवे आगिरुवनु. अनादि अविद्यॆयिन्द समस्त लोकगळ व्यवहार-प्रवर्तक प्राकृत सूर्यमण्डल निर्माणवागिदॆ. अदे लोकगळल्लि भ्रमण माडुत्तिदॆ. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Suta said:—Through the beginningless Maya of Vishnu, who is Atman in all embodied creatures, this Surya who maintains the course and life of the world is created and as such, he is making his progress through it.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3138,6 +3138,11 @@ Suta said:—Through the beginningless Maya of Vishnu, who is Atman in all embod
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+It is only Hari who is indeed the one Atman of all the worlds (creatures) and who is called Surya, the Great First Cause and Maker, the source of all the Vedic duties and spoken of in different ways by Rishis (men of wisdom).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3224,11 +3229,6 @@ Suta said:—Through the beginningless Maya of Vishnu, who is Atman in all embod
 निजवागि समस्त लोकगळ आत्मनाद, आदिकर्तनाद एकमात्र श्रीहरिये अन्तर्यामिय रूपदिन्द सूर्यनागिरुवनु. अवनु ऒब्बने आगिद्दरू ऋषिगळु अवनन्नु अनेक रूपगळल्लि वर्णिसिरुवरु. अवने समस्त वैदिक क्रियॆगळ मूल कारणनागिद्दानॆ. ॥30॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-It is only Hari who is indeed the one Atman of all the worlds (creatures) and who is called Surya, the Great First Cause and Maker, the source of all the Vedic duties and spoken of in different ways by Rishis (men of wisdom).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3238,6 +3238,11 @@ It is only Hari who is indeed the one Atman of all the worlds (creatures) and wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Through Ajaa (Maya) Hari is, O Brahmin, spoken of in nine forms, viz., Time, Place, Active duty, the doer, the instrument, Performance (such as a sacrifice), mantra and the like, substance (rice and the like) and the Fruit (i.e., the goal such as Swarga).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3324,11 +3329,6 @@ _________________
 शौनकरे! भगवन्तनोर्वने मायॆयिन्द काल, देश, यज्ञादिक्रियॆगळु, कर्ता, स्रुवॆ मॊदलाद करणगळु, यागादि कर्मगळु, वेदमन्त्र, ऎळ्ळु मुन्ताद हवन द्रव्यगळु मत्तु फलरूपदल्लि ऒम्भत्तु रीतियिन्द हेळल्पडुत्तानॆ. ॥31॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Through Ajaa (Maya) Hari is, O Brahmin, spoken of in nine forms, viz., Time, Place, Active duty, the doer, the instrument, Performance (such as a sacrifice), mantra and the like, substance (rice and the like) and the Fruit (i.e., the goal such as Swarga).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3338,6 +3338,11 @@ Through Ajaa (Maya) Hari is, O Brahmin, spoken of in nine forms, viz., Time, Pla
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+—The Almighty Lord, in the form of Time, is, for the conduct of the world, making His progress through the twelve months beginning with Madhu (Chaitra) accompanied by twelve different batches (qualities or characteristics).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3431,11 +3436,6 @@ Through Ajaa (Maya) Hari is, O Brahmin, spoken of in nine forms, viz., Time, Pla
 कालरूपधारियाद भगवान् सूर्यनु जनर व्यवहारगळन्नु सरियागि नडॆसलिक्कागि चैत्रवे मॊदलाद हन्नॆरडु तिङ्गळल्लि तन्न बेरॆ-बेरॆ हन्नॆरडु गणगळॊन्दिगॆ सुत्तुत्ता इरुत्तानॆ. ॥32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-—The Almighty Lord, in the form of Time, is, for the conduct of the world, making His progress through the twelve months beginning with Madhu (Chaitra) accompanied by twelve different batches (qualities or characteristics).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3445,6 +3445,11 @@ Through Ajaa (Maya) Hari is, O Brahmin, spoken of in nine forms, viz., Time, Pla
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Dhata (the Sun), Kritasthali (Apsaras woman), Heti (Rakshasa), Vasuki (serpent), Rathakrit (Yaksha), Pulastya (Rishi), Tumburu (Gandharva)—these seven (attendants), O sage, lead the month of Madhu (Chaitra). (N. B. The names of the seven attendants are given in the same order).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3536,11 +3541,6 @@ Through Ajaa (Maya) Hari is, O Brahmin, spoken of in nine forms, viz., Time, Pla
 शौनकरे! धाता हॆसरिन सूर्य, कृतस्थली अप्सरॆ, हेति राक्षस, वासुकी सर्प, रथकृत् यक्ष, पुलस्यऋषि मत्तु तुम्बुरु गन्धर्व - इवरुगळु चैत्र तिङ्गळल्लि तम्म-तम्म कार्यगळन्नु नडॆसुत्तारॆ. ॥33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Dhata (the Sun), Kritasthali (Apsaras woman), Heti (Rakshasa), Vasuki (serpent), Rathakrit (Yaksha), Pulastya (Rishi), Tumburu (Gandharva)—these seven (attendants), O sage, lead the month of Madhu (Chaitra). (N. B. The names of the seven attendants are given in the same order).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3550,6 +3550,11 @@ Dhata (the Sun), Kritasthali (Apsaras woman), Heti (Rakshasa), Vasuki (serpent),
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Aryama, Punjikasthali, Praheti, Kachchanira, Athoujas, Pulaha, Narada, these seven keep on the month of Vaishakha.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3644,11 +3649,6 @@ Dhata (the Sun), Kritasthali (Apsaras woman), Heti (Rakshasa), Vasuki (serpent),
 अर्यमा ऎम्ब सूर्य, पुलहऋषि, अथौजायक्ष, प्रहेति राक्षस, पुञ्जिकस्थली अप्सरॆ, नारदगन्धर्व, कच्छनीर सर्प इवरुगळु वैशाख मासदल्लि कार्यगळन्नु निर्वहिसुत्तारॆ. ॥34॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Aryama, Punjikasthali, Praheti, Kachchanira, Athoujas, Pulaha, Narada, these seven keep on the month of Vaishakha.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3658,6 +3658,11 @@ Aryama, Punjikasthali, Praheti, Kachchanira, Athoujas, Pulaha, Narada, these sev
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Mitra, Menaka, Paurusheya, Takshaka, Rathasvana, Atri and Haha maintain the month of Jyeshta.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3757,11 +3762,6 @@ _________________
 मित्रनॆम्ब सूर्य, अत्रिऋषि, पौरुषेय राक्षस, तक्षक सर्प, मेनका अप्सरॆ, हाहागन्धर्व, रथस्वन यक्ष इवरु ज्येष्ठमासद कार्यनिर्वाहकरु. ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Mitra, Menaka, Paurusheya, Takshaka, Rathasvana, Atri and Haha maintain the month of Jyeshta.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3771,6 +3771,11 @@ Mitra, Menaka, Paurusheya, Takshaka, Rathasvana, Atri and Haha maintain the mont
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Varuna, Rambha, Chitrasvana, Sukra, Sahajanya, Vasishta, and Huhuh are the leaders of the month of Ashadha.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3862,11 +3867,6 @@ Mitra, Menaka, Paurusheya, Takshaka, Rathasvana, Atri and Haha maintain the mont
 आषाढदल्लि वरुणनॆम्ब सूर्यनॊन्दिगॆ वसिष्ठ ऋषि, रम्बॆ, अप्सरॆ, सहजन्ययक्ष हूहू गन्धर्व, शुक्रनाग, चित्रस्वन राक्षस इवरु तम्म कार्यवन्नु निर्वहिसुत्तारॆ. ॥36॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Varuna, Rambha, Chitrasvana, Sukra, Sahajanya, Vasishta, and Huhuh are the leaders of the month of Ashadha.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3876,6 +3876,11 @@ Varuna, Rambha, Chitrasvana, Sukra, Sahajanya, Vasishta, and Huhuh are the leade
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Indra, Premlocha, Visvavasu (the Gandharva), Srota (the Yaksha), Yelapatra, the Naga, Varya (Svarya) the Rakshasa, lead the month of Sravana.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3965,11 +3970,6 @@ Varuna, Rambha, Chitrasvana, Sukra, Sahajanya, Vasishta, and Huhuh are the leade
 श्रावणमासदल्लि इन्द्रनॆम्ब सूर्य, विश्वावसु गन्धर्व, श्रोतायक्ष, एला पत्रनाग, अङ्गिराऋषि, प्रम्लोचा अप्सरॆ, वर्यनॆम्ब राक्षस इवरु कार्यवन्नु माडुत्तारॆ. ॥37॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Indra, Premlocha, Visvavasu (the Gandharva), Srota (the Yaksha), Yelapatra, the Naga, Varya (Svarya) the Rakshasa, lead the month of Sravana.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3979,6 +3979,11 @@ Indra, Premlocha, Visvavasu (the Gandharva), Srota (the Yaksha), Yelapatra, the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Vivaswan, Anumlocha, Vyaghra, Sankhapala, Asarana, Ugrasena, Bhrigu, these guide the month of Bhadrapada.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4057,11 +4062,6 @@ Indra, Premlocha, Visvavasu (the Gandharva), Srota (the Yaksha), Yelapatra, the 
 भाद्रपद मासद सूर्यन हॆसरु विवस्वान्. अवनॊन्दिगॆ उग्रसेन गन्धर्व, व्याघ्रराक्षस, आसारणयक्ष, भृगुऋषि, अनुम्लोचा अप्सरॆ, शङ्खपालनाग इवरुगळु इरुत्तारॆ.॥38॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Vivaswan, Anumlocha, Vyaghra, Sankhapala, Asarana, Ugrasena, Bhrigu, these guide the month of Bhadrapada.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4071,6 +4071,11 @@ Vivaswan, Anumlocha, Vyaghra, Sankhapala, Asarana, Ugrasena, Bhrigu, these guide
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Pushan, Dhananjaya (the Naga), Vata (the Rakshasa), Sushena (the Gandharva), Suruchi (the Yaksha), Gritachi (the Apsaras), Gautama (the Rishi),—these work through the month of Aswayuja.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4157,11 +4162,6 @@ Vivaswan, Anumlocha, Vyaghra, Sankhapala, Asarana, Ugrasena, Bhrigu, these guide
 शौनकरे! माघमासदल्लि पूषा ऎम्ब सूर्यनॊन्दिगॆ धनञ्जयनाग, वातराक्षस, सुषेण गन्धर्व, सुरुचियक्ष, घृताचि अप्सरॆ, गौतम ऋषि इवरुगळु इरुत्तारॆ. ॥39॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Pushan, Dhananjaya (the Naga), Vata (the Rakshasa), Sushena (the Gandharva), Suruchi (the Yaksha), Gritachi (the Apsaras), Gautama (the Rishi),—these work through the month of Aswayuja.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4171,6 +4171,11 @@ Pushan, Dhananjaya (the Naga), Vata (the Rakshasa), Sushena (the Gandharva), Sur
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Krathu the Yaksha, Varuha the Rakshasa, Bharadwaja the Rishi, Parjanya the Sun, Senajit the Apsaras, Visva the Gandharva, Ayravata the Naga, these lead on the month of Phalguna.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4249,11 +4254,6 @@ Pushan, Dhananjaya (the Naga), Vata (the Rakshasa), Sushena (the Gandharva), Sur
 फाल्गुणमासदल्लि पर्जन्यनॆम्ब सूर्यनॊन्दिगॆ क्रतुयक्ष, वर्चा राक्षस, भरद्वाज ऋषि, सेनजित् अप्सरॆ, विश्वगन्धर्व, ऐरावत सर्प - इवरु इरुत्तारॆ. ॥40॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Krathu the Yaksha, Varuha the Rakshasa, Bharadwaja the Rishi, Parjanya the Sun, Senajit the Apsaras, Visva the Gandharva, Ayravata the Naga, these lead on the month of Phalguna.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4263,6 +4263,11 @@ Krathu the Yaksha, Varuha the Rakshasa, Bharadwaja the Rishi, Parjanya the Sun, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Next Amsu the Sun, Kasyapa the Rishi, Tarkshya the Yaksha, Ritasena the Gandharva, Urvasi the Apsaras, Vidyutsatru the Rakshasa, Mahasankha the Naga—these preside over the month of Margashirsha.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4354,11 +4359,6 @@ Krathu the Yaksha, Varuha the Rakshasa, Bharadwaja the Rishi, Parjanya the Sun, 
 मार्गशिरमासदल्लि अंशु ऎम्ब सूर्यनॊन्दिगॆ कश्यप ऋषि, तार्क्ष्ययक्ष, ऋतसेन गन्धर्व, ऊर्वशी अप्सरॆ, विद्युच्छत्रुराक्षस, महा शङ्खनाग इवरु इरुत्तारॆ. ॥41॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Next Amsu the Sun, Kasyapa the Rishi, Tarkshya the Yaksha, Ritasena the Gandharva, Urvasi the Apsaras, Vidyutsatru the Rakshasa, Mahasankha the Naga—these preside over the month of Margashirsha.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4368,6 +4368,11 @@ Next Amsu the Sun, Kasyapa the Rishi, Tarkshya the Yaksha, Ritasena the Gandharv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Bhaga the Sun, Sphurja the Rakshasa, Arishtanemi the Gandharva, Urna the Yaksha, Ayu the Rishi, Karkotaka the Naga, Purvachiti the Apsaras, these have the charge of the month of Pushya.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4462,11 +4467,6 @@ Next Amsu the Sun, Kasyapa the Rishi, Tarkshya the Yaksha, Ritasena the Gandharv
 पौषमासदल्लि भगनॆम्ब सूर्यनॊडनॆ स्फूर्जराक्षस, अरिष्ट नेमि गन्धर्व, ऊर्णयक्ष, आयुऋषि, पूर्व चित्ति अप्सरॆ, कार्कोटकनाग इवरु इरुत्तारॆ. ॥42॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Bhaga the Sun, Sphurja the Rakshasa, Arishtanemi the Gandharva, Urna the Yaksha, Ayu the Rishi, Karkotaka the Naga, Purvachiti the Apsaras, these have the charge of the month of Pushya.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4476,6 +4476,11 @@ Bhaga the Sun, Sphurja the Rakshasa, Arishtanemi the Gandharva, Urna the Yaksha,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Tvashta the Sun, Jamadagni Richika's son, Kambala the Naga, Brahmapeta the Rakshasa, Tilothama the Apsaras, Satajit the Yaksha, and Dhritarashtra the Gandharva, these are the protectors of the month of Magha.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4567,11 +4572,6 @@ Bhaga the Sun, Sphurja the Rakshasa, Arishtanemi the Gandharva, Urna the Yaksha,
 आश्विन मासदल्लि तृष्टासूर्यनु, जमदग्नि ऋषि, कम्बलनाग, तिलोत्तमॆ अप्सरॆ, ब्रह्मापेतराक्षस, शतजित्यक्ष, धृतराष्ट्र गन्धर्व इवर कार्य कालविरुत्तदॆ. ॥43॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Tvashta the Sun, Jamadagni Richika's son, Kambala the Naga, Brahmapeta the Rakshasa, Tilothama the Apsaras, Satajit the Yaksha, and Dhritarashtra the Gandharva, these are the protectors of the month of Magha.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4581,6 +4581,11 @@ Tvashta the Sun, Jamadagni Richika's son, Kambala the Naga, Brahmapeta the Raksh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Vishnu the Sun, Aswathara the Naga, Rambha the Apsaras, Suryavarchas the Gandharva, Satyajit the Yaksha, Visvamitra the Rishi, Makhapeta the Rakshasa,—these uphold the month of Kartika.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4819,11 +4824,6 @@ tathaivāpsarasaḥ smṛtāḥ*
 कार्तीकदल्लि विष्णु ऎम्ब सूर्य, अश्वतरनाग, रम्भॆ, अप्सरॆ, सूर्य, वर्चा, गन्धर्व, सत्यजित्यक्ष, विश्वामित्र ऋषि, मखापेत राक्षस इवरु तम्म कार्यवन्नु नडॆसुत्तारॆ. ॥44॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Vishnu the Sun, Aswathara the Naga, Rambha the Apsaras, Suryavarchas the Gandharva, Satyajit the Yaksha, Visvamitra the Rishi, Makhapeta the Rakshasa,—these uphold the month of Kartika.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4833,6 +4833,11 @@ Vishnu the Sun, Aswathara the Naga, Rambha the Apsaras, Suryavarchas the Gandhar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+These are the several glorious forms of Vishnu, the Sun, and these remove the sin of those that remember them daily both morning and evening.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4907,11 +4912,6 @@ _________________
 शौनकरे! इवरॆल्ल सूर्यरूपगळु भगवन्तन विभूतिगळागिवॆ. इवन्नु प्रतिदिनवु सायं-प्रातः कालगळल्लि स्मरिसुव जनर ऎल्ल पापगळू नाशवागुत्तवॆ. ॥45॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-These are the several glorious forms of Vishnu, the Sun, and these remove the sin of those that remember them daily both morning and evening.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4921,6 +4921,11 @@ These are the several glorious forms of Vishnu, the Sun, and these remove the si
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The God Surya along with the six attendants makes his progress in every one of the twelve months round the world and on all sides of the people and expands the mind full of auspicious thoughts leading to happiness here and hereafter.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5005,11 +5010,6 @@ These are the several glorious forms of Vishnu, the Sun, and these remove the si
 ई सूर्यरु तम्म आरु गणगळॊन्दिगॆ हन्नॆरडु तिङ्गळु ऎल्लॆडॆ सञ्चरिसुत्ता इरुवरु मत्तु ई लोक-परलोकगळल्लि विवेक बुद्धियन्नु विस्तरिसुत्ता इरुत्तारॆ. ॥46॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The God Surya along with the six attendants makes his progress in every one of the twelve months round the world and on all sides of the people and expands the mind full of auspicious thoughts leading to happiness here and hereafter.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5019,6 +5019,11 @@ The God Surya along with the six attendants makes his progress in every one of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Rishis sing in praise of him the hymns of Sama, Rig and Yajur Vedas which contain expressions pointing to him; Gandharvas sing songs dedicated to him and in his front the Apsaras women perform their dance.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5109,11 +5114,6 @@ The God Surya along with the six attendants makes his progress in every one of t
 सूर्यभगवन्तन गणगळल्लि ऋषिगळु ऋग्वेद, यजुर्वेद सामवेद इवुगळ सूर्य सम्बन्धवाद मन्त्रगळिन्द अवनन्नु स्तुतिसुत्ता इरुत्तारॆ. गन्धर्वरु अवन कीर्तियन्नु हाडुत्तारॆ. अप्सरॆयरु नृत्यवाडुत्ता मुन्दॆ-मुन्दॆ होगुत्तिरुत्तारॆ. ॥47॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Rishis sing in praise of him the hymns of Sama, Rig and Yajur Vedas which contain expressions pointing to him; Gandharvas sing songs dedicated to him and in his front the Apsaras women perform their dance.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5123,6 +5123,11 @@ Rishis sing in praise of him the hymns of Sama, Rig and Yajur Vedas which contai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Nagas make fast his chariot, the Yakshas make his chariot; the Yakshas make his chariot ready and the strong Nairitas or Rakshasas push the chariot from behind.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5216,11 +5221,6 @@ Rishis sing in praise of him the hymns of Sama, Rig and Yajur Vedas which contai
 नागगळु हग्गदन्तॆ अवर रथवन्नु बिगिदुकॊण्डिरुत्तवॆ. यक्षरु रथवन्नु सिङ्गरिसुत्तारॆ. बलिष्ठराद राक्षसरु रथवन्नु हिन्दिनिन्द नूकूत्तिरुत्तारॆ. ॥48॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Nagas make fast his chariot, the Yakshas make his chariot; the Yakshas make his chariot ready and the strong Nairitas or Rakshasas push the chariot from behind.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5230,6 +5230,11 @@ The Nagas make fast his chariot, the Yakshas make his chariot; the Yakshas make 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Valakhilya sages of great purity possessed of realisation of Paramatman, sixty thousand in number, go in front facing him and singing songs of praise.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5293,11 +5298,6 @@ The Nagas make fast his chariot, the Yakshas make his chariot; the Yakshas make 
 इवरल्लदॆ वालखिल्यरॆम्ब अरवत्तु साविर निर्मल स्वभावद ब्रह्मर्षिगळु सूर्यनकडॆगॆ मुखमाडि अवनन्नु स्तुतिसुत्ता हिम्मुखवागि नडॆयुत्ता इरुत्तारॆ. ॥49॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Valakhilya sages of great purity possessed of realisation of Paramatman, sixty thousand in number, go in front facing him and singing songs of praise.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5307,6 +5307,11 @@ Valakhilya sages of great purity possessed of realisation of Paramatman, sixty t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus indeed the glorious and Almighty Lord Hari, without a beginning or an end, exhibits Himself in various forms and combinations from age to age and the Unborn Lord protects the worlds with the creatures.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5460,10 +5465,5 @@ _________________
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां द्वादश स्कन्धे  
 आदित्यव्यॆहविवरणं नाम एकादशोऽध्यायः ॥11॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Thus indeed the glorious and Almighty Lord Hari, without a beginning or an end, exhibits Himself in various forms and combinations from age to age and the Unborn Lord protects the worlds with the creatures.
 </details>
 </details>

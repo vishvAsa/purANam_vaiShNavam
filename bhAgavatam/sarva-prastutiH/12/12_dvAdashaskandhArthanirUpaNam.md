@@ -45,6 +45,11 @@ An index chapter of topics treated of in the Bhagavata. The benefit of listening
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Suta said:—Salutation to the Great Virtue (of devotion to Hari). Salutation to Sri Krishna, the Maker. Having bowed to Brahmins (devoted to Hari), I shall proceed to relate (enumerate) the eternal courses of righteousness.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नमो धर्माय महते नमः कृष्णाय वेधसे।  
@@ -141,11 +146,6 @@ In this Twelfth Chapter of the Twelfth Canto, Sūta Gosvāmī will summarize all
 सूतपुराणिकरु हेळुत्तारॆ — भगवद्भक्तिरूपवाद महाधर्मक्कॆ नमस्कारवु. विश्वविधातनाद भगवान् श्रीकृष्णनिगॆ नमस्करवु. ईग नानु ब्राह्मणरिगॆ नमस्कार माडि श्रीमद्भागवतदल्लि हेळिरुव सनातन धर्मगळ विषयगळन्नु सङ्क्षेपवागि हेळुत्तेनॆ. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Suta said:—Salutation to the Great Virtue (of devotion to Hari). Salutation to Sri Krishna, the Maker. Having bowed to Brahmins (devoted to Hari), I shall proceed to relate (enumerate) the eternal courses of righteousness.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -155,6 +155,11 @@ Suta said:—Salutation to the Great Virtue (of devotion to Hari). Salutation to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O wise Brahmins, I have described to you this wonderful history of Vishnu, about which you asked Me to talk and which is really good to human beings, as they are men.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -254,11 +259,6 @@ The words *narāṇāṁ puruṣocitam* indicate that men and women who actually
 शौनकादि ऋषिगळिरा! नीवुगळु नन्नल्लि केळिद प्रश्नॆगनुसारवागि नानु भगवान् विष्णुविन अद्भुत चरित्रॆयन्नु निरूपिसिदॆनु. इदु ऎल्ल मनुष्यरिगागि श्रवणिसलु योग्यवागिदॆ. ॥2॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O wise Brahmins, I have described to you this wonderful history of Vishnu, about which you asked Me to talk and which is really good to human beings, as they are men.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -268,6 +268,11 @@ O wise Brahmins, I have described to you this wonderful history of Vishnu, about
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Here He has been glorified who is Hari and the most powerful Lord that absolves all from sin, who is Narayana the Ruler of all the senses, the Omnipotent Lord of the Satvatas (gods).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -369,11 +374,6 @@ Lord Kṛṣṇa’s many holy names indicate His extraordinary transcendental q
 ई श्रीमद्भागवतदल्लि सर्व पापहारियाद साक्षात् भगवान् श्रीहरिय सङ्कीर्तनॆये नडॆदिदॆ. आ यदुपतियु ऎल्लर हृदयदल्लि विराजिसुत्तिरुवनु ऎल्लर इन्द्रियगळ स्वामियू, प्रेमिभक्तर जीवनधननू आगिरुवनु. ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Here He has been glorified who is Hari and the most powerful Lord that absolves all from sin, who is Narayana the Ruler of all the senses, the Omnipotent Lord of the Satvatas (gods).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -383,6 +383,11 @@ Here He has been glorified who is Hari and the most powerful Lord that absolves 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Here has been spoken of that most exalted and hidden cause Brahman, (destitute of attributes), the creator and destroyer of the Universe; also the means of attaining that knowledge and wisdom has been described.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -479,11 +484,6 @@ Here He has been glorified who is Hari and the most powerful Lord that absolves 
 ई श्रीमद्भागवत पुराणदल्लि परमगुह्यवाद ब्रह्मतत्त्वद वर्णनॆये नडॆदिदॆ. आ परब्रह्मनल्ले ई जगत्तिन उत्पत्ति, स्थिति, प्रळयगळ प्रतीतियागुत्तदॆ. इदरल्लि अदे परमतत्त्वद ज्ञान-विज्ञानवन्नू, अवनन्नु पडॆयुव साधनॆयन्नु निरूपणॆ माडिद्देनॆ. ॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Here has been spoken of that most exalted and hidden cause Brahman, (destitute of attributes), the creator and destroyer of the Universe; also the means of attaining that knowledge and wisdom has been described.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -493,6 +493,11 @@ Here has been spoken of that most exalted and hidden cause Brahman, (destitute o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The course of devotion has been dwelt upon at length: as also renunciation brought on by that devotion (the following stories and topics have been placed before you), the story of Parikshit and of Narada.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -597,11 +602,6 @@ Here has been spoken of that most exalted and hidden cause Brahman, (destitute o
 शौनकरे! ई महापुराणद प्रथम स्कन्धदल्लि भक्तियोगवु चॆन्नागि निरूपितवागिदॆ. जॊतॆगॆ भक्तियोगदिन्द उत्पन्नवागुव वैराग्यवन्नु वर्णिसलागिदॆ. परीक्षितन कथॆ मत्तु व्यास-नारदर संवादद प्रसङ्गदिन्द नारदर चरित्रवन्नू हेळलागिदॆ. ॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The course of devotion has been dwelt upon at length: as also renunciation brought on by that devotion (the following stories and topics have been placed before you), the story of Parikshit and of Narada.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -611,6 +611,11 @@ The course of devotion has been dwelt upon at length: as also renunciation broug
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The preparation of the Royal sage Parikshit under the curse of the wise Brahmin and his conversation with the foremost Sage Sukacharya.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -693,11 +698,6 @@ The course of devotion has been dwelt upon at length: as also renunciation broug
 राजर्षियाद परीक्षितनु ब्राह्मणन शापदिन्दागि गङ्गातीरदल्लि उपवासव्रतवन्नु कैगॊण्डु हेगॆ कुळितुकॊण्डनु मत्तु ऋषिश्रेष्ठराद श्रीशुक महामुनिगळॊडनॆ अवर संवादवु हेगॆ प्रारम्भवायितु? ई कथॆयू मॊदलने स्कन्ददल्ले इदॆ. ॥6॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The preparation of the Royal sage Parikshit under the curse of the wise Brahmin and his conversation with the foremost Sage Sukacharya.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -707,6 +707,11 @@ The preparation of the Royal sage Parikshit under the curse of the wise Brahmin 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The departing from the body by means of Yogic practice, the discourse between Narada and Brahma: accounts of successive Avataras: the creation from Pradhana or Prakriti in the beginning in due order.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -781,11 +786,6 @@ The preparation of the Royal sage Parikshit under the curse of the wise Brahmin 
 योगधारणॆय मूलक शरीर त्यागद विधान, ब्रह्मदेवरु - नारदर संवाद, भगवन्तन अवतारगळ सङ्क्षिप्त निरूपणॆ, महत्तत्ववे मॊदलादवुगळ क्रमदिन्द प्राकृतसृष्टिय उत्पत्ति मुन्ताद विषयगळ वर्णनॆ ऎरडनॆय स्कन्धदल्लि इदॆ. ॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The departing from the body by means of Yogic practice, the discourse between Narada and Brahma: accounts of successive Avataras: the creation from Pradhana or Prakriti in the beginning in due order.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -795,6 +795,11 @@ The departing from the body by means of Yogic practice, the discourse between Na
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The conversation of Vidura and Uddhava, of Vidura and Maitreya: the enquiries relating to the Puranas, the suspension of all activity on the part of the great Person, the Almighty Lord, during Pralaya.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -876,11 +881,6 @@ The departing from the body by means of Yogic practice, the discourse between Na
 मूरनॆ स्कन्धदल्लि मॊट्टमॊदलिगॆ विदुर-उद्धवर हागू बळिक विदुर-मैत्रेयर समागम मत्तु संवादद प्रसङ्गविदॆ. अनन्तर पुराणसंहितॆय विषयदल्लि प्रश्नॆयिदॆ. मत्तॆ प्रळयकालदल्लि परमात्मनु हेगॆ स्थितनागिरुत्तानॆ इदर निरूपणॆयिदॆ. ॥8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The conversation of Vidura and Uddhava, of Vidura and Maitreya: the enquiries relating to the Puranas, the suspension of all activity on the part of the great Person, the Almighty Lord, during Pralaya.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -890,6 +890,11 @@ The conversation of Vidura and Uddhava, of Vidura and Maitreya: the enquiries re
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then the creation of Prakriti through the agitated gunas, those seven that are modifications as Mahat and Ahankara and their further modifications: thence the constitution of Brahmanda from which the Virat Purusha is evolved.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -964,11 +969,6 @@ The conversation of Vidura and Uddhava, of Vidura and Maitreya: the enquiries re
 गुणगळ क्षोभदिन्द प्राकृतिक सृष्टि मत्तु महत्तत्ववे मॊदलाद एळु प्रकृति-विकृतिगळ मूलक कार्यसृष्टिय वर्णनॆयिदॆ. अनन्तर ब्रह्माण्डद उत्पत्ति, अदरल्लि विराट्पुरुषन स्थितिय स्वरूपवन्नु हेळलागिदॆ. ॥9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then the creation of Prakriti through the agitated gunas, those seven that are modifications as Mahat and Ahankara and their further modifications: thence the constitution of Brahmanda from which the Virat Purusha is evolved.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -978,6 +978,11 @@ Then the creation of Prakriti through the agitated gunas, those seven that are m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The character of Time both subtle and gross: the origin of the Lotus: the destruction of Hiranyaksha in lifting up the earth from the bottom of the sea.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1046,11 +1051,6 @@ Then the creation of Prakriti through the agitated gunas, those seven that are m
 गतिः स्वरूप अम्भोधेः सकाशात् भुव उद्धरणे निमित्तम्॥१०॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The character of Time both subtle and gross: the origin of the Lotus: the destruction of Hiranyaksha in lifting up the earth from the bottom of the sea.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1060,6 +1060,11 @@ The character of Time both subtle and gross: the origin of the Lotus: the destru
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The creation of things in the regions overhead, in those that are situated sideways, those in regions underneath the earth: so also the creation of Rudra: the creation of the one system in which half is woman and half is man; and from this the evolution of Svayambhuva Manu.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1121,11 +1126,6 @@ The character of Time both subtle and gross: the origin of the Lotus: the destru
 ऊर्ध्वतिर्यगवाक्सर्गः देवतिर्यड्मनुष्यादिसर्गः। अर्द्धाभ्यां नारी च नरश्च। तदाह—यतो याभ्याम्॥११॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The creation of things in the regions overhead, in those that are situated sideways, those in regions underneath the earth: so also the creation of Rudra: the creation of the one system in which half is woman and half is man; and from this the evolution of Svayambhuva Manu.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1135,6 +1135,11 @@ The creation of things in the regions overhead, in those that are situated sidew
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Satarupa the first of women and the foremost Prakriti (wife) or mother, the children of the righteous wives of Kardama Prajapati
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1186,11 +1191,6 @@ _________________
 सन्तानो धर्मपत्नीनामिति नव ब्रह्मसमुत्पत्तिरित्यस्यानन्तर द्रष्टव्यम्॥१२॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Satarupa the first of women and the foremost Prakriti (wife) or mother, the children of the righteous wives of Kardama Prajapati
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1200,6 +1200,11 @@ Satarupa the first of women and the foremost Prakriti (wife) or mother, the chil
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Avatara of the glorious Lord as the great sage Kapila, the discourse of Devahuti with Kapila, perfect in wisdom.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1255,11 +1260,6 @@ Satarupa the first of women and the foremost Prakriti (wife) or mother, the chil
 बळिक स्थूल-सूक्ष्म कालद स्वरूप, लोक कमलद उत्पत्ति, प्रळय, समुद्रदिन्द भूदेवियन्नु उद्धरिसुवाग वराहभगवन्तन मूलक हिरण्याक्षनवधॆ; देवतॆगळु, पशु-पक्षि, मनुष्यर सृष्टि हागू रुद्रर उत्पत्तिय प्रसङ्गविदॆ. इदाद बळिक स्वायम्भुव मनु मत्तु स्त्रीयरल्लि अत्यन्त उत्तम आद्या प्रकृति ऎनिसिद शतरूपा इवर अर्ध नर-नारिय स्वरूपद विवेचनॆयिदॆ. कर्दम प्रजापतिय चरित्रॆ, अवरल्लि मुनिपत्नियर जन्म, महात्मा भगवान् कपिलर अवतार, मत्तॆ कपिलर मत्तु अवर तायियाद देवहूतियर संवाद प्रसङ्गविदॆ. ॥10-13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Avatara of the glorious Lord as the great sage Kapila, the discourse of Devahuti with Kapila, perfect in wisdom.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1269,6 +1269,11 @@ The Avatara of the glorious Lord as the great sage Kapila, the discourse of Deva
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The origin of the nine Prajapatis, viz., Marichi and others: the interruption of Daksha’s sacrifice: the history of Dhruva: then the history of Prithu, son of Prachinabarhis.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1334,11 +1339,6 @@ The Avatara of the glorious Lord as the great sage Kapila, the discourse of Deva
 १३॥ चतुर्थस्कन्धार्थमाहनव ब्रह्मणां मरीच्यादीना समुत्पत्तिः सन्तानः॥१४॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The origin of the nine Prajapatis, viz., Marichi and others: the interruption of Daksha’s sacrifice: the history of Dhruva: then the history of Prithu, son of Prachinabarhis.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1348,6 +1348,11 @@ The origin of the nine Prajapatis, viz., Marichi and others: the interruption of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Conversation with Narada: then the history of Priyavrata, O great Brahmins: then follow the histories of Nabhi, Rishabha and Bharata.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1386,11 +1391,6 @@ The origin of the nine Prajapatis, viz., Marichi and others: the interruption of
 पञ्चमस्कन्धार्थमाह—ततः प्रैयव्रत प्रियव्रतस्य चरितम्॥१५॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Conversation with Narada: then the history of Priyavrata, O great Brahmins: then follow the histories of Nabhi, Rishabha and Bharata.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1400,6 +1400,11 @@ Conversation with Narada: then the history of Priyavrata, O great Brahmins: then
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The description of Dwipas, Varshas or continents, Oceans, mountains and rivers, and the arrangement of heavenly luminaries, and the arrangements of Patala Loka and of the regions of hell.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1476,11 +1481,6 @@ Conversation with Narada: then the history of Priyavrata, O great Brahmins: then
 नाल्कनॆय स्कन्धदल्लि मरीचिये मॊदलाद ऒम्भत्तु प्रजापतिगळ उत्पत्ति, दक्षयज्ञद विध्वंस, राजर्षि ध्रुव हागू पृथुचक्रवर्तिय चरित्रॆ, प्राचीनबर्हि-नारदर संवादद वर्णनॆयिदॆ. ऐदनॆय स्कन्धदल्लि प्रियव्रतन उपाख्यान, नाभि, ऋषभ मत्तु भरतर चरित्रॆ; द्वीप, वर्ष, समुद्र, पर्वत, नदिगळ वर्णनॆ; ज्योतिश्चक्रद विस्तार हागू पाताळ मत्तु नरकगळ स्थितियन्नु निरूपिसलागिदॆ. ॥14-16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The description of Dwipas, Varshas or continents, Oceans, mountains and rivers, and the arrangement of heavenly luminaries, and the arrangements of Patala Loka and of the regions of hell.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1490,6 +1490,11 @@ The description of Dwipas, Varshas or continents, Oceans, mountains and rivers, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The birth of Daksha from Prachetasas, the descendants of his daughters: the progeny of these being the gods, asuras, human beings, animals, trees and plants, birds and so on.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1543,11 +1548,6 @@ The description of Dwipas, Varshas or continents, Oceans, mountains and rivers, 
 षष्ठस्कन्धार्थमाह—दक्षजन्मेति॥१७॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The birth of Daksha from Prachetasas, the descendants of his daughters: the progeny of these being the gods, asuras, human beings, animals, trees and plants, birds and so on.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1557,6 +1557,11 @@ The birth of Daksha from Prachetasas, the descendants of his daughters: the prog
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The birth and fall of Tvashtri’s son as well as of the two sons of Diti, O Brahmins; the life of the great Daitya and of the high-souled Prahlada.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1635,11 +1640,6 @@ _________________
 शौनकादि ऋषिगळिरा! आरनॆय स्कन्धदल्लि - प्रचे तसरिन्द दक्षन उत्पत्ति, दक्षन पुत्रियर सन्तान देवतॆगळु, असुररु, मनुष्यरु, पशु-पक्षि, पर्वत मुन्तादवर जन्म-कर्म, वृत्रासुरन उत्पत्ति मत्तु अवन परमगति इवॆल्ल विषयगळु बन्दिदॆ. एळनॆय स्कन्धदल्लि मुख्यवागि दैत्यराज हिरण्यकशिपु मत्तु हिरणाक्षर जन्म-कर्म हागू दैत्यशिरोमणि महात्मा प्रह्लादन अत्युत्तमवाद चरित्रॆयन्नु निरूपणॆ माडलागिदॆ. ॥17-18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The birth and fall of Tvashtri’s son as well as of the two sons of Diti, O Brahmins; the life of the great Daitya and of the high-souled Prahlada.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1649,6 +1649,11 @@ The birth and fall of Tvashtri’s son as well as of the two sons of Diti, O Bra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Accounts of successive Manvantaras, the release of the Great Elephant, Hayagriva and other Avataras of Vishnu during Manvantaras.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1694,11 +1699,6 @@ The birth and fall of Tvashtri’s son as well as of the two sons of Diti, O Bra
 **The reign of each Manu, the liberation of Gajendra, and the special incarnations of Lord Viṣṇu in each manvantara, such as Lord Hayaśīrṣā, are described as well.**
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Accounts of successive Manvantaras, the release of the Great Elephant, Hayagriva and other Avataras of Vishnu during Manvantaras.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1708,6 +1708,11 @@ Accounts of successive Manvantaras, the release of the Great Elephant, Hayagriva
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord's Avataras as Kurma, Dhanvantri, Matsya, Vamana, also the churning of the sea of milk for the sake of nectar for the Gods.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1747,11 +1752,6 @@ Accounts of successive Manvantaras, the release of the Great Elephant, Hayagriva
 **The Bhāgavatam also tells of the appearances of the Lord of the universe as Kūrma, Matsya, Narasiṁha and Vāmana, and of the demigods’ churning of the Milk Ocean to obtain nectar.**
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord's Avataras as Kurma, Dhanvantri, Matsya, Vamana, also the churning of the sea of milk for the sake of nectar for the Gods.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1761,6 +1761,11 @@ The Lord's Avataras as Kurma, Dhanvantri, Matsya, Vamana, also the churning of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The great war between the Gods and Asuras and an account of the Royal dynasties: the birth of Ikshvaku, his line: as also of the life of the great Sudyumna.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1820,11 +1825,6 @@ The Lord's Avataras as Kurma, Dhanvantri, Matsya, Vamana, also the churning of t
 ॥ २० ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The great war between the Gods and Asuras and an account of the Royal dynasties: the birth of Ikshvaku, his line: as also of the life of the great Sudyumna.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1834,6 +1834,11 @@ The great war between the Gods and Asuras and an account of the Royal dynasties:
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The story of Ila and of Tara: the tracing of Solar race: Great Kings such as Sasada and Nriga (Emperors) described.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1879,11 +1884,6 @@ The great war between the Gods and Asuras and an account of the Royal dynasties:
 सौकन्यं कन्याचरितम् । अद्भुतत्वादाश्चर्यवत्त्वात्पृथगुक्तिः । ककुत्स्थस्य कर्म नाम ॥ २२ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The story of Ila and of Tara: the tracing of Solar race: Great Kings such as Sasada and Nriga (Emperors) described.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1893,6 +1893,11 @@ The story of Ila and of Tara: the tracing of Solar race: Great Kings such as Sas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The story of Sukanya's son, of Saryati, Kakutstha the wise, of Khatvanga, Mandhatri, Saubhari and Sagara.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1912,11 +1917,6 @@ The story of Ila and of Tara: the tracing of Solar race: Great Kings such as Sas
 **The histories of Sukanyā, Śaryāti, the intelligent Kakutstha, Khaṭvāṅga, Māndhātā, Saubhari and Sagara are narrated.**
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The story of Sukanya's son, of Saryati, Kakutstha the wise, of Khatvanga, Mandhatri, Saubhari and Sagara.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1926,6 +1926,11 @@ The story of Sukanya's son, of Saryati, Kakutstha the wise, of Khatvanga, Mandha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The story of Rama, the sovereign of Kosalas, that removes all sin, of Nimi, how he cast off his body: the origin of the line of Janakas.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1979,11 +1984,6 @@ The story of Sukanya's son, of Saryati, Kakutstha the wise, of Khatvanga, Mandha
 ऎण्टनॆय स्कन्धदल्लि मन्वन्तरगळ कथॆ, गजेन्द्र मोक्ष, बेरॆ-बेरॆ मन्वन्तरगळल्लि आगुव कूर्म, मत्स्य, वामन, धन्वन्तरि, हयग्रीव मॊदलाद जगदी श्वर भगवान् विष्णुविन अवतारगळु, अमृत प्राप्तिगागि देव-दानवरिन्द समुद्रमन्थन, देवासुर सङ्ग्राम मॊदलाद विषयगळ वर्णनॆयिदॆ. ऒम्भत्तनॆय स्कन्धदल्लि मुख्यवागि राजर वंशगळ वर्णनॆयिदॆ. इक्ष्वाकुविन जन्म-कर्म, वंश-विस्तार; महात्म सुद्युम्न, इला मत्तु तारॆय उपाख्यान, इदॆल्लवन्नु वर्णिसलागिदॆ. सूर्यवंशद वृत्तान्त, शशाद मत्तु नृग मॊदलाद राजर वर्णनॆ, सुकन्या चरित्रॆ; शर्याति, खट्वाङ्ग, मान्धात, सौभरि, सगर, बुद्धिवन्तनाद ककुत्स्थ, कोसलेन्द्र भगवान् श्रीरामन सर्वपापहारियाद चरित्रद वर्णनॆयू इदे स्कन्धदल्लिदॆ. अनन्तर निमिय देहत्याग, जनकर उत्पत्तियन्नू वर्णिसलागिदॆ. ॥19-24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The story of Rama, the sovereign of Kosalas, that removes all sin, of Nimi, how he cast off his body: the origin of the line of Janakas.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1993,6 +1993,11 @@ The story of Rama, the sovereign of Kosalas, that removes all sin, of Nimi, how 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Of Rama, the foremost one of Bhrigu race and of his exploits in sweeping kshatriyas off the earth, of Aila born of the Lunar race: and of Yayati and Nahusha.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2031,11 +2036,6 @@ The story of Rama, the sovereign of Kosalas, that removes all sin, of Nimi, how 
 **The Śrīmad-Bhāgavatam describes how Lord Paraśurāma, the greatest descendant of Bhṛgu, annihilated all the kṣatriyas on the face of the earth. It further recounts the lives of glorious kings who appeared in the dynasty of the moon-god — kings such as Aila, Yayāti, Nahuṣa, Duṣmanta’s son Bharata, Śāntanu and Śāntanu’s son Bhīṣma. Also described is the great dynasty founded by King Yadu, the eldest son of Yayāti.**
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Of Rama, the foremost one of Bhrigu race and of his exploits in sweeping kshatriyas off the earth, of Aila born of the Lunar race: and of Yayati and Nahusha.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2045,6 +2045,11 @@ Of Rama, the foremost one of Bhrigu race and of his exploits in sweeping kshatri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The story of Bharata, the son of Dushyanta, of Santanu and his son: the line of Yadu, the eldest son of Yayati described.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2090,11 +2095,6 @@ Of Rama, the foremost one of Bhrigu race and of his exploits in sweeping kshatri
 भृगुवंश शिरोमणि परशुरामर क्षत्रिय संहार, चन्द्रवंशी राजराद पुरूरव, ययाति, नहुष, दुष्यन्त नन्दन भरत, शन्तनु मत्तु अवन पुत्र भीष्मादिगळ सङ्क्षिप्त कथॆगळू कूड ऒम्भत्तनॆय स्कन्धदल्ले इवॆ. कॊनॆगॆ ययातिय हिरिय मग यदुविन वंशविस्तारवन्नू हेळलागिदॆ. ॥25-26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The story of Bharata, the son of Dushyanta, of Santanu and his son: the line of Yadu, the eldest son of Yayati described.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2104,6 +2104,11 @@ The story of Bharata, the son of Dushyanta, of Santanu and his son: the line of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+It is in this line the glorious and Almighty Lord of the world made an Avatara under the name of Krishna: his birth in the house of Vasudeva: then the story of his being brought up in Gokula.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2148,11 +2153,6 @@ The story of Bharata, the son of Dushyanta, of Santanu and his son: the line of 
 ॥ २६-२७ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-It is in this line the glorious and Almighty Lord of the world made an Avatara under the name of Krishna: his birth in the house of Vasudeva: then the story of his being brought up in Gokula.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2162,6 +2162,11 @@ It is in this line the glorious and Almighty Lord of the world made an Avatara u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Of the Lord who hated Asuras and who now was in the form of a child, great, numberless and incomprehensible deeds have been described: the drinking in of Putana's life and milk and the tossing up of (breaking) Sakata.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2222,11 +2227,6 @@ It is in this line the glorious and Almighty Lord of the world made an Avatara u
 शौनकादि ऋषिगळिरा! इदे यदुवंशदल्लि जगत्पतियाद भगवान् श्रीकृष्णनु अवतारवन्नु ऎत्तिदनु. अवनु अनेक असुररन्नु संहरिसिदनु. अवन लीलॆगळिगॆ अन्त्य-पारवे इल्ल. हीगिद्दरू दशमस्कन्धदल्लि अवन्नु स्वल्प कीर्तिसलागिदॆ. वसु देवन पत्नियाद देवकिय गर्भदिन्द अवनु अवतरिसिदनु. गोकुलदल्लि नन्दराजन मनॆगॆ होगि बॆळॆदनु. पूतनॆय प्राणगळन्नु हालिनॊन्दिगॆ कुडिदुबिट्टनु. बाल्यदल्ले शकट(बण्डि)नन्नु ऒद्दु मुरिदु हाकिदनु. ॥27-28॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Of the Lord who hated Asuras and who now was in the form of a child, great, numberless and incomprehensible deeds have been described: the drinking in of Putana's life and milk and the tossing up of (breaking) Sakata.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2236,6 +2236,11 @@ Of the Lord who hated Asuras and who now was in the form of a child, great, numb
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The crushing of Trinavarta, Baka and Vatsa, of Dhenuka with his brother and the description of Pralamba.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2291,11 +2296,6 @@ _न कतमेनान्येन व्याख्यातम्।_
 तृणावर्त, बकासुर, वत्सासुररन्नु नुच्चु नूरागिसिदनु. परिवार सहित धेनुकासुर, प्रलम्बासुररन्नु कॊन्दु हाकिदनु. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The crushing of Trinavarta, Baka and Vatsa, of Dhenuka with his brother and the description of Pralamba.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2305,6 +2305,11 @@ The crushing of Trinavarta, Baka and Vatsa, of Dhenuka with his brother and the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The rescue of cowherd boys from the wild fire that chased them; the subjugation of the great serpent Kaliya and the rescue of Nanda.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2370,11 +2375,6 @@ The crushing of Trinavarta, Baka and Vatsa, of Dhenuka with his brother and the 
 दावानलदल्लि सिलुकिद गोपालरन्नु रक्षिसिदनु. काळिय नागनन्नु दमन माडि, अजगरदिन्द नन्दराजनन्नु बिडिसिदनु. ॥30॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The rescue of cowherd boys from the wild fire that chased them; the subjugation of the great serpent Kaliya and the rescue of Nanda.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2384,6 +2384,11 @@ The rescue of cowherd boys from the wild fire that chased them; the subjugation 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The observance of girls to propitiate the Lord Achyuta; His grace showered on the wives of certain sacrificers and filling those Brahmins with regrets.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2426,11 +2431,6 @@ The rescue of cowherd boys from the wild fire that chased them; the subjugation 
 गोपियरु भगवन्तनन्नु पतिय रूपदिन्द पडॆयलु व्रत माडिदुदु, मत्तॆ श्रीकृष्णनु प्रसन्ननागि अवरिगॆ अभीष्ट वरवन्नु कॊट्टिद्दु. यज्ञपत्नियर मेलॆ भगवन्तन कृपॆ, अवर पतिगळाद ब्राह्मणरिगॆ आद पश्चात्ताप. ॥31॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The observance of girls to propitiate the Lord Achyuta; His grace showered on the wives of certain sacrificers and filling those Brahmins with regrets.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2440,6 +2440,11 @@ The observance of girls to propitiate the Lord Achyuta; His grace showered on th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The lifting up of the mount Govardhana and the story of Indra and Surabhi; the worship and installation of Krishna and His sports during nights.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2520,11 +2525,6 @@ _________________
 अनन्तर गोवर्धनोद्धरणद लीलॆ माडिद अनन्तर, इन्द्र मत्तु कामधेनुगळु बन्दु भगवन्तनिगॆ यज्ञाभिषेक माडिदरु. शरद्ऋतुविन रात्रियल्लि व्रजद सुन्दर गोपिकॆयरॊडनॆ रासलीलॆयाडिदनु. ॥32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The lifting up of the mount Govardhana and the story of Indra and Surabhi; the worship and installation of Krishna and His sports during nights.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2534,6 +2534,11 @@ The lifting up of the mount Govardhana and the story of Indra and Surabhi; the w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The destruction of wicked Sankhachuda, Arishta and Kesin, the visit of Akrura; the journey of Rama and Krishna.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2561,11 +2566,6 @@ The lifting up of the mount Govardhana and the story of Indra and Surabhi; the w
 दुष्टनाद शङ्ख चूड, अरिष्ट मत्तु केशिय संहारद लीलॆ नडॆयितु. बळिक अक्रूरनु मथुरॆयिन्द वृन्दावनक्कॆ बन्दु, अवनॊन्दिगॆ भगवान् श्रीकृष्ण-बलरामरु मथुरॆगॆ प्रयाण. ॥33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The destruction of wicked Sankhachuda, Arishta and Kesin, the visit of Akrura; the journey of Rama and Krishna.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2575,6 +2575,11 @@ The destruction of wicked Sankhachuda, Arishta and Kesin, the visit of Akrura; t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The complaints of the women of Vraja, the sight of Madhura, the destruction of the elephant, Mushtika, Chanura, Kamsa and others.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2633,11 +2638,6 @@ _________________
 आ प्रसङ्गदल्लि व्रजयुवतियरु माडिद विलापद वर्णनॆयिदॆ. श्रीकृष्ण-बलरामरु मथुरॆगॆ होगि नगरद सौन्दर्यवन्नु नोडि,कुवलयापीड आनॆयन्नु, मुष्टिक-चाणूर हागू कंसादिगळ संहार माडिदनु. ॥34॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The complaints of the women of Vraja, the sight of Madhura, the destruction of the elephant, Mushtika, Chanura, Kamsa and others.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2648,6 +2648,11 @@ The complaints of the women of Vraja, the sight of Madhura, the destruction of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Krishna's bringing back to His guru Sandipini of his dead son: while dwelling at Madhura His procuring all that was desired by the Yadava people.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2714,11 +2719,6 @@ The complaints of the women of Vraja, the sight of Madhura, the destruction of t
 सान्दीपनि गुरुगळ बळि विद्याध्ययन माडि अवर सत्तु होद मगनन्नु मरळि तन्दु कॊट्टनु. शौनकादि ऋषिगळिरा! भगवान् श्रीकृष्णनु मथुरॆयल्लि वासिसुत्तिरुवाग अवनु उद्धव, बलरामरॊन्दिगॆ ऎल्ल विधदिन्द यादवर प्रियवन्नू, हितवन्नू माडिदनु. ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Krishna's bringing back to His guru Sandipini of his dead son: while dwelling at Madhura His procuring all that was desired by the Yadava people.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2728,6 +2728,11 @@ Sri Krishna's bringing back to His guru Sandipini of his dead son: while dwellin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Along with Uddhava and Rama, Sri Krishna, O Brahmins, completely and several times, destroys the armies led by Jarasandha: destruction of the great Kalayavana and the settlement at Kusasthali.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2784,11 +2789,6 @@ Sri Krishna's bringing back to His guru Sandipini of his dead son: while dwellin
 जरासन्धनु अनेकसल दॊड्ड सैन्यवन्नु कूडिकॊण्डु युद्धक्कॆ बन्दाग भगवन्तनु अवरन्नु उद्धरिसि पृथिविय भारवन्नु इळिसिदनु. कालयवनन्नु मुचुकुन्दनिन्द भस्मवागिसिदनु. द्वारकापुरियन्नु निर्मिसि ऒन्दे रात्रियल्लि ऎल्लरन्नु अल्लिगॆ सागिसिबिट्टनु. ॥36॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Along with Uddhava and Rama, Sri Krishna, O Brahmins, completely and several times, destroys the armies led by Jarasandha: destruction of the great Kalayavana and the settlement at Kusasthali.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2798,6 +2798,11 @@ Along with Uddhava and Rama, Sri Krishna, O Brahmins, completely and several tim
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The bringing of the Parijata tree from the celestial city and the court of Sudharma, Rukmani having vanqusihed the enemy and taking Hari back.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2835,11 +2840,6 @@ Along with Uddhava and Rama, Sri Krishna, O Brahmins, completely and several tim
 देवलोकदिन्द पारिजात कल्पवृक्षवन्नु मत्तु सुधर्मसभॆयन्नु द्वारकॆगॆ तन्दद्दु, शत्रु सैन्यवन्नु पराजयगॊळिसि रुक्मिणियन्नु अपहरिसि तन्दनु. ॥37॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The bringing of the Parijata tree from the celestial city and the court of Sudharma, Rukmani having vanqusihed the enemy and taking Hari back.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2849,6 +2849,11 @@ The bringing of the Parijata tree from the celestial city and the court of Sudha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The god Siva made helpless in battle and Banasura's arms cut: the destruction of king of Pragjyotisha and the recovering of the girls made captives by him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2938,11 +2943,6 @@ The bringing of the Parijata tree from the celestial city and the court of Sudha
 बाणासुरनॊडनॆ नडॆद युद्धद प्रसङ्गदल्लि महादेवन मेलॆ जृम्भणासवन्नु बिट्टु अवनन्नु आकळिसुवन्तॆ माडि, बाणासुरन भुजगळन्नु कत्तरिसि हाकिदनु. प्राग्ज्योतिषपुरद नरकासुरनन्नु संहरिसि, अवन सॆरॆयल्लिद्द हदिनारुसाविर राजकन्यॆयरन्नु करॆतन्दु पाणिग्रहण माडिदनु. ॥38॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The god Siva made helpless in battle and Banasura's arms cut: the destruction of king of Pragjyotisha and the recovering of the girls made captives by him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2952,6 +2952,11 @@ The god Siva made helpless in battle and Banasura's arms cut: the destruction of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The story of Sisupala, Paundraka, Salva, and the wicked Dantavaktra, the strength of Sambara, Dvivida, Pitha, Mura, Panchajana and others and their destruction.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2998,11 +3003,6 @@ _________________
 प्राग्ज्योतिषपति भौमासुरम्॥३९॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The story of Sisupala, Paundraka, Salva, and the wicked Dantavaktra, the strength of Sambara, Dvivida, Pitha, Mura, Panchajana and others and their destruction.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3012,6 +3012,11 @@ The story of Sisupala, Paundraka, Salva, and the wicked Dantavaktra, the strengt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The burning of Varanasi (Benares): the reduction of Earth's load at the instance of Pandavas.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3093,11 +3098,6 @@ The story of Sisupala, Paundraka, Salva, and the wicked Dantavaktra, the strengt
 शिशुपाल, पौण्ड्रक, शाल्व, दुष्टनाद दन्तवक्त्र, शम्बरासुर, द्विविद, पीठ, मुर, पञ्चजनरे मॊदलादवर बल-पौरुष मत्तु अन्तह अतिशय बलशालिगळन्नू भगवन्तनु संहरिसिद्दु, तन्न सुदर्शन चक्रदिन्द काशीनगरवन्नु सुट्टुहाकिद्दु, मत्तॆ महाभारत युद्धदल्लि पाण्डवरन्नु निमित्तवागिसि भूभारवन्नु बहुमट्टिगॆ परिहरिसिदुदु, ऎम्बिष्टु विषयगळु हत्तनॆय स्कन्धदल्लि वर्णितवागिदॆ. ॥39-40॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The burning of Varanasi (Benares): the reduction of Earth's load at the instance of Pandavas.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3107,6 +3107,11 @@ The burning of Varanasi (Benares): the reduction of Earth's load at the instance
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Under pretext of the Brahmin curse the withdrawal of his own race: [the discourse of Vasudeva with the celestial Sage Narada], as also the wonderful discourse of Uddhava and Vasudeva.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3195,11 +3200,6 @@ The burning of Varanasi (Benares): the reduction of Earth's load at the instance
 शौनकादि ऋषिगळिरा! हन्नॊन्दनॆय स्कन्धदल्लि भगवन्तनु ब्राह्मणर शापवन्नु नॆपवन्नागि माडिकॊण्डु यदुवंशवन्नु संहारमाडिद प्रसङ्ग वर्णितवागिदॆ मत्तु भगवान् श्रीकृष्ण हागू उद्धवर परमाद्भुतवाद संवादवू इदे स्कन्धदल्लिदॆ. ॥41॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Under pretext of the Brahmin curse the withdrawal of his own race: [the discourse of Vasudeva with the celestial Sage Narada], as also the wonderful discourse of Uddhava and Vasudeva.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3209,6 +3209,11 @@ Under pretext of the Brahmin curse the withdrawal of his own race: [the discours
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In this discourse a complete course of knowledge regarding Atman is given; also conclusive ideas of righteousness: then the Lord's withdrawing from mortal vision through His incomprehensible powers of Yoga.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3259,11 +3264,6 @@ Under pretext of the Brahmin curse the withdrawal of his own race: [the discours
 अदरल्लि समग्र आत्मज्ञान मत्तु धर्म-निर्णयद निरूपणॆ आगिदॆ. कॊनॆगॆ भगवान् श्रीकृष्णनु तन्न आत्मयोगद प्रभावदिन्द याव प्रकार मर्त्यलोकवन्नु परित्यजिसिदनु ऎम्बुदन्नू इदरल्लि हेळलागिदॆ. ॥42॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-In this discourse a complete course of knowledge regarding Atman is given; also conclusive ideas of righteousness: then the Lord's withdrawing from mortal vision through His incomprehensible powers of Yoga.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3273,6 +3273,11 @@ In this discourse a complete course of knowledge regarding Atman is given; also 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Characteristics of several Yugas: how men are subject to affliction in the age of Kali, the four-fold Pralaya or deluge and the three-fold origination or creation.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3381,11 +3386,6 @@ _________________
 कडॆयदाद हन्नॆरडनॆय स्कन्धदल्लि युगगळ लक्षणगळन्नु, आया युगगळल्लि वासिसुव जनर व्यवहारगळन्नु वर्णनॆ माडिदॆ. कलियुगदल्लि मनुष्यर गति-वृत्तिगळु हेगिरुत्तवॆ? ऎम्बुदन्नू विवरिसि नाल्कु बगॆय प्रळय मत्तु मूरु बगॆय उत्पत्तिय वर्णनॆयन्नु इदरल्लि काणुत्तेवॆ.॥43॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Characteristics of several Yugas: how men are subject to affliction in the age of Kali, the four-fold Pralaya or deluge and the three-fold origination or creation.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3396,6 +3396,11 @@ Characteristics of several Yugas: how men are subject to affliction in the age o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+How the wise and saintly king Parikshit cast off his body, how the Sage Vyasa compiled the various branches of the Vedas; the good stories of the Sage Markandeya; the great arrangement of the Supreme Person and the Ruler of the world as Surya.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3458,11 +3463,6 @@ Characteristics of several Yugas: how men are subject to affliction in the age o
 अनन्तर परमज्ञानि राजर्षि परीक्षितन शरीरत्यागद विषयवन्नू हेळलागिदॆ. मत्तॆ वेदगळ शाखॆगळ विभजनॆय प्रसङ्गवू बन्दिदॆ. मार्कण्डेयर सुन्दर कथॆ, भगवन्तन अङ्ग-उपाङ्गगळ स्वरूप कथन मत्तु कट्टकडॆगॆ विश्वात्मनाद भगवान् सूर्यन गणगळ वर्णनॆ माडलागिदॆ. ॥44॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-How the wise and saintly king Parikshit cast off his body, how the Sage Vyasa compiled the various branches of the Vedas; the good stories of the Sage Markandeya; the great arrangement of the Supreme Person and the Ruler of the world as Surya.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3472,6 +3472,11 @@ How the wise and saintly king Parikshit cast off his body, how the Sage Vyasa co
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O great Brahmins, thus has been told all that about which I have been questioned in this connection and I am yours; all the sportful Avataras and deeds of the Lord have been completely sung in this discourse.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3568,11 +3573,6 @@ How the wise and saintly king Parikshit cast off his body, how the Sage Vyasa co
 शौनकादिगळे! ई सत्सङ्गद सन्दर्भदल्लि नीवुगळु केळिदुदन्नु नानु वर्णिसिरुवॆनु. मुख्यवागि श्रीहरिय अवतार-लीलाचरित्रॆगळॆल्लवन्नू सम्पूर्णवागि कीर्तिसिरुवॆनु. ॥45॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O great Brahmins, thus has been told all that about which I have been questioned in this connection and I am yours; all the sportful Avataras and deeds of the Lord have been completely sung in this discourse.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3582,6 +3582,11 @@ O great Brahmins, thus has been told all that about which I have been questioned
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Falling, tumbling, afflicted, sneezing, uttering without control over the mind, he who says loudly, "I bow to Hari" is absolved from all sin.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3691,11 +3696,6 @@ O great Brahmins, thus has been told all that about which I have been questioned
 मनुष्यनु अकस्मात्तागि बिद्दागली, जारि मुग्गरिसिदागली, दुःखिसुवागली, सीनुवाग आगली, मैमरॆतागली गट्टियागि ‘हरयेनमः’ ऎन्दु कूगिदाग, अवनु समस्त पापगळिन्द मुक्तनागि होगुत्तानॆ. ॥46॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Falling, tumbling, afflicted, sneezing, uttering without control over the mind, he who says loudly, "I bow to Hari" is absolved from all sin.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3707,6 +3707,11 @@ Falling, tumbling, afflicted, sneezing, uttering without control over the mind, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When devoutly sung or when his glory is devoutly listened to, the glorious and unlimited Lord enters into the mind and heart of men and undoubtedly and completely destroys all their sin, even as the Sun dispels darkness and the tempestuous gales scatter the cloud.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3805,11 +3810,6 @@ One may not be satisfied by the example of the sun removing the darkness, since 
 भगवन्तनाद अनन्तन नाम-रूप-गुण महिमादिगळन्नु यारु कीर्तनॆ माडुत्तारो, अथवा श्रवणिसुत्तानो अवर हृदयवन्नु भगवन्तनु हॊक्कु अवर समस्त व्यसनगळन्नु इल्लवागिसुत्तानॆ. सूर्यनु कत्तलॆयन्नू, बिरुगाळियु मोडगळन्नु ओडिसिबिडुवन्तॆये भगवन्तनु अवर ऎल्ल दुःखगळन्नु ध्वंसमाडि बिडुत्तानॆ. ॥47॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When devoutly sung or when his glory is devoutly listened to, the glorious and unlimited Lord enters into the mind and heart of men and undoubtedly and completely destroys all their sin, even as the Sun dispels darkness and the tempestuous gales scatter the cloud.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3821,6 +3821,11 @@ When devoutly sung or when his glory is devoutly listened to, the glorious and u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Those are worthless utterances and those are inauspicious stories indeed by which the glorious Lord Adhokshaja is not described; that utterance alone is true and worthy, that story alone is really auspicious, it is happy to think and say, and that alone brings righteous merit, which glorifies the excellent attributes of the glorious Lord.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3924,11 +3929,6 @@ Sooner or later, all material literature and discussion must fail the test of ti
 भगवन्तनाद अधोक्षजनन्नु (इन्द्रियातीतनाद नारायणनन्नु) कॊण्डाडदॆ इरुव वाणियु ऎष्टे सुन्दरवागिद्दरू, भावपूर्णवागिद्दरू, उत्तम विषयगळु प्रतिपादितवागिद्दरू निरर्थकवु, सारहीनवु, असद्विषयवाणियागिदॆ. भगवन्तन गुणगळिन्द परिपूर्णवाद वाणिये सत्यवू पवित्रवू, मङ्गळमयवू आगिदॆ. ॥48॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Those are worthless utterances and those are inauspicious stories indeed by which the glorious Lord Adhokshaja is not described; that utterance alone is true and worthy, that story alone is really auspicious, it is happy to think and say, and that alone brings righteous merit, which glorifies the excellent attributes of the glorious Lord.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3940,6 +3940,11 @@ Those are worthless utterances and those are inauspicious stories indeed by whic
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+That alone is delightful (meritorious) and sweet and ever fresh and that alone is the external source of feast to the mind; that alone is the means for men of drying up the sea of grief—that they sing the glory of the most glorious Lord.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4025,11 +4030,6 @@ Those are worthless utterances and those are inauspicious stories indeed by whic
 याव वचनद मूलक भगवन्तन परमपवित्र कीर्तियु हाडल्पडुत्तदो अदे रमणीयवू, रुचिकरवू, नित्य नूतनवू आद वाणियु. अदु नित्यनिरन्तर मनस्सिगॆ आनन्दवन्नुण्टु माडुव वाणियु. मनुष्यर शोक कडलन्नु शोषण माडुव वाणियु. ॥49॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-That alone is delightful (meritorious) and sweet and ever fresh and that alone is the external source of feast to the mind; that alone is the means for men of drying up the sea of grief—that they sing the glory of the most glorious Lord.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4041,6 +4041,11 @@ That alone is delightful (meritorious) and sweet and ever fresh and that alone i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+That is no utterance which does not at all celebrate in charming words Hari's glory that purifies the world; it is but a pond wherein veritably crow-like men find delight, but not resorted to by Hamsas (men of wisdom); for the good and the righteous of perfect purity find delight only *there* where the Lord Achyuta is sung and celebrated.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4144,11 +4149,6 @@ That alone is delightful (meritorious) and sweet and ever fresh and that alone i
 जगत्तन्नु पावनगॊळिसुव श्रीहरिय कीर्तियन्नु कॊण्डाडदे इरुव काव्यवु (रसभावालङ्कारादिगळिन्द तुम्बिद्दरू) ऎष्टे विचित्र पदगळिन्द अलङ्कृतवागिद्दरू कागॆगळु मुळुगुव कॆसरु नीरिगॆ समानवादुदु. हंसपक्षिगळिन्दलू, परमहंस भक्तरिन्दलू सेवितवाद तीर्थक्कॆ सदृशवागलारदु. ज्ञानिगळु अदन्नु मुट्टुवुदू इल्ल. अच्युतन कथॆ नडॆयुवल्ले निर्मलमनस्कराद साधु-सन्तरु रमिसुवरु. ॥50॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-That is no utterance which does not at all celebrate in charming words Hari's glory that purifies the world; it is but a pond wherein veritably crow-like men find delight, but not resorted to by Hamsas (men of wisdom); for the good and the righteous of perfect purity find delight only *there* where the Lord Achyuta is sung and celebrated.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4160,6 +4160,11 @@ That is no utterance which does not at all celebrate in charming words Hari's gl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+That may be said to be a worthy use of speech as leading to the absolution of man from all sin, wherein, inspite of its faults, every verse, every word, conveys the glory of the Lord and which the righteous listen to, sing of, and celebrate in their songs.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4252,11 +4257,6 @@ _________________
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-That may be said to be a worthy use of speech as leading to the absolution of man from all sin, wherein, inspite of its faults, every verse, every word, conveys the glory of the Lord and which the righteous listen to, sing of, and celebrate in their songs.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^७३]: तद्
@@ -4272,6 +4272,11 @@ That may be said to be a worthy use of speech as leading to the absolution of ma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Even that pure knowledge which may reveal ParaBrahman in true light would be of no value, if devotion to Achyuta is wanting: then it is needless to say that the highest religious work not resigned to the Lord Hari does not shine to be of any value: but it would be but an eternal source of evil consequences.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4383,11 +4388,6 @@ This and the previous two verses are found in a slightly different form in the F
 मोक्षप्राप्तिगॆ कारणवाद शुद्धज्ञानवू कूड, भगवद्भक्ति रहितवागिद्दरॆ चॆन्नागि शोभिसलारदु. हागॆये भगवन्तनल्लि भक्तियिल्लद ज्ञानवू कूड शोभिसुवुदिल्ल. भगवन्तनिगॆ अर्पिसदे इरुव कर्मवु ऎष्टे उत्तमवागिद्दरू अमङ्गलवू दुःखकरवू आगिदॆ. ॥52॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Even that pure knowledge which may reveal ParaBrahman in true light would be of no value, if devotion to Achyuta is wanting: then it is needless to say that the highest religious work not resigned to the Lord Hari does not shine to be of any value: but it would be but an eternal source of evil consequences.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4399,6 +4399,11 @@ Even that pure knowledge which may reveal ParaBrahman in true light would be of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The great pains which one undergoes in performing the pious duties of Varna and Asrama are really labour undertaken for the sake of reputation and wealth which alone form the end and purpose; but by means of recounting the excellent attributes of the lotus-like feet of Sridhara, the unfailing memory thereof can be secured.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4449,11 +4454,6 @@ Even that pure knowledge which may reveal ParaBrahman in true light would be of 
 वर्णाश्रमगळिगॆ अनुकूलवाद आचार धर्मगळु, तपस्सु, अध्ययन, इवुगळिगागि पडुव श्रमक्कॆ प्रतिलवादरू एनु? कीर्ति मत्तु सम्पत्तु. इवु क्षणभङ्गुरवादवुगळु. आदरॆ भगवन्तन गुण, लीलॆ, दिव्यनामगळ श्रवण कीर्तनॆ माडिदरॆ अवन अडिदावरॆगळल्लि निश्चलवाद स्मृतियु उण्टागुवुदु. ॥53॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The great pains which one undergoes in performing the pious duties of Varna and Asrama are really labour undertaken for the sake of reputation and wealth which alone form the end and purpose; but by means of recounting the excellent attributes of the lotus-like feet of Sridhara, the unfailing memory thereof can be secured.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4465,6 +4465,11 @@ The great pains which one undergoes in performing the pious duties of Varna and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The uninterrupted memory of the lotus-like feet of Sri Krishna nullifies all evil circumstances and enhances the absolute tranquility and concentration, purifies the mind and heart and produces knowledge which in its turn brings in settled knowledge and renunciation,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4611,11 +4616,6 @@ The great pains which one undergoes in performing the pious duties of Varna and 
 भगवान् श्रीकृष्णन चरणकमलगळ निश्चलवाद स्मृतियु समस्त पाप-ताप, अमङ्गळगळन्नु नाशमाडिबिडुत्तदॆ. परमशान्तिय विस्तार माडुत्तदॆ. अदर मूलक अन्तःकरणवु शुद्धवागुत्तदॆ. भगवन्तन भक्तियू परम वैराग्यदिन्द कूडिद भगवन्तन स्वरूप ज्ञानवु, अनुभववू प्राप्तवागुत्तदॆ. ॥54॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The uninterrupted memory of the lotus-like feet of Sri Krishna nullifies all evil circumstances and enhances the absolute tranquility and concentration, purifies the mind and heart and produces knowledge which in its turn brings in settled knowledge and renunciation,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4627,6 +4627,11 @@ The uninterrupted memory of the lotus-like feet of Sri Krishna nullifies all evi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O great Brahmins, highly blessed are you; since you in ceaseless devotion worship and enshrine in your heart the presence of the God of gods, the Supreme Lord Narayana, who is always the one Atman [Antaryamin] of all creatures and who is not surpassed by another.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4728,11 +4733,6 @@ _________________
 शौनकादि ऋषिगळे! नीवॆल्लरू अत्यन्त भाग्यवन्तरु! धन्यरू आगिरुविरि. एकॆन्दरॆ, नीवॆल्लरू अत्यन्त प्रेमदिन्द निरन्तरवागि तम्म हृदयदल्लि सर्वान्तर्यामियू, सर्वात्मनू, सर्वशक्तिवन्तनू, आदिदेवनू, ऎल्लर परमाराध्यनू हागू स्वयं इतर आराध्यदेवरिन्दरहितनाद नारायण भगवन्तनन्नु स्थापिसिकॊण्डु भजिसुत्ता इरुविरि. ॥55॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O great Brahmins, highly blessed are you; since you in ceaseless devotion worship and enshrine in your heart the presence of the God of gods, the Supreme Lord Narayana, who is always the one Atman [Antaryamin] of all creatures and who is not surpassed by another.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4744,6 +4744,11 @@ O great Brahmins, highly blessed are you; since you in ceaseless devotion worshi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+I am also reminded of the true knowledge of Atman which I had formerly listened to from the lips of the great Sage Sukacharya, who, when Parikshit made his preparation to throw off his mortal coil, expounded it in the assembly of the great Rishis, who also listened to that exposition.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4838,11 +4843,6 @@ _________________
 राजर्षि परीक्षितनु उपवासदिन्द दॊड्ड-दॊड्ड ऋषिगळु तुम्बिद सभॆयल्लि, ऎल्लरॆदुरिगॆ श्रीशुकमहामुनिगळिन्द श्रीमद्भागवतद कथॆयन्नु केळुत्तिरुवाग नानू अल्ले कुळितुकॊण्डु आ परम महिर्षिगळ मुखदिन्द ई आत्मतत्त्ववन्नु श्रवणिसिदॆनु. नीवुगळु अदन्नु स्मरणॆगॆ तन्दुकॊट्टु नन्न मेलॆ महत्कृपॆयन्नु माडिरुविरि. ॥56॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-I am also reminded of the true knowledge of Atman which I had formerly listened to from the lips of the great Sage Sukacharya, who, when Parikshit made his preparation to throw off his mortal coil, expounded it in the assembly of the great Rishis, who also listened to that exposition.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4852,6 +4852,11 @@ I am also reminded of the true knowledge of Atman which I had formerly listened 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O wise Brahmins, you have been told of all this glorious work of Vasudeva (Vishnu), whose deeds are worthy of being spoken of and are the means of ridding all our sin.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4926,11 +4931,6 @@ I am also reminded of the true knowledge of Atman which I had formerly listened 
 शौनकादि ऋषिगळिरा! भगवान् वासुदेवन ऒन्दॊन्दु लीलॆयू सदाकालवू श्रवण-कीर्तनॆ माडलु योग्यवादुदु. नानु ई प्रसङ्गदल्लि ऎल्ल अशुभ संस्कारगळन्नु तॊळॆदुबिडुव अवुगळ महिमॆयन्ने वर्णिसिरुवॆनु. ॥57॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O wise Brahmins, you have been told of all this glorious work of Vasudeva (Vishnu), whose deeds are worthy of being spoken of and are the means of ridding all our sin.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4940,6 +4940,11 @@ O wise Brahmins, you have been told of all this glorious work of Vasudeva (Vishn
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He who (recounts this to others or himself listens to it for an hour or a minute with complete concentration and devotion and faith) directly purifies his spiritual self as well as his corporeal body.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4982,11 +4987,6 @@ O wise Brahmins, you have been told of all this glorious work of Vasudeva (Vishn
 एकाग्रचित्तदिन्द ऒन्दु जाव अथवा ऒन्दु क्षणवादरू प्रतिदिन श्रीमद्भागवतवन्नु कीर्तिसुववनु, श्रद्धॆयिन्द श्रवणिसुववनु खण्डितवागि शरीर सहित तन्न अन्तःकरणवन्नु पवित्रवागिसिकॊळ्ळुवनु. ॥58॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He who (recounts this to others or himself listens to it for an hour or a minute with complete concentration and devotion and faith) directly purifies his spiritual self as well as his corporeal body.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4996,6 +4996,11 @@ He who (recounts this to others or himself listens to it for an hour or a minute
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He who listens to it on the Dvadasi or Ekadasi day will enjoy long life: he who in strict piety and observing a fast, repeats it, cleanses himself of all sin.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5143,11 +5148,6 @@ He who (recounts this to others or himself listens to it for an hour or a minute
 द्वादशी अथवा एकादशिय दिन इदन्नु श्रवणिसुववनु दीर्घायुवागुत्तानॆ. संयम पूर्वक उपवासविद्दु इदन्नु पठिसिदरॆ अवर हिन्दिन पापगळु नाशवागुवुदर जॊतॆगॆ, पापद प्रवृत्तियू नाशवागि होगुत्तदॆ. ॥59॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He who listens to it on the Dvadasi or Ekadasi day will enjoy long life: he who in strict piety and observing a fast, repeats it, cleanses himself of all sin.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5157,6 +5157,11 @@ He who listens to it on the Dvadasi or Ekadasi day will enjoy long life: he who 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He who observes a fast and repeats this work in the holy places of Pushkara, Mathura, Dvaravati with perfect self-control, gets release from the fear of Samsara.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5240,11 +5245,6 @@ He who listens to it on the Dvadasi or Ekadasi day will enjoy long life: he who 
 इन्द्रियगळन्नु मत्तु अन्तःकरणवन्नु वशपडिसिकॊण्डु, उपवासदिन्दिद्दु, पुष्कर, मथुरॆ अथवा द्वारकॆयल्लि ई पुराण संहितॆयन्नु पारायणॆ माडुववनु ऎल्ल भयगळिन्द बिडुगडॆ हॊन्दुवनु. ॥60॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He who observes a fast and repeats this work in the holy places of Pushkara, Mathura, Dvaravati with perfect self-control, gets release from the fear of Samsara.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5254,6 +5254,11 @@ He who observes a fast and repeats this work in the holy places of Pushkara, Mat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Gods, Rishis, Siddhas, Pitris, Manus and the divine emperors like Prithu and others confer all the desired things on him who sings it or listens to it or praises it.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5314,11 +5319,6 @@ He who observes a fast and repeats this work in the holy places of Pushkara, Mat
 यारु इदन्नु केळुवनो, अथवा उच्चारिसुवनो, अवनु माडुव कीर्तनॆयिन्द देवतॆगळु, मुनिगळु, सिद्धरु, पितृगळु, मनुगळु मत्तु राजरु सन्तुष्टरागुत्तारॆ हागू अवन अभिलाषॆगळु पूर्णगॊळ्ळुववु. ॥61॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Gods, Rishis, Siddhas, Pitris, Manus and the divine emperors like Prithu and others confer all the desired things on him who sings it or listens to it or praises it.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5328,6 +5328,11 @@ The Gods, Rishis, Siddhas, Pitris, Manus and the divine emperors like Prithu and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Brahmin who studies it may attain to those blessings which he may enjoy as a result of studying the Rig Veda, Yajur Veda, and Sama Veda, viz., streams of honey, streams of ghee and streams of milk.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5473,11 +5478,6 @@ _________________
 ऋग्वेदवन्नु, युजुर्वेदवन्नु, सामवेदवन्नु पारायणॆ माडुव ब्राह्मणनिगॆ मधुकुल्या, घृतकुल्या, पयः कुल्या (जेनु, तुप्प, हालिन नदिगळु अर्थात् ऎल्ल रीतिय सुख-समृद्धि) इवुगळु प्राप्तवागुत्तवॆ. अदे लवु श्रीमद्भागवत पारायणॆयिन्द दॊरॆयुत्तदॆ. ॥62॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Brahmin who studies it may attain to those blessings which he may enjoy as a result of studying the Rig Veda, Yajur Veda, and Sama Veda, viz., streams of honey, streams of ghee and streams of milk.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5487,6 +5487,11 @@ The Brahmin who studies it may attain to those blessings which he may enjoy as a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Further the Brahmin who piously studies this Purana is sure to attain to that supreme heavenly state which is declared by the Lord Himself as the fruit thereof.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5545,11 +5550,6 @@ The Brahmin who studies it may attain to those blessings which he may enjoy as a
 संयम पूर्णवागि ई पुराणसंहितॆयन्नु अध्ययन माडुव द्विजनिगॆ साक्षात् भगवन्तने वर्णिसिद परमपदवु प्राप्तवागुत्तदॆ. ॥63॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Further the Brahmin who piously studies this Purana is sure to attain to that supreme heavenly state which is declared by the Lord Himself as the fruit thereof.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5559,6 +5559,11 @@ Further the Brahmin who piously studies this Purana is sure to attain to that su
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On studying this the Brahmin attains true insight into the truth, a prince attains the sovereignty over the whole sea-girt earth, the Vaisya becomes the lord of wealth, and the Sudra becomes absolved from all sin.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5686,11 +5691,6 @@ Further the Brahmin who piously studies this Purana is sure to attain to that su
 इदर अध्ययनदिन्द ब्राह्मणनिगॆ ऋतम्भरा प्रज्ञॆ (तत्त्वज्ञानवन्नु प्राप्तवागिरुव बुद्धि)यु प्राप्तियागुत्तदॆ. क्षत्रियरिगॆ समुद्रान्तद भूमण्डलद राज्यद प्राप्तियागुत्तदॆ. वैश्यरिगॆ कुबेरन पदवु दॊरॆयुत्तदॆ. शूद्ररु समस्त पापगळिन्द बिडुगडॆ हॊन्दुवरु. ॥64॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On studying this the Brahmin attains true insight into the truth, a prince attains the sovereignty over the whole sea-girt earth, the Vaisya becomes the lord of wealth, and the Sudra becomes absolved from all sin.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5702,6 +5702,11 @@ On studying this the Brahmin attains true insight into the truth, a prince attai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+For, the Supreme Lord Hari, who alone can destroy all the accumulated sin of Kali, is not so constantly sung in other books as He, the glorious Lord in every form, is sung and spoken of through every word in the course of every account in this work.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5808,11 +5813,6 @@ On studying this the Brahmin attains true insight into the truth, a prince attai
 भगवन्तने ऎल्लर स्वामियागिरुवनु मत्तु कलियुगद मलसमूहगळन्नु ध्वंसमाडुववनु. अवनन्नु वर्णिसुव बहळष्टु पुराणगळिद्दरू अवुगळल्लि सर्वत्र हागू निरन्तर भगवन्तन वर्णनॆ सिगुवुदिल्ल. श्रीमद्भागवतदल्लादरो प्रतियॊन्दु कथॆयल्लियू हॆज्जॆ-हॆज्जॆगॆ सर्वस्वरूपनाद भगवन्तनन्ने वर्णिसलागिदॆ. ॥65॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-For, the Supreme Lord Hari, who alone can destroy all the accumulated sin of Kali, is not so constantly sung in other books as He, the glorious Lord in every form, is sung and spoken of through every word in the course of every account in this work.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5824,6 +5824,11 @@ For, the Supreme Lord Hari, who alone can destroy all the accumulated sin of Kal
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+I make salutation to that Achyuta who is the Unborn one, absolute, the true Atman of Atmans, the embodiment of all powers to create, to maintain and destroy the Universe and whom even the great gods (the celestial rulers) Brahma, Siva, and Rudra, Indra and others are unable to sing with sufficient comprehension.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5921,11 +5926,6 @@ For, the Supreme Lord Hari, who alone can destroy all the accumulated sin of Kal
 भगवन्तनु जन्म-मृत्यु मुन्ताद विकारगळिन्दरहितनू, देश कालादिगळिन्द अतीतनू, स्वयं आत्मतत्त्ववू आगिरुवनु. जगत्तिन उत्पत्ति, स्थिति, प्रळयगळन्नु माडुव शक्तिगळू कूड अवन स्वरूपभूतवे आगिद्दु भिन्नवागिल्ल. ब्रह्मा, शङ्कर, इन्द्र मॊदलाद लोकपालकरू कूड अवनन्नु स्तुतिसुत्तिद्दरू यार अन्तवन्नु काणलाररो, अन्तह एकरस सच्चिदानन्द स्वरूप परमात्मनिगॆ नानु नमस्करिसुत्तेनॆ. ॥66॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-I make salutation to that Achyuta who is the Unborn one, absolute, the true Atman of Atmans, the embodiment of all powers to create, to maintain and destroy the Universe and whom even the great gods (the celestial rulers) Brahma, Siva, and Rudra, Indra and others are unable to sing with sufficient comprehension.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5937,6 +5937,11 @@ I make salutation to that Achyuta who is the Unborn one, absolute, the true Atma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+I bow to that eternal Lord, who is the Lord of the gods, who is essentially absolute consciousness and wisdom, of unlimited nature and powers, and who is the one abode of all the mobile and immobile beings, created in Himself through his overflowing and nine-fold energy.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6060,11 +6065,6 @@ I make salutation to that Achyuta who is the Unborn one, absolute, the true Atma
 यारु तन्न स्वरूपदल्ले प्रकृतिये मुन्ताद ऒम्भत्तु शक्तिगळ सङ्कल्पमाडि ई चराचर जगत्तिन सृष्टियन्नु माडिरुवनो, यारु इदर अधिष्ठान रूपदिन्द नॆलॆसिरुवनो, यार परम पदवु केवल अनुभूतिस्वरूपवागिदॆयो, अन्तह देवतॆगळ आराध्य देवनाद सनातन भगवन्तन चरणगळल्लि नानु नमस्करिसुत्तिद्देनॆ. ॥67॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-I bow to that eternal Lord, who is the Lord of the gods, who is essentially absolute consciousness and wisdom, of unlimited nature and powers, and who is the one abode of all the mobile and immobile beings, created in Himself through his overflowing and nine-fold energy.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6076,6 +6076,11 @@ I bow to that eternal Lord, who is the Lord of the gods, who is essentially abso
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+I bow to that son of Sri Vyasa who has graciously expounded and given to the world this Light of Truth, this Purana that removes all sin and that glorifies the Supreme Lord, simply because his mind had been attracted by the charming and sportful deeds of the Absolute Lord, (though) his heart is full in the realisation of His essential bliss and free from every other thought.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6200,10 +6205,5 @@ Without offering respectful obeisances to Śukadeva Gosvāmī and other great *�
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां द्वादश स्कन्धे  
 द्वादश स्कन्धार्थ निरूपणं नाम द्वादशोऽध्यायः ॥12॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-I bow to that son of Sri Vyasa who has graciously expounded and given to the world this Light of Truth, this Purana that removes all sin and that glorifies the Supreme Lord, simply because his mind had been attracted by the charming and sportful deeds of the Absolute Lord, (though) his heart is full in the realisation of His essential bliss and free from every other thought.
 </details>
 </details>
