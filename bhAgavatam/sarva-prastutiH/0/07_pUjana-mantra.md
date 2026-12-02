@@ -3,7 +3,6 @@ title = "०७ पूजन-मन्त्र"
 
 +++
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ॐ सहस्रशीर्षा पुरुषः सहस्राक्षः सहस्रपात्।  
@@ -12,7 +11,7 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ॐ सहस्रशीर्षा पुरुषः सहस्राक्षः सहस्रपात्।  
 स भूमिं सर्वतस्पृत्वात्यतिष्ठद्दशाङ्गुलम्॥ १॥*
@@ -31,14 +30,17 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 श्रीभगवन्नामस्वरूपिणे भागवताय नमः। आवाहयामि।
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
 
 —इस मन्त्रसे भगवान‍्के नामस्वरूप भागवतको नमस्कार करके आवाहन करे।
+</details>
 </details>
 </details>
 
@@ -50,7 +52,7 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ॐ पुरुष एवेदं सर्वं यद् भूतं यच्च भाव्यम्।  
 उतामृतत्वस्येशानो यदन्नेनातिरोहति॥ २॥*
@@ -69,14 +71,17 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 श्रीभगवन्नामस्वरूपिणे भागवताय नमः। आसनं समर्पयामि।
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
 
 —इस मन्त्रसे आसन समर्पित करे।
+</details>
 </details>
 </details>
 
@@ -88,7 +93,7 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ॐ एतावानस्य महिमातो ज्यायाँश्च पूरुषः।  
 पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि॥ ३॥*
@@ -107,14 +112,17 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 श्रीभगवन्नामस्वरूपिणे भागवताय नमः। पाद्यं समर्पयामि।
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
 
 —इस मन्त्रसे पैर पखारनेके लिये गंगाजल समर्पित करे।
+</details>
 </details>
 </details>
 
@@ -126,7 +134,7 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ॐ त्रिपादूर्ध्व उदैत् पुरुषः पादोऽस्येहाभवत् पुनः।  
 ततो विष्वङ् व्यक्रामत् साशनानशने अभि॥ ४॥*
@@ -145,14 +153,17 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 श्रीभगवन्नामस्वरूपिणे भागवताय नमः। अर्घ्यं समर्पयामि।
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
 
 —इस मन्त्रसे अर्घ्य (गन्ध-पुष्पादिसहित गंगाजल) निवेदित करे।
+</details>
 </details>
 </details>
 
@@ -164,7 +175,7 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ॐ ततो विराडजायत विराजो अधि पूरुषः।  
 स जातो अत्यरिच्यत पश्चाद् भूमिमथो पुरः॥ ५॥*
@@ -183,14 +194,17 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 श्रीभगवन्नामस्वरूपिणे भागवताय नमः। आचमनं समर्पयामि।
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
 
 —इस मन्त्रसे आचमनके लिये गंगाजल अर्पित करे।
+</details>
 </details>
 </details>
 
@@ -202,7 +216,7 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ॐ तस्माद्यज्ञात्सर्वहुतः संभृतं पृषदाज्यम्।  
 पशून् ताँश्चक्रे वायव्यानारण्यान् ग्राम्याश्च ये॥ ६॥*
@@ -221,14 +235,17 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 श्रीभगवन्नामस्वरूपिणे भागवताय नमः। स्नानं समर्पयामि।
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
 
 —इस मन्त्रसे स्नानके लिये गंगाजल अथवा शुद्ध जल अर्पित करे।
+</details>
 </details>
 </details>
 
@@ -240,7 +257,7 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ॐ तस्माद्यज्ञात्सर्वहुत ऋचः सामानि जज्ञिरे।  
 छन्दांसि जज्ञिरे तस्माद् यजुस्तमादजायत॥ ७॥*
@@ -259,14 +276,17 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 श्रीभगवन्नामस्वरूपिणे भागवताय नमः। वस्त्रं समर्पयामि।
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
 
 —इस मन्त्रसे वस्त्र समर्पित करे।
+</details>
 </details>
 </details>
 
@@ -278,7 +298,7 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ॐ तस्मादश्वा अजायन्त ये के चोभयादतः।  
 गावो ह जज्ञिरे तस्मात्तस्माज्जाता अजावयः॥ ८॥*
@@ -297,14 +317,17 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 श्रीभगवन्नामस्वरूपिणे भागवताय नमः। यज्ञोपवीतं समर्पयामि।
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
 
 —इस मन्त्रसे यज्ञोपवीत अर्पित करे।
+</details>
 </details>
 </details>
 
@@ -316,7 +339,7 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ॐ तं यज्ञं बर्हिषि प्रौक्षन् पुरुषं जातमग्रतः।  
 तेन देवा अयजन्त साध्या ऋषयश्च ये॥ ९॥*
@@ -335,14 +358,17 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 श्रीभगवन्नामस्वरूपिणे भागवताय नमः। गन्धं समर्पयामि।
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
 
 —इस मन्त्रसे गन्ध-चन्दनादि चढ़ाये।
+</details>
 </details>
 </details>
 
@@ -354,7 +380,7 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ॐ यत् पुरुषं व्यदधुः कतिधा व्यकल्पयन्।  
 मुखं किमस्यासीत् किम्बाहू किमूरू पादा उच्येते॥ १०॥*
@@ -373,14 +399,17 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 श्रीभगवन्नामस्वरूपिणे भागवताय नमः। तुलसीदलं च पुष्पाणि समर्पयामि।
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
 
 —इस मन्त्रसे तुलसीदल एवं पुष्प चढ़ावे।
+</details>
 </details>
 </details>
 
@@ -392,7 +421,7 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ॐ ब्राह्मणोऽस्य मुखमासीद‍्बाहू राजन्यः कृतः।  
 ऊरू तदस्य यद्वैश्यः पद‍्भ्यां शूद्रो अजायत॥ ११॥*
@@ -411,14 +440,17 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 श्रीभगवन्नामस्वरूपिणे भागवताय नमः। धूपमाघ्रापयामि।
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
 
 —इस मन्त्रसे धूप सुँघाये।
+</details>
 </details>
 </details>
 
@@ -430,7 +462,7 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ॐ चन्द्रमा मनसो जातश्चक्षोः सूर्यो अजायत।  
 श्रोत्राद्वायुश्च प्राणश्च मुखादग्निरजायत॥ १२॥*
@@ -449,14 +481,17 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 श्रीभगवन्नामस्वरूपिणे भागवताय नमः। दीपं दर्शयामि।
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
 
 —इस मन्त्रसे घीका दीप जलाकर दिखाये। (उसके बाद हाथ धो ले।)
+</details>
 </details>
 </details>
 
@@ -468,7 +503,7 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ॐ नाभ्या आसीदन्तरिक्षॸ शीर्ष्णो द्यौः समवर्तत।  
 पद‍्भ्यां भूमिर्दिशः श्रोत्रात्तथा लोकाँ अकल्पयन्॥ १३॥*
@@ -487,14 +522,17 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 श्रीभगवन्नामस्वरूपिणे भागवताय नमः। नैवेद्यं निवेदयामि।
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
 
 —इस मन्त्रसे नैवेद्य अर्पित करे। नैवेद्यके बाद ‘‘मध्ये पानीयं समर्पयामि’’ एवम् ‘उत्तरापोशनं समर्पयामि’ कहकर तीन-तीन बार जल छोड़े (प्रसाद)।
+</details>
 </details>
 </details>
 
@@ -506,7 +544,7 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ॐ यत्पुरुषेण हविषा देवा यज्ञमतन्वत।  
 वसन्तोऽस्यासीदाज्यं ग्रीष्म इध्मः शरद्धविः॥ १४॥*
@@ -525,14 +563,17 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 श्रीभगवन्नामस्वरूपिणे भागवताय नमः। एलालवङ्गपूगीफलकर्पूरसहितं ताम्बूलं समर्पयामि।
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
 
 —इस मन्त्रसे ताम्बूल समर्पण करे।
+</details>
 </details>
 </details>
 
@@ -544,7 +585,7 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ॐ सप्तास्यासन् परिधयस्त्रिःसप्त समिधः कृताः।  
 देवा यद्यज्ञं तन्वाना अवध्नन् पुरुषं पशुम्॥ १५॥*
@@ -563,14 +604,17 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 श्रीभगवन्नामस्वरूपिणे भागवताय नमः। दक्षिणां समर्पयामि।
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
 
 —इस मन्त्रसे दक्षिणा समर्पित करे।
+</details>
 </details>
 </details>
 
@@ -584,7 +628,7 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ॐ वेदाहमेतं पुरुषं महान्तम्  
 आदित्यवर्णं तमसस्तु पारे।  
@@ -609,7 +653,7 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 श्रीभगवन्नामस्वरूपिणे भागवताय नमः। नमस्कारं समर्पयामि।  
 ॐ धाता पुरस्ताद्यमुदाजहार  
@@ -631,14 +675,17 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 श्रीभगवन्नामस्वरूपिणे भागवताय नमः। प्रदक्षिणां समर्पयामि।
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
 
 —इस मन्त्रसे प्रदक्षिणा समर्पण करे।
+</details>
 </details>
 </details>
 
@@ -652,7 +699,7 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ॐ यज्ञेन यज्ञमयजन्त देवा-  
 स्तानि धर्माणि प्रथमान्यासन्।  
@@ -673,13 +720,16 @@ title = "०७ पूजन-मन्त्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 श्रीभगवन्नामस्वरूपिणे भागवताय नमः। मन्त्रपुष्पं समर्पयामि।
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
 
 —इस मन्त्रसे पुष्पांजलि समर्पित करे।
+</details>
 </details>
 </details>

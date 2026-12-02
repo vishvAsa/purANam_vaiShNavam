@@ -5,8 +5,6 @@ title = "०८ कुन्तीस्तुतिर्युधिष्ठ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-
-
 <details><summary>भागसूचना</summary>
 
 गर्भमें परीक्षित् की रक्षा, कुन्तीके द्वारा भगवान‍्की स्तुति और युधिष्ठिरका शोक
@@ -27,8 +25,6 @@ Sri Krishna starts for Dwaraka; Uttara praying for protection, He protects the c
 </details>
 </details>
 
-#### श्लोक-१
-
 <details open><summary>मूलम् (वचनम्)</summary>
 
 सूत उवाच
@@ -47,7 +43,7 @@ Sri Krishna starts for Dwaraka; Uttara praying for protection, He protects the c
 Then, in order to pour oblations of water to their dead relations, who long for it, they all went with Sri Krishna to the Ganges, the women going in front.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अथ ते[^m1] सम्परेतानां स्वानामुदकमिच्छताम्।  
 दातुं सकृष्णा गङ्गायां पुरस्कृत्य ययुः स्त्रियः॥ १ ॥
@@ -58,24 +54,6 @@ _________________
 दातुं सकृष्णा गङ्गायां पुरस्कृत्य ययुः सियः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-सूतजी कहते हैं—इसके बाद पाण्डव श्रीकृष्णके साथ जलांजलिके इच्छुक मरे हुए स्वजनोंका तर्पण करनेके लिये स्त्रियोंको आगे करके गंगातटपर गये॥ १॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-सूतपुराणिकरु हेळुत्तारॆ — ऋषिगळे! अनन्तर पाण्डवरु-तिलोदकवन्नु बयसुत्तिद्द स्वजनरिगॆ तर्पणवन्नु कॊडुवुदक्कागि श्रीकृष्णनॊडनॆ स्त्रीयरन्नु मुन्दिट्टुकॊण्डु गङ्गानदिय तीरक्कॆ बन्दरु.॥1॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-> अष्टमे कुपित-द्रौणेर् अस्त्राद् रक्षा परीक्षितः ।  
-> श्री-कृष्णेन स्तुतिः कुन्त्या राज्ञः शोकश् च कीर्त्यते ॥
-
-ते पाण्डवाः संपरेतानां मृतानां गङ्गायाम् उदकं दातुं स-कृष्णा श्री-कृष्णेन सहिताः । स्त्रियः स्त्रीः पुरस्-कृत्याग्रतः कृत्वा । तस्मिन् कार्ये स्त्री-पुरःसरत्व-विधानात् ॥१॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
@@ -84,6 +62,17 @@ _________________
 
 [^v1]: W adds मृतानां
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+> अष्टमे कुपित-द्रौणेर् अस्त्राद् रक्षा परीक्षितः ।  
+> श्री-कृष्णेन स्तुतिः कुन्त्या राज्ञः शोकश् च कीर्त्यते ॥
+
+ते पाण्डवाः संपरेतानां मृतानां गङ्गायाम् उदकं दातुं स-कृष्णा श्री-कृष्णेन सहिताः । स्त्रियः स्त्रीः पुरस्-कृत्याग्रतः कृत्वा । तस्मिन् कार्ये स्त्री-पुरःसरत्व-विधानात् ॥१॥
 </details>
 </details>
 
@@ -101,9 +90,7 @@ _________________
 
 > अरक्षत् पाण्डवान् द्रौणेर् अस्त्राद्-गर्भे परीक्षितम् । \
 
-
 कुन्त्या स्तुतश् च गोविन्दो राज्ञः शोकस् तथाष्टमे ॥ \
-
 
 अथेत्य् अनन्तरं ते युधिष्ठिरादयः सर्वे सकृष्णाः कृष्ण-सहिताः । उदकं दातुं स्त्रियः पुरस्कृतेति तस्मिन् कर्मणि स्त्री-पुरःसरत्व-विधानात् ॥१॥
 </details>
@@ -123,9 +110,39 @@ _________________
 To date it is the custom in Hindu society to go to the Ganges or any other sacred river to take bath when death occurs in the family. Each of the family members pours out a potful of the Ganges water for the departed soul and walks in a procession, with the ladies in the front. The Pāṇḍavas also followed the rules more than five thousand years ago. Lord Kṛṣṇa, being a cousin of the Pāṇḍavas, was also amongst the family members.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+‘भीमाहतान्दर्शयिष्य’ इति पुरा यत्प्रतिश्रुतं तद् अस्यै द्रौपद्यै निशामयामास दर्शयामासेत्यन्वयः ॥
+
+हे राज्ञि ते अरिदारान् शत्रुभार्या मुक्तमूर्धजान् मुक्तकेशीर् भीमस्य गदया भग्ना ऊरव उत्सङ्गाश्च वक्षांसि च येषां ते तथोक्ताः । ऊरूणि विस्तीर्णानि वक्षांसीति वा ॥ २,३ ॥
+
+स्त्रियः पुरस्कृत्य । सम्परेतानां युद्धे मृतानाम् । सकृष्णा द्रौपद्या सहिताः । कृष्णेन यादवेन्द्रेण सहिता वा ॥ ४ ॥
 </details>
 
-#### श्लोक-२
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+पुरा वनवासदशायां भीमहतान्स्वपतीनालिङ्ग्य मुक्तकेशा रुदतीर्दुर्योधनादि-भार्यास्तव दर्शयिष्य इति स्वेन यत्प्रतिश्रुतं तत्कृष्णाया द्रौपद्या निशामयामास दर्शयामास ॥ २,३ ॥
+
+सम्परेतानां युद्धे मृतानाम् ॥ ४ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+सूतजी कहते हैं—इसके बाद पाण्डव श्रीकृष्णके साथ जलांजलिके इच्छुक मरे हुए स्वजनोंका तर्पण करनेके लिये स्त्रियोंको आगे करके गंगातटपर गये॥ १॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+सूतपुराणिकरु हेळुत्तारॆ — ऋषिगळे! अनन्तर पाण्डवरु-तिलोदकवन्नु बयसुत्तिद्द स्वजनरिगॆ तर्पणवन्नु कॊडुवुदक्कागि श्रीकृष्णनॊडनॆ स्त्रीयरन्नु मुन्दिट्टुकॊण्डु गङ्गानदिय तीरक्कॆ बन्दरु.॥1॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -140,34 +157,13 @@ To date it is the custom in Hindu society to go to the Ganges or any other sacre
 Having poured out oblations of water and bitterly mourned for the dead, they again bathed in the water of the river sanctified by the dust on Sri Hari's lotus-like feet. 3—4. Sri Krishna and the sages comforted the aggrieved Dhritarashtra, the Lord of Kurus, Yudhishtira with his brothers, Gandhari distressed by the loss of her sons, Kunti and Draupadi, who were all immersed in sorrow for their dead relations, by showing how the course of Time (Hari) is irresistible—in respect of (created) beings.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ते निनीयोदकं सर्वे विलप्य च भृशं पुनः।  
 आप्लुता हरिपादाब्जरजःपू[^m2]तसरिज्जले॥ २ ॥
 
 [^m2]: W पूते
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-वहाँ उन सबने मृत बन्धुओंको जलदान दिया और उनके गुणोंका स्मरण करके बहुत विलाप किया। तदनन्तर भगवान‍्के चरण-कमलोंकी धूलिसे पवित्र गंगाजलमें पुनः स्नान किया॥ २॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अल्लि अवरॆल्लरू मृतबन्धुगळिगॆ जल तर्पणगळन्नु इत्तु, अवरन्नु नॆनॆदुकॊण्डु विलापिस तॊडगिदरु. बळिक श्रीभगवन्तन पादाब्जधूळियिन्द परिशुद्धवाद गङ्गातीर्थदल्लि मत्तॊम्मॆ स्नानमाडिदरु.॥2॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-निनीय दत्त्वा । हरि-पादाब्ज-रजोभिः पूता या सरिद् गङ्गा तस्या जले । पुनर् ग्रहणाद् आदाव् अपि स्नाता इति गम्यते ॥२॥
-</details>
-
-<details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
-
-तत्र ते सर्वे पांडवाद्यो भृशं पुनः विलप्य संपरेतानामुदकं निनीय प्रदाय हरेः कृष्णस्य पादाब्जयो रजसा पूते सरितः गंगाया जले आप्लुताः स्नात्वा विशुद्धा बभूवुरित्यर्थः ।  
-❄ ❄ निनीय दत्त्वा ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -178,6 +174,20 @@ Having poured out oblations of water and bitterly mourned for the dead, they aga
 
 [^v2]: W स्नाताः आप्लुत्य शुद्धा बभू
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+निनीय दत्त्वा । हरि-पादाब्ज-रजोभिः पूता या सरिद् गङ्गा तस्या जले । पुनर् ग्रहणाद् आदाव् अपि स्नाता इति गम्यते ॥२॥
+</details>
+
+<details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
+
+तत्र ते सर्वे पांडवाद्यो भृशं पुनः विलप्य संपरेतानामुदकं निनीय प्रदाय हरेः कृष्णस्य पादाब्जयो रजसा पूते सरितः गंगाया जले आप्लुताः स्नात्वा विशुद्धा बभूवुरित्यर्थः ।  
+❄ ❄ निनीय दत्त्वा ।
 </details>
 </details>
 
@@ -203,9 +213,33 @@ Having poured out oblations of water and bitterly mourned for the dead, they aga
 **Having lamented over them and sufficiently offered Ganges water, they bathed in the Ganges, whose water is sanctified due to being mixed with the dust of the lotus feet of the Lord.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+ते पाण्डवास् तिलोदकं निनीय दत्वा, भृशं विलप्य परिदेवनलक्षणं रोदनं कृत्वा, पश्चात् हरेः पादपद्मपरागेण पूते शुद्धे सरितः गङ्गाया जले आप्लुताः स्नाता अभूवन्नित्यन्वयः॥ ५ ॥
 </details>
 
-#### श्लोक-३
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+निनीय दत्वा हरिपादाब्जरजोभिः पूता सरिद् गङ्गा तस्या जले । पुनर्ग्रहणा-दादावपि स्नाता इति गम्यते ॥ ५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+वहाँ उन सबने मृत बन्धुओंको जलदान दिया और उनके गुणोंका स्मरण करके बहुत विलाप किया। तदनन्तर भगवान‍्के चरण-कमलोंकी धूलिसे पवित्र गंगाजलमें पुनः स्नान किया॥ २॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अल्लि अवरॆल्लरू मृतबन्धुगळिगॆ जल तर्पणगळन्नु इत्तु, अवरन्नु नॆनॆदुकॊण्डु विलापिस तॊडगिदरु. बळिक श्रीभगवन्तन पादाब्जधूळियिन्द परिशुद्धवाद गङ्गातीर्थदल्लि मत्तॊम्मॆ स्नानमाडिदरु.॥2॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -215,11 +249,21 @@ Having poured out oblations of water and bitterly mourned for the dead, they aga
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तत्रासीनं कुरुपतिं धृतराष्ट्रं सहानुजम्।  
 गान्धारीं पुत्रशोकार्तां पृथां कृष्णां च माधवः॥ ३ ॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तत्र गङ्गातीरे आसीनं उपविष्टं सहानुजं कुरूणां पतिं धृतराष्ट्रं पुत्रशोकार्तामिति गान्धारीकृष्णयोः विशेषणम् । तत्र गान्धारी धृतराष्ट्रभार्या, पृथा कुन्ती, कृष्णा द्रौपदी, माधवः कृष्णः सान्त्वयामास इत्युत्तरेण अन्वयः । सहानुजम् इत्यत्र अनुजशब्दः पाण्डुसुतधर्मराजादीनां उपलक्षकः । तेषामपि अत्र शोकार्तत्वेन सान्त्वनीयत्वात्, न तु विदुरपरः तस्य पूर्वमेव धृतराष्ट्रेण निर्यापितत्वात् । यादवक्षयानन्तरं आगामिनः तदा अवस्थानासम्भवात्, एतच्च अस्मिन् तृतीये स्कन्धे स्फुटीभविष्यति ॥ ३ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -233,13 +277,6 @@ Having poured out oblations of water and bitterly mourned for the dead, they aga
 
 तत्र गंगातीरे आसीनमुपविष्टं सहानुजं कुरूणां पतिं धृतराष्ट्रं पुत्रशोकार्तामिति गांधारीकृष्णयोर्विशेषणं, तत्र गांधारी धृतराष्ट्रभार्या पृथा कुंती कृष्णा द्रौपदी माधवः कृष्णः सांत्वयामासेत्युत्तरेणान्वयः । सहानुजमित्यत्रानुजशब्दः पांडुसुतधर्मराजादीनामुपलक्षकः, तेषामप्यत्र शोकार्त्त्यत्वेन सांत्वनीयत्वान्न तु विदुरपरः, तस्य पूर्वमेव धृतराष्ट्रेण निर्यापितत्वाद्वक्ष्यानन्तरमागामिनस्तदावस्थानासंभवात् । एतच्चास्मिन् तृतीये स्कन्धे स्फुटीभविष्यति ।  
 ❄ ❄ कुरुपतिं युधिष्ठिरम् ॥ ३-४ ॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तत्र गङ्गातीरे आसीनं उपविष्टं सहानुजं कुरूणां पतिं धृतराष्ट्रं पुत्रशोकार्तामिति गान्धारीकृष्णयोः विशेषणम् । तत्र गान्धारी धृतराष्ट्रभार्या, पृथा कुन्ती, कृष्णा द्रौपदी, माधवः कृष्णः सान्त्वयामास इत्युत्तरेण अन्वयः । सहानुजम् इत्यत्र अनुजशब्दः पाण्डुसुतधर्मराजादीनां उपलक्षकः । तेषामपि अत्र शोकार्तत्वेन सान्त्वनीयत्वात्, न तु विदुरपरः तस्य पूर्वमेव धृतराष्ट्रेण निर्यापितत्वात् । यादवक्षयानन्तरं आगामिनः तदा अवस्थानासम्भवात्, एतच्च अस्मिन् तृतीये स्कन्धे स्फुटीभविष्यति ॥ ३ ॥
 </details>
 </details>
 
@@ -259,9 +296,7 @@ Having poured out oblations of water and bitterly mourned for the dead, they aga
 
 कुरुपतिं युधिष्ठिरं सहानुजं भीमादि-सहितम् ॥३॥  \
 
-
 > \
-
 
 मुनिभिः सहितः ॥४॥
 </details>
@@ -281,9 +316,20 @@ Having poured out oblations of water and bitterly mourned for the dead, they aga
 The Battle of Kurukṣetra was fought between family members, and thus all affected persons were also family members like Mahārāja Yudhiṣṭhira and brothers, Kuntī, Draupadī, Subhadrā, Dhṛtarāṣṭra, Gāndhārī and her daughters-in-law, etc. All the principal dead bodies were in some way or other related with each other, and therefore the family grief was combined. Lord Kṛṣṇa was also one of them as a cousin of the Pāṇḍavas and nephew of Kuntī, as well as brother of Subhadrā, etc. The Lord, therefore, was equally sympathetic toward all of them, and therefore he began to pacify them befittingly.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+सहानुजम् अनुजेन सञ्जयेन सह वर्तमानम् ॥ ६ ॥
 </details>
 
-#### श्लोक-४
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+कुरुपतिं युधिष्ठिरम् । सहानुजं भीमादिभिः सहितम् ॥ ६ ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -293,7 +339,7 @@ The Battle of Kurukṣetra was fought between family members, and thus all affec
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 सान्त्वयामास मुनिभिः हतब[^m3]न्धून् शुचार्पि[^m4]तान्।  
 भूतेषु कालस्य गतिं दर्शयन्नप्रतिक्रियाम्॥ ४ ॥
@@ -306,22 +352,6 @@ _________________
 भूतेषु कालस्य गतिं दर्शयन्न प्रतिक्रियाम् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-वहाँ अपने भाइयोंके साथ कुरुपति महाराज युधिष्ठिर, धृतराष्ट्र, पुत्रशोकसे व्याकुल गान्धारी, कुन्ती और द्रौपदी—सब बैठकर मरे हुए स्वजनोंके लिये शोक करने लगे। भगवान् श्रीकृष्णने धौम्यादि मुनियोंके साथ उनको सान्त्वना दी और समझाया कि संसारके सभी प्राणी कालके अधीन हैं, मौतसे किसीको कोई बचा नहीं सकता॥ ३-४॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अल्लि कुळित्तिद्द भीमार्जनादि तम्मन्दिरिन्दॊडगूडि धर्मराजनन्नु, धृतराष्टनन्नू, पुत्रशोकदिन्द पीडितरागिद्द गान्धारी-कुन्ती-द्रौपदादेवियन्नु श्रीकृष्ण परमात्मनु धौम्यादि महर्षिगळॊडनॆ समाधान पडिसिदनु. ‘प्रपञ्चदल्लि ऎल्ल प्राणिगळु कालक्कॆ अधीनरागिद्दारॆ. मृत्युविनिन्द यारन्नु यारू तप्पिसलारनु.’ ऎन्दु तिळिसि बन्धु मरणदिन्द शोकिसुत्तिरुव अवरन्नु सान्त्वनगॊळिसिदनु.॥3-4॥
-</details>
-
-<details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
-
-मुनिभिर्द्वारभूतैः । यद्वा तैः सह सांत्वयामास तत्तच्छास्त्रादिवाक्यैर्बोधयामास । हता बन्धवो येषां तान्युधिष्ठिरादीन् । अप्रतिक्रियां दुर्निवार्याम् । "नांतकस्य क्रिया कापि नापराधो न च त्रपा । न गौरवं भयं प्रीतिर्भूतसंघातमश्नुते ॥ " इत्यादिवाक्यात् । "समुद्रा यद्रथाघातजाताः सोपि प्रियव्रतः । अदर्शनं गतो भागीरथ्या नेता भगीरथः ॥ येन ग्रामादिरचना कृता सोपि पृथुर्नृपः । कालेनादर्शनं यातः का कथान्यनृणामिह ॥ " इत्यादिबहुविधवाक्यैः सांत्वनं चकारेत्यर्थः ।  
-हता बंधवो येषां तानत एव शुचा शोकेनार्पितानर्दितान् धृतराष्ट्रादीन् बंधून् भूतेषु लोकेषु न विद्यते प्रतिक्रिया प्रद्युपायो यस्यास्तां कालस्य गतिं जन्ममरणाद्युत्पादनरूपां दर्शयन् मुनिभिः सह सांत्वयामास । माधव इति कर्तृपदमनुषंगेण योजनीयम्, एवमुत्तरत्रापि ज्ञेयम् ।
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
@@ -330,6 +360,15 @@ _________________
 
 [^v3]: W द्यापादन
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
+
+मुनिभिर्द्वारभूतैः । यद्वा तैः सह सांत्वयामास तत्तच्छास्त्रादिवाक्यैर्बोधयामास । हता बन्धवो येषां तान्युधिष्ठिरादीन् । अप्रतिक्रियां दुर्निवार्याम् । "नांतकस्य क्रिया कापि नापराधो न च त्रपा । न गौरवं भयं प्रीतिर्भूतसंघातमश्नुते ॥ " इत्यादिवाक्यात् । "समुद्रा यद्रथाघातजाताः सोपि प्रियव्रतः । अदर्शनं गतो भागीरथ्या नेता भगीरथः ॥ येन ग्रामादिरचना कृता सोपि पृथुर्नृपः । कालेनादर्शनं यातः का कथान्यनृणामिह ॥ " इत्यादिबहुविधवाक्यैः सांत्वनं चकारेत्यर्थः ।  
+हता बंधवो येषां तानत एव शुचा शोकेनार्पितानर्दितान् धृतराष्ट्रादीन् बंधून् भूतेषु लोकेषु न विद्यते प्रतिक्रिया प्रद्युपायो यस्यास्तां कालस्य गतिं जन्ममरणाद्युत्पादनरूपां दर्शयन् मुनिभिः सह सांत्वयामास । माधव इति कर्तृपदमनुषंगेण योजनीयम्, एवमुत्तरत्रापि ज्ञेयम् ।
 </details>
 </details>
 
@@ -350,9 +389,33 @@ _________________
 The stringent laws of nature, under the order of the Supreme Personality of Godhead, cannot be altered by any living entity. The living entities are eternally under the subjugation of the almighty Lord. The Lord makes all the laws and orders, and these laws and orders are generally called *dharma* or religion. No one can create any religious formula. Bona fide religion is to abide by the orders of the Lord. The Lord’s orders are clearly declared in the *Bhagavad-gītā.* Everyone should follow Him only or His orders, and that will make all happy, both materially and spiritually. As long as we are in the material world, our duty is to follow the orders of the Lord, and if by the grace of the Lord we are liberated from the clutches of the material world, then in our liberated stage also we can render transcendental loving service unto the Lord. In our material stage we can see neither ourselves nor the Lord for want of spiritual vision. But when we are liberated from material affection and are situated in our original spiritual form we can see both ourselves and the Lord face to face. *Mukti* means to be reinstated in one’s original spiritual status after giving up the material conception of life. Therefore, human life is specifically meant for qualifying ourselves for this spiritual liberty. Unfortunately, under the influence of illusory material energy, we accept this spot-life of only a few years as our permanent existence and thus become illusioned by possessing so-called country, home, land, children, wife, community, wealth, etc., which are false representations created by *māyā* (illusion). And under the dictation of *māyā,* we fight with one another to protect these false possessions. By cultivating spiritual knowledge, we can realize that we have nothing to do with all this material paraphernalia. Then at once we become free from material attachment. This clearance of the misgivings of material existence at once takes place by association with the Lord’s devotees, who are able to inject the transcendental sound into the depths of the bewildered heart and thus make one practically liberated from all lamentation and illusion. That is a summary of the pacifying measures for those affected by the reaction of stringent material laws, exhibited in the forms of birth, death, old age and disease, which are insoluble factors of material existence. The victims of war, namely the family members of the Kurus, were lamenting the problems of death, and the Lord pacified them on the basis of knowledge.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+मुनिभिः सह । हताः पुत्रा येषां ते तथा तान् । भूतेषु प्राणिषु कालरूपस्य हरेर् गतिं विक्रमम् अप्रतिक्रियाम् अपरिहार्यं दर्शयन् ॥ ७ ॥
 </details>
 
-#### श्लोक-५
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+मुनिभिः सह । कालस्य कालनामकस्य हरेर्गतिं पराक्रममप्रतिक्रियां प्रतीकार-शून्याम् ॥ ७ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+वहाँ अपने भाइयोंके साथ कुरुपति महाराज युधिष्ठिर, धृतराष्ट्र, पुत्रशोकसे व्याकुल गान्धारी, कुन्ती और द्रौपदी—सब बैठकर मरे हुए स्वजनोंके लिये शोक करने लगे। भगवान् श्रीकृष्णने धौम्यादि मुनियोंके साथ उनको सान्त्वना दी और समझाया कि संसारके सभी प्राणी कालके अधीन हैं, मौतसे किसीको कोई बचा नहीं सकता॥ ३-४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अल्लि कुळित्तिद्द भीमार्जनादि तम्मन्दिरिन्दॊडगूडि धर्मराजनन्नु, धृतराष्टनन्नू, पुत्रशोकदिन्द पीडितरागिद्द गान्धारी-कुन्ती-द्रौपदादेवियन्नु श्रीकृष्ण परमात्मनु धौम्यादि महर्षिगळॊडनॆ समाधान पडिसिदनु. ‘प्रपञ्चदल्लि ऎल्ल प्राणिगळु कालक्कॆ अधीनरागिद्दारॆ. मृत्युविनिन्द यारन्नु यारू तप्पिसलारनु.’ ऎन्दु तिळिसि बन्धु मरणदिन्द शोकिसुत्तिरुव अवरन्नु सान्त्वनगॊळिसिदनु.॥3-4॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -367,7 +430,7 @@ The stringent laws of nature, under the order of the Supreme Personality of Godh
 Having secured to Yuhdhishtira his Kingdom snatched away by the gamblers, having brought about the destruction of the wicked princes whose life-time had been cut short for dragging Draupadi by her locks;
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 साधयित्वाजातशत्रोः स्वं[^m5] राज्यं कितवैर्हृतम्।  
 घा[^m6]तयित्वासतो रा[^m7]ज्ञः कचस्पर्शक्ष[^m8]तायुषः॥ ५ ॥
@@ -380,16 +443,6 @@ Having secured to Yuhdhishtira his Kingdom snatched away by the gamblers, having
 
 [^m8]: K,M ह
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-इस प्रकार भगवान् श्रीकृष्णने अजातशत्रु महाराज युधिष्ठिरको उनका वह राज्य, जो धूर्तोंने छलसे छीन लिया था, वापस दिलाया तथा द्रौपदीके केशोंका स्पर्श करनेसे जिनकी आयु क्षीण हो गयी थी, उन दुष्ट राजाओंका वध कराया॥ ५॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-ई रीति भगवान् श्रीकृष्णनु अजातशुत्रुवाद महाराज युधिष्ठिरनिगॆ, धूर्तरु अवनिन्द मोसदिन्द कसिदुकॊण्डिद्द राज्यवन्नु हिन्दक्कॆ कॊडिसिदनु मत्तु द्रौपदिय केश पाशगळिगॆ कैहाकिद, आयुस्सु क्षीण हॊन्दिद्द दुष्टराजरन्नु संहार माडिसिदनु.॥5॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -432,9 +485,33 @@ In the glorious days, or before the advent of the Age of Kali, the *brāhmaṇas
 This complete outlook is based on factors leading to successful humanity as against the civilization of polished cats and dogs. The killing of the above-mentioned innocent creatures is totally forbidden because even by insulting them one loses one’s duration of life. In the Age of Kali they are not properly protected, and therefore the duration of life of the present generation has shortened considerably. In the *Bhagavad-gītā* it is stated that when the women become unchaste for want of proper protection, there are unwanted children called *varṇa-saṅkara.* To insult a chaste woman means to bring about disaster in the duration of life. Duḥśāsana, a brother of Duryodhana, insulted Draupadī, an ideal chaste lady, and therefore the miscreants died untimely. These are some of the stringent laws of the Lord mentioned above.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+घातयित्वा वधं कारयित्वा, पाण्डवैरिति शेषः । कचानां केशनां स्पर्शेन हतानि नष्टानि आयूंषि येषां ते तथा तान् । अजातः सुयोधनः शत्रुर् यस्य सस् तथोक्तः । तथाचोक्तं- ‘सुयोधनादयः सर्वे त्वजाता जज्ञिरे घटात् । व्यासेनानन्तवीर्येण मार्तण्डाधिकतेजसा’ इति प्रयोगात् । न जातः शत्रुर् यस्य स तथोक्त इति केचित् । कितवैश् चोरप्रायैर् दुर्योदनादिभिः ॥ ८ ॥
 </details>
 
-#### श्लोक-६
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+घातयित्वा वधं कारयित्वा । पाण्डवैरिति शेषः । द्रौपदीकचस्पर्शेन हतं नष्टमायु-र्येषां तान् । न जातः शत्रुर्यस्य स तथोक्तस्तस्य युधिष्ठिरस्य । कितवैः कपटिभिर्दुर्योधनादिभिः ॥ ८ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इस प्रकार भगवान् श्रीकृष्णने अजातशत्रु महाराज युधिष्ठिरको उनका वह राज्य, जो धूर्तोंने छलसे छीन लिया था, वापस दिलाया तथा द्रौपदीके केशोंका स्पर्श करनेसे जिनकी आयु क्षीण हो गयी थी, उन दुष्ट राजाओंका वध कराया॥ ५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+ई रीति भगवान् श्रीकृष्णनु अजातशुत्रुवाद महाराज युधिष्ठिरनिगॆ, धूर्तरु अवनिन्द मोसदिन्द कसिदुकॊण्डिद्द राज्यवन्नु हिन्दक्कॆ कॊडिसिदनु मत्तु द्रौपदिय केश पाशगळिगॆ कैहाकिद, आयुस्सु क्षीण हॊन्दिद्द दुष्टराजरन्नु संहार माडिसिदनु.॥5॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -449,30 +526,10 @@ This complete outlook is based on factors leading to successful humanity as agai
 Having enabled Yudhishtira to perform the Aswamedha thrice over on the grandest scale, Sri Krishna caused his (Yudhishtira's) unsullied reputation to spread in all directions like that of Indra;
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 याजयित्वाऽश्वमेधैस्तं त्रिभिरुत्तमकल्पकैः।  
 तद्यशः पावनं दिक्षु शतमन्योरिवातनोत्॥ ६ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-साथ ही युधिष्ठिरके द्वारा उत्तम सामग्रियोंसे तथा पुरोहितोंसे तीन अश्वमेध यज्ञ कराये। इस प्रकार युधिष्ठिरके पवित्र यशको सौ यज्ञ करनेवाले इन्द्रके यशकी तरह सब ओर फैला दिया॥ ६॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-जॊतॆगॆ युधिष्ठिर महाराजनिन्द उत्तम सामग्रि सम्पत्तु मत्तु उत्तम ऋत्विजरिन्द मूरु अश्वमेध यज्ञगळन्नु माडिसिदनु. अवन कीर्तियु नूरु यज्ञ माडिद इन्द्रन कीर्तियन्तॆ ऎल्लॆडॆ हरडुवन्तॆ माडिदनु.॥6॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-कितवैर् धूर्तैर् योधनादिभिः । द्रौपद्याः कच-ग्रहणादिना क्षतं नष्टम् आयुर् येषां तान् ॥५॥याजयित्वेत्य्-आदि-भावि-कथा-सङ्क्षेपः । शत-मन्योः शत-क्रतोर् इव ॥६॥
-</details>
-
-<details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
-
-❋ ❋ उत्तमकल्पकैः मुख्यकल्पैः अन्यूनमन्त्रदक्षिणैर्विभिरश्वमेधैस्तं युधिष्ठिरं याजयित्वा तस्य यशो दशसु दिक्षु आतनोत् विस्तारयामासेत्यन्वयः । तत्र दृष्टान्तमाह-शतमन्योरिवेति, इन्द्रस्य यश इवेत्यर्थः । लोके ह्येकस्य केचिन्मित्राणि सुयशः कीर्तयन्ति, केचिच्छत्रवस्तुपयशः कीर्तयन्ति, तस्य तु भगवत्कृपयाऽजातशत्रुत्वादपयशो नैवाभूत् किन्तु यश एवेत्याशयेनाह-पावनमिति ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -483,6 +540,19 @@ Having enabled Yudhishtira to perform the Aswamedha thrice over on the grandest 
 
 [^v5]: W adds तं
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+कितवैर् धूर्तैर् योधनादिभिः । द्रौपद्याः कच-ग्रहणादिना क्षतं नष्टम् आयुर् येषां तान् ॥५॥याजयित्वेत्य्-आदि-भावि-कथा-सङ्क्षेपः । शत-मन्योः शत-क्रतोर् इव ॥६॥
+</details>
+
+<details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
+
+❋ ❋ उत्तमकल्पकैः मुख्यकल्पैः अन्यूनमन्त्रदक्षिणैर्विभिरश्वमेधैस्तं युधिष्ठिरं याजयित्वा तस्य यशो दशसु दिक्षु आतनोत् विस्तारयामासेत्यन्वयः । तत्र दृष्टान्तमाह-शतमन्योरिवेति, इन्द्रस्य यश इवेत्यर्थः । लोके ह्येकस्य केचिन्मित्राणि सुयशः कीर्तयन्ति, केचिच्छत्रवस्तुपयशः कीर्तयन्ति, तस्य तु भगवत्कृपयाऽजातशत्रुत्वादपयशो नैवाभूत् किन्तु यश एवेत्याशयेनाह-पावनमिति ।
 </details>
 </details>
 
@@ -497,9 +567,7 @@ Having enabled Yudhishtira to perform the Aswamedha thrice over on the grandest 
 
 द्रौपद्याः कच-स्पर्शादिना दुःशासन-कृतेन हतान्य् आयूंषि येषां तान् ॥५॥ \
 
-
 > \
-
 
 याजयित्वेत्य्-आदि भावि-कथा-सङ्क्षेपः, शतमन्योर् इन्द्रस्य् एव । मन्युर्दैन्ये क्रतौ क्रुधि इत्य् अमरः ॥६॥
 </details>
@@ -519,9 +587,33 @@ Having enabled Yudhishtira to perform the Aswamedha thrice over on the grandest 
 This is something like the preface to the performances of *aśvamedha-yajña* by Mahārāja Yudhiṣṭhira. The comparison of Mahārāja Yudhiṣṭhira to the King of heaven is significant. The King of heaven is thousands and thousands of times greater than Mahārāja Yudhiṣṭhira in opulence, yet the fame of Mahārāja Yudhiṣṭhira was not less. The reason is that Mahārāja Yudhiṣṭhira was a pure devotee of the Lord, and by His grace only was King Yudhiṣṭhira on the level of the King of heaven, even though he performed only three *yajñas* whereas the King of heaven performed hundreds. That is the prerogative of the devotee of the Lord. The Lord is equal to everyone, but a devotee of the Lord is more glorified because he is always in touch with the all-great. The sun rays are equally distributed, but still there are some places which are always dark. This is not due to the sun but to the receptive power. Similarly, those who are cent-percent devotees of the Lord get the full-fledged mercy of the Lord, which is always equally distributed everywhere.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+मध्यमाधमकल्पयोर् उत्तमकल्पकैः । शतं मन्यवः क्रतवः यस्य स तथा तस्येन्द्रस्य यशः वामनावतारे हरिर् यथा ततान तथा आतनोत् । ‘तनु विस्तारे’ ॥ ९ ॥
 </details>
 
-#### श्लोक-७
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+याजयित्वेत्यादि भाविकथासङ्क्षेपः । त्रिभिस्त्रिगुणफलैः । पञ्चभिरिति शेेषः । पञ्चानां त्रिगुणफलकत्वोपपादनायैवोत्तमकल्पकैरित्युक्तम् । दक्षिणादिविषये विहितोत्तमकल्पयुतैरित्यर्थः । यथोक्तं श्रीमहाभारततात्पर्यनिर्णये भगवत्पादैः । ‘तद्यज्ञपञ्चकमजस्त्रिगुणं स एभ्यः सद्दक्षिणां क्रतुपतिर्निखिलामवाप्य । चक्रेऽश्वमेधत्रयमेकमेकं तेषां हरिर्बहुसुवर्णकनामधेयम्’ इति । शतं मन्यवः क्रतवो यस्य स तथा । तस्येन्द्रस्य यशो यथा वामनावतारे ततान तथाऽऽतनोत् । तनु विस्तारे । व्याप्तं कृतवान् ॥ ९,१० ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+साथ ही युधिष्ठिरके द्वारा उत्तम सामग्रियोंसे तथा पुरोहितोंसे तीन अश्वमेध यज्ञ कराये। इस प्रकार युधिष्ठिरके पवित्र यशको सौ यज्ञ करनेवाले इन्द्रके यशकी तरह सब ओर फैला दिया॥ ६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+जॊतॆगॆ युधिष्ठिर महाराजनिन्द उत्तम सामग्रि सम्पत्तु मत्तु उत्तम ऋत्विजरिन्द मूरु अश्वमेध यज्ञगळन्नु माडिसिदनु. अवन कीर्तियु नूरु यज्ञ माडिद इन्द्रन कीर्तियन्तॆ ऎल्लॆडॆ हरडुवन्तॆ माडिदनु.॥6॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -536,11 +628,21 @@ This is something like the preface to the performances of *aśvamedha-yajña* by
 Having taken leave of the sons of Pandu, accompanied by Satyaki and Uddhava, and having exchanged mutual regards with Dwaipayana and other sages;
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 आमन्त्र्य पाण्डुपुत्रांश्च शैनेयोद्धवसंयुतः।  
 द्वैपायनादिभिर्विप्रैः पूजितैः प्रतिपूजितः॥ ७ ॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+ततः पाण्डुपुत्रान्, चशब्दात् अन्यांश्च । आमन्त्र्य आपृच्छ्यं शैनेयः शिनेः नप्ता सात्यकिः शैनेयोद्धवाभ्यां सात्यक्युद्धवाभ्यां सहितः आत्मना पूजितैः द्वैपायनः आदिः मुख्यः येषां तैः विप्रैः प्रतिपूजितः ॥ ७ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -555,13 +657,6 @@ Having taken leave of the sons of Pandu, accompanied by Satyaki and Uddhava, and
 <details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
 
 ❋ ❋ ततश्च पाण्डुपुत्रान् चशब्दादन्यांश्च आमन्त्य पृष्ठा शिनेनप्रा शैनेयः सात्यकिऽनोद्धवेन च संयुतः सहितः आत्मना पूजितैर्द्वैपायनादिभिर्विप्रैः प्रतिपूजितः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-ततः पाण्डुपुत्रान्, चशब्दात् अन्यांश्च । आमन्त्र्य आपृच्छ्यं शैनेयः शिनेः नप्ता सात्यकिः शैनेयोद्धवाभ्यां सात्यक्युद्धवाभ्यां सहितः आत्मना पूजितैः द्वैपायनः आदिः मुख्यः येषां तैः विप्रैः प्रतिपूजितः ॥ ७ ॥
 </details>
 </details>
 
@@ -581,9 +676,7 @@ Having taken leave of the sons of Pandu, accompanied by Satyaki and Uddhava, and
 
 सैनेयः सिनेर्नप्ता सात्यकिः ॥७॥  \
 
-
 > \
-
 
 द्वारकां गन्तुम् ॥८॥
 </details>
@@ -605,8 +698,6 @@ Apparently Lord Śrī Kṛṣṇa was a *kṣatriya* and was not worshipable by 
 </details>
 </details>
 
-#### श्लोक-८
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गन्तुं कृतमतिर्ब्रह्मन् द्वारकां रथमास्थितः।  
@@ -620,29 +711,13 @@ Apparently Lord Śrī Kṛṣṇa was a *kṣatriya* and was not worshipable by 
 Resolved to go to Dwaraka, O Brahman, Sri Krishna mounted the chariot, but (just then) saw Uttara running up to him bewildered through fear,
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 गन्तुं कृतमतिर्ब्रह्मन्! द्वारकां रथमास्थितः।  
 उपलेभेऽभिधावन्तीमुत्तरां भयविह्वलाम्॥ ८ ॥
 _________________
 गन्तुं कृतमतिर्ब्रह्मन् द्वारकां रथमास्थितः ।  
 उपलेभेभिधावन्तीमुत्तरां भयविह्वलाम् ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-इसके बाद भगवान् श्रीकृष्णने वहाँसे जानेका विचार किया। उन्होंने इसके लिये पाण्डवोंसे विदा ली और व्यास आदि ब्राह्मणोंका सत्कार किया। उन लोगोंने भी भगवान‍्का बड़ा ही सम्मान किया। तदनन्तर सात्यकि और उद्धवके साथ द्वारका जानेके लिये वे रथपर सवार हुए। उसी समय उन्होंने देखा कि उत्तरा भयसे विह्वल होकर सामनेसे दौड़ी चली आ रही है॥ ७-८॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-इदाद बळिक भगवान् श्रीकृष्णनु द्वारकॆगॆ होगलु विचार माडिदनु. अदक्कागि पाण्डवरिन्द बीळ्कॊण्डु, द्वैपायन व्यासरे मुन्ताद ब्राह्मणरन्नु सत्करिसि तानू सत् कृतनादनु. अवनु द्वारकॆगॆ हॊरडलु उद्धव, सात्यकियरॊडनॆ रथवन्नेरिदनु. आगले अभिमन्युविन पत्नी उत्तरॆयु भयदिन्द कळवळगॊण्डु ऎदुरिगॆ ओडि बरुत्तिरुवुदन्नु नोडिदनु.॥7-8॥
-</details>
-
-<details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
-
-❀ ❀ उत्तरामभिमन्युभार्यां ददर्श ।  
-❋ ❋ भगवान् स्वसङ्कल्पं विहायापि भक्तमनोरथं पूरयतीति सूचयन् सम्बोधयति-हे ब्रह्मन्निति । द्वारकां प्रति गन्तुं कृता मतिर्येन स रथमास्थितः अधिष्ठितः सन् भयेन विह्वलां व्याकुलामभिधावन्तीं स्तुवन्तीं साम्मुखमागच्छन्तीम् उत्तरामुपलेभे ददर्शेत्यन्वयः ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -653,6 +728,15 @@ _________________
 
 [^v6]: W adds अनुधावन्तीं
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
+
+❀ ❀ उत्तरामभिमन्युभार्यां ददर्श ।  
+❋ ❋ भगवान् स्वसङ्कल्पं विहायापि भक्तमनोरथं पूरयतीति सूचयन् सम्बोधयति-हे ब्रह्मन्निति । द्वारकां प्रति गन्तुं कृता मतिर्येन स रथमास्थितः अधिष्ठितः सन् भयेन विह्वलां व्याकुलामभिधावन्तीं स्तुवन्तीं साम्मुखमागच्छन्तीम् उत्तरामुपलेभे ददर्शेत्यन्वयः ।
 </details>
 </details>
 
@@ -673,9 +757,33 @@ _________________
 All the members of the family of the Pāṇḍavas were completely dependent on the protection of the Lord, and therefore the Lord protected all of them in all circumstances. The Lord protects everyone, but one who depends completely upon Him is especially looked after by the Lord. The father is more attentive to the little son who is exclusively dependent on the father.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+भगवान् यदा द्वारकां गन्तुं कृतमतिः रथमास्थितस् तदा पाहि पाहित्यादिवादिनीं भयेन विवशाम् आत्मानमुद्दिश्य आगच्छन्तीम् उत्तराम् उपलेभे ददर्शेत्यन्वयः ॥ ११ ॥
 </details>
 
-#### श्लोक-९
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+उत्तरामभिमन्युभार्यामिभिमुखं धावतीमुपलेभे ददर्श ॥ ११ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इसके बाद भगवान् श्रीकृष्णने वहाँसे जानेका विचार किया। उन्होंने इसके लिये पाण्डवोंसे विदा ली और व्यास आदि ब्राह्मणोंका सत्कार किया। उन लोगोंने भी भगवान‍्का बड़ा ही सम्मान किया। तदनन्तर सात्यकि और उद्धवके साथ द्वारका जानेके लिये वे रथपर सवार हुए। उसी समय उन्होंने देखा कि उत्तरा भयसे विह्वल होकर सामनेसे दौड़ी चली आ रही है॥ ७-८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+इदाद बळिक भगवान् श्रीकृष्णनु द्वारकॆगॆ होगलु विचार माडिदनु. अदक्कागि पाण्डवरिन्द बीळ्कॊण्डु, द्वैपायन व्यासरे मुन्ताद ब्राह्मणरन्नु सत्करिसि तानू सत् कृतनादनु. अवनु द्वारकॆगॆ हॊरडलु उद्धव, सात्यकियरॊडनॆ रथवन्नेरिदनु. आगले अभिमन्युविन पत्नी उत्तरॆयु भयदिन्द कळवळगॊण्डु ऎदुरिगॆ ओडि बरुत्तिरुवुदन्नु नोडिदनु.॥7-8॥
+</details>
+</details>
+</details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
 
@@ -695,7 +803,7 @@ All the members of the family of the Pāṇḍavas were completely dependent on 
 Crying, "Protect me, O Great Yogin, Protect me, God of gods, Lord of the world, I do not see any one other than Thee (being above fear and peril), that could be my asylum in the world, where men are the death of one another.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 पाहि पाहि मह्ययोगिन‍् देवदेव जगत्पते!।  
 ना[^m9]न्यं त्वदभयं पश्ये यत्र मृत्युः परस्परम्॥ ९ ॥
@@ -706,15 +814,15 @@ _________________
 नान्यं त्वदभयं पश्ये यत्र मृत्युः परस्परम् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-उत्तराने कहा—देवाधिदेव! जगदीश्वर! आप महायोगी हैं। आप मेरी रक्षा कीजिये, रक्षा कीजिये। आपके अतिरिक्त इस लोकमें मुझे अभय देनेवाला और कोई नहीं है; क्योंकि यहाँ सभी परस्पर एक-दूसरेकी मृत्युके निमित्त बन रहे हैं॥ ९॥
+<details><summary>वीरराघवः</summary>
+
+विज्ञापनमेवाह - **पाहीति** द्वाभ्याम् । हे देवानामपि देव! हे जगत्पते निखिलजगत्त्रातः! हे महायोगिन् सूक्ष्मार्थदर्शिन्! पाहि पाहि । न विद्यते भयं यस्मात् तथाभूतं त्वत् त्वत्तः अन्यं न पश्ये । अदर्शने हेतुं वदन्ती अन्यान् विशिनष्टि - यत्र त्वद्व्यतिरिक्तेषु परस्परं मृत्युः मृत्युग्रस्ता इत्यर्थः । न हि स्वयं मृत्युवश्यः अन्यं मृत्योः त्रातुं प्रभुः इति भावः ॥ ९ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-उत्तरॆयु प्रभुवन्नु हीगॆ प्रार्थिसतॊडगिदळु — ‘देवाधिदेवा! जगत्पतिये! महायोगिये! कापाडु! कापाडु! निन्नन्नु बिट्टु ननगॆ बेरॆ यारू अभयनीडलाररु. एकॆन्दरॆ, इल्लि ऎल्लरू परस्पर मृत्युविगॆ कारणरागुत्तिद्दारॆ.॥9॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -729,13 +837,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 उत्तरा श्रीकृष्णं प्रार्थयते—पाहि पाहीति ॥ हे महायोगिन् ! हे देवदेव ! हे जगत्पते ! त्वं मां पाहि पाहि । व्याकुलत्वाद्द्विरुक्तिः । यत्र लोके परस्परमपि मृत्युर्भवति एकस्य मृत्युरन्यस्तस्य मृत्युरपरस्तस्याप्यन्य इत्येवमिति । तत्र त्यत् त्वत्तः अन्यम् अभयं भयरहितं भयनिवर्तकं च न पश्ये । तदार्थः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-विज्ञापनमेवाह - **पाहीति** द्वाभ्याम् । हे देवानामपि देव! हे जगत्पते निखिलजगत्त्रातः! हे महायोगिन् सूक्ष्मार्थदर्शिन्! पाहि पाहि । न विद्यते भयं यस्मात् तथाभूतं त्वत् त्वत्तः अन्यं न पश्ये । अदर्शने हेतुं वदन्ती अन्यान् विशिनष्टि - यत्र त्वद्व्यतिरिक्तेषु परस्परं मृत्युः मृत्युग्रस्ता इत्यर्थः । न हि स्वयं मृत्युवश्यः अन्यं मृत्योः त्रातुं प्रभुः इति भावः ॥ ९ ॥
 </details>
 </details>
 
@@ -766,9 +867,33 @@ _________________
 This material world is the world of duality, in contrast with the oneness of the absolute realm. The world of duality is composed of matter and spirit, whereas the absolute world is complete spirit without any tinge of the material qualities. In the dual world everyone is falsely trying to become the master of the world, whereas in the absolute world the Lord is the absolute Lord, and all others are His absolute servitors. In the world of duality everyone is *envious* of all others, and death is inevitable due to the dual existence of matter and spirit. The Lord is the only shelter of fearlessness for the surrendered soul. One cannot save himself from the cruel hands of death in the material world without having surrendered himself at the lotus feet of the Lord.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+यत्र मर्त्यलोके परस्मरं मृत्युः । तत्र त्वदन्यम् अभयम् अभयप्रदं न पश्ये । स्वस्याभिमतप्रदर्शनायात्मनेपदप्रयोगः ॥ १२ ॥
 </details>
 
-#### श्लोक-१०
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+त्वदन्यमभयं भयरहितं न पश्ये पश्यामि । अतस्त्वदन्यो न प्रार्थनायोग्य इति भावः । यत्र लोके परस्परं मृत्युर्भवति तत्र ॥ १२ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उत्तराने कहा—देवाधिदेव! जगदीश्वर! आप महायोगी हैं। आप मेरी रक्षा कीजिये, रक्षा कीजिये। आपके अतिरिक्त इस लोकमें मुझे अभय देनेवाला और कोई नहीं है; क्योंकि यहाँ सभी परस्पर एक-दूसरेकी मृत्युके निमित्त बन रहे हैं॥ ९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+उत्तरॆयु प्रभुवन्नु हीगॆ प्रार्थिसतॊडगिदळु — ‘देवाधिदेवा! जगत्पतिये! महायोगिये! कापाडु! कापाडु! निन्नन्नु बिट्टु ननगॆ बेरॆ यारू अभयनीडलाररु. एकॆन्दरॆ, इल्लि ऎल्लरू परस्पर मृत्युविगॆ कारणरागुत्तिद्दारॆ.॥9॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -783,7 +908,7 @@ This material world is the world of duality, in contrast with the oneness of the
 O God, my Lord, a weapon of burning steel pursues me, let it burn me, Lord, but let not the child in my womb be hit.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अभिद्रवति मामीश! शरस्तप्तायसो विभो!  
 कामं दहतु[^m10] मां नाथ! मा मे गर्भो निपात्यताम्॥ १० ॥
@@ -794,15 +919,18 @@ _________________
 कामं दहतु मां नाथ मा मे गर्भो निपात्यताम् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-प्रभो! आप सर्वशक्तिमान् हैं। यह दहकते हुए लोहेका बाण मेरी ओर दौड़ा आ रहा है। स्वामिन्! यह मुझे भले ही जला डाले, परन्तु मेरे गर्भको नष्ट न करे—ऐसी कृपा कीजिये॥ १०॥
+<details><summary>वीरराघवः</summary>
+
+ननु किं तव भयमुपस्थितं, यस्मात् त्वं मया रक्षणीया इत्यत्राह - **अभिद्रवतीति** । हे ईश! विभो! तप्तश्च असौ आयसः । अयसः विकारः शरः मां अभिद्रवति । [^v7]अभिमुखं आगच्छति । हे नाथ! स शरः मां कामं यथेच्छं दहतु । मे मम गर्भश्च यथा मा निपात्यतां तथा अनुगृहाण इत्यर्थः ॥ १० ॥
+
+[^v7]: W मदभि
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-प्रभो! नीनु सर्वशक्तियुळ्ळवनागिरुवॆ. कादकब्बिणद बाणवॊन्दु नन्नन्नु अट्टिसिकॊण्डु बरुत्तिदॆ. इदु बेकादरॆ नन्नन्नु सुट्टु हाकलि. आदरॆ नन्न गर्भवन्नु नाशपडिसदन्तॆ अनुग्रहिसु स्वामि!॥10॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -822,16 +950,6 @@ _________________
 ❊ ❊ प्रस्तुतमाह अभिद्रवतीति । ईशेति प्रतिक्रियायां मूलज्ञाने च विभोरिति संबोधनद्वयं मृत्योरप्रतीकार्यपक्षे स मृत्युमां दहतु मे गर्भो मा निपात्यतां योगबलाद्भर्भं पालय । अनेन भक्तरक्षा गर्भरक्षैव मुख्या न मद्रक्षेति ज्ञापितम् ।  
 ❊ ❊ तर्ह्येवेत्यत्र । उभयत्रेति । पाण्डवेषु सायकेषु च ।  
 ❊ ❊ ननु किं तव भयमुपस्थितं यस्मात्त्वं मया रक्षणीयोऽसीत्यपेक्षायामाह-अभिद्रवतीति । सर्वान्तर्यामिणस्तव किमस्माभिर्विज्ञापनीयमित्याशयेन सम्बोधयति-हे ईशेति । समर्थस्य तव किमशक्यमिति सूचयन्ती सम्बोधयति-हे विभो इति । स्वामित्वात् स्वभक्तरक्षां करिष्यस्येव किं बहुप्रार्थनयेति भावेन सम्बोधयति-हे नाथेति । तत्प्रश्नासावायसः अयसो विकारश्च तथाभूतः शरो मामभिद्रवति मदभिमुखमागच्छति । स कामं यथेष्टं मां दहतु, मम स्वमरणभयं नास्ति, परन्तु तेन मम गर्भस्तु यथा मा निपात्यतां तथाऽनुग्रहाणेति शेषेणान्वयः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-ननु किं तव भयमुपस्थितं, यस्मात् त्वं मया रक्षणीया इत्यत्राह - **अभिद्रवतीति** । हे ईश! विभो! तप्तश्च असौ आयसः । अयसः विकारः शरः मां अभिद्रवति । [^v7]अभिमुखं आगच्छति । हे नाथ! स शरः मां कामं यथेच्छं दहतु । मे मम गर्भश्च यथा मा निपात्यतां तथा अनुगृहाण इत्यर्थः ॥ १० ॥
-
-[^v7]: W मदभि
-
 </details>
 </details>
 
@@ -867,9 +985,35 @@ _________________
 This incident took place after the death of Abhimanyu, the husband of Uttarā. Abhimanyu’s widow, Uttarā, should have followed the path of her husband, but because she was pregnant, and Mahārāja Parīkṣit, a great devotee of the Lord, was lying in embryo, she was responsible for his protection. The mother of a child has a great responsibility in giving all protection to the child, and therefore Uttarā was not ashamed to express this frankly before Lord Kṛṣṇa. Uttarā was the daughter of a great king, the wife of a great hero, and student of a great devotee, and later she was the mother of a good king also. She was fortunate in every respect.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अयसः विकार आयसः । तप्तश्चासावायसश्चेति तथोक्तः । शरः हननशीलः बाणः । शरीरविनाशनशक्तिप्रदर्शनाय-आयसेति ॥ अपरिच्छिन्नस्य तव गर्भरक्षणम् अशक्यसाधनं किं ? इति द्योतनाय- विभो इति ॥ नाथ ऐश्वर्यशक्तियुत । मां यथेष्टं दहतु । किं तर्हि ? मम गर्भो मा न निपात्यतामिति ॥ १३ ॥
 </details>
 
-#### श्लोक-११
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+प्रस्तुतं भयमावेदयति- अभिद्रवतीति ॥ अभिमुखमायातीत्यर्थः । तप्तमाय-समयोमयं शल्यं यस्य स तथोक्तः । कामं यथेष्ठम् । निपात्यतामिति ब्रुवन्तीमिति शेषः । ददर्शेत्यन्वयः
+
+॥ १३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+प्रभो! आप सर्वशक्तिमान् हैं। यह दहकते हुए लोहेका बाण मेरी ओर दौड़ा आ रहा है। स्वामिन्! यह मुझे भले ही जला डाले, परन्तु मेरे गर्भको नष्ट न करे—ऐसी कृपा कीजिये॥ १०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+प्रभो! नीनु सर्वशक्तियुळ्ळवनागिरुवॆ. कादकब्बिणद बाणवॊन्दु नन्नन्नु अट्टिसिकॊण्डु बरुत्तिदॆ. इदु बेकादरॆ नन्नन्नु सुट्टु हाकलि. आदरॆ नन्न गर्भवन्नु नाशपडिसदन्तॆ अनुग्रहिसु स्वामि!॥10॥
+</details>
+</details>
+</details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
 
@@ -889,7 +1033,7 @@ This incident took place after the death of Abhimanyu, the husband of Uttarā. A
 Suta said:—On hearing her words the glorious Krishna, who is most tender to His devotees, perceived that it was Aswathaman's missile intended to extirpate the race of the Pandavas.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 उपधार्य वचस्तस्या भगवान् भक्तवत्सलः।  
 अपाण्डवमिदं कर्तुं द्रौणेरस्त्रमबुध्यत॥ ११ ॥
@@ -898,15 +1042,15 @@ _________________
 अपाण्डवमिदं कर्तुं द्रौणेरसमबुध्यत ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-सूतजी कहते हैं—भक्तवत्सल भगवान् श्रीकृष्ण उसकी बात सुनते ही जान गये कि अश्वत्थामाने पाण्डवोंके वंशको निर्बीज करनेके लिये ब्रह्मास्त्रका प्रयोग किया है॥ ११॥
+<details><summary>वीरराघवः</summary>
+
+तस्या उत्तरायाः वचः अवधार्य आकर्ण्य भक्तवत्सलः भगवान् अबुध्यत अध्यवस्यत् । क्रिमिति ? अपाण्डवं पाण्डवाभावं कर्तुं इदं शररूपेण द्रवत् द्रौणेः अस्त्रं द्रौणिप्रयुक्तं ब्रह्मास्त्रं इति ॥ ११ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-सूतपुराणिकरु हेळुत्तिद्दारॆ — भक्तवत्सल भगवान् श्रीकृष्णनु आकॆय गोळाटवन्नु कॆळिदॊडनॆये- ‘अश्वत्थामनु पाण्डवर वंशवन्ने निर्बीजवन्नागि माडलु ब्रह्मास्त्रवन्नु प्रयोगिसिरुवनु’ ऎन्दु अरितुकॊण्डनु.॥11॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -932,13 +1076,6 @@ _________________
 अयं ब्रह्मास्त्रम्, ननु गर्भमात्रविनाशेन विश्वं पांडवशून्यं कथं भवेदित्याह ब्रह्मास्त्रस्य बहुमुखत्वं सूचयति तर्ह्येवेति ॥ ११-१२ ॥ ❁ ❁ तस्या भयोद्विग्नाया वाक्यमाह पाहि पाहीति । कायवाग्भ्यामेकार्थप्रतिपादनाय न कर्मनिरूपणं शब्दतः, किंतु आत्मानं प्रदर्शयन्ती पाहीति वचनात् आत्मानं पाहीत्युक्तं भवति । महायोगिन्निति सामर्थ्यं प्रकारं च बोधयतीव संबोधयति । सर्वात्मकत्वेन शरपक्षपातेपि सांप्रतं देवहितकर्तृत्वेन तन्निराकरणं युक्तमित्याह देवेदेवेति । रक्षकाभावाद्वाराजकराज्ये सर्वरक्षार्थं च गर्भो रक्षणीय इति संबोधयति जगत्पत इति । कथं श्वशुरादिषु विद्यमानेषु मामेव प्रार्थयसे इत्यत आह नान्यमिति । जगति त्वत्तः अन्यमभयं भयरहितमेव न पश्ये मृत्युग्र्यास्तत्वात् । अभीतो हि शरणयोग्यः, किं च समानशीलव्यसनानां सख्यमपेक्ष्यते, तत्र परस्परघातकत्वमत्याश्चर्यं ततो ज्ञायते कश्चित् सर्वत्राविष्टो मारयतीति न तेषां शरणगमनं प्रयोजनापेक्षयाह यत्र मृत्युरिति । अतस्त्वमेव शरणार्ह इति भावः ।  
 ❊ ❊ तन्नायसः शरः सत्यमागत इति तस्या वच उपधार्य निश्चित्य उपधारणे हेतुर्भगवानिति प्रतिक्रियायां हेतुर्भक्तवत्सल इति । अपमानितोऽश्वत्थामा तथा कृतवानित्याह अपाण्डवमिति । इदं जगदपाण्डवं कर्तुं द्रोणाज्जातस्य अस्त्रमबुध्यतेत्यर्थः, अथवा एतस्य ब्रह्मशिरसो यदस्त्रत्वं क्षेपणधर्मत्वम् अपाण्डवं कर्तुमिति उभयथापि पाण्डवनाशार्थमस्त्रं प्रयुक्तमिति ज्ञातवानित्यर्थः ।  
 ❊ ❊ भगवान् सर्वज्ञः श्रीकृष्णः तस्या उत्तरायाः वचोऽवधार्य श्रुत्वा इदं विश्वमपाण्डवं पाण्डव-रहितं कर्तुं शररूपेण द्रवत् द्रोणेरं द्रोणिप्रयुक्तं ब्रह्मास्त्रमबुध्यत ज्ञातवानित्यन्वयः । ननु सर्वतः परिपूर्णस्य भगवतः किं तद्वचनश्रवणेत्याशङ्कयाह-भक्तवत्सल इति । कृपापारवश्येन तच्छ्रवणं तत्प्रतिकारे प्रवृत्तिश्चेति भावः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तस्या उत्तरायाः वचः अवधार्य आकर्ण्य भक्तवत्सलः भगवान् अबुध्यत अध्यवस्यत् । क्रिमिति ? अपाण्डवं पाण्डवाभावं कर्तुं इदं शररूपेण द्रवत् द्रौणेः अस्त्रं द्रौणिप्रयुक्तं ब्रह्मास्त्रं इति ॥ ११ ॥
 </details>
 </details>
 
@@ -974,9 +1111,33 @@ _________________
 The Lord is impartial in every respect, but still He is inclined towards His devotees because there is a great necessity of this for everyone’s well-being. The Pāṇḍava family was a family of devotees, and therefore the Lord wanted them to rule the world. That was the reason He vanquished the rule of the company of Duryodhana and established the rule of Mahārāja Yudhiṣṭhira. Therefore, He also wanted to protect Mahārāja Parīkṣit, who was lying in embryo. He did not like the idea that the world should be without the Pāṇḍavas, the ideal family of devotees.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+भगवान् तस्या उत्तराया वच उपधार्य श्रुत्वा निश्चित्य । इदम् अवनिमण्डलम् अपाण्डवं पाण्डुपुत्ररहितं कर्तुं मुक्तं द्रोणेर् अस्त्रम् अबुध्यतेत्यन्वयः ॥ १४ ॥
 </details>
 
-#### श्लोक-१२
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+इदं भूमण्डलमपाण्डवं पाण्डुवंशरहितं कर्तुम् । मुक्तमिति शेषः ॥ १४ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+सूतजी कहते हैं—भक्तवत्सल भगवान् श्रीकृष्ण उसकी बात सुनते ही जान गये कि अश्वत्थामाने पाण्डवोंके वंशको निर्बीज करनेके लिये ब्रह्मास्त्रका प्रयोग किया है॥ ११॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+सूतपुराणिकरु हेळुत्तिद्दारॆ — भक्तवत्सल भगवान् श्रीकृष्णनु आकॆय गोळाटवन्नु कॆळिदॊडनॆये- ‘अश्वत्थामनु पाण्डवर वंशवन्ने निर्बीजवन्नागि माडलु ब्रह्मास्त्रवन्नु प्रयोगिसिरुवनु’ ऎन्दु अरितुकॊण्डनु.॥11॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -991,7 +1152,7 @@ The Lord is impartial in every respect, but still He is inclined towards His dev
 Just then, O great sage! the Pandavas also saw five burning arrows coming towards them, and took up their own missiles.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तर्ह्येवा[^m11]थ मु[^m12]निश्रेष्ठ! पाण्डवाः पञ्च सायकान्।  
 आत्मनोऽभिमुखान् दीप्तानालक्ष्यास्त्राण्युपाददुः॥ १२ ॥
@@ -1004,15 +1165,20 @@ _________________
 आत्मनोभिमुखान्दीप्तानालक्ष्यासाण्युपाददुः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-शौनकजी! उसी समय पाण्डवोंने भी देखा कि जलते हुए पाँच बाण हमारी ओर आ रहे हैं। इसलिये उन्होंने भी अपने-अपने अस्त्र उठा लिये॥ १२॥
+<details><summary>वीरराघवः</summary>
+
+य[^v8]था भगवान् एवं अबुध्यत तर्हि तथै[^v9]व हे भृगुश्रेष्ठ! शौनक ! पाण्डवा अपि आत्मनः अभिमुखान् अभिमुखं आगच्छतः दीप्तान् पञ्च सायकान् शरान् आलक्ष्य अस्त्राणि उपाददुः जगृहुः ॥ १२ ॥
+
+[^v8]: W यदा
+
+[^v9]: W दै
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-शौनकरे! अदे समयदल्लि उरियुत्तिरुव ऐदु बाणगळु तम्म कडॆगॆ बरुत्तिरुवुदन्नु कण्डु पाण्डवरु अदन्नु ऎदुरिसलु तम्म-तम्म अस्त्रगळन्नु ऎत्तिकॊण्डरु.॥12॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1032,18 +1198,6 @@ _________________
 ❊ ❊ तस्मिन्नेव समये व्यसनान्तरमप्यागतमित्याह तर्हीति । तर्ह्येवव्ययसमुदायः परमाश्चर्यबोधकः । मुनिश्रेष्ठेति संबोधनं विश्वासात् संवादहेतुः, पञ्चेत्युभयत्र संबद्धं तथा सत्येकैकः सायकः एकैकस्थाने समागत इत्युक्तं भवति । आलक्ष्य दृष्ट्वा द्रोणेरिति बुद्ध्वा वा अस्त्राण्युपादुरिति परलोकशुद्धयर्थं प्रतिक्रियार्थं वा अस्त्राणि ब्रह्मास्त्रादीनि ।  
 ❊ ❊ व्यसनमित्यत्र । दूरापास्तमिति । प्रतिकारकरणमिति शेषः । तद्वैनानित्यादि । तथाच विषयरूपेण विषयार्थं रक्षिता इत्यर्थः ।  
 ❊ ❊ तस्मिन्नेव समये व्यसनान्तरमप्यागतमित्याह-तर्हीति । अथशब्द आश्चर्यसूचकः । हे मुनिश्रेष्ठ इति सम्बोधनं विश्वासार्थम् । पञ्च पाण्डवा आत्मनोऽभिमुखान् सम्मुखमागच्छतो दीप्तान् पञ्च सायकानालक्ष्य दृष्ट्वा स्वयमप्यस्त्राण्युपादुर्जेगृहुः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-य[^v8]था भगवान् एवं अबुध्यत तर्हि तथै[^v9]व हे भृगुश्रेष्ठ! शौनक ! पाण्डवा अपि आत्मनः अभिमुखान् अभिमुखं आगच्छतः दीप्तान् पञ्च सायकान् शरान् आलक्ष्य अस्त्राणि उपाददुः जगृहुः ॥ १२ ॥
-
-[^v8]: W यदा
-
-[^v9]: W दै
-
 </details>
 </details>
 
@@ -1074,9 +1228,33 @@ _________________
 The *brahmāstras* are finer than the nuclear weapons. Aśvatthāmā discharged the *brahmāstra* simply to kill the Pāṇḍavas, namely the five brothers headed by Mahārāja Yudhiṣṭhira and their only grandson, who was lying within the womb of Uttarā. Therefore the *brahmāstra,* more effective and finer than the atomic weapons, was not as blind as the atomic bombs. When the atomic bombs are discharged they do not discriminate between the target and others. Mainly the atomic bombs do harm to the innocent because there is no control. The *brahmāstra* is not like that. It marks out the target and proceeds accordingly without harming the innocent.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+हे भृगुश्रेष्ठ अथ तर्ह्येव तदानीमेव पञ्च पाण्डवा आत्मनो ऽभिमुखान् ज्वलितान् पञ्चसायकान् अन्तकरान् बाणान् आलक्ष्य अनन्तरमेव अस्त्राण्युपाददुः । ‘षोऽन्तकर्मणि’ इति धातोः स्यन्ति अन्तं कुर्वन्तीति सायकाः । ण्वुल् आयादेशः युगागमश्च ॥ १५ ॥
 </details>
 
-#### श्लोक-१३
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+तर्ह्येव तदानीमेव । हे भृगुश्रेष्ठ शौनक । सायकान् बाणान् ॥ १५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+शौनकजी! उसी समय पाण्डवोंने भी देखा कि जलते हुए पाँच बाण हमारी ओर आ रहे हैं। इसलिये उन्होंने भी अपने-अपने अस्त्र उठा लिये॥ १२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+शौनकरे! अदे समयदल्लि उरियुत्तिरुव ऐदु बाणगळु तम्म कडॆगॆ बरुत्तिरुवुदन्नु कण्डु पाण्डवरु अदन्नु ऎदुरिसलु तम्म-तम्म अस्त्रगळन्नु ऎत्तिकॊण्डरु.॥12॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1091,7 +1269,7 @@ The *brahmāstras* are finer than the nuclear weapons. Aśvatthāmā discharged 
 Seeing the peril of those (Pandu's sons) who think of (depend on) none other (than Himself), the Almighty Lord ordained the protection of his devotees by means of His own weapon Sudarsana.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 व्यसनं वीक्ष्य तत्तेषां अनन्यविषयात्मनाम्।  
 सुदर्शनेन स्वास्त्रेण स्वानां रक्षां व्यधाद्विभुः॥ १३ ॥
@@ -1100,15 +1278,18 @@ _________________
 सुदर्शनेन स्वासेण स्वानां रक्षां व्यधाद्विभुः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-सर्वशक्तिमान् भगवान् श्रीकृष्णने अपने अनन्य प्रेमियोंपर—शरणागत भक्तोंपर बहुत बड़ी विपत्ति आयी जानकर अपने निज अस्त्र सुदर्शनचक्रसे उन निज जनोंकी रक्षा की॥ १३॥
+<details><summary>वीरराघवः</summary>
+
+तदा अनन्यविषयः आत्मा मनः येषां तेषां अ[^v10]नन्यरक्षकाणां पाण्डवानां तद् व्यसनं दुःखं आलोक्य विभुः कृष्णः स्वासाधारणेन सुदर्शनेन अस्त्रेण स्वानां पाण्डवानां रक्षां व्यधात् अकरोत् । सुदर्शनेन तान् सायकान् निरस्य पाण्डवान् ररक्ष इत्यर्थः ॥ १३ ॥
+
+[^v10]: A,B अत्र च
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-तनगॆ शरणु बन्दिद्द अनन्य भक्तरिगॆ दॊड्ड विपत्तु बन्दिरुवुदन्नु कण्डु, सर्वशक्तनाद भगवान् श्रीकृष्णनु तन्न दिव्यवाद सुदर्शनदिन्द अवरन्नु कापाडिदनु.॥13॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1125,16 +1306,6 @@ _________________
 श्रीमच्छुकदेवकृतः सिद्धान्तप्रदीपः त्वत्त्वत्तोऽन्यमभयं न पश्ये, यत्र त्वदन्ये ब्रह्मादिस्वबंधुपर्यंतजने परस्परं मृत्युर्भवति स त्वदन्यो जनः मां पातुं कथं शक्नुयादिति भावः ।  
 श्रीमद्गोस्वामिश्रीपुरुषोत्तमचरणविरचितः सुबोधिनीप्रकाशः अभिद्रवतीत्यत्र । अप्रतिकार्यपक्ष इति अप्रतिकार्यत्वपक्षे ।  
 श्रीगिरिधरकृता बालप्रबोधिनी मम रक्षायां सर्वथा त्वं समर्थोऽसीति सूचयन्ती सम्बोधयति-हे महायोगिन्निति । अत एव सत्कृत्य देवाराधितचरणकमलस्त्वमित्याशयेन पुनः सम्बोधयति-हे देवदेवेति । जगत्पालकस्य तव स्वभक्तरक्षाऽवश्यकीति सूचयन्ती सम्बोधयति-हे जगत्पते इति । त्वं मां पाहि पाहि रक्ष रक्षेति व्याकुलत्वाद् द्विरुक्तिः । नन्वन्यान् देवान् विहाय मामेव किं प्रार्थयसे इत्याशङ्कयाह-नान्यमिति । त्वत् त्वत्तोऽन्यं न विद्यते भयं यस्मात्तं भयनिवर्तकं न पश्ये । कुत इत्यपेक्षायामाह-यत्रेति, यत्र लोके परस्परमपि मृत्युर्भवति, सर्वे मृत्युग्रस्ता इत्यर्थः । नहि स्वयं मृत्युग्रस्तोऽन्यं मृत्योस्त्रातुं समर्थ इति भावः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तदा अनन्यविषयः आत्मा मनः येषां तेषां अ[^v10]नन्यरक्षकाणां पाण्डवानां तद् व्यसनं दुःखं आलोक्य विभुः कृष्णः स्वासाधारणेन सुदर्शनेन अस्त्रेण स्वानां पाण्डवानां रक्षां व्यधात् अकरोत् । सुदर्शनेन तान् सायकान् निरस्य पाण्डवान् ररक्ष इत्यर्थः ॥ १३ ॥
-
-[^v10]: A,B अत्र च
-
 </details>
 </details>
 
@@ -1170,9 +1341,33 @@ _________________
 The *brahmāstra,* the supreme weapon released by Aśvatthāmā, was something similar to the nuclear weapon but with more radiation and heat. This *brahmāstra* is the product of a more subtle science, being the product of a finer sound, a *mantra* recorded in the *Vedas.* Another advantage of this weapon is that it is not blind like the nuclear weapon because it can be directed only to the target and nothing else. Aśvatthāmā released the weapon just to finish all the male members of Pāṇḍu’s family; therefore in one sense it was more dangerous than the atomic bombs because it could penetrate even the most protected place and would never miss the target. Knowing all this, Lord Śrī Kṛṣṇa at once took up His personal weapon to protect His devotees, who did not know anyone other than Kṛṣṇa. In the *Bhagavad-gītā* the Lord has clearly promised that His devotees are never to be vanquished. And He behaves according to the quality or degree of the devotional service rendered by the devotees. Here the word *ananya-viṣayātmanām* is significant. The Pāṇḍavas were cent-percent dependent on the protection of the Lord, although they were all great warriors themselves. But the Lord neglects even the greatest warriors and also vanquishes them in no time. When the Lord saw that there was no time for the Pāṇḍavas to counteract the *brahmāstra* of Aśvatthāmā, He took up His weapon even at the risk of breaking His own vow. Although the Battle of Kurukṣetra was almost finished, still, according to His vow, He should not have taken up His own weapon. But the emergency was more important than the vow. He is better known as the *bhakta-vatsala,* or the lover of His devotee, and thus He preferred to continue as *bhakta-vatsala* than to be a worldly moralist who never breaks his solemn vow.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अनन्यविषय आत्मा येषां ते अनन्यविषयात्मनस् तेषाम् । अन्येषु भगवद्वार्ता-रहितेषु विषयेषु शब्दादिषु आत्मा मनः न गच्छति येषां ते तथोक्तास् तेषामिति वा । पाण्डवानां तद्व्यसनं वीक्ष्य विभुः सुदर्शनाख्यस्वास्त्रेण स्वानां पाण्डवानां रक्षां व्यधान् इत्येकान्वयः ॥ १६ ॥
 </details>
 
-#### श्लोक-१४
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+अनन्यविषयात्मनां न विद्यतेऽन्यविषयमात्मा मनो येषां ते तथा । तेषां स्वैक-निष्ठमनसामित्यर्थः ॥ १६ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+सर्वशक्तिमान् भगवान् श्रीकृष्णने अपने अनन्य प्रेमियोंपर—शरणागत भक्तोंपर बहुत बड़ी विपत्ति आयी जानकर अपने निज अस्त्र सुदर्शनचक्रसे उन निज जनोंकी रक्षा की॥ १३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+तनगॆ शरणु बन्दिद्द अनन्य भक्तरिगॆ दॊड्ड विपत्तु बन्दिरुवुदन्नु कण्डु, सर्वशक्तनाद भगवान् श्रीकृष्णनु तन्न दिव्यवाद सुदर्शनदिन्द अवरन्नु कापाडिदनु.॥13॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1187,7 +1382,7 @@ The *brahmāstra,* the supreme weapon released by Aśvatthāmā, was something s
 Sri Hari who is within all beings, the Lord of all and the Lord of Yoga, encompassed Uttara's womb with his own power (Maya) to keep up the thread of the Kuru race.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अन्तस्स्थः सर्वभूतानां आत्मा योगेश्वरो हरिः।  
 स्वमाययाऽऽवृणोद‍्गर्भं वैराट्याः कुरुतन्तवे॥ १४ ॥
@@ -1196,15 +1391,20 @@ _________________
 स्वमाययावृणोद्गर्भं वैराट्याः कुरुतन्तवे ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-योगेश्वर श्रीकृष्ण समस्त प्राणियोंके हृदयमें विराजमान आत्मा हैं। उन्होंने उत्तराके गर्भको पाण्डवोंकी वंशपरम्परा चलानेके लिये अपनी मायाके कवचसे ढक दिया॥ १४॥
+<details><summary>वीरराघवः</summary>
+
+ततः अन्तस्स्थः सर्वान्तरात्मतया अवस्थितः आत्मा अन्तः प्रविश्य धारकश्च भगवान् अत एव योगेश्वरः निरतिशयसूक्ष्मार्थदशीं उत्तरागर्भप्रविष्टापाण्डवास्त्रदर्शीत्यर्थः । हरिः कृष्णः । कुरुतन्तवे कुरुवंशविस्तारार्थं वैराट्याः विराटपुत्र्याः उत्तराया गर्भं स्वयं आत्मनैव आवृणोत् वैराट्या उदरं स्वयं प्रविश्य तद्गर्भे यथा ब्रह्मास्त्रेण न ह[^v11]सैत् तथाऽऽवृणोत् । गर्भमासा[^v12]द्य सुदर्शनेन अस्त्रं चिच्छेद इत्यर्थः ॥ १४ ॥
+
+[^v11]: W हन्येत
+
+[^v12]: W च्छा
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-सर्वप्राणिगळ अन्तर्यामियागिरुव योगेश्वरनाद श्रीकृष्णनु कुरुवंशद कुडियन्नु उळिसुवुदक्कागि उत्तरॆय गर्भवन्नु तन्न मायाकवचदिन्द आवरिसि बिट्टनु.॥14॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1220,18 +1420,6 @@ _________________
 ॐ ॐ प्रधान उत्तरागर्भे प्रकारान्तरेण रक्षामाह अन्तःस्थ इति । गर्भे प्रविष्टस्यार्थस्य गर्भरक्षार्थम् ऽओषधे त्रायस्वैनमितिऽवत् मायया गर्भशरीरमावृतवान् । तत्र बहिः स्थितस्य आवरणं न संभवतीति तदर्थं चत्वारि विशेषणानि चतुर्विधमायाव्यापिप्रतिपादकानि । तत्र श्रीमद्गोस्वामिश्रीपुरुषोत्तमचरणविरचितः सुबोधिनीप्रकाशः अन्तःस्थ इत्यत्र । ओषधे त्रायस्वैनमिति विदिति । दीक्षणीयायां दीक्षाङ्गत्वे विहिते केशश्मश्रुवपने क्षुरस्य नतिर्यिग्विधानमनया श्रुत्या कल्पे विहितं ऽओषधे त्रायस्वैनमिति स्वधितिः नर्यश्चं निधातीतिऽ । तथा चौषधे दाहनिधान एनं यजमानं त्रायस्व त्वक्छेदनाकरणादक्ष्येत्यर्थात्, यथा स्वधितिना रक्षा, तथा मायासंबंधिदोषाजननात्तया आवरणमित्यर्थः । बहिः स्थितस्येति । बहिःस्थितकर्तृकमित्यर्थः । सुवर्णतेजोवदिति । तस्य तैजसत्वात् तेजो यथा कारणत्वेनान्तःस्थितं तथेत्यर्थः । दोष इति । ब्रह्मास्त्रस्य ब्रह्मशिरोरूपत्वात्तत्सम्बन्धे शिवस्येव पिशाचत्वदोष इत्यर्थः ।  
 ✻ ✻ यद्यपीत्यत्र । प्रतिकूलक्रियेति । नाशिका क्रिया । व्यावर्तकक्रियेति स्तम्भिका क्रिया अन्यथेति वैष्णवनिर्णयाभावे ।  
 ✻ ✻ ततश्च हरिर्भक्तदुःखहर्ता श्रीकृष्णः कुरूणां तन्तवे वंशविस्तारार्थं स्वमायया स्वशक्त्या सूक्ष्मरूपेण वैराट्त्या उत्तरायाः कुक्षिं प्रविष्टो गर्भं बालमापुणोत्, सर्वतः परिभ्रमन् ब्रह्मास्त्रतो रक्षेत्यर्थः । तस्य तत्र प्रवेशो नानुपपन्नः, यतो योगेश्वर इति । योगिनोऽपि तद्वत्सामर्थ्येन परकायं प्रविशन्ति तर्हि तस्य तत्र प्रवेशे काऽनुपपत्तिरिति भावः । तदुपपत्तौ हेत्वन्तरमाह-सर्वभूतानामन्तस्थ आत्मा, अन्तर्यामीत्यर्थः । पाण्डवा अपि कौरवा एवातः कुरुतन्तवे इत्युक्तम् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-ततः अन्तस्स्थः सर्वान्तरात्मतया अवस्थितः आत्मा अन्तः प्रविश्य धारकश्च भगवान् अत एव योगेश्वरः निरतिशयसूक्ष्मार्थदशीं उत्तरागर्भप्रविष्टापाण्डवास्त्रदर्शीत्यर्थः । हरिः कृष्णः । कुरुतन्तवे कुरुवंशविस्तारार्थं वैराट्याः विराटपुत्र्याः उत्तराया गर्भं स्वयं आत्मनैव आवृणोत् वैराट्या उदरं स्वयं प्रविश्य तद्गर्भे यथा ब्रह्मास्त्रेण न ह[^v11]सैत् तथाऽऽवृणोत् । गर्भमासा[^v12]द्य सुदर्शनेन अस्त्रं चिच्छेद इत्यर्थः ॥ १४ ॥
-
-[^v11]: W हन्येत
-
-[^v12]: W च्छा
-
 </details>
 </details>
 
@@ -1267,9 +1455,33 @@ _________________
 The Lord of supreme mysticism can simultaneously reside within everyone’s heart, or even within the atoms, by His Paramātmā feature, His plenary portion. Therefore, from within the body of Uttarā He covered the embryo to save Mahārāja Parīkṣit and protect the progeny of Mahārāja Kuru, of whom King Pāṇḍu was also a descendant. Both the sons of Dhṛtarāṣṭra and those of Pāṇḍu belonged to the same dynasty of Mahārāja Kuru; therefore both of them were generally known as Kurus. But when there were differences between the two families, the sons of Dhṛtarāṣṭra were known as Kurus whereas the sons of Pāṇḍu were known as Pāṇḍavas. Since the sons and grandsons of Dhṛtarāṣṭra were all killed in the Battle of Kurukṣetra, the last son of the dynasty is designated as the son of the Kurus.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+सर्वप्रणिनाम् अन्तर्हृदि स्थित आत्मा आदानादिकर्ता । योगेश्वरः सहजाणिमादि-योगैश्वर्यवान् । सर्वोपायानामीश्वरो वा । हरिः संसारदुःखहरणशीलः कुरूणां सन्तत्यविच्छेदाय वैराट्या विराटपुत्र्या उत्तराया गर्भं स्वमायया स्वयोगसामर्थ्येन यथा ब्रह्मास्त्रं न दहेत् तथा आवृणोत् । आत्मना गूहितमकरोद् इत्येकान्वयः ॥ १७ ॥
 </details>
 
-#### श्लोक-१५
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+स्वमायया स्वसामर्थ्येन । वैराट्या विराटपुत्र्या उत्तराया गर्भमावृणोत् । यथा तदस्त्रं तं न दहेत्तथा स्वसामर्थ्येनावृतमकरोदित्यर्थः । कुरुतन्तवे कुरुसन्तानाय ॥ १७ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+योगेश्वर श्रीकृष्ण समस्त प्राणियोंके हृदयमें विराजमान आत्मा हैं। उन्होंने उत्तराके गर्भको पाण्डवोंकी वंशपरम्परा चलानेके लिये अपनी मायाके कवचसे ढक दिया॥ १४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+सर्वप्राणिगळ अन्तर्यामियागिरुव योगेश्वरनाद श्रीकृष्णनु कुरुवंशद कुडियन्नु उळिसुवुदक्कागि उत्तरॆय गर्भवन्नु तन्न मायाकवचदिन्द आवरिसि बिट्टनु.॥14॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1284,7 +1496,7 @@ The Lord of supreme mysticism can simultaneously reside within everyone’s hear
 Though the missile of Brahmasiras can never be resisted, prove ineffectual or be counteracted, still having met Vishnu's Fire (Sudarsana) it was put out, O the best of the Bhrigus.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 यद्यप्यस्त्रं ब्रह्मशि[^m13]रस्त्वमोघं चाप्रतिक्रियम्।  
 वैष्णवं तेज आसाद्य समशाम्यद्भृगूद्वह!॥ १५ ॥
@@ -1293,29 +1505,6 @@ Though the missile of Brahmasiras can never be resisted, prove ineffectual or be
 _________________
 यद्यप्यसं ब्रह्मशिरस्त्वमोघं चाप्रतिक्रियम् ।  
 वैष्णवं तेज आसाद्य समशाम्यद्भृगूद्वह ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-शौनकजी! यद्यपि ब्रह्मास्त्र अमोघ है और उसके निवारणका कोई उपाय भी नहीं है, फिर भी भगवान् श्रीकृष्णके तेजके सामने आकर वह शान्त हो गया॥ १५॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-शौनकादि ऋषिगळिरा! ब्रह्मशिरोस्त्रवॆम्बुदु अमोघवादुदे. अदन्नु निवारिसुव प्रत्यस्त्रविल्लवॆम्बुदू निजवे. आदरू भगवान् श्रीकृष्णन तेजद इदिरु अदु शान्तवायितु.॥15॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-अमोघम् अप्रतिक्रियं च । समशाम्यत् संशान्तम् आसीत् ॥१५॥
-</details>
-
-<details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
-
-ॐ ॐ यद्यपि ब्रह्मशिरोऽस्त्रमोघमप्रतिक्रियं प्रतिकाररहितं च, तथापि वैष्णवं तेज आसाद्य सम्यगशाम्यदित्येकान्वयः ।  
-ॐ ॐ अमोघमनिष्फलम् । अप्रतिक्रियमप्रतिभटम् । वैष्णवं तेजः सुदर्शनादिरूपमासाद्य समशाम्यत् सम्यक् शांतमासीत् ।  
-✻ ✻ मा मंस्था इत्यत्र । तथात्वमिति सात्त्विकत्वम् । तथात्वं न स्यादिति स्वकार्यकरणसमर्थत्वं न स्यात् । एवं भगवद्वाक्यकरणजनितदोषस्य भगवत्कृतं समाधानमुक्तम् । अतः परं गुणपोषणमुच्यते, तत्र रक्षणं गुणस्तस्य पोषणं भक्त्यर्थत्वम्, तदत्र प्रथास्तुत्या उच्यत इत्याशयेनाहुः एवं भगवतेत्यादि । स्तुत्यर्थबोधककारिकायां कृतहेलाज्ञेति एकं पदम् । कृतहेलाज्ञानवतीत्यर्थः । अभिमस्वारस्यात्पदद्वयं वा ॥ १५-१६ ॥  
-✻ ✻ कथमप्रतिभटं ब्रह्मास्त्रं सुदर्शनेनापि निरस्तमिति शौनकाभिप्रेतं चोद्यमनूद्य प्रतिवक्ति-यद्यपीति । यद्यपि ब्रह्मशिरोनामकमस्त्रमप्रतिक्रियं केनाप्यनिवार्यमम् अत एवोघमप्रतिहतं च, तथापि हे भृगूद्वह वैष्णवं विष्णोः सम्बधि तेजः तेजोरूपं सुदर्शनमासाद्य प्राप्य सम्यगशाम्यत् शान्तमासीदिति सम्बन्धः । सुदर्शनेतरास्त्रप्रतिक्रियं ब्रह्मास्त्रं सुदर्शनमेव तु सर्वास्त्रप्रतिक्रियमिति भावः । अग्रे भृगुणा वैष्णवप्रभावो निर्द्धारित इति सम्बोधनेन सूचितम् ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1328,6 +1517,22 @@ _________________
 
 [^v14]: W तत् प्रतिवक्ति
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अमोघम् अप्रतिक्रियं च । समशाम्यत् संशान्तम् आसीत् ॥१५॥
+</details>
+
+<details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
+
+ॐ ॐ यद्यपि ब्रह्मशिरोऽस्त्रमोघमप्रतिक्रियं प्रतिकाररहितं च, तथापि वैष्णवं तेज आसाद्य सम्यगशाम्यदित्येकान्वयः ।  
+ॐ ॐ अमोघमनिष्फलम् । अप्रतिक्रियमप्रतिभटम् । वैष्णवं तेजः सुदर्शनादिरूपमासाद्य समशाम्यत् सम्यक् शांतमासीत् ।  
+✻ ✻ मा मंस्था इत्यत्र । तथात्वमिति सात्त्विकत्वम् । तथात्वं न स्यादिति स्वकार्यकरणसमर्थत्वं न स्यात् । एवं भगवद्वाक्यकरणजनितदोषस्य भगवत्कृतं समाधानमुक्तम् । अतः परं गुणपोषणमुच्यते, तत्र रक्षणं गुणस्तस्य पोषणं भक्त्यर्थत्वम्, तदत्र प्रथास्तुत्या उच्यत इत्याशयेनाहुः एवं भगवतेत्यादि । स्तुत्यर्थबोधककारिकायां कृतहेलाज्ञेति एकं पदम् । कृतहेलाज्ञानवतीत्यर्थः । अभिमस्वारस्यात्पदद्वयं वा ॥ १५-१६ ॥  
+✻ ✻ कथमप्रतिभटं ब्रह्मास्त्रं सुदर्शनेनापि निरस्तमिति शौनकाभिप्रेतं चोद्यमनूद्य प्रतिवक्ति-यद्यपीति । यद्यपि ब्रह्मशिरोनामकमस्त्रमप्रतिक्रियं केनाप्यनिवार्यमम् अत एवोघमप्रतिहतं च, तथापि हे भृगूद्वह वैष्णवं विष्णोः सम्बधि तेजः तेजोरूपं सुदर्शनमासाद्य प्राप्य सम्यगशाम्यत् शान्तमासीदिति सम्बन्धः । सुदर्शनेतरास्त्रप्रतिक्रियं ब्रह्मास्त्रं सुदर्शनमेव तु सर्वास्त्रप्रतिक्रियमिति भावः । अग्रे भृगुणा वैष्णवप्रभावो निर्द्धारित इति सम्बोधनेन सूचितम् ।
 </details>
 </details>
 
@@ -1353,9 +1558,33 @@ _________________
 In the *Bhagavad-gītā* it is said that the *brahmajyoti,* or the glowing transcendental effulgence, is resting on Lord Śrī Kṛṣṇa. In other words, the glowing effulgence known as *brahma-tejas* is nothing but the rays of the Lord, just as the sun rays are rays of the sun disc. So this Brahma weapon also, although materially irresistible, could not surpass the supreme strength of the Lord. The weapon called *brahmāstra,* released by Aśvatthāmā, was neutralized and foiled by Lord Śrī Kṛṣṇa by His own energy; that is to say, He did not wait for any other’s help because He is absolute.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+यद्यपि ब्रह्मशिरोस्त्रन्तु अमोघम् अव्यर्थम् अप्रतिक्रियं प्रतीकाररहितञ्च । तथापि वैष्णवं तेज आसाद्य सम्यक् अशाम्यदित्येकान्वयः ॥ १८ ॥
 </details>
 
-#### श्लोक-१६
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+वैष्णवं तेजः सुदर्शनम् । सामर्थ्यं वा । समशाम्यत्सम्यक् शान्तमासीत् । स्वसंनिधाने तिरोहितमस्त्रं स्वप्रयाणमवेक्ष्य पुनरुद्भूतं सुदर्शनेन शान्तमकरोदित्याशयः । इदं सर्वं महाभारततात्पर्यनिर्णयानुक्तमत्राधिकमुक्तमिति ज्ञातव्यम् ॥ १८ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+शौनकजी! यद्यपि ब्रह्मास्त्र अमोघ है और उसके निवारणका कोई उपाय भी नहीं है, फिर भी भगवान् श्रीकृष्णके तेजके सामने आकर वह शान्त हो गया॥ १५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+शौनकादि ऋषिगळिरा! ब्रह्मशिरोस्त्रवॆम्बुदु अमोघवादुदे. अदन्नु निवारिसुव प्रत्यस्त्रविल्लवॆम्बुदू निजवे. आदरू भगवान् श्रीकृष्णन तेजद इदिरु अदु शान्तवायितु.॥15॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1370,7 +1599,7 @@ In the *Bhagavad-gītā* it is said that the *brahmajyoti,* or the glowing trans
 Do not think this to be a great wonder (miracle) in Achyuta who is the embodiment of all wonders, who, Himself unborn, by his own divine Maya (will or power) creates, maintains and destroys this world.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 मा मंस्था ह्ये[^m14]तदाश्चर्यं सर्वाश्चर्यमयेऽच्युते।  
 य इदं मायया दे[^m15]व्या सृजत्यवति हन्त्यजः॥ १६ ॥
@@ -1381,15 +1610,18 @@ Do not think this to be a great wonder (miracle) in Achyuta who is the embodimen
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-यह कोई आश्चर्यकी बात नहीं समझनी चाहिये; क्योंकि भगवान् तो सर्वाश्चर्यमय हैं, वे ही अपनी निज शक्ति मायासे स्वयं अजन्मा होकर भी इस संसारकी सृष्टिरक्षा और संहार करते हैं॥ १६॥
+<details><summary>वीरराघवः</summary>
+
+तत्र विस्मयः न कार्य इत्याह - **मेति** । सर्वेभ्यः अपि आश्चर्येभ्यः आश्चर्यमये आश्चर्यशक्तिप्रचुरे अच्युते स्वाश्रितास्त्रभूषणगुणविभूत्यादीन् न च्यावयति न पृ[^v15]थक् करोतीत्यच्युतः । तथाभूते भगवति एतत्सुदर्शनेन ब्रह्मास्त्रं निरस्तं इत्येतदाश्चर्यं मा मंस्थाः न मन्यस्व । सर्वाश्चर्यमयत्वमेव व्यञ्जयितुं विशिनष्टि - यः भगवान् अच्युतः अजः स्वयं कर्मायत्तोत्पत्त्यादिषड्भावविकाररहितः । इदं चिदचिदात्मकं कृत्स्नं जगत् मायया देव्या देवस्य स्वस्य सम्बन्धिन्या मायया आश्चर्यशक्त्या सृजति अवति हन्ति च कृत्स्नजगत्सृष्टिस्थितिलयलीलस्य कियदेतत् सुदर्शननिरस्तं ब्रह्मास्त्रं इत्यतः नाश्चर्यं कार्यमित्यर्थः ॥ १६ ॥
+
+[^v15]: W विहतां
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-भृगुकुलतिलकरे! इदेनो दॊड्ड अच्चरियॆन्दु तिळियबारदु. एकॆन्दरॆ, भगवान् श्रीकृष्णनु सर्वाश्चर्यमयनादवनु. तानु जन्मरहितनागिये इद्दु, तन्न माया शक्तियिन्द ई जगत्तिन सृष्टि, स्थिति, संहारगळन्नु माडुव सर्वशक्तिमयनु परमात्मनु. ॥16॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1410,16 +1642,6 @@ Do not think this to be a great wonder (miracle) in Achyuta who is the embodimen
 अत्र भगवतोऽपि क्रियासामर्थ्यात् दूरापास्तं पांडवानामिति वक्तुं भगवान् स्वभक्तानां रक्षामेव कृतवान् नास्य प्रतिक्रियामित्याह । न अन्यो विषयः आत्मनि येषां स्वभावेन सर्वे विषया भवंतु नाम, चित्ते तु भगवल्लक्षण एव विषयस्तेषामस्ति अतः "तद्वैतान् भूत्वाऽऽवती"ति विषयार्थमेव ते रक्षिताः । तत्र सुदर्शनचक्रमलातचक्रवत् शरपांडवानां मध्ये परिभ्रमति । अतस्तेन तेषां रक्षा कृतवान् । स्वानामिति तेषां रक्षायां हेतुः, विभुरिति सामर्थ्ये, स्वाक्षपदेन बुद्धिपूर्वकरक्षाकरणत्वं सुदर्शनस्य सूचितम् ।  
 श्रीगिरिधरकृता बालप्रबोधिनी विभुः सर्वथा समर्थः श्रीकृष्णस्तेषां पाण्डवानां तद्ब्रह्मास्त्रजन्यं व्यसनं दुःखं वीक्ष्य स्वाक्षेण सुदर्शनेन रक्षां व्यधात् अकरोत्, सायकान्निरस्य पाण्डवान् रक्षेत्यर्थः । तत्र हेतुमाह-स्वानामिति, स्वभक्तानामित्यर्थः । स्वभक्तत्वमेव स्पष्टयति-अनन्येति, नान्यविषयः आत्माऽन्तःकरणं येषां तेषामित्यर्थः ।  
 ॐ ॐ कुन्तीवाक्यान्येव दर्शयति-नमस्य इति षड्विंशत्या । त्वा त्वां नमस्ये नमस्करोमीत्यन्वयः । भ्रातृव्यनमस्कारस्यानौचित्यमाशङ्केश्वरत्वमुपपादयति-पुरुषमिति नवभिर्विशेषणैः । पुरुषं सर्वान्तर्यामिणम् । आद्यं सर्वोपादानम् । ईश्वरं सर्वपालनोपसंहारादिकर्तारम् । तर्हि सर्वत्रासक्तिः स्यादित्याशङ्कयाह-प्रकृतेः परमिति, प्रकृतिकार्येष्वहङ्ममेत्यभिमानरहितमित्यर्थः । एवम्भूतः स कास्तीत्यपेक्षायामाह-सर्वभूतानां सर्वप्राणिनामन्तर्बहिश्चावस्थितमिति । तथापि सर्वेषामलक्ष्यमिति ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तत्र विस्मयः न कार्य इत्याह - **मेति** । सर्वेभ्यः अपि आश्चर्येभ्यः आश्चर्यमये आश्चर्यशक्तिप्रचुरे अच्युते स्वाश्रितास्त्रभूषणगुणविभूत्यादीन् न च्यावयति न पृ[^v15]थक् करोतीत्यच्युतः । तथाभूते भगवति एतत्सुदर्शनेन ब्रह्मास्त्रं निरस्तं इत्येतदाश्चर्यं मा मंस्थाः न मन्यस्व । सर्वाश्चर्यमयत्वमेव व्यञ्जयितुं विशिनष्टि - यः भगवान् अच्युतः अजः स्वयं कर्मायत्तोत्पत्त्यादिषड्भावविकाररहितः । इदं चिदचिदात्मकं कृत्स्नं जगत् मायया देव्या देवस्य स्वस्य सम्बन्धिन्या मायया आश्चर्यशक्त्या सृजति अवति हन्ति च कृत्स्नजगत्सृष्टिस्थितिलयलीलस्य कियदेतत् सुदर्शननिरस्तं ब्रह्मास्त्रं इत्यतः नाश्चर्यं कार्यमित्यर्थः ॥ १६ ॥
-
-[^v15]: W विहतां
-
 </details>
 </details>
 
@@ -1445,9 +1667,33 @@ Do not think this to be a great wonder (miracle) in Achyuta who is the embodimen
 The activities of the Lord are always inconceivable to the tiny brain of the living entities. Nothing is impossible for the Supreme Lord, but all His actions are wonderful for us, and thus He is always beyond the range of our conceivable limits. The Lord is the all-powerful, all-perfect Personality of Godhead. The Lord is cent-percent perfect, whereas others, namely Nārāyaṇa, Brahmā, Śiva, the demigods and all other living beings, possess only different percentages of such perfection. No one is equal to or greater than Him. He is unrivaled.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+यः भार्यया देव्या देदीप्यमानया इच्छया ब्रह्मादिजगत्सृजति रक्षति संहरति । स्वयं जन्मरहितस् तस्मिन् सर्वाश्चर्यस्वरूपे अच्युते विनाशरहिते हरौ एतद् ब्रह्मास्त्रोपशमनलक्षणम् आश्चर्यं मा मंस्था न चिन्तयेत्येकान्वयः ॥१९ ॥
 </details>
 
-#### श्लोक-१७
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+एतद् ब्रह्मास्त्रशमनं मा मंस्था मा मन्यस्व । सर्वाश्चर्यमये सर्वाश्चर्यरूपे । अत्रोत्पत्त्यनन्तरमपि ब्रह्मास्त्रेण हतमश्वमेधार्थं पुनरागत्य ररक्षेत्यपि ग्राह्यम् । अन्यथोत्तरत्रानुवादा-सम्भवात् ॥ १९ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+यह कोई आश्चर्यकी बात नहीं समझनी चाहिये; क्योंकि भगवान् तो सर्वाश्चर्यमय हैं, वे ही अपनी निज शक्ति मायासे स्वयं अजन्मा होकर भी इस संसारकी सृष्टिरक्षा और संहार करते हैं॥ १६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+भृगुकुलतिलकरे! इदेनो दॊड्ड अच्चरियॆन्दु तिळियबारदु. एकॆन्दरॆ, भगवान् श्रीकृष्णनु सर्वाश्चर्यमयनादवनु. तानु जन्मरहितनागिये इद्दु, तन्न माया शक्तियिन्द ई जगत्तिन सृष्टि, स्थिति, संहारगळन्नु माडुव सर्वशक्तिमयनु परमात्मनु. ॥16॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1462,7 +1708,7 @@ The activities of the Lord are always inconceivable to the tiny brain of the liv
 To Krishna who was about to start, the virtuous Kunti in the midst of Draupadi and of (all) her sons who were just saved from the fire of the Brahmana, spoke thus:—
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ब्रह्मतेजोविनिर्मुक्तैरात्मजैस्सह कृष्णया।  
 प्रयाणाभिमुखं कृष्णमिदमाह पृथा सती॥ १७ ॥
@@ -1471,15 +1717,15 @@ _________________
 प्रयाणाभिमुखं कृष्णमिदमाह पृथा सती ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-जब भगवान् श्रीकृष्ण जाने लगे, तब ब्रह्मास्त्रकी ज्वालासे मुक्त अपने पुत्रोंके और द्रौपदीके साथ सती कुन्तीने भगवान् श्रीकृष्णकी इस प्रकार स्तुति की॥ १७॥
+<details><summary>वीरराघवः</summary>
+
+ततः ब्रह्मतेजसा ब्रह्मास्त्रेण विनिर्मुक्तैः आत्मजैः युधिष्ठिरादिभिः कृष्णया द्रौपद्या च सह सती पृथा कुन्ती प्रयाणाभिमुखं कृष्णमिदं वक्ष्यमाणमाह ॥ १७ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-भगवान् श्रीकृष्णनु द्वारकॆगॆ हॊरटाग ब्रह्मास्त्रद ज्वालॆयिन्द मुक्तराद तन्न पुत्ररॊडनॆयू, द्रौपदियॊडनॆयू कूडि साध्वियाद कुन्ती देवियु हीगॆ प्रार्थिसिदळु.॥17॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1489,13 +1735,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 ब्रह्मेति ॥ ब्रह्मतेजसा ब्रह्मास्त्रेण विनिर्मुक्तैरात्मजैर्युधिष्ठिरादिभिः सह कृष्णया द्रौपद्या च सह सती पृथा कुन्ती प्रयाणाभिमुखं कृष्णम् इदं वक्ष्यमाणमाह स्म ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-ततः ब्रह्मतेजसा ब्रह्मास्त्रेण विनिर्मुक्तैः आत्मजैः युधिष्ठिरादिभिः कृष्णया द्रौपद्या च सह सती पृथा कुन्ती प्रयाणाभिमुखं कृष्णमिदं वक्ष्यमाणमाह ॥ १७ ॥
 </details>
 </details>
 
@@ -1526,9 +1765,33 @@ _________________
 Kuntī is described herein as *satī,* or chaste, due to her unalloyed devotion to Lord Śrī Kṛṣṇa. Her mind will now be expressed in the following prayers for Lord Kṛṣṇa. A chaste devotee of the Lord does not look to others, namely any other living being or demigod, even for deliverance from danger. That was all along the characteristic of the whole family of the Pāṇḍavas. They knew nothing except Kṛṣṇa, and therefore the Lord was also always ready to help them in all respects and in all circumstances. That is the transcendental nature of the Lord. He reciprocates the dependence of the devotee. One should not, therefore, look for help from imperfect living beings or demigods, but one should look for all help from Lord Kṛṣṇa, who is competent to save His devotees. Such a chaste devotee also never asks the Lord for help, but the Lord, out of His own accord, is always anxious to render it.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+ब्रह्मास्त्रतेजोमुक्तैर् आत्मजैर् युधिष्टिरादिभिः पुत्रैः सह सती साध्वी ॥ २० ॥
 </details>
 
-#### श्लोक-१८
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+ब्रह्मतेजसा ब्रह्मास्त्रेण विनिर्मुक्तैरात्मजैर्युधिष्ठिरादिभिः । प्रयाणाभिमुखम् । सती साध्वी ॥ २० ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जब भगवान् श्रीकृष्ण जाने लगे, तब ब्रह्मास्त्रकी ज्वालासे मुक्त अपने पुत्रोंके और द्रौपदीके साथ सती कुन्तीने भगवान् श्रीकृष्णकी इस प्रकार स्तुति की॥ १७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+भगवान् श्रीकृष्णनु द्वारकॆगॆ हॊरटाग ब्रह्मास्त्रद ज्वालॆयिन्द मुक्तराद तन्न पुत्ररॊडनॆयू, द्रौपदियॊडनॆयू कूडि साध्वियाद कुन्ती देवियु हीगॆ प्रार्थिसिदळु.॥17॥
+</details>
+</details>
+</details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
 
@@ -1548,7 +1811,7 @@ Kuntī is described herein as *satī,* or chaste, due to her unalloyed devotion 
 Kunti said:—I worship Thee, the perfect Person, the First of all, the Ruler of Rulers, far higher than Prakriti, not perceivable by all, and present in and out of all beings.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 नमस्ये पुरुषं त्वाऽऽद्यमीश्वरं प्रकृतेः परम्।  
 अलक्ष्यं सर्वभू[^m16]तानामन्तर्बहिर[^m17]वस्थितम्॥ १८ ॥
@@ -1559,15 +1822,18 @@ Kunti said:—I worship Thee, the perfect Person, the First of all, the Ruler of
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-कुन्तीने कहा—आप समस्त जीवोंके बाहर और भीतर एकरस स्थित हैं, फिर भी इन्द्रियों और वृत्तियोंसे देखे नहीं जाते; क्योंकि आप प्रकृतिसे परे आदिपुरुष परमेश्वर हैं। मैं आपको नमस्कार करती हूँ॥ १८॥
+<details><summary>वीरराघवः</summary>
+
+तदेवाह - नमस्ये इति षड्विंशत्या । प्रयाणाभिमुखं कृष्णं आलोक्य तद्विश्लेषं असहमाना तं ततः निवर्तयितुं लौकिकोऽपि कश्चिद् गुणाढ्यः पुमान् आश्रितान् न हातु उत्सहते । परमकारणस्य सर्वान्तरात्मनः अचिन्त्यविविधविचित्रशक्तेः स्वेच्छोपात्ताप्राकृताश्चर्यदिव्यतनोः आश्रितवात्सल्यजलधेः आश्रितार्तिहरस्य निरतिशयसुखदस्य योगपरिशुद्धमनसैव गोचरस्य अविज्ञातचिकीर्षितस्य सर्वशरीरकस्य सर्वसुहृदः अचिन्त्यविविधविचित्रचेष्टितस्य अवितर्क्यावतारस्य तव पदाम्बुजं अन्तरेण नास्माकं शरणमस्ति । अतः कथं अनन्यात्मनः अस्मान् विहाय गन्तुं उद्युङ्क्ष इति विज्ञापयति । तत्र तावत् लौकिकपुरुषवैजात्यज्ञापनाय अनितरसाधारणैः धर्मैः विशिष्टं नमस्करोति नमस्य इति । आद्यं सर्वजगत्कारणं प्रकृतेः परं पुरुषं ईश्वरं त्वां नमस्ये नमस्करोमि नमस्कारेण पूजयामीत्यर्थः । नमश्शब्दात् "शब्दवैरकलहाभ्रकण्वमेधेभ्यः करणे" (अष्टा. 3-1-17) इत्यतः करण इत्यनुवर्तमाने "नमो वरिवश्चित्रङः क्यच्" (अष्टा. 3-1-19) इति करोत्यर्थे क्यचि आर्षत्वादात्मनेपदम्। साङ्ख्याभिमतपुरुषव्यावृत्त्यर्थं ईश्वरमित्युक्तम् । सापेक्षं ईश्वरत्वं ब्रह्मादिसाधारणमिति तद्व्यावृत्त्यर्थं सर्वभूतानां अन्तर्बहिश्च अवस्थितं इत्युक्तम् । अनेन "यच्च किञ्चिज्जगत्सर्वं दृश्यते श्रूयतेऽपि वा । अन्तर्बहिश्च तत्सर्वं व्याप्य नारायणः स्थितः" (म. ना. उ. 9-5) इति श्रुतिरुपबृंहिता भवति । अनेन देवताविशेषत्वं च फलितम् । सर्वभूतानां ब्रह्मादिस्थावरान्तानां अन्तर्बहिश्च व्याप्य नियन्तृतया अवस्थितं इत्यर्थः । प्रकृतेः परत्वे हेतुः अलक्ष्य इति प्रकृतिवन्न लक्ष्यते न दृश्यते इत्यलक्ष्य[^v16]म् । यद्वा अन्तर्बहिश्च अवस्थितमपि अलक्ष्यमदृश्यम् ॥ १८ ॥
+
+[^v16]: W क्ष्यः
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-कुन्तीदेवियु हेळिदळु — नीनु समस्त जीविगळ ऒळगू-हॊरगू पूर्णवागि व्यापिसिकॊण्डिरुवॆ. आदरू इन्द्रियगळिन्द हागू वृत्तिगळिन्द नोडलागुवुदिल्ल. एकॆन्दरॆ नीनु प्रकृतियन्नु मीरिनिन्त आदिपुरुष परमेश्वरनागिरुवॆ. नानु निनगॆ नमस्करिसुत्तेनॆ.॥18॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1588,16 +1854,6 @@ Kunti said:—I worship Thee, the perfect Person, the First of all, the Ruler of
 ॐ ॐ त्वा त्वां नमस्येऽहं नमस्करोमि । ननु भ्रातृपुत्रं युधिष्ठिरभीमाभ्यां स्वपुत्राभ्यामपि कनिष्ठं कस्मान्नमस्करोषि तत्राह आद्यमिति । किं प्रधानं नेत्याह । प्रकृतेः परं पुरुषमिति । किं कमपि जीवविशेषं नेत्याह । ईश्वरमिति । ननु जीवेषु केचिदीश्वरा अपि सन्ति तं नमस्करोषि किं नेत्याह सर्वभूतानामन्तर्बहिरवस्थितमिति "अन्तः प्रविष्टः शास्ता जनानां, यच्च किंचिज्जगत्यस्मिन् दृश्यते श्रूयतेऽपि वा अन्तर्बहिश्च तत्सर्वं व्याप्य नारायणः स्थितः । मयि सर्वमिदं प्रोतं सूत्रे मणिगणा इव" इत्यादिश्रुतिस्मृतिप्रतिपाद्यं परं तत्त्वमित्यर्थः । तर्हि सर्वत्र कुतो मां जना न पश्यन्ति तत्राह । अलक्ष्यमिति साधारणैश्चक्षुरादिभिर्ग्राह्यमित्यर्थः "न चक्षुषा पश्यति कश्चिदेनम्" इत्यादिश्रुतेः । योगशुद्धैः करणैस्तु भवदनुग्रहभाजनो भवंत पश्यत्येवेति भावः, "तमक्तुं पश्यति वीतशोको धातुः प्रसादान्महिमानमीशम् । दृश्यते त्वग्र्या दुद्ध्यासूक्ष्मया सूक्ष्मदर्शिभिः" ॥ इत्यादिश्रुतिभ्यः । स्वरूपगुणलीलादिदुष्टदुर्ज्ञेयत्वलक्षणैः जन्मकारणनिर्द्धारफलौद्गनिजार्थैनैः हृषीकेशं पृथास्तौषीन्नमस्कारपुरःसरम् "संबंधात् कृतहेलाज्ञा स्वरूपाप्यै भवच्छिदम् । " तत्र स्वरूपमाह त्रिभिः नमस्य इति । त्वा त्वां भावेयं नमस्कारस्यानुचितत्वमाशंक्य स्वरूपमाह पुरुषमिति नवभिर्विशेषणैः, एताहशस्य सर्वात्मत्वाद्देवबोधकनमस्कारानौचित्यमाशंक्याह आद्येति । एवमज्ञात्वा आत्मत्वेन ज्ञातुमेव नमामीत्यर्थः । दृश्यमाना-पेक्षयानुचितत्वे शंकते परमार्थकथनानुपपत्तिमाशंक्य दृश्यमानं परमानंदरूपं च वदन् नमस्यतीति भावः ।
 
 आद्यं मूलभूतं विभमिति यावन्, जडगुदासार्थं पुरुषमिति जीवगुदासार्थमाधमिति, एताहशस्य सर्वकारणत्वात् पितृरूपत्वमुक्तं, स्वाभीष्टसिद्ध्यर्थं रूपद्वयमाह-ईश्वरं प्रकृतेः परमिति । ईश्वरमिति बहिः फलदातृत्वं प्रकृतेः परमित्यंतः फलदातृत्वम्, एताहशस्य सर्वजनीनत्वे सर्वमुक्तिप्रसंगः वेदानां वैयर्थ्यं च स्यादिति तदर्थमाह अलक्ष्यः सर्वभूतानामिति । प्रत्यक्षतो न दृश्यत एव कार्यद्वारापि लक्षितुं न शक्यते, कार्यकारणयोरेकत्र काप्यनुपलंभात् । अत एव सर्वभूतानां ब्रह्मादीनामपि आकुष्टस्तेन वा लक्ष्यत इति स्वप्रकाशं गुरुणा वा लक्ष्यत इति "आचार्यवान् पुरुषो वेदे" ति श्रुतेः । ततश्च न वेदवैयर्थ्यं न वा सर्वमुक्तिरित्यर्थः, वस्तुत एवार्यं दुर्ज्ञेयः । न साधनांतराभावादिति "यस्यामतं तस्य मतं मतं यस्य न वेद सः । अविज्ञातं विजानतां विज्ञातमविजानतामि" ति श्रुतेः "यस्य ब्रह्म च क्षत्रं च उभे भवत ओदनः । मृत्युर्यस्योपसेचनंक इत्था वेद यत्र सः ॥ " इति तस्मात् दुर्ज्ञेय एव भगवान् किं तत्प्रार्थनयेति तत्राह सर्वभूतानामंतर्बहिः स्थितमिति भगवान् सर्वत्र वर्तते ज्ञानं च तस्य सुलभं ज्ञापकं एव दुर्लभः । सर्ववस्तुनि वस्तुस्वरूपत्वात् सर्वज्ञकथनं तु विरुद्धधर्मबोधाय । तस्मात् सर्वत्र विद्यमानत्वात् भगवज्ज्ञानं सुलभमिति ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तदेवाह - नमस्ये इति षड्विंशत्या । प्रयाणाभिमुखं कृष्णं आलोक्य तद्विश्लेषं असहमाना तं ततः निवर्तयितुं लौकिकोऽपि कश्चिद् गुणाढ्यः पुमान् आश्रितान् न हातु उत्सहते । परमकारणस्य सर्वान्तरात्मनः अचिन्त्यविविधविचित्रशक्तेः स्वेच्छोपात्ताप्राकृताश्चर्यदिव्यतनोः आश्रितवात्सल्यजलधेः आश्रितार्तिहरस्य निरतिशयसुखदस्य योगपरिशुद्धमनसैव गोचरस्य अविज्ञातचिकीर्षितस्य सर्वशरीरकस्य सर्वसुहृदः अचिन्त्यविविधविचित्रचेष्टितस्य अवितर्क्यावतारस्य तव पदाम्बुजं अन्तरेण नास्माकं शरणमस्ति । अतः कथं अनन्यात्मनः अस्मान् विहाय गन्तुं उद्युङ्क्ष इति विज्ञापयति । तत्र तावत् लौकिकपुरुषवैजात्यज्ञापनाय अनितरसाधारणैः धर्मैः विशिष्टं नमस्करोति नमस्य इति । आद्यं सर्वजगत्कारणं प्रकृतेः परं पुरुषं ईश्वरं त्वां नमस्ये नमस्करोमि नमस्कारेण पूजयामीत्यर्थः । नमश्शब्दात् "शब्दवैरकलहाभ्रकण्वमेधेभ्यः करणे" (अष्टा. 3-1-17) इत्यतः करण इत्यनुवर्तमाने "नमो वरिवश्चित्रङः क्यच्" (अष्टा. 3-1-19) इति करोत्यर्थे क्यचि आर्षत्वादात्मनेपदम्। साङ्ख्याभिमतपुरुषव्यावृत्त्यर्थं ईश्वरमित्युक्तम् । सापेक्षं ईश्वरत्वं ब्रह्मादिसाधारणमिति तद्व्यावृत्त्यर्थं सर्वभूतानां अन्तर्बहिश्च अवस्थितं इत्युक्तम् । अनेन "यच्च किञ्चिज्जगत्सर्वं दृश्यते श्रूयतेऽपि वा । अन्तर्बहिश्च तत्सर्वं व्याप्य नारायणः स्थितः" (म. ना. उ. 9-5) इति श्रुतिरुपबृंहिता भवति । अनेन देवताविशेषत्वं च फलितम् । सर्वभूतानां ब्रह्मादिस्थावरान्तानां अन्तर्बहिश्च व्याप्य नियन्तृतया अवस्थितं इत्यर्थः । प्रकृतेः परत्वे हेतुः अलक्ष्य इति प्रकृतिवन्न लक्ष्यते न दृश्यते इत्यलक्ष्य[^v16]म् । यद्वा अन्तर्बहिश्च अवस्थितमपि अलक्ष्यमदृश्यम् ॥ १८ ॥
-
-[^v16]: W क्ष्यः
-
 </details>
 </details>
 
@@ -1635,9 +1891,33 @@ Kunti said:—I worship Thee, the perfect Person, the First of all, the Ruler of
 Śrīmatī Kuntīdevī was quite aware that Kṛṣṇa is the original Personality of Godhead, although He was playing the part of her nephew. Such an enlightened lady could not commit a mistake by offering obeisances unto her nephew. Therefore, she addressed Him as the original *puruṣa* beyond the material cosmos. Although all living entities are also transcendental, they are neither original nor infallible. The living entities are apt to fall down under the clutches of material nature, but the Lord is never like that. In the *Vedas,* therefore, He is described as the chief among all living entities (*nityo nityānāṁ cetanaś cetanānām*). Then again He is addressed as *īśvara,* or the controller. The living entities or the demigods like Candra and Sūrya are also to some extent *īśvara,* but none of them is the supreme *īśvara,* or the ultimate controller. He is the *parameśvara,* or the Supersoul. He is both within and without. Although He was present before Śrīmatī Kuntī as her nephew, He was also within her and everyone else. In the *Bhagavad-gītā* (15.15) the Lord says, “I am situated in everyone’s heart, and only due to Me one remembers, forgets and is cognizant, etc. Through all the *Vedas* I am to be known because I am the compiler of the *Vedas,* and I am the teacher of the *Vedānta.*” Queen Kuntī affirms that the Lord, although both within and without all living beings, is still invisible. The Lord is, so to speak, a puzzle for the common man. Queen Kuntī experienced personally that Lord Kṛṣṇa was present before her, yet He entered within the womb of Uttarā to save her embryo from the attack of Aśvatthāmā’s *brahmāstra.* Kuntī herself was puzzled about whether Śrī Kṛṣṇa is all-pervasive or localized. In fact, He is both, but He reserves the right of not being exposed to persons who are not surrendered souls. This checking curtain is called the *māyā* energy of the Supreme Lord, and it controls the limited vision of the rebellious soul. It is explained as follows.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+संसारिव्यावृत्तये आद्यं पुरुषमिति । हिरण्यगर्भव्यावृत्तये ईश्वरमिति । जगत्सृष्ट्या-द्यैश्वर्यवत्वं न ततो व्यावृत्तमित्यतः प्रकतेः परमिति । एतत्सर्वं कुत इत्यत उक्तं- अलक्ष्यमिति ॥ लक्षणया वृत्याऽपि ज्ञातुमशक्यम् । तर्हि शून्यप्रायमित्यत उक्तं- सर्वभावानामिति ॥ सर्वभावानाम् अन्तर्बहिश्च व्याप्यस्थितम् । ‘अन्तर्बहिश्च तत्सर्वमि’ति श्रुतेः । आद्यस्य कथम् अन्तर्बहिश्च व्याप्यस्थितत्वमित्यत उक्तं भूतप्रलयेऽपि ध्रुवं नित्यम् अविनाशिनम् ॥ २१ ॥
 </details>
 
-#### श्लोक-१९
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+त्वा त्वाम् । ननु कनिष्ठं मां कथं नमस्करोषीत्यत उक्तम्- आद्यं पुरुषमिति ॥ कुतः । प्रकृतेः परम् । तदपि कुतः । ईश्वरं प्रकृतेरपि नियन्तारम् । अत एव सर्वभूतानामन्तर्बहिश्च ध्रुवम् । सर्वदा स्थितमिति वक्तव्ये ध्रुवमिति वचनं भूतनाशेऽपि न तव नाश इति सूचयितुम् । तथाऽप्यलक्ष्यमपरोक्षेण ज्ञातुमशक्यम् ॥ २१ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+कुन्तीने कहा—आप समस्त जीवोंके बाहर और भीतर एकरस स्थित हैं, फिर भी इन्द्रियों और वृत्तियोंसे देखे नहीं जाते; क्योंकि आप प्रकृतिसे परे आदिपुरुष परमेश्वर हैं। मैं आपको नमस्कार करती हूँ॥ १८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+कुन्तीदेवियु हेळिदळु — नीनु समस्त जीविगळ ऒळगू-हॊरगू पूर्णवागि व्यापिसिकॊण्डिरुवॆ. आदरू इन्द्रियगळिन्द हागू वृत्तिगळिन्द नोडलागुवुदिल्ल. एकॆन्दरॆ नीनु प्रकृतियन्नु मीरिनिन्त आदिपुरुष परमेश्वरनागिरुवॆ. नानु निनगॆ नमस्करिसुत्तेनॆ.॥18॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1652,7 +1932,7 @@ Kunti said:—I worship Thee, the perfect Person, the First of all, the Ruler of
 I, an ignorant woman, worship Thee who art concealed behind the screen of Maya and art undecaying and beyond the reach of the grosser vision; Thou canst not be realised by the clouded reason of the ignorant man, by one that has attachment to the mortal frame, just as an actor who plays a part cannot be.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 मायाज[^m18]वनिकाच्छ[^m19]न्नमज्ञाधोक्षजमव्ययम्।  
 न लक्ष्यसे मूढदृशा[^m20] नटो नाट्यध[^m21]रो यथा॥ १९ ॥
@@ -1665,32 +1945,6 @@ I, an ignorant woman, worship Thee who art concealed behind the screen of Maya a
 
 [^m21]: K,M व
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-इन्द्रियोंसे जो कुछ जाना जाता है, उसकी तहमें आप विद्यमान रहते हैं और अपनी ही मायाके परदेसे अपनेको ढके रहते हैं। मैं अबोध नारी आप अविनाशी पुरुषोत्तमको भला कैसे जान सकती हूँ? जैसे मूढ़ लोग दूसरा भेष धारण किये हुए नटको प्रत्यक्ष देखकर भी नहीं पहचान सकते, वैसे ही आप दीखते हुए भी नहीं दीखते॥ १९॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-इन्द्रियगळिगॆ गोचरिसदॆ मायॆयॆम्ब परदॆयॊळगॆ तन्नन्नु मरॆसिकॊण्डिरुववनू, सर्वज्ञनू आद निन्नन्नु अज्ञळाद नानु हेगॆ तिळियबल्लॆनु? वेषवन्नु धरिसिरुव चतुरनटनन्तॆ अभिनयिसुत्तिरुव निन्नन्नु मूढदृष्टियुळ्ळवरु हेगॆ ताने गुरुतिसबल्लरु?॥19॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-तत्र हेतुः—**माया** एव जवनिका तिरस्कारिणी तया आच्छन्नं प्रतिच्छन्नम् । अतोऽ हम् अज्ञा भक्ति-योगानभिज्ञा केवलं नमस्यामि । अधः अक्ष-जम् इन्द्रिय-जं ज्ञानं यस्मात् तम् । अव्ययम् अपरिच्छन्नम् । तत्-प्रपञ्चः मूढ-दृशा देहाभिमानिना पुंसा न त्वं लक्ष्यसे ॥१९॥
-</details>
-
-<details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
-
-❋ ❋ तत्र हेतुः । मायैव जवनिका तिरस्करिणी तयाच्छन्नं प्रतिच्छन्नम् । अतोऽहमज्ञा भक्तियोगानभिज्ञा केवलं नमस्यामि । अधोक्षजमिन्द्रियजं ज्ञानं यस्मात्तम् । अव्ययमपरिच्छिन्नम् । तत्प्रपञ्चः । मूढदृशा देहाभिमानिना पुंसा न त्वं लक्ष्यसे । ❋ ❋ किं त्वं परिच्छिन्नोऽसि व्यापको वेति त्वामहं ज्ञातुं न शक्नोमीत्याह-मायैव जवनिका तिरस्करिणी ॐ ॐ तत्रहेतुः-मायाजवनिकाच्छन्नं मायैव जवनिका नेपथ्यं तद्वत्तिरोधायकत्वात् तया जीवाज्ञानरूपया हेतुभूतया छन्नं तिरोहितमिन्द्रियाविषयमिति यावत् । किं सर्वेषामप्यतींद्रियं नेत्याह अक्षेति । अक्षजा इंद्रियवृत्तय अधोऽक्षजा यस्मात्सोऽधोक्षजः, इंद्रियवृत्तयविषयः । अज्ञानामनुपासकानामधोक्षजमज्ञाधोऽक्षजं तत्र हेतुरव्ययमिति न ज्ञेति विविधं विकारं गच्छतीत्यव्ययं विविधविकारभाज एवाज्ञाक्षजविषयत्वादज्ञाधोक्षज इत्यर्थः । अनेनैतत्सूच्यते योगविशुद्धमनसानुग्राह्य इति । तथा च श्रूयते "न चक्षुषा पश्यति कश्चनैनं न मांसचक्षुरभिवीक्षते तम् । हृदा मनीषा मनसाभिक्लप्तं य एनं विदुः" इत्यादि तदेवाह न लक्ष्यसे मूढदृशेति । योगापरिशुद्धधिया न लक्ष्यसे न दृश्यसे । ननु सर्वैरपि दृश्य एवासौ इत्याह नटो नाट्यधरो यथा नटो यथा दृश्यते तथा दृश्यस इत्यर्थः । यद्वा मूढदृशा जानता पुंसा नाट्यधरो नटो यथा न लक्ष्यते अयमेवंविध इति न ज्ञायते किंतु नाट्योपयुक्तवेषविशिष्टतयैव दृश्यते तद्वत् । अनेनाज्ञाधोक्षज इत्यनेन च योगपरिशुद्धमनोग्राह्योऽपरिशुद्धमनसा त्वग्राह्य इति तत्र न लक्ष्यसे इत्यनेनाग्राह्यत्वमुपपादितम् ।
-
-मायावृतत्वेनात्मनो दैन्यं निवेदयंती अनावृततया भगवंतं विशिनष्टि । माया त्रिगुणा सैव जवनिका "प्रतिशीरा जवनिका स्यात्यात्तिरस्करिणी च से" ति कोशाजवनिका व्यवधानपटी तया अच्छन्नमनावृतम् "एतदीशनमीशस्य प्रकृतिस्थोपि तद्गुणैः । न युज्यते सदात्मस्थैर्यथा बुद्धिस्तदाश्रये" ति । "विलज्जमानया यस्य स्थातुमीक्षापथेमुये" ति च वक्ष्यमाणान्, अधोक्षजम् । अधोऽक्षजमिन्द्रियजन्यं ज्ञानं यस्मात्तं सर्वज्ञम् । अव्ययं निर्विकारम्, अहमज्ञा अल्पज्ञा जीवस्य मायावृतत्त्वाज्जंतुरित्यादिवाक्यैरज्ञत्वावगमात् । नमस्ये इति पूर्वेणान्वयः । ननु धृतराष्ट्रादिभिस्त्वत्पुत्र्यैः पांडवकृते पंचग्रामयाचनाय सभायां प्रविष्टं तत्प्रदानेनासत्कृतं मां किमेवं नमस्करोषीत्याह नेति । नाट्यधरः मूढहृधनादानाय स्वज्ञातिचेष्टावान् नटः स्वरूपेणावस्थितः मूढदशा न लक्ष्यते यथा तथा त्वमपि तस्य दुर्वृत्तस्यैश्वर्यं जिहीर्षुः स्वरूपेणैवावस्थितः सर्वेश्वरोयमिति मूढदशा न लक्ष्यसे स्म ।
-
-ननु तथा सति कथं न सर्वैः प्रत्यक्षीक्रियते घटादिवन् तत्राह-मायाजवनिकाच्छन्नमिति, मायैव जवनिका तिरस्करणी अंतः पट इत्यर्थः, तया आच्छन्ने सर्ववस्तुनि वस्तुस्वरूपतेपि मायान्यथा भासमानत्वात् न प्रत्यक्षीक्रियत इत्यर्थः । अत एव ममापि बहिर्मुखत्वात् न ज्ञानमित्याह, ननु न सर्वे सर्वत्र भ्रांताः किंतु कचिदेव कश्चिद् दोषसहकृतेंद्रियजन्यत्वाद् भ्रमस्य, अतः कदाचिन्निर्दुष्टैरिंद्रियैर्घटवद् गृह्येतेति चेत्तत्राह अधोक्षजमिति अधः अक्षजं ज्ञानं यस्मात् इन्द्रियजन्यज्ञानं भगवंतं न विषयीकरोति "पराञ्चि खानि व्यतृणत् स्वयंभूः । तस्मात् पराक्पश्यति नांतरात्मन् । कश्चिद्धीरः प्रत्यगात्मानमैक्षदावृत्तचक्षुरमृतत्वमिच्छन्" ति श्रुतेः । अतो वस्तुस्वरूपत्वेपि नेन्द्रियप्रत्यक्षत्वं भगवतः । ननु सर्ववस्तुनि वस्तुस्वरूपत्वमनुपपन्नं सर्ववस्तूनां नाशप्रतियोगित्वात् कारणत्वेपि कारणत्वं गच्छेत् आधारत्वम्, आवेयत्वेप्याधेयत्वमिति अतोऽधर्मरूपेण धर्मरूपेण वाच्यसंबंधसंभवात् कथं ब्रह्मत्वमत आह अव्ययमिति । सर्वरूपत्वेपि ह्ययं तं विनाशित्वं विरुद्धधर्मत्वेनोक्तत्वात् तस्मान्निर्दुष्टं पूर्णगुणविग्रहं त्वां नमस्य इति । ननु तादृश एव स एवाह चेदवतीर्णः तदा सर्वप्रत्यक्षं मां कथं न जानीयुः धर्माणामपि स्वप्रकाशत्वात् तत्राह न लक्ष्यस इति । मूढदशा न लक्ष्यसे । ननु प्रत्यक्षः कथं न लक्ष्यते तत्राह नटो नाट्यधरो यथेति यथा नटः स्त्रीरूपं प्रकटयन् बहिर्मुखेन ज्ञायते पुरुष इति, तथा नटभावं प्रकटयन् आविर्भूतो भगवत्त्वेन न ज्ञायत इत्यर्थः ।
-
-ॐ ॐ तत्र हेतुमाह—मायेति, मायैव जवनिका तिरस्करणी तया आच्छन्नं तिरोहितस्वरूपमित्यर्थः । अत एव अज्ञाधोक्षजमिति । अज्ञानां अविवेकिनां अनुपासकानां अधः अक्षज अक्षाणि इन्द्रियाणि तज्जं ज्ञानं यस्मात्स तथा तम्, अक्षेन्द्रियजन्यज्ञानाविषयमित्यर्थः । अव्ययं न च्येति न विविधं जन्मादिविकारं गच्छतीति तथा तमित्यर्थः । अज्ञाधोक्षजत्वमेव सदृष्टान्तमुपादयति-नेति । यथा नाट्यधरो नटो मूढदशा तथाथात्म्यमजानता पुंसा नाट्योपयुक्तवेषविशिष्टतया दृश्यमानोऽपि परमार्थस्वरूपेण न दृश्यते तथा मूढदशा देहात्माभिमानिना अज्ञेन त्वद्भक्तिहीनेन पुंसां त्वं मनुष्यनाट्यधरस्तेन रूपेण दृश्यमानोऽपि सच्चिदानन्देश्वरस्वरूपेण न लक्ष्यसे न दृश्यसे इत्यर्थः ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1711,6 +1965,25 @@ I, an ignorant woman, worship Thee who art concealed behind the screen of Maya a
 
 [^v22]: W adds नटयाथात्म्यं
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तत्र हेतुः—**माया** एव जवनिका तिरस्कारिणी तया आच्छन्नं प्रतिच्छन्नम् । अतोऽ हम् अज्ञा भक्ति-योगानभिज्ञा केवलं नमस्यामि । अधः अक्ष-जम् इन्द्रिय-जं ज्ञानं यस्मात् तम् । अव्ययम् अपरिच्छन्नम् । तत्-प्रपञ्चः मूढ-दृशा देहाभिमानिना पुंसा न त्वं लक्ष्यसे ॥१९॥
+</details>
+
+<details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
+
+❋ ❋ तत्र हेतुः । मायैव जवनिका तिरस्करिणी तयाच्छन्नं प्रतिच्छन्नम् । अतोऽहमज्ञा भक्तियोगानभिज्ञा केवलं नमस्यामि । अधोक्षजमिन्द्रियजं ज्ञानं यस्मात्तम् । अव्ययमपरिच्छिन्नम् । तत्प्रपञ्चः । मूढदृशा देहाभिमानिना पुंसा न त्वं लक्ष्यसे । ❋ ❋ किं त्वं परिच्छिन्नोऽसि व्यापको वेति त्वामहं ज्ञातुं न शक्नोमीत्याह-मायैव जवनिका तिरस्करिणी ॐ ॐ तत्रहेतुः-मायाजवनिकाच्छन्नं मायैव जवनिका नेपथ्यं तद्वत्तिरोधायकत्वात् तया जीवाज्ञानरूपया हेतुभूतया छन्नं तिरोहितमिन्द्रियाविषयमिति यावत् । किं सर्वेषामप्यतींद्रियं नेत्याह अक्षेति । अक्षजा इंद्रियवृत्तय अधोऽक्षजा यस्मात्सोऽधोक्षजः, इंद्रियवृत्तयविषयः । अज्ञानामनुपासकानामधोक्षजमज्ञाधोऽक्षजं तत्र हेतुरव्ययमिति न ज्ञेति विविधं विकारं गच्छतीत्यव्ययं विविधविकारभाज एवाज्ञाक्षजविषयत्वादज्ञाधोक्षज इत्यर्थः । अनेनैतत्सूच्यते योगविशुद्धमनसानुग्राह्य इति । तथा च श्रूयते "न चक्षुषा पश्यति कश्चनैनं न मांसचक्षुरभिवीक्षते तम् । हृदा मनीषा मनसाभिक्लप्तं य एनं विदुः" इत्यादि तदेवाह न लक्ष्यसे मूढदृशेति । योगापरिशुद्धधिया न लक्ष्यसे न दृश्यसे । ननु सर्वैरपि दृश्य एवासौ इत्याह नटो नाट्यधरो यथा नटो यथा दृश्यते तथा दृश्यस इत्यर्थः । यद्वा मूढदृशा जानता पुंसा नाट्यधरो नटो यथा न लक्ष्यते अयमेवंविध इति न ज्ञायते किंतु नाट्योपयुक्तवेषविशिष्टतयैव दृश्यते तद्वत् । अनेनाज्ञाधोक्षज इत्यनेन च योगपरिशुद्धमनोग्राह्योऽपरिशुद्धमनसा त्वग्राह्य इति तत्र न लक्ष्यसे इत्यनेनाग्राह्यत्वमुपपादितम् ।
+
+मायावृतत्वेनात्मनो दैन्यं निवेदयंती अनावृततया भगवंतं विशिनष्टि । माया त्रिगुणा सैव जवनिका "प्रतिशीरा जवनिका स्यात्यात्तिरस्करिणी च से" ति कोशाजवनिका व्यवधानपटी तया अच्छन्नमनावृतम् "एतदीशनमीशस्य प्रकृतिस्थोपि तद्गुणैः । न युज्यते सदात्मस्थैर्यथा बुद्धिस्तदाश्रये" ति । "विलज्जमानया यस्य स्थातुमीक्षापथेमुये" ति च वक्ष्यमाणान्, अधोक्षजम् । अधोऽक्षजमिन्द्रियजन्यं ज्ञानं यस्मात्तं सर्वज्ञम् । अव्ययं निर्विकारम्, अहमज्ञा अल्पज्ञा जीवस्य मायावृतत्त्वाज्जंतुरित्यादिवाक्यैरज्ञत्वावगमात् । नमस्ये इति पूर्वेणान्वयः । ननु धृतराष्ट्रादिभिस्त्वत्पुत्र्यैः पांडवकृते पंचग्रामयाचनाय सभायां प्रविष्टं तत्प्रदानेनासत्कृतं मां किमेवं नमस्करोषीत्याह नेति । नाट्यधरः मूढहृधनादानाय स्वज्ञातिचेष्टावान् नटः स्वरूपेणावस्थितः मूढदशा न लक्ष्यते यथा तथा त्वमपि तस्य दुर्वृत्तस्यैश्वर्यं जिहीर्षुः स्वरूपेणैवावस्थितः सर्वेश्वरोयमिति मूढदशा न लक्ष्यसे स्म ।
+
+ननु तथा सति कथं न सर्वैः प्रत्यक्षीक्रियते घटादिवन् तत्राह-मायाजवनिकाच्छन्नमिति, मायैव जवनिका तिरस्करणी अंतः पट इत्यर्थः, तया आच्छन्ने सर्ववस्तुनि वस्तुस्वरूपतेपि मायान्यथा भासमानत्वात् न प्रत्यक्षीक्रियत इत्यर्थः । अत एव ममापि बहिर्मुखत्वात् न ज्ञानमित्याह, ननु न सर्वे सर्वत्र भ्रांताः किंतु कचिदेव कश्चिद् दोषसहकृतेंद्रियजन्यत्वाद् भ्रमस्य, अतः कदाचिन्निर्दुष्टैरिंद्रियैर्घटवद् गृह्येतेति चेत्तत्राह अधोक्षजमिति अधः अक्षजं ज्ञानं यस्मात् इन्द्रियजन्यज्ञानं भगवंतं न विषयीकरोति "पराञ्चि खानि व्यतृणत् स्वयंभूः । तस्मात् पराक्पश्यति नांतरात्मन् । कश्चिद्धीरः प्रत्यगात्मानमैक्षदावृत्तचक्षुरमृतत्वमिच्छन्" ति श्रुतेः । अतो वस्तुस्वरूपत्वेपि नेन्द्रियप्रत्यक्षत्वं भगवतः । ननु सर्ववस्तुनि वस्तुस्वरूपत्वमनुपपन्नं सर्ववस्तूनां नाशप्रतियोगित्वात् कारणत्वेपि कारणत्वं गच्छेत् आधारत्वम्, आवेयत्वेप्याधेयत्वमिति अतोऽधर्मरूपेण धर्मरूपेण वाच्यसंबंधसंभवात् कथं ब्रह्मत्वमत आह अव्ययमिति । सर्वरूपत्वेपि ह्ययं तं विनाशित्वं विरुद्धधर्मत्वेनोक्तत्वात् तस्मान्निर्दुष्टं पूर्णगुणविग्रहं त्वां नमस्य इति । ननु तादृश एव स एवाह चेदवतीर्णः तदा सर्वप्रत्यक्षं मां कथं न जानीयुः धर्माणामपि स्वप्रकाशत्वात् तत्राह न लक्ष्यस इति । मूढदशा न लक्ष्यसे । ननु प्रत्यक्षः कथं न लक्ष्यते तत्राह नटो नाट्यधरो यथेति यथा नटः स्त्रीरूपं प्रकटयन् बहिर्मुखेन ज्ञायते पुरुष इति, तथा नटभावं प्रकटयन् आविर्भूतो भगवत्त्वेन न ज्ञायत इत्यर्थः ।
+
+ॐ ॐ तत्र हेतुमाह—मायेति, मायैव जवनिका तिरस्करणी तया आच्छन्नं तिरोहितस्वरूपमित्यर्थः । अत एव अज्ञाधोक्षजमिति । अज्ञानां अविवेकिनां अनुपासकानां अधः अक्षज अक्षाणि इन्द्रियाणि तज्जं ज्ञानं यस्मात्स तथा तम्, अक्षेन्द्रियजन्यज्ञानाविषयमित्यर्थः । अव्ययं न च्येति न विविधं जन्मादिविकारं गच्छतीति तथा तमित्यर्थः । अज्ञाधोक्षजत्वमेव सदृष्टान्तमुपादयति-नेति । यथा नाट्यधरो नटो मूढदशा तथाथात्म्यमजानता पुंसा नाट्योपयुक्तवेषविशिष्टतया दृश्यमानोऽपि परमार्थस्वरूपेण न दृश्यते तथा मूढदशा देहात्माभिमानिना अज्ञेन त्वद्भक्तिहीनेन पुंसां त्वं मनुष्यनाट्यधरस्तेन रूपेण दृश्यमानोऽपि सच्चिदानन्देश्वरस्वरूपेण न लक्ष्यसे न दृश्यसे इत्यर्थः ।
 </details>
 </details>
 
@@ -1750,9 +2023,33 @@ I, an ignorant woman, worship Thee who art concealed behind the screen of Maya a
 In the *Bhagavad-gītā* Lord Śrī Kṛṣṇa affirms that less intelligent persons mistake Him to be an ordinary man like us, and thus they deride Him. The same is confirmed herein by Queen Kuntī. The less intelligent persons are those who rebel against the authority of the Lord. Such persons are known as *asuras.* The *asuras* cannot recognize the Lord’s authority. When the Lord Himself appears amongst us, as Rāma, Nṛsiṁha, Varāha or in His original form as Kṛṣṇa, He performs many wonderful acts which are humanly impossible. As we shall find in the Tenth Canto of this great literature, Lord Śrī Kṛṣṇa exhibited His humanly impossible activities even from the days of His lying on the lap of His mother. He killed the Pūtanā witch, although she smeared her breast with poison just to kill the Lord. The Lord sucked her breast like a natural baby, and He sucked out her very life also. Similarly, He lifted the Govardhana Hill, just as a boy picks up a frog’s umbrella, and stood several days continuously just to give protection to the residents of Vṛndāvana. These are some of the superhuman activities of the Lord described in the authoritative Vedic literatures like the *Purāṇas, Itihāsas* (histories) and *Upaniṣads.* He has delivered wonderful instructions in the shape of the *Bhagavad-gītā.* He has shown marvelous capacities as a hero, as a householder, as a teacher and as a renouncer. He is accepted as the Supreme Personality of Godhead by such authoritative personalities as Vyāsa, Devala, Asita, Nārada, Madhva, Śaṅkara, Rāmānuja, Śrī Caitanya Mahāprabhu, Jīva Gosvāmī, Viśvanātha Cakravartī, Bhaktisiddhānta Sarasvatī and all other authorities of the line. He Himself has declared as much in many places of the authentic literatures. And yet there is a class of men with demoniac mentality who are always reluctant to accept the Lord as the Supreme Absolute Truth. This is partially due to their poor fund of knowledge and partially due to their stubborn obstinacy, which results from various misdeeds in the past and present. Such persons could not recognize Lord Śrī Kṛṣṇa even when He was present before them. Another difficulty is that those who depend more on their imperfect senses cannot realize Him as the Supreme Lord. Such persons are like the modern scientist. They want to know everything by their experimental knowledge. But it is not possible to know the Supreme Person by imperfect experimental knowledge. He is described herein as *adhokṣaja,* or beyond the range of experimental knowledge. All our senses are imperfect. We claim to observe everything and anything, but we must admit that we can observe things under certain material conditions only, which are also beyond our control. The Lord is beyond the observation of sense perception. Queen Kuntī accepts this deficiency of the conditioned soul, especially of the woman class, who are less intelligent. For less intelligent men there must be such things as temples, mosques or churches so that they may begin to recognize the authority of the Lord and hear about Him from authorities in such holy places. For less intelligent men, this beginning of spiritual life is essential, and only foolish men decry the establishment of such places of worship, which are required to raise the standard of spiritual attributes for the mass of people. For less intelligent persons, bowing down before the authority of the Lord, as generally done in the temples, mosques or churches, is as beneficial as it is for the advanced devotees to meditate upon Him by active service.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+त्वां नमस्य इत्यपरोक्षतया उक्तस्य कथमलक्ष्यत्वमिति तत्राह- मायेति ॥ हे अधोक्षज वशीकृतेन्द्रिय । जीवस्वगुणाच्छादिकपरमाच्छादिकोभयविधमायाख्यतिरस्करिण्या छन्नस् त्वं मूढदृशा विपरीतज्ञानया मर्त्यया मया लक्ष्यमाणोऽपि न लक्ष्यसे । यथा नाट्यचरः नटः दृश्यमानोऽपि तदङ्गुल्याद्यभिनयलक्षितकथाविशेषाज्ञानेन नरेण न लक्ष्यते तथा । तस्माद् अलक्ष्यस्त्वमित्यर्थः ॥२२॥
 </details>
 
-#### श्लोक-२०
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+त्वामित्यपरोक्षतया निर्दिष्टस्य कथमलक्ष्यत्वमित्यतोऽलक्ष्यत्वं विशदयति- मायेति ॥ मायैव जवनिकाऽऽच्छादिका तया छन्न आच्छादितो जीवगतपरमाच्छादिकमायाविषय इत्यर्थः । अत एवाधोक्षजोऽधःकृतेन्द्रियजन्यज्ञानः । ब्रह्मादिभिर्दृश्यमानत्वात्कथमेतदित्यत उक्तम्- मर्त्ययेति ॥ मनुष्यैरपि साधनपरिपाके दृश्यत एवात उक्तम्- मूढदृशेति ॥ देहाद्यभिमानवत्येत्यर्थः । अवताररूपस्य दृश्यत्वेऽपि न तस्य सर्वभूतान्तःस्थितत्वादिरूपं माहात्म्यं तदनुग्रहमन्तरेणापरोक्षीकर्तुं शक्यमिति भावः । नाट्यचरो नर्तनकारी नटो यथा भरतशास्त्रज्ञेन दृश्यमानोऽप्यङ्गुल्याद्यभिनय-विशेषवत्वेन न लक्ष्यते तथेत्यर्थः ॥ २२ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इन्द्रियोंसे जो कुछ जाना जाता है, उसकी तहमें आप विद्यमान रहते हैं और अपनी ही मायाके परदेसे अपनेको ढके रहते हैं। मैं अबोध नारी आप अविनाशी पुरुषोत्तमको भला कैसे जान सकती हूँ? जैसे मूढ़ लोग दूसरा भेष धारण किये हुए नटको प्रत्यक्ष देखकर भी नहीं पहचान सकते, वैसे ही आप दीखते हुए भी नहीं दीखते॥ १९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+इन्द्रियगळिगॆ गोचरिसदॆ मायॆयॆम्ब परदॆयॊळगॆ तन्नन्नु मरॆसिकॊण्डिरुववनू, सर्वज्ञनू आद निन्नन्नु अज्ञळाद नानु हेगॆ तिळियबल्लॆनु? वेषवन्नु धरिसिरुव चतुरनटनन्तॆ अभिनयिसुत्तिरुव निन्नन्नु मूढदृष्टियुळ्ळवरु हेगॆ ताने गुरुतिसबल्लरु?॥19॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1767,7 +2064,7 @@ In the *Bhagavad-gītā* Lord Śrī Kṛṣṇa affirms that less intelligent pe
 Similarly thou art not perceived (even) by Paramahamsas, pure in mind. How then could we, women, know Thee, so as to follow the path of devotion towards Thee?
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तथा परमहंसानां मुनीनाममलात्मनाम्।  
 भक्तियोगविधानार्थं कथं पश्येम हि स्त्रियः॥ २० ॥
@@ -1776,20 +2073,7 @@ _________________
 भक्तियोगविधानार्थं कथं पश्येम हि सियः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-आप शुद्ध हृदयवाले विचारशील जीवन्मुक्त परमहंसोंके हृदयमें अपनी प्रेममयी भक्तिका सृजन करनेके लिये अवतीर्ण हुए हैं। फिर हम अल्पबुद्धि स्त्रियाँ आपको कैसे पहचान सकती हैं॥ २०॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-नीनु शुद्ध हृदयवुळ्ळ विचारशील जीवन्मुक्तराद परम हंसर हृदयदल्लि निन्न पराभक्तियन्नु मूडिसलु अवतरिसिरुवॆ. इन्तह निन्नन्नु नम्मन्तह पामर स्त्रीयरु हेगॆ ताने गुरुतिसबल्लरु? ॥20॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-भक्ति-योग-विधान-विषयम् ॥२०॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1817,6 +2101,7 @@ _________________
 ननु आविर्भावान्यथानुपपत्या सर्वेषां ज्ञापनार्थमेवाविर्भूत इति कथमुच्यते न ज्ञायस इति । नहि भगवान् वंचनार्थनमस्य इत्यत्र । एवमज्ञेति । एतादृशं भवन्तं शब्दादिना जानन्त्यप्यास्तत्वेनाजानन्तीत्यर्थः । दृश्यमानापेक्षयेति । दृश्यमानं मनुष्यत्वक्षत्रियत्वादि तदपेक्षया । जडप्युदासार्थमिति । आद्यत्वं प्रकृत्याकाशादीनामपि तत्तन्मते वर्तते इति तद्व्युदासार्थमित्यर्थः । तर्ह्यद्यपदमनतिप्रयोजनमित्याशङ्कायामाहुः जीवेत्यादि । पितृरूपत्वमिति । ऽपिताहमस्य जगतऽ इति वाक्योक्तं तद्रूपत्वम् । न दृश्यत इति । ऽपराञ्चि खानीऽति श्रुतेस्तथेत्यर्थः । कार्येत्यादि । सर्वानुमानापेक्षया कार्यलिङ्गकानुमानस्य सर्वथानुमापकत्वेपि भगवतोऽदृश्यत्वेन कार्यस्य तत्सहचारादर्शनेन व्याप्तिनिश्चया(भावा)त्तथेत्यर्थः । अत एवेति । उक्तस्वभावत्वादेव श्रपीति । अलक्ष्यमिति शेषः । तेनालक्ष्यपदस्यावृत्तिर्बोध्या । गुरुणा वेति । अपदस्य गुरुवाचकत्वात्तथेत्यर्थः । अज्ञत्वकथनमिति । ऽन वेद सऽ इति श्रुतावज्ञत्वकथनमित्यर्थः । कारणत्वं गच्छेदित्यादि । कारणत्वादीनां स्वरूपसम्बन्धविशेषत्वेन स्वरूपद्वयात्मकत्वादेकतरनाशेपि तथात्वादित्यर्थः ॥ १७-१८ ॥ ॐ ॐ तथा परमेत्यत्र । आविर्भावान्यथानुपपत्येति अज्ञापनार्थत्वे तदनुपपत्येत्यर्थः । रसजननायेति नवरसोत्पादनायेत्यर्थः । दोषहेतुरुपेति । दोषप्राकट्यहेतुरूपेत्यर्थः ।
 
 ॐ ॐ कृष्णायेत्यत्र । स्वोद्धारार्थमिति । स्वकीयोद्धारार्थम् । अज्ञानदशायामनसंस्कार्यत्वे दृष्टान्तः यथेत्यादि । अस्मिन् पक्षे वासुदेवपदं मूलरूपपरम् । इदं च सूत्रेणानूद्यते इति सत्त्वोपहितमेव मूलरूपं स्यादित्यरुच्या पक्षान्तरमाहुः कृष्णायेति वेति । पालकपुत्र इति । पालकस्य पुत्र इत्यर्थः । ननु कुमारपदेन कथमेतदुपलभ्यत इत्यत आहुः स्कन्द इत्यादि । वसतीवरीवदिति । यथायं शब्दो यज्ञियजलविशेषवाचको निगमसिद्धस्तथेत्यर्थः । सम्बन्धमोचकत्वमिति सम्बन्धेन मोचकत्वम् । ॐ ॐ तदेवं "न चक्षुषा पश्यति कश्चिदेनम् । न मांसचक्षुरधिवीक्षते तम् । यतो वाचो निवर्तन्ते अप्राप्य मनसा सह" इत्यादिशास्त्रसिद्धम् अशुद्धेन्द्रियमनसा अग्राह्यत्वमुक्तम्, तर्हि कैः परमार्थस्वरूपेण दृश्यते इत्यपेक्षायां ऽदृश्यते त्वग्रया बुद्ध्या सूक्ष्मया सूक्ष्मदर्शिभिः । मनसैवानुद्रष्टव्यःऽ इत्यादिशास्त्रसिद्धं योगपरिशुद्धमनोग्राह्यत्वं दर्शयन्ती तत्र स्वस्यानधिकारमाह-तथेति । अमलात्मनां शुद्धान्तःकरणानां भक्तियोगविधानार्थम् अवतीर्णं त्वां वयं स्त्रियः योगादिसाधनहीना अज्ञास्था सच्चिदानन्दविग्रहत्वेन कथं पश्येमहीत्यन्वयः । कथं तेषाममलात्मत्वमित्यपेक्षायामाह-परमहंसानामिति । सारासारविवेकित्वेन परमसारभगवद्जनैकनिष्ठानामित्यर्थः । भगवद्जनादेवामलात्मत्वमिति भावः । कथं तेषामेवं विवेक इत्यपेक्षायामाह-मुनीनामिति, मननशीलानामित्यर्थः । शास्त्रतात्पर्यविचारादेव तथा विवेक इति भावः ।
+</details>
 </details>
 
 <details><summary>गौडीय-टीकाः</summary>
@@ -1851,9 +2136,40 @@ _________________
 Even the greatest philosophical speculators cannot have access to the region of the Lord. It is said in the *Upaniṣads* that the Supreme Truth, the Absolute Personality of Godhead, is beyond the range of the thinking power of the greatest philosopher. He is unknowable by great learning or by the greatest brain. He is knowable only by one who has His mercy. Others may go on thinking about Him for years together, yet He is unknowable. This very fact is corroborated by the Queen, who is playing the part of an innocent woman. Women in general are unable to speculate like philosophers, but they are blessed by the Lord because they believe at once in the superiority and almightiness of the Lord, and thus they offer obeisances without reservation. The Lord is so kind that He does not show special favor only to one who is a great philosopher. He knows the sincerity of purpose. For this reason only, women generally assemble in great number in any sort of religious function. In every country and in every sect of religion it appears that the women are more interested than the men. This simplicity of acceptance of the Lord’s authority is more effective than showy insincere religious fervor.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+भक्ति-योग-विधान-विषयम् ॥२०॥
 </details>
 
-#### श्लोक-२१
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+इतोऽपि मादृशीनां त्वद्दर्शनमसुशकमित्याह- तथेति ॥ यथा अमलात्मनाम् अविद्याकामकर्मादिमलरहितमनसां मुनीनां सर्वज्ञानां परमहंसानां सनकादीनां भक्तियोगविधानार्थं भक्तियोगकरणविषयं त्वां ते पश्यन्ति तथा रागादिमत्यः स्त्रियो वयं कथं त्वां पश्येमहि इत्येकान्वयः । स्त्रीषु तारतम्यविशेषद्योतनार्थम् आत्मनेपदप्रयोगः ॥ २३ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+भक्तिविधानेनाहं दृष्टुं शक्य इत्यात आह- तथेति ॥ अत्र मुनीनां भक्तियोग-विधानार्थं वयं कथं पश्येमहीति व्यधिकरणमुच्यते । अतोऽर्थशब्दस्य विवक्षितमर्थं दर्शयति- भक्तियोगेति ॥ भक्तियोगस्य विधानं करणं तस्य विषयमित्यर्थः । तथा चात्रार्थशब्दो विषयपर इति भावः । ततश्चायं श्लोकार्थः । तथाशब्दः समुच्चये । परमहंसानां सनकादीनां मुनीनां ध्यानशीलानाम-मलात्मनां देहाद्यभिमानशून्यमनसां भक्तिलक्षणोपायविषयं त्वां कथं पश्येमहि । सुदृढस्नेहपूर्वकमिति शेषः । यतःस्त्रियोऽतथाभूता इत्यर्थः । तथा च त्वं मादृशीनां भक्तियोगकरणविषयोऽपि न भवसीत्यर्थः
+
+॥ २३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+आप शुद्ध हृदयवाले विचारशील जीवन्मुक्त परमहंसोंके हृदयमें अपनी प्रेममयी भक्तिका सृजन करनेके लिये अवतीर्ण हुए हैं। फिर हम अल्पबुद्धि स्त्रियाँ आपको कैसे पहचान सकती हैं॥ २०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नीनु शुद्ध हृदयवुळ्ळ विचारशील जीवन्मुक्तराद परम हंसर हृदयदल्लि निन्न पराभक्तियन्नु मूडिसलु अवतरिसिरुवॆ. इन्तह निन्नन्नु नम्मन्तह पामर स्त्रीयरु हेगॆ ताने गुरुतिसबल्लरु? ॥20॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1868,21 +2184,13 @@ Even the greatest philosophical speculators cannot have access to the region of 
 Again and again I bow to Thee, Sri Krishna, Vasudeva, the joy of Devaki, the beloved child of Nandagopa, Govinda (one who is spoken of by all the Vedas).
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 कृष्णाय वासुदेवाय देवकीनन्दनाय च।  
 नन्दगोपकुमाराय गोविन्दाय नमो नमः॥ २१ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-आप श्रीकृष्ण, वासुदेव, देवकीनन्दन, नन्द गोपके लाड़ले लाल गोविन्दको हमारा बारंबार प्रणाम है॥ २१॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-श्रीकृष्णनिगॆ, वासुदेवनिगॆ, देवकी नन्दननिगॆ, नन्दगोपकुमारनिगॆ, गोविन्दनिगॆ, नमो नमः. नम्म अनन्त वन्दनॆगळु.॥21॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1898,6 +2206,7 @@ Again and again I bow to Thee, Sri Krishna, Vasudeva, the joy of Devaki, the bel
 श्रीमद्वल्लभाचार्यविरचिता सुबोधिनी व्याख्या  
 एवं भगवता सर्वे रक्षिताः, तत्र कुंत्यादीनामेवं भ्रम उत्पन्नः, वयं सर्वे विषयार्थं रक्षिता इति तथा सति व्यर्थं रक्षणमिति मत्वा भक्त्युपयोगार्थमेतद्ववतीति प्रार्थयितुं भगवंतं स्तोतुमुपक्रमते इत्याह ब्रह्मतेजोविनिर्मुक्तैरिति । स्वभगिनीं तु स्वयमेव कृतार्थीकरिष्यति उत्तरां च । अतो द्रौपद्या सह पुत्रैश्च सह प्रयाणाभिमुखम् अर्धं कार्यं कृत्वा गच्छंतं वक्ष्यमाणमाह तत्र हेतुः सतामिति । सतामयं धर्मः यद्वत्कृतार्थमेव सर्वं जीवनादि ।  
 ततश्च ब्रह्मतेजसा ब्रह्माङ्गेन विनिर्मुक्तैरात्मजैर्युधिष्ठिरादिभिः कृष्णया द्रौपद्या च सह पृथा कुन्ती प्रयाणाभिमुखं कृष्णमिदं वक्ष्यमाणमाहेत्यन्वयः । यतः सती भगवद्वक्त्येत्यर्थः ।
+</details>
 </details>
 
 <details><summary>गौडीय-टीकाः</summary>
@@ -1915,7 +2224,6 @@ Again and again I bow to Thee, Sri Krishna, Vasudeva, the joy of Devaki, the bel
 <details><summary>बलदेव-विद्याभूषणः (वैष्णवानन्दिनी)</summary>
 
 अस्मत्-तोऽपि वसुदेवादयोऽतिधन्या इत्य् आह—कृष्णायेति । वासुदेवाय वसुदेवस्य मद्-भ्रातः पुत्राय । देवकीं गर्भ-स्थित्य् आनन्दयसीति तत्-सम्बन्धद् एव वयं च धन्या इति भावः । ताभ्याम् अपि नन्दायोऽतिधन्या इत्य् आह—नन्दनामा गोपो व्रज-भूपतिः, अयाजयद्-गोसवेन गोप-राजन् [भा।पु। ३.२.३२] इत्य्-आदि-वक्ष्यमाणात्, तस्य कुमारायात्मजाय । गोविन्दाय गवेन्द्रतयेन्द्रेणाभिषिक्ताय । पायान् न इन्द्रो गवाम् [भा।पु। १०.२६.२५] इति वक्ष्यति । गवेन्द्रत्वं खलु महैश्वर्यम्—
-
 
 > गोभ्यो यज्ञः प्रवर्तन्ते गोभ्यो देवाः समुत्थिताः ।   
 > गोभिर् वेदाः समुद्गीर्णाः सषडङ्ग-पदक्रमाः ॥ इति गोसूक्तात् । 
@@ -1938,9 +2246,33 @@ Again and again I bow to Thee, Sri Krishna, Vasudeva, the joy of Devaki, the bel
 The Lord, being thus unapproachable by any material assets, out of unbounded and causeless mercy descends to the earth as He is in order to show His special mercy upon His unalloyed devotees and to diminish the upsurges of the demoniac persons. Queen Kuntī specifically adores the incarnation or descent of Lord Kṛṣṇa above all other incarnations because in this particular incarnation He is more approachable. In the Rāma incarnation He remained a king’s son from His very childhood, but in the incarnation of Kṛṣṇa, although He was the son of a king, He at once left the shelter of His real father and mother (King Vasudeva and Queen Devakī) just after His appearance and went to the lap of Yaśodāmāyī to play the part of an ordinary cowherd boy in the blessed Vrajabhūmi, which is very sanctified because of His childhood pastimes. Therefore Lord Kṛṣṇa is more merciful than Lord Rāma. He was undoubtedly very kind to Kuntī’s brother Vasudeva and the family. Had He not become the son of Vasudeva and Devakī, Queen Kuntī could not claim Him to be her nephew and thus address Kṛṣṇa in parental affection. But Nanda and Yaśodā are more fortunate because they could relish the Lord’s childhood pastimes, which are more attractive than all other pastimes. There is no parallel to His childhood pastimes as exhibited at Vrajabhūmi, which are replicas of His eternal affairs in the original Kṛṣṇaloka, described as the *cintāmaṇi-dhāma* in the *Brahma-saṁhitā.* Lord Śrī Kṛṣṇa descended Himself at Vrajabhūmi with all His transcendental entourage and paraphernalia. Śrī Caitanya Mahāprabhu therefore confirmed that no one is as fortunate as the residents of Vrajabhūmi, and specifically the cowherd girls, who dedicated their everything for the satisfaction of the Lord. His pastimes with Nanda and Yaśodā and His pastimes with the cowherd men and especially with the cowherd boys and the cows have caused Him to be known as Govinda. Lord Kṛṣṇa as Govinda is more inclined to the *brāhmaṇas* and the cows, indicating thereby that human prosperity depends more on these two items, namely brahminical culture and cow protection. Lord Kṛṣṇa is never satisfied where these are lacking.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+तर्हि स्त्रीणां भगवदुपासनाभावेन तज्ज्ञानाभावान् मोक्षाभाव इत्याशङ्क्य तत्स्तुतिरेव अपरोक्षज्ञानजनकतया मोक्षसाधिकेत्याभिप्रेत्य कृष्णं स्तौति- कृष्णायेति ॥ कृषति विलिखति दारयति मोहपटलमिति कृष्णः । तस्मै नमो नमः । नीलोत्पलदलश्यामलाय वा । वसुना दीव्यतीति वसुदेव आनकदुन्दुभिः । तस्य पुत्रो वासुदेवस् तस्मै । ‘वस आच्छादन’ इति धातोर् इदं जगद् आच्छाद्य दीव्यतीति वासुदेवस् तस्मै इति वा । बलाद् दैत्यनिरसनशीलक्रीडादिगुणसंपन्नाय वा । देवकी लक्ष्मीस् तां नन्दयितुं शीलमस्यास्तीति देवकीनन्दनः, तस्मै । नन्दगोपनाम्नः राज्ञः कुत्सितं कुष्टं मारयति नाशयति इति नन्दगोपकुमारः, तस्मै । पुराणान्तरसिद्धार्थमवलम्ब्य कथितोऽयमर्थः । अन्यः प्रसिद्धः । गवां विन्दो लाभो यस्य स तथा तस्मै । गवा वेदेन लभ्यत इति गोविन्द इति वा ॥२४॥
 </details>
 
-#### श्लोक-२२
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+एवं ज्ञानभक्तिविधानयोरशक्यात्वमुक्त्वा नमस्कारविधानमेवास्माकं पुरुषार्थसाधन-मित्याशयेन पुनःपुनर्नमति । कृष्णायेति ॥ गवां विन्दो लाभो यस्य स तथा । तस्मै ॥ २४ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+आप श्रीकृष्ण, वासुदेव, देवकीनन्दन, नन्द गोपके लाड़ले लाल गोविन्दको हमारा बारंबार प्रणाम है॥ २१॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+श्रीकृष्णनिगॆ, वासुदेवनिगॆ, देवकी नन्दननिगॆ, नन्दगोपकुमारनिगॆ, गोविन्दनिगॆ, नमो नमः. नम्म अनन्त वन्दनॆगळु.॥21॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1955,21 +2287,29 @@ The Lord, being thus unapproachable by any material assets, out of unbounded and
 (I) Bow to Thee whose navel is graced with the Lotus; bow to Thee who is adorned with the wreath of lotus blossoms; bow to Thee whose eyes are (cheering) like the lotus-flower; bow to Thee whose feet are beautiful like the lotusflower (with the mark of lotus).
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 नमः पङ्कजनाभाय नमः पङ्कजमालिने।  
 नमः पङ्कजनेत्राय नमस्ते पङ्कजाङ्‍घ्रये॥ २२ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-जिनकी नाभिसे ब्रह्माका जन्मस्थान कमल प्रकट हुआ है, जो सुन्दर कमलोंकी माला धारण करते हैं, जिनके नेत्र कमलके समान विशाल और कोमल हैं, जिनके चरणकमलोंमें कमलका चिह्न है—श्रीकृष्ण! ऐसे आपको मेरा बार-बार नमस्कार है॥ २२॥
+<details><summary>वीरराघवः</summary>
+
+अथ परिशुद्धमनोग्राह्यत्वं वदन्ती, योगानधिकारिण्यः अपरिशुद्धमनसः स्त्रियः वयं कथं जानीम इत्याह - **तथेति** । 
+तथा तथापी[^v23]त्यर्थः । मुनीनां सदा त्वत्स्वरूपमननशीलानां अमलात्मनां विशुद्धमनसां परमहंसानां भक्तियोगविधानार्थम् । अर्थशब्दोऽत्र विषयी[^v24]भूतपदार्थवाची । भक्तियोगविधानस्य भक्तियोगप्रपञ्चस्यार्थं विषयभूतं भक्तियोगदृश्यं त्वां स्त्रियो वयं कथं पश्येम हि जानीम हि । तर्हि किं जानासीत्यपेक्षायां नटं नाट्यधरं नाट्योपयुक्तनामरूपादिविशिष्टतयैव जानते न तु तत्त्वतः अयमेतज्जातिनामरूपगुणक इति । तद्वत् अस्मिन्नवतारे यानि कृष्णवासुदेवदेवकीनन्दनादिनामानि, यच्च पङ्कजनाभाद्यवयवोपेतं ता[^v25]न्येतान्येव सर्वेषां अवभासमानानि केवलं जानीम इत्यभिप्रायेण उक्तनामरूपविशिष्टं नमस्करोति कृष्णायेति । श्लोकद्वयं निगदेनैव व्याख्यातम् ॥ २०, २१, २२ ॥
+
+[^v23]: B,W ही
+
+[^v24]: W य
+
+[^v25]: W तान्येव सर्वेषां समानानि
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-पद्मनाभनिगॆ, पद्ममालाधरनिगॆ, पद्माक्षनिगॆ, पद्मपादनागिरुव श्रीकृष्णा! निनगॆ मत्तॆ-मत्तॆ नमस्कारगळु.॥22॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1987,21 +2327,6 @@ The Lord, being thus unapproachable by any material assets, out of unbounded and
 
 पंकजं नाभौ यस्य स तथा तस्मै, पंकाजनं जननं यस्य तत्पंकजनं पद्मं तन् आभवति अभिभवति आभातीति वा पंकजनाभः, तस्मै । पंकजै रचिता मालाऽस्यास्तीति पंकजमाली तस्मै । पंकजदलवन्नेत्रे यस्य स तथा तस्मै । पंकजै रचिता रेखा तद्युक्तोऽव्रियेस्य स तथोक्तस्तस्मै ।  
 तद्देवमेव सुखदत्वतापहारित्वरूपं निजस्वभावं प्रकटयन्निव पंकजनाभैर्निजांगैर्विराजसे इत्याह नम इति । पंकजाकारं भगवल्लक्षणं नाभौ यस्य । पंकजे इव अङ्घ्री यस्य ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-अथ परिशुद्धमनोग्राह्यत्वं वदन्ती, योगानधिकारिण्यः अपरिशुद्धमनसः स्त्रियः वयं कथं जानीम इत्याह - **तथेति** । 
-तथा तथापी[^v23]त्यर्थः । मुनीनां सदा त्वत्स्वरूपमननशीलानां अमलात्मनां विशुद्धमनसां परमहंसानां भक्तियोगविधानार्थम् । अर्थशब्दोऽत्र विषयी[^v24]भूतपदार्थवाची । भक्तियोगविधानस्य भक्तियोगप्रपञ्चस्यार्थं विषयभूतं भक्तियोगदृश्यं त्वां स्त्रियो वयं कथं पश्येम हि जानीम हि । तर्हि किं जानासीत्यपेक्षायां नटं नाट्यधरं नाट्योपयुक्तनामरूपादिविशिष्टतयैव जानते न तु तत्त्वतः अयमेतज्जातिनामरूपगुणक इति । तद्वत् अस्मिन्नवतारे यानि कृष्णवासुदेवदेवकीनन्दनादिनामानि, यच्च पङ्कजनाभाद्यवयवोपेतं ता[^v25]न्येतान्येव सर्वेषां अवभासमानानि केवलं जानीम इत्यभिप्रायेण उक्तनामरूपविशिष्टं नमस्करोति कृष्णायेति । श्लोकद्वयं निगदेनैव व्याख्यातम् ॥ २०, २१, २२ ॥
-
-[^v23]: B,W ही
-
-[^v24]: W य
-
-[^v25]: W तान्येव सर्वेषां समानानि
-
 </details>
 </details>
 
@@ -2037,9 +2362,35 @@ The Lord, being thus unapproachable by any material assets, out of unbounded and
 Here are some of the specific symbolical marks on the spiritual body of the Personality of Godhead which distinguish His body from the bodies of all others. They are all special features of the body of the Lord. The Lord may appear as one of us, but He is always distinct by His specific bodily features. Śrīmatī Kuntī claims herself unfit to see the Lord because of her being a woman. This is claimed because women, *śūdras* (the laborer class) and the *dvija-bandhus,* or the wretched descendants of the higher three classes, are unfit by intelligence to understand transcendental subject matter concerning the spiritual name, fame, attributes, forms, etc., of the Supreme Absolute Truth. Such persons, although they are unfit to enter into the spiritual affairs of the Lord, can see Him as the *arcā-vigraha,* who descends to the material world just to distribute favors to the fallen souls, including the above-mentioned women, *śūdras* and *dvija-bandhus.* Because such fallen souls cannot see anything beyond matter, the Lord condescends to enter into each and every one of the innumerable universes as the Garbhodakaśāyī Viṣṇu, who grows a lotus stem from the lotuslike depression in the center of His transcendental abdomen, and thus Brahmā, the first living being in the universe, is born. Therefore, the Lord is known as the Paṅkajanābhi. The Paṅkajanābhi Lord accepts the *arcā-vigraha* (His transcendental form) in different elements, namely a form within the mind, a form made of wood, a form made of earth, a form made of metal, a form made of jewel, a form made of paint, a form drawn on sand, etc. All such forms of the Lord are always decorated with garlands of lotus flowers, and there should be a soothing atmosphere in the temple of worship to attract the burning attention of the nondevotees always engaged in material wranglings. The meditators worship a form within the mind. Therefore, the Lord is merciful even to the women, *śūdras* and *dvija-bandhus,* provided they agree to visit the temple of worship in different forms made for them. Such temple visitors are not idolaters, as alleged by some men with a poor fund of knowledge. All the great *ācāryas* established such temples of worship in all places just to favor the less intelligent, and one should not pose himself as transcending the stage of temple worship while one is actually in the category of the *śūdras* and the women or less. One should begin to see the Lord from His lotus feet, gradually rising to the thighs, waist, chest and face. One should not try to look at the face of the Lord without being accustomed to seeing the lotus feet of the Lord. Śrīmatī Kuntī, because of her being the aunt of the Lord, did not begin to see the Lord from the lotus feet because the Lord might feel ashamed, and thus Kuntīdevī, just to save a painful situation for the Lord, began to see the Lord just above His lotus feet, i.e., from the waist of the Lord, gradually rising to the face, and then down to the lotus feet. In the round, everything there is in order.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+पङ्कजं नाभौ यस्य सस् तथा तस्मै । पङ्काज् जनं जननं यस्य तत् पङ्कजनं पद्मं, तद् आभायति अभिभवति आभातीति वा पङ्कजनाभः, तस्मै । पङ्कजैः रचिता माला अस्यास्तीति पङ्कजमाली, तस्मै । पङ्कजदलवन् नेत्रे यस्य स तथा तस्मै । पङ्कजाकारा रेखा अङ्घ्र्योर् यस्य स तथा तस्मै ॥
+
+हे हृषीकेश इन्द्रियगणनाथ । ‘कसि हिंसायामि’ति धातोः कंसेन हिंसाशीलेन खलेन इन्द्रियारामेण अतिचिरं कारागृहे रुद्धा शुचार्पिता देवकी त्वया यथा विमोचिता, हे विभो सहात्मजा पुत्रैः सहिता अहञ्च त्वयैव नाथेन विपद्गणान् मुहुर्मोचितेत्येकान्वयः ॥ २५,२६ ॥
 </details>
 
-#### श्लोक-२३
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+तत्कृतानुपकाराननुस्मरति । द्वाभ्याम् । रुद्धा कारागृह इति शेषः ॥ २५,२६ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जिनकी नाभिसे ब्रह्माका जन्मस्थान कमल प्रकट हुआ है, जो सुन्दर कमलोंकी माला धारण करते हैं, जिनके नेत्र कमलके समान विशाल और कोमल हैं, जिनके चरणकमलोंमें कमलका चिह्न है—श्रीकृष्ण! ऐसे आपको मेरा बार-बार नमस्कार है॥ २२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+पद्मनाभनिगॆ, पद्ममालाधरनिगॆ, पद्माक्षनिगॆ, पद्मपादनागिरुव श्रीकृष्णा! निनगॆ मत्तॆ-मत्तॆ नमस्कारगळु.॥22॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2056,7 +2407,7 @@ Here are some of the specific symbolical marks on the spiritual body of the Pers
 O Hrishikesa, was I rescued merely like Devaki, imprisoned by the wicked Kamsa and afflicted for a long time? Nay! I was saved from many a danger with all my sons, O Lord, and much more promptly, by Thyself, the one Lord of All.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 यथा हृषीकेश! खलेन देवकी कंसेन रुद्धाति[^m22]चिरं शुचार्पिता।  
 विमोचिताहं च सहात्मजा विभो! त्वयैव नाथेन मुहुर्विपद‍्गणात्॥ २३ ॥
@@ -2067,22 +2418,6 @@ _________________
 कंसेन रुद्धातिचिरं शुचार्पिता ।  
 विमोचिताहं च सहात्मजा विभो  
 त्वयैव नाथेन मुहुर्विपद्गणात् ॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-तत्-कृतोपकारान् अनुस्मरति—**यथा** इति द्वाभ्याम् । अयम् अर्थः—मातृतोऽपि मय्य् अधिका तव प्रीतिः । तथा हि, हे **हृषीकेश**, **यथा** **देवकी** **कंसेन** **रुद्धा त्वया विमोचिता**, **अहं** च तथैव किं विमोचिता ? इति काक्वा महान् विशेष उक्तः । तं दर्शयति—सा **अतिचिरं रुद्धा** सती तस्माद् एव सकृद् विमोचिता तथा **शुचार्पिता** च सती । न च तस्याः पुत्रा रक्षिताः । अस्ति चान्यो नाथस् तस्याः । अहं तु **विपद्-गणात्,** तथापि मुहुः शीघ्रं च **सात्मजा** च त्वयैव च नाथेनेति ॥२३॥
-</details>
-
-<details><summary>हेमाद्रिः (कैवल्य-दीपिका)</summary>
-
-**यथा** इति । **यथा** यथावच् च-कारेण एव उपमार्थस्य लब्धत्वात् । **मुहुर् विपद्-गणादि**-व्यतिरेकः ॥२३॥ [मु।फ। १५.९]
-</details>
-
-<details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
-
-ॐ ॐ हृषीकेश इंद्रियगणनाथ ऽकसि हिंसायामिऽति धातोः कंसेन हिंसाशीलेन इन्द्रियारामेणाचिरकारागृहे रुद्धा शुचार्पिता देवकी त्वया यथा विमोचिता हे विभो सहात्मजा पुत्रैः सहितोऽहं त्वयैव नाथेन विपद्गणात् मुहुर्विमोचितेत्येकान्वयः ।  
-ॐ ॐ स्वतापहारित्वमेव दर्शयति यथेति । त्वयैवेति बलदेवस्याप्यन्यत्र पक्षपातदर्शनेन स्वपुत्रादिसाह्यमपि त्वदनुग्रहेणेति भावः ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2101,6 +2436,25 @@ _________________
 
 [^v31]: A,B किमेतस्य नेत्यादि
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तत्-कृतोपकारान् अनुस्मरति—**यथा** इति द्वाभ्याम् । अयम् अर्थः—मातृतोऽपि मय्य् अधिका तव प्रीतिः । तथा हि, हे **हृषीकेश**, **यथा** **देवकी** **कंसेन** **रुद्धा त्वया विमोचिता**, **अहं** च तथैव किं विमोचिता ? इति काक्वा महान् विशेष उक्तः । तं दर्शयति—सा **अतिचिरं रुद्धा** सती तस्माद् एव सकृद् विमोचिता तथा **शुचार्पिता** च सती । न च तस्याः पुत्रा रक्षिताः । अस्ति चान्यो नाथस् तस्याः । अहं तु **विपद्-गणात्,** तथापि मुहुः शीघ्रं च **सात्मजा** च त्वयैव च नाथेनेति ॥२३॥
+</details>
+
+<details><summary>हेमाद्रिः (कैवल्य-दीपिका)</summary>
+
+**यथा** इति । **यथा** यथावच् च-कारेण एव उपमार्थस्य लब्धत्वात् । **मुहुर् विपद्-गणादि**-व्यतिरेकः ॥२३॥ [मु।फ। १५.९]
+</details>
+
+<details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
+
+ॐ ॐ हृषीकेश इंद्रियगणनाथ ऽकसि हिंसायामिऽति धातोः कंसेन हिंसाशीलेन इन्द्रियारामेणाचिरकारागृहे रुद्धा शुचार्पिता देवकी त्वया यथा विमोचिता हे विभो सहात्मजा पुत्रैः सहितोऽहं त्वयैव नाथेन विपद्गणात् मुहुर्विमोचितेत्येकान्वयः ।  
+ॐ ॐ स्वतापहारित्वमेव दर्शयति यथेति । त्वयैवेति बलदेवस्याप्यन्यत्र पक्षपातदर्शनेन स्वपुत्रादिसाह्यमपि त्वदनुग्रहेणेति भावः ।
 </details>
 </details>
 
@@ -2138,8 +2492,6 @@ Devakī, the mother of Kṛṣṇa and sister of King Kaṁsa, was put into pris
 </details>
 </details>
 
-#### श्लोक-२४
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विषान्महाग्नेः पुरुषाददर्शना-  
@@ -2155,7 +2507,7 @@ Devakī, the mother of Kṛṣṇa and sister of King Kaṁsa, was put into pris
 From poison, from the great fire, from the sight of great monsters, from the assembly of the wicked, from the difficulties of forest life and from the missiles of many a MahaRatha (great warrior) in every battle, and lastly now, from the missile of Drauni, we have been protected by Thee, O Hari.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 विषान्महाग्नेः पुरुषादद[^m23]र्शनात् असत्सभायाः वनवासकृच्छ्रतः।  
 मृधे मृधेऽनेकमहारथास्त्रतो द्रौण्यस्त्रतश्चास्म हरेऽभिरक्षिताः॥ २४ ॥
@@ -2168,15 +2520,18 @@ _________________
 द्रौण्यसतश्चास्म हरेभिरक्षिताः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-हृषीकेश! जैसे आपने दुष्ट कंसके द्वारा कैद की हुई और चिरकालसे शोकग्रस्त देवकीकी रक्षा की थी, वैसे ही पुत्रोंके साथ मेरी भी आपने बार-बार विपत्तियोंसे रक्षा की है। आप ही हमारे स्वामी हैं। आप सर्वशक्तिमान् हैं। श्रीकृष्ण! कहाँतक गिनाऊँ—विषसे, लाक्षागृहकी भयानक आगसे, हिडिम्ब आदि राक्षसोंकी दृष्टिसे, दुष्टोंकी द्यूतसभासे, वनवासकी विपत्तियोंसे और अनेक बारके युद्धोंमें अनेक महारथियोंके शस्त्रास्त्रोंसे और अभी-अभी इस अश्वत्थामाके ब्रह्मास्त्रसे भी आपने ही हमारी रक्षा की है॥ २३-२४॥
+<details><summary>वीरराघवः</summary>
+
+कोऽसौ विपद्गणः यस्मात् त्वं विमोचिता इत्यत्राह - **विषादिति** । महाग्नेः लाक्षागृहाग्नेः पुरुषादानां राक्षसानां दर्शनात् द[^v32]र्शनजात् भयात् वनवासकृच्छ्रतः वनवासक्लेशात् मृधे मृधे प्रतियुद्धं महारथानां अस्त्रेभ्यः द्रौण्यस्रतः ब्रह्मास्त्रात् हे हरे! रक्षिताः स्म अभवाम । विषादिभ्यः रक्षणप्रकारः महाभारतात् अवगन्तव्यः, विस्तरभयात् नात्र लिख्यते ॥ २४ ॥
+
+[^v32]: A,B omit दर्शनजात्
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-हृषीकेशा! प्रभो! हिन्दॆ दुष्टकंसनिन्द सॆरॆयल्लिट्टिद्द, चिरकाल शोकग्रस्तळागिद्द देवकियन्नु नीनु कापाडिदन्तॆये पुत्ररॊन्दिगॆ नन्नन्नू कूड नीनु पदे-पदे विपत्तुगळिन्द रक्षिसिरुवॆ. नीने नम्म स्वामियागिरुवॆ. नीने सर्वशक्तियुळ्ळवनु. श्रीकृष्णा! विषदिन्द, लाक्षागृहद भयानक बॆङ्कियिन्द, हिडिम्बादि राक्षसर दृष्टियिन्द, दुष्टर द्यूतसभॆयिन्द, वनवासद विपत्तुगळिन्द, युद्धद प्रतियॊन्दु घट्टदल्लियू महारथरु प्रयोगिसिद शस्त्रास्त्रगळिन्द कापाडिदॆ. हीगॆ ऎष्टॊन्दु हेळलि? ईग ई अश्वत्थामनन ब्रह्मास्त्रदिन्दलू कूड नीनु नम्मन्नु कापाडिरुवॆ.॥23-24॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2198,16 +2553,6 @@ _________________
 
 ॐ ॐ जन्मैश्वर्यश्रुतश्रीभिः सत्-कुलजन्मधनविद्याश्रीभिरेधमानो मदो यस्य सः, नास्ति किंचन येषां तेषां निःकामानां गोचरं विषयमाराध्यं त्वामभिधातुम् हे कृष्णेति वक्तुमपि नार्हतीति ।  
 ✱ ✱ ननु सम्पदो विहाय विपदः किमिति प्रार्थयसे इत्याशङ्क्य सम्पदां श्रेयःपरिपन्थित्वमाह-जन्मेति । जन्म सत्कुले प्रादुर्भावः, ऐश्वर्यं धनादिसम्पत्, श्रुतं विद्या । जन्मैश्वर्यश्रुतानां श्रीभिः समृद्धिभिरेधमानो वर्धमानो मदो यस्य सः पुमान् त्वामभिधातुं रामकृष्णगोविन्देति तव नामोच्चारयितुं नैवार्हतीत्यन्वयः । शास्त्रेयु-विद्यामदो धनमदस्तथैवाभिजनो मदः । एते मदा मदान्धानां त एव हि सतां दमाःऽ इति मदान्धत्वस्मरणेन तेषां याथात्म्यविवेकाभावं सूचयति-वा इति । विवेकिन एव सर्वं त्यक्त्वा त्वां भजन्ते इत्याह-अकिञ्चनगोचरमिति । नास्ति त्वद्व्यतिरिक्तं परमार्थतयाऽभिप्रेतं किञ्चनापि वस्तु येषां ते अकिञ्चनास्तेषां गोचरं भजनविषयमित्यर्थः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-कोऽसौ विपद्गणः यस्मात् त्वं विमोचिता इत्यत्राह - **विषादिति** । महाग्नेः लाक्षागृहाग्नेः पुरुषादानां राक्षसानां दर्शनात् द[^v32]र्शनजात् भयात् वनवासकृच्छ्रतः वनवासक्लेशात् मृधे मृधे प्रतियुद्धं महारथानां अस्त्रेभ्यः द्रौण्यस्रतः ब्रह्मास्त्रात् हे हरे! रक्षिताः स्म अभवाम । विषादिभ्यः रक्षणप्रकारः महाभारतात् अवगन्तव्यः, विस्तरभयात् नात्र लिख्यते ॥ २४ ॥
-
-[^v32]: A,B omit दर्शनजात्
-
 </details>
 </details>
 
@@ -2243,9 +2588,33 @@ _________________
 The list of dangerous encounters is submitted herein. Devakī was once put into difficulty by her envious brother, otherwise she was well. But Kuntīdevī and her sons were put into one difficulty after another for years and years together. They were put into trouble by Duryodhana and his party due to the kingdom, and each and every time the sons of Kuntī were saved by the Lord. Once Bhīma was administered poison in a cake, once they were put into the house made of shellac and set afire, and once Draupadī was dragged out, and attempts were made to insult her by stripping her naked in the vicious assembly of the Kurus. The Lord saved Draupadī by supplying an immeasurable length of cloth, and Duryodhana’s party failed to see her naked. Similarly, when they were exiled in the forest, Bhīma had to fight with the man-eater demon Hiḍimba Rākṣasa, but the Lord saved him. So it was not finished there. After all these tribulations, there was the great Battle of Kurukṣetra, and Arjuna had to meet such great generals as Droṇa, Bhīṣma and Karṇa, all powerful fighters. And at last, even when everything was done away with, there was the *brahmāstra* released by the son of Droṇācārya to kill the child within the womb of Uttarā, and so the Lord saved the only surviving descendant of the Kurus, Mahārāja Parīkṣit.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+विपद्गणं विविच्याह- विषादित्यादिना ॥ हे हरे वयं, भीमाय दत्तकाकूट-विषात् । जतुगृहदाहप्रयुक्तमहाग्नेः । पुरुषादानां हिडिम्बबककिर्मिरादीनां दंशनाद् भक्षणात् । असतां दुर्योधनादीनां द्रोपदीकेशग्रहणादिनिन्दितकर्मणां सभायाः । वनवाससङ्कटात् । मृधे मृधे रणे रणे अनेकेषां महारथानां नागाद्यस्त्रतः । तथाश्वत्थाम्नो ब्रह्मास्त्रतश्च त्वया अभिरक्षिता आस्मेत्येकान्वयः । तस्मादहमद्य त्वां शरणं गताऽस्मीति वाक्यशेषः ॥ २७ ॥
 </details>
 
-#### श्लोक-२५
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+विपद्गणं विविच्याह- विषादिति ॥ विषाद्भीमाय दत्तकालकूटविषात् । महाग्नेर्जतु-गृहदाहकाग्नेः । पुरुषादा हिडिम्बबकादयस्तेषां दंशनाद्भक्षणात् । असतां दुर्योधनादीनां सभाया अभितो रक्षितास्म अभवाम ॥ २७ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+हृषीकेश! जैसे आपने दुष्ट कंसके द्वारा कैद की हुई और चिरकालसे शोकग्रस्त देवकीकी रक्षा की थी, वैसे ही पुत्रोंके साथ मेरी भी आपने बार-बार विपत्तियोंसे रक्षा की है। आप ही हमारे स्वामी हैं। आप सर्वशक्तिमान् हैं। श्रीकृष्ण! कहाँतक गिनाऊँ—विषसे, लाक्षागृहकी भयानक आगसे, हिडिम्ब आदि राक्षसोंकी दृष्टिसे, दुष्टोंकी द्यूतसभासे, वनवासकी विपत्तियोंसे और अनेक बारके युद्धोंमें अनेक महारथियोंके शस्त्रास्त्रोंसे और अभी-अभी इस अश्वत्थामाके ब्रह्मास्त्रसे भी आपने ही हमारी रक्षा की है॥ २३-२४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+हृषीकेशा! प्रभो! हिन्दॆ दुष्टकंसनिन्द सॆरॆयल्लिट्टिद्द, चिरकाल शोकग्रस्तळागिद्द देवकियन्नु नीनु कापाडिदन्तॆये पुत्ररॊन्दिगॆ नन्नन्नू कूड नीनु पदे-पदे विपत्तुगळिन्द रक्षिसिरुवॆ. नीने नम्म स्वामियागिरुवॆ. नीने सर्वशक्तियुळ्ळवनु. श्रीकृष्णा! विषदिन्द, लाक्षागृहद भयानक बॆङ्कियिन्द, हिडिम्बादि राक्षसर दृष्टियिन्द, दुष्टर द्यूतसभॆयिन्द, वनवासद विपत्तुगळिन्द, युद्धद प्रतियॊन्दु घट्टदल्लियू महारथरु प्रयोगिसिद शस्त्रास्त्रगळिन्द कापाडिदॆ. हीगॆ ऎष्टॊन्दु हेळलि? ईग ई अश्वत्थामनन ब्रह्मास्त्रदिन्दलू कूड नीनु नम्मन्नु कापाडिरुवॆ.॥23-24॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2260,7 +2629,7 @@ The list of dangerous encounters is submitted herein. Devakī was once put into 
 *May such calamities befall us, now and then through eternity, O Lord of the world! only if (on every such occasion) we should be blessed with the favour of Thy sight which puts an end to the experience of Samsara.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 विपदस्सन्तु नः[^m24] शश्वत्तत्र तत्र ज[^m25]गद‍्गुरो!  
 भवतो दर्शनं यत्स्यादपुनर्भवदर्शनम्॥ २५ ॥
@@ -2273,20 +2642,18 @@ _________________
 भवतो दर्शनं यत्स्यादपुनर्भवदर्शनम् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-जगद‍्गुरो! हमारे जीवनमें सर्वदा पद-पदपर विपत्तियाँ आती रहें; क्योंकि विपत्तियोंमें ही निश्चितरूपसे आपके दर्शन हुआ करते हैं और आपके दर्शन हो जानेपर फिर जन्म-मृत्युके चक्‍करमें नहीं आना पड़ता॥ २५॥
+<details><summary>वीरराघवः</summary>
+
+यदेतत् विपद्गणनिवारकत्वं तदेतत् तव कियत् ? अर्थादेव तन्निवृत्तेः इत्यभिप्रायेणाह - **विपद** इति । हे जगद्गुरो! तत्र तत्र शश्वत् सदा ताः त्वया निरसनीयाः नः[^v33] आश्रितानां विपदः सन्तु असतां न तन्निरासाय यत्नः त्वया कार्यः इति भावः । यत् यदि अपुनर्भवदर्शनं भवतः दर्शनं स्यात् । न विद्यते पुनर्भवस्य संसृतेः दर्शनं यस्मात् तत् तथाभूतं भवद्दर्शनं यदि स्यात्; सम्भावनायां लिङ् । सकलापमूलसंसृतिपरिहारक्षमं तद्यदि स्यात् । विपदः सन्तु नाम अर्थादेव तन्निवृत्तेः इति भावः ॥ २५ ॥
+
+[^v33]: A,B omit न:
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-जगद्गुरुवे! नम्म जीवनदल्लि विपत्तुगळु पदे-पदे बरुत्तिरलि. एकॆन्दरॆ, विपत्तुगळल्लियू निश्चितवागि निन्न दर्शन आगुत्ता इरुत्तदॆ. निन्न दर्शनवाद मेलॆ मत्तॆ जन्म-मृत्युविन चक्रदल्लि बीळबेकागुवुदिल्ल.॥25॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-अपुनर् भवं दर्शयति ॥२५॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2308,16 +2675,6 @@ _________________
 ॐ ॐ भक्तापराधिषु संहारकत्वमाह कालमिति । तथा तथा सामर्थ्ये कारणमाह ईशानमिति तथा रूपत्वेन सर्वकालदेशस्थितिमाह अनादीति विभुमिति । न त्वासक्त्यौदासीन्योपकारकत्वापकारकत्वैरपि त्वयि वैषम्यमित्याह समिति । यत् तत्र मिथः कलिः कलहः ईश्वरो दुःखदः सुखदः समो विषमो निर्घृणः सघृण इत्यादि ।  
 ॐ ॐ नन्विनिवृत्तगुणवृत्तित्वादात्मारामत्वं शान्तत्वं त्वत्पुत्रसारथ्यादिकर्म च कथं घटते तत्राह मन्ये इति । त्वां कालं "यः कालकालः" इति श्रुतिप्रसिद्धं कालशक्तिं जगत्कालयन्तं मन्ये इत्यर्थः । ईशानं सर्वचिदचिदात्मकं विश्वं स्ववशीकुर्वाणम् । आदिश्च निधनं चादिनिधने न विद्येते आदिनिधने यस्य स तथा तं विभुं सर्वत्र व्यापकम् । समं यथा स्यात्तथा सर्वत्र चरन्तम् । नन्विन धृतराष्ट्रपुत्रपौत्रादिनाशहेतोर्भवत्याः पुत्राणां प्राणादेर्हेतुः कथं साम्यं तत्राह यन्मिथः कलिरिति, यस्मात्तत्तत्कर्मफलदातुः सर्वोपकर्तुर्मिथोऽन्योऽन्यदोषेणैव कलिर्भवति ।  
 ॐ ॐ ननु देवकीपुत्रं मां कथमेवं स्तौषीत्याशङ्क्याह-मन्ये इति । ईशानं सर्वनियन्तारं अनादिनिधनं जन्ममरणादिरहितं विभुं व्यापकं सर्वत्र समं चरन्तं कालयन्तं कालं त्वामहं मन्ये इत्यन्वयः । सममिति तत्तत्प्राणिकर्मानुसारेण दुःखसुखादिफलदातृत्वमेव समत्वमभिप्रेतमित्युपलक्षणविधयाऽऽह-भूतानामिति । यत् यस्मात् कालरूपात्वत्तो भूतानां मिथः परस्परं कलिः कलहो भवति । कलिरिति मित्रत्वादीनामप्युपलक्षणम् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-यदेतत् विपद्गणनिवारकत्वं तदेतत् तव कियत् ? अर्थादेव तन्निवृत्तेः इत्यभिप्रायेणाह - **विपद** इति । हे जगद्गुरो! तत्र तत्र शश्वत् सदा ताः त्वया निरसनीयाः नः[^v33] आश्रितानां विपदः सन्तु असतां न तन्निरासाय यत्नः त्वया कार्यः इति भावः । यत् यदि अपुनर्भवदर्शनं भवतः दर्शनं स्यात् । न विद्यते पुनर्भवस्य संसृतेः दर्शनं यस्मात् तत् तथाभूतं भवद्दर्शनं यदि स्यात्; सम्भावनायां लिङ् । सकलापमूलसंसृतिपरिहारक्षमं तद्यदि स्यात् । विपदः सन्तु नाम अर्थादेव तन्निवृत्तेः इति भावः ॥ २५ ॥
-
-[^v33]: A,B omit न:
-
 </details>
 </details>
 
@@ -2362,9 +2719,38 @@ One who has taken shelter of the lotus feet of the Lord, which are accepted as t
 This material world is certified by the Lord in the *Bhagavad-gītā* as a dangerous place full of calamities. Less intelligent persons prepare plans to adjust to those calamities without knowing that the nature of this place is itself full of calamities. They have no information of the abode of the Lord, which is full of bliss and without trace of calamity. The duty of the sane person, therefore, is to be undisturbed by worldly calamities, which are sure to happen in all circumstances. Suffering all sorts of unavoidable misfortunes, one should make progress in spiritual realization because that is the mission of human life. The spirit soul is transcendental to all material calamities; therefore, the so-called calamities are called false. A man may see a tiger swallowing him in a dream, and he may cry for this calamity. Actually there is no tiger and there is no suffering; it is simply a case of dreams. In the same way, all calamities of life are said to be dreams. If someone is lucky enough to get in contact with the Lord by devotional service, it is all gain. Contact with the Lord by any one of the nine devotional services is always a forward step on the path going back to Godhead.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+अपुनर् भवं दर्शयति ॥२५॥
 </details>
 
-#### श्लोक-२६
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+भवत्स्मरणविरोधिसम्पत्परम्पराया भवद्दर्शनकरविपत्परम्परैव श्रेयसी । भवद्दर्शन-हेतुत्वात् । अत सम्पद्भ्यो भवद्दर्शनकरविपद एवास्माकं सन्त्विति विज्ञापयति- विपद इति ॥ हे जगत्पते, नो ऽस्माकं तत्र तत्र सांसारिकव्यापारेषु निरन्तरं विपदः सन्तु । यासु यासु विपत्सु अपुनर्भवं मोक्षं दर्शयतीति अपुनर्भवदर्शनं भवतो दर्शनं स्यादिति यद् यस्मात् तस्मात् ताः स्युरिति वाक्यशेषः ॥ २८ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+त्वद्दर्शनहेतुत्वाद्विपत्परम्परैव श्रेयसीत्याशयेनाह- विपद इति ॥ तत्र तत्र सांसारिकव्यापारेषु । यद्यासु विपत्सु । स्मरणे सतीति शेषः । आपत्प्राप्तौ भवतः स्मरणं भवति । तेन च दर्शनमित्यर्थः । अत्रापुनर्भवदर्शनमित्यपुनर्भवस्य दर्शनमिति व्याख्यानेऽसङ्गतिमालोच्यान्वयार्थमाह- अपुनर्भवमिति ॥ मोक्षमित्यर्थः । दर्शयति सम्पादयति । इत्यपुनर्भवदर्शनमिति शेषः ॥ २८ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जगद‍्गुरो! हमारे जीवनमें सर्वदा पद-पदपर विपत्तियाँ आती रहें; क्योंकि विपत्तियोंमें ही निश्चितरूपसे आपके दर्शन हुआ करते हैं और आपके दर्शन हो जानेपर फिर जन्म-मृत्युके चक्‍करमें नहीं आना पड़ता॥ २५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+जगद्गुरुवे! नम्म जीवनदल्लि विपत्तुगळु पदे-पदे बरुत्तिरलि. एकॆन्दरॆ, विपत्तुगळल्लियू निश्चितवागि निन्न दर्शन आगुत्ता इरुत्तदॆ. निन्न दर्शनवाद मेलॆ मत्तॆ जन्म-मृत्युविन चक्रदल्लि बीळबेकागुवुदिल्ल.॥25॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2379,7 +2765,7 @@ This material world is certified by the Lord in the *Bhagavad-gītā* as a dange
 That man whose pride grows on account of his birth, wealth, learning and good fortune, is not fit even to talk about Thee that art accessible to the poor, those that are sinless, or are not possessed of worldly fortune.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 जन्मैश्वर्यश्रुत[^m26]श्रीभिरेधमानमदः पुमान्।  
 नै[^m27]वार्हत्यभिधातुं वै त्वामकिञ्चनगोचरम्॥ २६ ॥
@@ -2390,21 +2776,6 @@ That man whose pride grows on account of his birth, wealth, learning and good fo
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-ऊँचे कुलमें जन्म, ऐश्वर्य, विद्या और सम्पत्तिके कारण जिसका घमंड बढ़ रहा है, वह मनुष्य तो आपका नाम भी नहीं ले सकता; क्योंकि आप तो उन लोगोंको दर्शन देते हैं जो अकिंचन हैं॥ २६॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-नीनु अकिञ्चनरिगॆ गोचरनागुववनु. कुलमद, अधिकारमद, विद्यामद, सम्पत्तिनमद-मुन्तादवुगळिन्द बीगुव मनुष्यनिगॆ निन्न नामस्मरणॆयन्नु माडुव अर्हतॆयू हेगॆ उण्टादीतु? ॥26॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-संपदस् तु श्रेयः-परिपन्थिन्य इति आह—जन्म सत्-कुले । जन्मादिभिर् एधमानो मदो यस्य सः । अभिधातुं श्री-कृष्ण-गोविन्देति वक्तुम् अपि । अकिंचनानां गोचरं विषय-भूतम् ॥२६॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
@@ -2413,6 +2784,14 @@ That man whose pride grows on account of his birth, wealth, learning and good fo
 
 [^v34]: A,B ईश्वर
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+संपदस् तु श्रेयः-परिपन्थिन्य इति आह—जन्म सत्-कुले । जन्मादिभिर् एधमानो मदो यस्य सः । अभिधातुं श्री-कृष्ण-गोविन्देति वक्तुम् अपि । अकिंचनानां गोचरं विषय-भूतम् ॥२६॥
 </details>
 </details>
 
@@ -2448,9 +2827,33 @@ That man whose pride grows on account of his birth, wealth, learning and good fo
 Being materially advanced means taking birth in an aristocratic family and possessing great wealth, an education and attractive personal beauty. All materialistic men are mad after possessing all these material opulences, and this is known as the advancement of material civilization. But the result is that by possessing all these material assets one becomes artificially puffed up, intoxicated by such temporary possessions. Consequently, such materially puffed up persons are incapable of uttering the holy name of the Lord by addressing Him feelingly, “O Govinda, O Kṛṣṇa.” It is said in the *śāstras* that by once uttering the holy name of the Lord, the sinner gets rid of a quantity of sins that he is unable to commit. Such is the power of uttering the holy name of the Lord. There is not the least exaggeration in this statement. Actually the Lord’s holy name has such powerful potency. But there is a quality to such utterances also. It depends on the quality of feeling. A helpless man can feelingly utter the holy name of the Lord, whereas a man who utters the same holy name in great material satisfaction cannot be so sincere. A materially puffed up person may utter the holy name of the Lord occasionally, but he is incapable of uttering the name in quality. Therefore, the four principles of material advancement, namely (1) high parentage, (2) good wealth, (3) high education and (4) attractive beauty, are, so to speak, disqualifications for progress on the path of spiritual advancement. The material covering of the pure spirit soul is an external feature, as much as fever is an external feature of the unhealthy body. The general process is to decrease the degree of the fever and not to aggravate it by maltreatment. Sometimes it is seen that spiritually advanced persons become materially impoverished. This is no discouragement. On the other hand, such impoverishment is a good sign as much as the falling of temperature is a good sign. The principle of life should be to decrease the degree of material intoxication which leads one to be more and more illusioned about the aim of life. Grossly illusioned persons are quite unfit for entrance into the kingdom of God.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+सम्पद्भ्यो विपदां श्रेयस्त्वं कुत इति तत्राह- जन्मेति ॥ अभिजनैश्वर्यशास्त्रश्रवण-जनितविद्याधनश्रीमदैर् वर्धमानमदः पुमान् अकिञ्चनानां परमहंसानां विषयं ज्ञातुं योग्यं त्वाम् इति इत्थम् अभिधातुं वक्तुम् । उपलक्षणञ्चैतत् । स्मर्तुं वा नार्हो ऽयोग्यः वै यस्मात् तस्मात् त्वत्स्मरणहेतुविेपद एव श्रेयस्यः सम्पद्भ्य इति भावः ॥ २९ ॥
 </details>
 
-#### श्लोक-२७
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+सम्पदस्तु त्वद्दर्शनविरोधिन्य इति कैमुत्येनाह- जन्मैश्वर्येति ॥ सत्कुले जन्म । ऐश्वर्यं स्वामित्वम् । श्रुतं श्रवणजनितविद्या श्रीर् धनसम्पत्तिः । ताभिर्वर्धमानमद इत्यभिधातुं कृष्णाय वासुदेवायेत्युक्तप्रकारेणाभिधातुं वै एव नार्हो न समर्थस्तथा स्मर्तुं द्रष्टुं वा नार्ह इति किं वाच्यमिति भावः । कुतो नार्ह इत्यत उक्तम्- अकिञ्चनगोचरमिति ॥ आकिञ्चनानां जन्मादिजनितमदशून्या-नामभिधानादिविषयम् ॥ २९ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+ऊँचे कुलमें जन्म, ऐश्वर्य, विद्या और सम्पत्तिके कारण जिसका घमंड बढ़ रहा है, वह मनुष्य तो आपका नाम भी नहीं ले सकता; क्योंकि आप तो उन लोगोंको दर्शन देते हैं जो अकिंचन हैं॥ २६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नीनु अकिञ्चनरिगॆ गोचरनागुववनु. कुलमद, अधिकारमद, विद्यामद, सम्पत्तिनमद-मुन्तादवुगळिन्द बीगुव मनुष्यनिगॆ निन्न नामस्मरणॆयन्नु माडुव अर्हतॆयू हेगॆ उण्टादीतु? ॥26॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2465,21 +2868,24 @@ Being materially advanced means taking birth in an aristocratic family and posse
 (I) bow to Thee, who regardest sinless votaries to be Thy wealth, (who art the wealth of Thy sinless votaries,) whom the spheres of the three gunas, namely, Dharma, Artha, and Kama never touch; (I) bow to Thee that art Thine own delight, that art free from likes, dislikes, and that art the Lord of Moksha.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 नमोऽकिञ्चनवित्ताय निवृत्तगुणवृत्तये।  
 आत्मारामाय शान्ताय कैवल्यपतये नमः॥ २७ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-आप निर्धनोंके परम धन हैं। मायाका प्रपंच आपका स्पर्श भी नहीं कर सकता। आप अपने-आपमें ही विहार करनेवाले, परम शान्तस्वरूप हैं। आप ही कैवल्य मोक्षके अधिपति हैं। आपको मैं बार-बार नमस्कार करती हूँ॥ २७॥
+<details><summary>वीरराघवः</summary>
+
+अन्यैश्च चिदचिद्व्यावर्तकैः ईश्वरासाधारणधर्मैः विशिषन्ती नमस्करोति - **नम** इति । अकिञ्चनानां वित्ताय विद्लृ लाभे इति धातुः, विद्यते लभ्यते इति वित्तः तस्मै । निवृत्ताः गुणानां रजआदीनां वृत्तयः कामक्रोधादयः यस्य तस्मै । अनेन अविद्यावृत्तिः । शान्ताय ऊर्मिषट्करहिताय अशनायापिपासाशोकमोहजरामृत्यवः षडूर्मयः । अनेन बद्धजीवव्यावृत्तिः । तत्र हेतुः, आत्मारामाय, स्वानुभवैकपरा[^v35]य । कैवल्यं प्रकृतिसम्बन्धराहित्यं मोक्ष इति यावत् तस्य पतिः तस्मै मोक्षप्रदाय । अनेन मुक्तनित्यजीवव्यावृत्तिः ॥ २७ ॥
+
+[^v35]: W दा
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-नीनु निष्काम भक्तर परमधनवागिरुवॆ. त्रिगुणगळन्नु अवुगळ कार्यगळन्नु मीरिरुववनागिरुवॆ. आत्मारामनू, प्रशान्तनू, कैवल्य मोक्षक्कॆ अधिपतियू आद निनगॆ नमस्करिसुत्तेनॆ.॥27॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2500,16 +2906,6 @@ Being materially advanced means taking birth in an aristocratic family and posse
 श्रीमच्छुकदेवकृतः सिद्धान्तप्रदीपः पुनः भगवद्गुणान्वक्तुं तावत्प्रणमति । निवृत्ताः रजआदिवृत्तयो यस्मात्तस्मै, कैवल्यं कार्यकारणरूपप्रकृतिसम्बन्धराहित्यं तत्पतये तद्दातुं समर्थाय । श्रीमद्वल्लभाचार्यविरचिता सुबोधिनी व्याख्या ननु शिष्टैरपि न ज्ञायते । भगवतोऽचिन्त्यमहिमत्वान् । सत्यं तथापि न ज्ञायत इति । ज्ञायते तदाह नमोऽकिञ्चनवित्तायेति । अकिञ्चना वित्तं यस्य अकिञ्चनानां वा वित्तं, वित्तं ह्यपि तिष्ठति बहिरपीति । वित्तवतां तथा तेषु भगवान् भगवति च ते, अतस्ते एव जानन्ति नान्य इत्यर्थः । तत्र हेतुमाह निवृत्तगुणवृत्तय इति, निवृत्ता गुणा येषां ते निवृत्तगुणाः । तैर्वर्त्तनं यस्य तेषु वृत्तिर्यस्येति वा । "हरिर्हि निर्गुणः । मन्निष्ठं निर्गुणं स्मृतमि" ति च भगवद्वाक्यात् । अतो निर्गुणगम्ये न सगुणगम्यत्वं यथा चक्षुर्गम्ये न रसगम्यत्वं तत्रापि हेतुः—आत्मारामायेति आत्मन्येवारामो यस्य । अनेन स्वापेक्षाभाव उक्तः । परापेक्षायामपि श्रीमद्गोस्वामिश्रीपुरुषोत्तमचरणविरचितः सुबोधिनीप्रकाशः न वेदेत्यत्र । चिकीर्षितावेदने हेतुमाहुः सामान्यत इत्यादि । कश्चिदिति कस्मिन्नपि काले । स्वाभाविकधर्मस्य भ्रमहेतुत्वे भगवद्धर्माणामेव मित्रादिभावं प्रति हेतुतायातीत्याशङ्कां वारयितुमाहुः स्वाभाविकस्येत्यादि । सर्वभावित इति इतजन्तम्, सङ्गात-सर्वभाव इत्यर्थः ।
 
 श्रीगिरिधरकृता बालप्रबोधिनी भगवतो भक्तवात्सल्यं स्मरन्तो नमस्करोति-नम इति । अकिञ्चना उत्कलक्षणा भक्ता एव वित्तं धनवत् अतिप्रेमास्पदत्वेन सङ्गोपनीया यस्य तस्मै नमः । ननु सम्बद्धानां संरक्षणे तेभ्यः पूजादिलाभसम्भवेऽपि तान् विहाय किञ्चनसंरक्षणे भगवतः किं फलमित्याशङ्कय केवलं भक्तवात्सल्यमेव तत्र हेतुः, न पूजादि; भगवतः पूजाद्यपेक्षाभावादित्यभिप्रेत्य तत्र हेतुमाह-शान्तायेति, अशनापिपासाशोकमोहजरामृत्यवः षड्भिर्यस्तद्रहिताय इत्यर्थः । तत्र हेतुमाह-निवृत्तगुणवृत्तये इति । निवृत्ता गुणानां रजस्तमसत्त्वानां वृत्तिर्यस्तेन यस्मात्तस्मै नमः । तत्रापि हेतुमाह-आत्मारामायेति । आत्मनि अगणितानन्दस्वरूपे एव आरामः रमणं यस्य तस्मै नमः । एवं सर्वत उदासीनस्य भजने भक्तानां किं फलं भवतीत्यपेक्षायां आध्यात्मिकादितापत्रयनिवृत्तिपूर्वकैकैवल्यशब्दवाच्यस्वरूपानन्दलाभ एवेति सूचयन्त्याह-कैवल्यपतये नम इति ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-अन्यैश्च चिदचिद्व्यावर्तकैः ईश्वरासाधारणधर्मैः विशिषन्ती नमस्करोति - **नम** इति । अकिञ्चनानां वित्ताय विद्लृ लाभे इति धातुः, विद्यते लभ्यते इति वित्तः तस्मै । निवृत्ताः गुणानां रजआदीनां वृत्तयः कामक्रोधादयः यस्य तस्मै । अनेन अविद्यावृत्तिः । शान्ताय ऊर्मिषट्करहिताय अशनायापिपासाशोकमोहजरामृत्यवः षडूर्मयः । अनेन बद्धजीवव्यावृत्तिः । तत्र हेतुः, आत्मारामाय, स्वानुभवैकपरा[^v35]य । कैवल्यं प्रकृतिसम्बन्धराहित्यं मोक्ष इति यावत् तस्य पतिः तस्मै मोक्षप्रदाय । अनेन मुक्तनित्यजीवव्यावृत्तिः ॥ २७ ॥
-
-[^v35]: W दा
-
 </details>
 </details>
 
@@ -2553,9 +2949,33 @@ The material disease is due to hankering after and lording it over material natu
 Because the Lord is the property of the devotees, and the devotees are the property of the Lord reciprocally, the devotees are certainly transcendental to the modes of material nature. That is a natural conclusion. Such unalloyed devotees are distinct from the mixed devotees who approach the Lord for mitigation of miseries and poverty or because of inquisitiveness and speculation. The unalloyed devotees and the Lord are transcendentally attached to one another. For others, the Lord has nothing to reciprocate, and therefore He is called *ātmārāma,* self-satisfied. Self-satisfied as He is, He is the master of all monists who seek to merge into the existence of the Lord. Such monists merge within the personal effulgence of the Lord called the *brahmajyoti,* but the devotees enter into the transcendental pastimes of the Lord, which are never to be misunderstood as material.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+श्रीकृष्णाद् अन्यत् किञ्चनोपादेयं न विद्यते येषां ते अकिञ्चनाः । त एव वित्तं यस्य सस् तथा तस्मै । निवृत्ताः सत्वादिगुणानां वृत्तयः जाग्रदाद्यवस्था यस्मात् सस् तथोक्तस् तस्मै, अकिञ्चनैर्ज्ञातायेति वा । निरन्तरं वृत्ता ज्ञानादिगुणानां वृत्तिः स्थितिर् यस्य सस् तथोक्तस् तस्मै वा । अत एव आत्मनि आरमत इति आत्मारामस् तस्मै । आत्मनां चेतनानाम् आरामाय क्रीडाकृत्रिमवनाय । अत एव शान्ताय सुखपूर्णाय । अत एव कैवल्यपतये मुक्तिनाथाय मुक्तिनाथाय नम इत्यन्वयः॥३०॥
 </details>
 
-#### श्लोक-२८
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+भक्त्युद्रेकात्पुनर्नमति- नम इति ॥ अकिञ्चना भक्तास्त एव वित्तं यस्य स तथा तस्मै । निवृत्ताः सत्वादिगुणानां वृत्तयः कार्याणि यस्मात्स तथा तस्मै । अत एवात्मारामाय स्वरमणाय शान्ताय सुखपूर्णाय । कैवल्यपतये मोक्षस्वामिने ॥ ३० ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+आप निर्धनोंके परम धन हैं। मायाका प्रपंच आपका स्पर्श भी नहीं कर सकता। आप अपने-आपमें ही विहार करनेवाले, परम शान्तस्वरूप हैं। आप ही कैवल्य मोक्षके अधिपति हैं। आपको मैं बार-बार नमस्कार करती हूँ॥ २७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नीनु निष्काम भक्तर परमधनवागिरुवॆ. त्रिगुणगळन्नु अवुगळ कार्यगळन्नु मीरिरुववनागिरुवॆ. आत्मारामनू, प्रशान्तनू, कैवल्य मोक्षक्कॆ अधिपतियू आद निनगॆ नमस्करिसुत्तेनॆ.॥27॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2570,33 +2990,13 @@ Because the Lord is the property of the devotees, and the devotees are the prope
 I believe that Thou art the Kala and the ruler of all (Brahma, Rudra etc.), the one without beginning or end, the most powerful Lord moving alike everywhere; for, strife is only between the Bhutas (or elements.)
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 मन्ये त्वां कालमीशानमनादिनिधनं वि[^m28]भुम्।  
 समं चरन्तं सर्वत्र भूतानां यन्मिथः कलिः॥ २८ ॥
 
 [^m28]: K,M परम्
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-मैं आपको अनादि, अनन्त, सर्वव्यापक, सबके नियन्ता, कालरूप, परमेश्वर समझती हूँ। संसारके समस्त पदार्थ और प्राणी आपसमें टकराकर विषमताके कारण परस्पर विरुद्ध हो रहे हैं, परंतु आप सबमें समानरूपसे विचर रहे हैं॥ २८॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अनादियू, अनन्तनू, सर्वव्यापकनू, ऎल्लर नियामकनू, कालरूपी परमेश्वरनू नीने आगिरुवॆ ऎन्दु नानु तिळियुत्तेनॆ. प्रपञ्चद समस्त प्राणि, पदार्थगळु परस्पर वैषम्यदिन्द घर्षणॆ माडुत्तिद्दरू नीनु ऎल्लदरल्लि समानरूपदिन्द सञ्चरिसुत्तिरुवॆ.॥28॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-ननु देवकी-पुत्रं मां कथम् एवं स्तौषि तत्राह । मन्ये त्वां कालं नतु देवकी-पुत्रम् । तत्र हेतवः—ईशानं नियन्तारम् । अनादि-निधनम् आद्य्-अन्त-शून्यम् । विभुं प्रभुम् । समं यथा भवति तथा सर्वत्र चरन्तम् । ननु पार्थ-सारर्थेः कथं मम साम्यं तत्राह । यद् यतस् त्वत्तो निमित्त-भूताद् भूतानाम् एव मिथः कलिः कलहो भवति नतु स्वतस् त्वयि वैषम्यम् ॥२८॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-मन्ये इति ॥ यत् यस्मात् कालरूपाच्चत्तो भूतानां मिथः परस्परमेव कलिः कलहो भवति नतु त्वयि वैषम्यं तं त्वाम् ईशानं नियन्तारम् अनादिनिधनमाद्यन्तरहितं विभुं प्रभुं सर्वत्र समं चरन्तं कालमहं मन्ये नतु देवकीपुत्रम् ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2615,6 +3015,19 @@ I believe that Thou art the Kala and the ruler of all (Brahma, Rudra etc.), the 
 
 [^v40]: A,B भिन्नतया निमित्तमिति सूचितम् ।
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ननु देवकी-पुत्रं मां कथम् एवं स्तौषि तत्राह । मन्ये त्वां कालं नतु देवकी-पुत्रम् । तत्र हेतवः—ईशानं नियन्तारम् । अनादि-निधनम् आद्य्-अन्त-शून्यम् । विभुं प्रभुम् । समं यथा भवति तथा सर्वत्र चरन्तम् । ननु पार्थ-सारर्थेः कथं मम साम्यं तत्राह । यद् यतस् त्वत्तो निमित्त-भूताद् भूतानाम् एव मिथः कलिः कलहो भवति नतु स्वतस् त्वयि वैषम्यम् ॥२८॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+मन्ये इति ॥ यत् यस्मात् कालरूपाच्चत्तो भूतानां मिथः परस्परमेव कलिः कलहो भवति नतु त्वयि वैषम्यं तं त्वाम् ईशानं नियन्तारम् अनादिनिधनमाद्यन्तरहितं विभुं प्रभुं सर्वत्र समं चरन्तं कालमहं मन्ये नतु देवकीपुत्रम् ।
 </details>
 </details>
 
@@ -2650,9 +3063,38 @@ I believe that Thou art the Kala and the ruler of all (Brahma, Rudra etc.), the 
 Kuntīdevī knew that Kṛṣṇa was neither her nephew nor an ordinary family member of her paternal house. She knew perfectly well that Kṛṣṇa is the primeval Lord who lives in everyone’s heart as the Supersoul, Paramātmā. Another name of the Paramātmā feature of the Lord is *kāla,* or eternal time. Eternal time is the witness of all our actions, good and bad, and thus resultant reactions are destined by Him. It is no use saying that we do not know why and for what we are suffering. We may forget the misdeed for which we may suffer at this present moment, but we must remember that Paramātmā is our constant companion, and therefore He knows everything, past, present and future. And because the Paramātmā feature of Lord Kṛṣṇa destines all actions and reactions, He is the supreme controller also. Without His sanction not a blade of grass can move. The living beings are given as much freedom as they deserve, and misuse of that freedom is the cause of suffering. The devotees of the Lord do not misuse their freedom, and therefore they are the good sons of the Lord. Others, who misuse freedom, are put into miseries destined by the eternal *kāla.* The *kāla* offers the conditioned souls both happiness and miseries. It is all predestined by eternal time. As we have miseries uncalled-for, so we may have happiness also without being asked, for they are all predestined by *kāla.* No one is therefore either an enemy or friend of the Lord. Everyone is suffering and enjoying the result of his own destiny. This destiny is made by the living beings in course of social intercourse. Everyone here wants to lord it over the material nature, and thus everyone creates his own destiny under the supervision of the Supreme Lord. He is all-pervading and therefore He can see everyone’s activities. And because the Lord has no beginning or end, He is known also as the eternal time, *kāla.*
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+तत्तद्योग्यतया समत्वम् ॥ ३१ ॥
 </details>
 
-#### श्लोक-२९
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+न विद्यते आदिनिधने यस्य सस् तथा तम् अनादिनिधनम् । अनस्य प्राणस्य जन्मलयकर्तारमिति वा ईशं शिवम् आनयति चेष्टयतीति ईशानस् तम् । सर्वेश्वरं वा । जगच्चेष्टाशक्तिमन्तं वा । परं सर्वस्मादन्यम् । सर्वत्र स्वपरेषु समं यथायोग्यं चरन्तम् । त्वां कालं संहर्तारं मन्ये । कुरु-पाण्डवादिभूतानां यद् यस्मात् त्वन् मिथो ऽन्योन्यं कलिः कलहः । तं त्वामिति वाक्यशेषः ॥ ३१ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+न त्वं वसुदेवपुत्र इत्याशयेनाह- मन्य इति ॥ कालं संहारकमीशानं जगत्प्रेरकम् । आदिनिधनशून्यम् । परं लोकविलक्षणम् । तदेव दर्शयति- सममिति ॥ अत्र देवासुरमनुष्येष्वेक-प्रकारेणैव चरन्तमित्यन्यथाप्रतीतिवारणाय विवक्षितं समत्वं दर्शयति- तत्तद्योग्यतयेति ॥ तत्तद्योग्यता यादृशी तदनुरूपमेव फलं ददाति न योग्यतातिक्रमेणातो भगवान्सम इत्युच्यत इत्यर्थः । लोके तु नैवमित्याह- भूतानामिति ॥ लोके भूतानां प्राणिनां मिथोऽन्योन्यं यद्यस्मात्कलिः कलहः । योग्यतानुसारेण समत्वं नेत्यर्थः । अतस्तस्य परत्वमिति भावः ॥ ३१ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+मैं आपको अनादि, अनन्त, सर्वव्यापक, सबके नियन्ता, कालरूप, परमेश्वर समझती हूँ। संसारके समस्त पदार्थ और प्राणी आपसमें टकराकर विषमताके कारण परस्पर विरुद्ध हो रहे हैं, परंतु आप सबमें समानरूपसे विचर रहे हैं॥ २८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अनादियू, अनन्तनू, सर्वव्यापकनू, ऎल्लर नियामकनू, कालरूपी परमेश्वरनू नीने आगिरुवॆ ऎन्दु नानु तिळियुत्तेनॆ. प्रपञ्चद समस्त प्राणि, पदार्थगळु परस्पर वैषम्यदिन्द घर्षणॆ माडुत्तिद्दरू नीनु ऎल्लदरल्लि समानरूपदिन्द सञ्चरिसुत्तिरुवॆ.॥28॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2669,30 +3111,10 @@ Kuntīdevī knew that Kṛṣṇa was neither her nephew nor an ordinary family 
 Nobody knows what Thou purposest to do,—Thou who actest like men; for Thee there is none to be loved, none to be hated, and in Thee there is no inclination to partiality; but it is the thought of men that is not straight in respect of Thee.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 न वेद कश्चिद‍्भगवंश्चिकीर्षितं तवेहमानस्य नृणां विडम्बनम्।  
 न यस्य कश्चिद्दयितोऽस्ति कर्हिचिद् द्वेष्यश्च यस्मिन् विषमा मतिर्नृणाम्॥ २९ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-भगवन्! आप जब मनुष्योंकी-सी लीला करते हैं, तब आप क्या करना चाहते हैं—यह कोई नहीं जानता। आपका कभी कोई न प्रिय है और न अप्रिय। आपके सम्बन्धमें लोगोंकी बुद्धि ही विषम हुआ करती है॥ २९॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-भगवन्तने! नीनु मनुष्यरन्तॆ लीलॆगळन्नु माडिदाग नीनु एनु माडलु बयसुवॆ ऎम्बुदु यारू तिळियलाररु. निनगॆ ऎन्दिगू यारू प्रियरु इल्ल, अप्रियरू इल्ल. निन्न सम्बन्धदल्लि जनर बुद्धियु विषमवागिरुत्तदॆ.॥29॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-ननु निग्रहानुग्रह-रूपं मयि प्रसिद्धं वैषम्यम् अत आह—न वेदेति । **नृणां विडम्बनम्** अनुकरणम् **ईहमानस्य** कुर्वतः । **यस्मिंस्** त्वयि **विषमा मतिर्** अनुग्रह-निग्रह-रूपा भवति ॥२९॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-न वेदेति ॥ हे भगवन् ! यस्य तव कर्हिचित् कदाचिदपि कश्चिदपि दयितः प्रियो नास्ति द्वेष्यः शत्रुश्च नास्ति । यस्मिंस्त्वयि नृणां विषमा अयं पाण्डवमित्रं धार्तराष्ट्रशत्रुरित्याद्याकारा निग्रहानुग्रहरूपा मतिः भ्रान्तिर्भवति तस्य नृणां विडम्बन्नमनुकरणमीहमानस्य कुर्वतस्तव चिकीर्षितं कर्तुमिष्टं कश्चिदपि न वेद ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2703,6 +3125,19 @@ Nobody knows what Thou purposest to do,—Thou who actest like men; for Thee the
 
 [^v41]: A,B तो
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ननु निग्रहानुग्रह-रूपं मयि प्रसिद्धं वैषम्यम् अत आह—न वेदेति । **नृणां विडम्बनम्** अनुकरणम् **ईहमानस्य** कुर्वतः । **यस्मिंस्** त्वयि **विषमा मतिर्** अनुग्रह-निग्रह-रूपा भवति ॥२९॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+न वेदेति ॥ हे भगवन् ! यस्य तव कर्हिचित् कदाचिदपि कश्चिदपि दयितः प्रियो नास्ति द्वेष्यः शत्रुश्च नास्ति । यस्मिंस्त्वयि नृणां विषमा अयं पाण्डवमित्रं धार्तराष्ट्रशत्रुरित्याद्याकारा निग्रहानुग्रहरूपा मतिः भ्रान्तिर्भवति तस्य नृणां विडम्बन्नमनुकरणमीहमानस्य कुर्वतस्तव चिकीर्षितं कर्तुमिष्टं कश्चिदपि न वेद ।
 </details>
 </details>
 
@@ -2735,9 +3170,33 @@ The Lord’s mercy upon the fallen souls is equally distributed. He has no one a
 When the Lord descends to this material world by His all-merciful energy, He plays like a human being, and therefore it appears that the Lord is partial to His devotees only, but that is not a fact. Despite such apparent manifestation of partiality, His mercy is equally distributed. In the Battlefield of Kurukṣetra all persons who died in the fight before the presence of the Lord got salvation without the necessary qualifications because death before the presence of the Lord purifies the passing soul from the effects of all sins, and therefore the dying man gets a place somewhere in the transcendental abode. Somehow or other if someone puts himself open in the sun rays, he is sure to get the requisite benefit both by heat and by ultraviolet rays. Therefore, the conclusion is that the Lord is never partial. It is wrong for the people in general to think of Him as partial.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+समं चरन्तमित्येतद्विवेचयति- ने वेदेति ॥ यस्य तव योग्यतातिरेकेण कर्हिचित् कश्चिद् दयितः नास्ति । कश्चिद् द्वेष्योऽपि, नास्तीति शेषः । एवमपि यस्मिन् त्वयि नृणाम् आसुर-प्रकृतीनां मतिर् विषमा अर्जुनमनुगृह्यायं दुर्योधनं द्वेष्टीति । ताभ्याम् उभाभ्यां बहूपचितपुण्यद्वेष-निचयावगणय्य, हे भगवन्, नृणां विडम्बनम् अनुकरणम् ईहमानस्य चेष्टमानस्य ‘द्विषदन्नं न भोक्तव्यं द्विषन्तं नैव भोजयेदि’त्यादिवचनात् । तस्य तव कश्चित् पुरुषश् चिकीर्षितं कर्तुमिष्टं न वेद न जानातीत्येकान्वयः । अथवा लोके यस्मिन् पुंसि, योग्यतातिरेकेण स्नेहद्वेषकारिणि नृणां मतिर् विषमा, अस्य दयितोऽयम् अस्य द्वेषीति न भवांस्तादृश इत्यतः समचारीति वैदिका इति ॥ ३२ ॥
 </details>
 
-#### श्लोक-३०
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+नन्वेवं योग्यतानुसारेण मम सर्वत्र समत्वे लोकाः किमिति पाण्डवेष्वेव स्निग्धो न दुर्योधनादिष्वतो विषम इति मयि विषमां मतिं कुर्वन्तीत्यपेक्षायां त्वच्चिकीर्षिताज्ञानादेव तथा तेषां मतिरित्याह- न वेदेति ॥ चिकीर्षितं कर्तुमिष्टम् । योग्यतानुसारेण समत्वं कुतो न वेदेत्यत उक्तं नृणां विण्डबनमनुकरणम् ईहमानस्य कुर्वति इति मनुष्यवदेवाचरणं कुर्वत इत्यर्थः । कथंभूतस्य तव । यस्य योग्यतातिरेकेण कश्चिद्दयितः प्रियो नास्ति कर्हिचित्कदाऽपि द्वेष्यश्च नास्ति । अत एव यस्मिंश्च विषये नृणां विषमा मतिः । प्रसिद्धा तस्य तवोत्यन्वयः । लोकानुकरणेनास्मास्वयमप्येक इति बुद्ध्वा त्वच्चिकीर्षितमज्ञात्वा त्वयि वैषम्यबुद्धिं कुर्वन्तीति भावः ॥ ३२ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+भगवन्! आप जब मनुष्योंकी-सी लीला करते हैं, तब आप क्या करना चाहते हैं—यह कोई नहीं जानता। आपका कभी कोई न प्रिय है और न अप्रिय। आपके सम्बन्धमें लोगोंकी बुद्धि ही विषम हुआ करती है॥ २९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+भगवन्तने! नीनु मनुष्यरन्तॆ लीलॆगळन्नु माडिदाग नीनु एनु माडलु बयसुवॆ ऎम्बुदु यारू तिळियलाररु. निनगॆ ऎन्दिगू यारू प्रियरु इल्ल, अप्रियरू इल्ल. निन्न सम्बन्धदल्लि जनर बुद्धियु विषमवागिरुत्तदॆ.॥29॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2752,7 +3211,7 @@ When the Lord descends to this material world by His all-merciful energy, He pla
 That thou, O Lord of all, (Antaryamin of all), that hast no birth and no action, hast births and hast deeds to do, among beasts (as Varaha,) among men (as Rama,) among Rishis (as Vamana,) and among aquatic beings (as Matsya), is wholly a matter of Thy will to behave like the creatures of the world.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 जन्म कर्म च विश्वात्मन्नजस्याकर्तुरात्मनः।  
 ति[^m29]र्यङ्नृषिषु यादस्सु तदत्यन्तविडम्बनम्॥ ३० ॥
@@ -2763,15 +3222,20 @@ _________________
 तिर्यङ्ग्नृषिषु यादःसु तदत्यन्तविडम्बनम् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-आप विश्वके आत्मा हैं, विश्वरूप हैं। न आप जन्म लेते हैं और न कर्म ही करते हैं। फिर भी पशु-पक्षी, मनुष्य, ऋषि, जलचर आदिमें आप जन्म लेते हैं और उन योनियोंके अनुरूप दिव्य कर्म भी करते हैं। यह आपकी लीला ही तो है॥ ३०॥
+<details><summary>वीरराघवः</summary>
+
+बिडम्बनत्वमेव अन्यथानुपफ्त्या द्रढयति - **जन्मेति** । अजस्य जन्मरहितस्य कर्मायत्तोत्पत्तिरहितस्य अकर्तुः प्राचीनकर्मानुरूपप्रवृत्तबुद्ध्यधीनकर्मरहितस्य आत्मनः सर्वान्तरात्मनः तव तिर्यगादिषु जन्म तत्सजातीयं कर्म च इति यत् तदत्यन्तविडम्बनमेव । अन्यथा अजस्य अकर्तुः आत्मनश्च तन्न घटत इति भावः । तत्र तिर्यक्षु वराहादिषु ऋषिषु भा[^v42]र्गवदत्तात्रेयकार्दमादिषु नृषु राघवयादवादिषु यादस्सु मत्स्यकूर्मादिषु जलौकस्सु वि[^v43]डम्बनमात्रम् ॥ ३० ॥
+
+[^v42]: W भार्गवात्रेय
+
+[^v43]: W omits विडम्बनमात्रं
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-विश्वद आत्मरूपनागिरुववने! नीनु जन्म-कर्मरहितनाद शुद्धात्म स्वरूपने आगिद्दरू लोकद विडम्बनॆगागि पशु-पक्षि मुन्ताद तिर्यक् जन्तुगळल्लियू, मनुष्यरल्लियू, मुनिगळल्लियू, जलचरादि प्राणिगळल्लियू जन्मतळॆदु आ योनिगळिगॆ अनुरूपवाद दिव्य कर्मगळन्नु माडुत्तिरुवॆ. इदॆन्तह निन्न लीलॆयु? ॥30॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2785,18 +3249,6 @@ _________________
 रामादिरूपेण ऋषिषु वामनादिरूपेण यादःसु मत्स्यादिरूपेण यत् आत्मनः परमात्मनः तंव अजस्य जन्म अकर्त्तुः कर्म च तदत्यन्तं विडम्बनमनुकरणमात्रम् । भक्तास्तु अजत्वाकर्त्तृत्वयोरेव सत्यत्वे "जन्म कर्म च मे दिव्यम्" इति दिव्यत्वेनोक्तजन्मकर्मलीलाया मिथ्यात्वापत्तिं पश्यन्तः अजस्य जन्म अकर्त्तुः कर्म तत्रापि तिर्यगादिषु तच्च सर्वोत्कृष्टस्य तवात्यन्तविडम्बनं तत्तज्जात्यनुकरणत्वेनात्यन्तन्यूनत्वमतस्तव तत्त्वं कोपि न वेद । एवं पूर्वश्लोके नृणां विडम्बनं स्वषाड्गुण्यादिभिर्न्यूनीभावमीहमानस्येति व्याचक्षते ।  
 ३१ ॥ केचिदिति ॥ मलयाचलस्य कीर्त्तये चन्दनमिव जातं तथा प्रियस्य पुण्यश्लोकस्य युधिष्ठिरस्य कीर्त्तये यदारेव कीर्त्तये इति वा यदोरन्ववाये वंशे अजं जन्मशून्यमेव त्वां जातं प्रादुर्भूतं केचिदाहुः ।  
 ३२ ॥ अपरे इति ॥ अपरे तु वसुदेवस्य भार्यायां देवक्यां ताभ्यामेव पूर्वं सुतपःपृश्निरूपाभ्यां याचितः सन् अस्य विश्वस्य क्षेमाय स्वस्त्यर्थं सुरद्विषां दैत्यानां वधाय
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-बिडम्बनत्वमेव अन्यथानुपफ्त्या द्रढयति - **जन्मेति** । अजस्य जन्मरहितस्य कर्मायत्तोत्पत्तिरहितस्य अकर्तुः प्राचीनकर्मानुरूपप्रवृत्तबुद्ध्यधीनकर्मरहितस्य आत्मनः सर्वान्तरात्मनः तव तिर्यगादिषु जन्म तत्सजातीयं कर्म च इति यत् तदत्यन्तविडम्बनमेव । अन्यथा अजस्य अकर्तुः आत्मनश्च तन्न घटत इति भावः । तत्र तिर्यक्षु वराहादिषु ऋषिषु भा[^v42]र्गवदत्तात्रेयकार्दमादिषु नृषु राघवयादवादिषु यादस्सु मत्स्यकूर्मादिषु जलौकस्सु वि[^v43]डम्बनमात्रम् ॥ ३० ॥
-
-[^v42]: W भार्गवात्रेय
-
-[^v43]: W omits विडम्बनमात्रं
-
 </details>
 </details>
 
@@ -2827,9 +3279,33 @@ _________________
 The transcendental pastimes of the Lord are not only bewildering but also apparently contradictory. In other words, they are all inconceivable to the limited thinking power of the human being. The Lord is the all-prevailing Supersoul of all existence, and yet He appears in the form of a boar amongst the animals, in the form of a human being as Rāma, Kṛṣṇa, etc., in the form of a *ṛṣi* like Nārāyaṇa, and in the form of an aquatic like a fish. Yet it is said that He is unborn, and He has nothing to do. In the *śruti mantra* it is said that the Supreme Brahman has nothing to do. No one is equal to or greater than Him. He has manifold energies, and everything is performed by Him perfectly by automatic knowledge, strength and activity. All these statements prove without any question that the Lord’s activities, forms and deeds are all inconceivable to our limited thinking power, and because He is inconceivably powerful, everything is possible in Him. Therefore no one can calculate Him exactly; every action of the Lord is bewildering to the common man. He cannot be understood by the Vedic knowledge, but He can be easily understood by the pure devotees because they are intimately related with Him. The devotees therefore know that although He appears amongst the animals, He is not an animal, nor a man, nor a *ṛṣi,* nor a fish. He is eternally the Supreme Lord, in all circumstances.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अधुना अनादिनिधनत्वं समर्थयते- जन्मेति ॥ हे विश्वात्मन् सर्वान्तर्यामिन् अजस्य अजातस्य अनायासेन, फलानपेक्षया वा अकर्तुर् आत्मनः स्वामिनस् तव तिर्यक्षु नृषु पशुषु यादस्सु जलजन्तुषु यज्जन्म तत्तज्जात्यनुकारिकर्म च । तद् अतिशयेन विडम्बनम् । अतोऽनादि-निधनोऽसीति भावः । अजस्य आत्मनस् तिर्यगादिषु यज्जन्म अकर्तुरात्मनस् तज्जात्यनुसारि यत्कर्म तदुभयमत्यन्तविडम्बनमिति वा योजना ॥ ३३ ॥
 </details>
 
-#### श्लोक-३१
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+नृणां विडम्बनमीहमानस्येत्युक्तमेव विशदयति- जन्मेति ॥ हे विश्वात्मन्पूर्ण-स्वरूप । अजस्योत्पत्तिशून्यस्यात्मनः स्वामिनः प्रयोजनोद्देशेनाकर्तुस्तव तिर्यङ्नृपशुयादःसु यज्जन्म यच्च तज्जात्यनुसारेण कर्म तदत्यन्तविडम्बनमित्यन्वयः । तिर्यक्षु वराहादिरूपेण । नृषु रामादिरूपेण । ऋषिषु महिदासादिरूपेण । यादःसु जलचरेषु मत्स्यादिरूपेणेति द्रष्टव्यम् ॥ ३३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+आप विश्वके आत्मा हैं, विश्वरूप हैं। न आप जन्म लेते हैं और न कर्म ही करते हैं। फिर भी पशु-पक्षी, मनुष्य, ऋषि, जलचर आदिमें आप जन्म लेते हैं और उन योनियोंके अनुरूप दिव्य कर्म भी करते हैं। यह आपकी लीला ही तो है॥ ३०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+विश्वद आत्मरूपनागिरुववने! नीनु जन्म-कर्मरहितनाद शुद्धात्म स्वरूपने आगिद्दरू लोकद विडम्बनॆगागि पशु-पक्षि मुन्ताद तिर्यक् जन्तुगळल्लियू, मनुष्यरल्लियू, मुनिगळल्लियू, जलचरादि प्राणिगळल्लियू जन्मतळॆदु आ योनिगळिगॆ अनुरूपवाद दिव्य कर्मगळन्नु माडुत्तिरुवॆ. इदॆन्तह निन्न लीलॆयु? ॥30॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2846,7 +3322,7 @@ The transcendental pastimes of the Lord are not only bewildering but also appare
 When Yasoda took a rope to bind Thee who hadst done mischief, the spectacle thou presentedst as if in fear with Thy face cast down, eyes rolling in confusion, collyrium dissolved in tears—that spectacle of Thee of whom even Fear is afraid, causes great perplexity in me.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 गोप्याददे त्वयि कृतागसि दाम तावत् या ते द[^m30]शाऽश्रुकलिलाञ्जनसम्भ्रमाक्षम्।  
 वक्त्रं निनीय भयभावनया स्थितस्य सा मां विमोहयति भीरपि य[^m31]द‍्बिभेति॥ ३१ ॥
@@ -2859,31 +3335,6 @@ _________________
 या ते दशाश्रुकलिलाञ्जनसम्भ्रमाक्षम् ।  
 वकं निनीय भयभावनया स्थितस्य  
 सा मां विमोहयति भीरपि यद्बिभेति ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-जब बचपनमें आपने दूधकी मटकी फोड़कर यशोदा मैयाको खिझा दिया था और उन्होंने आपको बाँधनेके लिये हाथमें रस्सी ली थी, तब आपकी आँखोंमें आँसू छलक आये थे, काजल कपोलोंपर बह चला था, नेत्र चंचल हो रहे थे और भयकी भावनासे आपने अपने मुखको नीचेकी ओर झुका लिया था! आपकी उस दशाका—लीला-छबिका ध्यान करके मैं मोहित हो जाती हूँ। भला, जिससे भय भी भय मानता है, उसकी यह दशा!॥ ३१॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-नीनु बाल्यदल्लि तुण्टतनदल्लि गडिगॆयन्नु ऒडॆदाग यशोदॆयु निन्नन्नु कट्टि हाकलु कैयल्लि हग्गवन्नॆत्तिकॊण्डु बन्दाग, नीनु हॆदरिदवनन्तॆ नटिसुत्तिरुवाग कण्णीरु सुरियुत्तित्तु. कण्णिगॆ हच्चिद काडिगॆयॆल्ल गल्लक्कॆ मॆत्तिकॊण्डित्तु. कण्णुगळु चञ्चलवागिद्दवु, मुखवन्नु तग्गिसिकॊण्डिद्दॆ. निन्न ई स्थितिय-लीलॆय ध्यान माडुत्ता नानु परवशळागि होगुत्तेनॆ. यार कुरितु भयवू भय पडुत्तिदॆयो अन्तहवन इदु स्थिति! ऎन्तह सोजिगविदु? ॥31॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-नर-विडम्बनम् अत्याश्चर्यम् इत्य् आह—गोपीति । **गोपी** यशोदा **त्वयि कृतागसि** दधि-भाण्ड-स्फोटनं कृतवति यावद् **दाम** रज्जुम् **आददे** जग्राह, **तावत्** तत्-क्षणम् एव **या ते दशा**वस्था, **सा मां विमोहयति** । किं-भूतस्य । **अश्रुभिः कलिलं** व्यामिश्रम् **अञ्जनं **ययोस् ते च ते **संभ्रमेण** व्याकुले **अक्षिणी** यस्मिंस् तद् **वक्त्रंनिनीय** अधः कृत्वा ताडयिष्यतीति **भयस्य भावनया स्थितस्य** । **यद्** यतस् त्वत्तो **भीर् अपि** स्वयं **बिभेति,** तस्य ते दशा ॥३१॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-गोपीति ॥ यद्यस्माच्चत्तो भीरपि बिभेति तस्मिंस्त्वयि कृतागसि दधिभाण्डस्फोटनरूपापराधं कृतवति सति गोपी यशोदा त्वद्बन्धनार्थं दाम रज्जुमाददे जग्राह । तावत्तदा अश्रुभिः कलिलं व्यामिश्रमञ्जनं ययोस्ते च ते संभ्रमेण व्याकुले च अक्षिणी यस्मिंस्तद्वक्त्रं निनीय अधः कृत्वा मां ताडयिष्यतीति भयस्य भावनया स्थितस्य ते तव या दशा अवस्था सा मां विमोहयति ।
-</details>
-
-<details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
-
-श्रीवंशीधरकृतो भावार्थदीपिकाप्रकाशः यतस्तव कर्मातर्क्यमत एवेत्यर्थः । एवं त्वं च न चेन्नटवद्प्रादुरभविष्यस्तदा जगन्मोहनीयं लीला केन वास्वादयिष्यतेति प्रादुर्भावकारणमेव मतभेदेन बहुधाह-केचिदिति । पुण्यश्लोकस्य युधिष्ठिरस्य "पुण्यश्लोको नलो राजा पुण्यश्लोको युधिष्ठिरः" इति पुण्यश्लोकत्वेन तदानीं तस्यैव प्रसिद्धेः । ३२ ॥ ॐ ॐ अर्भत्वं बालत्वम् । श्रीमद्वीरराघवव्याख्या यतो विडंबनमात्रं न तु तात्त्विकमत एव त्वदवतारप्रयोजननिमित्तं चेदमेवेति निश्चेतुमशक्तस्तत्र नाना तर्कयंतीत्याह केचिदिति पंचभिः । केचित्तदवतारप्रयोजननिर्णयप्रवृत्तानां मध्ये अजमपि त्वां प्रियस्य भक्तस्य पुण्यश्लोकस्य यदोः कीर्त्तये तद्वंशे जातमाहुः । यदुवंशकीर्त्तिजननाय तत्र त्वां जातमाहुरित्यर्थः । यथा मलयस्य पर्वतस्य कीर्त्तये चंदनं जातं वदंति तद्वत् । ३२ ॥ ॐ ॐ अपरे त्वत्र साधुलोकस्य क्षेमाय सुरद्विषां वधाय च जातस्त्वं वसुदेवस्य देवक्यां ताभ्यां पूर्वजन्मनि याचितः अभ्यगात् पुत्रत्वं प्राप्त इत्याहुः । वसुदेवस्येत्यपादानस्यैव शेषत्वविवक्षया षष्ठी । ३३ ॥ श्रीमद्विजयध्वजतीर्थकृता पदरत्नावली इदानीमेवंविधस्य तव देवक्यां जन्मानुकरणे निमित्तं विद्वांसोऽनेकधा वदन्तीति विज्ञापयति केचिदित्यादिना । केचिद्विद्वांसः पुण्यकीर्तेर्भगवद्भक्तस्य यदोः राज्ञोऽन्ववाये तस्य कीर्त्त्ये जातं त्वामाहुरित्यन्वयः । नाम्ना मलयस्य पर्वतस्य कीर्त्त्ये चन्दनमिव । ३२ ॥ ॐ ॐ अपरे बुधाः देवैर्याचितोऽजस्त्वमस्य सज्जनस्य क्षेमाय सुरद्विषां वधाय च वसुदेवस्य सकाशाद्देवक्यामभ्यगादाविर्भूत इति ब्रुवते ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2902,6 +3353,24 @@ _________________
 
 [^v48]: A,B स्वाभयस्य
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+नर-विडम्बनम् अत्याश्चर्यम् इत्य् आह—गोपीति । **गोपी** यशोदा **त्वयि कृतागसि** दधि-भाण्ड-स्फोटनं कृतवति यावद् **दाम** रज्जुम् **आददे** जग्राह, **तावत्** तत्-क्षणम् एव **या ते दशा**वस्था, **सा मां विमोहयति** । किं-भूतस्य । **अश्रुभिः कलिलं** व्यामिश्रम् **अञ्जनं **ययोस् ते च ते **संभ्रमेण** व्याकुले **अक्षिणी** यस्मिंस् तद् **वक्त्रंनिनीय** अधः कृत्वा ताडयिष्यतीति **भयस्य भावनया स्थितस्य** । **यद्** यतस् त्वत्तो **भीर् अपि** स्वयं **बिभेति,** तस्य ते दशा ॥३१॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+गोपीति ॥ यद्यस्माच्चत्तो भीरपि बिभेति तस्मिंस्त्वयि कृतागसि दधिभाण्डस्फोटनरूपापराधं कृतवति सति गोपी यशोदा त्वद्बन्धनार्थं दाम रज्जुमाददे जग्राह । तावत्तदा अश्रुभिः कलिलं व्यामिश्रमञ्जनं ययोस्ते च ते संभ्रमेण व्याकुले च अक्षिणी यस्मिंस्तद्वक्त्रं निनीय अधः कृत्वा मां ताडयिष्यतीति भयस्य भावनया स्थितस्य ते तव या दशा अवस्था सा मां विमोहयति ।
+</details>
+
+<details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
+
+श्रीवंशीधरकृतो भावार्थदीपिकाप्रकाशः यतस्तव कर्मातर्क्यमत एवेत्यर्थः । एवं त्वं च न चेन्नटवद्प्रादुरभविष्यस्तदा जगन्मोहनीयं लीला केन वास्वादयिष्यतेति प्रादुर्भावकारणमेव मतभेदेन बहुधाह-केचिदिति । पुण्यश्लोकस्य युधिष्ठिरस्य "पुण्यश्लोको नलो राजा पुण्यश्लोको युधिष्ठिरः" इति पुण्यश्लोकत्वेन तदानीं तस्यैव प्रसिद्धेः । ३२ ॥ ॐ ॐ अर्भत्वं बालत्वम् । श्रीमद्वीरराघवव्याख्या यतो विडंबनमात्रं न तु तात्त्विकमत एव त्वदवतारप्रयोजननिमित्तं चेदमेवेति निश्चेतुमशक्तस्तत्र नाना तर्कयंतीत्याह केचिदिति पंचभिः । केचित्तदवतारप्रयोजननिर्णयप्रवृत्तानां मध्ये अजमपि त्वां प्रियस्य भक्तस्य पुण्यश्लोकस्य यदोः कीर्त्तये तद्वंशे जातमाहुः । यदुवंशकीर्त्तिजननाय तत्र त्वां जातमाहुरित्यर्थः । यथा मलयस्य पर्वतस्य कीर्त्तये चंदनं जातं वदंति तद्वत् । ३२ ॥ ॐ ॐ अपरे त्वत्र साधुलोकस्य क्षेमाय सुरद्विषां वधाय च जातस्त्वं वसुदेवस्य देवक्यां ताभ्यां पूर्वजन्मनि याचितः अभ्यगात् पुत्रत्वं प्राप्त इत्याहुः । वसुदेवस्येत्यपादानस्यैव शेषत्वविवक्षया षष्ठी । ३३ ॥ श्रीमद्विजयध्वजतीर्थकृता पदरत्नावली इदानीमेवंविधस्य तव देवक्यां जन्मानुकरणे निमित्तं विद्वांसोऽनेकधा वदन्तीति विज्ञापयति केचिदित्यादिना । केचिद्विद्वांसः पुण्यकीर्तेर्भगवद्भक्तस्य यदोः राज्ञोऽन्ववाये तस्य कीर्त्त्ये जातं त्वामाहुरित्यन्वयः । नाम्ना मलयस्य पर्वतस्य कीर्त्त्ये चन्दनमिव । ३२ ॥ ॐ ॐ अपरे बुधाः देवैर्याचितोऽजस्त्वमस्य सज्जनस्य क्षेमाय सुरद्विषां वधाय च वसुदेवस्य सकाशाद्देवक्यामभ्यगादाविर्भूत इति ब्रुवते ।
 </details>
 </details>
 
@@ -2943,9 +3412,33 @@ _________________
 Here is another explanation of the bewilderment created by the pastimes of the Supreme Lord. The Supreme Lord is the Supreme in all circumstances, as already explained. Here is a specific example of the Lord’s being the Supreme and at the same time a plaything in the presence of His pure devotee. The Lord’s pure devotee renders service unto the Lord out of unalloyed love only, and while discharging such devotional service the pure devotee forgets the position of the Supreme Lord. The Supreme Lord also accepts the loving service of His devotees more relishably when the service is rendered spontaneously out of pure affection, without anything of reverential admiration. Generally the Lord is worshiped by the devotees in a reverential attitude, but the Lord is meticulously pleased when the devotee, out of pure affection and love, considers the Lord to be less important than himself. The Lord’s pastimes in the original abode of Goloka Vṛndāvana are exchanged in that spirit. The friends of Kṛṣṇa consider Him one of them. They do not consider Him to be of reverential importance. The parents of the Lord (who are all pure devotees) consider Him a child only. The Lord accepts the chastisements of the parents more cheerfully than the prayers of the Vedic hymns. Similarly, He accepts the reproaches of His fiancees more palatably than the Vedic hymns. When Lord Kṛṣṇa was present in this material world to manifest His eternal pastimes of the transcendental realm of Goloka Vṛndāvana as an attraction for the people in general, He displayed a unique picture of subordination before His foster mother, Yaśodā. The Lord, in His naturally childish playful activities, used to spoil the stocked butter of mother Yaśodā by breaking the pots and distributing the contents to His friends and playmates, including the celebrated monkeys of Vṛndāvana, who took advantage of the Lord’s munificence. Mother Yaśodā saw this, and out of her pure love she wanted to make a show of punishment for her transcendental child. She took a rope and threatened the Lord that she would tie Him up, as is generally done in the ordinary household. Seeing the rope in the hands of mother Yaśodā, the Lord bowed down His head and began to weep just like a child, and tears rolled down His cheeks, washing off the black ointment smeared about His beautiful eyes. This picture of the Lord is adored by Kuntīdevī because she is conscious of the Lord’s supreme position. He is feared often by fear personified, yet He is afraid of His mother, who wanted to punish Him just in an ordinary manner. Kuntī was conscious of the exalted position of Kṛṣṇa, whereas Yaśodā was not. Therefore Yaśodā’s position was more exalted than Kuntī’s. Mother Yaśodā got the Lord as her child, and the Lord made her forget altogether that her child was the Lord Himself. If mother Yaśodā had been conscious of the exalted position of the Lord, she would certainly have hesitated to punish the Lord. But she was made to forget this situation because the Lord wanted to make a complete gesture of childishness before the affectionate Yaśodā. This exchange of love between the mother and the son was performed in a natural way, and Kuntī, remembering the scene, was bewildered, and she could do nothing but praise the transcendental maternal love. Indirectly mother Yaśodā is praised for her unique position of love, for she could control even the all-powerful Lord as her beloved child.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+इदञ्चातिविडम्बनं विदुषामपि मोहकमित्यभिप्रेत्याह- गोपीति ॥ त्वयि कृतागसि दधिभाण्डं भित्वा नवनीतापहारिणि सति, यदा गोपी नाम्ना यशोदा नित्यमुक्तं त्वां बद्धुं दाम आददे तावत् तदा यं त्वां प्रति भीः सर्वजनस्य भयकारिणी दुर्गाऽपि बिभेति तस्य भयभावनया अश्रुभिः कलिलं कलुषम् अञ्जनं यस्य तत् तथोक्तम् । अश्रुकलिलाञ्जनञ्च तत् संभ्रमयुक्तञ्च अक्षि यस्य तत्तथोक्तम् । वक्त्रं विनम्य अवाचीनतया कृत्वा स्थितस्य ते तव यादृशावस्था सा मां विमोहय-तीत्येकान्वयः । तस्मात् तदनुकरणं विदुषामपि मोहकमिति भावः ॥ ३४ ॥
 </details>
 
-#### श्लोक-३२
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+इदं चातिविडम्बनं मम मोहकमित्याशयेनाह- गोपीति ॥ गोपी यशोदा त्वयि कृतागसि दधिभाण्डस्फोटनं कृतवति सतीति यावत् । यदा त्वां बद्धुं दाम पशुबन्धकरज्जुमाददे तावत्तदा या ते दशाऽवस्था सा मां विमोहयति । कथंभूतस्य । अश्रुभिः कलिलं व्यामिश्रमञ्जनं ययोस्ते च ते सम्भ्रमे व्याकुलेऽक्षिणी यस्मिंस्तद्वक्त्रं विनम्याधःकृत्वा ताडयिष्यतीति भयस्य भावनया ध्यानेनास्थि-तस्य । पुनः कथंभूतस्य । यं त्वां प्रति भीरपि भयाभिमानिदेवता स्वयं बिभेति ॥ ३४ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जब बचपनमें आपने दूधकी मटकी फोड़कर यशोदा मैयाको खिझा दिया था और उन्होंने आपको बाँधनेके लिये हाथमें रस्सी ली थी, तब आपकी आँखोंमें आँसू छलक आये थे, काजल कपोलोंपर बह चला था, नेत्र चंचल हो रहे थे और भयकी भावनासे आपने अपने मुखको नीचेकी ओर झुका लिया था! आपकी उस दशाका—लीला-छबिका ध्यान करके मैं मोहित हो जाती हूँ। भला, जिससे भय भी भय मानता है, उसकी यह दशा!॥ ३१॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नीनु बाल्यदल्लि तुण्टतनदल्लि गडिगॆयन्नु ऒडॆदाग यशोदॆयु निन्नन्नु कट्टि हाकलु कैयल्लि हग्गवन्नॆत्तिकॊण्डु बन्दाग, नीनु हॆदरिदवनन्तॆ नटिसुत्तिरुवाग कण्णीरु सुरियुत्तित्तु. कण्णिगॆ हच्चिद काडिगॆयॆल्ल गल्लक्कॆ मॆत्तिकॊण्डित्तु. कण्णुगळु चञ्चलवागिद्दवु, मुखवन्नु तग्गिसिकॊण्डिद्दॆ. निन्न ई स्थितिय-लीलॆय ध्यान माडुत्ता नानु परवशळागि होगुत्तेनॆ. यार कुरितु भयवू भय पडुत्तिदॆयो अन्तहवन इदु स्थिति! ऎन्तह सोजिगविदु? ॥31॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2960,36 +3453,10 @@ Here is another explanation of the bewilderment created by the pastimes of the S
 Some say that Thou the unborn hast appeared in the race beloved of Yadu, to enhance the glory of the blessed Yudhishtira (or Yadu) renowned for merit, just as the sandal tree grows on the Malaya (mountain) to make it reputed.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 केचिदाहुरजं जातं पुण्यश्लोकस्य कीर्तये।  
 यदोः प्रियस्यान्ववाये मलयस्येव चन्दनम्॥ ३२ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-आपने अजन्मा होकर भी जन्म क्यों लिया है, इसका कारण बतलाते हुए कोई-कोई महापुरुष यों कहते हैं कि जैसे मलयाचलकी कीर्तिका विस्तार करनेके लिये उसमें चन्दन प्रकट होता है, वैसे ही अपने प्रिय भक्त पुण्यश्लोक राजा यदुकी कीर्तिका विस्तार करनेके लिये ही आपने उनके वंशमें अवतार ग्रहण किया है॥ ३२॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-नीनु जन्म रहितनागिद्दरू एकॆ जन्म ताळिदॆ? ऎम्बुदक्कॆ कॆलवु महापुरुषरु हीगॆ हेळुत्तारॆ- ‘‘मलय पर्वतद कीर्तियन्नु हरडुवुदक्कागि अल्लि गन्धद मरगळु हुट्टुवन्तॆये पुण्यश्लोकनू, प्रियभक्तोत्तमनू आद यदुमहाराजन कीर्तियन्नु विस्तारपडिसलिक्कागि नीनु अवन वंशदल्लि अवतरिसिरुवॆ.’’ ॥32॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-अत एव जगन्-मोहनतया दुर्ज्ञेयत्वात् तव जन्मादि बहुधा वर्णयन्तीत्य् आह—केचिद् इत् चतुर्भिः । पुण्य-श्लोकस्य युधिष्ठिरस्य कीर्तये । यदोर् एव कीर्तय इति वा । मलयस्य कीर्तये वंशे चन्दनं यथा ॥३२॥
-</details>
-
-<details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
-
-श्रीमज्जीवगोस्वामिकृतः क्रमसन्दर्भः केचिदिति चतुष्कम् ॥ ३२-३५ ॥ श्रीमद्विश्वनाथचक्रवर्तिकृता सारार्थदर्शिनी एवं च त्वं न चेत् प्रादुरभविष्यस्तदा जगन्मोहिनी इयं लीला केन वास्स्वादयिष्यतेति प्रादुर्भावकारणमेव मतभेदेन बहुप्रकारमाह केचिदिति । पुण्यश्लोकस्य युधिष्ठिरस्य "पुण्यश्लोको नलो राजा पुण्यश्लोको युधिष्ठिरः" इति पुण्यश्लोकत्वेन तदानीं तस्यैव प्रसिद्धेः, यदोरन्ववाये वंशे यदोरेव कीर्त्त्ये वंशे वा चन्दनं यथा । ३२ ॥ ॐ ॐ अज एव त्वमभ्यगात् पुत्रत्वमिति शेषः । प्रथमपुरुषस्त्वार्षः । अर्भत्वमिति पाठः सुगमः, ताभ्यामेव पूर्वं सुतपःपृश्निरूपाभ्यां याचितः सन् । अस्य जगतः क्षेमाय । श्रीमच्छुकदेवकृतः सिद्धान्तप्रदीपः भगवतः स्वरूपगुणादेर्दुर्ज्ञेयत्वमुक्तं तत्प्रादुर्भावप्रयोजनमपि दुर्ज्ञेयमित्याह केचिदिति चतुर्भिः । अन्ववाये वंशे । ३२ ॥ वसुदेवस्य पत्न्यां देवक्या गर्भं त्वमभ्यगात्प्राप्नः याचितः ताभ्यां प्रार्थितः ।
-
-श्रीमद्वल्लभाचार्यविरचिता सुबोधिनी व्याख्या एवं भगवति विरुद्धधर्मत्वं तत्संबंधादन्यत्रापि विरुद्धधर्मत्वमिति लक्षणमुक्तं जन्मकारणनिर्देशमाह केचिदाहुरिति चतुर्भिः । नमनार्थं जन्मनिर्देशः कर्तव्यः देहांतःकरणात्मनामुत्तरमुत्तरं श्रेयः । ततो देहत्वेनानमनीयत्वेऽपि भगवदवतारत्वे ज्ञाते नमनीयत्वं सिद्ध्यति । तत्र ताद्दशस्य कथमनमनीयदेह इति शंका । तत्र ऋषिभेदेन स्वयोगजधर्मभेदात् परमार्थतो भगवदिच्छाज्ञानाच्च । चतुर्विधा ऋषयः स्वस्वबुद्ध्यनुसारेण देहसंबंधप्रयोजनं कथयंति "वंशकर्त्ता पिता चैव मुख्यौ देहनिरूपकौ । दुःखाभावश्च मोक्षश्च द्वावर्थाविह संमतौ" अर्थद्रव्यविरोधे अर्थो बलीयानिति तदयं मतभेदः । अर्थस्य गुणभावे देहे मुख्यतया द्वयम् । अर्थप्राधान्ये च मतद्वयमस्ति तत्र वंशकर्तुर्मुख्यत्वात् । महत्त्वाच्च दीपत्वख्यापनेन तस्य कीर्त्तिर्भवतीति धर्मप्राधान्येन यदुवंशेऽवतीर्ण इत्याह केचिदाहुरिति अजं जातमिति । पूर्वबद्धिरुद्धधर्माश्रयत्वम् । पुण्यश्लोकस्य यदोः । अत एव तथैव शास्त्रार्थो निर्धारित इति । तत्रांशेनावतीर्णस्येत्युक्तं प्रियस्येति पुष्टिमार्गभक्तत्वात् मलयस्येव चन्दनमिति । यथा वन्दामहे मलयमेवेत्यादिमलयस्य यश्चः एवं यदोरपि तद्वंश्यानां भगवत्संनिधानेन भगवत्सारूप्यात् ।
-
-३२ ॥ ॐ ॐ अपरे पुनर्दूरसम्बन्धमसहमानाः प्रसंगादपि कीर्त्तिसंभवात् कृतप्रयत्नत्वाच्च वसुदेवस्य निर्दुष्टत्वाच्च अर्थपुरःसरं प्रवर्तमाना ऋषयः वसुदेवस्य सम्बन्धिन्यां देवक्यां पुत्रत्वेन याचितः सन्नज एव जात इत्याहुस्तदाह अपर इति । सोऽजस्त्वमेवेति पृथग्योजना । "पित्रोः संप्रश्यतोः सद्य" इति प्राकृतरूपप्रदर्शनाद्विन्नशंका स्यात्, साऽप्यनेन निवारिता तत्र हेतुः अस्य क्षेमायेति । जगतः युधिष्ठिरस्य वा । अत एव "जातः कंसवधार्थाय" इत्यादिवाक्यानि । अनेन द्वयं प्रयोजनं भिन्नमिति ज्ञापितं देवानां भिन्नतया हितकरणात् । चकारात्तेषामपि कृतार्थत्वाय सुरद्विषित्वेन स्वतो मुख्यभावात् । अनेन भगवतो दोषाभावो निरूपितः, अत एवोभयोः कार्यता । अन्यथा वैषम्यं स्यात् । श्रीमद्गोस्वामिश्रीपुरुषोत्तमचरणविरचिता सुबोधिनीप्रकाशः अपर इत्यत्र । देहमुख्यत्वेऽपि तुल्ये कथं द्वितीयमतमित्यपेक्षायां मतान्तरे बीजमाहुः अपर इत्यादि । कृतप्रयत्नत्वादित्यपि वसुदेवविशेषणम् । कृततपस्त्वादित्यर्थः । अनेनेति । अजस्यैव जातत्वकथनाद्विरुद्धधर्माश्रयत्वबोधनेनेत्यर्थः । तत्रेति । अनेनेति । दैत्यमुक्तिदातृत्वसूचनेन । अत एवेत्यादि । दैत्यमुक्तिदातृत्वादेव उभयोः एतत्क्षेमासुरवधयोः भगवत्कार्यत्वमित्यर्थः । अन्यथेति । मुक्तिदानं विना । असुरवधस्य कार्यत्वाङ्गीकारे ।
-
-३२ ॥ ॐ ॐ भारावतारगेत्यत्र । कालान्तरीयत्वादिति । पूर्वजन्मद्वयसम्बन्धेन तथात्वात् तथा च तदर्थमाविर्भावे पूर्वव्दर्शनेन प्रादुर्भवेत्, न तु पूर्णस्तथा भवेत्, अतो नेदं प्रयोजनमिति तेषामाशयः । कामप्रधाना इति । त्रिवर्गप्रधानाः । स्वतन्त्रफलतेति । भारावतरणस्येति शेषः । तथा च सुखसाधनस्य स्वतन्त्रफलतेति विरुद्धमापद्येतेति भावः । दैहिक इव भवतीति । दैहिक इव भासते । ननु विस्मरणे कथमुत्तारणमिवेत्यत आहुः बुद्ध्या हीत्यादि । तथा चारोपकाभावार्थः पात इत्युत्तारणमित्यर्थः । अनेनेति उद्धिनौदृष्टान्तेन । अत्रभिप्रेतत्वमिति । भारावतारणार्थं स्वावतारस्य तथात्वमित्यर्थः । एवं कृतमिति । अनेन प्रकारेण भारावतरणं कृतम् । ननु देवहितकरणादीनामपि प्रयोजनानां इष्यमाणत्वात् कथमेकमेव प्रयोजनत्वेनोच्यते इत्यत आहुः-एकपक्ष इत्यादि । सर्वेषां मुख्यप्रयोजनत्वाङ्गीकारे को दोष इत्याकाङ्क्षायामाहुः अन्यथेत्यादि । एकस्मिन् देहे प्रयोजनभेदेन नानारूपस्थितेः श्रुतिसिद्धत्वेन निबन्धे दर्शितत्वादत्रापि तद्वदे तथा स्यादित्यर्थः । श्रीगिरिधरकृता बालप्रबोधिनी जन्मप्रयोजनस्यानिश्चयादेव तद्द्विधा वर्णयन्तीत्याशयेनाह-केचिदिति । पुण्यश्लोकस्य ऽपुण्यश्लोको नलो राजा पुण्यश्लोको युधिष्ठिरःऽ इति वाक्येन पुण्यश्लोकत्वेन प्रसिद्धत्वाद्युधिष्ठिरस्य कीर्त्यै यदोरन्ववाये वंशे अजं कर्माधीनजन्मशून्यमेव त्वां जातं प्रादुर्भूतं केचिदाहुरित्यन्वयः । युधिष्ठिरकीर्तिवर्धने को वा हेतुरित्यपेक्षायामाह-प्रियस्येति । तत्र दृष्टान्तमाह-मलयस्येति, यथा मलयाचलस्य कीर्त्यै चन्दनं जातमित्यर्थः ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -3005,6 +3472,25 @@ Some say that Thou the unborn hast appeared in the race beloved of Yadu, to enha
 
 [^v51]: W निर्णयाय
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अत एव जगन्-मोहनतया दुर्ज्ञेयत्वात् तव जन्मादि बहुधा वर्णयन्तीत्य् आह—केचिद् इत् चतुर्भिः । पुण्य-श्लोकस्य युधिष्ठिरस्य कीर्तये । यदोर् एव कीर्तय इति वा । मलयस्य कीर्तये वंशे चन्दनं यथा ॥३२॥
+</details>
+
+<details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
+
+श्रीमज्जीवगोस्वामिकृतः क्रमसन्दर्भः केचिदिति चतुष्कम् ॥ ३२-३५ ॥ श्रीमद्विश्वनाथचक्रवर्तिकृता सारार्थदर्शिनी एवं च त्वं न चेत् प्रादुरभविष्यस्तदा जगन्मोहिनी इयं लीला केन वास्स्वादयिष्यतेति प्रादुर्भावकारणमेव मतभेदेन बहुप्रकारमाह केचिदिति । पुण्यश्लोकस्य युधिष्ठिरस्य "पुण्यश्लोको नलो राजा पुण्यश्लोको युधिष्ठिरः" इति पुण्यश्लोकत्वेन तदानीं तस्यैव प्रसिद्धेः, यदोरन्ववाये वंशे यदोरेव कीर्त्त्ये वंशे वा चन्दनं यथा । ३२ ॥ ॐ ॐ अज एव त्वमभ्यगात् पुत्रत्वमिति शेषः । प्रथमपुरुषस्त्वार्षः । अर्भत्वमिति पाठः सुगमः, ताभ्यामेव पूर्वं सुतपःपृश्निरूपाभ्यां याचितः सन् । अस्य जगतः क्षेमाय । श्रीमच्छुकदेवकृतः सिद्धान्तप्रदीपः भगवतः स्वरूपगुणादेर्दुर्ज्ञेयत्वमुक्तं तत्प्रादुर्भावप्रयोजनमपि दुर्ज्ञेयमित्याह केचिदिति चतुर्भिः । अन्ववाये वंशे । ३२ ॥ वसुदेवस्य पत्न्यां देवक्या गर्भं त्वमभ्यगात्प्राप्नः याचितः ताभ्यां प्रार्थितः ।
+
+श्रीमद्वल्लभाचार्यविरचिता सुबोधिनी व्याख्या एवं भगवति विरुद्धधर्मत्वं तत्संबंधादन्यत्रापि विरुद्धधर्मत्वमिति लक्षणमुक्तं जन्मकारणनिर्देशमाह केचिदाहुरिति चतुर्भिः । नमनार्थं जन्मनिर्देशः कर्तव्यः देहांतःकरणात्मनामुत्तरमुत्तरं श्रेयः । ततो देहत्वेनानमनीयत्वेऽपि भगवदवतारत्वे ज्ञाते नमनीयत्वं सिद्ध्यति । तत्र ताद्दशस्य कथमनमनीयदेह इति शंका । तत्र ऋषिभेदेन स्वयोगजधर्मभेदात् परमार्थतो भगवदिच्छाज्ञानाच्च । चतुर्विधा ऋषयः स्वस्वबुद्ध्यनुसारेण देहसंबंधप्रयोजनं कथयंति "वंशकर्त्ता पिता चैव मुख्यौ देहनिरूपकौ । दुःखाभावश्च मोक्षश्च द्वावर्थाविह संमतौ" अर्थद्रव्यविरोधे अर्थो बलीयानिति तदयं मतभेदः । अर्थस्य गुणभावे देहे मुख्यतया द्वयम् । अर्थप्राधान्ये च मतद्वयमस्ति तत्र वंशकर्तुर्मुख्यत्वात् । महत्त्वाच्च दीपत्वख्यापनेन तस्य कीर्त्तिर्भवतीति धर्मप्राधान्येन यदुवंशेऽवतीर्ण इत्याह केचिदाहुरिति अजं जातमिति । पूर्वबद्धिरुद्धधर्माश्रयत्वम् । पुण्यश्लोकस्य यदोः । अत एव तथैव शास्त्रार्थो निर्धारित इति । तत्रांशेनावतीर्णस्येत्युक्तं प्रियस्येति पुष्टिमार्गभक्तत्वात् मलयस्येव चन्दनमिति । यथा वन्दामहे मलयमेवेत्यादिमलयस्य यश्चः एवं यदोरपि तद्वंश्यानां भगवत्संनिधानेन भगवत्सारूप्यात् ।
+
+३२ ॥ ॐ ॐ अपरे पुनर्दूरसम्बन्धमसहमानाः प्रसंगादपि कीर्त्तिसंभवात् कृतप्रयत्नत्वाच्च वसुदेवस्य निर्दुष्टत्वाच्च अर्थपुरःसरं प्रवर्तमाना ऋषयः वसुदेवस्य सम्बन्धिन्यां देवक्यां पुत्रत्वेन याचितः सन्नज एव जात इत्याहुस्तदाह अपर इति । सोऽजस्त्वमेवेति पृथग्योजना । "पित्रोः संप्रश्यतोः सद्य" इति प्राकृतरूपप्रदर्शनाद्विन्नशंका स्यात्, साऽप्यनेन निवारिता तत्र हेतुः अस्य क्षेमायेति । जगतः युधिष्ठिरस्य वा । अत एव "जातः कंसवधार्थाय" इत्यादिवाक्यानि । अनेन द्वयं प्रयोजनं भिन्नमिति ज्ञापितं देवानां भिन्नतया हितकरणात् । चकारात्तेषामपि कृतार्थत्वाय सुरद्विषित्वेन स्वतो मुख्यभावात् । अनेन भगवतो दोषाभावो निरूपितः, अत एवोभयोः कार्यता । अन्यथा वैषम्यं स्यात् । श्रीमद्गोस्वामिश्रीपुरुषोत्तमचरणविरचिता सुबोधिनीप्रकाशः अपर इत्यत्र । देहमुख्यत्वेऽपि तुल्ये कथं द्वितीयमतमित्यपेक्षायां मतान्तरे बीजमाहुः अपर इत्यादि । कृतप्रयत्नत्वादित्यपि वसुदेवविशेषणम् । कृततपस्त्वादित्यर्थः । अनेनेति । अजस्यैव जातत्वकथनाद्विरुद्धधर्माश्रयत्वबोधनेनेत्यर्थः । तत्रेति । अनेनेति । दैत्यमुक्तिदातृत्वसूचनेन । अत एवेत्यादि । दैत्यमुक्तिदातृत्वादेव उभयोः एतत्क्षेमासुरवधयोः भगवत्कार्यत्वमित्यर्थः । अन्यथेति । मुक्तिदानं विना । असुरवधस्य कार्यत्वाङ्गीकारे ।
+
+३२ ॥ ॐ ॐ भारावतारगेत्यत्र । कालान्तरीयत्वादिति । पूर्वजन्मद्वयसम्बन्धेन तथात्वात् तथा च तदर्थमाविर्भावे पूर्वव्दर्शनेन प्रादुर्भवेत्, न तु पूर्णस्तथा भवेत्, अतो नेदं प्रयोजनमिति तेषामाशयः । कामप्रधाना इति । त्रिवर्गप्रधानाः । स्वतन्त्रफलतेति । भारावतरणस्येति शेषः । तथा च सुखसाधनस्य स्वतन्त्रफलतेति विरुद्धमापद्येतेति भावः । दैहिक इव भवतीति । दैहिक इव भासते । ननु विस्मरणे कथमुत्तारणमिवेत्यत आहुः बुद्ध्या हीत्यादि । तथा चारोपकाभावार्थः पात इत्युत्तारणमित्यर्थः । अनेनेति उद्धिनौदृष्टान्तेन । अत्रभिप्रेतत्वमिति । भारावतारणार्थं स्वावतारस्य तथात्वमित्यर्थः । एवं कृतमिति । अनेन प्रकारेण भारावतरणं कृतम् । ननु देवहितकरणादीनामपि प्रयोजनानां इष्यमाणत्वात् कथमेकमेव प्रयोजनत्वेनोच्यते इत्यत आहुः-एकपक्ष इत्यादि । सर्वेषां मुख्यप्रयोजनत्वाङ्गीकारे को दोष इत्याकाङ्क्षायामाहुः अन्यथेत्यादि । एकस्मिन् देहे प्रयोजनभेदेन नानारूपस्थितेः श्रुतिसिद्धत्वेन निबन्धे दर्शितत्वादत्रापि तद्वदे तथा स्यादित्यर्थः । श्रीगिरिधरकृता बालप्रबोधिनी जन्मप्रयोजनस्यानिश्चयादेव तद्द्विधा वर्णयन्तीत्याशयेनाह-केचिदिति । पुण्यश्लोकस्य ऽपुण्यश्लोको नलो राजा पुण्यश्लोको युधिष्ठिरःऽ इति वाक्येन पुण्यश्लोकत्वेन प्रसिद्धत्वाद्युधिष्ठिरस्य कीर्त्यै यदोरन्ववाये वंशे अजं कर्माधीनजन्मशून्यमेव त्वां जातं प्रादुर्भूतं केचिदाहुरित्यन्वयः । युधिष्ठिरकीर्तिवर्धने को वा हेतुरित्यपेक्षायामाह-प्रियस्येति । तत्र दृष्टान्तमाह-मलयस्येति, यथा मलयाचलस्य कीर्त्यै चन्दनं जातमित्यर्थः ।
 </details>
 </details>
 
@@ -3040,9 +3526,33 @@ Some say that Thou the unborn hast appeared in the race beloved of Yadu, to enha
 Because the Lord’s appearance in this material world is bewildering, there are different opinions about the birth of the Unborn. In the *Bhagavad-gītā* the Lord says that He takes His birth in the material world, although He is the Lord of all creations and He is unborn. So there cannot be any denial of the birth of the Unborn because He Himself establishes the truth. But still there are different opinions as to why He takes His birth. That is also declared in the *Bhagavad-gītā.* He appears by His own internal potency to reestablish the principles of religion and to protect the pious and to annihilate the impious. That is the mission of the appearance of the Unborn. Still, it is said that the Lord is there to glorify the pious King Yudhiṣṭhira. Lord Śrī Kṛṣṇa certainly wanted to establish the kingdom of the Pāṇḍavas for the good of all in the world. When there is a pious king ruling over the world, the people are happy. When the ruler is impious, the people are unhappy. In the Age of Kali in most cases the rulers are impious, and therefore the citizens are also continuously unhappy. But in the case of democracy, the impious citizens themselves elect their representative to rule over them, and therefore they cannot blame anyone for their unhappiness. Mahārāja Nala was also celebrated as a great pious king, but he had no connection with Lord Kṛṣṇa. Therefore Mahārāja Yudhiṣṭhira is meant here to be glorified by Lord Kṛṣṇa. The Lord had already glorified King Yadu, having taken birth in his family. Although He is known as Yādava, Yaduvīra, Yadunandana, etc., He is always independent of such obligation. He is just like the sandalwood that grows in the Malaya hills. Trees can grow anywhere and everywhere, yet because the sandalwood trees grow mostly in the area of the Malaya hills, the name sandalwood and the Malaya hills are interrelated. Therefore, the conclusion is that the Lord is ever unborn like the sun, and yet He appears as the sun rises on the eastern horizon. As the sun is never the sun of the eastern horizon, so the Lord is no one’s son, but He is the father of everything that be.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+इदानीम् एवंविधस्य तव देवक्यां जन्मानुकरणे निमित्तं विद्वांसोऽनेकधा वदन्ति इति विज्ञापयति- केचिदित्यादिना ॥ केचिद्विद्वांसः पुण्यकीर्तेर् भगवद्भक्तस्य यदोः राज्ञो ऽन्ववाये अन्वये तस्य कीर्तये जातं त्वाम् आहुरित्यन्वयः । नाम्ना मलयस्य पर्वतस्य कीर्तये चन्दनमिव ॥ ३५ ॥
 </details>
 
-#### श्लोक-३३
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+मनुष्यानुकरणं कुर्वतस्तव चिकीर्षितस्य दुर्ज्ञेयत्वादेव ज्ञानिनस्त्वदवतारप्रयोजनं बहुधा वर्णयन्तीत्याह- केचिदिति चतुर्भिः ॥ पुण्यश्लोकस्य प्रियस्य यदोरन्ववाये वंशे । मलयस्य पर्वतस्य कीर्तये चन्दनमिव ॥ ३५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+आपने अजन्मा होकर भी जन्म क्यों लिया है, इसका कारण बतलाते हुए कोई-कोई महापुरुष यों कहते हैं कि जैसे मलयाचलकी कीर्तिका विस्तार करनेके लिये उसमें चन्दन प्रकट होता है, वैसे ही अपने प्रिय भक्त पुण्यश्लोक राजा यदुकी कीर्तिका विस्तार करनेके लिये ही आपने उनके वंशमें अवतार ग्रहण किया है॥ ३२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नीनु जन्म रहितनागिद्दरू एकॆ जन्म ताळिदॆ? ऎम्बुदक्कॆ कॆलवु महापुरुषरु हीगॆ हेळुत्तारॆ- ‘‘मलय पर्वतद कीर्तियन्नु हरडुवुदक्कागि अल्लि गन्धद मरगळु हुट्टुवन्तॆये पुण्यश्लोकनू, प्रियभक्तोत्तमनू आद यदुमहाराजन कीर्तियन्नु विस्तारपडिसलिक्कागि नीनु अवन वंशदल्लि अवतरिसिरुवॆ.’’ ॥32॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3057,36 +3567,13 @@ Because the Lord’s appearance in this material world is bewildering, there are
 Others say that Thou art the unborn who, as prayed for by Vasudeva, wast born as his son by Devaki for the protection of this world and for the destruction of the enemies of the gods.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अपरे वसुदेवस्य देवक्यां याचितोऽभ्यगात्।  
 अ[^m32]जस्त्वमस्य क्षेमाय वधाय च सुरद्विषाम्॥ ३३ ॥
 
 [^m32]: W अर्भत्व
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-दूसरे लोग यों कहते हैं कि वसुदेव और देवकीने पूर्वजन्ममें (सुतपा और पृश्निके रूपमें) आपसे यही वरदान प्राप्त किया था, इसीलिये आप अजन्मा होते हुए भी जगत‍्के कल्याण और दैत्योंके नाशके लिये उनके पुत्र बने हैं॥ ३३॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-मत्तॆ कॆलवरु हेळुत्तारॆ- ‘हिन्दिन जन्मदल्लि सुतपा मत्तु पृश्नि ऎम्ब रूपदल्लिद्द वसुदेव-देवकियरु पडॆद वरदन्तॆ नीनु जन्मरहितनादरू अवरल्लि पुत्रनागि अवतरिसिदॆ. देवतॆगळ याचनॆयन्तॆ ई लोकगळ क्षेमक्कागियू, दैत्यर नाशक्कागियू नीनु जन्म ताळिदॆ.’ ॥33॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-तथा वसुदेवस्य भार्यायां देवक्याम् अज एव त्वम् अभ्यगात् । पुत्रत्वम् इति शेषः । प्रथम-पुरुषस् त्व् आर्षः । अर्भत्वम् इति पाठः सुगमः । ताभ्याम् एव पूर्वं सुतपः-पृश्नि-रूपाभ्यां याचितः सन् । अस्य जगतः क्षेमाय ॥३३॥
-</details>
-
-<details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
-
-३२ ॥ ॥ ॥ अपरे तु वसुदेवस्य भार्यायां देवक्यां ताभ्यामेव पूर्वं सुतपःप्रश्निरूपाभ्यां याचितः सन् अस्य विश्वस्य क्षेमाय स्वस्यार्थं सुरद्विषां दैत्यानां वधाय च अजः कालकर्माधीनजन्मरहित एव त्वं पुत्रत्वं अभ्यगात् स्वीकृतवानसीत्याहुरित्यन्वयः । प्रथमपुरुषस्वार्षः । अभर्त्वमिति पाठस्तु सुगमः ।
-
-श्रीमच्छुकदेवकृतः सिद्धान्तप्रदीपः ननु देवराजः स त्रजो मां हंतुं यतनं कृतवान्, नृपतयो जरासंधचैद्यप्रभृतयो बहुशो ममावज्ञां कृतवंतस्तदिदं समं चरंतं सर्वत्रेत्यादि भवत्या वचनं कथमर्थवत्स्यादत्राह न वेदेति । हे भगवन् षडैश्वर्यसंपन्न नृणां विडंबनमनुकरणमीहमानस्य तत्तद्वक्तानुरूपं चरितं कुर्वाणस्य तव चिकीर्षितं तत्तत्कर्मानुसारेण कर्तुरभीष्टं कश्चिदपि न वेद । एवं स्वतो यस्मिन् प्रियाप्रियरहिते त्वयि विषमा मतिर्नृणामज्ञानाद्भवति ।  
-❋ ❋ अजस्य कर्मजन्मोत्पत्तिशून्यस्य स्वेच्छया जन्म अकर्तुः सत्त्वादिगुणहेतुककर्तृत्व-
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -3099,6 +3586,22 @@ Others say that Thou art the unborn who, as prayed for by Vasudeva, wast born as
 
 [^v53]: W अजस्त्वं
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तथा वसुदेवस्य भार्यायां देवक्याम् अज एव त्वम् अभ्यगात् । पुत्रत्वम् इति शेषः । प्रथम-पुरुषस् त्व् आर्षः । अर्भत्वम् इति पाठः सुगमः । ताभ्याम् एव पूर्वं सुतपः-पृश्नि-रूपाभ्यां याचितः सन् । अस्य जगतः क्षेमाय ॥३३॥
+</details>
+
+<details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
+
+३२ ॥ ॥ ॥ अपरे तु वसुदेवस्य भार्यायां देवक्यां ताभ्यामेव पूर्वं सुतपःप्रश्निरूपाभ्यां याचितः सन् अस्य विश्वस्य क्षेमाय स्वस्यार्थं सुरद्विषां दैत्यानां वधाय च अजः कालकर्माधीनजन्मरहित एव त्वं पुत्रत्वं अभ्यगात् स्वीकृतवानसीत्याहुरित्यन्वयः । प्रथमपुरुषस्वार्षः । अभर्त्वमिति पाठस्तु सुगमः ।
+
+श्रीमच्छुकदेवकृतः सिद्धान्तप्रदीपः ननु देवराजः स त्रजो मां हंतुं यतनं कृतवान्, नृपतयो जरासंधचैद्यप्रभृतयो बहुशो ममावज्ञां कृतवंतस्तदिदं समं चरंतं सर्वत्रेत्यादि भवत्या वचनं कथमर्थवत्स्यादत्राह न वेदेति । हे भगवन् षडैश्वर्यसंपन्न नृणां विडंबनमनुकरणमीहमानस्य तत्तद्वक्तानुरूपं चरितं कुर्वाणस्य तव चिकीर्षितं तत्तत्कर्मानुसारेण कर्तुरभीष्टं कश्चिदपि न वेद । एवं स्वतो यस्मिन् प्रियाप्रियरहिते त्वयि विषमा मतिर्नृणामज्ञानाद्भवति ।  
+❋ ❋ अजस्य कर्मजन्मोत्पत्तिशून्यस्य स्वेच्छया जन्म अकर्तुः सत्त्वादिगुणहेतुककर्तृत्व-
 </details>
 </details>
 
@@ -3129,9 +3632,33 @@ Others say that Thou art the unborn who, as prayed for by Vasudeva, wast born as
 It is also said that Vasudeva and Devakī, in their previous birth as Sutapā and Pṛśni, underwent a severe type of penance to get the Lord as their son, and as a result of such austerities the Lord appeared as their son. It is already declared in the *Bhagavad-gītā* that the Lord appears for the welfare of all people of the world and to vanquish the *asuras,* or the materialistic atheists.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अपरे बुधा देवैर् याचितोऽजस्त्वम् अस्य सज्जनस्य क्षेमाय सुरद्विषां बधाय च वसुदेवस्य सकाशाद् देवक्याम् अभ्यगाद् आविर्भूत इति ब्रुवते ॥ ३६ ॥
 </details>
 
-#### श्लोक-३४
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+याचितः । देवैरिति शेषः । अभ्यगात् । पुत्रत्वमिति शेषः । प्रथमपुरुषश्छान्दसः। अस्य सज्जनवर्गस्य । आहुरित्युत्तरश्लोकत्रयेऽप्यनुवर्तते ॥ ३६ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+दूसरे लोग यों कहते हैं कि वसुदेव और देवकीने पूर्वजन्ममें (सुतपा और पृश्निके रूपमें) आपसे यही वरदान प्राप्त किया था, इसीलिये आप अजन्मा होते हुए भी जगत‍्के कल्याण और दैत्योंके नाशके लिये उनके पुत्र बने हैं॥ ३३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+मत्तॆ कॆलवरु हेळुत्तारॆ- ‘हिन्दिन जन्मदल्लि सुतपा मत्तु पृश्नि ऎम्ब रूपदल्लिद्द वसुदेव-देवकियरु पडॆद वरदन्तॆ नीनु जन्मरहितनादरू अवरल्लि पुत्रनागि अवतरिसिदॆ. देवतॆगळ याचनॆयन्तॆ ई लोकगळ क्षेमक्कागियू, दैत्यर नाशक्कागियू नीनु जन्म ताळिदॆ.’ ॥33॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3146,33 +3673,13 @@ It is also said that Vasudeva and Devakī, in their previous birth as Sutapā an
 Some others say that, as prayed for by the four-faced Brahma, Thou hast appeared in the world to remove the burden of the earth, as from a vessel in the sea, groaning with excess of load.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 भारावता[^m33]रणायान्ये भुवो नाव इवोदधौ।  
 सीदन्त्या भूरिभारेण जातो ह्यात्मभुवार्थितः॥ ३४ ॥
 
 [^m33]: H,N,V त
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-कुछ और लोग यों कहते हैं कि यह पृथ्वी दैत्योंके अत्यन्त भारसे समुद्रमें डूबते हुए जहाजकी तरह डगमगा रही थी—पीड़ित हो रही थी, तब ब्रह्माकी प्रार्थनासे उसका भार उतारनेके लिये ही आप प्रकट हुए॥ ३४॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-इन्नु कॆलवरु हीगू हेळुत्तारॆ - ‘ई भूमियु अधर्मद भारदिन्द कडुपीडितळागि समुद्रद मध्यदल्लि मुळुगुत्तिरुवाग ब्रह्मदेवर प्रार्थनॆयन्तॆ भूभारवन्नु इळुहलु नीनु अवतरिसिदॆ.’’ ॥34॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-आत्म-भुवेति ब्रह्म-प्रार्थनस्य प्राधान्य-विवक्षया ॥३४॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-भारेति ॥ अन्ये तु आत्मभुवा ब्रह्मणा अर्थितः प्रार्थितः सन् उदधौ नाव इव दैत्यानां भूरिभारेण सीदन्त्या क्लिश्यन्त्या भुवो भारावतारणाय जात इत्याहुः । इतः प्राक् सर्वं मत्तान्तरम् ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -3183,6 +3690,19 @@ Some others say that, as prayed for by the four-faced Brahma, Thou hast appeared
 
 [^v54]: W जज्ञे
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+आत्म-भुवेति ब्रह्म-प्रार्थनस्य प्राधान्य-विवक्षया ॥३४॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+भारेति ॥ अन्ये तु आत्मभुवा ब्रह्मणा अर्थितः प्रार्थितः सन् उदधौ नाव इव दैत्यानां भूरिभारेण सीदन्त्या क्लिश्यन्त्या भुवो भारावतारणाय जात इत्याहुः । इतः प्राक् सर्वं मत्तान्तरम् ।
 </details>
 </details>
 
@@ -3213,9 +3733,33 @@ Some others say that, as prayed for by the four-faced Brahma, Thou hast appeared
 Brahmā, or the first living being born just after the creation, is the direct son of Nārāyaṇa. Nārāyaṇa, as Garbhodakaśāyī Viṣṇu, first of all entered the material universe. Without spiritual contact, matter cannot create. This principle was followed from the very beginning of the creation. The Supreme Spirit entered the universe, and the first living being, Brahmā, was born on a lotus flower grown out of the transcendental abdomen of Viṣṇu. Viṣṇu is therefore known as Padmanābha. Brahmā is known as *ātma-bhū* because he was begotten directly from the father without any contact of mother Lakṣmījī. Lakṣmījī was present near Nārāyaṇa, engaged in the service of the Lord, and still, without contact with Lakṣmījī, Nārāyaṇa begot Brahmā. That is the omnipotency of the Lord. One who foolishly considers Nārāyaṇa like other living beings should take a lesson from this. Nārāyaṇa is not an ordinary living being. He is the Personality of Godhead Himself, and He has all the potencies of all the senses in all parts of His transcendental body. An ordinary living being begets a child by sexual intercourse, and he has no other means to beget a child other than the one designed for him. But Nārāyaṇa, being omnipotent, is not bound to any condition of energy. He is complete and independent to do anything and everything by His various potencies, very easily and perfectly. Brahmā is therefore directly the son of the father and was not put into the womb of a mother. Therefore he is known as *ātma-bhū.* This Brahmā is in charge of further creations in the universe, secondarily reflected by the potency of the Omnipotent. Within the halo of the universe there is a transcendental planet known as Śvetadvīpa, which is the abode of the Kṣīrodakaśāyī Viṣṇu, the Paramātmā feature of the Supreme Lord. Whenever there is trouble in the universe that cannot be solved by the administrative demigods, they approach Brahmājī for a solution, and if it is not to be solved even by Brahmājī, then Brahmājī consults and prays to the Kṣīrodakaśāyī Viṣṇu for an incarnation and solution to the problems. Such a problem arose when Kaṁsa and others were ruling over the earth and the earth became too much overburdened by the misdeeds of the *asuras.* Brahmājī, along with other demigods, prayed at the shore of the Kṣīrodaka Ocean, and they were advised of the descent of Kṛṣṇa as the son of Vasudeva and Devakī. So some people say that the Lord appeared because of the prayers of Brahmājī.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अन्ये प्राज्ञा उदधौ हिरण्यादिभूरिभारेण सीदन्त्या आसन्नमज्जनाया नाव इव दुःसहासुरजनभारेण परिखिन्नाया भुवः भारावतरणाय आत्मभुवा प्रार्थितः जातोऽसीत्याचक्षते ॥३७॥
 </details>
 
-#### श्लोक-३५
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+उदधौ हिरण्यादिभूरिभारेण सीदन्त्या आसन्नमज्जनाया नाव इव । असुरजनभारेण सीदन्त्याः खिन्नाया भुवो भारावतारणायान्ये प्राज्ञास्त्वं जात इत्याहुः । हि यस्मात्तदर्थमात्मभुवा ब्रह्मणाऽर्थितः ॥३७ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+कुछ और लोग यों कहते हैं कि यह पृथ्वी दैत्योंके अत्यन्त भारसे समुद्रमें डूबते हुए जहाजकी तरह डगमगा रही थी—पीड़ित हो रही थी, तब ब्रह्माकी प्रार्थनासे उसका भार उतारनेके लिये ही आप प्रकट हुए॥ ३४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+इन्नु कॆलवरु हीगू हेळुत्तारॆ - ‘ई भूमियु अधर्मद भारदिन्द कडुपीडितळागि समुद्रद मध्यदल्लि मुळुगुत्तिरुवाग ब्रह्मदेवर प्रार्थनॆयन्तॆ भूभारवन्नु इळुहलु नीनु अवतरिसिदॆ.’’ ॥34॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3230,7 +3774,7 @@ Brahmā, or the first living being born just after the creation, is the direct s
 Others again say that Thou hast come to perform deeds worthy of being listened to and remembered by the beings that are tossed in *samsara* by (force of) ignorance, desire and *karma*.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 भवेऽस्मिन् क्लिश्यमानानां अविद्याकामकर्मभिः।  
 श्रवणस्मरणार्हाणि करिष्य[^m34]न्निति केचन॥ ३५ ॥
@@ -3241,15 +3785,15 @@ _________________
 श्रवणस्मरणार्हाणि करिष्यन्निति केचन ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-कोई महापुरुष यों कहते हैं कि जो लोग इस संसारमें अज्ञान, कामना और कर्मोंके बन्धनमें जकड़े हुए पीड़ित हो रहे हैं उन लोगोंके लिये श्रवण और स्मरण करनेयोग्य लीला करनेके विचारसे ही आपने अवतार ग्रहण किया है॥ ३५॥
+<details><summary>वीरराघवः</summary>
+
+केचन तु अस्मिन् लोके अविद्यादिभिः क्लिश्यमानानां जनानां श्रवणस्मरणाद्यर्हाणि चेष्टितानि करिष्यन् कर्तुं जात इत्याहुरित्यर्थः । अविद्या देहात्मभ्रमादेः निमित्तं अज्ञानम् । कामः तन्मूलकशब्दादिविषयाभिलाषः, कर्माणि तत्तदनुकूलव्यापारात्मकानि ॥ ३५ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-‘ई संसारदल्लि अज्ञान, कामनॆ, अनादिकर्म इवुगळ कट्टिगॆ सिलुकि कष्ट पडुत्तिरुव जनर उद्धारक्कागि अवरिगॆ श्रवण-स्मरणॆगळिगॆ शुभालम्बनवागुव दिव्यवाद लीलॆगळन्नु नडॆसुव उद्देशदिन्द नीनु अवतरिसिरुवॆ’ ऎन्दु कॆलवु महात्मरु हेळुत्तारॆ.॥35॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -3266,13 +3810,6 @@ _________________
 ॐ ॐ ततोऽविद्यातः ततः कामात् क्रियमानानां सांसारिकाणामपि प्रेमभक्तिसिद्ध्यर्थमेव कर्माणि करिष्यन् । "जीवस्य यः संसरतो विमोक्षणं न जानतोऽनर्थवहाच्छरीरतः । लीलावतारैः स्वयशःप्रदीपकं प्राज्वालयस्त्वां तमहं प्रपद्ये ॥ " इति दशमे श्रीनारदोक्तेः । "ततः स कीर्तिं सुश्लोक्यां वितत्य ह्यंजसा नु कौ । तमोनया तरिष्यन्तीत्यगात्त्वं पदमीश्वरः" इति चैकादशोक्तेश्च । क्लेशनिवृत्तित्वानुषंगिकी । इतरश्लोके पदांबुजदर्शनस्यैव श्रवणादिफलत्वोक्तेः । तद्दर्शनं तु प्रेमलभ्यमेव ।  
 ॐ ॐ अविद्याऽऽस्मानात्मज्ञानाभावस्ततः । कामो विषयाभिलाषस्तन्निमित्तैः कर्मभिः । क्रियमाणानां जनानां क्लेशनिवृत्तये श्रवणस्मरणार्हाणि चेष्टितानि करिष्यन् जात इति केचन मन्यन्ते ।  
 एतेषां पक्षाणां पूर्वपक्षत्वान्न पर्येवसानकथनम् । केचन पुनर्भगवद्विचारेण त्रैवर्गिकार्थस्य हीनत्वं विचार्य भगवत्क्रियमाणेनैव हेतुना सर्वमुक्त्यर्थं भगवदवतार इत्याहुः । तदाह भवेऽस्मिन्निति । स्वाभिप्रेतत्वं तु स्वरूपनिरूपण एवोक्तम् । मुक्तिप्रकरणे श्रवणादीनां धर्मत्वेन भक्तित्वमिति विशेषः । भव इति । निरन्तरोत्पत्तिमार्गात् गमनेन अस्मिन्निति अनेकदुःखदर्शनात् स्थित्यापि क्लेशस्यासहता निरूपिता । अविद्या स्वरूपाज्ञानं ततः कामः विषयेच्छा । न हि परमानन्दे स्फुरति विषयेच्छा भवति, ततस्तदर्थं त्रिविधानि कर्माणि, श्रवणादेः कर्मणः अविद्याकामकर्मनिवर्तकत्वं पंचमाध्याये निरूपितम् । श्रवणस्मरणयोर्भगवद्धर्मपरत्वे प्राकृतबाह्याभ्यन्तरसंगाभावात् न जन्मक्लेशः, अर्थविवक्षया च स्थितौ सर्वस्य भगवत्त्वेन ज्ञानात् न दुःखदर्शनक्लेशोऽपि । अन्यथा परमकारुणिको भगवान् कूपेन्धपातन्यायेन लोकानां त्रैवर्गिकसिद्धये नावतरेत् दृढमूलत्वज्ञापनाय त्रिविधतापपदं परित्यज्य अविद्यादिपदप्रयोगः कृतः । अहेतुकक्लेशप्रदर्शने तु निर्मूलकत्वात् स्वत एव दुःखनाशो भवेदिति । श्रवणादीनां वैयर्थ्यं स्यात् । अतो भगवान् मुक्त्यर्थमेवावतीर्ण इति सिद्धम् । अवतीर्ण एव भगवत्पर्हता भवति श्रवणादिविषयस्य ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-केचन तु अस्मिन् लोके अविद्यादिभिः क्लिश्यमानानां जनानां श्रवणस्मरणाद्यर्हाणि चेष्टितानि करिष्यन् कर्तुं जात इत्याहुरित्यर्थः । अविद्या देहात्मभ्रमादेः निमित्तं अज्ञानम् । कामः तन्मूलकशब्दादिविषयाभिलाषः, कर्माणि तत्तदनुकूलव्यापारात्मकानि ॥ ३५ ॥
 </details>
 </details>
 
@@ -3305,9 +3842,33 @@ In the *Śrīmad Bhagavad-gītā* the Lord asserts that He appears in every mill
 The Lord, however, out of His causeless mercy, because He is more merciful to the suffering living beings than they can expect, appears before them and renovates the principles of devotional service comprised of hearing, chanting, remembering, serving, worshiping, praying, cooperating and surrendering unto Him. Adoption of all the above-mentioned items, or any one of them, can help a conditioned soul get out of the tangle of nescience and thus become liberated from all material sufferings created by the living being illusioned by the external energy. This particular type of mercy is bestowed upon the living being by the Lord in the form of Lord Śrī Caitanya Mahāprabhu.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+केचन पण्डिता अस्मिन् भवे संसारे अविद्याकामकर्मभिः क्लिश्यमानानां दुःखेन परिभूयमानानां श्रवणार्हाणि नामानि स्मरणार्हाणि रूपाणि करिष्यन्नवातरदिति वदन्ति ॥ ३८ ॥
 </details>
 
-#### श्लोक-३६
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+अर्हाणीत्यनन्तरं कर्माणीति शेषः । तत्क्लेशनिवृत्तये करिष्यन् जात इति केचिदाहुरित्यर्थः । भवे क्लिश्यमानानां त्वत्कर्मश्रवणस्मरणैः ॥ ३८ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+कोई महापुरुष यों कहते हैं कि जो लोग इस संसारमें अज्ञान, कामना और कर्मोंके बन्धनमें जकड़े हुए पीड़ित हो रहे हैं उन लोगोंके लिये श्रवण और स्मरण करनेयोग्य लीला करनेके विचारसे ही आपने अवतार ग्रहण किया है॥ ३५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+‘ई संसारदल्लि अज्ञान, कामनॆ, अनादिकर्म इवुगळ कट्टिगॆ सिलुकि कष्ट पडुत्तिरुव जनर उद्धारक्कागि अवरिगॆ श्रवण-स्मरणॆगळिगॆ शुभालम्बनवागुव दिव्यवाद लीलॆगळन्नु नडॆसुव उद्देशदिन्द नीनु अवतरिसिरुवॆ’ ऎन्दु कॆलवु महात्मरु हेळुत्तारॆ.॥35॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3324,7 +3885,7 @@ The Lord, however, out of His causeless mercy, because He is more merciful to th
 So, those men who constantly hear of Thy deeds, (when sung by others), sing of them, praise them, and remember them,—those only will see before long Thy lotus-like feet which terminates the stream of births.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 शृण्वन्ति गायन्ति गृ[^m35]णन्त्यभीक्ष्णशः स्मरन्ति नन्दन्ति तवेहितं जनाः।  
 त एव पश्यन्त्यचिरेण तावकम् भवप्रवाहोपरमं पदाम्बुजम्॥ ३६ ॥
@@ -3333,15 +3894,20 @@ So, those men who constantly hear of Thy deeds, (when sung by others), sing of t
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-भक्तजन बार-बार आपके चरित्रका श्रवण, गान, कीर्तन एवं स्मरण करके आनन्दित होते रहते हैं; वे ही अविलम्ब आपके उस चरणकमलका दर्शन कर पाते हैं; जो जन्म-मृत्युके प्रवाहको सदाके लिये रोक देता है॥ ३६॥
+<details><summary>वीरराघवः</summary>
+
+अविद्यादिभिः क्लिश्यमानानां जनानां श्रवणाद्यर्हाणि इत्यनेन भगवच्चेष्टितानां क्लेशापह[^v55]र्तृत्वं सूचितम् । तच्च न साक्षात्, किन्तु संसृतिनिवर्तकभगवच्चरणारविन्दसाक्षात्कारावहभक्तियोगनिष्पादनद्वारा इत्यभिप्रायेण भगवच्चेष्टितश्रवणादिपराणां एतच्चरणाम्बुजसाक्षात्कारः नान्येषां इत्याह **शृण्वन्तीति** । ये जनाः तव ईहितं चेष्टितं शृण्वन्ति वक्तृसान्निध्ये गृणन्ति श्रोतृसान्निध्ये तदुभयासन्निधौ च स्वयं गायन्ति स्मरन्ति नन्दन्ति । स एव भवप्रवाहस्य संसारप्रवाहस्य उपरमः यस्मात् त[^v56]त्तावकं त्वदीयं पदाम्बुजं अचिरेण पश्यन्ति ॥ ३६ ॥
+
+[^v55]: W हन्तृत्वं
+
+[^v56]: W तस्मात्ता
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-निन्न भाग्य शालिगळाद भक्तरु पदे-पदे निन्न चरित्रवन्नु श्रवणिसुत्ता, कीर्तिसुत्ता, स्मरिसुत्ता आनन्दितरागिरुत्तारॆ. अन्तहवरे जन्म-मरणद प्रवाहवन्नु ऎन्दॆन्दिगू तडॆगट्टुव निन्न दिव्यवाद अडिदावरॆगळन्नु शीघ्रवागि साक्षात्करिसिकॊळ्ळुवरु.॥36॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -3370,18 +3936,6 @@ So, those men who constantly hear of Thy deeds, (when sung by others), sing of t
 आत्मभुवा ब्रह्मणा ।  
 नाव इवोदधाविति । अनेन वैषम्यात्कालस्यापि मज्जनहेतुत्वं सूचितम् । यथा तरंगादिराधारदोषस्तथा धर्मेक्ष्यादिरपि कालदोषः । तस्मात्कालधारायाः पृथिव्या आधाराधेयोभयदोषसंभवाच्छीघ्रं प्रतीकारः कर्तव्य इत्यर्थः । अन्यथा पुनर्भूमेरुद्धारः कर्तव्यः पतति सृष्टिश्च अत एव ब्रह्मणः प्रार्थनेत्याह । आत्मभुवाऽर्थित इति । आत्मभुवेति स्वस्यापि ब्रह्मजननं पततीति भावः । स्त्रीपुत्रार्थनया कृतमिति कामत्वाद्भगवतोऽनभिप्रेतत्वं सूचितम् । अवसादनेन विशीर्णतायां पुनर्निर्माणं कर्तव्यं स्यात् । तथा चैकदेशनिर्माणासंभवात् नूतनब्रह्माण्डनिर्माणमप्यापतेत्, अतो भगवतैवं कृतमिति एकपक्षे इतरप्रयोजनं प्रासंगिकमिति द्रष्टव्यम् । अन्यथा अर्थभेदादवतारभेदो भवेत् ।  
 स्वरूपाज्ञानम्, ततो देहाद्यभिमानात्कामो विषयभोगाभिलाषः, ततस्तदुपयुक्तानि कर्माणि ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-अविद्यादिभिः क्लिश्यमानानां जनानां श्रवणाद्यर्हाणि इत्यनेन भगवच्चेष्टितानां क्लेशापह[^v55]र्तृत्वं सूचितम् । तच्च न साक्षात्, किन्तु संसृतिनिवर्तकभगवच्चरणारविन्दसाक्षात्कारावहभक्तियोगनिष्पादनद्वारा इत्यभिप्रायेण भगवच्चेष्टितश्रवणादिपराणां एतच्चरणाम्बुजसाक्षात्कारः नान्येषां इत्याह **शृण्वन्तीति** । ये जनाः तव ईहितं चेष्टितं शृण्वन्ति वक्तृसान्निध्ये गृणन्ति श्रोतृसान्निध्ये तदुभयासन्निधौ च स्वयं गायन्ति स्मरन्ति नन्दन्ति । स एव भवप्रवाहस्य संसारप्रवाहस्य उपरमः यस्मात् त[^v56]त्तावकं त्वदीयं पदाम्बुजं अचिरेण पश्यन्ति ॥ ३६ ॥
-
-[^v55]: W हन्तृत्वं
-
-[^v56]: W तस्मात्ता
-
 </details>
 </details>
 
@@ -3414,9 +3968,33 @@ The Supreme Lord Śrī Kṛṣṇa cannot be seen by our present conditional vis
 There are different transcendental activities of the Lord, and each and every one of them is competent to bestow the desired result, provided the hearing process is perfect. In the *Bhāgavatam* the activities of the Lord begin from His dealings with the Pāṇḍavas. There are many other pastimes of the Lord in connection with His dealings with the *asuras* and others. And in the Tenth Canto the sublime dealings with His conjugal associates, the *gopīs,* as well as with His married wives at Dvārakā are mentioned. Since the Lord is absolute, there is no difference in the transcendental nature of each and every dealing of the Lord. But sometimes people, in an unauthorized hearing process, take more interest in hearing about His dealings with the *gopīs.* Such an inclination indicates the lusty feelings of the hearer, so a bona fide speaker of the dealings of the Lord never indulges in such hearings. One must hear about the Lord from the very beginning, as in the *Śrīmad-Bhāgavatam* or any other scriptures, and that will help the hearer attain perfection by progressive development. One should not, therefore, consider that His dealings with the Pāṇḍavas are less important than His dealings with the *gopīs.* We must always remember that the Lord is always transcendental to all mundane attachment. In all the above-mentioned dealings of the Lord, He is the hero in all circumstances, and hearing about Him or about His devotees or combatants is conducive to spiritual life. It is said that the *Vedas* and *Purāṇas,* etc., are all made to revive our lost relation with Him. Hearing of all these scriptures is essential.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+कर्मणां श्रवणस्मरणैः किं फलमिति तत्राह- श्रुण्वन्तीति ॥ ये जनास् तव ईहितं चेष्टितम् अभीक्ष्णशः श्रुण्वन्ति गायन्ति गृणन्ति स्मरन्ति नन्दन्ति, त एव अचिरेण क्षिप्रं भवप्रवाहोपरमं संसारप्रवाहस्य उपरमो निवृत्तिर्विनाशः यस्मात् तत् तावकं पदाम्बुजं पश्यन्तीत्येकान्वयः । तस्मात् त्वत्कर्मश्रवणादिफलं मुक्तिरेवेति भावः ॥ ३९ ॥
 </details>
 
-#### श्लोक-३७
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+भवे क्लिश्यमानानां त्वत्कर्मश्रवणस्मरणैः किं साक्षादेव क्लेशनिवृत्तिर्भवति नेत्याह- शृृण्वन्तीति ॥ नन्दंत्यन्यैः कीर्त्यमानमभिनन्दन्ति । ईहितं चेष्टितम् । भवप्रवाहस्य सांसारिकक्लेश-परम्पराया उपरमो निवृत्तिर्यस्मात्तत्तावकं पदाम्बुजं पश्यन्ति । श्रवणादीनामपरोक्षज्ञानद्वारैव क्लेशनिवर्तकत्वादिति भावः ॥ ३९ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+भक्तजन बार-बार आपके चरित्रका श्रवण, गान, कीर्तन एवं स्मरण करके आनन्दित होते रहते हैं; वे ही अविलम्ब आपके उस चरणकमलका दर्शन कर पाते हैं; जो जन्म-मृत्युके प्रवाहको सदाके लिये रोक देता है॥ ३६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+निन्न भाग्य शालिगळाद भक्तरु पदे-पदे निन्न चरित्रवन्नु श्रवणिसुत्ता, कीर्तिसुत्ता, स्मरिसुत्ता आनन्दितरागिरुत्तारॆ. अन्तहवरे जन्म-मरणद प्रवाहवन्नु ऎन्दॆन्दिगू तडॆगट्टुव निन्न दिव्यवाद अडिदावरॆगळन्नु शीघ्रवागि साक्षात्करिसिकॊळ्ळुवरु.॥36॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3433,7 +4011,7 @@ There are different transcendental activities of the Lord, and each and every on
 O Lord that grantest the wishes of Thy votaries, dost Thou now (today) think of leaving us, who are beloved of Thee, who depend upon Thee for our very life? And we who have brought so much grief to the kings and princes, find no asylum other than Thy lotus-like feet.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अप्यद्य नस्त्वं स्वकृतेहित[^m36]! प्रभो! जिहाससि स्वित् सुहृदोऽनुजीविनः।  
 येषां न चान्यद‍्भवतः पदाम्बुजं परायणं राजसु यो[^m37]जितांहसाम्॥ ३७ ॥
@@ -3448,15 +4026,22 @@ _________________
 परायणं राजसु योजितांहसाम् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-भक्तवाञ्छाकल्पतरु प्रभो! क्या अब आप अपने आश्रित और सम्बन्धी हमलोगोंको छोड़कर जाना चाहते हैं। आप जानते हैं कि आपके चरणकमलोंके अतिरिक्त हमें और किसीका सहारा नहीं है। पृथ्वीके राजाओंके तो हम यों ही विरोधी हो गये हैं॥ ३७॥
+<details><summary>वीरराघवः</summary>
+
+तदेवं संस्तुत्य अधुना प्रयाणं उपसंहर इति सूचयितुं त्वत्पदाम्भो[^v57]जैकशरणान् अस्मान् हातुं उत्सहसे किम् ? इति काक्वाऽऽह - **अपीति** षड्भिः । स्वकृते स्वार्थे त्वमपीहितः ईहितः किम् ? प्रवृत्तः किम् इत्यर्थः । यत् यस्मात् हे प्रभो! सुहृदः अनुजीविनः मृत्यांश्च नः अस्मान् अधुना जिहाससि स्वित् हातुं इच्छसि हि । त्यागानर्हतां सूचयितुं आत्मनो विशिनष्टि । येषां भगवतः पदाम्बुजात् अन्यत् परायणं श्रेयः प्रापकं प्राप्यं च नास्ति । अत एव राजसु राज्ञां मध्ये यो[^v58]जिताहसां यो[^v59]जितदुःखानां येषां अन्यत् परायणं नास्ति तानस्मानित्यन्वयः ॥ ३७ ॥
+
+[^v57]: W म्बु
+
+[^v58]: W जितांहसां
+
+[^v59]: W जितदुःखानां
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-भक्तर ऎल्ल इष्टार्थगळन्नु ईडेरिसुव कल्पवृक्षवे! प्रभुवे! निन्नवरागि निन्न सम्बन्धिगळागि, निन्नन्ने अवलम्बिसि बाळुत्तिरुव नम्मन्नु ईगले बिट्टु हॊरटु होगलु बयसुवॆया? नमगॆ निन्न चरणारविन्दगळल्लदॆ बेरॆ याव आसरॆयू इल्ल. भूमियल्लिरुव राजरॆल्लरू नमगॆ विरोधिगळागिद्दारॆ ऎम्बुदु निनगॆ तिळिदे इदॆ. ॥37॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -3471,20 +4056,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 अपीति ॥ हे प्रभो ! अद्य स्वानां भक्तानां कृतमीहितमपेक्षितं येन स त्वं निर्विसर्गपाठे संबोधनम् । राज्याद्यपहरणेन राजसु योजितमंहो दुःखं यैस्तेषां येषामस्माकं भवतः पदाम्बुजादन्यत्परायणमाश्रयो नैवास्ति तान् सुहृदः भक्तान् अनुजीविनश्च नोऽस्मान् अपिस्वित् किंस्वित् द्वारकागमनेच्छया जिहाससि त्यक्तुमिच्छसि । स्विदिति त्यागस्यानुचितत्वं सूचयति ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तदेवं संस्तुत्य अधुना प्रयाणं उपसंहर इति सूचयितुं त्वत्पदाम्भो[^v57]जैकशरणान् अस्मान् हातुं उत्सहसे किम् ? इति काक्वाऽऽह - **अपीति** षड्भिः । स्वकृते स्वार्थे त्वमपीहितः ईहितः किम् ? प्रवृत्तः किम् इत्यर्थः । यत् यस्मात् हे प्रभो! सुहृदः अनुजीविनः मृत्यांश्च नः अस्मान् अधुना जिहाससि स्वित् हातुं इच्छसि हि । त्यागानर्हतां सूचयितुं आत्मनो विशिनष्टि । येषां भगवतः पदाम्बुजात् अन्यत् परायणं श्रेयः प्रापकं प्राप्यं च नास्ति । अत एव राजसु राज्ञां मध्ये यो[^v58]जिताहसां यो[^v59]जितदुःखानां येषां अन्यत् परायणं नास्ति तानस्मानित्यन्वयः ॥ ३७ ॥
-
-[^v57]: W म्बु
-
-[^v58]: W जितांहसां
-
-[^v59]: W जितदुःखानां
-
 </details>
 </details>
 
@@ -3515,9 +4086,33 @@ _________________
 The Pāṇḍavas are most fortunate because with all good luck they were entirely dependent on the mercy of the Lord. In the material world, to be dependent on the mercy of someone else is the utmost sign of misfortune, but in the case of our transcendental relation with the Lord, it is the most fortunate case when we can live completely dependent on Him. The material disease is due to thinking of becoming independent of everything. But the cruel material nature does not allow us to become independent. The false attempt to become independent of the stringent laws of nature is known as material advancement of experimental knowledge. The whole material world is moving on this false attempt of becoming independent of the laws of nature. Beginning from Rāvaṇa, who wanted to prepare a direct staircase to the planets of heaven, down to the present age, they are trying to overcome the laws of nature. They are trying now to approach distant planetary systems by electronic mechanical power. But the highest goal of human civilization is to work hard under the guidance of the Lord and become completely dependent on Him. The highest achievement of perfect civilization is to work with valor but at the same time depend completely on the Lord. The Pāṇḍavas were the ideal executors of this standard of civilization. Undoubtedly they were completely dependent on the good will of Lord Śrī Kṛṣṇa, but they were not idle parasites of the Lord. They were all highly qualified both by personal character and by physical activities. Still they always looked for the mercy of the Lord because they knew that every living being is dependent by constitutional position. The perfection of life is, therefore, to become dependent on the will of the Lord, instead of becoming falsely independent in the material world. Those who try to become falsely independent of the Lord are called *anātha,* or without any guardian, whereas those who are completely dependent on the will of the Lord are called *sanātha,* or those having someone to protect them. Therefore we must try to be *sanātha* so that we can always be protected from the unfavorable condition of material existence. By the deluding power of the external material nature we forget that the material condition of life is the most undesirable perplexity. The *Bhagavad-gītā* therefore directs us (7.19) that after many, many births one fortunate person becomes aware of the fact that Vāsudeva is all in all and that the best way of leading one’s life is to surrender unto Him completely. That is the sign of a *mahātmā.* All the members of the Pāṇḍava family were *mahātmās* in household life. Mahārāja Yudhiṣṭhira was the head of these *mahātmās,* and Queen Kuntīdevī was the mother. The lessons of the *Bhagavad-gītā* and all the *Purāṇas,* specifically the *Bhāgavata Purāṇa,* are therefore inevitably connected with the history of the Pāṇḍava *mahātmās.* For them, separation from the Lord was just like the separation of a fish from water. Śrīmatī Kuntīdevī, therefore, felt such separation like a thunderbolt, and the whole prayer of the Queen is to try to persuade the Lord to stay with them. After the Battle of Kurukṣetra, although the inimical kings were killed, their sons and grandsons were still there to deal with the Pāṇḍavas. It is not only the Pāṇḍavas who were put into the condition of enmity, but all of us are always in such a condition, and the best way of living is to become completely dependent on the will of the Lord and thereby overcome all difficulties of material existence.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+स्वात्मादिभ्योऽत्यन्तहितकरत्वात् त्वद्विरहो ऽस्माकम् अतिदुःसह इत्याभि-प्रेत्याह- अप्यद्येति ॥ हे प्रभो राजसु योजितांहसां कृतापराधानां येषाम् अस्माकं भवतः पदाम्बुजाद् अन्यत् परायणं नास्ति । त्वं तान् सुहृदो ऽनुजीविनः किङ्करान् त्वद्भुक्तभोजनसिक्थसेविनः नो ऽस्मान् जिहाससि अपिस्विद् द्वारकागमनव्याजेन त्युक्तुमिच्छसि किंस्वित् ? कीदृशस्त्वं स्वकृतेहितः स्वतन्त्रचेष्टितः । स्वार्थे भृत्यार्थे हितो वा । भृत्यप्रयोजनाय कृतचेष्टो वा । चशब्द एवार्थे ॥ ४० ॥
 </details>
 
-#### श्लोक-३८
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+इदानीं तवास्मत्परित्यागोऽनुचित इत्याशयेनाह- अपीति चतुर्भिः ॥ सुहृदोऽनु-जीविनः किङ्कराश्च । नोऽस्मान् । अद्यापि स्वित् किंस्वित् । त्वं जिहाससि द्धारकागमनव्याजेन त्यक्युमिच्छसि । येषामस्माकमन्यत्परायणं नास्ति । कुतः । राजसु योजितं कृतमंहोऽपराधो यैस्तेषां सर्वेऽप्यस्माकं वैरिण इति भावः । तान्सुहृद इत्यन्वयः । कथंभूतस्त्वम् । स्वकृतेहितः स्वानां कृतमीहितमपेक्षितं येन स तथा । स्वेनैव कृतमीहितं चेष्टितं यस्येति वा । स्वतन्त्रचेष्टित इत्यर्थः । स्वानामर्थे कृतं चेष्टितं यस्येति वा ॥ ४० ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+भक्तवाञ्छाकल्पतरु प्रभो! क्या अब आप अपने आश्रित और सम्बन्धी हमलोगोंको छोड़कर जाना चाहते हैं। आप जानते हैं कि आपके चरणकमलोंके अतिरिक्त हमें और किसीका सहारा नहीं है। पृथ्वीके राजाओंके तो हम यों ही विरोधी हो गये हैं॥ ३७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+भक्तर ऎल्ल इष्टार्थगळन्नु ईडेरिसुव कल्पवृक्षवे! प्रभुवे! निन्नवरागि निन्न सम्बन्धिगळागि, निन्नन्ने अवलम्बिसि बाळुत्तिरुव नम्मन्नु ईगले बिट्टु हॊरटु होगलु बयसुवॆया? नमगॆ निन्न चरणारविन्दगळल्लदॆ बेरॆ याव आसरॆयू इल्ल. भूमियल्लिरुव राजरॆल्लरू नमगॆ विरोधिगळागिद्दारॆ ऎम्बुदु निनगॆ तिळिदे इदॆ. ॥37॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3532,7 +4127,7 @@ The Pāṇḍavas are most fortunate because with all good luck they were entire
 What are we Yadus and Pandavas, (we shall be of no worth) by name or form, when thou art out of sight, just as a body and its organs are of no value when the ruling *jiva* is not there?
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 के[^m38] वयं नामरूपाभ्यां यदुभिस्सह पाण्डवाः।  
 भवतोऽ[^m39]दर्शनं यर्हि हृषीकाणामिवेशितुः॥ ३८ ॥
@@ -3545,20 +4140,18 @@ _________________
 भवतोदर्शनं यर्हि हृषीकाणामिवेशितुः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-जैसे जीवके बिना इन्द्रियाँ शक्तिहीन हो जाती हैं, वैसे ही आपके दर्शन बिना यदुवंशियोंके और हमारे पुत्र पाण्डवोंके नाम तथा रूपका अस्तित्व ही क्या रह जाता है॥ ३८॥
+<details><summary>वीरराघवः</summary>
+
+सर्वमिदं निर्हेतुकया त्वत्कृपयैव सम्पन्नं, नत्वस्मद्गतगुणनिरीक्षणेन इत्यभिप्रायेणाह - **क** इति । नामरूपाभ्यां उपलक्षितस्य इति शेषः । मनुष्यसजातीयनामरूपाभ्यां उपलक्षितस्य तव दर्शनं हृषीकाणां इन्द्रियाणां ईशितुः करणाधिपस्य क्षेत्रज्ञस्य दर्शनमिव यर्हि यदा येषां जातं ते पाण्डवा वयं यदुभिस्सह के ? न केऽपि । न केनापि त्वद्दर्शनहेतुना गुणेन युक्ताः, किन्तु त्वत्कृपयैव इत्थं जातमिति भावः । ते वयं नामरूपाभ्यां क इति वा अन्वयः । [^v60]न त्वद्दर्शनहेतुना ऋष्यादिनाम्ना तापसादिरूपेण चान्विता इत्यर्थः ॥ ३८ ॥
+
+[^v60]: A,B किन्त्वदर्शना ऋष्यादिनाम्रा तापसादिरूपेण वा अन्विता इत्यर्थः । Here W's version is adopted as shown above
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-आत्मनु ऎल्ल इन्द्रियगळिगॆ धारकनू प्रेरकनु अवनल्लदॆ इन्द्रियगळिगॆ शक्ति, अस्तित्व ऎल्लियदु? हागॆये निन्न दिव्यदर्शनवागदिद्दरॆ यदुवंशियर हागू पाण्डवर नाम-रूप-अस्तित्व, शक्ति, इवुगळु हेगॆ इरबल्लवु? ॥38॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-यर्हि भवतो दर्शनं तदा यदूनाम् अस्माकं नाम-रूपे ॥३८॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -3581,16 +4174,6 @@ _________________
 ॐ ॐ तत्कुत इति तत्राह त इति । यदा ईशितुरिन्द्रियस्वामिनो दर्शनं तदैव हृषीकाणामिन्द्रियाणां दर्शनादिशक्तिरन्यदा नास्तीति यथा तथा यदूनामस्माकं यर्हि यदा भवतो दर्शनं तदा ते तव सकाशाद्यदुभिः सह पाण्डवाः कथं नामरूपाभ्यां युधिष्ठिरादिनाम्ना शुक्रादिरूपेण च युक्ता इति शेष इत्यन्वयः । यदा येषां यदूनामस्माकं च भवतो दर्शनं तदा ते यादवाः वयं पाण्डवाश्च ते वयं नामरूपवन्त इति वा, के वयमिति केचित्पठन्ति, यर्हि भवतोऽदर्शनं तदा नाम्ना यशसा बलेन रूपेण बलकोशाद्यात्मना यदुभिः सह वयं के असत्कल्पा एवेति तस्मात्त्वद्विरहोऽस्माकं मरणकल्पः इत्यर्थः ।  
 ॐ ॐ ननु भीमार्जुनाद्यस्ते पुत्रा महाबलिष्ठा एव, राजा तु साक्षाद्धर्म एव, यादवाश्च बान्धवा इति न ते कापि चिन्तेत्यत आह के वयमिति । नाम्ना ख्याता रूपेण सामर्थ्येन च । ईशितुर्जीवस्यादर्शने हृषीकाणां यथा न किंचिन्नाम रूपञ्च तद्वत् ।  
 नन्वत्रागमने यादवानां तत्र गमने युष्माकं दुःखोदयस्तत्र किं कारणमत्राह के इति । हृषीकाणामिन्द्रियाणामीशितुर्मुख्यस्य प्राणस्यादर्शनमिव भवतो यहि अदर्शनं तदा यदुभिः सह पांडवाः नामरूपाभ्यामुपलक्षिताः न केऽपि, अतिदीना एवेत्यर्थः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-सर्वमिदं निर्हेतुकया त्वत्कृपयैव सम्पन्नं, नत्वस्मद्गतगुणनिरीक्षणेन इत्यभिप्रायेणाह - **क** इति । नामरूपाभ्यां उपलक्षितस्य इति शेषः । मनुष्यसजातीयनामरूपाभ्यां उपलक्षितस्य तव दर्शनं हृषीकाणां इन्द्रियाणां ईशितुः करणाधिपस्य क्षेत्रज्ञस्य दर्शनमिव यर्हि यदा येषां जातं ते पाण्डवा वयं यदुभिस्सह के ? न केऽपि । न केनापि त्वद्दर्शनहेतुना गुणेन युक्ताः, किन्तु त्वत्कृपयैव इत्थं जातमिति भावः । ते वयं नामरूपाभ्यां क इति वा अन्वयः । [^v60]न त्वद्दर्शनहेतुना ऋष्यादिनाम्ना तापसादिरूपेण चान्विता इत्यर्थः ॥ ३८ ॥
-
-[^v60]: A,B किन्त्वदर्शना ऋष्यादिनाम्रा तापसादिरूपेण वा अन्विता इत्यर्थः । Here W's version is adopted as shown above
-
 </details>
 </details>
 
@@ -3626,9 +4209,38 @@ _________________
 Kuntīdevī is quite aware that the existence of the Pāṇḍavas is due to Śrī Kṛṣṇa only. The Pāṇḍavas are undoubtedly well established in name and fame and are guided by the great King Yudhiṣṭhira, who is morality personified, and the Yadus are undoubtedly great allies, but without the guidance of Lord Kṛṣṇa all of them are nonentities, as much as the senses of the body are useless without the guidance of consciousness. No one should be proud of his prestige, power and fame without being guided by the favor of the Supreme Lord. The living beings are always dependent, and the ultimate dependable object is the Lord Himself. We may, therefore, invent by our advancement of material knowledge all sorts of counteracting material resources, but without being guided by the Lord all such inventions end in fiasco, however strong and stout the reactionary elements may be.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+यर्हि भवतो दर्शनं तदा यदूनाम् अस्माकं नाम-रूपे ॥३८॥
 </details>
 
-#### श्लोक-३९
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+तत्कुत इति तत्राह- त इति ॥ यदा ईशितुर् इन्द्रियस्वामिनः दर्शनं तदैव हृषीकाणाम् इन्द्रियाणां दर्शनादिशक्तिर् अन्यथा नास्तीति यथा, तथा यदूनाम् अस्माकञ्च यर्हि यदा भवतः दर्शनं तदा वयं ते तव सकाशाद् यदुभिः सह पाण्डवाः । कथं ? नामरूपाभ्यां युधिष्ठिरादिनाम्ना शुक्लादिरूपेण च, युक्ता इति शेष इत्यन्वयः । यदा येषां यदूनाम् अस्माकञ्च भवतो दर्शनं तदा ते यादवा वयं पाण्डवाश्च ते वयं नामरूपवन्त इति वा । के वयमिति केचित् पठन्ति । यर्हि भवतो ऽदर्शनं तदा नाम्ना यशसा रूपेण बलकोशाद्यात्मना यदुभिः सह वयं के ? असत्कल्पा एवेति । तस्मात् त्वद्विरहोऽस्माकं मरणकल्प इत्यर्थः ॥ ४१ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+ननु तव सुहृदो यादवाः पुत्राः पाण्डवाश्च शूरा रक्षकाः सन्ति । अतः कथमन्य-त्परायणं नास्तीति वचनमित्यत आह- ते वयमिति ॥ अत्राभिप्रेतं तात्पर्यं दर्शयति - यर्हीति ॥ तदेत्यध्याहृतम् । अस्माकं पाण्डवानाम् । नामरूपे ख्यातिसमृद्धी भवत इति भाव इति शेषः । ततश्चायं श्लोकार्थः । यर्हि यदा भवतो दर्शनं सन्निध्यं तदैव ते प्रसिद्धा यदुभिः सह विद्यमाना वयं पाण्डवाः । नाम्ना ख्यात्या रूपेण समृद्ध्या च युक्ताः । भवत्सान्निध्येनैवास्माकं यदूनां च नामरूपे नान्यथेति भावः । अत्र दृष्टान्तः । तथा हृषीकाणामिन्द्रियाणामीशितुः प्राणस्य सान्निध्ये शरीरस्य नामरूपे भवतास्तद्वत् ॥ ४१ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जैसे जीवके बिना इन्द्रियाँ शक्तिहीन हो जाती हैं, वैसे ही आपके दर्शन बिना यदुवंशियोंके और हमारे पुत्र पाण्डवोंके नाम तथा रूपका अस्तित्व ही क्या रह जाता है॥ ३८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+आत्मनु ऎल्ल इन्द्रियगळिगॆ धारकनू प्रेरकनु अवनल्लदॆ इन्द्रियगळिगॆ शक्ति, अस्तित्व ऎल्लियदु? हागॆये निन्न दिव्यदर्शनवागदिद्दरॆ यदुवंशियर हागू पाण्डवर नाम-रूप-अस्तित्व, शक्ति, इवुगळु हेगॆ इरबल्लवु? ॥38॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3643,7 +4255,7 @@ Kuntīdevī is quite aware that the existence of the Pāṇḍavas is due to Śr
 Then, O Gadadhara! this earth will not be so (prosperous and) splendid as she is now when she shines with the mark of Thy foot-prints bearing Thine own (divine) characteristics.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 नेयं शोभिष्यते त[^m40]त्र यथेदानीं गदाधर!  
 त्वत्पदैरङ्किता भाति स्वलक्षणविलक्षितैः॥ ३९ ॥
@@ -3654,15 +4266,18 @@ _________________
 त्वत्पदैरङ्किता भाति स्वलक्षणविलक्षितैः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-गदाधर! आपके विलक्षण चरणचिह्नोंसे चिह्नित यह कुरुजांगल-देशकी भूमि आज जैसी शोभायमान हो रही है, वैसी आपके चले जानेके बाद न रहेगी॥ ३९॥
+<details><summary>वीरराघवः</summary>
+
+हे गदाधर! अधुना इयं भूमिः स्वैः स्वासाधारणैः लक्षणैः चिह्नः ध्वजवज्राङ्कुशादिरेखारूपैः वि[^v61]लक्षिता अभिज्ञैः त्वत्पदैः अङ्किता सती भाति तथा तत्र त्वद्गमनानन्तरकालेन शोभिष्यते हि ॥ ३९ ॥
+
+[^v61]: W विलक्षितानि तैः
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-प्रभो! गदाधर! निन्न दिव्य चरणारविन्दगळ विलक्षणवाद चिह्नॆगळिन्द ई कुरुजाङ्गल प्रदेशवु ऎष्टु शोभायमानवागिदॆयो, नीनु इल्लिन्द हॊरटुहोद बळिक आ कान्तियु इल्लवागुवुदु.॥39॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -3680,16 +4295,6 @@ _________________
 ॐ ॐ भो गदाधर इयं राजधानी इदानीं ध्वजादिलक्षणैर्विशेषेण चिह्नितैस्त्वत्पदैरङ्किता यथा भाति त्वयि द्वारकां गते तथा न शोभिष्यत इत्येकान्वयः । अथवा इयं भूः त्वत्पदैरङ्किता यथा भाति त्वयि वैकुण्ठं गते यथा शोभिष्यत इति वा न केवलमस्माकमेव त्वद्गमनं दुःखकरमेषां जनपदादीनामपीत्याह इम इति । इमे जनपदादयः तव सन्निधानात्सुष्ठु ऋद्धाः त्वत्कारुण्यामृतदृष्ट्या वीक्षिताः एधन्ते, हि यस्मादित्येकान्वयः ।  
 ॐ ॐ यदि त्वमितो यास्यसि तत्र तदा इयं भूमिः स्वलक्षणैर्ध्वजवज्रादिभिर्विलक्षितैर्वैलक्षण्यं प्राप्ताः ॥ ३९-४० ॥ श्रीमच्छुकदेवकृतः सिद्धान्तप्रदीपः स्वकीयानां स्वकृतमवेक्षितं येन तस्य संबोधने हे स्वकृतेहित हे प्रभो त्वं राजसु योजितांहसां योजितदुःखानामत एव येषामस्माकं भवतः पदाम्बुजादन्यत्परायणं श्रेयःप्रापकं नैवास्ति तान्सुहृदो दृढस्नेहाननुजीविनो निजभृत्यांश्चास्मानपि जिहासस्यपि स्वित् हातुमिच्छसि किम् ? ।  
 इयमस्मत्परिरक्षिता भूमिः स्वैरस्तदसाधारणैर्लक्षणैर्ध्वजादिचिह्नैर्विलक्षितैर्भूम्यां चिह्नितैर्यैरेदानीं शोभते तथा तत्र त्वयि निर्गते सति न शोभिष्यते ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-हे गदाधर! अधुना इयं भूमिः स्वैः स्वासाधारणैः लक्षणैः चिह्नः ध्वजवज्राङ्कुशादिरेखारूपैः वि[^v61]लक्षिता अभिज्ञैः त्वत्पदैः अङ्किता सती भाति तथा तत्र त्वद्गमनानन्तरकालेन शोभिष्यते हि ॥ ३९ ॥
-
-[^v61]: W विलक्षितानि तैः
-
 </details>
 </details>
 
@@ -3720,9 +4325,33 @@ _________________
 There are certain particular marks on the feet of the Lord which distinguish the Lord from others. The marks of a flag, thunderbolt, and instrument to drive an elephant, umbrella, lotus, disc, etc., are on the bottom of the Lord’s feet. These marks are impressed upon the soft dust of the land where the Lord traverses. The land of Hastināpura was thus marked while Lord Śrī Kṛṣṇa was there with the Pāṇḍavas, and the kingdom of the Pāṇḍavas thus flourished by such auspicious signs. Kuntīdevī pointed out these distinguished features and was afraid of ill luck in the absence of the Lord.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+भो गदाधर इयं राजधानी इदानीं ध्वजादिलक्षणैर् विशेषेण चिह्नितैस् त्वत्पदैरङ्किता यथा भाति त्वयि द्वारकां गते तथा न शोभिष्यते इत्येकान्वयः । अथवा इयं भूस् त्वपदैर् अङ्किता यथा भाति त्वयि वैकुण्ठं गते तथा न शोमिष्यत इति वा ॥ ४२ ॥
 </details>
 
-#### श्लोक-४०
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+किं चेयं नगरी यथेदानीं स्वैरसाधारणैर्वज्राङ्कुशरेखादिरूपैर्लक्षणैर्विलक्षितैर्विशेषेण चिह्नितैस्त्वत्पदैरङ्किता सती भाति । तत्र तदा त्वयि निर्गते सति तथा न शोभिष्यते ॥ ४२ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+गदाधर! आपके विलक्षण चरणचिह्नोंसे चिह्नित यह कुरुजांगल-देशकी भूमि आज जैसी शोभायमान हो रही है, वैसी आपके चले जानेके बाद न रहेगी॥ ३९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+प्रभो! गदाधर! निन्न दिव्य चरणारविन्दगळ विलक्षणवाद चिह्नॆगळिन्द ई कुरुजाङ्गल प्रदेशवु ऎष्टु शोभायमानवागिदॆयो, नीनु इल्लिन्द हॊरटुहोद बळिक आ कान्तियु इल्लवागुवुदु.॥39॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3737,7 +4366,7 @@ There are certain particular marks on the feet of the Lord which distinguish the
 These countries highly prosperous, rich in every kind of fruitful plants and herbs, with their woods and mountains, rivers and seas, flourish only under Thy looks.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 इमे जनपदाः स्वृद्धाः सुपक्वौषधिवीरुधः।  
 वनाद्रिनद्युदन्वन्तो ह्येधन्ते तव वीक्षितैः[^m41]॥ ४० ॥
@@ -3748,15 +4377,20 @@ _________________
 वनाद्रिनद्युदन्वन्तो ह्येधन्ते तव वीक्षितैः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-आपकी दृष्टिके प्रभावसे ही यह देश पकी हुई फसल तथा लता-वृक्षोंसे समृद्ध हो रहा है। ये वन, पर्वत, नदी और समुद्र भी आपकी दृष्टिसे ही वृद्धिको प्राप्त हो रहे हैं॥ ४०॥
+<details><summary>वीरराघवः</summary>
+
+तव वीक्षितैरेव इमे जनपदा देशा अधुना स्वृद्धाः सुसमृद्धाः । स्वृद्धत्वमेवाह सु[^v62]पक्वौषध्यो वीरुधः गुल्मानि च येषु तथा वनानि च अद्रयश्च नद्यश्च उदन्वन्तः क[^v63]मलाकराश्च तद्वत् वर्धन्ते हि ॥ ४० ॥
+
+[^v62]: W सुपक्वा ओषध्यः
+
+[^v63]: W जला
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-निन्न कृपाकटाक्षद प्रभावदिन्दले ई देशवु पक्ववाद समृद्धिगळिन्द, धान्य मत्तु फलपुष्पभरितवाद गिड-मर-बळ्ळिगळ सम्पत्तुगळिन्द समृद्धवागिदॆ. अरण्य-गिरि-नदी-समुद्रगळू निन्न दृष्टियिन्द वृद्धियन्नु पडॆदिरुववु.॥40॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -3773,18 +4407,6 @@ _________________
 श्रीमद्विजयध्वजतीर्थकृता पदरत्नावली स्वात्मादिभ्योऽयन्तहितकरत्वात्त्वद्विरहोऽस्माकमितिदुःसह इत्यभिप्रेत्याह अप्येति । प्रभो राजसु योजितांहसां कृतापराधानां येषामस्माकं भवतः पदांबुजादन्यत्परायणं नास्ति, त्वं तान् सुहृदोऽनुजीविनः किंकरान् त्वद्वक्त्रभोजनसिक्थसेविनो नोऽस्मान् जिहासिस अपिस्विद् द्वारकागमनव्याजेन त्यक्तुमिच्छसि किंस्वित् ? कीदृशस्त्वं स्वकृतेहितः स्वतन्त्रचेष्टितः स्वार्थे भृत्यार्थे हितो वा भृत्यप्रयोजनाय कृतचेष्टो वा । चशब्द एवार्थे ।  
 श्रीमज्जीवगोस्वामिकृतः क्रमसन्दर्भः पाण्डवाः पाण्डुसम्बन्धिनः ॥ ३८-४० ॥  
 श्रीमद्विश्वनाथचक्रवर्तिकृता सारार्थदर्शिनी अस्माकं सुखदुःखे त्वद्दर्शनादर्शने एव नान्ये । तत्र सुखसमयो गतः संप्रति दुःखसमयोऽयमायातीत्याह अप्येति । अथ नोऽस्मान् अपिस्वित् त्वं जिहासि यतोऽद्य त्वं द्वारकां यातुमिच्छसीति भावः । ननु बहुदिनमत्रावसं संप्रति द्वारकां याम्येव । तत्र ममावश्यं किंचित् कृत्यमस्ति अनुज्ञां देहीत्यत आह-स्वकृतेहितः स्वेनैव कृतं निष्पादितम् ईहितं चिकीर्षितं यस्य सः त्वं कृतकर्तव्योऽसीति भावः । निर्विसर्गपाठे संबोधनान्तरं, राजसु योजितम् अहस्तत्पित्रादिवधेन वैरं वैरतेषाम् । अनुजीविनो मत्पुत्रान् अधुनापि रक्षन्नेव तिष्ठेति भावः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तव वीक्षितैरेव इमे जनपदा देशा अधुना स्वृद्धाः सुसमृद्धाः । स्वृद्धत्वमेवाह सु[^v62]पक्वौषध्यो वीरुधः गुल्मानि च येषु तथा वनानि च अद्रयश्च नद्यश्च उदन्वन्तः क[^v63]मलाकराश्च तद्वत् वर्धन्ते हि ॥ ४० ॥
-
-[^v62]: W सुपक्वा ओषध्यः
-
-[^v63]: W जला
-
 </details>
 </details>
 
@@ -3810,9 +4432,33 @@ _________________
 Human prosperity flourishes by natural gifts and not by gigantic industrial enterprises. The gigantic industrial enterprises are products of a godless civilization, and they cause the destruction of the noble aims of human life. The more we go on increasing such troublesome industries to squeeze out the vital energy of the human being, the more there will be unrest and dissatisfaction of the people in general, although a few only can live lavishly by exploitation. The natural gifts such as grains and vegetables, fruits, rivers, the hills of jewels and minerals, and the seas full of pearls are supplied by the order of the Supreme, and as He desires, material nature produces them in abundance or restricts them at times. The natural law is that the human being may take advantage of these godly gifts by nature and satisfactorily flourish on them without being captivated by the exploitative motive of lording it over material nature. The more we attempt to exploit material nature according to our whims of enjoyment, the more we shall become entrapped by the reaction of such exploitative attempts. If we have sufficient grains, fruits, vegetables and herbs, then what is the necessity of running a slaughterhouse and killing poor animals? A man need not kill an animal if he has sufficient grains and vegetables to eat. The flow of river waters fertilizes the fields, and there is more than what we need. Minerals are produced in the hills, and the jewels in the ocean. If the human civilization has sufficient grains, minerals, jewels, water, milk, etc., then why should it hanker after terrible industrial enterprises at the cost of the labor of some unfortunate men? But all these natural gifts are dependent on the mercy of the Lord. What we need, therefore, is to be obedient to the laws of the Lord and achieve the perfection of human life by devotional service. The indications by Kuntīdevī are just to the point. She desires that God’s mercy be bestowed upon them so that natural prosperity be maintained by His grace.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+न केवलमस्माकमेव त्वद्गमनं दुःखकरम् । एषां जनपदादीनामपीत्याह- इम इति ॥ इमे जनपदादयस् तव सन्निधानात् सुष्ठु वृद्धास् त्वत्कारुण्यामृतदृष्ट्या वीक्षिता एधन्ते हि यस्मात् तस्मादित्येकान्वयः ॥ ४३ ॥
 </details>
 
-#### श्लोक-४१
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+न केवलमस्मन्नगर्या एव त्वत्सन्निधानेन शोभा किन्तु जनपदानां चेत्याह- इमे इति ॥ सुष्टु वृद्धाः स्वृद्धा वनाद्रिनदीषूदकवन्तः सन्तः । हि यस्मादेधन्ते तस्मादस्मत्त्यागोऽनुचित इत्यर्थः ॥ ४३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+आपकी दृष्टिके प्रभावसे ही यह देश पकी हुई फसल तथा लता-वृक्षोंसे समृद्ध हो रहा है। ये वन, पर्वत, नदी और समुद्र भी आपकी दृष्टिसे ही वृद्धिको प्राप्त हो रहे हैं॥ ४०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+निन्न कृपाकटाक्षद प्रभावदिन्दले ई देशवु पक्ववाद समृद्धिगळिन्द, धान्य मत्तु फलपुष्पभरितवाद गिड-मर-बळ्ळिगळ सम्पत्तुगळिन्द समृद्धवागिदॆ. अरण्य-गिरि-नदी-समुद्रगळू निन्न दृष्टियिन्द वृद्धियन्नु पडॆदिरुववु.॥40॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3827,7 +4473,7 @@ Human prosperity flourishes by natural gifts and not by gigantic industrial ente
 Therefore, O Lord of all, the inner Ruler of everything, O Thou of whom the world is the body, cut off this, my attachment to kith and kin, the attachment which is so strong towards the Pandus and the Vrishnis.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अथ विश्वेश! विश्वात्मन्! विश्वमूर्ते! स्वकेषु मे।  
 स्नेहपाशमिमं छिन्धि दृढं पाण्डुषु वृष्णिषु॥ ४१ ॥
@@ -3836,15 +4482,20 @@ _________________
 स्नेहपाशमिमं छिं दृढं पाण्डुषु वृष्णिषु ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-आप विश्वके स्वामी हैं, विश्वके आत्मा हैं और विश्वरूप हैं। यदुवंशियों और पाण्डवोंमें मेरी बड़ी ममता हो गयी है। आप कृपा करके स्वजनोंके साथ जोड़े हुए इस स्नेहकी दृढ़ फाँसीको काट दीजिये॥ ४१॥
+<details><summary>वीरराघवः</summary>
+
+मदभिप्रायं जानास्येव इत्यभिप्रायेण सम्बोधयन्तीत्याह । अथशब्दः प्रश्नद्योतकः । हे विश्वेश! सर्वान्तःकरणनियन्तः! हे विश्वात्मन्! सर्वान्तरात्मन्! विश्वशरीरक! स्वकेषु पाण्डवेषु मे मयि विभक्तिव्यत्यय आर्षः । वृष्णिषु यादवेषु चेमं दृढं स्नेह एव पाशः तं छिन्धि[^v64] । यद्वा वृष्णिषु पाण्डवेषु च त्वत्सनेहपाशः [^v65]इत्यभिप्रायेण मे इत्युक्तम् ॥ ४१ ॥
+
+[^v64]: W adds अथ छिन्धि किम् ?
+
+[^v65]: W adds स्वयि तु मत्स्नेहपाश:
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-विश्वेश्वरनू, विश्वात्मनू, विश्वमूर्तियू आगिरुव प्रभुवे! स्वजनराद ई पाण्डवरल्लि हागू यादवरल्लि ननगॆ दृढवाद ममतॆ बॆळॆदु बिट्टिदॆ. ई प्राकृतवाद स्नेहपाशवन्नु कत्तरिसि हाकिबिडु.॥41॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -3863,18 +4514,6 @@ _________________
 ॐ ॐ एवं प्रतिबन्धकनिवृत्तावपि परमपुरुषार्थरूपा प्रेमलक्षणा भक्तिस्तु "यमेवैष वृणुते तेन लभ्यः" इत्यादिश्रुतेर्भगवत्कृपां विना दुर्लभेति तां प्रार्थयते-स्वयीति । हे मधुपते इति संबोधनेन मधुपलक्षितसर्वयादवपतित्वात् तत्पालनार्थं द्वारकागमनस्याप्यावश्यकत्वं चेत्तदा मत्प्रार्थितं दत्त्वा यथेच्छसि तथा कुर्विति सूचयति । मे मम मतिस्त्वयि असक्तं निरन्तरं रतिं प्रीतिमुद्वहतादुत्कर्षेण प्रतिक्षणं वर्धमानां करोत्वित्यन्वयः । ननु प्रयोजनमुद्दिश्यैव प्रीत्याऽपि कामितमात्रमेव सिद्धयेन्न परमपुरुषार्थ इत्याशङ्क्याह-अद्धेति, साक्षादित्यर्थः । एतदेव स्पष्टयति-अनन्यविषयेति, विषयान्तरसंकल्पपरहितेत्यर्थः । विघ्नमगणयित्वा प्रवहणे दृष्टान्तमाह-गङ्गेति, उदन्वति समुद्रे यथा गङ्गा ओघं जलपूरं प्रवहति तथेत्यर्थः ।
 
 अत एव बन्धकत्वेन मया स पाशरूपकेण प्रयुक्त इति भावः । अत एव गंगा यथोदन्वत्यखिलनदनदीनामाश्रये ओघं पूरं वहति तथा मतिरपि सर्वभक्ताश्रयणीये त्वयि रतिम् । अपरं स्वामिवत् । श्रीराधारमणदासगोस्वामिविरचिता दीपनी व्याख्या पूरः प्रवाहस्तमित्यर्थः । श्रीमद्वीरराघवव्याख्या मदभिप्रायं जानास्येत्येवेत्यभिप्रायेण संबोधयतीत्याह-अथशब्दः प्रश्नद्योतकः, हे विश्वेश सर्वांतःकरणनियंतः हे विश्वात्मन्सर्वांतरात्मन् विश्वशरीरकेषु पांडवेषु मे मयि विभक्तिर्व्यत्यय आर्षः, वृष्णिषु यादवेषु चेमं दृढं स्नेह एव पाशः तं छिन्धि । यद्वा वृष्णिषु पांडवेषु च त्वत्स्नेहपाशः-इत्यभिप्रायेण मे इत्युक्तम् । श्रीमद्जयध्वजतीर्थकृता पदरत्नावली पांडवयादवेषु भागवतत्वेन स्नेह आवश्यक इति जानंत्यपि पुत्रमित्रादिस्नेहः संसारहेतुत्वाद्धेय इति ज्ञापयितुमाह अथेति । अथानंतरमेवद्यनुगृह्णाण किं तदिति हे विश्वेश विश्वात्मन् विश्वव्यापिन् विश्वमूर्ते अनंतविग्रहस्वकेषु स्वीयत्वेनाभिमतेषु पांडवेषु पांडवसंबंधिषु यादवेषु च मम गाढं पुत्रमित्रादिस्नेहपाशं छिंधीत्यन्वयः । पुत्रादिस्नेह एव च्छेद्यो न तु भागवतस्नेहः, तस्य शास्त्रे कर्तव्यत्वेन विहितत्वादित्यभिप्रेत्योक्तमिममिति । श्रीमज्जीवगोस्वामिकृतः क्रमसन्दर्भः अथेति तैरवतारितम् । एवमधुभयेषां ताहशतदेकालम्बनतादर्शनेन तेष्वधिकभगवत्प्रीत्याधारत्वं स्वस्याधिकस्नेहहेतुरिति तेषु स्नेहच्छेदव्याजेनोभयेषामपि त्वदविच्छेद एव क्रियतामिति च व्यज्यते । ततश्चोत्तरत्र सूतवाक्ये तां बाढमित्युपामन्येत्र श्रीभगवद्भ्युपगमोऽपि सर्वत्रैव सङ्गच्छते ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-मदभिप्रायं जानास्येव इत्यभिप्रायेण सम्बोधयन्तीत्याह । अथशब्दः प्रश्नद्योतकः । हे विश्वेश! सर्वान्तःकरणनियन्तः! हे विश्वात्मन्! सर्वान्तरात्मन्! विश्वशरीरक! स्वकेषु पाण्डवेषु मे मयि विभक्तिव्यत्यय आर्षः । वृष्णिषु यादवेषु चेमं दृढं स्नेह एव पाशः तं छिन्धि[^v64] । यद्वा वृष्णिषु पाण्डवेषु च त्वत्सनेहपाशः [^v65]इत्यभिप्रायेण मे इत्युक्तम् ॥ ४१ ॥
-
-[^v64]: W adds अथ छिन्धि किम् ?
-
-[^v65]: W adds स्वयि तु मत्स्नेहपाश:
-
 </details>
 </details>
 
@@ -3914,9 +4553,33 @@ A pure devotee cuts off the limited ties of affection for his family and widens 
 Such personalities as a *brāhmaṇa,* a devotee, a king or a public leader must be very broad-minded in discharging their respective duties. Śrīmatī Kuntīdevī was conscious of this fact, and being weak she prayed to be free from such bondage of family affection. The Lord is addressed as the Lord of the universe, or the Lord of the universal mind, indicating His all-powerful ability to cut the hard knot of family affection. Therefore, it is sometimes experienced that the Lord, out of His special affinity towards a weak devotee, breaks the family affection by force of circumstances arranged by His all-powerful energy. By doing so He causes the devotee to become completely dependent on Him and thus clears the path for his going back to Godhead.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+पाण्डवयादवेषु भागवतत्वेन स्नेह आवश्यक इति जानन्त्यपि पुत्रमित्रादिस्नेहः संसारहेतुत्वात् हेय इति ज्ञापयितुमाह- अथेति ॥ अथ अनन्तरम् एतदनुगृहाण किन्तदिति । हे विश्वेश विश्वात्मन् विश्वव्यापिन् विश्वमूर्ते अनन्तविग्रह स्वकेषु स्वीयत्वेन अभिमतेषु पाण्डवेषु पाण्डव-सम्बन्धिषु यादवेषु च मम गाढं पुत्रमित्रादिस्नेहपाशं छिन्धीत्यन्वयः । पुत्रादिस्नेह एव छेद्यः । न तु भागवतस्नेहः । तस्य शास्त्रे कर्तव्यत्वेन विहितत्वादित्यभिप्रेत्य उक्तम् इममिति ॥ ४४ ॥
 </details>
 
-#### श्लोक-४२
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+गमने पाण्डवानामकुशलम्(अननुकूलम्) । अगमने च यादवानामित्युभयतो व्याकुलचित्ता सती तेषु स्नेहपाशनिवृत्तिं प्रार्थयते- अथेति ॥ विश्वात्मन् विश्वव्यापिन् । विश्वमूर्ते विश्वान्तर्गत अनन्तमूर्ते इति वा । स्वकेष्वित्युक्तं विवृणोति- पाण्डवेषु वृष्णिष्विति ॥ अथशब्दः कात्स्न्यार्थः । कृत्स्नं स्नेहपाशमिति । ननु हरिभक्तेषु पाण्डवादिषु स्नेहो गुण एवातः कथं तच्छेदप्रार्थनमित्यत उक्तम्- इममिति ॥ पुत्रमित्रत्वादिनिमित्तमित्यर्थः ॥ ४४ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+आप विश्वके स्वामी हैं, विश्वके आत्मा हैं और विश्वरूप हैं। यदुवंशियों और पाण्डवोंमें मेरी बड़ी ममता हो गयी है। आप कृपा करके स्वजनोंके साथ जोड़े हुए इस स्नेहकी दृढ़ फाँसीको काट दीजिये॥ ४१॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+विश्वेश्वरनू, विश्वात्मनू, विश्वमूर्तियू आगिरुव प्रभुवे! स्वजनराद ई पाण्डवरल्लि हागू यादवरल्लि ननगॆ दृढवाद ममतॆ बॆळॆदु बिट्टिदॆ. ई प्राकृतवाद स्नेहपाशवन्नु कत्तरिसि हाकिबिडु.॥41॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3931,7 +4594,7 @@ Such personalities as a *brāhmaṇa,* a devotee, a king or a public leader must
 O Lord of the Madhus, may my heart constantly and intensely find delight in Thee, and in nothing else, even as *Ganga* sends her flood down to the sea.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 त्वयि मेऽनन्यविषया मतिर्मधुपतेऽसकृत्।  
 रतिमुद्वहता[^m42]दद्धा गङ्गेवौघमुदन्वति॥ ४२ ॥
@@ -3940,21 +4603,6 @@ O Lord of the Madhus, may my heart constantly and intensely find delight in Thee
 _________________
 त्वयि मेनन्यविषया मतिर्मधुपतेसकृत् ।  
 रतिमुद्वहतां तद्वद्गङ्गेवौघमुदन्वति ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-श्रीकृष्ण! जैसे गंगाकी अखण्ड धारा समुद्रमें गिरती रहती है, वैसे ही मेरी बुद्धि किसी दूसरी ओर न जाकर आपसे ही निरन्तर प्रेम करती रहे॥ ४२॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-परमानन्द स्वरूपनाद मधुपतिये! गङ्गॆय अखण्ड प्रवाहवु समुद्रदल्ले सदा होगि सेरुवन्तॆये नन्न बुद्दियू अत्त-इत्त ऎल्लियू हरियदॆ निन्नल्लिये प्रेम रस पूर्णप्रवाहवागि सदाहरियुत्तिरलि हागू अल्लिये शाश्वतवागि नॆलॆसलि. ॥42॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-ततः किम् ? अत आह—त्वयीति । **अनन्य-विषया** सती मे **मतिः रतिम् उद्वहतात्**, अनवच्छिन्नां प्रीतिं करोत्व् इत्य् अर्थः । **ओघं** पूरम् । यथा गङ्गा प्रतिबन्धं न गणयति, एवं मतिर् अपि विघ्नान् मा गणयत्व् इति भावः ॥४२॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -3971,6 +4619,14 @@ _________________
 
 [^v69]: W खुं क्षमा
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ततः किम् ? अत आह—त्वयीति । **अनन्य-विषया** सती मे **मतिः रतिम् उद्वहतात्**, अनवच्छिन्नां प्रीतिं करोत्व् इत्य् अर्थः । **ओघं** पूरम् । यथा गङ्गा प्रतिबन्धं न गणयति, एवं मतिर् अपि विघ्नान् मा गणयत्व् इति भावः ॥४२॥
 </details>
 </details>
 
@@ -4010,9 +4666,33 @@ In the *Bhagavad-gītā* we can see that Arjuna desired not to fight with his br
 Her affection for the Pāṇḍavas and the Vṛṣṇis is not out of the range of devotional service because the service of the Lord and the service of the devotees are identical. Sometimes service to the devotee is more valuable than service to the Lord. But here the affection of Kuntīdevī for the Pāṇḍavas and the Vṛṣṇis was due to family relation. This tie of affection in terms of material relation is the relation of *māyā* because the relations of the body or the mind are due to the influence of the external energy. Relations of the soul, established in relation with the Supreme Soul, are factual relations. When Kuntīdevī wanted to cut off the family relation, she meant to cut off the relation of the skin. The skin relation is the cause of material bondage, but the relation of the soul is the cause of freedom. This relation of the soul to the soul can be established by the medium of the relation with the Supersoul. Seeing in the darkness is not seeing. But seeing by the light of the sun means to see the sun and everything else which was unseen in the darkness. That is the way of devotional service.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+न केवलं विषयविरक्त्या अलम् । किन्तु त्वय्यनपायिनीं रतिं त्वं वितरेत्याह- त्वयीति ॥ हे मधुपते आनन्दनाथ । न अन्यविषया रुद्रादिविषया अनन्यविषया । ओघं जलप्रवाहवेगम् । उदन्वति समुद्रे ॥ ४५ ॥
 </details>
 
-#### श्लोक-४३
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+एवं विषयस्नेहच्छेदानन्तरं मम त्वय्येव स्नेहप्रवाहोऽस्त्विति प्रार्थयते- त्वयीति ॥ अन्यत्र स्नेहपाशनाशेनानन्यविषया सती मे मतिर्बुद्धिरूपं मनः । हे मधुनामक यादवविशेषाणां पते । त्वयि रतिः स्नेहम् । उद्वहतादुत्कृष्टतया प्राप्नुयात् । ओघं पूरम् । जलप्रवाहमिति यावत् । उदन्वति समुद्रे ॥ ४५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+श्रीकृष्ण! जैसे गंगाकी अखण्ड धारा समुद्रमें गिरती रहती है, वैसे ही मेरी बुद्धि किसी दूसरी ओर न जाकर आपसे ही निरन्तर प्रेम करती रहे॥ ४२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+परमानन्द स्वरूपनाद मधुपतिये! गङ्गॆय अखण्ड प्रवाहवु समुद्रदल्ले सदा होगि सेरुवन्तॆये नन्न बुद्दियू अत्त-इत्त ऎल्लियू हरियदॆ निन्नल्लिये प्रेम रस पूर्णप्रवाहवागि सदाहरियुत्तिरलि हागू अल्लिये शाश्वतवागि नॆलॆसलि. ॥42॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4029,7 +4709,7 @@ Her affection for the Pāṇḍavas and the Vṛṣṇis is not out of the range
 O Sri Krishna, friend of Arjuna, Bull among the Vrishnis, O Fire that burnt down the Vamsa (race, bamboos) of the princes that oppressed the earth, O Thou of unlimited (undiminished) power and might, O Govinda, (that possessest the wealth of Kamadhenus), whose Avatara is meant to remove the afflictions of cows, Brahmanas and the gods, O Lord of Yogas, O father of all, O holy One of perfection, I bow to Thee.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 श्रीकृष्ण! कृष्णसख! वृ[^m43]ष्ण्यृषभावनिध्रु[^m44]ग्राजन्यवंशदहना[^m45]नपवर्गवीर्य!  
 गोविन्द! गोद्विजसुरार्तिहरावतार! योगे[^m46]श्वराखिलगुरो! भगवन्नमस्ते॥ ४३ ॥
@@ -4048,15 +4728,22 @@ _________________
 योगेश्वराखिलगुरो भगवन्नमस्ते ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-श्रीकृष्ण! अर्जुनके प्यारे सखा यदुवंशशिरोमणे! आप पृथ्वीके भाररूप राजवेशधारी दैत्योंको जलानेके लिये अग्नि-स्वरूप हैं। आपकी शक्ति अनन्त है। गोविन्द! आपका यह अवतार गौ, ब्राह्मण और देवताओंका दुःख मिटानेके लिये ही है। योगेश्वर! चराचरके गुरु भगवन्! मैं आपको नमस्कार करती हूँ॥ ४३॥
+<details><summary>वीरराघवः</summary>
+
+स्वाभिप्रेतविज्ञप्त्यनुमता "अञ्जलिः परमा मुद्रा क्षिप्रं देवप्रसादनी" (भा. सं.) इत्युक्तविधाञ्जलिरेव उपायः, ततोऽन्यः अस्तीत्यभिप्रायेण केवलमि[^v70]तरसाधारणगुणविशिष्टं सम्बोध्य नमस्करोति - **श्रीकृष्णेति** । हे श्रीकृष्ण! सर्वलोकसुखकर! कृष्णोऽर्जुनः तस्य सखा कृष्णसखः । तत्सम्बोधनम् । वृष्णीनामृषभ! श्रेष्ठ! अवनिद्रुहां अवन्युपलक्षितलोकोपद्रवकारिणां राजन्यानां वंशस्य दहनः[^v71] यथा वेणूनां दहनः अग्निः नाशकः तद्वद्राजन्यकुलनाशक[^v72]! अनपवर्गं अनन्तं वीर्यं यस्य हे गोविन्द! गवां द्विजानां सुराणां च आर्तिहरः अवतारः यस्य योगेश्वर! सूक्ष्मदर्शिन्! अखिलगुरो! हितोपदेष्टः! ॥ ४३ ॥
+
+[^v70]: W मनितरसाधा
+
+[^v71]: W नं
+
+[^v72]: W कं
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-श्रीकष्णा! अर्जुनन प्रिय मित्रने! यदुवंश शिरोमणिये! भूमिगॆ भारवागिरुव राजवेशधारिगळाद दैत्यर संहारक्कागि बॆङ्कियन्तिरुववने! अनन्तवीर्यने! गोविन्दा! गो, द्विज, देवतॆगळ दुःखवन्नु हरिसलु अवतरिसिद स्वामिये! योगेश्वरने! चराचरद गुरुवे! भगवन्तने! निनगॆ पदे-पदे नमस्करिसुत्तिद्देनॆ.॥43॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -4070,20 +4757,6 @@ _________________
 इदानीं सर्वात्मत्वं साधयति विश्वात्मनिति । विश्वस्यात्मा स्वरूपं यदेव आत्मत्वेन यदेव न स्फुरति तस्यैव परित्यागः । ननु वस्तुतः आत्मत्वे किं स्फुरणेनेति चेत् न यतोऽयमात्मा । उद्देश्यविधेयभावस्योक्तत्वात् उद्देश्यस्फुरणे त्यागः । बोधतारतम्य एव सर्वसाधनानामुपयोगात् । न च विश्वात्मत्वमौपचारिकं ऽभद्रसेनो ममात्मेऽतिवत्तत्राह विश्वमूर्त्ति इति । विश्वं मूर्तौ यस्य विश्वस्मिन् वा मूर्तिर्यस्य विश्वं मूर्तिर्यस्य त्रेधाऽपि नोपचरितं सर्वात्मत्वमत उद्देश्यत्वेन पुत्रादेः स्फुरणात् त्वद्बुद्ध्या च स्नेह उत्पादितः विधेयदशायां स्नेहः क्रियते तद्विरुद्धशास्त्रैर्नेष्यते मायाकृतस्तु स्नेहो न भगवद्व्यतिरेकेण अन्यस्मादपगच्छति "मामेव ये प्रपद्यंत" इति वाक्यात् छेदने पुनर्योजनाभावः । दृढमिति । दृढग्रंथित्वाद्विमोकः । श्रीमद्गोस्वामिश्रीपुरुषोत्तमचरणविरचित सुबोधिनीप्रकाशः स्वयीत्यत्र । स्नेहं प्रार्थयत इति । आत्मनिवेदनहेतुत्वेन स्नेहं प्रार्थयत इत्यर्थः । ज्ञानेनेति भगवति ह्यात्माधिष्ठातृत्वज्ञानेन । प्रतिबन्धकागणनायामिति । तत्तिरस्कृत्या प्रतिबध्यते ।
 
 श्रीगिरिधरकृता बालप्रबोधिनी एवं बहिर्मुखतया दैन्यं निरूप्य भगवतो गमने पाण्डवानां अकुशलं अगमने च यादवानां अकुशलमिति विचार्य उभयथापि व्याकुलता भवति तत्र तेषु स्नेह एव हेतुः, स च परमपुरुषार्थभगवत्प्रीतिप्रवाहस्य प्रतिबन्धक इत्यन्तर्मुखतया भिन्नप्रक्रमेण तेषु स्नेहनिवृत्तिं प्रार्थयते-अथेति भिन्नप्रक्रमे । त्वद्रचितस्य स्नेहपाशस्य विच्छेदस्तव नाशक्य इति सूचयन्ती जीवजडान्तर्यामिरूपेण भगवन्तं त्रेधा संबोधयति-हे विश्वस्य चराचरात्मकस्य जगतः ईश नियन्तः, हे विश्वात्मन् जीव, विश्वमूर्ते विश्वं मूर्तिर्यस्य तत्संबोधनं, विश्वस्वरूपेत्यर्थः । स्वकेषु पाण्डुषु वृष्णिषु च दृढं त्वद्वतिरिक्तेन छेत्तुमशक्यमिमं मे मम स्नेहरूपं पाशं त्वं छिन्धीत्यन्वयः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-स्वाभिप्रेतविज्ञप्त्यनुमता "अञ्जलिः परमा मुद्रा क्षिप्रं देवप्रसादनी" (भा. सं.) इत्युक्तविधाञ्जलिरेव उपायः, ततोऽन्यः अस्तीत्यभिप्रायेण केवलमि[^v70]तरसाधारणगुणविशिष्टं सम्बोध्य नमस्करोति - **श्रीकृष्णेति** । हे श्रीकृष्ण! सर्वलोकसुखकर! कृष्णोऽर्जुनः तस्य सखा कृष्णसखः । तत्सम्बोधनम् । वृष्णीनामृषभ! श्रेष्ठ! अवनिद्रुहां अवन्युपलक्षितलोकोपद्रवकारिणां राजन्यानां वंशस्य दहनः[^v71] यथा वेणूनां दहनः अग्निः नाशकः तद्वद्राजन्यकुलनाशक[^v72]! अनपवर्गं अनन्तं वीर्यं यस्य हे गोविन्द! गवां द्विजानां सुराणां च आर्तिहरः अवतारः यस्य योगेश्वर! सूक्ष्मदर्शिन्! अखिलगुरो! हितोपदेष्टः! ॥ ४३ ॥
-
-[^v70]: W मनितरसाधा
-
-[^v71]: W नं
-
-[^v72]: W कं
-
 </details>
 </details>
 
@@ -4119,14 +4792,38 @@ _________________
 A summary of the Supreme Lord Śrī Kṛṣṇa is made herein by Śrīmatī Kuntīdevī. The almighty Lord has His eternal transcendental abode where He is engaged in keeping *surabhi* cows. He is served by hundreds and thousands of goddesses of fortune. He descends to the material world to reclaim His devotees and to annihilate the disturbing elements in groups of political parties and kings who are supposed to be in charge of administration work. He creates, maintains and annihilates by His unlimited energies, and still He is always full with prowess and does not deteriorate in potency. The cows, the *brāhmaṇas* and the devotees of the Lord are all objects of His special attention because they are very important factors for the general welfare of living beings.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+स्तुतिमुपसंहरति- श्रीकृष्णेति ॥ श्रिया अतसीकुसुमसदृक्षया कृष्ण नीलवर्ण । कृष्णसख अर्जुनसख । वृष्णिवृष वृष्णिकुलश्रेष्ठ । वृष्णिवन् मेघवद् भक्ताभिमतवर्षण । ‘वृष्णिः कुलविशेषे तु वर्षन्मेघेऽपि कथ्यते’ इत्यभिधानात् । अवनिद्रुहां भूकण्टकानां राज्ञां वंशम् अन्वयं दहतीति अवनिद्रुग्राजन्यवंशदहनः । अवनिध्रुग्राजन्याख्यवेणुदाहक इति वा । तस्य सम्बुद्धिर् अवनिध्रुग्राजन्यवंश-दहन । अमरवन्द्यवीर्यदेवस्तुत्यपराक्रम । गोविन्द वेदवाणीलब्धविभव । गवां द्विजानां सुराणाम् आर्तिहरः यस्य सस् तथोक्तः । तस्य संबुद्धिर् गोद्विजसुरार्तिहरावतार । योगैश्वर्ययुक्त । अखिलगुरो यथायोग्यं ज्ञानोपदेशकर्ता । ते तुभ्यं नम इत्यन्वयः ॥ ४६ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+एवं प्रार्थयित्वा पुनः प्रणमति- श्रीकृष्णेति ॥ श्रिया सहितः कृष्णः श्रीकृष्ण-स्तस्य सम्बुद्धिः श्रीकृष्णेति । ते नमः । तदवतारकृत्याननुस्मरन्ती बहुधा सम्बोधयति । कृष्णसख अर्जुनस्य सखे । वृष्णीनां यादवविशेषाणामृषभ श्रेष्ठ । अवन्यै भूम्यै द्रुह्यन्ति ये राजन्यस्तेषां वंशस्य दहन । अमरस्तुतपराक्रम ॥ ४६ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+श्रीकृष्ण! अर्जुनके प्यारे सखा यदुवंशशिरोमणे! आप पृथ्वीके भाररूप राजवेशधारी दैत्योंको जलानेके लिये अग्नि-स्वरूप हैं। आपकी शक्ति अनन्त है। गोविन्द! आपका यह अवतार गौ, ब्राह्मण और देवताओंका दुःख मिटानेके लिये ही है। योगेश्वर! चराचरके गुरु भगवन्! मैं आपको नमस्कार करती हूँ॥ ४३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+श्रीकष्णा! अर्जुनन प्रिय मित्रने! यदुवंश शिरोमणिये! भूमिगॆ भारवागिरुव राजवेशधारिगळाद दैत्यर संहारक्कागि बॆङ्कियन्तिरुववने! अनन्तवीर्यने! गोविन्दा! गो, द्विज, देवतॆगळ दुःखवन्नु हरिसलु अवतरिसिद स्वामिये! योगेश्वरने! चराचरद गुरुवे! भगवन्तने! निनगॆ पदे-पदे नमस्करिसुत्तिद्देनॆ.॥43॥
+</details>
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
 
 सूत उवाच
 </details>
-
-#### श्लोक-४४
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4141,7 +4838,7 @@ A summary of the Supreme Lord Śrī Kṛṣṇa is made herein by Śrīmatī Kun
 Suta said:—All His glory being thus loudly chanted by Kunti in sweet words, Vaikuntha (Vishnu) smiled as if charming (the world) by Maya (His wonderful power in the form of a smile).
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 पृथयेत्थं कलपदैः परिणू[^m47]ताखिलोदयः।  
 मन्दं जहास वैकुण्ठो मो[^m48]हयन्निव मायया॥ ४४ ॥
@@ -4152,15 +4849,15 @@ Suta said:—All His glory being thus loudly chanted by Kunti in sweet words, Va
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-सूतजी कहते हैं—इस प्रकार कुन्तीने बड़े मधुर शब्दोंमें भगवान‍्की अधिकांश लीलाओंका वर्णन किया। यह सब सुनकर भगवान् श्रीकृष्ण अपनी मायासे उसे मोहित करते हुए-से मन्द-मन्द मुसकराने लगे॥ ४४॥
+<details><summary>वीरराघवः</summary>
+
+इत्थं कलानि मधुराणि पदानि वचांसि तैः पृथया कुन्त्या कर्त्र्या परिणूतः परिगीतः अखिलः उदयः महिमा यस्य स वैकुण्ठः श्रीकृष्णः मायया हासात्मिकया आश्चर्यशक्त्या लोकं मोहयन्निव मन्दं ईषत् जहास हसितवान् मन्दमिति क्रियाविशेषणम् ॥ ४४ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-सूतपुराणिकरु हेळुत्तारॆ — कुन्तीदेवियु हीगॆ मधुरवाद शब्दगळिन्द भगवन्तन हॆच्चिन लीलॆगळन्नु वर्णिसिदळु. इदन्नु केळि भगवान् श्रीकृष्णनु तन्न मायॆयिन्द, आकॆयन्नु मोहगॊळिसुवन्तॆ मधुर मन्दहासवन्नु बीरिदनु.॥44॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -4182,13 +4879,6 @@ Suta said:—All His glory being thus loudly chanted by Kunti in sweet words, Va
 ॐ ॐ कलपदैर्मेधुरपदैर्वाक्यैः पृथया परिणूतः परिगीतोऽखिलोदयो निखिलमहिमा यस्य सः । दीर्घोकारश्छांदसः । मन्दं यथा स्यात्तथा मायया कृपया जहास हसितवान् ।  
 ॐ ॐ तामित्यत्र । प्रार्थितामिति रतिमित्यर्थः । एवं स्तोत्रप्रार्थनाङ्गीकारमुखेन गुणपोषणमुक्तम् । अतः परं युधिष्ठिरानुतापप्रन्थः किमर्थ इत्याकाङ्क्षायामाहुः इमं हीत्यादि । तथा च दोषसमाधाने गुणपोषणे च भगवतोऽद्भुतकर्मत्वं व्युत्पादयितुमेष प्रन्थ उपोद्घातरूप इत्यर्थः । अत इति । मुक्तत्वात् । तथाह्यादिति ऽद्यूतं च मांसं च सुरा च वेश्या पापर्द्धिर्चौयं परदारसेवेऽत्येवं सप्तवात् । तथा च द्यूतादिव्यसनान्मुक्तस्यापि शोकात्मा बन्ध इत्यद्भुतमित्यर्थः । नन्वस्त्वेवम्, तथापि द्यूतव्यसनविमोक्षस्य बहुकालमारभ्य जातत्वादिदानीमेव किमिति बन्ध इत्यत आहुः स्वस्मिन्नित्यादि । ऽकृष्णे तिवऽत्यनेनापि ऽयदैवेऽत्यादिकमनुषज्यते । तथा च ऽयक्ष्यमाणोऽश्वमेधेन ज्ञाति-द्रोहजिहासयेऽऽत्यादिवाक्यार्थं यदा वाजिमेधाः कृताः, तदा मोहोभवदित्यर्थः ।  
 ॐ ॐ एवं संस्तुतः सम्प्रार्थितश्च भगवान् यत्कृतवांस्तदाह-पृथयेति द्वयेन । कलानि मधुराणि पदानि येषु तैर्वाक्यैः पृथया इत्थं पूर्वोक्तप्रकारेण परिणूतः संस्तुतोऽखिल उदयो महिमा यस्य स वैकुण्ठो भगवांस्तां मायया मोहयन्निव मन्दं जहासेत्यन्वयः । ऽहासो जनोन्मादकरी च मायाऽ इति वक्ष्यमाणत्वात् तस्य हास एव मायेति मन्दहासकरणान्मायया मोहयन्निवेत्युक्तम् । न तु वस्तुतो मोहनमेव तस्या भक्तत्वेन मोहनस्यानुचितत्वात्तत्प्रार्थितभक्तिवरदानाङ्गीकारस्य वक्ष्यमाणत्वाच्चेत्यभिप्रायेणेवशब्दप्रयोगः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-इत्थं कलानि मधुराणि पदानि वचांसि तैः पृथया कुन्त्या कर्त्र्या परिणूतः परिगीतः अखिलः उदयः महिमा यस्य स वैकुण्ठः श्रीकृष्णः मायया हासात्मिकया आश्चर्यशक्त्या लोकं मोहयन्निव मन्दं ईषत् जहास हसितवान् मन्दमिति क्रियाविशेषणम् ॥ ४४ ॥
 </details>
 </details>
 
@@ -4224,9 +4914,41 @@ Suta said:—All His glory being thus loudly chanted by Kunti in sweet words, Va
 Anything that is enchanting in the world is said to be a representation of the Lord. The conditioned souls, who are engaged in trying to lord it over the material world, are also enchanted by His mystic powers, but His devotees are enchanted in a different way by the glories of the Lord, and His merciful blessings are upon them. His energy is displayed in different ways, as electrical energy works in manifold capacities. Śrīmatī Kuntīdevī has prayed to the Lord just to enunciate a fragment of His glories. All His devotees worship Him in that way, by chosen words, and therefore the Lord is known as Uttamaśloka. No amount of chosen words is sufficient to enumerate the Lord’s glory, and yet He is satisfied by such prayers as the father is satisfied even by the broken linguistic attempts of the growing child. The word *māyā* is used both in the sense of delusion and mercy. Herein the word *māyā* is used in the sense of the Lord’s mercy upon Kuntīdevī.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+विकुण्ठा नाम काचिदृषिपत्नी । तत्पुत्रत्वेन जातः । वैकुण्ठपुरनाथोऽपि वैकुण्ठ इति वा । पृथया कुन्त्या कलपदैः स्त्रीत्वाद् अव्यक्तमधुरपदैः । योगमायया स्वरूपशक्त्या ॥ ४७ ॥
+
+यत्त्वदभीष्टं तथास्त्विति बाढमिति तामुक्त्वा द्रौपदीपूर्वाः स्त्रियश्च द्वारकां गमिष्यामीत्युपामत्र्त्य गङ्गातीराद् गजसाह्वयं प्रविश्य स्वपुरं द्वारकां यास्यन् गमिष्यन् प्रेम्णा सम्प्रति न गन्तव्यमिति राज्ञा निवारितः । पाण्डववात्सल्यात् तत्रैवावात्सीदित्येकान्वयः ॥ ४८ ॥
+
+॥ इति श्रीमद्भागवतटीकायां विजयध्वजतीर्थभिक्षुविरचितायां प्रथमस्कन्धे अष्टमोऽध्यायः ॥
 </details>
 
-#### श्लोक-४५
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+कलानि मधुराणि पदानि येषु तैर्वाक्यैः परिगीतः स्तुतः । अखिल उदयो महिमा यस्य स तथा । मन्दमीषद्योगमायया योगसामर्थ्येन । त्वयि मेऽनन्यविषया मतिरिति यत्प्रार्थितं तद्वाढमित्युक्त्वा तां द्रौपद्याद्याः स्त्रियश्चोपामन्त्र्यानुज्ञाप्य रथस्थानाद् गजसाव्हयं गजसमाननामधेयं पुरं प्रविश्य राज्ञा युधिष्ठिरेण त्वत्प्रयाणसमयेऽस्माकमस्त्रदर्शनाद्यनिष्टजातं तत्त्वया परिहृतं त्वयि गते पुनरुद्भूतं भविष्यतीति शङ्कया निवारित इति भावः ॥ ४७,४८ ॥
+
+**॥ इति श्रिमद्भागवते प्रथमस्कन्धे प्रथमाध्यायटिप्पण्यां**
+
+**वेदेशतीर्थपूज्यपादशिष्ययदुपतिविरचितायामष्टमोऽध्यायः ॥ १-८ ॥**
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+सूतजी कहते हैं—इस प्रकार कुन्तीने बड़े मधुर शब्दोंमें भगवान‍्की अधिकांश लीलाओंका वर्णन किया। यह सब सुनकर भगवान् श्रीकृष्ण अपनी मायासे उसे मोहित करते हुए-से मन्द-मन्द मुसकराने लगे॥ ४४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+सूतपुराणिकरु हेळुत्तारॆ — कुन्तीदेवियु हीगॆ मधुरवाद शब्दगळिन्द भगवन्तन हॆच्चिन लीलॆगळन्नु वर्णिसिदळु. इदन्नु केळि भगवान् श्रीकृष्णनु तन्न मायॆयिन्द, आकॆयन्नु मोहगॊळिसुवन्तॆ मधुर मन्दहासवन्नु बीरिदनु.॥44॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4241,7 +4963,7 @@ Anything that is enchanting in the world is said to be a representation of the L
 Having accepted her praises, He went back into the city of Hastina and took leave of her and the other women; and Sri Krishna was about to leave for His city, when out of love He was stopped by king Yudhishtira.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तां बाढमित्युपामन्त्र्य प्र[^m49]विश्य गजसाह्वयम्।  
 स्त्रियश्च स्वपुरं यास्यन् प्रेम्णा राज्ञा निवारितः[^m50]॥ ४५ ॥
@@ -4254,15 +4976,15 @@ _________________
 सियश्च स्वपुरं यास्यन् प्रेम्णा राज्ञा निवारितः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-उन्होंने कुन्तीसे कह दिया—‘अच्छा ठीक है’ और रथके स्थानसे वे हस्तिनापुर लौट आये। वहाँ कुन्ती और सुभद्रा आदि देवियोंसे विदा लेकर जब वे जाने लगे, तब राजा युधिष्ठिरने बड़े प्रेमसे उन्हें रोक लिया॥ ४५॥
+<details><summary>वीरराघवः</summary>
+
+तावत् स्वपुरं यातुमुद्युक्तो भगवांस्तां पृथां अन्याः स्त्रीश्च बाढं ओं इत्युपामन्त्र्य अङ्गीकारपूर्वकं अनुज्ञाप्य प्रेम्णा राज्ञा युधिष्ठिरेण च निवारितः गजसाह्वयं हस्तिनापुरमेव पुनः प्राविशत् । प्रविश्येति पाठे प्रविश्य तत्रैव कचित्कालं उवासेति शेषः ॥ ४५ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-‘अत्तॆ! हागॆये आगलि’ ऎन्दु कुन्तिगॆ हेळि हस्तिनापुरद अरमनॆगॆ हिन्दिरुगिदनु. अल्लि सुभद्रॆये मुन्ताद स्त्रीयरिन्द बीळ्कॊण्डु हॊरडलनुवादाग राजायुधिष्ठिरनु परमप्रेमदिन्द तडॆगट्टिदनु.॥45॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -4282,13 +5004,6 @@ _________________
 ॐ ॐ त्वयि मे अनन्यविषया मतिरिति यत् प्रार्थितं तत् बाढमित्यङ्गीकृत्य रथस्थानात् गजसाङ्घ्यं प्रत्यागत्य पश्चात् ताञ्च अन्याश्च सुभद्रामुखाः स्त्रियः उपामन्त्र्य अनुज्ञाप्य स्वपुरं यास्यन् राज्ञा युधिष्ठिरेण प्रेम्णा अत्रैव कञ्चित् कालं निवसेति सम्प्रार्थ्य निवारितः । तेन च राज्ञो प्रेम्णः सर्वतोऽपि वशीकरणत्वातिशयो व्यञ्जितः ।  
 ॐ ॐ स्नेहपाशं छिंधीति त्वयि मे मतिमुद्गतादिति च यद्प्रार्थितं तद्बाढमित्यङ्गीकृत्य रथस्थानाद्ब्रजसाङ्घ्यं प्रविश्य तां पृथामन्याः सुभद्राया स्त्रियश्चोपामन्त्र्यानुज्ञाप्य स्वपुरं यास्यन् राज्ञा युधिष्ठिरेण निवारितः ।  
 ॐ ॐ तां कश्चित्कालमत्र निवासं कुरुपाण्डवादिषु मम स्नेहपाशं छिन्धि त्वयि च प्रीतिप्रवाहं सम्पादयेति कुन्तीप्रार्थनां बाढमित्यङ्गीकृत्य ततः स्थानाद्गाढ्यं हस्तिनापुरं प्रविश्य आगत्य तत्पश्चात् पुनस्तामन्याश्च सुभद्राप्रमुखाः स्त्रिय उपामन्त्र्यानुज्ञाप्य स्वपुरं यास्यन् राजा युधिष्ठिरेण प्रेम्णा अत्रैव कश्चित्कालं निवसेति सम्प्रार्थ्य गमनान्निवारित इत्यन्वयः । एतेन राज्ञः प्रेम्णः सर्वप्रेमत आधिक्यं सूचितम् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तावत् स्वपुरं यातुमुद्युक्तो भगवांस्तां पृथां अन्याः स्त्रीश्च बाढं ओं इत्युपामन्त्र्य अङ्गीकारपूर्वकं अनुज्ञाप्य प्रेम्णा राज्ञा युधिष्ठिरेण च निवारितः गजसाह्वयं हस्तिनापुरमेव पुनः प्राविशत् । प्रविश्येति पाठे प्रविश्य तत्रैव कचित्कालं उवासेति शेषः ॥ ४५ ॥
 </details>
 </details>
 
@@ -4319,9 +5034,20 @@ _________________
 No one could make Lord Kṛṣṇa stay at Hastināpura when He decided to start for Dvārakā, but the simple request of King Yudhiṣṭhira that the Lord remain there for a few days more was immediately effective. This signifies that the power of King Yudhiṣṭhira was loving affection, which the Lord could not deny. The almighty God is thus conquered only by loving service and nothing else. He is fully independent in all His dealings, but He voluntarily accepts obligations by the loving affection of His pure devotees.
 </details>
 </details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उन्होंने कुन्तीसे कह दिया—‘अच्छा ठीक है’ और रथके स्थानसे वे हस्तिनापुर लौट आये। वहाँ कुन्ती और सुभद्रा आदि देवियोंसे विदा लेकर जब वे जाने लगे, तब राजा युधिष्ठिरने बड़े प्रेमसे उन्हें रोक लिया॥ ४५॥
 </details>
 
-#### श्लोक-४६
+<details><summary>कन्नड</summary>
+
+‘अत्तॆ! हागॆये आगलि’ ऎन्दु कुन्तिगॆ हेळि हस्तिनापुरद अरमनॆगॆ हिन्दिरुगिदनु. अल्लि सुभद्रॆये मुन्ताद स्त्रीयरिन्द बीळ्कॊण्डु हॊरडलनुवादाग राजायुधिष्ठिरनु परमप्रेमदिन्द तडॆगट्टिदनु.॥45॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4336,7 +5062,7 @@ No one could make Lord Kṛṣṇa stay at Hastināpura when He decided to start
 Though Yudhishtira was offered explanations with many illustrative stories by Vyasa, by others that did not comprehend the Lord's ways, and even by Sri Krishna of wonderful deeds, he did not get over the grief which had seized him.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 व्यासाद्यैरीश्वरेहाज्ञैः कृष्णेनाद‍्भुतकर्मणा।  
 प्रबोधितोऽपीतिहासैर्ना[^m51]बुध्यत शुचार्पि[^m52]तः॥ ४६ ॥
@@ -4349,15 +5075,20 @@ _________________
 प्रबोतोपीतिहासैर्नाबुध्यत शुचार्पितः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-राजा युधिष्ठिरको अपने भाई-बन्धुओंके मारे जानेका बड़ा शोक हो रहा था। भगवान‍्की लीलाका मर्म जाननेवाले व्यास आदि महर्षियोंने और स्वयं अद‍्भुत चरित्र करनेवाले भगवान् श्रीकृष्णने भी अनेकों इतिहास कहकर उन्हें समझानेकी बहुत चेष्टा की; परंतु उन्हें सान्त्वना न मिली, उनका शोक न मिटा॥ ४६॥
+<details><summary>वीरराघवः</summary>
+
+तदा ईश्वरेहाज्ञैः ईश्वरचेष्टाभिज्ञैः व्यासाद्यैः अद्भुतं कर्म चेष्टितं यस्य तेन श्रीकृष्णेन भगवता च इतिहासैः प्रतिबोधितोपि धर्मसुतः अत एव शुचार्पितः [^v73]ना[^v74]बुध्यत कालस्य गतिः ईदृशीति न विजज्ञे ॥ ४६ ॥
+
+[^v73]: W adds बन्धुनाशजशुचार्पितः
+
+[^v74]: W नान्वबुध्यत्
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-धर्मराजनु बन्धु-मित्रर मरणदिन्द अत्यन्त शोकाकुलनागिद्दनु. भगवन्तन लीलॆय मर्मवन्नरित व्यासादि महर्षिगळू हागू स्वयं अद्भुत चरितनाद भगवान् श्रीकृष्णनू कूड अनेक इतिहासगळन्नु हेळि आतनन्नु सान्त्वनगॊळिसलु प्रयत्निसिदरू आतनिगॆ समाधानवागलिल्ल. अवन शोकवु दूरवागलिल्ल.॥46॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -4376,18 +5107,6 @@ _________________
 ॐ ॐ माधवसंप्रदायपाठे इतो नवमाध्यारंभः । अतस्तत्र एषोपोद्घातपंक्तिः-स्वानंदानुभवलक्षणो मोक्षः सकलपुरुषार्थोत्तमः, स च भगवदपरोक्षज्ञानलब्धिर्विष्णुप्रसादलभ्य इत्यमर्थः प्रतिपाद्यतेऽस्मिन्नध्याये । तद् ज्ञापयितुमुपोद्घातं रचयति व्यासाश्चरित्यादिना-स्वराज्येऽभिषिक्तोऽपि ज्ञातितदनुबंधिवधात्पापबुद्ध्या राज्यानिच्छुर्युधिष्ठिरो राजा नाबुध्यत अयं धर्म इति ज्ञानं नावैदित्यन्वयः । कथंभूतः ईश्वरस्य ईहां सृष्ट्यादिलक्षणां चेष्टां जानातीतीश्वरेण तत्कथाविशेषैः प्रकृष्णेन बोधितोऽपि ज्ञात्यादिमरणनिमित्तशुचा विद्धः । ॐ ॐ यर्हेहमिदानीमिहैव स्थितोऽभूवं तर्हासन्नमृत्युकालं महर्षीनं विना मर्त्तुमनिच्छन्तं भीष्मं स्वभक्तमात्मानं सपरिकरमेव सन्दर्श्य सुखयामि, लोके तदुत्कर्षं ख्यापयितुं तन्मुखेनैव राजानं च प्रबोधयामीति भगवदभिप्रायं व्यञ्जयन्नाह ईश्वरस्य कृष्णस्य इहाया उत्कलक्षणस्य अभिप्रायस्य अद्भुतकर्मेणैव । अद्भुतकर्मेणेति इदमस्याद्भुतं कर्म-यत् स्वयमेवास्य हृदि प्रविश्य अविवेकम् उत्थापितवान् । बहिश्च स्वकर्तृकेण व्यासादिकर्तृकेणापि प्रबोधनाबोधमेव दृढीचकार । तेन च भीष्ममुखोदितेन तत्त्वेन तं प्रबोध्य व्यासादिभ्योऽपि मत्तोऽपि मदेकान्तभक्तो भीष्मोऽतिशयेन धर्मज्ञानतत्त्वज्ञ इति लोके विख्यापयामास । किंच युधिष्ठिरस्य तु ततोऽपि प्रेमाधिक्यादाधिक्यं यत् तदनुरोधेनैव द्वारकामगच्छंस्तत्र स्थितः, तत एव तन्निकटं गत्वा तथा चक्रे इति विवेचनीयम् ।
 
 ॐ ॐ शुचार्पितः सुहृद्वधशोकव्याप्तः । कृष्णेन प्रबोधितोऽपि नाबुध्यतेत्यत्र हेतुं सूचयन्निशिनष्टि । अद्भुतकर्मेणेति । स्वभक्तकार्यसिद्धये स्वयं कालयवनमविजित्य स्वभक्ततेजसैव तं घातयितुं तत्र तमनयत् । एवं धर्मसुतप्रबोधनार्थं प्रवृत्तेनापि श्रीकृष्णेन स्वभक्तस्य भीष्मस्य समीपे सर्वैर्युधिष्ठिरादिभिः सहैव गन्तुकामेन स्वेच्छयैव न प्रबोधितः सः-एवंविधानि अद्भुतानि कर्माणि यस्य स तथा तेनेत्यर्थः ॥ ४६-४७ ॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तदा ईश्वरेहाज्ञैः ईश्वरचेष्टाभिज्ञैः व्यासाद्यैः अद्भुतं कर्म चेष्टितं यस्य तेन श्रीकृष्णेन भगवता च इतिहासैः प्रतिबोधितोपि धर्मसुतः अत एव शुचार्पितः [^v73]ना[^v74]बुध्यत कालस्य गतिः ईदृशीति न विजज्ञे ॥ ४६ ॥
-
-[^v73]: W adds बन्धुनाशजशुचार्पितः
-
-[^v74]: W नान्वबुध्यत्
-
 </details>
 </details>
 
@@ -4425,9 +5144,33 @@ The pious King Yudhiṣṭhira was mortified because of the mass massacre of hum
 This mass killing simply to enthrone Mahārāja Yudhiṣṭhira was too mortifying, so he tried to be convinced with evidences from histories by great sages like Vyāsa and the Lord Himself that the fight was just because the cause was just. But Mahārāja Yudhiṣṭhira would not be satisfied, even though he was instructed by the greatest personalities of the time. Kṛṣṇa is designated herein as the performer of superhuman actions, but in this particular instance neither He nor Vyāsa could convince King Yudhiṣṭhira. Does it mean that He failed to be a superhuman actor? No, certainly not. The interpretation is that the Lord as *īśvara,* or the Supersoul in the hearts of both King Yudhiṣṭhira and Vyāsa, performed still more superhuman action because the Lord desired it. As Supersoul of King Yudhiṣṭhira, He did not allow the King to be convinced by the words of Vyāsa and others, including Himself, because He desired that the King hear instructions from the dying Bhīṣmadeva, who was another great devotee of the Lord. The Lord wanted that at the last stage of his material existence the great warrior Bhīṣmadeva see Him personally and see his beloved grandchildren, King Yudhiṣṭhira, etc., now situated on the throne, and thus pass away very peacefully. Bhīṣmadeva was not at all satisfied to fight against the Pāṇḍavas, who were his beloved fatherless grandchildren. But the *kṣatriyas* are also very stern people, and therefore he was obliged to take the side of Duryodhana because he was maintained at the expense of Duryodhana. Besides this, the Lord also desired that King Yudhiṣṭhira be pacified by the words of Bhīṣmadeva so that the world could see that Bhīṣmadeva excelled all in knowledge, including the Lord Himself.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+स्वानन्दानुभवलक्षणो मोक्षः सकलपुरुषार्थोत्तमः । स च भगवदपरोक्षज्ञान-लब्धविष्णुप्रसादलभ्य इत्ययमर्थः प्रतिपाद्यतेऽस्मिन्नध्याये । तज् ज्ञापयितुम् उपोद्घातं रचयति- व्यासाद्यैरित्यादिना ॥ स्वराज्ये अभिषिक्तोऽपि ज्ञातितदनुबन्धिवधात् पापबुध्या राज्यानिच्छुर्युधिष्ठिरो राजा नाबुध्यत । अयं धर्म इति ज्ञानं नापेत्यन्वयः । कथंभूतः ? ईश्वरस्य ईहां सृष्ट्यादिलक्षणां चेष्टां जानन्तीति ईश्वरेहाज्ञास् तैर् व्यासाद्यैर् मुनिभिर् अद्भुतपराक्रमेण कृष्णेन च इतिहासैः पुरावृत्त-कथाविशेषैः प्रकर्षेण बोधितोऽपि ज्ञात्यादिमरणनिमित्तशुचानुविद्धः ॥ १ ॥
 </details>
 
-#### श्लोक-४७
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+अथ भीष्मस्मरणं वक्तुमुपोद्घातकथां प्रस्तौति- व्यासाद्यैरिति ॥ व्यासाद्यैः प्रबोधितोऽपि शुचार्पितो व्याप्तः सन्नाबुद्ध्यत । विष्णुद्विट्तदनुबन्धिनिग्रहः परो धर्म इति ज्ञानं न प्राप । कथंभूतैर्व्यासाद्यैः । ईश्वरस्य पाण्डवान्निमित्तीकृत्य या भूभारहरणादिरूपा चेष्टा तां पाण्डवानां धर्मादिवृद्ध्यर्थमेव जानद्भिः । भूभारहरणेन जन्यं फलं मुख्यमस्य मा भूदित्यभिसन्धिना बहिः प्रबोध-यन्नप्यन्तः संशयमेव दृढीचकारेति सूचयितुमद्भुतकर्मणेत्युक्तम् । इतिहासैः पुरावृत्तकथाविशेषैः ॥ १ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+राजा युधिष्ठिरको अपने भाई-बन्धुओंके मारे जानेका बड़ा शोक हो रहा था। भगवान‍्की लीलाका मर्म जाननेवाले व्यास आदि महर्षियोंने और स्वयं अद‍्भुत चरित्र करनेवाले भगवान् श्रीकृष्णने भी अनेकों इतिहास कहकर उन्हें समझानेकी बहुत चेष्टा की; परंतु उन्हें सान्त्वना न मिली, उनका शोक न मिटा॥ ४६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+धर्मराजनु बन्धु-मित्रर मरणदिन्द अत्यन्त शोकाकुलनागिद्दनु. भगवन्तन लीलॆय मर्मवन्नरित व्यासादि महर्षिगळू हागू स्वयं अद्भुत चरितनाद भगवान् श्रीकृष्णनू कूड अनेक इतिहासगळन्नु हेळि आतनन्नु सान्त्वनगॊळिसलु प्रयत्निसिदरू आतनिगॆ समाधानवागलिल्ल. अवन शोकवु दूरवागलिल्ल.॥46॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4442,11 +5185,21 @@ This mass killing simply to enthrone Mahārāja Yudhiṣṭhira was too mortifyi
 O Brahmins, king Yudhishtira, the son of Dharma, brooding over the destruction of friends with a mind wanting in discretion as that of common people, and overpowered by affection and confusion, said:—
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 आह राजा धर्मसुतश्चिन्तयन् सुहृदां वधम्।  
 प्राकृतेनात्मना विप्राः स्नेहमोहवशं गतः॥ ४७ ॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+किन्तु हे विप्राः! बन्धुषु स्नेहमोहयोः वशं प्राप्तः । अत एव प्राकृतेन देहे तदनुबन्ध्यादिप्रवणेन आत्मना मनसा सुहृदां वधमेव चिन्तयन् धर्मसुतः राजा युधिष्ठिरः अब्रवीत् ॥ ४७ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -4468,13 +5221,6 @@ O Brahmins, king Yudhishtira, the son of Dharma, brooding over the destruction o
 ॐ ॐ अथ भीष्मनिर्याणोत्सवं वक्तुं तन्मनसि निधाय तत्सङ्गार्थं अर्थान्तरवर्णनरूपोपोद्घातकथां प्रस्तौति-व्यासाद्यैरित्यादिना । व्यासाद्यैर्मुनिभिः कृष्णेन चेतिहासैः पूर्ववृत्तकथनैः प्रबोधितोऽपि राजा युधिष्ठिरो नाबुध्यत विवेकं नैव प्रापेत्यन्वयः । तत्र हेतुमाह-शुचार्पित इति, शोकेन व्याप्त इत्यर्थः । ननु व्यासादीनां परमाप्तत्वात् प्रबोधनेऽपि समर्थत्वाच्च तैः प्रबोधितः कथं नाबुध्यतेत्यत आह-ईश्वरेहाङ्गैरिति । ईश्वरस्य श्रीकृष्णस्येहा स्वभक्तभीष्मनिर्याणमहोत्सवाय राज्ञा सह कुरुक्षेत्रं गन्तव्यं तत्र च तन्मुखेनैवार्यं प्रबोधनीयस्तेन च भीष्मस्य तत्त्वज्ञत्वं लोके विख्यापनीयमित्यभिप्रायस्तमजानद्भिरित्यर्थः । तथा च व्यासादीनां प्रबोधनसामर्थ्ये सत्यपीश्वरेच्छायाः प्रबलत्वान्न प्रबोधो जात इति भावः । तर्हि कृष्णेनापि कथं तत्प्रबोधः कृतस्तस्य तदनभिप्रेतत्वात् तत्प्रबोधने कृतेऽपि कथं न प्रबोधो जातस्तस्य सर्वान्तर्यामित्वादित्यपेक्षायामाह-अद्भुतकर्मणेति । तथा कुरुपाण्डव-सन्धानार्थं गतोऽपि यथोचितमेव वदन्नपि भूभारहरणपाण्डवविजयस्थापनार्थं विग्रहमेव दढीकृतवांस्तथात्राप्युपरितः प्रबोधदन्यान्तरबोधमेव दढीकृतवानन्तर्यामित्वादित्यर्थः ।
 
 मोहयन्न तु मायया किं तु प्रेम्णैवेत्यर्थमाह । श्रीराधारमणदासगोस्वामिविरचिता दीपनी व्याख्या वंशश्येति । यथा वायुरण्ये वंशेषु परस्परसङ्घर्षेण वह्निमुत्पाद्य तेन तान् नाशयति एवं राजन्यवंशेषु परस्परकलहवशाद् वैरमुत्पाद्य तेन तन्नाशकस्त्वमिति वंशदहनपदेन सूचितम् । श्रीमद्वीरराघवव्याख्या स्वाभिप्रेतज्ञत्वमनुमतौ "अंजलिः परमा मुद्रा क्षिप्रं देवप्रसादिनी" इत्युक्तविधांजलिरेवोपायो न ततोऽन्योऽस्तीत्यभिप्रायेण केवलमितरासाधारणगुणविशिष्टं संबोध्यं नमस्करोति श्रीकृष्णेति । हे श्रीकृष्ण सर्वलोकसुखकर, कृष्णोऽर्जुनस्तस्य सखा कृष्णसखः तत्संबोधनम्; वृष्णीनामृषभ श्रेष्ठ; अवनिद्रुहामवन्युपलक्षितलोकोपद्रवकारिणां राज्ञानां वंशस्य दहनो यथा वेणूनां दहनोऽग्निर्नाशकः तद्वद्राजन्यकुलनाशक ! अनपवर्गमनन्तं वीर्यं यस्य हे गोविन्द गवां द्विजानां सुराणां चार्त्तिहरोऽवतारो यस्य योगेश्वर सूक्ष्मदर्शिन्नखिलगुरो हितोपदेष्टः ! । श्रीमद्विजयध्वजतीर्थकृता पदरत्नावली ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-किन्तु हे विप्राः! बन्धुषु स्नेहमोहयोः वशं प्राप्तः । अत एव प्राकृतेन देहे तदनुबन्ध्यादिप्रवणेन आत्मना मनसा सुहृदां वधमेव चिन्तयन् धर्मसुतः राजा युधिष्ठिरः अब्रवीत् ॥ ४७ ॥
 </details>
 </details>
 
@@ -4505,9 +5251,20 @@ O Brahmins, king Yudhishtira, the son of Dharma, brooding over the destruction o
 King Yudhiṣṭhira, though he was not expected to become aggrieved like a common man, became deluded by worldly affection by the will of the Lord (just as Arjuna was apparently deluded). A man who sees knows well that the living entity is neither the body nor the mind, but is transcendental to the material conception of life. The common man thinks of violence and nonviolence in terms of the body, but that is a kind of delusion. Everyone is duty-bound according to one’s occupational duties. A *kṣatriya* is bound to fight for the right cause, regardless of the opposite party. In such discharge of duty, one should not be disturbed by annihilation of the material body, which is only an external dress of the living soul. All this was perfectly known to Mahārāja Yudhiṣṭhira, but by the will of the Lord he became just like a common man because there was another great idea behind this delusion: the King would be instructed by Bhīṣma as Arjuna was instructed by the Lord Himself.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+इत्थं बोधितोऽपि धर्मे अधर्मबुद्धिः किञ्चकारेति तत्राह- आहेति ॥ हे विप्राः, श्रुणुतेति शेषः । प्राकृतेनात्मना धर्माधर्मविवेकविधुरेण मनसा । तत्कारणमाह- स्नेहाज् जातः मोहः भ्रमः स्नेहमोहः । तस्य वशं गतस् तस्मात् । तन्निमित्तमाह- सुहृदां ज्ञातितदनुबन्धिनां वधम् अहर्निशं चिन्तयन् धर्मसुत इत्थमाहेत्येकान्वयः । स्नेहमोहवशं गत इत्यनेन धर्मात्मनः धर्मसुतस्य कथं धर्मे हरिविमुखदुष्टतदनुबन्धिवधलक्षणे त्वधर्मत्वशङ्का अभूदित्येतद् दूरतोऽपास्तम् ॥ २ ॥
 </details>
 
-#### श्लोक-४८
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+इत्थं बोधितोऽपि धर्मेऽधर्मबुद्धिः किं चकारेत्यत आह- आहेति ॥ हे विप्राः । प्राकृतेन धर्माधर्मविवेकशून्येनात्मना चित्तेन । ननु धर्मावतारस्यास्य कथं धर्मेऽधर्मबुद्धिरित्यत उक्तम्- स्नेहमोहवशं गत इति ॥ स्नेहेन जातो मोहो ममैते इति मिथ्याज्ञानं तद्वशं प्राप्त इत्यर्थः । स्नेहेऽपि निमित्तप्रदर्शनाय सुहृदां वधं चिन्तयन्नित्युक्तम् ॥ २ ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4522,31 +5279,25 @@ King Yudhiṣṭhira, though he was not expected to become aggrieved like a comm
 Alas! see how ignorance is rooted in my mind—in me who am of such a wicked heart. For the sake of this body which (after death) is but useful to others (such as jackals) many, many _Akshouhinis_ of lives were slain by me.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अहो मे पश्यताज्ञानं हृदि रूढं दुरात्मनः।  
 पारक्यस्यैव देहस्य बह्व्यो मेऽक्षौहिणीर्हताः॥ ४८ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-शौनकादि ऋषियो! धर्मपुत्र राजा युधिष्ठिरको अपने स्वजनोंके वधसे बड़ी चिन्ता हुई। वे अविवेकयुक्त चित्तसे स्नेह और मोहके वशमें होकर कहने लगे—भला, मुझ दुरात्माके हृदयमें बद्धमूल हुए इस अज्ञानको तो देखो; मैंने सियार-कुत्तोंके आहार इस अनात्मा शरीरके लिये अनेक अक्षौहिणी* सेनाका नाश कर डाला॥ ४७-४८॥
+<details><summary>वीरराघवः</summary>
+
+तदेवाह यावत्समाप्ति । अहो दुरात्मनः मम हृदि रूढं अज्ञानं पश्यत । तदेव दर्शयति पारक्यस्य श्वशृगालादिभक्ष्यस्य देहस्यैव देहसुखार्थमेव मे मया बह्व्यः अक्षौहिणीः अक्षौहिण्यः हताः ॥ ४८ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-शौनकादि महर्षिगळे! धर्मपुत्रनाद महाराजा युधिष्ठिरनन्नु प्राकृतवाद मनस्सु स्नेह-मोहगळल्लि बलवागि बन्धिसिबिट्टित्तु. अदरिन्द परवशनाद आतनु बन्धु-मित्रर वधॆयन्ने कुरितु चिन्तिसुत्ता हीगॆन्दुकॊण्डनु — अय्यो! दुरात्मनाद नन्न हृदयदल्लि ऎन्तह अज्ञान बेरूरिदॆ? नायि-नरिगळिगॆ आहारवाद ई अनात्मदेहक्कागि नानु अनेक अक्षौहिणी* सैन्यवन्नु बलिगॊट्टॆनु! ॥47-48॥
-</details>
-
-<details><summary>पादटिप्पनी</summary>
-
-* २१,८७० रथ, २१,८७० हाथी, १,०९,३५० पैदल और ६५,६०० घुड़सवार—इतनी सेनाको अक्षौहिणी कहते हैं। (महाभारत)
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 पारक्यस्य श्व-शृगालाद्य्-आहारस्य देहस्यार्थे । मे मया । अक्षौहिणीर् अक्षौहिण्यः । अक्षौहिणी-प्रमाणं तु व्यासेनोक्तम्—
-
 
 > अक्षौहिणी प्रसङ्ख्याता रथानां द्विज-सत्तमाः ।   
 > सङ्ख्या-गणन-तत्त्व-ज्ञैः सहस्रान्य् एक-विंशतिः ॥   
@@ -4569,13 +5320,6 @@ Alas! see how ignorance is rooted in my mind—in me who am of such a wicked hea
 श्रीमच्छुकदेवकृतः सिद्धान्तप्रदीपः  
 पारक्यस्य शृगालादिभक्ष्यस्यार्थे मे मया ॥ ४८-४९ ॥ ॐ ॐ धर्मयुद्धो द्विषां वधः राज्ञः एनः पापं नेति शासनं शिक्षाभूतं वचो मे बोधाय न कल्पते, यतस्तादृशं वचः प्रजाभर्तुरेव प्रजापालकस्याधर्मयुद्धे द्विषद्वध एनो न भवति, धृतराष्ट्रे प्रजाभर्तरि विद्यमाने मम प्रजाभर्तृत्वाभावात् द्विषद्वध एन एवेत्याशयः ।
 </details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तदेवाह यावत्समाप्ति । अहो दुरात्मनः मम हृदि रूढं अज्ञानं पश्यत । तदेव दर्शयति पारक्यस्य श्वशृगालादिभक्ष्यस्य देहस्यैव देहसुखार्थमेव मे मया बह्व्यः अक्षौहिणीः अक्षौहिण्यः हताः ॥ ४८ ॥
-</details>
 </details>
 
 <details><summary>गौडीय-टीकाः</summary>
@@ -4583,7 +5327,6 @@ Alas! see how ignorance is rooted in my mind—in me who am of such a wicked hea
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 पारक्यस्य श्व-शृगालाद्य्-आहारस्य देहस्यार्थे अक्षौहिणीर् अक्षौहिण्यो हताः । अक्षौहिणी-प्रमाणं व्यासेनोक्तम्—
-
 
 > अक्षौहिणी प्रसङ्ख्याता रथानां द्विज-सत्तमाः ।   
 > सङ्ख्या-गणन-तत्त्व-ज्ञैः सहस्रान्य् एक-विंशतिः ॥   
@@ -4599,7 +5342,6 @@ Alas! see how ignorance is rooted in my mind—in me who am of such a wicked hea
 <details><summary>बलदेव-विद्याभूषणः (वैष्णवानन्दिनी)</summary>
 
 पारक्यस्य श्व-शृगालाद्य् आहारस्य । अक्षौहिणीर् इति प्रथमार्थे द्वितीया । तत्-परिमाणं च श्री-व्यासेनोक्तम्—
-
 
 > अक्षौहिणी प्रसङ्ख्याता रथानां द्विज-सत्तमाः ।   
 > सङ्ख्या-गणन-तत्त्वज्ञैः सहस्राण्य् एकविंशतिः ॥   
@@ -4627,9 +5369,38 @@ Alas! see how ignorance is rooted in my mind—in me who am of such a wicked hea
 A solid phalanx of 21,870 chariots, 21,870 elephants, 109,650 infantry and 65,600 cavalry is called an *akṣauhiṇī.* And many *akṣauhiṇīs* were killed on the Battlefield of Kurukṣetra. Mahārāja Yudhiṣṭhira, as the most pious king of the world, takes for himself the responsibility for killing such a huge number of living beings because the battle was fought to reinstate him on the throne. This body is, after all, meant for others. While there is life in the body, it is meant for the service of others, and when it is dead it is meant to be eaten by dogs and jackals or maggots. He is sorry because for such a temporary body such a huge massacre was committed.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+किमाहेति तत्राह- अहो इति ॥ मे हृदि रूढम् अङ्कुरितम् अज्ञानतरुं पश्यत । अहो आश्चर्यम् । कथं ? मे पारक्यस्य परकीयस्य श्वसृगालभोगयोग्यस्य मे देहस्यार्थे बह्व्यो ऽक्षोहिणीर् अक्षोहिण्यः हता एव, यस्मात् तस्मादिति शेषः ॥ ३ ॥
 </details>
 
-#### श्लोक-४९
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+पारक्यस्य परकीयस्य श्वसृगालाद्याहाररूपस्य देहस्यार्थे मे मया बह्वीर् बह्व्योऽक्षौहिणीरक्षौहिण्य अभयत्रापि जस् । अक्षौहिणीप्रमाणमन्यत्रोक्तम् । ‘अक्षौहिणीप्रसङ्ख्यानं रथानां द्विजसत्तमाः । सङ्ख्यागणनतत्त्वज्ञैः सहस्राण्येकविंशतिः । शतान्युपरि चैवाष्टौ तथा भूयश्च सप्ततिः । गजानां च प्रसङ्ख्यानमेतदेव प्रकीर्तितम् । ज्ञेयं शतसहस्रं तु सहस्राणि नवैव तु । नराणामपि पञ्चाशच्छतानि त्रीणि चैव हि । पञ्चषष्ठिसहस्राणि तथाश्वानां शतानि च । दशोत्तराणि षट् प्राहुः सङ्ख्यातत्त्वविदो जनाः । एतामक्षौहिणी प्राहुर्यथावदिह सङ्ख्ययेति’ । अन्यत्रापि । अक्षौहिण्याः परिमाणं ‘खागाष्टैकद्विकैर्गजैः । रथैरेतैर्हयैस्त्रिघ्नैः पञ्चघ्नैश्च पदातिभि’रिति । अस्यार्थः । खमाकाशमिति शून्यस्य नाम । अगाः पर्वता इति सप्तसङ्ख्याकस्य वैपरीत्येन चाङ्काः स्थापनीयाः । त्रिघ्रैस्त्रिगुणितैः पञ्जगुणितैः ॥ ३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+शौनकादि ऋषियो! धर्मपुत्र राजा युधिष्ठिरको अपने स्वजनोंके वधसे बड़ी चिन्ता हुई। वे अविवेकयुक्त चित्तसे स्नेह और मोहके वशमें होकर कहने लगे—भला, मुझ दुरात्माके हृदयमें बद्धमूल हुए इस अज्ञानको तो देखो; मैंने सियार-कुत्तोंके आहार इस अनात्मा शरीरके लिये अनेक अक्षौहिणी* सेनाका नाश कर डाला॥ ४७-४८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+शौनकादि महर्षिगळे! धर्मपुत्रनाद महाराजा युधिष्ठिरनन्नु प्राकृतवाद मनस्सु स्नेह-मोहगळल्लि बलवागि बन्धिसिबिट्टित्तु. अदरिन्द परवशनाद आतनु बन्धु-मित्रर वधॆयन्ने कुरितु चिन्तिसुत्ता हीगॆन्दुकॊण्डनु — अय्यो! दुरात्मनाद नन्न हृदयदल्लि ऎन्तह अज्ञान बेरूरिदॆ? नायि-नरिगळिगॆ आहारवाद ई अनात्मदेहक्कागि नानु अनेक अक्षौहिणी* सैन्यवन्नु बलिगॊट्टॆनु! ॥47-48॥
+</details>
+</details>
+
+<details><summary>पादटिप्पनी</summary>
+
+* २१,८७० रथ, २१,८७० हाथी, १,०९,३५० पैदल और ६५,६०० घुड़सवार—इतनी सेनाको अक्षौहिणी कहते हैं। (महाभारत)
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4644,25 +5415,10 @@ A solid phalanx of 21,870 chariots, 21,870 elephants, 109,650 infantry and 65,60
 For me there is no hope of being saved from hell for millions of years—for me who have done wrong to children, Brahmins, relations, well-wishers, friends, fathers, brothers, and preceptors.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 बालद्विजसुहृन्मित्रपितृभ्रातृगुरुद्रुहः।  
 न मे स्यान्निरयान्मोक्षो ह्यपि वर्षायुतायुतैः॥ ४९ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-मैंने बालक, ब्राह्मण, सम्बन्धी, मित्र, चाचा-ताऊ, भाई-बन्धु और गुरुजनोंसे द्रोह किया है। करोड़ों बरसोंसे भी नरकसे मेरा छुटकारा नहीं हो सकता॥ ४९॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-नानु बालकरु, ब्राह्मणरु, नॆण्टरिष्टरु, तन्दॆ-अण्ण-तम्मन्दिर स्थानदल्लिरुववरु, गुरु जनरु-हीगॆ इवरिगॆल्ल द्रोह माडिदॆनु. इन्तह महापापवन्नु माडिद ननगॆ कोट्यन्तर वर्षगळु कळॆदरू नरकदिन्द बिडगडॆयागदु.॥49॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-सुहृदः संबन्धिनः । मित्राणि सखायः । पितरः पितृव्याः ॥४९॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -4670,6 +5426,14 @@ For me there is no hope of being saved from hell for millions of years—for me 
 <details><summary>वीरराघवः</summary>
 
 बालादिद्रुहः बालादिहन्तुः मम वर्षायुतानां अयुतैरपि निरयान्मोक्षः न हि भवेत् ॥ ४९ ॥ 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+सुहृदः संबन्धिनः । मित्राणि सखायः । पितरः पितृव्याः ॥४९॥
 </details>
 </details>
 
@@ -4695,9 +5459,33 @@ For me there is no hope of being saved from hell for millions of years—for me 
 Whenever there is a war, there is certainly a massacre of many innocent living beings, such as boys, *brāhmaṇas* and women, whose killing is considered to be the greatest of sins. They are all innocent creatures, and in all circumstances killing of them is forbidden in the scriptures. Mahārāja Yudhiṣṭhira was aware of these mass killings. Similarly, there were friends, parents and preceptors also on both sides, and all of them were killed. It was simply horrible for him to think of such killing, and therefore he was thinking of residing in hell for millions and billions of years.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+तत्फलमाह- न म इति ॥ मे निरयान् मोक्षोऽपि वर्षाणाम् अयुतायुतैर् न स्याद्धि । कथम्भूतस्य ? मे बालान् सौभद्रादीन्,द्विजान् द्रोणादीन्, सुहृदः द्रुपदादीन्, मित्राणि धनदानेनेष्टान् भटविशेषान् पितृन् भूरिश्रवःप्रभृतीन् भ्रातृन् दुर्योधनादीन्, गुरून् भीष्मादीन् द्रोहितवान् हिंसितवानिति बालद्विजसुहृन्मित्रपितृभ्रातृगुरुध्रक् तस्य ॥ ४ ॥
 </details>
 
-#### श्लोक-५०
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+मे निरयान्मोक्षो निर्गमनं वर्षाणामयुतायुतैरपि न न स्याद्धि प्रमाणप्रसिद्धमेतत् । कथंभूतस्य मे । बाला अभिमन्युप्रभृतयो द्विजा द्रोणादयः सुहृदो द्रुपदादयः । मित्राणि सखादयोऽश्वत्थामादयः पितरो भुरिश्रवप्रभृतयः पितृव्या भ्रातरो दुर्योधनादयो गुरवो भीष्मादय-स्तान्द्रुह्यतीति क्रुट् तस्य ॥ ४ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+मैंने बालक, ब्राह्मण, सम्बन्धी, मित्र, चाचा-ताऊ, भाई-बन्धु और गुरुजनोंसे द्रोह किया है। करोड़ों बरसोंसे भी नरकसे मेरा छुटकारा नहीं हो सकता॥ ४९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नानु बालकरु, ब्राह्मणरु, नॆण्टरिष्टरु, तन्दॆ-अण्ण-तम्मन्दिर स्थानदल्लिरुववरु, गुरु जनरु-हीगॆ इवरिगॆल्ल द्रोह माडिदॆनु. इन्तह महापापवन्नु माडिद ननगॆ कोट्यन्तर वर्षगळु कळॆदरू नरकदिन्द बिडगडॆयागदु.॥49॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4712,7 +5500,7 @@ Whenever there is a war, there is certainly a massacre of many innocent living b
 The word of law that on the part of a king protecting his people it is no sin to kill his enemies in a righteous war—this word is not at all of sufficient force to convince me that my action is really righteous.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 नैनो राज्ञः प्रजाभर्तुर्ध[^m53]र्मयुद्धे वधो द्विषाम्।  
 इति मे न तु बोधाय कल्पते शा[^m54]सनं वचः॥ ५० ॥
@@ -4720,27 +5508,6 @@ The word of law that on the part of a king protecting his people it is no sin to
 [^m53]: K,M धर्मो ; H,V धर्मे
 
 [^m54]: K,M शाम्यतं
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-यद्यपि शास्त्रका वचन है कि राजा यदि प्रजाका पालन करनेके लिये धर्मयुद्धमें शत्रुओंको मारे तो उसे पाप नहीं लगता, फिर भी इससे मुझे संतोष नहीं होता॥ ५०॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-‘राजनु प्रजॆगळ रक्षणॆगागि धर्मयुद्धदल्लि शत्रुगळन्नु कॊन्दरॆ अदरिन्द अवनिगॆ पापतट्टदु’ ऎम्ब शास्त्रवचनविद्दरू इदरिन्द ननगॆ समाधान आगुत्तिल्ल. ॥50॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-स्मृत्य्-आद्य्-अनुशासनाद् धर्म-युद्धे न दोष इति चेत् तत्राह—नैनो राज्ञ इति । द्विषां वध एनः पापं न भवतीति यच् छासनं शिक्षा-रूपं वचः । कुतो न कल्प्यते । यतस् तद् वचः प्रजा-भर्तुर् एव । अयं भावः—स्व-प्रजानाम् अन्यतो वाधे प्रसक्ते तद् वधोऽनुज्ञातः दुर्योधनेन तु प्रजायां पाल्यमानायां मया केवलं राज्य-लोभेन हतत्वात् पापम् एवेदम् इति ॥५०॥
-</details>
-
-<details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
-
-किं च धर्मयुद्धे द्विषद्वधः पापं मास्तु इदं पापं तु "धर्मेण पापमपनुदती"ति श्रुत्याज्ञया गृहाश्रमोचितेन कर्मणाऽपि निराकर्तुमशक्यमित्याह स्त्रीणामिति । मया हता बंधवः पतिपुत्रादयो यासां तासां योऽसौ द्रोहः उत्थितस्तं गृहमेधीयैर्गृहाश्रमिसाध्यैर्व्यपोहितुमपाकर्तुं महं कल्पः समर्थो नास्मि ।  
-इति श्रीमद्भागवते महापुराणे प्रथमस्कन्धे श्रीमच्छुकदेवकृतसिद्धान्तप्रदीपे अष्टमाध्यायार्थप्रकाशः ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -4753,6 +5520,20 @@ The word of law that on the part of a king protecting his people it is no sin to
 
 [^v76]: W र्म्य
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+स्मृत्य्-आद्य्-अनुशासनाद् धर्म-युद्धे न दोष इति चेत् तत्राह—नैनो राज्ञ इति । द्विषां वध एनः पापं न भवतीति यच् छासनं शिक्षा-रूपं वचः । कुतो न कल्प्यते । यतस् तद् वचः प्रजा-भर्तुर् एव । अयं भावः—स्व-प्रजानाम् अन्यतो वाधे प्रसक्ते तद् वधोऽनुज्ञातः दुर्योधनेन तु प्रजायां पाल्यमानायां मया केवलं राज्य-लोभेन हतत्वात् पापम् एवेदम् इति ॥५०॥
+</details>
+
+<details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
+
+किं च धर्मयुद्धे द्विषद्वधः पापं मास्तु इदं पापं तु "धर्मेण पापमपनुदती"ति श्रुत्याज्ञया गृहाश्रमोचितेन कर्मणाऽपि निराकर्तुमशक्यमित्याह स्त्रीणामिति । मया हता बंधवः पतिपुत्रादयो यासां तासां योऽसौ द्रोहः उत्थितस्तं गृहमेधीयैर्गृहाश्रमिसाध्यैर्व्यपोहितुमपाकर्तुं महं कल्पः समर्थो नास्मि ।  
+इति श्रीमद्भागवते महापुराणे प्रथमस्कन्धे श्रीमच्छुकदेवकृतसिद्धान्तप्रदीपे अष्टमाध्यायार्थप्रकाशः ।
 </details>
 </details>
 
@@ -4788,9 +5569,38 @@ The word of law that on the part of a king protecting his people it is no sin to
 Mahārāja Yudhiṣṭhira thought that although he was not actually involved in the administration of the kingdom, which was being carried on well by Duryodhana without harm to the citizens, he caused the killing of so many living beings only for his personal gain of the kingdom from the hands of Duryodhana. The killing was committed not in the course of administration but for the sake of self-aggrandizement, and as such he thought himself responsible for all the sins.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+‘यः पदातिं हन्ति स भवति चातुर्मास्ययाजी यः सादिनं सोग्निष्टोमस्य यो हन्ति गजरथौ सोश्वमेधराजसूयाभ्याम्’ इत्यादि शाश्वतं वचः ॥ ५ ॥
 </details>
 
-#### श्लोक-५१
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+प्राजभर्तुः प्रजापालकस्य राज्ञः । हरिद्विषां वधः नैनः न पापं भवति । प्रत्युत युद्धे धर्म, वैरिणां राज्ञः वधः धर्मः धर्मसाधनमिति यत् ‘यः पदातिं हन्ति स भवति चातुर्मास्ययाजी’ त्यादिशाश्वतं नित्यं वेदवचः मे बोधाय भ्रमं निरस्य यथार्थज्ञानाय न कल्पत इत्यन्वयः । तुशब्द एवार्थे नञा तस्यान्वयः ॥ ५ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+ननु श्रुतिविहिते विष्णुविद्विषां वधे कथमधर्मबुद्धिरित्यतः श्रुतेरर्थान्तरपरत्व-मित्याशयेनाह- नैन इति ॥ युद्धे द्विषां वधो राज्ञ एनः पापं न । किन्तु धर्म इति यत् शाश्वत-मपौरुषेयं वचस्तत्तु मे बोधाय दुर्योधनादिहननस्य धर्मत्वबोधनाय न तु नैव । कुत इत्यत उक्तम्- प्रजाभर्तुरिति ॥ अयं भावः । स्वप्रजानामन्यतो बाधे प्रसक्ते तद्वधस्तत्र कर्तव्यतयोक्तः । मद्भ्रात्रा दुर्योधनेन स्वप्रजायां पाल्यमानायां मया केवलं राज्यलोभेन तद्वधस्य कृतत्वात्पापमेवेदमिति । अत्र किं तच्छाश्वतं वच इत्यपेक्षायां तद्दर्शयति- यः पदातिमिति ॥ सादिनमश्वारोहम् । अग्निष्टोमस्याग्निष्टोमेन याजी पूजक इत्यनुवर्तते । एवमग्रेऽपि । शाश्वतं वचोऽपौरुषेयं वाक्यम् । अप्रामाण्यशङ्काऽनर्ह इति सूचनायेदम् । अत एवार्थान्तरं प्रजाभर्तुरित्यनेन सूचितम् ॥ ५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+यद्यपि शास्त्रका वचन है कि राजा यदि प्रजाका पालन करनेके लिये धर्मयुद्धमें शत्रुओंको मारे तो उसे पाप नहीं लगता, फिर भी इससे मुझे संतोष नहीं होता॥ ५०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+‘राजनु प्रजॆगळ रक्षणॆगागि धर्मयुद्धदल्लि शत्रुगळन्नु कॊन्दरॆ अदरिन्द अवनिगॆ पापतट्टदु’ ऎम्ब शास्त्रवचनविद्दरू इदरिन्द ननगॆ समाधान आगुत्तिल्ल. ॥50॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4805,7 +5615,7 @@ Mahārāja Yudhiṣṭhira thought that although he was not actually involved in
 What sin has now accrued to me in respect of women whose relations were slain by me,—I shall not be able to expiate by any course of _karma_, (duties) laid down for a _grahastha_ (house-holder.)
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 स्त्रीणां मद्धतबन्धूनां द्रोहो योऽसाविहो[^m55]त्थितः।  
 कर्मभिर्गृ[^m56]हमेधीयैर्नाहं कल्पो[^m57] व्यपोहितुम्॥ ५१ ॥
@@ -4822,21 +5632,6 @@ _________________
 कल्पो व्यपोहितुम् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-स्त्रियोंके पति और भाई-बन्धुओंको मारनेसे उनका मेरे द्वारा यहाँ जो अपराध हुआ है। उसका मैं गृहस्थोचित यज्ञ-यागादिकोंके द्वारा मार्जन करनेमें समर्थ नहीं हूँ॥ ५१॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-ई युद्धदल्लि नानु कॊन्दुहाकिरुव नॆण्टरिष्टरन्नु कळॆदुकॊण्डु कॊरगुत्तिरुव हॆङ्गसरिगॆ नन्निन्दाद द्रोहवन्नु तॊडॆदु हाकुवुदक्कॆ गृहस्थरु आचरिसलु योग्यवाद यावुदे यज्ञ यागादिगळिन्दलू साध्यविल्ल.॥51॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-किं च, युद्धे पुंसांवधो भवतु नाम धर्मः। स्त्रीणां तु मया हता बन्धवो यासां तासां योऽसौ द्रोहोऽनुद्दिष्टोऽप्य् उत्थितस् तं व्यपोहितुम् अपाकर्तुं कल्पः समर्थो नाहम् । गृह-मेधीयैर् गृहाश्रम-विहितैः ॥५१॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
@@ -4849,6 +5644,14 @@ _________________
 
 [^v79]: W ल्यः
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+किं च, युद्धे पुंसांवधो भवतु नाम धर्मः। स्त्रीणां तु मया हता बन्धवो यासां तासां योऽसौ द्रोहोऽनुद्दिष्टोऽप्य् उत्थितस् तं व्यपोहितुम् अपाकर्तुं कल्पः समर्थो नाहम् । गृह-मेधीयैर् गृहाश्रम-विहितैः ॥५१॥
 </details>
 </details>
 
@@ -4883,9 +5686,33 @@ Yudhiṣṭhira Mahārāja performed this *aśvamedha-yajña*, but he thinks tha
 The way of work (*karma*) is like that. It creates one action and another reaction simultaneously and thus increases the chain of material activities, binding the performer in material bondage. In the *Bhagavad-gītā* (9.27-28) the remedy is suggested that such actions and reactions of the path of work can be checked only when work is done on behalf of the Supreme Lord. The Battle of Kurukṣetra was actually fought by the will of the Supreme Lord Śrī Kṛṣṇa, as it is evident from His version, and only by His will was Yudhiṣṭhira placed on the throne of Hastināpura. Therefore, factually no sin whatsoever touched the Pāṇḍavas, who were only the order carriers of the Lord. For others, who declare war out of personal interest, the whole responsibility lies on them.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+कुतो न कल्पत इति तत्राह- स्त्रीणामिति ॥ मद्धतबन्धूनां मया हता बन्धवो यासां तास् तथा तासाम् । मन्निमित्तं हता बन्धवः यासामिति वा । स्त्रीणां योऽसौ द्रोहः हिंसालक्षणः वैधव्यप्राप्त्या मय्यन्वियः सम्पृक्तस् तमहं हयमेधीयैर् अश्वमेधसम्बन्धिभिः कर्मभिर् व्यपोहितुं परिहर्तुं न कल्य न समर्थ इत्येकान्वयः ॥ ६ ॥
 </details>
 
-#### श्लोक-५२
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+अस्तु वा युद्धे पुंसां द्वेषिवधो धर्मः । मया हता बन्धवो यासां तास्तासां स्त्रीणां योऽसौ द्रोहो वैधव्याद्यापादनजन्योऽधर्म इह युद्धेऽन्वितस् तमहं हयमेधीयैरश्वसम्बन्धिभिः कर्मभि-र्व्यपोहितुमपाकर्तुं कल्पः समर्थो नास्मि ॥ ६ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+स्त्रियोंके पति और भाई-बन्धुओंको मारनेसे उनका मेरे द्वारा यहाँ जो अपराध हुआ है। उसका मैं गृहस्थोचित यज्ञ-यागादिकोंके द्वारा मार्जन करनेमें समर्थ नहीं हूँ॥ ५१॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+ई युद्धदल्लि नानु कॊन्दुहाकिरुव नॆण्टरिष्टरन्नु कळॆदुकॊण्डु कॊरगुत्तिरुव हॆङ्गसरिगॆ नन्निन्दाद द्रोहवन्नु तॊडॆदु हाकुवुदक्कॆ गृहस्थरु आचरिसलु योग्यवाद यावुदे यज्ञ यागादिगळिन्दलू साध्यविल्ल.॥51॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4900,7 +5727,7 @@ The way of work (*karma*) is like that. It creates one action and another reacti
 Just as one cannot purify miry water by means of mire, or wash out the profanation of liquor by means of liquor, so one cannot wipe out the sin arising from a single act of murder by any number of sacrifices (which consist of wilful slaughter of animals.)
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 यथा पङ्केन प[^m58]ङ्काम्भः सुरया वा सुराकृतम्।  
 भूतहत्यां तथैवै[^m59]कां न य[^m60]ज्ञैर्मार्ष्टुमर्हति॥ ५२ ॥
@@ -4915,40 +5742,6 @@ _________________
 भूतहत्यां तथैवैकां न यज्ञैर्माष्टुमर्हति ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-जैसे कीचड़से गँदला जल स्वच्छ नहीं किया जा सकता, मदिरासे मदिराकी अपवित्रता नहीं मिटायी जा सकती, वैसे ही बहुत-से हिंसाबहुल यज्ञोंके द्वारा एक भी प्राणीकी हत्याका प्रायश्चित्त नहीं किया जा सकता॥ ५२॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-कॆसरिनिन्द कॊळकाद नीरन्नु कॆसरिनिन्दले तॊळॆयलागुवुदिल्ल. मद्यदिन्द उण्टाद अपवित्रतॆयन्नु मद्यदिन्दले होगलाडिसलागुवुदिल्ल. हागॆये प्राणिहिंसॆयिन्दले कूडिद अनेक यज्ञगळिन्दलू ऒन्दु प्राणि हत्यॆय पापद प्रायश्चित्तवू आगलारदु. हागिरुवाग इष्टॊन्दु पापवन्नु होगलाडिसबहुदे? हीगॆ युधिष्ठिरनु मनस्सिनल्लि बहळ व्यथॆपडुत्तिद्दनु.॥52॥
-</details>
-
-<details><summary>अनुवाद (समाप्ति)</summary>
-
-इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां प्रथमस्कन्धे कुन्तीस्तुतिर्युधिष्ठिरानुतापो नामाष्टमोऽध्यायः॥ ८॥
-</details>
-
-<details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
-
-ऎण्टनॆय अध्यायवु मुगियितु.॥8॥  
-इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां प्रथमस्कन्धे कुन्तीस्तुतिर्युष्ठिरानुतापो नामाष्टमोऽध्यायः ॥8॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-ननु सर्वं पाप्मानं तरति, तरति ब्रह्म-हत्यां योऽश्वमेधेन यजते, य उ चैनम् एवं वेद इति श्रुतेः पापम् अश्वमेधेन नश्येद् एवेत्य् आशङ्क्याविवेक-विजृम्भितं हेतु-वादम् आश्रित्य निराकरोति—यथेति । यथा घन-पङ्केन पङ्काम्भो न मृज्यते, यथा वा सुरा-लेश-कृतम् अपवित्र्यं बह्व्या सुरया न मृज्यते तस्यैव भूत-हत्याम् एकां प्रमादतो जातां बुद्धिर् पूर्व-हिंसा-प्रायैर् यज्ञैर् मार्ष्टुं शोधयितुं नार्हतीति ॥५२॥
-</details>
-
-<details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
-
-ननु "सर्वं पाप्मानं तरति ब्रह्महत्यां योऽश्वमेधेन यजते" इति श्रुतेरश्वमेधेन सर्वं पापं विनश्येदेवेत्याशङ्कां दृष्टान्तेन निराकरोति यथेति । पटादिलग्नं पङ्काम्भो यथा घनपङ्केन न मृज्यते । अस्य दृष्टान्तस्य लौकिकत्वात्परलोके नाशकप्रसङ्गे युक्तत्वमाशङ्क्य दृष्टान्तान्तरमाह-सुरयेति । यथा वा सुराकृतमपाविद्धं बह्वया सुरया न मृज्यते तथैवैकां प्रमादतो जातां भूतहत्यां बुद्धिपूर्वकहिंसाप्रायैः यज्ञैः मार्ष्टुं शोधयितुं दूरीकर्तुं कदापि नार्हतीत्यन्वयः ।  
-इति श्रीवल्लभाचार्यवंश्यगोपालसूनुना ॥ श्रीमन्मुकुन्दरायाणां पादसेवाधिकारिणा ।  
-१ ॥ श्रीमद्गिरिधराख्येन भजनानन्दसिद्धये ॥ श्रीमद्भागवतस्येयं टीका बालप्रबोधिनी ।  
-२ ॥ रचिता प्रथमे तत्रोत्तमाधिकारवर्णने ॥ अष्टमो विवृतः श्रोतू रक्षादिविनिरूपकः ।
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
@@ -4961,6 +5754,22 @@ _________________
 
 इति श्रीमद्भागवते प्रथमस्कन्धे श्रीवीरराघवविदुषा लिखितायां भागवतचन्द्रचन्द्रिकायां व्याख्यायां अष्टमोऽध्यायः ॥ ८ ॥
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ननु सर्वं पाप्मानं तरति, तरति ब्रह्म-हत्यां योऽश्वमेधेन यजते, य उ चैनम् एवं वेद इति श्रुतेः पापम् अश्वमेधेन नश्येद् एवेत्य् आशङ्क्याविवेक-विजृम्भितं हेतु-वादम् आश्रित्य निराकरोति—यथेति । यथा घन-पङ्केन पङ्काम्भो न मृज्यते, यथा वा सुरा-लेश-कृतम् अपवित्र्यं बह्व्या सुरया न मृज्यते तस्यैव भूत-हत्याम् एकां प्रमादतो जातां बुद्धिर् पूर्व-हिंसा-प्रायैर् यज्ञैर् मार्ष्टुं शोधयितुं नार्हतीति ॥५२॥
+</details>
+
+<details><summary>शुकदेवः (सिद्धान्त-प्रदीपः)</summary>
+
+ननु "सर्वं पाप्मानं तरति ब्रह्महत्यां योऽश्वमेधेन यजते" इति श्रुतेरश्वमेधेन सर्वं पापं विनश्येदेवेत्याशङ्कां दृष्टान्तेन निराकरोति यथेति । पटादिलग्नं पङ्काम्भो यथा घनपङ्केन न मृज्यते । अस्य दृष्टान्तस्य लौकिकत्वात्परलोके नाशकप्रसङ्गे युक्तत्वमाशङ्क्य दृष्टान्तान्तरमाह-सुरयेति । यथा वा सुराकृतमपाविद्धं बह्वया सुरया न मृज्यते तथैवैकां प्रमादतो जातां भूतहत्यां बुद्धिपूर्वकहिंसाप्रायैः यज्ञैः मार्ष्टुं शोधयितुं दूरीकर्तुं कदापि नार्हतीत्यन्वयः ।  
+इति श्रीवल्लभाचार्यवंश्यगोपालसूनुना ॥ श्रीमन्मुकुन्दरायाणां पादसेवाधिकारिणा ।  
+१ ॥ श्रीमद्गिरिधराख्येन भजनानन्दसिद्धये ॥ श्रीमद्भागवतस्येयं टीका बालप्रबोधिनी ।  
+२ ॥ रचिता प्रथमे तत्रोत्तमाधिकारवर्णने ॥ अष्टमो विवृतः श्रोतू रक्षादिविनिरूपकः ।
 </details>
 </details>
 
@@ -4981,7 +5790,6 @@ _________________
 
 इति श्री-वैष्णवानन्दिन्यां प्रथम-स्कन्ध-टिप्पन्यां अष्टमोऽध्यायः ॥८॥
 
-
 इति श्रीमद्-भागवते महा-पुराणे प्रथम-स्कन्धे
 
 कुन्ती-स्तुति-युधिष्ठिरानुतापो नाम
@@ -4989,11 +5797,6 @@ _________________
 अष्टमोऽध्यायः
 
 ॥८॥
-
-
-
-
-
 
 > 
 
@@ -5015,6 +5818,43 @@ _________________
 *Aśvamedha-yajñas* or *gomedha-yajñas,* sacrifices in which a horse or a bull is sacrificed, were not, of course, for the purpose of killing the animals. Lord Caitanya said that such animals sacrificed on the altar of *yajña* were rejuvenated and a new life was given to them. It was just to prove the efficacy of the hymns of the *Vedas.* By recitation of the hymns of the *Vedas* in the proper way, certainly the performer gets relief from the reactions of sins, but in case of such sacrifices improperly done under inexpert management, surely one has to become responsible for animal sacrifice. In this age of quarrel and hypocrisy there is no possibility of performing the *yajñas* perfectly for want of expert *brāhmaṇas* who are able to conduct such *yajñas.* Mahārāja Yudhiṣṭhira therefore gives a hint to performing sacrifices in the Age of Kali. In the Kali-yuga the only sacrifice recommended is the performance of *hari-nāma-yajña* inaugurated by Lord Śrī Caitanya Mahāprabhu. But one should not indulge in animal killing and counteract it by performing the *hari-nāma-yajña.* Those who are devotees of the Lord never kill an animal for self-interest, and (as the Lord ordered Arjuna) they do not refrain from performing the duty of a *kṣatriya.* The whole purpose, therefore, is served when everything is done for the will of the Lord. This is possible only for the devotees.
 
 *Thus end the Bhaktivedanta purports of the First Canto, Eighth Chapter, of the* Śrīmad-Bhāgavatam, *entitled “Prayers by Queen Kuntī and Parīkṣit Saved.”*
+</details>
+</details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+तत्र दृष्टान्तमाह- यथेति ॥ पङ्काम्भः कर्दमजलं पङ्केन कर्दमेन युक्तं द्रव्यं शोधयितुं यथा न शक्नोति । सुरया कृतं मिश्रितं यथा सुरा दोषं व्यपोह्य शुद्धं कर्तुं न शक्ता । स्वयमशुद्धत्वात् । तथैव यज्ञः हिंसरूपत्वाद् एतां भूतहत्यां मार्ष्टुं मार्जयितुं नार्हतीत्येकान्वयः । ज्ञानपक्षमाश्रित्य युधिष्ठिरेण यज्ञः निन्दितः । न त्वकर्तव्यत्वबुध्या । ‘ब्रह्मार्पणं ब्रह्महवि’रित्यादौ ब्रह्मार्पणबुध्या कर्तव्यत्वेन विहितत्वात् । ‘कर्मणा ज्ञानमातनोती’त्यादेश्च ॥ ७ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+कुत इत्यतो दृष्टान्तमुखेनोपपादयति- यथेति ॥ यथा घनीभूतेन पङ्केन पङ्काम्भः पङ्कमिश्रिताम्भो न मृज्यते न शुद्धं भवति । यथा वा सुरबिन्दुना मिश्रीकृतं क्षीरादिकं बाह्यया सुरया न मृज्यते । अधिकाशुद्धिहेतुत्वात् । तथैव तां मया कृतां भूतहत्यां बालद्विजादिरूपप्राणिहिंसाम् । तज्जन्यमधर्ममिति यावत् । मार्ष्टुमपाकर्तुम् । यज्ञस्यापि पशुहिंसादियुतत्वेन पापसाधनत्वादिति भावः । ननु यागीयपशुहिंसाया अधर्मसाधनत्वं कथं धर्मसुतो वदतीति चेत् । अयमिहाभिप्रायस्तस्य । सत्यं ब्रह्मार्पणं ब्रह्महविर्ब्रह्माग्नौ ब्रह्मणाहुतमित्यादिनोक्तं हर्यनुसन्धानपूर्वकं कृतं यज्ञादिकं पापसाधनं न भवति प्रत्युत तच्छोधकमेवेति । इदानीं मया सुहृत्स्नेहमोहकलिलेन मनसा न हर्यनुसन्धानं कर्तुं शक्यम् । अतस्तद्विधुरो यज्ञो मया कृतश्चेत्पापहेतुरेव भविष्यतीति ॥ ७ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जैसे कीचड़से गँदला जल स्वच्छ नहीं किया जा सकता, मदिरासे मदिराकी अपवित्रता नहीं मिटायी जा सकती, वैसे ही बहुत-से हिंसाबहुल यज्ञोंके द्वारा एक भी प्राणीकी हत्याका प्रायश्चित्त नहीं किया जा सकता॥ ५२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+कॆसरिनिन्द कॊळकाद नीरन्नु कॆसरिनिन्दले तॊळॆयलागुवुदिल्ल. मद्यदिन्द उण्टाद अपवित्रतॆयन्नु मद्यदिन्दले होगलाडिसलागुवुदिल्ल. हागॆये प्राणिहिंसॆयिन्दले कूडिद अनेक यज्ञगळिन्दलू ऒन्दु प्राणि हत्यॆय पापद प्रायश्चित्तवू आगलारदु. हागिरुवाग इष्टॊन्दु पापवन्नु होगलाडिसबहुदे? हीगॆ युधिष्ठिरनु मनस्सिनल्लि बहळ व्यथॆपडुत्तिद्दनु.॥52॥
+</details>
+
+<details><summary>अनुवाद (समाप्ति)</summary>
+
+इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां प्रथमस्कन्धे कुन्तीस्तुतिर्युधिष्ठिरानुतापो नामाष्टमोऽध्यायः॥ ८॥
+</details>
+
+<details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
+
+ऎण्टनॆय अध्यायवु मुगियितु.॥8॥  
+इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां प्रथमस्कन्धे कुन्तीस्तुतिर्युष्ठिरानुतापो नामाष्टमोऽध्यायः ॥8॥
 </details>
 </details>
 </details>

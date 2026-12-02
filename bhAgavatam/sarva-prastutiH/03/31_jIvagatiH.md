@@ -5,8 +5,6 @@ title = "३१ जीवगतिः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-
-
 <details><summary>भागसूचना</summary>
 
 मनुष्ययोनिको प्राप्त हुए जीवकी गतिका वर्णन
@@ -22,8 +20,6 @@ title = "३१ जीवगतिः"
 Kapila describes to Devahuti what the sufferings are of the soul in the mother’s womb and what evils arise from association with women.
 </details>
 </details>
-
-#### श्लोक-१
 
 <details open><summary>मूलम् (वचनम्)</summary>
 
@@ -43,32 +39,13 @@ Kapila describes to Devahuti what the sufferings are of the soul in the mother�
 The Lord said:—By force of (previous) Karma which is under the direction of the Deity, the jīva conveyed by the seed of a man enters into the womb of a woman so that his gross body may be formed.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 कर्मणा दैवनेत्रेण जन्तुर्देहोपपत्तये।  
 स्त्रियाः प्रविष्ट उदरं पुंसो रेतःकणाश्रयः॥ १ ॥
 _________________
 कर्मणा दैवनेत्रेण जन्तुर्देहोपपत्तये ।  
 सियाः प्रविष्ट उदरं पुंसो रेतःकणाश्रयः ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-श्रीभगवान् कहते हैं—माताजी! जब जीवको मनुष्य-शरीरमें जन्म लेना होता है, तो वह भगवान‍्की प्रेरणासे अपने पूर्वकर्मानुसार देहप्राप्तिके लिये पुरुषके वीर्यकणके द्वारा स्त्रीके उदरमें प्रवेश करता है॥ १॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-श्रीकपिलभगवन्तनु हेळुत्तानॆ अम्मा ! जीवियु मनुष्य देहवन्नु पडॆयबेकादाग अवनु भगवन्तन प्रेरणॆयिन्द, तन्न हिन्दिन कर्मानुसारवागि पुरुषन वीर्यकणद मूलक सीय गर्भाशयवन्नु प्रवेशिसुवनु.॥1॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-एकत्रिंशे विमिश्रैस् तु पुण्य-पापैर् इहान्तरा
-
-मनुष्य-योनि-संप्राप्तिर् वर्ण्यते राजसी गतिः
-
-पुनर् अत्राव्रजेत् \[भा।पु। ३.३०.३४\] इत्य् उक्तं तद् एव विशेषतो दर्शयति । कर्मणा पूर्व-कृतेन । दैवम् ईश्वरस् तद् एव नेत्रं नेतृ प्रवर्तकं यस्य । प्रविष्टो भवति ॥१॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -81,6 +58,18 @@ _________________
 
 इति अत इदं विप्रतिषिद्धं कृत्स्न-कर्मोपभोगेन शुचित्वं पुनर् अत्र आगमनञ्चेति । मैवम् । अभुक्त-फलानाम् अकृत-प्रायश्चित्तानाञ् च कर्मणां कर्मान्तर-फलानुभवेन नाशासम्भवात् तेभ्यः पुनर् अत्रागमनोपपत्तेः । शुचित्वस्योपभुक्त-फल-कर्म-विषयत्वाञ् च तथाचाभुक्त-फलैः कर्मभिर् विशिष्टः पुनर् आयातीति श्रुतिः स्मृतिश् चाह । श्रुतिस् तावत् "य इह रमणीय-चरणा अभ्याशो ह यत् ते रमणीयां योनिम् आपद्येरन् ब्राह्मण-योनिं क्षत्रिय-योनिं वैश्य-योनिं वा अथ य इह कपूय-चरणा अभ्याशो ह यत् ते कपूयां योनिम् आपद्येरन् श्व-योनिं सूकर-योनिं चण्डाल-योनिं वा" इति अमुष्माल् लोकाद् ये अभ्याशः अभ्यागन्तारः तेषां मध्ये ये रमणीय-कर्माणः ते रमणीयां ब्राह्मणादि-योनिं कपूय-चरणाः कुत्सित-कर्माणः कुत्सितां श्व-सूकरादि-योनिं प्रतिपद्यन्ते इत्य् अर्थः । स्मृतिर् अपि "वर्णा आश्रमाश् च स्व-कर्म-निष्ठाः प्रेत्य कर्म-फलम् अनुभूय ततः शेषेण विशिष्ट-देश-जाति-कुल-रूपायुः-श्रुत-वृत्त-वित्त-सुख-मेधसो जन्म प्रतिपद्यन्ते विश्वञ्चो विपरीता नश्यन्ति तथा तत्-परिवृत्तौ कर्म-फल-शेषे जातिं रूपं वर्णम् । इत्य्-आदिका यावत् सम्पातम् इति फल-दान-प्रवृत्त-कर्म-विशेष-विषयम् “यत् किञ्चेह करोत्य् अयम्" इत्य् अपि तद्-विषयम् एव भवति ॥ १ ॥
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+एकत्रिंशे विमिश्रैस् तु पुण्य-पापैर् इहान्तरा
+
+मनुष्य-योनि-संप्राप्तिर् वर्ण्यते राजसी गतिः
+
+पुनर् अत्राव्रजेत् \[भा।पु। ३.३०.३४\] इत्य् उक्तं तद् एव विशेषतो दर्शयति । कर्मणा पूर्व-कृतेन । दैवम् ईश्वरस् तद् एव नेत्रं नेतृ प्रवर्तकं यस्य । प्रविष्टो भवति ॥१॥
 </details>
 </details>
 
@@ -112,9 +101,20 @@ As stated in the last chapter, after suffering different kinds of hellish condit
 Everything is done by the supervision of the Supreme Personality of Godhead. Material nature supplies the body, but it does so under the direction of the Supersoul. It is said in *Bhagavad-gītā* that a living entity is wandering in this material world on a chariot made by material nature. The Supreme Lord, as Supersoul, is always present with the individual soul. He directs material nature to supply a particular type of body to the individual soul according to the result of his work, and the material nature supplies it. Here one word, *retaḥ-kaṇāśrayaḥ,* is very significant because it indicates that it is not the semen of the man that creates life within the womb of a woman; rather, the living entity, the soul, takes shelter in a particle of semen and is then pushed into the womb of a woman. Then the body develops. There is no possibility of creating a living entity without the presence of the soul simply by sexual intercourse. The materialistic theory that there is no soul and that a child is born simply by material combination of the sperm and ovum is not very feasible. It is unacceptable.
 </details>
 </details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+श्रीभगवान् कहते हैं—माताजी! जब जीवको मनुष्य-शरीरमें जन्म लेना होता है, तो वह भगवान‍्की प्रेरणासे अपने पूर्वकर्मानुसार देहप्राप्तिके लिये पुरुषके वीर्यकणके द्वारा स्त्रीके उदरमें प्रवेश करता है॥ १॥
 </details>
 
-#### श्लोक-२
+<details><summary>कन्नड</summary>
+
+श्रीकपिलभगवन्तनु हेळुत्तानॆ अम्मा ! जीवियु मनुष्य देहवन्नु पडॆयबेकादाग अवनु भगवन्तन प्रेरणॆयिन्द, तन्न हिन्दिन कर्मानुसारवागि पुरुषन वीर्यकणद मूलक सीय गर्भाशयवन्नु प्रवेशिसुवनु.॥1॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -129,28 +129,21 @@ Everything is done by the supervision of the Supreme Personality of Godhead. Mat
 In the course of a night the mingling of the seed and blood takes place; in five nights it becomes a round semi-solid mass; in ten days it becomes as hard as an apple, or it may become a ball of flesh or an egg;
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 कललं त्वेकरात्रेण पञ्चरात्रेण बुद‍्बुदम्।  
 दशाहेन तु कर्कन्धूः पेश्यण्डं वा ततः परम्॥ २ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-वहाँ वह एक रात्रिमें स्त्रीके रजमें मिलकर एकरूप कलल बन जाता है, पाँच रात्रिमें बुद‍्बुदरूप हो जाता है, दस दिनमें बेरके समान कुछ कठिन हो जाता है और उसके बाद मांसपेशी अथवा अण्डज प्राणियोंमें अण्डेके रूपमें परिणत हो जाता है॥ २॥
+<details><summary>वीरराघवः</summary>
+
+तज् जीवेनाश्रितं रेतः स्त्रीया उदरं प्रविष्टं सद् एक-रात्रेण कललं शोणित-मिश्रं भवति पञ्च-रात्रेण बुद्बुदं वर्तुलं भवति दशाहानन्तरं कर्कन्धूः बदरी-फलाकारं किञ्चित् कठिनं पेशी मांस-पिण्डाकारम् अण्डं वा तिर्यग्-आदि-योन्य्-अन्तरापेक्षया इदम् उक्तम् ॥ २ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अल्लि ऒन्दु रात्रियल्लि सीय रजस्सिनल्लि कलॆतु ‘कलल’ ऎम्ब रूपवन्नु ताळुवनु. ऐदु रात्रिगळल्लि बुद्बुदनागि, हत्तु दिनगळल्लि बोरॆय हण्णिनन्तॆ स्वल्प गट्टियागुवनु. अनन्तर मांसद मुद्दॆय अथवा मॊट्टॆय आकारवन्नु तळॆयुवनु.॥2॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-नाना-विधा गर्भ-वृद्धिः कर्म-भेदाद् भविष्यति ।
-
-> अतो नाना-विधं ग्रन्थे गर्भ-संस्थानम् उच्यते ॥ इति षाड्गुण्ये > ॥२॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -160,13 +153,6 @@ In the course of a night the mingling of the seed and blood takes place; in five
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 कललमिति ॥ एकरात्रेण कललं शुक्रशोणितमिश्रं भवति । पञ्चरात्रेण बुद्बुदं वर्तुलाकारं भवति । दशाहेन च कर्कन्धूऊर्वदरीफलाकारं कठिनं भवति । ततः परं पेशी मांसपिण्डाकारं जरायुप्रकृतिभूतं भवति । अण्डं वेति पश्यादियोन्यन्तरापेक्षयोक्तम् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तज् जीवेनाश्रितं रेतः स्त्रीया उदरं प्रविष्टं सद् एक-रात्रेण कललं शोणित-मिश्रं भवति पञ्च-रात्रेण बुद्बुदं वर्तुलं भवति दशाहानन्तरं कर्कन्धूः बदरी-फलाकारं किञ्चित् कठिनं पेशी मांस-पिण्डाकारम् अण्डं वा तिर्यग्-आदि-योन्य्-अन्तरापेक्षया इदम् उक्तम् ॥ २ ॥
 </details>
 </details>
 
@@ -197,9 +183,42 @@ In the course of a night the mingling of the seed and blood takes place; in five
 The body of the soul develops in four different ways according to its different sources. One kind of body, that of the trees and plants, sprouts from the earth; the second kind of body grows from perspiration, as with flies, germs and bugs; the third kind of body develops from eggs; and the fourth develops from an embryo. This verse indicates that after emulsification of the ovum and sperm, the body gradually develops either into a lump of flesh or into an egg, as the case may be. In the case of birds it develops into an egg, and in the case of animals and human beings it develops into a lump of flesh.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+नाना-विधा गर्भ-वृद्धिः कर्म-भेदाद् भविष्यति ।
+
+> अतो नाना-विधं ग्रन्थे गर्भ-संस्थानम् उच्यते ॥ इति षाड्गुण्ये > ॥२॥
 </details>
 
-#### श्लोक-३
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अस्मिन्नध्याये संसारसारलक्षणवैराग्याय गर्भवासादिदुःखानुभवः प्रतिपाद्यते । तस्माद् विरक्तो भक्तिसाध्यब्रह्मज्ञानाय प्रयतेत इति । तत्र नरके कर्मफलं भुक्त्वा वृष्टिरूपेण नरलोकं प्राप्तो व्रीह्यादीतरजीवदेहगतो दैवाधीनेन कर्मणा शरीरस्वीकाराय पुरुषभुक्तान्नपरिणतरेतोबिन्धुप्रवेशरूपेण ऋतुकाले योनिद्वारा स्त्रिया उदरं प्रविष्टो भवतीत्यन्वयः । ‘सूक्ष्मलेशलवश्लक्ष्णक्षुद्रदभ्रकणाणवः’ इति हलायुधः । ‘स्त्रियां मात्रा त्रुटिः पुंसि लवलेशकणाणवः’ इत्यमरः । कणति निमीलतीति कणः ॥
+
+स्त्रिया उदरं प्रविष्टस्य रेतसः कालक्रमेण शरीराकारतया परिणामप्रकारं वक्ति– कलिलमिति ॥ तुशब्दाच्छोणितसम्पर्कमाह । कलिलं रक्तधातुरसमिश्रत्वान् निर्यासतुल्यं भवति । कर्कन्धुरीष-त्काठिन्योपेतमयःपिण्डतुल्यः पेशीमांसखण्डी तद्वान् भवति । मनुष्यादीनामयं विशेषः न पक्ष्यादीनाम् । अण्डं पिण्डाकारवत् । ‘नानाविधा गर्भवृद्धिः कर्मभेदाद् भविष्यति । अतो नानाविधं ग्रन्थे गर्भसंस्थान-मुच्यते’ इति वचनात्, अण्डं वेति विकल्प्योक्तम् ॥ १,२ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+अत्र पुनर्वैराग्याय गर्भवासादिनिमित्तं दुःखं निरूपयितुं तावद्गर्भप्राप्तिप्रकारमाह ॥ कर्मणेति । दैवतन्त्रेण दैवाधीनेन पूर्वकर्मणा रेतःकणाश्रयो रेतोबिन्द्वन्तर्गतः सन् कलिलं रेतः शोणितेन मिश्रितं भवति । तुशब्दो वंध्याशोणितमिश्रीभावाद्विशेषसूचकः । बुद्बुदं वर्तुलाकारं, कर्कन्धुरिव कर्कन्धु-र्बदरीफलाकारं कठिणम् । ‘‘पेशो जरायुरुद्दिष्टः सुवर्णं पेश उच्यत’’ इति वचनात्पेशशब्दो जरायुवाची । तथा च पेशीत्यस्य जरायुणा वीतमित्यर्थः ॥ अण्डं वेति मनुष्यगर्भस्यैवात्र विकल्पेनाण्डत्वमुच्यत इति भाति । न च तद्युक्तम् । अण्डत्वस्य पक्ष्यादिगर्भधर्मत्वादतोऽण्डं वेति पक्षान्तरोक्तेरभिप्रायं प्रमाणेनैवाह ॥ नानाविधेति । मनुष्यपक्ष्यादिरूपेत्यर्थः । भविष्यति भवति । प्राणिनामिति शेषः । नानाविधं पेश्यण्डं वेत्येवंरूपं गर्भसंस्थानं गर्भवृद्धिः । तथा च पक्ष्यादिगर्भमभिप्रेत्याण्डं वेति पक्षान्तरमुक्तं न मनुष्यगर्भमपेक्ष्यैवातो न विरोध इत्याशयः ॥ १,२ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+वहाँ वह एक रात्रिमें स्त्रीके रजमें मिलकर एकरूप कलल बन जाता है, पाँच रात्रिमें बुद‍्बुदरूप हो जाता है, दस दिनमें बेरके समान कुछ कठिन हो जाता है और उसके बाद मांसपेशी अथवा अण्डज प्राणियोंमें अण्डेके रूपमें परिणत हो जाता है॥ २॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अल्लि ऒन्दु रात्रियल्लि सीय रजस्सिनल्लि कलॆतु ‘कलल’ ऎम्ब रूपवन्नु ताळुवनु. ऐदु रात्रिगळल्लि बुद्बुदनागि, हत्तु दिनगळल्लि बोरॆय हण्णिनन्तॆ स्वल्प गट्टियागुवनु. अनन्तर मांसद मुद्दॆय अथवा मॊट्टॆय आकारवन्नु तळॆयुवनु.॥2॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -214,7 +233,7 @@ The body of the soul develops in four different ways according to its different 
 And in a month a head is formed and in two months the body is formed with hands, feet, and other organs; by the end of three months, nails, hair, bones and skin are produced as well as its penis and anus.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 मासेन तु शिरो द्वाभ्यां बाह्वङ्घ्र्याद्यङ्गविग्रहः।  
 नखलोमास्थिचर्माणि लिङ्गच्छिद्रोद‍्भवस्त्रिभिः॥ ३ ॥
@@ -223,15 +242,15 @@ _________________
 नखलोमास्थि चर्माणि लिङ्गच्छिद्रोद्भवसिभिः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-एक महीनेमें उसके सिर निकल आता है, दो मासमें हाथ-पाँव आदि अंगोंका विभाग हो जाता है और तीन मासमें नख, रोम, अस्थि, चर्म, स्त्री-पुरुषके चिह्न तथा अन्य छिद्र उत्पन्न हो जाते हैं॥ ३॥
+<details><summary>वीरराघवः</summary>
+
+ततो मासेन शिरः द्वाभ्यां मासाभ्यां बाह्व्-आद्य् अङ्गानां विग्रहः विभागो भवति ततस् त्रिभिर् मासैर् नखादीनि लिङ्गं-छिद्राणि च तेषाम् उद्भवः ॥ ३ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-ऒन्दु तिङ्गळल्लि अदरल्ले अवन तलॆयु एर्पडुवुदु. ऎरडु तिङ्गळु गळल्लि कै, कालु मुन्ताद अवयवगळ विभागवागुत्तदॆ. मूरु तिङ्गळल्लि उगुरु, रोम, ऎलुबु, चर्म, हॆण्णु-गण्डु सूचिसुव चिह्नॆ हागू इतर छिद्रगळु उत्पन्नवागुत्तवॆ.॥3॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -250,13 +269,6 @@ _________________
 मासेनेति ॥ ततो मासेन शिरो भवति । द्वाभ्यां मासाभ्यां बाह्वङ्घ्रयाद्यङ्गानां विग्रहो विभागो भवति । ततस्त्रिभिर्मासैर्नखलोमास्थिचर्माणि भवन्ति पुंस्त्वादिश्च लिङ्गमिन्द्रियच्छिद्राणि च तेषामुद्भवश्च भवति ।  
 ४ ॥ मातुरिति ॥ मातुर्जग्धेन भक्षितेन अन्नेन पानेन आद्येन फलाद्यैश्च आप्यायनीनामकनाभिसंबद्धनाडीद्वारा प्राप्तैरेधन्तो वर्द्धमानाश्च धातवो यस्य । एधदिति शता आर्षः । मार्कण्डेयपुराणे“नाडी चाप्यायनी नाम नाभ्यां तस्य निबध्यते ॥ स्त्रीणां तथाऽन्त्रसुषिरे सा निबद्धोपजायते ॥ क्रमन्ते भुक्तपीतानि स्त्रीणां गर्भोदरे तथा ॥ तैराप्यायितदेहोऽसौ जन्तुर्वृद्धिमुपैति वै ॥ ” इति । जन्तूनां कीटादीनां संभवो यस्मिंस्तस्मिन् विण्मूत्रयोर्गर्त्ते अतः असंम्मते अयोग्ये मातृउदररूपे स्थाने जन्तुः शेते तिष्ठति ।  
 ५ ॥ कृमिभिरिति ॥ तत्रत्यैः क्षुधितैः कृमिभिर्मुहुः पुनः
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-ततो मासेन शिरः द्वाभ्यां मासाभ्यां बाह्व्-आद्य् अङ्गानां विग्रहः विभागो भवति ततस् त्रिभिर् मासैर् नखादीनि लिङ्गं-छिद्राणि च तेषाम् उद्भवः ॥ ३ ॥
 </details>
 </details>
 
@@ -277,9 +289,33 @@ _________________
 **In the course of a month, a head is formed, and at the end of two months the hands, feet and other limbs take shape. By the end of three months, the nails, fingers, toes, body hair, bones and skin appear, as do the organ of generation and the other apertures in the body, namely the eyes, nostrils, ears, mouth and anus.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+बाह्वङ्घ्य्रादिभिरङ्गैरवयवैर् युक्तो विग्रहो देहो भवति । लिङ्गस्य पुल्लिङ्गादि-लक्षणस्य छिद्रस्येन्द्रियद्वारस्य चोद्भव उत्पत्तिः ॥ ३ ॥
 </details>
 
-#### श्लोक-४
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+बाह्वङ्घ्र्यादिभिरङ्गैरवयवैर्युक्तो विग्रहो देहो भवति । नखलोमास्थिचर्माणि भवन्ति । लिङ्गस्य पुल्लिङ्गादिलक्षणस्य । छिद्राणामिन्द्रियद्वाराणां चोद्भव उत्पत्तिस्त्रिभिर्मासैः ॥ ३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+एक महीनेमें उसके सिर निकल आता है, दो मासमें हाथ-पाँव आदि अंगोंका विभाग हो जाता है और तीन मासमें नख, रोम, अस्थि, चर्म, स्त्री-पुरुषके चिह्न तथा अन्य छिद्र उत्पन्न हो जाते हैं॥ ३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+ऒन्दु तिङ्गळल्लि अदरल्ले अवन तलॆयु एर्पडुवुदु. ऎरडु तिङ्गळु गळल्लि कै, कालु मुन्ताद अवयवगळ विभागवागुत्तदॆ. मूरु तिङ्गळल्लि उगुरु, रोम, ऎलुबु, चर्म, हॆण्णु-गण्डु सूचिसुव चिह्नॆ हागू इतर छिद्रगळु उत्पन्नवागुत्तवॆ.॥3॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -294,21 +330,21 @@ _________________
 At the end of four months (the fourth month) the seven Dhātus or forms of matter become differentiated; in five months, hunger and thirst make their appearance; at the end of six months (the sixth month) it is covered with a (an external) skin (called jarayu) and in the right side of the abdomen it begins to turn (to be in a state of motion). [In the seventh month it becomes possessed of consciousness and recollects all its past lives and deeds in this land (Karmabhūmi) and perceives that its bondage is caused by the will of the Lord Hari].
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 चतुर्भिर्धातवः सप्त पञ्चभिः क्षुत्तृडुद‍्भवः।  
 षड्भिर्जरायुणा वीतः कुक्षौ भ्राम्यति दक्षिणे॥ ४ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-चार मासमें उसमें मांसादि सातों धातुएँ पैदा हो जाती हैं, पाँचवें महीनेमें भूख-प्यास लगने लगती है और छठे मासमें झिल्लीसे लिपटकर वह दाहिनी कोखमें घूमने लगता है॥ ४॥
+<details><summary>वीरराघवः</summary>
+
+ततश् चतुर्भिर् मासैः सप्त धातवः ततः पञ्चभिः क्षुत्-तृट्-समुद्भवः ततः षड्भिर् मासैर् जरायुणा गर्भ-वेष्टनेन वीतः प्रावृतः कुक्षौ दक्षिण-पार्श्वे भ्राम्यति सर्वत्र पञ्च-रात्र-दश-रात्र-मासादि-सङ्ख्या उदर-प्रवेश-कालम् आरभ्यैव न तु पूर्व-पूर्व-कालम् आरभ्य षोडश-दिनाधिक-सप्त-विंशति-मास-गणनापत्तेर् इति बोध्यम् ॥ ४ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-नाल्कु तिङ्गळुगळल्लि मांसवे मुन्ताद एळु धातुगळू उण्टागुववु. ऐदनॆय तिङ्गळल्लि हसिवु-बायारिकॆगळु आगतॊडगुत्तवॆ. आरनॆय तिङ्गळिनल्लि अदु गर्भद चीलदिन्द आवरिसल्पट्टु गर्भ कोशद बलभागदल्लि तिरुगुवुदु.॥4॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -318,13 +354,6 @@ At the end of four months (the fourth month) the seven Dhātus or forms of matte
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 चतुर्भिरिति ॥ चतुर्भिर्मासैर्मांसादयः सप्त धातवो भवन्ति । पञ्चभिर्मासैः क्षुत्तृषोरुद्भवो भवति । षड्भिर्मासैर्जरायुणा चर्मविशेषेण वीतो वेष्टितः कुक्षौ दक्षिणे पार्श्वे भ्राम्यति दक्षिणे पुरुषमधिकृत्योक्तम् । पुंगर्भो दक्षिणे स्त्रीगर्भो वामे इति प्रसिद्धेः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-ततश् चतुर्भिर् मासैः सप्त धातवः ततः पञ्चभिः क्षुत्-तृट्-समुद्भवः ततः षड्भिर् मासैर् जरायुणा गर्भ-वेष्टनेन वीतः प्रावृतः कुक्षौ दक्षिण-पार्श्वे भ्राम्यति सर्वत्र पञ्च-रात्र-दश-रात्र-मासादि-सङ्ख्या उदर-प्रवेश-कालम् आरभ्यैव न तु पूर्व-पूर्व-कालम् आरभ्य षोडश-दिनाधिक-सप्त-विंशति-मास-गणनापत्तेर् इति बोध्यम् ॥ ४ ॥
 </details>
 </details>
 
@@ -355,9 +384,37 @@ At the end of four months (the fourth month) the seven Dhātus or forms of matte
 When the body of the child is completely formed at the end of six months, the child, if he is male, begins to move on the right side, and if female, she tries to move on the left side.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+धातवस् त्वगादयः सप्त । आवीतः संवेष्टितः ॥ ४ ॥
+
+सप्तमे मासे गर्भस्थस्य ज्ञानोत्पत्तिरित्याह– सप्तम इति ॥ जगत्यां कर्मभूमौ यानि गतानि जन्मानि कर्माणि च स्वकृतानि । तथा च देवस्य हरेर्माययेच्छया कटाक्षितमात्मनः स्वस्य बन्धं च ऋषिर्ज्ञानवान् स्मरते । क्वचित् स्मरति क्वचिद् विस्मरति, वेदनया ग्रस्तत्वादिति द्योतनाय आत्मनेपदं सन्धिकार्याभावश्च ॥ ५ ॥
 </details>
 
-#### श्लोक-५
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+धातवस्त्वक्चर्मादयो जरायुणा गर्भवेष्टनेन वीत आवृतः ॥ ४ ॥
+
+जगत्यां कर्मभूमौ यानि गतानि जन्मानि कर्माणि च स्वकृतानि तथा देवस्य हरेर्माययेच्छयाऽऽत्मनः स्वस्य बन्धनं सुखदुःखाद्यनुभवरूपं स्मरते स्मरति । ऋषिर्ज्ञानी । तथा च सप्तमे मासि तस्य सम्यग्ज्ञानमुत्पद्यत इत्याशयः ॥ ५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+चार मासमें उसमें मांसादि सातों धातुएँ पैदा हो जाती हैं, पाँचवें महीनेमें भूख-प्यास लगने लगती है और छठे मासमें झिल्लीसे लिपटकर वह दाहिनी कोखमें घूमने लगता है॥ ४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नाल्कु तिङ्गळुगळल्लि मांसवे मुन्ताद एळु धातुगळू उण्टागुववु. ऐदनॆय तिङ्गळल्लि हसिवु-बायारिकॆगळु आगतॊडगुत्तवॆ. आरनॆय तिङ्गळिनल्लि अदु गर्भद चीलदिन्द आवरिसल्पट्टु गर्भ कोशद बलभागदल्लि तिरुगुवुदु.॥4॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -372,21 +429,21 @@ When the body of the child is completely formed at the end of six months, the ch
 The creature grows feeding on the food, drink, etc. consumed by the mother and remains in the disagreeable (horrible) hollow filled with urine and excreta, from which creatures are born.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 मातुर्जग्धान्नपानाद्यैरेधद्धातुरसम्मते।  
 शेते विण्मूत्रयोर्गर्ते स जन्तुर्जन्तुसम्भवे॥ ५ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-उस समय माताके खाये हुए अन्न-जल आदिसे उसकी सब धातुएँ पुष्ट होने लगती हैं और वह कृमि आदि जन्तुओंके उत्पत्तिस्थान उस जघन्य मल-मूत्रके गढे़में पड़ा रहता है॥ ५॥
+<details><summary>वीरराघवः</summary>
+
+मातुर् जग्धेन भक्षितेनान्नेन पानाद्यैश् च एधन्तः वर्द्धमाना धातवो यस्य सः जन्तूनां सम्भवो यस्मिन् असम्मते विण्-मूत्रयोर् गर्ते गर्भे शेते ॥ ५ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-आग तायियु तिन्दिरुव अन्न-नीरुगळिन्द अदर ऎल्ल धातुगळु पुष्ट वागतॊडगुववु. हागॆये अदु क्रिमि, कीट मुन्ताद जन्तुगळिगॆ उत्पत्तिस्थानवाद मल-मूत्रगळ हळ्ळदल्लि बिद्दुकॊण्डिरुवुदु.॥5॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -396,13 +453,6 @@ The creature grows feeding on the food, drink, etc. consumed by the mother and r
 > स्त्रीणां तथान्त्र-सुषिरे सा निबद्धोपजायते ॥ >
 > क्रमन्ते भुक्त-पीतानि स्त्रीणां गर्भोदरे तथा । >
 > तैर् आप्यायित-देहोऽसौ जन्तुर् वृद्धिम् उपैति वै ॥ इति ॥५॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-मातुर् जग्धेन भक्षितेनान्नेन पानाद्यैश् च एधन्तः वर्द्धमाना धातवो यस्य सः जन्तूनां सम्भवो यस्मिन् असम्मते विण्-मूत्रयोर् गर्ते गर्भे शेते ॥ ५ ॥
 </details>
 </details>
 
@@ -435,9 +485,33 @@ In the *Mārkaṇḍeya Purāṇa* it is said that in the intestine of the mothe
 Since the child depends completely on the assimilated foodstuff of the mother, during pregnancy there are restrictions on the food taken by the mother. Too much salt, chili, onion and similar food is forbidden for the pregnant mother because the child’s body is too delicate and new for him to tolerate such pungent food. Restrictions and precautions to be taken by the pregnant mother, as enunciated in the *smṛti* scriptures of Vedic literature, are very useful. We can understand from the Vedic literature how much care is taken to beget a nice child in society. The *garbhādhāna* ceremony before sexual intercourse was compulsory for persons in the higher grades of society, and it is very scientific. Other processes recommended in the Vedic literature during pregnancy are also very important. To take care of the child is the primary duty of the parents because if such care is taken, society will be filled with good population to maintain the peace and prosperity of the society, country and human race.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+तत्र तस्य देहयात्राप्रकारं वक्ति– मातुरिति ॥ आतुरो रोगी, तस्य सम्मतः । यथासौ परतः स्वदेहयात्रामाप्नोति तथायमिति । अन्नादीनां प्रवेशस्तु, आप्यायिनी नाम नाडी नाभिमूलादुत्पन्ना जरायुमुल्बं च निर्भिद्यास्य द्वारसम्बद्धोष्ठपुटचुम्बिकमलदण्डनाडीवत्, तद्द्वारेत्यर्थः । तस्य निवासस्थानमाह– आस्त इति ॥ सजन्तुर् जन्तुभिः सह वर्तमानः । अनेनैवात्रैवेति विवृतम् । जन्तूनां सम्भवो यस्मिन् स तथा तस्मिन् । अनेन जन्तूनामनवसानभयपरंपरोत्पत्तिः सूचिता ॥ ६ ॥
 </details>
 
-#### श्लोक-६
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+आतुरो रोगी तस्य संमतस्तद्वत्स्थितः । स यथा परतः स्वदेहयात्रामाप्नोति तथाऽयमपीति । जन्तूनां सम्भवो यस्मिन्गर्ते । सजन्तुः सजीवः ॥ ६ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उस समय माताके खाये हुए अन्न-जल आदिसे उसकी सब धातुएँ पुष्ट होने लगती हैं और वह कृमि आदि जन्तुओंके उत्पत्तिस्थान उस जघन्य मल-मूत्रके गढे़में पड़ा रहता है॥ ५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+आग तायियु तिन्दिरुव अन्न-नीरुगळिन्द अदर ऎल्ल धातुगळु पुष्ट वागतॊडगुववु. हागॆये अदु क्रिमि, कीट मुन्ताद जन्तुगळिगॆ उत्पत्तिस्थानवाद मल-मूत्रगळ हळ्ळदल्लि बिद्दुकॊण्डिरुवुदु.॥5॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -452,25 +526,10 @@ Since the child depends completely on the assimilated foodstuff of the mother, d
 On account of its softness its body is constantly bitten by hungry worms which are in the same hollow, and in great affliction and pain it swoons away at every moment. 7—8. Touched by the bitter, pungent, hot, salt, astringent sour and such other substances of painful effect, which are devoured by the mother and consequently suffering from pain produced all over the body; bound in a membraneous sheath (amnion) and surrounded on the outside with entrails it lies in that cavity with its head bent towards the stomach and with its back and neck bent (like a bow).
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 कृमिभिः क्षतसर्वाङ्गः सौकुमार्यात्प्रतिक्षणम्।  
 मूर्च्छामाप्नोत्युरुक्लेशस्तत्रत्यैः क्षुधितैर्मुहुः॥ ६ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-वह सुकुमार तो होता ही है; इसलिये जब वहाँके भूखे कीड़े उसके अंग-प्रत्यंग नोचते हैं, तब अत्यन्त क्लेशके कारण वह क्षण-क्षणमें अचेत हो जाता है॥ ६॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अदर देहवु तुम्बा कोमलवागिरुवुदरिन्द अल्लिय हसिद क्रिमिगळु अदर अङ्गाङ्गगळन्नु कच्चुववु. आ क्लेशवन्नु ताळलारदॆ क्षण-क्षणक्कू मूर्छितनागुवनु.॥6॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-तत्रत्यैः कृमिभिः खादद्भिः । सौकुमार्यात् कोमलत्वेन क्षतानि सर्वाङ्गाणि यस्य ॥६॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -478,6 +537,14 @@ On account of its softness its body is constantly bitten by hungry worms which a
 <details><summary>वीरराघवः</summary>
 
 तत्रत्यैः क्षुधितैः पुनः पुनः कृमिभिः क्षतानि खाद्यमानानि सर्वाण्य् अङ्गानि यस्य सः सौकुमार्याद् उरुः अधिकः क्लेशो यस्य सः प्रतिक्षणं मूर्च्छाम् आप्नोति ॥ ६ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तत्रत्यैः कृमिभिः खादद्भिः । सौकुमार्यात् कोमलत्वेन क्षतानि सर्वाङ्गाणि यस्य ॥६॥
 </details>
 </details>
 
@@ -498,9 +565,33 @@ On account of its softness its body is constantly bitten by hungry worms which a
 The miserable condition of material existence is not only felt when we come out of the womb of the mother, but is also present within the womb. Miserable life begins from the moment the living entity begins to contact his material body. Unfortunately, we forget this experience and do not take the miseries of birth very seriously. In *Bhagavad-gītā,* therefore, it is specifically mentioned that one should be very alert to understand the specific difficulties of birth and death. Just as during the formation of this body we have to pass through so many difficulties within the womb of the mother, at the time of death there are also many difficulties. As described in the previous chapter, one has to transmigrate from one body to another, and the transmigration into the bodies of dogs and hogs is especially miserable. But despite such miserable conditions, due to the spell of *māyā* we forget everything and become enamored by the present so-called happiness, which is described as actually no more than a counteraction to distress.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+इदानीं तस्य दुःखानुभवप्रकारमाह– कृमिभिरित्यादिना ॥ क्षतं च कण्डूश्चाङ्गेषु यस्य स क्षतकण्ड्वङ्गः ॥ ७ ॥
 </details>
 
-#### श्लोक-७
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+तत्रत्यैः कृमिभिः खादद्भिः । क्षतं च कण्डु चाङ्गेषु यस्य सः क्षतकंड्वंगः ॥ ७ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+वह सुकुमार तो होता ही है; इसलिये जब वहाँके भूखे कीड़े उसके अंग-प्रत्यंग नोचते हैं, तब अत्यन्त क्लेशके कारण वह क्षण-क्षणमें अचेत हो जाता है॥ ६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अदर देहवु तुम्बा कोमलवागिरुवुदरिन्द अल्लिय हसिद क्रिमिगळु अदर अङ्गाङ्गगळन्नु कच्चुववु. आ क्लेशवन्नु ताळलारदॆ क्षण-क्षणक्कू मूर्छितनागुवनु.॥6॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -510,21 +601,21 @@ The miserable condition of material existence is not only felt when we come out 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 कटुतीक्ष्णोष्णलवणरूक्षाम्लादिभिरुल्बणैः।  
 मातृभुक्तैरुपस्पृष्टः सर्वाङ्गोत्थितवेदनः॥ ७ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-माताके खाये हुए कड़वे, तीखे, गरम, नमकीन, रूखे और खट्टे आदि उग्र पदार्थोंका स्पर्श होनेसे उसके सारे शरीरमें पीड़ा होने लगती है॥ ७॥
+<details><summary>वीरराघवः</summary>
+
+उल्बणैः दुःसहै मातृ-भुक्तैः कट्व्-आदिभिर् उपस्पृष्टः अत एव सर्वेष्व् अङ्गेषूत्थिता वेदना यस्य सः आस्ते इत्य् उत्तरेणान्वयः ॥ ७ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-तायियु तिन्दिरुव कहि, खार, ऒगरु, उप्पु, हुळि मुन्ताद तीक्ष्ण पदार्थगळ स्पर्शदिन्द अदर देहक्कॆल्ल पीडॆयुण्टागुवुदु.॥7॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -536,13 +627,6 @@ The miserable condition of material existence is not only felt when we come out 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 कट्विति द्वयम् ॥ उल्बणैर्दुःखदैर्मातृभुक्तैः कटुतीक्ष्णलवणरूक्षाम्लादिभिरन्नैरुपस्पृष्टः अत एव सर्वेष्वङ्गेषूत्थिता वेदना यस्य सः उल्बेन जरायुणा संवृतः संवेष्टितः बहिएश्च मातुः अन्त्रैरावृतः भुग्नं कुटिलीभूतं पृष्ठं शिरोधरा ग्रीवा च यस्य सः पञ्जरे बद्धः शकुन्तः पक्षीव स्वाङ्गचेष्टायामप्यकल्पः असमर्थः तस्मिन् मातृकुक्षौ शिरः कृत्वा आस्ते ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-उल्बणैः दुःसहै मातृ-भुक्तैः कट्व्-आदिभिर् उपस्पृष्टः अत एव सर्वेष्व् अङ्गेषूत्थिता वेदना यस्य सः आस्ते इत्य् उत्तरेणान्वयः ॥ ७ ॥
 </details>
 </details>
 
@@ -568,9 +652,33 @@ The miserable condition of material existence is not only felt when we come out 
 All descriptions of the child’s bodily situation in the womb of the mother are beyond our conception. It is very difficult to remain in such a position, but still the child has to remain. Because his consciousness is not very developed, the child can tolerate it, otherwise he would die. That is the benediction of *māyā,* who endows the suffering body with the qualifications for tolerating such terrible tortures.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+कटुर्मरीचिसंज्ञः द्रव्याश्रितधर्मो वा, तीक्ष्णः सर्षपः, उष्णमग्निमद् द्रव्यं, क्षारं दग्धमत्स्यास्थिचूर्णम्, आम्लश्चूतादिसंज्ञः, उल्बणैररिक्रूरैरेतैरुपस्पृष्ट उपतप्तः सर्वाङ्गेषूत्थितोत्पन्ना वेदना यस्य स तथा ॥ ८ ॥
 </details>
 
-#### श्लोक-८
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+कटुर्मरीचिकादिः । तीक्ष्णः सर्षपादिः । क्षारं चूर्णादिराम्लं तिन्त्रिणी सर्वाङ्गेषू-त्थितोत्पन्ना वेदना यस्य स तथा ॥ ८ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+माताके खाये हुए कड़वे, तीखे, गरम, नमकीन, रूखे और खट्टे आदि उग्र पदार्थोंका स्पर्श होनेसे उसके सारे शरीरमें पीड़ा होने लगती है॥ ७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+तायियु तिन्दिरुव कहि, खार, ऒगरु, उप्पु, हुळि मुन्ताद तीक्ष्ण पदार्थगळ स्पर्शदिन्द अदर देहक्कॆल्ल पीडॆयुण्टागुवुदु.॥7॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -580,20 +688,10 @@ All descriptions of the child’s bodily situation in the womb of the mother are
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 उल्बेन संवृतस्तस्मिन्नन्त्रैश्च बहिरावृतः।  
 आस्ते कृत्वा शिरः कुक्षौ भुग्नपृष्ठशिरोधरः॥ ८ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-वह जीव माताके गर्भाशयमें झिल्लीसे लिपटा और आँतोंसे घिरा रहता है। उसका सिर पेटकी ओर तथा पीठ और गर्दन कुण्डलाकार मुडे़ रहते हैं॥ ८॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-आ जीवियु तायिय गर्भाशयदल्लि गर्भचीलदिन्द मुच्चल्पट्टु, करुळबळ्ळिगळिन्द सुत्तुवरियल्पडुत्तदॆ. अदु बॆन्नन्नू, कॊरळन्नू कुण्डलाकारवागि बग्गिसिकॊण्डु तलॆयु हॊट्टॆ यकडॆगॆ वालिरुत्तदॆ.॥8॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -621,9 +719,33 @@ All descriptions of the child’s bodily situation in the womb of the mother are
 If a grown man were put into such a condition as the child within the abdomen, completely entangled in all respects, it would be impossible for him to live even for a few seconds. Unfortunately, we forget all these sufferings and try to be happy in this life, not caring for the liberation of the soul from the entanglement of birth and death. It is an unfortunate civilization in which these matters are not plainly discussed to make people understand the precarious condition of material existence.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+भुग्ने कुटिले पृष्ठशिरोधरे यस्य स तथा । मार्कण्डेये पितृपुत्रसंवादे कथितमेतत्– ‘नाडी चाप्यायिनी नाम नाभ्यां तस्य निबध्यते । स्त्रीणां तथात्र सुषिरे स निबद्धाथ जायते । क्रमन्ते भुक्तपीतानि स्त्रीणां गर्भोदरे तथा । तैराप्यायितदेहोऽसौ जन्तुर्वृद्धिमुपैति वै । नारिकेलफलं यद्वत् सकोशं वृद्धिमृच्छति । तद्वत् प्रयात्यसौ वृद्धिं सकोशोऽधोमुखःस्थितः । एवं वृद्धिं क्रमाद् याति जन्तुः स्त्रीगर्भसंस्थितः । तले तु जानुपार्श्वाभ्यां करयोर्न्यस्य वर्तते । अङ्गुष्ठौ चोपरि न्यस्य जान्वोरग्रे तथाङ्गुली । जानुपृष्टे तथा नेत्रे जानुमध्ये च नासिकाम् । स्फिचौ च पार्श्वद्वन्द्वस्थौ बाहुजङ्घा-बहिःस्थितौ ॥’ इति ॥ ९ ॥
 </details>
 
-#### श्लोक-९
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+उल्बेन जरायुणा तस्मिन्गर्ते स्वशिरः कुक्षौ कृत्वा, भुग्नं कुण्डिलीकृतं पृष्ठं शिरोधरा ग्रीवा च यस्य ॥ ९ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+वह जीव माताके गर्भाशयमें झिल्लीसे लिपटा और आँतोंसे घिरा रहता है। उसका सिर पेटकी ओर तथा पीठ और गर्दन कुण्डलाकार मुडे़ रहते हैं॥ ८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+आ जीवियु तायिय गर्भाशयदल्लि गर्भचीलदिन्द मुच्चल्पट्टु, करुळबळ्ळिगळिन्द सुत्तुवरियल्पडुत्तदॆ. अदु बॆन्नन्नू, कॊरळन्नू कुण्डलाकारवागि बग्गिसिकॊण्डु तलॆयु हॊट्टॆ यकडॆगॆ वालिरुत्तदॆ.॥8॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -639,7 +761,7 @@ If a grown man were put into such a condition as the child within the abdomen, c
 Like a bird in the cage it is helpless, it cannot move its own limbs (cannot make use of its limbs in moving about), and there (in that condition) it acquires the power of memory through the will of Providence, recollects its own Karma done in hundreds of previous lives and breathlessly suffers endless pain; (and in that plight) what happiness, what pleasurable feeling, could it have?
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अकल्पः स्वाङ्गचेष्टायां शकुन्त इव पञ्जरे।  
 तत्र लब्धस्मृतिर्दैवात्कर्म जन्मशतोद‍्भवम्।  
@@ -649,15 +771,15 @@ Like a bird in the cage it is helpless, it cannot move its own limbs (cannot mak
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-वह पिंजड़ेमें बंद पक्षीके समान पराधीन एवं अंगोंको हिलाने-डुलानेमें भी असमर्थ रहता है। इसी समय अदृष्टकी प्रेरणासे उसे स्मरणशक्ति प्राप्त होती है। तब अपने सैकड़ों जन्मोंके कर्म याद आ जाते हैं और वह बेचैन हो जाता है तथा उसका दम घुटने लगता है। ऐसी अवस्थामें उसे क्या शान्ति मिल सकती है?॥ ९॥
+<details><summary>वीरराघवः</summary>
+
+तत्र गर्भे दैवात् पूर्व-कर्म-वशाल् लब्धा स्मृतिर् येन सः जन्म-शतोद्भवं बहु-जन्म-सञ्चितं कर्म स्मरन् दीर्घं दूर-तरम् अनुच्छ्वासं यथा भवति तथा तत्र स्थितः सन् किं नाम शर्म सुखं विन्दते लभते न किञ्चिद् इत्य् अर्थः ॥ ९ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अदु पञ्जरदल्लि सॆरॆसिक्किद हक्कियन्तॆ पराधीनवागि, तन्न अङ्गाङ्गगळन्नु आडिसुवुदक्कू असमर्थवागिरुत्तदॆ. आगले अदृष्टद प्रेरणॆयिन्द अदक्कॆ स्मरणशक्तियु उण्टागुत्तदॆ. आग तन्न नूरारु जन्मगळ कर्मगळु नॆन पागि पश्चात्तापदिन्द निट्टुसिरुबिडुत्तानॆ. अन्तह स्थितियल्लि अदक्कॆ नॆम्मदियादरू हेगॆ ताने दॊरॆयबल्लदु?॥9॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -667,13 +789,6 @@ Like a bird in the cage it is helpless, it cannot move its own limbs (cannot mak
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 तत्रेति ॥ तत्र गर्भे दैवात् पूर्वकर्मवशात् भगवदिच्छावशाद्वा लब्धा स्मृतिर्येन सः अतो जन्मशतोद्भवं बहुजन्मसंचितं कर्म स्मरन् दीर्घं बहुकालमनुच्छ्वासं यथा भवति तथा स्थितः सन् किं नाम शर्म सुखं विन्दते ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तत्र गर्भे दैवात् पूर्व-कर्म-वशाल् लब्धा स्मृतिर् येन सः जन्म-शतोद्भवं बहु-जन्म-सञ्चितं कर्म स्मरन् दीर्घं दूर-तरम् अनुच्छ्वासं यथा भवति तथा तत्र स्थितः सन् किं नाम शर्म सुखं विन्दते लभते न किञ्चिद् इत्य् अर्थः ॥ ९ ॥
 </details>
 </details>
 
@@ -704,9 +819,33 @@ Like a bird in the cage it is helpless, it cannot move its own limbs (cannot mak
 After birth the child may forget about the difficulties of his past lives, but when we are grown-up we can at least understand the grievous tortures undergone at birth and death by reading the authorized scriptures like *Śrīmad-Bhāgavatam.* If we do not believe in the scriptures, that is a different question, but if we have faith in the authority of such descriptions, then we must prepare for our freedom in the next life; that is possible in this human form of life. One who does not take heed of these indications of suffering in human existence is said to be undoubtedly committing suicide. It is said that this human form of life is the only means for crossing over the nescience of *māyā,* or material existence. We have a very efficient boat in this human form of body, and there is a very expert captain, the spiritual master; the scriptural injunctions are like favorable winds. If we do not cross over the ocean of the nescience of material existence in spite of all these facilities, then certainly we are all intentionally committing suicide.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+शकुन्तोऽनुत्पन्नपक्षः पक्षी । शितस्तनूकृतो ऽर्धोत्पन्नः कुन्तः पक्षो यस्य स तथेति वा । एवं क्लिश्यमानस्य तस्य नाना जातिसंस्मृतिश्च लभ्यत इत्याह– तत्रेति ॥ तत्र गर्भे दैवाद् लब्धा स्मृतिर्येन स तथा । जन्मशतोद्भवं कर्म पुण्यपापलक्षणं स्मरन्, दीर्घमनुश्वासं कुर्वन्, देही तस्मिन् गर्भे किंनाम विन्दते ? स्वकर्मवशत्वान् नानाजातिगर्भस्थत्वाद् ब्राह्मणादिनानाजातिनाम लभते इत्यर्थः ॥ १० ॥
 </details>
 
-#### श्लोक-१०
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+शकुन्तोऽनुत्पन्नपक्षः पक्षी । दीर्घं चिरकालमनुच्छ्वासं कुर्वन् तत्र गर्भे किं नाम सुखं विन्दते न किमपीत्यर्थः ॥ १० ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+वह पिंजड़ेमें बंद पक्षीके समान पराधीन एवं अंगोंको हिलाने-डुलानेमें भी असमर्थ रहता है। इसी समय अदृष्टकी प्रेरणासे उसे स्मरणशक्ति प्राप्त होती है। तब अपने सैकड़ों जन्मोंके कर्म याद आ जाते हैं और वह बेचैन हो जाता है तथा उसका दम घुटने लगता है। ऐसी अवस्थामें उसे क्या शान्ति मिल सकती है?॥ ९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अदु पञ्जरदल्लि सॆरॆसिक्किद हक्कियन्तॆ पराधीनवागि, तन्न अङ्गाङ्गगळन्नु आडिसुवुदक्कू असमर्थवागिरुत्तदॆ. आगले अदृष्टद प्रेरणॆयिन्द अदक्कॆ स्मरणशक्तियु उण्टागुत्तदॆ. आग तन्न नूरारु जन्मगळ कर्मगळु नॆन पागि पश्चात्तापदिन्द निट्टुसिरुबिडुत्तानॆ. अन्तह स्थितियल्लि अदक्कॆ नॆम्मदियादरू हेगॆ ताने दॊरॆयबल्लदु?॥9॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -721,7 +860,7 @@ After birth the child may forget about the difficulties of his past lives, but w
 From the seventh month it has consciousness, always being tossed by the winds of the womb, it cannot remain in one spot, like the worm born of the dirt in the same hollow (cavity).
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 आरभ्य सप्तमान्मासाल्लब्धबोधोऽपि[^m2] वेपितः।  
 नैकत्रास्ते सूतिवातैर्विष्ठाभूरिव [^m3]सोदरः॥ १० ॥
@@ -732,15 +871,15 @@ From the seventh month it has consciousness, always being tossed by the winds of
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-सातवाँ महीना आरम्भ होनेपर उसमें ज्ञान-शक्तिका भी उन्मेष हो जाता है; परन्तु प्रसूतिवायुसे चलायमान रहनेके कारण वह उसी उदरमें उत्पन्न हुए विष्ठाके कीड़ोंके समान एक स्थानपर नहीं रह सकता॥ १०॥
+<details><summary>वीरराघवः</summary>
+
+सप्तमान् मासाद् आरभ्य लब्धो बोधः सुख-दुःखादि-ज्ञानं येन सः सूति-हेतुभिर् वातैर् अतिवेपितः अति-दुःखितः सोदरः समानोदर-जन्मा विष्ठा-भूः कृमिर् इव नैकत्रास्ते ॥ १० ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-एळनॆय तिङ्गळु प्रारम्भवादागिनिन्द अदक्कॆ ज्ञान शक्तियू उण्टागुवुदु. आदरॆ प्रसूतिवायुनिन्द अत्त-इत्त कदलिसल्पडुत्ता, अदे हॊट्टॆयल्लि हुट्टिकॊण्ड मलद क्रिमियन्तॆ ऒन्दॆडॆयल्लि निल्लदॆ अल्लिये चलिसुत्तिरुत्तदॆ.॥10॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
@@ -750,13 +889,6 @@ From the seventh month it has consciousness, always being tossed by the winds of
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 आरभ्येति ॥ सप्तमात् मासादारभ्य लब्धबोधोऽपि संजातसुखदुःखादिज्ञानोऽपि सूतिहेतुभूतैर्वातैर्वेपित इतस्ततश्चालितः सन् विष्ठाभूः विष्ठाभवः कृमिरिव सोदरः विष्ठाकृमिभ्राता इव तत्सहोत्पन्नत्वात् एकत्र न आस्ते ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-सप्तमान् मासाद् आरभ्य लब्धो बोधः सुख-दुःखादि-ज्ञानं येन सः सूति-हेतुभिर् वातैर् अतिवेपितः अति-दुःखितः सोदरः समानोदर-जन्मा विष्ठा-भूः कृमिर् इव नैकत्रास्ते ॥ १० ॥
 </details>
 </details>
 
@@ -782,9 +914,35 @@ From the seventh month it has consciousness, always being tossed by the winds of
 At the end of the seventh month the child is moved by the bodily air and does not remain in the same place, for the entire uterine system becomes slackened before delivery. The worms have been described here as *sodara.* *Sodara* means “born of the same mother.” Since the child is born from the womb of the mother and the worms are also born of fermentation within the womb of the same mother, under the circumstances the child and the worms are actually brothers. We are very anxious to establish universal brotherhood among human beings, but we should take into consideration that even the worms are our brothers, what to speak of other living entities. Therefore, we should be concerned about all living entities.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+लब्धस्मृत्या च गर्भवासासारतां विजानतस् तस्य ततो निष्क्रमरप्रयत्नं वक्ति– आरभ्येति ॥ विष्ठाभूः कृमिः । सोदरः किं मे स्यादिति संशयोपेतः । ‘उदरं संशयः प्रोक्तः’ इत्यभिधानात् ॥ ११ ॥
 </details>
 
-#### श्लोक-११
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+सूतिवातैः सूतिहेतुभिर्वातैर्वेपितः । सोदरः समानोदरः, विष्टाभूर्विष्टोत्पन्नः कृमिरिव
+
+॥ ११ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+सातवाँ महीना आरम्भ होनेपर उसमें ज्ञान-शक्तिका भी उन्मेष हो जाता है; परन्तु प्रसूतिवायुसे चलायमान रहनेके कारण वह उसी उदरमें उत्पन्न हुए विष्ठाके कीड़ोंके समान एक स्थानपर नहीं रह सकता॥ १०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+एळनॆय तिङ्गळु प्रारम्भवादागिनिन्द अदक्कॆ ज्ञान शक्तियू उण्टागुवुदु. आदरॆ प्रसूतिवायुनिन्द अत्त-इत्त कदलिसल्पडुत्ता, अदे हॊट्टॆयल्लि हुट्टिकॊण्ड मलद क्रिमियन्तॆ ऒन्दॆडॆयल्लि निल्लदॆ अल्लिये चलिसुत्तिरुत्तदॆ.॥10॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -799,26 +957,21 @@ At the end of the seventh month the child is moved by the bodily air and does no
 Now in the midst of its suffering, bound with the seven Dhatus and afraid of similar residence in the womb in the future, the conscious creature entreats and, with folded hands and in accents of distress, praises Him who placed it in the cavity of the stomach.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 नाथमान ऋषिर्भीतः सप्तवध्रिः कृताञ्जलिः।  
 स्तुवीत तं विक्लवया वाचा येनोदरेऽर्पितः॥ ११ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-तब सप्तधातुमय स्थूलशरीरसे बँधा हुआ वह देहात्मदर्शी जीव अत्यन्त भयभीत होकर दीन वाणीसे कृपा-याचना करता हुआ, हाथ जोड़कर उस प्रभुकी स्तुति करता है, जिसने उसे माताके गर्भमें डाला है॥ ११॥
+<details><summary>वीरराघवः</summary>
+
+नाथमान उपतप्यमानः याचमान इति वा ऋषिर् जीवः सप्त-वधिर् गर्भ-वासे सप्त वध्रयो बन्धन-भूता धातवो यस्य सः भीतः उक्त-विध-गर्भ-वासादि-भयाद् भीतः विक्लवया व्याकुलया वाचा येन उदरे ऽर्पितः तं भगवन्तं कृताञ्जलिः सन् स्तौति ॥ ११ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-आग सप्तधातुगळिन्द स्थूलशरीरदल्लि बन्धितनाद आ देहात्मदर्शि जीववु अत्यन्त भयभीतनागि दीनवाणियिन्द परमात्मन कृपॆयन्नु याचिसुवुदु. तन्नन्नु आ तायिय गर्भवासक्कॆ सेरिसिद स्वामियन्नु कै जोडिसिकॊण्डु हीगॆ स्तुतिसुवनु.॥11॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-वध्रयस् त्व् इन्द्रियाण्य् आहुर् हृषीकाणीति चोच्यते इति शब्द-निर्णये ॥११॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -828,13 +981,6 @@ Now in the midst of its suffering, bound with the seven Dhatus and afraid of sim
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 नाथमान इति ॥ नाथमानः भगवत्कृपा मे भूयादित्याशिषं कुर्वन् अतः । शानच् । ऋषिरातम्दर्शी पुनर्गर्भवासात् भीतश्च सप्त धातवो वध्रयो बन्धनभूता यस्य सः जीवः कृताञ्जलिः सन् येन भगवता उदरेऽर्पितः तं विक्लवया विह्वलया वाचा स्तुवीत गर्भे विध्यादेरसम्भवात् । हेतुहेतुमतोर्लिङिति फले लिङ् । तेन यो भगवन्तं भजेत स स्तुवीतेत्यर्थः । अन्यस्तु
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-नाथमान उपतप्यमानः याचमान इति वा ऋषिर् जीवः सप्त-वधिर् गर्भ-वासे सप्त वध्रयो बन्धन-भूता धातवो यस्य सः भीतः उक्त-विध-गर्भ-वासादि-भयाद् भीतः विक्लवया व्याकुलया वाचा येन उदरे ऽर्पितः तं भगवन्तं कृताञ्जलिः सन् स्तौति ॥ ११ ॥
 </details>
 </details>
 
@@ -849,14 +995,12 @@ Now in the midst of its suffering, bound with the seven Dhatus and afraid of sim
 
 [^१२४]: गोविन्द-नाम-
 
-
 तथैव च तत्र यथा-कथञ्चित् तद्-भक्ति-सम्बन्धस्य कारणत्वं दृश्यते । ब्रह्म-वैवर्ते---
 
 > स समाराधितो देवो मुक्तिकृत् स्याद् यथा तथा । >
 > अनिच्छयापि हुत-भुक् संस्पृष्टो[^१२५] दहति द्विज ॥ इति ।
 
 [^१२५]: सम्पृक्तो
-
 
 स्कान्दे उमा-महेश्वर-संवादे---
 
@@ -905,7 +1049,6 @@ Now in the midst of its suffering, bound with the seven Dhatus and afraid of sim
 
 [^१२६]: जन्तुभिश् च इति पाठान्तरः।
 
-
 अत्र पुरुषं वेति वा-शब्दात् कस्यचिद् एव भगवज्-ज्ञानम् इति गम्यते । सर्वास्व् अप्य् अवस्थासु भक्तेः समर्थत्वं च वर्णितम् ।
 
 भेदेऽप्य् एकवद्-वर्णनम् अन्यत्रापि दृश्यते । तृतीये यथा पाद-कल्प-सृष्टि-कथनेऽपि सनकादीनां ब्राह्म-कल्प-सृष्टानां सृष्टि-वर्णनम् । टीकायां च ब्रह्म-कृत-सृष्टि-मात्र-कथन-साम्येनैकीकृत्योक्तिर् इयम् इति योजितं, श्री-वराहावतारवच् च । तत्र प्रथम-मन्वन्तरस्यादौ पृथिवी-मज्जने ब्रह्म-नासिकातोऽवतीर्णः श्री-वराहस् ताम् उद्धरन् हिरण्याक्षेण संग्रामं कृतवान् इति वर्ण्यते । हिरण्याक्षश् च षष्ठ-मन्वन्तरावसान-जात-प्राचेतस-दक्ष-कन्याया दितेर् जातः । तस्मात् तथा-वर्णनं तद्-अवतार-मात्रत्व-पृथिवी-मज्जन-मात्रत्वैक्य-विवक्षयैव घटते तद्वद् अत्रापीति । कश्चिद् एवान्यो जीवः स्तौत्य् अन्यः संसरतीत्य् एव मन्तव्यम् ।
@@ -916,7 +1059,6 @@ Now in the midst of its suffering, bound with the seven Dhatus and afraid of sim
 > ईक्षिता अपि गच्छन्ति पापिनोऽपि परां गतिम् ॥ \[ना।पु। १.२०.७३\] इति > ।
 
 [^१२७]: परायणाः
-
 
 एवं श्री-विष्णु-धर्मे---
 
@@ -962,7 +1104,6 @@ Now in the midst of its suffering, bound with the seven Dhatus and afraid of sim
 
 [^१२९]: जन्तुभिश् च इति पाठान्तरः।
 
-
 पुरुषं वा इति गर्भोपनिषद्-वाक्यं, अत्र वा-शब्द-बलात् कश्चिद् कर्मी जीवो मृतश् चाहं पुनर् जात इत्य्-आदि-पूर्व-पूर्व-जन्म-मात्रं स्मरति । कश्चिज् ज्ञानी साङ्ख्यं, कश्चिद् योगी योगं, कश्चिद् भक्तश् चतुर्विंश-प्रधानात् परं पञ्चविंशं पुरुषं परमेश्वरं, अभ्यसेद् भजेद् इति पूर्वाभ्यस्तम् एव गर्भे स्फुरेद् इति युक्तेः ॥११॥
 </details>
 
@@ -981,9 +1122,38 @@ Now in the midst of its suffering, bound with the seven Dhatus and afraid of sim
 It is said that when a woman is having labor pains she promises that she will never again become pregnant and suffer from such a severely painful condition. Similarly, when one is undergoing some surgical operation he promises that he will never again act in such a way as to become diseased and have to undergo medical surgery, or when one falls into danger, he promises that he will never again make the same mistake. Similarly, the living entity, when put into a hellish condition of life, prays to the Lord that he will never again commit sinful activities and have to be put into the womb for repeated birth and death. In the hellish condition within the womb, the living entity is very much afraid of being born again, but when he is out of the womb, when he is in full life and good health, he forgets everything and commits again and again the same sins for which he was put into that horrible condition of existence.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+वध्रयस् त्व् इन्द्रियाण्य् आहुर् हृषीकाणीति चोच्यते इति शब्द-निर्णये ॥११॥
 </details>
 
-#### श्लोक-१२
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+इतोऽपि निर्गमनाय स्वप्रयत्नो निष्फलः, किन्तु हरेः प्रसाद एव प्रयोजक इति भावेन तं भगवन्तं स्तौति– नाथमान इति ॥ नाथृ नाधृ याञ्चायामिति धातुः । एवंविधगर्भवासो मा भूदिति नाथमानः याचमानः । विक्लवया श्रोतृमनोद्रवणहेतुभूतया । ऋषिरिति पदेन ‘तत्त्वज्ञानं तु देवानां गर्भस्थानां भविष्यति । उत्तमानाम् ऋषीणां वाप्यन्येषां बहुजन्मगम् ॥’ इति वाक्यं सूचयति । सप्त वध्रय इन्द्रियाणि यस्य स तथोक्तः । ‘वध्रयस्त्विन्द्रियाण्याहुर्हृषीकाणीति चाप्युत’ इति ॥ १२ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+नाथमान ‘‘एवंविधो गर्भवासो मा भूदिति’’ याचमानः । नाथृ नाधृ याञ्चायामिति धातोः । भीतः पुनर्गर्भवासात् । अत्र वध्रिशब्दस्य विवक्षितमर्थं प्रमाणेनैव दर्शयति ॥ वध्रयस्त्विति । तुशब्द इतिशब्दार्थः । तथा च वध्रय इतीन्द्रियाण्याहुरित्यर्थः । चापिशब्दौ परस्परसमुच्चये । उतशब्द आहुरित्यस्यानुकर्षणार्थः । तथा च मनोबुद्धिसहितानि श्रोत्रादीनि पञ्चेति सप्त वध्रय इन्द्रियाणि यस्य स तथा । स्वव्यापारानुकूलज्ञानेन्द्रियवानित्यर्थः । स्तुवीत स्तवीति । क्वचित्तथैव पाठः । तं परमात्मानं विक्लवया व्याकुलया श्रोतॄणां कृपाजनकयेति वा ॥ १२ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+तब सप्तधातुमय स्थूलशरीरसे बँधा हुआ वह देहात्मदर्शी जीव अत्यन्त भयभीत होकर दीन वाणीसे कृपा-याचना करता हुआ, हाथ जोड़कर उस प्रभुकी स्तुति करता है, जिसने उसे माताके गर्भमें डाला है॥ ११॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+आग सप्तधातुगळिन्द स्थूलशरीरदल्लि बन्धितनाद आ देहात्मदर्शि जीववु अत्यन्त भयभीतनागि दीनवाणियिन्द परमात्मन कृपॆयन्नु याचिसुवुदु. तन्नन्नु आ तायिय गर्भवासक्कॆ सेरिसिद स्वामियन्नु कै जोडिसिकॊण्डु हीगॆ स्तुतिसुवनु.॥11॥
+</details>
+</details>
+</details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
 
@@ -1008,7 +1178,7 @@ It is said that when a woman is having labor pains she promises that she will ne
 The creature said (says) being so wretched, "I take shelter under the lotus-like feet of the Lord who treads the earth in various forms assumed at His will to protect the world that has sought His protection—the Lord by whom I have been thrown into this condition most befitting my wicked self.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तस्योपसन्नमवितुं जगदिच्छयात्तनानातनोर्भुवि चलच्चरणारविन्दम्।  
 सोऽहं व्रजामि शरणं ह्य[^m5]कुतोभयं मे येनेदृशी गतिरदर्श्यसतोऽनुरूपा॥ १२ ॥
@@ -1016,15 +1186,15 @@ The creature said (says) being so wretched, "I take shelter under the lotus-like
 [^m5]: प्रा. पा. - न कुतो ।
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-जीव कहता है—मैं बड़ा अधम हूँ; भगवान‍्ने मुझे जो इस प्रकारकी गति दिखायी है, वह मेरे योग्य ही है। वे अपनी शरणमें आये हुए इस नश्वर जगत‍्की रक्षाके लिये ही अनेक प्रकारके रूप धारण करते हैं; अतः मैं भी भूतलपर विचरण करनेवाले उन्हींके निर्भय चरणारविन्दोंकी शरण लेता हूँ॥ १२॥
+<details><summary>वीरराघवः</summary>
+
+स्तुतिम् एवाह । तस्येति । उपपन्नं स्वेनैव सृष्टम् इदं जगद् अवितुं रक्षितुं स्वेच्छयैव गृहीत-नाना-मूर्तेः तस्य भगवतो भुवि चल-चरणारविन्दम् अकुतो-भयं सो ऽहं शरणं व्रजामि असतो ममानुरूपा योग्या ईदृशी गतिर् येनादर्शिता तस्य चरणारविन्दं व्रजामीत्य् अन्वयः । नन्व् एवं शरणागतं कथं भगवान् परित्यजतीति शङ्क्यं सद्-आचार्यानुग्रहाभावात् पुरुष-कार-सांनिध्याभावाच् चेति द्रष्टव्यम् ॥ १२ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-जीववु हेळुत्तदॆ प्रभू! नानु तुम्बा अधम नागिरुवॆनु. भगवन्तनु कॊट्टिरुव ई गतियु ननगॆ योग्यवे आगिदॆ. अवनु शरणु बन्दिरुव नश्वर जगत्तिन रक्षणॆगागि अनेक विधद रूपगळन्नु धरिसुत्तानॆ. आद्दरिन्द नानु कूड भूतलदल्लि विचरणमाडुव अवन निर्भय चरणारविन्दगळल्लि शरणागिरुवॆनु.॥12॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1037,13 +1207,6 @@ The creature said (says) being so wretched, "I take shelter under the lotus-like
 न स्तुवीत तस्यैवाग्रे संसारो वर्ण्यते नतु भगवत्स्तोतुः शास्त्रविरोधात् कांश्चदेव पुण्यकृद्धरिं स्तौति न सर्वांऽपीति ।  
 तस्येति ॥ येन भगवता असतो दुष्टस्य मे ममानुरूपा योग्या ईदृशी गर्भवासादिरूपा गतिः फलमदर्शि प्रदर्शिता उपसन्नं शरणागतमुपपन्नमिति वा पाठः । स्वेनैव निर्मितं यज्ञगत् तद्वितुं रक्षितुं स्वेच्छयैव आत्ता गृहीता नाना तनवः मूर्तयो येन तस्य भगवतः अकुतोभयं रामकृष्णाद्यवतारेषु भुवि चलच्चरणारविन्दं संसारतापसन्तप्तोऽहं शरणं व्रजामि ।  
 १३ ॥ य इति ॥ पञ्चभूतरचिते शरीरे अयथा मिथ्यैव च्छन्नः न वस्तुतः यतस्तेन शरीरेण रहितः असङ्गः अत एव अयथैव इन्द्रियगुणार्थचिदात्मकः इन्द्रियाणि च गुणाः सत्त्वादिगुणपरिणामा देहान्तःकरणादयः अर्थाः शब्दादयः चित् चिदाभासः तदात्मकः सोऽहं तेन शरीरेणाविकुण्ठो महिमा यस्य तम् । अवगुण्ठेति पाठे अवसन्नं गुण्ठमावरणं यस्य स महिमा यस्येत्यर्थः । तम् एनम् ऋषिमात्मदर्शिनं प्रकृतिपूरुषयोः परं नियन्तारं पुमांसमहं
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-स्तुतिम् एवाह । तस्येति । उपपन्नं स्वेनैव सृष्टम् इदं जगद् अवितुं रक्षितुं स्वेच्छयैव गृहीत-नाना-मूर्तेः तस्य भगवतो भुवि चल-चरणारविन्दम् अकुतो-भयं सो ऽहं शरणं व्रजामि असतो ममानुरूपा योग्या ईदृशी गतिर् येनादर्शिता तस्य चरणारविन्दं व्रजामीत्य् अन्वयः । नन्व् एवं शरणागतं कथं भगवान् परित्यजतीति शङ्क्यं सद्-आचार्यानुग्रहाभावात् पुरुष-कार-सांनिध्याभावाच् चेति द्रष्टव्यम् ॥ १२ ॥
 </details>
 </details>
 
@@ -1076,9 +1239,33 @@ The word *calac-caraṇāravindam* refers to the Supreme Personality of Godhead,
 Another significant point in this verse is that the Lord comes, *icchayā,* by His own will. As Kṛṣṇa confirms in *Bhagavad-gītā,* *sambhavāmy ātma-māyayā:* “I appear at My will, by My internal potency.” He is not forced to come by the laws of material nature. It is stated here, *icchayā:* He does not *assume* any form, as the impersonalists think, because He comes at His own will, and the form in which He descends is His eternal form. As the Supreme Lord puts the living entity into the condition of horrible existence, He can also deliver him, and therefore one should seek shelter at the lotus feet of Kṛṣṇa. Kṛṣṇa demands, “Give up everything and surrender unto Me.” And it is also said in *Bhagavad-gītā* that anyone who approaches Him does not come back again to accept a form in material existence, but goes back to Godhead, back home, never to return.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+स्तुतिस्तत्र सिद्धैर्गुणैः, उत मन्त्रगतैर्वा ? द्वावपि पक्षौ नोपपन्नौ । तस्य बुद्धे-र्जन्मशतोद्भवकर्मविषयत्वेन चरितार्थत्वात् । अनवगाहत्वेन गुणेष्वनारोहात् । अत इयं स्तुतिर्या काचिदित्याशङ्क्य हरिशक्तेरचिन्त्यमहिमत्वेन सर्वं युक्तमिति भावेन तदुचितैर्गुणैः स्तौति– तस्योपसन्न-मित्यादिना ॥ योऽसौ दैवाल्लब्धस्मृतिः सोऽहं येन हरिणाऽसतोऽशुभस्य ममेदृशी गर्भवासलक्षण-गतिरदर्शि तस्य हरेर्लसच्चरणारविन्दं शरणं व्रजामि । किंविशिष्टस्य ? तस्योपसन्नं शरणागतं जगदवितुः, अव रक्षण इति । इच्छया भक्तानुग्रहलक्षणया भुवि आत्तलीलातनोः स्वीकृतरामकृष्णादिलीलावतारस्य अप्राप्यस्य देवदत्तवत् सभयत्वे किं शरणव्रजनेन प्रयोजनमित्यत उक्तम्– नकुतोभयमिति ॥ ‘अभयं प्रतिष्ठां विन्दते’, ‘युक्ता ह्यस्य हरयः शता दश’ इत्यादिश्रुतिरत्र प्रमाणम् ॥ १३ ॥
 </details>
 
-#### श्लोक-१३
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+योऽसौ दैवाल्लब्धस्मृतिः सोऽहं येन हरिणाऽसतोऽशुभस्य मे ममेदृशी गर्भवास-लक्षणा गतिः स्थितिरदर्शि तस्य हरेर्लसच्चरणारविन्दं शरणं व्रजामि । कथंभूतस्य । तस्योपसन्नं शरणागतं जगदवितुः रक्षितुः । अव रक्षण इति धातोः । अवितुमित्यपि क्वचित्पाठः । इच्छया भक्तानु-ग्रहेच्छया भुव्यात्तलीलातनोः स्वीकृतलीलावतारस्य । अनेन स्ववत्तस्य गर्भवासदुःखं नास्तीति सूचयति । कथंभूतं चरणारविन्दम् । न विद्यते कुतोऽपि भयं यस्मात्तन्नकुतोभयम् ॥ १३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जीव कहता है—मैं बड़ा अधम हूँ; भगवान‍्ने मुझे जो इस प्रकारकी गति दिखायी है, वह मेरे योग्य ही है। वे अपनी शरणमें आये हुए इस नश्वर जगत‍्की रक्षाके लिये ही अनेक प्रकारके रूप धारण करते हैं; अतः मैं भी भूतलपर विचरण करनेवाले उन्हींके निर्भय चरणारविन्दोंकी शरण लेता हूँ॥ १२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+जीववु हेळुत्तदॆ प्रभू! नानु तुम्बा अधम नागिरुवॆनु. भगवन्तनु कॊट्टिरुव ई गतियु ननगॆ योग्यवे आगिदॆ. अवनु शरणु बन्दिरुव नश्वर जगत्तिन रक्षणॆगागि अनेक विधद रूपगळन्नु धरिसुत्तानॆ. आद्दरिन्द नानु कूड भूतलदल्लि विचरणमाडुव अवन निर्भय चरणारविन्दगळल्लि शरणागिरुवॆनु.॥12॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1095,32 +1282,12 @@ Another significant point in this verse is that the Lord comes, *icchayā,* by H
 "Here (in the mother's body), dependent upon the Maya in the form of the five Bhutas, Indriyas and Manas and seeming to be assailed by (the fruits of) Karma and kept in bondage, I bow to the Lord who remains in the same place, unassailed by conditions, and unchanged and who shines with uninterrupted wisdom and whom I have realised in my afflicted heart.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 यस्त्वत्र बद्ध इव कर्मभिरावृतात्मा भूतेन्द्रियाशय[^m6]मयीमवलम्ब्य मायाम्।  
 आस्ते विशुद्धमविकारमखण्डबोधमातप्यमानहृदयेऽवसितं नमामि॥ १३ ॥
 
 [^m6]: प्रा. पा. - याश्रय ।
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-जो मैं (जीव) इस माताके उदरमें देह, इन्द्रिय और अन्तःकरणरूपा मायाका आश्रय कर पुण्य-पापरूप कर्मोंसे आच्छादित रहनेके कारण बद्धकी तरह हूँ, वही मैं यहीं अपने सन्तप्त हृदयमें प्रतीत होनेवाले उन विशुद्ध (उपाधिरहित), अविकारी और अखण्ड बोधस्वरूप परमात्माको नमस्कार करता हूँ॥ १३॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-नानु (जीव) नन्न कर्मवासनॆयिन्द बन्धितनागिद्देनॆ. अल्लदॆ भूत, इन्द्रियगळिगॆ आश्रयवागिरुव देहरूपि मायॆयन्नु आश्रयिसिद्देनॆ. नन्न परितप्त हृदयदल्लिये नीनु इद्दरू निन्न स्वरूपवु शुद्धवू अविकारियू, अखण्ड ज्ञान स्वरूपवू आगिदॆ. अन्तह परमपुरषनिगॆ नानु नमस्करिसुत्तेनॆ.॥13॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-ननु कोऽसौ यं शरणं व्रजसि ? को वा तव तस्य च विशेषो येन सेव्य-सेवकत्वम्? इत्य् अपेक्षायाम् आह । अत्र मातुर् देहे भूतेन्द्रियाशय-मयीं देहाकार-परिणतां मायाम् **अवलम्ब्य**आश्रित्य कर्मभिर् आवृत-स्वरूप इव बद्ध इव च य आस्ते**,** सोऽहम् । यस् त्व् अत्रैवास्ते तं नमामि । कथम्भूतम् ? इत्य् अपेक्षायां तु-शब्दोक्तं विशेषं दर्शयति । आतप्यमाने हृदयेऽवसितं प्रतीतम् एवम् अप्य् अविकारम् । कुतः ? विशुद्धं निरुपाधिम् । तत् कुतः ? अखण्डो बोधो यस्य तम् ॥१३॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-य इति ॥ भूतेन्द्रियाशयमयीं देहेन्द्रियान्तःकरणाकारेण परिणतां मायां प्रकृतिमवलम्ब्यात्मत्वेन स्वीकृत्य तत्प्रयुक्तकर्मभिः पुण्यपापैरावृत आत्मा स्वरूपं यस्य स इव बद्ध इव च यः आस्ते सोऽहं यस्तु भगवान् अत्रैव मातृउदरे आस्ते तम् आतप्यमाने हृदयेऽवसितं प्रतीतमपि विशुद्धम् अविकारम् अखण्डः अविद्याया अप्रतिबद्धः बोधो यस्य तं भगवन्तं नमामि ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1135,6 +1302,19 @@ Another significant point in this verse is that the Lord comes, *icchayā,* by H
 
 इति तस्मात् कर्म-वश्यत्वाकर्म-वश्यत्व-हेयार्हत्व-हेय-प्रतिभटत्व्-आदिभिः जीव-परयोर् वैलक्षण्यम् अविहतम् एव ॥ १३ ॥
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ननु कोऽसौ यं शरणं व्रजसि ? को वा तव तस्य च विशेषो येन सेव्य-सेवकत्वम्? इत्य् अपेक्षायाम् आह । अत्र मातुर् देहे भूतेन्द्रियाशय-मयीं देहाकार-परिणतां मायाम् **अवलम्ब्य**आश्रित्य कर्मभिर् आवृत-स्वरूप इव बद्ध इव च य आस्ते**,** सोऽहम् । यस् त्व् अत्रैवास्ते तं नमामि । कथम्भूतम् ? इत्य् अपेक्षायां तु-शब्दोक्तं विशेषं दर्शयति । आतप्यमाने हृदयेऽवसितं प्रतीतम् एवम् अप्य् अविकारम् । कुतः ? विशुद्धं निरुपाधिम् । तत् कुतः ? अखण्डो बोधो यस्य तम् ॥१३॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+य इति ॥ भूतेन्द्रियाशयमयीं देहेन्द्रियान्तःकरणाकारेण परिणतां मायां प्रकृतिमवलम्ब्यात्मत्वेन स्वीकृत्य तत्प्रयुक्तकर्मभिः पुण्यपापैरावृत आत्मा स्वरूपं यस्य स इव बद्ध इव च यः आस्ते सोऽहं यस्तु भगवान् अत्रैव मातृउदरे आस्ते तम् आतप्यमाने हृदयेऽवसितं प्रतीतमपि विशुद्धम् अविकारम् अखण्डः अविद्याया अप्रतिबद्धः बोधो यस्य तं भगवन्तं नमामि ।
 </details>
 </details>
 
@@ -1171,9 +1351,33 @@ As stated in the previous verse, the *jīva* soul says, “I take shelter of the
 In this verse it is said, *viśuddham avikāram akhaṇḍa-bodham:* the Supersoul is always sitting apart from all contamination. The living entity is contaminated and suffering because he has a material body, but that does not mean that because the Lord is also with him, He also has a material body. He is *avikāram,* changeless. He is always the same Supreme, but unfortunately the Māyāvādī philosophers, because of their impure hearts, cannot understand that the Supreme Soul, the Supersoul, is different from the individual soul. It is said here, *ātapyamāna-hṛdaye ’vasitam:* He is in the heart of every living entity, but He can be realized only by a soul who is repentant. The individual soul becomes repentant that he forgot his constitutional position, wanted to become one with the Supreme Soul and tried his best to lord it over material nature. He has been baffled, and therefore he is repentant. At that time, Supersoul, or the relationship between the Supersoul and the individual soul, is realized. As it is confirmed in *Bhagavad-gītā,* after many, many births the knowledge comes to the conditioned soul that Vāsudeva is great, *He* is master, and *He* is Lord. The individual soul is the servant, and therefore he surrenders unto Him. At that time he becomes a *mahātmā,* a great soul. Therefore, a fortunate living being who comes to this understanding, even within the womb of his mother, has his liberation assured.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+यो भूतेन्द्रियाशयमयीमाकाशादीनि पञ्चभूतानि, श्रोत्रादीनि दशेन्द्रियाणि आशयो मनः, एतदात्मना विकृतां मायां प्रकृतिमवलम्ब्य प्रवर्तकत्वेनाश्रित्य, पुण्यपापलक्षणैः कर्मभिर् आवृतात्मा सक्तः कर्मबद्धो जीव इव, अत्रास्मिन् शरीरे आस्ते । तुशब्देनात्यन्तवैलक्षण्यमनयोरस्तीति दर्शयति । ‘तुच्छेनाभ्वपिहितम्’ इति श्रुतिः । वैलक्षण्यं स्पष्टमाह– विशुद्धमिति ॥ अविकारमस्ति जायत इत्यादिविकाररहितम् । हेतुगर्भविशेषणमाह– अखण्डेति ॥ अनवच्छिन्नज्ञानम् । मम तापत्रयेण तप्यमानहृदये निरस्ततापतया अवसितं निश्चितं हरिं शरणमेमीत्यन्वयः । ‘सत्यं ज्ञानमनन्तं ब्रह्म’ ‘आत्मनि तिष्ठन्’ इत्यादिश्रुतिः ॥ १४ ॥
 </details>
 
-#### श्लोक-१४
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+दूरस्थं तं कथं शरणं व्रजिष्यसीत्यपेक्षायामाह ॥ यस्त्वत्र इति । तुशब्दो जीवाद्वैलक्षण्यसूचनार्थः । यो भूतेन्द्रियाशयमयीं भूतेन्द्रियान्तःकरणरूपेण परिणतां तां मायां प्रकृतिमवलम्ब्य प्रवर्तकत्वेनाश्रित्यात्र तदात्मके देहे कर्मभिः पुण्यपापलक्षणैरावृतात्माऽनाविर्भूतस्वरूपो बद्ध इव संसारीवास्ते । तथाऽपि विशुद्धं, अखण्डबोधम् अपरिच्छिन्नज्ञानम् । अत एवाविकारं सर्वथा विकाररहितम् । एतैर्विशेषणैस्तुशब्दसूचितं वैलक्षण्यं विवृतमिति ज्ञातव्यम् । आ सम्यक् तप्यमाने मदीये हृदयेऽवसितं प्रतीतमेमि । शरणमिति शेषः ॥ १४ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जो मैं (जीव) इस माताके उदरमें देह, इन्द्रिय और अन्तःकरणरूपा मायाका आश्रय कर पुण्य-पापरूप कर्मोंसे आच्छादित रहनेके कारण बद्धकी तरह हूँ, वही मैं यहीं अपने सन्तप्त हृदयमें प्रतीत होनेवाले उन विशुद्ध (उपाधिरहित), अविकारी और अखण्ड बोधस्वरूप परमात्माको नमस्कार करता हूँ॥ १३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नानु (जीव) नन्न कर्मवासनॆयिन्द बन्धितनागिद्देनॆ. अल्लदॆ भूत, इन्द्रियगळिगॆ आश्रयवागिरुव देहरूपि मायॆयन्नु आश्रयिसिद्देनॆ. नन्न परितप्त हृदयदल्लिये नीनु इद्दरू निन्न स्वरूपवु शुद्धवू अविकारियू, अखण्ड ज्ञान स्वरूपवू आगिदॆ. अन्तह परमपुरषनिगॆ नानु नमस्करिसुत्तेनॆ.॥13॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1190,30 +1394,10 @@ In this verse it is said, *viśuddham avikāram akhaṇḍa-bodham:* the Superso
 “I who lie concealed, unreal as it may be, in the body composed of the five Bhutas and who am the intelligent image reflected, false as it may be, in the Indriyas, the gunas, and the objects—I praise and bow to that Omniscient Person (Lord), now in my view, of glory unaffected by that condition, being the ruler of Prakriti and Purusha.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 यः पञ्चभूतरचिते रहितः शरीरे च्छन्नो यथेन्द्रियगुणार्थचिदात्मकोऽहम्।  
 तेनाविकुण्ठमहिमानमृषिं तमेनं वन्दे परं प्रकृतिपूरुषयोः पुमांसम्॥ १४ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-मैं वस्तुतः शरीरादिसे रहित (असंग) होनेपर भी देखनेमें पांचभौतिक शरीरसे सम्बद्ध हूँ और इसीलिये इन्द्रिय, गुण, शब्दादि विषय और चिदाभास (अहंकार)-रूप जान पड़ता हूँ। अतः इस शरीरादिके आवरणसे जिनकी महिमा कुण्ठित नहीं हुई है, उन प्रकृति और पुरुषके नियन्ता सर्वज्ञ (विद्याशक्तिसम्पन्न) परमपुरुषकी मैं वन्दना करता हूँ॥ १४॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-नानु वास्तववागि शरीरादिगळिन्द रहित (असङ्ग)नागिद्दरू नोडलु पाञ्चभौतिक शरीरदिन्द बद्धनागिद्देनॆ. इदरिन्द इन्द्रिय, गुण, शब्दादि विषय मत्तु चिदाभास (अहङ्कार) रूपनागि तिळियल्पडुवॆनु. आद्दरिन्द ई शरीरादि आवरणगळिन्द यार महिमॆयु मुच्चल्पट्टिल्लवो, आ प्रकृति मत्तु पुरुषर नियामकनू, सर्वज्ञनू आद परमपुरुषनन्नु नानु वन्दिसुत्तिद्देनॆ.॥14॥
-</details>
-
-<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
-
-[^१३०]: तेनावगुण्ठ- इति श्रीधर-धृत-पाठान्तरः।
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-ननु त्वम् अपि वस्तुतः शुद्ध एव असङ्गो ह्य् अयं पुरुषः इत्य्-आदि-श्रुतेः । तत् कथं युवयोर् अयं विशेषः ? तत्राह---यः पञ्चभिर् भूतै रचिते शरीरे अयथा मिथ्यैव छन्नः, न वस्तुतः । यतस् तेन शरीरेण रहितोऽसङ्गोऽतो\ऽयथैवेन्द्रिय-गुणार्थ-चिद्-आत्मकः इन्द्रियाणि च गुणाश् च अर्थाश् च चिद्-आभासश् च तद्-आत्मकः सोऽहं तं वन्दे । कथं-भूतम्? तेन शरीरेण **अविकु**ण्ठो महिमा यस्य तम् । अवगुण्ठेति पाठेऽवसन्नं गुण्ठनम् आवरणं यस्य स महिमा यस्येत्य् अर्थः । तत्र हेतुः---प्रकृति-पुरुषयोः परं नियन्तारम् । कुतः ? ऋषिं सर्व-ज्ञं विद्या-शक्तिम् इत्य् अर्थः । विद्याविद्या-कृतो विशेष इति भावः ॥१४॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1221,6 +1405,14 @@ In this verse it is said, *viśuddham avikāram akhaṇḍa-bodham:* the Superso
 <details><summary>वीरराघवः</summary>
 
 एतद् एव वैलक्षण्यं स्पष्टयन् नमस्करोति । य इति । पञ्च-भूत-रचिते पञ्चभिर् आकाशादि-भूतैर् आरब्धे शरीरे यथाहं छन्नः आवृतः शरीरेणावृतः यथा-च्छन्नो ऽपि यो भगवान् रहितः शरीर-सम्बन्धायत्त-दोषैर् अस्पृष्टः तत्र हेतुः इन्द्रिय-गुणार्थ-चिदात्मकः इन्द्रियाणि ज्ञान-कर्मोभयेन्द्रियाणि गुणार्थाः गुण-परिणाम-रूपाः शब्दादयः । यद् वा गुणाः सत्त्वादयः अर्थाः शब्दादयः चिज् जीवः, एते आत्मा शरीरं यस्य सः चिद्-अचितोर् नियन्तृत्वेनावस्थितः न त्व् अहम् इव कर्म-सङ्कुचित-स्व-भावः प्रकृति-पारवश्येन नियाम्यतयावस्थित इत्य् अर्थः । यद् वा इन्द्रिय-गुणार्थ चिद्-आत्मक इत्य् अहम् इत्यस्य विशेषणम् इन्द्रियाणां गुण-परिणाम-रूपेषु शब्दादिष्व् एव चिद्-भोग्यता-ज्ञानं यस्य विषयासक्त-चित्तो ऽहम् इत्य् अर्थः । तेन शरीरेणाविकुण्ठ-महिमानं नित्यासङ्कुचित-ज्ञानम् एवम् ऋषिं सर्वज्ञं प्रकृति-पुरुषयोः परं विलक्षणं तन्-नियन्तारं पुमांसं परम-पुरुषं वन्दे संसृति-निवृत्ति-कामः शरणं व्रजामीत्य् अर्थः ॥ १४ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ननु त्वम् अपि वस्तुतः शुद्ध एव असङ्गो ह्य् अयं पुरुषः इत्य्-आदि-श्रुतेः । तत् कथं युवयोर् अयं विशेषः ? तत्राह---यः पञ्चभिर् भूतै रचिते शरीरे अयथा मिथ्यैव छन्नः, न वस्तुतः । यतस् तेन शरीरेण रहितोऽसङ्गोऽतो\ऽयथैवेन्द्रिय-गुणार्थ-चिद्-आत्मकः इन्द्रियाणि च गुणाश् च अर्थाश् च चिद्-आभासश् च तद्-आत्मकः सोऽहं तं वन्दे । कथं-भूतम्? तेन शरीरेण **अविकु**ण्ठो महिमा यस्य तम् । अवगुण्ठेति पाठेऽवसन्नं गुण्ठनम् आवरणं यस्य स महिमा यस्येत्य् अर्थः । तत्र हेतुः---प्रकृति-पुरुषयोः परं नियन्तारम् । कुतः ? ऋषिं सर्व-ज्ञं विद्या-शक्तिम् इत्य् अर्थः । विद्याविद्या-कृतो विशेष इति भावः ॥१४॥
 </details>
 </details>
 
@@ -1259,9 +1451,38 @@ Since the identity of the living entity is very minute, he is prone to be subjec
 The entire process of devotional service is to purify oneself of this contamination of material nature and put oneself on the spiritual platform, where he is qualitatively one with the Supreme Personality of Godhead. In the *Vedas* it is said that the living entity is always free. *Asaṅgo hy ayaṁ puruṣaḥ.* The living entity is liberated. His material contamination is temporary, and his actual position is that he is liberated. This liberation is achieved by Kṛṣṇa consciousness, which begins from the point of surrender. Therefore it is said here, “I offer my respectful obeisances unto the Supreme Person.”
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+एतदेव विवृणोति– यः पञ्चेति ॥ आत्मक आत्माभासः, इन्द्रियाणि चक्षु-रादीन्द्रियाणि गुणान् सत्त्वादीनर्थान् शब्दादीनुपभोगतया वेत्ति मन्यत इति इन्द्रियगुणार्थवित्, अहं यथा पञ्चभूतरचिते शरीरे छन्नो वसामि तथायम् इन्द्रियगुणार्थत्तत्वज्ञो विष्णुः शरीरे छन्नो रहितोऽसङ्गत्वेन स्थितः । तेन हरिणा प्रेरितोऽहं तमविकुण्ठमाहिमानमृषिं सर्वज्ञं प्रकृतिपुरुषयोः श्रीब्रह्मणोः परं परममेनं पुमांसं वन्द इत्यन्वयः । स्वप्रत्यक्षविषयत्वादेनमित्युक्तम् । ‘त्वमग्ने प्रथमो अङ्गिरा ऋषिः’ ‘अक्षणमम्बरान्तधृतेः’ इत्याद्यत्र मानम् ॥ १५ ॥
 </details>
 
-#### श्लोक-१५
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+एतदेव विवृण्वन्प्रकृतिपुरुषौ विहायायमेव कुतः स्तूयत इत्याशङ्कामपाकरोति ॥ यः पञ्चेति । छन्नः सन् अवहितः प्रेरकतया स्थित इन्द्रियाणि गुणान् शब्दादीन्, अर्थं पुरुषार्थं वेत्ती-तीन्द्रियगुणार्थविदात्मकः परमात्मबिम्बोऽहं यथाऽवहितस्तथा । तेन एवं समीपस्थत्वेन कारणेन तमेनं हरिम् अविकुण्ठमहिमानमृषिं सर्वज्ञम् । अत एव प्रकृतिपूरुषयोः परमुत्तमं पुमांसं वन्दे स्तौमि ॥ १५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+मैं वस्तुतः शरीरादिसे रहित (असंग) होनेपर भी देखनेमें पांचभौतिक शरीरसे सम्बद्ध हूँ और इसीलिये इन्द्रिय, गुण, शब्दादि विषय और चिदाभास (अहंकार)-रूप जान पड़ता हूँ। अतः इस शरीरादिके आवरणसे जिनकी महिमा कुण्ठित नहीं हुई है, उन प्रकृति और पुरुषके नियन्ता सर्वज्ञ (विद्याशक्तिसम्पन्न) परमपुरुषकी मैं वन्दना करता हूँ॥ १४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नानु वास्तववागि शरीरादिगळिन्द रहित (असङ्ग)नागिद्दरू नोडलु पाञ्चभौतिक शरीरदिन्द बद्धनागिद्देनॆ. इदरिन्द इन्द्रिय, गुण, शब्दादि विषय मत्तु चिदाभास (अहङ्कार) रूपनागि तिळियल्पडुवॆनु. आद्दरिन्द ई शरीरादि आवरणगळिन्द यार महिमॆयु मुच्चल्पट्टिल्लवो, आ प्रकृति मत्तु पुरुषर नियामकनू, सर्वज्ञनू आद परमपुरुषनन्नु नानु वन्दिसुत्तिद्देनॆ.॥14॥
+</details>
+</details>
+
+<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
+
+[^१३०]: तेनावगुण्ठ- इति श्रीधर-धृत-पाठान्तरः।
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1278,21 +1499,21 @@ The entire process of devotional service is to purify oneself of this contaminat
 “How could the jiva again attain to his natural state by any other means than through the grace of that Great Person by virtue of whose Maya, the jiva has lost his memory (of his own true self), and is wandering in the path of Samsara with the sufferings produced in it—the path in which he becomes fettered with the heavy Karma induced by the three gunas?
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 यन्माययोरुगुणकर्मनिबन्धनेऽस्मिन् सांसारिके पथि चरंस्तदभिश्रमेण।  
 नष्टस्मृतिः पुनरयं प्रवृणीत लोकं युक्त्या कया महदनुग्रहमन्तरेण॥ १५ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-उन्हींकी मायासे अपने स्वरूपकी स्मृति नष्ट हो जानेके कारण यह जीव अनेक प्रकारके सत्त्वादि गुण और कर्मके बन्धनसे युक्त इस संसारमार्गमें तरह-तरहके कष्ट झेलता हुआ भटकता रहता है; अतः उन परमपुरुष परमात्माकी कृपाके बिना और किस युक्तिसे इसे अपने स्वरूपका ज्ञान हो सकता है॥ १५॥
+<details><summary>वीरराघवः</summary>
+
+कथं मच्-छरण-वरणेन संसृतिर् निवर्त्तिष्यते इत्य् अपेक्षायाम् “य एव बन्धकः स एव मोचक” इति न्यायेन त्वत्-सङ्कल्पायत्ताव् एव बन्ध-मोक्षाव् इत्य् आह । यन्-माययेति । अयं जीवः यन्-मायया यस्य भगवतः सङ्कल्प-रूप-ज्ञानेन उरूणि सत्त्वादि-गुण-निमित्तकानि कर्माणि बन्ध-साधनानि यस्मिन् सांसारिके संसार-सम्बन्धिनि पथि प्रवृत्ति-मार्गे चरन् तद्-अभिश्रमेण तत्र सञ्चार-क्रमेण नष्ट-स्मृतिः विनष्ट-जीव-पर-याथात्म्य-ज्ञानः पुनर् महद्-अनुग्रहम् अन्तरेण महतस् तस्य भगवतो ऽनुग्रहं विना कया मुक्त्या केनोपायेन पुनर् लोकं स्व-लोकम् आविर्भूत-गुणाष्टक-स्व-स्व-रूपं प्रवृणीत प्राप्नुयात् । यद् वा लोकं स्व-पर-याथात्म्य-ज्ञान-स्व-रूपं मुक्त्य्-उपायं प्राप्नुयाद् इत्य् अर्थः ॥ १५ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अवन मायॆयिन्दले तन्न स्वरूपद स्मृतियु नाश वाद कारण ई जीववु अनेक रीतिय सत्त्वादि गुणगळ मत्तु कर्मगळ बन्धनदिन्द कूडिद्दु ई संसारदल्लि बगॆ-बगॆय कष्टगळन्नु सहिसुत्ता अलॆयुत्तिरुवॆनु. आद्दरिन्द आ परमपुरुष परमात्मन कृपॆयिल्लदॆ बेरॆ यावुदे युक्तिगळिन्द ननगॆ नन्न स्वरूपद ज्ञानवु उण्टागलारदु.॥15॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1302,13 +1523,6 @@ The entire process of devotional service is to purify oneself of this contaminat
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 यदिति ॥ यस्य मायया नष्टस्मृतिः ऊरुणि सत्त्वादिगुणनिमित्तानि कर्माणि नितरां. बन्धनानि यस्मिंस्तस्मिन् सांसारिके पथि प्रवृत्तिमार्गे अतस्तदभिश्रमेण तदुचितव्यापारव्याकुलत्वेन चरन्नयं जीवः यद्वा यन्मायया मोहितः सांसारिके पथि चरन् तदभिश्रमेण नष्टस्मृतिरयं जीवस्तस्य महतो भगवतोऽनुग्रहमन्तरेण कया युक्त्या केनोपायेन पुनः लोकं स्वरूपं प्रवृणीत जानीयात् । अतस्तदेकशरणतया भजनमेव युक्तम् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-कथं मच्-छरण-वरणेन संसृतिर् निवर्त्तिष्यते इत्य् अपेक्षायाम् “य एव बन्धकः स एव मोचक” इति न्यायेन त्वत्-सङ्कल्पायत्ताव् एव बन्ध-मोक्षाव् इत्य् आह । यन्-माययेति । अयं जीवः यन्-मायया यस्य भगवतः सङ्कल्प-रूप-ज्ञानेन उरूणि सत्त्वादि-गुण-निमित्तकानि कर्माणि बन्ध-साधनानि यस्मिन् सांसारिके संसार-सम्बन्धिनि पथि प्रवृत्ति-मार्गे चरन् तद्-अभिश्रमेण तत्र सञ्चार-क्रमेण नष्ट-स्मृतिः विनष्ट-जीव-पर-याथात्म्य-ज्ञानः पुनर् महद्-अनुग्रहम् अन्तरेण महतस् तस्य भगवतो ऽनुग्रहं विना कया मुक्त्या केनोपायेन पुनर् लोकं स्व-लोकम् आविर्भूत-गुणाष्टक-स्व-स्व-रूपं प्रवृणीत प्राप्नुयात् । यद् वा लोकं स्व-पर-याथात्म्य-ज्ञान-स्व-रूपं मुक्त्य्-उपायं प्राप्नुयाद् इत्य् अर्थः ॥ १५ ॥
 </details>
 </details>
 
@@ -1345,9 +1559,33 @@ One can be liberated in the knowledge of the Absolute Truth simply by the mercy 
 The activities of the conditioned souls under the influence of material nature are explained here. Every conditioned soul is engaged in different types of work under the influence of material nature. We can see in the material world that the conditioned soul acts so powerfully that he is playing wonderfully in creating the so-called advancements of material civilization for sense gratification. But actually his position is to know that he is an eternal servant of the Supreme Lord. When he is actually in perfect knowledge, he knows that the Lord is the supreme worshipful object and that the living entity is His eternal servant. Without this knowledge, he engages in material activities; that is called ignorance.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+तत्प्रेरणयैव तद्वन्दनमिति कटाक्षितं स्पष्टयति– यन्माययेति ॥ यस्य हरेर्माययेच्छया तदधीनया प्रकृत्या चोरुभिर्महद्भिः सत्त्वादिगुणैः कर्मभिश्च नितरां बन्धनं यस्मिन् स तथा तस्मिन् संसाराभिधाने पथि चरन् अयं लोकः पुनस् तदतिश्रमेण तापत्रयातपतापेन नष्टस्मृति-र्नष्टज्ञानो महतो हरेरनुग्रहं प्रेरणालक्षणमन्तरेण विना कया युक्त्या तं हरिं प्रवृणीत मम स्वामीति शरणं गच्छेदित्यन्वयः ॥ १६ ॥
 </details>
 
-#### श्लोक-१६
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+इदानीं गर्भाद्बहिर्निर्गतस्य सांसारिके मार्गे चरतो मम हरिस्मृतिर्नष्टा भविष्यति सा पुनर्मम महतामनुग्रहेणैव भविष्यति । अतो महतामनुग्रहोऽप्यस्त्वित्याशयेनाह ॥ यन्माययेति । यस्य हरेर्माययेच्छयोरुगुणाः सत्त्वादयः कर्माणि च निबन्धनानि निमित्तानि यस्य तस्मिन् । तदतिश्रमेण संसारमार्गप्राप्तातिक्लेशेन नष्टस्मृतिर्विनष्टहरिज्ञानोऽयं लोको मल्लक्षणो जनः पुनस्तां हरिस्मृतिं महदनुग्रह-मन्तरेण कया युक्त्या युक्तिर्योग उपायः केनोपायेन प्रवृणीत न कयाऽपि । अतो महदनुग्रहोऽप्य-स्त्वित्याशयः ॥ १६ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उन्हींकी मायासे अपने स्वरूपकी स्मृति नष्ट हो जानेके कारण यह जीव अनेक प्रकारके सत्त्वादि गुण और कर्मके बन्धनसे युक्त इस संसारमार्गमें तरह-तरहके कष्ट झेलता हुआ भटकता रहता है; अतः उन परमपुरुष परमात्माकी कृपाके बिना और किस युक्तिसे इसे अपने स्वरूपका ज्ञान हो सकता है॥ १५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अवन मायॆयिन्दले तन्न स्वरूपद स्मृतियु नाश वाद कारण ई जीववु अनेक रीतिय सत्त्वादि गुणगळ मत्तु कर्मगळ बन्धनदिन्द कूडिद्दु ई संसारदल्लि बगॆ-बगॆय कष्टगळन्नु सहिसुत्ता अलॆयुत्तिरुवॆनु. आद्दरिन्द आ परमपुरुष परमात्मन कृपॆयिल्लदॆ बेरॆ यावुदे युक्तिगळिन्द ननगॆ नन्न स्वरूपद ज्ञानवु उण्टागलारदु.॥15॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1364,7 +1602,7 @@ The activities of the conditioned souls under the influence of material nature a
 “Which of all the gods has bestowed upon me this knowledge of all the three times? Could it be any other than the Supreme Being who pervades all the mobile and the immobile creatures with His Amsa? May that supreme Lord be the object of our worship while we are following the path of Karma in the form of the jiva.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ज्ञानं यदेतददधात्कतमः स देवस्त्रैकालिकं स्थिरचरेष्वनुवर्तितांशः।  
 तं जीवकर्मपदवीमनुवर्तमानास्तापत्रयोपशमनाय वयं भजेम॥ १६ ॥
@@ -1375,20 +1613,15 @@ _________________
 स्तापत्रयोपशमनाय वयं भजेम ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-मुझे जो यह त्रैकालिक ज्ञान हुआ है, यह भी उनके सिवा और किसने दिया है; क्योंकि स्थावर-जंगम समस्त प्राणियोंमें एकमात्र वे ही तो अन्तर्यामीरूप अंशसे विद्यमान हैं। अतः जीवरूप कर्मजनित पदवीका अनुवर्तन करनेवाले हम अपने त्रिविध तापोंकी शान्तिके लिये उन्हींका भजन करते हैं॥ १६॥
+<details><summary>वीरराघवः</summary>
+
+भगवान् एव ज्ञान-प्रदान-द्वारा संसृतेर् मोचकः न ब्रह्मादिष्व् अन्यतमो जीवः । न हि स्वयं निगडितो ऽन्यान् निगडितान् मोचयेद् इत्य् वदन्न् आह । ज्ञानम् इति । यद् एतत् त्रैकालिकं त्रिष्व् अपि कालेष्व् असङ्कुचितं जीव-पर-याथात्म्य-ज्ञानं महद्-अनुग्रहम् अन्तरेण कतमो जीवः व्यधाद् दध्याद् इत्य् अर्थः । किन्तु देव ईश्वर एव नन्व् अन्यस् त्वत्तः प्रकृष्टो जीवो विदधातु नेत्य् आह । वयं ब्रह्मादयो जीवानाम् आत्मनां यानि कर्माणि संसृति-कराणि तेषां पदवीं परम्पराम् अनुवर्त्तमानाः सर्वे वयं कर्म-रूपाविद्या-तिरोहित-ज्ञाना इत्य् अर्थः । अतस् त्वद्-व्यतिरेकेण को ऽपि न समर्थ इत्य् अर्थः । अन्यस्यासम्भवम् उक्त्वा तस्य सम्भवम् आह स्थिर-चरेषु स्थावर-जङ्गमेषु शरीरेष्व् अनुवर्तितः अन्तरात्मतयांश-भूतो जीवो येन सः जीवान्तरात्मतया वसन् नित्यासङ्कुचित-ज्ञान-स्व-रूप-ज्ञान-गुणकस् तं भजेम ॥ १६ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-ननगॆ उण्टाद त्रैकालिक ज्ञानवू आतनु दयपालिसिदुदे आगिदॆ. आतनल्लदॆ बेरॆ यारु ताने इवन्नु कॊडबल्लरु? स्थावरजङ्गमरूप वाद समस्त प्राणिगळल्लियू अवनॊब्बने अन्तर्यामि रूपवाद अंशदिन्द नॆलॆसिरुवनु. आदुदरिन्द जीविगळ कर्ममार्गवन्नु अनुसरिसुत्तिरुव नानु त्रिविधतापगळ शमनक्कागि आतनन्ने भजिसुत्तेनॆ.॥16॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-कतमः सुखतमः ॥१६॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1398,13 +1631,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 ज्ञानमिति ॥ यदेतत् त्रैकालिकं कालत्रयसंबन्धिज्ञानं मम जातं तत्तं विना कतमो मय्यदधात् किन्तु स्थिरचरेषु स्थावरजङ्गमेषु अनुवर्तितोंशः अन्तर्यामीरूपो येन सदैव एव न्यदधात् । अत एव जीवबन्धनभूतानां कर्मणां पदवीं मार्गमनुवर्तमानाः वयं कर्मानुसारेण प्राप्तं यदाध्यात्मिकादितापत्रयं तस्योपशमनाय निवृत्तये तमेव भजेम ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-भगवान् एव ज्ञान-प्रदान-द्वारा संसृतेर् मोचकः न ब्रह्मादिष्व् अन्यतमो जीवः । न हि स्वयं निगडितो ऽन्यान् निगडितान् मोचयेद् इत्य् वदन्न् आह । ज्ञानम् इति । यद् एतत् त्रैकालिकं त्रिष्व् अपि कालेष्व् असङ्कुचितं जीव-पर-याथात्म्य-ज्ञानं महद्-अनुग्रहम् अन्तरेण कतमो जीवः व्यधाद् दध्याद् इत्य् अर्थः । किन्तु देव ईश्वर एव नन्व् अन्यस् त्वत्तः प्रकृष्टो जीवो विदधातु नेत्य् आह । वयं ब्रह्मादयो जीवानाम् आत्मनां यानि कर्माणि संसृति-कराणि तेषां पदवीं परम्पराम् अनुवर्त्तमानाः सर्वे वयं कर्म-रूपाविद्या-तिरोहित-ज्ञाना इत्य् अर्थः । अतस् त्वद्-व्यतिरेकेण को ऽपि न समर्थ इत्य् अर्थः । अन्यस्यासम्भवम् उक्त्वा तस्य सम्भवम् आह स्थिर-चरेषु स्थावर-जङ्गमेषु शरीरेष्व् अनुवर्तितः अन्तरात्मतयांश-भूतो जीवो येन सः जीवान्तरात्मतया वसन् नित्यासङ्कुचित-ज्ञान-स्व-रूप-ज्ञान-गुणकस् तं भजेम ॥ १६ ॥
 </details>
 </details>
 
@@ -1439,9 +1665,38 @@ This knowledge cannot be imparted by anyone other than the Supreme Lord or His r
 Therefore there is no possibility of one’s being situated in his own position unless he is blessed by the Supreme Personality of Godhead. Unless he is enlightened with the supreme knowledge, one has to undergo the severe penalties of the hard struggle for existence in the material nature. The spiritual master is therefore the mercy manifestation of the Supreme Person. The conditioned soul has to take direct instruction from the spiritual master, and thus he gradually becomes enlightened to the path of Kṛṣṇa consciousness. The seed of Kṛṣṇa consciousness is sown within the heart of the conditioned soul, and when one hears instruction from the spiritual master, the seed fructifies, and one’s life is blessed.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+कतमः सुखतमः ॥१६॥
 </details>
 
-#### श्लोक-१७
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अतस्तदनुग्रहेणैव तज्ज्ञानमित्याह– ज्ञानमिति ॥ यः कतमः सुखतमः भूमा देवस्त्रैकालिकमतीतजन्मादिविषयमेतज्ज्ञानं मे अदधादिति यद् यस्मादतः प्रेष्ठत्वाद् वयं तं त्वां तापत्रयोपशमनाय भजेम इत्यन्वयः । न केवलं मय्येवावस्थितोऽन्यत्राप्येवमिति भावेनोक्तम्– स्थिरचरे-ष्विति ॥ अनुवर्तिता अन्तर्यामित्वेनानुगता अंशा अनन्तानि रूपाणि यस्य स तथा । अनुमित-जीवत्वलक्षणस्य ममानेन सहाभेदो नास्तीति भावेनोक्तम्– जीवेति ॥ जीवानां कर्मपदवीं संसारमार्गमनुवर्तमानाः ॥ १७ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+सर्वपुरुषार्थसाधनमिदं ज्ञानं येन ममेदानीं दत्तं स एवेदानीं गर्भवासनिमित्तक-तापत्रयोपशमनं करिष्यतीत्याशयेनाह ॥ ज्ञानमिति । अत्र कतम इत्यस्य प्रकृतसङ्गतमर्थमाह ॥ कतम इति । तथा च कशब्दः सुखवाची । अतिशयार्थे तमबिति भावः ॥ ततश्चायमर्थः ॥ यः कतमः पूर्णसुखः । न केवलं मय्येव किन्तु स्थिरचरेष्वनुवर्तितांशस्तत्प्रेरणाय तदन्तःस्थापितरूपः स देवस्त्रैकालिकमतीतजन्मादिविषयमेतज्ज्ञानं मेऽदधादुत्पादितवांस्तं परमोपकारिणम् । ननु ज्ञानिनस्तव कुतस्तापत्रयप्रसक्तिरित्यत उक्तम् ॥ जीवकर्मेति । जीवबन्धकप्रारब्धकर्ममार्गेऽनुवर्तमाना इत्यर्थः । तथा च तापत्रयप्रसक्तिः प्रारब्धकर्मबलादेवेति भावः ॥ १७ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+मुझे जो यह त्रैकालिक ज्ञान हुआ है, यह भी उनके सिवा और किसने दिया है; क्योंकि स्थावर-जंगम समस्त प्राणियोंमें एकमात्र वे ही तो अन्तर्यामीरूप अंशसे विद्यमान हैं। अतः जीवरूप कर्मजनित पदवीका अनुवर्तन करनेवाले हम अपने त्रिविध तापोंकी शान्तिके लिये उन्हींका भजन करते हैं॥ १६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+ननगॆ उण्टाद त्रैकालिक ज्ञानवू आतनु दयपालिसिदुदे आगिदॆ. आतनल्लदॆ बेरॆ यारु ताने इवन्नु कॊडबल्लरु? स्थावरजङ्गमरूप वाद समस्त प्राणिगळल्लियू अवनॊब्बने अन्तर्यामि रूपवाद अंशदिन्द नॆलॆसिरुवनु. आदुदरिन्द जीविगळ कर्ममार्गवन्नु अनुसरिसुत्तिरुव नानु त्रिविधतापगळ शमनक्कागि आतनन्ने भजिसुत्तेनॆ.॥16॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1458,21 +1713,21 @@ Therefore there is no possibility of one’s being situated in his own position 
 “O glorious Lord, when will the creature (the embodied being) be thrust out—the creature who has fallen into the pit of blood, excreta and urine, in the hollow of the body of another *i.e.* (the mother) and there has his body badly scorched by the fire of the stomach, and who is therefore anxious to get out of it counting his months?
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 देह्यन्यदेहविवरे जठराग्निनासृग्विण्मूत्रकूपपतितो भृशतप्तदेहः।  
 इच्छन्नितो विवसितुं गणयन् स्वमासान् निर्वास्यते कृपणधीर्भगवन् कदा नु॥ १७ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-भगवन्! यह देहधारी जीव दूसरी (माताके) देहके उदरके भीतर मल, मूत्र और रुधिरके कुएँमें गिरा हुआ है, उसकी जठराग्निसे इसका शरीर अत्यन्त सन्तप्त हो रहा है। उससे निकलनेकी इच्छा करता हुआ यह अपने महीने गिन रहा है। भगवन्! अब इस दीनको यहाँसे कब निकाला जायगा?॥ १७॥
+<details><summary>वीरराघवः</summary>
+
+एवं जीवान्तरात्मतयावस्थितस्य सर्वज्ञस्य भगवतो ज्ञान-प्रदान-द्वारा मोचकत्वात् तस्यैव भजनीयत्वं न त्व् अन्येषाम् इत्य् उक्तम् । अथ विज्ञापयन्न् आह । देहीति । हे भगवन् ! अन्य-देह-विवरे मातुर् उदर-कुहरे यः असृग्-विण्-मूत्र-रूपः कूपस् तस्मिन् पतितस् तत्र जठराग्निना भृशं तप्तो देहो यस्य सः अत एव कृपणा धीर् यस्य सः इतो विवराद् गर्भाद् विवसितुं निर्गन्तुम् इच्छन् स्व-मासान् गणयन्न् असौ देही जीवः कदा नु बहिर् निर्वास्यते निर्गमिष्यति ॥ १७ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-ओ भगवन्ता! ई देहधारियाद जीवनु मत्तॊन्दु (तायिय) देहदल्लि मल-मूत्र, रक्त इवुगळ मडुवि नल्लि बिद्दिरुवनु. अवळ जठराग्नियिन्द इवन देहवु सुडुत्तिदॆ. इल्लिन्द यावाग हॊरबिद्देनु ऎन्दु तिङ्गळु गळन्नु ऎणिसुत्तिरुवनु. भगवन्ता! ई दीननु यावाग इल्लिन्द हॊरबरुवनो तिळियदागिदॆ.॥17॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1482,13 +1737,6 @@ Therefore there is no possibility of one’s being situated in his own position 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 देहीति ॥ हे भगवन् ! अन्यदेहविवरे मातृउदरकुहरे यः असृग्विण्मूत्ररूपस्तस्मिन् पतितः अतस्तत्र जठराग्निना भृशं तप्तो देहो यस्य सः अत एव कृपणा दीना धीर्यस्य सः इतो विवरात् विवसितुं निर्गन्तुमिच्छन्स्वमासान् गणयन्नसौ देही वर्तते स भवता कदा वहिर्निर्वास्यते निर्गमयिष्यते ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-एवं जीवान्तरात्मतयावस्थितस्य सर्वज्ञस्य भगवतो ज्ञान-प्रदान-द्वारा मोचकत्वात् तस्यैव भजनीयत्वं न त्व् अन्येषाम् इत्य् उक्तम् । अथ विज्ञापयन्न् आह । देहीति । हे भगवन् ! अन्य-देह-विवरे मातुर् उदर-कुहरे यः असृग्-विण्-मूत्र-रूपः कूपस् तस्मिन् पतितस् तत्र जठराग्निना भृशं तप्तो देहो यस्य सः अत एव कृपणा धीर् यस्य सः इतो विवराद् गर्भाद् विवसितुं निर्गन्तुम् इच्छन् स्व-मासान् गणयन्न् असौ देही जीवः कदा नु बहिर् निर्वास्यते निर्गमिष्यति ॥ १७ ॥
 </details>
 </details>
 
@@ -1516,9 +1764,33 @@ The precarious condition of the living entity within the womb of his mother is d
 The word *kṛpaṇa-dhīḥ* is significant in this verse. *Dhī* means “intelligence,” and *kṛpaṇa* means “miserly.” Conditional life is for persons who are of miserly intelligence or who do not properly utilize their intelligence. In the human form of life the intelligence is developed, and one has to utilize that developed intelligence to get out of the cycle of birth and death. One who does not do so is a miser, just like a person who has immense wealth but does not utilize it, keeping it simply to see. A person who does not actually utilize his human intelligence to get out of the clutches of *māyā,* the cycle of birth and death, is accepted as miserly. The exact opposite of miserly is *udāra,* “very magnanimous.” A *brāhmaṇa* is called *udāra* because he utilizes his human intelligence for spiritual realization. He uses that intelligence to preach Kṛṣṇa consciousness for the benefit of the public, and therefore he is magnanimous.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+इदानीमात्मनो गर्भादाशु निर्गमनाभिप्रायं विज्ञापयति– देहीति ॥ अन्यदेहविवरे मातृदेहोदरे वर्तमानोऽसृग्विण्मूत्रपूर्णकूपे पतितो, मातुर्जठराग्निना भृशतप्तदेहः, इतो देहाद् विवसितुं निर्गन्तुमिच्छन्, स्वमासान् कत्यवसिताः कत्यवशिष्टा इति स्वविषयान् मासान् गणयन्, कृपणधीर् देह्ययं भवता कदा नु निर्वास्यते निष्कास्यत इत्यन्वयः ॥ १८ ॥
 </details>
 
-#### श्लोक-१८
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+इदानीं गर्भवासस्य तापत्रयसाधनत्वं दर्शयन् गर्भाद्बहिर्निष्कासनं प्रार्थयते ॥ देहीति । मल्लक्षणो देही । अन्यदेहविवरे मातुरुदरे । वर्तमानोऽसृग्विण्मूत्रपूर्णकूपे पतितो मातुर्जठराग्निना भृशतप्तदेहोऽत एव कृपणधीरितो मातुर्देहाद्विवसितुं निर्गन्तुमिच्छन्स्वमासान्स्वविषयकदशमासान्कत्यतीताः कत्यवशिष्टा इति गणयन्कदा नु निर्वास्यते बहिर्निष्कास्यते शीघ्रं बहिर्निष्कासनं करोत्वित्याशयः ॥१८॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+भगवन्! यह देहधारी जीव दूसरी (माताके) देहके उदरके भीतर मल, मूत्र और रुधिरके कुएँमें गिरा हुआ है, उसकी जठराग्निसे इसका शरीर अत्यन्त सन्तप्त हो रहा है। उससे निकलनेकी इच्छा करता हुआ यह अपने महीने गिन रहा है। भगवन्! अब इस दीनको यहाँसे कब निकाला जायगा?॥ १७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+ओ भगवन्ता! ई देहधारियाद जीवनु मत्तॊन्दु (तायिय) देहदल्लि मल-मूत्र, रक्त इवुगळ मडुवि नल्लि बिद्दिरुवनु. अवळ जठराग्नियिन्द इवन देहवु सुडुत्तिदॆ. इल्लिन्द यावाग हॊरबिद्देनु ऎन्दु तिङ्गळु गळन्नु ऎणिसुत्तिरुवनु. भगवन्ता! ई दीननु यावाग इल्लिन्द हॊरबरुवनो तिळियदागिदॆ.॥17॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1535,21 +1807,21 @@ The word *kṛpaṇa-dhīḥ* is significant in this verse. *Dhī* means “inte
 “O Lord, may that Protector of the distressed be pleased with His own doing—the protector (_i.e._ Thyself) who has no comparison and being full of mercy has bestowed upon me such light of knowledge; Who could possibly do him a return in any manner other than by folding his hands in reverence?
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 येनेदृशीं गतिमसौ दशमास्य ईश संग्राहितः पुरुदयेन भवादृशेन।  
 स्वेनैव तुष्यतु कृतेन स दीननाथः को नाम तत्प्रति विनाञ्जलिमस्य कुर्यात्॥ १८ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-स्वामिन्! आप बड़े दयालु हैं, आप-जैसे उदार प्रभुने ही इस दस मासके जीवको ऐसा उत्कृष्ट ज्ञान दिया है। दीनबन्धो! इस अपने किये हुए उपकारसे ही आप प्रसन्न हों; क्योंकि आपको हाथ जोड़नेके सिवा आपके उस उपकारका बदला तो कोई दे भी क्या सकता है॥ १८॥
+<details><summary>वीरराघवः</summary>
+
+एवं स्व-दैन्यम् आवेद्य ज्ञान-प्रदान-रूपं भगवत्-कृतं महोपकारं स्मरंस् तस्याप्रत्युपकार्यताम् आह । येनेति । हे ईश ! भवादृशेन त्वत्-समेन निरूपमेनेत्य् अर्थः पुरु-दयेन निरतिशय-दयावता येन त्वया दश-मास्यः दश-मास-परिमितो ऽसौ जीवः ईदृशीं गतिं विवेकं सम्यग्-ग्राहितः स दीन-नाथो भगवान् स्वेनैव कृतेन स्व-कल्पितेनैवोपकारेण तुष्यतु स्वयम् एव तुष्यतु अञ्जलिं विना को नाम पुमान् तत्-प्रति कुर्यात् तत्-कृतोपकारं प्रत्य्-अपकारं कुर्याद् इत्य् अर्थः ॥ १८ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-स्वामिये ! नीनु परमदयाळु आगिरुवॆ. निन्नन्तह उदारियाद प्रभुवे ! ई हत्तुतिङ्गळ जीवक्कॆ ई उत्कृष्टवाद ज्ञानवन्नु कॊट्टिरुवॆ. ओ दीनबन्धो ! निनगॆ कै जोडिसुत्तेनॆ, इष्टरिन्दले प्रसन्ननागु. एकॆन्दरॆ, इदल्लदॆ नीनु माडिद उपकारवन्नु यारादरू हेगॆ तीरिसबल्लरु?॥18॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1559,13 +1831,6 @@ The word *kṛpaṇa-dhīḥ* is significant in this verse. *Dhī* means “inte
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 येनेति ॥ हे ईश ! भवादृशेन निरुपमेन पुरुदयेन निरतिशयदयावता येन भगवता दशमास्यः दशमासपरिमितस्तद्योग्योऽप्यसावहमीदृशीं दुर्लभां गतिं ज्ञानं पूर्वजन्मादिस्मरणं च सम्यग्ग्राहितः स दीनानां नाथः पालको भगवान्स्वेनैव कृतेनोपकारेण स्वयमेव तुष्यतु । अञ्जलिं नमस्कारं विना को नाम पुमान् अस्य तव तदुपकाररूपं प्रतिकुर्यात् प्रत्युपकारं कर्तुं शक्नुयात् । तत्प्रतिविधिं को नु कुर्यात् इति वा ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-एवं स्व-दैन्यम् आवेद्य ज्ञान-प्रदान-रूपं भगवत्-कृतं महोपकारं स्मरंस् तस्याप्रत्युपकार्यताम् आह । येनेति । हे ईश ! भवादृशेन त्वत्-समेन निरूपमेनेत्य् अर्थः पुरु-दयेन निरतिशय-दयावता येन त्वया दश-मास्यः दश-मास-परिमितो ऽसौ जीवः ईदृशीं गतिं विवेकं सम्यग्-ग्राहितः स दीन-नाथो भगवान् स्वेनैव कृतेन स्व-कल्पितेनैवोपकारेण तुष्यतु स्वयम् एव तुष्यतु अञ्जलिं विना को नाम पुमान् तत्-प्रति कुर्यात् तत्-कृतोपकारं प्रत्य्-अपकारं कुर्याद् इत्य् अर्थः ॥ १८ ॥
 </details>
 </details>
 
@@ -1596,9 +1861,33 @@ The word *kṛpaṇa-dhīḥ* is significant in this verse. *Dhī* means “inte
 As stated in *Bhagavad-gītā,* intelligence and forgetfulness are both supplied by the Supersoul sitting with the individual soul within the body. When He sees that a conditioned soul is very serious about getting out of the clutches of the material influence, the Supreme Lord gives intelligence internally as Supersoul and externally as the spiritual master, or, as an incarnation of the Personality of Godhead Himself, He helps by speaking instructions such as *Bhagavad-gītā.* The Lord is always seeking the opportunity to reclaim the fallen souls to His abode, the kingdom of God. We should always feel very much obliged to the Personality of Godhead, for He is always anxious to bring us into the happy condition of eternal life. There is no sufficient means to repay the Personality of Godhead for His act of benediction; therefore, we can simply feel gratitude and pray to the Lord with folded hands. This prayer of the child in the womb may be questioned by some atheistic people. How can a child pray in such a nice way in the womb of his mother? Everything is possible by the grace of the Lord. The child is put into such a precarious condition externally, but internally he is the same, and the Lord is there. By the transcendental energy of the Lord, everything is possible.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+यत ईदृशमप्रतिक्रियं ज्ञानं मह्यं येन दत्तमतोऽसौ सर्वस्मात् प्रेयानित्याशयेनाह– येनेति ॥ हे ईश असौ दशमास्योऽहं येन भवादृशेन पुरुषेणेदृशीं भगवद्विषयां मतिं संग्राहितः स दीननाथो भगवान् स्वेनैव कृतेन तुष्यतु । ‘न ऋते त्वत्क्रियते’ इत्यादिमन्त्रवर्णोऽत्र मानम् । को नाम तत्प्रति तस्य हरेः कृतस्य प्रतिनिधिं प्रत्युपकारमस्य हरेरञ्चलिं विना कुर्यात्, न कोऽपि कर्तुं समर्थ इत्यर्थः । करोति चेद् भवादृश एव नत्वितर इत्यतो भवादृशेनेत्युक्तम् ॥ १९ ॥
 </details>
 
-#### श्लोक-१९
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+इदानीं भगवत्कृतोपकारस्य न प्रतिक्रियेत्याशयेनाह ॥ येनेति । हे ईश । असौ दशमास्योऽहं येन भवादृशेन, भवतः सदृशो भवानेव नान्य इति सूचयितुमिदं, पुरुदयेनेदृशीं, भगव-द्विषयां मतिं सङ्ग्राहितः । स दीननाथो भगवान्स्वेनैव कृतेन स्वकृतेनैव स्वयं तुष्यतु ममास्वातन्त्र्येण कर्तृत्वाभावात् । स्वयमेव तुष्यत्वित्यस्याभिप्रायं स्वयमेवाह । अस्य हरेरञ्जलिं विना तत्प्रतिकृतस्य प्रत्युपकारं को नाम कुर्यात् । न कोऽपि कर्तुं समर्थ इति ॥ १९ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+स्वामिन्! आप बड़े दयालु हैं, आप-जैसे उदार प्रभुने ही इस दस मासके जीवको ऐसा उत्कृष्ट ज्ञान दिया है। दीनबन्धो! इस अपने किये हुए उपकारसे ही आप प्रसन्न हों; क्योंकि आपको हाथ जोड़नेके सिवा आपके उस उपकारका बदला तो कोई दे भी क्या सकता है॥ १८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+स्वामिये ! नीनु परमदयाळु आगिरुवॆ. निन्नन्तह उदारियाद प्रभुवे ! ई हत्तुतिङ्गळ जीवक्कॆ ई उत्कृष्टवाद ज्ञानवन्नु कॊट्टिरुवॆ. ओ दीनबन्धो ! निनगॆ कै जोडिसुत्तेनॆ, इष्टरिन्दले प्रसन्ननागु. एकॆन्दरॆ, इदल्लदॆ नीनु माडिद उपकारवन्नु यारादरू हेगॆ तीरिसबल्लरु?॥18॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1615,7 +1904,7 @@ As stated in *Bhagavad-gītā,* intelligence and forgetfulness are both supplied
 “This other kind of jiva’s life of seven ties (beasts, birds etc.) realises only the pleasure and pain arising from its own body while in it; on the other hand I am endowed with a body fit to be trained with Sama, Dama etc. and by means of the light conferred (on me) by Him, I see the eternal Perfect Person, both within and without, directly perceptible like the being who is invested with Ahankara and is the subject of experiences.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 पश्यत्ययं धिषणया ननु सप्तवध्रिः शारीरके दमशरीर्यपरः स्वदेहे।  
 यत्सृष्टयाऽऽसं तमहं पुरुषं पुराणं पश्ये बहिर्हृदि च चैत्य[^m7]मिव प्रतीतम्॥ १९ ॥
@@ -1624,23 +1913,15 @@ As stated in *Bhagavad-gītā,* intelligence and forgetfulness are both supplied
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-प्रभो! संसारके ये पशु-पक्षी आदि अन्य जीव तो अपनी मूढ़ बुद्धिके अनुसार अपने शरीरमें होनेवाले सुख-दुःखादिका ही अनुभव करते हैं; किन्तु मैं तो आपकी कृपासे शम-दमादि साधनसम्पन्न शरीरसे युक्त हुआ हूँ, अतः आपकी दी हुई विवेकवती बुद्धिसे आप पुराणपुरुषको अपने शरीरके बाहर और भीतर अहंकारके आश्रयभूत आत्माकी भाँति प्रत्यक्ष अनुभव करता हूँ॥ १९॥
+<details><summary>वीरराघवः</summary>
+
+एवं भगवत एव विवेकादि-सम्पत्तिस् तस्य महोपकर्तृत्वं चोक्तं इमाम् एव भगवतो विवेकादि-सम्पत्तिं विवेकि-जन-निदर्शनेन स्वस्मिन्न् अपि प्रार्थयते । पश्यतीति । शारीरके शारीरः परम-पुरुषः तत्-सम्बन्धिनि परम-पुरुषाधिष्ठिते ब्रह्म-पुरे इति यावत् तस्मिन् स्व-देहे स्वस्य जीवस्य देहे जीव-कर्मायत्त इत्य् अर्थः । अपरः शरीराद् भिन्नः सप्त-वधिः सप्त-त्वग्-वेष्टित-देह-धारी अयं दम-शरीरी शम-दमादि-युक्तो जीवः योगीति यावत् । यत्-सृष्ट्या यस्मिन् कृतया येनेश्वरेण दत्तया धिषणया उपासनात्मिकया बुद्ध्या यत ईश्वराद् धेतोः सृष्ट्या कल्पितयेति वा अनेन निरन्तरायम् उपासना-निर्वृतिर् अपि परम-पुरुष-प्रसादाद् एव इत्य् उक्तं यं पश्यति साक्षात्-करोति तं चैत्यं योग-परिशुद्ध-चित्त-ग्राह्यं पुराणं पुरुषं स इव दम-शरीरीव अहम् अपि बहिर् हृदि च प्रतीतं प्रतीति-विषयं यत्-सृष्ट्या धिषणया पश्यामि साक्षात्-करोमीत्य् अर्थः ॥ १९ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-प्रभुवे ! प्रपञ्चद ई पशु-पक्षि मुन्ताद बेरॆ जीवरादरो तम्म मूढ बुद्धिगनुसारवागि तम्म शरीर दल्लागुव सुख-दुःखादिगळन्ने अनुभविसुत्तिरुत्तारॆ. आदरॆ नानादरो निन्न कृपॆयिन्द शम-दमादि साधन सम्पन्न शरीरदिन्द कूडिरुवॆनु. आद्दरिन्द नीनु कॊट्टिरुव विवेकदिन्द कूडिद बुद्धियिन्द पुराणपुरुष नाद निन्नन्नु नन्न शरीरद हॊरगू, हृदयद ऒळगू आत्म चैतन्यस्वरूपदन्तॆ प्रत्यक्षवागि अनुभविसुत्तिद्देनॆ.॥19॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-अशरीरवत् परमात्मवत् परमात्मन एव देहोऽपि तद्-वशत्वात् ।
-
-> तत्त्व-ज्ञानं तु देवानां गर्भस्थानां भविष्यति । >
-> उत्तमानाम् ऋषीणां वाप्य् अन्येषां बहु-जन्मगम् ॥ इति स्कान्दे ॥१९॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1652,13 +1933,6 @@ As stated in *Bhagavad-gītā,* intelligence and forgetfulness are both supplied
 वन्दे ।  
 पश्यतीति ॥ अयमपरः पूर्ववादिः सप्तवध्रिर्जीवः स्वेदेहे शारीरके शरीरभवे सुखदुःखे केवलं पश्यति अहं तु यत्सृष्ट्या धिषणया यहत्तेन विवेकज्ञानेन दमशरीरी इत्युपलक्षणं शमदमादियुक्तशरीरवान् आस अभवं तमेव च पुराणमनादिं सर्वकारणं पुरुषं सर्वत्र पूर्णं चैत्यमहङ्कारास्पदमिवापरोक्षतया बहिश्च हृदि च प्रतीत पश्ये पश्यामि । तडार्यः ।  
 २० ॥ तस्मादिति ॥ तस्मात् वहिर्निःसरणप्रयुक्तदोषात् यथा भूयः पुनः अनेकरन्ध्रं नाना-
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-एवं भगवत एव विवेकादि-सम्पत्तिस् तस्य महोपकर्तृत्वं चोक्तं इमाम् एव भगवतो विवेकादि-सम्पत्तिं विवेकि-जन-निदर्शनेन स्वस्मिन्न् अपि प्रार्थयते । पश्यतीति । शारीरके शारीरः परम-पुरुषः तत्-सम्बन्धिनि परम-पुरुषाधिष्ठिते ब्रह्म-पुरे इति यावत् तस्मिन् स्व-देहे स्वस्य जीवस्य देहे जीव-कर्मायत्त इत्य् अर्थः । अपरः शरीराद् भिन्नः सप्त-वधिः सप्त-त्वग्-वेष्टित-देह-धारी अयं दम-शरीरी शम-दमादि-युक्तो जीवः योगीति यावत् । यत्-सृष्ट्या यस्मिन् कृतया येनेश्वरेण दत्तया धिषणया उपासनात्मिकया बुद्ध्या यत ईश्वराद् धेतोः सृष्ट्या कल्पितयेति वा अनेन निरन्तरायम् उपासना-निर्वृतिर् अपि परम-पुरुष-प्रसादाद् एव इत्य् उक्तं यं पश्यति साक्षात्-करोति तं चैत्यं योग-परिशुद्ध-चित्त-ग्राह्यं पुराणं पुरुषं स इव दम-शरीरीव अहम् अपि बहिर् हृदि च प्रतीतं प्रतीति-विषयं यत्-सृष्ट्या धिषणया पश्यामि साक्षात्-करोमीत्य् अर्थः ॥ १९ ॥
 </details>
 </details>
 
@@ -1693,9 +1967,41 @@ The word *dama-śarīrī* means that we have a body in which we can control the 
 Real self-realization by means of controlling the senses is explained herein. One should try to see the Supreme Personality of Godhead and one’s own self also. To think oneself the same as the Supreme is not self-realization. Here it is clearly explained that the Supreme Lord is *anādi,* or *purāṇa,* and He has no other cause. The living entity is born of the Supreme Godhead as part and parcel. It is confirmed in the *Brahma-saṁhitā, anādir ādir govindaḥ:* Govinda, the Supreme Person, has no cause. He is unborn. But the living entity is born of Him. As confirmed in *Bhagavad-gītā,* *mamaivāṁśaḥ:* both the living entity and the Supreme Lord are unborn, but it has to be understood that the supreme cause of the part and parcel is the Supreme Personality of Godhead. *Brahma-saṁhitā* therefore says that everything has come from the Supreme Personality of Godhead (*sarva-kāraṇa-kāraṇam*). The *Vedānta-sūtra* confirms this also. *Janmādy asya yataḥ:* the Absolute Truth is the original source of everyone’s birth. Kṛṣṇa also says in *Bhagavad-gītā,* *ahaṁ sarvasya prabhavaḥ:* “I am the source of birth of everything, including Brahmā and Lord Śiva and the living entities.” This is self-realization. One should know that he is under the control of the Supreme Lord and not think that he is fully independent. Otherwise, why should he be put into conditional life?
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+अशरीरवत् परमात्मवत् परमात्मन एव देहोऽपि तद्-वशत्वात् ।
+
+> तत्त्व-ज्ञानं तु देवानां गर्भस्थानां भविष्यति । >
+> उत्तमानाम् ऋषीणां वाप्य् अन्येषां बहु-जन्मगम् ॥ इति स्कान्दे ॥१९॥
 </details>
 
-#### श्लोक-२०
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+भगवदनुगृहीतज्ञानफलमाह– पश्यत्ययमिति ॥ सप्त वध्रयो ज्ञानेन्द्रियाणि यस्य स तथोक्तो ऽयं जीवोऽस्य हरेरधीने देहे, शारीराणां जीवानां भेदम्, उपलक्षणमेतत्, जडादीनामपि यद्दत्तया येन हरिणाऽनुगृहीतया धिषणया मत्या ज्ञानेन पश्यति । ‘श्रुतं मे अश्विनाहव सप्तवध्रिं च मुञ्चतम्’ इति श्रुतिः । अत्राधिकदृष्टान्तमाह– अशरीरवदिति ॥ अशरीरः परमात्मा, अशरीरं चेति श्रुतिः, यथा पञ्चविधं भेदं पश्यति तथेति । अनेन ज्ञानस्य नैर्मल्यं सूचितम् । नन्वित्यनेनोक्तार्थावधृतिं प्रमाणानुमतिं वा दर्शयति । सोऽहं तं पुराणं पुरुषं चैत्यं चित्ताभिमानिनं चतुर्मुखमिव हृदि बहिश्च प्रतीतं विज्ञातं पश्ये संपश्य इत्यन्वयः । एतादृशं ज्ञानं देवानामेव योग्यं, नत्वितरेषां, तेषां बहुजन्म-साध्यम् । तदुक्तम्– ‘तत्त्वज्ञानं तु देवानां गर्भस्थानां भविष्यति’ इति ॥ २० ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+इदानीं श्रीहरिणाऽनुगृहीतज्ञानफलं किं, येन तत्प्रतिक्रिया नास्तीत्युच्यत इत्यतस्तत्फलं स्फुटतरदेहात्मसाक्षात्कारः, सर्वगतश्रीहरिसाक्षात्कारश्चेत्याह ॥ पश्यत्ययमिति । अत्रा-शरीरवदित्यस्य योग्यमर्थं दर्शयति ॥ अशरीरवदिति । नन्वस्य देह इत्यत्रास्येत्यनेन न जीवपरामर्शः । तथात्वे स्वदेह इत्येव वक्तव्यत्वात् । अशरीरशब्दोक्तपरमात्मपरामर्शे च व्याघातः । अशरीरस्य देहाभावादतोऽत्रोपपत्तिमाह ॥ परमात्मन एवेति । अशरीरस्यैवेत्यर्थः । देहोऽप्युच्यत इति शेषः । अपिशब्द उक्तव्याघातस्याभासत्वप्रदर्शनार्थः । तदेवाह ॥ तद्वशत्वादिति । तथा चास्येति प्रकृताशरीरपरामर्शेऽपि न व्याघातः । अस्मदादिदेहस्य भगवदधीनत्वेन गौण्येव वृत्त्याऽस्य देह इत्युक्त-त्वादिति भावः ॥ ततश्चायं श्लोकार्थः ॥ सप्तवध्रिः स्वानुकूलव्यापारोन्मुखसप्तज्ञानेन्द्रियोऽयं जीवोऽस्या-शरीरस्य परमात्मनोऽधीने देहेऽशरीरवत्परमात्मन इव परमात्मप्रतियोगिकभेदमिव । एतदुपपादनायैवास्य देह इत्युक्तम् । शारीरभेदं जीवप्रतियोगिकभेदम् । यत्सृष्टया यद्दत्तया धिषणया पश्यति सोऽहं तं पुराणपुरुषं हृदि चैत्यमिव चित्ताभिमानिविरिञ्चमिव हृदि बहिश्च प्रतीतं विज्ञातं पश्ये इत्यन्वयः । देहे स्फुटतरात्मभेदसाक्षात्कारः सर्वगतहरिसाक्षात्कारश्च सर्वपुरुषार्थसाधक इति भावः । इदं सर्वगत-हरिदर्शनादिकं गर्भस्थान् देवानुत्तमानृषीन्वाऽभिप्रेत्योक्तं न सर्वानित्याशयेनात्र प्रमाणमाह ॥ तत्त्वज्ञानमिति । तुशब्दस्तस्योक्तापरोक्षत्वादिरूपविशेषद्योतकः ॥ उत्तमानामिति । अप्रतीकालम्ब-नानामित्यर्थः । अन्येषां गर्भस्थानां बहुजन्मगमतीतबहुजन्मविषयकमेव ज्ञानं भवति न तत्त्वविषयक-मित्यर्थः ॥ २० ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+प्रभो! संसारके ये पशु-पक्षी आदि अन्य जीव तो अपनी मूढ़ बुद्धिके अनुसार अपने शरीरमें होनेवाले सुख-दुःखादिका ही अनुभव करते हैं; किन्तु मैं तो आपकी कृपासे शम-दमादि साधनसम्पन्न शरीरसे युक्त हुआ हूँ, अतः आपकी दी हुई विवेकवती बुद्धिसे आप पुराणपुरुषको अपने शरीरके बाहर और भीतर अहंकारके आश्रयभूत आत्माकी भाँति प्रत्यक्ष अनुभव करता हूँ॥ १९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+प्रभुवे ! प्रपञ्चद ई पशु-पक्षि मुन्ताद बेरॆ जीवरादरो तम्म मूढ बुद्धिगनुसारवागि तम्म शरीर दल्लागुव सुख-दुःखादिगळन्ने अनुभविसुत्तिरुत्तारॆ. आदरॆ नानादरो निन्न कृपॆयिन्द शम-दमादि साधन सम्पन्न शरीरदिन्द कूडिरुवॆनु. आद्दरिन्द नीनु कॊट्टिरुव विवेकदिन्द कूडिद बुद्धियिन्द पुराणपुरुष नाद निन्नन्नु नन्न शरीरद हॊरगू, हृदयद ऒळगू आत्म चैतन्यस्वरूपदन्तॆ प्रत्यक्षवागि अनुभविसुत्तिद्देनॆ.॥19॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1712,21 +2018,21 @@ Real self-realization by means of controlling the senses is explained herein. On
 “O Lord, though living a very miserable life here, I do not wish to get out of this womb and go into the pit of darkness outside, for there the Lord’s Maya overtakes the being that has fallen and following her (through her forces), the wrong notion of regarding the body as self and this wheel of Samsara (_i.e._ this cycle of worldly life) overtake him.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 सोऽहं वसन्नपि विभो बहुदुःखवासं गर्भान्न निर्जिगमिषे बहिरन्धकूपे।  
 यत्रोपयातमुपसर्पति देवमाया मिथ्यामतिर्यदनु संसृतिचक्रमेतत्॥ २० ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-भगवन्! इस अत्यन्त दुःखसे भरे हुए गर्भाशयमें यद्यपि मैं बड़े कष्टसे रह रहा हूँ, तो भी इससे बाहर निकलकर संसारमय अन्धकूपमें गिरनेकी मुझे बिलकुल इच्छा नहीं है; क्योंकि उसमें जानेवाले जीवको आपकी माया घेर लेती है। जिसके कारण उसकी शरीरमें अहंबुद्धि हो जाती है और उसके परिणाममें उसे फिर इस संसारचक्रमें ही पड़ना होता है॥ २०॥
+<details><summary>वीरराघवः</summary>
+
+किं विशेषेण मद्-उपासनातो मत्-साक्षात्कारं प्रार्थयसे यथा पूर्वं गर्भान् निर्गत्य प्रवृत्ति-धर्मं नेच्छसीत्य् अत्र गर्भान् निर्गतस्य स्वस्यानर्थं स्वाभिप्रेतं च निवेदयन्न् उपसंहरति । सो ऽहम् इति द्वाभ्याम् । हे विभो ! बहूनां दुःखानां वासो वसतिर् यस्मिन् बहु-दुःखास्पदं गर्भं प्रतिवसन्न् अपि सो ऽहं गर्भाद् बहिर् न निर्जिगमिषे निर्गन्तुं नेच्छामि । कुतः यत्र गर्भाद् बहिर् अन्ध-कूपे ऽन्ध-कूप-वत् स्व-पर-याथात्म्य-ज्ञान-तिरोधायके गार्ह्य-धर्मे उपयातम् उपगतं देवस्य भगवतः सम्बन्धिनी माया "देवी ह्य् एषा गुणमयी" इत्य् उक्त-विधा देहात्माभिमान-स्वतन्त्रात्माभिमान-कारिणी माया उपसर्पति । यद् अनु यस्या मायाया अनु पश्चात् मिथ्या-मतिः देहात्माभिमानादि-रूप-मिथ्यााभिमानस् तत्-प्रयुक्त-सुख-दुःखानुभवः पुनर् गर्भ-वासादिर् इत्य् एतद् एवं-भूतं संसृति-चक्रं चक्रवत्-परिवर्त्तमानं संसरणम् उपयाति ॥ २० ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-श्रीभगवन्तने ! अत्यन्त दुःखदिन्द तुम्बिरुव ई गर्भा शयदल्लि नानु बहु कष्टदिन्द इद्दरू, इदरिन्द हॊर बन्दु संसारमयवाद कत्तलॆय बावियल्लि बीळलु खण्डितवागि ननगॆ इष्टविल्ल. एकॆन्दरॆ, अल्लिगॆ होगुव जीवरन्नु निन्न मायॆयु अवरिसिबिडुत्तदॆ. इदरिन्द अवनिगॆ शरीरदल्लि अहं बुद्धियु उण्टागुत्तदॆ हागू अदर परिणामदिन्द पुनः ई संसारचक्रदल्ले बीळ बेकागुत्तदॆ.॥20॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1736,13 +2042,6 @@ Real self-realization by means of controlling the senses is explained herein. On
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 सोऽहमिति ॥ हे विभो ! बहुभिर्दुःखैः सहवासो यथा स्यात्तथाऽत्रैव वसन्नपि स त्वत्सम्पादितविवेकोऽहं गर्भाद्वहिर्न निर्जिगमिषे न निर्गन्तुमिच्छामि । तडार्यः । तत्र हेतुमाह । यत्र गर्भाद्वहिरन्धकूपे अन्धकूपवद्विवेकतिरोधायके उपयातं प्राप्तं जनं देवस्य तव दुस्तरा माया उपसर्पति । तया मोहितस्य मिथ्या मतिः देहपुत्रादावहंममाभिमानो भवति । यदनु यस्य पश्चादेतत् संसृतिचक्रं नानाविधकर्मतत्प्रयुक्तनानाविधगर्भवासदुःखानुभवादिपरम्परा भवति ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-किं विशेषेण मद्-उपासनातो मत्-साक्षात्कारं प्रार्थयसे यथा पूर्वं गर्भान् निर्गत्य प्रवृत्ति-धर्मं नेच्छसीत्य् अत्र गर्भान् निर्गतस्य स्वस्यानर्थं स्वाभिप्रेतं च निवेदयन्न् उपसंहरति । सो ऽहम् इति द्वाभ्याम् । हे विभो ! बहूनां दुःखानां वासो वसतिर् यस्मिन् बहु-दुःखास्पदं गर्भं प्रतिवसन्न् अपि सो ऽहं गर्भाद् बहिर् न निर्जिगमिषे निर्गन्तुं नेच्छामि । कुतः यत्र गर्भाद् बहिर् अन्ध-कूपे ऽन्ध-कूप-वत् स्व-पर-याथात्म्य-ज्ञान-तिरोधायके गार्ह्य-धर्मे उपयातम् उपगतं देवस्य भगवतः सम्बन्धिनी माया "देवी ह्य् एषा गुणमयी" इत्य् उक्त-विधा देहात्माभिमान-स्वतन्त्रात्माभिमान-कारिणी माया उपसर्पति । यद् अनु यस्या मायाया अनु पश्चात् मिथ्या-मतिः देहात्माभिमानादि-रूप-मिथ्यााभिमानस् तत्-प्रयुक्त-सुख-दुःखानुभवः पुनर् गर्भ-वासादिर् इत्य् एतद् एवं-भूतं संसृति-चक्रं चक्रवत्-परिवर्त्तमानं संसरणम् उपयाति ॥ २० ॥
 </details>
 </details>
 
@@ -1770,9 +2069,33 @@ As long as the child is within the womb of his mother, he is in a very precariou
 By the influence of *māyā,* the external energy, one forgets everything just after birth. Therefore the child is praying that he prefers to remain within the womb rather than come out. It is said that Śukadeva Gosvāmī, on this consideration, remained for sixteen years within the womb of his mother; he did not want to be entangled in false bodily identification. After cultivating such knowledge within the womb of his mother, he came out at the end of sixteen years and immediately left home so that he might not be captured by the influence of *māyā.* The influence of *māyā* is also explained in *Bhagavad-gītā* as insurmountable. But insurmountable *māyā* can be overcome simply by Kṛṣṇa consciousness. That is also confirmed in *Bhagavad-gītā* (7.14): *mām eva ye prapadyante māyām etāṁ taranti te.* Whoever surrenders unto the lotus feet of Kṛṣṇa can get out of this false conception of life. By the influence of *māyā* only, one forgets his eternal relationship with Kṛṣṇa and identifies himself with his body and the by-products of the body — namely wife, children, society, friendship and love. Thus he becomes a victim of the influence of *māyā,* and his materialistic life of continued birth and death becomes still more stringent.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+न केवलमेतज्ज्ञानं वर्तमानविषयं किंत्वेष्यविषयमपीति भावेनाह– सोऽहमिति ॥ भो विभो बहुदुःखवासं वसन्ननुभवन्नपि सोऽहं गर्भाद् बहिर्विषयं न निर्जिगमिषे निर्गन्तुं नेच्छामि । किं कारणम् ? अत्राह– यत्रेति ॥ यत्र बहिरन्धकूपे अज्ञानलक्षणगर्ते उपयातं पतितं मां देवस्य मायया प्रकृत्या निर्मिता मिथ्यामतिर् देहेऽहं ममेत्यादिलक्षणा उपसर्पति प्राप्नोति । ततश्च किम् ? अत्राह– यदन्विति ॥ यदनु यस्या मिथ्यामतेर् उत्पत्त्यनन्तरमेतत् संसृतिचक्रं जननमरणादिलक्षणं संसारमण्डलं भवत्यत इत्यर्थः ॥ २१ ॥
 </details>
 
-#### श्लोक-२१
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+इदानीं बहिर्निर्गमने ज्ञाननाशादिकं पश्यन् अत्रैव स्थास्यामीत्याशास्ते ॥ सोऽहमिति । हे विभो । बहुदुःखवासं वसन्ननुभवन्नपि सोऽहं गर्भाद्बहिर्न निर्जिगमिषे निर्गन्तुं नेच्छामि । कुत इत्यत आह ॥ यत्रेति । अन्धकूपप्राये यत्र बहिर्देशे उपयान्तं गतं मां, देवमायामिथ्यामतिर्देवस्य हरेर्मायया बन्धकशक्त्या कृता मिथ्यामतिरहंममेत्यादिस्वातन्त्र्यमतिः । ततः किमित्यत आह ॥ यदन्विति । यस्या मिथ्यामतेरनु एतज्जननमरणादिलक्षणं संसारचक्रं संसारपरिवर्तनं भवति । अतो न निर्जिगमिष इत्यन्वयः ॥ २१ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+भगवन्! इस अत्यन्त दुःखसे भरे हुए गर्भाशयमें यद्यपि मैं बड़े कष्टसे रह रहा हूँ, तो भी इससे बाहर निकलकर संसारमय अन्धकूपमें गिरनेकी मुझे बिलकुल इच्छा नहीं है; क्योंकि उसमें जानेवाले जीवको आपकी माया घेर लेती है। जिसके कारण उसकी शरीरमें अहंबुद्धि हो जाती है और उसके परिणाममें उसे फिर इस संसारचक्रमें ही पड़ना होता है॥ २०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+श्रीभगवन्तने ! अत्यन्त दुःखदिन्द तुम्बिरुव ई गर्भा शयदल्लि नानु बहु कष्टदिन्द इद्दरू, इदरिन्द हॊर बन्दु संसारमयवाद कत्तलॆय बावियल्लि बीळलु खण्डितवागि ननगॆ इष्टविल्ल. एकॆन्दरॆ, अल्लिगॆ होगुव जीवरन्नु निन्न मायॆयु अवरिसिबिडुत्तदॆ. इदरिन्द अवनिगॆ शरीरदल्लि अहं बुद्धियु उण्टागुत्तदॆ हागू अदर परिणामदिन्द पुनः ई संसारचक्रदल्ले बीळ बेकागुत्तदॆ.॥20॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1789,25 +2112,10 @@ By the influence of *māyā,* the external energy, one forgets everything just a
 “Therefore I will remain only here free from confusion and soon lift myself out of darkness with the help of the mind alone which is my friend so that this misery of many holes (many lives abiding in wombs) may not again assail me, for I have now access to the feet of Vishnu.”
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तस्मादहं विगतविक्लव उद्धरिष्य आत्मानमाशु तमसः सुहृदाऽऽत्मनैव।  
 भूयो यथा व्यसनमेतदनेकरन्ध्रं मा मे भविष्यदुपसादितविष्णुपादः॥ २१ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-अतः मैं व्याकुलताको छोड़कर हृदयमें श्रीविष्णुभगवान‍्के चरणोंको स्थापित कर अपनी बुद्धिकी सहायतासे ही अपनेको बहुत शीघ्र इस संसाररूप समुद्रके पार लगा दूँगा, जिससे मुझे अनेक प्रकारके दोषोंसे युक्त यह संसार-दुःख फिर न प्राप्त हो॥ २१॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-आद्दरिन्द नानु कळवळवन्नु बिट्टु हृदयदल्लि भगवान् श्रीविष्णुविन चरणगळन्नु नॆलॆगॊळिसि कॊण्डु, तन्न बुद्धिय सहायदिन्दले तन्नन्नु बहु बेगने ई संसारसमुद्रदिन्द उद्धरिसिकॊळ्ळुवॆनु. अद रिन्द अनेक प्रकारद दोषगळिन्द कूडिद ई संसारद दुःखवु ननगॆ पुनः दॊरकदिरलि.॥21॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-तस्माद् अत्रैव स्थितोऽपि विगत-विक्लवोऽव्याकुलः सन् सुहृदा आत्मना सारथि-रूपया बुद्ध्यैव आत्मानं तमसः संसाराद् उद्धरिष्यामि । अनेक-रन्ध्रं नाना-गर्भ-वास-रूपम् एतद् व्यसनं दुःखं यथा मे मा भविष्यत् न भविष्यति तथा । कात्र तव साधन-सामग्री ? तत्राह---उपसादितौ हृदयं प्रापितौ विष्णोः पादौ येन मया सः ॥२१॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1815,6 +2123,14 @@ By the influence of *māyā,* the external energy, one forgets everything just a
 <details><summary>वीरराघवः</summary>
 
 तस्माद् विगत-विक्लवः विगतधार्ष्ट्य अहम् आत्मानं सुहृद्-आत्मनैव सर्व-भूत-सुहृद्-आत्मना त्वयैव हेतु-भूतेन तमसः संसृतेर् आशूद्धरिष्ये ऽनेक-रन्ध्रं नाना-गर्भ-वास-रूपम् एतद् व्यसनं दुःखं पुनः यथा मे मा भविष्यत् किम् अत्र साधनं तत्राह । उपसादितौ शरणं प्राप्तौ विष्णोः पादौ येन सो ऽहम् ॥ २१ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तस्माद् अत्रैव स्थितोऽपि विगत-विक्लवोऽव्याकुलः सन् सुहृदा आत्मना सारथि-रूपया बुद्ध्यैव आत्मानं तमसः संसाराद् उद्धरिष्यामि । अनेक-रन्ध्रं नाना-गर्भ-वास-रूपम् एतद् व्यसनं दुःखं यथा मे मा भविष्यत् न भविष्यति तथा । कात्र तव साधन-सामग्री ? तत्राह---उपसादितौ हृदयं प्रापितौ विष्णोः पादौ येन मया सः ॥२१॥
 </details>
 </details>
 
@@ -1849,9 +2165,33 @@ The child prays that it is better to remain within the womb of darkness and be c
 It may be questioned herein how the child can be fully Kṛṣṇa conscious within the womb of the mother without any paraphernalia with which to execute Kṛṣṇa consciousness. It is not necessary to arrange for paraphernalia to worship the Supreme Personality of Godhead, Viṣṇu. The child wants to remain within the abdomen of its mother and at the same time wants to become free from the clutches of *māyā.* One does not need any material arrangement to cultivate Kṛṣṇa consciousness. One can cultivate Kṛṣṇa consciousness anywhere and everywhere, provided he can always think of Kṛṣṇa. The *mahā-mantra,* Hare Kṛṣṇa, Hare Kṛṣṇa, Kṛṣṇa Kṛṣṇa, Hare Hare/ Hare Rāma, Hare Rāma, Rāma Rāma, Hare Hare, can be chanted even within the abdomen of one’s mother. One can chant while sleeping, while working, while imprisoned in the womb or while outside. This Kṛṣṇa consciousness cannot be checked in any circumstance. The conclusion of the child’s prayer is: “Let me remain in this condition; although it is very miserable, it is better not to fall a victim to *māyā* again by going outside.”
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+तस्मात् किं निरणायीति तत्राह– तस्मादिति ॥ यस्माद् गर्भान्निर्गमने संसार-मण्डलं भवति तस्मादहं सुहृदात्मनैव अनिमित्तबन्धोर् हरेरनुग्रहादेव विगतविक्लवो भूत्वा तमसो नरका-दात्मानमाशूद्धरिष्य इत्यन्वयः । भूयः पश्चाद् यथैतदनेकरन्ध्रमनेकानर्थद्वारं व्यसनं मा मे भविष्यन् मा भूदिति कृत्वा । अत्र किं बलम् ? अत्राह– उपसादितेति ॥ अनेन हरिचरणशरणस्य पुरुषस्य स्वात्मोद्धारे न कोऽपि प्रयास इति सूचितम् ॥ २२ ॥
 </details>
 
-#### श्लोक-२२
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+अत्रैव स्थित्वा किं करिष्यसीत्यपेक्षायामाह ॥ तस्मादिति । बहिर्निर्गमनस्यानर्थ-साधनत्वात् । विगतविक्लवो विगतधैर्यः, उपसादितौ हृदयं प्रापितौ विष्णुपादौ येन स तथा विष्णु-पादध्यानपरोऽहमाशु शीघ्रमात्मानं मां तमसोऽऽज्ञानमूलात्संसारात्सुहृदात्मनैवानिमित्तबन्धु- भूत-परमात्मप्रसादेनैवोद्धरिष्ये मुक्तो भविष्यामि । भूयः पश्चाद्यथैतदनेकरन्ध्रमनेकानर्थद्वारं व्यसनं संसाराख्यं मे मा भविष्यन्न भविष्यति तथा ॥ २२ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+अतः मैं व्याकुलताको छोड़कर हृदयमें श्रीविष्णुभगवान‍्के चरणोंको स्थापित कर अपनी बुद्धिकी सहायतासे ही अपनेको बहुत शीघ्र इस संसाररूप समुद्रके पार लगा दूँगा, जिससे मुझे अनेक प्रकारके दोषोंसे युक्त यह संसार-दुःख फिर न प्राप्त हो॥ २१॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+आद्दरिन्द नानु कळवळवन्नु बिट्टु हृदयदल्लि भगवान् श्रीविष्णुविन चरणगळन्नु नॆलॆगॊळिसि कॊण्डु, तन्न बुद्धिय सहायदिन्दले तन्नन्नु बहु बेगने ई संसारसमुद्रदिन्द उद्धरिसिकॊळ्ळुवॆनु. अद रिन्द अनेक प्रकारद दोषगळिन्द कूडिद ई संसारद दुःखवु ननगॆ पुनः दॊरकदिरलि.॥21॥
+</details>
+</details>
+</details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
 
@@ -1871,21 +2211,21 @@ It may be questioned herein how the child can be fully Kṛṣṇa conscious wit
 Kapila said:—When the jiva who is thus endowed with knowledge and is ten months old in the womb remains praising the Lord with his mind thus made up, the wind of birth suddenly propels him with his head downwards so that he may issue out of the womb.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 एवं कृतमतिर्गर्भे दशमास्यः स्तुवन्नृषिः।  
 सद्यः क्षिपत्यवाचीनं प्रसूत्यै सूतिमारुतः॥ २२ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-कपिलदेवजी कहते हैं—माता! वह दस महीनेका जीव गर्भमें ही जब इस प्रकार विवेकसम्पन्न होकर भगवान‍्की स्तुति करता है, तब उस अधोमुख बालकको प्रसवकालकी वायु तत्काल बाहर आनेके लिये ढकेलती है॥ २२॥
+<details><summary>वीरराघवः</summary>
+
+एवं सप्तमान्-मासाद् आरभ्यादशमान्तं गर्भस्थ-जीव-निर्वेदम् अभिधायानन्तरावस्थाम् आह । एवम् इति । एवम् उक्त-रीत्या गर्भे कृत-निश्चयं सपदि तदा दश-मास्यं दश-मास-परिमितम् ऋषिं जीवं सद्यः तत्-क्षणम् एवावाचीनम् अवाङ्-मुखं तं प्रसूति-हेतुर् मारुतः प्रसूत्यै क्षिपति प्रेरयति बहिर् निःसारयितुं चालयतीत्य् अर्थः ॥ २२ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-श्रीकपिल भगवन्तनु हेळुत्तानॆ ताये! आ हत्तु तिङ्गळ जीववु हीगॆ गर्भदल्ले विवेकसम्पन्नवागि भगवन्त नन्नु स्तुतिसिरुत्तदॆ. आग कॆळमुखवागिरुव शिशुवन्नु प्रसव कालद वायुवु ऒडनॆये हॊरबरलु तळ्ळिबिडुत्तदॆ.॥22॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1895,13 +2235,6 @@ Kapila said:—When the jiva who is thus endowed with knowledge and is ten month
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 एवमिति ॥ दशमास्यः दश मासाः परिच्छेदका यस्य स ऋषिर्जीवः एवमुक्तप्रकारेण कृता मतिर्येन तादृक् भवति । ततश्च अवाचीनमवाङ्मुखं तं प्रसूत्यै बहिर्निर्गमाय प्रसूतिहेतुर्मास्तः सद्यः तत्क्षणमेव क्षिपति प्रेरयति । यद्वा । यः दशमास्यः गर्भ एव एवं भगवन्तं स्तुवन् मोक्षे कृतमतिर्भवति स ऋषिर्मोक्षयोग्यो भवति । यस्तु अन्यः तं त्ववाचीनं प्रसूत्यै संसरणाय सूतिमारुतः सद्यः क्षिपति भगवत्स्तोता तु सूतिमारुतक्षेपं विनाऽनायासेनैव गर्भात्रिःसरतीति भावः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-एवं सप्तमान्-मासाद् आरभ्यादशमान्तं गर्भस्थ-जीव-निर्वेदम् अभिधायानन्तरावस्थाम् आह । एवम् इति । एवम् उक्त-रीत्या गर्भे कृत-निश्चयं सपदि तदा दश-मास्यं दश-मास-परिमितम् ऋषिं जीवं सद्यः तत्-क्षणम् एवावाचीनम् अवाङ्-मुखं तं प्रसूति-हेतुर् मारुतः प्रसूत्यै क्षिपति प्रेरयति बहिर् निःसारयितुं चालयतीत्य् अर्थः ॥ २२ ॥
 </details>
 </details>
 
@@ -1927,9 +2260,33 @@ Kapila said:—When the jiva who is thus endowed with knowledge and is ten month
 **Lord Kapila continued: The ten-month-old living entity has these desires even while in the womb. But while he thus extols the Lord, the wind that helps parturition propels him forth with his face turned downward so that he may be born.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+भगवतो हरेर्महिमाऽगणितप्रभाव इति ध्वनयन् गर्भस्थस्य प्रसूतिप्रकारं वक्ति– एवमिति ॥ ऋष्यादिकुल उत्पत्स्यमानस्य तत्क्षणे ज्ञानं भवतीति द्योतनाय सपद्यृषिमित्युक्तम् । ऋषि-स्त्रिकालदर्शी स्यादिति हलायुधः । सर्वोऽपि क्षणिक इत्याशयेनोक्तम्– सद्य इति ॥ अवाचीनमधः-शिरसम् ॥ २३ ॥
 </details>
 
-#### श्लोक-२३
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+एवं कृतमतिं विनिश्चितबुद्धिं सपद्यृषिं तत्काल एव ज्ञानिनमवाचीनमवाक्शिरसम् । अनेन हरेर्माहात्म्यं जीवास्वातन्त्र्यं च ध्वनितम् ॥ २३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+कपिलदेवजी कहते हैं—माता! वह दस महीनेका जीव गर्भमें ही जब इस प्रकार विवेकसम्पन्न होकर भगवान‍्की स्तुति करता है, तब उस अधोमुख बालकको प्रसवकालकी वायु तत्काल बाहर आनेके लिये ढकेलती है॥ २२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+श्रीकपिल भगवन्तनु हेळुत्तानॆ ताये! आ हत्तु तिङ्गळ जीववु हीगॆ गर्भदल्ले विवेकसम्पन्नवागि भगवन्त नन्नु स्तुतिसिरुत्तदॆ. आग कॆळमुखवागिरुव शिशुवन्नु प्रसव कालद वायुवु ऒडनॆये हॊरबरलु तळ्ळिबिडुत्तदॆ.॥22॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1944,21 +2301,21 @@ Kapila said:—When the jiva who is thus endowed with knowledge and is ten month
 Thus suddenly thrust out by the wind, with his head downwards, and in great distress, the jiva gets out full of pain, breathless and deprived of memory.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तेनावसृष्टः सहसा कृत्वावाक्शिर आतुरः।  
 विनिष्क्रामति कृच्छ्रेण निरुच्छ्वासो हतस्मृतिः॥ २३ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-उसके सहसा ठेलनेपर वह बालक अत्यन्त व्याकुल हो नीचे सिर करके बड़े कष्टसे बाहर निकलता है। उस समय उसके श्वासकी गति रुक जाती है और पूर्वस्मृति नष्ट हो जाती है॥ २३॥
+<details><summary>वीरराघवः</summary>
+
+तेन सूति-वायुना ऽवसृष्टः स्व-स्थानाच् चालितः शिरः अवाग् अधः कृत्वा आतुरः दुःखितः उच्छ्वास-रहितः हत-स्मृतिः विनष्ट-गर्भ-स्थ-दशा-स्मृतिर् अतिकृच्छ्रेणातिसङ्कटेन निष्क्रामति ॥ २३ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-हीगॆ इद्दक्किद्दन्तॆ आ वायु हॊरगॆ नूकिदाग आ मगुवु तुम्बा कळवळगॊण्डु तलॆकॆळगागि अतिकष्टदिन्द हॊरगॆ बरुवुदु. आग अदर श्वासगतियु तडॆयल्पट्टु हिन्दिन स्मृतियु कळॆदुहोगुवुदु.॥23॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1973,13 +2330,6 @@ Thus suddenly thrust out by the wind, with his head downwards, and in great dist
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 तेनेति ॥ तेन सूतिवातेन सहसा अवसृष्टः स्वस्थानात्प्रचालितः शिरः अवाक् अधः कृत्वा आतुर अवशः निरुच्छ्वासः मूर्च्छितः अत एव हता विनष्टा पूर्वोक्ता स्मृतिर्यस्य सः अतिकृच्छ्रेण विनिष्क्रामति ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तेन सूति-वायुना ऽवसृष्टः स्व-स्थानाच् चालितः शिरः अवाग् अधः कृत्वा आतुरः दुःखितः उच्छ्वास-रहितः हत-स्मृतिः विनष्ट-गर्भ-स्थ-दशा-स्मृतिर् अतिकृच्छ्रेणातिसङ्कटेन निष्क्रामति ॥ २३ ॥
 </details>
 </details>
 
@@ -2010,9 +2360,33 @@ Thus suddenly thrust out by the wind, with his head downwards, and in great dist
 The word *kṛcchreṇa* means “with great difficulty.” When the child comes out of the abdomen through the narrow passage, due to pressure there the breathing system completely stops, and due to agony the child loses his memory. Sometimes the trouble is so severe that the child comes out dead or almost dead. One can imagine what the pangs of birth are like. The child remains for ten months in that horrible condition within the abdomen, and at the end of ten months he is forcibly pushed out. In *Bhagavad-gītā* the Lord points out that a person who is serious about advancement in spiritual consciousness should always consider the four pangs of birth, death, disease and old age. The materialist advances in many ways, but he is unable to stop these four principles of suffering inherent in material existence.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+तेन वायुना । येन देहाभिमानेन पूर्वमुपस्पृष्टः संसारमन्वभूत् तेन देहाभिमानेन सहेति वा । शिरोऽवाक् कृत्वेत्यवाचीनमित्यस्य विवरणम् । तेन पादप्राथम्येन जन्म प्रापिकम् इदमेव सर्वत्र प्रधानमिति ध्वनयति । गतस्मृतिर्नष्टजन्मान्तरज्ञानः ॥ २४ ॥
 </details>
 
-#### श्लोक-२४
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+वैराग्याय जायमानस्य जातस्य च दुःखं दर्शयति ॥ तेनेति । तेन सूतिमारुते-नोपसृष्ट उपक्षिप्तः ॥ २४ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उसके सहसा ठेलनेपर वह बालक अत्यन्त व्याकुल हो नीचे सिर करके बड़े कष्टसे बाहर निकलता है। उस समय उसके श्वासकी गति रुक जाती है और पूर्वस्मृति नष्ट हो जाती है॥ २३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+हीगॆ इद्दक्किद्दन्तॆ आ वायु हॊरगॆ नूकिदाग आ मगुवु तुम्बा कळवळगॊण्डु तलॆकॆळगागि अतिकष्टदिन्द हॊरगॆ बरुवुदु. आग अदर श्वासगतियु तडॆयल्पट्टु हिन्दिन स्मृतियु कळॆदुहोगुवुदु.॥23॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2027,7 +2401,7 @@ The word *kṛcchreṇa* means “with great difficulty.” When the child comes
 Fallen on the earth in a pool of blood and urine the creature is in motion like a worm produced in it and bitterly weeps when the light of knowledge having gone, it has fallen into the contrary state of darkness.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 पतितो भुव्यसृङ्मूत्रे विष्ठाभूरिव चेष्टते।  
 रोरूय[^m8]ति गते ज्ञाने विपरीतां गतिं गतः॥ २४ ॥
@@ -2038,15 +2412,15 @@ Fallen on the earth in a pool of blood and urine the creature is in motion like 
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-पृथ्वीपर माताके रुधिर और मूत्रमें पड़ा हुआ वह बालक विष्ठाके कीड़ेके समान छटपटाता है। उसका गर्भवासका सारा ज्ञान नष्ट हो जाता है और वह विपरीत गति (देहाभिमानरूप अज्ञान-दशा)-को प्राप्त होकर बार-बार जोर-जोरसे रोता है॥ २४॥
+<details><summary>वीरराघवः</summary>
+
+असृजा लोहितेन दिग्धो लिप्तः भुवि पतितः विष्ठा-भूः कृमिर् इव चेष्टते ज्ञाने गर्भ-वास-कालिके ज्ञाने गते सति तद्-विपरीतां मतिं प्राप्तः रोरूयते भृशं रोदिति ॥ २४ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-तायिय रक्त मत्तु मूत्रगळॊडनॆ भूमिय मेलॆ बिद्द आ शिशुवु मलद हुळदन्तॆ विलविलनॆ चडपडिसुवुदु. अदर गर्भ वासदल्लि उण्टाद ऎल्ल ज्ञानवु नाशहॊन्दि, अदक्कॆ विरुद्धवाद गतियन्नु अन्दरॆ, अज्ञानावस्थॆयन्नु हॊन्दि अदु गट्टियागि अळतॊडगुवुदु.॥24॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2056,13 +2430,6 @@ Fallen on the earth in a pool of blood and urine the creature is in motion like 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 पतित इति ॥ भुवि यन्मातुरुदरादसृङ्मूत्रं पतितं तस्मिन् पतितः विष्ठाभूः कृमिरिव चेष्टते गर्भवासकालिके ज्ञाने गते विनष्टे सति तद्विपरीतां गतिं गतः देहाद्यात्माभिमानं प्राप्तः सन् रोरूयति रोरूयते भृशं रोदितीति । तडभाव आर्षः । एतेन यस्य गर्ने
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-असृजा लोहितेन दिग्धो लिप्तः भुवि पतितः विष्ठा-भूः कृमिर् इव चेष्टते ज्ञाने गर्भ-वास-कालिके ज्ञाने गते सति तद्-विपरीतां मतिं प्राप्तः रोरूयते भृशं रोदिति ॥ २४ ॥
 </details>
 </details>
 
@@ -2088,9 +2455,33 @@ Fallen on the earth in a pool of blood and urine the creature is in motion like 
 **The child thus falls on the ground, smeared with stool and blood, and plays just like a worm germinated from the stool. He loses his superior knowledge and cries under the spell of māyā.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+विष्ठैव भूः स्थानं यस्य स तथा । विष्ठातो भवति उत्पद्यत इति वा विष्ठाभूः कृमिः । रोरूयति रोरूयते । रु शब्दे । विपरीतां गतिं मनुष्यवासनां गतः ॥ २५ ॥
 </details>
 
-#### श्लोक-२५
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+विष्टाभूरिव कृमिरिव रोरूयति रोरूयते । विपरीतां गतिमज्ञानलक्षणाम् ॥ २५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+पृथ्वीपर माताके रुधिर और मूत्रमें पड़ा हुआ वह बालक विष्ठाके कीड़ेके समान छटपटाता है। उसका गर्भवासका सारा ज्ञान नष्ट हो जाता है और वह विपरीत गति (देहाभिमानरूप अज्ञान-दशा)-को प्राप्त होकर बार-बार जोर-जोरसे रोता है॥ २४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+तायिय रक्त मत्तु मूत्रगळॊडनॆ भूमिय मेलॆ बिद्द आ शिशुवु मलद हुळदन्तॆ विलविलनॆ चडपडिसुवुदु. अदर गर्भ वासदल्लि उण्टाद ऎल्ल ज्ञानवु नाशहॊन्दि, अदक्कॆ विरुद्धवाद गतियन्नु अन्दरॆ, अज्ञानावस्थॆयन्नु हॊन्दि अदु गट्टियागि अळतॊडगुवुदु.॥24॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2105,21 +2496,21 @@ Fallen on the earth in a pool of blood and urine the creature is in motion like 
 Being nursed by people who cannot perceive the mind of another and (though) receiving what it does not want, it is unable to refuse it.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 परच्छन्दं न विदुषा पुष्यमाणो जनेन सः।  
 अनभिप्रेतमापन्नः प्रत्याख्यातुमनीश्वरः॥ २५ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-फिर जो लोग उसका अभिप्राय नहीं समझ सकते, उनके द्वारा उसका पालन-पोषण होता है। ऐसी अवस्थामें उसे जो प्रतिकूलता प्राप्त होती है, उसका निषेध करनेकी शक्ति भी उसमें नहीं होती॥ २५॥
+<details><summary>वीरराघवः</summary>
+
+परस्य शिशोः छन्दम् अभिप्रायम् अविदुषा जनेन सः शिशुः पुष्यमाणः अनभिप्रेतं स्तन्यार्थं रोदने उदर-व्यथां परिकल्प्य पाययिष्यमाणं निम्ब-रसादिकम् उदर-व्यथया रोदने दीयमानं स्तन्यादिकं चापनः प्राप्तः ॥ २५ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-मत्तॆ शिशुविन अभिप्रायवन्नु अरियदिरुव जनरु अदन्नु साकि सलहुत्तारॆ. इन्तह स्थितियल्लि अदक्कॆ आगुव प्रतिकूलतॆगळन्नू कूड निषेधिसुव शक्तियू अदरल्लि इरुवुदिल्ल.॥25॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2129,13 +2520,6 @@ Being nursed by people who cannot perceive the mind of another and (though) rece
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 परच्छन्दमिति ॥ परस्य बालस्य छन्दमभिप्रायमविदुषा अजानता जनेन सः बालः पुष्यमाणः अत एवानभिप्रेतमनिष्टं क्षुधया स्तन्यार्थं रोदने उदरव्यथां परिकल्प्यौषधादिकमुदरव्यथया रोदने च क्षुधां परिकल्प्य दीयमानं स्तन्यादिकं चापन्नः प्राप्तो भवति । तथापि प्रत्याख्यातुमनीश्वरः असमर्थः सन् रोरूयतीत्यनुषङ्गः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-परस्य शिशोः छन्दम् अभिप्रायम् अविदुषा जनेन सः शिशुः पुष्यमाणः अनभिप्रेतं स्तन्यार्थं रोदने उदर-व्यथां परिकल्प्य पाययिष्यमाणं निम्ब-रसादिकम् उदर-व्यथया रोदने दीयमानं स्तन्यादिकं चापनः प्राप्तः ॥ २५ ॥
 </details>
 </details>
 
@@ -2161,9 +2545,35 @@ Being nursed by people who cannot perceive the mind of another and (though) rece
 Within the abdomen of the mother, the nourishment of the child was being carried on by nature’s own arrangement. The atmosphere within the abdomen was not at all pleasing, but as far as the child’s feeding was concerned, it was being properly done by the laws of nature. But upon coming out of the abdomen the child falls into a different atmosphere. He wants to eat one thing, but something else is given to him because no one knows his actual demand, and he cannot refuse the undesirables given to him. Sometimes the child cries for the mother’s breast, but because the nurse thinks that it is due to pain within his stomach that he is crying, she supplies him some bitter medicine. The child does not want it, but he cannot refuse it. He is put in very awkward circumstances, and the suffering continues.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+परच्छन्दमन्यस्याभिप्रेतम् । प्रत्याख्यातुं नापेक्षितमिति निराकर्तुमनीश्वरोऽसमर्थः
+
+॥ २६ ॥
 </details>
 
-#### श्लोक-२६
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+परच्छन्दं परस्याभिप्रायम् । जनेन मात्रादिना । अनभिप्रेतं क्षुधितस्यौषधमुदर-व्यथादियुक्तस्य स्तन्यादिरूपमनपेक्षितमापन्नः प्राप्तः प्रत्याख्यातुमिदं मम नापेक्षितमिति वक्तुम् अनीश्वरोऽसमर्थः ॥ २६ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+फिर जो लोग उसका अभिप्राय नहीं समझ सकते, उनके द्वारा उसका पालन-पोषण होता है। ऐसी अवस्थामें उसे जो प्रतिकूलता प्राप्त होती है, उसका निषेध करनेकी शक्ति भी उसमें नहीं होती॥ २५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+मत्तॆ शिशुविन अभिप्रायवन्नु अरियदिरुव जनरु अदन्नु साकि सलहुत्तारॆ. इन्तह स्थितियल्लि अदक्कॆ आगुव प्रतिकूलतॆगळन्नू कूड निषेधिसुव शक्तियू अदरल्लि इरुवुदिल्ल.॥25॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2178,21 +2588,21 @@ Within the abdomen of the mother, the nourishment of the child was being carried
 It is laid on a bed of dirt, rendered foul with the products of animal perspiration it is incapable of scratching its body (when it is itching) or sitting up or standing or moving about.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 शायितोऽशुचिपर्यङ्के जन्तुः स्वेदजदूषिते।  
 नेशः कण्डूयनेऽङ्गानामासनोत्थानचेष्टने॥ २६ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-जब उस जीवको शिशु-अवस्थामें मैली-कुचैली खाटपर सुला दिया जाता है, जिसमें खटमल आदि स्वेदज जीव चिपटे रहते हैं, तब उसमें शरीरको खुजलाने, उठाने अथवा करवट बदलनेकी भी सामर्थ्य न होनेके कारण वह बड़ा कष्ट पाता है॥ २६॥
+<details><summary>वीरराघवः</summary>
+
+जन्तवः दंश-मशक-मक्षिकादयः स्वेदजाश् च तैर् दूषिते ऽशुचि-पर्यङ्के शायितः शयनं कारितः अङ्गानां कण्डूयने आसनादौ च नेशः असमर्थः रोरूयतीत्य् अनुषङ्गः ॥ २६ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-तिगणॆये मुन्ताद बॆवरिनिन्द हुट्टुव जन्तुगळिन्द तुम्बिरुव कॊळकु मञ्च-तॊट्टिलु-हासिगॆ यल्लि अदन्नु मलगिसुवरु. आग अदक्कॆ तन्न अङ्गगळन्नु कॆरॆदुकॊळ्ळुवुदक्कू, एळुवुदक्कू, हॊरळाडुवुदक्कू शक्तियिल्लदॆ कष्टपडुवुदु.॥26॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2206,13 +2616,6 @@ It is laid on a bed of dirt, rendered foul with the products of animal perspirat
 शायित इति ॥ जन्तुः शिशुः समासे तु जन्तवो मशकमक्षिकादयः स्वेदजाः मत्कुणादयश्च तैर्दूषिते दुःखप्रदे अशुचौ मलमूत्रादिलिप्ततया अशुद्धे पर्यङ्के शायितः शयनं कारितः अङ्गानां कण्डूयने संघर्षणे आसने उपवेशने उत्थाने चेष्टने च नेशः असमर्थः रोरूयति इत्यनुषङ्गः ।  
 २७ ॥ इतीति द्वयम् ॥ इत्येवं शैशवं पञ्चवर्षाणि तद्भवं पौगण्डं यौवनादर्वाग्भवमध्ययनादिजं च दुःखं भुक्त्वा यौवने च अज्ञानात् हेतोः न लब्धमभीप्सितं येन वृद्धः प्रदीप्तो मन्युः क्रोधो यस्य सः शुचार्पितः शोकेन व्याप्तः कामी देहेन सहैव वर्द्धमानेन मानेनाहङ्कारेण मन्युना च आत्मनोऽन्ताय विनाशाय कामिषु विग्रहं करोति ।  
 २९ ॥ भूतैरिति ॥ अबुधः असद्ग्राहः
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-जन्तवः दंश-मशक-मक्षिकादयः स्वेदजाश् च तैर् दूषिते ऽशुचि-पर्यङ्के शायितः शयनं कारितः अङ्गानां कण्डूयने आसनादौ च नेशः असमर्थः रोरूयतीत्य् अनुषङ्गः ॥ २६ ॥
 </details>
 </details>
 
@@ -2238,9 +2641,33 @@ It is laid on a bed of dirt, rendered foul with the products of animal perspirat
 It should be noted that the child is born crying and suffering. After birth the same suffering continues, and he cries. Because he is disturbed by the germs in his foul bed, which is contaminated by his urine and stool, the poor child continues to cry. He is unable to take any remedial measure for his relief.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अशुचिपर्यङ्के शकृन्मूत्रमिश्रत्वादशुद्धे दोलायमाने दारुविरचिते तल्पविशेषे ॥२७॥
 </details>
 
-#### श्लोक-२७
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+अशुचिपर्यङ्के विण्मूत्रयुक्तत्वादशुद्धे तल्पे ॥ २७ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जब उस जीवको शिशु-अवस्थामें मैली-कुचैली खाटपर सुला दिया जाता है, जिसमें खटमल आदि स्वेदज जीव चिपटे रहते हैं, तब उसमें शरीरको खुजलाने, उठाने अथवा करवट बदलनेकी भी सामर्थ्य न होनेके कारण वह बड़ा कष्ट पाता है॥ २६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+तिगणॆये मुन्ताद बॆवरिनिन्द हुट्टुव जन्तुगळिन्द तुम्बिरुव कॊळकु मञ्च-तॊट्टिलु-हासिगॆ यल्लि अदन्नु मलगिसुवरु. आग अदक्कॆ तन्न अङ्गगळन्नु कॆरॆदुकॊळ्ळुवुदक्कू, एळुवुदक्कू, हॊरळाडुवुदक्कू शक्तियिल्लदॆ कष्टपडुवुदु.॥26॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2255,7 +2682,7 @@ It should be noted that the child is born crying and suffering. After birth the 
 Mosquitoes, flies, bugs and others sting the crying babe which is of soft skin and is deprived of the knowledge it had in the womb, just as the larger worms sting the smaller. 28—29. After thus passing through the painful experience of infancy and of boyhood and in youth failing to achieve the objects of its desire, filled with rage through ignorance, cast in grief and with pride and anger growing with the body, the creature of desires quarrels to its own ruin with its fellow-creatures which are likewise full of desires.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तुदन्त्यामत्वचं दंशा मशका मत्कुणादयः।  
 रुदन्तं विगतज्ञानं कृमयः कृमिकं यथा॥ २७ ॥
@@ -2264,15 +2691,15 @@ _________________
 रुदन्तं विगतज्ञानं कृमयः कृमिकं यथा ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-उसकी त्वचा बड़ी कोमल होती है; उसे डाँस, मच्छर और खटमल आदि उसी प्रकार काटते रहते हैं, जैसे बड़े कीड़ेको छोटे कीड़े। इस समय उसका गर्भावस्थाका सारा ज्ञान जाता रहता है, सिवा रोनेके वह कुछ नहीं कर सकता॥ २७॥
+<details><summary>वीरराघवः</summary>
+
+आमा कोमला त्वग् यस्य तं दंशाः दंशन-स्व-भावाः मत्कुणादयः विगतं गर्भ-ज्ञानं यस्य तं तुदन्ति व्यथयन्ति यथा कृमिम् ॥ २७ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अदर चर्मवु तुम्बा कोमलवागिरुत्तदॆ. अदन्नु नॊण, तिगणॆ, सॊळ्ळॆ मुन्ताद कीटगळु चिक्कहुळुगळु दॊड्ड हुळुगळन्नु कच्चुवन्तॆ नोयिसुत्ता इरुत्तवॆ. ईग अदर गर्भा वस्थॆय ऎल्ल ज्ञानवू हॊरटुहोगि, अळुवुदल्लदॆ अदरिन्द बेरॆ एनन्नू माडलागुवुदिल्ल.॥27॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2282,13 +2709,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 तुदन्तीति ॥ आभा कोमला त्वग्यस्य तं विगतगर्भज्ञानं रुदन्तं तं शिशुं कृमिकं क्षुद्रं कृमिं यथा अन्ये कृमयो व्यथयन्ति तथा दंशा मशका मत्कुणादयस्तुदन्ति व्यथयन्ति ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-आमा कोमला त्वग् यस्य तं दंशाः दंशन-स्व-भावाः मत्कुणादयः विगतं गर्भ-ज्ञानं यस्य तं तुदन्ति व्यथयन्ति यथा कृमिम् ॥ २७ ॥
 </details>
 </details>
 
@@ -2314,9 +2734,33 @@ _________________
 The word *vigata jñānam* means that the spiritual knowledge which the child developed in the abdomen is already lost to the spell of *māyā.* Owing to various kinds of disturbances and to being out of the abdomen, the child cannot remember what he was thinking of for his salvation. It is assumed that even if a person acquires some spiritually uplifting knowledge, circumstantially he is prone to forget it. Not only children but also elderly persons should be very careful to protect their sense of Kṛṣṇa consciousness and avoid unfavorable circumstances so that they may not forget their prime duty.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+आमत्वचं मृदुनूतनत्वचं, दंशा सूचीमुखाः, मशकाः सूक्ष्ममक्षिकाः, कृमिकं मणिकीटम् ॥ २८ ॥
 </details>
 
-#### श्लोक-२८
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+आमत्वचं मृदुनूतनत्वचम् । दंशाः सूचिमुखाः । मशकाः सूक्ष्ममक्षिकाः । कृमिकं कृमिपूर्णक्षताङ्गं मणिकीटमित्यप्याहुः ॥ २८ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उसकी त्वचा बड़ी कोमल होती है; उसे डाँस, मच्छर और खटमल आदि उसी प्रकार काटते रहते हैं, जैसे बड़े कीड़ेको छोटे कीड़े। इस समय उसका गर्भावस्थाका सारा ज्ञान जाता रहता है, सिवा रोनेके वह कुछ नहीं कर सकता॥ २७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अदर चर्मवु तुम्बा कोमलवागिरुत्तदॆ. अदन्नु नॊण, तिगणॆ, सॊळ्ळॆ मुन्ताद कीटगळु चिक्कहुळुगळु दॊड्ड हुळुगळन्नु कच्चुवन्तॆ नोयिसुत्ता इरुत्तवॆ. ईग अदर गर्भा वस्थॆय ऎल्ल ज्ञानवू हॊरटुहोगि, अळुवुदल्लदॆ अदरिन्द बेरॆ एनन्नू माडलागुवुदिल्ल.॥27॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2326,25 +2770,10 @@ The word *vigata jñānam* means that the spiritual knowledge which the child de
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 इत्येवं शैशवं भुक्त्वा दुःखं पौगण्डमेव च।  
 अलब्धाभीप्सितोऽज्ञानादिद्धमन्युः शुचार्पितः॥ २८ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-इसी प्रकार बाल्य (कौमार) और पौगण्ड—अवस्थाओंके दुःख भोगकर वह बालक युवावस्थामें पहुँचता है। इस समय उसे यदि कोई इच्छित भोग नहीं प्राप्त होता, तो अज्ञानवश उसका क्रोध उद्दीप्त हो उठता है और वह शोकाकुल हो जाता है॥ २८॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-ई प्रकार बाल्य (कौमार) मत्तु पौगण्डवॆम्ब बाल्य-यौवनगळ मध्यावस्थॆय दुःखवन्नु अनुभविसिद आ बालकनु यौवनवन्नु हॊन्दुवनु. आग आतनिगॆ इष्ट वाद भोगवु सिगदॆ इद्दरॆ अज्ञानदिन्द कोपवु कॆरळि दुःखवेगक्कॆ ऒळगागुवनु.॥28॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-शैशवं पञ्च-वर्षाणि । ततः पौगण्डं यौवनाद् अर्वाक् । तत्र चाध्ययनादि दुःखम् । यौवने दुःखम् आह सार्धैस् त्रिभिः । अलब्धाभीप्सितत्वेन शुचार्पितो व्याप्तः । अज्ञानाद् इद्धो दीप्तो मन्युर् यस्य सः ॥२८॥ देहेन सहैव वर्धमानेनाभिमानेन मन्युना च विग्रहं विरोधं करोति । आत्मनोऽन्ताय नाशाय ॥२९॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2352,6 +2781,14 @@ The word *vigata jñānam* means that the spiritual knowledge which the child de
 <details><summary>वीरराघवः</summary>
 
 शैशवं पञ्च-वर्ष-परिमित-वयः शिशुत्वं तद्-दुःखं ततः पौगण्डं यौवनात् प्राग् अवस्था तद्-दुःखं च भुक्त्वा विग्रहं करोतीत्य् उत्तरत्रान्वयः । पौगण्ड-दुःखम् आह अलब्धम् अभीप्सितं येन इत्थम् अज्ञानाद् इद्धः प्रवृद्धः मन्युः क्रोधः यस्य सः शुचार्पितः व्याप्तः शोकं प्राप्तः ॥ २८ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+शैशवं पञ्च-वर्षाणि । ततः पौगण्डं यौवनाद् अर्वाक् । तत्र चाध्ययनादि दुःखम् । यौवने दुःखम् आह सार्धैस् त्रिभिः । अलब्धाभीप्सितत्वेन शुचार्पितो व्याप्तः । अज्ञानाद् इद्धो दीप्तो मन्युर् यस्य सः ॥२८॥ देहेन सहैव वर्धमानेनाभिमानेन मन्युना च विग्रहं विरोधं करोति । आत्मनोऽन्ताय नाशाय ॥२९॥
 </details>
 </details>
 
@@ -2382,9 +2819,33 @@ The word *vigata jñānam* means that the spiritual knowledge which the child de
 From birth to the end of five years of age is called childhood. After five years up to the end of the fifteenth year is called *paugaṇḍa.* At sixteen years of age, youth begins. The distresses of childhood are already explained, but when the child attains boyhood he is enrolled in a school which he does not like. He wants to play, but he is forced to go to school and study and take responsibility for passing examinations. Another kind of distress is that he wants to get some things with which to play, but circumstances may be such that he is not able to attain them, and he thus becomes aggrieved and feels pain. In one word, he is unhappy, even in his boyhood, just as he was unhappy in his childhood, what to speak of youth. Boys are apt to create so many artificial demands for playing, and when they do not attain satisfaction they become furious with anger, and the result is suffering.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+पञ्चवर्षपर्यन्तं शैशवं, तत आसप्तमवर्षात् कौमारं, तत आद्वादशवर्षात् पौगण्डम् । अज्ञानादिति अनभीष्टकर्तुरभिमानिनाम् इति शेषः ॥ २९ ॥
 </details>
 
-#### श्लोक-२९
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+शैशवं पञ्चवर्षाणि । ततो यौवनादर्वाक् पौगण्डं तत्राध्ययनादिदुःखं च, यौवन-दुःखमाह ॥ अलब्धाभीप्सित इत्यादिना । अज्ञानाद्धरिस्वातन्त्र्याज्ञानात् । शुचार्पितो व्याप्तः ॥ २९ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इसी प्रकार बाल्य (कौमार) और पौगण्ड—अवस्थाओंके दुःख भोगकर वह बालक युवावस्थामें पहुँचता है। इस समय उसे यदि कोई इच्छित भोग नहीं प्राप्त होता, तो अज्ञानवश उसका क्रोध उद्दीप्त हो उठता है और वह शोकाकुल हो जाता है॥ २८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+ई प्रकार बाल्य (कौमार) मत्तु पौगण्डवॆम्ब बाल्य-यौवनगळ मध्यावस्थॆय दुःखवन्नु अनुभविसिद आ बालकनु यौवनवन्नु हॊन्दुवनु. आग आतनिगॆ इष्ट वाद भोगवु सिगदॆ इद्दरॆ अज्ञानदिन्द कोपवु कॆरळि दुःखवेगक्कॆ ऒळगागुवनु.॥28॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2394,20 +2855,10 @@ From birth to the end of five years of age is called childhood. After five years
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 सह देहेन मानेन वर्धमानेन मन्युना।  
 करोति विग्रहं कामी कामिष्वन्ताय चात्मनः॥ २९ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-देहके साथ-ही-साथ अभिमान और क्रोध बढ़ जानेके कारण वह कामपरवशजीव अपना ही नाश करनेके लिये दूसरे कामी पुरुषोंके साथ वैर ठानता है॥ २९॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-देहदॊन्दिगॆ अभि मानवू, क्रोधवू हॆच्चुवुदरिन्द आ कामपरवशनाद जीवनु इतर कामुकरॊडनॆ तन्न विनाशकरवाद रीतियल्लि स्पर्धिसि कादाडुवनु.॥29॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2437,9 +2888,33 @@ In *Bhagavad-gītā,* Third Chapter, verse 36, Arjuna inquired from Kṛṣṇa 
 To raise oneself from hellish life to the highest position of spiritual understanding is to transform this lust into love of Kṛṣṇa. Śrī Narottama dāsa Ṭhākura, a great *ācārya* of the Vaiṣṇava *sampradāya,* said, *kāma kṛṣṇa-karmārpaṇe:* due to our lust, we want many things for our sense gratification, but the same lust can be transformed in a purified way so that *we want everything for the satisfaction of the Supreme Personality of Godhead.* Anger also can be utilized towards a person who is atheistic or who is envious of the Personality of Godhead. As we have fallen into this material existence because of our lust and anger, the same two qualities can be utilized for the purpose of advancing in Kṛṣṇa consciousness, and one can elevate himself again to his former pure, spiritual position. Śrīla Rūpa Gosvāmī has therefore recommended that because in material existence we have so many objects of sense gratification, which we need for the maintenance of the body, we should use all of them without attachment, for the purpose of satisfying the senses of Kṛṣṇa; that is actual renunciation.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+सह देहेन मानेन देहाभिमानेन । विग्रहं वैरम् । आत्मनोऽन्ताय स्वस्य नाशाय । कामिषु विषयलालसेषु ॥ ३० ॥
 </details>
 
-#### श्लोक-३०
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+सहदेहेन मानेन देहेन सहैव वर्धमानेनभिमानेन मन्युना च विग्रहं विरोधं करोति । आत्मनः स्वस्यान्ताय नाशाय ॥ ३० ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+देहके साथ-ही-साथ अभिमान और क्रोध बढ़ जानेके कारण वह कामपरवशजीव अपना ही नाश करनेके लिये दूसरे कामी पुरुषोंके साथ वैर ठानता है॥ २९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+देहदॊन्दिगॆ अभि मानवू, क्रोधवू हॆच्चुवुदरिन्द आ कामपरवशनाद जीवनु इतर कामुकरॊडनॆ तन्न विनाशकरवाद रीतियल्लि स्पर्धिसि कादाडुवनु.॥29॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2454,25 +2929,10 @@ To raise oneself from hellish life to the highest position of spiritual understa
 The embodied creature destitute of understanding and hence full of wrong notions constantly regards the body produced out of the five Bhutas as its self and as its own on account of wrong attachment.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 भूतैः पञ्चभिरारब्धे देहे देह्यबुधोऽसकृत्।  
 अहंममेत्यसद‍्ग्राहः करोति कुमतिर्मतिम्॥ ३० ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-खोटी बुद्धिवाला वह अज्ञानी जीव पंचभूतोंसे रचे हुए इस देहमें मिथ्याभिनिवेशके कारण निरन्तर मैं-मेरेपनका अभिमान करने लगता है॥ ३०॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-दुर्बुद्धियिन्द कूडिद अज्ञानियाद आ जीवनु पञ्चभूतगळिन्द निर्मितवागि रुव शरीरदल्लि ‘नानु-नन्नदु’ ऎम्ब अभिमान आग्रह वन्नु हॊन्दुवनु.॥30॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-अज्ञानं प्रपञ्चयति । **भूतैर् आरब्धे देहे** । **असद्-आग्रहोऽहं ममेति मतिं करोति** ॥३०॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2480,6 +2940,14 @@ The embodied creature destitute of understanding and hence full of wrong notions
 <details><summary>वीरराघवः</summary>
 
 यौवनावस्थाम् एव प्रपञ्चयति । भूतैर् इति । पञ्चभिर् भूतैर् आरब्धे देहे असदग्रहः अहंममेति कुमतिं करोति ॥ ३० ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अज्ञानं प्रपञ्चयति । **भूतैर् आरब्धे देहे** । **असद्-आग्रहोऽहं ममेति मतिं करोति** ॥३०॥
 </details>
 </details>
 
@@ -2505,9 +2973,33 @@ The embodied creature destitute of understanding and hence full of wrong notions
 The expansion of ignorance is explained in this verse. The first ignorance is to identify one’s material body, which is made of five elements, as the self, and the second is to accept something as one’s own due to a bodily connection. In this way, ignorance expands. The living entity is eternal, but because of his accepting nonpermanent things, misidentifying his interest, he is put into ignorance, and therefore he suffers material pangs.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+सह देहेनेत्येतद् विवृणोति– भूतैरिति ॥ अहंममेत्यसन् ग्राहो दुराग्रहो यस्यां सा तथा ताम् ॥ ३१ ॥
 </details>
 
-#### श्लोक-३१
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+अज्ञानमेव तत्कार्यप्रदर्शनेन प्रपञ्चयति ॥ भूतैरिति । असन् ग्राहो दुरभिमानो यस्याः सा तथा ताम् ॥ ३१ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+खोटी बुद्धिवाला वह अज्ञानी जीव पंचभूतोंसे रचे हुए इस देहमें मिथ्याभिनिवेशके कारण निरन्तर मैं-मेरेपनका अभिमान करने लगता है॥ ३०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+दुर्बुद्धियिन्द कूडिद अज्ञानियाद आ जीवनु पञ्चभूतगळिन्द निर्मितवागि रुव शरीरदल्लि ‘नानु-नन्नदु’ ऎम्ब अभिमान आग्रह वन्नु हॊन्दुवनु.॥30॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2522,21 +3014,21 @@ The expansion of ignorance is explained in this verse. The first ignorance is to
 He does Karma (only) tending to (the acquisition of) that body bound to which he goes through Samsara (the series of births and deaths) [bound to which (Karma) he goes into (the hell of) darkness as well as mortal] life and which, being maintained by Avidya and Karma, again and again continues (returns) to invest him giving (bringing) him troubles.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तदर्थं कुरुते कर्म यद‍्बद्धो याति संसृतिम्।  
 योऽनुयाति ददत्क्लेशमविद्याकर्मबन्धनः॥ ३१ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-जो शरीर इसे वृद्धावस्था आदि अनेक प्रकारके कष्ट ही देता है तथा अविद्या और कर्मके सूत्रसे बँधा रहनेके कारण सदा इसके पीछे लगा रहता है, उसीके लिये यह तरह-तरहके कर्म करता रहता है—जिनमें बँध जानेके कारण इसे बार-बार संसारचक्रमें पड़ना होता है॥ ३१॥
+<details><summary>वीरराघवः</summary>
+
+तद् अर्थं देहार्थं कर्म करोति येन कर्मणा बद्धः संसृतिं पुनर् याति तद् एवाह । यो देही अविद्या-कर्म-बन्धनः "अविद्या-कर्म-संज्ञान्या तृतीया शक्तिर् इष्यते" इत्य्-उक्त-कर्माख्याविद्यावश्यः ददत् क्लेशं क्लेशावहं देहम् अनुयाति पुनः पुनर् अनुवर्त्तते ॥ ३१ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-मुप्पु, खायिलॆ मुन्ताद बगॆ-बगॆय कष्टगळन्ने कॊडुत्ता ; अविद्यॆ, काम मत्तु कर्मगळिगॆ कट्टुबिद्दु सदा ईतनन्नु हिम्बालिसुत्तिरुव आ देहद रक्षणॆगागिये कर्मगळन्नु माडुत्ता संसार चक्रदल्लि सिक्किबीळुवनु.॥31॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2546,13 +3038,6 @@ He does Karma (only) tending to (the acquisition of) that body bound to which he
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 तदर्थमिति ॥ योऽयम् अविद्यया देहाद्यात्माभिमानेन कृतं यत्कर्म तेन बद्ध्यते विरच्यते तादृशः देहः क्लेशं जन्ममरणजराव्याध्यादिदशायां दुःखमेव ददत् अनुयाति अनुवर्त्तते । पुनः पुनरायाति वा तदर्थमेव देहार्थमेव जन्तुः कर्म कुरुते । येन कर्मणा बद्धः सन् स्वयं संसृतिं श्वसूकरादिनानायोनिं याति । यो देहः क्लेशं ददाति तमेव पापकर्माऽपि पुष्यतीति मौढ्यम् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तद् अर्थं देहार्थं कर्म करोति येन कर्मणा बद्धः संसृतिं पुनर् याति तद् एवाह । यो देही अविद्या-कर्म-बन्धनः "अविद्या-कर्म-संज्ञान्या तृतीया शक्तिर् इष्यते" इत्य्-उक्त-कर्माख्याविद्यावश्यः ददत् क्लेशं क्लेशावहं देहम् अनुयाति पुनः पुनर् अनुवर्त्तते ॥ ३१ ॥
 </details>
 </details>
 
@@ -2580,9 +3065,33 @@ In *Bhagavad-gītā* it is said that one has to work to satisfy Yajña, or Viṣ
 In modern civilization, the so-called social, national and government leaders mislead people more and more, under the bodily conception of life, with the result that all the leaders, with their followers, are gliding down to hellish conditions birth after birth. An example is given in *Śrīmad-Bhāgavatam.* *Andhā yathāndhair upanīyamānāḥ:* when a blind man leads several other blind men, the result is that all of them fall down in a ditch. This is actually happening. There are many leaders to lead the ignorant public, but because every one of them is bewildered by the bodily conception of life, there is no peace and prosperity in human society. So-called *yogīs* who perform various bodily feats are also in the same category as such ignorant people because the *haṭha-yoga* system is especially recommended for persons who are grossly implicated in the bodily conception. The conclusion is that as long as one is fixed in the bodily conception, he has to suffer birth and death.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+तदर्थमहंममेत्यसद्ग्राहदृढीकरणाय । येन कर्मणा बद्धः ॥ एतदेव स्पष्टयति– येनेति ॥ ईदृशं नरकादिलक्षणं क्लेशमविद्याकर्मबन्धनं च ॥ ३२,३३ ॥
 </details>
 
-#### श्लोक-३२
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+तदर्थम् अहंममेत्याद्यसद्ग्राहदृढीकरणाय । येन कर्मणा बद्धः । एतदेव स्पष्टयति ॥ येनेति । ईदृशं नरकादिलक्षणम् ॥ ३२,३३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जो शरीर इसे वृद्धावस्था आदि अनेक प्रकारके कष्ट ही देता है तथा अविद्या और कर्मके सूत्रसे बँधा रहनेके कारण सदा इसके पीछे लगा रहता है, उसीके लिये यह तरह-तरहके कर्म करता रहता है—जिनमें बँध जानेके कारण इसे बार-बार संसारचक्रमें पड़ना होता है॥ ३१॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+मुप्पु, खायिलॆ मुन्ताद बगॆ-बगॆय कष्टगळन्ने कॊडुत्ता ; अविद्यॆ, काम मत्तु कर्मगळिगॆ कट्टुबिद्दु सदा ईतनन्नु हिम्बालिसुत्तिरुव आ देहद रक्षणॆगागिये कर्मगळन्नु माडुत्ता संसार चक्रदल्लि सिक्किबीळुवनु.॥31॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2597,21 +3106,21 @@ In modern civilization, the so-called social, national and government leaders mi
 If, lorded over by the unrighteous, he finds delight in their ways again, occupied with efforts for the satisfaction of his appetites and passions, he falls as before into the hell of darkness. (If he takes delight in the company of the unrighteous though he is himself in the righteous path, being occupied with and etc).
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 यद्यसद‍्भिः पथि पुनः शिश्नोदरकृतोद्यमैः।  
 आस्थितो रमते जन्तुस्तमो विशति पूर्ववत्॥ ३२ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-सन्मार्गमें चलते हुए यदि इसका किन्हीं जिह्वा और उपस्थेन्द्रियके भोगोंमें लगे हुए विषयी पुरुषोंसे समागम हो जाता है और यह उनमें आस्था करके उन्हींका अनुगमन करने लगता है, तो पहलेके समान ही फिर नारकी योनियोंमें पड़ता है॥ ३२॥
+<details><summary>वीरराघवः</summary>
+
+असद्भिर् दारादिभिर् आश्रितः तेषां पथ्य-सन्मार्गे स्थितः शिश्नोदार्थं कृत-प्रयत्नः यदि रमते वैषयिकेषु सुखेषु तर्हि पूर्ववत् तमः "यातनादेह आवृत्य" इत्य्-आदि-पूर्वोक्त-प्रकारेण नरकं प्रविशति ॥ ३२ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-सन्मार्गदल्लि नडॆयुत्तिरुवाग इवनिगॆ ऎल्लादरू आहार-मैथुनगळिगॆ प्रयत्निसुव विषयि-जनरॊडनॆ संसर्ग उण्टादरॆ, अवर दारियन्ने हिडिदु हिन्दि नन्तॆये मत्तॆ नरकयोनिगळल्लिये बीळबेकागुवुदु.॥32॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2621,13 +3130,6 @@ If, lorded over by the unrighteous, he finds delight in their ways again, occupi
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 यदीति ॥ यदि जन्तुर्जीवः शिश्नोदरार्थं कृत उद्यमः प्रयत्नो यैस्तैः असद्भिर्जुष्टे पथि मार्गे आस्थितः संस्तैः पुनः रमते । यद्वा । यद्यसद्भिः आस्थितं अधिष्ठितः सन् तेषां पथि रमते । यद्वा । पथि सन्मार्गे स्थितोऽपि यदि असद्भिः सह रमते तदा पुनः पूर्ववत् यातनादेह आवृच्येत्याद्युक्तप्रकारेण तमो नरकं विशति । अत्र व्यतिरेकेण यदि सद्भिर्हरिसेविवाकृद्भिः सह रमते तदा हरिं प्राप्नोतीति लभ्यते ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-असद्भिर् दारादिभिर् आश्रितः तेषां पथ्य-सन्मार्गे स्थितः शिश्नोदार्थं कृत-प्रयत्नः यदि रमते वैषयिकेषु सुखेषु तर्हि पूर्ववत् तमः "यातनादेह आवृत्य" इत्य्-आदि-पूर्वोक्त-प्रकारेण नरकं प्रविशति ॥ ३२ ॥
 </details>
 </details>
 
@@ -2665,9 +3167,33 @@ It has been explained that the conditioned soul is put into the Andha-tāmisra a
 Generally, people are concerned with the satisfaction of the tongue and the satisfaction of the genitals. That is material life. Material life means eat, drink, be merry and enjoy, with no concern for understanding one’s spiritual identity and the process of spiritual advancement. Since materialistic people are concerned with the tongue, belly and genitals, if anyone wants to advance in spiritual life he must be very careful about associating with such people. To associate with such materialistic men is to commit purposeful suicide in the human form of life. It is said, therefore, that an intelligent man should give up such undesirable association and should always mix with saintly persons. When he is in association with saintly persons, all his doubts about the spiritual expansion of life are eradicated, and he makes tangible progress on the path of spiritual understanding. It is also sometimes found that people are very much addicted to a particular type of religious faith. Hindus, Muslims and Christians are faithful in their particular type of religion, and they go to the church, temple or mosque, but unfortunately they cannot give up the association of persons who are too much addicted to sex life and satisfaction of the palate. Here it is clearly said that one may officially be a very religious man, but if he associates with such persons, then he is sure to slide down to the darkest region of hell.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+मनुष्ययोनेः पुरुषार्थहेतुत्वात् कथं निन्द्यत्वम् ? अत्राह– यदीति ॥ पथि पुरुषार्थहेतौ मनुष्ययोनौ स्थितो जन्तुः शिश्नोदरयोः पोषणे कृत उद्यमः प्रयत्नो यैस्ते तथा तैरसद्भिर् जीवपरमात्माद्यभेदविद्भिश्चासुरप्रकृतिभिः सह यदि रमते तर्हि पूर्ववत् तमो विशतीत्यन्वयः ॥ ३४ ॥
 </details>
 
-#### श्लोक-३३
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+ननु सन्मार्गे निरतः स्वात्मोद्धारं करिष्यतीति चेत् । सत्यम् । असज्जनसङ्गत्यभाव एवैतत् । अन्यथा पुनः संसारप्राप्तिरित्याह ॥ यद्यसद्भिरिति । पथि कथञ्चित्सन्मार्गे आस्थितो जन्तुर्यद्यसद्भिः सह पुना रमते तर्हि पूर्ववदेव तमोऽसद्ग्राहादिरूपं विशति ॥ ३४ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+सन्मार्गमें चलते हुए यदि इसका किन्हीं जिह्वा और उपस्थेन्द्रियके भोगोंमें लगे हुए विषयी पुरुषोंसे समागम हो जाता है और यह उनमें आस्था करके उन्हींका अनुगमन करने लगता है, तो पहलेके समान ही फिर नारकी योनियोंमें पड़ता है॥ ३२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+सन्मार्गदल्लि नडॆयुत्तिरुवाग इवनिगॆ ऎल्लादरू आहार-मैथुनगळिगॆ प्रयत्निसुव विषयि-जनरॊडनॆ संसर्ग उण्टादरॆ, अवर दारियन्ने हिडिदु हिन्दि नन्तॆये मत्तॆ नरकयोनिगळल्लिये बीळबेकागुवुदु.॥32॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2682,7 +3208,7 @@ Generally, people are concerned with the satisfaction of the tongue and the sati
 And by association with them is lost everyone of these virtues, namely truthfulness, purity, mercy, control over the tongue, the sense of the highest purpose, wealth, modesty, good reputation, patience, the power to restrain the external senses and organs and also control over the mind and loftiness of spirit (noble dispositions).
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 सत्यं शौचं दया[^m9] मौनं बुद्धिः श्रीर्ह्रीर्यशः क्षमा।  
 शमो दमो भगश्चेति यत्सङ्गाद्याति सङ्क्षयम्॥ ३३ ॥
@@ -2693,16 +3219,19 @@ _________________
 शमो दमो भगश्चेति यत्सङ्गाद्याति सङ्क्षयम् ॥
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-सत्यमिति द्वयम् ॥ येषां सङ्गात् सत्यशौचाद्याः भगान्ताः क्षयं यान्ति तेषु अशान्तेषु विषयवैतृष्ण्यरहितेषु अत एव मूढेषु विषयासक्तेषु अत एव खण्डितात्मसु देहात्मबुद्धिषु कामक्रोधादिभिर्विक्षिप्तचित्तेषु वा खण्डित आत्मा यैस्तेष्वात्मघातिष्विति वा योषितां क्रीडामृगवत् वानरवदधीनेषु अतो नरकादिदुःखश्यकत्वात्साधुभिः शोच्येषु असाधुषु दुराचारेषु सङ्गं न कुर्यात् ।
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
 
 असत्सङ्गं निन्दिति । सत्यम् इति त्रिभिः । यत्सङ्गाद् येषाम् असतां सङ्गात् सत्यादयः क्षयं यान्ति नाशं यान्ति ॥ ३३ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+सत्यमिति द्वयम् ॥ येषां सङ्गात् सत्यशौचाद्याः भगान्ताः क्षयं यान्ति तेषु अशान्तेषु विषयवैतृष्ण्यरहितेषु अत एव मूढेषु विषयासक्तेषु अत एव खण्डितात्मसु देहात्मबुद्धिषु कामक्रोधादिभिर्विक्षिप्तचित्तेषु वा खण्डित आत्मा यैस्तेष्वात्मघातिष्विति वा योषितां क्रीडामृगवत् वानरवदधीनेषु अतो नरकादिदुःखश्यकत्वात्साधुभिः शोच्येषु असाधुषु दुराचारेषु सङ्गं न कुर्यात् ।
 </details>
 </details>
 
@@ -2723,9 +3252,22 @@ _________________
 Those who are too addicted to sex life cannot understand the purpose of the Absolute Truth, nor can they be clean in their habits, not to mention showing mercy to others. They cannot remain grave, and they have no interest in the ultimate goal of life. The ultimate goal of life is Kṛṣṇa, or Viṣṇu, but those who are addicted to sex life cannot understand that their ultimate interest is Kṛṣṇa consciousness. Such people have no sense of decency, and even in public streets or public parks they embrace each other just like cats and dogs and pass it off in the name of love-making. Such unfortunate creatures can never become materially prosperous. Behavior like that of cats and dogs keeps them in the position of cats and dogs. They cannot improve any material condition, not to speak of becoming famous. Such foolish persons may even make a show of so-called *yoga,* but they are unable to control the senses and mind, which is the real purpose of *yoga* practice. Such people can have no opulence in their lives. In a word, they are very unfortunate.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+मुक्तिसाधनसत्त्वादिगुणवत्वे कथमसत्सङ्गात् तमःप्रवेश इति तत्राह– सत्यमित्या-दिना ॥ बुद्धिः पुरुषार्थविषया, श्रीर्भगवद्भक्तिसंपल्लक्षणा, ह्रीरकार्यकरणे लज्जा, क्षमा सापराधेषु वैष्णवेषु सहनशीलता, शमो बाह्येन्द्रियनिग्रहः, दमोऽन्तःकरणनिग्रहः, भगो देशाधिपत्याद्यैश्वर्यलक्षणः
+
+॥ ३५ ॥
 </details>
 
-#### श्लोक-३४
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+ननु सत्यादिगुणवत्त्वे कथमसत्सङ्गात्तमःप्रवेश इत्यत आह ॥ सत्यमिति ॥ ३५ ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2740,32 +3282,10 @@ Those who are too addicted to sex life cannot understand the purpose of the Abso
 One ought not to associate oneself with those unrighteous men who have no control over their senses and, full of ignorance, regard the limited body as the self, and who are pitiable as being under the power of women like the deer and other animals with which they (women) play.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तेष्वशान्तेषु मूढेषु खण्डितात्मस्वसाधुषु।  
 सङ्गं न कुर्याच्छोच्येषु योषित्क्रीडामृगेषु च॥ ३४ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-जिनके संगसे इसके सत्य, शौच (बाहर-भीतरकी पवित्रता), दया, वाणीका संयम, बुद्धि, धन-सम्पत्ति, लज्जा, यश, क्षमा, मन और इन्द्रियोंका संयम तथा ऐश्वर्य आदि सभी सद‍्गुण नष्ट हो जाते हैं। उन अत्यन्त शोचनीय, स्त्रियोंके क्रीडामृग (खिलौना), अशान्त, मूढ़ और देहात्मदर्शी असत्पुरुषोंका संग कभी नहीं करना चाहिये॥ ३३-३४॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-यार सङ्गदिन्द सत्य, शौच (ऒळ-हॊरगिन शुचित्व), दयॆ, मितभाषण, सद्बुद्धि, सम्पत्तु, नाचिकॆ, कीर्ति, क्षमॆ, मन-इन्द्रियगळ संयम मत्तु ऐश्वर्य मुन्ताद ऎल्ल सद्गुणगळु नाशवागि बिडुववो, अन्तह अत्यन्त शोचनीयराद हॆङ्गसर आटद बॊम्बॆ यन्तिरुव अशान्तरू, मूर्खरू, देहात्मदर्शि गळू, आद दुष्टजनर सहवासवन्नु ऎन्दिगू माडबारदु.॥33-34॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-असत्-सङ्गं निन्दति---**सत्यम्** इति त्रिभिः । **बुद्धिः** परम-पुरुषार्थ-विषया । **श्रीर्** धन-धान्य-लक्षणा । **ह्रीर्** लज्जा । **यशः** कीर्तिः । **क्षमा** सहिष्णुत्वम् । **शमो** बाह्येन्द्रिय-निग्रहः । **दमो** मनो-निग्रहः । **भग** उन्नतिः । **यत्-सङ्गाद्** येषाम् असतां सङ्गात् ॥३३॥
-
-**खण्डितात्मावसायिषु जीव-मात्र-ज्ञानिषु ॥३४॥**
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-दयेत्य् अत्र तप इति क्वचित् एष पुण्यारण्य-संमतः ॥३३॥ **खण्डितात्मसु** देहात्म-बुद्धिषु । **योषितां क्रीडा-मृगवद्** अधीनेषु ॥३४॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2773,6 +3293,14 @@ One ought not to associate oneself with those unrighteous men who have no contro
 <details><summary>वीरराघवः</summary>
 
 अशान्तेषु विषय-वैतृष्ण्य-रहितेषु खण्डितात्मसु देहात्म-बुद्धिषु मूढेषु योषितां क्रीडा-मृगवद् अधीनेषु शोच्येषु विवेकिभिर् इति शेषः, तेष्व् असाधुषु सङ्गं न कुर्यात् ॥ ३४ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+दयेत्य् अत्र तप इति क्वचित् एष पुण्यारण्य-संमतः ॥३३॥ **खण्डितात्मसु** देहात्म-बुद्धिषु । **योषितां क्रीडा-मृगवद्** अधीनेषु ॥३४॥
 </details>
 </details>
 
@@ -2803,9 +3331,40 @@ One ought not to associate oneself with those unrighteous men who have no contro
 The restriction of association with such foolish persons is especially meant for those who are in the line of advancement in Kṛṣṇa consciousness. Advancement in Kṛṣṇa consciousness involves developing the qualities of truthfulness, cleanliness, mercy, gravity, intelligence in spiritual knowledge, simplicity, material opulence, fame, forgiveness, and control of the mind and the senses. All these qualities are to be manifested with the progress of Kṛṣṇa consciousness, but if one associates with a *śūdra,* a foolish person who is like a dancing dog in the hands of a woman, then he cannot make any progress. Lord Caitanya has advised that any person who is engaged in Kṛṣṇa consciousness and who desires to pass beyond material nescience must not associate himself with women or with persons interested in material enjoyment. For a person seeking advancement in Kṛṣṇa consciousness, such association is more dangerous than suicide.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+असत्-सङ्गं निन्दति---**सत्यम्** इति त्रिभिः । **बुद्धिः** परम-पुरुषार्थ-विषया । **श्रीर्** धन-धान्य-लक्षणा । **ह्रीर्** लज्जा । **यशः** कीर्तिः । **क्षमा** सहिष्णुत्वम् । **शमो** बाह्येन्द्रिय-निग्रहः । **दमो** मनो-निग्रहः । **भग** उन्नतिः । **यत्-सङ्गाद्** येषाम् असतां सङ्गात् ॥३३॥
+
+**खण्डितात्मावसायिषु जीव-मात्र-ज्ञानिषु ॥३४॥**
 </details>
 
-#### श्लोक-३५
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अशान्तेषु हरिनिष्ठादिगुणरहितेषु । अविवेकिषु अखण्डितात्मा परमात्मा अपरिच्छिन्नत्वाद्, तद्विलक्षणः खण्डितात्मा जीवः, अणुर्ह्येष आत्मेति श्रुतेः, स एवास्मिन् शरीरेऽस्ति नान्य इत्यवसायो येषां ते तथा, तेषु जीवमात्रज्ञानिषु सङ्गं स्नेहादिलक्षणम् । योषितां क्रीडामृगवद् वर्तमानेषु ॥ ३६ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+असत्सङ्गः सर्वथा मुमुक्षुणा त्याज्य इत्याशयेन तं निन्दति ॥ तेष्वित्यादिना । अत्र खण्डितात्मावसायिष्वित्यस्य परिच्छिन्नजीवनिश्चयवत्स्विति व्याख्याने निन्दाया अलाभात्तदनूद्य तात्पर्यं दर्शयति ॥ जीवमात्रेति । तथा च खण्डितः परिच्छिन्नो जीव एव देहेऽस्ति नापरिच्छिन्नः परमात्मेति निश्चयवत्स्वित्यर्थः । एवं च निन्दा लभ्यत इति भावः । इदं चासाधारण्येन व्यपदेशा भवन्तीति न्यायेन लभ्यत इति द्रष्टव्यम् । योषितां क्रीडामृगवद्वर्तमानेषु ॥ ३६ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जिनके संगसे इसके सत्य, शौच (बाहर-भीतरकी पवित्रता), दया, वाणीका संयम, बुद्धि, धन-सम्पत्ति, लज्जा, यश, क्षमा, मन और इन्द्रियोंका संयम तथा ऐश्वर्य आदि सभी सद‍्गुण नष्ट हो जाते हैं। उन अत्यन्त शोचनीय, स्त्रियोंके क्रीडामृग (खिलौना), अशान्त, मूढ़ और देहात्मदर्शी असत्पुरुषोंका संग कभी नहीं करना चाहिये॥ ३३-३४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+यार सङ्गदिन्द सत्य, शौच (ऒळ-हॊरगिन शुचित्व), दयॆ, मितभाषण, सद्बुद्धि, सम्पत्तु, नाचिकॆ, कीर्ति, क्षमॆ, मन-इन्द्रियगळ संयम मत्तु ऐश्वर्य मुन्ताद ऎल्ल सद्गुणगळु नाशवागि बिडुववो, अन्तह अत्यन्त शोचनीयराद हॆङ्गसर आटद बॊम्बॆ यन्तिरुव अशान्तरू, मूर्खरू, देहात्मदर्शि गळू, आद दुष्टजनर सहवासवन्नु ऎन्दिगू माडबारदु.॥33-34॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2820,7 +3379,7 @@ The restriction of association with such foolish persons is especially meant for
 Neither delusion nor bondage could beset man with the same intensity, through other associations as through the association with women (and with those that are attached to them.)
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 न तथास्य भवेन्मोहो बन्धश्चान्य[^m10]प्रसङ्गतः।  
 योषित्सङ्गाद्यथा पुंसो यथा तत्सङ्गिसङ्गतः॥ ३५ ॥
@@ -2829,22 +3388,15 @@ Neither delusion nor bondage could beset man with the same intensity, through ot
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-क्योंकि इस जीवको किसी औरका संग करनेसे ऐसा मोह और बन्धन नहीं होता, जैसा स्त्री और स्त्रियोंके संगियोंका संग करनेसे होता है॥ ३५॥
+<details><summary>वीरराघवः</summary>
+
+योषितां सङ्गाद् योषित्-सङ्गि-सङ्गतेश् च यथा पुंसो मोहो बन्धश् च भवेत् तथा ऽन्य-प्रसङ्गतो मोहादिर् न भवेत् ॥ ३५ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-मनुष्यनिगॆ सीयर मत्तु सीसङ्गिगळ सङ्गदिन्द उण्टागुव मोह-बन्धनगळु बेरॆ यावुदरिन्दलू इन्तह मोह-बन्धनगळन्तॆ उण्टागुवुदिल्ल.॥35॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-सत्-पुंसु च तथा स्त्रीषु न सङ्गो दोषम् आवदेत् ।
-
-यथा-योग्यं गुणा नैव दोष-कृद् दृष्ट-जन्तुषु ॥ इति वाराहे ॥३५॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2858,13 +3410,6 @@ Neither delusion nor bondage could beset man with the same intensity, through ot
 ३६ ॥ तत्सृष्टेति ॥ यद्येवं तर्हि तेन ब्रह्मणा सृष्टाः मरीच्यादयस्तैः सृष्टा कश्यपाद्यस्तैः सृष्टा ये देवमनुष्यादयस्तेषु मध्ये इह संसारे नारायणमृषिमृते विना यद्वा नारायणं विना वर्त्तमानेषु नारायणमनुपासीनेष्वित्यर्थः । ततोऽन्यो योषिन्मय्या मायया न खण्डिता न मोहिता धीर्यस्य तथाभूतः पुमान् को नु न कोऽपीत्यर्थः ।  
 ३७ ॥ बलमिति ॥ स्त्रीमय्या स्त्रीरूपायाः मे मम मायाया बलं मोहकत्वरूपं सामर्थ्यं पश्य । या स्त्री केवलं भ्रुवोर्विजृम्भेण विक्षेपेण दिशां जयिनः शूरानपि पदाक्रान्तान् स्वाधीनान् करोति । यद्वा । शूरानपि भ्रूविजृम्भमात्रेण पदाक्रान्तान् करोतीति केवलं निर्णीतम् । "निर्णीतं केवलम्” इत्यमरः ।  
 ३८ ॥ सङ्गमिति ॥ अतः सत्सेवया सत्सङ्गेन प्रतिलब्धः आत्मरूपो लाभो येन सः आत्मभावः आत्मबोध इति चापि पाठद्वयम् । अत एव योगस्य परं पारं परमफल-
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-योषितां सङ्गाद् योषित्-सङ्गि-सङ्गतेश् च यथा पुंसो मोहो बन्धश् च भवेत् तथा ऽन्य-प्रसङ्गतो मोहादिर् न भवेत् ॥ ३५ ॥
 </details>
 </details>
 
@@ -2899,9 +3444,40 @@ Attachment to women is so contaminating that one becomes attached to the conditi
 In Kali-yuga, association with women is very strong. In every step of life, there is association with women. If a person goes to purchase something, the advertisements are full of pictures of women. The physiological attraction for women is very great, and therefore people are very slack in spiritual understanding. The Vedic civilization, being based on spiritual understanding, arranges association with women very cautiously. Out of the four social divisions, the members of the first order (namely *brahmacarya*), the third order (*vānaprastha*) and the fourth order (*sannyāsa*) are strictly prohibited from female association. Only in one order, the householder, is there license to mix with women under restricted conditions. In other words, attraction for woman’s association is the cause of the material conditional life, and anyone interested in being freed from this conditional life must detach himself from the association of women.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+सत्-पुंसु च तथा स्त्रीषु न सङ्गो दोषम् आवदेत् ।
+
+यथा-योग्यं गुणा नैव दोष-कृद् दृष्ट-जन्तुषु ॥ इति वाराहे ॥३५॥
 </details>
 
-#### श्लोक-३६
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+जीवेश्वराभेददर्शितसङ्गवद् दुष्टस्त्रीसङ्गोऽपि मोहकारणतया दुःखकर इति निरूपयति– न तथेत्यादिना ॥ अन्येषां प्राकृतानां प्रसङ्गतः । तासां सङ्गिनां पुंसां सङ्गतः ॥ ३७ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+योषित्सङ्गिसङ्गवद्योषित्सङ्गोऽपि मोहक इत्याह ॥ न तथाऽस्येति ॥ ३७ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+क्योंकि इस जीवको किसी औरका संग करनेसे ऐसा मोह और बन्धन नहीं होता, जैसा स्त्री और स्त्रियोंके संगियोंका संग करनेसे होता है॥ ३५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+मनुष्यनिगॆ सीयर मत्तु सीसङ्गिगळ सङ्गदिन्द उण्टागुव मोह-बन्धनगळु बेरॆ यावुदरिन्दलू इन्तह मोह-बन्धनगळन्तॆ उण्टागुवुदिल्ल.॥35॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2916,21 +3492,21 @@ In Kali-yuga, association with women is very strong. In every step of life, ther
 At the sight of his own daughter Brahma was bewildered with her beauty and losing the sense of modesty he assumed the form of a male deer (stag) and ran after her who was in the form of a hind.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 प्रजापतिः स्वां दुहितरं दृष्ट्वा तद्रूपधर्षितः।  
 रोहिद‍्भूतां सोऽन्वधावदृक्षरूपी हतत्रपः॥ ३६ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-एक बार अपनी पुत्री सरस्वतीको देखकर ब्रह्माजी भी उसके रूप-लावण्यसे मोहित हो गये थे और उसके मृगीरूप होकर भागनेपर उसके पीछे निर्लज्जतापूर्वक मृगरूप होकर दौड़ने लगे॥ ३६॥
+<details><summary>वीरराघवः</summary>
+
+योषित्-सङ्गस्यानर्थ-हेतुतां प्रपञ्चयति । प्रजापतिर् इति सप्तभिः प्रजापतिर् ब्रह्मा स्वां दुहितरं सरस्वतीं दृष्ट्वा तस्या दुहितुः रूपेण शरीर-सौन्दर्येण धर्षितः मोहितः रोहिद्भूतां मृगीभूतां सः ऋष्य-रूपी स्वयम् अपि मृग-रूपी सन् गतह्रीर् गत-लज्जो ऽन्वधावद् अन्ववर्त्तत तया सह रेमे इत्य् अर्थः ॥ ३६ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-ऒम्मॆ तन्न पुत्रियाद सरस्वतियन्नु नोडि ब्रह्मदेवरू कूड अवळ रूपलावण्यगळिगॆ मरुळागिद्दरु. आकॆयु मृगरूपवागि ओडुत्तिद्दरू तानु नाचिकॆगॆट्टु मृगरूपवागि ओडतॊडगिदरु.॥36॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2940,13 +3516,6 @@ At the sight of his own daughter Brahma was bewildered with her beauty and losin
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 न च विवेकिनां धियं भ्रंशयितुं योषिन्न शक्नोतीति वाच्यमित्याह - प्रजापतिरिति ॥ प्रजापतिर्ब्रह्मा स्वां दुहितरं सरस्वतीं दृष्ट्वा तस्याः रूपेण सौन्दर्येण धर्षितः मोहितः तदा तद्दुराभिप्रायमालक्ष्य रोहिद्भूतां मृगीरूपेण पलायमानां सोऽपि ऋक्षरूपी सन् हतत्रपः गतलज्जो मरीच्यादीनां पश्यतामेवान्वधावत् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-योषित्-सङ्गस्यानर्थ-हेतुतां प्रपञ्चयति । प्रजापतिर् इति सप्तभिः प्रजापतिर् ब्रह्मा स्वां दुहितरं सरस्वतीं दृष्ट्वा तस्या दुहितुः रूपेण शरीर-सौन्दर्येण धर्षितः मोहितः रोहिद्भूतां मृगीभूतां सः ऋष्य-रूपी स्वयम् अपि मृग-रूपी सन् गतह्रीर् गत-लज्जो ऽन्वधावद् अन्ववर्त्तत तया सह रेमे इत्य् अर्थः ॥ ३६ ॥
 </details>
 </details>
 
@@ -2972,9 +3541,33 @@ At the sight of his own daughter Brahma was bewildered with her beauty and losin
 Lord Brahmā’s being captivated by the charms of his daughter and Lord Śiva’s being captivated by the Mohinī form of the Lord are specific instances which instruct us that even great demigods like Brahmā and Lord Śiva, what to speak of the ordinary conditioned soul, are captivated by the beauty of woman. Therefore, everyone is advised that one should not freely mix even with one’s daughter, mother or sister because the senses are so strong that when one becomes infatuated the senses do not consider the relationship of daughter, mother or sister. It is best, therefore, to practice controlling the senses by performing *bhakti-yoga,* engaging in the service of Madana-mohana. Lord Kṛṣṇa’s name is Madana-mohana, for He can subdue the god Cupid, or lust. Only by engaging in the service of Madana-mohana can one curb the dictates of Madana, Cupid. Otherwise, attempts to control the senses will fail.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अत्र किंपुनर्न्यायमाह– प्रजापतिरिति ॥ रोहिद्भूतां मृगीभूताम् ऋश्यरूपी मृगरूपी । दुहितरमिति वचनं स्त्रीणामतिमोहकत्वद्योतनाय, दुष्टजनमोहनार्थं चेति ज्ञातव्यम् । अन्यथा ‘न कर्हिचिन्मे मनसो मृषा गतिः’ इति वचनविरोधः स्यात् ॥ ३८ ॥
 </details>
 
-#### श्लोक-३७
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+योषित्सङ्गस्य मोहकत्वे कैमुत्यन्यायमाह ॥ प्रजापतिरिति । रोहिद्भूतां भयान्मृगी-भूताम् । ऋष्यरूपी मृगरूपी गतत्रपो निर्लज्जः । असुरजनमोहनाय ब्रह्मणा प्रदर्शितव्यापारानुवाद-परमेतदिति ज्ञातव्यम् ॥ ३८ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+एक बार अपनी पुत्री सरस्वतीको देखकर ब्रह्माजी भी उसके रूप-लावण्यसे मोहित हो गये थे और उसके मृगीरूप होकर भागनेपर उसके पीछे निर्लज्जतापूर्वक मृगरूप होकर दौड़ने लगे॥ ३६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+ऒम्मॆ तन्न पुत्रियाद सरस्वतियन्नु नोडि ब्रह्मदेवरू कूड अवळ रूपलावण्यगळिगॆ मरुळागिद्दरु. आकॆयु मृगरूपवागि ओडुत्तिद्दरू तानु नाचिकॆगॆट्टु मृगरूपवागि ओडतॊडगिदरु.॥36॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2989,30 +3582,10 @@ Lord Brahmā’s being captivated by the charms of his daughter and Lord Śiva�
 Among the creatures born of those who were born of those who were born of him, which man is there except the sage Narayana, that has not his mind distracted by Maya (or illusion) in the form of women?
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तत्सृष्टसृष्टसृष्टेषु को न्वखण्डितधीः पुमान्।  
 ऋषिं नारायणमृते योषिन्मय्येह मायया॥ ३७ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-उन्हीं ब्रह्माजीने मरीचि आदि प्रजापतियोंकी तथा मरीचि आदिने कश्यपादिकी और कश्यपादिने देव-मनुष्यादि प्राणियोंकी सृष्टि की। अतः इनमें एक ऋषिप्रवर नारायणको छोड़कर ऐसा कौन पुरुष हो सकता है, जिसकी बुद्धि स्त्रीरूपिणी मायासे मोहित न हो॥ ३७॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-हीगिरुव अदे ब्रह्मनु सृष्टिसिद मरीचिये मुन्ताद वरिन्द सृष्टिसल्पट्ट, कश्यपरे मुन्तादवरिन्द बॆळॆदु बन्दिरुव ई जीविगळल्लि यारु ताने सीरूपवाद मायॆगॆ ऒळगागदे इरुवनु? आ मायॆगॆ ऒळगागद बुद्दियुळ्ळवनु ऋषिश्रेष्ठनाद नारायणमुनियॊब्बने.॥37॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-भयः प्रधान उद्दिष्टो माया तद्-वश उच्यते इति षाड्गुण्ये ॥३७॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-तेन ब्रह्मणा सृष्टा मरीच्य्-आदयः, तैः सृष्टा कश्यपादयः, तैर् अपि सृष्टा देव-मनुष्यादयः । तेषु को नु पुमान् अखण्डित-धीर् अनाकृष्ट-मनाः ॥३७॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -3020,6 +3593,14 @@ Among the creatures born of those who were born of those who were born of him, w
 <details><summary>वीरराघवः</summary>
 
 तेन ब्रह्मणा सृष्टा मरीच्यादयस् तैः सृष्टाः कश्यपादयः तैर् अपि सृष्टा देव-मनुष्यादयः तेषु मध्ये कः पुमान् नारायणम् ऋषिं विना योषित्-मय्या मायया भगवन्-मायया अखण्डित-धीर् अनाकृष्ट-मनाः । सर्वो ऽपि खण्डित-धीर् एव, भगवन्-मायाया मोहकत्वात् तत्-समान-धर्मत्वाद् योषन्-मायात्वेन रूपिता ॥ ३७ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तेन ब्रह्मणा सृष्टा मरीच्य्-आदयः, तैः सृष्टा कश्यपादयः, तैर् अपि सृष्टा देव-मनुष्यादयः । तेषु को नु पुमान् अखण्डित-धीर् अनाकृष्ट-मनाः ॥३७॥
 </details>
 </details>
 
@@ -3052,9 +3633,38 @@ Among the creatures born of those who were born of those who were born of him, w
 The first living creature is Brahmā himself, and from him were created sages like Marīci, who in their turn created Kaśyapa Muni and others, and Kaśyapa Muni and the Manus created different demigods and human beings, etc. But there is none among them who is not attracted by the spell of *māyā* in the form of woman. Throughout the entire material world, beginning from Brahmā down to the small, insignificant creatures like the ant, everyone is attracted by sex life. That is the basic principle of this material world. Lord Brahmā’s being attracted by his daughter is the vivid example that no one is exempt from sexual attraction to woman. Therefore woman, is the wonderful creation of *māyā* to keep the conditioned soul in shackles.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+भयः प्रधान उद्दिष्टो माया तद्-वश उच्यते इति षाड्गुण्ये ॥३७॥
 </details>
 
-#### श्लोक-३८
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+तस्य ब्रह्मणः सृष्टौ सृष्टाः स्वायम्भुवादयस्तैः सृष्टाः प्रियव्रतादयस्तेषु । सृष्टौ सृष्टा मरीच्यादयस् तत्सृष्टाः कश्यपादयस् तत्सृष्टा उत्तमादयस्तेष्विति वा । योषिन्मय्या मायया मोहक-शक्त्याऽखण्डितधीः कः पुमान् ? न कोऽपीत्यर्थः किम् ? अत्राह– ऋषिमिति ॥ ३९ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+तस्य ब्रह्मणः सृष्टौ सृष्टा मरीच्यादयस्तत्सृष्टाः कश्यपादयस्तेषु वर्तमानः पुमान्कोन्वखण्डितधीरनाकृष्टमना न कोऽपि । अत्र माययेत्यस्य मायाकल्पितयेत्यन्यथाप्रतीतिवारणाय मायाशब्दार्थं प्रमाणेनैव दर्शयति ॥ मय इति । तद्वशो बन्धकशक्तिरूपः पदार्थो मायेत्युच्यते । योगरूढिभ्यामित्यर्थः । तथा च योषिन्मय्या स्त्रीरूपया मायया हर्यधीनबन्धकशक्त्याऽखण्डितधीः क इति मूलार्थ इत्याशयः ॥ ३९ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उन्हीं ब्रह्माजीने मरीचि आदि प्रजापतियोंकी तथा मरीचि आदिने कश्यपादिकी और कश्यपादिने देव-मनुष्यादि प्राणियोंकी सृष्टि की। अतः इनमें एक ऋषिप्रवर नारायणको छोड़कर ऐसा कौन पुरुष हो सकता है, जिसकी बुद्धि स्त्रीरूपिणी मायासे मोहित न हो॥ ३७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+हीगिरुव अदे ब्रह्मनु सृष्टिसिद मरीचिये मुन्ताद वरिन्द सृष्टिसल्पट्ट, कश्यपरे मुन्तादवरिन्द बॆळॆदु बन्दिरुव ई जीविगळल्लि यारु ताने सीरूपवाद मायॆगॆ ऒळगागदे इरुवनु? आ मायॆगॆ ऒळगागद बुद्दियुळ्ळवनु ऋषिश्रेष्ठनाद नारायणमुनियॊब्बने.॥37॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3069,7 +3679,7 @@ The first living creature is Brahmā himself, and from him were created sages li
 Observe the power of My Maya in the form of the woman who by a mere motion of her brows treads under her feet those who are victorious over all the cardinal points.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 बलं मे पश्य मायायाः स्त्रीमय्या जयिनो दिशाम्।  
 या करोति पदाक्रान्तान्[^m11] भ्रूविजृम्भेण केवलम्॥ ३८ ॥
@@ -3080,26 +3690,19 @@ _________________
 या करोति पदाक्रान्तान् भ्रूविजृम्भेण केवलम् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-अहो! मेरी इस स्त्रीरूपिणी मायाका बल तो देखो, जो अपने भ्रुकुटि-विलासमात्रसे बड़े-बड़े दिग्विजयी वीरोंको पैरोंसे कुचल देती है॥ ३८॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-आहा ! नन्न ई सीरूपियाद मायॆय बल वन्नु नोडु ! अदु तन्न हुट्टिनाटदिन्दले दिग्विजयि गळाद दॊड्ड-दॊड्ड वीररन्नु कालिनिन्द हॊसॆदु हाकुवुदु.॥38॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-दिशां जयिनः शूरान् अपि ॥३८॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
 
 स्त्री-रूपाया मे मम मायायाः बलं मोहकत्व-रूपं सामर्थ्यं पश्य या स्त्री केवलं भ्रू-विक्षेपेणैव दिशां जयिनः दिग्-विजयिनः शूरान् अपि स्वाधीनान् करोति ॥ ३८ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+दिशां जयिनः शूरान् अपि ॥३८॥
 </details>
 </details>
 
@@ -3134,9 +3737,33 @@ The Lord is the Supreme Person, the supreme male. As a common male wants to be a
 Instead of being attracted by material beauty, if one is accustomed to being attracted by the beauty of Rādhārāṇī and Kṛṣṇa, then the statement of *Bhagavad-gītā,* *paraṁ dṛṣṭvā nivartate,* holds true. When one is attracted by the transcendental beauty of Rādhā and Kṛṣṇa, he is no longer attracted by material feminine beauty. That is the special significance of Rādhā-Kṛṣṇa worship. That is testified to by Yāmunācārya. He says, “Since I have become attracted by the beauty of Rādhā and Kṛṣṇa, when there is attraction for a woman or a memory of sex life with a woman, I at once spit on it, and my face turns in disgust.” When we are attracted by Madana-mohana and the beauty of Kṛṣṇa and His consorts, then the shackles of conditioned life, namely the beauty of a material woman, cannot attract us.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अन्येषामपि तज्जयित्वं किं न स्यादेवम् ? अत्राह– बलमिति ॥ या केवलं भ्रूविजृम्भेण दिशां जयिनो राजादीन् निजायत्तान् स्वाधीनान् करोति तस्या मे स्त्रीमय्या मायाया मयस्य प्रधानस्य मम वशाया मोहकशक्त्या बलं पश्येत्यन्वयः । ‘मयः प्रधानमुद्दिष्टो माया तद्वश उच्यते’ इति वचनान् मे मायाया इति ॥ ४० ॥
 </details>
 
-#### श्लोक-३९
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+योषिन्मय्या मायाया अन्यैरजेयत्वं दर्शयति ॥ बलमिति । मे मदधीनाया दिशां जयिनः शूरानपि पदाक्रान्तान् स्वाधीनान् ॥ ४० ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+अहो! मेरी इस स्त्रीरूपिणी मायाका बल तो देखो, जो अपने भ्रुकुटि-विलासमात्रसे बड़े-बड़े दिग्विजयी वीरोंको पैरोंसे कुचल देती है॥ ३८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+आहा ! नन्न ई सीरूपियाद मायॆय बल वन्नु नोडु ! अदु तन्न हुट्टिनाटदिन्दले दिग्विजयि गळाद दॊड्ड-दॊड्ड वीररन्नु कालिनिन्द हॊसॆदु हाकुवुदु.॥38॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3153,25 +3780,10 @@ Instead of being attracted by material beauty, if one is accustomed to being att
 One who having obtained the benefit of self-realisation through My worship desires to attain to the highest step in Yoga ought never to form attachments to women; for, the wise say, they form the entrance into hell.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 सङ्गं न कुर्यात्प्रमदासु जातु योगस्य पारं परमारुरुक्षुः।  
 मत्सेवया प्रतिलब्धात्मलाभो वदन्ति या निरयद्वारमस्य॥ ३९ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-जो पुरुष योगके परम पदपर आरूढ़ होना चाहता हो अथवा जिसे मेरी सेवाके प्रभावसे आत्मा-अनात्माका विवेक हो गया हो, वह स्त्रियोंका संग कभी न करे; क्योंकि उन्हें ऐसे पुरुषके लिये नरकका खुला द्वार बताया गया है॥ ३९॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-योगद परम पददल्लि आरूढनागलु बयसु ववनु, अथवा नन्न सेवॆय प्रभावदिन्द आत्मलाभवन्नु पडॆद विवेकियु सीयर सङ्गवन्नु माडले बारदु. एकॆन्दरॆ, सीसङ्गिगळिगॆ नरकद बागिलु तॆरॆदुकॊण्डिरुत्तदॆ ऎन्दु हेळुत्तारॆ.॥39॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-प्रतिलब्ध आत्म-रूपो लाभो येन । अस्य मुमुक्षोर् याः प्रमदा निरय-द्वारं वदन्ति योगिनः ॥३९॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -3179,6 +3791,14 @@ One who having obtained the benefit of self-realisation through My worship desir
 <details><summary>वीरराघवः</summary>
 
 अतः योगस्य परं पारम् अन्तं भक्ति-योग-फलं मत्-पदम् इत्य् अर्थः । आरोढुम् इच्छुः मत्-सेवया प्रतिलब्ध आत्म-बोधः प्रकृति-विलक्षणात्म-याथात्म्य-ज्ञानं यस्य सः प्रमदासु कदाचिद् अपि सङ्गं न कुर्यात् याः प्रमदाः अस्य मुमुक्षोर् निरय-द्वारं वदन्ति अतस् तासु सङ्गं न कुर्याद् इत्य् अर्थः ॥ ३९ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+प्रतिलब्ध आत्म-रूपो लाभो येन । अस्य मुमुक्षोर् याः प्रमदा निरय-द्वारं वदन्ति योगिनः ॥३९॥
 </details>
 </details>
 
@@ -3213,9 +3833,33 @@ The culmination of *yoga* is full Kṛṣṇa consciousness. This is affirmed in
 Here the word *pratilabdhātma-lābhaḥ* occurs. *Ātmā* means “self,” and *lābha* means “gain.” Generally, conditioned souls have lost their *ātmā,* or self, but those who are transcendentalists have realized the self. It is directed that such a self-realized soul who aspires to the topmost platform of yogic perfection should not associate with young women. In the modern age, however, there are so many rascals who recommend that while one has genitals he should enjoy women as much as he likes, and at the same time he can become a *yogī.* In no standard *yoga* system is the association of women accepted. It is clearly stated here that the association of women is the gateway to hellish life. The association of woman is very much restricted in the Vedic civilization. Out of the four social divisions, the *brahmacārī, vānaprastha* and the *sannyāsī* — three orders — are strictly prohibited from the association of women; only the *gṛhasthas,* or householders, are given license to have an intimate relationship with a woman, and that relationship is also restricted for begetting nice children. If, however, one wants to stick to continued existence in the material world, he may indulge in female association unrestrictedly.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+फलितमाह– सङ्गं न कुर्यादिति ॥ तत्त्वविस्मरणहेतुत्वात् प्रमाखण्डसाधनत्वाद् वा । प्रमदाः स्त्रियस्तासु जातु कदाचित् प्रहेलिकाविषयेऽपि सङ्गं रागादिलक्षणं न कुर्यादित्यन्वयः । क इत्यत्र उक्तम्– योगस्येति ॥ अयोग्यत्वे केवलयोगारोहेच्छया किं स्यादित्यत उक्तम्– मत्सेवयेति ॥ वेदान्तादिशास्त्रश्रवणादिलक्षणया मत्सेवया प्रतिलब्ध आत्मलाभो विषयत्यागेन स्वरूपानन्दो येन स तथा । निर्जितेन्द्रियग्रामत्वेन स्वरूपानन्दानुभवेन सन्तुष्ट इत्यर्थः । प्रतिलब्धात्मभाव इति पाठे सम्यक् संप्राप्तपरमात्मभक्तिरित्यर्थः । अनेन स्वज्ञानदानयोग्यपुरुषेषु युक्तो नियतभार्यासु च सङ्गमन्तरेणेतरसङ्गो वर्जनीय इति प्रकाशितम् । तदुक्तम्– ‘सत्पुंसु च तथा स्त्रीषु न सङ्गो दोषमावहेत् । यथायोग्यगुणायैव दोषकृद् दुष्टजन्तुषु ॥’ इति । तत्सङ्गात् कोऽनर्थ इत्यत उक्तम्– यामिति ॥ अस्य कामुकस्य । अनेन स्त्रियः सर्वथा वर्जनीया इत्युक्तम् । तदुक्तम्– ‘अङ्गारसदृशी नारी घृतकुम्भसमः पुमान् । तस्मान् नारीषु संसर्गं दूरतः परिवर्जयेत् ॥ गौडी माध्वी तथा पैष्टी विज्ञेया त्रिविधा सुरा । चतुर्थी प्रमदा ज्ञेया ययेदं मोहितं जगत् ॥ माद्यति प्रमदां दृष्ट्वा सुरां पीत्वैव माद्यति । यस्माद् दृष्टिमदा नारी तस्मात् तां नावलोकयेत् ॥’ इति ॥ ४१ ॥
 </details>
 
-#### श्लोक-४०
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+एतादृश्या जयोपायस्तत्सङ्गत्याग एवेत्याशयेनाह ॥ सङ्गमिति । सङ्गं स्नेहं संसर्गं वा । परं पारं चरमावधिम् । ननु सुखप्रदायास्तस्याः कथमकस्मात्त्याग इत्यत आह ॥ मत्सेवयेति । प्रतिलब्धः प्राप्त आत्मलाभः स्वरूपानन्दानुभवो येन स तथा । तत्त्यागेन तदपेक्षयाऽधिकं सुखं लभ्यत इत्याशयः । प्रतिलब्धात्मभाव इतिपाठे सम्प्राप्तपरमात्मभक्तिरित्यर्थः । तदा भगवद्भक्तिरेव परम-पुरुषार्थरूपेति भावः । तत्सङ्गेऽनर्थ इत्यत्र वृद्धसंमतिमाह ॥ वदन्तीति । अस्य तत्रासक्तस्य ॥ ४१ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जो पुरुष योगके परम पदपर आरूढ़ होना चाहता हो अथवा जिसे मेरी सेवाके प्रभावसे आत्मा-अनात्माका विवेक हो गया हो, वह स्त्रियोंका संग कभी न करे; क्योंकि उन्हें ऐसे पुरुषके लिये नरकका खुला द्वार बताया गया है॥ ३९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+योगद परम पददल्लि आरूढनागलु बयसु ववनु, अथवा नन्न सेवॆय प्रभावदिन्द आत्मलाभवन्नु पडॆद विवेकियु सीयर सङ्गवन्नु माडले बारदु. एकॆन्दरॆ, सीसङ्गिगळिगॆ नरकद बागिलु तॆरॆदुकॊण्डिरुत्तदॆ ऎन्दु हेळुत्तारॆ.॥39॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3230,21 +3874,21 @@ Here the word *pratilabdhātma-lābhaḥ* occurs. *Ātmā* means “self,” and
 The Maya which is created by the Lord and which slowly approaches (follows any one) in the form of a woman should be regarded by him as his Death, even like a well (pit) covered with grass.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 योपयाति शनैर्माया योषिद्देवविनिर्मिता।  
 तामीक्षेतात्मनो मृत्युं तृणैः कूपमिवावृतम्॥ ४० ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-भगवान‍्की रची हुई यह जो स्त्रीरूपिणी माया धीरे-धीरे सेवा आदिके मिससे पास आती है, इसे तिनकोंसे ढके हुए कुएँके समान अपनी मृत्यु ही समझे॥ ४०॥
+<details><summary>वीरराघवः</summary>
+
+येति । शनैः शुश्रूषादि-व्याजेन देवेन भगवता निर्मिता या योषिद् रूपा माया उपयाति तां योषितम् आत्मनो मृत्युम् अनर्थकरीम् ईक्षेत तृणैर् आवृतं कूपम् इव ॥ ४० ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-भगवन्तनु रचिसिद ई सीरूपियाद मायॆयु मॆल्ल-मॆल्लनॆ सेवादिगळ नॆपदिन्द बळिगॆ बरुत्ताळॆ. इवळु हुल्लु मुच्चिकॊण्डिरुव पाळुबावियन्तॆ तन्न मृत्युवॆन्दे तिळियबेकु.॥40॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -3254,13 +3898,6 @@ The Maya which is created by the Lord and which slowly approaches (follows any o
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 या इति ॥ या देवेन भगवता निर्मिता योषिद्रूपा माया शनैः शुश्रूषादिव्याजेन उपयाति समीपमायाति तां योषितं तृणैरावृतं कूपमिव निपातहेतुम् आत्मनो मृत्युमनर्थकरीमीक्षेत ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-येति । शनैः शुश्रूषादि-व्याजेन देवेन भगवता निर्मिता या योषिद् रूपा माया उपयाति तां योषितम् आत्मनो मृत्युम् अनर्थकरीम् ईक्षेत तृणैर् आवृतं कूपम् इव ॥ ४० ॥
 </details>
 </details>
 
@@ -3291,9 +3928,33 @@ The Maya which is created by the Lord and which slowly approaches (follows any o
 Sometimes it happens that a rejected well is covered by grass, and an unwary traveler who does not know of the existence of the well falls down, and his death is assured. Similarly, association with a woman begins when one accepts service from her, because woman is especially created by the Lord to give service to man. By accepting her service, a man is entrapped. If he is not intelligent enough to know that she is the gateway to hellish life, he may indulge in her association very liberally. This is restricted for those who aspire to ascend to the transcendental platform. Even fifty years ago in Hindu society, such association was restricted. A wife could not see her husband during the daytime. Householders even had different residential quarters. The internal quarters of a residential house were for the woman, and the external quarters were for the man. Acceptance of service rendered by a woman may appear very pleasing, but one should be very cautious in accepting such service because it is clearly said that woman is the gateway to death, or forgetfulness of one’s self. She blocks the path of spiritual realization.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+इतोऽपि सर्वप्रयत्नेन दुष्टा स्त्री वर्ज्येत्याह– योपयातीति ॥ या देवनिर्मिता योषिन्माया भार्यात्वेनोपयाति मुमुक्षुस् तामात्मनो मृत्युमीक्षेत । किञ्च तृणैरावृतं कूपमिव ॥ ४२ ॥
 </details>
 
-#### श्लोक-४१
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+इतोऽपि स्त्रीसङ्गस्त्याज्य इत्याह ॥ योपयातीति । शनैः शुश्रूषादिमिषेण । मृत्युं मृत्युतुल्यम् ॥ अनर्थप्रदामिति यावत् ॥ ४२ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+भगवान‍्की रची हुई यह जो स्त्रीरूपिणी माया धीरे-धीरे सेवा आदिके मिससे पास आती है, इसे तिनकोंसे ढके हुए कुएँके समान अपनी मृत्यु ही समझे॥ ४०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+भगवन्तनु रचिसिद ई सीरूपियाद मायॆयु मॆल्ल-मॆल्लनॆ सेवादिगळ नॆपदिन्द बळिगॆ बरुत्ताळॆ. इवळु हुल्लु मुच्चिकॊण्डिरुव पाळुबावियन्तॆ तन्न मृत्युवॆन्दे तिळियबेकु.॥40॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3308,7 +3969,7 @@ Sometimes it happens that a rejected well is covered by grass, and an unwary tra
 Similarly a woman seeking Moksha (final beatitude should regard as her Death the Maya that comes in the form of a male whom she foolishly takes to be her husband (for she is really) a jiva who on account of his association with women (in a previous life) has attained a feminine form that bestows on her wealth, children and a home _i.e._, (which leads to the possession wealth, children and home.)
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 यां मन्यते पतिं मोहान्मन्मायामृषभायतीम्।  
 स्त्रीत्वं स्त्रीसङ्गतः प्राप्तो वित्तापत्यगृहप्रदम्॥ ४१ ॥
@@ -3316,6 +3977,8 @@ _________________
 यां मन्यते पतिं मोहान्मन्मायामृषभायतीम् ।  
 सीत्वं सीसङ्गतः प्राप्तो वित्तापत्यगृहप्रदम् ॥
 </details>
+
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -3327,6 +3990,7 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 मुमुक्षुस्त्रिया पुरुषप्रसङ्गो न कार्य इत्याह-यामिति ॥ पूर्वजन्मनि स्वयं पुमान् स्त्रीसङ्गतोऽन्तकाले स्त्रीध्यानेन स्त्रीत्वं प्राप्तो जीवः ऋषभायतीम् ऋषभायमाणां पुरुषवदाचरन्तीम् । शता आर्षः । यां मम मायां मोहाद्वित्तापत्यगृहप्रदं पतिं मन्यते ।
+</details>
 </details>
 
 <details><summary>गौडीय-टीकाः</summary>
@@ -3358,9 +4022,20 @@ _________________
 From this verse it appears that a woman is also supposed to have been a man in his (her) previous life, and due to his attachment to his wife, he now has the body of a woman. *Bhagavad-gītā* confirms this: a man gets his next life’s birth according to what he thinks of at the time of death. If someone is too attached to his wife, naturally he thinks of his wife at the time of death, and in his next life he takes the body of a woman. Similarly, if a woman thinks of her husband at the time of death, naturally she gets the body of a man in the next life. In the Hindu scriptures, therefore, woman’s chastity and devotion to man is greatly emphasized. A woman’s attachment to her husband may elevate her to the body of a man in her next life, but a man’s attachment to a woman will degrade him, and in his next life he will get the body of a woman. We should always remember, as it is stated in *Bhagavad-gītā,* that both the gross and subtle material bodies are dresses; they are the shirt and coat of the living entity. To be either a woman or a man only involves one’s bodily dress. The soul in nature is actually the marginal energy of the Supreme Lord. Every living entity, being classified as energy, is supposed to be originally a woman, or one who is enjoyed. In the body of a man there is a greater opportunity to get out of the material clutches; there is less opportunity in the body of a woman. In this verse it is indicated that the body of a man should not be misused through forming an attachment to women and thus becoming too entangled in material enjoyment, which will result in getting the body of a woman in the next life. A woman is generally fond of household prosperity, ornaments, furniture and dresses. She is satisfied when the husband supplies all these things sufficiently. The relationship between man and woman is very complicated, but the substance is that one who aspires to ascend to the transcendental stage of spiritual realization should be very careful in accepting the association of a woman. In the stage of Kṛṣṇa consciousness, however, such restriction of association may be slackened because if a man’s and woman’s attachment is not to each other but to Kṛṣṇa, then both of them are equally eligible to get out of the material entanglement and reach the abode of Kṛṣṇa. As it is confirmed in *Bhagavad-gītā,* anyone who seriously takes to Kṛṣṇa consciousness — whether in the lowest species of life or a woman or of the less intelligent classes, such as the mercantile or laborer class — will go back home, back to Godhead, and reach the abode of Kṛṣṇa. A man should not be attached to a woman, nor should a woman be attached to a man. Both man and woman should be attached to the service of the Lord. Then there is the possibility of liberation from material entanglement for both of them.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+पतिर् यां मोहात् स्त्रीसङ्गतः, स्त्यै ष्ट्यै शब्दसङ्घात इति धातुः शब्दादि-ष्वासक्तितः कारणात् स्त्रीत्वं प्रमदाभावं प्राप्तम् । ऋषभायतीं रतौ पुरुषीकरणं नामारोपः पुरुषधर्मस् तमाचरन्तीं मन्मायां वित्तापत्यगृहप्रदां मन्यते, तामिति पूर्वेण सम्बन्धः ॥ ४३ ॥
 </details>
 
-#### श्लोक-४२
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+एवमन्यस्त्रीसङ्गोऽनर्थप्रद इत्युक्त्वेदानीं स्वस्त्रीसङ्गोऽप्यनर्थप्रद इत्याह ॥ यामिति । ऋषभायतीं पुरुषवदाचरत्तीम् । सर्वनिर्वाहिकामिति यावत् । अनेनैतादृशी पूर्वं पुरुष इति सूचयति । तर्हि कथं स्त्रीत्वं प्राप्तमित्यपेक्षायामाह ॥ स्त्रीत्वमिति । स्त्रीसङ्गतः पूर्वदेहत्यागकाले स्त्रीध्यानेन । ‘‘यं यं वाऽपि स्मरन् भावमि’’ति वचनात् ॥ ४३ ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3375,25 +4050,10 @@ From this verse it appears that a woman is also supposed to have been a man in h
 The jiva should distinctly know her (Maya) to be Mrityu or Death in the form of the husband, children or the home, sent by the Deity, just as the song of the hunter is to the deer.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तामात्मनो विजानीयात्पत्यपत्यगृहात्मकम्।  
 दैवोपसादितं मृत्युं मृगयोर्गायनं यथा॥ ४२ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-स्त्रीमें आसक्त रहनेके कारण तथा अन्त समयमें स्त्रीका ही ध्यान रहनेसे जीवको स्त्रीयोनि प्राप्त होती है। इस प्रकार स्त्रीयोनिको प्राप्त हुआ जीव पुरुषरूपमें प्रतीत होनेवाली मेरी मायाको ही धन, पुत्र और गृह आदि देनेवाला अपना पति मानता रहता है; सो जिस प्रकार व्याधेका गान कानोंको प्रिय लगनेपर भी बेचारे भोले-भाले पशु-पक्षियोंको फँसाकर उनके नाशका ही कारण होता है—उसी प्रकार उन पुत्र, पति और गृह आदिको विधाताकी निश्चित की हुई अपनी मृत्यु ही जाने॥ ४१-४२॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-सीयल्ले सदा आसक्तनाद्दरिन्द मनुष्यनु अन्त्यकाल दल्लियू सीयन्ने चिन्तनॆ माडुवुदरिन्द मुन्दॆ सीयोनियल्ले जनिसुत्तानॆ. हीगॆ सीयोनियल्लिरुव जीवनु पुरुषरूपदल्लि काणुव नन्न मायॆयन्ने धन, पुत्र, मनॆ मुन्तादवुगळन्नु कॊडुव तन्न पतियॆन्दु तिळियुत्तिरुत्तानॆ. व्याधन किविगिम्पाद हाडन्नु केळिद बडपायि पशु-पक्षिगळु मोसहोगि बलॆयल्लि सिक्किबिद्दु तम्म नाशक्कॆ कारणवागुवन्तॆ आ जीवनु पुत्र, पति, गृहादिगळु विधातनु निश्चयिसिद तन्न मृत्युवॆन्दे तिळिय बेकु. पुरुषसङ्गदिन्द दूरवुळियबेकु.॥41-42॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-तामिति ॥ तां मम मायां पत्यपत्यगृहात्मकं यथा मृगयोर्व्याधस्य गायनमनुकूलत्वेन प्रतीयमानमपि मृगस्य मृत्युः तथा दैवेन स्वप्रारब्धेनोपादितं प्रापितमात्मनो मृत्युमेव विजानीयात् ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -3401,6 +4061,14 @@ The jiva should distinctly know her (Maya) to be Mrityu or Death in the form of 
 <details><summary>वीरराघवः</summary>
 
 एवं मुमुक्षुणा पुरुषेण स्त्री-सङ्गो न कार्य इत्य् उक्तम् अथ मुमुक्षोः स्त्रिया अपि पुरुष-सङ्गो न कार्य इत्य् आह । याम् इति द्वाभ्याम् । अयम् आत्मा स्त्री-सङ्गाद् अन्य-काले स्त्रियम् एव ध्यायन् "यं यं वापि स्मरन् भावं त्यजत्य् अन्ते कलेवरम्" इत्य्-उक्त-रीत्या स्त्रीत्वं प्राप्तः अहं स्त्रीति मन्यमानः ऋषभवद्-आचरन्तीं भर्तृ-रूपाम् इत्य् अर्थः । मे यां मायां मोहाद् वित्तादि-प्रदं पतिं मन्यते पत्युर् अपि मोहकत्वाद् एव मायात्व-रूपणं तं वित्ताद्य्-आश्रयं पतिम् आत्मनो दैवोपसादितं मृत्युं जानीयात् यथा मृगयोर् व्यधस्य गायनं मृगस्य मृत्यु-करं तथेत्य् अर्थः ॥ ४१-४२ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तामिति ॥ तां मम मायां पत्यपत्यगृहात्मकं यथा मृगयोर्व्याधस्य गायनमनुकूलत्वेन प्रतीयमानमपि मृगस्य मृत्युः तथा दैवेन स्वप्रारब्धेनोपादितं प्रापितमात्मनो मृत्युमेव विजानीयात् ।
 </details>
 </details>
 
@@ -3430,9 +4098,38 @@ yuktaṁ vairāgyam ucyate*
 Man and woman should live together as householders in relationship with Kṛṣṇa, only for the purpose of discharging duties in the service of Kṛṣṇa. Engage the children, engage the wife, and engage the husband, all in Kṛṣṇa conscious duties, and then all these bodily or material attachments will disappear. Since the medium is Kṛṣṇa, the consciousness is pure and there is no possibility of degradation at any time.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+‘सत्पुंसु च तथा स्त्रीषु न सङ्गो दोषमावहेत् । यथायोग्यं गुणायैव दोषकृद्दुष्ट-जन्तुष्वि’ति वाराहे ॥ ४४ ॥
 </details>
 
-#### श्लोक-४३
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+हरिभक्त्यादियुता पत्न््नयपि हरिभक्तिरहितं पतिमात्मनो मृत्युमीक्षेत, नरकहेतुं पश्येत् । किं विशिष्टम् ? भृत्यापत्यगृहात्मकम् । कथमिव ? यथा मृगयोर् मृगान् वधार्थं यातीति, मृगव्यादयश्चेति कुर् मृगयुस्तस्य मृगयोर्व्याधस्य, ‘व्याधो मृगवधाजीवो मृगयुर्लुब्धकोऽपि सः’ इत्यमरः, गायनं मृगस्य मृत्युहेतुस् तथेत्यर्थः । ‘सत्पुंसु च तथा स्त्रीषु’ इत्याद्युक्तमत्रापि प्रमाणम् ॥ ४४ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+तमिति विधेयलिङ्गापेक्षया पुल्लिङ्गनिर्देशः । एवं स्त्रीसङ्गस्यानर्थहेतुत्वकथन-प्रसङ्गाद्भृत्यादिसङ्गोऽपि तथेति दर्शयति । भृत्येति । भृत्यादिरूपमपि दैवोपसादितं मृत्युं जानीया-दित्यर्थः । यथा मृगयोर्लुब्धकस्य गायनमनुकूलत्वेन प्रतीयमानमपि मृगस्य मृत्युहेतुरिति जानाति तथेत्यर्थः । अत्र प्रकरणे स्त्रीसङ्गिसङ्गः स्त्रीसङ्गश्च सर्वात्मना न कर्तव्य इति भाति । न चेदं युज्यते । तथात्वे स्त्रीसङ्गिनां वसिष्ठादीनां सङ्गस्य, गार्हस्थ्यस्य च मुमुक्षुणाऽननुष्ठेयत्वप्रसङ्गात् । अतोऽत्र विवक्षितं तात्पर्यं प्रमाणेनैव दर्शयति ॥ सत्पुंस्विति । स्त्रीषु । सतीष्विति शेषः । तर्हि निषेधवचनस्य का गतिरित्यत उक्तम् ॥ दोषकृदिति । दुष्टजन्तुषु स्त्रीपुरुषेषु । तथा च दुष्टानां स्त्रीसङ्गिपुरुषाणां दुष्टस्त्रियश्च सङ्गं न कुर्यादित्येवैतन्मूलार्थ इत्याशयः ॥ ४४ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+स्त्रीमें आसक्त रहनेके कारण तथा अन्त समयमें स्त्रीका ही ध्यान रहनेसे जीवको स्त्रीयोनि प्राप्त होती है। इस प्रकार स्त्रीयोनिको प्राप्त हुआ जीव पुरुषरूपमें प्रतीत होनेवाली मेरी मायाको ही धन, पुत्र और गृह आदि देनेवाला अपना पति मानता रहता है; सो जिस प्रकार व्याधेका गान कानोंको प्रिय लगनेपर भी बेचारे भोले-भाले पशु-पक्षियोंको फँसाकर उनके नाशका ही कारण होता है—उसी प्रकार उन पुत्र, पति और गृह आदिको विधाताकी निश्चित की हुई अपनी मृत्यु ही जाने॥ ४१-४२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+सीयल्ले सदा आसक्तनाद्दरिन्द मनुष्यनु अन्त्यकाल दल्लियू सीयन्ने चिन्तनॆ माडुवुदरिन्द मुन्दॆ सीयोनियल्ले जनिसुत्तानॆ. हीगॆ सीयोनियल्लिरुव जीवनु पुरुषरूपदल्लि काणुव नन्न मायॆयन्ने धन, पुत्र, मनॆ मुन्तादवुगळन्नु कॊडुव तन्न पतियॆन्दु तिळियुत्तिरुत्तानॆ. व्याधन किविगिम्पाद हाडन्नु केळिद बडपायि पशु-पक्षिगळु मोसहोगि बलॆयल्लि सिक्किबिद्दु तम्म नाशक्कॆ कारणवागुवन्तॆ आ जीवनु पुत्र, पति, गृहादिगळु विधातनु निश्चयिसिद तन्न मृत्युवॆन्दे तिळिय बेकु. पुरुषसङ्गदिन्द दूरवुळियबेकु.॥41-42॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3447,26 +4144,21 @@ Man and woman should live together as householders in relationship with Kṛṣ�
 With the _Linga-deha_ which invests the jiva as a condition, the Chetana (who is essentially omnipresent or all-pervading) goes from one region to another (from one body to another), and while eating its fruits, he constantly does _Karma_.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 देहेन जीवभूतेन लोकाल्लोकमनुव्रजन्।  
 भुञ्जान एव कर्माणि करोत्यविरतं पुमान्॥ ४३ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-देवि! जीवके उपाधिभूत लिंगदेहके द्वारा पुरुष एक लोकसे दूसरे लोकमें जाता है और अपने प्रारब्धकर्मोंको भोगता हुआ निरन्तर अन्य देहोंकी प्राप्तिके लिये दूसरे कर्म करता रहता है॥ ४३॥
+<details><summary>वीरराघवः</summary>
+
+एवं गर्भ-जन्मादि-यौवनान्ताः क्लेशा उक्ताः । जरा-मरणादि-क्लेशास् तु पूर्वस्मिन्न् एवाध्याये प्रपञ्चिताः । तत्र नित्यस्यात्मनः कथं जन्म-मरणे सम्भवतः सम्भवे वा तयोः स्व-रूपं किं भोगेन सर्व-कर्म-क्षये सति कथं शरीराच् छरीरान्तर-गमनं तत्-सम्भवे ऽपि किं प्राक्तनैर् भूत-सूक्ष्मैः सम्परिष्वक्तो गच्छति उत तानि विहाय गच्छतीतीमा आशङ्का निराकुर्वन् वैराग्य-सिद्ध्यर्थं देहस्यानात्मत्व-प्रतिपादनाय तद्-एकदेशस्येन्द्रियस्यानात्मत्वम् आह । देहेनेति चतुर्भिः । पुमान् जीवः जीव-भूतेन जीवाभिन्नत्वेनाभिमतेन देहेन भूतेन्द्रिय-मनात्मकेन सूक्ष्मेण देहेन लोकात् सूक्ष्म-परिणाम-रूपात् स्थूलाच् शरीराल् लोकान्तरं तत्-परिणाम-रूपं देहान्तरम् अनुव्रजन् कर्माणि प्राक्तन-स्थूल-शरीर-निष्पादित-कर्म-फलानि भुञ्जानः पुनर् उत्तर-शरीरारम्भकाणि कर्माण्य् अविरतम् अविच्छेदेन करोति ॥ ४३ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अम्मा! जीवनु तन्न लिङ्गदेहदिन्द ऒन्दु लोकदिन्द मत्तॊन्दु लोकक्कॆ होगुत्तिरुत्तानॆ. तन्न प्रारब्धकर्म गळन्नु अनुभविसुत्ता बेरॆ देहगळन्नु पडॆयलिक्कागि निरन्तर बेरॆ कर्मगळन्नु माडुत्ता इरुत्तानॆ.॥43॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-**जीव-भूतेन** जीव-कर्म-भूतेन ॥४३॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -3476,13 +4168,6 @@ With the _Linga-deha_ which invests the jiva as a condition, the Chetana (who is
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 ननु व्यापकस्य नित्यस्याविकारिणः कथं पूर्वोक्ता संसृतिः लोकान्तरगमनं जन्ममरणं च भोगेन कर्मक्षये सति पुनः कुतः कर्मसम्भव इत्याशङ्कयाह-देहेनेति ॥ जीवभूतेन जीवोपाधिभूतेन लिङ्गदेहेन पुमान् जीवो लोकाल्लोकं देहाद्देहान्तरं चानुव्रजन् प्रारब्धकर्मफलं भुञ्जानोऽविरतं निरन्तरं
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-एवं गर्भ-जन्मादि-यौवनान्ताः क्लेशा उक्ताः । जरा-मरणादि-क्लेशास् तु पूर्वस्मिन्न् एवाध्याये प्रपञ्चिताः । तत्र नित्यस्यात्मनः कथं जन्म-मरणे सम्भवतः सम्भवे वा तयोः स्व-रूपं किं भोगेन सर्व-कर्म-क्षये सति कथं शरीराच् छरीरान्तर-गमनं तत्-सम्भवे ऽपि किं प्राक्तनैर् भूत-सूक्ष्मैः सम्परिष्वक्तो गच्छति उत तानि विहाय गच्छतीतीमा आशङ्का निराकुर्वन् वैराग्य-सिद्ध्यर्थं देहस्यानात्मत्व-प्रतिपादनाय तद्-एकदेशस्येन्द्रियस्यानात्मत्वम् आह । देहेनेति चतुर्भिः । पुमान् जीवः जीव-भूतेन जीवाभिन्नत्वेनाभिमतेन देहेन भूतेन्द्रिय-मनात्मकेन सूक्ष्मेण देहेन लोकात् सूक्ष्म-परिणाम-रूपात् स्थूलाच् शरीराल् लोकान्तरं तत्-परिणाम-रूपं देहान्तरम् अनुव्रजन् कर्माणि प्राक्तन-स्थूल-शरीर-निष्पादित-कर्म-फलानि भुञ्जानः पुनर् उत्तर-शरीरारम्भकाणि कर्माण्य् अविरतम् अविच्छेदेन करोति ॥ ४३ ॥
 </details>
 </details>
 
@@ -3513,9 +4198,38 @@ With the _Linga-deha_ which invests the jiva as a condition, the Chetana (who is
 When the living entity is encaged in the material body, he is called *jīva-bhūta,* and when he is free from the material body he is called *brahma-bhūta.* By changing his material body birth after birth, he travels not only in the different species of life, but also from one planet to another. Lord Caitanya says that the living entities, bound up by fruitive activities, are wandering in this way throughout the whole universe, and if by some chance or by pious activities they get in touch with a bona fide spiritual master, by the grace of Kṛṣṇa, then they get the seed of devotional service. After getting this seed, if one sows it within his heart and pours water on it by hearing and chanting, the seed grows into a big plant, and there are fruits and flowers which the living entity can enjoy, even in this material world. That is called the *brahma-bhūta* stage. In his designated condition, a living entity is called materialistic, and upon being freed from all designations, when he is fully Kṛṣṇa conscious, engaged in devotional service, he is called liberated. Unless one gets the opportunity to associate with a bona fide spiritual master by the grace of the Lord, there is no possibility of one’s liberation from the cycle of birth and death in the different species of life and through the different grades of planets.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+**जीव-भूतेन** जीव-कर्म-भूतेन ॥४३॥
 </details>
 
-#### श्लोक-४४
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+ज्ञानं विना न कर्मक्षयः किन्तु कर्म परम्परामेव करोतीत्याह– देहेनेति ॥ जीव-भूतेन जीवानां कर्मजातेन लोकाल्लोकं देहाद् देहम् । स्वायोग्यभार्यादिप्राप्तौ किं कारणमित्यतो वा कर्म कारणमित्याह– देहेनेति ॥ ४५ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+एवं (दुष्टयोषित्सङ्गिसङ्गस्य) दुष्टयोषित्सङ्गस्यानर्थहेतुत्वमुक्त्वेदानीं तदर्थं कुरुते कर्म यद्बद्धो याति संसृतिमिति यत्कर्मपरंपरायाः संसृतिपरंपराहेतुत्वमुक्तं तद्विशदयति ॥ देहेनेति । अत्र जीवभूतेन जीवरूपेण देहेनेत्यन्यथाप्रतीतिवारणाय व्याख्याति ॥ जीवेति । तथा च जीवपदं जीवकर्मोपलक्षकम् । जीवकर्मभूतं जीवभूतमिति मध्यमपदलोपी समास इत्याशयः ॥ ततश्चायमर्थः । जीवभूतेन पूर्वार्जितजीवकर्मजातेन देहेन यातनानिमित्तेन तेजोमयेन वा युक्तो जीवो लोकाद् इमं लोकं परित्यज्य लोकं नरकलक्षणं स्वर्गलक्षणं वाऽनुव्रजंस्तत्र कर्माणि कर्मफलानि भुञ्जान एव शेषेणेमं लोक-मागत्य तत्रापि पूर्वकर्मफलानि भुञ्जान एव पुनः कर्माणि करोति । एवमविरतमनवसानं यथा स्यात्तथा करोतीत्यर्थः ॥ ४५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+देवि! जीवके उपाधिभूत लिंगदेहके द्वारा पुरुष एक लोकसे दूसरे लोकमें जाता है और अपने प्रारब्धकर्मोंको भोगता हुआ निरन्तर अन्य देहोंकी प्राप्तिके लिये दूसरे कर्म करता रहता है॥ ४३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अम्मा! जीवनु तन्न लिङ्गदेहदिन्द ऒन्दु लोकदिन्द मत्तॊन्दु लोकक्कॆ होगुत्तिरुत्तानॆ. तन्न प्रारब्धकर्म गळन्नु अनुभविसुत्ता बेरॆ देहगळन्नु पडॆयलिक्कागि निरन्तर बेरॆ कर्मगळन्नु माडुत्ता इरुत्तानॆ.॥43॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3538,7 +4252,7 @@ Veres 45. _V._ द्रव्योपलब्धि स्थानस्य 
 Verse 46. _V._ For instance, as the eyes are incapable of seeing the organ and their own sphere, so the sense of seeing is useless when affected by diseases though the object may be present; similarly when the person has no inclination to see, even the open eye does not see the thing; therefore the power of seeing belongs only to the intelligent soul; and thus a knowledge of the distinction between the soul and the body must be secured. _D._ This verse illustrates the meaning of the preceding one, when the eye is affected by any disease and it is incapable of its function, then the jiva also is said to be incapable of seeing; when the eye can, the jiva also does see through it. Thus the relation of the body to the soul or its absence, forms his birth or death. 2. The one object of pursuit on the part of the Atman i.e. Jiva (as leading to moksha or final release) is the knowledge of (Hari); (and it is possible to gain) if he ceases to have attachments to the body and its belongings; for, (the display of his pure essential knowledge is then possible since), the states of pleasure and pain do not belong to the Jiva (as they do not form or depend upon his essence), nor do they belong to the body (which, being unintelligent, is incapable of such experiences.]
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 जीवो ह्यस्यानुगो देहो भूतेन्द्रियमनोमयः[^m12]।  
 तन्निरोधोऽस्य मरणमाविर्भावस्तु सम्भवः॥ ४४ ॥
@@ -3547,26 +4261,6 @@ Verse 46. _V._ For instance, as the eyes are incapable of seeing the organ and t
 
 प्राचीने पाठे '...मनोमयः ।' अस्मात्पूर्वाद्धात्पूर्व 'यश्चायमस्थिरो देहो यस्य मोक्षाय कृत्यसौ' इत्यधिकः पाठः ।
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-जीवका उपाधिरूप लिंगशरीर तो मोक्षपर्यन्त उसके साथ रहता है तथा भूत, इन्द्रिय और मनका कार्यरूप स्थूलशरीर इसका भोगाधिष्ठान है। इन दोनोंका परस्पर संगठित होकर कार्य न करना ही प्राणीकी ‘मृत्यु’ है और दोनोंका साथ-साथ प्रकट होना ‘जन्म’ कहलाता है॥ ४४॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-जीविय ई उपाधिरूपवाद लिङ्गशरीरवादरो मोक्षदवरॆगू जॊतॆयल्ले इरुत्तदॆ. भूतगळु, इन्द्रियगळु, मनस्सु इवुगळ कार्यरूपवाद स्थूल देहवु भोगक्कॆ अधिष्ठानवु. ई लिङ्गदेह मत्तु स्थूल देहगळु ऒट्टिगॆ सेरि कॆलसमाडदे इरुवुदु मृत्युवु. अवॆरडू ऒट्टिगॆ सेरि कार्यमाडुवुदन्ने जन्म ऎन्दु करॆयुत्तारॆ.॥44॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-जन्म-मरण-सम्भवम् आह--- **जीवो** जीवोपाधि-लिङ्ग-देहोऽ**स्य** आत्मनोऽ**नुगो** ऽनुवर्ती । **भूतेन्द्रिय-मनो-मयः** स्थूल-भूतादि-विकारो **देहो** भोगायतनं, तयोर् निरोधः। कार्यायोग्यता तद् अस्य जीवस्य **मरणम्** उच्यते । **आविर्भावस्** **तु सम्भवो** जन्मोच्यते ॥४४॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-जीव इति ॥ जीवो जीवस्योपाधिर्लिङ्गदेहः तथा अस्यात्मनः अनुगतोऽनुवर्ती स च भूतेन्द्रियमनोमयः स्थूलभूतविकारो देहो भोगायतनं तयोरुभयविधस्य देहस्य निरोधः कार्यायोग्यताऽस्य जीवस्य मरणमुच्यते तच्च स्थूलदेहविगमे स्थूलान्तरप्राक्काले भवेत् । सुषुप्त्यादौ तु स्वकार्याकारित्वेऽपि कार्यं प्रति योग्यताऽस्त्येव । सुषुप्तिभङ्गे सद्य एव तयोर्ग्यतादर्शनात् स्थूलदेहस्याविर्भावस्त्वस्य संभवो जन्म उच्यते सं च भोगायतनदेहविगमे स्थूलान्तरप्राप्तौ गर्भाआन्निष्क्रमणसमये भवेत् ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -3579,6 +4273,19 @@ Verse 46. _V._ For instance, as the eyes are incapable of seeing the organ and t
 
 इत्य्-आदिका अत्राविरतं कर्माणि करोतीत्य् अनेन कर्मणाम् असमाप्तिर् उक्ता । अभ्युपगत-प्रारब्धानां भोगेन विनाशे ऽप्य् अनभ्युपगत-प्रारब्धानाम् अविनष्टत्वात् । नन्व् एवम् अपि कथं नित्यस्यात्मनः जन्म-मरणे सम्भवत इत्य् अत्राह । तन्-निरोध इति तस्मिन् सूक्ष्मे शरीरे स्थूलस्य निरोधः संहारः स्थूलावस्थां परित्यज्य सूक्ष्मावस्था-प्राप्तिर् एवास्य जीवस्य मरणम् आविर्भावः पुनः सूक्ष्मावस्था-प्रहाणेन स्थूलावस्था प्राप्तिर् एवास्य सम्भवः देह-द्वारके उत्पत्ति-मरणे न स्वत इत्य् अर्थः ॥ ४४ ॥
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+जन्म-मरण-सम्भवम् आह--- **जीवो** जीवोपाधि-लिङ्ग-देहोऽ**स्य** आत्मनोऽ**नुगो** ऽनुवर्ती । **भूतेन्द्रिय-मनो-मयः** स्थूल-भूतादि-विकारो **देहो** भोगायतनं, तयोर् निरोधः। कार्यायोग्यता तद् अस्य जीवस्य **मरणम्** उच्यते । **आविर्भावस्** **तु सम्भवो** जन्मोच्यते ॥४४॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+जीव इति ॥ जीवो जीवस्योपाधिर्लिङ्गदेहः तथा अस्यात्मनः अनुगतोऽनुवर्ती स च भूतेन्द्रियमनोमयः स्थूलभूतविकारो देहो भोगायतनं तयोरुभयविधस्य देहस्य निरोधः कार्यायोग्यताऽस्य जीवस्य मरणमुच्यते तच्च स्थूलदेहविगमे स्थूलान्तरप्राक्काले भवेत् । सुषुप्त्यादौ तु स्वकार्याकारित्वेऽपि कार्यं प्रति योग्यताऽस्त्येव । सुषुप्तिभङ्गे सद्य एव तयोर्ग्यतादर्शनात् स्थूलदेहस्याविर्भावस्त्वस्य संभवो जन्म उच्यते सं च भोगायतनदेहविगमे स्थूलान्तरप्राप्तौ गर्भाआन्निष्क्रमणसमये भवेत् ।
 </details>
 </details>
 
@@ -3613,9 +4320,33 @@ We can see that because of different reactionary activities, one man is born in 
 It is clear that a particular body is given to the living entity for a particular type of activity. This process is going on perpetually, from a time which is impossible to trace out. Vaiṣṇava poets therefore say, *anādi karama-phale,* which means that these actions and reactions of one’s activity cannot be traced, for they may even continue from the last millennium of Brahmā’s birth to the next millennium. We have seen the example in the life of Nārada Muni. In one millennium he was the son of a maidservant, and in the next millennium he became a great sage.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+जीवलक्षणमाह– जीव इति ॥ भूतेन्द्रियमनोमयो देहो यस्यानुगः स जीव इति । मृतो जात इति व्यवहाराज् जीवोऽनित्य एवेति न शङ्कनीयं, तस्य देहवियोगसंयोगावेव मरणजनने, न तु स्वरूपनाशः, तथा सति मोक्षादियोग्यताकथनं व्यर्थं स्यादिति भावेनाह– तन्निरोध इति ॥ अस्य जीवस्य तन्निरोधस्तस्य देहस्य नाशो भूतेषु लयो मरणम्, आविर्भावो भूतसंयोगलक्षणो विशेषतया प्रकाशः सम्भवो जननं नाम । तुशब्दस्तेषां किञ्चिद्विशेषद्योतकः ॥ ४६ ॥
 </details>
 
-#### श्लोक-४५
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+ननु भूतबन्धस्तु संसारो मुक्तिस्तेभ्यो विमोचनमिति वचनाद् भूतेन्द्रियादिसम्बन्धो हि जीवस्य बन्धः । तदपगमश्च मृतावेव जातः । अतो मुक्तस्य कथं नरकाद्यनर्थप्राप्तिरित्यत आह ॥ जीव इति । देहो लिङ्गशरीररूपो यस्यानुगो येन सह गच्छति स जीव उक्तरीत्याऽविरतं कर्माणि करोतीत्यन्वयः । अनेन प्रसिद्धमृतौ न सर्वथा भूतेन्द्रियादीनां सम्बन्धापगमो येन तदैव तस्य मुक्तिः स्यात् । लिङ्गशरीररूपेण तेषां जीवेन सह गमनात् । किंतु स्थूलात्मना विकृतानामेव केषाञ्चि-द्भागानामित्युक्तं भवति । नन्वथाऽपि जीवो जात मृत इत्यादिव्यवहारात्तस्य देहेन सह नष्टत्वेन कथं परलोकगमनमित्यतोऽयं व्यवहारोऽमुख्य इत्याह ॥ तन्निरोध इति । तस्य स्थूलदेहस्य निरोधो नाश एवास्य जीवस्य मरणं मरणव्यवहारे कारणम् । आविर्भावो भूतसंयोगलक्षणो विशेषतया प्रकाशः सम्भव उत्पत्तिव्यवहारे कारणम् । जीवो नित्यो धातुरस्य त्वनित्य इत्येतत्प्रमाणान्तरबलादेवं कल्प्यत इत्याशयः ॥ ४६ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जीवका उपाधिरूप लिंगशरीर तो मोक्षपर्यन्त उसके साथ रहता है तथा भूत, इन्द्रिय और मनका कार्यरूप स्थूलशरीर इसका भोगाधिष्ठान है। इन दोनोंका परस्पर संगठित होकर कार्य न करना ही प्राणीकी ‘मृत्यु’ है और दोनोंका साथ-साथ प्रकट होना ‘जन्म’ कहलाता है॥ ४४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+जीविय ई उपाधिरूपवाद लिङ्गशरीरवादरो मोक्षदवरॆगू जॊतॆयल्ले इरुत्तदॆ. भूतगळु, इन्द्रियगळु, मनस्सु इवुगळ कार्यरूपवाद स्थूल देहवु भोगक्कॆ अधिष्ठानवु. ई लिङ्गदेह मत्तु स्थूल देहगळु ऒट्टिगॆ सेरि कॆलसमाडदे इरुवुदु मृत्युवु. अवॆरडू ऒट्टिगॆ सेरि कार्यमाडुवुदन्ने जन्म ऎन्दु करॆयुत्तारॆ.॥44॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3625,7 +4356,7 @@ It is clear that a particular body is given to the living entity for a particula
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 द्रव्योपलब्धिस्थानस्य द्रव्येक्षायोग्यता यदा।  
 त[^m13]त्पञ्चत्वमहं मानादुत्पत्तिर्द्रव्यदर्शनम्॥ ४५ ॥
@@ -3640,16 +4371,6 @@ It is clear that a particular body is given to the living entity for a particula
 तत्पञ्चत्वमहंमानादुत्पत्तिर्द्रव्यदर्शनम्॥ ४५ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-पदार्थोंकी उपलब्धिके स्थानरूप इस स्थूलशरीरमें जब उनको ग्रहण करनेकी योग्यता नहीं रहती, यह उसका मरण है और यह स्थूलशरीर ही मैं हूँ—इस अभिमानके साथ उसे देखना उसका जन्म है॥ ४५॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-पदार्थगळन्नु पडॆयुव स्थान वाद ई स्थूलशरीरदल्लि अवुगळन्नु ग्रहिसुव योग्यतॆयु इल्लदिद्दाग अदर मरणवागिदॆ; मत्तु ई स्थूल शरीरवे ‘नानागिद्देनॆ’ ई अभिमानदॊन्दिगॆ अदन्नु नोडुवुदे जन्मवागिदॆ.॥45॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
@@ -3662,9 +4383,33 @@ It is clear that a particular body is given to the living entity for a particula
 
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+उक्तमर्थं स्पष्टयति– द्रव्योपलब्धीति ॥ द्रव्याणां पञ्चभूतानामुपलब्धिस्थानस्य शरीरस्य पृथिव्यादिविषयज्ञानाश्रयत्वाद् द्रव्येक्षाया घटादिदर्शनस्य अयोग्यता घटादिद्रव्यदर्शनयोग्यत्वं यदा नास्ति, तदा तद्दर्शनं पञ्चत्वं मरणसंज्ञं भवति । अहंमानाद् अहमिदं शरीरमित्यभिमानाद् द्रव्यदर्शनमेवोत्पत्तिरित्यन्वयः ॥ ४७ ॥
 </details>
 
-#### श्लोक-४६
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+ननु तन्निरोधोऽस्य मरणमित्ययुक्तम् । भस्मीभावात्पूर्वं स्थूलदेहे शवरूपे विद्य-मानेऽपि जीवो मृत इति व्यवहारप्रदर्शनादित्यतस्तस्याभिप्रायं मूलकृत्स्वयमेवाह ॥ द्रव्योपलब्धीति । द्रव्योपलब्धिस्थानस्य द्रव्यस्य जीवस्य पदार्थदर्शनेऽवच्छेदकस्य देहस्य द्रव्येक्षायां पदार्थदर्शनजनने यदाऽयोग्यता भवति तत्तदेव तस्य पञ्चत्वं मरणं विवक्षितं न स्वरूपनाशः । एतादृशं च मरणं देहस्य शवत्वावस्थायामप्यस्त्येवातो नोक्तदोष इत्याशयः । ईक्षाभाव इत्येवोक्ते सुप्तादावपि मृत इति व्यवहार-प्रसङ्गः । अतस्तद्योग्यतापर्यन्तं धावनमिति ज्ञातव्यम् । घटादावप्युक्तायोग्यत्वस्य सत्वेन पञ्चत्त्वव्यवहार-प्रसङ्गवारणाय द्रव्योपलब्धिस्थानस्येत्युक्तम् । नन्वेवं तर्ह्युत्पत्तिरप्येतद्विपरीतैव देहस्य वक्तव्या । ओमित्याह ॥ अहंमानादिति । द्रव्योपलब्धिस्थानस्य यदहंमानादहमनेन शरीरेण कर्ता ममेदं शरीर-मित्यभिमानविषयत्वाद्द्रव्यदर्शनं पदार्थदर्शनयोग्यतावत्वं भवति तत्सैव तस्योत्पत्तिरित्यर्थः । अहंमाना-दित्युक्त्योक्तरूपाभिमानविषयत्वयोग्यताभावः पञ्चत्वं तद्योग्यतावत्वमेवोत्पत्तिरित्यपि सूचयति ॥ ४७ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+पदार्थोंकी उपलब्धिके स्थानरूप इस स्थूलशरीरमें जब उनको ग्रहण करनेकी योग्यता नहीं रहती, यह उसका मरण है और यह स्थूलशरीर ही मैं हूँ—इस अभिमानके साथ उसे देखना उसका जन्म है॥ ४५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+पदार्थगळन्नु पडॆयुव स्थान वाद ई स्थूलशरीरदल्लि अवुगळन्नु ग्रहिसुव योग्यतॆयु इल्लदिद्दाग अदर मरणवागिदॆ; मत्तु ई स्थूल शरीरवे ‘नानागिद्देनॆ’ ई अभिमानदॊन्दिगॆ अदन्नु नोडुवुदे जन्मवागिदॆ.॥45॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3674,7 +4419,7 @@ It is clear that a particular body is given to the living entity for a particula
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 यथाक्ष्णोर्द्रव्यावयवदर्शनायोग्यता यदा।  
 तदैव चक्षुषो द्रष्टुर्द्रष्टृत्वायोग्यतानयोः॥ ४६ ॥
@@ -3683,20 +4428,15 @@ _________________
 तदैव चक्षुषो द्रष्टुर्द्रष्टृत्वायोग्य तानयोः ॥ 46 ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-नेत्रोंमें जब किसी दोषके कारण रूपादिको देखनेकी योग्यता नहीं रहती, तभी उनमें रहनेवाली चक्षु-इन्द्रिय भी रूप देखनेमें असमर्थ हो जाती है और जब नेत्र और उनमें रहनेवाली इन्द्रिय दोनों ही रूप देखनेमें असमर्थ हो जाते हैं, तभी इन दोनोंके साक्षी जीवमें भी वह योग्यता नहीं रहती॥ ४६॥
+<details><summary>वीरराघवः</summary>
+
+एवम् उत्पत्ति-विनाश-स्व-रूपम् उपपादितम् अथ वैराग्योदयाय साक्षाद् उत्पत्ति-विनाश-योगि-द्रव्यस्य देहस्यानात्मत्वं वक्तुं तद्-एकदेशस्य इन्द्रियस्यानात्मत्वम् उपपादयति । चक्षुर्-इन्द्रियाधिष्ठानं गोलकम् अक्षीत्य् उच्यते "आदित्यश् चक्षुर् भूत्वा अक्षिणी प्राविशत्” इति श्रुतेः इहापि निरभिद्येताम् अक्षणी चक्षुर् एतयोर् इत्य्-उक्तत्वात् अक्ष्णोर् इन्द्रिय-गोलकयोर् दर्शनायोग्यता यथा तथैव चक्षुर्-इन्द्रियस्यापि दर्शनायोग्यता सिद्धा । काच-तिमिराद्य्-उपहत-दृष्टेश् चक्षुर्-गोचर-सद्भावे दर्शनाभावाद् इन्द्रिय-गोलकस्य न द्रष्टृत्वम् एवं शोभन-दृष्टेर् अपि पुरुषस्यात्मन्य् अनभिमते सत्य् उन्मीलितम् अपि चक्षुर् न पश्यतीति चक्षुषोर् द्रष्टृत्वायोग्यता भवति तस्माच् चेतनस्यैव द्रष्टृत्वं, द्रष्टृता-योग्यतानयोर् इति पाठान्तरं, तत्र द्रष्टुश् चेतनस्यैव द्रष्टृता द्रष्टृत्वम् अनयोश् चक्षुर्-द्रष्ट्रोः योग्यता-सम्बन्ध-योग्यता करणत्व-करणित्व-रूप-सम्बन्ध-योग्यतेत्य् अर्थः । एवञ् च यथा चक्षुषो ऽनात्मत्वं तथा देहस्याप्य् अनात्मत्वं सिद्धम् अत्र तन्-निरोधस् तु मरणम् आविर्भावस् तु सम्भव इत्यस्यानन्तरम् । "द्रव्योपलब्धि-स्थानस्य द्रव्येक्षायोग्यता यथा । तथैव चक्षुषो द्रष्टुर् द्रष्टृत्वायोग्यतानयोः इति ॥" क्वचिद् अधिकः पठ्यते, तं चैवं केचिद् व्याचक्षते द्रव्योपलब्धि-स्थानस्य नेत्र-गोलकादेर् द्रव्येक्षायां रूपादि-दर्शने काच-कामलादि-दोषेण यथायोग्यता भवति तथैव चक्षुष इन्द्रियस्यायोग्यता, अनयोः स्थान-चक्षुषोर् यथायोग्यता तथैव द्रष्टुर् जीवस्य द्रष्टृत्वायोग्यतेति निरोधाविर्भावयोर् एव जन्म-मरणत्वे दृष्टान्त इति तत्र स्थान-चक्षुषोर् इव द्रष्टुर् जीवस्याप्य् अद्रष्टृत्वे कस्य तर्हि द्रष्टृत्वम् इति प्रष्टव्यं, व्याहतं चैतद् द्रष्टुर् अद्रष्टृत्वम् इति दृष्टान्तो ऽप्य् असङ्गतः, न ह्य् अनेन किञ्चिद् दृष्टान्त-दार्ष्टन्तिक-गतं साधर्म्यम् उच्यते, तस्माद् एवं व्याख्येयः यदि तन्-निरोध एव मरणं तर्हि सूक्ष्मावस्थयावस्थितस्य देहस्योपलम्भः स्यात् तत्राह । द्रव्येति । द्रष्टुः शोभन-द्रष्टुर् जीवस्य चक्षुषश् चेत्य् अनयोर् द्रव्योपलब्धि-स्थानस्य पृथिव्यादि-भूतोपलब्धि-स्थानस्य देहस्य द्रव्येक्षा-योग्यता पार्थिवाप्य-तैजसादि-द्रव्य-दर्शन-योग्यता यथा भवति स्थूलत्वाद् अतस् तस्य यथा दर्शन-विषयता स्व-भाव-सिद्धा तथा सूक्ष्मे ऽपि शरीरे अनयोश् चक्षुर्-आत्मनोर् द्रष्टृत्वायोग्यता सूक्ष्मत्वात् तस्य दर्शन-विषयत्व-योग्यता नास्तीत्य् अर्थ इति ॥ ४६ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-कण्णुगळल्लि यावुदो दोषदिन्द रूपादिगळन्नु नोडुव योग्यतॆयु इल्लदिद्दाग, अदरल्लिरुव चक्षुरिन्द्रियवु रूपवन्नु नोडलु असमर्थवागुत्तदॆ. कण्णु मत्तु अदरल्लिरुव इन्द्रिय इवॆरडू रूपवन्नु नोडलु असमर्थवागुत्तदॆ. हीगॆ असमर्थवादाग इवॆरडर साक्षियाद जीवनल्लियू आ योग्यतॆ उळियुवुदिल्ल.॥46॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-**चक्षुः सकाशाद् द्रष्टुर् द्रष्टृत्वम् अक्ष्णोर् योग्यता ॥४६॥**
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -3710,13 +4450,6 @@ _________________
 मारुरुक्षुः प्राप्तुमिच्छुः जनः जातु कदाचिदपि प्रमदासु स्त्रीषु सङ्गमसक्तिं न कुर्यात् । याः प्रमदा अस्य मुमुक्षोर्निरयस्य द्वारं वदन्ति तत्सङ्गान्निरके पतति ।  
 देहान्तरप्राप्तिहेतुभूतानि कर्माणि करोत्येव एतेन कर्मणामसमाप्तिरुक्ता ।  
 द्रव्येति ॥ अत्र स्वामिपादानां मते द्रव्येत्येकमेव पद्यं दृष्टान्तभूतम् । तत्रार्थः द्रव्योपलब्धिस्थानस्य नेत्रगोलकादेर्द्रव्येक्षायां रूपादिदर्शने काचादिदोषेण यदाऽयोग्यता तदैव चक्षुरिन्द्रियस्याप्ययोग्यता । अनयोः स्थानचक्षुषोर्यदा अयोग्यता तदा एव द्रष्टुर्जीवस्य द्रष्टृत्वाययोग्यता । एवं स्थूलदेहवैकल्ये लिङ्गस्य वैकल्यं तदेव जीवस्य मरणं न स्वत इत्यर्थः । एतावानेव पाठः सम्यग्भाति । यदि तु एतत्पद्यादर्द्धादग्रे श्लोकमेकं पठित्वा एतदुत्तरार्द्धं पठ्यते तदा श्लोकद्वयस्येयं व्याख्या । मृत्युजन्मनोर्लक्षणं पुनः स्पष्टमाह । द्रव्येति । द्रव्याणां पृथिव्यादीनां सर्ववस्तूनामुपलब्धिस्थानस्य स्थूलदेहस्य नाशे द्रव्येक्षायां वस्तुसाक्षात्कारे यदा यत् अयोग्यता तदेव पञ्चत्वं स्थूलदेहनाशे सूक्ष्मदेहस्यापि द्रव्योपलब्ध्ययोग्यता तदेव जीवस्य मरणं न स्वत इत्यर्थः । यदा तु पुनराविर्भूतेन स्थूलदेहेन द्रव्याणां दर्शनं भवति तदा तत्राहंमानात् अयमेवाहमित्यात्माभिमानादुत्पत्तिर्जन्मेत्युच्यते । अत्र दृष्टान्तः । यथा अक्ष्णोर्गोलक-
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-एवम् उत्पत्ति-विनाश-स्व-रूपम् उपपादितम् अथ वैराग्योदयाय साक्षाद् उत्पत्ति-विनाश-योगि-द्रव्यस्य देहस्यानात्मत्वं वक्तुं तद्-एकदेशस्य इन्द्रियस्यानात्मत्वम् उपपादयति । चक्षुर्-इन्द्रियाधिष्ठानं गोलकम् अक्षीत्य् उच्यते "आदित्यश् चक्षुर् भूत्वा अक्षिणी प्राविशत्” इति श्रुतेः इहापि निरभिद्येताम् अक्षणी चक्षुर् एतयोर् इत्य्-उक्तत्वात् अक्ष्णोर् इन्द्रिय-गोलकयोर् दर्शनायोग्यता यथा तथैव चक्षुर्-इन्द्रियस्यापि दर्शनायोग्यता सिद्धा । काच-तिमिराद्य्-उपहत-दृष्टेश् चक्षुर्-गोचर-सद्भावे दर्शनाभावाद् इन्द्रिय-गोलकस्य न द्रष्टृत्वम् एवं शोभन-दृष्टेर् अपि पुरुषस्यात्मन्य् अनभिमते सत्य् उन्मीलितम् अपि चक्षुर् न पश्यतीति चक्षुषोर् द्रष्टृत्वायोग्यता भवति तस्माच् चेतनस्यैव द्रष्टृत्वं, द्रष्टृता-योग्यतानयोर् इति पाठान्तरं, तत्र द्रष्टुश् चेतनस्यैव द्रष्टृता द्रष्टृत्वम् अनयोश् चक्षुर्-द्रष्ट्रोः योग्यता-सम्बन्ध-योग्यता करणत्व-करणित्व-रूप-सम्बन्ध-योग्यतेत्य् अर्थः । एवञ् च यथा चक्षुषो ऽनात्मत्वं तथा देहस्याप्य् अनात्मत्वं सिद्धम् अत्र तन्-निरोधस् तु मरणम् आविर्भावस् तु सम्भव इत्यस्यानन्तरम् । "द्रव्योपलब्धि-स्थानस्य द्रव्येक्षायोग्यता यथा । तथैव चक्षुषो द्रष्टुर् द्रष्टृत्वायोग्यतानयोः इति ॥" क्वचिद् अधिकः पठ्यते, तं चैवं केचिद् व्याचक्षते द्रव्योपलब्धि-स्थानस्य नेत्र-गोलकादेर् द्रव्येक्षायां रूपादि-दर्शने काच-कामलादि-दोषेण यथायोग्यता भवति तथैव चक्षुष इन्द्रियस्यायोग्यता, अनयोः स्थान-चक्षुषोर् यथायोग्यता तथैव द्रष्टुर् जीवस्य द्रष्टृत्वायोग्यतेति निरोधाविर्भावयोर् एव जन्म-मरणत्वे दृष्टान्त इति तत्र स्थान-चक्षुषोर् इव द्रष्टुर् जीवस्याप्य् अद्रष्टृत्वे कस्य तर्हि द्रष्टृत्वम् इति प्रष्टव्यं, व्याहतं चैतद् द्रष्टुर् अद्रष्टृत्वम् इति दृष्टान्तो ऽप्य् असङ्गतः, न ह्य् अनेन किञ्चिद् दृष्टान्त-दार्ष्टन्तिक-गतं साधर्म्यम् उच्यते, तस्माद् एवं व्याख्येयः यदि तन्-निरोध एव मरणं तर्हि सूक्ष्मावस्थयावस्थितस्य देहस्योपलम्भः स्यात् तत्राह । द्रव्येति । द्रष्टुः शोभन-द्रष्टुर् जीवस्य चक्षुषश् चेत्य् अनयोर् द्रव्योपलब्धि-स्थानस्य पृथिव्यादि-भूतोपलब्धि-स्थानस्य देहस्य द्रव्येक्षा-योग्यता पार्थिवाप्य-तैजसादि-द्रव्य-दर्शन-योग्यता यथा भवति स्थूलत्वाद् अतस् तस्य यथा दर्शन-विषयता स्व-भाव-सिद्धा तथा सूक्ष्मे ऽपि शरीरे अनयोश् चक्षुर्-आत्मनोर् द्रष्टृत्वायोग्यता सूक्ष्मत्वात् तस्य दर्शन-विषयत्व-योग्यता नास्तीत्य् अर्थ इति ॥ ४६ ॥
 </details>
 </details>
 
@@ -3747,9 +4480,38 @@ _________________
 When one says, “I see,” this means that he sees with his eyes or with his spectacles; he sees with the instrument of sight. If the instrument of sight is broken or becomes diseased or incapable of acting, then he, as the seer, also ceases to act. Similarly, in this material body, at the present moment the living soul is acting, and when the material body, due to its incapability to function, ceases, he also ceases to perform his reactionary activities. When one’s instrument of action is broken and cannot function, that is called death. Again, when one gets a new instrument for action, that is called birth. This process of birth and death is going on at every moment, by constant bodily change. The final change is called death, and acceptance of a new body is called birth. That is the solution to the question of birth and death. Actually, the living entity has neither birth nor death, but is eternal. As confirmed in *Bhagavad-gītā,* *na hanyate hanyamāne śarīre:* the living entity never dies, even after the death or annihilation of this material body.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+**चक्षुः सकाशाद् द्रष्टुर् द्रष्टृत्वम् अक्ष्णोर् योग्यता ॥४६॥**
 </details>
 
-#### श्लोक-४७
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+इदं दृष्टान्तयति– यथेति ॥ यथाऽक्ष्णोश् चक्षुषोः, द्रव्यावयवः शौक्ल्यादिरूपं, तस्य दर्शनेऽयोग्यता कामलादिदोषदुष्टतया सामर्थ्यं नास्ति, तदैव चक्षुषः सकाशाद् द्रष्टुरात्मनः, द्रष्टृत्वं नेति शेषः । यदाऽनयोश्चक्षुषोर्याेग्यता, अस्तीति शेषः, तदा चक्षुषः सकाशाद् द्रष्टृत्वं प्रतीयत इत्यन्वयः ॥ ४८ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+ननु जन्ममरणरूपयोरुक्तयोग्यतायोग्यतयोर्देहनिष्ठयोः कथं जीवे तद्व्यवहार-जनकत्वमित्याशङ्कायां दृष्टान्तमुखेन तदुपपादयति ॥ यथेति । अत्र द्वितीयार्धे चक्षुषो द्रष्टुरित्ये-तत्सामानाधिकरण्यभ्रान्तिवारणाय व्याख्याति । चक्षुःसकाशाद्द्रष्टुरिति । अनयोरित्यस्यार्थं दर्शयन् चतुर्थपादेऽन्वयं दर्शयति ॥ द्रष्टृत्वमक्ष्णोर्योग्यतेति । अक्ष्णोर्गोलकयोः ॥ ततश्चायं श्लोकार्थः । यथा चक्षुषः, इन्द्रियस्य, द्रव्याणि च तदवयवाश्च चक्षुर्योग्याः सर्वे पदार्था इति यावत् । तेषां दर्शनायोग्यता तज्जननायोग्यता यदा मरणकाले भवति तदैव तस्मिन्नेव कालेऽक्ष्णोर्गोलकयोरपि सा भवतीति व्यवहारः। यथा च यदा चक्षुषः सकाशाद्द्रष्टुर्जीवस्य द्रष्टृत्वं चक्षुषो जीवकर्तृकपदार्थविषयकदर्शनजननयोग्यतेति यावत् । तदैवानयोरक्ष्णोर्गोलकयोरपि योग्यता तद्दर्शनजननयोग्यता भवतीति व्यवह्रीयते । तथैव देहधर्मयोरुक्तरूपयोर्जननमरणयोर्जीवे व्यवहार इति ॥ ४८ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+नेत्रोंमें जब किसी दोषके कारण रूपादिको देखनेकी योग्यता नहीं रहती, तभी उनमें रहनेवाली चक्षु-इन्द्रिय भी रूप देखनेमें असमर्थ हो जाती है और जब नेत्र और उनमें रहनेवाली इन्द्रिय दोनों ही रूप देखनेमें असमर्थ हो जाते हैं, तभी इन दोनोंके साक्षी जीवमें भी वह योग्यता नहीं रहती॥ ४६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+कण्णुगळल्लि यावुदो दोषदिन्द रूपादिगळन्नु नोडुव योग्यतॆयु इल्लदिद्दाग, अदरल्लिरुव चक्षुरिन्द्रियवु रूपवन्नु नोडलु असमर्थवागुत्तदॆ. कण्णु मत्तु अदरल्लिरुव इन्द्रिय इवॆरडू रूपवन्नु नोडलु असमर्थवागुत्तदॆ. हीगॆ असमर्थवादाग इवॆरडर साक्षियाद जीवनल्लियू आ योग्यतॆ उळियुवुदिल्ल.॥46॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3764,7 +4526,7 @@ When one says, “I see,” this means that he sees with his eyes or with his sp
 Therefore no fear need be entertained, nor disspiritedness nor any confusion of the mind; the man of understanding should know the course (goal) of the jiva and live here (in this world) without attachments.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तस्मान्न कार्यः सन्त्रासो न कार्पण्यं न सम्भ्रमः।  
 बुद्‍ध्वा जीवगतिं धीरो मुक्तसङ्गश्चरेदिह॥ ४७ ॥
@@ -3799,9 +4561,30 @@ The Supreme Personality of Godhead is beyond the material creation. It is admitt
 While discharging devotional service in full Kṛṣṇa consciousness, one should not be miserly. He should not unnecessarily show that he has renounced this world. Actually, renunciation is not possible. If one renounces his palatial building and goes to a forest, there is actually no renunciation, for the palatial building is the property of the Supreme Personality of Godhead and the forest is also the property of the Supreme Personality of Godhead. If he changes from one property to another, that does not mean that he renounces; he was never the proprietor of either the palace or the forest. Renunciation necessitates renouncing the false understanding that one can lord it over material nature. When one renounces this false attitude and renounces the puffed-up position that he is also God, that is real renunciation. Otherwise, there is no meaning of renunciation. Rūpa Gosvāmī advises that if one renounces anything which could be applied in the service of the Lord and does not use it for that purpose, that is called *phalgu-vairāgya,* insufficient or false renunciation. Everything belongs to the Supreme Personality of Godhead; therefore everything can be engaged in the service of the Lord; nothing should be used for one’s sense gratification. That is real renunciation. Nor should one unnecessarily increase the necessities of the body. We should be satisfied with whatever is offered and supplied by Kṛṣṇa without much personal endeavor. We should spend our time executing devotional service in Kṛṣṇa consciousness. That is the solution to the problem of life and death.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+नन्विह संसरन् जीवो ब्रह्मैव चेतनत्वाद्, ब्रह्मैव संसरति ब्रह्मैव मुच्यत इत्या-चार्योक्तेः ? तत्राह– पुंस इति ॥ पुंसः पुरुषस्य चक्षुरादीन्द्रियाणि यथा परं केवलं स्वगतं स्वविषयं रूपादिकं तन्निमित्तसुखादिकं विन्दन्ति, नान्यगतं चक्षुर्ग्राह्यं श्रोत्रं न जानाति श्रोत्रग्राह्यं चक्षुरित्यादि, अतो मिथ इन्द्रियाणां भेदः प्रसिद्धस् तथेशांशा जीवाः संसरन्तः पृथक्कला अन्योन्यं हरेश्च भिन्ना इत्यत आचार्योऽपि तत्त्वज्ञानी न स्यादित्यर्थः । यः सर्वज्ञ इति श्रुतेः ॥ ४९ ॥
+
+नन्वेवं तर्हि यावज्जीवमस्य संसारबन्ध एव, नास्मान्मुक्तिर् ईदृग्दुःखनिवर्तक-साधनाभावादित्यत्राह– आत्मन इति ॥ आत्मनो जीवस्य केवलमद्वन्द्वं हरेर्ज्ञानमेवार्थः पुरुषार्थः, ईदृग्दुःखनिवृत्तिसाधनलक्षण इत्यर्थः । एवंविधज्ञानोत्पत्तौ मुख्यसाधनं ध्वनयति– देहादीति ॥ अहंममेति देहाद्यसङ्ग एव साधनमित्यर्थः । ननु देहाद्यसङ्गिनो जीवस्योत्पद्यमानं कथंकारमुत्पद्यते ज्ञान-मित्यतस्तं प्रकारमाह– सुखदुःखादय इति ॥ ‘बलमानन्द ओजश्च’ इत्यादि श्रुतेः स्वतः सुखादि-रूपत्वादात्मनो जीवस्य सुखदुःखादयो भावा न सन्ति किमुत देहस्य ? अचेतनत्वादिति चशब्दार्थः
+
+॥ ५० ॥
+
+तस्मादिति ॥ यस्माद् देहदेहिनोर्न सर्वथा सुखादयो भावाः किन्त्वाभिमानिका अज्ञानादुत्पद्यन्ते, तस्मात् त्रासादिकं न कार्यमित्यर्थः ॥ ५१ ॥
 </details>
 
-#### श्लोक-४८
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+ननु तथाऽपि जीवस्य नोक्तरूपसंसारो वास्तवः सम्भवति किंतु मिथ्याभूत एवेति कल्पनीयम् । तस्य ‘‘ममैवांशो जीवलोक’’ इत्यादिना भगवदंशत्वावगमात् । न हि भगवदंशेषु मत्स्यादिषु वास्तवः संसारोऽस्तीत्यत आह ॥ पुंस इति । यथेंद्रियाणि षोडशकलः पुरुष इत्यादौ जीवांशत्वेनोक्तान्यपि पुंसो जीवस्य पृथक् कला भिन्नांशाः कल्प्यन्ते न जीवस्वरूपभूताः । तथेशांशा ईशांशत्वेनोक्ता अपि जीवा पृथक् कला भिन्नांशा एव कल्पनीयाः । अतस्तद्गतसंसारो वास्तव एवेत्यर्थः । अंशत्वेनोक्तिरप्रयोजिकेत्याशयः । नन्ववश्यमिन्द्रियाणां जीवपृथक्कलात्वमेव कल्पनीयम् । जीवानां चेतनत्वादिन्द्रियाणामचेतनत्वात् । प्रकृते च न जीवानां परमेश्वराद्भेदसाधकमस्तीत्यत आह ॥ विन्दन्ति स्वगतमिति । यतो जीवाः परं केवलं स्वगतं सुखं विन्दन्ति लभन्ते । अनुभवन्तीति यावत् । नान्यगतमीश्वरादिगतमतः पृथक् कला इत्यर्थः । जीवा नेश्वराभिन्नास्तद्गतसुखाद्यनुसन्धानशून्यत्वादिति युक्तिरत्रापि भेदसाधिकाऽस्तीत्याशयः । दुःखग्रहणेनानयैव युक्त्या जीवान्तरभेदोऽपि साधनीय इति सूचयति । तेनात्मैकत्ववादिनां मतं निरस्तमिति ज्ञातव्यम् ॥ ४९ ॥
+
+नन्वेवं संसारस्य सत्यत्वे कथं तन्निवृत्तिरित्यत आह ॥ आत्मन इति । अत्र केवलशब्दस्यात्मपदेनान्वयभ्रमं वारयन् अर्थशब्दस्य प्रकृतोपयुक्तमर्थं दर्शयति ॥ केवलं ज्ञानमिति । पुरुषार्थः संसारनिवृत्तिरूपपुरुषार्थहेतुरित्यर्थः । तथा चात्मनः परमात्मनो जीवस्य वा केवलं तदुभय-स्वरूपेतराविषयकं ज्ञानमर्थः पुरुषार्थहेतुरित्यर्थः । सत्योऽपि संसारोऽस्वाभाविकत्वादुक्तज्ञानेन निवर्तत इत्याशयः । ननु कथमुक्तज्ञानेन सुखदुःखादिरूपसंसारनिवृत्तिरित्यतस्तदुपपादयितुं प्राप्तस्य देहाद्यसङ्गिन इत्यादि मूलस्याभिप्रायमाह ॥ देहादिष्वसङ्गिन इति । अन्ते विद्यमानस्यात्मन इत्यस्य व्याख्यानम् ॥ जीवस्येति । तन्निमित्तसुखदुःखादयः स देहादिसङ्गो निमित्तं येषां ते तन्निमित्तास्ते च ते सुखदुःखा-दयो न सन्ति न भवन्ति । चशब्दोऽपिशब्दार्थः । आत्मन इत्यनेन सम्बध्यते । तेन कैमुत्यलाभ इत्याशयेनोक्तम् । किमुतेति ॥ ततश्चायं मूलाशयः ॥ सुखदुःखादिलक्षणो हि संसारो देहविशिष्ट-जीवनिष्ठः । स च तस्य देहाद्यासक्तिनिमित्तः । तदासक्तिश्च जीवेश्वरस्वरूपाज्ञाननिमित्ता । उक्तरीत्या जीवेश्वरस्वरूपज्ञानेन तत्रासक्तिनिवृत्तौ तन्निमित्तसुखदुःखादिरूपसंसारस्य देहविशिष्टे तावन्नोत्पत्तिस् तद्विशेषणीभूतदेहे तु विशिष्टस्य यद्भवति तद्विशेषणस्यापि भवतीति न्यायेन प्रसक्तोऽपि दुःखादिरूपः संसारो न सम्भवति । अचेतनत्वात् । अत उक्तज्ञानेन देहविशिष्टजीवगतः सुखदुःखादिलक्षणः संसारो निवर्तत इति सिद्धम् ॥ ५० ॥
+
+उपसंहरति ॥ तस्मादिति । संसारस्य जीवस्वरूपाज्ञाननिमित्तत्वेनास्वाभाविकत्वा-ज्जीवगतिं जीवस्वरूपस्थितिमुक्तरीत्या बुद्ध्वा मुक्तसङ्गो देहाद्यासक्तिरहितः सन् धीरः श्रीहरिविषयकबुद्धौ रममाण इह स्ववासोचितलोकेषु चरेद्वर्तेत ॥ ५१ ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3816,44 +4599,10 @@ While discharging devotional service in full Kṛṣṇa consciousness, one shou
 By the power of Buddhi capable of searching into the Truth, strengthened by Yoga and renunciation, one should relegate the body to the region of Maya's creation and so live (as to be unassailed by attachments.)
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 सम्यग्दर्शनया बुद्‍ध्या योगवैराग्ययुक्तया।  
 मायाविरचिते लोके चरेन्न्यस्य कलेवरम्॥ ४८ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-अतः मुमुक्षपुरुषको मरणादिसे भय, दीनता अथवा मोह नहीं होना चाहिये। उसे जीवके स्वरूपको जानकर धैर्यपूर्वक निःसंगभावसे विचरना चाहिये तथा इस मायामय संसारमें योग-वैराग्य-युक्त सम्यक् ज्ञानमयीबुद्धिसे शरीरको निक्षेप (धरोहर)-की भाँति रखकर उसके प्रति अनासक्त रहते हुए विचरण करना चाहिये॥ ४७-४८॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-आदुदरिन्द मुमुक्षु वादवनु मरणक्कॆ भयपडबारदु. जीवनक्कागि दीन नाग बारदु अथवा मोहितनागबारदु. अवनु जीविय स्वरूपवन्नु अरितुकॊण्डु धैर्यवागि निःसङ्ग भाव दिन्द विचरिसुत्तिरबेकु. ई मायामय संसारदल्लि योग-वैराग्यगळिन्द कूडि सम्यक् ज्ञानमय बुद्धि यिन्द शरीरवु गिरवियिट्टिरुवन्तॆ तिळिदु अदर कुरितु अनासक्तनागिद्दुकॊण्डु विचरिसुत्तिरबेकु.॥47-48॥
-</details>
-
-<details><summary>अनुवाद (समाप्ति)</summary>
-
-इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां तृतीयस्कन्धे का[^m14]पिलेयोपाख्याने जीवगतिर्नामैकत्रिंशोऽध्यायः॥ ३१ ॥
-
-[^m14]: प्रा. पा. - कापिलेये जीवगतिरेक ।
-
-</details>
-
-<details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
-
-मूवत्तॊन्दनॆय अध्यायवु मुगियितु. ॥31॥  
-इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां तृतीयस्कन्धे कापिलेयोपाख्याने जीवगतिर्नामैकत्रिंशोऽध्यायः ॥31॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-कैवल्य-ज्ञानं पुरुषार्थः । देहादिष्व् असङ्गिनो जीवस्य तन्-निमित्त-सुख-दुःखादयो न सन्ति, किम् उत देहस्याचेतनत्वात् ॥४७॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-ननु सर्वथा मुक्त-सङ्गत्वे कथं जीवितम् ? अत आह---सम्यक् पश्यति विचारयतीति **सम्यग् दर्शना,** तया **बुद्ध्या** **माया-विरचिते लोके कलेवरं न्यस्य** निक्षिप्य, तस्मिन्न् आसक्तिं त्यक्त्वा **विचरेद्** इत्य् अर्थः ॥४८॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -3861,6 +4610,14 @@ By the power of Buddhi capable of searching into the Truth, strengthened by Yoga
 <details><summary>वीरराघवः</summary>
 
 तथा सम्यग्-दर्शनया सम्यग्-अबाधितं दर्शनं शास्त्र-जन्यं ज्ञानं यस्यां तया प्रकृति-विविक्तात्म-याथात्म्य-ज्ञानं वैराग्यं कामानभिष्वङ्गः । स च प्राप्य-परब्रह्म-व्यतिरिक्त-वस्तु-वैतृष्ण्य-रूपस् ताभ्यां युक्तया धिया विवेकादि-जन्य-भगवद्-उपासनात्मिकया बुद्ध्या माया-विरचिते ऽस्मिल् लोके कलेवरं न्यस्य त्यक्त्वा कलेवरे आसक्तिम् अकृत्वेत्य् अर्थः । चरेन् निवृत्ति-धर्मम् इति शेषः ॥ ४८ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ननु सर्वथा मुक्त-सङ्गत्वे कथं जीवितम् ? अत आह---सम्यक् पश्यति विचारयतीति **सम्यग् दर्शना,** तया **बुद्ध्या** **माया-विरचिते लोके कलेवरं न्यस्य** निक्षिप्य, तस्मिन्न् आसक्तिं त्यक्त्वा **विचरेद्** इत्य् अर्थः ॥४८॥
 </details>
 </details>
 
@@ -3873,7 +4630,6 @@ By the power of Buddhi capable of searching into the Truth, strengthened by Yoga
 इति सारार्थ-दर्शिन्यां हर्षिण्यां भक्त-चेतसाम् ।
 
 तृतीय एकत्रिंशोऽयं सङ्गतः सङ्गतः सताम् ॥\*॥
-
 
 > इति श्रीमद्-भागवते महा-पुराणे ब्रह्म-सूत्र-भाष्ये पारमहंस्यं > संहितायां वैयासिक्यां तृतीय-स्कन्धे >
 > विदुर-मैत्रेय-संवादे कापिलेये जीव-गतिर् नाम >
@@ -3899,6 +4655,57 @@ It is sometimes misunderstood that if one has to associate with persons engaged 
 The devotee’s intelligence is always in touch with the Supreme Personality of Godhead. His attitude towards the material existence is one of detachment, for he knows perfectly well that this material world is a creation of illusory energy. Realizing himself to be part and parcel of the Supreme Soul, the devotee discharges his devotional service and is completely aloof from material action and reaction. Thus at the end he gives up his material body, or the material energy, and as pure soul he enters the kingdom of God.
 
 *Thus end the Bhaktivedanta purports of the Third Canto, Thirty-first Chapter, of the* Śrīmad-Bhāgavatam, *entitled “Lord Kapila’s Instructions on the Movements of the Living Entities.”*
+</details>
+</details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+कैवल्य-ज्ञानं पुरुषार्थः । देहादिष्व् असङ्गिनो जीवस्य तन्-निमित्त-सुख-दुःखादयो न सन्ति, किम् उत देहस्याचेतनत्वात् ॥४७॥
+</details>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+ननु जीवन्मुक्तोऽस्मिल्लोके कथं वर्तत इति तत्राह– बुद्ध्वेति ॥ अस्य देहाद्य-सङ्गिनो जीवस्य कलेवरं मायाविरचिते श्रीनारायणेच्छानिर्मिते लोके कर्मभूमौ चरेच्चरति वर्तते, स मुक्तसङ्गो धीरो गम्भीरो ज्ञानी, सम्यक् यथार्थं दर्शनं ज्ञानं यस्याः सा तथा, तया भक्तियोगवैराग्य-युक्तया बुद्ध्या जीवानां गतिं स्वर्गनरकादिलक्षणामाश्रयं श्रीनारायणं बुद्ध्वा तमेव निरन्तरं निषेवमाणश्चरेद् वर्तेत इत्यन्वयः ॥ ५२ ॥
+
+॥ इति श्रीमाद्भागवतटीकायां विजयध्वजतीर्थभिक्षुकृतायां तृतीयस्कन्धे द्वात्रिंशोऽध्यायः ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+उक्तमेव विशदयन्नेवं वर्तमानं स्तौति ॥ सम्यगिति । अत्र बुद्ध्वा जीवगतिं धीर इत्येतावदनुवर्तनीयम् ॥ ततश्चायमर्थः ॥ सम्यग्दर्शनं यया सा तथा तया । योगो भक्त्यादिरूपः । एतादृश्या बुद्ध्या जीवगतिं बुद्ध्वा विषयीकृत्य मायाविरचिते हरीच्छानिर्मिते भूरादिलोके यस्य कलेवरं चरेद्वर्तते स एव धीर इति ॥ ५२ ॥
+
+**॥ इति श्रीमद्वेदेशपूज्यपादशिष्येण यदुपतिना विरचितायां**
+
+**श्रीमद्भागवतटिप्पण्यां द्वात्त्रिंशोऽध्यायः ॥ ३-३२ ॥**
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+अतः मुमुक्षपुरुषको मरणादिसे भय, दीनता अथवा मोह नहीं होना चाहिये। उसे जीवके स्वरूपको जानकर धैर्यपूर्वक निःसंगभावसे विचरना चाहिये तथा इस मायामय संसारमें योग-वैराग्य-युक्त सम्यक् ज्ञानमयीबुद्धिसे शरीरको निक्षेप (धरोहर)-की भाँति रखकर उसके प्रति अनासक्त रहते हुए विचरण करना चाहिये॥ ४७-४८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+आदुदरिन्द मुमुक्षु वादवनु मरणक्कॆ भयपडबारदु. जीवनक्कागि दीन नाग बारदु अथवा मोहितनागबारदु. अवनु जीविय स्वरूपवन्नु अरितुकॊण्डु धैर्यवागि निःसङ्ग भाव दिन्द विचरिसुत्तिरबेकु. ई मायामय संसारदल्लि योग-वैराग्यगळिन्द कूडि सम्यक् ज्ञानमय बुद्धि यिन्द शरीरवु गिरवियिट्टिरुवन्तॆ तिळिदु अदर कुरितु अनासक्तनागिद्दुकॊण्डु विचरिसुत्तिरबेकु.॥47-48॥
+</details>
+
+<details><summary>अनुवाद (समाप्ति)</summary>
+
+इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां तृतीयस्कन्धे का[^m14]पिलेयोपाख्याने जीवगतिर्नामैकत्रिंशोऽध्यायः॥ ३१ ॥
+
+[^m14]: प्रा. पा. - कापिलेये जीवगतिरेक ।
+
+</details>
+
+<details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
+
+मूवत्तॊन्दनॆय अध्यायवु मुगियितु. ॥31॥  
+इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां तृतीयस्कन्धे कापिलेयोपाख्याने जीवगतिर्नामैकत्रिंशोऽध्यायः ॥31॥
 </details>
 </details>
 </details>

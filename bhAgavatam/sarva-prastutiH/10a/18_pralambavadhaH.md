@@ -5,6 +5,18 @@ title = "१८ प्रलम्बवधः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Chapter Summary</summary>
+
+The killing of Pralambāsura is described in this chapter. While playing happily in Vṛndāvana, Lord Baladeva climbed up on the shoulders of the demon Pralamba and struck his head with His fist, destroying him.
+
+Śrī Vṛndāvana, where Kṛṣṇa and Balarāma enacted Their pastimes, was even during the summer decorated with all the qualities of spring. At that time Lord Śrī Kṛṣṇa would become absorbed in various sports, surrounded by Balarāma and all the cowherd boys. One day they were intently dancing, singing and playing when a demon named Pralamba entered their midst, disguised as a cowherd boy. The omniscient Lord Kṛṣṇa saw through the disguise, but even as He thought of how to kill the demon, He treated him as a friend.
+
+Kṛṣṇa then suggested to His young friends and Baladeva that they play a game involving contending parties. Taking the role of leaders, Kṛṣṇa and Balarāma divided the boys into two groups and determined that the losers would have to carry the winners on their shoulders. Thus when Śrīdāmā and Vṛṣabha, members of Balarāma’s party, were victorious, Kṛṣṇa and another boy in His party carried them on their shoulders. Pralambāsura thought that the unconquerable Lord Śrī Kṛṣṇa would be too great an opponent to contend with, so the demon fought with Balarāma instead and was defeated. Taking Lord Balarāma on his back, Pralambāsura began to walk away very swiftly. But Balarāma became as heavy as Mount Sumeru, and the demon, unable to carry Him, had to reveal his true, demoniac form. When Balarāma saw this terrible form, He struck the demon a ferocious blow on the head with His fist. This blow shattered Pralambāsura’s head just as lightning bolts hurled by the king of the demigods shatter mountains. The demon repeatedly vomited blood and then fell upon the ground. When the cowherd boys saw Lord Balarāma return, they joyfully embraced and congratulated Him as the demigods showered garlands of flowers from the heavens and glorified Him.
+</details>
+</details>
+
 <details><summary>भागसूचना</summary>
 
 प्रलम्बासुर-उद्धार
@@ -19,21 +31,7 @@ title = "१८ प्रलम्बवधः"
 
 The summer described. Balarama vanquishes Pralambasura.
 </details>
-
-<details><summary>गौडीय-टीकाः</summary>
-
-<details><summary>अभय-चरणः - Chapter Summary</summary>
-
-The killing of Pralambāsura is described in this chapter. While playing happily in Vṛndāvana, Lord Baladeva climbed up on the shoulders of the demon Pralamba and struck his head with His fist, destroying him.
-
-Śrī Vṛndāvana, where Kṛṣṇa and Balarāma enacted Their pastimes, was even during the summer decorated with all the qualities of spring. At that time Lord Śrī Kṛṣṇa would become absorbed in various sports, surrounded by Balarāma and all the cowherd boys. One day they were intently dancing, singing and playing when a demon named Pralamba entered their midst, disguised as a cowherd boy. The omniscient Lord Kṛṣṇa saw through the disguise, but even as He thought of how to kill the demon, He treated him as a friend.
-
-Kṛṣṇa then suggested to His young friends and Baladeva that they play a game involving contending parties. Taking the role of leaders, Kṛṣṇa and Balarāma divided the boys into two groups and determined that the losers would have to carry the winners on their shoulders. Thus when Śrīdāmā and Vṛṣabha, members of Balarāma’s party, were victorious, Kṛṣṇa and another boy in His party carried them on their shoulders. Pralambāsura thought that the unconquerable Lord Śrī Kṛṣṇa would be too great an opponent to contend with, so the demon fought with Balarāma instead and was defeated. Taking Lord Balarāma on his back, Pralambāsura began to walk away very swiftly. But Balarāma became as heavy as Mount Sumeru, and the demon, unable to carry Him, had to reveal his true, demoniac form. When Balarāma saw this terrible form, He struck the demon a ferocious blow on the head with His fist. This blow shattered Pralambāsura’s head just as lightning bolts hurled by the king of the demigods shatter mountains. The demon repeatedly vomited blood and then fell upon the ground. When the cowherd boys saw Lord Balarāma return, they joyfully embraced and congratulated Him as the demigods showered garlands of flowers from the heavens and glorified Him.
 </details>
-</details>
-</details>
-
-#### श्लोक-१
 
 <details open><summary>मूलम् (वचनम्)</summary>
 
@@ -53,7 +51,7 @@ Kṛṣṇa then suggested to His young friends and Baladeva that they play a ga
 Sri Suka said:—Then along with his joyful relations singing his praises Sri Krishna entered Vraja (Gokula) beautifully teeming with herds of cows. 2. When in their assumed form of Gopas they were thus sporting at Vraja, there set in the fearful season of summer, not very welcome to creatures.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 [^m1]अथ कृष्णः परिवृतो [^m2]ज्ञातिभिर्मुदितात्मभिः।  
 अनुगीयमानो न्यविशद् व्रजं गोकुलमण्डितम्[^m3]॥ १ ॥
@@ -68,15 +66,18 @@ This verse has been added at the end of 15th adhyayh according to Vijayadwajiya,
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-श्रीशुकदेवजी कहते हैं—परीक्षित्! अब आनन्दित स्वजन सम्बन्धियोंसे घिरे हुए एवं उनके मुखसे अपनी कीर्तिका गान सुनते हुए श्रीकृष्णने गोकुलमण्डित गोष्ठमें प्रवेश किया॥ १॥
+<details><summary>वीरराघवः</summary>
+
+अथ बल-देव-कृतं कृष्णाकारितं प्रलम्बासुर-वधात्मकं कर्मानुवर्णयति अष्टादशेन, तावत् तद्-उपोद्वातत्वेन काश्चित् पौगण्ड-क्रीडाः तद्-उपयुक्तं वनं कालं च अनुवर्णयितुं तावत् वृत्तेन सङ्गमयितुं वृत्त-शेषम् आह — **अथेति** । अथ तद्-रात्रि-व्यतिक्रमानन्तरं मुदिता आत्मानो मनांसि येषां तैः ज्ञातिभिः गोपैः [^v1]अनुगीयमानो भगवान् गवां समूहेन मण्डितं व्रजं प्राविशत् ॥ १ ॥
+
+[^v1]: A,B उप
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! आनन्दतुन्दिलराद ज्ञातिबान्धवरिन्द सुत्तुवरियल्पट्ट श्रीकृष्णनु तन्न अनुयायिगळिन्द स्तुतिसल्पडुत्ता गोवुगळ समूहदिन्द समालङ्कृतवाद गॊल्लरहळ्ळियन्नु प्रवेशिसिदनु. ॥1॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -96,16 +97,6 @@ This verse has been added at the end of 15th adhyayh according to Vijayadwajiya,
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 ततः सप्त-दशानन्तरम् ।\*। *स-कौतुकं* साश्चार्यम् ।\*। अथ दावाग्नि-पानोत्तरम् । **ज्ञातिभिः** गोपैः । केचिद् इदं श्लोकं पूर्वाध्यायान्ते पठन्ति ॥१॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-अथ बल-देव-कृतं कृष्णाकारितं प्रलम्बासुर-वधात्मकं कर्मानुवर्णयति अष्टादशेन, तावत् तद्-उपोद्वातत्वेन काश्चित् पौगण्ड-क्रीडाः तद्-उपयुक्तं वनं कालं च अनुवर्णयितुं तावत् वृत्तेन सङ्गमयितुं वृत्त-शेषम् आह — **अथेति** । अथ तद्-रात्रि-व्यतिक्रमानन्तरं मुदिता आत्मानो मनांसि येषां तैः ज्ञातिभिः गोपैः [^v1]अनुगीयमानो भगवान् गवां समूहेन मण्डितं व्रजं प्राविशत् ॥ १ ॥
-
-[^v1]: A,B उप
-
 </details>
 </details>
 
@@ -159,9 +150,49 @@ This verse has been added at the end of 15th adhyayh according to Vijayadwajiya,
 **Śukadeva Gosvāmī said: Surrounded by His blissful companions, who constantly chanted His glories, Śrī Kṛṣṇa then entered the village of Vraja, which was decorated with herds of cows.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+अथ तत्पानानन्तरम् । अनुगीयमानोऽनुगैरिति शेषः । गोकुलमण्डितं व्रजं न्यविशत् ॥ २७ ॥
+
+॥ इति श्रीभागवतटिप्पण्यां सत्यधर्मयतिकृतायां
+
+दशमस्कन्धपूर्वार्धे पञ्चदशोऽध्यायः ॥ १०-१५ ॥
 </details>
 
-#### श्लोक-२
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+अथ दावाग्निजन्यभयपरिहारानन्तरम् । अनुगीयमानः स्तूयमानः ॥ २७ ॥
+
+**॥ इति श्रीमद्भागवतदशमस्कन्धपूर्वार्धव्याख्यायां**
+
+**(गूढकर्तृकायां) सुमनोरञ्जिन्यां पञ्चदशोऽध्यायः ॥ १०-१५ ॥**
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+६॥ छ॥ ग्रीष्मे तु वनलीलाया दैत्यस्य रामतो वधः॥ अष्टादशे प्रलम्बस्य गोपरूपस्य वर्ण्यते॥१॥ अथ वह्निपानानन्तरं प्रातःकाले कालियदमनेन दावाग्नितः परिरक्षणेन च मुदिता आत्मानो मनांसि येषां तैर्ज्ञातिभिर्गोपैः परिवृतस्तैरेवानुगीयमानः कृष्णः गोकुलेन गवा समूहेन मण्डितं व्रजं न्यविशत्॥१॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+श्रीशुकदेवजी कहते हैं—परीक्षित्! अब आनन्दित स्वजन सम्बन्धियोंसे घिरे हुए एवं उनके मुखसे अपनी कीर्तिका गान सुनते हुए श्रीकृष्णने गोकुलमण्डित गोष्ठमें प्रवेश किया॥ १॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! आनन्दतुन्दिलराद ज्ञातिबान्धवरिन्द सुत्तुवरियल्पट्ट श्रीकृष्णनु तन्न अनुयायिगळिन्द स्तुतिसल्पडुत्ता गोवुगळ समूहदिन्द समालङ्कृतवाद गॊल्लरहळ्ळियन्नु प्रवेशिसिदनु. ॥1॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -171,7 +202,7 @@ This verse has been added at the end of 15th adhyayh according to Vijayadwajiya,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 व्रजे विक्रीडतोरेवं गोपालच्छद्म[^m4]मायया।  
 ग्रीष्मो नामर्तुरभवन्नातिप्रेयाञ्छरीरिणाम्[^m5]॥ २ ॥
@@ -184,20 +215,15 @@ _________________
 ग्रीष्मो नामर्तुरभवन्नातिप्रेयान्शरीरिणाम् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-इस प्रकार अपनी योगमायासे ग्वालका-सा वेष बनाकर राम और श्याम व्रजमें क्रीडा कर रहे थे। उन दिनों ग्रीष्म ऋतु थी। यह शरीरधारियोंको बहुत प्रिय नहीं है॥ २॥
+<details><summary>वीरराघवः</summary>
+
+गोपालच्-छद्म गोपाल इति व्याजो यतः तया मायया आत्म-सङ्कल्पेन इत्थं व्रजे सम्यक् क्रीडतोः सतोः राम-कृष्णयोर् इति शेषः । ग्रीष्माख्यः ऋतुः प्रवृत्तः अनेनोक्ताः क्रीडा वासन्तिका इति सूचितम् ॥ २ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-हीगॆ तन्न योगमायॆयिन्द गोपालनन्तॆ वेषवन्नु तॊट्टु राम-कृष्णरु व्रजदल्लि क्रीडिसुत्तिद्दरु. आग ग्रीष्मऋतुवु बन्दित्तु. इदु शरीर धारिगळगॆ अष्टु प्रियवागिरलिल्ल. ॥2॥
-</details>
-
-<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
-
-[^१]: रूपिणोः
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -213,13 +239,6 @@ _________________
 
 व्रजे इति ॥ गोपालनेमेव छद्म व्याजमात्रं यस्यां तया मायया एवं व्रजे विक्रीडतोः सतोः रामकृष्णयोः ग्रीष्माख्यः ऋतुरभवत् । स च शरीरिणां नातिप्रेयान् जलकेल्यादिना किञ्चित्प्रियत्वान्नातिप्रेयानिति ।  
 अजा इति ॥ अजा गावः महिष्यश्च वनाद्वनान्तरं निर्विशन्त्यो दावेन ग्रीष्मतापेन तर्पिताः तृष्णां प्रापिताः । तृपेर्णिजन्तात् क्तः । अत एव क्रन्दन्त्यः इषीकाटवीमत्युच्छ्रितघनतृणविशेषारण्यं विविशुः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-गोपालच्-छद्म गोपाल इति व्याजो यतः तया मायया आत्म-सङ्कल्पेन इत्थं व्रजे सम्यक् क्रीडतोः सतोः राम-कृष्णयोर् इति शेषः । ग्रीष्माख्यः ऋतुः प्रवृत्तः अनेनोक्ताः क्रीडा वासन्तिका इति सूचितम् ॥ २ ॥
 </details>
 </details>
 
@@ -270,9 +289,51 @@ _________________
 In Chapter Eighteen, of *Kṛṣṇa, the Supreme Personality of Godhead,* Śrīla Prabhupāda comments as follows: “The summer season in India is not very much welcomed because of the excessive heat, but in Vṛndāvana everyone was pleased because summer there appeared just like spring.”
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+स्वजनमोदजननायाजनस्य विविधविनोदविलासकलाः, शुक्लकेशाविष्टरामस्य प्रलम्बासुरसंहारमहिमानं च निरूपयत्यस्मिन्नध्याये । गोपालच्छद्मरूपिणोर् गोपालाविति कपट-शब्दिनोः । ‘रूपं शब्दे पशौ ग्रन्थे शोके वृत्तौ हितादिषु । सौन्दर्ये च स्वभावे च’ इति यादवः । नातिप्रेयान् घर्महेतुत्वात् ॥ १ ॥
 </details>
 
-#### श्लोक-३
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+रूपमाकारस्तद्वतोः । रूपं स्वभावे सौन्दर्ये चालोके पशुशब्दयोः । ग्रन्थावृत्तौ नाटकादावाकारश्लोकयोरपीति विश्वः । नातिप्रेयांस्तापोपपातात् ॥ १ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+यस्य देवे परा भक्तिर्यथा देव इत्युक्तरीत्या हराविव तद्भक्तेषु देवेष्वपि यथायोग्यभक्तिजननाय बलरामस्य माहात्म्यं प्रलम्बासुरहननलक्षणं निरूप्यतेऽस्मिन्नध्याये ॥ व्रज इत्यादिना ॥ गोपालाविति छद्म कापट्यं रूपयतः प्रकाशयत इति तथाविधौ । गोपालनाख्यछद्मना रूपिणौ शरीरिणौ वा । गोपालाविति कपटशब्दोपेताविति रत्नावल्याम् । रूपं शब्दे यशोग्रन्थ इति यादवः । व्रजे विक्रीडतोः सतोः । ग्रीष्मस् तन्नामको ऋतुस् तदानीम् । अभवत् । नातिप्रेयान्, नातिप्रियः घर्मेण स्वेदादिजननात् ॥ १ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+गोपालनमेव च्छद्म व्याजमात्रं यया तया मायया इच्छया एव व्रजे विक्रीडतोः सतोः रामकृष्णयोःग्रीष्माख्या ऋतुरभवत्, स च शरीरिणां नातिप्रेयान्।' जलविहारत्वरादौ प्रियोऽपि भवति' इत्यभिप्रायेण अतिपदप्रयोगः॥२॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इस प्रकार अपनी योगमायासे ग्वालका-सा वेष बनाकर राम और श्याम व्रजमें क्रीडा कर रहे थे। उन दिनों ग्रीष्म ऋतु थी। यह शरीरधारियोंको बहुत प्रिय नहीं है॥ २॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+हीगॆ तन्न योगमायॆयिन्द गोपालनन्तॆ वेषवन्नु तॊट्टु राम-कृष्णरु व्रजदल्लि क्रीडिसुत्तिद्दरु. आग ग्रीष्मऋतुवु बन्दित्तु. इदु शरीर धारिगळगॆ अष्टु प्रियवागिरलिल्ल. ॥2॥
+</details>
+</details>
+
+<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
+
+[^१]: रूपिणोः
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -287,21 +348,26 @@ In Chapter Eighteen, of *Kṛṣṇa, the Supreme Personality of Godhead,* Śrī
 From the favourable environments of Brindavana even that summer was like unto spring in the place where the glorious Lord Kesava with Rama was present.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 स च वृन्दावनगुणैर्वसन्त इव लक्षितः।  
 यत्रास्ते भगवान् साक्षाद् रामेण सह केशवः॥ ३ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-परन्तु वृन्दावनके स्वाभाविक गुणोंसे वहाँ वसन्तकी ही छटा छिटक रही थी। इसका कारण था, वृन्दावनमें परम मधुर भगवान् श्यामसुन्दर श्रीकृष्ण और बलरामजी निवास जो करते थे॥ ३॥
+<details><summary>वीरराघवः</summary>
+
+स च यद्य् अपि शरीरिणां नातीव सुखकरः तथापि वृन्दावनस्य गुणैः वसन्त-ऋतु-तुल्यो बभूव । के ते गुणाः ? यैः वसन्त इव लक्षितः ऋतु-धर्मम् अतिक्रम्यापि कुतस् तस्य ते गुणा इत्य् अत्राह — **यत्रेति** । [^v2]यत्र साक्षात् भगवान् केशवो रामेण सह आस्ते[^v2] । भगवद्-आवास-प्रभावेन गुण-व्यत्यय इति भावः । [^v3]यत्र वृन्दावने भगवान् आवासस् तस्य गुणैर् इत्य् अन्वयः ॥ ३ ॥
+
+[^v2]: W omits
+
+[^v3]: A,B omit यत्र
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-आदरॆ वृन्दावनद स्वाभाविक गुणगळिन्द अल्लि वसन्त ऋतुविनदे लक्षणगळिद्दवु. भगवान् श्यामसुन्दरनू, बलरामनू अल्लि वासिसुत्तिद्दुदे इदक्कॆ कारणवागित्तु. ॥3॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
@@ -323,18 +389,6 @@ From the favourable environments of Brindavana even that summer was like unto sp
 ६ ॥ वनमिति ॥ यत्र पुनर्वनं कुसुमितं पुष्पितवृक्षव्यास्रं श्रीमत् बहुशोभायुक्तं नदन्तः चित्रा मृगा द्विजाः पक्षिणश्च यस्मिंस्तत् गायन्तो मयूरा भ्रमराश्च यस्मिन् कूजन्तः कोकिलाः सारसाश्च यस्मिंस्तादृशमस्ति ।  
 ७ ॥ क्रीडिष्यमाण इति ॥ क्रीडिष्यमाणः क्रीडां करिष्यमाणः कर्मव्यतिहारविवक्षया शानच् । बलेन संयुतो गोपैर्गोधनैश्च संवृतो वेणुं विशेषेण रणयन् वादयन् भगवान् कृष्णस्तद्वनमविशत् ।  
 ८ ॥ प्रवालेति ॥ सुवर्णरत्नादिभिर्मातृभिर्भूषिता अपि
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-स च यद्य् अपि शरीरिणां नातीव सुखकरः तथापि वृन्दावनस्य गुणैः वसन्त-ऋतु-तुल्यो बभूव । के ते गुणाः ? यैः वसन्त इव लक्षितः ऋतु-धर्मम् अतिक्रम्यापि कुतस् तस्य ते गुणा इत्य् अत्राह — **यत्रेति** । [^v2]यत्र साक्षात् भगवान् केशवो रामेण सह आस्ते[^v2] । भगवद्-आवास-प्रभावेन गुण-व्यत्यय इति भावः । [^v3]यत्र वृन्दावने भगवान् आवासस् तस्य गुणैर् इत्य् अन्वयः ॥ ३ ॥
-
-[^v2]: W omits
-
-[^v3]: A,B omit यत्र
-
 </details>
 </details>
 
@@ -382,9 +436,41 @@ From the favourable environments of Brindavana even that summer was like unto sp
 **Nevertheless, because the Supreme Personality of Godhead was personally staying in Vṛndāvana along with Balarāma, summer manifested the qualities of spring. Such are the features of the land of Vṛndāvana.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+स चेतरत्र तेषां तादृशोऽपि वृन्दावनगुणैर्वसन्त इव लक्षितः । अमुख्यं भूगुणं तद्धेतुमभिधाय मुख्यं हेतुमाह ॥ यत्रास्त इति ॥ २ ॥
 </details>
 
-#### श्लोक-४
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+स च सोऽपि वसन्त इव लक्षितः लक्षणयुक्तः दृष्टो वा । जनैः । वसन्तलक्षणोपेतत्वे निमित्तमाह ॥ यत्रेति ॥ यत्र वृन्दावने ॥ २ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+स च प्राण्यप्रियोपि ग्रीष्मो वक्ष्यमाणैर्वृन्दावनगुणैर्वसन्त इव लक्षितस्तत्रत्यैर्जनैर्दृष्टः। 'कथं तत्र तथा गुणा जाता' इत्यत आह— यत्रेति। यत्र वृन्दावने रमन्ते योगिनो यत्र सच्चिदानन्दविग्रहे स रामः, तेन सह केशवो'ब्रह्मरुद्रयोरपि सुखदाता' भगवान् आविर्भूतषडैश्वर्यः श्रीकृष्णः साक्षादास्ते। अतस्तद्वासमहिम्ना तथा गुणा जाताइति भावः॥३॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+परन्तु वृन्दावनके स्वाभाविक गुणोंसे वहाँ वसन्तकी ही छटा छिटक रही थी। इसका कारण था, वृन्दावनमें परम मधुर भगवान् श्यामसुन्दर श्रीकृष्ण और बलरामजी निवास जो करते थे॥ ३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+आदरॆ वृन्दावनद स्वाभाविक गुणगळिन्द अल्लि वसन्त ऋतुविनदे लक्षणगळिद्दवु. भगवान् श्यामसुन्दरनू, बलरामनू अल्लि वासिसुत्तिद्दुदे इदक्कॆ कारणवागित्तु. ॥3॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -399,7 +485,7 @@ From the favourable environments of Brindavana even that summer was like unto sp
 Even in summer it was a happy spot, where the noisy cricket was not heard in the sublime and loud roar of cataracts and the scenery was charming with trees of dense foliage rendered soft by the spray that constantly settled on it.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 यत्र निर्झरनिर्ह्रादनिवृत्तस्वनझिल्लिकम्।  
 शश्वत्तच्छीक[^m6]रैजुष्टद्रुम[^m7]मण्डलमण्डितम्॥ ४ ॥
@@ -412,31 +498,6 @@ _________________
 शश्वत्तच्छीकरर्जीषद्रुममण्डलमण्डितम् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-झींगुरोंकी तीखी झंकार झरनोंके मधुर झर-झरमें छिप गयी थी। उन झरनोंसे सदा-सर्वदा बहुत ठंडी जलकी फुहियाँ उड़ा करती थीं, जिनसे वहाँके वृक्षोंकी हरियाली देखते ही बनती थी॥ ४॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-जीरुण्डॆगळ कर्कश ध्वनियु अल्लि हरियुत्तिद्द नदिय मञ्जुळ ध्वनियिन्द अडगि होगित्तु. नदिगळ प्रवाहद तुन्तुरुगळिन्द नॆनॆसल्पट्टु हसिराद वृक्षगळ गुम्पिनिन्द वृन्दावनवु समालङ्कृतवागित्तु. ॥4॥
-</details>
-
-<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
-
-[^३]: मण्डप- (कैश्चिद् धृतं पाठान्तरम्)
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-वसन्त-साम्यम् आह चतुर्भिः । **यत्र** ग्रीष्मेऽपि **निर्झराणां निर्ह्रादेन** घोषेण **निवृत्त-स्वनाश्** छन्न-ध्वनयो **झिल्लिकाः** कठोर-ध्वनि-सूक्ष्म-कीटा यस्मिंस् तथा-भूतं वृन्दावनं भवति । किं च, **शश्वत्** तेषां निर्झराणां **शीकरैर्** अम्बु-कणैर् **ऋजीषाः** स्निग्धा ये **द्रुमास्** तेषां **मण्डलैर् मण्डितम्** ॥४॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-पाठान्तरे **मण्डपैर्** जन-स्थिति-योग्य-स्थलैः, मण्डपोऽस्त्री जनाश्रयः इत्य् अमरः ॥४॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
@@ -447,6 +508,19 @@ _________________
 <details><summary>श्रीसुदर्शनसूरिः</summary>
 
 शीकरैः जुष्टं द्रुमपिप्पलमण्डितं शीकरजुष्टद्रुमावृतपिप्पलद्रुममण्डितं पिप्पलमश्वत्थः ॥ ४ ॥ 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+वसन्त-साम्यम् आह चतुर्भिः । **यत्र** ग्रीष्मेऽपि **निर्झराणां निर्ह्रादेन** घोषेण **निवृत्त-स्वनाश्** छन्न-ध्वनयो **झिल्लिकाः** कठोर-ध्वनि-सूक्ष्म-कीटा यस्मिंस् तथा-भूतं वृन्दावनं भवति । किं च, **शश्वत्** तेषां निर्झराणां **शीकरैर्** अम्बु-कणैर् **ऋजीषाः** स्निग्धा ये **द्रुमास्** तेषां **मण्डलैर् मण्डितम्** ॥४॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+पाठान्तरे **मण्डपैर्** जन-स्थिति-योग्य-स्थलैः, मण्डपोऽस्त्री जनाश्रयः इत्य् अमरः ॥४॥
 </details>
 </details>
 
@@ -492,9 +566,60 @@ _________________
 This and the following three verses describe how Vṛndāvana manifested the features of spring, even during the summer season.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+वसन्ततुल्यत्वे निमित्तमाह यत्रेति ॥ यत्र वृन्दावने ग्रीष्मेऽपि निर्झराणां निर्ह्रादैर्घोषैर् निवृत्तस्वनाः प्रतिष्टब्धस्वरा झिल्लिका भृङ्गारीनामककर्कशध्वनिकीटविशेषा यस्मिन् तत् तथा । तेषां निर्झराणां शीकरैर् वायुशीर्णवारिबिन्दुभिः । द्रुमैश्चम्पकचन्दनादिभिः पिप्पलैश्च मण्डितम् । प्राधान्यात् प्राचुर्याच्च पिप्पलानां पृथग्ग्रहणम् ॥ ३ ॥
 </details>
 
-#### श्लोक-५
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+वसन्तं कृष्णं सेवितुम् । वसन्तं चकारेव तदभिमानी देव इति तत्साम्राज्यं वक्ति ॥ यत्रेति ॥ निर्झराणां झराणां निर्ह्रादो ध्वनिस्तेन निवृत्त आच्छादित इति यावत्स्वनो यासां ता झल्लिकाश्चीर्यः । भृङ्गारी चीरुका चीरी झल्लिका च समा इमा इत्यमरः । तच्छीकरैः सरिन्नीरबिन्धुभिर्जुष्टं सेवितं द्रुमैरितरैः पिप्पलैरपि मण्डितं द्रूणां मा येभ्यस्तैः पिप्पलैरिति वा । मा च शोभा ॥ ३ ॥
+</details>
+
+<details><summary>सत्याभिनवतीर्थः (दुर्घट-भाव-दीपिका)</summary>
+
+द्रुमपिप्पलमण्डितमित्यस्य द्रुमैर्नानाद्रुमैः पिप्पलैश्च मण्डितमित्यर्थः । प्राचुर्यात्प्राधान्याच्च पिप्पलानां पृथग्ग्रहणम् । एतेन पिप्पलानां द्रुमत्वस्य सिद्धत्वाद् द्रुमेत्येतद्व्यर्थमिति दूषणमपास्तम् । पिप्पलातिरिक्तनानावृक्षा अपि वर्तन्त इति वक्तुं द्रुमेत्युक्तमित्यभ्युपगमात् ॥ ३ ॥
+
+॥ इति श्रीभागवतटिप्पण्यां सत्याभिनवयतिकृतायां
+
+दुर्घटभावदीपिकायां दशमस्कन्धपूर्वार्धे षोडशोऽध्यायः ॥ १०-१६ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+कानि तानि वसन्तलक्षणानि । यैर् ग्रीष्मोऽपि श्रीकृष्णसेवायै लक्षितोऽभवदिति । तान्याह ॥ यत्रेति ॥ यत्र यस्मिन्ग्रीष्मे । निर्झराणां निर्ह्रादेन निवृत्तस्वना अश्रूयमाणरवा झिल्लिकाः कीटविशेषा यस्मिन् तथाविधं श्रीमद्वनमित्युत्तरेणान्वयः । तच्छीकरैस् तेषां निर्झराणां शीकरैर् जलकणैः । जुष्टं सेव्यम् । द्रुममण्डलेन मण्डितम् अलङ्कृतम् ॥ ३ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+वसन्तसाम्यं दर्शयन् वृन्दावनगुणानाह—यत्रेति चतुर्भिः। यत्र ग्रीष्मेऽपि निर्झराणां निर्ह्रादेन घोषेण निवृत्तवना प्रच्छन्नध्वनयो झिल्लिकाः कठोरध्वनयः सूक्ष्माः कीटविशेषा यस्मिंस्तद्वनमविशदिति पञ्चमेनान्वयः। किञ्चशश्वत्तेषां निर्झराणां शीकरैःअम्बुकणैःऋजीषाः स्निग्धा ये द्रुमास्तेषां मण्डलैः समूहैर्मण्डितम्॥४॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+झींगुरोंकी तीखी झंकार झरनोंके मधुर झर-झरमें छिप गयी थी। उन झरनोंसे सदा-सर्वदा बहुत ठंडी जलकी फुहियाँ उड़ा करती थीं, जिनसे वहाँके वृक्षोंकी हरियाली देखते ही बनती थी॥ ४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+जीरुण्डॆगळ कर्कश ध्वनियु अल्लि हरियुत्तिद्द नदिय मञ्जुळ ध्वनियिन्द अडगि होगित्तु. नदिगळ प्रवाहद तुन्तुरुगळिन्द नॆनॆसल्पट्टु हसिराद वृक्षगळ गुम्पिनिन्द वृन्दावनवु समालङ्कृतवागित्तु. ॥4॥
+</details>
+</details>
+
+<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
+
+[^३]: मण्डप- (कैश्चिद् धृतं पाठान्तरम्)
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -511,7 +636,7 @@ This and the following three verses describe how Vṛndāvana manifested the fea
 Then at Brindavana of green meadows, the residents of the forests did not experience the irksomeness of summer fires, as gentle breezes blew from the waves of rivers and lakes and water-falls and bore the pollen of lotus, lilies and *kalharas*.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 सरित्सरः प्रस्रवणोर्मिवायुना कह्लारकञ्जोत्पलरेणुहारिणा।  
 न विद्यते यत्र वनौकसां दवो निदाघवह्‍न्यर्कभवोऽतिशा[^m8]द्वले॥ ५ ॥
@@ -524,31 +649,6 @@ _________________
 निदाघह्न्यर्कभवोतिशाद्वले ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-जिधर देखिये, हरी-हरी दूबसे पृथ्वी हरी-हरी हो रही है। नदी, सरोवर एवं झरनोंकी लहरोंका स्पर्श करके जो वायु चलती थी उसमें लाल-पीले-नीले तुरंतके खिले हुए, देरके खिले हुए—कह्लार, उत्पल आदि अनेकों प्रकारके कमलोंका पराग मिला हुआ होता था। इस शीतल, मन्द और सुगन्ध वायुके कारण वनवासियोंको गर्मीका किसी प्रकारका क्लेश नहीं सहना पड़ता था। न दावाग्निका ताप लगता था और न तो सूर्यका घाम ही॥ ५॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-नोडिदल्लॆल्ल हच्च हसिराद हुल्लिनिन्दागि भूप्रदेशवॆल्ल हसिरु हासिगॆ हासिदन्तित्तु. अल्लिन तङ्गाळियु नदि, सरोवर, गिरि नदिगळ अलॆगळ मूलकवागि बीसुत्ता सौगन्धिक, कमल, कन्नैदिलॆगळ सुगन्धमयवाद धूळियन्नु हॊत्तुतन्दु वृन्दावनवन्ने सुगन्धमयवागियू, शीतलवागियू माडुत्तिद्दितु. इल्लि वासमाडुववरिगॆ काड्गिच्चिन बेगॆयागली, ग्रीष्म सूर्यन तापवागली इरलिल्ल. ॥5॥
-</details>
-
-<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
-
-[^४]: रेणु-
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**यत्र** ग्रीष्ंए वने वा । **निदाघो** ग्रीष्मः, तेन तत्-कालीन-**वह्न्य्-अर्काभ्यां** च भवति यो **दवस्** तापः । **अति-शाद्वले**ऽति-हरित-तृणाकीर्णे । यद् वा, अतिक्रान्त-शाद्वलेऽपि स्थाने ॥५॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**सरित्-सरसां प्रस्रवणेषु** ये **ऊर्मयस्** तरङ्गाः, तत्-सम्बन्धिना **वायुना**, भङ्गस् तरङ्ग ऊर्मिर् वा वीचिः इत्य् अमरः । बहु-**शाद्वले** तु सर्वत्रैव तापाभावः । तत्र किं वृन्दावनाधिक्यम् ? इत्य् अरुच्याह---*यद् वा,* इति । *अतिक्रान्त-शाद्वले* शाद्वल-शून्ये ॥५॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
@@ -559,6 +659,19 @@ _________________
 <details><summary>श्रीसुदर्शनसूरिः</summary>
 
 दवः वनान्ताग्निः ॥ ५॥ 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**यत्र** ग्रीष्ंए वने वा । **निदाघो** ग्रीष्मः, तेन तत्-कालीन-**वह्न्य्-अर्काभ्यां** च भवति यो **दवस्** तापः । **अति-शाद्वले**ऽति-हरित-तृणाकीर्णे । यद् वा, अतिक्रान्त-शाद्वलेऽपि स्थाने ॥५॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**सरित्-सरसां प्रस्रवणेषु** ये **ऊर्मयस्** तरङ्गाः, तत्-सम्बन्धिना **वायुना**, भङ्गस् तरङ्ग ऊर्मिर् वा वीचिः इत्य् अमरः । बहु-**शाद्वले** तु सर्वत्रैव तापाभावः । तत्र किं वृन्दावनाधिक्यम् ? इत्य् अरुच्याह---*यद् वा,* इति । *अतिक्रान्त-शाद्वले* शाद्वल-शून्ये ॥५॥
 </details>
 </details>
 
@@ -609,9 +722,53 @@ _________________
 **The wind wafting over the waves of the lakes and flowing rivers carried away the pollen of many varieties of lotuses and water lilies and then cooled the entire Vṛndāvana area. Thus the residents there did not suffer from the heat generated by the blazing summer sun and seasonal forest fires. Indeed, Vṛndāvana was abundant with fresh green grass.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+सरितां स्रोतस्विनीनां सरसां सरोवरसम्बन्धिकुल्यानां च प्रस्रवणानां निर्झराणां च ये ऊर्मयस्तत्सम्बन्धिवायुना कल्हाराणि सौगन्धिकानि, कञ्जानि पद्मानि, उत्पलानि कुवलयानि एतेषां रेणवः परागास्तान् हरति तच्छील इति हारी तथाभूतेन यत्रातिशाद्वले कोमलतरतृणाकीर्णदेशे निदाघो ग्रीष्मस्तत्सम्बन्धिनौ वह्न्यर्कौ ताभ्यां भवतीति भवो यो दवस्तापः स वनौकसां न विद्यते । दुनोति उपतापयतीति दवस्तापः । दु उपतापे इति धातोर् अच्प्रत्ययान्तशब्दोऽयम् ॥ ४ ॥
 </details>
 
-#### श्लोक-६
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+सरिच्च नदी, सरो देवखातः, प्रस्त्रवणं निर्र्झर एतेषामूर्मयस्तरङ्गास्तद्वायुना । कह्लाराणि सौगन्धिकानि कञ्जानि कमलान्युत्पलानि रक्तानि नीलानि च तेषां रेणवः परागास्तान्हरति तच्छील इति हारी तेन । निदाघवन्ह्यर्कभवो निदाघसम्बन्धिनौ वन्ह्यर्कौ ताभ्यां भवतीति भवो दवो वनहुताशनो वनौकसां यत्र न विद्यते तत्रेदमपि किञ्चित्कपिवद्रामस्य दावतापापनोदे सहकारी-तीरयति ॥ अतिशाद्वल इति ॥ नडशादाद्वलजिति वलच् । शाद्वलं स्यादहरितोरित्यमरः । अतिशयितं शाद्वलं यस्मिंस्तस्मिन् ॥ ४ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+सरिद् यमुनानदी । सरांसि देवखाताः । प्रस्रवणाः क्षुद्रनद्यः । तदीयोर्मि-वायुना निमित्तेन । कथम्भूतेन । कह्लाराणि सौगन्धिकानि, कञ्जानि पद्मानि, उत्पलानि नीलोत्पलानि च तेषां रेणुभिर् हारिणा मनोहरेण । वनौकसां प्राणिनाम् । अतिशाद्वले अत्यन्तहरिततृणयुते स्थाने । निदाघो ग्रीष्मस् तदानीन्तनाभ्यां वन्ह्यर्काभ्यां भव उत्पत्तिर्यस्य तादृशो दवस् तापः यत्र न विद्यते
+
+॥ ४ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+यत्र वृन्दावने अतिशाहले अतिहरिततृणाकीर्णे निदाघोश्रीष्मस्तेन तत्कालीनवह्न्यर्काभ्यां च भवतीति तथाभूतो यो दवस्तापः स (वनौकसा न विद्यते। 'तत् केन हेतुना' इत्यपेक्षायामाह—सरिदिति। सरितो नद्यः, सरांसि सरोवराणि, प्रस्रवाः निर्झराः, तेषामूर्मिसम्बन्धेन शीतलेन वायुना। तथा कह्लारकञ्जोत्पलानि यथाक्रमेण सन्ध्यादिनरात्रिविकाशीनि तेषां रेणुहारिणा सुगन्धिना वायुना॥५॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जिधर देखिये, हरी-हरी दूबसे पृथ्वी हरी-हरी हो रही है। नदी, सरोवर एवं झरनोंकी लहरोंका स्पर्श करके जो वायु चलती थी उसमें लाल-पीले-नीले तुरंतके खिले हुए, देरके खिले हुए—कह्लार, उत्पल आदि अनेकों प्रकारके कमलोंका पराग मिला हुआ होता था। इस शीतल, मन्द और सुगन्ध वायुके कारण वनवासियोंको गर्मीका किसी प्रकारका क्लेश नहीं सहना पड़ता था। न दावाग्निका ताप लगता था और न तो सूर्यका घाम ही॥ ५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नोडिदल्लॆल्ल हच्च हसिराद हुल्लिनिन्दागि भूप्रदेशवॆल्ल हसिरु हासिगॆ हासिदन्तित्तु. अल्लिन तङ्गाळियु नदि, सरोवर, गिरि नदिगळ अलॆगळ मूलकवागि बीसुत्ता सौगन्धिक, कमल, कन्नैदिलॆगळ सुगन्धमयवाद धूळियन्नु हॊत्तुतन्दु वृन्दावनवन्ने सुगन्धमयवागियू, शीतलवागियू माडुत्तिद्दितु. इल्लि वासमाडुववरिगॆ काड्गिच्चिन बेगॆयागली, ग्रीष्म सूर्यन तापवागली इरलिल्ल. ॥5॥
+</details>
+</details>
+
+<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
+
+[^४]: रेणु-
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -628,7 +785,7 @@ _________________
 There the sun’s rays, fierce like poison, do not suck up the liquid (water) which has taken the form of green swards on all sides, from the earth where sands and mire are ever kept moist by the waves that beat against the banks of rivers of deep water:
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अगाधतोयह्रदिनी[^m9]तटोर्मिभिर्द्रव[^m10]त्पुरीष्याः पुलिनैः समन्ततः।  
 न यत्र चण्डांशुकरा विषोल्बणा भुवो रसं शा[^m11]द्वलितं [^m12]विगृह्णते॥ ६ ॥
@@ -647,15 +804,20 @@ _________________
 भुवो रसं शाद्वलितं च गृह्णते ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-नदियोंमें अगाध जल भरा हुआ था। बड़ी-बड़ी लहरें उनके तटोंको चूम जाया करती थीं। वे उनके पुलिनोंसे टकरातीं और उन्हें स्वच्छ बना जातीं। उनके कारण आस-पासकी भूमि गीली बनी रहती और सूर्यकी अत्यन्त उग्र तथा तीखी किरणें भी वहाँकी पृथ्वी और हरी-भरी घासको नहीं सुखा सकती थीं; चारों ओर हरियाली छा रही थी॥ ६॥
+<details><summary>वीरराघवः</summary>
+
+ननु शाद्वलम् एव कुतः तत्राह — **अगाधेति** । अगाधानि तोयानि यासां तासां ह्रदिनीनां तट-स्पर्शिभिः ऊर्मिभिः हेतुभिः पुलिनैस् सह द्रवत् पुरीषं पङ्को यस्याः तस्याः भुवः रसं शाद्वलितं शाद्वल-रूपतां च विषवद्-उल्बणा अपि सूर्यस्य रश्मयो, यत्र न विगृह्णते न हरन्ति, आशुतर-व्याप्तौ विष-दृष्टान्तः, तद्-वनम् आविशत् इत्य् उत्तरेणान्वयः ॥ ६ ॥
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
+<details><summary>श्रीसुदर्शनसूरिः</summary>
 
-नदिगळल्लि आळवाद नीरु तुम्बिद्दु, ऎत्तरवागि ऎद्दु बरुत्तिद्द अलॆगळु दडदल्लिद्द मरळु दिण्णॆगळिगॆ रभसदिन्द अप्पळिसुत्तिद्दु अवन्नु स्वच्छगॊळिसुत्तिद्दवु. अदरिन्दागि सुत्तलिन भूमियु ऒद्दॆयागुत्तित्तु. सूर्यन अत्यन्त उग्रकिरणगळू अवन्नु ऒणगिसलागदॆ हच्च हसुरागिये इरुत्तित्तु. ॥6॥
+द्रवत्पुरीष्याः आर्द्रशैवलायाः नद्या इत्यध्याहारः ॥ ६-७ ॥ 
 </details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -670,18 +832,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 ननु ग्रीष्मे शाद्वलमेव कुतस्तत्राह- अगाधेति ॥ यत्र वृन्दावने अगाधानि तोयानि यासां तासां ह्रदिनीनां नदीनां तटस्पर्शभिस्तूरिङ्गिभिः पुलिनैः सह समंततः सर्वतोद्रवत् । आर्द्र पुरोषं पङ्को यस्यास्तस्याः । गौरादित्वात् ङीष् इत्याहुः । वस्तुतो ङीषार्षः । भुवो रसं शाद्वलितं शाद्वलयुक्तीकृतम् । शाद्वलवच्छब्दात्तत्करोतीति णिजन्तात् क्तः । इष्टवद्भावात् "विन्मतोर्लुक्” इति मतुपो लुक् । ग्रीष्मकालीना विषमित्रोल्बणा अतितीक्ष्णा अपि चण्डांशुकराः सूर्यरश्मयो न गृह्णते न हरन्ति ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-ननु शाद्वलम् एव कुतः तत्राह — **अगाधेति** । अगाधानि तोयानि यासां तासां ह्रदिनीनां तट-स्पर्शिभिः ऊर्मिभिः हेतुभिः पुलिनैस् सह द्रवत् पुरीषं पङ्को यस्याः तस्याः भुवः रसं शाद्वलितं शाद्वल-रूपतां च विषवद्-उल्बणा अपि सूर्यस्य रश्मयो, यत्र न विगृह्णते न हरन्ति, आशुतर-व्याप्तौ विष-दृष्टान्तः, तद्-वनम् आविशत् इत्य् उत्तरेणान्वयः ॥ ६ ॥
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-द्रवत्पुरीष्याः आर्द्रशैवलायाः नद्या इत्यध्याहारः ॥ ६-७ ॥ 
 </details>
 </details>
 
@@ -722,9 +872,46 @@ _________________
 **With their flowing waves the deep rivers drenched their banks, making them damp and muddy. Thus the rays of the sun, which were as fierce as poison, could not evaporate the earth’s sap or parch its green grass.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+विषवदुल्बणाश् चण्डांशुकरा अतितीक्ष्णतरणिकिरणा यत्र शाद्वलितं बालतृणनिबिडं भुवो गतं रसं जलं न निगृह्णते, ग्रहीतुं न शक्नुवन्तीति यावत् । तत्र किं कारणमित्यत आह अगाधेति ॥ अगाधं तोयं यस्याः सा अगाधतोया, सा च ह्रदिनी महानदी तस्यास्तटेरुहैस् तीरोत्पन्नतरुभिः समन्ततः द्रवत्पुलिन्याः स्वप्रविष्टावान्तरनद्याः पुलिनैः सिकताभिर्निमित्तैः । सर्वदा द्रवीभूतस्थलत्वादित्यर्थः ॥ ५ ॥
 </details>
 
-#### श्लोक-७
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+अगाधं तोयं यस्याः सा च ह्रदिनी महानदी तस्यास्तटे रुहैस्तीरोत्पन्नैर्वृक्षैः । वैवक्षिकसंज्ञात्वमङ्गी हलदन्तात्संज्ञायामिति सप्तम्या अलुगिति केचित् । केचिच्च पदभेदं वदन्तो रुहेः कप्रत्ययमाचक्षाणा रुहन्तीति रुहा इत्याचक्षते । अन्ये तु मन्यन्ते तटे स्वप्रसरेण तरणेर् ई कोपो यैस्ते सन्तश्च ते रुहाश्चेति । ई दुःखभावने कोप इति विश्वात्तदुपपत्तिमेकपद्ये । किरणाप्रसरणात्तरणेः कोप इति भावस्तत्र । अत एव न यत्र चण्डांशुकारा विषोल्बणा इत्याद्यनुपदं वक्ष्यतीत्युपपत्तिमाहुः । द्रवत्पुलिन्याः स्वप्रतिष्टावान्तरनद्याः पुलिनैः । नलिपुलिभ्यामितीनम् । सिकताभिर्विषवदुल्बणाः क्रूराश्चण्हांशोः सूर्यस्य कराः किरणाः । शाद्वलितं सञ्जाताशाद्वलमिति । भुवो रसं जलं न निगृह्णते न गृह्णन्ति । स्वरितेत्त्वात्कर्तृगामिनि क्रियाफले आत्मेनपदता ॥ ५ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+द्रवत्पुलिन्या द्रवन्त्याः स्यन्दन्त्याः पुलिन्या नद्याः । पुलिनैः सूक्ष्मवालुकाभिर् निमित्तैः । स्वत एव पुलिनस्थलम् । तत्रापि नदीसन्निधानम् । तस्मा-न्निमित्तादित्यर्थः । तथा अगाधं तोयं यस्याः सा तथाभूता यद्ध्रदिनी नदी तस्यास् तटेरुहैस् तीरजनितैः । अनेन सर्वदा तोयसन्निधानेन वृक्षाणां निबिडच्छायता ध्वनिता । र्वृक्षैश्च निमित्तैः । यत्र वृन्दावने । विषापेक्षया उल्बणा अपि चण्डांशोः सूर्यस्य कराः । शाद्वलितं शाद्वलनिबिडं भुवो रसम् । न निगृह्णते न शोषयति । स्वत एव द्रवीभूतायाः पुलिनभूमेः पुलिन्याः सन्निधानात् । तत्रापि महावृक्षस्थायाः संच्छन्नाया रसो न कदापि सूर्यकिरणैः शुष्यतीति भावः ॥ ५ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+ननु 'ग्रीष्मेऽतिशाद्वलत्वमेव कुत' इत्यपेक्षायामाह—अगाधेति। अगाधानि तोयानि यासां तासां ह्रदिनीनां तटस्पर्शिभिरूर्मिभिः पुलिनैः सह समन्ततः सर्वतो द्रवत् पुरीषं पङ्के यस्यास्तस्या भुवो रस शाद्वलित शाद्वलता च यत्र वृन्दावने ग्रीष्मकालीना विषवदुल्बणा अतितीक्ष्णा अपि चण्डांशुकराः सूर्यरश्मयो न गृह्णते न हरन्ति, अतःशाद्वलत्वमित्याशयः॥६॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+नदियोंमें अगाध जल भरा हुआ था। बड़ी-बड़ी लहरें उनके तटोंको चूम जाया करती थीं। वे उनके पुलिनोंसे टकरातीं और उन्हें स्वच्छ बना जातीं। उनके कारण आस-पासकी भूमि गीली बनी रहती और सूर्यकी अत्यन्त उग्र तथा तीखी किरणें भी वहाँकी पृथ्वी और हरी-भरी घासको नहीं सुखा सकती थीं; चारों ओर हरियाली छा रही थी॥ ६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नदिगळल्लि आळवाद नीरु तुम्बिद्दु, ऎत्तरवागि ऎद्दु बरुत्तिद्द अलॆगळु दडदल्लिद्द मरळु दिण्णॆगळिगॆ रभसदिन्द अप्पळिसुत्तिद्दु अवन्नु स्वच्छगॊळिसुत्तिद्दवु. अदरिन्दागि सुत्तलिन भूमियु ऒद्दॆयागुत्तित्तु. सूर्यन अत्यन्त उग्रकिरणगळू अवन्नु ऒणगिसलागदॆ हच्च हसुरागिये इरुत्तित्तु. ॥6॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -739,21 +926,21 @@ _________________
 There the woods were in full blossom, full of splendour and delightful with various animals and birds of sweet utterance, with singing Peacocks and humming bees, and warbling cuckoos and water-fowls.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 वनं कुसुमितं श्रीमन्नदच्चित्रमृगद्विजम्।  
 गायन्मयूरभ्रमरं कूजत्कोकिलसारसम्॥ ७ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-उस वनमें वृक्षोंकी पाँत-की-पाँत फूलोंसे लद रही थी। जहाँ देखिये, वहींसे सुन्दरता फूटी पड़ती थी। कहीं रंग-बिरंगे पक्षी चहक रहे हैं, तो कहीं तरह-तरहके हरिन चौकड़ी भर रहे हैं। कहीं मोर कूक रहे हैं, तो कहीं भौंरे गुंजार कर रहे हैं। कहीं कोयलें कुहक रही हैं तो कहीं सारस अलग ही अपना अलाप छेड़े हुए हैं॥ ७॥
+<details><summary>वीरराघवः</summary>
+
+श्रीमत् फल-किसलयादि-समृद्धिमत् भगवद्-आवासत्वात् लक्ष्मीवद् वा, नदन्तश् चित्रा मृगा द्विजाः पक्षिणश् च यस्मिन्, गायन्तो मयूराः भ्रमराश् च यस्मिन्, कूजन्तः कोकिलाः सारसाश् च यस्मिन् तत् ॥ ७ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-आ वृन्दावनदल्लि वृक्षगळ सालु-सालुगळु हूवुगळिन्द सॊम्पागि सम्पत् भरितवागित्तु. नोडिदल्लॆल्ल सौन्दर्यवे मूर्तिभविसिदन्तित्तु. कॆलवॆडॆ बण्ण-बण्णद हक्किगळु चिलिपिलिगुट्टुत्तिद्दरॆ, कॆलवॆडॆ जिङ्कॆगळु नॆगॆयुत्ता ओडुत्तिद्दवु. कॆलवुकडॆ नविलुगळु जागरवाडुत्तिद्दरॆ, दुम्बिगळु झेङ्करिसुत्तिद्दवु. कॆलवॆडॆ कोगिलॆ सारसपक्षिगळु सुमधुरवागि कूगुत्तिद्दवु. ॥7॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -763,13 +950,6 @@ There the woods were in full blossom, full of splendour and delightful with vari
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 *तद्* **वनम्** *अविशद्* इति द्वयोः सवन्धः । **कुसुमानि** सञ्जातानि यत्रेति तथा श्रीमत्त्वं स्वतः विशेषतश् चाह---कुसुमितं प्रफुल्लाशेष-पुष्प-व्याप्तम् इति ग्रीष्मे वसन्त-गुण उक्तः । **द्विज**-शब्देन गृहीतानाम् अपि **मयूरादीनां** पृथग् उक्तिर् अन्यत् तुर् **श्रीणाम्** अपि सम्वलनं बोधयति ॥७॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-श्रीमत् फल-किसलयादि-समृद्धिमत् भगवद्-आवासत्वात् लक्ष्मीवद् वा, नदन्तश् चित्रा मृगा द्विजाः पक्षिणश् च यस्मिन्, गायन्तो मयूराः भ्रमराश् च यस्मिन्, कूजन्तः कोकिलाः सारसाश् च यस्मिन् तत् ॥ ७ ॥
 </details>
 </details>
 
@@ -797,9 +977,48 @@ There the woods were in full blossom, full of splendour and delightful with vari
 **Flowers beautifully decorated the forest of Vṛndāvana, and many varieties of animals and birds filled it with sound. The peacocks and bees sang, and the cuckoos and cranes cooed.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+कुसुमितं नानासुमस्तोमसंवीतम् । कूजन्तः कोकिलाः सारसाश्च यस्मिन् तत् ॥ ६ ॥
 </details>
 
-#### श्लोक-८
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+कुसुमितम् । तारकादीतच् । नदच्चित्रमृगद्विजं चित्रं नदन्तो नदच्चित्राः । कोकिलाः सारसाश्च यस्मिंस्तत् ॥ ६ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+श्रीमत् शोभावत् । कुसुमान्यस्मिन् सञ्जातानि तत्कुसुमितम् । नदन्तश् चित्रा नानाजातीया मृगा द्विजाः पक्षिणो यस्मिन् तत् । गायन्तो गानं कुर्वन्तः । षड्जादिस्वरानुच्चरन्तो मयूरा भ्रमराश्च यस्मिन् तत् । कूजन्तो मधुरध्वनिं कुर्वन्तः कोकिलाः सारसाश्च यस्मिन् तत्
+
+॥ ६ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+कुसुमित पुष्पितवृक्षव्याप्तम्, श्रीमत् बहुशोभायुक्तम्, नदन्तः चित्रा मृगा द्विजाश्च यस्मिंस्तत, गायन्तो मयूरा भ्रमराश्च यस्मिंस्तत, कूजन्तः कोकिलाःसारसाश्च यस्मिंस्तत्॥७॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उस वनमें वृक्षोंकी पाँत-की-पाँत फूलोंसे लद रही थी। जहाँ देखिये, वहींसे सुन्दरता फूटी पड़ती थी। कहीं रंग-बिरंगे पक्षी चहक रहे हैं, तो कहीं तरह-तरहके हरिन चौकड़ी भर रहे हैं। कहीं मोर कूक रहे हैं, तो कहीं भौंरे गुंजार कर रहे हैं। कहीं कोयलें कुहक रही हैं तो कहीं सारस अलग ही अपना अलाप छेड़े हुए हैं॥ ७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+आ वृन्दावनदल्लि वृक्षगळ सालु-सालुगळु हूवुगळिन्द सॊम्पागि सम्पत् भरितवागित्तु. नोडिदल्लॆल्ल सौन्दर्यवे मूर्तिभविसिदन्तित्तु. कॆलवॆडॆ बण्ण-बण्णद हक्किगळु चिलिपिलिगुट्टुत्तिद्दरॆ, कॆलवॆडॆ जिङ्कॆगळु नॆगॆयुत्ता ओडुत्तिद्दवु. कॆलवुकडॆ नविलुगळु जागरवाडुत्तिद्दरॆ, दुम्बिगळु झेङ्करिसुत्तिद्दवु. कॆलवॆडॆ कोगिलॆ सारसपक्षिगळु सुमधुरवागि कूगुत्तिद्दवु. ॥7॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -814,25 +1033,10 @@ There the woods were in full blossom, full of splendour and delightful with vari
 Seeking diversion the glorious’ Krishna in company with Balarama entered the woods playing upon his pipe and was followed by Gopas and cows.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 क्रीडिष्यमाणस्तत् कृष्णो भगवान् बलसंयुतः।  
 वेणुं विरणयन् गोपैर्गोधनैः संवृतोऽविशत्॥ ८ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-ऐसा सुन्दर वन देखकर श्यामसुन्दर श्रीकृष्ण और गौरसुन्दर बलरामजीने उसमें विहार करनेकी इच्छा की। आगे-आगे गौएँ चलीं, पीछे-पीछे ग्वालबाल और बीचमें अपने बड़े भाईके साथ बाँसुरी बजाते हुए श्रीकृष्ण॥ ८॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अन्तह सुन्दर वनवन्नु नोडि श्यामसुन्दर श्रीकृष्णनु मत्तु गौरसुन्दर बलरामनु आ वनदल्लि, विहरिसलु मन माडिदरु. मुन्दॆ-मुन्दॆ हसुगळु होगुत्तिद्दवु, हिन्दॆ-हिन्दॆ गोपबालकरु मत्तु नडुवॆ अण्णनॊडनॆ मारलियन्नु नुडिसुत्ता श्रीकृष्णनु होगुत्तिद्दनु. ॥8॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**कृष्णो** जगच् चित्ताकर्षक-लीलः । अत एव **भगवान्** **विरणयन्** विविध-स्वरैर्ध्वनयन् ॥८॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -848,6 +1052,14 @@ Seeking diversion the glorious’ Krishna in company with Balarama entered the w
 <details><summary>श्रीसुदर्शनसूरिः</summary>
 
 विरणयन् विशेषेण रणयन् ॥ ८-१९॥ 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**कृष्णो** जगच् चित्ताकर्षक-लीलः । अत एव **भगवान्** **विरणयन्** विविध-स्वरैर्ध्वनयन् ॥८॥
 </details>
 </details>
 
@@ -870,9 +1082,46 @@ Seeking diversion the glorious’ Krishna in company with Balarama entered the w
 **Intending to engage in pastimes, Lord Kṛṣṇa, the Supreme Personality of Godhead, accompanied by Lord Balarāma and surrounded by the cowherd boys and the cows, entered the forest of Vṛndāvana as He played His flute.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+विरणयन् विविधस्वरैर्नादयन् कृष्णस् तद् वनमविशदित्यन्वयः ॥ ७ ॥
 </details>
 
-#### श्लोक-९
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+तद्वनं कृष्णोऽविशदित्यन्वयः ॥ ७ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+क्रीडिष्यमाणः भाविक्रीडेच्छुः । तद् वनम् । विरणयन् विविधं यथा स्यात्तथा रणयन् स्वनयन् । गोरूपैर् धनैः संवृतो युक्तः ॥ ७ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+तदेवंभूत वनक्रीडिष्यमाणो बलेन संयुतो गोपैर्गोधनैश्च संवृतो वेणुवि विशेषेण रणयन् वादयन् भगवान् कृष्णोऽविशत्॥८॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+ऐसा सुन्दर वन देखकर श्यामसुन्दर श्रीकृष्ण और गौरसुन्दर बलरामजीने उसमें विहार करनेकी इच्छा की। आगे-आगे गौएँ चलीं, पीछे-पीछे ग्वालबाल और बीचमें अपने बड़े भाईके साथ बाँसुरी बजाते हुए श्रीकृष्ण॥ ८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अन्तह सुन्दर वनवन्नु नोडि श्यामसुन्दर श्रीकृष्णनु मत्तु गौरसुन्दर बलरामनु आ वनदल्लि, विहरिसलु मन माडिदरु. मुन्दॆ-मुन्दॆ हसुगळु होगुत्तिद्दवु, हिन्दॆ-हिन्दॆ गोपबालकरु मत्तु नडुवॆ अण्णनॊडनॆ मारलियन्नु नुडिसुत्ता श्रीकृष्णनु होगुत्तिद्दनु. ॥8॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -887,25 +1136,10 @@ Seeking diversion the glorious’ Krishna in company with Balarama entered the w
 Adorning themselves with tender shoots, feathers, clusters of flowers and coloured earths Rama, Krishna and other Gopas danced, combated and sang.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 प्रवालबर्हस्तबकस्रग्धातुकृतभूषणाः।  
 रामकृष्णादयो गोपा ननृतुर्युयुधुर्जगुः॥ ९ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-राम, श्याम और ग्वालबालोंने नव पल्लवों, मोर-पंखके गुच्छों, सुन्दर-सुन्दर पुष्पोंके हारों और गेरू आदि रंगीन धातुओंसे अपनेको भाँति-भाँतिसे सजा लिया। फिर कोई आनन्दमें मग्न होकर नाचने लगा तो कोई ताल ठोंककर कुश्ती लड़ने लगा और किसी-किसीने राग अलापना शुरू कर दिया॥ ९॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-राम-श्यामरू मत्तु गोपाल बालकरु हॊच्च हॊसदाद चिगुरुगळिन्दलू, नविलुगरिगळिन्दलू, विकसित सुगन्ध पुष्पगळिन्दलू, बण्ण-बण्णद हरिदळ, मणिशिलॆ, सिन्धूरवे मॊदलाद गैरिक धातुगळिन्दलू तम्म शरीरगळन्नु नानारीतियिन्द सिङ्गरिसिकॊण्डरु. अवरल्लि कॆलवरु आनन्द मग्नरागि नर्तिसलु तॊडगिदरु. कॆलवरु तॊडॆगळन्नु तट्टिकॊण्डु कुस्तियाडतॊडगिदरु. कॆलवरु हाडलु प्रारम्भिसिदरु. ॥9॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**धातवो** गैरिकादयः स्वर्णादयो वा ॥९॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -913,6 +1147,14 @@ Adorning themselves with tender shoots, feathers, clusters of flowers and colour
 <details><summary>वीरराघवः</summary>
 
 ततः प्रवालादिभिः कृतानि भूषणानि यैः तथा भूताः राम-कृष्णादयो गोपाः ननृतुः, युयुधुः मिथो बाहुभिः जगुश् च ॥ ९ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**धातवो** गैरिकादयः स्वर्णादयो वा ॥९॥
 </details>
 </details>
 
@@ -948,9 +1190,46 @@ Adorning themselves with tender shoots, feathers, clusters of flowers and colour
 **Decorating themselves with newly grown leaves, along with peacock feathers, garlands, clusters of flower buds, and colored minerals, Balarāma, Kṛṣṇa and Their cowherd friends danced, wrestled and sang.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+स्तबकाः पुष्पगुच्छाः । धातवो गैरिकाद्याः ॥ ८ ॥
 </details>
 
-#### श्लोक-१०
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+प्रवालाः किसलया बर्हाणि पिच्छानि स्तबका गुच्छाः, स्रजश्च मालाश्च धातवो गौरिकादयश्च तैः कृतं भूषणं येषां ते ॥ ८ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+प्रवालाः किसलयाः, बर्हाः पिंछाः, तेषां स्तबकैर् गुच्छैः कृताः स्रजो यैस्ते च ते, धातुभिर् गैरिकादिभिः सुवर्णादिभिर्वा कृतानि भूषणानि यैस्ते च ॥ ८ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+सुवर्णरत्नादिभिर्मातृभिर्भूषिता अपि प्रवालादिभिः कृतानि भूषणानि यैस्तथाभूता रामकृष्णादयो गोपाः ननृतुः, मिथो युयुधु, जगुश्च॥९॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+राम, श्याम और ग्वालबालोंने नव पल्लवों, मोर-पंखके गुच्छों, सुन्दर-सुन्दर पुष्पोंके हारों और गेरू आदि रंगीन धातुओंसे अपनेको भाँति-भाँतिसे सजा लिया। फिर कोई आनन्दमें मग्न होकर नाचने लगा तो कोई ताल ठोंककर कुश्ती लड़ने लगा और किसी-किसीने राग अलापना शुरू कर दिया॥ ९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+राम-श्यामरू मत्तु गोपाल बालकरु हॊच्च हॊसदाद चिगुरुगळिन्दलू, नविलुगरिगळिन्दलू, विकसित सुगन्ध पुष्पगळिन्दलू, बण्ण-बण्णद हरिदळ, मणिशिलॆ, सिन्धूरवे मॊदलाद गैरिक धातुगळिन्दलू तम्म शरीरगळन्नु नानारीतियिन्द सिङ्गरिसिकॊण्डरु. अवरल्लि कॆलवरु आनन्द मग्नरागि नर्तिसलु तॊडगिदरु. कॆलवरु तॊडॆगळन्नु तट्टिकॊण्डु कुस्तियाडतॊडगिदरु. कॆलवरु हाडलु प्रारम्भिसिदरु. ॥9॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -965,7 +1244,7 @@ Adorning themselves with tender shoots, feathers, clusters of flowers and colour
 When Krishna danced, some sang, some sounded instruments of music, (enhancing it) with pipe, with palms, with horns and others poured forth their praises of Krishna.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 कृष्णस्य नृत्यतः केचिज्जगुः केचिदवादयन्।  
 [^m13]वेणुपाणितलैः शृङ्गैः प्रशशंसुरथापरे॥ १० ॥
@@ -974,15 +1253,15 @@ When Krishna danced, some sang, some sounded instruments of music, (enhancing it
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-जिस समय श्रीकृष्ण नाचने लगते, उस समय कुछ ग्वालबाल गाने लगते और कुछ बाँसुरी तथा सींग बजाने लगते। कुछ हथेलीसे ही ताल देते, तो कुछ ‘वाह-वाह’ करने लगते॥ १०॥
+<details><summary>वीरराघवः</summary>
+
+तत्र कृष्णस्य नृत्यतः सतः केचिद् गोपाः जगुः केचिच् च वेण्व्-आदिभिः अवादयन्, केचिच् च प्रशंसुः ॥ १० ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-श्रीकृष्णनु नर्तिसुवाग कॆलवु गॊल्लरु हाडुवरु, कॆलवरु कॊळलन्नु नुडिसुवरु, कॆलवरु कैगळिन्द चप्पाळॆतट्टि ताळ हाकुत्तिद्दरु. कॆलवरु कॊम्बुगळन्नूदुवरु, उळिदवरु ‘भले कृष्ण!’ ऎन्नुत्ता नृत्यवन्नु प्रोत्साहिसुवरु. ॥10॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
@@ -992,13 +1271,6 @@ When Krishna danced, some sang, some sounded instruments of music, (enhancing it
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 कृष्णस्येति ॥ नृत्यतः कृष्णस्य अग्रे केचिद्वेणुपाणितलैः शृङ्गैश्च अवादयन् । कर्मणः करणत्वविवक्षा । अथ अपरे च प्रशशंसुः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तत्र कृष्णस्य नृत्यतः सतः केचिद् गोपाः जगुः केचिच् च वेण्व्-आदिभिः अवादयन्, केचिच् च प्रशंसुः ॥ १० ॥
 </details>
 </details>
 
@@ -1041,9 +1313,46 @@ When Krishna danced, some sang, some sounded instruments of music, (enhancing it
 Wanting to encourage Śrī Kṛṣṇa, some of the cowherd boys openly praised His dancing.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+शृङ्गैस् तन्नामकवाद्यविशेषैः ॥ ९ ॥
 </details>
 
-#### श्लोक-११
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+केचिदवादयन्वेणुं पाणितलैः शृङ्गैरवादयन्नपरे प्रशशंसुस्तव वादनं समीचीन-मित्यस्तुवन् ॥ ९ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+नृत्यतः कृष्णस्यानुसारेण केचिज् जगुः । वेणुम् अवादयन् । पाणितलैः परस्पराहतैः पाणितलैर् मृदङ्गान्वा । शृृङ्गैर् गानानुकूलस्वरैर् वाद्यविशेषैः ॥ ९ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+तत्र श्रीकृष्णस्य मुख्यत्वसूचयन्नाह—कृष्णस्येति। कृष्णस्य नृत्यत सतःकेचिद्गोपा जगुः। केचिद्वेण्वादीनि अवादयन्। अपरे च प्रशंशसु॥१०॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जिस समय श्रीकृष्ण नाचने लगते, उस समय कुछ ग्वालबाल गाने लगते और कुछ बाँसुरी तथा सींग बजाने लगते। कुछ हथेलीसे ही ताल देते, तो कुछ ‘वाह-वाह’ करने लगते॥ १०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+श्रीकृष्णनु नर्तिसुवाग कॆलवु गॊल्लरु हाडुवरु, कॆलवरु कॊळलन्नु नुडिसुवरु, कॆलवरु कैगळिन्द चप्पाळॆतट्टि ताळ हाकुत्तिद्दरु. कॆलवरु कॊम्बुगळन्नूदुवरु, उळिदवरु ‘भले कृष्ण!’ ऎन्नुत्ता नृत्यवन्नु प्रोत्साहिसुवरु. ॥10॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1058,7 +1367,7 @@ Wanting to encourage Śrī Kṛṣṇa, some of the cowherd boys openly praised 
 The gods in the guise of Gopas and in the form of Gopalas, sang in praise of Krishna and Rama, even as those versed in dance may praise one that dances.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 गोपजातिप्रतिच्छन्नौ[^m14] देवा गोपालरूपिणः।  
 ईडिरे कृष्णरामौ च नटा इव नटं नृप॥ ११ ॥
@@ -1069,15 +1378,15 @@ _________________
 ईडिरे कृष्णरावौ च नटा इव नटं नृप ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-परीक्षित्! उस समय नट जैसे अपने नायककी प्रशंसा करते हैं, वैसे ही देवतालोग ग्वालबालोंका रूप धारण करके वहाँ आते और गोपजातिमें जन्म लेकर छिपे हुए बलराम और श्रीकृष्णकी स्तुति करने लगते॥ ११॥
+<details><summary>वीरराघवः</summary>
+
+गोप-जाति-प्रतिच्छन्नौ साक्षाद्-ईश्वरावतार-भूतौ राम-कृष्णौ गोपाल-रूपिणो देवा ईडिरे तुष्टुवुः हे नृप ! नटं नटा इव ॥ ११ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-परीक्षिद्राजने! आ समयदल्लि नटरु तम्म नायकनन्नु प्रशंसॆमाडुवन्तॆ- गोपालकर वेषगळन्नु धरिसिद्द देवतॆगळु गॊल्लर जातियल्लि जन्मतळॆदु तम्म निज स्वरूपवन्नु मरॆसिकॊण्डिद्द राम-श्यामरन्नु स्तोत्रमाड तॊडगिदरु. ॥11॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
@@ -1087,13 +1396,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 गोपेति ॥ हे नृपते ! गोपजातिषु भगवता लक्षितेषु प्रतिच्छन्नाः तद्वेषेणावतीर्णाः गोपालरूपिणः देवा नटाः नटमिव कृष्णरामौ गोपालरूपौ कर्मभूतौ ईडिरे । आमभाव आर्षः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-गोप-जाति-प्रतिच्छन्नौ साक्षाद्-ईश्वरावतार-भूतौ राम-कृष्णौ गोपाल-रूपिणो देवा ईडिरे तुष्टुवुः हे नृप ! नटं नटा इव ॥ ११ ॥
 </details>
 </details>
 
@@ -1143,9 +1445,41 @@ _________________
 **O King, demigods disguised themselves as members of the cowherd community and, just as dramatic dancers praise another dancer, worshiped Kṛṣṇa and Balarāma, who were also appearing as cowherd boys.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+नटा नटमिव कृष्णरामावीडिरे । नटमित्येकवचनेन बले कर्मत एतद्धटनं विघटनं च कृष्ण इति सूचयति ॥ १० ॥
 </details>
 
-#### श्लोक-१२
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+गोपालरूपिणः सन्तः । गोपानां जातौ । प्रतिच्छन्ना देवा ईडिरे । ईड स्तुतौ । नटा नटनाभिज्ञाः ॥ १० ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+गोपजातिप्रतिच्छन्ना भगवल्लीलामाधुर्यास्वादनार्थंगोपजातिषु तस्य सखिषु तद्वेषेणावतीर्णा अत एव गोपालरूपिणः देवाः कृष्णरामौ चगोपालरूपिणौ ईडिरे। तत्र दृष्टान्तमाह—नटा इव नटमिति। 'भवता बहुशः स्तुतिप्रस्तावोऽनुभूत एव' इति सम्मतिं सूचयन् सम्बोधयति—नृपेति।॥११॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+परीक्षित्! उस समय नट जैसे अपने नायककी प्रशंसा करते हैं, वैसे ही देवतालोग ग्वालबालोंका रूप धारण करके वहाँ आते और गोपजातिमें जन्म लेकर छिपे हुए बलराम और श्रीकृष्णकी स्तुति करने लगते॥ ११॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+परीक्षिद्राजने! आ समयदल्लि नटरु तम्म नायकनन्नु प्रशंसॆमाडुवन्तॆ- गोपालकर वेषगळन्नु धरिसिद्द देवतॆगळु गॊल्लर जातियल्लि जन्मतळॆदु तम्म निज स्वरूपवन्नु मरॆसिकॊण्डिद्द राम-श्यामरन्नु स्तोत्रमाड तॊडगिदरु. ॥11॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1160,7 +1494,7 @@ _________________
 The two boys, Rama and Krishna, wearing their side locks sported sometimes by running in circles, long jumps, by throwing weights or throwing each other to a distance, by striking their arms and dragging each other and by single combat or wrestling.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 [^m15]भ्रामणैर्लङ्घनैः क्षेपैरास्फोटनविकर्षणैः।  
 चिक्रीडतुर्नियुद्धेन काकपक्ष[^m16]धरौ क्वचित्॥ १२ ॥
@@ -1171,15 +1505,15 @@ The two boys, Rama and Krishna, wearing their side locks sported sometimes by ru
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-घुँघराली अलकोंवाले श्याम और बलराम कभी एक-दूसरेका हाथ पकड़कर कुम्हारके चाककी तरह चक्‍कर काटते—घुमरी-परेता खेलते। कभी एक-दूसरेसे अधिक फाँद जानेकी इच्छासे कूदते—कूँड़ी डाकते, कभी कहीं होड़ लगाकर ढेले फेंकते तो कभी ताल ठोंक-ठोंककर रस्साकसी करते—एक दल दूसरे दलके विपरीत रस्सी पकड़कर खींचता और कभी कहीं एक-दूसरेसे कुश्ती लड़ते-लड़ाते। इस प्रकार तरह-तरहके खेल खेलते॥ १२॥
+<details><summary>वीरराघवः</summary>
+
+भ्रामणादिभिः नियुद्धेन बाहु-युद्धेन च, काक-पक्ष-धरौ राम-कृष्णौ क्वचित् चिक्रीडतुः काक-पक्षः चूडा-कर्मणः प्राक्तन-केशाः । तत्र भ्रामणं नाम जिघृक्षतः प्रतिद्वन्द्वि-जनाद् आत्मानं कौशलेन वञ्चयता परितः तत्-सञ्चारणे, लङ्घनम् आसन्नस्य प्राप्त-स्व-ग्रहणस्य वञ्चनार्थं लाघवेनेतस् ततो वल्लनं, स्व-गृहीतस्य भूमौ पातनं क्षेपः, कर-तलैः भुजैः व्याघात अस्फोटनं बल-परीक्षार्थं अन्योन्यम् आकर्षणं विकर्षणम् ॥ १२ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-काकपक्षधरराद* रामकृष्णरु ऒम्मॆ परस्पर कैगळन्नु हिडिदुकॊण्डु कुम्बारन चक्रदन्तॆ गरगरनॆ सुत्तुवरु. अप्पालॆ तिप्पालॆ आटवन्नु आडुवरु. मत्तॊम्मॆ ऎत्तरक्कू मत्तु दूरक्कू नॆगॆयुवरु. कॆलवॊम्मॆ वृक्षगळल्लिरुत्तिद्द हण्णुगळिगॆ कवणॆ कल्लिनिन्द हॊडॆयुवरु. परस्पर गुद्दाडुवरु. ऎरडु गुम्पिनवरु हग्गवन्नु ऎळॆदाडुत्ता हग्गजग्गाट आटवाडुवरु. हीगॆ गोपबालकरिन्द कूडिद राम-श्यामरु नाना विधवाद आटगळन्नाडुत्तिद्दरु. ॥12॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1194,13 +1528,6 @@ The two boys, Rama and Krishna, wearing their side locks sported sometimes by ru
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 भ्रामणैरिति ॥ काकपक्षाश्रडाकरणात्प्राक्तनकेशाः कर्णालम्बिबवक्राल्का वा केशगुम्फितवेणीत्रयमिति केचित् तद्धरौ तौ क्वचित् परस्परकरग्रहणेन भ्रामणैर्गर्तादिलङ्घनैः क्षेपैः आस्फोटनैः करतलेन भुजमुलाघातैः विकर्षणैः नियुद्धेन बाहुयुद्धेन च चिक्रीडतुः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-भ्रामणादिभिः नियुद्धेन बाहु-युद्धेन च, काक-पक्ष-धरौ राम-कृष्णौ क्वचित् चिक्रीडतुः काक-पक्षः चूडा-कर्मणः प्राक्तन-केशाः । तत्र भ्रामणं नाम जिघृक्षतः प्रतिद्वन्द्वि-जनाद् आत्मानं कौशलेन वञ्चयता परितः तत्-सञ्चारणे, लङ्घनम् आसन्नस्य प्राप्त-स्व-ग्रहणस्य वञ्चनार्थं लाघवेनेतस् ततो वल्लनं, स्व-गृहीतस्य भूमौ पातनं क्षेपः, कर-तलैः भुजैः व्याघात अस्फोटनं बल-परीक्षार्थं अन्योन्यम् आकर्षणं विकर्षणम् ॥ १२ ॥
 </details>
 </details>
 
@@ -1241,9 +1568,46 @@ The two boys, Rama and Krishna, wearing their side locks sported sometimes by ru
 The *ācāryas* have explained this verse as follows: The word *bhramaṇaiḥ* indicates that the boys, pretending they were machines, would sometimes whirl about until they became dizzy. They would also sometimes jump about (*laṅghanaiḥ*). The word *kṣepaiḥ* indicates that sometimes they would hurl objects like balls or stones and that sometimes they would grab each other by the arms and throw one another about. *Āsphoṭana* means that sometimes they would slap one another’s shoulders or backs, and *vikarṣaṇaiḥ* indicates they would drag one another about in the midst of their play. By the word *niyuddhena* arm wrestling and other types of friendly fighting are indicated, and the word *kāka-pakṣa-dharau* means that Kṛṣṇa and Balarāma would sometimes grab the hair on the other boys’ heads in a playful manner.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+भ्रामणैरेकस्य हस्तं गृहीत्वैकेन मण्डलाकारेण परिवर्तनानि तैः । लङ्घनैः स्पर्धाभावेनोल्लङ्घनैः । क्षेपैः सुदूरं पाषाणक्षेपणैः । आस्फोटनैः कोमलकरतलयुगलेन बाहुमूल-युगलास्फालनानि तैः । बलप्रदर्शनार्थमन्योन्यमाकर्षणं विकर्षणम् । नियुद्धेन बाहुयुद्धेन । काकपक्षधरौ अकृतचौलकेशधारिणौ, त्रिवृत्कृतवेणीधारिणावित्यर्थः । ‘बालानां तु शिखा प्रोक्ता काकपक्षः शिखण्डिका’ इत्यभिधानम् ॥ ११ ॥
 </details>
 
-#### श्लोक-१३
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+भ्रामणैरेकस्य हस्तं गृहीत्वैकेन मण्डलाकरेण परिवर्तनानि तैः । लङ्घनैः पादनियत्योत्प्लवनैः । क्षेपैर्गृहीत्वैकं पिण्डीकृत्य प्रक्षेपैरास्फोटनैर्भुजोर्वादिहस्तताडनैर्विकर्षणैरा-कर्षणैर्नियुद्धेन बाहुयुद्धेन चिक्रीडतुः । उभौ काकपक्षधरौ धरत इति धरौ काकपक्षस्य धरौ । काकपक्षः शिखण्डक इत्यमरः । शिरःपार्श्वद्वयतः कर्णपर्यन्तं धार्यः केशसंवेश इत्यर्थः ॥ ११ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+भ्रामणैर् मण्डलाकारेण लङ्घनैः । एकं मध्ये उपवेश्य तल्लंघनैः । क्षेपैः पाषाणादिक्षेपणैः । आस्फोटनैर् बाह्वोर् आस्फालनैः । विकर्षणैः परस्परं पाणिना पाणिमवलम्ब्य विकर्षणैः । नियुद्धेन मल्लयुद्धेन । काकपक्षधरौ काकपक्षाकृतिकेशधारिणौ । काकपक्षधारणमधुनापि औत्तराः कुर्वन्ति ॥ ११ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+एवनृत्यवर्णयित्वा युद्धं वर्णयति—भ्रामणैरिति। काकपक्षाः कर्णाग्रलम्बिवक्रालकास्तद्धरौ क्वचित्। भ्रामणादिभिः नियुद्धेन बाहुयुद्धेन च चिक्रीडतुरित्यन्वयः। परस्परकरग्रहणेन भ्रामणैर्गतादिलङ्घनैः, क्षेपैः प्रतिलोमप्रेरणैः, आस्फोटनैःकरतलेन भुजमूलाघातैः॥१२॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+घुँघराली अलकोंवाले श्याम और बलराम कभी एक-दूसरेका हाथ पकड़कर कुम्हारके चाककी तरह चक्‍कर काटते—घुमरी-परेता खेलते। कभी एक-दूसरेसे अधिक फाँद जानेकी इच्छासे कूदते—कूँड़ी डाकते, कभी कहीं होड़ लगाकर ढेले फेंकते तो कभी ताल ठोंक-ठोंककर रस्साकसी करते—एक दल दूसरे दलके विपरीत रस्सी पकड़कर खींचता और कभी कहीं एक-दूसरेसे कुश्ती लड़ते-लड़ाते। इस प्रकार तरह-तरहके खेल खेलते॥ १२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+काकपक्षधरराद* रामकृष्णरु ऒम्मॆ परस्पर कैगळन्नु हिडिदुकॊण्डु कुम्बारन चक्रदन्तॆ गरगरनॆ सुत्तुवरु. अप्पालॆ तिप्पालॆ आटवन्नु आडुवरु. मत्तॊम्मॆ ऎत्तरक्कू मत्तु दूरक्कू नॆगॆयुवरु. कॆलवॊम्मॆ वृक्षगळल्लिरुत्तिद्द हण्णुगळिगॆ कवणॆ कल्लिनिन्द हॊडॆयुवरु. परस्पर गुद्दाडुवरु. ऎरडु गुम्पिनवरु हग्गवन्नु ऎळॆदाडुत्ता हग्गजग्गाट आटवाडुवरु. हीगॆ गोपबालकरिन्द कूडिद राम-श्यामरु नाना विधवाद आटगळन्नाडुत्तिद्दरु. ॥12॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1258,25 +1622,10 @@ The *ācāryas* have explained this verse as follows: The word *bhramaṇaiḥ* 
 Sometimes when others were dancing, they both sang, sounded the instruments and praised them, O great king, saying "Well done, well done".
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 क्वचिन्नृत्यत्सु चान्येषु गायकौ वादकौ स्वयम्।  
 शशंसतुर्महाराज साधु साध्विति वादिनौ॥ १३ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-कहीं-कहीं जब दूसरे ग्वालबाल नाचने लगते तो श्रीकृष्ण और बलरामजी गाते या बाँसुरी, सींग आदि बजाते। और महाराज! कभी-कभी वे ‘वाह-वाह’ कहकर उनकी प्रशंसा भी करने लगते॥ १३॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-कॆलवु समयगळल्लि गोपबालकरु नृत्यवन्नाडुवाग राम-श्यामरु हाडुवरु, कॊळलन्नूदुवरु, कॊम्बु बारिसुवरु, नडु-नडुवॆ भले! भले! ऎन्दु प्रशंसॆयन्नु माडुवरु. ॥13॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**स्वयं** राम-कृस्णाव् इवत्य् अर्थः ॥१३॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1284,6 +1633,14 @@ Sometimes when others were dancing, they both sang, sounded the instruments and 
 <details><summary>वीरराघवः</summary>
 
 क्वचिद् अन्येषु गोपेषु नृत्यत्सु सत्सु स्वयं गायकौ वादकौ च भूत्वा हे महाराज ! साधु साध्व् इति वदन्तौ प्रशंसतुः ॥ १३ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**स्वयं** राम-कृस्णाव् इवत्य् अर्थः ॥१३॥
 </details>
 </details>
 
@@ -1314,9 +1671,41 @@ Sometimes when others were dancing, they both sang, sounded the instruments and 
 **While the other boys were dancing, O King, Kṛṣṇa and Balarāma would sometimes accompany them with song and instrumental music, and sometimes the two Lords would praise the boys, saying, “Very good! Very good!”**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+स्वयं रामकृष्णौ ॥ १२ ॥
 </details>
 
-#### श्लोक-१४
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+अन्येषु गोपेषु नृत्यत्सु स्वयं रामकृष्णौ गायकौ बभूवतुः ॥ १२ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+क्वचिदन्येषु गोपेषु नृत्यत्सु सत्सु स्वयं गायकौ वादकौ च भूत्वा हे महारा! 'साधु साधु' इति वादिनौ सन्तौ प्रशशंसतुः॥१३॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+कहीं-कहीं जब दूसरे ग्वालबाल नाचने लगते तो श्रीकृष्ण और बलरामजी गाते या बाँसुरी, सींग आदि बजाते। और महाराज! कभी-कभी वे ‘वाह-वाह’ कहकर उनकी प्रशंसा भी करने लगते॥ १३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+कॆलवु समयगळल्लि गोपबालकरु नृत्यवन्नाडुवाग राम-श्यामरु हाडुवरु, कॊळलन्नूदुवरु, कॊम्बु बारिसुवरु, नडु-नडुवॆ भले! भले! ऎन्दु प्रशंसॆयन्नु माडुवरु. ॥13॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1331,7 +1720,7 @@ Sometimes when others were dancing, they both sang, sounded the instruments and 
 Sometimes with the fruits of Bilva or kumbha or with handfuls of Amalaka, with blindfolding, with mimicking animals and birds, sometimes by jumping about like frogs now cutting various forms of joke, now again with swings and palanquins; sometimes behaving like kings, thus in the forest they both took part in various well-known sports of the (mortal) world, in the rivers, on mountains, in valleys and bowers, in woods and lakes.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 क्वचिद् बिल्वैः क्वचित् कुम्भैः क्व चामलक[^m17]मुष्टिभिः।  
 अस्पृश्यनेत्रबन्धाद्यैः क्वचिन्मृगखगेहया॥ १४ ॥
@@ -1340,15 +1729,7 @@ Sometimes with the fruits of Bilva or kumbha or with handfuls of Amalaka, with b
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-कभी एक-दूसरेपर बेल, जायफल या आँवलेके फल हाथमें लेकर फेंकते। कभी एक-दूसरेकी आँख बंद करके छिप जाते और वह पीछेसे ढूँढ़ता—इस प्रकार आँखमिचौनी खेलते। कभी एक-दूसरेको छूनेके लिये बहुत दूर-दूरतक दौड़ते रहते और कभी पशु-पक्षियोंकी चेष्टाओंका अनुकरण करते॥ १४॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-गोपबालकरिन्द परिवृतराद राम-कृष्णरु कॆलवु वेळॆ बेलदकायिगळिन्दलू बिल्वद कायिगळिन्दलू, नॆल्लिकायिगळिन्दलू चॆण्डिन आडगळन्नाडुवरु. कॆलवॊम्मॆ गोपबालकर कण्णुगळिगॆ बट्टॆकट्टि कण्णुमुच्चालॆ आटवन्नु आडुवरु. कॆलवु वेळॆ मृगगळन्तॆयू, पक्षिगळन्तॆयू कूगुवरु. ॥14॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1365,6 +1746,7 @@ Sometimes with the fruits of Bilva or kumbha or with handfuls of Amalaka, with b
 कचिदिति ॥ हे महाराज ! क्वचिदन्येषु गोषेषु नृत्यत्सु सत्सु स्वयं गाय कौ वादकौ च भूत्वा साधु साध्विति वादिनौ सन्तौ शशंसतुः ।
 
 कचिदिति ॥ कचिद्विल्वैविल्वफलैः कचित् कुम्भैः कुम्भवृत्तफलैः क्व च कचित् आमलकफलपूर्णमुष्टिभिश्चिक्रीडतुः । एषां फलानां यन्त्रमुष्ट्यादिना प्रक्षेपैण क्रीडा । प्रक्षिप्यमाणफलयोर्मिंथ आघाताश्च अस्पृश्यनेत्र-
+</details>
 </details>
 
 <details><summary>गौडीय-टीकाः</summary>
@@ -1406,9 +1788,46 @@ Sometimes with the fruits of Bilva or kumbha or with handfuls of Amalaka, with b
 Śrīla Viśvanātha Cakravartī Ṭhākura further explains that the boys would play with fruits by throwing a few in the air and then throwing others to try to hit them. The word *netra-bandha* indicates a game in which one boy would approach a blindfolded boy from behind and place his palms over the blindfolded boy’s eyes. Then, simply by the feel of his palms, the blindfolded boy would have to guess who the other boy was. In all such games the boys put up stakes for the winner, such as flutes or walking sticks. Sometimes the boys would imitate the various fighting methods of the forest animals, and at other times they would chirp like birds.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+कुम्भैर् गुग्गुलाख्यवर्तुलाकारफलैः । ‘कुम्भोलूखलकं क्लीबे कौशिको गुग्गुलः पुमान्’ इत्यमरः । पृष्ठतोऽनुधावन्तं प्रति अस्पृश्यं मां स्पृशेति समयबन्धं कृत्वा पुरतो लीलया धावनमस्पृश्यक्रीडनम् । वस्त्रेण नेत्रमाच्छाद्य मां स्पृशेति निगद्य परितो भ्रमणं नेत्रबन्धलीला । सुदूरवर्तितरुं लक्षीकृत्य यस्तत्तरुमादौ स्पृशति स विजयी स्यादितीयं क्रीडा धावनसञ्ज्ञा । एतत्क्रीडादिकमादिपदेन ग्राह्यम् । मृगखगेहया तच्चेष्टया ॥ १३ ॥
 </details>
 
-#### श्लोक-१५
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+कुम्भः वर्तुलाकारफलवान् गुग्गुलवृक्षः । कुम्भोलूखलकं क्लीबे कौशिको गुग्गुलः पुमानित्यमरः । कुम्भेति सङ्घातविगृहीतकार्मुके वारतार्यां च कुम्भः । क्लीबं तु गुग्गुलाविति रभसः । उलूखले गुग्गुलौ च क्लीबं कुम्भमुलूखलमिति रुद्रः । कुम्भोलूखलकं कुम्भकुम्भोलूखलकं वरमिति वाचस्पतिः । क्व च क्वाप्यामलकमुष्टिभिरामलकपूर्णमुष्टिभिरस्पृश्यनेत्रबन्धाद्यैः पृष्ठतोऽनुगतोऽस्पृश्यं मां स्पृशेति समयबन्धं कृत्वा पुरोगमनक्रीडया स्पृश्येत्येकदेशोक्त्या ग्राह्यः । नेत्राच्छादनादिपदेन हस्तप्रतित्याजनादिकं ग्राह्यम् । क्वापि मृगखगेहया तच्चेष्टया ॥ १३ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+कुम्भैर् गुग्गुलवृक्षफलैः । त्वं मां स्पृशेत्युक्त्वा तत्पाणिं पाणिना स्पृष्ट्वा पृष्टतः पुरतो धावनमस्पृश्यसंज्ञकम् । एकः स्वपाणिभ्यामन्यस्य नेत्रे आच्छाद्य । तदैव तत्र तत्र लीनान् सर्वानन्वेषयेति वदति । अन्योऽपि तानन्वेषयति यत्तन्नेत्रबन्धक्रीडनम् । आद्यपदेन दूरस्थलक्ष्यवेधादिकं गृह्यते । मृगानां खगानां चेहया चेष्टया ॥ १३ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+क्वचिद्विल्वैर्बिल्वफलैः, कुम्भैः कुम्भवृक्षफलैः, आमलकफलपूर्णैर्मुष्टिभिः। एषां फलानां यत्रमुष्ट्यादिना प्रक्षेपणक्रीडा बोध्या। तृतीयान्तैः पदैः 'सर्वत्र चिक्रीडतुः' इत्यस्यानुषङ्गेण सम्बन्धो बोध्यः॥ अस्पृश्यनेत्रबन्धाद्यैः इति। स्वयं द्वौ मुख्यौ अन्यस्य नेत्रपिधानकर्तारौ, ततोऽन्ये निलीयस्थिता भवन्तु। तत्रोद्घाटितनेत्रेणास्पृष्टा एव ये राम कृष्ण वा मुख्य स्पृशन्ति तेषा न पराजयः, यस्तु तेन स्पृष्टस्तस्य पराजयः, यः स्पृशति तस्य जय एवविधाभिरित्यर्थः। मृगाणां खगानां चेहया चेष्टया॥१४॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+कभी एक-दूसरेपर बेल, जायफल या आँवलेके फल हाथमें लेकर फेंकते। कभी एक-दूसरेकी आँख बंद करके छिप जाते और वह पीछेसे ढूँढ़ता—इस प्रकार आँखमिचौनी खेलते। कभी एक-दूसरेको छूनेके लिये बहुत दूर-दूरतक दौड़ते रहते और कभी पशु-पक्षियोंकी चेष्टाओंका अनुकरण करते॥ १४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+गोपबालकरिन्द परिवृतराद राम-कृष्णरु कॆलवु वेळॆ बेलदकायिगळिन्दलू बिल्वद कायिगळिन्दलू, नॆल्लिकायिगळिन्दलू चॆण्डिन आडगळन्नाडुवरु. कॆलवॊम्मॆ गोपबालकर कण्णुगळिगॆ बट्टॆकट्टि कण्णुमुच्चालॆ आटवन्नु आडुवरु. कॆलवु वेळॆ मृगगळन्तॆयू, पक्षिगळन्तॆयू कूगुवरु. ॥14॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1418,7 +1837,7 @@ Sometimes with the fruits of Bilva or kumbha or with handfuls of Amalaka, with b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 क्वचिच्च दर्दुरप्लावैर्विविधैरुपहासकैः।  
 [^m18]कदा[^m19]चित् स्पन्दोलिकया कर्हिचिन्नृपचेष्टया॥ १५ ॥
@@ -1429,15 +1848,18 @@ Sometimes with the fruits of Bilva or kumbha or with handfuls of Amalaka, with b
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-कहीं मेढकोंकी तरह फुदक-फुदककर चलते तो कभी मुँह बना-बनाकर एक-दूसरेकी हँसी उड़ाते। कहीं रस्सियोंसे वृक्षोंपर झूला डालकर झूलते तो कभी दो बालकोंको खड़ा कराकर उनकी बाँहोंके बल-पर ही लटकने लगते। कभी किसी राजाकी नकल करने लगते॥ १५॥
+<details><summary>वीरराघवः</summary>
+
+क्वचिद्-बिल्वादिभिः इत्य् एवं लोक-प्रसिद्धाभिः बाल-क्रीडाभिः राम-कृष्णौ विचेरतुः, सञ्चरितवन्तौ [^v5]इति त्रयाणाम् अन्वयः[^v5] । कुम्भो नाम वृक्ष-विशेषः, तस्य फलैः गुच्छैर् इति पाठान्तरम् । आमलकैः शुक्तिभिः कालिन्दी-पुलिन-गत-मुक्ता-स्फोटैश् च अस्पृश्यं, आवां मिथो न स्पृश्यव इति, भाषा-बन्धनेन तद्-अनुकूलं कर्म, नेत्र-बन्धः आगमिष्यतो नाम-कथनार्थं पाणिभ्यां कस्यचिन्-नेत्र-प्रच्छादनम् । मृगाणां खगाणां चेष्टया तत्-सजातीय-चेष्टया दर्दुर-प्लावैः मण्डूक-प्लुतिभिः उपहासकैः परिहासक-वाक्यैः आन्दोलिकया तद्-आकार-दोलालम्बनेन नृपाणाम् इव लीलया च ॥ १४,१५ ॥
+
+[^v5]: K,W omit
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-कॆलवु सल कप्पॆगळन्तॆ कुप्पळिसुवरु. कॆलवु वेळॆ विदूषकरन्तॆ मुखमाडिकॊण्डु नाना विधवाद अङ्गचेष्टॆगळिन्द ऎल्लरन्नु नगिसुवरु. कॆलवु वेळॆ मरगळ कॊम्बॆगळल्लि जोकालिकट्टि उय्यालॆयाडुवरु. कॆलवु वेळॆ ऒब्बरु मत्तॊब्बरन्नु हॆगलमेलॆ हॊत्तुकॊण्डु ‘कूसुमरि’ आटवाडुवरु. कॆलवॊम्मॆ राजा-मन्त्रिगळ आटवाडुवरु. ॥15॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1456,16 +1878,6 @@ Sometimes with the fruits of Bilva or kumbha or with handfuls of Amalaka, with b
 क्वचिच्चेति ॥ क्वचिच्च दर्दुरप्लावैर्मेण्डूकप्लुतिभिः विविधैरुपहासकैः उपहासजनकविचित्रानुकरणैः कदाचित् स्पन्दोलिकया दोलायामारोहणेन कहिंचित् नृपलीलया चेष्टयेत्यपि पाठः । सिंहासने उपविश्य राजवद्दण्डाद्याज्ञापनलीलया चिक्रीडतुः ।  
 १६ ॥ पशूनिति ॥ तस्मिन्वने गोपैः सह पशून् चारयतोः सतोः रामकृष्णयोस्तयोर्जिहीर्षया हर्तुमिच्छया गोपरूपी कश्चिद्रोपस्तद्दिने वनं नागतस्तद्रूपी सन् प्रलम्बाख्योऽसुरोऽगात् ।  
 १७ ॥ तमिति ॥ भगवान् सर्वदर्शनः दाशार्हः श्रीकृष्णस्तं
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-क्वचिद्-बिल्वादिभिः इत्य् एवं लोक-प्रसिद्धाभिः बाल-क्रीडाभिः राम-कृष्णौ विचेरतुः, सञ्चरितवन्तौ [^v5]इति त्रयाणाम् अन्वयः[^v5] । कुम्भो नाम वृक्ष-विशेषः, तस्य फलैः गुच्छैर् इति पाठान्तरम् । आमलकैः शुक्तिभिः कालिन्दी-पुलिन-गत-मुक्ता-स्फोटैश् च अस्पृश्यं, आवां मिथो न स्पृश्यव इति, भाषा-बन्धनेन तद्-अनुकूलं कर्म, नेत्र-बन्धः आगमिष्यतो नाम-कथनार्थं पाणिभ्यां कस्यचिन्-नेत्र-प्रच्छादनम् । मृगाणां खगाणां चेष्टया तत्-सजातीय-चेष्टया दर्दुर-प्लावैः मण्डूक-प्लुतिभिः उपहासकैः परिहासक-वाक्यैः आन्दोलिकया तद्-आकार-दोलालम्बनेन नृपाणाम् इव लीलया च ॥ १४,१५ ॥
-
-[^v5]: K,W omit
-
 </details>
 </details>
 
@@ -1501,9 +1913,48 @@ Sometimes with the fruits of Bilva or kumbha or with handfuls of Amalaka, with b
 Śrīla Viśvanātha Cakravartī Ṭhākura explains the word *nṛpa-ceṣṭayā* as follows: In Vṛndāvana there was a particular place on the riverbank where people who wanted to cross the Yamunā would pay a small tax. At times the cowherd boys would assemble in this area and prevent the young girls of Vṛndāvana from crossing the river, insisting that they had to pay a customs duty first. Such activities were full of joking and laughter.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+दर्दुरप्लावैर् मण्डूकप्लुतिभिः ॥ १४ ॥
 </details>
 
-#### श्लोक-१६
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+दर्दुरप्लावैर्मण्डूकप्लवनैर्मर्कटमुखवन्मुखविकसनादिभिरान्दोलिकया परस्परं द्वयोर्बाह्वोः प्रसरणकृतान्दोलिकया । नृपचेष्टयाऽहं नृपो भवानि त्वममात्यो भवेत्यादिव्यापारेण ययाति-शापेन भूपतित्वाभावादिदमपदेशेन किञ्चित्तत्सुखमनुभविष्याव इति लीलामेतां लालयामासुरिति भावः
+
+॥ १४ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+दर्दुरच्छावैर् मण्डूकवदुत्प्लवनैः । उपहासकैर् नर्मवचनैः । आन्दोलिकया आन्दोलाकृतिषु गोपेष्ववलम्बनेन । नृपलीलया च ॥ १४ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+दर्दुरप्लावैर्मण्डूकप्लुतिभिः। विविधैरुपहासकैः उपहासजनकविचित्रानुकरणैः। स्पन्दोलिकया दोलायामारोहणेन। नृपचेष्टया सिंहासने उपविश्य राजवद्दण्डाद्याज्ञापनलीलया॥१५॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+कहीं मेढकोंकी तरह फुदक-फुदककर चलते तो कभी मुँह बना-बनाकर एक-दूसरेकी हँसी उड़ाते। कहीं रस्सियोंसे वृक्षोंपर झूला डालकर झूलते तो कभी दो बालकोंको खड़ा कराकर उनकी बाँहोंके बल-पर ही लटकने लगते। कभी किसी राजाकी नकल करने लगते॥ १५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+कॆलवु सल कप्पॆगळन्तॆ कुप्पळिसुवरु. कॆलवु वेळॆ विदूषकरन्तॆ मुखमाडिकॊण्डु नाना विधवाद अङ्गचेष्टॆगळिन्द ऎल्लरन्नु नगिसुवरु. कॆलवु वेळॆ मरगळ कॊम्बॆगळल्लि जोकालिकट्टि उय्यालॆयाडुवरु. कॆलवु वेळॆ ऒब्बरु मत्तॊब्बरन्नु हॆगलमेलॆ हॊत्तुकॊण्डु ‘कूसुमरि’ आटवाडुवरु. कॆलवॊम्मॆ राजा-मन्त्रिगळ आटवाडुवरु. ॥15॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1513,7 +1964,7 @@ Sometimes with the fruits of Bilva or kumbha or with handfuls of Amalaka, with b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 एवं तौ लोकसिद्धाभिः क्रीडाभिश्चेरतुर्वने।  
 नद्यद्रिद्रोणिकुञ्जेषु [^m20]काननेषु [^m21]सरस्सु च॥ १६ ॥
@@ -1524,15 +1975,7 @@ Sometimes with the fruits of Bilva or kumbha or with handfuls of Amalaka, with b
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-इस प्रकार राम और श्याम वृन्दावनकी नदी, पर्वत, घाटी, कुंज, वन और सरोवरोंमें वे सभी खेल खेलते जो साधारण बच्चे संसारमें खेला करते हैं॥ १६॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-हीगॆ राम-श्यामरु नदिगळ तीरदल्लियू, पर्वत तप्पलुगळल्लू, पॊदरुगळल्लियू, वन-सरोवरगळल्लियू साधारण हुडुगरु आटवाडुवन्तॆ आटवाडुत्ता आनन्ददिन्द सञ्चरिसिदरु. ॥16॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1552,6 +1995,7 @@ Sometimes with the fruits of Bilva or kumbha or with handfuls of Amalaka, with b
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 एवमिति ॥ एवं तौ रामकृष्णौ लोकसिद्धाभिः क्रीडाभिः नद्यद्रिद्रोणिकुञ्जेषु काननेषु सरःसु च वने च चेरतुः । द्रोणी उभयतः पर्वतमध्ये निम्ना भूमिः । पर्वतसन्धिरित्यप्याहुः । कुञ्जानि लतापिहितगह्वरस्थानानि ।
+</details>
 </details>
 
 <details><summary>गौडीय-टीकाः</summary>
@@ -1618,9 +2062,49 @@ Sometimes with the fruits of Bilva or kumbha or with handfuls of Amalaka, with b
 **In this way Kṛṣṇa and Balarāma played all sorts of well-known games as They wandered among the rivers, hills, valleys, bushes, trees and lakes of Vṛndāvana.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+नद्यश्चाद्रयश्च द्रोणयश्च कुञ्जाश्च तेषु । द्रोणयः काष्ठाम्बुवाहिन्यः । ‘द्रोणी काष्ठाम्बुवाहिनी’ इत्यमरः । ‘ङ्यापोः सञ्ज्ञाछन्दसोर्बहुलम्’ इत्यनेन ह्रस्वः । कुञ्जा निकुञ्जाः, परितो लतापल्लवादिपिहितक्रीडायोग्यमञ्जुलस्थलविशेषा इति यावत् । ‘निकुञ्जकुञ्जौ वा क्लीबे लतादिपिहितोदरे’ इत्यमरः ॥ १५ ॥
 </details>
 
-#### श्लोक-१७
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+लोकसिद्धाभिः क्रीडाभिर्नद्यश्चाद्रयश्च द्रोणयः काष्ठाम्बुवाहिन्यः । द्रोणी काष्ठाम्बुवाहिनीति विश्वः । ङ््यापोः संज्ञाछन्दसोरिति ह्रस्वः । कुञ्जो गुल्मविशेषो लतापिहित-स्थानम् । निकुञ्जकुञ्जौ वा क्लीबे लतादिपिहितोदर इत्यमरः । चेरतुः ॥ १५ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+नद्यः । अद्रिद्रोणयः पर्वतमध्यवृत्तिनिम्नभूमयः । कुञ्जा लतागृहाणि तेषु
+
+॥ १५ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+लीलान्तरं वक्तुमुक्ता लीलामुपसहरति—एवमिति। एवं लोकसिद्धाभिः क्रीडाभिस्तौ रामकृष्णौ वनादिषु चेरतुरित्यन्वयः। द्रोणी उभयतःपर्वतमध्ये निम्ना भूमिः। कुञ्जानि लतापिहितगह्वरस्थानानि। यद्येव वनादिषु सर्वत्र भगवान् क्रीडा न कुर्यात्तदा तेषां भगवत्स्मारकत्वं न स्यात्।अतः स्मरणार्थं सर्वत्र क्रीडाः कृताः। तत्स्मरणस्य परमपुरुषार्थहेतुत्वात्॥ अत एव पुनः स्मारयन्ति। 'नन्दगोपसुत
+बत' इत्यादौ स्मारकत्वमुक्तम्॥१६॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इस प्रकार राम और श्याम वृन्दावनकी नदी, पर्वत, घाटी, कुंज, वन और सरोवरोंमें वे सभी खेल खेलते जो साधारण बच्चे संसारमें खेला करते हैं॥ १६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+हीगॆ राम-श्यामरु नदिगळ तीरदल्लियू, पर्वत तप्पलुगळल्लू, पॊदरुगळल्लियू, वन-सरोवरगळल्लियू साधारण हुडुगरु आटवाडुवन्तॆ आटवाडुत्ता आनन्ददिन्द सञ्चरिसिदरु. ॥16॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1635,7 +2119,7 @@ Sometimes with the fruits of Bilva or kumbha or with handfuls of Amalaka, with b
 When, along with other Gopas, Rama and Krishna were grazing the cows in the forest, an Asura called Pralamba entered (the fold) in the form of a Gopa with the purpose of carrying them away.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 पशूंश्चारयतो गोपैस्तद्वने रामकृष्णयोः।  
 गोपरूपी प्रलम्बोऽगादसुरस्त[^m22]ज्जिघांसया॥ १७ ॥
@@ -1646,15 +2130,15 @@ _________________
 गोपरूपी प्रलम्बोगादसुरस्तज्जिहीर्षया ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-एक दिन जब बलराम और श्रीकृष्ण ग्वालबालोंके साथ उस वनमें गौएँ चरा रहे थे तब ग्वालके वेषमें प्रलम्ब नामका एक असुर आया। उसकी इच्छा थी कि मैं श्रीकृष्ण और बलरामको हर ले जाऊँ॥ १७॥
+<details><summary>वीरराघवः</summary>
+
+नद्य्-आदिषु राम-कृष्णयोर् गोपैः सह पशूंश् चारयतो गोप-रूपी प्रलम्बो ऽगाद् इत्य् उत्तरेणान्वयः । द्रोणः पर्व-सन्धि-प्रदेशः तज्-जिघांसया राम-कृष्ण-हननेच्छया ॥ १६,१७ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-ऒन्दुदिन बलराम-कृष्णरु गोपबालकरॊन्दिगॆ आ वनदल्लि हसुगळन्नु मेयिसुत्तिद्दाग प्रलम्बनॆम्ब राक्षसनु गॊल्लन वेषवन्नु धरिसि अल्लिगॆ बन्दनु. राम-श्यामरन्नु अपहरिसिकॊण्डु होगुवुदे अवन उद्देशवागित्तु. ॥17॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1664,13 +2148,6 @@ _________________
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 **गोप-रूपी** यः कश्चिद् गोपस् तद् दिने किञ्चित् कृत्यार्थं गृहे स्थितस् तद् रूपधारी । तयोः **राम-कृष्णयोः** ॥१७॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-नद्य्-आदिषु राम-कृष्णयोर् गोपैः सह पशूंश् चारयतो गोप-रूपी प्रलम्बो ऽगाद् इत्य् उत्तरेणान्वयः । द्रोणः पर्व-सन्धि-प्रदेशः तज्-जिघांसया राम-कृष्ण-हननेच्छया ॥ १६,१७ ॥
 </details>
 </details>
 
@@ -1711,9 +2188,48 @@ _________________
 Having described how Kṛṣṇa and Balarāma acted just like ordinary boys, Śukadeva Gosvāmī will now reveal one of the Lord’s transcendental pastimes that is beyond the range of human activity. According to Śrīla Viśvanātha Cakravartī Ṭhākura, the demon Pralamba disguised himself as a particular cowherd boy who on that day had remained at home with duties to perform.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+तयोर्जिघांसा हननेच्छा तया ॥ १६ ॥
 </details>
 
-#### श्लोक-१८
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+इदानीं शेषोऽशेषबलत्वेन जातः किञ्चिच्चकार स्मृतहरिचरणः परिचरमिति वक्तुमुपक्रमते ॥ पशूनिति ॥ तज्जिघांसया तयोर्जिघांसा हननेच्छा तया ॥ १६ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+पशून् चारयतोः सतोः । तद्वने तस्मिन्वने । प्रलम्बो नामतः । जात्या त्वसुरः । गोपस्य रूपमिव रूपमस्यास्तीति तथोक्तः सन् । तयोर्जिघांसया ॥ १६ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+लीलान्तरमाह—
+
+पशूनिति। तस्मिन् वने गोपैः सह पशून् चारयतोः सतोः रामकृष्णयोस्तयोर्जिहीर्षया हर्तुमिच्छया गोपरूपी कश्चिद्गोपस्तद्दिने वननागतस्तद्रूपी सन् प्रलम्बाख्योऽसुरोऽगादित्यन्वयः॥१७॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+एक दिन जब बलराम और श्रीकृष्ण ग्वालबालोंके साथ उस वनमें गौएँ चरा रहे थे तब ग्वालके वेषमें प्रलम्ब नामका एक असुर आया। उसकी इच्छा थी कि मैं श्रीकृष्ण और बलरामको हर ले जाऊँ॥ १७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+ऒन्दुदिन बलराम-कृष्णरु गोपबालकरॊन्दिगॆ आ वनदल्लि हसुगळन्नु मेयिसुत्तिद्दाग प्रलम्बनॆम्ब राक्षसनु गॊल्लन वेषवन्नु धरिसि अल्लिगॆ बन्दनु. राम-श्यामरन्नु अपहरिसिकॊण्डु होगुवुदे अवन उद्देशवागित्तु. ॥17॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1728,25 +2244,10 @@ Having described how Kṛṣṇa and Balarāma acted just like ordinary boys, Ś
 The Omniscient Lord born of Dasarha family knew him (who he was); intending to do away with him, He agreed to be a playmate with him.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तं विद्वानपि दाशार्हो भगवान् सर्वदर्शनः।  
 अन्वमोदत तत्सख्यं वधं तस्य विचिन्तयन्॥ १८ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-भगवान् श्रीकृष्ण सर्वज्ञ हैं। वे उसे देखते ही पहचान गये। फिर भी उन्होंने उसका मित्रताका प्रस्ताव स्वीकार कर लिया। वे मन-ही-मन यह सोच रहे थे कि किस युक्तिसे इसका वध करना चाहिये॥ १८॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-सर्वज्ञनाद भगवान् श्रीकृष्णनु अवनन्नु नोडुत्तलॆ अवनारॆन्दु तिळिदुकॊण्डनु. हीगिद्दरू अवन मैत्रिय प्रस्तापवन्नु स्वीकरिसिदरू, इवनन्नु याव युक्तियिन्द वधिसुवुदॆन्दु मनस्सिनल्लॆ योचिसुत्तिद्दनु. ॥18॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**तम्** प्रलम्बम् । **तत्-सख्यम्** प्रलम्ब-सख्यम् । **अन्वमोदत** स्वीचकार । **तस्य** प्रलम्बस्य । **दाशर्ह** इति । प्रलम्ब-बक-चानूर \[भा।पु।१०.२.१\] इत्य्-आदिना यदु-कुल-कदने मुख्यतया निर्दिष्टस्य प्रलम्बस्य वधेन यदु-कुल-हितापेक्षया । तद्-वेदने हेतुः **सर्व-दर्शनः** सर्वज्ञः । **चिन्तयन्** अनेन प्रकारेण घातयिष्यामीति चिन्तयन् ॥१८॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1754,6 +2255,14 @@ The Omniscient Lord born of Dasarha family knew him (who he was); intending to d
 <details><summary>वीरराघवः</summary>
 
 सर्व-दर्शनः हेतु-गर्भम् इदम् । सर्वज्ञत्वात् तं जिघांसुम् आगतं गोप-रूपिणं प्रलम्बासुरं विद्वान् अपि सद्यो न तं जघानेति वाक्य-शेषः । किन्तु उपायान्तरेण तस्य वधं विचिन्तयन् तेन सह सख्यम् एवान्वमोदत अन्वमन्यत ॥ १८ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**तम्** प्रलम्बम् । **तत्-सख्यम्** प्रलम्ब-सख्यम् । **अन्वमोदत** स्वीचकार । **तस्य** प्रलम्बस्य । **दाशर्ह** इति । प्रलम्ब-बक-चानूर \[भा।पु।१०.२.१\] इत्य्-आदिना यदु-कुल-कदने मुख्यतया निर्दिष्टस्य प्रलम्बस्य वधेन यदु-कुल-हितापेक्षया । तद्-वेदने हेतुः **सर्व-दर्शनः** सर्वज्ञः । **चिन्तयन्** अनेन प्रकारेण घातयिष्यामीति चिन्तयन् ॥१८॥
 </details>
 </details>
 
@@ -1789,9 +2298,49 @@ The Omniscient Lord born of Dasarha family knew him (who he was); intending to d
 **Since the Supreme Lord Kṛṣṇa, who had appeared in the Daśārha dynasty, sees everything, He understood who the demon was. Still, the Lord pretended to accept the demon as a friend, while at the same time seriously considering how to kill him.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+सर्वदर्शनः सर्वज्ञस्तस्य वधस्तत्सख्यावधिरिति तदन्वमोदताभिमतमतनोत्
+
+॥ १७ ॥
 </details>
 
-#### श्लोक-१९
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+दाशार्हः दशार्हाणामधिपः श्रीकृष्णः । सर्वस्य दर्शनं यस्य सः । सर्वज्ञ इत्यर्थः । तं विद्वानपि जिघांसया आगतं जानन्नपि तस्य वधं चिन्तयन् । तेन सरव्यं सर्वेषाम् अन्वमोदत अङ्गीचकार ॥ १७ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+दाशार्हः दाशार्हकुलोत्पन्नः श्रीकृष्णस्तं प्रलम्बासुरं विद्वानपि जानन्नपि तेन सह सख्यमन्वमोदत्। सख्यानुमोदने हेतुमाह—
+
+वधमिति। तेन सह क्रीडयैव तस्य वधं विचिन्तयन्नित्यर्थः। एवं ज्ञाने हेतुमाह—
+
+सर्वदर्शन इति। सर्वज्ञ इत्यर्थः। सर्वज्ञत्वे वधसामर्थ्ये च हेतुमाह—
+
+भगवानिति॥१८॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+भगवान् श्रीकृष्ण सर्वज्ञ हैं। वे उसे देखते ही पहचान गये। फिर भी उन्होंने उसका मित्रताका प्रस्ताव स्वीकार कर लिया। वे मन-ही-मन यह सोच रहे थे कि किस युक्तिसे इसका वध करना चाहिये॥ १८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+सर्वज्ञनाद भगवान् श्रीकृष्णनु अवनन्नु नोडुत्तलॆ अवनारॆन्दु तिळिदुकॊण्डनु. हीगिद्दरू अवन मैत्रिय प्रस्तापवन्नु स्वीकरिसिदरू, इवनन्नु याव युक्तियिन्द वधिसुवुदॆन्दु मनस्सिनल्लॆ योचिसुत्तिद्दनु. ॥18॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1806,7 +2355,7 @@ The Omniscient Lord born of Dasarha family knew him (who he was); intending to d
 There Krishna expert in games called the Gopalas and said, "O Gopas let us play now by dividing ourselves suitably into two camps.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तत्रो[^m23]पाहूय गोपालान् कृष्णः प्राह विहारवित्।  
 हे गोपा विहरिष्यामो द्वन्द्वीभूय यथायथम्॥ १९ ॥
@@ -1815,15 +2364,15 @@ There Krishna expert in games called the Gopalas and said, "O Gopas let us play 
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-ग्वालबालोंमें सबसे बड़े खिलाड़ी, खेलोंके आचार्य श्रीकृष्ण ही थे। उन्होंने सब ग्वालबालोंको बुलाकर कहा—मेरे प्यारे मित्रो! आज हमलोग अपनेको उचित रीतिसे दो दलोंमें बाँट लें और फिर आनन्दसे खेलें॥ १९॥
+<details><summary>वीरराघवः</summary>
+
+तत्र गोपान् आहूय तद्-वधोचित-विहार-क्रमम् अभिज्ञः प्राह । उक्तिम् एवाह हे गोपा इति । यथायथम् आकृति वयो-बलानुरूपं द्वन्द्वीभूय संघ-द्वयं भूत्वा विहरिष्यामः इति ॥ १९ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-श्रीकृष्णनु बालकरल्लि बहुदॊड्ड आटगारनू, आटगळ आचार्यनू आगिद्दनु. अवनु ऎल्ल गोपबालकरन्नु करॆदु - ‘मित्ररे! इन्दु नम्मल्लि ऎरडु गुम्पुगळागिसिकॊण्डु यथायोग्यवागि आनन्ददिन्द आटवाडोण’ ऎन्दु हेळिदनु. ॥19॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1839,13 +2388,6 @@ There Krishna expert in games called the Gopalas and said, "O Gopas let us play 
 
 तत्रेति ॥ विहारवित् क्रीडाभिज्ञः कृष्णः तत्र गोपान् उपाहूय हे गोपाः ! यथायथं वयोवलाद्यनुरूपं द्वन्द्वीभूय वयं विहरिष्याम इति प्राह स्म ।  
 मुञ्जाटव्यामूनविंशे निविष्टं गोपगोकुलम् ॥ तद्वह्निं पीत्वा जुगोप तत्र श्लोकास्तु षोडश (१६) ॥ द्वे (२) उवाचेति पादोना (१६ ॥ । ) दशसमेत्यनुष्टुभः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तत्र गोपान् आहूय तद्-वधोचित-विहार-क्रमम् अभिज्ञः प्राह । उक्तिम् एवाह हे गोपा इति । यथायथम् आकृति वयो-बलानुरूपं द्वन्द्वीभूय संघ-द्वयं भूत्वा विहरिष्यामः इति ॥ १९ ॥
 </details>
 </details>
 
@@ -1876,9 +2418,38 @@ There Krishna expert in games called the Gopalas and said, "O Gopas let us play 
 The word *yathā-yatham* means that Kṛṣṇa naturally wanted the two teams to be evenly matched so that there would be a good game. In addition to the pleasure of sporting, the purpose of the game was to kill the demon Pralamba.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+विहारवित् तद्विनाशनोचितविहारप्रकाराभिज्ञ इति यावत् । यथायथं यथायोग्यं द्वन्द्वीभूय पक्षद्वयं कृत्वा ॥ १८ ॥
 </details>
 
-#### श्लोक-२०
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+द्वन्द्वीभूयैतस्य प्रतिभटोऽयं तस्यायमिति द्वयोर्मेलनं कृत्वा विहरिष्यामः ॥१८॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+तत्र तदानीम् । यथा यथा वयोबलाद्यनुसारेण । द्वन्द्वीभूय । विहरिष्याम इति प्राह ॥ १८ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+ग्वालबालोंमें सबसे बड़े खिलाड़ी, खेलोंके आचार्य श्रीकृष्ण ही थे। उन्होंने सब ग्वालबालोंको बुलाकर कहा—मेरे प्यारे मित्रो! आज हमलोग अपनेको उचित रीतिसे दो दलोंमें बाँट लें और फिर आनन्दसे खेलें॥ १९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+श्रीकृष्णनु बालकरल्लि बहुदॊड्ड आटगारनू, आटगळ आचार्यनू आगिद्दनु. अवनु ऎल्ल गोपबालकरन्नु करॆदु - ‘मित्ररे! इन्दु नम्मल्लि ऎरडु गुम्पुगळागिसिकॊण्डु यथायोग्यवागि आनन्ददिन्द आटवाडोण’ ऎन्दु हेळिदनु. ॥19॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1893,7 +2464,7 @@ The word *yathā-yatham* means that Kṛṣṇa naturally wanted the two teams t
 Thereupon the Gopas made Balarama and Krishna respectively leaders of the camps, some choosing to be under Krishna and some under Rama.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तत्र चक्रुः परि[^m24]बृढौ गोपा रामजनार्दनौ।  
 कृष्णसंघट्टिनः केचिद् [^m25]आसन् रामस्य चापरे॥ २० ॥
@@ -1904,32 +2475,6 @@ Thereupon the Gopas made Balarama and Krishna respectively leaders of the camps,
 _________________
 तत्र चक्रुः परिवृढौ गोपा रामजनार्दनौ ।  
 कृष्णसङ्घट्टिनः केचिदासन्रामस्य चापरे ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-उस खेलमें ग्वालबालोंने बलराम और श्रीकृष्णको नायक बनाया। कुछ श्रीकृष्णके साथी बन गये और कुछ बलरामके॥ २०॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-ऎल्ल बालकरु इदक्कॆ ऒप्पि ऒन्दु पङ्गडक्कॆ श्रीकृष्णनन्नु, इन्नॊन्दु पङ्गडक्कॆ बलरामनन्नु नायकरन्नागिसिकॊण्डरु. कॆलवरु कृष्णन पङ्गडदल्लिद्दरॆ मत्तॆ कॆलवरु बलरामन गुम्पु सेरिदरु. ॥20॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**परिवृढौ** नायकौ । **तत्र** केचन **कृष्ण-सङ्घट्टिनः** कृष्ण-पक्षीयाः ॥२०.२१॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**तत्र** बिहारे । प्रभुः परिवृढोऽधिपः इत्य् अमः ॥२०॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-तत्रेति ॥ तत्र एवं कृष्णनोक्ते सति गोपा रामजनार्दनावेव परिवृढौ नायकौ चक्रुः । तत्र संघट्टो यूथः केचित्कृष्णस्य संघट्टिनः यूथगताः आसन् तथा अपरे रामस्य संघट्टिन आसन् ।  
-क्रीडेति ॥ गोपेषु क्रीडायामासक्तेषु सत्सु तेषां गावः । टजभाव आर्षः । दूरचारिण्यः दूरचारिण्यः । पूर्वसवर्णदीर्घ आर्षः । स्वैरं यथेष्टं चरन्त्यस्तृणलोभेन गह्नरं दुष्प्रवेशं वनं विविशुः ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1945,6 +2490,25 @@ _________________
 <details><summary>श्रीसुदर्शनसूरिः</summary>
 
 सङ्घट्टिनः संसर्गिणः ।। २०-२४ ॥ 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**परिवृढौ** नायकौ । **तत्र** केचन **कृष्ण-सङ्घट्टिनः** कृष्ण-पक्षीयाः ॥२०.२१॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**तत्र** बिहारे । प्रभुः परिवृढोऽधिपः इत्य् अमः ॥२०॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तत्रेति ॥ तत्र एवं कृष्णनोक्ते सति गोपा रामजनार्दनावेव परिवृढौ नायकौ चक्रुः । तत्र संघट्टो यूथः केचित्कृष्णस्य संघट्टिनः यूथगताः आसन् तथा अपरे रामस्य संघट्टिन आसन् ।  
+क्रीडेति ॥ गोपेषु क्रीडायामासक्तेषु सत्सु तेषां गावः । टजभाव आर्षः । दूरचारिण्यः दूरचारिण्यः । पूर्वसवर्णदीर्घ आर्षः । स्वैरं यथेष्टं चरन्त्यस्तृणलोभेन गह्नरं दुष्प्रवेशं वनं विविशुः ।
 </details>
 </details>
 
@@ -1980,9 +2544,52 @@ _________________
 **The cowherd boys chose Kṛṣṇa and Balarāma as the leaders of the two parties. Some of the boys were on Kṛṣṇa’s side, and others joined Balarāma.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+परिवृढौ नायकौ । कृष्णसङ्घट्टिनः कृष्णपक्षीयाः । अपरे रामस्य च सङ्घट्टिनो बभूवुः ॥ १९ ॥
 </details>
 
-#### श्लोक-२१
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+परिवृढौ नायकौ कृष्णसङ्घट्टिनस्तत्पक्षस्थाः । सङ्घट्टिन इति विघटितं रामस्य च सङ्घट्टिन इत्यन्वेति ॥ १९ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+परिवृढौ नायकौ । कृष्णसङ्घट्टिनः कृष्णपक्षीयाः । अपरे रामस्य सङ्घट्टिनः
+
+॥ १९ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+तत्रेति। यत्र समभूमौ तद्वधयोग्या क्रीडा भवेत्तत्र गोपान् उपाहूय 'हे गोपा! यथायथ वयोबलाद्यनुरूप द्वन्द्वीभूय वयं विहरिष्याम' इति कृष्णः प्राहेत्यन्वयः। ननु 'तेषा स्वरुच्या नानाविधक्रीडासु प्रसक्तानातदाह्वानात्तत्त्यागेनागत्य तद्वाक्याङ्गीकारे को हेतुः?'इत्यपेक्षायामाह—
+
+विहारविदिति। यतोऽभिनवचमत्कृतनानाविहाराभिज्ञः स एवेत्यर्थः। अनेन क्रीडायामपि भगवदधीनता प्रदर्शिता॥१९॥
+
+तत्रैव कृष्णेनोक्ते सति गोपा रामजनार्दनावेव परिवृढौ नायकौ चक्रुः। तत्र सङ्घट्टो यूथः। केचित् कृष्णस्य सङ्घट्टिनः यूथगताः पक्षीया आसन्। तथा अपरे रामस्य सङ्घट्टिन आसन्॥२०॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उस खेलमें ग्वालबालोंने बलराम और श्रीकृष्णको नायक बनाया। कुछ श्रीकृष्णके साथी बन गये और कुछ बलरामके॥ २०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+ऎल्ल बालकरु इदक्कॆ ऒप्पि ऒन्दु पङ्गडक्कॆ श्रीकृष्णनन्नु, इन्नॊन्दु पङ्गडक्कॆ बलरामनन्नु नायकरन्नागिसिकॊण्डरु. कॆलवरु कृष्णन पङ्गडदल्लिद्दरॆ मत्तॆ कॆलवरु बलरामन गुम्पु सेरिदरु. ॥20॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1997,38 +2604,13 @@ _________________
 They played various games in which some acted as bearers and others as riders, the winners riding on the back of the defeated.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 आचेरुर्विविधाः क्रीडा वाह्यवाहकलक्षणाः।  
 [^m26]यत्रारोहन्ति जेतारो वहन्ति च पराजिताः॥ २१ ॥
 
 [^m26]: A,B,J,K,W यात्रा
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-फिर उन लोगोंने तरह-तरहसे ऐसे बहुत-से खेल खेले, जिनमें एक दलके लोग दूसरे दलके लोगोंको अपनी पीठपर चढ़ाकर एक निर्दिष्ट स्थानपर ले जाते थे। जीतनेवाला दल चढ़ता था और हारनेवाला दल ढोता था॥ २१॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-ऒन्दु गुम्पिनवरु सोतरॆ गॆद्दवर गुम्पिन बालकरन्नु हॊत्तुकॊण्डु निर्दिष्ट स्थानक्कॆ कॊण्डु होगबेकॆम्ब नियमदिन्द नाना विधवागि आटवाडतॊडगिदरु. ॥21॥
-</details>
-
-<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
-
-[^९]: तत्रारोहन्ति
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**यत्र** यस्यां क्रीडायाम् । **जेतारः** पिहित-फलादि-ज्ञानावन्त **आरोहन्ति** निज-प्रतिद्वन्द्वि-गोपं **वाहनत्वे** कल्पयति । **पराजिताः** पिहित-फलाद्य् अज्ञानवन्तो **वहन्ति** **वाहनानि** भवन्तीत्य् अर्थः ॥२१॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-आचेरुरिति ॥ यत्र यासु क्रीडासु जेतारः आरोहन्ति पराजिताश्च तान् वहन्ति ताः वाह्यवाहकेति भावप्रधानो निर्देशः । वाह्यत्वं वाहकत्वं च लक्षणं फलं यासु तथा विविधाः क्रीडां आचेरुः ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2039,6 +2621,19 @@ They played various games in which some acted as bearers and others as riders, t
 
 [^v7]: A,B एवं
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**यत्र** यस्यां क्रीडायाम् । **जेतारः** पिहित-फलादि-ज्ञानावन्त **आरोहन्ति** निज-प्रतिद्वन्द्वि-गोपं **वाहनत्वे** कल्पयति । **पराजिताः** पिहित-फलाद्य् अज्ञानवन्तो **वहन्ति** **वाहनानि** भवन्तीत्य् अर्थः ॥२१॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+आचेरुरिति ॥ यत्र यासु क्रीडासु जेतारः आरोहन्ति पराजिताश्च तान् वहन्ति ताः वाह्यवाहकेति भावप्रधानो निर्देशः । वाह्यत्वं वाहकत्वं च लक्षणं फलं यासु तथा विविधाः क्रीडां आचेरुः ।
 </details>
 </details>
 
@@ -2094,9 +2689,53 @@ dvau dvau yugapad utpatan*
 “They then played the childhood game known as *hariṇākrīḍanam,* in which each boy paired off with an opponent and all the boys simultaneously attacked their respective rivals.”
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+वाह्या वाहका इति लक्षणं चिह्नं यासां ताः । वाह्यवाहकलक्षणा इत्येतदेव विशदयति तत्रेति ॥ २० ॥
 </details>
 
-#### श्लोक-२२
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+वाह्या वाहका इति लक्षणं चिह्नं यासां ताः । जेतारो ये ते पराजितमारोहन्ति पराजिता जयवन्तं वहन्ति ॥ २० ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+वाह्यवाहकत्व एव लक्षणे जयपराजयज्ञापके यासां ताः क्रीडाः । तदेव स्पष्टमाह ॥ तत्रेति ॥ २० ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+वाह्यवाहकेति भावप्रधानो निर्देशः। वाह्यत्ववाहकत्वं च लक्षणं फलं यासु तथा विविधाः क्रीडा आचेरुः। वाह्यवाहकलक्षणा इत्येतदेव विवृणोति—
+
+यत्रेति। अस्पृश्यलीलाया यदि रामसङ्घट्टिना मध्ये कोपि कृष्णसङ्घट्टिन कमपि स्पृशति तदा रामसङ्घट्टिनः सर्वे एव जेतारः सन्तस्तान् कृष्णसङ्घट्टिन आरोहन्ति। ते च कृष्णसङ्घट्टिन सर्वे एव पराजिता सन्तस्तान् रामसङ्घट्टिनो यथायथ वहन्ति। एव यदा कृष्णसङ्घट्टिना मध्ये कोपि रामसङ्घट्टिन कमपि स्पृशति तदा कृष्णसङ्घट्टिनः सर्वे जेतारःसन्तस्तानारोहन्ति, ते च तान् हन्तीत्यर्थः॥२१॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+फिर उन लोगोंने तरह-तरहसे ऐसे बहुत-से खेल खेले, जिनमें एक दलके लोग दूसरे दलके लोगोंको अपनी पीठपर चढ़ाकर एक निर्दिष्ट स्थानपर ले जाते थे। जीतनेवाला दल चढ़ता था और हारनेवाला दल ढोता था॥ २१॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+ऒन्दु गुम्पिनवरु सोतरॆ गॆद्दवर गुम्पिन बालकरन्नु हॊत्तुकॊण्डु निर्दिष्ट स्थानक्कॆ कॊण्डु होगबेकॆम्ब नियमदिन्द नाना विधवागि आटवाडतॊडगिदरु. ॥21॥
+</details>
+</details>
+
+<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
+
+[^९]: तत्रारोहन्ति
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2111,21 +2750,25 @@ dvau dvau yugapad utpatan*
 Some bearing, some riding, and (driving) the cattle before them, Krishna and all others went up to a banian tree called Bhandeeraka.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 वहन्तो वाह्यमानाश्च चारयन्तश्च गोधनम्।  
 भाण्डीरकं नाम वटं जग्मुः कृष्णपुरोगमाः॥ २२ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-इस प्रकार एक-दूसरेकी पीठपर चढ़ते-चढ़ाते श्रीकृष्ण आदि ग्वालबाल गौएँ चराते हुए भाण्डीर नामक वटके पास पहुँच गये॥ २२॥
+<details><summary>वीरराघवः</summary>
+
+एवं क्रीडायां जयेन [^v8]हेतुना वाह्यमानाः पराजयेन हेतुना वहन्तश् च गो-धनं चारयन्तश् च कृष्ण-प्रभृतयो गोपाश् शनैः  
+भाण्डीराख्यं वटं वृक्षं जग्मुः ॥ २२ ॥
+
+[^v8]: K,W omit हेतुना
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-हीगॆ ऒब्बरु मत्तॊब्बरन्नु हॊत्तुकॊण्डु कृष्णने मॊदलाद गोप बालकरु हसुगळन्नु मेयिसुत्ता भाण्डीरवॆम्ब वटवृक्षद बळिगॆ तलुपिदरु. ॥22॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2151,17 +2794,6 @@ Some bearing, some riding, and (driving) the cattle before them, Krishna and all
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 वहन्त इति ॥ एवं वहन्तो वाह्यमानाः पृष्ठेनोह्यमानाश्च । स्वार्थे णिच् । गोधनं चारयन्तश्च कृष्णपुरोगमाः कृष्णादयो गोपाः भाण्डीरकं नाम वटं जग्मुः । यतः स एव वटोऽवरोहणस्थानत्वेन कल्पितः । तत्समीपवर्त्यवरोहणस्थानमपि ज्ञेयम् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-एवं क्रीडायां जयेन [^v8]हेतुना वाह्यमानाः पराजयेन हेतुना वहन्तश् च गो-धनं चारयन्तश् च कृष्ण-प्रभृतयो गोपाश् शनैः  
-भाण्डीराख्यं वटं वृक्षं जग्मुः ॥ २२ ॥
-
-[^v8]: K,W omit हेतुना
-
 </details>
 </details>
 
@@ -2260,9 +2892,43 @@ bhāṇḍīraṁ nāma nāmataḥ*
 “They saw that best of all trees, which had many long branches. With its dense covering of leaves, it resembled a cloud sitting on the earth. Indeed, its form was so large that it appeared like a mountain covering half the sky. Many birds with charming blue wings frequented that great tree, whose dense fruits and leaves made it seem like a cloud accompanied by a rainbow or like a house decorated with creepers and flowers. It spread its broad roots downward and carried upon itself the sanctified clouds. That banyan tree was like the lordly master of all other trees in that vicinity, as it performed the all-auspicious functions of warding off the rain and the heat of the sun. Such was the appearance of that *nyagrodha* tree known as Bhāṇḍīra, which seemed just like the peak of a great mountain.”
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+वहन्तः स्वयमन्यानन्यैर्वाह्यमानाश्च । नाम प्रसिद्धम् ॥ २१ ॥
 </details>
 
-#### श्लोक-२३
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+वाह्यमानाः पृष्टेनोह्यमानाः ॥ २१ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+एववहन्तो वाह्यमानाश्च गोधनचारयन्तश्च कृष्णादयो गोपा भाण्डीरक नाम वट जग्मुः। यतः स एव वटोऽवरोहणस्थानत्वेन कल्पितः। तदुक्तं विष्णुपुराणे—
+
+"ते वाहयन्तस्त्वन्योऽन्यं भाण्डीरस्कन्धमेत्य वै। पुनर्निर्वर्तिताः सर्वे ये ये पूर्व पराजिताः" इति॥ एवमारोहणस्थलमपि तत्समीपे क्वचित् कल्पितं ज्ञेयम्॥२२॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इस प्रकार एक-दूसरेकी पीठपर चढ़ते-चढ़ाते श्रीकृष्ण आदि ग्वालबाल गौएँ चराते हुए भाण्डीर नामक वटके पास पहुँच गये॥ २२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+हीगॆ ऒब्बरु मत्तॊब्बरन्नु हॊत्तुकॊण्डु कृष्णने मॊदलाद गोप बालकरु हसुगळन्नु मेयिसुत्ता भाण्डीरवॆम्ब वटवृक्षद बळिगॆ तलुपिदरु. ॥22॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2277,7 +2943,7 @@ bhāṇḍīraṁ nāma nāmataḥ*
 When Sridama, Vrishabha and others on the side of Rama were victors in the play, Krishna and others, O king, bore them on their back.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 रामसङ्घट्टिनो [^m27]यर्हि श्रीदामवृषभादयः।  
 क्रीडायां जयिन[^m28]स्तांस्तानूहुः कृष्णादयो नृप॥ २३ ॥
@@ -2296,20 +2962,15 @@ _________________
 क्रीडायां जयिनस्तांस्तान् कृष्णादयो नृप॥ २३ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-परीक्षित्! एक बार बलरामजीके दलवाले श्रीदामा, वृषभ आदि ग्वालबालोंने खेलमें बाजी मार ली। तब श्रीकृष्ण आदि उन्हें अपनी पीठपर चढ़ाकर ढोने लगे॥ २३॥
+<details><summary>वीरराघवः</summary>
+
+तत्र यर्हि यदा श्रीदामादयो राम-संघट्टिनः क्रीडायां जिग्युः तदा तान् हे नृप ! कृष्णादय ऊहुः ऊढवन्तः ॥ २३ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-परीक्षितने! ऒम्मॆ बलरामन गुम्पिनल्लिद्द श्रीदामा, वृषभ मुन्ताद गोपबालकरु आटदल्लि गॆद्दरु. आग श्रीकृष्णन गुम्पिनवरु गॆद्दवरन्नु तन्न बॆन्न मेलॆ कुळ्ळिरिसिकॊण्डु होगुत्तिद्दरु. ॥23॥
-</details>
-
-<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
-
-[^१०]: ये हि
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
@@ -2319,13 +2980,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 रामेति ॥ हे नृप ! यर्हि क्रीडायां रामसंघट्टिनः श्रीदामवृषभादयः जयिनो जातास्तदा तान् कृष्णादय ऊहुः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तत्र यर्हि यदा श्रीदामादयो राम-संघट्टिनः क्रीडायां जिग्युः तदा तान् हे नृप ! कृष्णादय ऊहुः ऊढवन्तः ॥ २३ ॥
 </details>
 </details>
 
@@ -2351,9 +3005,55 @@ _________________
 **My dear King Parīkṣit, when Śrīdāmā, Vṛṣabha and the other members of Lord Balarāma’s party were victorious in these games, Kṛṣṇa and His followers had to carry them.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+पक्षद्वये ये ये जयिनः कृष्णादयस्तान् तान् ऊहुः, पराजयिन इति शेषः । क्रीडायां कृष्णपक्ष एवाजैषीत् । किन्तु कृष्णपक्षीयप्रलम्बभद्रसेनादिद्वित्रा एव बलरामवृषभादिभिः पराजिता इति बोध्यम् ॥ २२ ॥
 </details>
 
-#### श्लोक-२४
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+श्रीदामा च वृषभश्चादी येषां ते तथा । तथा कृष्णादयश्चेत्येतद्युगमध्ये ये ये क्रीडायां जयिनस्तांस्तान्पराजयिन इति शेषः । ऊहुः । उत्तरस्थतात्पर्यस्वारस्यादेवमन्वयः संलग्नः
+
+॥ २२ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+श्रीदामवृषभादयः । अत्र पराजितः श्रीदामा क्रीडायां ये जयिनः कृष्णादयस् तांस्तानूहुरिति सम्बन्धः ॥ २२ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+यर्हि क्रीडाया रामसङ्घट्टिनः श्रीरामादयो जयिनो जातास्तदा तान् कृष्णादय ऊहुः।'इयमपि लीला आश्चर्यजनिका, यत्र सर्वेश्वरोऽपि भगवान् पराजितः सन् गोपमुवाह' इति सूचयन् सम्बोधयति—
+
+नृपेति॥२३॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+परीक्षित्! एक बार बलरामजीके दलवाले श्रीदामा, वृषभ आदि ग्वालबालोंने खेलमें बाजी मार ली। तब श्रीकृष्ण आदि उन्हें अपनी पीठपर चढ़ाकर ढोने लगे॥ २३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+परीक्षितने! ऒम्मॆ बलरामन गुम्पिनल्लिद्द श्रीदामा, वृषभ मुन्ताद गोपबालकरु आटदल्लि गॆद्दरु. आग श्रीकृष्णन गुम्पिनवरु गॆद्दवरन्नु तन्न बॆन्न मेलॆ कुळ्ळिरिसिकॊण्डु होगुत्तिद्दरु. ॥23॥
+</details>
+</details>
+
+<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
+
+[^१०]: ये हि
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2368,21 +3068,22 @@ _________________
 Being defeated, the glorious Krishna bore Sridama, Bhadra bore Vrishabha and Pralambha bore the son of Rohini.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 उवाह कृष्णो भगवान् श्रीदामानं पराजितः।  
 वृषभं भद्रसेनस्तु प्रलम्बो रोहिणीसुतम्॥ २४ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-हारे हुए श्रीकृष्णने श्रीदामाको अपनी पीठपर चढ़ाया, भद्रसेनने वृषभको और प्रलम्बने बलरामजीको॥ २४॥
+<details><summary>वीरराघवः</summary>
+
+तत्र भगवान् श्री-कृष्णः पराजितः श्रीदामानम् उवाह, भद्र-सेनस् तु वृषभं तथा श्री-कृष्ण-संघट्टी प्रलम्बासुरो रोहिणी-सुतं  
+बल-देवम् उवाह ॥ २४ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-सोत श्रीकृष्णनु श्रीदामनन्नु हॊत्तुकॊण्डनु. भद्रसेननु वृषभनन्नु मत्तु प्रलम्बनु बलरामनन्नु हॊत्तुकॊण्डरु. ॥24॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
@@ -2397,14 +3098,6 @@ Being defeated, the glorious Krishna bore Sridama, Bhadra bore Vrishabha and Pra
 २५ ॥ तमिति ॥ पुरटस्य सुवर्णस्य परिच्छदा अलङ्कारा यस्य तथाभूतः स महासुरः धरणिधरेन्द्रो मेरुस्तद्वद्गौरवं यस्य तं राममुद्वहन् शीघ्रतया नयन् रामभारं वोढुमशक्नुवन् यदा विगतदयो वेगरहितो जातस्तदा गोपवपुषा रामवहनं दुर्घटं मन्यमानो निजमासुरं वपुरास्थितः सन् तडिद्द्युमान् विद्युत्तुल्यदीप्तिमान् इत्यलङ्काराणामुपमा । उडुपतिं चन्द्रं वहति इति उडुपतिवाट् अम्बुद इव बभौ । यदि यथोचितस्थानेषु स्थिता विद्युतो भवन्ति उपरि चोडुपतिर्भवति तदा सोऽम्बुदो यथा भाति तद्वद्वभौ ।  
 २६ ॥ निरीक्ष्यति ॥ अलमतिवेगेनाम्बरे आकाशे चरत् प्रदीप्ते दृशौ नेत्रे यस्मिंस्तत् भ्रुकुटितटे संलग्ना उग्रा दंष्ट्रा यस्मिंस्तत् प्रदीप्तदृक् प्रदीप्तनेत्रं भ्रुकुटितटे यस्मिंस्तत् उग्रा दंष्ट्रा यस्मिंस्तच्च तच्चेति वा । ज्वलन्त्य इव रक्ताः शिखाः केशा यस्मिंस्तत् कटककिरीटकुण्डलत्विषाऽद्भुतं तद्वपुरिरीक्ष्य हलधर ईषदत्रसत् ।  
 २७ ॥ अथेति ॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तत्र भगवान् श्री-कृष्णः पराजितः श्रीदामानम् उवाह, भद्र-सेनस् तु वृषभं तथा श्री-कृष्ण-संघट्टी प्रलम्बासुरो रोहिणी-सुतं  
-बल-देवम् उवाह ॥ २४ ॥
 </details>
 </details>
 
@@ -2440,9 +3133,102 @@ Being defeated, the glorious Krishna bore Sridama, Bhadra bore Vrishabha and Pra
 One may ask how Bhagavān, the Supreme Lord, can be defeated by His boyfriends. The answer is that in His original form, God has a most playful nature and occasionally enjoys submitting to the strength or desire of His loving friends. A father may sometimes playfully fall down on the ground when struck by his beloved little child. These acts of love give pleasure to all parties. Thus Śrīdāmā agreed to ride on Lord Kṛṣṇa’s shoulders to please his beloved friend, who happened to be Bhagavān, the Supreme Personality of Godhead.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+श्रीदामा कृष्णमुवाह । हरिवंशादिवचनात् । ‘बहुमानविरोधे तु व्यत्यासः शब्दतोऽर्थतः । कार्योऽनिरुक्तदेवानां गुणसिद्ध्यै न चान्यथा । विष्णुर्ब्रह्म तथा वायुर-निरुक्ताः प्रकीर्तिताः । तत्पत्न्यश्चेतरगुणा व्यत्यास्यास्तेष्वसंशय’ इति ब्रह्मतर्के ॥ २३ ॥
 </details>
 
-#### श्लोक-२५
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+उवाह कृष्णो भगवानित्यत्र विभक्तिव्यत्ययेनान्वेतव्यः । श्रीदामा कृष्णमुवाहेति । न च वाच्यं नोचितं व्यत्यस्य कथनमिति । अमितपराक्रमादिपरिपूर्णपरमेश्वरपराजयस्य बहुमानविरुद्धत्वात् । ‘श्रीदाममजयत् कृष्णः प्रलम्बं रोहिणीसुतः । गोपालैः कृष्णपक्षीयैर्गोपालास्त्वपरे जिताः’ इति हरिवंशादिवचनात् । बहुमानविरोधे सति वचनादिव्यत्यासेनैवमेव शास्त्रार्थोऽवसेय इत्यत्राचार्यैर्ब्रह्मतर्कवचनान्युदाहारिषत । ‘बहुमानविरोधे तु व्यत्यासः शब्दतोऽर्थतः । कार्योऽनिरुक्त-देवानां गुणसिद्ध्यै न चान्यथा । विष्णुर्ब्रह्म तथा वायुरनिरुक्ताः प्रकीर्तिताः । तत्पत्न्यश्चेतरगुणा व्यत्यास्यास्तेष्वसंशयः’ इति ॥ २३ ॥
+</details>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+उवाह कृष्णो भगवानिति श्लोके लोकेशस्य कृष्णस्य पराभवः प्रतीयते स च बहुमानावमानित इत्यतः किञ्चिन्माननामग्रहणपूर्वकं विरोधं प्रदर्श्य विभक्तिव्यत्ययेन चान्वयं लापयित्वा तत्स्थेम्ने ब्रह्मतर्कवचनमुदाहरति ॥ श्रीदामेति ॥ श्रीदामा । अनेन द्वितीया प्रथमार्थ इव प्रथमा कृष्णमिति द्वितीयार्थ इत्युक्तं भवति । हरिवंश आदिर्यस्य तद्धरिवंशादिपुराणं तद्विरोधात् । स च–
+
+अविषह्यं तथा मत्वा कृष्णमद्भुतदविक्रमम् ।
+
+रौहिणेयवधे यत्नमकरोद्दानवोत्तमः ।
+
+हरिणा क्रीडनं नाम बालक्रीडनमेव हि ।
+
+क्रीडिताश्चैव ते सर्वे द्वौ द्वौ युगपदुत्पतन् ।
+
+कृष्णः श्रीदामसहितः पुप्लुवे गोपसूनुना ।
+
+सङ्कर्षणस्तु प्लुतवान्प्रलम्बेन सहानघः ।
+
+गोपालास्त्वपरे द्वन्द्वं गोपालैरपरैः सह ।
+
+प्रद्रुता लङ्घयन्तो वै तेऽन्योन्यं लघुविक्रमाः ।
+
+श्रीदाममजयत्कृष्णः प्रलम्बं रोहिणीसुतः ।
+
+गोपालैः कृष्णपक्षीयैर्गोपालास्त्वपरे जिताः ॥
+
+इत्यादिः । न च भागवतस्यानन्तरीयकतया व्याख्यारूपतया प्राबल्याद्भारतापबाधनं कुतो न स्यादिति वाच्यम् । श्रीपरमेश्वरपराजयस्यामरपामरमनोऽनङ्गीकरणीयस्य बहुमानविरुद्धस्य चास्वीकार्यत्वात् । यथा भागवते तूक्तमित्यारभ्य विनैव सर्वमुन्नेयमित्यन्तपञ्चमतात्पर्यानुकूल्यं च तत्रैव योजनाभेदत इत्युक्तेश्च । वचनार्थादिव्यत्यासस्य मानाननतोऽनुपपत्तौ कर्तव्यताश्रावकब्रह्मतर्क-वचनाद्भागवतार्थो वचनादिव्यत्यासेनैवावसेय इत्याह ॥ बहुमानेति ॥ तत्रापि नैकलहरिवंशकलहः किन्तु बहूनि मानानि विरोधकानि सन्तीति बलवन्निमित्तं बलवत्त्वं बह्वित्यनेनोक्तमिति ज्ञेयम् । तुरवधारणे बहुमानविरोध एवेति सम्बध्यते । विरोध एव व्यत्यासः प्रस्तुतस्तु शब्दतोऽर्थतो दुःखीत्यादौ कार्यः । केचित्कर्मणः कर्तृत्वं कर्तुस्तु कर्मत्वमित्यर्थव्यत्यासमाहुः । अन्यथा विरोधाभावे । अनेन विरोधोपरोध एवैवमिति न किन्तु फललाभोऽप्यस्तीति लपति । अनिरुक्तदेवानां गुणासिद्ध्या इति च । चः समुच्चये । ते चानिरुक्ताः किमाकारा इत्यत आह ॥ विष्णुरिति ॥ विष्णुर्ब्रह्मा वायुश्चानिरुक्तास्तथा तेषां त्रयाणां पत्न्यो योषितश्चानिरुक्ता इति सम्बन्धः । परशुक्लत्रयं स्मृतमित्यादेः । तेष्वनिरुक्तेष्वितरेषां शिवादीनां गुणाः पराजयादयः प्रतीता वचनादितस्ते व्यत्यास्या व्यत्यासयितव्याः । अत्रासंशयः संशयाभावो रक्षोहागमलध्वसन्देहा इति निर्देशादसंशयः सिद्धो नितरां वक्तुमशक्या अनिरुक्ता इति विग्रहः ॥
+
+ततश्चायं मूलार्थः ॥ श्रीदामानं श्रीदामा पराजितः सन् कृष्णः कृष्णमुवाह । वृषभं भद्रसेनो गोप उवाह प्रलम्बो रोहिणीसुतमुवाहेत्यन्वयः । अत्रायं विवेकः । कृष्णो रामश्चेति द्वौ नायकौ तत्र प्रलम्बो भद्रसेनश्च कृष्णपक्षगौ बभूवतुः । श्रीदामा वृषभश्चेत्युभौ बलपक्षगौ बभूवतुस्तत्र श्रीदामा श्रीदामोदरस्य प्रतिभटः, प्रतिभटश्च प्रलम्बो बलस्य, वृषभस्य भद्रसेनस्तत्र श्रीदामा पराजितः कृष्णं, प्रलम्बस्तथा सन्बलं, भद्रसेनस्तु वृषभमुवाहेति । न च कृष्णस्य पक्षिषु जयोऽस्त्विति महाभारत-तात्पर्यनिर्णये कृष्णपक्षस्य सर्वजयोक्तेः कथमिदमिति शङ्क्यम् । सर्वेष्विति सर्वविदभाषणत् । द्वित्राणामत्र पराजयस्येवान्यत्र द्वित्राणां जयस्यापि सम्भवात् । अगत्या प्रलम्बकृतबलोद्वहनेनेत्थमेव वक्तव्यत्वाच्च । बलबालमेलने प्रलम्बेन बलोद्वाहनं न सम्भवति स्वव्यूहस्थवाहनानौचित्यात् । अत एव व्याचक्रिरे जनार्दनभट्टाः । अत्रायमाशयः । कृष्णपक्षिभिः सर्वैर्जितं तत्पक्षस्थैः प्रलम्ब-भद्रसेनाद्यैर्द्वित्रैरेव पराजितम् । रामपक्षीयैः श्रीदामाद्यैः सर्वैः पराजितं वृषभाद्यैर्जितमिति । ननु रावणसमबलः प्रलम्बः प्राक् लक्ष्मणं क्षितौ पतितमुद्धर्तुं न शशाकेति सर्वजनोऽनन्ततनुमेवेमं कथमुन्नीयायं गत इति चेन्न । निद्रितस्त्वं तत्त्वतो यत्प्राक् तृणावर्तेन कृष्णनायकनयने नाप्राक्षीरिति । तत्राचिन्त्याद्भुतशक्तिरिति नानुयोक्ताऽहं निद्रित इति वदसि चेद्धन्त तर्ह्यत्र सस्मार रूपं निजमेव लक्ष्मण इत्युक्तेस्तत्रेव स्वस्वरूपस्मरणस्याभावाल्लाघवतः प्रलम्बबलोन्नीतिर्नीतिमतीति भवान्भवतु वेदिता ॥ २३ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+कृष्णम् उवाहेति विभक्तिव्यत्ययेनान्वयो द्रष्टव्यः । एवं भद्रसेनं वृषभ इत्यपि । प्रलम्बो रोहिणीसुतं राममुवाहेत्यन्वयः । तदेतत्सर्वमभिप्रेत्योक्तमाचार्यचरणैः–
+
+श्रीदामा कृष्णमुवाह । हरिवंशादिवचनविरोधात् ।
+
+बहुमानविरोधे तु व्यत्यासः शब्दतोऽर्थतः ।
+
+कार्योऽनिरुक्तदेवानां गुणसिद्ध्यै न चान्यथा ।
+
+विष्णुर्ब्रह्मा तथा वायुरनिरुक्ताः प्रकीर्तिताः ।
+
+तत्पत्न्यश्चेतरगुणा व्यत्यास्यास्तेष्वसंशयः ॥ इति ब्रह्मतर्क इति ।
+
+उवाहेति योज्यमिति शेषः । कुत इत्यत आह ॥ हरिवंशेति । हरिवंशादीत्यादिपदेन विष्णुपुराणवचनं ग्राह्यम् । तथा हि पुराणवचनम् -
+
+श्रीदामानं ततः कृष्णः प्रलम्बं रोहिणीसुतः ।
+
+जितवान् कृष्णपक्षीयैर्गोपैश्चान्ये पराजिताः ।
+
+ते वाहयन्तस्त्वन्योन्यं भाण्डीरस्कन्धमेत्य वै ।
+
+पुनर्निववृतुश्चैव ये ये तत्र पराजिताः ॥ इति ।
+
+व्यत्यासेन योजनायां नियामकमप्याह ॥ बह्विति ॥ बहुप्रमाणविरोधे प्रकृतवाक्यस्य प्राप्ते सति अनिरुक्तदेवानां गुणसिद्धिरूपप्रयोजनाय शब्दतोऽर्थतश्च शब्दे अर्थे वा उभयत्र वा व्यत्यासः कार्यः । प्रकृते तु प्रथमान्तकृष्णपदस्य द्वितीयान्तता । द्वितीयान्तश्रीदामपदस्य प्रथमान्ततेति व्यत्यासः शब्दे । अर्थतो वा वहनार्थकधातोरारोहार्थता । अनेन श्रीकृष्णः श्रीदामानमुवाह आरुरोहेत्यर्थव्यत्यासेनापि योजना स्वाभिप्रेतेत्युक्तं भवति । अस्मिन्पक्षे परेण अजितः पराजित इत्यर्थः । तर्हि प्रलम्बो रोहिणीसुतमित्यत्रापि व्यत्यासः प्राप्त इति चेत् । मैवम् । अनिरुक्तदेवानां गुणसिद्ध्यर्थमेव व्यत्यासस्य कर्तव्यत्वात् । अत्र च तदभावात् । (तं वृषभं भद्रसेन इत्यत्रापि व्यत्यासो न कार्यः स्यादिति चेन् न, वृषभस्य रामपक्षीयत्वेन पराजितत्वाद् वाह्यमानत्वायोगेन हरिवंशादिवचनानुसारेण व्यत्यासस्याप्राप्तत्वात्) । के तेऽनिरुक्तदेवा इत्यत आह ॥ विष्णुरिति ॥ विष्ण्वादयस् तत्पत्न्यश्च अनिरुक्ता इत्यन्वयः । तेषु अनिरुक्तेषु उच्यमाना अपि इतरेषां गुणाः पराजयादयः व्यत्यस्या एवेत्यर्थः ॥ २३ ॥
+</details>
+
+<details><summary>पाङ्घरी-श्रीनिवासाचार्यः (विरोधोद्धारः)</summary>
+
+उवाहेति । अस्य यथा श्रुतार्थाङ्गीकारे हरिवंशे श्रीदामा कृष्णमुवाहेत्युक्ते-र्विरोधः । अतोऽत्रत्यकृष्णश्रीदामशब्दयोर्विभक्ती विपरिणम्य कर्मकर्तारौ कल्पनीयौ । विपरीतं किं न स्यादिति चेन्न । ‘बहुमानविरोधे तु व्यत्यासः शब्दतोऽर्थतः । कार्यो निरुक्तदेवानां गुणसिद्ध्यै न चान्यथा । विष्णुर्ब्रह्मा तथा वायुरनिरुक्ताः प्रकीर्तिताः । तत्पत्न्यश्चेतरगुणा व्यत्यास्यास्तेष्वसंशयः’ इति ब्रह्मतर्कोक्तिसंवादात् । किञ्च ‘तत्र चक्रुः परिवृढौ गोपा रामजनार्दनावि’त्युक्त्या कृष्णस्य परिवृढत्वेन वाहकत्वायोगात् । न हि लोके परिवृढौ वाह्यवाहकौ भवत इति प्रत्यक्षविसंवादाच्च ।
+
+ननु रामसङ्घट्टिनो ये तु श्रीदामवृषभादय इत्युक्त्या जयवद्रामपक्षस्थः श्रीदामा पराजितं कृष्णं कथं वहेदिति चेन्न । कृष्णस्य पराजितत्वाभावात् । यतो धर्मस्ततो कृष्णो यतः कृष्णस्ततो जयः । यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः । तत्र श्रीर्विजयो भूतिर्ध्रुवा नीतिर्मतिर्ममेत्याद्युक्तेः । तर्ह्यूहुः कृष्णादयो नृपेति वाक्यस्य का गतिरिति चेत् । कृष्णोदय इत्यत्रातद्गुणसंविज्ञान-बहुव्रीहेरङ्गीकारात्सुगमैव गतिः । जय्यपि श्रीदामा स्वस्य वाह्यत्वेऽपि कृष्णसखत्वात्स्वयमेव तमुवाह । श्रीदामा नाम गोपालो रामकेशवयोः सखेत्युक्तेः ।
+
+ननु च भगवतः पराजितत्वासम्भवे कथं पराजय इति न शङ्क्यम् । तं भूतिरिति देवा उपासां चक्रिरे । ते बभूवुस्तस्माद्धाप्ये तर्हि सुप्तो भूर्भुरित्येव प्रश्वसित्यभूतिरित्यसुरास्ते ह पराबभूवुरित्यादि-श्रुतेः । प्रलम्बासुरस्य नैसर्गिकपराजयत्वेन कृष्णपक्षे तत्स्थित्या पराजयप्राप्तेः । तदर्थमपि स्वपक्षपराजयं कथमुररीचकारेति चेत् । दुष्टानां मोहनार्थाय सतामपि च कुत्रचित् । यथायोग्यफलप्राप्त्यै लीलैषा परमात्मन इत्युक्तेर्न कश्चिद्दोषः । उवाह कृष्णो भगवान् श्रीदामानं पराजित इत्यत्रापि पराजितशब्दस्य परैरजित इति विग्रहाङ्गीकाराच्चेत्यलं विस्तरेण ॥ २२-२३ ॥
+
+॥ इति श्रीमद्भागवतदशमस्कन्धपूर्वार्धव्याख्याने पाङ्घरी श्रीनिवासाचार्यकृते
+
+विरोधोद्धारे षोडशोऽध्यायः ॥ १०-१६ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+हारे हुए श्रीकृष्णने श्रीदामाको अपनी पीठपर चढ़ाया, भद्रसेनने वृषभको और प्रलम्बने बलरामजीको॥ २४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+सोत श्रीकृष्णनु श्रीदामनन्नु हॊत्तुकॊण्डनु. भद्रसेननु वृषभनन्नु मत्तु प्रलम्बनु बलरामनन्नु हॊत्तुकॊण्डरु. ॥24॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2457,21 +3243,27 @@ One may ask how Bhagavān, the Supreme Lord, can be defeated by His boyfriends. 
 The great asura knowing Krishna to be unbearable (irresistible) for him ran in great swiftness far beyond the point, bearing his burden (Rama) before setting him down. 26. Bearing Balarama on his back, he (the great Asura) slackened his speed and assumed his own asura form huge like a mountain, and, decorated with golden cloths, the great asura shone like a cloud illumined with flashes of lightning and with the moon riding over it.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अविषह्यं मन्यमानः कृष्णं दानवपुङ्गवः।  
 वहन् द्रुततरं प्रागादवरोहणतः परम्॥ २५ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-दानवपुंगव प्रलम्बने देखा कि श्रीकृष्ण तो बड़े बलवान् हैं, उन्हें मैं नहीं हरा सकूँगा। अतः वह उन्हींके पक्षमें हो गया और बलरामजीको लेकर फुर्तीसे भाग चला, और पीठपरसे उतारनेके लिये जो स्थान नियत था, उससे आगे निकल गया॥ २५॥
+<details><summary>वीरराघवः</summary>
+
+तावद्-राम-संघट्टी किं न बभूव प्रलम्ब इति इमाम् आशङ्कां निराकुर्वन् तं विशिनष्टि कृष्णम् अविषह्यं सोढुम् अशक्यं  
+व्योमासुर-वृत्तान्त-स्मरणेन दुर्वहं मन्यमानः श्री-कृष्ण-सङ्घट्टी भूत्वा रामेण पराजितः तम् एव उवाहेत्य् अर्थः । यद्य् अहं राम-संघट्टी भवेयं तर्हि यदा कृष्णेन पराजितः तं वहेयं तर्हि व्योमासुरवत् म्रियेयेत्य् अभिप्रायेण कृष्ण-सङ्घट्टी बभूवेत्य् अभिप्रायः । रोहिणी-सुतं वहन् अवरुह्यते ऽस्मिन् इत्य् अवरोहणं मर्यादा-स्थानं ततः परं दूरं द्रुततरं यथा तथा प्रागात् ॥ २५ ॥
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
+<details><summary>श्रीसुदर्शनसूरिः</summary>
 
-दानव पुङ्गवनाद प्रलम्बनु श्रीकृष्णनादरो महा बलिष्ठनागि इरुवनु, अवनन्नु सोलिसलारॆ ऎन्दु तिळिदु अवनु श्रीकृष्णन पक्षवन्नु सेरिदनु. बल रामनन्नु हॊत्तुकॊण्डु बहळ वेगवागि ओडुत्ता बॆन्निन्द इळिसबेकाद स्थळवन्नु बिट्टु मुन्दक्कॆ ओडि होदनु. ॥25॥
+अविषह्यं कृष्णम् अविष्टभ्यं मन्यमानो बलभद्रं वहन् द्रुततरं प्रागादित्यन्वयः ॥ २५ ॥ 
 </details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2486,19 +3278,6 @@ The great asura knowing Krishna to be unbearable (irresistible) for him ran in g
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 अविषह्यमिति ॥ तदा दानवेषु पुङ्गवः श्रेष्ठः प्रलम्बः कृष्णमविषह्यं प्रबलत्वेन सोढुमशक्यं मन्यमानः अत एव रामं हर्तुं कृष्णपक्षेऽभूत् । ततश्च कृष्णदृष्टिपथवञ्चनाय रामं वहन् अवरुह्यतेऽस्मिन्नित्यवरोहणं स वट एव ततः परं दूरं द्रुततरं शीघ्रमेव प्रागात् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तावद्-राम-संघट्टी किं न बभूव प्रलम्ब इति इमाम् आशङ्कां निराकुर्वन् तं विशिनष्टि कृष्णम् अविषह्यं सोढुम् अशक्यं  
-व्योमासुर-वृत्तान्त-स्मरणेन दुर्वहं मन्यमानः श्री-कृष्ण-सङ्घट्टी भूत्वा रामेण पराजितः तम् एव उवाहेत्य् अर्थः । यद्य् अहं राम-संघट्टी भवेयं तर्हि यदा कृष्णेन पराजितः तं वहेयं तर्हि व्योमासुरवत् म्रियेयेत्य् अभिप्रायेण कृष्ण-सङ्घट्टी बभूवेत्य् अभिप्रायः । रोहिणी-सुतं वहन् अवरुह्यते ऽस्मिन् इत्य् अवरोहणं मर्यादा-स्थानं ततः परं दूरं द्रुततरं यथा तथा प्रागात् ॥ २५ ॥
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-अविषह्यं कृष्णम् अविष्टभ्यं मन्यमानो बलभद्रं वहन् द्रुततरं प्रागादित्यन्वयः ॥ २५ ॥ 
 </details>
 </details>
 
@@ -2551,9 +3330,46 @@ The great asura knowing Krishna to be unbearable (irresistible) for him ran in g
 Pralamba wanted to carry Balarāma out of Lord Kṛṣṇa’s sight so that he could cruelly attack Him.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+प्रलम्बः कृष्णं विहाय राममवहत्, तत्र किं कारणम् ? अत्राह अविषह्य-मिति । तृणावर्ततृणीकरणसंस्मरणेन दुर्वहं मन्यमानः । अवरुह्यतेऽस्मिन्नित्यवरोहणं क्लृप्तस्थानं ततः परं दूरं द्रुततरं प्रागाद् दुद्राव ॥ २४ ॥
 </details>
 
-#### श्लोक-२६
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+ननु कृष्णो मुख्यद्विट् तं विहायोन्नीतिरलक्ष्यस्य बलस्य कुत इत्यत आह ॥ अविषह्यमिति ॥ दानवपुङ्गवः कृष्णमविषह्यं मन्यमानो द्रुततरमतिशीघ्रमवरोहणतोऽवरुह्यते जनोऽत्रेत्यवरोहणम् । अद आसाद्यावतारयितव्योऽयमिति क्लृप्तस्थानतः परं परतस्तदतिगति यावत्प्रागात् ॥ २४ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+उभयजिघांसया आगतोऽपि प्रलम्बासुरः । कृष्णम् अविषह्यं सोढुमशक्यं मन्यमानः राममेवावहन् । अवरोहणतो ऽवरुह्यतेऽस्मिन् स्थान इत्यवरोहणं मर्यादास्थानम् । ततोऽपि परं दूरम् । द्रुततरं प्रागात् ॥ २४ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+२४॥ दानवेषु पुङ्गवः श्रेष्ठः प्रलम्बः कृष्णमविषह्यं प्रबलत्वेन सोढुमशक्य मन्यमानस्तद्दृष्टिपथवञ्चनाय रामवहन् अवरुह्यतेऽस्मिन्नित्यवरोहण स वट एव, ततः परं दूरंद्रुततरं शीघ्रमेव प्रागादित्यन्वयः॥२५॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+दानवपुंगव प्रलम्बने देखा कि श्रीकृष्ण तो बड़े बलवान् हैं, उन्हें मैं नहीं हरा सकूँगा। अतः वह उन्हींके पक्षमें हो गया और बलरामजीको लेकर फुर्तीसे भाग चला, और पीठपरसे उतारनेके लिये जो स्थान नियत था, उससे आगे निकल गया॥ २५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+दानव पुङ्गवनाद प्रलम्बनु श्रीकृष्णनादरो महा बलिष्ठनागि इरुवनु, अवनन्नु सोलिसलारॆ ऎन्दु तिळिदु अवनु श्रीकृष्णन पक्षवन्नु सेरिदनु. बल रामनन्नु हॊत्तुकॊण्डु बहळ वेगवागि ओडुत्ता बॆन्निन्द इळिसबेकाद स्थळवन्नु बिट्टु मुन्दक्कॆ ओडि होदनु. ॥25॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2565,7 +3381,7 @@ Pralamba wanted to carry Balarāma out of Lord Kṛṣṇa’s sight so that he 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तमुद्वहन् [^m29]धरणिधरेन्द्रगौरवं महासुरो [^m30]विगतरयो निजं वपुः।  
 स आस्थितः पुरटपरिच्छदो बभौ त[^m31]टिद्‍द्युमानुडुपति[^m32]मानिवाम्बुदः॥ २६ ॥
@@ -2584,26 +3400,6 @@ _________________
 तडिद्द्युमानुडुपतिवाडिवाम्बुदः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-बलरामजी बड़े भारी पर्वतके समान बोझवाले थे। उनको लेकर प्रलम्बासुर दूरतक न जा सका, उसकी चाल रुक गयी। तब उसने अपना स्वाभाविक दैत्यरूप धारण कर लिया। उसके काले शरीरपर सोनेके गहने चमक रहे थे और गौरसुन्दर बलरामजीको धारण करनेके कारण उसकी ऐसी शोभा हो रही थी, मानो बिजलीसे युक्त काला बादल चन्द्रमाको धारण किये हुए हो॥ २६॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-आदरॆ बलरामनन्नु ऎत्तिकॊण्डु बहळ दूर होगलु राक्षसनिन्द साध्यवागलिल्ल. बलरामनु दॊड्ड पर्वतदष्टु भारवादनु. अदरिन्द मुन्दॆ होगलारदॆ अल्लॆ निन्तु बिट्टनु. आग अवनु तन्न स्वाभाविकवाद दैत्यरूपदिन्द प्रकटवादनु. अवन कप्पाद शरीरदल्लि सुवर्णा भरणगळु हॊळॆयुत्तिद्दुवु. गौराङ्गनाद बलरामनन्नु हॊत्तुकॊण्डिद्द अवनु मिञ्चिनिन्द कूडिद कार्मुगिलु चन्द्रनन्नु ऒळगॊण्डिरुवन्तॆ शोभिसिदनु. ॥26॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**धरणि-धरेन्द्र** वद् **गौरवं** यस्य तन् **निजम्** आसुरं **वपुर्** **आस्थितः** । **पुरट-परिच्छदः** सुवर्णालङ्कारः, **तडिद्-द्युमान्** विद्युद्-दीप्तिमान् इत्य् अलङ्कारोपमा । **उडुपति-वाड्** इति रामोपमा । उडुपतिं वहतीत्य् उडुपति-वाट् । यदि यथोचित-स्थानेषु स्थिता विद्युतो भवन्त्य् उपरि चोडुपतिः, तदा सोऽ**म्बुदो** यथा भाति, तद्वद् **बभाव्** इत्य् अर्थः ॥२६॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**धरणि-धरेन्द्रः** सुमेरुः । पुरटो नग-राटे स्यात् क्लीबं हेम्न्य् अग्रगे शुनि इति धरणिः । **द्युमता** सूर्येण वात्र पक्षेऽभूतोपमा ज्ञेया ॥२६॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
@@ -2617,6 +3413,19 @@ _________________
 </details>
 </details>
 
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**धरणि-धरेन्द्र** वद् **गौरवं** यस्य तन् **निजम्** आसुरं **वपुर्** **आस्थितः** । **पुरट-परिच्छदः** सुवर्णालङ्कारः, **तडिद्-द्युमान्** विद्युद्-दीप्तिमान् इत्य् अलङ्कारोपमा । **उडुपति-वाड्** इति रामोपमा । उडुपतिं वहतीत्य् उडुपति-वाट् । यदि यथोचित-स्थानेषु स्थिता विद्युतो भवन्त्य् उपरि चोडुपतिः, तदा सोऽ**म्बुदो** यथा भाति, तद्वद् **बभाव्** इत्य् अर्थः ॥२६॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**धरणि-धरेन्द्रः** सुमेरुः । पुरटो नग-राटे स्यात् क्लीबं हेम्न्य् अग्रगे शुनि इति धरणिः । **द्युमता** सूर्येण वात्र पक्षेऽभूतोपमा ज्ञेया ॥२६॥
+</details>
+</details>
+
 <details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>सनातन-गोस्वामी (बृहद्-वैष्णव-तोषणी)</summary>
@@ -2627,7 +3436,6 @@ _________________
 > ववृधे सुमहाकायः प्रावृषीव बलाहकः ॥\[वि।पु। ५.९.१७\] इति ।
 
 [^११]: अशक्तो वहने तस्य संरम्भाद् दानवोत्तमः ॥
-
 
 **अम्बुदोपमया** तस्य श्यामो वर्णो ध्वनितः ॥२६॥
 </details>
@@ -2665,9 +3473,48 @@ _________________
 Here the demon Pralamba is compared to a cloud, his golden ornaments to lightning within that cloud, and Lord Balarāma to the moon shining through it. Great demons can assume various forms by exerting their mystic power, but when the Lord’s spiritual potency curtails their power, they can no longer maintain an artificial form and must again manifest their actual, demoniac body. Lord Balarāma suddenly became as heavy as a great mountain, and although the demon tried to carry Him high on his shoulders, he could not go on.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+धरणिधराणां पर्वतानामिन्द्रो मेरुस्तद्वद् गौरवं गुरुत्वं यस्य स तथा तं बलराममुद्वहन् विगतरयो विगतवेगः सन् निजमासुरं वपुरास्थितः सन् पुरटपरिच्छदः कनकालङ्कारः, तडिद्द्युमान् विद्युद्दीप्तिमान्, उडुपतिश्चन्द्रस् तद्वानम्बुद इव कालमेघ इव बभौ । अत्राम्बुदः प्रलम्बः । परिच्छदास्तटितः । उडुपती रामः ॥ २५ ॥
 </details>
 
-#### श्लोक-२७
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+विगतरयो विगतो रयो वेगो यस्य स महासुरः, धरणिधराः पर्वतास्तेषामिन्द्रो मेर्वादिस्तस्य गौरवं यस्य स तमुद्वहत् । अनेन गतरयतायां हेतुरुक्तो भवति । निजं वपुरसुर-शरीरमास्थितः । अनेन च मायिकता प्राक्तनस्यैच्छिकीति द्योत्यते । पुरटपरिच्छदोऽलङ्कारादि-र्यस्य सः । अत्राम्बुदः प्रलम्ब उडुपती रामः परिच्छदास्तटित इति रूपम् । तटितो द्यौः प्रकाशस्तद्वान् उडुपतिवाट् उडुपतिं चन्द्रं वहतीति स तथा । उडुपतिमानिति पाठेऽपि स एवार्थः । वाहयतेः क्विप् । अथवा वहेश्चेति । अम्बुद इव बभावित्यभूतोपमा ॥ २५ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+धरणिधरेन्द्रः पर्वतश्रेष्ठः । तद्वद्गौरवं यस्य तम् । रामम् । विगतं रयो वेगो यस्य सः । निजम् आसुरुं वपुर् आस्थित आश्रितः सन् पुरटमयाः सुवर्णमयाः परिच्छदा अलङ्कारा यस्य सः । तटिद्युमान् तटित्कान्तियुक्तोंऽबुदः मेघः । उडुपतिमानिव चन्द्रवानिव बभौ ॥ २५ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+ततः स महासुरस्त राममुद्वहन् शीघ्रतया नयन् यदा विगतरयो वेगरहितो जातस्तदा तेन वपुषा तद्वहनदुर्घटं मन्यमानो निजमासुरवपुरास्थितः सन् पुरस्य सुवर्णस्य परिच्छदा अलङ्कारा यस्य तथाभूतः तडिद्युमानुडुपतिवाड् अम्बुद इव बभावित्यन्वयः। तस्य वेगराहित्ये रामगौरवे हेतुमाह—
+
+धरणिधरो मेरुः, तद्वद्गौरवं यस्य तमिति। तडिद्द्युमानिति। विद्युद्दीप्तिमानित्यर्थः। 'तडित' इत्यलङ्कारोपमा। उडुपतिं चन्द्र वहतीत्युडुपतिवाट्, उडुपतिरिति रामोऽयम्। महासुर इति मेघोपमा। यदि यथोचितस्थानेषु स्थिता विद्युतो भवन्ति, उपरि चोडुपतिर्भवति तदा सोऽबुम्दो यथा भाति, तद्वद्बभावित्यर्थः॥२६॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+बलरामजी बड़े भारी पर्वतके समान बोझवाले थे। उनको लेकर प्रलम्बासुर दूरतक न जा सका, उसकी चाल रुक गयी। तब उसने अपना स्वाभाविक दैत्यरूप धारण कर लिया। उसके काले शरीरपर सोनेके गहने चमक रहे थे और गौरसुन्दर बलरामजीको धारण करनेके कारण उसकी ऐसी शोभा हो रही थी, मानो बिजलीसे युक्त काला बादल चन्द्रमाको धारण किये हुए हो॥ २६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+आदरॆ बलरामनन्नु ऎत्तिकॊण्डु बहळ दूर होगलु राक्षसनिन्द साध्यवागलिल्ल. बलरामनु दॊड्ड पर्वतदष्टु भारवादनु. अदरिन्द मुन्दॆ होगलारदॆ अल्लॆ निन्तु बिट्टनु. आग अवनु तन्न स्वाभाविकवाद दैत्यरूपदिन्द प्रकटवादनु. अवन कप्पाद शरीरदल्लि सुवर्णा भरणगळु हॊळॆयुत्तिद्दुवु. गौराङ्गनाद बलरामनन्नु हॊत्तुकॊण्डिद्द अवनु मिञ्चिनिन्द कूडिद कार्मुगिलु चन्द्रनन्नु ऒळगॊण्डिरुवन्तॆ शोभिसिदनु. ॥26॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2684,7 +3531,7 @@ Here the demon Pralamba is compared to a cloud, his golden ornaments to lightnin
 Seeing that body soaring in the skies with burning eyes fearful brows, and wonderful with the refulgence of bracelets, the crown and earrings, Balarama felt a moment's fear.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 निरीक्ष्य तद्वपुरलमम्बरे [^m33]चरत् प्रदीप्तदृग् भ्रुकुटितटोग्रदं[^m34]ष्ट्रकम्।  
 ज्वलच्छिखं कटककिरीटकुण्डलत्विषाद‍्भुतं हलधर ईषदत्रसत्॥ २७ ॥
@@ -2700,15 +3547,18 @@ Seeing that body soaring in the skies with burning eyes fearful brows, and wonde
 ज्वलच्छिखं कटककिरीटकुण्डलः विषाद‍्भुतं हलधर ईषदत्रसत्॥ २७ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-उसकी आँखें आगकी तरह धधक रही थीं और दाढ़ें भौंहोंतक पहुँची हुई बड़ी भयावनी थीं। उसके लाल-लाल बाल इस तरह बिखर रहे थे, मानो आगकी लपटें उठ रही हों। उसके हाथ और पाँवोंमें कड़े, सिरपर मुकुट और कानोंमें कुण्डल थे। उनकी कान्तिसे वह बड़ा अद‍्भुत लग रहा था! उस भयानक दैत्यको बड़े वेगसे आकाशमें जाते देख पहले तो बलरामजी कुछ घबड़ा-से गये॥ २७॥
+<details><summary>वीरराघवः</summary>
+
+**निरीक्ष्येति** । हल-धरः [^v9]बल-देवस् तु[^v9] तद्-वपुः निरीक्ष्य किञ्चिद् बिभेत् । कथम्-भूतम्? अम्बरे चरत् आकाश-स्पर्शी अत्युन्नतम् इत्य् अर्थः । अलम् अतिवेगेन प्रदीप्ते दृशौ यस्मिन् । भ्रुकुटि-तट-लग्ना उग्र-दंष्ट्रा यस्मिन् । तच् च तच् चेति वा । ज्वलन्त्यः शिखाः केशाः यस्मिन् कटकादीनां त्विषा अद्भुतं चित्रम् ॥ २७ ॥
+
+[^v9]: K,W omit
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अवन कण्णुगळु बॆङ्कियन्तॆ उरियुत्तिद्दवु. कॊरॆदाडॆगळु हुब्बिनवरॆगॆ चाचिकॊण्डु भयङ्करवागिद्दवु. अवन कॆम्पाद कॆदरिद कूदलू बॆङ्किय ज्वालॆयन्तॆ हरडिकॊण्डित्तु. कै-कालुगळल्लि कडगगळू, तलॆयमेलॆ किरीट विद्दु, किवियल्लि कर्णकुण्डलगळु हॊळॆयुत्तिद्दवु. अवुगळ कान्तियिन्द अवनु भारी अद्भुतवागि काणुत्तिद्दनु. आ भयानक दैत्यनु अतिवेगदिन्द आकाशदल्लि होगुत्तिरुवुदन्नु कण्डु बलरामनु मॊदलिगॆ हॆदरिदवनन्तादनु. ॥27॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2718,16 +3568,6 @@ Seeing that body soaring in the skies with burning eyes fearful brows, and wonde
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 पूर्व-समासे दंष्ट्राणां भ्रुकुटि-सल्लग्नत्वासम्भवात् समासान्तरम् आह---प्रदीप्ते इत्य्-आदि । भ्रुवोर् मध्ये तु कुटि-भ्रुकुटिर् भ्रूकुटिः स्त्रियाम् इति शब्द-रत्ने । **अत्रसत्** उद्विविजे ॥२७॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-**निरीक्ष्येति** । हल-धरः [^v9]बल-देवस् तु[^v9] तद्-वपुः निरीक्ष्य किञ्चिद् बिभेत् । कथम्-भूतम्? अम्बरे चरत् आकाश-स्पर्शी अत्युन्नतम् इत्य् अर्थः । अलम् अतिवेगेन प्रदीप्ते दृशौ यस्मिन् । भ्रुकुटि-तट-लग्ना उग्र-दंष्ट्रा यस्मिन् । तच् च तच् चेति वा । ज्वलन्त्यः शिखाः केशाः यस्मिन् कटकादीनां त्विषा अद्भुतं चित्रम् ॥ २७ ॥
-
-[^v9]: K,W omit
-
 </details>
 </details>
 
@@ -2768,9 +3608,72 @@ Seeing that body soaring in the skies with burning eyes fearful brows, and wonde
 Śrīla Sanātana Gosvāmī explains Lord Baladeva’s so-called fear as follows: Balarāma was playfully acting out the role of an ordinary cowherd boy, and to maintain the mood of this pastime He appeared slightly disturbed by the horrible demoniac body. Also because the demon had appeared as a cowherd boyfriend of Kṛṣṇa’s and because Kṛṣṇa had accepted him as a friend, Baladeva was slightly apprehensive about killing him. Balarāma could also have been worried that since this cowherd boy was actually a demon in disguise, at that very moment another such demon might have been attacking Lord Kṛṣṇa Himself. Thus the omniscient and omnipotent Supreme Lord Balarāma exhibited the pastime of becoming slightly nervous in the presence of the horrible demon Pralamba.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अम्बरेचरमित्यलुक् । प्रदीप्ते दृशौ यस्मिंस्तत् प्रदीप्तदृक्, भृकुटितटसल्लग्ना उग्रा दंष्ट्रा यस्मिंस्तद् भृकुटितटोग्रदंष्ट्रकं, प्रदीप्तदृक् च तद् भृकुटितटोग्रदंष्ट्रकञ्च । भृकुटिः कोपादिना भ्रुवः कुटिः कौटिल्यमित्यर्थः । ईषत् कृष्णप्रबोधात् प्राक् किञ्चिदत्रसद् बिभाय ॥ २६ ॥
 </details>
 
-#### श्लोक-२८
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+तदम्बरे चरम् । अलुक् । प्रदीप्ते दृश्यौ यस्य तत् । उग्रेति भृकुटितट-दंष्ट्रोभयविशेषणम् । उग्रं भृकुटितटमुग्रा दंष्ट्रा च यस्य तत् । समासान्तः कप् । आपोऽन्यतरस्यामिति ह्रस्वः । ज्वलन्ती शिखा यस्य तत् । कटककिरीटकुण्डलत्विषा चाद्भुतमाश्चर्यवहं निरीक्ष्य हलधर ईषत्कृष्णप्रबोधात्प्राक् किञ्चिदत्रसद्भीतोऽभूत् । यथोक्तं हरिवंशे–
+
+स सन्दिग्धमिवात्मानं मेने सङ्कर्षणस्तदा ।
+
+दैत्यस्कन्धगतः श्रीमान्कृष्णं चेदमुवाच ह ।
+
+ह्रियेऽहं कृष्ण दैत्येन पर्वतोदग्रवर्ष्मणा ।
+
+तमाह सस्मितं कृष्णः साम्ना हर्षकलेन वै ।
+
+अभिज्ञो रौहिणेयस्य वृत्तस्य च बलस्य च ।
+
+अहोऽयं मानुषो भावो व्यक्तमेवानुपाल्यते ।
+
+यस्तं जगन्मयं गुह्यं गुह्याद्गुह्यतरं गतः ।
+
+स्मर नारायणात्मानं लोकानां त्वं विपर्ययः ॥
+
+इत्यारभ्य
+
+संस्मारितस्तु कृष्णेन रौहिणेयः पुरातनम् ।
+
+बलेनापूर्य तदा त्रैलोक्यान्तरचारिणः ॥
+
+इत्यन्तेन ग्रन्थेन ॥ २६ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+हलधरः । तस्य प्रलम्बासुरस्य वपुर् निरीक्ष्य । ईषत् किञ्चित् । अत्रसद् भीतो बभूवेति सम्बन्धः । अनन्तरं श्रीकृष्णम् अस्तुवदिति शेषः । कीदृशं वपुः । प्रदीप्ते उज्वले दृशौ, भ्रुकुटितटे, उग्रे दंष्ट्रे च यस्मिन् तत् । उज्ज्वलंत्यः शिखाः केशपाशा यस्मिन् । कटकयोर् वलययोः, किरीटस्य कुंडलयोश्च त्विषा दीप्त्या । अद्भुतं विस्मयकरम् ॥ २६ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+तद्वपुर्निरीक्ष्य हलधर ईषदसदित्यन्वयः। भयङ्करत्वेन तद्वपुर्वर्णयति—
+
+निरीक्ष्येति। अलमतिवेगेनाम्बरे आकाशे चरत्, प्रदीप्ते दृशौ नेत्रे यस्मिंस्तत्, भ्रुकुटितटे संलग्नाउग्रा दंष्ट्रा यस्मिंस्तत्, ज्वलत्य इव रक्ताः शिखाः केशा यस्मिंस्तत्, कटककिरीटकुण्डलविषाऽद्भुतम्॥२७॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उसकी आँखें आगकी तरह धधक रही थीं और दाढ़ें भौंहोंतक पहुँची हुई बड़ी भयावनी थीं। उसके लाल-लाल बाल इस तरह बिखर रहे थे, मानो आगकी लपटें उठ रही हों। उसके हाथ और पाँवोंमें कड़े, सिरपर मुकुट और कानोंमें कुण्डल थे। उनकी कान्तिसे वह बड़ा अद‍्भुत लग रहा था! उस भयानक दैत्यको बड़े वेगसे आकाशमें जाते देख पहले तो बलरामजी कुछ घबड़ा-से गये॥ २७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अवन कण्णुगळु बॆङ्कियन्तॆ उरियुत्तिद्दवु. कॊरॆदाडॆगळु हुब्बिनवरॆगॆ चाचिकॊण्डु भयङ्करवागिद्दवु. अवन कॆम्पाद कॆदरिद कूदलू बॆङ्किय ज्वालॆयन्तॆ हरडिकॊण्डित्तु. कै-कालुगळल्लि कडगगळू, तलॆयमेलॆ किरीट विद्दु, किवियल्लि कर्णकुण्डलगळु हॊळॆयुत्तिद्दवु. अवुगळ कान्तियिन्द अवनु भारी अद्भुतवागि काणुत्तिद्दनु. आ भयानक दैत्यनु अतिवेगदिन्द आकाशदल्लि होगुत्तिरुवुदन्नु कण्डु बलरामनु मॊदलिगॆ हॆदरिदवनन्तादनु. ॥27॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2787,7 +3690,7 @@ Seeing that body soaring in the skies with burning eyes fearful brows, and wonde
 However (the next moment) Balarama recollected himself and became fearless as the asura was carrying him away from his friends through the sky as it were a treasure; and in great rage he hit the enemy on his head with his strong fist, even as Indra does a mountain with his rapid Vajra.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अथागतस्मृतिरभयो रिपुं बलो विहाय[^m35]सार्थमिव हरन्तमात्मनः।  
 रुषाह[^m36]नच्छिरसि दृढेन मुष्टिना सुराधिपो गिरिमिव वज्ररंहसा॥ २८ ॥
@@ -2796,26 +3699,6 @@ However (the next moment) Balarama recollected himself and became fearless as th
 
 [^m36]: V,W र
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-परन्तु दूसरे ही क्षण अपने स्वरूपकी याद आते ही उनका भय जाता रहा। बलरामजीने देखा कि जैसे चोर किसीका धन चुराकर ले जाय, वैसे ही यह शत्रु मुझे चुराकर आकाश-मार्गसे लिये जा रहा है। उस समय जैसे इन्द्रने पर्वतोंपर वज्र चलाया था, वैसे ही उन्होंने क्रोध करके उसके सिरपर एक घूँसा कसकर जमाया॥ २८॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-आदरॆ मरुक्षणवे तन्न स्वरूपद नॆनपु आगुत्तले अवन भयवु हॊरटुहोयितु. कळ्ळनु यारदो धनवन्नु कद्दुकॊण्डु होगुवन्तॆ ई शत्रुवु नन्नन्नु कद्दुकॊण्डु होगुत्तिरुवनॆन्दु तिळिद बलरामनु, आ समयदल्लि इन्द्रनु पर्वतगळन्नु वज्रदिन्द प्रहरिसुवन्तॆ अत्यन्त क्रोधगॊण्डु अवन तलॆय मेलॆ बलवाद मुष्टि प्रहारमाडिदनु. ॥28॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**आगत-स्मृतिर्** **अभय** **इवात्मनः सार्थं** गोप-समूहं **विहाय हरन्तं रिपुम्** **अहनत्** । यद् वा, **विहाय**-साकाश-मार्गेणात्मनः प्राप्तम् अर्थम् इव हरन्तम् इति । **वज्र-रंहसा** वज्र-वेगेन **मुष्टिना** ॥२८॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-अथ श्री-कृष्णाकृत-बोधानन्तरम् । **आगत-स्मृतिः** ज्ञात-निज-वैभवः । बलं गृहीत्वा, प्रलम्ब-धावने बलदेवेन कृष्णः प्रार्थितः स च तं न त्वं प्राकृतो बालः किं तु साक्षाद् अनन्तोऽसीति बोधितवान् इति हरि-वंशाद् अवसेयम् । अभय-शब्देनेवशब्द-सम्बन्धे श्री-कृष्ण-बोधितस्याप्य् अनीशतैवाविर्भवत्य् अतः प्रकारान्तरेण योजयन्न् आह---यद्वेति । मुष्टिर् द्वयोः स्यात् साङ्गुष्ठे करे सङ्कुचिताङ्गुलौ इति धरणि-धरः ॥२८॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2830,6 +3713,19 @@ However (the next moment) Balarama recollected himself and became fearless as th
 अपस्मृतः अपगतस्मृतिः व्यसुः निष्प्राणः ॥ २९-३२ ॥  
 
 इति श्रीमद्भागवतव्याख्याने दशमस्कन्धे श्रीसुदर्शनसूरिकृतशुकपक्षीये अष्टादशोऽध्यायः ॥ १८ ॥ 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**आगत-स्मृतिर्** **अभय** **इवात्मनः सार्थं** गोप-समूहं **विहाय हरन्तं रिपुम्** **अहनत्** । यद् वा, **विहाय**-साकाश-मार्गेणात्मनः प्राप्तम् अर्थम् इव हरन्तम् इति । **वज्र-रंहसा** वज्र-वेगेन **मुष्टिना** ॥२८॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+अथ श्री-कृष्णाकृत-बोधानन्तरम् । **आगत-स्मृतिः** ज्ञात-निज-वैभवः । बलं गृहीत्वा, प्रलम्ब-धावने बलदेवेन कृष्णः प्रार्थितः स च तं न त्वं प्राकृतो बालः किं तु साक्षाद् अनन्तोऽसीति बोधितवान् इति हरि-वंशाद् अवसेयम् । अभय-शब्देनेवशब्द-सम्बन्धे श्री-कृष्ण-बोधितस्याप्य् अनीशतैवाविर्भवत्य् अतः प्रकारान्तरेण योजयन्न् आह---यद्वेति । मुष्टिर् द्वयोः स्यात् साङ्गुष्ठे करे सङ्कुचिताङ्गुलौ इति धरणि-धरः ॥२८॥
 </details>
 </details>
 
@@ -2885,9 +3781,52 @@ However (the next moment) Balarama recollected himself and became fearless as th
 Lord Balarāma’s powerful fist came crashing down upon the demon’s head, just as a huge lightning bolt comes crashing into a mountain, cracking its stone surface into pieces. The words *vihāya sārtham iva* may also be divided *vihāyasā artham iva,* meaning that the demon was flying in the sky on the cosmic path, *vihāyas,* with the purpose of carrying off Balarāma, who was his *artham,* or object of pursuit.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अथ ‘अहोऽयं मानुषो भावो व्यक्तमेवानुपाल्यते । यस्त्वं जगन्मयं देवं गुह्याद् गुह्यतरं गतः । स्मर नारायणात्मानं लोकानां त्वं विपर्यये । अहं यः स भवानेव यस्त्वं सोऽहं सनातनः । द्वावेव विहितौ ह्यावामेकदेहौ महाबलौ । तदास्से मूढवत् त्वं किं प्राणेन जहि दानवम् । मूधर्ि्न देवरिपुं देव वज्रकल्पेन मुष्टना’ इत्यादिहरिवंशोक्तप्रकारेण शुक्लकेशाविष्टत्व-प्रबोधनानन्तरम् । आगतस्मृतिर् उपात्तमूलस्मरणः । वज्ररंहसा वज्रवेगेन ॥ २७ ॥
 </details>
 
-#### श्लोक-२९
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+आगता स्मृतिर्यस्य स तथा । सस्मार रूपं निजमेव लक्ष्मण इत्यादे-र्लक्ष्मणवत् । अभयो बलो विहायसोर्ध्वमात्मन आत्मानं हरन्तं रिपुमात्मनो दृढेन मुष्टिना वज्ररंहसा वज्रवेगेन सुराधिप इन्द्रो गिरिमिव रुषाऽहनदहन् । सबहुव्रीहिः, सद्वज्ररंहसेति मुष्टिविशेषणं च । अथेन निरन्नेन । अन्नं थमिति हि श्रुतिः । अनश्नन्नन्यः । अन्यो निरन्नोऽपि बलेन भूयानित्यादेः । कृष्णेनागता तद्बोधनेनेति यावत् स्मृतिर्यस्य स इति वा । अथ एनागता स्मृतिर्यस्य इति वा । अकारो वासुदेवः स्यादित्यादेः ॥ २७ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+अथ श्रीकृष्णस्तवानन्तरम् । कृष्णेन बोधितो रामः । आगता स्मृतिः स्वस्य शुक्लकेशाविष्टतास्मृतिर्यस्य स तथोक्त इत्यर्थः । तदुक्तं भारततात्पर्ये -
+
+भीतेन रोहिणिसुतेन हरिस्तुतोऽसौ स्वाविष्टतामुपदिदेश बलाभिपूर्त्यै ।
+
+तेनैव पूरितबलोऽम्बरचारिणं तं पापं प्रलंबमुरुमुष्टिहतं चकार ॥
+
+इति । अभयः भयरहितः सन् । आत्मन आत्मानम् । ऊर्ध्वं च ऊर्ध्वमेव हरन्तं नयन्तम् । सुराधिप इन्द्रः । वज्ररंहसा वज्रवेगेन । गिरिमिव । वज्रवेगेन मुष्टिनेति वा ॥ २७ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+अथानन्तरमेव आगता स्मृतिः श्रीकृष्णवाक्येन स्वरूपस्मृतिर्यस्य सः, “किमयंमानुषो भावो व्यक्तमेवावलम्ब्यते॥ सर्वात्मन् सर्वगुह्यानां गुह्यगुह्यात्मना त्वया" इति विष्णुपुराणे भगवद्वाक्येनैव स्वरूपस्मरणस्योक्तत्वात्। अत एव अभयोभयरहितः सन् बल आत्मनः सार्थं गोपसमूहं विहाय हरतमग्रे नयन्तं, यद्वा विहायसा आकाशमार्गेण आत्मनः अर्थं प्राप्तमिव हरन्तं रिपुं स्वशत्रुं प्रलम्बरुषा क्रोधेन दृढेन मुष्टिना शिरस्यहनत् अहन्। तत्र दृष्टान्तमाह—सुराधिप इन्द्रो वज्रवेगेन गिरिमिव॥२८॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+परन्तु दूसरे ही क्षण अपने स्वरूपकी याद आते ही उनका भय जाता रहा। बलरामजीने देखा कि जैसे चोर किसीका धन चुराकर ले जाय, वैसे ही यह शत्रु मुझे चुराकर आकाश-मार्गसे लिये जा रहा है। उस समय जैसे इन्द्रने पर्वतोंपर वज्र चलाया था, वैसे ही उन्होंने क्रोध करके उसके सिरपर एक घूँसा कसकर जमाया॥ २८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+आदरॆ मरुक्षणवे तन्न स्वरूपद नॆनपु आगुत्तले अवन भयवु हॊरटुहोयितु. कळ्ळनु यारदो धनवन्नु कद्दुकॊण्डु होगुवन्तॆ ई शत्रुवु नन्नन्नु कद्दुकॊण्डु होगुत्तिरुवनॆन्दु तिळिद बलरामनु, आ समयदल्लि इन्द्रनु पर्वतगळन्नु वज्रदिन्द प्रहरिसुवन्तॆ अत्यन्त क्रोधगॊण्डु अवन तलॆय मेलॆ बलवाद मुष्टि प्रहारमाडिदनु. ॥28॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2904,7 +3843,7 @@ Lord Balarāma’s powerful fist came crashing down upon the demon’s head, jus
 Thus struck the Asura had his head shattered at once, vomitted blood through his mouth, lost consciousness, uttered a loud cry and fell dead like a mountain struck with the weapon of Indra.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 स आहतः सपदि विशीर्ण[^m37]मस्तको मुखाद् वमन् रुधिरमपस्मृतोऽसुरः।  
 महारवं व्यसुरपतत् समीरयन् गिरिर्यथा मघवत आयुधाहतः॥ २९ ॥
@@ -2913,15 +3852,15 @@ Thus struck the Asura had his head shattered at once, vomitted blood through his
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-घूँसा लगना था कि उसका सिर चूर-चूर हो गया। वह मुँहसे खून उगलने लगा, चेतना जाती रही और बड़ा भयंकर शब्द करता हुआ इन्द्रके द्वारा वज्रसे मारे हुए पर्वतके समान वह उसी समय प्राणहीन होकर पृथ्वीपर गिर पड़ा॥ २९॥
+<details><summary>वीरराघवः</summary>
+
+सो ऽसुरः प्रलम्बः आहतः ताडितः सपद्य् एव भग्न-शिराः मुखाद् रुधिरं वमन् उद्गिरन् अपस्मृतः अपगतं स्मृतं स्मृतिः यस्य सः । महा-रवं उच्चैः स्वरम् ईरयन् व्यसुर् गत-प्राणो न्यपतत् यथा मघवतः इन्द्रस्य आयुधेन आहतो गिरिस् तद्वत् ॥ २९ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-एटु बीळुत्तले अवन तलॆ नुच्चु नूरायितु. बायिन्द रक्तवन्नु उगुळुत्ता, चैतन्य वुडिगि भयङ्कर शब्दवन्नु माडुत्ता इन्द्रन वज्रदिन्द प्रहरिसल्पट्ट पर्वतदन्तॆ आगले गतप्राणनागि नॆलक्कॆ उरुळिदनु. ॥29॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2936,13 +3875,6 @@ Thus struck the Asura had his head shattered at once, vomitted blood through his
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 स इति ॥ एवमाहतः अतः सपदि शीघ्रमेव विशीर्णं मस्तकं यस्य सः अत एवापगतं स्मृतं स्मृतिर्यस्य सः । अपस्मारग्रस्त इवेत्याशयः । मुखाद्रुधिरं वमन् महारवमीरयन् महान्तं शब्दं विमुञ्चन् व्यसुः प्राणरहितः सोऽसुरः प्रलम्बः मघवत इन्द्रस्य आयुधेन वज्रेण आहतो गिरिरिव अपतत् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-सो ऽसुरः प्रलम्बः आहतः ताडितः सपद्य् एव भग्न-शिराः मुखाद् रुधिरं वमन् उद्गिरन् अपस्मृतः अपगतं स्मृतं स्मृतिः यस्य सः । महा-रवं उच्चैः स्वरम् ईरयन् व्यसुर् गत-प्राणो न्यपतत् यथा मघवतः इन्द्रस्य आयुधेन आहतो गिरिस् तद्वत् ॥ २९ ॥
 </details>
 </details>
 
@@ -2978,9 +3910,46 @@ Thus struck the Asura had his head shattered at once, vomitted blood through his
 **Thus smashed by Balarāma’s fist, Pralamba’s head immediately cracked open. The demon vomited blood from his mouth and lost all consciousness, and then with a great noise he fell lifeless on the ground, like a mountain devastated by Indra.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+महारवं प्राणोत्क्रमणकालिकं समीरयन् । व्यसुर् गतप्राणः ॥ २८ ॥
 </details>
 
-#### श्लोक-३०
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+सपद्याहतो विशीर्णं शीर्षं यस्य स मुखाद्रुधिरं वमन्नुद्गिरन्नपस्मृतोऽपगतं स्मृतं स्मृतिः । भावे क्तः । यस्य सः । महारवमन्तकालिकं समीरयन् व्यसुर्मघवत इन्द्रस्यायुधं वज्रं तेनाहतो गिरिर्यथा तथाऽपतत् ॥ २८ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+विशीर्णशीर्षकः विस्पुटितशिरस्कः । अपगतं स्मृतं स्मरणं यस्य सः । महारवं समीरयन् । व्यसुर् विगता असवो यस्यासौ तथाविधः । मघवत इन्द्रस्य । आयुधेन वज्रेण आहतो यथा गिरिः ॥ २८ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+एवमाहतःअतः सपदि शीघ्रमेव विशीर्णमस्तकयस्य सः, अतएवापगता स्मृतिर्यस्य सः, मुखाद्रुधिरं वमन्, महारवमीरयन् महान्तं शब्दं विमुञ्चन्, व्यसुः प्राणरहितः सोऽसुरः प्रलम्बोऽपतदित्यन्वयः। तत्र दृष्टान्तमाह—मघवत इन्द्रस्य आयुधेन ब्रजेण आहतो गिरिरिवेति॥२९॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+घूँसा लगना था कि उसका सिर चूर-चूर हो गया। वह मुँहसे खून उगलने लगा, चेतना जाती रही और बड़ा भयंकर शब्द करता हुआ इन्द्रके द्वारा वज्रसे मारे हुए पर्वतके समान वह उसी समय प्राणहीन होकर पृथ्वीपर गिर पड़ा॥ २९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+एटु बीळुत्तले अवन तलॆ नुच्चु नूरायितु. बायिन्द रक्तवन्नु उगुळुत्ता, चैतन्य वुडिगि भयङ्कर शब्दवन्नु माडुत्ता इन्द्रन वज्रदिन्द प्रहरिसल्पट्ट पर्वतदन्तॆ आगले गतप्राणनागि नॆलक्कॆ उरुळिदनु. ॥29॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2995,7 +3964,7 @@ Thus struck the Asura had his head shattered at once, vomitted blood through his
 On seeing Pralamba slain by Balarama of great strength, the Gopas were astonished and shouted "Well done, Well done".
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 दृष्ट्वा प्रलम्बं निहतं बलेन बलशालिना।  
 गोपाः सुविस्मिता [^m38]आसन् साधु साध्विति वादिनः[^m38]॥ ३० ॥
@@ -3004,15 +3973,15 @@ On seeing Pralamba slain by Balarama of great strength, the Gopas were astonishe
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-बलरामजी परम बलशाली थे। जब ग्वालबालोंने देखा कि उन्होंने प्रलम्बासुरको मार डाला, तब उनके आश्चर्यकी सीमा न रही। वे बार-बार ‘वाह-वाह’ करने लगे॥ ३०॥
+<details><summary>वीरराघवः</summary>
+
+बल-शालिना बल-देवेन हतम् असुरं दृष्ट्वा विस्मिता बभूवुः ॥ ३० ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-महाबलिष्ठनाद बलरामनु प्रलम्बासुरनन्नु संहरिसिद्दन्नु नोडि गोपरॆल्लरिगू परमाश्चर्यवायितु. अवरॆल्लरू भले! भले! ऎन्दु कॊण्डाडिदरु. ॥30॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
@@ -3022,13 +3991,6 @@ On seeing Pralamba slain by Balarama of great strength, the Gopas were astonishe
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 दृष्ट्वेति ॥ बलशालिना बलेन रामेण प्रलम्बं निहतं दृष्ट्वा साधु कृतं साधु कृतमिति वादिनो गोपाः सुविस्मिताः आसन् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-बल-शालिना बल-देवेन हतम् असुरं दृष्ट्वा विस्मिता बभूवुः ॥ ३० ॥
 </details>
 </details>
 
@@ -3069,9 +4031,46 @@ On seeing Pralamba slain by Balarama of great strength, the Gopas were astonishe
 **The cowherd boys were most astonished to see how the powerful Balarāma had killed the demon Pralamba, and they exclaimed, “Excellent! Excellent!”**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+बलशालिना रामेण । राविणः वादिनः ॥ २९ ॥
 </details>
 
-#### श्लोक-३१
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+रावो येषामस्तीति ते तथा ॥ २९ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+साधु साध्विति राविणः वादिनः ॥ २९ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+बलेन प्रलम्बनिहतं दृष्ट्वा 'साधु कृत साधु कृतम्' इति वादिनो गोपाः सुविस्मिताः 'कथं सोऽलक्षित एव गोपवेषेणागतः, कथमेनमयं ज्ञातवान्, कथं वा सकृन्मुष्टिप्रहारेणैव मृत' इत्याद्याश्चर्ययुक्ता आसन्।' ततःप्रभृत्येव रामबलस्य प्रसिद्धिर्जाता' इति सूचयन्नाह—बलशालिनेति। यथोक्तं हरिवशे—"बलं तु बलदेवस्य तदा भुवि जना विदुः। प्रलम्बे निहते दैत्ये देवैरपि दुरासदे" इति॥३०॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+बलरामजी परम बलशाली थे। जब ग्वालबालोंने देखा कि उन्होंने प्रलम्बासुरको मार डाला, तब उनके आश्चर्यकी सीमा न रही। वे बार-बार ‘वाह-वाह’ करने लगे॥ ३०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+महाबलिष्ठनाद बलरामनु प्रलम्बासुरनन्नु संहरिसिद्दन्नु नोडि गोपरॆल्लरिगू परमाश्चर्यवायितु. अवरॆल्लरू भले! भले! ऎन्दु कॊण्डाडिदरु. ॥30॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3086,7 +4085,7 @@ On seeing Pralamba slain by Balarama of great strength, the Gopas were astonishe
 Overwhelmed with joy they loudly pronounced their benedictions on him, praised him who was worthy of praise, and embraced him like one who is recovered from the jaws of death.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 आशिषोऽभिगृणन्तस्तं[^m39] प्रशशंसुस्तदर्हणम्।  
 प्रेत्यागतमिवालिङ्‍ग्य प्रेमविह्वलचेतसः॥ ३१ ॥
@@ -3095,15 +4094,15 @@ Overwhelmed with joy they loudly pronounced their benedictions on him, praised h
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-ग्वालबालोंका चित्त प्रेमसे विह्वल हो गया। वे उनके लिये शुभ कामनाओंकी वर्षा करने लगे और मानो मरकर लौट आये हों, इस भावसे आलिंगन करके प्रशंसा करने लगे। वस्तुतः बलरामजी इसके योग्य ही थे॥ ३१॥
+<details><summary>वीरराघवः</summary>
+
+आशिषः प्रयुञ्जानाः प्रशंसार्हं तं बल-देवं प्रशशंसुः मूर्ति प्राप्य पुनर् आगतम् इवालिङ्ग्य प्रेम्णा विक्लबानि अधृष्टानि चेतांसि येषां ते प्रशशंसुः इत्य् अन्वयः ॥ ३१ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-गॊल्लबालकर चित्तवु प्रेमदिन्द विह्वलवागित्तु. अवरु अवनिगॆ शुभवन्नु कोरुत्ता सत्तु बदुकि बन्दनॆन्दे भाविसि आनन्दितरादरु. प्रशंसॆगॆ अर्हनाद बलरामनन्नु अवरॆल्ल आलिङ्गिसिकॊण्डु, अवन पराक्रमवन्नु प्रशंसॆ माडिदरु. ॥31॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -3118,13 +4117,6 @@ Overwhelmed with joy they loudly pronounced their benedictions on him, praised h
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 आशिष इति ॥ तं रामं प्रेत्य परलोकं गत्वा गतमिवालिङ्ग्य प्रेम्णा विह्वलांनि ˚सि येषां ते आशिषः अभिगृणन्तः प्रयुञ्जानाः तदर्हणं
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-आशिषः प्रयुञ्जानाः प्रशंसार्हं तं बल-देवं प्रशशंसुः मूर्ति प्राप्य पुनर् आगतम् इवालिङ्ग्य प्रेम्णा विक्लबानि अधृष्टानि चेतांसि येषां ते प्रशशंसुः इत्य् अन्वयः ॥ ३१ ॥
 </details>
 </details>
 
@@ -3160,9 +4152,46 @@ Overwhelmed with joy they loudly pronounced their benedictions on him, praised h
 **They offered Balarāma profuse benedictions and then glorified Him, who deserves all glorification. Their minds overwhelmed with ecstatic love, they embraced Him as if He had come back from the dead.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+तदर्हणं प्रशंसार्हम् । मृतिमेत्य पुनरागतमिवालिङ्ग्य ॥ ३० ॥
 </details>
 
-#### श्लोक-३२
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+तदर्हणं तद्योग्यं प्रेम्णाऽऽलिङ्ग्याशिषोऽभिगृणन्तः प्रशशंसुस्तुष्टुवुः । प्रेत्य गत्वाऽऽगतमिवेति ॥ ३० ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+तस्याः प्रशंसाया अर्हणम् अर्हम् । तस्य रामस्य अर्हणम् अर्हं योग्यतां प्रशशंसुरिति वा । प्रेम्णा विह्वलं विवशीकृतं चेतो येषां ते ॥ ३० ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+तं रामं प्रेत्य प्रकर्षेण एत्य परलोक गत्वाऽऽगतमिवालिङ्ग्य प्रेम्णा विह्वलानि चेतांसि येषां ते आशिषः 'चिरं जीव, एवमेवास्मान् सर्वदा पाहि' शत्रून् जहि' इत्याद्याकाराः गृणन्तः प्रयुञ्जानाःतदर्हण प्रशंसायोग्य प्रशशंसुरित्यन्वयः॥३१॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+ग्वालबालोंका चित्त प्रेमसे विह्वल हो गया। वे उनके लिये शुभ कामनाओंकी वर्षा करने लगे और मानो मरकर लौट आये हों, इस भावसे आलिंगन करके प्रशंसा करने लगे। वस्तुतः बलरामजी इसके योग्य ही थे॥ ३१॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+गॊल्लबालकर चित्तवु प्रेमदिन्द विह्वलवागित्तु. अवरु अवनिगॆ शुभवन्नु कोरुत्ता सत्तु बदुकि बन्दनॆन्दे भाविसि आनन्दितरादरु. प्रशंसॆगॆ अर्हनाद बलरामनन्नु अवरॆल्ल आलिङ्गिसिकॊण्डु, अवन पराक्रमवन्नु प्रशंसॆ माडिदरु. ॥31॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3177,33 +4206,28 @@ Overwhelmed with joy they loudly pronounced their benedictions on him, praised h
 When the sinful Pralamba was destroyed, the gods were highly pleased and happy and covered Balarama with flowers and praised him shouting "Well done, well done".
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 पापे प्रलम्बे निहते देवाः परमनिर्वृताः।  
 अभ्यवर्षन् बलं माल्यैः शशंसुः साधु साध्विति॥ ३२ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-प्रलम्बासुर मूर्तिमान् पाप था। उसकी मृत्युसे देवताओंको बड़ा सुख मिला। वे बलरामजीपर फूल बरसाने लगे और ‘बहुत अच्छा किया, बहुत अच्छा किया’ इस प्रकार कहकर उनकी प्रशंसा करने लगे॥ ३२॥
+<details><summary>वीरराघवः</summary>
+
+परम-निर्वृताः नितरां हृष्टाः [^v10]देवाश् च माल्यैः पुष्पैः बल-देवं [^v11]पापे सर्व-दुःखकरे प्रलम्बे निहते सति[^v11] अभ्यवर्षन् । साधु साध्व् इति प्रशशंसुश् च ॥ ३२ ॥
+
+[^v10]: K,W omit देवाश्च
+
+[^v11]: W omits
+
+इति श्रीमद्-भागवते दशम-स्कन्धे पूर्वार्धे श्री-वीर-राघव-विदुषा लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां अष्टादशो ऽध्यायः ॥ १८ ॥
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-पापिष्ठनाद प्रलम्बासुरनु हतनादाग देवतॆगळॆल्लरू सुखिगळादरु. अवरु ऎल्लरू बल रामन मेलॆ हूमळॆयन्नु सुरिसुत्ता बलराम साधु! ऎन्दु साधुवादगळन्नु हेळुत्ता बल भद्रनन्नु बहळवागि प्रशंसिसिदरु. ॥32॥
-</details>
-
-<details><summary>अनुवाद (समाप्ति)</summary>
-
-इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां दशमस्कन्धे पूर्वार्धे प्रलम्बवधो नामाष्टादशोऽध्यायः॥ १८॥
-</details>
-
-<details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
-
-हदिनॆण्टनॆय अध्यायवु मुगियितु. ॥18॥  
-इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे पूर्वार्धे  
-प्रलम्बवधो नामाष्टादशोध्यायः ॥18॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
@@ -3222,20 +4246,6 @@ When the sinful Pralamba was destroyed, the gods were highly pleased and happy a
 अथानन्तरमेवागता स्मृतिः “किमयं मानुषो भावो व्यक्तमेवावलम्ब्यते ॥ सर्वात्मन् सर्वगुह्यानां गुह्यगुह्यात्मना त्वया ॥ ” इति विष्णुपुराणोक्तकृष्णवाक्याल्लब्धं निजैश्वर्यज्ञानं यस्य सः अत एवाभयो भयरहितः सन् स बलःआत्मनः सार्थं गोपसमूहं विहाय हरन्तमग्रे नयन्तम् । यद्वा । विहायसा आकाशमार्गेण आत्मनः अर्थं प्राप्तमिव हरन्तं रिपुं स्वशत्रुं प्रलम्बं सुराधिप इन्द्रो गिरिमिव रुषा क्रोधेन दृढेन वज्रस्येव रंहो वेगो यस्य तेन मुष्टिना शिरस्यहनत् अहन् । शब्लुग्भाव आर्षः । मुष्टिर्द्विलिङ्गः । इन्द्रो व्रजस्य रंहसा गिरिमिवेति वाऽन्वयः ।  
 प्रशंसायोग्यं तं प्रशंसंसुः ।  
 इति श्रीकृष्णसेवार्थमन्वितार्थप्रकाशिकासू ॥ गङ्गासहायेओ दशमाष्टादशे व्यदधादिमाम् ॥ इति श्रीभागवते महापुराणे दशमेऽन्वितार्थप्रकाशिकायामष्टादशोऽध्यायः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-परम-निर्वृताः नितरां हृष्टाः [^v10]देवाश् च माल्यैः पुष्पैः बल-देवं [^v11]पापे सर्व-दुःखकरे प्रलम्बे निहते सति[^v11] अभ्यवर्षन् । साधु साध्व् इति प्रशशंसुश् च ॥ ३२ ॥
-
-[^v10]: K,W omit देवाश्च
-
-[^v11]: W omits
-
-इति श्रीमद्-भागवते दशम-स्कन्धे पूर्वार्धे श्री-वीर-राघव-विदुषा लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां अष्टादशो ऽध्यायः ॥ १८ ॥
-
 </details>
 </details>
 
@@ -3288,17 +4298,11 @@ When the sinful Pralamba was destroyed, the gods were highly pleased and happy a
 
 प्रलम्ब-स्कन्धम् अत्युच्चं बलम् आरोहयत् प्रभुः ॥
 
-
-
-
 इति श्रीमद्-भागवते मःआ-पुराणे पारमहंस्यां संहितायां दशम-स्कन्धे
 
 पुर्वार्धे प्रलम्ब-वधो नामाष्टादशोऽध्यायः ।
 
 ॥ १०.१८ ॥
-
-
-
 
 (१०.१९)
 </details>
@@ -3316,6 +4320,69 @@ When the sinful Pralamba was destroyed, the gods were highly pleased and happy a
 <details><summary>अभय-चरणः - Purport</summary>
 
 *Thus end the purports of the humble servants of His Divine Grace A.C. Bhaktivedanta Swami Prabhupāda to the Tenth Canto, Eighteenth Chapter, of the* Śrīmad-Bhāgavatam, *entitled “Lord Balarāma Slays the Demon Pralamba.”*
+</details>
+</details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+माल्यैः पुष्पैः ॥ ३१ ॥
+
+॥ इति श्रीमन्महेन्द्रतीर्थपूज्यपादशिष्यविजयध्वजतीर्थभिक्षुकृतायां पदरत्नावल्यभिधायां श्रीमद्भागवतटीकायां दशमस्कन्धपूर्वार्धे षोडशोऽध्यायः ॥
+</details>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+यद्भयात्प्राक् परम् अनिर्वृतास्ते देवा इदानीं परमनिर्वृता इत्यावृत्त्याऽन्वयः । माल्यैः प्रसूनैः ॥ ३१ ॥
+
+॥ इति श्रीभागवतटिप्पण्यां सत्यधर्मयतिकृतायां
+
+दशमस्कन्धपूर्वार्धे षोडशोऽध्यायः ॥ १०-१६ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+परमनिर्वृता अतीव सन्तुष्टाः । माल्यैः पुष्पैः ॥ ३१ ॥
+
+**॥ इति श्रीमद्भागवतदशमस्कन्धपूर्वार्धव्याख्यायां**
+
+**(गूढकर्तृकायां) सुमनोरञ्जिन्यां षोडशोऽध्यायः ॥ १०-१६ ॥**
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+पापे सर्वोपद्रवकारिण्यपि प्रलम्बे निहते ये च प्रलम्बेत्यादि- द्वितीयस्कन्धोक्तेर्नितरां पुनरावृत्तिराहित्येन मुक्तिं प्रापिते सति देवाः परमनिर्वृताः परमानन्दप्राप्ताः सन्तो माल्यैः कुसुमैर्बलमभ्यवर्षन् 'साधु साधु' इति प्रशंशसुश्च॥३२॥
+
+इतिश्रीवल्लभाचार्य-वश्यगोपालसूनुना॥ श्रीमन्मुकुन्दरायाणां पादसेवाधिकारिणा॥१॥ श्रीमद्गिरिधराख्येन भजनानन्दसिद्धये। श्रीमद्भाग- वतस्येयं टीका बालप्रबोधिनी॥२॥ रचिता दशमे तत्र तामसरोधवर्णने॥ अष्टादशो गतो वृत्तिं प्रलम्बवधबोधकः॥३॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+प्रलम्बासुर मूर्तिमान् पाप था। उसकी मृत्युसे देवताओंको बड़ा सुख मिला। वे बलरामजीपर फूल बरसाने लगे और ‘बहुत अच्छा किया, बहुत अच्छा किया’ इस प्रकार कहकर उनकी प्रशंसा करने लगे॥ ३२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+पापिष्ठनाद प्रलम्बासुरनु हतनादाग देवतॆगळॆल्लरू सुखिगळादरु. अवरु ऎल्लरू बल रामन मेलॆ हूमळॆयन्नु सुरिसुत्ता बलराम साधु! ऎन्दु साधुवादगळन्नु हेळुत्ता बल भद्रनन्नु बहळवागि प्रशंसिसिदरु. ॥32॥
+</details>
+
+<details><summary>अनुवाद (समाप्ति)</summary>
+
+इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां दशमस्कन्धे पूर्वार्धे प्रलम्बवधो नामाष्टादशोऽध्यायः॥ १८॥
+</details>
+
+<details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
+
+हदिनॆण्टनॆय अध्यायवु मुगियितु. ॥18॥  
+इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे पूर्वार्धे  
+प्रलम्बवधो नामाष्टादशोध्यायः ॥18॥
 </details>
 </details>
 </details>

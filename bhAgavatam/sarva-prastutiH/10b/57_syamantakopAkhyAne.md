@@ -5,21 +5,6 @@ title = "५७ स्यमन्तकोपाख्याने"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>भागसूचना</summary>
-
-स्यमन्तक-हरण, शतधन्वाका उद्धार और अक्रूरजीको फिरसे द्वारका बुलाना
-</details>
-
-<details><summary>विषयः (गौडीय-प्रस्तुतिः)</summary>
-
-सत्राजितं हत्वा शतधन्वना स्यमन्तक-हरणं तस्य च वधः, अक्रूरस्य च पलायनं पुनर् द्वारकायाम् आगमनं च ।
-</details>
-
-<details><summary>Subba Rau - विषयः</summary>
-
-In the absence of Krishna Satadhanvan kills Satrajit, Satadhanvan killed — Krishna bestows Syamantaka on Akrura.
-</details>
-
 <details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>अभय-चरणः - Chapter Summary</summary>
@@ -35,9 +20,22 @@ Lord Kṛṣṇa returned to Dvārakā and had the funeral rites performed for S
 Lord Kṛṣṇa knew that Akrūra’s exile was not the main cause of the disturbances. Still, He had Akrūra brought back to Dvārakā, and after properly honoring him with worship and greeting him with sweet words, Kṛṣṇa told him, “I know Śatadhanvā left the jewel in your care. Since Satrājit had no sons, his daughter’s offspring are the just claimants to whatever property he has left behind. Nonetheless, it would be best for you to keep the troublesome jewel in your care. Just let Me show it once to My relatives.” Akrūra presented Kṛṣṇa with the jewel, which shone as brilliantly as the sun, and after the Lord had shown it to His family members He returned it to Akrūra.
 </details>
 </details>
+
+<details><summary>भागसूचना</summary>
+
+स्यमन्तक-हरण, शतधन्वाका उद्धार और अक्रूरजीको फिरसे द्वारका बुलाना
 </details>
 
-#### श्लोक-१
+<details><summary>विषयः (गौडीय-प्रस्तुतिः)</summary>
+
+सत्राजितं हत्वा शतधन्वना स्यमन्तक-हरणं तस्य च वधः, अक्रूरस्य च पलायनं पुनर् द्वारकायाम् आगमनं च ।
+</details>
+
+<details><summary>Subba Rau - विषयः</summary>
+
+In the absence of Krishna Satadhanvan kills Satrajit, Satadhanvan killed — Krishna bestows Syamantaka on Akrura.
+</details>
+</details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
 
@@ -52,12 +50,7 @@ Lord Kṛṣṇa knew that Akrūra’s exile was not the main cause of the distu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau (vv. 1–2)</summary>
-
-On hearing that Pandavas were burnt Govinda, though He knew the truth, went with Rama to the Kurus to condole Kunti in the customary way; and equally sharing the grief, they met Kripa, Vidura, Gandhari and Drona and expressed their grief saying, "great is the woe that has befallen us."
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 विज्ञातार्थोऽपि [^m1]भगवान् दग्धानाकर्ण्य पाण्डवान्।  
 कुन्तीं च कुल्यकरणे सहरामो ययौ कुरून्॥ १ ॥
@@ -66,15 +59,15 @@ On hearing that Pandavas were burnt Govinda, though He knew the truth, went with
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-श्रीशुकदेवजी कहते हैं—परीक्षित्! यद्यपि भगवान् श्रीकृष्णको इस बातका पता था कि लाक्षागृहकी आगसे पाण्डवोंका बाल भी बाँका नहीं हुआ है, तथापि जब उन्होंने सुना कि कुन्ती और पाण्डव जल मरे, तब उस समयका कुल-परम्परोचित व्यवहार करनेके लिये वे बलरामजीके साथ हस्तिनापुर गये॥ १॥
+<details><summary>वीरराघवः</summary>
+
+फल-भागिन इत्य् उक्तं, तद् एव दर्शयितुं मणि-कथा-शेषम् आह - सप्त-पञ्चाशत्-तमेन **विज्ञातार्थ** इत्य्-आदिना । विज्ञातः विदितो ऽर्थः पाण्डवाः बिल-द्वारेण जतु-गृहान् निर्गता इत्य्-एवं-विधो ऽर्थो येन तथा-भूतो ऽपि केवलं प्राकृत-लोक इव पाण्डवान् कुन्तीञ् च दग्धान्, जतु-गृहेष्व् इति शेषः । आकर्ण्य कुल्यकरणे कुलोचित-संव्यवहारार्थं रामेण सहितः कुरून् देशान् ययौ ॥ १ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-श्रीशुकमहामुनिगळु हेळुत्तारॆ — ऎलै परीक्षितने! लाक्षागृहदल्लि पाण्डवरु सुट्टुहोगिल्लवॆम्बुदागि भगवान् श्रीकृष्णनु तिळिदिद्दरू कुन्तीसहित पाण्डवरु अरगिनालयदल्लि भस्मवागि सत्तुहोदरॆम्ब वार्तॆ केळिदाग कुलपरम्परॆयिन्द नडॆदु बन्दिरुव कार्यवन्नु नडॆसलु श्रीकृष्णनु बलरामनॊन्दिगॆ हस्तिनापुरक्कॆ होदनु. ॥1॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -111,13 +104,6 @@ On hearing that Pandavas were burnt Govinda, though He knew the truth, went with
 ३ ॥ य इति ॥ यः सत्राजित् अस्मभ्यं प्रतिश्रुत्य सत्यभामां दास्यामीति प्रतिज्ञाय नोऽस्मान् विगर्ह्य अनादृत्य तम् कन्यारत्नं कृष्णायादात् । सं सत्राजित्कस्माद्धेतोः भ्रातरं प्रसेनं नान्वियात् नानुगच्छेत् । हन्तव्य एव स इत्यर्थः । तत्रास्मदपेक्षया त्वमेव शूर इति त्वयैवायं हन्यताम् । अत्र बहुभिर्याचितामिति पूर्वोक्तैरेभिः पूर्वं सा प्रत्येकं प्रार्थिता तेनापि दातुं प्रतिश्रुता आसीदिति गम्यते । अत्र भगवन्मिथ्यापवादके सत्राजिते क्रोधेनैव भक्तप्रवराभ्यामक्रूरकृतवर्मभ्यां तद्वधप्रवर्त्तनार्थमेव तादृशमुक्तमिति प्राञ्चः ।  
 ४ ॥ एवमिति ॥ एवं ताभ्यामक्रूरकृतवर्म्मभ्यां भिन्ना धर्मपथाद् भ्रंशिता मतिर्यस्य स असत्तमः मूलत एव कुबुद्धिः सत्राजिति बद्धवैरश्च क्षीणजीवितः  
 दृष्ट्वेति ॥ वीराः पार्थाः तम् अखिलेश्वरं मुकुन्दमागतं दृष्ट्वा युगपदेव उत्तस्थुः । तत्र दृष्टान्तः । यथा मुख्यं पञ्चवृत्तिकं प्राणमागतं दृष्ट्वा प्राणा इन्द्रियाणि युगपत्सचेष्टानि भवन्ति
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-फल-भागिन इत्य् उक्तं, तद् एव दर्शयितुं मणि-कथा-शेषम् आह - सप्त-पञ्चाशत्-तमेन **विज्ञातार्थ** इत्य्-आदिना । विज्ञातः विदितो ऽर्थः पाण्डवाः बिल-द्वारेण जतु-गृहान् निर्गता इत्य्-एवं-विधो ऽर्थो येन तथा-भूतो ऽपि केवलं प्राकृत-लोक इव पाण्डवान् कुन्तीञ् च दग्धान्, जतु-गृहेष्व् इति शेषः । आकर्ण्य कुल्यकरणे कुलोचित-संव्यवहारार्थं रामेण सहितः कुरून् देशान् ययौ ॥ १ ॥
 </details>
 </details>
 
@@ -170,9 +156,43 @@ On hearing that Pandavas were burnt Govinda, though He knew the truth, went with
 The Lord was quite aware that the Pāṇḍavas had escaped the assassination plot of Duryodhana, although the world heard the false news that the Pāṇḍavas and their mother had perished in the fire.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अज्ञानिनां तमःप्राप्तिसाधनं ज्ञानिनां भगवद्भक्त्युद्रेककारणं लोक-विडम्बनार्थं भगवच्चरितविशेषं पूर्वाध्यायार्थबीजं निरूपयत्यस्मिन्नध्याये । अपिना सन्देहं निवारयति । कुल्यं शवदहनानन्तरं तद्दुःखजिहासया तद्गृहगमनम् । तस्य करणे तन्निमित्ती-कृत्येत्यर्थः ॥ १ ॥
 </details>
 
-#### श्लोक-२
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+अधिकारभेदेन तमोमुक्तिहेतुभूतं किञ्चिल्लोकमनुकुर्वतो लोके यस्य चरितं विविर्क्षुमन्दसन्देहसंदलनाय तस्यावसरमवितरन्नादावेव वक्ष्यमाणतात्पर्यं सूचयन् वक्तीति वक्ति ॥ श्रीशुक इति ॥ विज्ञातार्थो विज्ञातोऽर्थो येन स तथा सर्वज्ञः पाण्डवान्दग्धानाकर्ण्य श्रुत्वा कुन्तीं च दग्धामिति विपरिणतमन्वेति । कुल्यकरणे शव-दाहानन्तरमुर्वारितहितार्थं तद्गेहं गत्वा दुःखहापनवचनं कुल्यः । कुलोद्भवे कुलस्यातिहितेऽपि चेति विश्वः । सहरामः कुरून् ययौ । अग्रजत्वेन वा तव विनेय एतादृश इति दर्शयितुं वा हलिना सह नयनमिति ज्ञेयम् ॥ १ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+पाण्डवा न दग्धा अपि तु विदुरकारितबिलद्वारेण जतुगृहान्निर्गताः । कुन्ती च निर्गतेत्येवं विज्ञातार्थोऽपि । कुल्यकरणे कुलोचितसंव्यवहारकरणार्थम् ॥१,२॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+श्रीशुकदेवजी कहते हैं—परीक्षित्! यद्यपि भगवान् श्रीकृष्णको इस बातका पता था कि लाक्षागृहकी आगसे पाण्डवोंका बाल भी बाँका नहीं हुआ है, तथापि जब उन्होंने सुना कि कुन्ती और पाण्डव जल मरे, तब उस समयका कुल-परम्परोचित व्यवहार करनेके लिये वे बलरामजीके साथ हस्तिनापुर गये॥ १॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+श्रीशुकमहामुनिगळु हेळुत्तारॆ — ऎलै परीक्षितने! लाक्षागृहदल्लि पाण्डवरु सुट्टुहोगिल्लवॆम्बुदागि भगवान् श्रीकृष्णनु तिळिदिद्दरू कुन्तीसहित पाण्डवरु अरगिनालयदल्लि भस्मवागि सत्तुहोदरॆम्ब वार्तॆ केळिदाग कुलपरम्परॆयिन्द नडॆदु बन्दिरुव कार्यवन्नु नडॆसलु श्रीकृष्णनु बलरामनॊन्दिगॆ हस्तिनापुरक्कॆ होदनु. ॥1॥
+</details>
+</details>
+
+<details><summary>Subba Rau (vv. 1–2)</summary>
+
+On hearing that Pandavas were burnt Govinda, though He knew the truth, went with Rama to the Kurus to condole Kunti in the customary way; and equally sharing the grief, they met Kripa, Vidura, Gandhari and Drona and expressed their grief saying, "great is the woe that has befallen us."
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -182,7 +202,7 @@ The Lord was quite aware that the Pāṇḍavas had escaped the assassination pl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 भीष्मं [^m2]कृपं सविदुरं गान्धारीं द्रोणमेव च।  
 [^m3]तुल्यकष्टान्[^m3] [^m4]समागम्य हा कष्टमिति [^m5]होचतुः॥ २ ॥
@@ -195,16 +215,6 @@ The Lord was quite aware that the Pāṇḍavas had escaped the assassination pl
 
 [^m5]: Mi,V शो
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-वहाँ जाकर भीष्मपितामह, कृपाचार्य, विदुर, गान्धारी और द्रोणाचार्यसे मिलकर उनके साथ समवेदना—सहानुभूति प्रकट की और उन लोगोंसे कहने लगे—‘हाय-हाय! यह तो बड़े ही दुःखकी बात हुई’॥ २॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अल्लिगॆ होगि भीष्म, कृपरु, विदुर, गान्धारी, द्रोणाचार्य मुन्तादवरन्नु भेट्टियागि, अवरॊन्दिगॆ समान दुःख सहानुभूति प्रकटिसुत्ता ‘अय्यो! इदु अत्यन्त दुःखद प्रसङ्गवागिदॆ’ ऎन्दु मरुगिदनु. ॥2॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -232,9 +242,28 @@ The Lord was quite aware that the Pāṇḍavas had escaped the assassination pl
 Śrīla Śrīdhara Svāmī points out that those who were involved in the assassination attempt were of course not at all sorry to hear of the Pāṇḍavas’ death. The persons specifically mentioned here, however — Bhīṣma, Kṛpa, Vidura, Gāndhārī and Droṇa — were actually unhappy to hear of the supposed tragedy.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+सविदुरं भीष्मं नृपं धार्तराष्ट्रं वा समदुःखो समं दुःखं ययोस्तौ । इदं नटनमिति सम्यगदुःखावित्यप्यन्तरार्थः । हा हा कष्टमित्यूचतुः ॥ २ ॥
+</details>
 </details>
 
-#### श्लोक-३
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+वहाँ जाकर भीष्मपितामह, कृपाचार्य, विदुर, गान्धारी और द्रोणाचार्यसे मिलकर उनके साथ समवेदना—सहानुभूति प्रकट की और उन लोगोंसे कहने लगे—‘हाय-हाय! यह तो बड़े ही दुःखकी बात हुई’॥ २॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अल्लिगॆ होगि भीष्म, कृपरु, विदुर, गान्धारी, द्रोणाचार्य मुन्तादवरन्नु भेट्टियागि, अवरॊन्दिगॆ समान दुःख सहानुभूति प्रकटिसुत्ता ‘अय्यो! इदु अत्यन्त दुःखद प्रसङ्गवागिदॆ’ ऎन्दु मरुगिदनु. ॥2॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -244,38 +273,13 @@ The Lord was quite aware that the Pāṇḍavas had escaped the assassination pl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau (vv. 3–4)</summary>
-
-Having obtained this opportunity Akrura and Kritavarman said to Satadhanvan, "Why should not the jewel be taken hold of? He promised us his daughter, but in contempt of us he bestowed her on Krishna. Why should not Satrajit follow his brother?"
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 [^m6]लब्ध्वा तदन्तरं[^m6] राजन् शतधन्वानमूचतुः।  
 अक्रूरकृतवर्माणौ मणिः कस्मान्न गृह्यते॥ ३ ॥
 
 [^m6]: B,G,J,M,Ma लब्ध्वैतदन्तरं; K,W ज्ञात्वा तदन्तरं
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-भगवान् श्रीकृष्णके हस्तिनापुर चले जानेसे द्वारकामें अक्रूर और कृतवर्माको अवसर मिल गया। उन लोगोंने शतधन्वासे आकर कहा—‘तुम सत्राजित् से मणि क्यों नहीं छीन लेते?॥ ३॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-भगवान् श्रीकृष्णनु हस्तिनापुरक्कॆ हॊरटु होगिद्दरिन्द द्वारकॆयल्लि अक्रूर मत्तु कृतवर्मरिगॆ अवकाश दॊरॆयितु. अवरु शतधन्वन बळिगॆ बन्दु - ‘नीनु सत्राजितनल्लिरुव मणियन्नु एकॆ अपहरिसबारदु?’ ऎन्दु हेळिदरु. ॥3॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-एतत् कृष्णगमनलक्षणम् । अन्तरमवकाशम् ॥ एतदन्तरमिति---संप्रति रामकृष्णौ द्वारकायां नस्त इत्यधनैव सत्राजितं हत्वा मणिग्रहीतुं शक्यः, तत्रावाभ्यां त्वम् एव शूरो\ऽतस्त्वयैव हन्यताम, तस्य दुःशीलत्वात्कस्मान्मणिर्न गृह्यत इति ॥३॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-लब्ध्वेति ॥ हे राजन् ! श्रीकृष्णोऽधुना नास्त्यतः सत्राजिद्वधः सुकर इत्येतदन्तरं समयं लब्ध्वा अक्रूरकृतवर्माणौ शतधन्वानमूचतुः । तस्य दैत्यांशत्वेन दुःशीलत्वात् सत्राजितः सकाशात् त्वया मणिः कस्मान्न गृह्यते ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -286,6 +290,19 @@ Having obtained this opportunity Akrura and Kritavarman said to Satadhanvan, "Wh
 
 [^v1]: K,W नाऽऽस्ते
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+एतत् कृष्णगमनलक्षणम् । अन्तरमवकाशम् ॥ एतदन्तरमिति---संप्रति रामकृष्णौ द्वारकायां नस्त इत्यधनैव सत्राजितं हत्वा मणिग्रहीतुं शक्यः, तत्रावाभ्यां त्वम् एव शूरो\ऽतस्त्वयैव हन्यताम, तस्य दुःशीलत्वात्कस्मान्मणिर्न गृह्यत इति ॥३॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+लब्ध्वेति ॥ हे राजन् ! श्रीकृष्णोऽधुना नास्त्यतः सत्राजिद्वधः सुकर इत्येतदन्तरं समयं लब्ध्वा अक्रूरकृतवर्माणौ शतधन्वानमूचतुः । तस्य दैत्यांशत्वेन दुःशीलत्वात् सत्राजितः सकाशात् त्वया मणिः कस्मान्न गृह्यते ।
 </details>
 </details>
 
@@ -321,9 +338,43 @@ Having obtained this opportunity Akrura and Kritavarman said to Satadhanvan, "Wh
 Akrūra and Kṛtavarmā reasoned that since Kṛṣṇa and Balarāma were absent from Dvārakā, Satrājit could be killed and the jewel stolen. Śrīla Śrīdhara Svāmī mentions that these two must have flattered Śatadhanvā telling him, “You are much braver than we are; so you kill him.”
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अन्तरमवकाशम् ॥ ३ ॥
 </details>
 
-#### श्लोक-४
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+एतदन्तरमेतदवकाशं लब्ध्वा रामकृष्णौ ग्रामान्तरगताविति लब्धाव-काशौ अक्रूरकृतवर्माणौ सासुरावेशौ शतधन्वानं तन्नामानं कञ्चिद्यादवं मणिः श्यमंतकः कस्मान्न गृह्यते गृहाण ॥ ३ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+एतदन्तरम् एतावदवकाशम् ॥ ३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+भगवान् श्रीकृष्णके हस्तिनापुर चले जानेसे द्वारकामें अक्रूर और कृतवर्माको अवसर मिल गया। उन लोगोंने शतधन्वासे आकर कहा—‘तुम सत्राजित् से मणि क्यों नहीं छीन लेते?॥ ३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+भगवान् श्रीकृष्णनु हस्तिनापुरक्कॆ हॊरटु होगिद्दरिन्द द्वारकॆयल्लि अक्रूर मत्तु कृतवर्मरिगॆ अवकाश दॊरॆयितु. अवरु शतधन्वन बळिगॆ बन्दु - ‘नीनु सत्राजितनल्लिरुव मणियन्नु एकॆ अपहरिसबारदु?’ ऎन्दु हेळिदरु. ॥3॥
+</details>
+</details>
+
+<details><summary>Subba Rau (vv. 3–4)</summary>
+
+Having obtained this opportunity Akrura and Kritavarman said to Satadhanvan, "Why should not the jewel be taken hold of? He promised us his daughter, but in contempt of us he bestowed her on Krishna. Why should not Satrajit follow his brother?"
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -333,7 +384,7 @@ Akrūra and Kṛtavarmā reasoned that since Kṛṣṇa and Balarāma were abse
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 योऽस्मभ्यं संप्रतिश्रुत्य कन्यारत्नं वि[^m7]गृह्य नः।  
 कृष्णा[^m8]यादान्न सत्राजित् [^m9]कस्माद् भ्रातरमन्वियात्॥ ४ ॥
@@ -344,26 +395,6 @@ Akrūra and Kṛtavarmā reasoned that since Kṛṣṇa and Balarāma were abse
 
 [^m9]: M,Ma त्त
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-सत्राजित् ने अपनी श्रेष्ठ कन्या सत्यभामाका विवाह हमसे करनेका वचन दिया था और अब उसने हमलोगोंका तिरस्कार करके उसे श्रीकृष्णके साथ व्याह दिया है। अब सत्राजित् भी अपने भाई प्रसेनकी तरह क्यों न यमपुरीमें जाय?’॥ ४॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-सत्राजितनु तन्न हिरिय मगळन्नु ननगॆ कॊडुव मातु कॊट्टिद्दनु. ईग अवनु नन्नन्नु तिरस्करिसि श्रीकृष्णनिगॆ विवाहमाडिकॊट्टिरुवनु. ईग सत्राजितनु तम्मनाद प्रसेननन्तॆ यमपुरिगॆ एकॆ होगबारदु? ॥4॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-ननु जीवन्सत्राजित्कथं मणिं दास्यति तत्रोचतुः यो\ऽस्मभ्यम् इति । भ्रातरं प्रसेनं मृतं कस्मान्नान्वियान्नानुगच्छेत् म्रियताम् इत्य् अर्थः ॥ ४-५ ॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-एतादृशं रत्नं जीवता दातुम् अशक्यम् इत्य् आशङ्कते---नन्व् इति । तत्राक्षेपे । इत्य् अर्थ इति---तं मारयित्वा मणिर्ग्रहीतव्य इत्य् अर्थः । प्रतिश्रुत्य दातुम् अङ्गीकृत्य । यतः कन्यारत्नं कन्याश्रेष्ठत्वेनास्य तदभिलाषास्पदत्वाद् इति भावः । विशेषेण गर्हयित्वा दोषारोपेण तिरस्कृत्य । कृष्णायेति मूलनामग्रहणमवज्ञयः । कन्या रत्नम् इति तदप्राप्त्या महाधिश् च सुच्यते । कस्माद्भ्रातरम् इत्य् -आदिशापव्याजवचनस्यायं भावः---अपुत्रस्यास्य भ्राता मृतो\ऽतो\ऽसहायस्यास्य हनने, हते चास्मिन् कस्माद् अपि भयं नास्त्य् एव । दायदाभावेन च मणिस्तदीय एव तस्माद्धन्यताम् इति । श्री-भगवद्भक्तवरस्याक्रूरस्येदृशोक्तिर्नूनं श्रीगोकुलजनकोपात्, कृतवर्मणश् च भोजत्वेन तत्सङ्गाभिदोषात् । अन्ये तु मन्यन्ते---श्री-भगवन्मिथ्यापवादोत्थापके सत्राजिति महाक्रोधेनैव भागवतवराभ्याम् अक्रूरकृतवर्मभ्यां शतधन्वप्रवर्तनार्थं तादृशमुक्तम् इति ॥४॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -379,6 +410,19 @@ Akrūra and Kṛtavarmā reasoned that since Kṛṣṇa and Balarāma were abse
 <details><summary>श्रीसुदर्शनसूरिः</summary>
 
 कस्मात् भ्रातरं नान्वियात् कस्मान्न म्रियेत् ॥ ४-११ ॥ 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ननु जीवन्सत्राजित्कथं मणिं दास्यति तत्रोचतुः यो\ऽस्मभ्यम् इति । भ्रातरं प्रसेनं मृतं कस्मान्नान्वियान्नानुगच्छेत् म्रियताम् इत्य् अर्थः ॥ ४-५ ॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+एतादृशं रत्नं जीवता दातुम् अशक्यम् इत्य् आशङ्कते---नन्व् इति । तत्राक्षेपे । इत्य् अर्थ इति---तं मारयित्वा मणिर्ग्रहीतव्य इत्य् अर्थः । प्रतिश्रुत्य दातुम् अङ्गीकृत्य । यतः कन्यारत्नं कन्याश्रेष्ठत्वेनास्य तदभिलाषास्पदत्वाद् इति भावः । विशेषेण गर्हयित्वा दोषारोपेण तिरस्कृत्य । कृष्णायेति मूलनामग्रहणमवज्ञयः । कन्या रत्नम् इति तदप्राप्त्या महाधिश् च सुच्यते । कस्माद्भ्रातरम् इत्य् -आदिशापव्याजवचनस्यायं भावः---अपुत्रस्यास्य भ्राता मृतो\ऽतो\ऽसहायस्यास्य हनने, हते चास्मिन् कस्माद् अपि भयं नास्त्य् एव । दायदाभावेन च मणिस्तदीय एव तस्माद्धन्यताम् इति । श्री-भगवद्भक्तवरस्याक्रूरस्येदृशोक्तिर्नूनं श्रीगोकुलजनकोपात्, कृतवर्मणश् च भोजत्वेन तत्सङ्गाभिदोषात् । अन्ये तु मन्यन्ते---श्री-भगवन्मिथ्यापवादोत्थापके सत्राजिति महाक्रोधेनैव भागवतवराभ्याम् अक्रूरकृतवर्मभ्यां शतधन्वप्रवर्तनार्थं तादृशमुक्तम् इति ॥४॥
 </details>
 </details>
 
@@ -418,9 +462,40 @@ It is well known that both Akrūra and Kṛtavarmā are exalted, pure devotees o
 Śrīla Viśvanātha Cakravartī offers an alternative explanation: Both Akrūra and Kṛtavarmā were furious with Satrājit because he had insulted Lord Kṛṣṇa and spread false rumors about Him in Dvārakā. Under normal circumstances Akrūra and Kṛtavarmā would have been most pleased that Lord Kṛṣṇa married the beautiful Satyabhāmā. Being pure devotees, they could not actually be unhappy about this match, nor could they become jealous rivals of the Lord. Therefore they had an ulterior motive in behaving like His rivals.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+भ्रातरं प्रसेनमन्वियाद् अनुगतः स्यान् मृतोऽस्तु । तं हन्मीत्यर्थः
+
+॥ ४–५ ॥
 </details>
 
-#### श्लोक-५
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+कोऽपराधस्तदनुष्ठित इत्युपरोधोऽनुष्ठेय इत्यत आहतुः ॥ य इति । अस्मभ्यं प्रातिस्विकतया त्रिभ्यः कन्यारत्नं दास्य इति प्रतिज्ञाय नः, त्रीन्, विगर्ह्य निन्दयित्वाऽनादृत्येति यावत् । यस्मात्कृष्णायादाद्ददौ तस्माद् भ्रातरं प्रसेनमन्वियान्मृतः स्यात् । घातनं कर्तव्यमित्यूचतुरित्यन्वयः ॥ ४ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+नः विगर्ह्य अवज्ञाय । यस्मात्कृष्णायादात् तस्माद् भ्रातरं प्रसेनम् । अन्वियाद् अनुगच्छतु । मृतोऽस्तु तं संहरति भावः ॥ ४,५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+सत्राजित् ने अपनी श्रेष्ठ कन्या सत्यभामाका विवाह हमसे करनेका वचन दिया था और अब उसने हमलोगोंका तिरस्कार करके उसे श्रीकृष्णके साथ व्याह दिया है। अब सत्राजित् भी अपने भाई प्रसेनकी तरह क्यों न यमपुरीमें जाय?’॥ ४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+सत्राजितनु तन्न हिरिय मगळन्नु ननगॆ कॊडुव मातु कॊट्टिद्दनु. ईग अवनु नन्नन्नु तिरस्करिसि श्रीकृष्णनिगॆ विवाहमाडिकॊट्टिरुवनु. ईग सत्राजितनु तम्मनाद प्रसेननन्तॆ यमपुरिगॆ एकॆ होगबारदु? ॥4॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -430,26 +505,21 @@ It is well known that both Akrūra and Kṛtavarmā are exalted, pure devotees o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-His mind being thus spoiled by those two, the most wicked Satadhanvan, sinful and doomed to short life, killed Satrajit in sleep, through his covetousness.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 एवं भिन्नमतिस्ताभ्यां सत्राजितमसत्तमः।  
 शयानमवधील्लोभात् स पापः क्षीणजीवितः॥ ५ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-शतधन्वा पापी था और अब तो उसकी मृत्यु भी उसके सिरपर नाच रही थी। अक्रूर और कृतवर्माके इस प्रकार बहकानेपर शतधन्वा उनकी बातोंमें आ गया और उस महादुष्टने लोभवश सोये हुए सत्राजित् को मार डाला॥ ५॥
+<details><summary>वीरराघवः</summary>
+
+**एवम् इति** । इत्थं ताभ्याम् अक्रूर-कृत-वर्माभ्यां भिन्ना भेदिता-मतिर् यस्य सो ऽसत्तमः पापात्मा शत-धन्वा क्षीण-जीवितः हेतु-गर्भम् इदम् । तत्त्वात्, लोभान् मणि-लोभाच् शयानं सत्राजितं हतवान् ॥ ५ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-महापापिष्ठनाद शतधन्वन आयुस्सू तीरिहोगित्तु. अक्रूर-कृतमर्मर प्रचोदनॆयिन्दागि आ महादुष्टनु मणिय लोभदिन्द मलगिद्द सत्राजितनन्नु कॊन्दु हाकिदनु. ॥5॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -461,13 +531,6 @@ His mind being thus spoiled by those two, the most wicked Satadhanvan, sinful an
 एवम् इत्थम् । ताभ्याम् अक्रूरकृतवर्मभ्याम् । स शतधन्वा । भिन्ना सन्मार्गतः पृथक्कृता मतिर्यस्य सः यतो\ऽसत्तमः यदुवंशजो\ऽपि कंसवदसुरस्वभावः । पापः सत्सङ्गान्निजस्वभावावरणे\ऽपि प्रबल पापवासनावशीभूतः । अतः क्षीणजीवितो\ऽपि । यद् वा, ---क्षीणजीवितत्वाद् एव प्रायः सत्पुरुषो विनाशसमये बुद्धया परित्यज्यते इत्यभियुक्तोस्तस्य तद्वधे प्रवृत्तिर् इति ज्ञेयम् ॥५॥
 
 सौनिकवन्मारकवत्, राक्षसवद् इत्य् अर्थः । सूना हिंसास्थानं विद्यते\ऽस्येति सौनिकः ॥ ६-७ ॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-**एवम् इति** । इत्थं ताभ्याम् अक्रूर-कृत-वर्माभ्यां भिन्ना भेदिता-मतिर् यस्य सो ऽसत्तमः पापात्मा शत-धन्वा क्षीण-जीवितः हेतु-गर्भम् इदम् । तत्त्वात्, लोभान् मणि-लोभाच् शयानं सत्राजितं हतवान् ॥ ५ ॥
 </details>
 </details>
 
@@ -516,9 +579,33 @@ His mind being thus spoiled by those two, the most wicked Satadhanvan, sinful an
 According to Śrīla Viśvanātha Cakravartī, the word *asattamaḥ* indicates that Śatadhanvā was basically evil-minded and a firm hater of Satrājit.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+ताभ्यामक्रूरकृतवर्माभ्यां भिन्ना मतिर्बुद्धिर्यस्य स स्वभावत एतादृश-त्वात् कार्यमेतद्रुच इत्याह ॥ असत्तम इति ॥ कुतोऽसत्तमः स इत्यत आह ॥ स पाप इति ॥ शयानं सत्राजितं सति मणौ रात्रौ सत्राजिन्मारणं कथमिति चेत्सत्यम् । प्रतिज्ञाहानेः शक्तिसम्भवात्स्वस्वत्वाभावाद्वा । योऽस्मभ्यं सम्प्रतिश्रुत्य कृष्णायोपजहार सः । वयं तु फलभागिन इत्युक्तेः । पूर्वं लोभाद्रत्नगार्ध्यादत्युत्कटैर्न्यायेन च सन्निहितं फलमिति लपति ॥ क्षीणजीवित इति । क्षीणप्राण एषन्नजात् ॥ ५ ॥
+</details>
 </details>
 
-#### श्लोक-६
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+शतधन्वा पापी था और अब तो उसकी मृत्यु भी उसके सिरपर नाच रही थी। अक्रूर और कृतवर्माके इस प्रकार बहकानेपर शतधन्वा उनकी बातोंमें आ गया और उस महादुष्टने लोभवश सोये हुए सत्राजित् को मार डाला॥ ५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+महापापिष्ठनाद शतधन्वन आयुस्सू तीरिहोगित्तु. अक्रूर-कृतमर्मर प्रचोदनॆयिन्दागि आ महादुष्टनु मणिय लोभदिन्द मलगिद्द सत्राजितनन्नु कॊन्दु हाकिदनु. ॥5॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+His mind being thus spoiled by those two, the most wicked Satadhanvan, sinful and doomed to short life, killed Satrajit in sleep, through his covetousness.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -528,33 +615,13 @@ According to Śrīla Viśvanātha Cakravartī, the word *asattamaḥ* indicates 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-When the women were helplessly screaming and wailing, he like a butcher killed him and made away with the jewel.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 स्त्रीणां विक्रोशमानानां क्रन्दन्तीनामनाथवत्।  
 हत्वा पशून् सौनिकवन्मणिमादाय जग्मिवान्॥ ६ ॥
 _________________
 सीणां विक्रोशमानानां क्रन्दन्तीनामनाथवत् ।  
 हत्वा पशून् सौनिकवन्मणिमादाय जग्मिवान् ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-इस समय स्त्रियाँ अनाथके समान रोने-चिल्लाने लगीं; परन्तु शतधन्वाने उनकी ओर तनिक भी ध्यान न दिया; जैसे कसाई पशुओंकी हत्या कर डालता है, वैसे ही वह सत्राजित् को मारकर और मणि लेकर वहाँसे चम्पत हो गया॥ ६॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-ई समयदल्लि सत्राजितन मनॆयल्लिद्द स्त्रीयरु अनाथरन्तॆ गट्टियागि कूगिकॊळ्ळुत्तिद्दरू शतधन्वनु अवर कडॆगॆ गमनवे कॊडलिल्ल. कटुकनु पशुगळन्नु निर्दयवागि कत्तरिसुवन्तॆये अवनु सत्राजितनन्नु कॊच्चिहाकि, मणियॊन्दिगॆ अल्लिन्द परारियादनु. ॥6॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-स्त्रीणामिति ॥ यथा सौनिकः पशुहिंसकः पशून्हन्ति तद्वत्तं हत्वा अनाथवत् स्त्रीणां विक्रोशमानानाम् । शानजार्षः चानश् वा । कर्मण्यतिहारविवक्षा वा । क्रन्दन्तीनां मणिमादाय जग्मिवान् जगाम ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -565,6 +632,14 @@ _________________
 
 [^v3]: K omits
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+स्त्रीणामिति ॥ यथा सौनिकः पशुहिंसकः पशून्हन्ति तद्वत्तं हत्वा अनाथवत् स्त्रीणां विक्रोशमानानाम् । शानजार्षः चानश् वा । कर्मण्यतिहारविवक्षा वा । क्रन्दन्तीनां मणिमादाय जग्मिवान् जगाम ।
 </details>
 </details>
 
@@ -580,9 +655,43 @@ _________________
 **As the women of Satrājit’s palace screamed and helplessly wept, Śatadhanvā took the jewel and left, like a butcher after he has killed some animals.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+क्रन्दन्तीनां वैक्लव्यस्वरं कुर्वतीनाम् । सौनिकवन्मारकवद् राक्षसव-दित्यर्थः ॥ ६–७ ॥
 </details>
 
-#### श्लोक-७
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+विक्रोशमानानां शयानान्पुरुषानाकारयन्तीनां तथाऽऽक्रन्दतीनां रुदती-नामनाथवदिति कृष्णव्यधिकरणतया पशून् हत्वा सौनिकवत्सूनाकार इव पशूनां मांसादिकं गृह्णाति तथा मणिमादाय जग्मिवान् गतः ॥ ६ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+पशून् सौनिकवत् हिंसकवत् ॥ ६ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इस समय स्त्रियाँ अनाथके समान रोने-चिल्लाने लगीं; परन्तु शतधन्वाने उनकी ओर तनिक भी ध्यान न दिया; जैसे कसाई पशुओंकी हत्या कर डालता है, वैसे ही वह सत्राजित् को मारकर और मणि लेकर वहाँसे चम्पत हो गया॥ ६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+ई समयदल्लि सत्राजितन मनॆयल्लिद्द स्त्रीयरु अनाथरन्तॆ गट्टियागि कूगिकॊळ्ळुत्तिद्दरू शतधन्वनु अवर कडॆगॆ गमनवे कॊडलिल्ल. कटुकनु पशुगळन्नु निर्दयवागि कत्तरिसुवन्तॆये अवनु सत्राजितनन्नु कॊच्चिहाकि, मणियॊन्दिगॆ अल्लिन्द परारियादनु. ॥6॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+When the women were helplessly screaming and wailing, he like a butcher killed him and made away with the jewel.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -592,33 +701,13 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-And Satyabhama, much grieved to see her father assassinated, wept loudly, "Alas! Father, my father, I am undone," and she swooned.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 सत्यभामा[^m10] च पितरं हतं वीक्ष्य शुचार्पिता।  
 व्यलपत्तात तातेति हा हतास्मीति मुह्यती॥ ७ ॥
 
 [^m10]: Mi,V माऽपि
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-सत्यभामाजीको यह देखकर कि मेरे पिता मार डाले गये हैं, बड़ा शोक हुआ और वे ‘हाय पिताजी! हाय पिताजी! मैं मारी गयी’—इस प्रकार पुकार-पुकारकर विलाप करने लगीं। बीच-बीचमें वे बेहोश हो जातीं और होशमें आनेपर फिर विलाप करने लगतीं॥ ७॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-तन्दॆयु हतनागि बिद्दिरुवुदन्नु नोडिद सत्य भामॆयु अत्यन्त दुःखितळागि - ‘अय्यो! तन्दॆये! निनगॆन्तह स्थितियु ऒदगितु? नीनु सत्तनन्तर नानु सत्तन्तॆये सरि. हीगॆ हेळिकॊण्डु गोळाडुत्ता मूर्छॆ होदळु. ऎच्चरगॊण्डु पुनः दुःखिसुवळु. ॥7॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-सत्यभामेति ॥ सत्यभामा च पितरं हतं वीक्ष्य शुचा शोकेन अर्पिता व्याप्ता मुह्यती मध्ये मूर्च्छा प्राप्नुवती । नुमभाव आर्षः । तात तातेति हा हतास्मीति व्यलपत् ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -629,6 +718,14 @@ And Satyabhama, much grieved to see her father assassinated, wept loudly, "Alas!
 
 [^v4]: B न्ती
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+सत्यभामेति ॥ सत्यभामा च पितरं हतं वीक्ष्य शुचा शोकेन अर्पिता व्याप्ता मुह्यती मध्ये मूर्च्छा प्राप्नुवती । नुमभाव आर्षः । तात तातेति हा हतास्मीति व्यलपत् ।
 </details>
 </details>
 
@@ -649,9 +746,38 @@ And Satyabhama, much grieved to see her father assassinated, wept loudly, "Alas!
 According to Śrīla Jīva Gosvāmī, Satyabhāmā’s anguished feelings and words at the death of her father were prompted by Lord Kṛṣṇa’s pastime potency (*līlā-śakti*), to prepare for the Lord’s violent reaction against Śatadhanvā.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+शुचा शोकेन । शुचेति टाबन्ततापक्ष ऐकपद्यं वा । मुह्यतीव ॥७॥
 </details>
 
-#### श्लोक-८
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+शुचा शोकेन ॥ ७ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+सत्यभामाजीको यह देखकर कि मेरे पिता मार डाले गये हैं, बड़ा शोक हुआ और वे ‘हाय पिताजी! हाय पिताजी! मैं मारी गयी’—इस प्रकार पुकार-पुकारकर विलाप करने लगीं। बीच-बीचमें वे बेहोश हो जातीं और होशमें आनेपर फिर विलाप करने लगतीं॥ ७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+तन्दॆयु हतनागि बिद्दिरुवुदन्नु नोडिद सत्य भामॆयु अत्यन्त दुःखितळागि - ‘अय्यो! तन्दॆये! निनगॆन्तह स्थितियु ऒदगितु? नीनु सत्तनन्तर नानु सत्तन्तॆये सरि. हीगॆ हेळिकॊण्डु गोळाडुत्ता मूर्छॆ होदळु. ऎच्चरगॊण्डु पुनः दुःखिसुवळु. ॥7॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+And Satyabhama, much grieved to see her father assassinated, wept loudly, "Alas! Father, my father, I am undone," and she swooned.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -661,12 +787,7 @@ According to Śrīla Jīva Gosvāmī, Satyabhāmā’s anguished feelings and wo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Having secured the dead body in a large trough of oil, she went to Hastina and in her grief, told of her father's murder to Krishna who naturally knew the truth.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तैलद्रोण्यां मृतं प्रास्य जगाम गजसाह्वयम्।  
 कृष्णाय विदितार्थाय [^m11]तप्ताऽऽचख्यौ पितुर्वधम्॥ ८ ॥
@@ -675,15 +796,20 @@ Having secured the dead body in a large trough of oil, she went to Hastina and i
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-इसके बाद उन्होंने अपने पिताके शवको तेलके कड़ाहेमें रखवा दिया और आप हस्तिनापुरको गयीं। उन्होंने बड़े दुःखसे भगवान् श्रीकृष्णको अपने पिताकी हत्याका वृत्तान्त सुनाया—यद्यपि इन बातोंको भगवान् श्रीकृष्ण पहलेसे ही जानते थे॥ ८॥
+<details><summary>वीरराघवः</summary>
+
+ततो मृतं पितरं तैल-द्रोण्यां तैल-कटाहे प्रास्य निधाय हास्तिना[^v5]पुरम् जगाम । तत्राऽऽगत्य विज्ञात-पितृ-मरण-रूपार्थाया[^v6]ऽप्य् अजानते इव स्थिताय कृष्णाय पितुर् वधं शत-धन्व-कृतम् आचख्यौ ॥ ८ ॥
+
+[^v5]: B नापुर
+
+[^v6]: K,W omit अपि
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अनन्तर सत्यभामॆयु तन्न तन्दॆय शववन्नु ऎण्णॆय कॊप्परिगॆयल्लिरिसि, तानु हस्तिनापुरक्कॆ होदळु. अवळु अत्यन्त दुःखदिन्द भगवान् श्रीकृष्णनल्लि तन्दॆय हत्यॆय वृत्तान्तवन्नु तिळिसिदळु. सर्वान्तर्यामियाद श्रीकृष्णनादरो इदन्नु मॊदले तिळिदिद्दनु. ॥8॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
@@ -697,18 +823,6 @@ Having secured the dead body in a large trough of oil, she went to Hastina and i
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 तैलेति ॥ ततस्तसा दुःखिता सत्यभामा मृतं पितरं तैलपूर्णकटाहै प्रास्य निघाय जीवयिष्यतीत्याशया गजसाह्वयं गजेन सहित आह्वयो नाम यस्य तत् हस्तिनापुरं जगाम । विदिताथीय सर्वज्ञायापि कृष्णाय पितुर्वधमाचख्यौ कथितवती ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-ततो मृतं पितरं तैल-द्रोण्यां तैल-कटाहे प्रास्य निधाय हास्तिना[^v5]पुरम् जगाम । तत्राऽऽगत्य विज्ञात-पितृ-मरण-रूपार्थाया[^v6]ऽप्य् अजानते इव स्थिताय कृष्णाय पितुर् वधं शत-धन्व-कृतम् आचख्यौ ॥ ८ ॥
-
-[^v5]: B नापुर
-
-[^v6]: K,W omit अपि
-
 </details>
 </details>
 
@@ -739,9 +853,45 @@ Having secured the dead body in a large trough of oil, she went to Hastina and i
 **Queen Satyabhāmā put her father’s corpse in a large vat of oil and went to Hastināpura, where she sorrowfully told Lord Kṛṣṇa, who was already aware of the situation, about her father’s murder.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+प्रास्य निक्षिप्य ॥ ८ ॥
 </details>
 
-#### श्लोक-९
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+तैलयुक्तद्रौण्यां पात्रे काष्ठमये गतम् । गजसाह्वयं गतम् । तप्ता सती विदितार्थाय । एवं सुधन्वना श्वशुरासुहरणं कृतमिति विज्ञातवतेऽपि पितुर्वधमाचख्यौ
+
+॥ ८ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+तैलद्रोण्यां तिलपूरितद्रोण्याम् । प्रास्य निक्षिप्य । तप्ता सती आचख्यौ ॥ ८ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इसके बाद उन्होंने अपने पिताके शवको तेलके कड़ाहेमें रखवा दिया और आप हस्तिनापुरको गयीं। उन्होंने बड़े दुःखसे भगवान् श्रीकृष्णको अपने पिताकी हत्याका वृत्तान्त सुनाया—यद्यपि इन बातोंको भगवान् श्रीकृष्ण पहलेसे ही जानते थे॥ ८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अनन्तर सत्यभामॆयु तन्न तन्दॆय शववन्नु ऎण्णॆय कॊप्परिगॆयल्लिरिसि, तानु हस्तिनापुरक्कॆ होदळु. अवळु अत्यन्त दुःखदिन्द भगवान् श्रीकृष्णनल्लि तन्दॆय हत्यॆय वृत्तान्तवन्नु तिळिसिदळु. सर्वान्तर्यामियाद श्रीकृष्णनादरो इदन्नु मॊदले तिळिदिद्दनु. ॥8॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Having secured the dead body in a large trough of oil, she went to Hastina and in her grief, told of her father's murder to Krishna who naturally knew the truth.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -751,12 +901,7 @@ Having secured the dead body in a large trough of oil, she went to Hastina and i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-On hearing that, O king, the Lords of the Universe imitating the human world, sympathised and wept with tears in their eyes, "Ah! What calamity has befallen us."
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तदाकर्ण्येश्वरौ राजन्ननुसृत्य नृलोकताम्।  
 अहो नः परमं कष्टमित्यस्राक्षौ विलेपतुः॥ ९ ॥
@@ -765,15 +910,15 @@ _________________
 हो नः परमं कष्टमित्यस्राक्षौ विलेपतुः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-परीक्षित्! सर्वशक्तिमान् भगवान् श्रीकृष्ण और बलरामजीने सब सुनकर मनुष्योंकी-सी लीला करते हुए अपनी आँखोंमें आँसू भर लिये और विलाप करने लगे कि ‘अहो! हम लोगोंपर तो यह बहुत बड़ी विपत्ति आ पड़ी!’॥ ९॥
+<details><summary>वीरराघवः</summary>
+
+तद्-वधाऽऽख्यानं श्रुत्वा हे राजन्! ईश्वरौ राम-कृष्णौ नृ-लोकताम् अनुसृत्य नर-चेष्टाम् अभिनयन्ताव् इत्य् अर्थः । अस्त्राक्षौ अश्रु-पूर्ण-नेत्रौ अहो! नो ऽस्माकं परमम् अनवधिकं कष्टं दुःखं प्राप्तम् इत्य्-एवम् विलेपतुः विलपितवन्तौ ॥ ९ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-परीक्षितने! सर्वशक्तनाद श्रीकृष्णनु मत्तु बलरामरु ऎल्लवन्नु केळि मनुष्यरन्तॆ लीलॆयाडुत्ता कण्णुगळल्लि नीरन्नु तुम्बिकॊण्डु अय्यो! नम्मगळ मेलॆ इदॆन्तह विपत्तु ऒदगिबन्तल्ल! ऎन्दु विलापिसतॊडगिदरु. ॥9॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
@@ -783,13 +928,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 तदेति ॥ हे राजन् ! तत्तस्त्राजिन्मरणमाकर्ण्य ईश्वरावपि रामकृष्णौ नृलोकतामनुसृत्य नरलीलामभिनयन्तौ अक्षाक्षौ अश्रुपूर्णनेत्रौ अहो नोऽस्माकं परमं कष्टं दुःखं प्राप्तमित्येवं विलेपतुः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तद्-वधाऽऽख्यानं श्रुत्वा हे राजन्! ईश्वरौ राम-कृष्णौ नृ-लोकताम् अनुसृत्य नर-चेष्टाम् अभिनयन्ताव् इत्य् अर्थः । अस्त्राक्षौ अश्रु-पूर्ण-नेत्रौ अहो! नो ऽस्माकं परमम् अनवधिकं कष्टं दुःखं प्राप्तम् इत्य्-एवम् विलेपतुः विलपितवन्तौ ॥ ९ ॥
 </details>
 </details>
 
@@ -820,9 +958,43 @@ _________________
 **When Lord Kṛṣṇa and Lord Balarāma heard this news, O King, They exclaimed, “Alas! This is the greatest tragedy for Us!” Thus imitating the ways of human society, They lamented, Their eyes brimming with tears.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अस्राक्षौ अश्रुजलकलिलेक्षणौ ॥ ९ ॥
 </details>
 
-#### श्लोक-१०
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+नृलोकतां नृलोकम् । स्वार्थे तल् । नृलोकतानुकरणता स्थेम्ने । अस्राक्षता नटनज्ञाने चेश्वराविति हेतूक्तिः । आ ईषदस्रैर्युक्तान्यक्षीणि ययोस्तौ सन्तौ विलेपतुः । इत्यस्राक्षाविति च पठन्ति ॥ ९ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+ईश्वरौ रामकृष्णौ आस्राक्षौ अश्रुसहिताक्षौ ॥ ९ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+परीक्षित्! सर्वशक्तिमान् भगवान् श्रीकृष्ण और बलरामजीने सब सुनकर मनुष्योंकी-सी लीला करते हुए अपनी आँखोंमें आँसू भर लिये और विलाप करने लगे कि ‘अहो! हम लोगोंपर तो यह बहुत बड़ी विपत्ति आ पड़ी!’॥ ९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+परीक्षितने! सर्वशक्तनाद श्रीकृष्णनु मत्तु बलरामरु ऎल्लवन्नु केळि मनुष्यरन्तॆ लीलॆयाडुत्ता कण्णुगळल्लि नीरन्नु तुम्बिकॊण्डु अय्यो! नम्मगळ मेलॆ इदॆन्तह विपत्तु ऒदगिबन्तल्ल! ऎन्दु विलापिसतॊडगिदरु. ॥9॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+On hearing that, O king, the Lords of the Universe imitating the human world, sympathised and wept with tears in their eyes, "Ah! What calamity has befallen us."
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -832,20 +1004,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Thence returning to His city with His wife and elder brother, the Almighty Krishna made arrangements to punish Satadhanvan and recover the jewel.
-
-[1. At that time came from the city of Panchalas a messenger sent by Yagnasena proclaiming the Svayamvara of Draupadi.
-
-2. Invited by him, Govinda with Rama repaired to the city
-
-of Panchalas and there met the youthful sons of Pandu who had not been seen before and who looked veritable brahmins in their guise.
-
-3 & 4. With them who had hit the mark and gained their object by dint of their prowess, He conferred in the house of a potter:—paid his respects to his aunt and prince Yudhishtira, and quickly returned to Dwaravati to punish Satadhanvan.]
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 [^m12]आगत्य भगवांस्तस्मात् [^m13]सभार्यः सा[^m13]ग्रजः पुरम्।  
 शतधन्वानमारेभे हन्तुं हर्तुं [^m14]च तं मणिम्[^m14]॥ १० ॥
@@ -858,15 +1017,18 @@ of Panchalas and there met the youthful sons of Pandu who had not been seen befo
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-इसके बाद भगवान् श्रीकृष्ण सत्यभामाजी और बलरामजीके साथ हस्तिनापुरसे द्वारका लौट आये और शतधन्वाको मारने तथा उससे मणि छीननेका उद्योग करने लगे॥ १०॥
+<details><summary>वीरराघवः</summary>
+
+ततः ससत्य-भामः साग्रजस् [^v7]स भगवान् पुरं द्वारकाम् आगत्य शत-धन्वानं हन्तुं, ततः शत-धन्वनो मणिं हन्तुञ् चारेभे उद्युक्तवान् ॥ १० ॥
+
+[^v7]: B श्च
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अनन्तर श्रीकृष्णनु सत्यभामॆ मत्तु बलरामरॊन्दिगॆ हस्तिनापुरदिन्द हॊरटु द्वारकॆगॆ मरळिदरु. सत्राजितनन्नु कॊन्दिरुव शतधन्वनन्नु संहरिसि अवनिन्द मणियन्नु पडॆयलु प्रयत्निसतॊडगिदरु. ॥10॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
@@ -878,16 +1040,6 @@ of Panchalas and there met the youthful sons of Pandu who had not been seen befo
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 आगत्येति ॥ सभार्यः सत्यभामासहितः साग्रजः बलभद्रसहितश्च भगवान् कृष्णस्तस्मात् हस्तिनापुरात् पुरं द्वारकामागत्य ततः शतधन्वनो मणिं हर्तुं तं शतधन्वानं हन्तुं चारंभे उद्युक्तो बभूव ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-ततः ससत्य-भामः साग्रजस् [^v7]स भगवान् पुरं द्वारकाम् आगत्य शत-धन्वानं हन्तुं, ततः शत-धन्वनो मणिं हन्तुञ् चारेभे उद्युक्तवान् ॥ १० ॥
-
-[^v7]: B श्च
-
 </details>
 </details>
 
@@ -922,9 +1074,69 @@ of Panchalas and there met the youthful sons of Pandu who had not been seen befo
 **The Supreme Lord returned to His capital with His wife and elder brother. After arriving in Dvārakā, He readied Himself to kill Śatadhanvā and retrieve the jewel from him.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+याज्ञसेन्या द्रौपद्याः ॥ ११–१२ ॥
+
+ब्रह्मरूपधरान् ब्राह्मणवेषं बिभ्राणान् । पौरुषेण पराक्रमेण प्रतिलब्धो मनोरथो येषां ते तथा तैः ॥ १३ ॥
+
+पितृष्वसां पितृस्वसारं कुन्तीम् ॥
 </details>
 
-#### श्लोक-११
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+भार्यया सह साग्रजः सबलः शतधन्वानं हन्तुं मणिं हर्तंु चारेभे ॥
+
+यज्ञसेनेति द्रुपदनामान्तरम् । तत्पुत्र्या द्रौपद्याः स्वयंवरं घुष्यता यज्ञसेनेन प्रेषितो दूत आगतः ॥ ११ ॥
+
+किशोरांस्तद्वयसः ॥ १२ ॥
+
+ब्रह्मरूपधरान् अदृष्टरूपधरान् । यद्यपीत्यूचिवान् सह मरुत्त-नयार्जुनाभ्यां प्रायात्पुरीं च सहदेवयुतः स्वकीयामित्यादिना त्रयाणां दृष्टत्वं कृष्णतो ज्ञाना-वाप्तिश्चाचार्यैरुक्ता । तथाऽप्युर्वरिताभ्यां द्वाभ्यामदृष्टाभ्यां सह, नृभाव इत्यादिशक्तिरिति वा ब्रह्मरूपधरत्वे न दृष्टपूर्वत्वं वेत्यदृष्टरूपानित्युक्तिः सम्भवतीति मन्तव्यम् । यद्वाऽदृष्टौ पूर्वौ येषु पञ्चसुतान् । पूर्वत्वं च व्यूहद्विकस्य धर्मनकुलयोरिति ज्ञेयम् । यद्वा निमान इति भाष्योत्तराममितत्वेनेति व्याख्यानवन्नञः पूर्वेत्यनेनान्वयः । ततश्च दृष्टश्चापूर्वौ चादृष्टपूर्वाः । अपूर्वावदृष्टाविति यावत् । नन्वेवं तर्हि मणिमञ्जर्यामित्युक्त्वा भीमपार्थाभ्याम् । पूजयन्तौ हरिं पार्थाविति द्वयोरेव ग्रहणं कथमिति चेत् । सत्यम् । तथा भगवदुपदेशविधत्वाद् द्वयोर्ग्रहणम् । सहदेवस्यातथात्वात्तदनुक्तिः । सुव्यक्तम् । नृपाद्विद्धं लक्ष्यं यैस्तैः । पौरुष्येण प्रतिलब्धो मनोरथो यैस्तैः ॥ १३ ॥
+
+कुम्भं करोतीति कुम्भकारस्तस्य शाला तस्यां समागम्य मिलित्वाऽभि-वन्द्य च पितृष्वसाम् । आर्षष्टाबन्तशब्दः । राजानं युधिष्ठिरं चानुज्ञाप्य ॥ १४ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+आरेभे उद्योगं कृतवान् ॥ १० ॥
+
+याज्ञसेन्या द्रौपद्याः । घुष्यता घोषणं कारयित्रा । यज्ञसेनेन द्रुपदेन ॥ ११ ॥
+
+ब्रह्मरूपधरान् ब्राह्मणवेषधरान् । विद्धं लक्ष्यं यैस्तैः । अत एव प्रतिलब्धः मनोरथः पाञ्चालीप्राप्तिलक्षणो यैस्तैः पाण्डवैः ॥ १३ ॥
+
+समागम्य । पितृष्वसां कुन्तीम् । अभिवन्द्य ॥ १४ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इसके बाद भगवान् श्रीकृष्ण सत्यभामाजी और बलरामजीके साथ हस्तिनापुरसे द्वारका लौट आये और शतधन्वाको मारने तथा उससे मणि छीननेका उद्योग करने लगे॥ १०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अनन्तर श्रीकृष्णनु सत्यभामॆ मत्तु बलरामरॊन्दिगॆ हस्तिनापुरदिन्द हॊरटु द्वारकॆगॆ मरळिदरु. सत्राजितनन्नु कॊन्दिरुव शतधन्वनन्नु संहरिसि अवनिन्द मणियन्नु पडॆयलु प्रयत्निसतॊडगिदरु. ॥10॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Thence returning to His city with His wife and elder brother, the Almighty Krishna made arrangements to punish Satadhanvan and recover the jewel.
+
+[1. At that time came from the city of Panchalas a messenger sent by Yagnasena proclaiming the Svayamvara of Draupadi.
+
+2. Invited by him, Govinda with Rama repaired to the city
+
+of Panchalas and there met the youthful sons of Pandu who had not been seen before and who looked veritable brahmins in their guise.
+
+3 & 4. With them who had hit the mark and gained their object by dint of their prowess, He conferred in the house of a potter:—paid his respects to his aunt and prince Yudhishtira, and quickly returned to Dwaravati to punish Satadhanvan.]
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -934,12 +1146,7 @@ of Panchalas and there met the youthful sons of Pandu who had not been seen befo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-He also had information of Krishna’s plans and in fear and in his anxiety to save his life, entreated Kritavarma for help: but he said:
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 सोऽपि कृष्णोद्यमं ज्ञात्वा भीतः प्राणपरीप्सया।  
 साहाय्यं[^m15] कृतवर्माणमयाचत स चाब्रवीत्॥ ११ ॥
@@ -948,26 +1155,19 @@ He also had information of Krishna’s plans and in fear and in his anxiety to s
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-जब शतधन्वाको यह मालूम हुआ कि भगवान् श्रीकृष्ण मुझे मारनेका उद्योग कर रहे हैं, तब वह बहुत डर गया और अपने प्राण बचानेके लिये उसने कृतवर्मासे सहायता माँगी। तब कृतवर्माने कहा—॥ ११॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-भगवान् श्रीकृष्णनु तन्नन्नु कॊल्ललु हॊञ्चु हाकुत्तिरुवनॆन्दु तिळिद शतधन्वनु बहळवागि हॆदरि होदनु. तन्न प्राणवन्नु उळिसिकॊळ्ळलु अवनु कृतवर्मन सहायन्नु बेडिदनु. आग कृतवर्मनु हेळिदनु. ॥11॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-सोऽपीति ॥ स शतधन्वाऽपि कृष्णस्योद्यमं स्वव-
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
 
 सो ऽपि शत-धन्वाऽपि कृष्णस्योद्यमम् उद्योगम् आकर्ण्य प्राण-परीप्सया प्राणर् इरक्षिषया कृत-वर्माणं साहाय्यं सहायार्थम् अयाचत । स च कृत-वर्माऽब्रवीत् ॥ ११ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+सोऽपीति ॥ स शतधन्वाऽपि कृष्णस्योद्यमं स्वव-
 </details>
 </details>
 
@@ -983,9 +1183,40 @@ He also had information of Krishna’s plans and in fear and in his anxiety to s
 **Upon learning that Lord Kṛṣṇa was preparing to kill him, Śatadhanvā was struck with fear. To save his life he approached Kṛtavarmā and begged him for help, but Kṛtavarmā replied as follows.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+एतदेव निवृणोति– यत् त्वयेति ॥ ३३–३४ ॥
 </details>
 
-#### श्लोक-१२
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+प्राणपरीप्सया जीवनेच्छया ॥ १५ ॥
+
+हे सहस्राक्ष साध्वसाधु वा यत्कृतं तत् त्वयाऽनया शच्या कृतमेव । तदुद्बोधनेनागतत्वात्तव । अत्र यत्सर्वं कृतं तन्मया सत्ययैव कृतम् । एतयोर्मध्ये आर्या का द्वे अपि बालिशे बाले इति भावः । विचारणा नास्तीत्यप्यान्तरङ्गिको भावोऽवसेयः ॥३४॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जब शतधन्वाको यह मालूम हुआ कि भगवान् श्रीकृष्ण मुझे मारनेका उद्योग कर रहे हैं, तब वह बहुत डर गया और अपने प्राण बचानेके लिये उसने कृतवर्मासे सहायता माँगी। तब कृतवर्माने कहा—॥ ११॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+भगवान् श्रीकृष्णनु तन्नन्नु कॊल्ललु हॊञ्चु हाकुत्तिरुवनॆन्दु तिळिद शतधन्वनु बहळवागि हॆदरि होदनु. तन्न प्राणवन्नु उळिसिकॊळ्ळलु अवनु कृतवर्मन सहायन्नु बेडिदनु. आग कृतवर्मनु हेळिदनु. ॥11॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+He also had information of Krishna’s plans and in fear and in his anxiety to save his life, entreated Kritavarma for help: but he said:
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -995,26 +1226,26 @@ He also had information of Krishna’s plans and in fear and in his anxiety to s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-“I could not do anything insulting to the Almighty Rama and Krishna. Who could hope to prosper having offended them?
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 नाहमीश्वरयोः कुर्यां हेलनं रामकृष्णयोः।  
 को नु क्षेमाय कल्पेत तयोर्वृजिनमाचरन्॥ १२ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-‘भगवान् श्रीकृष्ण और बलरामजी सर्व-शक्तिमान् ईश्वर हैं। मैं उनका सामना नहीं कर सकता। भला, ऐसा कौन है, जो उनके साथ वैर बाँधकर इस लोक और परलोकमें सकुशल रह सके?॥ १२॥
+<details><summary>वीरराघवः</summary>
+
+उक्तिम् एवाऽऽह **नाहम्** इति द्वाभ्याम् । हेलनं प्रतिकूल्यम् । न कुर्याम् । तत्र हेतुम् आह — **को न्व् इति** । तयोः राम-कृष्णयोर् वृजिनम् अपराधं कुर्वन् को नु पुमान् क्षेमाय कल्पेत क्षेमं प्राप्नुयाद् इत्य् अर्थः । न को ऽपीति भावः ॥ १२ ॥
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
+<details><summary>श्रीसुदर्शनसूरिः</summary>
 
-भगवान् श्रीकृष्ण मत्तु बलरामरु सर्वशक्तराद ईश्वररागिद्दारॆ. नानु अवरन्नु ऎदुरिसलारॆ. अवरॊन्दिगॆ वैरवन्नु कट्टिकॊण्डु क्षेमदिन्दिरलु यारिगॆ ताने साध्यवादीतु? ॥12॥
+हेलनमपराधम् ॥ १२ ॥ 
 </details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
@@ -1029,18 +1260,6 @@ He also had information of Krishna’s plans and in fear and in his anxiety to s
 १३ ॥ प्रतीति ॥ एवं कृतवर्मणा प्रत्याख्यातः शतधन्वाऽक्रूरं पाष्णिग्राहं साहाय्यमयाचत । तदा सोऽक्रूरोऽपि ईश्वरयो रामकृष्णयोर्बलं विद्वान् जानन् को वा पुमांस्ताभ्यां विरुध्येतेत्याह स्म ।  
 १४ ॥ य इति ॥ यो लीलया एवैदं विश्वं सृजत्यवति हन्ति च यस्य च चेष्टाम् अजया तन्मायया मोहिताः विश्वसृजो ब्रह्मादयोऽपि न विदुः । सन्धिराषैः ।  
 १५ ॥ य इति ॥ यश्च सप्तहायनः बाल एव एकेनैव पाणिना शैलं गोवर्धनमुत्पाट्य लीलया एव यथार्भको बाल उच्छिलीन्ध्रं छत्राकं धरति तथा दधार ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-उक्तिम् एवाऽऽह **नाहम्** इति द्वाभ्याम् । हेलनं प्रतिकूल्यम् । न कुर्याम् । तत्र हेतुम् आह — **को न्व् इति** । तयोः राम-कृष्णयोर् वृजिनम् अपराधं कुर्वन् को नु पुमान् क्षेमाय कल्पेत क्षेमं प्राप्नुयाद् इत्य् अर्थः । न को ऽपीति भावः ॥ १२ ॥
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-हेलनमपराधम् ॥ १२ ॥ 
 </details>
 </details>
 
@@ -1076,9 +1295,51 @@ He also had information of Krishna’s plans and in fear and in his anxiety to s
 Śrīla Śrīdhara Svāmī explains that the word *helanam* indicates acting against the Lords’ will, and that *vṛjinam* indicates an offense against the Lords.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+वृजिनमपराधम् । अपराधाकार्यत्वे निमित्तानि कथयति– कंस इति
+
+॥ १७ ॥
 </details>
 
-#### श्लोक-१३
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+साहाय्ये तदर्थमीश्वरयो रामकृष्णयोः । हेलनमनादरम् ॥ १६ ॥
+
+तयोर्वृजिनं तोदनम् । आचरन् कुर्वन् को नु पुमान् क्षेमाय कल्पेत । न कोऽपीति । कोपिनि तस्मिन्न क्षेमो स्यादिति भावः । मृतपराजितनिदर्शनप्रदर्शनेन साहाय्यानाचरणमुपोद्बलयति ॥ कंस इति ॥ द्वेषाद्यस्मिन्द्वेषाद् यस्य द्वेषाद्वा श्रिया त्याजितः श्रीरत्र यथासम्भवं प्राणसम्पच्च ॥ १७ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+हेलनं प्रतिकूलम् ॥ १६ ॥
+
+वृजिनम् अपराधम् । तत्प्रतिकूलानाचरणे निमित्तमाह ॥ कंस इति
+
+॥ १७ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+‘भगवान् श्रीकृष्ण और बलरामजी सर्व-शक्तिमान् ईश्वर हैं। मैं उनका सामना नहीं कर सकता। भला, ऐसा कौन है, जो उनके साथ वैर बाँधकर इस लोक और परलोकमें सकुशल रह सके?॥ १२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+भगवान् श्रीकृष्ण मत्तु बलरामरु सर्वशक्तराद ईश्वररागिद्दारॆ. नानु अवरन्नु ऎदुरिसलारॆ. अवरॊन्दिगॆ वैरवन्नु कट्टिकॊण्डु क्षेमदिन्दिरलु यारिगॆ ताने साध्यवादीतु? ॥12॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+“I could not do anything insulting to the Almighty Rama and Krishna. Who could hope to prosper having offended them?
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1088,12 +1349,7 @@ He also had information of Krishna’s plans and in fear and in his anxiety to s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-“For hating Krishna Kamsa was deprived of his fortune and is gone with all his followers: and in seventeen battles Jarasandha lost his chariot and took to flight.”
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 कंसः सहानु[^m16]गोऽपीतो यद्‍द्वेषात्त्याजितः श्रिया।  
 जरासन्धः सप्तदश संयुगान् [^m17]विरथो गतः॥ १३ ॥
@@ -1104,15 +1360,20 @@ He also had information of Krishna’s plans and in fear and in his anxiety to s
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-तुम जानते हो कि कंस उन्हींसे द्वेष करनेके कारण राज्यलक्ष्मीको खो बैठा और अपने अनुयायियोंके साथ मारा गया। जरासन्ध-जैसे शूरवीरको भी उनके सामने सत्रह बार मैदानमें हारकर बिना रथके ही अपनी राजधानीमें लौट जाना पड़ा था’॥ १३॥
+<details><summary>वीरराघवः</summary>
+
+किं त्वयेत्थं दृष्टम् इत्य् अत्रोदाहरण-मात्रम् आह **कंस** इति । [^v8]यस्मिन् श्री-कृष्णे द्वेषाद् धेतोः श्रिया राज्य-श्रिया, प्राणैश् चेति शेषः, त्याजितः । तथा जरासन्धो ऽपि सप्त-दश-संख्याकात् [^v9]संयुगाद् विरथः शरीर-मात्रावशिष्टो गतः ॥ १३ ॥
+
+[^v8]: B यत्र
+
+[^v9]: B सङ्ग्रामात्
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-कंसनु अवरल्लिन द्वेषदिन्दले राज्यलक्ष्मियन्नु कळकॊण्डु, अनुयायिगळॊन्दिगॆ अवसान हॊन्दिदनु. जरासन्धनन्तह पराक्रमियू हदिनेळु बारि सोतु रथविहीननागि रणरङ्गदिन्द ओडबेकायितु. इवॆल्लवन्नु नीनु तिळिदे इरुवॆ. ॥13॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1127,18 +1388,6 @@ He also had information of Krishna’s plans and in fear and in his anxiety to s
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 कंस इति ॥ यस्य कृष्णस्य द्वेषात् अनुगैर्भ्रातृभिश्च सहितः कंसः राज्यश्रिया त्याजितः सन्पीतः अप्ययं नाशं प्राप्तः तथा जरासन्धोऽपि सप्तदशसंख्याकान्संयुगान्सङ्ग्रामान् कृत्वा विरथः शरीरमात्रावशिष्टो गतः । अत्र सप्तदशानां संयुगानां समाहारस्तस्मादिति विवृण्वतश्चक्रवर्तिनः पञ्चम्यन्तपाठः संम्मतः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-किं त्वयेत्थं दृष्टम् इत्य् अत्रोदाहरण-मात्रम् आह **कंस** इति । [^v8]यस्मिन् श्री-कृष्णे द्वेषाद् धेतोः श्रिया राज्य-श्रिया, प्राणैश् चेति शेषः, त्याजितः । तथा जरासन्धो ऽपि सप्त-दश-संख्याकात् [^v9]संयुगाद् विरथः शरीर-मात्रावशिष्टो गतः ॥ १३ ॥
-
-[^v8]: B यत्र
-
-[^v9]: B सङ्ग्रामात्
-
 </details>
 </details>
 
@@ -1159,9 +1408,38 @@ He also had information of Krishna’s plans and in fear and in his anxiety to s
 अपीतो मृतः अप्ययशत्दस्यामरणार्थकत्वात् । श्रिया त्याजितस्त्यक्तः । यद् वा, हत इह यत् द्वेषात् स्वविषयकाद्धेतोः कंसः श्रिया त्याजितः सप्तदशानां संयुगानां समहारस्तस्मात् ॥१३॥
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+परिचितां प्रागभ्यस्ताम् ॥ २६–३० ॥
 </details>
 
-#### श्लोक-१४
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+चिन्तितवता चैवं निरणायीत्याह– तीर्थव्याजेनेति ॥ २६ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+तुम जानते हो कि कंस उन्हींसे द्वेष करनेके कारण राज्यलक्ष्मीको खो बैठा और अपने अनुयायियोंके साथ मारा गया। जरासन्ध-जैसे शूरवीरको भी उनके सामने सत्रह बार मैदानमें हारकर बिना रथके ही अपनी राजधानीमें लौट जाना पड़ा था’॥ १३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+कंसनु अवरल्लिन द्वेषदिन्दले राज्यलक्ष्मियन्नु कळकॊण्डु, अनुयायिगळॊन्दिगॆ अवसान हॊन्दिदनु. जरासन्धनन्तह पराक्रमियू हदिनेळु बारि सोतु रथविहीननागि रणरङ्गदिन्द ओडबेकायितु. इवॆल्लवन्नु नीनु तिळिदे इरुवॆ. ॥13॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+“For hating Krishna Kamsa was deprived of his fortune and is gone with all his followers: and in seventeen battles Jarasandha lost his chariot and took to flight.”
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1171,22 +1449,10 @@ He also had information of Krishna’s plans and in fear and in his anxiety to s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Thus refused help by Kritavarma, he requested Akrura to stand by him; he too said, “Who, knowing the strength of the Lords, would stand opposed to them?
-
-[1. “To Him whom Siva residing on Mount Kailasa bows his head, who in battle vanquished Hamsa and Dimbhaka very haughty on account of their boons and by whom the most poisonous and huge serpent was expelled from the pool (in the Yamuna.’]
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 प्रत्याख्यातः स चाक्रूरं पार्ष्णिग्राहमयाचत।  
 सोऽप्याह को विरुध्येत विद्वानीश्वरयोर्बलम्॥ १४ ॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-प्रत्याख्यातो निराकृतः । स शतधन्वा, कृतवर्मणेति शेषः । पाणिग्रहं पृष्ठदेशे रक्षितारम् । सो\ऽक्रूरः । पार्ष्णिः सैन्यस्य पृष्ठे स्यात्पश्चात्पदजिगीषयोः इति विश्वः । पाणिग्राहम् सहायम् ॥१४॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1199,6 +1465,14 @@ Thus refused help by Kritavarma, he requested Akrura to stand by him; he too sai
 
 [^v11]: B adds चा
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+प्रत्याख्यातो निराकृतः । स शतधन्वा, कृतवर्मणेति शेषः । पाणिग्रहं पृष्ठदेशे रक्षितारम् । सो\ऽक्रूरः । पार्ष्णिः सैन्यस्य पृष्ठे स्यात्पश्चात्पदजिगीषयोः इति विश्वः । पाणिग्राहम् सहायम् ॥१४॥
 </details>
 </details>
 
@@ -1229,9 +1503,45 @@ Thus refused help by Kritavarma, he requested Akrura to stand by him; he too sai
 **His appeal refused, Śatadhanvā went to Akrūra and begged him for protection. But Akrūra similarly told him, “Who would oppose the two Personalities of Godhead if he knew Their strength?**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+प्रत्याख्यातो निराकृतः कृतवर्मणेति शेषः । पार्ष्णिग्राहं पृष्टबलम्
+
+॥ १८–२१ ॥
 </details>
 
-#### श्लोक-१५
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+सप्तदशसङ्ख्यसङ्ख्यतः । तद्विधाय विरथः सन् गतः । एवं कृतवर्मणा प्रत्याख्यातो नाहं तव साहाय्यं कुर्यामिति निराकृतः । अक्रूरं पार्ष्णिग्राहं सहकारिणमयाचत
+
+॥ १८ ॥
+
+ईश्वरयोर्बलं विद्वान् कः पुमांस्ताभ्यां सह विरुद्ध्येत विरोधं कुर्यात् । ईश्वरयोरिति वचनेन प्रतीतं साम्यं पराकर्र्तंु विविच्याच्युतस्य स्वोपास्यशेषात्मक-बलस्य च माहात्म्यमाह ॥ यमिति ॥ ननु सति सत्यलोकाधिके एतदधिके विधौ हरपरिग्रहः किमर्थमिति चेत्सत्यम् । दुरुद्धरा तव शङ्का चेदपि गुरुकरुणायाः किमसु-साधम् । कैलासं प्रति सतीसहितो गत्वा तपश्च कृत्वा हरवरतः प्रद्युम्नमापेति वृत्तं लोकनटनं घटिते न वास्तविकमिति बोधयितुं यद्विषये प्रथा तन्नमस्यताऽस्योक्ता चेत्सा शाम्यतीति त्रिनेत्रग्रहः । कैलासाश्रयः शम्भुर्हरो यं हरिं शिरसा ननाम । यं बलं कैलासाश्रयः शम्भुरिति नाम्ना सहितं शिरश्च तेन तन्मात्रेण तद्विनेति यावत् । अहरिं हरिभिन्नं वदन्तीति शेषः । स ओत्यनुवृत्तिर्वा । स तद्योजन इत्यतो रुद्र एव भाविशेषो रुद्रतादशायां तन्नाम शिरश्च तावन्नेति शेषः ॥ १९ ॥
+
+वरदुर्मदौ हरवरदुर्मदौ । य आगः कृतवान् यश्च महानाशीविषः कालियो यश्चामहान् इति । बलपक्षे ह्रदान्निर्वासितः । अन्यथाऽन्यतरवैय्यर्थ्यं स्फुटप्रति-भासम् । यथाकथञ्चित् समाधिस्त्वगतिकागतिः ॥ २० ॥
+</details>
+
+<details><summary>सत्याभिनवतीर्थः (दुर्घट-भाव-दीपिका)</summary>
+
+अक्रूरं पार्ष्णिग्राहमयाचतेत्यस्याक्रूरपार्ष्णिग्राहं पार्ष्णिग्रहणमयाचत पृष्टं रक्षणार्थमक्रूरमयाचतेति भावः ॥ १८ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+पार्ष्णिग्राहं पश्चाद्बलम् ॥ १८ ॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Thus refused help by Kritavarma, he requested Akrura to stand by him; he too said, “Who, knowing the strength of the Lords, would stand opposed to them?
+
+[1. “To Him whom Siva residing on Mount Kailasa bows his head, who in battle vanquished Hamsa and Dimbhaka very haughty on account of their boons and by whom the most poisonous and huge serpent was expelled from the pool (in the Yamuna.’]
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1241,12 +1551,7 @@ Thus refused help by Kritavarma, he requested Akrura to stand by him; he too sai
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-—“Who sportfully creates, maintains and destroys all this Universe, whose course of action, as the Creator of the Universe, men deluded by Prakriti do not understand.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 य इदं लीलया विश्वं सृजत्यवति [^m18]हन्ति च।  
 चेष्टां विश्वसृजो यस्य न विदुर्मोहिता[^m19]जया॥ १५ ॥
@@ -1256,6 +1561,21 @@ Thus refused help by Kritavarma, he requested Akrura to stand by him; he too sai
 [^m19]: M,Ma ता यया ।
 
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+[^v12]भगवतो बलं वक्तुं तावत् तस्य कृत्स्न-जगद्-उदय-विभव-लय-लीलत्वम् आह — **य** इति । अवति रक्षति । अजः सृज्य-गत-जन्मादि-स्पर्श-रहितः । [^v13]एवं-विधेन को वा[^v13] विरुध्येतेति भावः । सर्वे ऽप्य् एवं किं न विदुर् इत्य् अत आह — **चेष्टाम् इति** । यस्य भगवतो ऽजया मायया मोहितास् तस्य चेष्टां विश्व-सृष्ट्य्-आदि-रूपां न विदुः । मोहिताऽजयेत्य् अत्र सन्धिर् आर्षः ॥ १५ ॥
+
+[^v12]: T,W भवतो
+
+[^v13]: K,T,W तेन को
+
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1271,18 +1591,6 @@ Thus refused help by Kritavarma, he requested Akrura to stand by him; he too sai
 अत एवाद्भूत कर्मणे तस्मै नमः । अद्भुतत्वे हेतुः---कृष्णाय नराकृतिपरब्रह्मणे । अतो भगवते सर्वैश्वर्यपूर्णाय । अत एवानन्तायान्तरहिताय सदा वर्तमानायानादय इत्य् अर्थः । किं च,
 ---मध्ये सृष्ट्यादावपि विकाररहितत्वाकूटस्थय । यत आत्मने
 सर्वातयमिणे । एवं भक्त्युद्र के ण साष्टाङ्ग प्रणमन्पुरप्याह---नम इति ॥१७॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-[^v12]भगवतो बलं वक्तुं तावत् तस्य कृत्स्न-जगद्-उदय-विभव-लय-लीलत्वम् आह — **य** इति । अवति रक्षति । अजः सृज्य-गत-जन्मादि-स्पर्श-रहितः । [^v13]एवं-विधेन को वा[^v13] विरुध्येतेति भावः । सर्वे ऽप्य् एवं किं न विदुर् इत्य् अत आह — **चेष्टाम् इति** । यस्य भगवतो ऽजया मायया मोहितास् तस्य चेष्टां विश्व-सृष्ट्य्-आदि-रूपां न विदुः । मोहिताऽजयेत्य् अत्र सन्धिर् आर्षः ॥ १५ ॥
-
-[^v12]: T,W भवतो
-
-[^v13]: K,T,W तेन को
-
 </details>
 </details>
 
@@ -1326,9 +1634,30 @@ Thus refused help by Kritavarma, he requested Akrura to stand by him; he too sai
 The use of the singular *yaḥ,* “He who,” indicates that the frequent references to “the two Lords, Kṛṣṇa and Rāma,” do not compromise the firm principle of monotheism expressed in the *Śrīmad-Bhāgavatam.* As explained in many Vedic literatures, the one Supreme Lord expands Himself into innumerable forms, yet He remains the one and almighty God. For example, we have this statement in the *Brahma-saṁhitā* (5.33): *advaitam acyutam anādir ananta-rūpam.* “The one Supreme Lord is infallible and beginningless, and He expands Himself into innumerable manifest forms.” Out of regard for the spirit of the Lord’s pastimes, in which He expands Himself and appears as His own older brother, Balarāma, the *Bhāgavatam* here refers to “the two Lords.” But the “bottom line” is that there is one Supreme Godhead, one Absolute Truth, who appears in His original form as Kṛṣṇa.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+यः कृष्णो लीलया विश्वं सृजत्यवति हन्ति च यस्य चेष्टया मोहिता विश्वसृजः प्रजापतयोऽपि तां चेष्टां न विदुरिति । य इदं विश्वं समग्रं जगल्लीलया धरतीति शेषः ॥ २१ ॥
 </details>
 
-#### श्लोक-१६
+<details><summary>सत्याभिनवतीर्थः (दुर्घट-भाव-दीपिका)</summary>
+
+विश्वसृजो ब्रह्मादयो मायया विष्णुरूपया मायया मोहिता यस्य चेष्टां न विदुरिति । एतेन विष्णुमायया मोहिता इति वक्तव्यं मायया मोहिता इति कथनमनुपपन्नमिति चोद्यं पराकृतम् । माययेत्यस्य शेषं यशब्दस्य विष्णुवाचित्वेन विष्णु-स्वरूपार्थकत्वं चाङ्गीकृत्य विष्णुस्वरूपमायया मोहिता इत्यर्थस्योक्तत्वात् ॥ २१ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+यया प्रकृत्या । मोहिताः ॥ २१ ॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+—“Who sportfully creates, maintains and destroys all this Universe, whose course of action, as the Creator of the Universe, men deluded by Prakriti do not understand.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1338,12 +1667,7 @@ The use of the singular *yaḥ,* “He who,” indicates that the frequent refer
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-—“Who, a boy of seven years, pulled out with but one hand and that too sportfully, and supported, a mountain like a child holding up a mushroom.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 यः सप्तहायनः शैलमुत्पाट्यैकेन पाणिना।  
 दधार लीलया बाल उच्छि[^m20]लीन्ध्रमिवार्भकः॥ १६ ॥
@@ -1380,9 +1704,35 @@ The use of the singular *yaḥ,* “He who,” indicates that the frequent refer
 **“As a child of seven, Kṛṣṇa uprooted an entire mountain and held it aloft as easily as a young boy picks up a mushroom.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+उच्छिलीन्द्रं छत्राकारम् ॥ २२–२३ ॥
 </details>
 
-#### श्लोक-१७
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+यः सप्तहायनः शैलं गोवर्धनमुत्पाट्यार्भक उच्छिलीन्ध्रं गतम् । एकेन पाणिना दधार एकेन शीर्ष्णाऽर्भक उच्छिलीन्ध्रमिव दधारेत्यपरत्र । ‘सहस्रमूर्ध्नोऽस्य बतैकमूर्धनि’ इत्याचार्योक्तेः ॥ २२ ॥
+</details>
+
+<details><summary>सत्याभिनवतीर्थः (दुर्घट-भाव-दीपिका)</summary>
+
+आदिभूतायेत्यस्य सर्वकारणाय सर्वदा विद्यमानाय चेत्यर्थः । एतेनादिशब्देनैव कारणत्वस्योक्तत्वाद्भूतशब्दो व्यर्थ इति चोद्यं प्रत्युक्तम् । आदि शब्दोक्त-सर्वकारणत्वोपपादनार्थं भूतशब्देन सर्वदा विद्यमानत्वमुच्यत इत्यूरीकरणात् ॥ २३ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+उच्छिलीन्ध्रं छत्राकम् ॥ २२ ॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+—“Who, a boy of seven years, pulled out with but one hand and that too sportfully, and supported, a mountain like a child holding up a mushroom.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1392,25 +1742,10 @@ The use of the singular *yaḥ,* “He who,” indicates that the frequent refer
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-“Salutation to that unlimited Almighty Krishna of wonderful work; salutation to the First Cause of everything, subject to no change and the Supreme Atman.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 नमस्तस्मै भगवते कृष्णायाद‍्भुतकर्मणे।  
 अनन्तायादिभूताय कूटस्थायात्मने नमः॥ १७ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-जब कृतवर्माने उसे इस प्रकार टका-सा जवाब दे दिया, तब शतधन्वाने सहायताके लिये अक्रूरजीसे प्रार्थना की। उन्होंने कहा—‘भाई! ऐसा कौन है, जो सर्वशक्तिमान् भगवान‍्का बल-पौरुष जानकर भी उनसे वैर-विरोध ठाने। जो भगवान् खेल-खेलमें ही इस विश्वकी रचना, रक्षा और संहार करते हैं तथा जो कब क्या करना चाहते हैं—इस बातको मायासे मोहित ब्रह्मा आदि विश्वविधाता भी नहीं समझ पाते; जिन्होंने सात वर्षकी अवस्थामें—जब वे निरे बालक थे, एक हाथसे ही गिरिराज गोवर्द्धनको उखाड़ लिया और जैसे नन्हे-नन्हे बच्चे बरसाती छत्तेको उखाड़कर हाथमें रख लेते हैं, वैसे ही खेल-खेलमें सात दिनोंतक उसे उठाये रखा; मैं तो उन भगवान् श्रीकृष्णको नमस्कार करता हूँ। उनके कर्म अद‍्भुत हैं। वे अनन्त, अनादि, एकरस और आत्मस्वरूप हैं। मैं उन्हें नमस्कार करता हूँ’॥ १४—१७॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-कॊलॆगॆ प्रचोदिसिद कृतवर्मनु हीगॆ हेळि जारिकॊळ्ळलु, शतधन्वनु सहायक्कागि अक्रूरनन्नु प्रार्थिसिदनु. अवनॆन्दनु- अय्या! सर्वशक्तनाद भगवन्तन बल-पराक्रमगळन्नु तिळिदु तिळिदु अवनॊन्दिगॆ यारु ताने वैरवन्नु कट्टिकॊळ्ळुवनु? भगवन्तने लीलाविनोदक्कागिये ई विश्ववन्नु रचिसि, रक्षिसि, संहरिसुत्तानॆ. अवनु ऎन्दु एनन्नु माड बयसुवनो इदन्नु मायॆयिन्द मोहितराद ब्रह्मादिगळू तिळियलाररु. इवनु बालकनागिद्दाग एळने वयस्सिनल्ले ऒन्दे कैयिन्द गोवर्धनवन्नु कित्तु मगुवॊन्दु नायिकॊडॆयन्नु मेलॆत्तिहिडियुवन्तॆ, लीलाजालवागि एळु दिवसगळ तनक ऎत्तिहिडिदिद्दनु. अद्भुतकर्मियाद भगवान् श्रीकृष्णनिगॆ नानादरो नमस्कार माडुत्तेनॆ. अवनु अनन्तनू, अनादियू, कूटस्थनू, आत्मस्वरूपनू आगिरुवनु. अन्तहवनिगॆ नानु नमस्करिसुत्तेनॆ. ॥14-17॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1433,9 +1768,38 @@ The use of the singular *yaḥ,* “He who,” indicates that the frequent refer
 **“I offer my obeisances to that Supreme Personality of Godhead, Kṛṣṇa, whose every deed is amazing. He is the Supreme Soul, the unlimited source and fixed center of all existence.”**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+तस्मा अद्भुतकर्मणे कृष्णाय नमः । अनन्तायानिर्मुक्तायादिभूताय कारणभूताय कूटस्थाय निर्विकारायात्मने सर्वान्तर्यामिणे नमो नमः । अनन्ताय शेषाय च नमः । अत एव विशकलय्य नमोद्विर्वचनं सम्भवदिति मन्तव्यम् ॥ २३ ॥
 </details>
 
-#### श्लोक-१८
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+आत्मने सर्वस्यादानादिकर्त्रे ॥ २३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जब कृतवर्माने उसे इस प्रकार टका-सा जवाब दे दिया, तब शतधन्वाने सहायताके लिये अक्रूरजीसे प्रार्थना की। उन्होंने कहा—‘भाई! ऐसा कौन है, जो सर्वशक्तिमान् भगवान‍्का बल-पौरुष जानकर भी उनसे वैर-विरोध ठाने। जो भगवान् खेल-खेलमें ही इस विश्वकी रचना, रक्षा और संहार करते हैं तथा जो कब क्या करना चाहते हैं—इस बातको मायासे मोहित ब्रह्मा आदि विश्वविधाता भी नहीं समझ पाते; जिन्होंने सात वर्षकी अवस्थामें—जब वे निरे बालक थे, एक हाथसे ही गिरिराज गोवर्द्धनको उखाड़ लिया और जैसे नन्हे-नन्हे बच्चे बरसाती छत्तेको उखाड़कर हाथमें रख लेते हैं, वैसे ही खेल-खेलमें सात दिनोंतक उसे उठाये रखा; मैं तो उन भगवान् श्रीकृष्णको नमस्कार करता हूँ। उनके कर्म अद‍्भुत हैं। वे अनन्त, अनादि, एकरस और आत्मस्वरूप हैं। मैं उन्हें नमस्कार करता हूँ’॥ १४—१७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+कॊलॆगॆ प्रचोदिसिद कृतवर्मनु हीगॆ हेळि जारिकॊळ्ळलु, शतधन्वनु सहायक्कागि अक्रूरनन्नु प्रार्थिसिदनु. अवनॆन्दनु- अय्या! सर्वशक्तनाद भगवन्तन बल-पराक्रमगळन्नु तिळिदु तिळिदु अवनॊन्दिगॆ यारु ताने वैरवन्नु कट्टिकॊळ्ळुवनु? भगवन्तने लीलाविनोदक्कागिये ई विश्ववन्नु रचिसि, रक्षिसि, संहरिसुत्तानॆ. अवनु ऎन्दु एनन्नु माड बयसुवनो इदन्नु मायॆयिन्द मोहितराद ब्रह्मादिगळू तिळियलाररु. इवनु बालकनागिद्दाग एळने वयस्सिनल्ले ऒन्दे कैयिन्द गोवर्धनवन्नु कित्तु मगुवॊन्दु नायिकॊडॆयन्नु मेलॆत्तिहिडियुवन्तॆ, लीलाजालवागि एळु दिवसगळ तनक ऎत्तिहिडिदिद्दनु. अद्भुतकर्मियाद भगवान् श्रीकृष्णनिगॆ नानादरो नमस्कार माडुत्तेनॆ. अवनु अनन्तनू, अनादियू, कूटस्थनू, आत्मस्वरूपनू आगिरुवनु. अन्तहवनिगॆ नानु नमस्करिसुत्तेनॆ. ॥14-17॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+“Salutation to that unlimited Almighty Krishna of wonderful work; salutation to the First Cause of everything, subject to no change and the Supreme Atman.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1445,12 +1809,7 @@ The use of the singular *yaḥ,* “He who,” indicates that the frequent refer
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Having been thus refused help by Akrura also, Satadhanvan left the jewel in his (Akrura’s) hands, mounted a horse and fled to a distance of hundred Yojanas.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 प्रत्याख्यातः स तेनापि शतधन्वा महामणिम्।  
 तस्मिन् न्यस्याश्वमारुह्य शतयोजनगं ययौ॥ १८ ॥
@@ -1462,15 +1821,18 @@ _________________
 अन्वयातां महावेगैरश्वै राजन् गुरुद्रुहम् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-जब इस प्रकार अक्रूरजीने भी उसे कोरा जवाब दे दिया, तब शतधन्वाने स्यमन्तक-मणि उन्हींके पास रख दी और आप चार सौ कोस लगातार चलनेवाले घोड़ेपर सवार होकर वहाँसे बड़ी फुर्तीसे भागा॥ १८॥
+<details><summary>वीरराघवः</summary>
+
+**प्रत्याख्यात** इति । तेनाक्रूरेणाऽप्य् एवम् प्रत्याख्यातः स शत-धन्वा महामणिं तस्मिन् अक्रूरे न्यस्य निधाय, अक्रूराधीनं कृत्वेत्य् अर्थः । शत-योजनगं शत-योज[^v15]नैः गन्तव्यं[^v15] देशं ययौ ॥ १८ ॥
+
+[^v15]: B नगन्तव्य
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-हीगॆ शतधन्वनु अक्रूरनिन्दलू तिरस्करिसल्पट्टवनागि तन्नल्लिद्द मणियन्नु अक्रूरनल्लिये न्यासवागिट्टु, दिनक्कॆ नूरु योजनॆगळष्टु प्रयाणमाडुवन्तह कुदुरॆयन्नेरि अल्लिन्द हॊरटु बिट्टनु. ॥18॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1485,16 +1847,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 प्रतीति ॥ तेनाक्रूरेणाप्येवं प्रत्याख्यातः स शतधन्वा महामणिं तस्मिन्नक्रूरे न्यस्य अक्रूराधीनं कृत्वा शतयोजनं गच्छतीति तथाभूतमश्वमारुह्य ययौ अपलायत । शतयोजनगामित्वं तदश्वस्य स्वभाव एव । विपदि तु बहुयोजनगमनसामर्थ्यमपि ज्ञेयम् । अतो द्वारकातो मिथिलोपवनपर्यन्तमतिक्रमेण गत्वाऽश्वो मृत इति वक्ष्यते ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-**प्रत्याख्यात** इति । तेनाक्रूरेणाऽप्य् एवम् प्रत्याख्यातः स शत-धन्वा महामणिं तस्मिन् अक्रूरे न्यस्य निधाय, अक्रूराधीनं कृत्वेत्य् अर्थः । शत-योजनगं शत-योज[^v15]नैः गन्तव्यं[^v15] देशं ययौ ॥ १८ ॥
-
-[^v15]: B नगन्तव्य
-
 </details>
 </details>
 
@@ -1530,9 +1882,49 @@ _________________
 The term *nyasya,* “leaving in the care of,” implies Śatadhanvā now believed the jewel was his; thus he was leaving it in the care of a friend. In blunt terms, this is a thief’s mentality.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+शतयोजनगं शतयोजनगमनसमर्थम् ॥ २४ ॥
+
+गरुडो ध्वजो यस्य स तथा तं रथम् ॥ २५ ॥
 </details>
 
-#### श्लोक-१९
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+शतधन्वा तेनाप्यक्रूरेणापि । महामणिं तस्मिन्नक्रूरे न्यस्य शतयोजन-मेकस्मिन्नह्नि । अश्वमारुह्य ययौ । व्रतार्के आरुह्य वडवां वेगान्ममार वडवा तदेति । तथा महाभारततात्पर्यनिर्णये आरुह्य चाश्वामित्युक्तेश्च । अत्राश्वमित्युक्तिः पुंवच्छक्तियुक्त्येति मन्तव्यम् । ‘पुल्लिङ्गेनोच्यते स्त्री च पुंवच्छक्तिमती यत’ इत्यादेः ॥ २४ ॥
+
+गरुडो ध्वजे यस्य तम् । गुरुः श्वशुरः पञ्चमो गुरुरित्युक्तेः । श्वशुरद्रोहवन्तम् ॥ २५ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+तस्मिन् अक्रूरे । न्यस्य स्थाप्य ॥ २४ ॥
+
+गुरुः श्वश्रुरः । तद्द्रुहं तद्धन्तारम् ॥ २५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जब इस प्रकार अक्रूरजीने भी उसे कोरा जवाब दे दिया, तब शतधन्वाने स्यमन्तक-मणि उन्हींके पास रख दी और आप चार सौ कोस लगातार चलनेवाले घोड़ेपर सवार होकर वहाँसे बड़ी फुर्तीसे भागा॥ १८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+हीगॆ शतधन्वनु अक्रूरनिन्दलू तिरस्करिसल्पट्टवनागि तन्नल्लिद्द मणियन्नु अक्रूरनल्लिये न्यासवागिट्टु, दिनक्कॆ नूरु योजनॆगळष्टु प्रयाणमाडुवन्तह कुदुरॆयन्नेरि अल्लिन्द हॊरटु बिट्टनु. ॥18॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Having been thus refused help by Akrura also, Satadhanvan left the jewel in his (Akrura’s) hands, mounted a horse and fled to a distance of hundred Yojanas.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1542,26 +1934,21 @@ The term *nyasya,* “leaving in the care of,” implies Śatadhanvā now believ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-O king; Rama and Krishna, mounted Garuda-bannered chariot drawn by very swift horses and pursued Satadhanvan who was treacherous to his own Guru.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 गरुडध्वजमारुह्य रथं रामजनार्दनौ।  
 अन्वयातां महावेगैरश्वै राजन् गुरुद्रुहम्॥ १९ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-परीक्षित्! भगवान् श्रीकृष्ण और बलराम दोनों भाई अपने उस रथपर सवार हुए, जिसपर गरुड़चिह्नसे चिह्नित ध्वजा फहरा रही थी और बड़े वेगवाले घोड़े जुते हुए थे। अब उन्होंने अपने श्वशुर सत्राजित् को मारनेवाले शतधन्वाका पीछा किया॥ १९॥
+<details><summary>वीरराघवः</summary>
+
+तदा गरुडो ध्वजे यस्मिन् तं रथम् आरुह्य हे राजन्! महा-वेगैर् अश्वैर् गमन-साधनैः गुरु-द्रुहं श्वशुर-हन्तारं शत-धन्वानम् अन्वयाताम् अन्वगच्छताम् ॥ १९ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-परीक्षितने! भगवान् श्रीकृष्ण-बलरामरु शतधन्वनु द्वारकॆयिन्द हॊरटुहोद वार्तॆयन्नु केळि गरुड ध्वजविरुव हागू महावेगवागि चलिसुव कुदुरॆगळन्नु हूडिद रथदल्लि कुळितुकॊण्डु अवरु तम्म मावनन्नु कॊन्दिरुव शतधन्वनन्नु बॆन्नट्टिदरु. ॥19॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1576,13 +1963,6 @@ O king; Rama and Krishna, mounted Garuda-bannered chariot drawn by very swift ho
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 गरुडेति ॥ हे राजन् ! गरुडो ध्वजे यस्य तं रयमारुह्य रामजनार्दनौ महावेगैरश्वैर्गुरुद्रुहं श्वशुरहन्तारं शतधन्वानम् अन्वयाताम् अन्वगच्छताम् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तदा गरुडो ध्वजे यस्मिन् तं रथम् आरुह्य हे राजन्! महा-वेगैर् अश्वैर् गमन-साधनैः गुरु-द्रुहं श्वशुर-हन्तारं शत-धन्वानम् अन्वयाताम् अन्वगच्छताम् ॥ १९ ॥
 </details>
 </details>
 
@@ -1613,9 +1993,25 @@ O king; Rama and Krishna, mounted Garuda-bannered chariot drawn by very swift ho
 **My dear King, Kṛṣṇa and Balarāma mounted Kṛṣṇa’s chariot, which flew the flag of Garuḍa and was yoked with tremendously swift horses, and pursued Their elder’s murderer.**
 </details>
 </details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+परीक्षित्! भगवान् श्रीकृष्ण और बलराम दोनों भाई अपने उस रथपर सवार हुए, जिसपर गरुड़चिह्नसे चिह्नित ध्वजा फहरा रही थी और बड़े वेगवाले घोड़े जुते हुए थे। अब उन्होंने अपने श्वशुर सत्राजित् को मारनेवाले शतधन्वाका पीछा किया॥ १९॥
 </details>
 
-#### श्लोक-२०
+<details><summary>कन्नड</summary>
+
+परीक्षितने! भगवान् श्रीकृष्ण-बलरामरु शतधन्वनु द्वारकॆयिन्द हॊरटुहोद वार्तॆयन्नु केळि गरुड ध्वजविरुव हागू महावेगवागि चलिसुव कुदुरॆगळन्नु हूडिद रथदल्लि कुळितुकॊण्डु अवरु तम्म मावनन्नु कॊन्दिरुव शतधन्वनन्नु बॆन्नट्टिदरु. ॥19॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+O king; Rama and Krishna, mounted Garuda-bannered chariot drawn by very swift horses and pursued Satadhanvan who was treacherous to his own Guru.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1625,12 +2021,7 @@ O king; Rama and Krishna, mounted Garuda-bannered chariot drawn by very swift ho
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-In a garden near Mithila he left the horse that in fatigue dropped down and in his fear he took to his heels; Krishna also angrily pursued him.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 मिथिलाया[^m21] उपवने विसृज्य पतितं हयम्।  
 पद‍्भ्यामधावत् सन्त्रस्तः कृष्णोऽ[^m22]प्यन्वद्रवद् रुषा॥ २० ॥
@@ -1641,15 +2032,15 @@ In a garden near Mithila he left the horse that in fatigue dropped down and in h
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-मिथिलापुरीके निकट एक उपवनमें शतधन्वाका घोड़ा गिर पड़ा, अब वह उसे छोड़कर पैदल ही भागा। वह अत्यन्त भयभीत हो गया था। भगवान् श्रीकृष्ण भी क्रोध करके उसके पीछे दौड़े॥ २०॥
+<details><summary>वीरराघवः</summary>
+
+**मिथिलायाम् इति** । शत-योजन-मात्र-गामित्वात् ततः परं गन्तुम् अशक्तं पतितं हयम् अश्वं विसृज्य सन्त्रस्तः पद्भ्याम् अधावत् । एवं धावन्तं शत-धन्वानं रुषा भगवान् अप्य् अन्वधावत् ॥ २० ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-मिथिलापट्टणद उपवनवॊन्दरल्लि शतधन्वन कुदुरॆयु बिद्दु होयितु. आग अवनु अदन्नु बिट्टु अल्ले बहळवागि भयगॊण्डु ओडलारम्भिसिदनु. भगवान् श्रीकृष्णनू क्रुद्धवागि अवनन्नु हिम्बालिसिदनु. ॥20॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1664,13 +2055,6 @@ In a garden near Mithila he left the horse that in fatigue dropped down and in h
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 मिथिलाया इति ॥ शतयोजनमात्रगामित्वात् । ततः परं गन्तुमशक्तं मिथिलाया उपवने पतितं हयं विसृज्य सन्त्रस्तः शतधन्वा पद्ध्यामधावत् । कृष्णोऽपि रुषा क्रोधेन तमन्वद्रवत् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-**मिथिलायाम् इति** । शत-योजन-मात्र-गामित्वात् ततः परं गन्तुम् अशक्तं पतितं हयम् अश्वं विसृज्य सन्त्रस्तः पद्भ्याम् अधावत् । एवं धावन्तं शत-धन्वानं रुषा भगवान् अप्य् अन्वधावत् ॥ २० ॥
 </details>
 </details>
 
@@ -1696,9 +2080,43 @@ In a garden near Mithila he left the horse that in fatigue dropped down and in h
 **In a garden on the outskirts of Mithilā, the horse Śatadhanvā was riding collapsed. Terrified, he abandoned the horse and began to flee on foot, with Kṛṣṇa in angry pursuit.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+मिथिलानगर्याः ॥ २६ ॥
 </details>
 
-#### श्लोक-२१
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+पतितं मत्वा । व्रतार्कमहाभारतनिर्णययोः शतयोजनमात्रेण ममार वडवा तदा शतयोजनानां दिनेन गत्वा मृतायां वडवायां तदैवेत्यादि । सन्त्रस्तो भीतः पदातिधर्मज्ञत्वात् ॥ २६ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+मिथिलाया मिथिलानगर्याः ॥ २६ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+मिथिलापुरीके निकट एक उपवनमें शतधन्वाका घोड़ा गिर पड़ा, अब वह उसे छोड़कर पैदल ही भागा। वह अत्यन्त भयभीत हो गया था। भगवान् श्रीकृष्ण भी क्रोध करके उसके पीछे दौड़े॥ २०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+मिथिलापट्टणद उपवनवॊन्दरल्लि शतधन्वन कुदुरॆयु बिद्दु होयितु. आग अवनु अदन्नु बिट्टु अल्ले बहळवागि भयगॊण्डु ओडलारम्भिसिदनु. भगवान् श्रीकृष्णनू क्रुद्धवागि अवनन्नु हिम्बालिसिदनु. ॥20॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+In a garden near Mithila he left the horse that in fatigue dropped down and in his fear he took to his heels; Krishna also angrily pursued him.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1708,33 +2126,13 @@ In a garden near Mithila he left the horse that in fatigue dropped down and in h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-The Almighty Krishna also, pursuing him on foot, cut off his head with His keen-edged Chakra and for the jewel searched his clothes.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 पदाते[^m23]र्धागवांस्तस्य पदातिस्तिग्मनेमिना।  
 चक्रेण शिर उत्कृत्य वाससो व्यचिनोन्मणिम्॥ २१ ॥
 
 [^m23]: B,G,J,Mi,V र्भगवा
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-शतधन्वा पैदल ही भाग रहा था, इसलिये भगवान‍्ने भी पैदल ही दौड़कर अपने तीक्ष्ण धारवाले चक्रसे उसका सिर उतार लिया और उसके वस्त्रोंमें स्यमन्तकमणिको ढूँढ़ा॥ २१॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-शतधन्वनु पदातियागिये ओडुत्तिद्दुदरिन्द भगवन्तनु हागॆये रथवन्नु बिट्टु पदातियागिये ओडि होगि हरितवाद तन्न सुदर्शनदिन्द अवन तलॆयन्नु तरिदु अवनु उट्टिद्द बट्टॆयल्लि स्यमन्तक मणियन्नु हुडुकिदनु. ॥21॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-पदातेरिति ॥ पदातिः पद्ध्यां गच्छन्नेव भगवांस्तस्य पदातेः शतधन्वनस्तिग्मनेमिना तीक्ष्णधारेण चक्रेण शिर उत्कृत्य छिंत्त्वा तस्य वाससोरन्तरीययोर्मणिं व्यचिनोत् मृगयांमास । एतच्च रामवञ्चनाय अयमाशयः । स्वभक्तेऽक्रूरे दुःसङ्गेन दुष्कर्मप्रेरणदर्शनात् कञ्चित्कालं त्यागरूपशासनेच्छास्वभक्तत्वान्मणिधित्सा च भगवत आसीत् । तावन्मात्रशासनं विकर्मप्रेरकाय मणिदानं चाग्रजो नानुमन्येतेत्यतो
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1745,6 +2143,14 @@ The Almighty Krishna also, pursuing him on foot, cut off his head with His keen-
 
 [^v16]: T,W भित्वा
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+पदातेरिति ॥ पदातिः पद्ध्यां गच्छन्नेव भगवांस्तस्य पदातेः शतधन्वनस्तिग्मनेमिना तीक्ष्णधारेण चक्रेण शिर उत्कृत्य छिंत्त्वा तस्य वाससोरन्तरीययोर्मणिं व्यचिनोत् मृगयांमास । एतच्च रामवञ्चनाय अयमाशयः । स्वभक्तेऽक्रूरे दुःसङ्गेन दुष्कर्मप्रेरणदर्शनात् कञ्चित्कालं त्यागरूपशासनेच्छास्वभक्तत्वान्मणिधित्सा च भगवत आसीत् । तावन्मात्रशासनं विकर्मप्रेरकाय मणिदानं चाग्रजो नानुमन्येतेत्यतो
 </details>
 </details>
 
@@ -1760,9 +2166,43 @@ The Almighty Krishna also, pursuing him on foot, cut off his head with His keen-
 **As Śatadhanvā fled on foot, the Supreme Lord, also going on foot, cut off his head with His sharp-edged disc. The Lord then searched Śatadhanvā’s upper and lower garments for the Syamantaka jewel.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+पद्भ्यामातिः, सततं गमनं यस्य स तथा तस्य । तिग्मनेमिना चण्डधाराग्रेण । व्यचिनोद् अन्वेषणं कृतवान् ॥ २७–२८ ॥
 </details>
 
-#### श्लोक-२२
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+तिग्मनेमिना तीक्ष्णधारेण वाससोः परीधानोत्तरीययोर्मणिं स्यमन्तकं व्यचिनोन्मार्गयामास । ज्ञाताक्रूरस्थापिततत्कोऽपि बलप्रयुक्तापयशोऽपि स्वस्य मार्जयितु-मार्जयामासेमां रीतिमिति ज्ञेयम् ॥ २७ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+स्वयमपि पदातिः पद्भ्यामेव गच्छन् । तिग्मनेमिना तीक्ष्णधारेण । व्यचिनोन् मृगयामास ॥ २७ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+शतधन्वा पैदल ही भाग रहा था, इसलिये भगवान‍्ने भी पैदल ही दौड़कर अपने तीक्ष्ण धारवाले चक्रसे उसका सिर उतार लिया और उसके वस्त्रोंमें स्यमन्तकमणिको ढूँढ़ा॥ २१॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+शतधन्वनु पदातियागिये ओडुत्तिद्दुदरिन्द भगवन्तनु हागॆये रथवन्नु बिट्टु पदातियागिये ओडि होगि हरितवाद तन्न सुदर्शनदिन्द अवन तलॆयन्नु तरिदु अवनु उट्टिद्द बट्टॆयल्लि स्यमन्तक मणियन्नु हुडुकिदनु. ॥21॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The Almighty Krishna also, pursuing him on foot, cut off his head with His keen-edged Chakra and for the jewel searched his clothes.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1772,26 +2212,21 @@ The Almighty Krishna also, pursuing him on foot, cut off his head with His keen-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Not finding the jewel, Krishna came to His brother and said, "Satadhanvan has been killed in vain; the jewel is not with him."
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अलब्धमणिरागत्य कृष्ण आहाग्रजान्तिकम्।  
 वृथा हतः शतधनुर्मणिस्तत्र न विद्यते॥ २२ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-परन्तु जब मणि मिली नहीं तब भगवान् श्रीकृष्णने बड़े भाई बलरामजीके पास आकर कहा—‘हमने शतधन्वाको व्यर्थ ही मारा। क्योंकि उसके पास स्यमन्तकमणि तो है ही नहीं’॥ २२॥
+<details><summary>वीरराघवः</summary>
+
+तद् आह **अलब्ध-मणिर् इति** । न लब्धो मणिर् येन तथाभूत अग्रजान्तिकम् आगत्योवाच । उक्तिम् एवाऽऽह **वृथेति** । तत्र शत-धन्वनि ॥ २२ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-आदरॆ मणियु सिगदिद्दाग श्रीकृष्णनु अण्णनाद बलरामन बळिगॆ बन्दु - शतधन्वनन्नु व्यर्थवागि कॊन्दन्तायितु. एकॆन्दरॆ, अवन बळियल्लि स्यमन्तक मणियु इरले इल्ल ऎन्दु हेळिदनु. ॥22॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1814,13 +2249,6 @@ Not finding the jewel, Krishna came to His brother and said, "Satadhanvan has be
 २४ ॥ तमिति ॥ तं दृष्ट्वा प्रीतमानसो मैथिलः सहसोत्थाय अर्हणीयं पूजार्हं तं रामं समहणैः पूजासाधनैः पाद्यार्घस्रक्चन्दनादिभिर्यथाविधि पूजयामास ।  
 २५ ॥ उवासेति सार्द्धम् ॥ विभुः स्वतन्त्रः सम्मानयोग्यश्च बलभद्रो महात्मना प्रीतियुक्तेन जनकेन मानितः कतिचित्समाः संवत्सरान् तस्यां मिथिलायामुवास । ततः रामात् धृतराष्ट्रपुत्रः सुयोधनः तस्मिन् काले लब्धेऽवसरे गदां गदायुद्धमशिक्षत् । तङभाव आर्षः ।  
 २६ ॥ केशव इति ॥ प्रियायाः प्रियकृत् तत्पितृहन्तुर्हन्ता केशवः कृष्णो द्वारकामेत्य आगत्य शतधन्वनो निधनं मरणं मणेरप्राप्तिं च प्रियायाः सत्यभामायाः प्राह स्म । आयुरभावादेव त्वत्पिता जीवयितुमशक्यः । किन्तु त्वत्पितृहन्ता मया स्वहस्तेन हत
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तद् आह **अलब्ध-मणिर् इति** । न लब्धो मणिर् येन तथाभूत अग्रजान्तिकम् आगत्योवाच । उक्तिम् एवाऽऽह **वृथेति** । तत्र शत-धन्वनि ॥ २२ ॥
 </details>
 </details>
 
@@ -1855,9 +2283,35 @@ Not finding the jewel, Krishna came to His brother and said, "Satadhanvan has be
 **Not finding the jewel, Lord Kṛṣṇa went to His elder brother and said, “We have killed Śatadhanvā uselessly. The jewel isn’t here.”**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+अग्रजस्यान्तिमं समीपं वृथा हतोऽस्मिन् हते न हतः सत्राजि-द्भवत्युज्जीवित इति रत्नालाभाच्च वृथेत्युक्तिः । शतधनुशतधन्वाशब्दौ पर्यायावित्येवमुक्तम्
+
+॥ २८ ॥
+</details>
 </details>
 
-#### श्लोक-२३
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+परन्तु जब मणि मिली नहीं तब भगवान् श्रीकृष्णने बड़े भाई बलरामजीके पास आकर कहा—‘हमने शतधन्वाको व्यर्थ ही मारा। क्योंकि उसके पास स्यमन्तकमणि तो है ही नहीं’॥ २२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+आदरॆ मणियु सिगदिद्दाग श्रीकृष्णनु अण्णनाद बलरामन बळिगॆ बन्दु - शतधन्वनन्नु व्यर्थवागि कॊन्दन्तायितु. एकॆन्दरॆ, अवन बळियल्लि स्यमन्तक मणियु इरले इल्ल ऎन्दु हेळिदनु. ॥22॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Not finding the jewel, Krishna came to His brother and said, "Satadhanvan has been killed in vain; the jewel is not with him."
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1867,12 +2321,7 @@ Not finding the jewel, Krishna came to His brother and said, "Satadhanvan has be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-And Balarama observed, "Certainly the jewel must have been left with some body by Satadhanvan: thou mayst return to the city and search for _him_;
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तत आह बलो नूनं स मणिः शतधन्वना।  
 कस्मिंश्चित् पुरुषे न्यस्तस्तमन्वेष्टुं[^m24] पुरं व्रज॥ २३ ॥
@@ -1881,15 +2330,18 @@ And Balarama observed, "Certainly the jewel must have been left with some body b
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-बलरामजीने कहा—‘इसमें सन्देह नहीं कि शतधन्वाने स्यमन्तकमणिको किसी-न-किसीके पास रख दिया है। अब तुम द्वारका जाओ और उसका पता लगाओ॥ २३॥
+<details><summary>वीरराघवः</summary>
+
+एवं वञ्चितो ऽपि स बलो बल-भद्रः सर्वज्ञत्वात् तं कृष्णम् आह — नूनम् इति । नूनं कस्मिंश्चित् पुरुषे [^v17]सः मणिर् न्यस्तः अतस् तम् अन्वेष्टुं स्व-पुरं द्वारकां गच्छेति ॥ २३ ॥
+
+[^v17]: K,T,W omit सः
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-बलरामनु हेळिदनु - कृष्ण! शतधन्वनु स्यमन्तक मणियन्नु बेरॆयारल्लादरू इट्टिरबेकु. नीनु द्वारकॆगॆ होगि अदु यारल्लिदॆ ऎम्बुदन्नु तिळिदुकॊ. ॥23॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1904,16 +2356,6 @@ And Balarama observed, "Certainly the jewel must have been left with some body b
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 तत इति ॥ ततश्च बलः सर्वज्ञस्यैवं विचेष्टितं मद्रञ्चनायेति गूढमन्युः कृष्णमाह स्म । शतधन्वना कस्मिंश्चित्पुरुषे स मणिर्न्यस्त इति नूनं निश्चितम् । अतस्तं मणिमन्वेष पुरं व्रज अन्वेष्टुं द्वारकां गच्छ । अन्वेषेत्यार्षम् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-एवं वञ्चितो ऽपि स बलो बल-भद्रः सर्वज्ञत्वात् तं कृष्णम् आह — नूनम् इति । नूनं कस्मिंश्चित् पुरुषे [^v17]सः मणिर् न्यस्तः अतस् तम् अन्वेष्टुं स्व-पुरं द्वारकां गच्छेति ॥ २३ ॥
-
-[^v17]: K,T,W omit सः
-
 </details>
 </details>
 
@@ -1944,9 +2386,43 @@ And Balarama observed, "Certainly the jewel must have been left with some body b
 **To this Lord Balarāma replied, “Indeed, Śatadhanvā must have placed the jewel in the care of someone. You should return to Our city and find that person.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अन्वेषन् मार्गणं कुर्वन् ॥ २९–३० ॥
 </details>
 
-#### श्लोक-२४
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+ततो नात्र रत्नमिति कृष्णवचनानन्तरम् । बल आह । अन्तर्वचनं कृतं कृष्णेनेत्यङ्कुरितरोषो बहिः किञ्चिद्विधाय सारथिं बोधयन् पथ्यन्तरं वक्ति ॥ नूनमिति । स मणिः शतधन्वना कस्मिंश्चित्पुरुषे न्यस्तो नूनं निश्चयः । तं पुरुषमन्वेषं कुर्वन्पुरं व्रज । तदाकर्ण्य महारोषादुवाच वचनं बलः । कपटी त्वं सदा कृष्ण लोभी पापी सुनिश्चितम् । अर्थाय स्वजनं हंसि कस्त्वां बन्धुः समाश्रयेत् । अनेकशपथैः कृष्णो बलदेवं प्रसादयन् । सोऽपि धिक्कष्टमित्युक्त्वा ययौ वैदर्भमण्डलमित्यादि व्रतार्के । स्यमन्तकार्थे रामोऽपि कृष्णस्य विमनाऽभवदिति च्छिन्नभक्तगणनाप्रस्तावे श्रीमतामुक्तेश्च ॥ २९ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+यस्मिन्पुरुषे न्यस्तस् तं पुुरुषम् । अन्वेषन् अन्वेषितुम् ॥ २९ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+बलरामजीने कहा—‘इसमें सन्देह नहीं कि शतधन्वाने स्यमन्तकमणिको किसी-न-किसीके पास रख दिया है। अब तुम द्वारका जाओ और उसका पता लगाओ॥ २३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+बलरामनु हेळिदनु - कृष्ण! शतधन्वनु स्यमन्तक मणियन्नु बेरॆयारल्लादरू इट्टिरबेकु. नीनु द्वारकॆगॆ होगि अदु यारल्लिदॆ ऎम्बुदन्नु तिळिदुकॊ. ॥23॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+And Balarama observed, "Certainly the jewel must have been left with some body by Satadhanvan: thou mayst return to the city and search for _him_;
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1956,12 +2432,7 @@ And Balarama observed, "Certainly the jewel must have been left with some body b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-"I like to see my great friend, king of Videhas;" Accordingly Balarama went into Mithila, O king."
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अहं [^m25]वैदेहमिच्छामि द्रष्टुं प्रियतमं[^m26] मम।  
 इत्युक्त्वा मिथिलां राजन् विवेश यदुनन्दनः॥ २४ ॥
@@ -1972,15 +2443,15 @@ And Balarama observed, "Certainly the jewel must have been left with some body b
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-मैं विदेहराजसे मिलना चाहता हूँ; क्योंकि वे मेरे बहुत ही प्रिय मित्र हैं।’ परीक्षित्! यह कहकर यदुवंशशिरोमणि बलरामजी मिथिला नगरीमें चले गये॥ २४॥
+<details><summary>वीरराघवः</summary>
+
+ततः पुनः सर्वज्ञेनैवं चेष्टितं मद्-वञ्चनायेति गूढ-मन्युर् आह — **अहम् इति** । वैदेहं जनकम् । इतीति । हे राजन्! यदु-नन्दनो बल-भद्रः ॥ २४ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-नन्न प्रियमित्रनाद विदेहराजनन्नु काणलु नानु बयसुत्तेनॆ. परीक्षितने! हीगॆ हेळि यदुवंश शिरोमणियाद बलरामनु मिथिलानगरक्कॆ होदनु. ॥24॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1992,13 +2463,6 @@ And Balarama observed, "Certainly the jewel must have been left with some body b
 अधुना त्वया सार्धं न गच्छामीत्य् आह---*सर्वज्ञस्य* इति । यस्य मणेः सम्बन्धेन तादृशं कलङ्क लब्धा बिलप्रवेशाद्यनेन कृतं तस्मै मणये तादृशम् अपि व्यवहारवन्तमक्रूरमयं । ज्ञात्वापि तत्पक्षपातं न त्यक्ष्यति तत्सम्बन्धेन च पुनर्लोकापत्रादं च प्राप्स्यत्य साव् इति मया दुःखसन्दग्धेन सन्निधानं न शक्यत इत्यभिप्रेत्य प्रणयकोपं व्यनक्ति---अहम् इति । यदुनन्दन इति---यादवानन्दनार्थं द्वारकां गन्तुम् अर्होपीत्य् अर्थः । विदेहमिति---अहं त्वदीयद् वा, रकाम् अपि न यास्यामि, त्वं स्वप्रियायै मणि स्वच्छन्देनैव देहीति भावः । हे राजन्न् इति श्री-भगवल्लीलाश्रवणेन राजमानत्वात् ॥२४॥
 
 तं बलम् । अर्हणीयं पूजनीयम् । सहसेत्याकस्मिकैकाकितया गमनात् । अर्हण्यं वै इति पाठे\ऽपि स एवार्थः । समर्हणैर् उत्तमपूजाद्रव्यैः ॥२५॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-ततः पुनः सर्वज्ञेनैवं चेष्टितं मद्-वञ्चनायेति गूढ-मन्युर् आह — **अहम् इति** । वैदेहं जनकम् । इतीति । हे राजन्! यदु-नन्दनो बल-भद्रः ॥ २४ ॥
 </details>
 </details>
 
@@ -2038,9 +2502,38 @@ And Balarama observed, "Certainly the jewel must have been left with some body b
 Kṛṣṇa and Balarāma had finally caught up with Śatadhanvā on the outskirts of Mithilā. Since the king of this city was a dear friend of Balarāma’s, the Lord decided to enter the city and spend some time there.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+इच्छानिमित्तमाह ॥ मम प्रियतरमिति ॥ ३० ॥
 </details>
 
-#### श्लोक-२५
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+वैदेहं विदेहराजम् ॥ ३० ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+मैं विदेहराजसे मिलना चाहता हूँ; क्योंकि वे मेरे बहुत ही प्रिय मित्र हैं।’ परीक्षित्! यह कहकर यदुवंशशिरोमणि बलरामजी मिथिला नगरीमें चले गये॥ २४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नन्न प्रियमित्रनाद विदेहराजनन्नु काणलु नानु बयसुत्तेनॆ. परीक्षितने! हीगॆ हेळि यदुवंश शिरोमणियाद बलरामनु मिथिलानगरक्कॆ होदनु. ॥24॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+"I like to see my great friend, king of Videhas;" Accordingly Balarama went into Mithila, O king."
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2050,28 +2543,13 @@ Kṛṣṇa and Balarāma had finally caught up with Śatadhanvā on the outskir
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-King of Mithila was much delighted to see Balarama, rose at once from his seat and duly honoured the worthy guest with worthy offerings and attentions.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तं दृष्ट्वा सहसोत्थाय मैथिलः प्रीतमानसः।  
 अर्हयामास विधिवदर्हण्यं[^m27] वै समर्हणैः॥ २५ ॥
 
 [^m27]: B,G,J णीयं स
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-जब मिथिलानरेशने देखा कि पूजनीय बलरामजी महाराज पधारे हैं, तब उनका हृदय आनन्दसे भर गया। उन्होंने झटपट अपने आसनसे उठकर अनेक सामग्रियोंसे उनकी पूजा की॥ २५॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-परमपूजनीयनाद बलरामनु आगमिसिरुवनॆन्दु तिळिद मिथिलानरेशन हृदयवु आनन्ददिन्द तुम्बिहोयितु. अवनु लगुबगॆयिन्द आसनदिन्द ऎद्दु अनेक पूजासामग्रिगळिन्द बलरामनन्नु पूजिसिदनु. ॥25॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2094,9 +2572,43 @@ King of Mithila was much delighted to see Balarama, rose at once from his seat a
 **The King of Mithilā immediately rose from his seat when he saw Lord Balarāma approaching. With great love the King honored the supremely worshipable Lord by offering Him elaborate worship, as stipulated by scriptural injunctions.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अर्हण्यं पूज्यम् ॥ ३१ ॥
 </details>
 
-#### श्लोक-२६
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+सहसा दृष्ट्वा । एकाकिनस्तत्रापि पदा गमनात्पुरावाप्तेरवार्तावतिर-भूद्भूपतेरिति सहसेत्यनेन ध्वन्यते । अर्हणीयं समर्हणैः पूजासाधनैः ॥ ३१ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+अर्हण्यं पूज्यम् ॥ ३१ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जब मिथिलानरेशने देखा कि पूजनीय बलरामजी महाराज पधारे हैं, तब उनका हृदय आनन्दसे भर गया। उन्होंने झटपट अपने आसनसे उठकर अनेक सामग्रियोंसे उनकी पूजा की॥ २५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+परमपूजनीयनाद बलरामनु आगमिसिरुवनॆन्दु तिळिद मिथिलानरेशन हृदयवु आनन्ददिन्द तुम्बिहोयितु. अवनु लगुबगॆयिन्द आसनदिन्द ऎद्दु अनेक पूजासामग्रिगळिन्द बलरामनन्नु पूजिसिदनु. ॥25॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+King of Mithila was much delighted to see Balarama, rose at once from his seat and duly honoured the worthy guest with worthy offerings and attentions.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2107,27 +2619,22 @@ King of Mithila was much delighted to see Balarama, rose at once from his seat a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-In the city of Mithila the Lord Balarama spent some years, highly esteemed by the friendly and noble-minded Janaka. It was then that Duryodhana, son of Dhritarashtra, learnt the use of mace (gada) under Balarama.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 उवास तस्यां कतिचिन्मिथिलायां समा विभुः।  
 मानितः  प्रीतियुक्तेन जनकेन महात्मना।  
 ततोऽशिक्षद् गदां काले धार्तराष्ट्रः सुयोधनः॥ २६ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-इसके बाद भगवान् बलरामजी कई वर्षोंतक मिथिलापुरीमें ही रहे। महात्मा जनकने बड़े प्रेम और सम्मानसे उन्हें रखा। इसके बाद समयपर धृतराष्ट्रके पुत्र दुर्योधनने बलरामजीसे गदायुद्धकी शिक्षा ग्रहण की॥ २६॥
+<details><summary>वीरराघवः</summary>
+
+**उवासेति** । विभू रामः कतिचित् समाः वत्सरान् उषितवान् । प्रासङ्गिकम् आह — तत इति । धृतराष्ट्रस्यापत्यं सुयोधनस् तदा काले लब्धावसरे ततो रामात् गदाम् अशिक्षत् गदा-धारण-विद्यां गृहीतवान् इत्य् अर्थः । सुयोधनं विशिनष्टि — मानित इति ॥ २६ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-इदाद बळिक भगवान् बलरामनु कॆलवु वर्षगळवरॆगॆ मिथिलॆयल्ले इद्दु बिट्टनु. महात्मा जनकनु अत्यन्त प्रेमादरगळिन्द अवनन्नु इरिसिकॊण्डनु. अदे समयदल्लि धृतराष्ट्रन मगनाद दुर्योधननु मिथिलॆगॆ बन्दु बलरामनिन्द गदायुद्धवन्नु कलितुकॊण्डनु. ॥26॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2142,13 +2649,6 @@ In the city of Mithila the Lord Balarama spent some years, highly esteemed by th
 > मानितः प्रीतियुक्तेन जनकेन महात्मना ।
 
 ततोऽशिक्षद् गदां काले धार्तराष्ट्रः सुयोधनः ॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-**उवासेति** । विभू रामः कतिचित् समाः वत्सरान् उषितवान् । प्रासङ्गिकम् आह — तत इति । धृतराष्ट्रस्यापत्यं सुयोधनस् तदा काले लब्धावसरे ततो रामात् गदाम् अशिक्षत् गदा-धारण-विद्यां गृहीतवान् इत्य् अर्थः । सुयोधनं विशिनष्टि — मानित इति ॥ २६ ॥
 </details>
 </details>
 
@@ -2179,9 +2679,45 @@ In the city of Mithila the Lord Balarama spent some years, highly esteemed by th
 **The almighty Lord Balarāma stayed in Mithilā for several years, honored by His affectionate devotee Janaka Mahārāja. During that time Dhṛtarāṣṭra’s son Duryodhana learned from Balarāma the art of fighting with a club.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+काले कृष्णवियोगसमये ॥ ३२–३३ ॥
 </details>
 
-#### श्लोक-२७
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+तस्यां मिथिलायां समाः संवत्सरान्पञ्च । अविश्वासात्स तु सक्रोध एव ययौ विदेहानवसत्पञ्च चाब्दानिति श्रीमदुक्तेः । काले हरिविरसताविरहसमये ततो बलाद्गदां तद्विद्यां धार्तराष्ट्रः सुयोधनोऽशिक्षदशिक्षतोपादत्त ॥ ३२ ॥
+
+हरसे चेत्सद्यस्तत्फलं हरणफलमनुभोक्ष्यसि ॥३२॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+कतिचित्समाः पञ्चवर्षाणि । ययौ विदेहानवसत्पञ्च चाब्दानिति निर्णयोक्तेः । ततः रामात् ॥ ३२,३३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इसके बाद भगवान् बलरामजी कई वर्षोंतक मिथिलापुरीमें ही रहे। महात्मा जनकने बड़े प्रेम और सम्मानसे उन्हें रखा। इसके बाद समयपर धृतराष्ट्रके पुत्र दुर्योधनने बलरामजीसे गदायुद्धकी शिक्षा ग्रहण की॥ २६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+इदाद बळिक भगवान् बलरामनु कॆलवु वर्षगळवरॆगॆ मिथिलॆयल्ले इद्दु बिट्टनु. महात्मा जनकनु अत्यन्त प्रेमादरगळिन्द अवनन्नु इरिसिकॊण्डनु. अदे समयदल्लि धृतराष्ट्रन मगनाद दुर्योधननु मिथिलॆगॆ बन्दु बलरामनिन्द गदायुद्धवन्नु कलितुकॊण्डनु. ॥26॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+In the city of Mithila the Lord Balarama spent some years, highly esteemed by the friendly and noble-minded Janaka. It was then that Duryodhana, son of Dhritarashtra, learnt the use of mace (gada) under Balarama.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2191,26 +2727,21 @@ In the city of Mithila the Lord Balarama spent some years, highly esteemed by th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Returning to Dwaraka Kesava told His beloved Satyabhama for her satisfaction of the death of Satadhanvan and of His not finding the jewel.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 केशवो द्वारकामेत्य निधनं शतधन्वनः।  
 अप्राप्तिं च मणेः प्राह प्रियायाः प्रियकृद् विभुः॥ २७ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-अपनी प्रिया सत्यभामाका प्रिय कार्य करके भगवान् श्रीकृष्ण द्वारका लौट आये और उनको यह समाचार सुना दिया कि शतधन्वाको मार डाला गया, परन्तु स्यमन्तकमणि उसके पास न मिली॥ २७॥
+<details><summary>वीरराघवः</summary>
+
+सत्य-भामाम् अप्य् अवञ्चयद् इत्य् आह — **केशव इति** । एत्यागत्य । शत-धन्वनो निधनं वधं मणेर् अलाभञ् च प्रियायाः सत्य-भामायाः प्राह — प्रियकृत् प्रियङ् कुर्वन्न् इव ॥ २७ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-इत्त प्रियॆयाद सत्यभामॆय प्रियकार्यवन्नु माडि भगवान् श्रीकृष्णनु द्वारकॆगॆ मरळि बन्दु आकॆय बळि शतधन्वनन्नु कॊन्दुहाकिदरू स्यमन्तकमणियु अवन बळि दॊरकलिल्लवॆन्दु तिळिसिदनु. ॥27॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2220,13 +2751,6 @@ Returning to Dwaraka Kesava told His beloved Satyabhama for her satisfaction of 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 मण्य्-अप्राप्ति-कथनेन तस्या अपि वञ्चनम् एव । प्रियायाः प्रियकृद् इति---आयुर्-अभावाद् एव त्वत्-पिता जीवयितुम् अशक्यः किन्तु त्वपितृहन्ता मया स्वहस् तेन हत इति प्रियां प्रत्युक्तेः । केशव इति-तथा शीघ्रगतो वीर्यसूचनं, ब्रह्मेशवशकारित्वाद्धेलया हततादृशकेशित्वाद्वा । प्राह प्रकर्षेण दूरधावनाद्यभिव्यञ्जनेनाह । यतो विभुर् अपि प्रेमवशत्वात्प्रियायाः प्रिय कृद् इति तोषिणी ॥२७॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-सत्य-भामाम् अप्य् अवञ्चयद् इत्य् आह — **केशव इति** । एत्यागत्य । शत-धन्वनो निधनं वधं मणेर् अलाभञ् च प्रियायाः सत्य-भामायाः प्राह — प्रियकृत् प्रियङ् कुर्वन्न् इव ॥ २७ ॥
 </details>
 </details>
 
@@ -2262,9 +2786,40 @@ Returning to Dwaraka Kesava told His beloved Satyabhama for her satisfaction of 
 Naturally Queen Satyabhāmā was pleased to hear that her father’s murderer had been brought to justice. But her father’s Syamantaka jewel still had to be recovered, and thus she was also pleased to hear of Lord Kṛṣṇa’s determination to recover it.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+प्राज्ञोऽप्यज्ञवत्पृच्छति– किमर्थमिति ॥ तावपि तथैवाहतुरित्याह ॥ इत्युक्ताविति ॥ २६ ॥
+
+प्रियायाः प्रियकृत् ॥ ३३ ॥
 </details>
 
-#### श्लोक-२८
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+विश्वेन वायुना वन्दितौ ॥ २६ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+अपनी प्रिया सत्यभामाका प्रिय कार्य करके भगवान् श्रीकृष्ण द्वारका लौट आये और उनको यह समाचार सुना दिया कि शतधन्वाको मार डाला गया, परन्तु स्यमन्तकमणि उसके पास न मिली॥ २७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+इत्त प्रियॆयाद सत्यभामॆय प्रियकार्यवन्नु माडि भगवान् श्रीकृष्णनु द्वारकॆगॆ मरळि बन्दु आकॆय बळि शतधन्वनन्नु कॊन्दुहाकिदरू स्यमन्तकमणियु अवन बळि दॊरकलिल्लवॆन्दु तिळिसिदनु. ॥27॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Returning to Dwaraka Kesava told His beloved Satyabhama for her satisfaction of the death of Satadhanvan and of His not finding the jewel.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2274,12 +2829,7 @@ Naturally Queen Satyabhāmā was pleased to hear that her father’s murderer ha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Then the Lord got his friends to perform for him all those funeral rites that are due to the dead.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ततः स कारयामास क्रिया[^m28] बन्धो[^m29]र्हतस्य वै।  
 साकं सुहृद‍्भिर्भगवान् या याः स्युः साम्परायिकाः॥ २८ ॥
@@ -2290,15 +2840,7 @@ Then the Lord got his friends to perform for him all those funeral rites that ar
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-इसके बाद उन्होंने भाई-बन्धुओंके साथ अपने श्वशुर सत्राजित् की वे सब और्ध्वदैहिक क्रियाएँ करवायीं, जिनसे मृतक प्राणीका परलोक सुधरता है॥ २८॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अनन्तर श्रीकृष्णनु मावनाद सत्राजितनिगॆ परलोक साधनवाद और्ध्व देहिकक्रियॆगळन्नु सुहृदरॊडनॆ सेरि माडिदनु.॥28॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2313,6 +2855,7 @@ Then the Lord got his friends to perform for him all those funeral rites that ar
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 तत इति ॥ ततश्च याः याः साम्परायिकाः परलोकहितकारिण्यः क्रियाः स्युर्भवन्ति ता हतस्य बन्धोः श्वशुरस्य सत्राजितस्य सुहृद्भिर्भगवान् कारयामास ।
+</details>
 </details>
 
 <details><summary>गौडीय-टीकाः</summary>
@@ -2342,9 +2885,48 @@ Then the Lord got his friends to perform for him all those funeral rites that ar
 **Lord Kṛṣṇa then had the various funeral rites performed for His deceased relative, Satrājit. The Lord attended the funeral along with well-wishers of the family.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+बन्धोः सत्राजितः । साम्परायिकाः प्रेतविषयाः ॥ ३४ ॥
 </details>
 
-#### श्लोक-२९
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+शतधन्वमारणेन मृतस्य बन्धोर्बन्धुभिः साकं सार्धं साकं सदुःखं यथा तथा । याया इति पदमेकम् । साम्परायिकाः साम्परायिक्यो मोक्षहेतवः क्रियास्तास्ताः कारयामास ॥ ३४ ॥
+</details>
+
+<details><summary>सत्याभिनवतीर्थः (दुर्घट-भाव-दीपिका)</summary>
+
+ततस्तदनन्तरं भगवान् श्रीकृष्णः सुहृद्भिः साकं मृतस्य बन्धोः सत्राजितः क्रियां साम्परायिकक्रियां कारयामासेत्येतद्वै प्रसिद्धम् । एतदेव विवृणोति– या या इति ॥ साम्परायिका या याः क्रियाः श्रुतिस्मृत्युक्ताः स्युस्ताः सर्वा अपि क्रियाः कारया-मासेति । एतेन या याः साम्परायिकाः स्युरिति शब्दानां बहुवचनान्तत्वात्क्रिया इति बहुवचनान्तशब्दः प्रयोक्तव्यः । क्रियामित्येकवचनान्तशब्दप्रयोगोऽनुपपन्न इति दूषणं परास्तम् । क्रियां कारयामासेत्युक्ते काचन साम्परायिकक्रिया कारितेति भ्रान्तिः स्यात्तां वारयितुं क्रियां कारयामासेत्यस्यावृत्तिमर्थवशात्क्रिया इति विपरिणामं श्रुतिस्मृत्युक्तास्ताः सर्वा अपि इति शब्दानामध्याहारं च स्वीकृत्य क्रियां कारयामासेत्यस्य विवरणं या याः स्युः साम्परायिका इत्यनेन क्रियत इत्यभ्युपगमात् ॥ ३४ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+बन्धोः सत्राजितः । साम्परायिकाः प्रेतविषयाः ॥ ३४ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इसके बाद उन्होंने भाई-बन्धुओंके साथ अपने श्वशुर सत्राजित् की वे सब और्ध्वदैहिक क्रियाएँ करवायीं, जिनसे मृतक प्राणीका परलोक सुधरता है॥ २८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अनन्तर श्रीकृष्णनु मावनाद सत्राजितनिगॆ परलोक साधनवाद और्ध्व देहिकक्रियॆगळन्नु सुहृदरॊडनॆ सेरि माडिदनु.॥28॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Then the Lord got his friends to perform for him all those funeral rites that are due to the dead.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2354,12 +2936,7 @@ Then the Lord got his friends to perform for him all those funeral rites that ar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Akrura and Kritavarma, the instigators, heard of Satadhanvan's death and in great fear absented themselves from Dwaraka.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अ[^m30]क्रूरः कृतवर्मा च[^m30] श्रुत्वा शतधनोर्वधम्।  
 व्यूषतुर्भयवित्रस्तौ द्वारकायाः प्रयोजकौ॥ २९ ॥
@@ -2370,15 +2947,20 @@ _________________
 व्यॆषतुर्भयवित्रस्तौ द्वारकायाः प्रयोजकौ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-अक्रूर और कृतवर्माने शतधन्वाको सत्राजित् के वधके लिये उत्तेजित किया था। इसलिये जब उन्होंने सुना कि भगवान् श्रीकृष्णने शतधन्वाको मार डाला है, तब वे अत्यन्त भयभीत होकर द्वारकासे भाग खड़े हुए॥ २९॥
+<details><summary>वीरराघवः</summary>
+
+अक्रूर इति । प्रयोजकौ मणि-हरणार्थं शत-धन्वनः प्रवर्तकौ । हेतु-गर्भम् इदम् । तत्त्वाद् भयेन वित्रस्तौ कृत-वेपथू द्वारकायाः सकाशात् व्यूषतुः प्रोषितवन्तौ । तत्राऽक्रूरः कृष्णानुमत एव गतः । कृतवर्मा तु भक्त-पक्ष-पात-प्राकट्य-भयाद् एवोपेक्षित इति गम्यते । कथम् अन्यथा सर्वज्ञेश्वर-वञ्चनं तयोस् सम्भवति ॥ २८,२९ ॥
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
+<details><summary>श्रीसुदर्शनसूरिः</summary>
 
-सत्राजितनन्नु कॊल्ललु शतधन्वनन्नु अक्रूर मत्तु कृतवर्मरे प्रेरेपिसिद्दरु. भगवान् श्रीकृष्णनु शतधन्वनन्नु कॊन्दिरुव वार्तॆयन्नु केळिदाग अवरु बहळवागि भयगॊण्डु द्वारकॆयिन्द ओडि होदरु. ॥29॥
+व्यूषतुः प्रोषितौ प्रयोजको वधकर्तुः प्रेरकौ ॥ २९ ॥ 
 </details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2393,18 +2975,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 अक्रूर इति ॥ प्रयोजकौ सत्राजितवधेन मणिहरणार्थं शतधन्वनः प्रवर्त्तकौ अक्रूरः कृतवर्मा च द्वौ शतधनुर्वधं श्रुत्वा भयेन संत्रस्तौ द्वारकायाः सकाशात् व्युषतुः देशान्तरं गतौ । तत्राक्रूरः कृष्णानुमतेनैव गतः । कृतवर्मा तु भक्तपक्षपातन्नाकव्यभयादिवोपेक्षितः इति गम्यते । कथमन्धथा सर्वज्ञेश्वरवञ्चनं तयोः सम्भवतीति ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-अक्रूर इति । प्रयोजकौ मणि-हरणार्थं शत-धन्वनः प्रवर्तकौ । हेतु-गर्भम् इदम् । तत्त्वाद् भयेन वित्रस्तौ कृत-वेपथू द्वारकायाः सकाशात् व्यूषतुः प्रोषितवन्तौ । तत्राऽक्रूरः कृष्णानुमत एव गतः । कृतवर्मा तु भक्त-पक्ष-पात-प्राकट्य-भयाद् एवोपेक्षित इति गम्यते । कथम् अन्यथा सर्वज्ञेश्वर-वञ्चनं तयोस् सम्भवति ॥ २८,२९ ॥
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-व्यूषतुः प्रोषितौ प्रयोजको वधकर्तुः प्रेरकौ ॥ २९ ॥ 
 </details>
 </details>
 
@@ -2435,9 +3005,43 @@ _________________
 **When Akrūra and Kṛtavarmā, who had originally incited Śatadhanvā to commit his crime, heard that he had been killed, they fled Dvārakā in terror and took up residence elsewhere.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+व्यूषतुः प्रवासं चक्रतुः ॥ ३५–३७ ॥
 </details>
 
-#### श्लोक-३०
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+शतधन्वनो माधवतो वधं श्रुत्वा प्रयोजकौ मणिः कस्मान्न गृह्यत इति मणिहरणाविति प्रयोजकौ । भयाच्छतधन्वभूतात्स्वयं वित्रस्तौ द्वारकाया व्यूषतुः प्रवासं चक्रतुः ॥ ३५ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+भयेन वित्रस्तौ कम्पितौ । द्वारकायाः सकाशात् । व्यूषतुः प्रवासं चक्रतुः । कुतो भयमनयोरित्यत उक्तम् ॥ प्रयोजकाविति ॥ सत्राजिद्धनने मणिहरणे च । शतधन्वनः प्रवर्तकौ । द्वारकायाः प्रयोजकौ रक्षकावित्यापि वदन्ति ॥ ३५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+अक्रूर और कृतवर्माने शतधन्वाको सत्राजित् के वधके लिये उत्तेजित किया था। इसलिये जब उन्होंने सुना कि भगवान् श्रीकृष्णने शतधन्वाको मार डाला है, तब वे अत्यन्त भयभीत होकर द्वारकासे भाग खड़े हुए॥ २९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+सत्राजितनन्नु कॊल्ललु शतधन्वनन्नु अक्रूर मत्तु कृतवर्मरे प्रेरेपिसिद्दरु. भगवान् श्रीकृष्णनु शतधन्वनन्नु कॊन्दिरुव वार्तॆयन्नु केळिदाग अवरु बहळवागि भयगॊण्डु द्वारकॆयिन्द ओडि होदरु. ॥29॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Akrura and Kritavarma, the instigators, heard of Satadhanvan's death and in great fear absented themselves from Dwaraka.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2447,16 +3051,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-When Akrura was absent from the city the residents of Dwaraka experienced a bad time of it, physically and mentally, through the agency of the gods and the great Bhutas (elements.)
-
-[1. Now Hari enquired of Ugrasena and other elderly
-
-Yadus, 'What is the cause of the evils which we have over a long time been experiencing here?'"
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अक्रूरे प्रोषितेऽ[^m31]रिष्टा आसन् वै[^m31] द्वारकौकसाम्।  
 शारीरा मानसास्तापा मुहुर्दैविकभौतिकाः॥ ३० ॥
@@ -2464,6 +3059,21 @@ Yadus, 'What is the cause of the evils which we have over a long time been exper
 [^m31]: B,G,J,M,Ma ष्टा न्यास न्वै
 
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+तद् एवं वाराणस्यां दान-पति-समाख्यया मणि-हस्ते ऽक्रूरे रुक्म-वेदिकैर् महाध्वरैर् यजमाने निवसति सति कृष्णेनैव प्रस्थापितो ऽक्रूर इति कर्णे कर्णे जपति सति जने सत्य-भामा-[^v18]रामादीनाम् अपि अविश्वासे जन-सङ्ग्रहायाक्रूरम् आहूय साक्षेपं कृष्णः [^v19]प्राह — इदञ् च भगवन्-मतं सङ्गोप्य केचन ऋषयो ऽक्रूरानयने कारणान्तरम् अनुवर्णयन्ति । तद् दूषयितुम् अनुवदति मुनिः — अक्रूरे प्रोषिते इति, प्रोषिते देशान्तरं गते सति, द्वारकास्थानां जनानां शारीरा मानसा इत्य् आध्यात्मिक-ताप-कीर्तनम् । तत्र शरीरा व्याधयः, मानसा आधयः, दैविका इत्य् आधिदैविक-तापोक्तिः भौतिका इति त्व् आधिभौतिकस्य ॥ ३० ॥
+
+[^v18]: B मादी
+
+[^v19]: B प्रार्थितवानिति
+
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2482,18 +3092,6 @@ Yadus, 'What is the cause of the evils which we have over a long time been exper
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 तदेवं वाराणस्यां दानपतिसमारूढ्या मणिहस्तेऽक्रूरे रुक्मवेदिकैर्महार्हेर्रैर्यजमाने निवसति पुनः श्रीकृष्णैनैव प्रस्थापितोऽक्रूर इति कर्णे कर्णे जपति जने सत्यभामारामादीनामप्यविश्वासे जनसंग्रहायाक्रूरं समाहूय साक्षेप श्रीकृष्णः प्राह स्म । इदं च भगवन्मतं संगोप्य केचन ऋषयोऽन्यत्कारणमक्रूरानयने वदन्ति । तद्यथां श्रुतं दूषयितुमनुवदतिअक्रूर इति ॥ वैशब्दोऽवधारणे अक्रूरे प्रोषिते निमित्ते एव . द्वार्रकौकसां द्वारकावासिनामरिष्टानि दुर्निमित्तानि तथा तत्सूचिता शारीरास्तापा व्याधयः मानसाः आधयः दैविका देवकर्तृका अनावृष्ट्यादयः भौतिकाः सर्पमनुष्यादिजन्याश्च तापाः मुहुः आसन् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तद् एवं वाराणस्यां दान-पति-समाख्यया मणि-हस्ते ऽक्रूरे रुक्म-वेदिकैर् महाध्वरैर् यजमाने निवसति सति कृष्णेनैव प्रस्थापितो ऽक्रूर इति कर्णे कर्णे जपति सति जने सत्य-भामा-[^v18]रामादीनाम् अपि अविश्वासे जन-सङ्ग्रहायाक्रूरम् आहूय साक्षेपं कृष्णः [^v19]प्राह — इदञ् च भगवन्-मतं सङ्गोप्य केचन ऋषयो ऽक्रूरानयने कारणान्तरम् अनुवर्णयन्ति । तद् दूषयितुम् अनुवदति मुनिः — अक्रूरे प्रोषिते इति, प्रोषिते देशान्तरं गते सति, द्वारकास्थानां जनानां शारीरा मानसा इत्य् आध्यात्मिक-ताप-कीर्तनम् । तत्र शरीरा व्याधयः, मानसा आधयः, दैविका इत्य् आधिदैविक-तापोक्तिः भौतिका इति त्व् आधिभौतिकस्य ॥ ३० ॥
-
-[^v18]: B मादी
-
-[^v19]: B प्रार्थितवानिति
-
 </details>
 </details>
 
@@ -2547,9 +3145,38 @@ According to Śrīla Śrīdhara Svāmī, Akrūra took the Syamantaka jewel and w
 Some residents of Dvārakā felt that the unusual calamities were due to Akrūra’s absence, forgetting (as described in the next verse) that the Supreme Lord’s personal presence in Dvārakā precluded that possibility. Because when the Lord comes to earth His pastimes resemble those of human beings, the principle of “familiarity breeds contempt” comes into play. It appears that during the lives of many saintly persons and incarnations of God there always exists a class of people who fail to appreciate, or who only occasionally appreciate, the position of the great souls among them. On the other hand, the fortunate and enlightened souls who recognize the true position of the Lord and His associates are supremely blessed.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+अक्रूरे प्रेषिते सति द्वारकौकसाम् । शारीराः शरीरसम्बन्धिन्यस्तापा ज्वराद्युपद्रवा मनस्तापा दैविका अशन्युल्कापाता भौतिका भूभ्रान्त्यादय इत्यरिष्टान्यासन् वै प्रसिद्धौ । न यादृच्छिकानि तानीत्याह ॥ मुहुरिति ॥ ३६ ॥
+
+तत एवमनिष्टदर्शनानन्तरमुग्रसेनपुरोगमान् वृद्धान् । कृष्णः कस्माद्धेतोरिह द्वारकायां सुचिरेण कालेन महतां व आसन्नित्यपृच्छत् ॥ ३७ ॥
 </details>
 
-#### श्लोक-३१
+<details><summary>सत्याभिनवतीर्थः (दुर्घट-भाव-दीपिका)</summary>
+
+महता महति सुचिरेणातिबहुकालेनेह द्वारकायां स्थितैर्नोऽ-स्माभिरननुभूतान्यरिष्ठानीहेदानीं नोऽस्माकं कस्मादासन्निति । एतेन महता सुचिरेणेत्ये-तदनन्वितमिति दूषणं प्रत्युक्तम् । महतेति तृतीया सप्तम्यादेशः स्थितैरननुभूतानीति पदद्वयस्य शेष इति चाभ्युपेत्यान्वयस्योक्तत्वात् ॥ ३७ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+प्रोषिते देशान्तरं गते । शारीरा मानसाश्च तापा मुहुः पुनः पुन आसन् ॥ ३६ ॥
+
+श्रीकृष्णे जाग्रति सति अक्रूरगमनमात्रेण कथं द्वारकौकसाम् अरिष्टा-न्यासन् इति न शङ्क्यम् । भगवतैव स्वभक्तमहिमाप्रकटनाय तथा कृतत्वात् । परमुखेना-क्रूरमहिमानं वाचयितुं श्रीकृष्णः स्वयमजानान इव । अरिष्टदर्शने निमित्तं वृद्धानपृच्छ-त्तदाह ॥ तत इति ॥ ३७ ॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+When Akrura was absent from the city the residents of Dwaraka experienced a bad time of it, physically and mentally, through the agency of the gods and the great Bhutas (elements.)
+
+[1. Now Hari enquired of Ugrasena and other elderly
+
+Yadus, 'What is the cause of the evils which we have over a long time been experiencing here?'"
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2559,12 +3186,7 @@ Some residents of Dvārakā felt that the unusual calamities were due to Akrūra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau (vv. 31–32)</summary>
-
-O dear prince! having forgotten what had been already said (of Krishna's glory) some say, 'How could any evil be seen or befall anybody in the abode of Krishna, the one resort of sages. When Indra withheld the rains, the king of Kasi gave his daughter Gandini and also a tract of land so called to his guest Swaphalka: thereupon Indra sent down rains to the kingdom of Kasi:
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 इत्यङ्गोपदिशन्त्येके [^m32]विस्मृत्य प्रागुदाहृतम्[^m32]।  
 [^m33]मुनिवासनिवासे किं[^m33] घटेतारिष्टदर्शनम्॥ ३१ ॥
@@ -2573,26 +3195,6 @@ O dear prince! having forgotten what had been already said (of Krishna's glory) 
 
 [^m33]: M,Ma निवासनिकटे किं वा
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-परीक्षित्! कुछ लोग ऐसा मानते हैं कि अक्रूरके द्वारकासे चले जानेपर द्वारकावासियोंको बहुत प्रकारके अनिष्टों और अरिष्टोंका सामना करना पड़ा। दैविक और भौतिक निमित्तोंसे बार-बार वहाँके नागरिकोंको शारीरिक और मानसिक कष्ट सहना पड़ा। परन्तु जो लोग ऐसा कहते हैं, वे पहले कही हुई बातोंको भूल जाते हैं। भला, यह भी कभी सम्भव है कि जिन भगवान् श्रीकृष्णमें समस्त ऋषि-मुनि निवास करते हैं, उनके निवासस्थान द्वारकामें उनके रहते कोई उपद्रव खड़ा हो जाय॥ ३०-३१॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-परीक्षितने! अक्रूरनु द्वारकॆयिन्द हॊरटु होद बळिक द्वारकानिवासिगळिगॆ अनेक विधवाद अनिष्टगळन्नु, अरिष्टगळन्नु इदिरिसबेकायितु ऎन्दु कॆलवरु भाविसिदरु. इवरॆल्लरू हिन्दॆ नडॆद श्रीकृष्णन महात्म्य-महिमॆयन्नु मरॆते बिट्टिद्दरु. महर्षिगळ मनोवृत्तिगॆ नॆलॆयॆनिसिरुव भगवन्तनिगॆ निवासस्थानवाद द्वारकॆयल्लि अनिष्टगळु हेगॆ तानॆ उण्टागबल्लवु? ऎन्दु मत्तॆ कॆलवरु हेळतॊडगिदरु. ॥30-31॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-इति प्रियां प्रत्युक्तिः ।  
-तन्मत दूषयति-इतीति ॥ अङ्ग हे राजन् ! प्रागुदाहृतं पूर्वं यन्मयोक्तं  
-श्रीकृष्णमाहात्म्यं तद्विस्मृत्यैवमेके वैशम्पायनादयः उपदिशन्ति तत् मुनीनां वासो यस्मिन्त्सः मुनिवासः श्रीकृष्णस्तस्य प्रवासे सति एकस्य मुनेर्निवासेऽप्यरिष्टदर्शनं न भवति किं पुनः सर्वनिवासस्य प्रवासे सतीत्यर्थः । अक्रूरापगमनमात्रेणारिष्टदर्शनं किं घटेत तदिच्छां विना न घटेत ।  
-३२ ॥ तदिति ॥ असौ तस्य श्वफल्कस्य सुतोऽक्रूरोऽपि तत्तुल्यप्रभावः अतः स यत्र यत्र वसति तत्र देवोऽभिवर्षति । शारीराद्युपतापाः मारिका अकालमृत्युहेतवश्च न भवन्ति । अतस्तत्प्रवासेनैवैवमुत्पाता भवन्ति ।  
-३३ ॥ इतीति ॥ इत्येवंभूतम् अक्रूरमहिमप्रतिपादकं वृद्धाभिमानिनां वचः श्रुत्वा सत्यगेवं तथापीह उत्पाते एतावत् अक्रूरापगममात्रं कारणं न भवति । किन्तु मणेरप्यपगम इति मत्वेत्येतदन्तं परमतम् इति मत्वा दूतैरक्रूरं समानाय्य जनार्दनः श्रीकृष्णः प्राह स्म ।  
-३४ ॥ पूजयित्वेति ॥ विज्ञातमखिलं येन स विज्ञाताखिलः स चासौ चित्तज्ञः साक्षी चेति स भगवान् । अयं भावः । महाभागवतस्यास्य मया दत्तेऽपि मणावपेक्षा नास्त्येव । यत आहूतो मणिना सहैवागतः इति ज्ञात्वा आगतमेनमकू रं प्रथमं पूजयित्वा तथाऽन्याः प्रियाः कथाः कथयित्वा अभिभाष्य संबोध्य स्मयमानः हसन्मुखो
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2607,6 +3209,19 @@ O dear prince! having forgotten what had been already said (of Krishna's glory) 
 प्रागुदाहृतं स्यमन्तकमाहात्म्यम् ॥ ३० ॥   
 
 इतिशब्दो वक्ष्यमाणप्रकानिरासः निकटे अक्रूरनिवाससमीपेऽपि ॥ ३१-३४ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+इति प्रियां प्रत्युक्तिः ।  
+तन्मत दूषयति-इतीति ॥ अङ्ग हे राजन् ! प्रागुदाहृतं पूर्वं यन्मयोक्तं  
+श्रीकृष्णमाहात्म्यं तद्विस्मृत्यैवमेके वैशम्पायनादयः उपदिशन्ति तत् मुनीनां वासो यस्मिन्त्सः मुनिवासः श्रीकृष्णस्तस्य प्रवासे सति एकस्य मुनेर्निवासेऽप्यरिष्टदर्शनं न भवति किं पुनः सर्वनिवासस्य प्रवासे सतीत्यर्थः । अक्रूरापगमनमात्रेणारिष्टदर्शनं किं घटेत तदिच्छां विना न घटेत ।  
+३२ ॥ तदिति ॥ असौ तस्य श्वफल्कस्य सुतोऽक्रूरोऽपि तत्तुल्यप्रभावः अतः स यत्र यत्र वसति तत्र देवोऽभिवर्षति । शारीराद्युपतापाः मारिका अकालमृत्युहेतवश्च न भवन्ति । अतस्तत्प्रवासेनैवैवमुत्पाता भवन्ति ।  
+३३ ॥ इतीति ॥ इत्येवंभूतम् अक्रूरमहिमप्रतिपादकं वृद्धाभिमानिनां वचः श्रुत्वा सत्यगेवं तथापीह उत्पाते एतावत् अक्रूरापगममात्रं कारणं न भवति । किन्तु मणेरप्यपगम इति मत्वेत्येतदन्तं परमतम् इति मत्वा दूतैरक्रूरं समानाय्य जनार्दनः श्रीकृष्णः प्राह स्म ।  
+३४ ॥ पूजयित्वेति ॥ विज्ञातमखिलं येन स विज्ञाताखिलः स चासौ चित्तज्ञः साक्षी चेति स भगवान् । अयं भावः । महाभागवतस्यास्य मया दत्तेऽपि मणावपेक्षा नास्त्येव । यत आहूतो मणिना सहैवागतः इति ज्ञात्वा आगतमेनमकू रं प्रथमं पूजयित्वा तथाऽन्याः प्रियाः कथाः कथयित्वा अभिभाष्य संबोध्य स्मयमानः हसन्मुखो
 </details>
 </details>
 
@@ -2627,9 +3242,48 @@ O dear prince! having forgotten what had been already said (of Krishna's glory) 
 Śrīla Viśvanātha Cakravartī provides the following insight on this verse: In Benares Akrūra became famous for performing sacrifices on golden altars and for his abundant charity to the *brāhmaṇas.* When the citizens of Dvārakā heard about this, some of them gossiped that Kṛṣṇa, considering Akrūra a rival, had sent him into exile. To dispel this new and incredible stain on His reputation, Lord Kṛṣṇa created various calamities in Dvārakā, thus inducing the citizens to call for Akrūra’s return, which the Lord then ordered.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+इतिशब्दः प्रकारवचनः । ओति सम्बोधनम् । एके केचित् पूर्व-पुरुषैरुक्तं पुराणवचनमुपदिशन्ति प्रवदन्ति । कथमिति तत्राह– गदाभृत इति ॥ श्रीकृष्णस्य निवासनिकटे अरिष्टदर्शनमशुभदर्शनं घटेत किं वा ? न घटेत ॥ ३८ ॥
 </details>
 
-#### श्लोक-३२
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+कृष्णपृष्टानां मध्ये केचन विपश्चितः । पुराणवचनमेवमुपदिशन्ती-त्याहुः ॥ इतीति ॥ अङ्ग हे कृष्ण । एके विस्मिताः कथमिति तत्राह । गदाभृतस्तव निवासनिकटे निवाससमीपे किंवाऽरिष्टं घटेत न किमपीत्युपदिशन्ति । एके अङ्ग हे परीक्षित् । गदाभृतो निवासनिकटेऽरिष्टदर्शनं घटेत वा किं न घटेतेति विस्मिता उपदिशन्तीति योजना वा ॥ ३८ ॥
+</details>
+
+<details><summary>सत्याभिनवतीर्थः (दुर्घट-भाव-दीपिका)</summary>
+
+अरिष्टानि कस्मादासन्निति कृष्णेन पृष्टे वृद्धैः किमुत्तरं दत्तमिति परीक्षिद्राजस्य हार्दां शङ्कां शुकाचार्यः परिहरति – इतीति ॥ हे अङ्ग । परीक्षिद्राज । वृद्धानां मध्ये एके वृद्धा विस्मिताः सर्वज्ञोऽपि भगवानस्मान्पृच्छतीति विस्मिताः सन्तो गदा-भृतस्तव निवासनिकटे निवाससमीपस्थानेऽपि निमित्तान्तरेणानिष्टदर्शनं कथं घटेत । किमु निवासस्थाने । तस्मात्तवेच्छयैवारिष्टदर्शने कारणमित्युत्तरमुपदिशन्ति ॥ अवदन्निति ॥ एतेन द्वारकाया निवासस्थानत्वान् निवास इति वक्तव्ये निवासनिकट इति कथनमयुक्तमिति चोद्यं निरस्तम् । अपीति शेषपूरणेन निवाससमीपस्थानेऽप्यरिष्टदर्शनं न भवति । किमु निवासस्थान इति कैमुुत्यन्यायं वक्तुं निवासनिकट इत्युक्तमित्यभ्युपगमात् ॥ ३८ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+एवं श्रीकृष्णेन पृष्टा वृद्धा ऊचुः । हे अङ्ग गदाभृतस् तव । निवासनिकटे । अरिष्टदर्शनम् । घटेत किं त्वदिच्छां विना न घटेतैव । अथापि । इति वक्ष्यमाणप्रकारेण । एके वृद्धाः । उपदिशन्ति तद्वक्ष्याम इति ॥ ३८ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+परीक्षित्! कुछ लोग ऐसा मानते हैं कि अक्रूरके द्वारकासे चले जानेपर द्वारकावासियोंको बहुत प्रकारके अनिष्टों और अरिष्टोंका सामना करना पड़ा। दैविक और भौतिक निमित्तोंसे बार-बार वहाँके नागरिकोंको शारीरिक और मानसिक कष्ट सहना पड़ा। परन्तु जो लोग ऐसा कहते हैं, वे पहले कही हुई बातोंको भूल जाते हैं। भला, यह भी कभी सम्भव है कि जिन भगवान् श्रीकृष्णमें समस्त ऋषि-मुनि निवास करते हैं, उनके निवासस्थान द्वारकामें उनके रहते कोई उपद्रव खड़ा हो जाय॥ ३०-३१॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+परीक्षितने! अक्रूरनु द्वारकॆयिन्द हॊरटु होद बळिक द्वारकानिवासिगळिगॆ अनेक विधवाद अनिष्टगळन्नु, अरिष्टगळन्नु इदिरिसबेकायितु ऎन्दु कॆलवरु भाविसिदरु. इवरॆल्लरू हिन्दॆ नडॆद श्रीकृष्णन महात्म्य-महिमॆयन्नु मरॆते बिट्टिद्दरु. महर्षिगळ मनोवृत्तिगॆ नॆलॆयॆनिसिरुव भगवन्तनिगॆ निवासस्थानवाद द्वारकॆयल्लि अनिष्टगळु हेगॆ तानॆ उण्टागबल्लवु? ऎन्दु मत्तॆ कॆलवरु हेळतॊडगिदरु. ॥30-31॥
+</details>
+</details>
+
+<details><summary>Subba Rau (vv. 31–32)</summary>
+
+O dear prince! having forgotten what had been already said (of Krishna's glory) some say, 'How could any evil be seen or befall anybody in the abode of Krishna, the one resort of sages. When Indra withheld the rains, the king of Kasi gave his daughter Gandini and also a tract of land so called to his guest Swaphalka: thereupon Indra sent down rains to the kingdom of Kasi:
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2639,7 +3293,7 @@ O dear prince! having forgotten what had been already said (of Krishna's glory) 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 देवेऽवर्षति काशीशः श्वफल्कायागताय वै[^m34]।  
 स्वसुतां गान्दिनीं प्रादात् ततोऽवर्षत् स्म[^m35] काशिषु॥ ३२ ॥
@@ -2651,6 +3305,16 @@ _________________
 देवेवर्षति काशीशः श्वल्कायागताय वै ।  
 स्वसुतां गान्दिनीं प्रादात्ततोवर्षत्स्म काशिषु ॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+अथाऽन्यद् अपि ऋषि-मतं दूषयितुम् अनुवदति **देव** इत्य्-आदिना श्रुत्वेत्य् अन्तेन । श्रुत्वेत्य् अनन्तरम् अतो ऽक्रूरम् आनयामासेति शेषः । वृद्ध-वचः प्रदर्शनम् एव — देव इत्य्-आदिना इतीत्य् अन्तेन । पुरा किल काशिषु काशी-देशेषु देवे पर्जन्ये अवर्षति सति तद् देशाधिपतिः तत्राऽगताय श्वफल्काय स्व-सुतां गान्दिनीं ददौ । ततस् स पर्जन्यः तद् देशेष्व् अवर्षत् ॥ ३२ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2671,13 +3335,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 पुनस्तन्मतमेव दर्शयति--देव इति ॥ काशिषु काशिदेशेषु देवे पर्जन्ये अवर्षति सति काशीशस्तद्देशाधिपतिः तत्रागताय श्वफल्काय स्वसुतां गान्दिनीं प्रादात्ततः कन्यादानात्तद्देशेषु पर्जन्योऽवर्षत् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-अथाऽन्यद् अपि ऋषि-मतं दूषयितुम् अनुवदति **देव** इत्य्-आदिना श्रुत्वेत्य् अन्तेन । श्रुत्वेत्य् अनन्तरम् अतो ऽक्रूरम् आनयामासेति शेषः । वृद्ध-वचः प्रदर्शनम् एव — देव इत्य्-आदिना इतीत्य् अन्तेन । पुरा किल काशिषु काशी-देशेषु देवे पर्जन्ये अवर्षति सति तद् देशाधिपतिः तत्राऽगताय श्वफल्काय स्व-सुतां गान्दिनीं ददौ । ततस् स पर्जन्यः तद् देशेष्व् अवर्षत् ॥ ३२ ॥
 </details>
 </details>
 
@@ -2719,9 +3376,31 @@ _________________
 Śvaphalka was Akrūra’s father, and the citizens felt that the son must have the same power as the father. Śrīla Viśvanātha Cakravartī points out that because of Akrūra’s relationship with his maternal grandfather, the King of Kāśī, in a time of difficulty Akrūra went to that city.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+स्वराष्ट्रे देवे पर्जन्येऽवर्षति काशीशः काशिराजः स्वराष्ट्रं प्रत्यागताय श्वफल्काय अकू्ररपित्रे गां स्वविषयभूमिं नाम्ना गान्दिनी स्वसुतां च प्रादात् ॥ ३९ ॥
 </details>
 
-#### श्लोक-३३
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+तथाऽपि श्रुतं किञ्चित्पुरावृत्तं वक्ष्याम इति वदन्ति ॥ देव इति ॥ इन्द्रेऽवर्षति सति काशीशः काशीराजो गां यदृच्छया स्वभूमिमागताय श्वफल्कायाक्रूरपित्रे स्वसुतां गान्दिनीनाम्नीं प्रादात् । ततः कन्याप्रदानानन्तरं काशीषु देशेष्ववर्षत् स्म
+स्मृति-सिद्धमिदम् ॥ ३९ ॥
+</details>
+
+<details><summary>सत्याभिनवतीर्थः (दुर्घट-भाव-दीपिका)</summary>
+
+श्लोकद्वयानन्तरं तस्मादक्रूरगमनमरिष्टदर्शनकारणमिति शेषं पूरयित्वेत्युत्तरं वृद्धानां मध्ये एके वृद्धा उपदिशन्ति अवदन्निति पूर्वेणान्वयो वक्तव्यः । एतेन देवे वर्षति काशीश इति श्लोकद्वयमनन्वितमिति दूषणं परिहृतम् ॥ ३९,४० ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+किं तदित्यत आह ॥ देव इति ॥ पूर्वं स्वराष्ट्रे । देवे पर्जन्ये अवर्षति सति । काशीं प्रत्यागताय श्वफल्काय । गां भूमिं स्वसुतां गान्दिनीं च प्रादात् । गां स्वदेशभूमिं प्रत्यागतायेति वा । भूमिदानं तु तत्रैव तन्निवासार्थं ज्ञेयम् । ततस् तद-नन्तरम् । काशिषु तद्देशेषु । अवर्षद् वर्षयामास ॥ ३९ ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2731,12 +3410,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Wherever his son, this Akrura, possessed of the same great virtue, may be, (there) Indra sends down rain and no calamities or plagues appear there.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तत्सुतस्तत्प्रभावोऽसावक्रूरो यत्र [^m36]यत्र ह।  
 देवोऽभिवर्षते तत्र नोपतापा न मारिकाः॥ ३३ ॥
@@ -2765,9 +3439,30 @@ Wherever his son, this Akrura, possessed of the same great virtue, may be, (ther
 **Wherever his equally powerful son Akrūra stays, Lord Indra will provide sufficient rain. Indeed, that place will be free of miseries and untimely deaths.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+किमनेनेति तत्राह– तत्सुत इति ॥ तत्प्रभावः श्वफल्कप्रभावः । अतोऽक्रूरो यत्र देशे तत्र देवोऽभिवर्षति तस्मिन् देशे उपतापादयो न भवन्ति ॥ ४० ॥
 </details>
 
-#### श्लोक-३४
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+ननु महिष्याः सर्पिर्विपुलं चेन्महिषस्य किमायातमिति न हि पितुः पाण्डित्येनेति नीत्या तत्तनयस्य किमायातमित्यत आहुः ॥ तत्सुत इति ॥ तस्य श्वफल्कस्य सुतोऽक्रूरस्तत्प्रभावस्तस्य प्रभाव इव प्रभावो यस्य सः । यत्राक्रूरस्तत्र स देवोऽभिवर्षते । तत्र नोपतापो न मारिका डाकिन्याद्या न भवन्ति ॥ ४० ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+तस्य श्वफल्कस्य प्रभाव इव प्रभावो महिमा यस्य सः । कः प्रभाव इत्यत आह ॥ यत्रेति ॥ सो ऽक्रूरः यत्र देशे वसति तत्र देवोऽभिवर्षते । उपतापादयो न भवन्ति ॥ ४० ॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Wherever his son, this Akrura, possessed of the same great virtue, may be, (there) Indra sends down rain and no calamities or plagues appear there.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2777,12 +3472,7 @@ Wherever his son, this Akrura, possessed of the same great virtue, may be, (ther
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-On hearing what the elders said and seeing that, that by itself could not be the cause, Krishna sent for Akrura and spoke to him.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 इति वृद्धवचः श्रुत्वा नैतावदिह कारणम्।  
 इति [^m37]दूतैस्समानीय[^m37] [^m38]प्राहाक्रूरं[^m38] जनार्दनः॥ ३४ ॥
@@ -2791,16 +3481,6 @@ On hearing what the elders said and seeing that, that by itself could not be the
 
 [^m38]: M,Ma रामाऽक्रूरौ
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-उस समय नगरके बड़े-बूढ़े लोगोंने कहा—‘एक बार काशी-नरेशके राज्यमें वर्षा नहीं हो रही थी, सूखा पड़ गया था। तब उन्होंने अपने राज्यमें आये हुए अक्रूरके पिता श्वफल्कको अपनी पुत्री गान्दिनी ब्याह दी। तब उस प्रदेशमें वर्षा हुई। अक्रूर भी श्वफल्कके ही पुत्र हैं और इनका प्रभाव भी वैसा ही है। इसलिये जहाँ-जहाँ अक्रूर रहते हैं, वहाँ-वहाँ खूब वर्षा होती है तथा किसी प्रकारका कष्ट और महामारी आदि उपद्रव नहीं होते।’ परीक्षित्! उन लोगोंकी बात सुनकर भगवान‍्ने सोचा कि ‘इस उपद्रवका यही कारण नहीं है’ यह जानकर भी भगवान‍्ने दूत भेजकर अक्रूरजीको ढुँढ़वाया और आनेपर उनसे बातचीत की॥ ३२—३४॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-‘‘ऒम्मॆ काशीराज्यदल्लि मळॆये इल्लदॆ क्षाम तलॆदोरित्तन्तॆ. आ समयदल्लि काशीराजरु तन्न राज्यक्कॆ बन्दिरुव अक्रूरन तन्दॆयाद श्वल्कनिगॆ तन्न मगळाद गान्दिनियन्नु कॊट्टु मदुवॆमाडि दॊडनॆये मळॆयायितन्तॆ. श्वल्कन मगनाद अक्रूरनल्लियू इन्तहुदे महिमॆयिरुवुदन्तॆ. अवनॆल्लिगॆ होदरू अल्लि मळॆ-बॆळॆगळु समृद्धवागि, यावुदे विधवाद कष्टवागली, महामारिये मुन्ताद उपद्रवगळागली इरुवुदिल्लवन्तॆ.’ हीगॆ कॆलवु हिरियरु मातनाडिकॊळ्ळुत्तिद्दरु. परीक्षितने! अवर मातन्नु केळिद भगवन्तनु - ईग तलॆदोरिद उपद्रवगळिगॆ ई कारणविरलारदु ऎन्दु योचिसि श्रीकृष्णनु दूतनन्नु कळुहिसि अक्रूरनन्नु हुडुकिसि, करॆतन्दु अवनॊडनॆ मातानाडिदनु. ॥32-34॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2837,9 +3517,54 @@ On hearing what the elders said and seeing that, that by itself could not be the
 Since Lord Kṛṣṇa is the supreme controller, it was obviously by His will that certain troubles appeared in the city of Dvārakā. Superficially these evils may have been caused by Akrūra’s absence, and also by the absence of the auspicious Syamantaka jewel. But we should recall that Dvārakā is the eternal abode of Lord Kṛṣṇa; it is a city of divine bliss because the Lord resides there. Still, to execute His pastimes as a prince of this world, Lord Kṛṣṇa did the needful and summoned Akrūra.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अवर्षणादिसम्भवेऽन्यच्च निमित्तमस्तीति भावेनोच्यते नैतावदिति । इह अवर्षणादावेतावदक्रूरप्रवासनमेव कारणं न भवति । किन्तु स्यमन्तकररामगमनं च कारण-मिति च वृद्धवचः श्रुत्वा अक्रूरं च रामं च समानीयानयित्वा ॥ ४१–४३ ॥
 </details>
 
-#### श्लोक-३५
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+रणे केचिद्भटा अरीन्प्रति समापेतुर् अपतन् । निद्रया द्रावयन्त्या समापेतुरपतन्निति वा । अभिसस्रुरभ्यसरन् ॥ २१ ॥
+
+इति वृद्धानां वचः श्रुत्वा नैतावदेवारिष्टावाप्तौ कारणं किन्तु मणिगमनं तथा मय्यवञ्चके वञ्चकतामतिरग्रजस्येत्यादिकं चेति । दूतै रामाक्रूरौ समानीय आकारयित्वा पूर्वमक्रूराकारणं चेत्पुनः कृष्णो रहस्येवं बोधयामासेति बलः सन्दिह्येतेति रामाक्रूरावित्युक्त्या प्राग्राम आजगाम ग्राममनन्तरमक्रूर इति चागतितरतमता ध्वन्यते ॥ ४१ ॥
+</details>
+
+<details><summary>सत्याभिनवतीर्थः (दुर्घट-भाव-दीपिका)</summary>
+
+एतावदिह कारणमितीत्यस्यारिष्टदर्शने मदिच्छैव मुख्यकारण-मक्रूरगमनममुख्यकारणम् । परन्त्वक्रूरगमनमेवेमुख्यकारणं न भवतीति । किन्तु रामगमनं मणिगमनं चेति द्वयमप्यमुख्यकारणमिति मत्वेत्यर्थः । एतेनैतावदिह कारणमित्येतद-नन्वितमिति दूषणं परिहृतम् । मत्वेत्यध्याहारेणान्वयस्योक्तत्वात् ॥ ४१ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+केचित् समापेतुः पतिताः । केचिच्च आत्तप्रहरणाः स्वीकृता युधाः
+
+॥ २१ ॥
+
+इति वृद्धवचः श्रुत्वा । एतावद् अक्रूरप्रवास एव । इह अरिष्ट-दर्शनादौ । न कारणम् । किं तु मणेः रामस्य गमनं च कारणमिति मत्वा ॥ ४१ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उस समय नगरके बड़े-बूढ़े लोगोंने कहा—‘एक बार काशी-नरेशके राज्यमें वर्षा नहीं हो रही थी, सूखा पड़ गया था। तब उन्होंने अपने राज्यमें आये हुए अक्रूरके पिता श्वफल्कको अपनी पुत्री गान्दिनी ब्याह दी। तब उस प्रदेशमें वर्षा हुई। अक्रूर भी श्वफल्कके ही पुत्र हैं और इनका प्रभाव भी वैसा ही है। इसलिये जहाँ-जहाँ अक्रूर रहते हैं, वहाँ-वहाँ खूब वर्षा होती है तथा किसी प्रकारका कष्ट और महामारी आदि उपद्रव नहीं होते।’ परीक्षित्! उन लोगोंकी बात सुनकर भगवान‍्ने सोचा कि ‘इस उपद्रवका यही कारण नहीं है’ यह जानकर भी भगवान‍्ने दूत भेजकर अक्रूरजीको ढुँढ़वाया और आनेपर उनसे बातचीत की॥ ३२—३४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+‘‘ऒम्मॆ काशीराज्यदल्लि मळॆये इल्लदॆ क्षाम तलॆदोरित्तन्तॆ. आ समयदल्लि काशीराजरु तन्न राज्यक्कॆ बन्दिरुव अक्रूरन तन्दॆयाद श्वल्कनिगॆ तन्न मगळाद गान्दिनियन्नु कॊट्टु मदुवॆमाडि दॊडनॆये मळॆयायितन्तॆ. श्वल्कन मगनाद अक्रूरनल्लियू इन्तहुदे महिमॆयिरुवुदन्तॆ. अवनॆल्लिगॆ होदरू अल्लि मळॆ-बॆळॆगळु समृद्धवागि, यावुदे विधवाद कष्टवागली, महामारिये मुन्ताद उपद्रवगळागली इरुवुदिल्लवन्तॆ.’ हीगॆ कॆलवु हिरियरु मातनाडिकॊळ्ळुत्तिद्दरु. परीक्षितने! अवर मातन्नु केळिद भगवन्तनु - ईग तलॆदोरिद उपद्रवगळिगॆ ई कारणविरलारदु ऎन्दु योचिसि श्रीकृष्णनु दूतनन्नु कळुहिसि अक्रूरनन्नु हुडुकिसि, करॆतन्दु अवनॊडनॆ मातानाडिदनु. ॥32-34॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+On hearing what the elders said and seeing that, that by itself could not be the cause, Krishna sent for Akrura and spoke to him.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2849,12 +3574,7 @@ Since Lord Kṛṣṇa is the supreme controller, it was obviously by His will t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-He honoured him (Akrura), spoke to him kindly, told him delightful stories; and the Lord who knows the mind (truth) of all creatures smilingly said:—
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 [^m39]पूजयित्वाभिभाष्यैनं[^m39] कथयित्वा प्रियाः कथाः।  
 विज्ञाताखिल[^m40]चित्तज्ञः स्मयमान उवाच ह॥ ३५ ॥
@@ -2863,26 +3583,6 @@ He honoured him (Akrura), spoke to him kindly, told him delightful stories; and 
 
 [^m40]: M,Ma तत्त्वज्ञः
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-भगवान‍्ने उनका खूब स्वागत-सत्कार किया और मीठी-मीठी प्रेमकी बातें कहकर उनसे सम्भाषण किया। परीक्षित्! भगवान् सबके चित्तका एक-एक संकल्प देखते रहते हैं। इसलिये उन्होंने मुसकराते हुए अक्रूरसे कहा—॥ ३५॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-भगवन्तनु अवनन्नु बहळवागि स्वागत-सत्कारमाडि, सविमातुगळन्नाडिदनु. परीक्षितने! ऎल्लर मनस्सिन प्रतियॊन्दु सङ्कल्पवन्नु बल्लवनाद श्रीकृष्णनु मुगुळु नगुत्ता अक्रूरनिगॆ हेळिदनु. ॥35॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-विज्ञातम् अखिलं येन स चासावत एव चित्तज्ञश् च । अयं भावः--- महा-भागवतस्यास्य मया दत्ते\ऽपि मणाव् अपेक्षा नास्त्य् एव यस्माद् आहूतो मणिना सहैवागत इति ज्ञात्वेति ॥ ३५-३६ ॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-अत एव विज्ञाताखिलत्वाद् एव । अत्राकूतम् आह---अयं भाव इत्य्-आदिना । पूर्वोक्तम् एव विशिनष्टि---पूजयित्वेति । अभिभाष्य कुशल-प्रश्नादिना संभाष्य । प्रियाः भक्ति-भक्तादि-माहात्म्य-पराः, तस्य श्री-वसुदेवाद्य्-आनुकूल्यार्थकं सनिक टस-शङ्क स्थिति तद्-वधान्तः प्रयत्न-तद्-आज्ञा-व्याज-व्रज-गमन-स्व-दर्शनानन्य-तद्-वधार्थ-स्व-नयनादि-रूपा, तथापि सांप्रतं दैव-विघटनानुशोचन-रूपाश् च । ह हर्षे । स्मयमान इति मणि-ज्ञान-बोधनार्थ-निगूढ-भावात् ॥३५॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2895,6 +3595,19 @@ He honoured him (Akrura), spoke to him kindly, told him delightful stories; and 
 <details><summary>श्रीसुदर्शनसूरिः</summary>
 
 अखिलचित्तज्ञा सर्वाभिप्रायज्ञाः पुरुषा येन विज्ञाता स विज्ञाताऽखिल-चित्तज्ञः बुद्धिमतां पुरुषाणां मार्ग जानाति इत्य् अर्थः ॥ ३५-३६ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+विज्ञातम् अखिलं येन स चासावत एव चित्तज्ञश् च । अयं भावः--- महा-भागवतस्यास्य मया दत्ते\ऽपि मणाव् अपेक्षा नास्त्य् एव यस्माद् आहूतो मणिना सहैवागत इति ज्ञात्वेति ॥ ३५-३६ ॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+अत एव विज्ञाताखिलत्वाद् एव । अत्राकूतम् आह---अयं भाव इत्य्-आदिना । पूर्वोक्तम् एव विशिनष्टि---पूजयित्वेति । अभिभाष्य कुशल-प्रश्नादिना संभाष्य । प्रियाः भक्ति-भक्तादि-माहात्म्य-पराः, तस्य श्री-वसुदेवाद्य्-आनुकूल्यार्थकं सनिक टस-शङ्क स्थिति तद्-वधान्तः प्रयत्न-तद्-आज्ञा-व्याज-व्रज-गमन-स्व-दर्शनानन्य-तद्-वधार्थ-स्व-नयनादि-रूपा, तथापि सांप्रतं दैव-विघटनानुशोचन-रूपाश् च । ह हर्षे । स्मयमान इति मणि-ज्ञान-बोधनार्थ-निगूढ-भावात् ॥३५॥
 </details>
 </details>
 
@@ -2930,9 +3643,45 @@ He honoured him (Akrura), spoke to him kindly, told him delightful stories; and 
 Lord Kṛṣṇa’s treatment of Akrūra here confirms that he is actually a great devotee of the Lord.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+कृष्णोऽक्रूरं मानयन् प्रियाः कथाः कथयित्वा विज्ञाताखिलतत्त्वज्ञोऽ-खिलं तत्त्वं सुधन्वरहस्यं जानातीति सोऽखिलतत्त्वज्ञोऽक्रूरो विज्ञातो येन सः । अखिलास्त्र-यश्च ते तत्त्वज्ञाः कृतवर्माक्रूरशतधन्वानस्ते विज्ञाता येन स इति वा । अत एव स्मयमान उवाच ॥ ४२ ॥
 </details>
 
-#### श्लोक-३६
+<details><summary>सत्याभिनवतीर्थः (दुर्घट-भाव-दीपिका)</summary>
+
+विज्ञाताखिलतत्त्वज्ञ इत्यस्य विज्ञातमखिलं जगद्येन स विज्ञाता-खिलः । तत्त्वं परतत्त्वं स्वात्मानं जानातीति तत्त्वज्ञो विज्ञाताखिलश्चासौ तत्त्वज्ञश्च विज्ञाताखिलतत्त्वज्ञ इत्यर्थः । एतेन विज्ञाताखिलतत्त्व इत्यनेनैव पूर्णत्वाज् ज्ञ इत्ये-तव्द्यर्थमिति शङ्का परास्ता । अखिलशब्देनाखिलजगत एव ग्रहणेन स्वात्मन इत्यभ्युपेत्य विज्ञाताखिलशब्देनाखिलजगज्ज्ञानमुच्यते । तत्त्वशब्देन मुख्यामुख्यन्यायेन परतत्त्वाख्य-स्वात्मन एव ग्रहणम् । नत्वपरतत्त्वस्येत्यङ्गीकृत्य तत्त्वज्ञशब्देन स्वात्मज्ञानमुच्यत इत्यूरीकरणात् ॥ ४२ ॥
+
+॥ इति श्रीसत्याभिनवतीर्थविरचितायां दुर्घटभावदीपिके उत्तरार्धे एकषष्ठितमोऽध्यायः ॥ १०–६१ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+विज्ञातः प्रसिद्धश्चासावखिलतत्वज्ञश्च । यद्वा विज्ञातम् अखिलं यैस्ते विज्ञाताखिलाः सर्वज्ञा ब्रह्मादयस् तेषां तेषु वा तत्वज्ञः सर्वज्ञतम इत्यर्थः । स्यमन्तक-वृत्तान्तं सर्वं जानन्निति भावः ॥ ४२ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+भगवान‍्ने उनका खूब स्वागत-सत्कार किया और मीठी-मीठी प्रेमकी बातें कहकर उनसे सम्भाषण किया। परीक्षित्! भगवान् सबके चित्तका एक-एक संकल्प देखते रहते हैं। इसलिये उन्होंने मुसकराते हुए अक्रूरसे कहा—॥ ३५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+भगवन्तनु अवनन्नु बहळवागि स्वागत-सत्कारमाडि, सविमातुगळन्नाडिदनु. परीक्षितने! ऎल्लर मनस्सिन प्रतियॊन्दु सङ्कल्पवन्नु बल्लवनाद श्रीकृष्णनु मुगुळु नगुत्ता अक्रूरनिगॆ हेळिदनु. ॥35॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+He honoured him (Akrura), spoke to him kindly, told him delightful stories; and the Lord who knows the mind (truth) of all creatures smilingly said:—
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2942,12 +3691,7 @@ Lord Kṛṣṇa’s treatment of Akrūra here confirms that he is actually a gr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-"O Danapati, the jewel Syamantaka of great splendour is left by Satadhanvan with thee; We are already aware of it.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ननु दानपते न्यस्तस्त्व[^m41]य्यास्ते शतधन्वना।  
 स्यमन्तको[^m42] मणिः श्रीमान् विदितः पूर्वमेव नः॥ ३६ ॥
@@ -2958,15 +3702,15 @@ Lord Kṛṣṇa’s treatment of Akrūra here confirms that he is actually a gr
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-‘चाचाजी! आप दान-धर्मके पालक हैं। हमें यह बात पहलेसे ही मालूम है कि शतधन्वा आपके पास वह स्यमन्तकमणि छोड़ गया है, जो बड़ी ही प्रकाशमान और धन देनेवाली है॥ ३६॥
+<details><summary>वीरराघवः</summary>
+
+उक्तिम् एवाऽऽह — नन्व् इति चतुर्भिः । हे दान-पते! अक्रूरस्यैवेदं नामान्तरम् । स्यमन्त-मणिः शत-धन्वना त्वयि निहितः अधुना आस्ते च, नो ऽस्माकं पूर्वम् एव शत-धन्वनो वधात् प्राग् एव विदितः ॥ ३६ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-दानपतियाद चिक्कप्पने! शतधन्वनु प्रकाशमानवाद मत्तु सम्पत्तन्नु कॊडुव स्यमन्तकमणियन्नु निन्नल्लि न्यासवागि इट्टिरुवनॆम्बुदु ननगॆ मॊदले तिळिदित्तु. ॥36॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
@@ -2976,13 +3720,6 @@ Lord Kṛṣṇa’s treatment of Akrūra here confirms that he is actually a gr
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 नन्विति ॥ हे दानपते ! ननु निश्चितं शतधन्वना न्यस्तः श्रीमान् सुवर्णोत्पत्त्यादिप्रभाववान् स्यमन्तको मणिः त्वय्यास्ते । स च नोऽस्माकं पूर्वमेव विदितः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-उक्तिम् एवाऽऽह — नन्व् इति चतुर्भिः । हे दान-पते! अक्रूरस्यैवेदं नामान्तरम् । स्यमन्त-मणिः शत-धन्वना त्वयि निहितः अधुना आस्ते च, नो ऽस्माकं पूर्वम् एव शत-धन्वनो वधात् प्राग् एव विदितः ॥ ३६ ॥
 </details>
 </details>
 
@@ -3013,9 +3750,38 @@ Lord Kṛṣṇa’s treatment of Akrūra here confirms that he is actually a gr
 अत्रार्थे त्वां किं पृच्छामि जानाम्य् एवेत्य् आह---न त्व् इति ॥३६॥
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+हे दानपते । त्वयि शतधन्वनाऽसौ स्यमन्तको मणिः श्रीमान्न्यस्त इति पूर्वमेव नो विदितो ननु निश्चयः ॥ ४३ ॥
 </details>
 
-#### श्लोक-३७
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+हे दानपते अक्रूर शतधन्वना स्यमन्तको मणिस् त्वयि न्यस्तः । अयं वृत्तान्तः पूर्वमेव विदितो ननु ॥ ४३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+‘चाचाजी! आप दान-धर्मके पालक हैं। हमें यह बात पहलेसे ही मालूम है कि शतधन्वा आपके पास वह स्यमन्तकमणि छोड़ गया है, जो बड़ी ही प्रकाशमान और धन देनेवाली है॥ ३६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+दानपतियाद चिक्कप्पने! शतधन्वनु प्रकाशमानवाद मत्तु सम्पत्तन्नु कॊडुव स्यमन्तकमणियन्नु निन्नल्लि न्यासवागि इट्टिरुवनॆम्बुदु ननगॆ मॊदले तिळिदित्तु. ॥36॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+"O Danapati, the jewel Syamantaka of great splendour is left by Satadhanvan with thee; We are already aware of it.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3025,12 +3791,7 @@ Lord Kṛṣṇa’s treatment of Akrūra here confirms that he is actually a gr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-"Satrajit having no son, his daughter's children ought to pour oblations of water and rice and pay his debts and enjoy the rest of his property.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 सत्राजितोऽनपत्यत्वाद् गृह्णीयुर्दुहितुः सुताः।  
 दायं निनीयापः पिण्डान् विमुच्यर्णं[^m43] च शेषितम्॥ ३७ ॥
@@ -3039,15 +3800,23 @@ Lord Kṛṣṇa’s treatment of Akrūra here confirms that he is actually a gr
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-आप जानते ही हैं कि सत्राजित् के कोई पुत्र नहीं है। इसलिये उनकी लड़कीके लड़के—उनके नाती ही उन्हें तिलांजलि और पिण्डदान करेंगे, उनका ऋण चुकायेंगे और जो कुछ बच रहेगा, उसके उत्तराधिकारी होंगे॥ ३७॥
+<details><summary>वीरराघवः</summary>
+
+ततः किम् अत आह — **सत्राजित** इति । अनपत्यत्वात् अपुत्रकत्वात् तस्य दुहितुः सुता दौहित्रास् तस्य अपस् तिलोदकानि पिण्डांश् च निनीय दत्त्वा ऋणं विमुच्याऽपाकृत्यावशेषितं सर्वं दायं रिक्थं गृह्णीयुः ऋण-पाकरणे यावद् अपेक्षितं, तद्-अतिरिक्तं सर्वम् अपुत्रस्य धनं दौहित्राः गृह्णीयुर् इत्य् [^v24]अयं शास्त्रार्थ इत्य् अर्थः ॥ ३७ ॥
+
+[^v24]: K,T,W omit अयं
+
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
+<details><summary>श्रीसुदर्शनसूरिः</summary>
 
-सत्राजितनिगॆ गण्डु मक्कळिल्लदुदु नीनु तिळिदे इरुवॆ. अदक्कागि अवन मगळ मक्कळु अवनिगॆ माडबेकाद पिण्डप्रदान, तिलाञ्जलिये मॊदलाद कर्मान्तरगळन्नु माडिरुवरु. अवन ऋणवन्नु तीरिसिरुवरु. आद्दरिन्द अवनल्लिरबहुदाद आस्तिगॆ अवरे हक्कुदाररागुत्तारॆ. ॥37॥
+दायमित्यादि-अपो निनीयेति उदकक्रियादिशास्त्रार्थोपलक्षणम् अर्थानामृणापाकरणस्य यावदपेक्षितं रिक्तं सर्वं दायं-गृह्णीयुरित्यर्थः ॥ ३७-३९ ॥  
 </details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -3086,21 +3855,6 @@ Lord Kṛṣṇa’s treatment of Akrūra here confirms that he is actually a gr
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 सत्राजित इति ॥ अनपत्यत्वात् अपुत्रकत्वात् सत्राजितो दुहितुः सत्यभामायाः सुताः अपस्तिलोदकानि पिण्डांश्च निनीय दत्त्वा ऋणं विमुच्य अपाकृत्यावशेषितं दायं धनं गृह्णीयुः । तथा च शास्त्रम् । “पत्नी दुहितरश्चैव पितरौ भ्रातरस्तथा ॥ तत्सुता गोत्रजा बन्धुशिष्याः सब्रह्मचारिणः” इति ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-ततः किम् अत आह — **सत्राजित** इति । अनपत्यत्वात् अपुत्रकत्वात् तस्य दुहितुः सुता दौहित्रास् तस्य अपस् तिलोदकानि पिण्डांश् च निनीय दत्त्वा ऋणं विमुच्याऽपाकृत्यावशेषितं सर्वं दायं रिक्थं गृह्णीयुः ऋण-पाकरणे यावद् अपेक्षितं, तद्-अतिरिक्तं सर्वम् अपुत्रस्य धनं दौहित्राः गृह्णीयुर् इत्य् [^v24]अयं शास्त्रार्थ इत्य् अर्थः ॥ ३७ ॥
-
-[^v24]: K,T,W omit अयं
-
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-दायमित्यादि-अपो निनीयेति उदकक्रियादिशास्त्रार्थोपलक्षणम् अर्थानामृणापाकरणस्य यावदपेक्षितं रिक्तं सर्वं दायं-गृह्णीयुरित्यर्थः ॥ ३७-३९ ॥  
 </details>
 </details>
 
@@ -3144,9 +3898,65 @@ Lord Kṛṣṇa’s treatment of Akrūra here confirms that he is actually a gr
 In *Kṛṣṇa, the Supreme Personality of Godhead,* Śrīla Prabhupāda explains: “Lord Kṛṣṇa indicated by this statement that Satyabhāmā was already pregnant and that her son would be the real claimant of the jewel and would certainly take the jewel from Akrūra.”
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+किं कृत्वा स्वीकुर्युरिति तत्राह– निनीयेति ॥ अपः पिण्डांश्च निनीय दत्वा अशेषतः पित्रादिविषयमृणं च विमुच्य गृह्णीयुरिति पूर्वेणान्वयः ॥ ४४ ॥
 </details>
 
-#### श्लोक-३८
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+रामाशां त्याजयन् योजयंश्च रामाशां तामपि पर्यायतो विपर्यासयन्नाह ॥ सत्राजित इति ॥ अनपत्यत्वादिति । न विद्यतेऽत्रापत्यं पुमपत्येव ग्राह्यम् । स्त्र्यपत्य- भूतसत्यभामाया अध्यक्षसिद्धत्वात्; यस्य तस्य भावस् तत् तस्मात् । दुहितुः पुत्र्याः सुता गृह्णीयुः । ग्रहणेतिकर्तव्यतामाह ॥ निनीयेति ॥ अपस् तिलजलपिण्डांश्च निनीय दत्वा तदृणं विमुच्याशेषतो यावन्तो वर्तन्ते तावन्त इत्यशेषा अशेषतोऽशेषं देयं तद्वित्तम् । तथा ह्युक्तम् ।
+
+‘पत्नी दुहितरश्चैव पितरौ भ्रातरस्तथा ।
+
+तत्सुता गोत्रजा बन्धुः शिष्याः सब्रह्मचारिण’ इति ।
+
+सत्यभामायास्तत्पुत्राणां चैत इत्यत्र त इति मन्तव्यम् । तथाऽपि धर्मशास्त्राचारे च सत्यपि । अन्यैस्त्वदितरैर्दुर्धर इति प्रापितः । इदानीं सभां प्रत्यानीतोऽसौ मणिः । मया त्वामेव प्रापितः प्रत्यर्पितस्त्वय्येवास्ताम् । ननु हरिवंशे–
+
+सत्राजितो दश त्वासन् भार्यास्तासां शतं सुताः ।
+
+ख्यातिमन्तस्त्रयस्तेषां भङ्गकारास्तु पूर्वजाः ।
+
+वीरो वामपतिश्चैव उवास्वावाश्च सप्रियः ।
+
+कुमार्यश्चापि तिस्त्रो वै दिक्षु ख्याता नरर्षभ ।
+
+सत्यभामा तमस्त्रीणां व्रतीनां च दृढवृता ।
+
+तथा पद्मवती चैव भार्या कृष्णस्य ता ददौ ।
+
+सभाक्षो भङ्गकारात्तु नादेयश्चे’त्यादिना ।
+
+सुतशतस्य तथा । तथा तत्पौत्रादीन्कन्याद्वयस्य सत्यभामेतरस्य कृष्णपत्नीत्वस्य चोक्तेः कथं सत्राजिदनपत्यता कथन्तरां षोडशसहस्राष्टोत्तरशततोदीरणादत्रान्यत्र मानासम्भव इति चेत् । अत्र केचित्कल्पभेदेन सापत्यत्वानपत्यत्वादिकं ग्रन्थद्वन्द्वानुरूप्येणेति न्यरूरुपन् । अपरे तु ते च पुत्रा जघन्यजा इति नैतद्दायमादाय जीवनार्हा न पिण्डावाप-योग्या इति भागवतेऽनपत्यत्वाद्युक्तिरिति जगदुः । अन्ये मन्यन्ते भागवते भगवता युक्तिरप्युपन्यस्तेति प्रक्षिप्ताः श्लोका भारत इति । वस्तुतस्तु सन्तु सुताः सुते च द्वे । तथाऽपि यदा माधवोपर्यारोपितवान्स्वभ्रातृहतां तत्क्षण एव पुंसामिव उद्वाहानन्तरं स्त्री-द्वयस्याकार्यकारितया मरणस्य स्वस्य च (?) सत्यभामावितरणपुण्यवत्ततया मरणस्य च सम्भवादनपत्यता (?) सम्भाविनीत्यशेषाविरोध इति दिक् ॥ ४४ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+दुहितुः सत्यभामायाः सुताः, आपः पिण्डांश्च निनीय । अशेषतो ऋणं च विमुच्य । सत्राजितो दायं गृण्हीयुः । तथा शास्त्रात् । तथाप्ययं मणिस् त्वय्येवा-स्ताम् ॥ ४४ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+आप जानते ही हैं कि सत्राजित् के कोई पुत्र नहीं है। इसलिये उनकी लड़कीके लड़के—उनके नाती ही उन्हें तिलांजलि और पिण्डदान करेंगे, उनका ऋण चुकायेंगे और जो कुछ बच रहेगा, उसके उत्तराधिकारी होंगे॥ ३७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+सत्राजितनिगॆ गण्डु मक्कळिल्लदुदु नीनु तिळिदे इरुवॆ. अदक्कागि अवन मगळ मक्कळु अवनिगॆ माडबेकाद पिण्डप्रदान, तिलाञ्जलिये मॊदलाद कर्मान्तरगळन्नु माडिरुवरु. अवन ऋणवन्नु तीरिसिरुवरु. आद्दरिन्द अवनल्लिरबहुदाद आस्तिगॆ अवरे हक्कुदाररागुत्तारॆ. ॥37॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+"Satrajit having no son, his daughter's children ought to pour oblations of water and rice and pay his debts and enjoy the rest of his property.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3156,12 +3966,7 @@ In *Kṛṣṇa, the Supreme Personality of Godhead,* Śrīla Prabhupāda explai
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-"Still, let the jewel, not possible to be maintained by others, remain with thee that art in righteous ways: but My elder brother does not think well of Me in the matter of this jewel.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तथापि दु[^m44]र्धरो[^m45] ह्यन्यैस्त्वय्यास्तां [^m46]सुव्रते मणिः।  
 किन्तु मामग्रजः सम्यङ् न प्रत्येति मणिं प्रति॥ ३८ ॥
@@ -3174,10 +3979,18 @@ In *Kṛṣṇa, the Supreme Personality of Godhead,* Śrīla Prabhupāda explai
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-इस प्रकार शास्त्रीय दृष्टिसे यद्यपि स्यमन्तकमणि हमारे पुत्रोंको ही मिलनी चाहिये, तथापि वह मणि आपके ही पास रहे। क्योंकि आप बड़े व्रतनिष्ठ और पवित्रात्मा हैं तथा दूसरोंके लिये उस मणिको रखना अत्यन्त कठिन भी है। परन्तु हमारे सामने एक बहुत बड़ी कठिनाई यह आ गयी है कि हमारे बड़े भाई बलरामजी मणिके सम्बन्धमें मेरी बातका पूरा विश्वास नहीं करते॥ ३८॥
+<details><summary>वीरराघवः</summary>
+
+**तथापीति** । तथाऽपि एवं शास्त्रार्थे ऽपि मणिस् त्वय्य् एवाऽऽस्तां तवैव[^v25] तिष्ठतु न तु तद् दौहित्रैर् गृह्यते इत्य् अर्थः । तत्र हेतुं वदन् मणिम् अक्रूरञ् च विशिनष्टि — अन्यैर् धर्तुम् अशक्यः सुव्रते शोभनं व्रतम् आचारो यस्मिन् तस्मिन् त्वयि । किन्त्व् अग्रजो रामः मणिं प्रति सम्यक् न प्रत्येति न विश्वसिति, मणिम् अहं तिरोधापितवान् इत्य् आशङ्कते इति भावः ॥ ३८ ॥
+
+[^v25]: T,W थै
+
 </details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -3197,16 +4010,6 @@ In *Kṛṣṇa, the Supreme Personality of Godhead,* Śrīla Prabhupāda explai
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 तथापीति ॥ तथापि शास्त्रतो मद्भुत्रग्राह्यत्वेऽपि अन्यैर्दुर्धरः धारणाणयोग्यः स मणिः सुव्रतधारणाया त्वय्येवास्तां किं त्वग्रजो रामो मणिं प्रति मां सम्यक् न प्रत्येति न विश्वसिति । अनेन मणस्तिरोधापित इति शङ्कत इत्यर्थः । शङ्कावचनं च ग्रन्थद्वहिर्दृष्टव्यम् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-**तथापीति** । तथाऽपि एवं शास्त्रार्थे ऽपि मणिस् त्वय्य् एवाऽऽस्तां तवैव[^v25] तिष्ठतु न तु तद् दौहित्रैर् गृह्यते इत्य् अर्थः । तत्र हेतुं वदन् मणिम् अक्रूरञ् च विशिनष्टि — अन्यैर् धर्तुम् अशक्यः सुव्रते शोभनं व्रतम् आचारो यस्मिन् तस्मिन् त्वयि । किन्त्व् अग्रजो रामः मणिं प्रति सम्यक् न प्रत्येति न विश्वसिति, मणिम् अहं तिरोधापितवान् इत्य् आशङ्कते इति भावः ॥ ३८ ॥
-
-[^v25]: T,W थै
-
 </details>
 </details>
 
@@ -3258,9 +4061,38 @@ In *Kṛṣṇa, the Supreme Personality of Godhead,* Śrīla Prabhupāda explai
 Although technically Satyabhāmā’s sons had a right to the jewel, Lord Kṛṣṇa decided to leave the jewel in the care of Akrūra, who was using the jewel’s wealth to continually perform religious sacrifices. Indeed, Akrūra’s ability to perform such rituals on altars of gold was an indication of the jewel’s potency.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+तर्हि तथास्त्विति नेत्याह– किन्त्विति ॥ प्रत्येति विश्वासं करोति । ‘प्रत्ययस्तु ख्यातिरन्ध्रविश्वासाधीनहेतुषु’ इति । शान्तिं मङ्गलम् । ‘शान्तिः प्रशममङ्गले’ इति ॥ ४५ ॥
 </details>
 
-#### श्लोक-३९
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+आनयनं पुनर्नयनं च कुत इत्यतो वक्ति ॥ किन्त्विति ॥ मामग्रजो मणिं प्रति तमुद्दिश्य सम्यङ् न प्रत्येति न विश्वसिति । प्रत्ययस्तु ख्यातिरन्ध्रविश्वासा-धीनहेतुष्विति यादवः । हे महाभाग तं दर्शयस्व । तेन च बन्धूनां बलाबलपक्षपातीनां शान्तिं प्रशमं मङ्गलं वां वह प्रापय ॥ ४५ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+तर्हि किमर्थं ममाह्वानमित्यत आह ॥ किं त्विति ॥ अग्रजो रामः । मणिं प्रति मण्युद्देशेन । न प्रत्येति न विश्वसिति । शान्तिं सुखम् ॥ ४५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इस प्रकार शास्त्रीय दृष्टिसे यद्यपि स्यमन्तकमणि हमारे पुत्रोंको ही मिलनी चाहिये, तथापि वह मणि आपके ही पास रहे। क्योंकि आप बड़े व्रतनिष्ठ और पवित्रात्मा हैं तथा दूसरोंके लिये उस मणिको रखना अत्यन्त कठिन भी है। परन्तु हमारे सामने एक बहुत बड़ी कठिनाई यह आ गयी है कि हमारे बड़े भाई बलरामजी मणिके सम्बन्धमें मेरी बातका पूरा विश्वास नहीं करते॥ ३८॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+"Still, let the jewel, not possible to be maintained by others, remain with thee that art in righteous ways: but My elder brother does not think well of Me in the matter of this jewel.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3270,12 +4102,7 @@ Although technically Satyabhāmā’s sons had a right to the jewel, Lord Kṛ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-"O blessed one, please show it to all our kith and kin, and end their anxiety. Are all thy sacrificial courses progressing without interruption on golden platforms?"
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 दर्शयस्व महाभाग बन्धूनां शान्तिमावह।  
 अ[^m47]विच्छिन्ना मखास्तेऽद्य वर्तन्ते रुक्मवेदयः॥ ३९ ॥
@@ -3286,15 +4113,15 @@ _________________
 अव्यच्छिन्ना मखास्तेद्य वर्तन्ते रुक्मवेदयः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-इसलिये महाभाग्यवान् अक्रूरजी! आप वह मणि दिखाकर हमारे इष्ट-मित्र—बलरामजी, सत्यभामा और जाम्बवतीका सन्देह दूर कर दीजिये और उनके हृदयमें शान्तिका संचार कीजिये। हमें पता है कि उसी मणिके प्रतापसे आजकल आप लगातार ही ऐसे यज्ञ करते रहते हैं, जिनमें सोनेकी वेदियाँ बनती हैं’॥ ३९॥
+<details><summary>वीरराघवः</summary>
+
+अतो हे महा-भाग्यवन्! दर्शयस्व, मणिम् इति शेषः । शान्तिं चित्त-समाधिम् आवह सम्पादय । नाऽस्तीति मा वोच इत्य्-आह — अविच्छिन्ना इति । यतस् ते स्वर्ण-वेदयः सन्तता मखा यज्ञाश् च वर्तन्ते प्रवर्तन्ते, अतो ऽस्त्य् एवेत्य् अनुमिनोमीत्य् अर्थः ॥ ३९ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-आद्दरिन्द भाग्यशालियाद अक्रूरने! नीनु आ मणियन्नु तोरिसि नम्म इष्ट-मित्रर, बलरामन, सत्य भामॆय मत्तु जाम्बवतिय सन्देहवन्नु दूरगॊळिसु हागू अवर हृदयक्कॆ, शान्तियन्नु नीडु. आ मणिय प्रभावदिन्दले इत्तीचॆगॆ नीनु स्वर्णवेदिगळिन्द ऒडगूडिद महायज्ञगळन्नु निरन्तरवागि माडुत्तिरुवॆ ऎम्बुदू ननगॆ तिळिदिदॆ. ॥39॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -3313,13 +4140,6 @@ _________________
 
 दर्शयस्वेति ॥ हे महाभाग ! अतो मणिं दर्शयस्व । तेन बन्धूनां शान्ति चित्तसमाधानमावह सम्पादय । मणर्नास्तीति मा वोचः । यतः रुक्मवेदयः स्वर्णरचितवेदियुक्ताः अव्युच्छिन्नाः सन्तता मखास्तेऽद्य वर्तन्ते । अतो मणिरिदानीमपि त्वय्यस्तीति रामश्वे तः पूर्वं मिथिलातः समानीत इति हरिवंशे ।
 </details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-अतो हे महा-भाग्यवन्! दर्शयस्व, मणिम् इति शेषः । शान्तिं चित्त-समाधिम् आवह सम्पादय । नाऽस्तीति मा वोच इत्य्-आह — अविच्छिन्ना इति । यतस् ते स्वर्ण-वेदयः सन्तता मखा यज्ञाश् च वर्तन्ते प्रवर्तन्ते, अतो ऽस्त्य् एवेत्य् अनुमिनोमीत्य् अर्थः ॥ ३९ ॥
-</details>
 </details>
 
 <details><summary>गौडीय-टीकाः</summary>
@@ -3329,9 +4149,35 @@ _________________
 महान् भागो तद्-भक्ति-भाग्यं प्राप्यांशो वा यस्य तत्-सम्बोधनम् इति तव मणाव् अपेक्षा नास्तीति भावः । अतो दर्शयस्व दर्शन-मात्रं कारय, न तु दानम्, यतस् त्वय्य् एव स्थास्यतीति भावः । स हि किम्-अर्थम् ? तद् आह---बन्धूनाम् इति । शान्तिं मण्य्-अर्थम् अन्योन्य-कलहोपरतिं सुखं वा, आवह सम्यक् प्रापय, अद्य अधुनापि ॥३९॥
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+वर्तन्ते तथेति शेषः । रुग्मवेदयः सुवर्णमेखलाः । आरब्ध उक्तः
+
+॥ ४६ ॥
+</details>
 </details>
 
-#### श्लोक-४०
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इसलिये महाभाग्यवान् अक्रूरजी! आप वह मणि दिखाकर हमारे इष्ट-मित्र—बलरामजी, सत्यभामा और जाम्बवतीका सन्देह दूर कर दीजिये और उनके हृदयमें शान्तिका संचार कीजिये। हमें पता है कि उसी मणिके प्रतापसे आजकल आप लगातार ही ऐसे यज्ञ करते रहते हैं, जिनमें सोनेकी वेदियाँ बनती हैं’॥ ३९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+आद्दरिन्द भाग्यशालियाद अक्रूरने! नीनु आ मणियन्नु तोरिसि नम्म इष्ट-मित्रर, बलरामन, सत्य भामॆय मत्तु जाम्बवतिय सन्देहवन्नु दूरगॊळिसु हागू अवर हृदयक्कॆ, शान्तियन्नु नीडु. आ मणिय प्रभावदिन्दले इत्तीचॆगॆ नीनु स्वर्णवेदिगळिन्द ऒडगूडिद महायज्ञगळन्नु निरन्तरवागि माडुत्तिरुवॆ ऎम्बुदू ननगॆ तिळिदिदॆ. ॥39॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+"O blessed one, please show it to all our kith and kin, and end their anxiety. Are all thy sacrificial courses progressing without interruption on golden platforms?"
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3341,12 +4187,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Thus gently rebuked, Swaphalka's son brought and delivered the jewel brilliant like the sun, wrapped in a piece of cloth.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 एवं सामभिरा[^m48]लब्धः श्वफल्कतनयो मणिम्।  
 आदाय वाससाच्छन्नं ददौ सूर्यसमप्रभम्॥ ४० ॥
@@ -3357,15 +4198,20 @@ _________________
 आदाय वाससाच्छन्नं ददौ सूर्यसमप्रभम् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-परीक्षित्! जब भगवान् श्रीकृष्णने इस प्रकार सान्त्वना देकर उन्हें समझाया-बुझाया तब अक्रूरजीने वस्त्रमें लपेटी हुई सूर्यके समान प्रकाशमान वह मणि निकाली और भगवान् श्रीकृष्णको दे दी॥ ४०॥
+<details><summary>वीरराघवः</summary>
+
+**एवम् इति** । इत्थं सामोक्तिभिर् आलब्धः हृदि स्पृष्टः ददौ, कृष्णायेति शेषः । स्यमन्तकम् इति । विभुः श्री-कृष्णो ज्ञातिभ्यो रामादिभ्यः आत्मनः स्वस्य रजः मिथ्याभिशापम् ॥ ४० ॥
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
+<details><summary>श्रीसुदर्शनसूरिः</summary>
 
-परीक्षितने! भगवान् श्रीकृष्णनु हेळिद ई प्रकारद सान्त्वनद मातुगळिन्द प्रेरितनाद अक्रूरनु वस्त्रदल्लि सुत्तिट्ट स्यमन्तकमणियन्नु हॊर तॆगॆदु भगवन्तनिगॆ अर्पिसिबिट्टनु. ॥40॥
+आलब्ध उपालब्धः ॥ ४० ॥
 </details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -3387,18 +4233,6 @@ _________________
 ४२ ॥ इति श्रीभागवते दशमेऽन्वितार्थप्रकाशिकायां सप्तपञ्चाशोऽध्यायः ।  
 ५७ ॥ अष्टपञ्चाशत्तमे तु कालिन्दीप्रमुखा हरिः ॥ पञ्चोदुवाह तच्छ्लोकाः कथिता गजमार्गणाः (५८) ॥ षड्वाचेत्यथौ पाद्युक्ता षष्ठिरनुष्टुभः (६० । ) ।  
 ५८ ॥ एकदेति ॥ प्रतीतान् लाक्षागृहे नष्टा इति श्रुतानपि पुनर्दृ पदगृहे सर्वैर्दृष्टान् पाण्डवान् द्रष्टुं युयुधानः सात्यकिः आदिर्येषां तैर्यदुभिः परिवृतः श्रीमान् शोभातिशययुक्तः पुरुषोत्तमः कृष्णः एकदा इन्द्रप्रस्थं गतः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-**एवम् इति** । इत्थं सामोक्तिभिर् आलब्धः हृदि स्पृष्टः ददौ, कृष्णायेति शेषः । स्यमन्तकम् इति । विभुः श्री-कृष्णो ज्ञातिभ्यो रामादिभ्यः आत्मनः स्वस्य रजः मिथ्याभिशापम् ॥ ४० ॥
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-आलब्ध उपालब्धः ॥ ४० ॥
 </details>
 </details>
 
@@ -3446,9 +4280,43 @@ _________________
 We can see in this chapter how a valuable jewel caused so much intrigue, violence and suffering. This is certainly a good lesson for those who desire a trouble-free spiritual life.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+सूर्यसुतो यमः ॥ ४१ ॥
 </details>
 
-#### श्लोक-४१
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+युगक्षये प्रलयकाले सूर्यसुतो यमो दण्डमिवादाय ॥ ४२ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+तडित्प्रभेव प्रभा यस्य तम् । युगक्षये युगावसाने । सूर्यसुतो यमः ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+परीक्षित्! जब भगवान् श्रीकृष्णने इस प्रकार सान्त्वना देकर उन्हें समझाया-बुझाया तब अक्रूरजीने वस्त्रमें लपेटी हुई सूर्यके समान प्रकाशमान वह मणि निकाली और भगवान् श्रीकृष्णको दे दी॥ ४०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+परीक्षितने! भगवान् श्रीकृष्णनु हेळिद ई प्रकारद सान्त्वनद मातुगळिन्द प्रेरितनाद अक्रूरनु वस्त्रदल्लि सुत्तिट्ट स्यमन्तकमणियन्नु हॊर तॆगॆदु भगवन्तनिगॆ अर्पिसिबिट्टनु. ॥40॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Thus gently rebuked, Swaphalka's son brought and delivered the jewel brilliant like the sun, wrapped in a piece of cloth.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3458,12 +4326,7 @@ We can see in this chapter how a valuable jewel caused so much intrigue, violenc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Having got Akrura to show Syamantaka to His relations, and cleared off the suspicion resting on Him, He returned it to him. [1 to 4. The Lord now explained the fact to Halayudha and got Himself cleared. Balarama who had so long for its sake left the city, just returned and saw the jewel and desired to have it, for he thought that he was worthy of it. "It is my father's property and properly it belongs to Me," so thinking Satyabhama without knowing the will of Hari, confidently wanted to take it, and Jambavati too desired it, thinking "It was given by my father as dowry." Knowing all this Madhava the Almighty Lord again placed the jewel in the hands of Akrura.]
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 स्यमन्तकं दर्शयित्वा ज्ञातिभ्यो रज आत्मनः।  
 [^m49]विमृज्य [^m50]पाणिना भूयस्तस्मै प्र[^m51]त्याार्पयत् प्रभुः॥ ४१ ॥
@@ -3474,16 +4337,6 @@ Having got Akrura to show Syamantaka to His relations, and cleared off the suspi
 
 [^m51]: B,G,J,Mi,V,W त्य
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-भगवान् श्रीकृष्णने वह स्यमन्तकमणि अपने जाति-भाइयोंको दिखाकर अपना कलंक दूर किया और उसे अपने पास रखनेमें समर्थ होनेपर भी पुनः अक्रूरजीको लौटा दिया॥ ४१॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-भगवान् श्रीकृष्णनु आ स्यमन्तक मणियन्नु तन्न ज्ञातिबान्धवरॆल्लरिगू तोरिसि तनगॆ बन्द अपवादवन्नु कळॆदुकॊण्डनु. अदन्नु इट्टुकॊळ्ळलु तानु समर्थनागिद्दरू पुनः अक्रूरनिगॆ आ मणियन्नु कॊट्टनु. ॥41॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -3521,9 +4374,63 @@ Having got Akrura to show Syamantaka to His relations, and cleared off the suspi
 For the second time, doubts about the Lord’s reputation occasioned by the Syamantaka jewel are dispelled by the jewel itself. Indeed, for the second time the Lord brought the jewel to Dvārakā to establish His integrity there. This amazing series of incidents demonstrates that even when Lord Kṛṣṇa descends to this world there is a tendency for His “peers” to criticize Him. The whole material world is infected by the faultfinding propensity, and in this chapter the Supreme Lord demonstrates the nature of this undesirable quality.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+रजो मिथ्यावादलक्षणां धूलिम् ॥ ४७ ॥
+
+तदर्थं मणिनिमित्तम् ॥ ४८ ॥
+
+स्वात्मना इति तृतीया षष्ट्यर्थे ॥ ४९ ॥
+
+स्नेहाद् विस्रब्धं विश्वस्तम् ॥ ५०–५१ ॥
 </details>
 
-#### श्लोक-४२
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+मयि सर्वज्ञातरि यज्ञपतावाज्ञापयति नेति न वक्तुं क्षमः स्याः । किञ्च त्वं तु सदाध्वरो ऽध्वरतस्ततो नानृतं त्वया वक्तव्यम् । प्रथमपञ्चकषष्ठखण्डे ऋतं वाव दीक्षा सत्यं दीक्षा तस्माद्दीक्षितेन सत्यमेव वदितव्यमित्यारभ्य सत्योत्तरा हैवास्य वागुदिता भवतीत्यन्तेन दीक्षितेन सत्यमेव वदितव्यमित्युक्तेस्त्वया यथार्थमेव वक्तव्यमनृतवचने प्रत्यवेया इति शपथं स्थापयन्निव वक्ति ॥ अव्युच्छिन्ना इति । रुक्मवेदयः सुवर्णवेदिकोपे-तास्ते मखा अद्यापि अव्युच्छिन्ना वर्तन्ते । एवं सामभिः समाधानवचनैरारब्ध उद्यमितः । आरम्भस्तु त्वरायां स्यादुद्यमे वधदर्पयोरिति विश्वः । सूर्यसमा प्रभा यस्य स तं ज्ञातिभ्यो दर्शयित्वा । आत्मनो रजोऽपवादात्मकं मलम् ॥ ४६,४७ ॥
+
+मार्जयामासाशोधयत् । तदर्थं मणिनिमित्तं प्रोष्य प्रवासं कृत्वाऽऽगत इति । विवक्षाभावात्सन्ध्यभावः ॥ ४८ ॥
+
+अहं योग्य इति मन्वानस्तं चकमे कामयामास । स्वात्मना स्वमनसा पितृधनमुचितमिति मन्वाना ॥ ४९ ॥
+
+हरेश्चित्तमजानती अजानतीव तं गृहीतुमैच्छत् । जाम्बवत्यपि तस्मि-न्मणौ स्पृहाञ्चक्र इत्यन्वयः । ननु न सत्या कृष्णावाञ्छितं किञ्चिदिच्छेत् तथाऽपि तस्या-योग्य इत्याह कृष्ण इति श्रीमदाचार्योक्तिस्तर्हि विरुद्धाऽऽसीदिति चेन्न । वस्तुस्थिति-कथनपरा सा इयं तु विडम्बनालम्बिनीति किञ्चित्समाधिसम्भवात् । यद्वा सत्यभामेत्यारभ्य स्पृहाञ्चक्रे मणाविति पर्यन्तं जाम्बवतीचर्योक्तिः । तथाहि तदन्वयार्थौ । सत्याभामायाः पिता तस्य धनं परमार्थतः स्वात्मना स्वमनसा सा सत्यभामा गृहीतुमैच्छच्चेदुचितमिति विस्रब्ध-मन्तर्मन्वाना जाम्बवती हरेश्चित्तमजानती मम पिता शुल्कार्थं दत्तमिति तद्धनरूपे मणौ स्पृहाञ्चक्र इति विवक्षित्वाऽऽचार्यास्तथोचुरिति मनस्यानेयम् ॥ ५० ॥
+
+सर्वं रामादिहृदि स्थितं विज्ञाय कुलकलहाकुलो भूपः पुनरक्रूरस्य करे प्रत्यर्पयत् प्रत्यार्पयत् ॥ ५१ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+अव्युच्छिन्नाः सन्तताः । रुग्मवेदयः सुवर्णवेदयः मखा वर्तन्ते । यतोऽतो मणिस् त्वय्येवास्तामित्यन्वयः । आरब्ध उक्तः । आत्मनो रजः रामेणारोपितं वञ्चकत्वलक्षणम् ॥ ४६,४७ ॥
+
+तदर्थं मण्यर्थम् । आगतः ॥ ४८ ॥
+
+सत्यभामापि । यतः पितृधनम् । अतः स्वात्मना स्वमनसा उचितं, स्वस्या उचितं मन्वाना । यद्वा स्वात्मना स्वेन उचितमभ्यस्तम् । पितृगृहे वारं वारं गृहीतम् । अभ्यस्तमुचितं विदुरिति शाश्वतः ॥ ४९ ॥
+
+हरेश् चित्तम् । स्वस्यां विस्रब्धं च मन्वाना । वस्तुतोऽजानती । यद्वा हरेश् चित्तं मनोऽभिप्रायं विस्रब्धं स्पष्टमजानतीत्यर्थः । विस्रब्धशब्दमिच्छन्ति विस्पष्टा-नुद्भटार्थकमिति शाश्वतः । इयमुक्तिरयोग्यव्यामोहनायेति ज्ञेयम् । सत्यभामाया रमावतार-त्वात् कृष्णावाञ्छिते इच्छाया असम्भवात् । तदुक्तम् भारततात्पर्ये । न सत्या कृष्णा-वाञ्छितं किञ्चिदिच्छेत्तथापि तस्यायोग्य इत्याह कृष्ण इति । केचित्तु हरेश्चित्तं न जानतीति प्रकल्प्य हरेश्चित्तं जानती गृहीतंु नैच्छदिति योजयन्ति । शुल्कार्थं वरदक्षिणार्थम् ॥ ५० ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+भगवान् श्रीकृष्णने वह स्यमन्तकमणि अपने जाति-भाइयोंको दिखाकर अपना कलंक दूर किया और उसे अपने पास रखनेमें समर्थ होनेपर भी पुनः अक्रूरजीको लौटा दिया॥ ४१॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+भगवान् श्रीकृष्णनु आ स्यमन्तक मणियन्नु तन्न ज्ञातिबान्धवरॆल्लरिगू तोरिसि तनगॆ बन्द अपवादवन्नु कळॆदुकॊण्डनु. अदन्नु इट्टुकॊळ्ळलु तानु समर्थनागिद्दरू पुनः अक्रूरनिगॆ आ मणियन्नु कॊट्टनु. ॥41॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Having got Akrura to show Syamantaka to His relations, and cleared off the suspicion resting on Him, He returned it to him. [1 to 4. The Lord now explained the fact to Halayudha and got Himself cleared. Balarama who had so long for its sake left the city, just returned and saw the jewel and desired to have it, for he thought that he was worthy of it. "It is my father's property and properly it belongs to Me," so thinking Satyabhama without knowing the will of Hari, confidently wanted to take it, and Jambavati too desired it, thinking "It was given by my father as dowry." Knowing all this Madhava the Almighty Lord again placed the jewel in the hands of Akrura.]
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3535,12 +4442,7 @@ For the second time, doubts about the Lord’s reputation occasioned by the Syam
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-He who reads, listens to and contemplates this account celebrating the glory of the Almighty Ruler Vishnu who removes sin and confers auspiciousness, would be free from all evil reputation and sin and attain happiness.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 यस्त्वेतद् भगवत ईश्वरस्य विष्णोर्वीर्याढ्यं[^m52] वृजिनहरं सुमङ्गलं च।  
 आख्यानं पठति शृणोत्यनुस्मरेद् वा दुष्कीर्तिं दुरितमपोह्य याति शान्तिम्॥ ४२ ॥
@@ -3549,27 +4451,17 @@ He who reads, listens to and contemplates this account celebrating the glory of 
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-सर्वशक्तिमान् सर्वव्यापक भगवान् श्रीकृष्णके पराक्रमोंसे परिपूर्ण यह आख्यान समस्त पापों, अपराधों और कलंकोंका मार्जन करनेवाला तथा परम मंगलमय है। जो इसे पढ़ता, सुनता अथवा स्मरण करता है, वह सब प्रकारकी अपकीर्ति और पापोंसे छूटकर शान्तिका अनुभव करता है॥ ४२॥
+<details><summary>वीरराघवः</summary>
+
+उक्ताख्यान-कथन-श्रवण-स्मरणादि-फलं वदन् निगमयति — **यस् त्व् इति** । विष्णोर् वीर्येण प्रभाव-प्रकाशनेनाढ्यं युक्तं, वदतां शृण्वतां स्मरताञ् च पाप-हरम् । अनेनाऽनिष्ट-निवर्तकत्वम् उक्तम् । सुमङ्गलं मङ्गलावहञ् चेत्य् अनेनेष्ट-प्रापकत्वम् । यः पुमान् एवं-विधम् आख्यानं वदेत् शृणुयाद् अनुस्मरेद् वा, स दुष्कीर्तिं दुरितञ् च निरस्य मनश् शान्तिं मुक्ति-साधन-भूतां याति प्राप्नोति ॥ ४२ ॥
+
+इति श्री-मद्-भागवते दशम-स्कन्धे उत्तरार्धे श्री-वीर-राघव-विदुषा लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां सप्त-पञ्चाशो ऽध्यायः ॥ ५७ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-सर्वशक्तनाद, सर्वव्यापकनाद भगवान् श्रीकृष्णन पराक्रमगळिन्द कूडिद मङ्गलमयवाद ई आख्यानवु समस्त पापगळन्नू, अपवादगळन्नू, कळङ्कगळन्नू तॊडॆदु हाकुत्तदॆ. इदन्नु पठिसुववनु, श्रवणिसुववनु, अथवा स्मरिसुववनू ऎल्ल विधवाद दुष्कीर्तिगळिन्द, पापगळिन्द बिडुगडॆहॊन्दि परम शान्तियन्नु हॊन्दुत्तानॆ. ॥42॥
-</details>
-
-<details><summary>अनुवाद (समाप्ति)</summary>
-
-इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां दशमस्कन्धे उत्तरार्धे स्यमन्तकोपाख्याने सप्तपञ्चाशत्तमोऽध्यायः॥ ५७ ॥
-</details>
-
-<details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
-
-ऐवत्तेळनॆय अध्यायवु मुगियितु. ॥57॥  
-इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे  
-स्यमन्तकोपाख्याने सप्तपञ्चाशत्तमोऽध्यायः ॥57॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -3584,15 +4476,6 @@ He who reads, listens to and contemplates this account celebrating the glory of 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 यस्त्विति ॥ यस्तु पुमान् भगवतः ईश्वरस्य विष्णोः वीर्येणाढ्यं वृजिनहरं सुमङ्गलं च एतदाख्यानं पठति शृणोत्यनुस्मरेत् वा सः आत्मनः दुष्कीर्तिं तन्मूलं दुरितं पापं चापोह्य निरस्य शान्तिं याति ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-उक्ताख्यान-कथन-श्रवण-स्मरणादि-फलं वदन् निगमयति — **यस् त्व् इति** । विष्णोर् वीर्येण प्रभाव-प्रकाशनेनाढ्यं युक्तं, वदतां शृण्वतां स्मरताञ् च पाप-हरम् । अनेनाऽनिष्ट-निवर्तकत्वम् उक्तम् । सुमङ्गलं मङ्गलावहञ् चेत्य् अनेनेष्ट-प्रापकत्वम् । यः पुमान् एवं-विधम् आख्यानं वदेत् शृणुयाद् अनुस्मरेद् वा, स दुष्कीर्तिं दुरितञ् च निरस्य मनश् शान्तिं मुक्ति-साधन-भूतां याति प्राप्नोति ॥ ४२ ॥
-
-इति श्री-मद्-भागवते दशम-स्कन्धे उत्तरार्धे श्री-वीर-राघव-विदुषा लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां सप्त-पञ्चाशो ऽध्यायः ॥ ५७ ॥
 </details>
 </details>
 
@@ -3618,9 +4501,6 @@ He who reads, listens to and contemplates this account celebrating the glory of 
 
 सप्तपञ्चाशत्तमोऽयं दशमेऽजनि सङ्गतः ॥\*॥
 
-
-
-
 इति श्रीमद्-भागवते महा-पुराणे ब्रह्म-सूत्र-भाष्ये पारमहंस्यं संहितायां वैयासिक्यां दशम-स्कन्धे स्यमन्तकोपाख्याने
 
 सप्तपञ्चाशत्तमोऽध्यायः
@@ -3644,5 +4524,65 @@ He who reads, listens to and contemplates this account celebrating the glory of 
 
 *Thus end the purports of the humble servants of His Divine Grace A.C. Bhaktivedanta Swami Prabhupāda to the Tenth Canto, Fifty-seventh Chapter, of the* Śrīmad-Bhāgavatam, *entitled “Satrājit Murdered, the Jewel Returned.”*
 </details>
+</details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+फलमाह– य इति । शान्तिं मुक्तिम् ॥ ५२ ॥
+
+॥ इति श्रीमद्भागवतटीकायां श्रीविजयध्वजतीर्थकृतायां पदरत्नावल्यां
+
+दशमस्कन्धे उत्तरार्धे एकषष्टितमोऽध्यायः ॥
+</details>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+श्रवणादितः स्यात्फलमिति लपति । योऽधिकारीश्वरस्येशेभ्योऽपि वरस्य भगवतो विष्णोर्वृजिनहरं सुमङ्गलं वीर्याख्यं पराक्रमख्यापकमाख्यानं शृृणोति पठत्यनुस्मरेद्वा स दुष्कीर्तिं दुरितं चापोह्य शान्तिं शान्तिर्मोक्षोऽथ निर्वाणमित्याभिधानान् मोक्षं याति । अत्र भक्तितरतमभावेन शान्तौ तरतमभाव इति तत्त्रये समानाऽपि श्रवण-पाठानुस्मरसम्मता चेति ध्येयम् ॥ ५२ ॥
+
+॥ इति श्रीसत्यधर्मयतिकृतायां भागवतटिप्पण्यां दशमस्कन्ध
+
+उत्तरार्धे एकषष्टिरध्यायः ॥ १०–६१ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+वीर्यमाख्यायतेऽनेनेति वीर्याख्यमेतदाख्यानम् । दुष्कीर्तिं तत्कारणञ्च अपोह्य । शान्तिम् ऐहिकं मौक्तं च सुखम् ॥ ५२ ॥
+
+**॥ इति श्रीमद्भागवतदशमस्कन्धोत्तरार्धव्याख्यायां (गूढकर्तृकायां)**
+
+**सुमनोरञ्जिन्याम् एकषष्टिरध्यायः ॥**
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+सर्वशक्तिमान् सर्वव्यापक भगवान् श्रीकृष्णके पराक्रमोंसे परिपूर्ण यह आख्यान समस्त पापों, अपराधों और कलंकोंका मार्जन करनेवाला तथा परम मंगलमय है। जो इसे पढ़ता, सुनता अथवा स्मरण करता है, वह सब प्रकारकी अपकीर्ति और पापोंसे छूटकर शान्तिका अनुभव करता है॥ ४२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+सर्वशक्तनाद, सर्वव्यापकनाद भगवान् श्रीकृष्णन पराक्रमगळिन्द कूडिद मङ्गलमयवाद ई आख्यानवु समस्त पापगळन्नू, अपवादगळन्नू, कळङ्कगळन्नू तॊडॆदु हाकुत्तदॆ. इदन्नु पठिसुववनु, श्रवणिसुववनु, अथवा स्मरिसुववनू ऎल्ल विधवाद दुष्कीर्तिगळिन्द, पापगळिन्द बिडुगडॆहॊन्दि परम शान्तियन्नु हॊन्दुत्तानॆ. ॥42॥
+</details>
+
+<details><summary>अनुवाद (समाप्ति)</summary>
+
+इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां दशमस्कन्धे उत्तरार्धे स्यमन्तकोपाख्याने सप्तपञ्चाशत्तमोऽध्यायः॥ ५७ ॥
+</details>
+
+<details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
+
+ऐवत्तेळनॆय अध्यायवु मुगियितु. ॥57॥  
+इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे  
+स्यमन्तकोपाख्याने सप्तपञ्चाशत्तमोऽध्यायः ॥57॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+He who reads, listens to and contemplates this account celebrating the glory of the Almighty Ruler Vishnu who removes sin and confers auspiciousness, would be free from all evil reputation and sin and attain happiness.
 </details>
 </details>

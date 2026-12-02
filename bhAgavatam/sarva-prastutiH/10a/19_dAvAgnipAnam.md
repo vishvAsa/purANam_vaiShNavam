@@ -5,6 +5,16 @@ title = "१९ दावाग्निपानम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Chapter Summary</summary>
+
+This chapter describes how Lord Kṛṣṇa saved the cows and the cowherd boys from a great fire in the Muñjāraṇya forest.
+
+One day the cowherd boys became absorbed in sporting and allowed the cows to wander into a dense forest. Suddenly a forest fire blazed up, and to escape its flames the cows took refuge in a grove of sharp canes. When the cowherd boys missed their animals, they went searching for them, following their hoofprints and the trail of blades of grass and other plants they had trampled or had broken with their teeth. Finally the boys found the cows and removed them from the cane forest, but by that time the forest fire had grown strong and was threatening both the boys and the cows. Thus the cowherd boys took shelter of Śrī Kṛṣṇa, the master of all mystic power, who told them to close their eyes. They did so, and in a moment He had swallowed up the fierce forest fire and brought them all back to the Bhāṇḍīra tree mentioned in the last chapter. Seeing this wonderful display of mystic potency, the cowherd boys thought Kṛṣṇa must be a demigod, and they began to praise Him. Then they all returned home.
+</details>
+</details>
+
 <details><summary>भागसूचना</summary>
 
 गौओं और गोपोंको दावानलसे बचाना
@@ -21,19 +31,7 @@ title = "१९ दावाग्निपानम्"
 
 The cows tended by Krishna and others enter the forest of Munja; the Gopas go in search of them; and are rescued by Krishna from wild fire.
 </details>
-
-<details><summary>गौडीय-टीकाः</summary>
-
-<details><summary>अभय-चरणः - Chapter Summary</summary>
-
-This chapter describes how Lord Kṛṣṇa saved the cows and the cowherd boys from a great fire in the Muñjāraṇya forest.
-
-One day the cowherd boys became absorbed in sporting and allowed the cows to wander into a dense forest. Suddenly a forest fire blazed up, and to escape its flames the cows took refuge in a grove of sharp canes. When the cowherd boys missed their animals, they went searching for them, following their hoofprints and the trail of blades of grass and other plants they had trampled or had broken with their teeth. Finally the boys found the cows and removed them from the cane forest, but by that time the forest fire had grown strong and was threatening both the boys and the cows. Thus the cowherd boys took shelter of Śrī Kṛṣṇa, the master of all mystic power, who told them to close their eyes. They did so, and in a moment He had swallowed up the fierce forest fire and brought them all back to the Bhāṇḍīra tree mentioned in the last chapter. Seeing this wonderful display of mystic potency, the cowherd boys thought Kṛṣṇa must be a demigod, and they began to praise Him. Then they all returned home.
 </details>
-</details>
-</details>
-
-#### श्लोक-१
 
 <details open><summary>मूलम् (वचनम्)</summary>
 
@@ -53,34 +51,10 @@ One day the cowherd boys became absorbed in sporting and allowed the cows to wan
 Sri Suka said:—When Gopas were attentive only to play, their cows went on grazing at a distance and attracted by green pasture freely strayed into a dangerous part of the forest.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 क्रीडासक्तेषु गोपेषु तद‍्गावो दूरचारिणीः।  
 स्वैरं चरन्त्यो विविशुस्तृणलोभेन गह्वरम्॥ १ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-श्रीशुकदेवजी कहते हैं—परीक्षित्! उस समय जब ग्वालबाल खेल-कूदमें लग गये, तब उनकी गौएँ बेरोक-टोक चरती हुई बहुत दूर निकल गयीं और हरी-हरी घासके लोभसे एक गहन वनमें घुस गयीं॥ १॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! ऒम्मॆ गोपबालकरॆल्लरू आटदल्लि मग्नरागिद्दाग अवर गोवुगळु तडॆयुववरे इल्लद कारण बहळ दूरक्कॆ होगिबिट्टवु. हसिरु हुल्लिन आसॆयिन्द ऒन्दु गहनवाद काडन्नु प्रवेशिसिदुवु. ॥1॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-ऊनविंशे निविष्टं तु गोप-गोकुलम् अच्युतः ।
-
-मुञ्जारण्यम् अरण्याग्ने ररक्ष तन् निपानतः ॥
-
-**दूर-चारिणीः** दूर-चारिण्यः ॥१॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-तान्न् अपानतः अग्निपानतः ।\*। **दूर-चारिणीः** *दूर-चारिण्यः* । **गह्वरं** यमुना-तीर-कक्षम् गुहा-गहनदं भेषु निकुञ्जे\ऽपि च गह्वरे इति मेदिनी । **तद्-गावः** तेषां गोपानां गावः ॥१॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -102,6 +76,23 @@ Sri Suka said:—When Gopas were attentive only to play, their cows went on graz
 <details><summary>श्रीसुदर्शनसूरिः</summary>
 
 खुरदच्छिन्नेः खुरैः दद्भिश्च छिन्नैः ॥ १-६ ॥ 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ऊनविंशे निविष्टं तु गोप-गोकुलम् अच्युतः ।
+
+मुञ्जारण्यम् अरण्याग्ने ररक्ष तन् निपानतः ॥
+
+**दूर-चारिणीः** दूर-चारिण्यः ॥१॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+तान्न् अपानतः अग्निपानतः ।\*। **दूर-चारिणीः** *दूर-चारिण्यः* । **गह्वरं** यमुना-तीर-कक्षम् गुहा-गहनदं भेषु निकुञ्जे\ऽपि च गह्वरे इति मेदिनी । **तद्-गावः** तेषां गोपानां गावः ॥१॥
 </details>
 </details>
 
@@ -157,9 +148,48 @@ Sri Suka said:—When Gopas were attentive only to play, their cows went on graz
 **Śukadeva Gosvāmī said: While the cowherd boys were completely absorbed in playing, their cows wandered far away. They hungered for more grass, and with no one to watch them they entered a dense forest.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+स्वभक्तजनानां प्रयाग्निसदृशसंसारविनाशनं हरेरेव सुशकं नान्यस्येत्यत्र निदर्शनप्रदर्शनाय दावाग्निपानमाहात्म्यमस्य वक्तुमुपक्रमतेऽस्मिन्नध्याये । तेषां गोपानां गावो दूरचारिणीर् दूरगामिन्यः । गह्वरं गम्भीरकक्षम् ॥ १ ॥
 </details>
 
-#### श्लोक-२
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+तद्गावस्तदित्यव्ययम् । दूरचारिणीर्दूरचारिण्यो गह्वरमरण्यानीम् ॥ १ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+श्रीहरिः स्वचरणारविन्दैकशरणानां भवदावानलदलनं स्वयं करिष्यतीति ज्ञाप-यितुं परितः परिदह्यमानदावदहनाद्गोपरक्षणलक्षणं भगवतो माहात्म्यं निरूपयत्यस्मिन्नध्याये । क्रीडासक्तेषु सत्सु । तेषां गावः । दूरचारिणीर् दूरचारिण्यः । स्वैरं यथेच्छम् । गह्वरम् अरण्यम् । गहनं काननं वनमित्यमरः ॥ १ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+ऊनविंशे दह्यमान मुञ्जारण्ये स्वर्गोकुलम्॥अरक्षद्भगवान् कृष्णो गोपांश्चेति निरूप्यते॥१॥ लीलान्तरमाह—
+
+क्रीडासक्तेष्वित्यादिना। गोपेषु क्रीडायामासक्तेषु सत्सु तेषां गावो दूरचारिणीः दूरचारिण्य स्वैरयथेष्टं चरन्त्यस्तृणलोभेन गहरं दुःप्रवेशं वनं विविशुरित्यन्वयः॥१॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+श्रीशुकदेवजी कहते हैं—परीक्षित्! उस समय जब ग्वालबाल खेल-कूदमें लग गये, तब उनकी गौएँ बेरोक-टोक चरती हुई बहुत दूर निकल गयीं और हरी-हरी घासके लोभसे एक गहन वनमें घुस गयीं॥ १॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! ऒम्मॆ गोपबालकरॆल्लरू आटदल्लि मग्नरागिद्दाग अवर गोवुगळु तडॆयुववरे इल्लद कारण बहळ दूरक्कॆ होगिबिट्टवु. हसिरु हुल्लिन आसॆयिन्द ऒन्दु गहनवाद काडन्नु प्रवेशिसिदुवु. ॥1॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -174,7 +204,7 @@ Sri Suka said:—When Gopas were attentive only to play, their cows went on graz
 The goats, cows and she-buffaloes passing from one forest to another got into a forest of Munja grass and they became thirsty encircled by wild fire and began to roar loudly (for help.)
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अजा गावो [^m1]महिष्यश्च नि[^m2]विशन्त्यो वनाद् वनम्।  
 [^m3]मुञ्जाटवीं नि[^m4]विविशुः [^m5]क्रन्दन्त्यो दाव[^m6]तर्षिताः॥ २ ॥
@@ -195,15 +225,18 @@ _________________
 इषीकाटवीं निर्विविशुः क्रन्दन्त्यो दावतर्षिताः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-उनकी बकरियाँ, गायें और भैंसें एक वनसे दूसरे वनमें होती हुई आगे बढ़ गयीं तथा गर्मीके तापसे व्याकुल हो गयीं। वे बेसुध-सी होकर अन्तमें डकराती हुई मुंजाटवी (सरकंडोंके वन) में घुस गयीं॥ २॥
+<details><summary>वीरराघवः</summary>
+
+तद् एव प्रपञ्चयति — **अजा** इति । अजादयो वनाद् वनं विशन्त्यः दावेन तापेन तर्षिताः तृषिताः आक्रोशन्त्यः इषीकाटवीम् अत्युच्छ्रित-सान्द्र-तृण-विशेषारण्यं विविशुः, इषीकाटव्य् एव पूर्वत्र [^v5]गह्वर-शब्द-विवक्षिता ॥ २ ॥
+
+[^v5]: A,B,J,W गहन
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अवर करुहाकदिरुव हसुगळु, हालु कॊडुव हसुगळु, अनेक करुगळिद्द हसुगळु ऒन्दु काडिनिन्द मत्तॊन्दु काडिगॆ होगुत्ता बिसिलिन तापदिन्द परितपिसतॊडगिदवु. अवुगळु दिक्कु गाणदॆ कूगिकॊळ्ळुत्ता कॊनॆगॆ मुञ्जारण्य (नॊजॆहुल्लिन काडु)वन्नु हॊक्कवु. ॥2॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -216,16 +249,6 @@ _________________
 
 > अजा स्याद् अप्रसूता गौः सकृत् सूता महिष्य् अपि । >
 > अन्या गाव इह प्रोक्ता इति शब्दार्थ-वेदिनः ॥ इति शब्द-रत्नात् > ॥२॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तद् एव प्रपञ्चयति — **अजा** इति । अजादयो वनाद् वनं विशन्त्यः दावेन तापेन तर्षिताः तृषिताः आक्रोशन्त्यः इषीकाटवीम् अत्युच्छ्रित-सान्द्र-तृण-विशेषारण्यं विविशुः, इषीकाटव्य् एव पूर्वत्र [^v5]गह्वर-शब्द-विवक्षिता ॥ २ ॥
-
-[^v5]: A,B,J,W गहन
-
 </details>
 </details>
 
@@ -261,9 +284,48 @@ _________________
 **Passing from one part of the great forest to another, the goats, cows and buffalo eventually entered an area overgrown with sharp canes. The heat of a nearby forest fire made them thirsty, and they cried out in distress.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+मुञ्जाटवी शराटवीम् । ‘शरो मुञ्ज इतीरितः’ इति हलायुधः । उपलक्षणया इषीकादिकं ग्राह्यम् । शरप्रचुरविपिनमिति यावत् । दावेन तापेन तर्षितास्तृष्णायुक्ताः ॥ २ ॥
 </details>
 
-#### श्लोक-३
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+वनाद्वनं परम्परा अजा गावो महिष्यश्च निर्विशन्त्यो मुञ्जाटवीमीषिकाकाननं दावतर्षिता दावेन तापेन तर्षितास्तृष्णायुताः क्रन्दन्त्यो निविविशुर्निविवेशिरे । निर्विविशुरिति पाठस्त्व-क्लेशिष्ठः । शरो मुञ्ज इतीरित इति हलः ॥ २ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+मुंजो ऽत्युच्छ्रितस्तृणविशेषः शरो वा । शरो मुंज इतीरित इति हलायुधः । दावेन तापेन तर्षिताः । तर्षा जलाकांक्षा आसां संजातेति तथोक्ताः । तृषार्ता इति यावत् ॥२॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+'न केवल गाव एव, किन्त्वन्येऽपि पशव' इत्याह—
+
+अजेति। अजादयोऽपि वनाद्वनान्तरं निर्विशन्त्यो दावेन ग्रीष्मतापेन धर्षिता अभिभूताः तृषिता अत एव क्रदन्त्यः इषीकाटवीमत्युच्छ्रितघनतृणविशेषारण्य विविशुः॥२॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उनकी बकरियाँ, गायें और भैंसें एक वनसे दूसरे वनमें होती हुई आगे बढ़ गयीं तथा गर्मीके तापसे व्याकुल हो गयीं। वे बेसुध-सी होकर अन्तमें डकराती हुई मुंजाटवी (सरकंडोंके वन) में घुस गयीं॥ २॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अवर करुहाकदिरुव हसुगळु, हालु कॊडुव हसुगळु, अनेक करुगळिद्द हसुगळु ऒन्दु काडिनिन्द मत्तॊन्दु काडिगॆ होगुत्ता बिसिलिन तापदिन्द परितपिसतॊडगिदवु. अवुगळु दिक्कु गाणदॆ कूगिकॊळ्ळुत्ता कॊनॆगॆ मुञ्जारण्य (नॊजॆहुल्लिन काडु)वन्नु हॊक्कवु. ॥2॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -278,7 +340,7 @@ _________________
 Krishna, Rama and all the gopas missed their cattle, became anxious and, going in search of them, were at a loss to know where they went.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तेऽपश्यन्तः पशून् गोपाः कृष्णरामादयस्तदा।  
 जातानु[^m7]तापा [^m8]न विदुर्विचिन्वन्तो गवां गतिम्॥ ३ ॥
@@ -289,15 +351,15 @@ Krishna, Rama and all the gopas missed their cattle, became anxious and, going i
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-जब श्रीकृष्ण, बलराम आदि ग्वालबालोंने देखा कि हमारे पशुओंका तो कहीं पता-ठिकाना ही नहीं है, तब उन्हें अपने खेल-कूदपर बड़ा पछतावा हुआ और वे बहुत कुछ खोज-बीन करनेपर भी अपनी गौओंका पता न लगा सके॥ ३॥
+<details><summary>वीरराघवः</summary>
+
+ततस् ते क्रीडासक्ताः कृष्णादयो गोपास् तदा पशून् अपश्यन्तो ऽत एव जाता अनुकम्पा येषां तथा-भूताः गवां गतिं गति-कृत-खुर-विन्यासात्मकं चिह्नं विचिन्वन्तो ऽपि न विदुः न लक्षितवन्तः ॥ ३ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-श्रीकृष्ण-बलरामरे मुन्ताद गॊल्लबालकरु तम्म पशुगळ सुळिवे इल्लदुदन्नु नोडि अवरु आटवन्नु बिट्टु, अदक्कागि मरुगुत्ता ऎल्लॆडॆ हुडुकतॊडगिदरु. आदरू अवरिगॆ तम्म हसुगळु कण्डु बरलिल्ल. ॥3॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -307,13 +369,6 @@ Krishna, Rama and all the gopas missed their cattle, became anxious and, going i
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 **ते** गोपाः । अतद्-गुण-संविज्ञानो बहुव्रीहिः **कृष्ण-रामादय** इति ॥३॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-ततस् ते क्रीडासक्ताः कृष्णादयो गोपास् तदा पशून् अपश्यन्तो ऽत एव जाता अनुकम्पा येषां तथा-भूताः गवां गतिं गति-कृत-खुर-विन्यासात्मकं चिह्नं विचिन्वन्तो ऽपि न विदुः न लक्षितवन्तः ॥ ३ ॥
 </details>
 </details>
 
@@ -354,9 +409,46 @@ Krishna, Rama and all the gopas missed their cattle, became anxious and, going i
 **Not seeing the cows before them, Kṛṣṇa, Rāma and Their cowherd friends suddenly felt repentant for having neglected them. The boys searched all around, but could not discover where they had gone.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+पशूनपश्यन्तोऽनवलोकमानाः । कृष्णरामावादी येषां ते इत्यतद्गुणसंविज्ञानो बहुव्रीहिः । जातोऽनुतापो हन्त लीलालालसैरस्माभिरुपेक्षिता गाव इति पश्चात्तापो येषां ते तथा । विचिन्वन्तो ऽन्वेषमाणाः ॥ ३ ॥
 </details>
 
-#### श्लोक-४
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+कृष्णरामादयो गोपास्ते पशूनपश्यन्तोऽनवलोकमाना गावश्च गावश्च गावस्तासाम् । ग्राम्यपशुसङ्घेष्वतरुणेषु स्त्रीति स्त्र्येकशेषः । गवां गतिं तत्स्थानं विचिन्वन्तो न विदुर्यदा तदा जातानुतापा जातोऽनुतापो किं लीलालसैरुपेक्षिताः पशव इति तापो येषां ते तथा बभूवुः ॥ ३ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+तदा ते क्रीडासक्ताः । हेतुगर्भविशेषणमिदम् । कृष्णरामादयो गोपाः । अतद्गुणसंविज्ञानोऽयम् । पशूनपश्यन्तः । जातो ऽनुतापो येषां ते तथोक्ताः । गवां गतिं मार्गम् । विचिन्वन्तो ऽन्वेषयन्तः ॥ ३ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+कृष्णरामौ आदिर्येषां ते, नतु तौ। तयोः सर्वज्ञत्वादाप्तकामत्वाच्च॥ ते गोपाः पशून् अपश्यन्तः जातानुतापा गवा गतिं पदवीं विचिन्वन्तोऽपि न विदुरित्यन्वयः॥३॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जब श्रीकृष्ण, बलराम आदि ग्वालबालोंने देखा कि हमारे पशुओंका तो कहीं पता-ठिकाना ही नहीं है, तब उन्हें अपने खेल-कूदपर बड़ा पछतावा हुआ और वे बहुत कुछ खोज-बीन करनेपर भी अपनी गौओंका पता न लगा सके॥ ३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+श्रीकृष्ण-बलरामरे मुन्ताद गॊल्लबालकरु तम्म पशुगळ सुळिवे इल्लदुदन्नु नोडि अवरु आटवन्नु बिट्टु, अदक्कागि मरुगुत्ता ऎल्लॆडॆ हुडुकतॊडगिदरु. आदरू अवरिगॆ तम्म हसुगळु कण्डु बरलिल्ल. ॥3॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -371,7 +463,7 @@ Krishna, Rama and all the gopas missed their cattle, became anxious and, going i
 Having lost their property and not knowing what to do, all of them tried to track their path by observing the grass blades cut by their hoofs and their teeth as well as their deep foot-prints.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तृणैस्तत्खुरदच्छिन्नैर्गोष्पदैरङ्कितैर्गवाम्।  
 मार्गमन्वगमन् सर्वे [^m9]नष्टाजीव्या विचेतसः॥ ४ ॥
@@ -380,15 +472,15 @@ Having lost their property and not knowing what to do, all of them tried to trac
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-गौएँ ही तो व्रजवासियोंकी जीविकाका साधन थीं। उनके न मिलनेसे वे अचेत-से हो रहे थे। अब वे गौओंके खुर और दाँतोंसे कटी हुई घास तथा पृथ्वीपर बने हुए खुरोंके चिह्नोंसे उनका पता लगाते हुए आगे बढ़े॥ ४॥
+<details><summary>वीरराघवः</summary>
+
+ततः कथञ्चिल् लब्धैः तासां गवां खुरैः दद्भिः दन्तैश् च च्छिन्नैः तृणैः गोष्पदैश् च अङ्कितं गवां मार्गम् अन्वगमन् अनुसृत्य जग्मुः, ततः पुनर् अपि नष्ट-जीव्याः नष्टः लीनः आजीव्यः जीवन-साधन-मार्गो येषां ते, अत एव विचेतसः विचाराक्रान्त-चित्ताः ॥ ४ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-गोवुगळे व्रजवासिगळ जीवनाधारवागिद्दवु. अवुगळु सिगदिरुवाग अवरॆल्लरू बुद्धिगॆट्टन्तादरु. बळिक अवरु हसुगळ गॊरसिन गुरुतन्नु, हुल्लु मेदुकॊण्डु होद जागगळिन्द अवन्नु हुडुकुत्ता मुन्दॆ सागिदरु. ॥4॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -398,13 +490,6 @@ Having lost their property and not knowing what to do, all of them tried to trac
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 **विचेतसः** इतो गता वात्र *गता* इत्य् एवं नाना-बुद्धयः ॥४॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-ततः कथञ्चिल् लब्धैः तासां गवां खुरैः दद्भिः दन्तैश् च च्छिन्नैः तृणैः गोष्पदैश् च अङ्कितं गवां मार्गम् अन्वगमन् अनुसृत्य जग्मुः, ततः पुनर् अपि नष्ट-जीव्याः नष्टः लीनः आजीव्यः जीवन-साधन-मार्गो येषां ते, अत एव विचेतसः विचाराक्रान्त-चित्ताः ॥ ४ ॥
 </details>
 </details>
 
@@ -440,9 +525,46 @@ Having lost their property and not knowing what to do, all of them tried to trac
 **Then the boys began tracing out the cows’ path by noting their hoofprints and the blades of grass the cows had broken with their hooves and teeth. All the cowherd boys were in great anxiety because they had lost their source of livelihood.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+तासां गवां खुरैः शफैर् दद्भिर्दन्तैश्छिनैस्तृणैः । नष्टजीवा जीवन्मृताः । विचेतसः कुत्र गता इत्यत्र चिन्ताक्रान्तचित्ताः । वौ हरावेव चेतो येषां ते तथा । ‘विः पक्षिपरमात्मनोः’ इत्यभिधानम् ॥ ४ ॥
 </details>
 
-#### श्लोक-५
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+तासां खुरैर्दद्भिर्दन्तैश्छिन्नैस्तृणैरङ्कितैर्गोष्पदैः । गोष्पदं सेवितासेवितप्रमाणे-ष्विति निपातितः शब्दः । सर्वेऽपि गवां मार्गेऽन्वगमन् । नष्टाजीव्या इति पाङ्क्तः पाठः । आजीव्यं जीविका तन्नष्टं येषां ते तथा नष्टस्वजीवनोपाया इति यावत् । नष्टजीवा इति पक्षे मृतकप्रतीका इत्यर्थः। विचेतसो विमनस्काः ॥ ४ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+तेषां पशूनां खुरैः । दद्भिर् दन्तैश्च । च्छिन्नैर् निकृन्तैः । गोष्पदैर् अङ्कितैश्च तृणैः । इत्थंभूतलक्षणे तृतीया । गवां मार्गं ज्ञात्वा । अन्वगमन् । नष्टो ऽदर्शनं गतः । नश् अदर्शन इति धातोः । जीवो जीवनभूतं गोधनं येषां ते । अत एव विचेतसः विमनस्काः । वौ परमात्मनि चेतो येषामिति रत्नावल्याम् ॥ ४ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+नष्टाजीव्या गतजीविकासाधनानि येषां ते, अत एव विचेतसः व्याकुलचित्ताःतासां गवां खुरैर्दद्भिश्चाच्छिन्नैस्तृणैः गोपदैरङ्कितैश्च भूप्रदेशैस्तृणैर्वा गवां मार्गमन्वगमन्॥४॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+गौएँ ही तो व्रजवासियोंकी जीविकाका साधन थीं। उनके न मिलनेसे वे अचेत-से हो रहे थे। अब वे गौओंके खुर और दाँतोंसे कटी हुई घास तथा पृथ्वीपर बने हुए खुरोंके चिह्नोंसे उनका पता लगाते हुए आगे बढ़े॥ ४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+गोवुगळे व्रजवासिगळ जीवनाधारवागिद्दवु. अवुगळु सिगदिरुवाग अवरॆल्लरू बुद्धिगॆट्टन्तादरु. बळिक अवरु हसुगळ गॊरसिन गुरुतन्नु, हुल्लु मेदुकॊण्डु होद जागगळिन्द अवन्नु हुडुकुत्ता मुन्दॆ सागिदरु. ॥4॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -457,7 +579,7 @@ Having lost their property and not knowing what to do, all of them tried to trac
 They came by their wealth of cows that had strayed into the forest of Munja and been screaming in helplessness; but they themselves growing thirsty and weary began to retrace their steps. [Krishna climbed to the top of a lofty tree and showed them his own person like unto a cloud and called out to the cows in distress, every one of them by its name.]
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 मुञ्जाटव्यां भ्रष्टमार्गं क्रन्दमानं[^m10] [^m11]स्वगोधनम्।  
 [^m12]अप्राप्य तृषिताः [^m13]श्रान्तास्ततस्ते[^m14] संन्यवर्तयन्॥ ५ ॥
@@ -476,15 +598,15 @@ _________________
 सम्प्राप्य तृषिताः श्रान्तास्ततस्ते सन्न्यवर्तयन् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-अन्तमें उन्होंने देखा कि उनकी गौएँ मुंजाटवीमें रास्ता भूलकर डकरा रही हैं। उन्हें पाकर वे लौटानेकी चेष्टा करने लगे। उस समय वे एकदम थक गये थे और उन्हें प्यास भी बड़े जोरसे लगी हुई थी। इससे वे व्याकुल हो रहे थे॥ ५॥
+<details><summary>वीरराघवः</summary>
+
+मुञ्जाटव्यां भ्रष्टो लीनः मार्गो यस्य तत्, क्रन्दमानं गो-रूप-धनम् अप्राप्य तृषिता अत एव श्रान्तास् ते गोपाः सन्न्यवर्तयन् प्रत्याजग्मुः अन्वेषणाद् विरेमिरे ॥ ५ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-कॊनॆगॆ अवरु तम्म गोवुगळु मुञ्जाटवियल्लि दारिगाणदॆ कूगिकॊळ्ळुत्तिरुवुदन्नु नोडि अवन्नु हिन्दिरुगिसलु प्रयत्निसतॊडगिदनु. आग अवरॆल्लरू बहळवागि आयासगॊण्डिद्दु, बायारिकॆयिन्द बळलिद्दु अवरिगॆ मुन्दुवरियलू साध्यवागलिल्ल. ॥5॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -499,13 +621,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 मुञ्जेति ॥ मुञ्जाटव्यामिषीकाटव्यां तत्रैव शरवणे भ्रष्टो विच्छिन्नस्ततोऽग्रे प्रवेष्टुमशक्त्यो मार्गो यस्य तत् अत एव क्रन्दमानम् । शानजार्षः । स्वगोधनं संप्राप्य स्वयमपि ग्रीष्मातपेन धावनेन च तृषिताः श्रान्ताश्च ते ततः गाः संन्यवर्त्तयन् परावर्त्तयामासुः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-मुञ्जाटव्यां भ्रष्टो लीनः मार्गो यस्य तत्, क्रन्दमानं गो-रूप-धनम् अप्राप्य तृषिता अत एव श्रान्तास् ते गोपाः सन्न्यवर्तयन् प्रत्याजग्मुः अन्वेषणाद् विरेमिरे ॥ ५ ॥
 </details>
 </details>
 
@@ -541,9 +656,48 @@ _________________
 **Within the Muñjā forest the cowherd boys finally found their valuable cows, who had lost their way and were crying. Then the boys, thirsty and tired, herded the cows onto the path back home.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+भ्रष्टो लीनो मार्गो यस्य तद् गोधनम् । ततो मुञ्जाटव्याः सन्न्यवर्तयन् गतमार्गमेव प्रत्यागन्तुकामा अभवन्नित्यर्थः ॥ ५ ॥
 </details>
 
-#### श्लोक-६
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+भ्रष्टोऽज्ञातो मार्गो यस्य तद्गोधनम् । मुञ्जाटवीत्यनेन मुञ्जापुञ्जिता महीति खुराद्यनङ्कितता तस्य द्योत्यते । अप्राप्य श्रान्तास्ततो गतमार्गत एव सन्न्यवर्तयन्प्रत्यागन्तुकामा अभवन्नित्यर्थः । मनः सन्न्यवर्तयन्निति वा ॥ ५ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+भ्रष्टस् त्यक्तः मार्गो येन तत् । गोधनमुद्दिश्य क्रन्दमानाः क्रोशमानाः । स्वगोधनम् अप्राप्य श्रान्ताः । अत एव तृषिताः । सन्न्यवर्तयन् । स्वसमुदायमिति शेषः ॥ ५ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+मुञ्जाटव्यपि इषीकाटव्येव। तस्या स्वगोधनं सम्प्राप्य ततस्ते सन्यवर्तयन्। तत्र प्राप्तौ हेतुमाह—
+
+भ्रष्टमार्गमिति। भ्रष्टो विच्छिन्नस्ततोऽग्रे प्रवेष्टुमशक्यो मार्गोयस्य तत्। अत एव क्रन्दमानस्वयमपि ग्रीष्मातपेन धावनेन च तृषिताः श्रान्ताश्च॥५॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+अन्तमें उन्होंने देखा कि उनकी गौएँ मुंजाटवीमें रास्ता भूलकर डकरा रही हैं। उन्हें पाकर वे लौटानेकी चेष्टा करने लगे। उस समय वे एकदम थक गये थे और उन्हें प्यास भी बड़े जोरसे लगी हुई थी। इससे वे व्याकुल हो रहे थे॥ ५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+कॊनॆगॆ अवरु तम्म गोवुगळु मुञ्जाटवियल्लि दारिगाणदॆ कूगिकॊळ्ळुत्तिरुवुदन्नु नोडि अवन्नु हिन्दिरुगिसलु प्रयत्निसतॊडगिदनु. आग अवरॆल्लरू बहळवागि आयासगॊण्डिद्दु, बायारिकॆयिन्द बळलिद्दु अवरिगॆ मुन्दुवरियलू साध्यवागलिल्ल. ॥5॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -558,7 +712,7 @@ _________________
 Called by the Lord in tones sublime like the roar of clouds and on hearing their own names uttered, they in their joy roared in reply to Him.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 [^m15]ता आहूता भगवता मेघगम्भीरया गिरा।  
 स्वनाम्नां निनदं श्रुत्वा प्रतिनेदुः प्रहर्षिताः॥ ६ ॥
@@ -569,15 +723,15 @@ Called by the Lord in tones sublime like the roar of clouds and on hearing their
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-उनकी यह दशा देखकर भगवान् श्रीकृष्ण अपनी मेघके समान गम्भीर वाणीसे नाम ले-लेकर गौओंको पुकारने लगे। गौएँ अपने नामकी ध्वनि सुनकर बहुत हर्षित हुईं। वे भी उत्तरमें हुंकारने और रँभाने लगीं॥ ६॥
+<details><summary>वीरराघवः</summary>
+
+तदा भगवता कर्त्रा मेघस्येव गम्भीरया गिरा आहूतास् ताः गावः स्व-स्व-नाम्नां ध्वनिम् आकर्ण्य प्रहर्षिताः प्रतिध्वनुः । ततः प्रतिनादेन गो-धनानि संजग्मुर् इत्य् अर्थतो ऽत्र विवक्षितम् ॥ ६ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-गोवुगळ आ स्थितियन्नु नोडिद प्रणतार्तिहरनाद श्रीकृष्णनु मेघ सदृशवाद गम्भीर ध्वनियिन्द हसुगळ हॆसरिडिदु करॆयतॊडगिदनु. तम्म हॆसरन्नु केळिद गोवुगळु बहळ हर्षितरागि प्रत्युत्तरवागि तावू ‘अम्बा’ ऎन्दु श्रीकृष्णन करॆगॆ ओगॊट्टवु. ॥6॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
@@ -587,13 +741,6 @@ Called by the Lord in tones sublime like the roar of clouds and on hearing their
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 ता इति ॥ कृष्णस्तु आत्मानं दर्शयन् ता आहूतवान् । ततः ता गवादयो भगवता मेघगम्भीरया गिरा आहूताः स्वनाम्नां निनदं ध्वनिं श्रुत्वा प्रहर्षिताः सत्यः प्रतिनेदुः उत्तरदानवत्प्रतिशब्दं कृतवत्यः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तदा भगवता कर्त्रा मेघस्येव गम्भीरया गिरा आहूतास् ताः गावः स्व-स्व-नाम्नां ध्वनिम् आकर्ण्य प्रहर्षिताः प्रतिध्वनुः । ततः प्रतिनादेन गो-धनानि संजग्मुर् इत्य् अर्थतो ऽत्र विवक्षितम् ॥ ६ ॥
 </details>
 </details>
 
@@ -629,9 +776,50 @@ Called by the Lord in tones sublime like the roar of clouds and on hearing their
 **The Supreme Personality of Godhead called out to the animals in a voice that resounded like a rumbling cloud. Hearing the sound of their own names, the cows were overjoyed and called out to the Lord in reply.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+ततः कृष्णेन किमकारीति तत्राह ता इति ॥ प्रतिनेदुः प्रत्याक्रोशं चकु्रः
+
+॥ ६ ॥
 </details>
 
-#### श्लोक-७
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+आहूतास्ता गावो भगवता कर्त्रा मेघगम्भीरया गिरा करणेन स्वनाम्ना श्रीनिकेतनसङ्केतितस्वनाम्ना निनदम् । वैशिष्ट्यं तृतीयार्थः । नामसमेतं निनदं श्रुत्वा प्रहर्षिताः प्रतिनेदुर्हम्भावं चक्रुः ॥ ६ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+भगवता श्रीकृष्णेन स्वनाम्ना गङ्गायमुनेत्यादिना गोषु संकेतितनाम्ना । आहूताः। निनदं श्रीकृष्णस्याह्वानशब्दम् । श्रुत्वा प्रहर्षिताः सत्यः । प्रतिनेदुः प्रतिध्वनिं चक्रुः ॥६॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+ता गवादयो भगवता आहूताः स्वनाम्नां निनदं ध्वनिं श्रुत्वा प्रहर्षिताः सत्यः प्रतिनेदुः उत्तरदानवत् प्रतिशब्दं कृतवत्य इत्यन्वयः। 'यथा तप्ता जना मेघागमे तन्नाद श्रुत्वा दृष्टा भवन्ति, तथा भगवतो गिर श्रुत्वा ताः प्रहर्षिता ' इति सूचयन्नाह—
+
+मेघगम्भीरया गिरेति॥६॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उनकी यह दशा देखकर भगवान् श्रीकृष्ण अपनी मेघके समान गम्भीर वाणीसे नाम ले-लेकर गौओंको पुकारने लगे। गौएँ अपने नामकी ध्वनि सुनकर बहुत हर्षित हुईं। वे भी उत्तरमें हुंकारने और रँभाने लगीं॥ ६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+गोवुगळ आ स्थितियन्नु नोडिद प्रणतार्तिहरनाद श्रीकृष्णनु मेघ सदृशवाद गम्भीर ध्वनियिन्द हसुगळ हॆसरिडिदु करॆयतॊडगिदनु. तम्म हॆसरन्नु केळिद गोवुगळु बहळ हर्षितरागि प्रत्युत्तरवागि तावू ‘अम्बा’ ऎन्दु श्रीकृष्णन करॆगॆ ओगॊट्टवु. ॥6॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -648,7 +836,7 @@ Called by the Lord in tones sublime like the roar of clouds and on hearing their
 Thereupon the wild fire that providentially raged all round spreading havoc among the inhabitants of the forest and forwarded by his helper (wind) began to grasp with his cruel tongues all the stationary as well as mobile creatures.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ततः समन्ताद् वनधूमकेतुर्यदृच्छयाभूत् क्षयकृद् वनौकसाम्।  
 समीरितः सारथिनोल्बणोल्मुकैर्विलेलिहानः स्थिरजङ्गमान्[^m16] महान्॥ ७ ॥
@@ -659,31 +847,6 @@ _________________
 र्यदृच्छयाभूत्क्षयकृद्वनौकसाम् ।  
 समीरितः सारथिनोल्बणोल्मुकैः  
 विलेलिहानः स्थिरजङ्गमान्महान् ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-परीक्षित्! इस प्रकार भगवान् उन गायोंको पुकार ही रहे थे कि उस वनमें सब ओर अकस्मात् दावाग्नि लग गयी, जो वनवासी जीवोंका काल ही होती है। साथ ही बड़े जोरकी आँधी भी चलकर उस अग्निके बढ़नेमें सहायता देने लगी। इससे सब ओर फैली हुई वह प्रचण्ड अग्नि अपनी भयंकर लपटोंसे समस्त चराचर जीवोंको भस्मसात् करने लगी॥ ७॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-परीक्षितने! हीगॆ भगवन्तनु आ हसुगळन्नु करॆयुत्तिरुवागले आ वनद नाल्कू कडॆगळल्लि अकस्मात्तागि वनवासी जीविगळ कालस्वरूपवाद काड्गिच्चु हॊत्तिकॊण्डितु. जॊतॆगॆ जोरागि बिरुगाळियु बिसुत्ता आ बॆङ्किय उरियन्नु हॆच्चिसुवुदरल्लि सहायकवायितु. इदरिन्द ऎल्लडॆ हरडिकॊण्ड आ प्रचण्ड अग्नियु तन्न भयङ्कर ज्वालॆगळिन्द समस्त चराचर जीविगळन्नु भस्ममाडतॊडगितु. ॥7॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-गो-गोपानां नाश-हेतुर् **वन-वह्निः** सर्वतः प्रादुर् अभूत् । **सारथिना** वायुना ॥७॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-दुःखाद् अन्तरं दुःखम् इति संसारिणां बोधयन्न् आह---तत इति । **ततः** गो-दर्शनान्तरम् । **धूमकेतुः** अग्निः । **उल्बणोल्मुकैः** चण्डालातैः । **लेलिहानः** अतिशयेनास्वादयन् ॥७॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-तत इति ॥ ततः अनन्तरं सारथिना वायुना समीरितः प्रेरितः अत एव उल्बणैरतितीव्रैरुल्युकैः स्थिरजङ्गमान् विलेलिहानः ग्रसमानः वनौकसां गोपालानां च क्षयकृन्नाशकः महान्समन्तात् सर्वतो यदृच्छया केनापि प्राणिदुर्भान्वेन वनधूमकेतुः दावानलः प्रादुरभूत् । अयं दवाग्निरपि कश्चित्प्रलम्बसखो दैत्य इत्याहुः ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -699,6 +862,24 @@ _________________
 <details><summary>श्रीसुदर्शनसूरिः</summary>
 
 सारथिना वायुना ॥ ७-११ ॥ 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+गो-गोपानां नाश-हेतुर् **वन-वह्निः** सर्वतः प्रादुर् अभूत् । **सारथिना** वायुना ॥७॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+दुःखाद् अन्तरं दुःखम् इति संसारिणां बोधयन्न् आह---तत इति । **ततः** गो-दर्शनान्तरम् । **धूमकेतुः** अग्निः । **उल्बणोल्मुकैः** चण्डालातैः । **लेलिहानः** अतिशयेनास्वादयन् ॥७॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तत इति ॥ ततः अनन्तरं सारथिना वायुना समीरितः प्रेरितः अत एव उल्बणैरतितीव्रैरुल्युकैः स्थिरजङ्गमान् विलेलिहानः ग्रसमानः वनौकसां गोपालानां च क्षयकृन्नाशकः महान्समन्तात् सर्वतो यदृच्छया केनापि प्राणिदुर्भान्वेन वनधूमकेतुः दावानलः प्रादुरभूत् । अयं दवाग्निरपि कश्चित्प्रलम्बसखो दैत्य इत्याहुः ।
 </details>
 </details>
 
@@ -739,9 +920,46 @@ _________________
 Just as Kṛṣṇa, Balarāma and the cowherd boys were about to take their cows back home, the forest fire previously mentioned raged out of control and surrounded all of them.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+संसारः सर्वदा सर्वथा दुःखाकर इति क्लेशिष्टशिष्टान् स्फुटतममवगमयितुमेक-दुःखशमनसमनन्तरं दुःखान्तरं वदति तत इति ॥ ततो गोदर्शनानन्तरं वनधूमकेतुः काननाग्निः सारथिना वायुना समीरितः सम्प्रेरितः, वर्धित इति यावत् । उल्बणोल्मुकैः करालज्वालाभिः स्थिर-जङ्गमान् विलेलिहानो विशेषेणास्वादयन् ॥ ७ ॥
 </details>
 
-#### श्लोक-८
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+वनौकसां पक्षिवृक्षादीनां क्षयकृन्नाशकरो यदृच्छया वनधूमकेतुर्वनानलो यस्ततस्तेन गतं सारथिना वायुना समीरितः प्रेरितो वर्धित इति यावत् । अत्रोल्मुकशब्दो ज्वालापरः । उल्बणैरुल्मुकैर्ज्वालाभिः स्थिरजङ्गमान्विलेलिहान आस्वादयन्निवाभूत् प्रससर्पेति भावः ॥ ७ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+वनधूमकेतुर् दावाग्निः । सारथिना वायुना । समीरितः प्रज्वलितः । उल्बणैः क्रूरैः । उल्मुकैर् ज्वालाभिर् उल्कैर्वा विलेलिहान आस्वादयन् । स्पृशन्निति यावत् ॥ ७ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+ततो यदा ते गाः सन्निवर्त्य निवृत्तास्तम्मिन्नेव समये महान् समन्तात् सर्वतो यदृच्छया केनापि प्राणिदुर्भाग्येन वनधूमकेतुः दावानलः प्रादुरभूत \। महत्त्वे हेतुमाह—समीरित इति। सारथिना वायुना समीरितः प्रेरितः, अत एव उल्बणोल्मुकैः तीक्ष्णविस्फुलिङ्गैः स्थिरजङ्गमैर्विलेलिहानः ग्रसन् वनौकसागोपालानांच क्षयकृन्नाशकः॥७॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+परीक्षित्! इस प्रकार भगवान् उन गायोंको पुकार ही रहे थे कि उस वनमें सब ओर अकस्मात् दावाग्नि लग गयी, जो वनवासी जीवोंका काल ही होती है। साथ ही बड़े जोरकी आँधी भी चलकर उस अग्निके बढ़नेमें सहायता देने लगी। इससे सब ओर फैली हुई वह प्रचण्ड अग्नि अपनी भयंकर लपटोंसे समस्त चराचर जीवोंको भस्मसात् करने लगी॥ ७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+परीक्षितने! हीगॆ भगवन्तनु आ हसुगळन्नु करॆयुत्तिरुवागले आ वनद नाल्कू कडॆगळल्लि अकस्मात्तागि वनवासी जीविगळ कालस्वरूपवाद काड्गिच्चु हॊत्तिकॊण्डितु. जॊतॆगॆ जोरागि बिरुगाळियु बिसुत्ता आ बॆङ्किय उरियन्नु हॆच्चिसुवुदरल्लि सहायकवायितु. इदरिन्द ऎल्लडॆ हरडिकॊण्ड आ प्रचण्ड अग्नियु तन्न भयङ्कर ज्वालॆगळिन्द समस्त चराचर जीविगळन्नु भस्ममाडतॊडगितु. ॥7॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -758,7 +976,7 @@ Just as Kṛṣṇa, Balarāma and the cowherd boys were about to take their cow
 On seeing the forest fire advancing from all sides the Gopas and cows, full of fear, said to Krishna and Balarama seeking their protection, even as people in fear of death resort to Narayana.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तमापतन्तं परितो दवाग्निं गोपा[^m17]स्सगावः प्रसमीक्ष्य भीताः।  
 [^m18]ऊचुश्च कृष्णं सबलं प्रपन्ना यथा हरिं मृत्युभयार्दिता[^m19] जनाः॥ ८ ॥
@@ -775,21 +993,6 @@ _________________
 यथा हरिं मृत्युभयार्दिता जनाः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-जब ग्वालों और गौओंने देखा कि दावानल चारों ओरसे हमारी ही ओर बढ़ता आ रहा है, तब वे अत्यन्त भयभीत हो गये। और मृत्युके भयसे डरे हुए जीव जिस प्रकार भगवान‍्की शरणमें आते हैं, वैसे ही वे श्रीकृष्ण और बलरामजीके शरणापन्न होकर उन्हें पुकारते हुए बोले—॥ ८॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-काड्गिच्चु नाल्कू कडॆगळिन्द तम्म कडॆगॆ बरुत्तिरुवुदन्नु कण्ड गोवुगळू, गोपालरू अत्यन्त भयभीतरादरु. मरणभयदिन्द हॆदरिद जीवियु भगवन्तनिगॆ शरणु होगुवन्तॆ अवरु श्रीकृष्ण मत्तु बलरामरिगॆ शरणागतरागि, अवरन्नु कूगि करॆयुत्ता इन्तॆन्दरु. ॥8॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**तम्** आविर्भूतम् । **प्रपन्नाः** शरणं प्राप्ताः ॥८॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
@@ -798,6 +1001,14 @@ _________________
 
 [^v7]: T,W omit
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**तम्** आविर्भूतम् । **प्रपन्नाः** शरणं प्राप्ताः ॥८॥
 </details>
 </details>
 
@@ -833,9 +1044,56 @@ _________________
 **As the cows and cowherd boys stared at the forest fire attacking them on all sides, they became fearful. The boys then approached Kṛṣṇa and Balarāma for shelter, just as those who are disturbed by fear of death approach the Supreme Personality of Godhead. The boys addressed Them as follows.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+प्रपन्नाः, शरणमिति शेषः । मृत्युभयार्दिता जना हरिं शरणं यथोचुः, तथा गोपा ऊचुः स्म ॥ ८ ॥
+
+रथानां नियुतं लक्षम् ॥ १५–१८ ॥
 </details>
 
-#### श्लोक-९
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+गोपाश्च गावश्च परित आपतन्तं तं दवाग्निं प्रसमीक्ष्य भीताः । भयं तूभयेषां सबलं कृष्णं प्रपन्ना अतिप्रह्वा ऊचुः । मृत्युभयार्दिता जना हरिं यथोचुरिति गोपमात्रान्वयि ॥८॥
+
+इत्युक्त्वा गजानां षष्टिसाहस्रम् । स्वार्थिकोऽणिति केचित् । शतमानेत्यादिवत् । रथानां नियुतो लक्षम् ॥ १५ ॥
+
+दीपैरङ्कुरैश्च दीपाङ्कुरैर्दीपकलिकाभिरिति वा स्त्रीभिस्तथा प्रासाद-संस्थितैर्बालैर्बलिष्ठैर्वृद्धैः पुरषैश्च ॥ १० ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+परितः समन्ताद् आपतन्तम् । मृत्युभयेन अर्दिताः पीडिता जना यथा हरिं प्रपन्ना भवन्ति तथा कृष्णं प्रपन्नाः शरणं गताः सन्त ऊचुः ॥ ८ ॥
+
+नियुतं लक्षम् ॥ १५ ॥
+
+दीपाङ्कुरैर् दीपैर् अङ्कुरैश्च । स्त्रीभिः, प्रासादसंस्थितैः पुरुषैश्च ॥ १० ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+तं दावाग्निं परितः सर्वतः आपतन्तमागच्छन्तं प्रसमीक्ष्य गोपा गावश्च भीताः सबलबलेन सहितं श्रीकृष्णं प्रपन्नाः शरणगताः सन्तः ऊचुश्च रक्षां प्रार्थयामासुरित्यन्वयः। अत्र दृष्टान्तमाह—यथेति। अप्रतीकार्येण मृत्युभयेनार्दिताः पीडिता जनाः हरिं शरणागता यथा प्रार्थयन्ति, तथेत्यर्थः॥८॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जब ग्वालों और गौओंने देखा कि दावानल चारों ओरसे हमारी ही ओर बढ़ता आ रहा है, तब वे अत्यन्त भयभीत हो गये। और मृत्युके भयसे डरे हुए जीव जिस प्रकार भगवान‍्की शरणमें आते हैं, वैसे ही वे श्रीकृष्ण और बलरामजीके शरणापन्न होकर उन्हें पुकारते हुए बोले—॥ ८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+काड्गिच्चु नाल्कू कडॆगळिन्द तम्म कडॆगॆ बरुत्तिरुवुदन्नु कण्ड गोवुगळू, गोपालरू अत्यन्त भयभीतरादरु. मरणभयदिन्द हॆदरिद जीवियु भगवन्तनिगॆ शरणु होगुवन्तॆ अवरु श्रीकृष्ण मत्तु बलरामरिगॆ शरणागतरागि, अवरन्नु कूगि करॆयुत्ता इन्तॆन्दरु. ॥8॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -850,7 +1108,7 @@ _________________
 O Krishna, Krishna of unlimited power, O Rama of immeasurable prowess, pray, protect us burnt by wild fire; we are fallen at Thy feet.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 कृष्ण कृष्ण महा[^m20]वीर्य हे रामा[^m21]मितविक्रम।  
 [^m22]दवाग्निना दह्यमानान् प्रपन्नांस्त्रातुमर्हथः॥ ९ ॥
@@ -865,15 +1123,7 @@ _________________
 दावाग्निना दह्यमानान्प्रपन्नांसातुमर्हथः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-‘महावीर श्रीकृष्ण! प्यारे श्रीकृष्ण! परम बलशाली बलराम! हम तुम्हारे शरणागत हैं। देखो, इस समय हम दावानलसे जलना ही चाहते हैं। तुम दोनों हमें इससे बचाओ॥ ९॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-ओ महावीरनाद प्रियकृष्णने! परम बलशालियाद बलरामने! नावु निमगॆ शरणागिद्देवॆ. ई समयदल्लि नावु दावाग्नियिन्दबॆन्दु होगुत्तिद्देवॆ, नोडु! नीविब्बरू नम्मन्नु संरक्षिसिरि. ॥9॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
@@ -885,6 +1135,7 @@ _________________
 तमिति ॥ तं दवाग्निं परितः सर्वतः आपतन्तमागच्छन्तं प्रसमीक्ष्य गोपा गावश्च । अत्र गोपाश्च गावं इति पाठो । गोपाः सगाव इति पाठे तु गोस्त्रियोरिति ह्रस्वाभाव आर्षः । भीताः सबलं बलेन सहितं श्रीकृष्णं प्रपन्नाः शरणं गताः सन्तः मृत्युभयेनार्दिताः पीडिता जनाः हरिं शरणागता यथा प्रार्थयन्ते तथा ऊचुश्च रक्षां प्रार्थयामासुः ।
 
 कृष्णेति ॥ स्पष्टम् ।
+</details>
 </details>
 
 <details><summary>गौडीय-टीकाः</summary>
@@ -916,9 +1167,51 @@ _________________
 **\[The cowherd boys said:\] O Kṛṣṇa! Kṛṣṇa! Most powerful one! O Rāma! You whose prowess never fails! Please save Your devotees, who are about to be burned by this forest fire and have come to take shelter of You!**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+प्रपन्नान् शरणागतान् ॥ ९ ॥
 </details>
 
-#### श्लोक-१०
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+प्रपन्नान् शरणागतान् ॥ ९ ॥
+</details>
+
+<details><summary>सत्याभिनवतीर्थः (दुर्घट-भाव-दीपिका)</summary>
+
+एतेन कृष्णरामावित्यनयोः सम्बोधनैकवचनान्तत्वात् त्वमर्हसीति वक्तव्यमर्हथ इति द्विवचनप्रयोगोऽनुपपन्न इति दूषणं परिहृतम् । त्वमिति शब्दद्वयानन्तरमित्येतौ युवामित्यध्याहृत्यार्हथ इति द्विवचनेनान्वयस्योक्तात् ॥ ९ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+महद् वीर्यं यस्यासौ । अमोघः फलपर्यवसायी विक्रमः पराक्रमो यस्य सो ऽमोघविक्रमः । एतादृशौ युवाम् । दावाग्निना दह्यमानान् । प्रपन्नान् नस् त्रातुं रक्षितुम् । अर्हथः योग्यौ स्वः ॥ ९ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+रक्षाया सामर्थ्यद्योतयन्तो रक्षा प्रार्थयन्ति— हे कृष्ण हे कृष्ण हे महावीर्य हे राम हे अमितविक्रम दावाग्निना दह्यमानान्, अत एव प्रपन्नान् भवच्छरणमागतान् अस्मान् त्रातुं रक्षितुमर्हथः॥९॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+‘महावीर श्रीकृष्ण! प्यारे श्रीकृष्ण! परम बलशाली बलराम! हम तुम्हारे शरणागत हैं। देखो, इस समय हम दावानलसे जलना ही चाहते हैं। तुम दोनों हमें इससे बचाओ॥ ९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+ओ महावीरनाद प्रियकृष्णने! परम बलशालियाद बलरामने! नावु निमगॆ शरणागिद्देवॆ. ई समयदल्लि नावु दावाग्नियिन्दबॆन्दु होगुत्तिद्देवॆ, नोडु! नीविब्बरू नम्मन्नु संरक्षिसिरि. ॥9॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -933,7 +1226,7 @@ _________________
 Certainly Thy relations, O Krishna, are not fit to fall into a calamity; O Lord that knowest the truth of all righteousness, we are devoted to Thee alone and Thou alone art our Lord.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 नूनं त्वद‍्बान्धवाः कृष्ण [^m23]न चार्हन्त्यव[^m24]सादितुम्।  
 वयं हि सर्वधर्मज्ञ त्वन्नाथास्त्वत्परायणाः॥ १० ॥
@@ -946,15 +1239,15 @@ _________________
 वयं हि सर्वधर्मज्ञ त्वन्नाथास्त्वत्परायणाः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-श्रीकृष्ण! जिनके तुम्हीं भाई-बन्धु और सब कुछ हो, उन्हें तो किसी प्रकारका कष्ट नहीं होना चाहिये। सब धर्मोंके ज्ञाता श्यामसुन्दर! तुम्हीं हमारे एकमात्र रक्षक एवं स्वामी हो; हमें केवल तुम्हारा ही भरोसा है’॥ १०॥
+<details><summary>वीरराघवः</summary>
+
+उक्तिम् एवाह — **कृष्णेति** द्वाभ्याम् । त्वम् एव बान्धवो येषां ते, अवसादितुं दुःखितुं नार्हन्त्य् एव नूनं ध्रुवम् । हे धर्मज्ञ ! प्रपन्न-परिपालनात्मक-धर्मज्ञ ! वयं त्वम् एव नाथो रक्षको येषां, त्वम् एव परमयनं रक्षणोपायो येषां तथा-भूताश् च ॥ ९,१० ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-नावॆल्लरू निश्चयवागियू निम्म बन्धुगळे आगिद्देवॆ. आपद्बान्धवन बन्धुगळाद नावु हीगॆ विनाशहॊन्दबारदु. समस्तवाद धर्मगळन्नु तिळिदिरतक्कवने! नीने नमगॆ एक मात्र रक्षकनू परमाश्रयनू आगिरुवॆ. निन्नदे भरवसॆयिद्द नम्मन्नु रक्षिसु. ॥10॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
@@ -968,13 +1261,6 @@ _________________
 हे कृष्ण ! हे सर्वधर्मज्ञ ! नूनं निश्चितमेतत् त्वद्बान्धवास्त्वत्संबन्धिनोऽस्मदाद्या अवसीदितुं दुःखमनुभवितुं नार्हन्ति । इदसीदौ आर्षां । सादितुमिति पाठे अव समन्तात्सादो येषां तेऽवसादास्तद्वदाचरितुमपि नार्हन्ति । आचारक्विबन्तात्तुमुन् । वयं हि त्वन्नाथाः त्वमेव नाथो रक्षको येषां तथाभूताः । तत्र हेतुः त्वमेव परायणमाश्रयो येषां ते अतः कथमवसीदितुमर्हाम इति ।  
 ११ ॥ तथेति ॥ अयं कृष्णो मन्त्रादिना वह्निं शमयिष्यति । तत्र रहः संपादनमुचितं मत्वा तथास्त्वित्युक्त्वा तेषु मीलिताक्षेषु सत्सु योगस्य योगमायाया अधीशः भगवानुल्बणमप्यग्निं मुखेन पीत्वा तान् भाण्डीरं नीत्वा कृच्छ्रात् अग्निभयात् व्यमोचयत् ।  
 १२ ॥ ततश्चेति ॥ ततश्च ते गोपाः पुनर्भाण्डीरमापिताः भगवदाज्ञया अक्षीण्युन्मील्य आत्मानं प्रत्येकाभिप्रायेणैकवचनम् । गाश्च दावाग्नेर्मोचिताः निशाम्य दृष्ट्वा विस्मिता आसन् । अयं भाण्डीरो मुञ्जाटव्याः क्रोशपञ्चके
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-उक्तिम् एवाह — **कृष्णेति** द्वाभ्याम् । त्वम् एव बान्धवो येषां ते, अवसादितुं दुःखितुं नार्हन्त्य् एव नूनं ध्रुवम् । हे धर्मज्ञ ! प्रपन्न-परिपालनात्मक-धर्मज्ञ ! वयं त्वम् एव नाथो रक्षको येषां, त्वम् एव परमयनं रक्षणोपायो येषां तथा-भूताश् च ॥ ९,१० ॥
 </details>
 </details>
 
@@ -1017,9 +1303,51 @@ _________________
 **Kṛṣṇa! Certainly Your own friends shouldn’t be destroyed. O knower of the nature of all things, we have accepted You as our Lord, and we are souls surrendered unto You!**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+त्वमेव बान्धवो येषां ते तथा । त्वमेव नाथो रक्षको यषां ते । त्वमेव परमयनं रक्षणोपायो येषां ते तथा ॥ १० ॥
 </details>
 
-#### श्लोक-११
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+सम्मान्याग्रज इति सहकृष्णो न बलमिदं दवकवलनमेकसाध्यमिति कृष्णमेकं प्रति वदन्ति ॥ नूनमिति ॥ त्वं बान्धवो येषां ते तथा त्वन्नाथास्त्वद्याचकास्त्वत्परायणा-स्त्वद्रूपमुख्यगतिकाः ॥ १० ॥
+</details>
+
+<details><summary>सत्याभिनवतीर्थः (दुर्घट-भाव-दीपिका)</summary>
+
+सर्वधर्मज्ञेत्यस्य त्वं सर्वाधारकज्ञानसंपन्न इत्यर्थः । एतेन सर्वधर्मज्ञेत्ये-तद्व्यर्थमिति दूषणस्यानवकाशः । सर्वपरित्यागेन मत्प्रार्थनं कुतः क्रियत इत्याशङ्कापरिहारार्थं सर्वाधारकत्वेन निश्चयो रक्षणं त्वया कर्तव्यमिति प्रार्थनहेतुत्वेनोच्यत इत्यूरीकरणात् ॥ १० ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+अवसीदितुं क्लेशयितुम् । न मे भक्तः प्रणश्यति । अनन्याश्चिन्तयन्त इति वचनादिति भावः । अनन्यत्वादिकमेव कथं भवत्स्विति तत्राह ॥ वयमिति ॥ सर्वधर्मान् प्रपन्नपालनाद्यखिलधर्मान् जानातीति तथोक्तः । त्वमेव नाथो याचनीयो नान्यः येषां ते तथोक्ताः । त्वत्परायणास् त्वय्यासक्ताः । त्वयि भक्तिमन्त इति यावत् । त्वमेव परायणं मुख्याश्रयो येषामिति वा ॥ १० ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+एवं साधारण्येन रक्षायोग्यत्वमुक्त्वा विशेषतोऽपि स्वरक्षाया आवश्यकत्वमाहुः—नूनमिति। हे कृष्ण !नूनं निश्चितमेतत्। त्वद्बान्धवास्त्वत्सम्बन्धिनोऽप्यवसीदितु दुःखमनुभवितुं नार्हन्ति। वयं हीति निश्चयेन त्वन्नाथाः त्वमेव नाथो रक्षको येषां तथाभूताः। तत्र हेतुः—त्वमेव परायणमाश्रयो येषां ते, 'अतः कथमवसीदितुमर्हामः'इति शेषः। 'शरणागतरक्षायाः परमधर्मत्वं तु त्वया ज्ञायते' इति सूचयन् सम्बोधयति—सर्वधर्मज्ञ इति॥१०॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+श्रीकृष्ण! जिनके तुम्हीं भाई-बन्धु और सब कुछ हो, उन्हें तो किसी प्रकारका कष्ट नहीं होना चाहिये। सब धर्मोंके ज्ञाता श्यामसुन्दर! तुम्हीं हमारे एकमात्र रक्षक एवं स्वामी हो; हमें केवल तुम्हारा ही भरोसा है’॥ १०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नावॆल्लरू निश्चयवागियू निम्म बन्धुगळे आगिद्देवॆ. आपद्बान्धवन बन्धुगळाद नावु हीगॆ विनाशहॊन्दबारदु. समस्तवाद धर्मगळन्नु तिळिदिरतक्कवने! नीने नमगॆ एक मात्र रक्षकनू परमाश्रयनू आगिरुवॆ. निन्नदे भरवसॆयिद्द नम्मन्नु रक्षिसु. ॥10॥
+</details>
+</details>
+</details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
 
@@ -1039,7 +1367,7 @@ _________________
 Sri Suka said—Hearing the pitiful prayers of His relations, the glorious Hari bid them be fearless and asked them to shut their eyes.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 वचो निशम्य कृपणं बन्धूनां भगवान् हरिः।  
 निमीलयत माँ भैष्ट लोचनानीत्यभाषत॥ ११ ॥
@@ -1048,21 +1376,19 @@ _________________
 निमीलयत मा भैष्ट लोचनानीत्यभाषत ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-श्रीशुकदेवजी कहते हैं—अपने सखा ग्वाल-बालोंके ये दीनतासे भरे वचन सुनकर भगवान् श्रीकृष्णने कहा—‘डरो मत, तुम अपनी आँखें बंद कर लो’॥ ११॥
+<details><summary>वीरराघवः</summary>
+
+हरिः आश्रितार्तिहरो भगवान् कृपणं बन्धूनां वचो निशम्य आकर्ण्य मा भैष्ट भयं मा कुरुत, लोचनानि निमीलयत पिहितानि कुरुतेत्य् उवाच ॥ ११ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-श्रीशुकमहामुनिगळु हेळुत्तारॆ — महाराज! तन्न बन्धुगळाद गॊल्लबालकर दैन्यदिन्द कूडिद वचनवन्नु केळिद भगवान् श्रीकृष्णनु अभयवन्नीयुत्ता इन्तॆदनु - हॆदरबेडिरि. नीवु निम्म कण्णुगळन्नु मुच्चिकॊळ्ळि. ॥11॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 **कृपणम्** दीनम् । **निमीलयते**ति तेषाम् अग्निपान-दर्शनानौचित्यम् । ततः स्थानात् तेषाम् अतिश्रान्तानाम् अलक्षितम् एव शीतल-सच्छाय-भाण्डीर-तरुतल-प्रापणौचित्यं च परामृश्येति भावः
-
-
 
 नन्व्, अहो कौतुकिन् **लोचन**मीलिने कथम् अग्नि-परिहारस् तत्राह---**मा भैष्टे**ति । अतोऽन्यथा न त्राण-हेतुर् अस्तीति भावः ॥११॥
 </details>
@@ -1070,13 +1396,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 वच इति ॥ भगवान् हरिः बन्धूनां गोपानां कृपणं दीनतरं वचो निशम्य श्रुत्वा मा भैष्ट अयमग्निर्दक्ष्यतीति भयं न कुरुत । किंतु लोचनानि संमीलयतेत्यभाषत । यद्येषां प्रत्यक्षेऽग्निं पास्यामि तर्हि एते मां बलान्निवार्याग्निमेव प्रवेक्ष्यन्तीति नेत्रनिमीलनेओक्तिः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-हरिः आश्रितार्तिहरो भगवान् कृपणं बन्धूनां वचो निशम्य आकर्ण्य मा भैष्ट भयं मा कुरुत, लोचनानि निमीलयत पिहितानि कुरुतेत्य् उवाच ॥ ११ ॥
 </details>
 </details>
 
@@ -1092,8 +1411,6 @@ _________________
 <details><summary>जीव-गोस्वामी (लघु-वैष्णव-तोषणी)</summary>
 
 स्वभावत एव **हरिः** सर्व-दुःख-हर्ता तत्र च **भगवान्** भक्त-वात्सल्यादि-निज-विशेष-गुण-प्रकटन-परः तत्रापि **बन्धूनाम्** यन् मित्रं परमानन्दम् \[भा।पु। १०.१४.३२\] इति न्यायेनात्मैक-मित्राणां **कृपणं** कातर्य-युक्तं **वचः** **लोचनानि** **निमीलयते**ति क्रीडा-कौतुक-स्वभावेन, वस्तुतस्त्व् अयं भावः एते मद् एक-स्नेहाक्रान्त-चित्ताः निज-क्षेमान् अपेक्षयापि मत्-क्षेमम् एव निज-जीवनतोऽप्य् अपेक्षन्ते अतो ममाग्नि-पानं निरीक्ष्य मद् अनिष्ट-शङ्कया सहसा दावाग्निम् अप्य् एतं किल प्रविशेयुः, अतोऽमुमेषाम् अलक्षितम् एव पास्यामीति किञ्चालक्षितं क्रीडार्थं भाण्डीरं तान् शीघ्रं नेतुं तथोक्तम्
-
-
 
 ननु, अहो परम-कौतुकिन् ! लोचन-निमीलनेन कथम् अग्नि-परिहारः तत्राह---**मा भैष्ट** रक्षितास्मीति भावः ॥११॥
 </details>
@@ -1127,9 +1444,46 @@ _________________
 This verse clearly reveals the simple, sublime relationship between Kṛṣṇa and His pure devotees. The Absolute Truth, the supreme almighty Lord, is actually a young, blissful cowherd boy named Kṛṣṇa. God is youthful, and His mentality is playful. When He saw that His beloved friends were terrified of the forest fire, He simply told them to close their eyes and not be afraid. Then Lord Kṛṣṇa acted, as described in the next verse.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+कृपणं दीनं वचः ॥ ११ ॥
 </details>
 
-#### श्लोक-१२
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+कृपणं दीनं वचो निशम्य लोचनानि निमीलयत मा भैष्ट चेत्यभाषत ॥११॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+मा भैष्ट । लोचनानि निमीलयतेत्यभाषत ॥ ११ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+हरिः स्वभावतः सर्वदुःखहर्ता भगवान् सर्वथा समर्थः, कृष्णो गोपालानां कृपणं दीनतरं वचो निशम्य श्रुत्वा 'मा भैष्ट, अयमग्निर्धक्ष्यतीति भयं न कुरुत, किन्तु लोचनानि सम्मीलयत' इत्यभाषत॥११॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+श्रीशुकदेवजी कहते हैं—अपने सखा ग्वाल-बालोंके ये दीनतासे भरे वचन सुनकर भगवान् श्रीकृष्णने कहा—‘डरो मत, तुम अपनी आँखें बंद कर लो’॥ ११॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+श्रीशुकमहामुनिगळु हेळुत्तारॆ — महाराज! तन्न बन्धुगळाद गॊल्लबालकर दैन्यदिन्द कूडिद वचनवन्नु केळिद भगवान् श्रीकृष्णनु अभयवन्नीयुत्ता इन्तॆदनु - हॆदरबेडिरि. नीवु निम्म कण्णुगळन्नु मुच्चिकॊळ्ळि. ॥11॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1144,38 +1498,10 @@ This verse clearly reveals the simple, sublime relationship between Kṛṣṇa 
 When they accordingly shut their eyes, the glorious Lord, the grand master of yoga swallowed up (through the mouth) the fierce fire and rescued them from peril. 13. Then they opened their eyes and wondered to find themselves (at once.) brought back to Bandeera and their cows rescued.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तथेति मीलिताक्षेषु भगवानग्निमुल्बणम्।  
 पीत्वा मुखेन तान् कृच्छ्राद् योगाधीशो व्यमोचयत्॥ १२ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-भगवान‍्की आज्ञा सुनकर उन ग्वालबालोंने कहा ‘बहुत अच्छा’ और अपनी आँखें मूँद लीं। तब योगेश्वर भगवान् श्रीकृष्णने उस भयंकर आगको अपने मुँहसे पी लिया* और इस प्रकार उन्हें उस घोर संकटसे छुड़ा दिया॥ १२॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-भगवन्तन अप्पणॆयन्नु केळिद गोपबालकरु - सरि; हागॆये आगलॆन्दु हेळि तम्म कण्णुगळन्नु मुच्चिकॊण्डरु. आग योगेश्वरनाद भगवान् श्रीकृष्णनु भयङ्करवाद आ काड्गिच्चन्नु तन्न बायिन्द पानमाडि बिट्टनु. हीगॆ अवनु गोपबालकरन्नु घोरवाद सङ्कटदिन्द पारुमाडिदनु. ॥12॥
-</details>
-
-<details><summary>पादटिप्पनी</summary>
-
-* १. भगवान् श्रीकृष्ण भक्तोंके द्वारा अर्पित प्रेम-भक्ति-सुधा-रसका पान करते हैं। अग्निके मनमें उसीका स्वाद लेनेकी लालसा हो आयी। इसलिये उसने स्वयं ही मुखमें प्रवेश किया।  
-२. विषाग्नि, मुंजाग्नि और दावाग्नि—तीनोंका पान करके भगवान‍्ने अपनी त्रितापनाशकी शक्ति व्यक्त की।  
-३. पहले रात्रिमें अग्निपान किया था, दूसरी बार दिनमें। भगवान् अपने भक्तजनोंका ताप हरनेके लिये सदा तत्पर रहते हैं।  
-४. पहली बार सबके सामने और दूसरी बार सबकी आँखें बंद कराके श्रीकृष्णने अग्निपान किया। इसका अभिप्राय यह है कि भगवान् परोक्ष और अपरोक्ष दोनों ही प्रकारसे वे भक्तजनोंका हित करते हैं।
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**कृच्छ्राद्** गह्वर-प्रवेश-क्षुत्-तृड् श्रमादि-जनितात् ॥१२॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-भो वयस्याः ! वह्नि-विषाद्य् उपशमकं मणि-मन्त्रौषधादिकम् अयं कृष्णो बहु जानातीति तच् च विविक्तं विना न सिध्येद्, अतोत्र जन-सङ्घट्टे नेत्र-निमीलनम् एव विविक्तम् इत्य् अभिप्रेत्यैवायं ब्रूते, तद्वं दूरतरं स्वनेत्रे मीलयाम इत्य् उक्त्वा ते न्यमीलयन्न् इत्य् आह---तथेति । **भगवान्** महद् ऐश्वर्ययुतः । तीव्रम् अपि तं पीत्वेति तत् पिपासाया जातायास् तद् इच्छा-प्रातिकूल्यम् आचरितुम् असमर्थोग्निर् भयात् परमशील-सुगन्ध-मधुर-रस-पानकीभूय । तदीय-करतले सद्य एव गण्डूष-मात्री बभूव । तदैव **योगाधीशो** **मुखेन** **पीत्वे**त्य् अनेन तदीया योग-माया शक्तिर् एव प्रकटी-भूय तद् अप्य् एतत् स्मरताम् अनुरागार्द्र-चित्त-भक्तानां दुःसह-दुखप्रदम् इत्य् उक्त्वा, तत्-करतलाद् आछिद्य सैव मुखेन पपाव् इति लभ्यते । योगो योग-माया तस्या अधीशत्वात् तस्मिन्न् एव तत् पानोपचारोऽभूद् इति भावः । तन् गो-गोपान् । यद् वा, मुखेनोपायेन पीत्वा । क उपायस् तत्राह---योगाधीश इति । योगैश्वर्य-शक्तिर् एवेति भावः । मुखं प्रसरणे वक्रे प्रारम्भयोपाययोर् अपि इति मेदिनी । **कृच्छ्रात्** *गह्वर-प्रवेश-तृट्-श्रमादि-जनिताद्* इति । योगाधीश इति । योगिनां परक्लेश-शमने सामर्थ्यम् अस्ति, किम् उत योगादीशस्येति तात्पर्यम् ॥१२॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1188,6 +1514,19 @@ When they accordingly shut their eyes, the glorious Lord, the grand master of yo
 <details><summary>श्रीसुदर्शनसूरिः</summary>
 
 पीत्वेति उत्पत्तिस्थाने लीनं कृत्वेत्यर्थः । " मुखादग्निश्चेन्द्रश्च" इति हि श्रुतिः ॥ १२-१३ ।। 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**कृच्छ्राद्** गह्वर-प्रवेश-क्षुत्-तृड् श्रमादि-जनितात् ॥१२॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+भो वयस्याः ! वह्नि-विषाद्य् उपशमकं मणि-मन्त्रौषधादिकम् अयं कृष्णो बहु जानातीति तच् च विविक्तं विना न सिध्येद्, अतोत्र जन-सङ्घट्टे नेत्र-निमीलनम् एव विविक्तम् इत्य् अभिप्रेत्यैवायं ब्रूते, तद्वं दूरतरं स्वनेत्रे मीलयाम इत्य् उक्त्वा ते न्यमीलयन्न् इत्य् आह---तथेति । **भगवान्** महद् ऐश्वर्ययुतः । तीव्रम् अपि तं पीत्वेति तत् पिपासाया जातायास् तद् इच्छा-प्रातिकूल्यम् आचरितुम् असमर्थोग्निर् भयात् परमशील-सुगन्ध-मधुर-रस-पानकीभूय । तदीय-करतले सद्य एव गण्डूष-मात्री बभूव । तदैव **योगाधीशो** **मुखेन** **पीत्वे**त्य् अनेन तदीया योग-माया शक्तिर् एव प्रकटी-भूय तद् अप्य् एतत् स्मरताम् अनुरागार्द्र-चित्त-भक्तानां दुःसह-दुखप्रदम् इत्य् उक्त्वा, तत्-करतलाद् आछिद्य सैव मुखेन पपाव् इति लभ्यते । योगो योग-माया तस्या अधीशत्वात् तस्मिन्न् एव तत् पानोपचारोऽभूद् इति भावः । तन् गो-गोपान् । यद् वा, मुखेनोपायेन पीत्वा । क उपायस् तत्राह---योगाधीश इति । योगैश्वर्य-शक्तिर् एवेति भावः । मुखं प्रसरणे वक्रे प्रारम्भयोपाययोर् अपि इति मेदिनी । **कृच्छ्रात्** *गह्वर-प्रवेश-तृट्-श्रमादि-जनिताद्* इति । योगाधीश इति । योगिनां परक्लेश-शमने सामर्थ्यम् अस्ति, किम् उत योगादीशस्येति तात्पर्यम् ॥१२॥
 </details>
 </details>
 
@@ -1232,9 +1571,60 @@ When they accordingly shut their eyes, the glorious Lord, the grand master of yo
 The cowherd boys were suffering from extreme fatigue, hunger and thirst, and were about to be consumed by a horrible forest fire. All this is indicated here by the word *kṛcchrāt.*
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+मुखेन पीत्वा, निजजन्मभूमिमेव प्रापय्येति मन्तव्यम् । ‘मुखादिन्द्रश्चाग्निश्च’ इति श्रुतेः ॥ १२ ॥
 </details>
 
-#### श्लोक-१३
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+तथेत्युक्त्वा मीलिताक्षेषु सत्सु गोपेषु भगवानुल्बणमग्निं मुखेन पीत्वा तान्कृच्छ्राद्व्यमोचयत् । मुखे पीत्वा नतान् व्यमोचयदिति वा । करादिना शमनं दमनसोऽविधाय मुखपानं कुर्वञ्जनकजन्ययोर्मेलनेन स्वस्यैव तयोरपि तोषविशेषं ध्वनयामासेति ज्ञेयम् । ‘मुखादिन्द्रश्चाग्निश्च’
+
+‘स्तुवन्तु सर्वे वनवह्निपानकृतानुभावं न वयं मुरारेः ।
+
+स्वजन्मभूमिं शिखिनि प्रविष्टे क ईशितुस्तेन कृतोऽनुभावः ॥’
+
+इत्यादेः । एतत्सम्भावकमाह ॥ योगाधीश इति ॥ १२ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+तथेत्युक्त्वा मीलिताक्षेषु सत्सु । तान् गोगोपालान् । कृच्छ्रात् कष्टाद् व्यमोचयन् मोचितवान् ॥ १२ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+'तथास्तु' इत्युक्त्वा तेषु मीलिताक्षेषु सत्सु भगवान् उल्बणमप्यग्निंमुखेन पीत्वा तान् भाण्डीरं नीत्वा कृच्छ्रात् अभिभयात् व्यमोचयत्। तत्र सामर्थ्यमाह—योगः माया, तस्या अधीशः नियन्तेति॥१२॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+भगवान‍्की आज्ञा सुनकर उन ग्वालबालोंने कहा ‘बहुत अच्छा’ और अपनी आँखें मूँद लीं। तब योगेश्वर भगवान् श्रीकृष्णने उस भयंकर आगको अपने मुँहसे पी लिया* और इस प्रकार उन्हें उस घोर संकटसे छुड़ा दिया॥ १२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+भगवन्तन अप्पणॆयन्नु केळिद गोपबालकरु - सरि; हागॆये आगलॆन्दु हेळि तम्म कण्णुगळन्नु मुच्चिकॊण्डरु. आग योगेश्वरनाद भगवान् श्रीकृष्णनु भयङ्करवाद आ काड्गिच्चन्नु तन्न बायिन्द पानमाडि बिट्टनु. हीगॆ अवनु गोपबालकरन्नु घोरवाद सङ्कटदिन्द पारुमाडिदनु. ॥12॥
+</details>
+</details>
+
+<details><summary>पादटिप्पनी</summary>
+
+* १. भगवान् श्रीकृष्ण भक्तोंके द्वारा अर्पित प्रेम-भक्ति-सुधा-रसका पान करते हैं। अग्निके मनमें उसीका स्वाद लेनेकी लालसा हो आयी। इसलिये उसने स्वयं ही मुखमें प्रवेश किया।  
+२. विषाग्नि, मुंजाग्नि और दावाग्नि—तीनोंका पान करके भगवान‍्ने अपनी त्रितापनाशकी शक्ति व्यक्त की।  
+३. पहले रात्रिमें अग्निपान किया था, दूसरी बार दिनमें। भगवान् अपने भक्तजनोंका ताप हरनेके लिये सदा तत्पर रहते हैं।  
+४. पहली बार सबके सामने और दूसरी बार सबकी आँखें बंद कराके श्रीकृष्णने अग्निपान किया। इसका अभिप्राय यह है कि भगवान् परोक्ष और अपरोक्ष दोनों ही प्रकारसे वे भक्तजनोंका हित करते हैं।
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1244,7 +1634,7 @@ The cowherd boys were suffering from extreme fatigue, hunger and thirst, and wer
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ततश्च तेऽक्षीण्युन्मील्य पुनर्भाण्डीर[^m25]मापिताः।  
 [^m26]निशाम्य विस्मिता आसन्नात्मानं गाश्च मोचिताः॥ १३ ॥
@@ -1255,15 +1645,18 @@ The cowherd boys were suffering from extreme fatigue, hunger and thirst, and wer
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-इसके बाद जब ग्वालबालोंने अपनी-अपनी आँखें खोलकर देखा तब अपनेको भाण्डीरवटके पास पाया। इस प्रकार अपने-आपको और गौओंको दावानलसे बचा देख वे ग्वालबाल बहुत ही विस्मित हुए॥ १३॥
+<details><summary>वीरराघवः</summary>
+
+ततस् ते गोपाः लोचनान्य् उन्मील्य पुनर् भाण्डीरं प्रत्यागताः आत्मानम् आत्मनः प्रत्येकाभिप्रायम् [^v8]एक-वचनम् । तथा मोचिता गाश् च आलोक्य विस्मिता आसन् ॥ १३ ॥
+
+[^v8]: K,T,W omit क
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-इदाद बळिक गोपबालकरु कण्णुबिट्टु नोडिदाग तावु भाण्डीर वटवृक्षद बळियल्लिरुवुदन्नु नोडिदरु. हीगॆ तम्मन्नु मत्तु गोवुगळन्नु दावानलदिन्द पारागिसिरुवुदन्नु नोडि अत्यन्त विस्मितरादरु. ॥13॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1273,16 +1666,6 @@ The cowherd boys were suffering from extreme fatigue, hunger and thirst, and wer
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 **ततः** भाण्डीरागमनानन्तरम् । **ते** गोपाः । भो वयस्याः महाग्नेः प्रतीकारो मया कृतः साम्प्रतम् **अक्षीण्य् उन्मीलय**तेति कृष्णेनोक्तास् ते **पुनर्** अक्षीण्य् उन्मील्यात्मानं मोचितं **गाश् च** **मोचिता** **निशम्य** ज्ञात्वा **विस्मिता** आसन्न् इत्य् अन्वयः । किम्-भूताः---भाण्डीरम् आपिताः प्रापिताः, तेनैवेति सर्वत्र योज्यम् । तत्र श्री-यमुनाद् अक्षिण-कूले श्री-वृन्दावन-मध्ये । स्यारो इति प्रसिद्ध-शिवालय-ग्रामतो वायव्य-दिशि भाण्डीर इति यः प्रसिद्धोऽस्माभिर् दृष्ट-चरो यद् अंशो यत्-सम्बन्धेनाद्यापि तन् नाम्ना ख्यातस् तत्-प्रदेशो यमुना-घट्टश् च विस्पष्टः स एव भाण्डीर-नामेति ॥१३॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-ततस् ते गोपाः लोचनान्य् उन्मील्य पुनर् भाण्डीरं प्रत्यागताः आत्मानम् आत्मनः प्रत्येकाभिप्रायम् [^v8]एक-वचनम् । तथा मोचिता गाश् च आलोक्य विस्मिता आसन् ॥ १३ ॥
-
-[^v8]: K,T,W omit क
-
 </details>
 </details>
 
@@ -1318,9 +1701,46 @@ The cowherd boys were suffering from extreme fatigue, hunger and thirst, and wer
 **The cowherd boys opened their eyes and were amazed to find not only that they and the cows had been saved from the terrible fire but that they had all been brought back to the Bhāṇḍīra tree.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+आत्मानं मोचितं गाश्च मोचिता निशाम्य अवलोक्य ॥ १३ ॥
 </details>
 
-#### श्लोक-१४
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+तत्र निमीलिताक्षाः पुनस्तदुन्मील्य विलोकमाना भाण्डीरं वटमाश्रिता आत्मानं मोचितं गाश्च मोचिता निशाम्य विस्मिता आसन् ॥ १३ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+ततो गोपा अक्षीणि उन्मील्य उन्मीलनसमकालम् । मुखं व्यादाय स्वपितीतिवत् । भाण्डीरं तन्नामकवटवृक्षम् । आश्रिता आसन्नाः । यद्वा पुनस् तत्क्षण एव । कृष्णेन ते गोपाः । भाण्डीरम् आश्रिताः कृताः । ततश्च तदनन्तरम् । नेत्राण्युन्मील्य । आत्मानं जात्यैकवचनम् । स्वात्मानः गाश्च मोचिताः । चशब्दात् तत्क्षण एव भाण्डीरप्राप्तिं च निशाम्य दृष्ट्वा । विस्मिता आसन्नित्यन्वयः ॥ १३ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+ततश्च ते गोपाः पुनर्भाण्डीरमापिताः अक्षीण्युन्मील्य आत्मान प्रत्येकाभिप्रायेणैकवचनम्, गाश्च दावाग्नेर्मोचिताः निशाम्य दृष्ट्वा विस्मिता आसन्नित्यन्वयः॥१३॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इसके बाद जब ग्वालबालोंने अपनी-अपनी आँखें खोलकर देखा तब अपनेको भाण्डीरवटके पास पाया। इस प्रकार अपने-आपको और गौओंको दावानलसे बचा देख वे ग्वालबाल बहुत ही विस्मित हुए॥ १३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+इदाद बळिक गोपबालकरु कण्णुबिट्टु नोडिदाग तावु भाण्डीर वटवृक्षद बळियल्लिरुवुदन्नु नोडिदरु. हीगॆ तम्मन्नु मत्तु गोवुगळन्नु दावानलदिन्द पारागिसिरुवुदन्नु नोडि अत्यन्त विस्मितरादरु. ॥13॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1335,7 +1755,7 @@ The cowherd boys were suffering from extreme fatigue, hunger and thirst, and wer
 Then they understood that it was the virtue of Krishna's yoga, and the effect of His grand yoga power that they were safely rescued from the wild fire; and (then) they believed Him to be an immortal.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 कृष्णस्य योगवीर्यं तद् योगमायानुभावितम्[^m27]।  
 [^m28]दवाग्नेरात्मनः[^m29] क्षेमं वीक्ष्य [^m30]तं मेनिरेऽमरम्॥ १४ ॥
@@ -1352,26 +1772,6 @@ _________________
 दावाग्नेरात्मनः क्षेमं वीक्ष्य ते मेनिरेमरम् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-श्रीकृष्णकी इस योगसिद्धि तथा योगमायाके प्रभावको एवं दावानलसे अपनी रक्षाको देखकर उन्होंने यही समझा कि श्रीकृष्ण कोई देवता हैं॥ १४॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-श्रीकृष्णन ई योग सिद्धियन्नु हागू योग मायॆय प्रभाववन्नु मत्तु दावानलदिन्द आद तम्म रक्षणॆयन्नु नोडि अवरॆल्लरू श्रीकृष्णनु साक्षात् देवतॆयॆन्दे भाविसिदरु. ॥14॥
-</details>
-
-<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
-
-[^१५]: तं
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**योग-मायानुभावितं** स्व-सामर्थ्य-कृतम् । तत् **दावाग्न्य्**आक्रान्त-मुञ्जारण्यतो भाण्डीरागमन-रूपं तत्-पान-रूपं च । **योग-वीर्यम्** अपुर्व-सामर्थ्यम् योगोऽपूर्वार्थ-संपत्तौ इति मेदिनि । **तम्** श्री-**कृष्नम्** **अमरम्** जरा-मरण-हीनं परमेशम् ॥१४॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
@@ -1380,6 +1780,14 @@ _________________
 
 [^v9]: T,W omit तस्य
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**योग-मायानुभावितं** स्व-सामर्थ्य-कृतम् । तत् **दावाग्न्य्**आक्रान्त-मुञ्जारण्यतो भाण्डीरागमन-रूपं तत्-पान-रूपं च । **योग-वीर्यम्** अपुर्व-सामर्थ्यम् योगोऽपूर्वार्थ-संपत्तौ इति मेदिनि । **तम्** श्री-**कृष्नम्** **अमरम्** जरा-मरण-हीनं परमेशम् ॥१४॥
 </details>
 </details>
 
@@ -1398,9 +1806,6 @@ _________________
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 तादृशैश्वर्य-दर्शने ऽपि तेषां विशुद्ध-प्रेम-मैत्रीमतां तद् आच्छादकम् ऐश्वर्य-ज्ञानं अर्जुनादीनाम् इव न बभूवेत्य् आह---कृष्णस्य योग-माया-शक्त्या अनुभावितं ज्ञापितयोगवीर्यम् । योगो पूर्वार्थ-सम्प्राप्तौ इति विश्व-कोषाद् अपूर्वार्थ-सम्प्रापकं **वीर्यं** प्रभावम् । तत् **आत्म-क्षेमं वीक्ष्य** तं श्री-**कृष्णं अमरं** देव-विशेषं **मेनिरे**, न-तु तद् अपि एषां स्व-सम्बन्धस्य शैथिल्य-गन्धो ऽपि ज्ञेयः । यतः खल्व् अयम् अस्माकं सखा मनुष्याशक्य-कर्म-करणाद् एव एव, न मानुष इति ततश् चैतत्-सखत्वाद् वयम् अपि देवा एवेत्य् अतुल्यत्वे सख्यासम्भवाद् इत्य् अनुमाय आनन्दमत्तास् **ते** बभूवुर् इति भावः ॥१४॥
-
-
-
 
 कृष्णस्य योग-वीर्यं तद् योग-मायानुभावितम् ।
 
@@ -1431,9 +1836,56 @@ The cowherd boys of Vṛndāvana simply loved Kṛṣṇa as their only friend a
 The cowherd boys could never give up their ecstatic loving friendship with Kṛṣṇa. Therefore, rather than considering Kṛṣṇa to be God, after they saw His extraordinary power they thought that perhaps He was a demigod. But since Lord Kṛṣṇa was their beloved friend, they were on the same level with Him, and thus they thought that they too must be demigods. In this way Kṛṣṇa’s cowherd friends became overwhelmed with ecstasy.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+योगवीर्यं योगसामर्थ्यं वीक्ष्य । योगमायायाः स्वरूपसामर्थ्यस्यानुभावः प्रभावोऽस्य सञ्जात इति स तथा तममरं मरणादिरहितं नारायणं मेनिरे ॥ १४ ॥
 </details>
 
-#### श्लोक-१५
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+तस्य योगवीर्यं योगसामर्थ्यं वीक्ष्य दावाग्नेरात्मनो गवां च क्षेमं वीक्ष्य तं कृष्णं योगमायानुभावितं योगमायायाः स्वरूपसामर्थ्यस्यानुभावोऽस्य सञ्जात इति स तथा तममरं श्रीनारायणं मेनिरे । उन्मील्य विस्मिता इति वाऽन्वयः ॥ १४ ॥
+</details>
+
+<details><summary>सत्याभिनवतीर्थः (दुर्घट-भाव-दीपिका)</summary>
+
+योगमायानुभावितमित्यस्य योगिभिर्योगमायया योगसामर्थ्येनानु सम्यग्भावितं ध्यातमित्यर्थः । एतेन योगमायानुभावितमित्येतद्व्यर्थमिति दूषणं निरस्तम् । यद्योगवीर्यं योगिभिरपि योगसामर्थ्येन ध्यातमेव न तु द्रष्टुं तद्वीर्यं गौपालैर्दृष्टमिति वक्तुं योगमायानुभावितमिति विशेषणं सार्थकमिति स्वीकरणात् ॥ १४ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+योगमायया स्वेच्छया अनुभावितं प्रज्ञापितम् । ज्ञानिनः प्रतीति शेषः । योगवीर्यम् आत्ममोक्षणोपायभूतं स्वरूपसामर्थ्यं, किं तत् । दावाग्नेर् आत्मनः क्षेमम् अभयकारणं वीक्ष्य तं श्रीकृष्णम् । चतुर्विधमरणरहितत्वादमरम् । श्रीहरिं मेनिरे ॥ १४ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+योगमायानुभावितसम्पादिततत् कृष्णस्य योगवीर्यमपूर्वंप्रभाव 'योगो पूर्वार्थसम्प्राप्तौ इति विश्वप्रकाशात्। वीक्ष्य ते गोपास्तं श्रीकृष्णममरं मरणधर्मनिवर्तकं परमेश्वरं मेनिरे इत्यन्वयः। 'किं तद्वीर्यम्? ' तत्राह—दावाग्नेः सकाशादात्मनः क्षेमं मोक्षणमिति॥१४॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+श्रीकृष्णकी इस योगसिद्धि तथा योगमायाके प्रभावको एवं दावानलसे अपनी रक्षाको देखकर उन्होंने यही समझा कि श्रीकृष्ण कोई देवता हैं॥ १४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+श्रीकृष्णन ई योग सिद्धियन्नु हागू योग मायॆय प्रभाववन्नु मत्तु दावानलदिन्द आद तम्म रक्षणॆयन्नु नोडि अवरॆल्लरू श्रीकृष्णनु साक्षात् देवतॆयॆन्दे भाविसिदरु. ॥14॥
+</details>
+</details>
+
+<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
+
+[^१५]: तं
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1448,7 +1900,7 @@ The cowherd boys could never give up their ecstatic loving friendship with Kṛ�
 In the evening, along with Rama Krishna turned the cows homewards playing on His flute, and Gopas praising Him, returned to Vraja.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 गाः सन्नि[^m31]वर्त्य सायाह्ने सहरामो जनार्दनः।  
 वेणुं विरणयन् गो[^m32]ष्ठमगाद् गोपैरभिष्टुतः॥ १५ ॥
@@ -1457,21 +1909,6 @@ In the evening, along with Rama Krishna turned the cows homewards playing on His
 
 [^m32]: K,W ष्टं प्रा
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-परीक्षित्! सायंकाल होनेपर बलरामजीके साथ भगवान् श्रीकृष्णने गौएँ लौटायीं और वंशी बजाते हुए उनके पीछे-पीछे व्रजकी यात्रा की। उस समय ग्वालबाल उनकी स्तुति करते आ रहे थे॥ १५॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-परीक्षितने! सायङ्कालवागुत्तले बलरामनॊन्दिगॆ भगवान् श्रीकृष्णनु मुरळियन्नु नुडिसुत्ता हसुगळन्नु अट्टिसिकॊण्डु व्रजद कडॆगॆ हॊरटनु. गॊल्लबालकरु अवनन्नु स्तुतिसुत्ता अवन हिन्दॆ-हिन्दॆये बरुत्तिद्दरु. ॥15॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**सायाह्ने** सन्ध्या-काले ॥१५॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1489,6 +1926,14 @@ In the evening, along with Rama Krishna turned the cows homewards playing on His
 योगवीर्यं योगमायानुभावितमाश्चर्यशक्तियोगज्ञापितं विरणयन् नितरां रणयन् ।। १५-१६ ॥ 
 
 इति श्रीमद्भागवतव्याख्याने दशमस्कन्धे श्रीसुदर्शनसूरिकृतशुकपक्षीये एकोनविंशोऽध्यायः ॥ १९ ॥ 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**सायाह्ने** सन्ध्या-काले ॥१५॥
 </details>
 </details>
 
@@ -1514,9 +1959,46 @@ In the evening, along with Rama Krishna turned the cows homewards playing on His
 **It was now late in the afternoon, and Lord Kṛṣṇa, accompanied by Balarāma, turned the cows back toward home. Playing His flute in a special way, Kṛṣṇa returned to the cowherd village in the company of His cowherd friends, who chanted His glories.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+सायाह्ने सन्ध्याकाले सन्निहिते ॥ १५ ॥
 </details>
 
-#### श्लोक-१६
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+सायाह्ने सायं समय आसन्ने ॥ १५ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+सन्निवर्त्य निवर्तयित्वा । वेणुं विरणयन् विविधं वादयन् ॥ १५ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+सहरामो रामेण सहितो गोपैरवेमभिष्टुतो जनार्दनः कृष्णः गाः सन्निवर्त्य सायाह्ने सायङ्काले वेणुं विरणयन् गोष्ठं व्रजमगादित्यन्वयः॥१५॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+परीक्षित्! सायंकाल होनेपर बलरामजीके साथ भगवान् श्रीकृष्णने गौएँ लौटायीं और वंशी बजाते हुए उनके पीछे-पीछे व्रजकी यात्रा की। उस समय ग्वालबाल उनकी स्तुति करते आ रहे थे॥ १५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+परीक्षितने! सायङ्कालवागुत्तले बलरामनॊन्दिगॆ भगवान् श्रीकृष्णनु मुरळियन्नु नुडिसुत्ता हसुगळन्नु अट्टिसिकॊण्डु व्रजद कडॆगॆ हॊरटनु. गॊल्लबालकरु अवनन्नु स्तुतिसुत्ता अवन हिन्दॆ-हिन्दॆये बरुत्तिद्दरु. ॥15॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1531,7 +2013,7 @@ In the evening, along with Rama Krishna turned the cows homewards playing on His
 Unlimited was the joy of Gopa women at the sight of Govinda; for to them a single moment of Krishna's absence was hundred ages.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 गोपीनां परमानन्द[^m33] आसीद् गोविन्ददर्शने[^m34]।  
 क्षणं [^m35]युगशतानीव[^m35] यासां येन विनाभवत्॥ १६ ॥[^m36]
@@ -1550,26 +2032,21 @@ _________________
 क्षणं युगशतमिव यासां येन विनाभवत् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-इधर व्रजमें गोपियोंको श्रीकृष्णके बिना एक-एक क्षण सौ-सौ युगके समान हो रहा था। जब भगवान् श्रीकृष्ण लौटे तब उनका दर्शन करके वे परमानन्दमें मग्न हो गयीं॥ १६॥
+<details><summary>वीरराघवः</summary>
+
+तदा गोविन्दस्य दर्शनं गोपीनां यशोदादीनां परमानन्दकरम् आसीत् । तत्र हेतुं वदन् [^v11]दर्शनं विशिनष्टि । यासां गोपीनां येन कृष्णेन विना क्षणम् अपि युग-शतम् इवाभवत्, अतः तद्-दर्शनं परमानन्दकरं बभूव[^v12] ॥ १६ ॥
+
+[^v11]: K,T,W omit दर्शनं
+
+[^v12]: A,B add इत्यर्थः ।
+
+इति श्रीमद्-भागवते दशम-स्कन्धे पूर्वार्धे श्री-वीर-राघव-विदुषा लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां एकोनविंशो ऽध्यायः ॥ १९ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-इत्त व्रजदल्लि गोपिकॆयरिगॆ श्रीकृष्णनिल्लद ऒन्दॊन्दु क्षणवू नूरु युगगळन्तॆ काणुत्तित्तु. भगवान् श्रीकृष्णनु मरळिदाग अवन दर्शनवन्नु पडॆद अवरॆल्लरू आनन्द सागरदल्लि मुळुगिदरु. ॥16॥
-</details>
-
-<details><summary>अनुवाद (समाप्ति)</summary>
-
-इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां दशमस्कन्धे पूर्वार्धे दावाग्निपानं नामैकोनविंशोऽध्यायः॥ १९ ॥
-</details>
-
-<details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
-
-हत्तॊम्भत्तनॆय अध्यायवु मुगियितु. ॥19॥  
-इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे पूर्वार्धे दावाग्निपानं नामैकोनविंशोऽध्यायः ॥19॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1582,26 +2059,10 @@ _________________
 
 **यासां** *गोपीनाम्* । **येन** कृष्णेन ॥१६॥[^१७]
 
-
-
-
 [^१७]: वंशीधर अप्पेअर्स् तो हवे त्wओ मोरे वेर्सेस् हेरे। थिस् इस् हिस्
     चोम्मेन्त्- तयोः राम-कृस्णयोः । तत् श्लोके वक्ष्यमाणम् ॥१७॥ तत्
     प्रलम्ब-वधादि ।\*। वयं कृष्णागमारूढा इत्य् एव हृष्यताम् ।
     स्वैश्वर्यम् निज-वैभवम् ।\*॥१८॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तदा गोविन्दस्य दर्शनं गोपीनां यशोदादीनां परमानन्दकरम् आसीत् । तत्र हेतुं वदन् [^v11]दर्शनं विशिनष्टि । यासां गोपीनां येन कृष्णेन विना क्षणम् अपि युग-शतम् इवाभवत्, अतः तद्-दर्शनं परमानन्दकरं बभूव[^v12] ॥ १६ ॥
-
-[^v11]: K,T,W omit दर्शनं
-
-[^v12]: A,B add इत्यर्थः ।
-
-इति श्रीमद्-भागवते दशम-स्कन्धे पूर्वार्धे श्री-वीर-राघव-विदुषा लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां एकोनविंशो ऽध्यायः ॥ १९ ॥
 </details>
 </details>
 
@@ -1641,17 +2102,11 @@ _________________
 
 व्रज-प्रवेश-वेलायां सर्वेषाम् आनन्दे सत्य् अपि वत्सलानाम् आनन्दाधिक्यं गोपी-दृग्-उत्सव-दृशिर् \[भ।पु। १०.१४.४७\] इति प्राग् वर्णितं अधुना प्रेयसीनां तद् आह---गोपीनाम् इति । परमोऽतिशोभनो जात्या परिमाणेन च सर्वतोऽधिक इत्य् अर्थः । **आनन्द आसीद् अभवत्** ननु, तासां परिचायकम् असाधारणं लक्षणं ब्रूहिति चेत् तत्राह क्षणम् इति क्लीबत्वम् आर्षम्, येन नन्द-सूनुना **गोविन्देन** विनेत्य् अर्थः । **क्षणस्य** **युग-शतायम्**आनत्वं महा-भावेनैव भवेत् तद्-वतीनां श्रीमत्य्-आदीनाम् इत्य् अर्थः, कुटिल-कुन्तलं श्री-मुखं ते जड उदीक्षतां पक्ष्म-कृद् दृशाम् इति त्रुटिर् युगायते त्वाम् अपश्यताम् \[भा।पु। १०.३१.१५\] इति च तासाम् एव तादृश-व्यावहारात् यद्-दर्शने दृशिषु पक्ष्म-कृतं शपन्ति \[भा।पु। १०.८२.३९\] इति श्री-मुनीन्द्रेणापि तां एवोद्दिश्य सर्वाधिक-प्रेम-प्रदर्शनायोक्तेश् च ॥१६॥
 
-
-
-
 इति श्रीमद्-भागवते महा-पुराणे ब्रह्म-सूत्र-भाष्ये पारमहंस्यं संहितायां वैयासिक्यां दशम-स्कन्धे पूर्वार्धे दावाग्नि-
 
 पानं नामैकोनविंशोऽध्यायः ।
 
 ॥ १०.१९ ॥
-
-
-
 
 (१०.२०)
 </details>
@@ -1671,6 +2126,72 @@ _________________
 After saving the cowherd boys from the blazing forest fire, Kṛṣṇa saved the cowherd girls from the blazing fire of separation from Him. The *gopīs,* headed by Śrīmatī Rādhārāṇī, have the greatest love for Kṛṣṇa, and even a single moment’s separation from Him seems like millions of years to them. The *gopīs* are the greatest devotees of God, and their specific pastimes with Kṛṣṇa will be described later in this work.
 
 *Thus end the purports of the humble servants of His Divine Grace A.C. Bhaktivedanta Swami Prabhupāda to the Tenth Canto, Nineteenth Chapter, of the* Śrīmad-Bhāgavatam, *entitled “Swallowing the Forest Fire.”*
+</details>
+</details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+यासां गोपीनां येन गोविन्देन विना क्षणमपि युगशतं यथा तथाऽभवत् ॥१६॥
+
+हृद्यगन्धम् । हृदयप्रियगन्धम् ॥ १२ ॥
+</details>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+येन विना यासां क्षणम् । क्षणलिङ्गमशिष्यमिति भाष्यात् । यथा युगशतं तथाऽभवत् । विना विः पक्षिपरमात्मनोरिति तेन सहितानां यासां युगशतं यथा क्षणस्तथाऽभवदिति वाऽन्वयः ॥ १६ ॥
+
+सङ्कर्षणादिभिरित्यादिपदेन कनिष्ठानां बलतो ज्येष्ठानां कृष्णतो मन्त्रिणां ग्रहणम् । वसुदेवेत्यादिना स्ववर्यवर्णानां मन्त्रिणां च ग्रहणमिति विवेको ज्ञेयः । यद्वा सङ्कर्षणादिभिर्विहितमन्त्रा बहिःपातार्थमिह एहीति स्वसमीपं प्रति सम्यक्कर्षणं छोटिकावादनं पृष्ठस्फालनं चेत्येतदादिभिर्वसुदेवसारणादिभिरित्यर्थः ॥ ८ ॥
+
+मनोमारुतरंहसां मनोवन्मारुतवच्च रंहो येषां ते तथा तेषाम् । केषाञ्चि-न्नावनिस्पर्शः केषाञ्चित्तत्स्पर्शश्चेति विशेषद्योतनाय निदर्शनद्वयमिति केचित् । मारुतं निःशब्दं मनसो रंह इव रंहो येषां तेषामिति वा । शब्देऽरिसमुद्बोधः स्यादिति तथाऽभ्यासवतां तुरगाणां प्रयुतं दशलक्षम् । मायासङ्ग्रामः कपटयुद्धानि ॥ १६ ॥
+
+देवदेव्यौ । नैकशेषः परवल्लिङ्गता च । नीयमाने ऊह्यमाने सत्यामनोऽनुसारिणी हरिप्रवृत्तिरिति द्योतयितुमेवं निर्दिदेशेति ज्ञेयम् । चारा इन्द्रभटाः । चार्विति पाठे वनविशेषणम् । गुप्तं दूतैरिति शेषः ॥ १२ ॥
+
+एकैकं त्रिधा चिच्छेद ॥ १०,११ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+येन गोविन्ददर्शनेन विना । क्षणं क्षणपर्यन्तं क्षणात्मकः कालो वा युगशतं यथा युगशततुल्य आसीत् ॥ १६ ॥
+
+शर्वर्यां रात्रौ मन्त्रयामास आलोचितवान् ॥ ८ ॥
+
+प्रयुतं दशलक्षणम् । मनोवन् मारुतवच्च रंहः वेगो येषां ते ॥ १६ ॥
+</details>
+</details>
+
+<details><summary>वाल्लभ-टीकाः</summary>
+
+<details><summary>गिरिधरः (बाल-प्रबोधिनी)</summary>
+
+यथा गोपानां दावाग्नितो मोचनपूर्वकं स्वप्राप्तिजपरमानन्दददौ, तथा गोपीनामपि विरहजाग्नितप्तानां तद्विमोचनपूर्वकं सायङ्काले तं नित्यमेव ददातीति सूचयन् तद्विनवृत्तमाह–गोपीनामिति। गोविन्ददर्शने सति गोपीनां यशोदादीना परमानन्द आसीत्। 'कीदृशमानन्दस्य परमत्वम्? इत्यपेक्षायाम् 'अरमद्वाङ्मनसयोरगोचरत्वान्न साक्षान्निर्देष्टुं शक्यते' इति सूचयन् प्रतियोगिनिर्देशमुखेनाह—क्षणमिति। स्पष्टम्॥१६॥
+
+इति श्रीवल्लभाचार्य-वंश्यगोपालसूनुना॥ श्रीमन्मुकुन्दरायाणा पादसेवाधिकारिणा॥१॥ श्रीमद्गिरिधराख्येन भजनानन्दसिद्धये। श्रीमद्भागवतस्येयं टीका बालप्रबोधिनी॥२॥ रचिता दशमे तत्र तामसरोधवर्णने॥ ऊनविंशो गतो वृत्तिं दावाग्निमोक्षबोधकः॥३॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इधर व्रजमें गोपियोंको श्रीकृष्णके बिना एक-एक क्षण सौ-सौ युगके समान हो रहा था। जब भगवान् श्रीकृष्ण लौटे तब उनका दर्शन करके वे परमानन्दमें मग्न हो गयीं॥ १६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+इत्त व्रजदल्लि गोपिकॆयरिगॆ श्रीकृष्णनिल्लद ऒन्दॊन्दु क्षणवू नूरु युगगळन्तॆ काणुत्तित्तु. भगवान् श्रीकृष्णनु मरळिदाग अवन दर्शनवन्नु पडॆद अवरॆल्लरू आनन्द सागरदल्लि मुळुगिदरु. ॥16॥
+</details>
+
+<details><summary>अनुवाद (समाप्ति)</summary>
+
+इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां दशमस्कन्धे पूर्वार्धे दावाग्निपानं नामैकोनविंशोऽध्यायः॥ १९ ॥
+</details>
+
+<details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
+
+हत्तॊम्भत्तनॆय अध्यायवु मुगियितु. ॥19॥  
+इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे पूर्वार्धे दावाग्निपानं नामैकोनविंशोऽध्यायः ॥19॥
 </details>
 </details>
 </details>

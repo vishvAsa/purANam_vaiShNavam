@@ -5,16 +5,6 @@ title = "१२ सदाचारनिर्णयः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>भागसूचना</summary>
-
-ब्रह्मचर्य और वानप्रस्थ आश्रमोंके नियम
-</details>
-
-<details><summary>Subba Rau - विषयः</summary>
-
-The duties of Bramhacharin and Vanaprastha.
-</details>
-
 <details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>अभय-चरणः - Chapter Summary</summary>
@@ -28,9 +18,17 @@ After completing one’s education as a *brahmacārī* in this way, one should g
 After the *gṛhastha-āśrama* is another *āśrama,* known as *vānaprastha,* which is midway between *gṛhastha* and *sannyāsa.* A person in the *vānaprastha* order is restricted in eating food grains and forbidden to eat fruits that have not ripened on the tree. Nor should he cook food with fire, although he is allowed to eat *caru,* grains that have been offered in a sacrificial fire. He may also eat fruits and grains that have grown naturally. Living in a thatched cottage, the *vānaprastha* should endure all kinds of heat and cold. He should not cut his nails or hair, and he should give up cleaning his body and teeth. He should wear tree bark, accept a *daṇḍa,* and practice life in the forest, taking a vow to live there for twelve years, eight years, four years, two years or at least one year. At last, when because of old age he can no longer perform the activities of a *vānaprastha,* he should gradually stop everything and in this way give up his body.
 </details>
 </details>
+
+<details><summary>भागसूचना</summary>
+
+ब्रह्मचर्य और वानप्रस्थ आश्रमोंके नियम
 </details>
 
-#### श्लोक-१
+<details><summary>Subba Rau - विषयः</summary>
+
+The duties of Bramhacharin and Vanaprastha.
+</details>
+</details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
 
@@ -50,32 +48,13 @@ After the *gṛhastha-āśrama* is another *āśrama,* known as *vānaprastha,* 
 Narada said:—A Bramhachari should dwell in the preceptor's house, control his senses, do what is agreeable to the preceptor, be as submissive as a servant and bear the strongest affection for him.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ब्रह्मचारी गुरुकुले वसन् दान्तो गुरोर्हितम्।  
 आच[^m1]रन् दासवन्नीचो गुरौ सुदृढसौहृदः॥ १ ॥
 
 [^m1]: M,Ma रेद्दा
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-नारदजी कहते हैं—धर्मराज! गुरुकुलमें निवास करनेवाला ब्रह्मचारी अपनी इन्द्रियोंको वशमें रखकर दासके समान अपनेको छोटा माने, गुरुदेवके चरणोंमें सुदृढ़ अनुराग रखे और उनके हितके कार्य करता रहे॥ १॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-नारद महर्षिगळु हेळुत्तारॆ — धर्मराजने! गुरुकुलदल्लि वासिसुव ब्रह्मचारियु तन्न इन्द्रियगळन्नु वशदल्लिरिसिकॊण्डु, दासनन्तॆ तन्नन्नु चिक्कवनॆन्दु तिळिदु, गुरुगळ चरणगळल्लि दृढवाद भक्तियन्निरिसि, अवर हितद कार्यवन्ने माडुत्ता इरबेकु. ॥1॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-द्वादशे वर्ण्यते धर्मो ब्रह्मचारि-वन-स्थयोः ।
-
-चतुर्णाम् आश्रमाणां च साधारण्येन कश्चन ॥
-
-वर्णादीनां धर्मा उक्ताः, इदानीम् आश्रम-धर्मा उच्यन्ते । तत्रास्मिन् द्वादशेऽध्याये ब्रह्मचारि-वानप्रस्थयोर् असाधारणश् चतुर्णां साधारणाश् चोच्यन्ते । त्रयोदशे यतेर् धर्माः । चतुर्दशे गृहस्थस्य । पञ्चदशे सर्व-धर्म-सार-सङ्ग्रहः । ब्रह्मचारी गुरुकुले वसन् गुर्व्-आदीन् उपासीतेत्य् उत्तरेणान्वयः ॥१॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -88,6 +67,18 @@ Narada said:—A Bramhachari should dwell in the preceptor's house, control his 
 
 [^v2]: W सः
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+द्वादशे वर्ण्यते धर्मो ब्रह्मचारि-वन-स्थयोः ।
+
+चतुर्णाम् आश्रमाणां च साधारण्येन कश्चन ॥
+
+वर्णादीनां धर्मा उक्ताः, इदानीम् आश्रम-धर्मा उच्यन्ते । तत्रास्मिन् द्वादशेऽध्याये ब्रह्मचारि-वानप्रस्थयोर् असाधारणश् चतुर्णां साधारणाश् चोच्यन्ते । त्रयोदशे यतेर् धर्माः । चतुर्दशे गृहस्थस्य । पञ्चदशे सर्व-धर्म-सार-सङ्ग्रहः । ब्रह्मचारी गुरुकुले वसन् गुर्व्-आदीन् उपासीतेत्य् उत्तरेणान्वयः ॥१॥
 </details>
 </details>
 
@@ -112,9 +103,38 @@ Narada said:—A Bramhachari should dwell in the preceptor's house, control his 
 **Nārada Muni said: A student should practice completely controlling his senses. He should be submissive and should have an attitude of firm friendship for the spiritual master. With a great vow, the brahmacārī should live at the gurukula, only for the benefit of the guru.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+नीचः प्रश्रितः । हिताचरणं मनोवाक्कायकर्मभिरिति शेषः ॥ १ ॥
 </details>
 
-#### श्लोक-२
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+तत्तदाश्रमधर्मविशेषानाह ॥ ब्रह्मचारीति । गुरोर्हितमिति षष्ठ्यैतदकरणेऽपि तस्य स्वतः सामर्थ्यं वर्तते तत्सम्पादने तथाऽप्येतत्सुकृतावाप्त्यै तदिति द्योतयति । अन्यथा चतुर्थी तदर्थार्थ बलिहितसुखरक्षितैरति ज्ञापिता । श्रूयेत । नीचोऽन्यभाववान् । भृत्यः नीचस्तु वामने पामरेऽपि चेति विश्वः । दीर्घो ह्रस्वीभूयंगता स्यादिति वा । दासवत् । स्वार्थे वतिः । गतेरर्थवत्त्वमिति यथा । यद्वा स्वयं दासवांश्चेदपि नीच इत्यैकपद्यम् । दानपात्रवदिति वा । ‘‘दासःशूरे दानपात्रे भृत्यधीवरयोरपी’’ति विश्वः । त्रिवारं गुरूदीरणा वक्ष्यमाणधर्ममध्ये कस्यचिन्न्यौन्येऽपि नाश्रमधर्मलोप इदं तु न सर्वथा त्याज्यमिति द्योतयितुमिति ज्ञेयम् ॥ १ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+वर्णधर्मानुक्त्वाऽऽश्रमधर्मान्विवक्षुराश्रमत्रयधर्मांस्तावदाह ॥ ब्रह्मचारीत्यादिना ॥ दान्तो निगृहीतेन्द्रियः । गुरोर्हितमाचरन् । मनोवाक्कायकर्मभिरिति शेषः । दासवन्नीचो भृत्यवद्गर्भदास-वद्वा नीचः । सुदृढं सौहृदं स्नेहो यस्य सः ॥ १ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+नारदजी कहते हैं—धर्मराज! गुरुकुलमें निवास करनेवाला ब्रह्मचारी अपनी इन्द्रियोंको वशमें रखकर दासके समान अपनेको छोटा माने, गुरुदेवके चरणोंमें सुदृढ़ अनुराग रखे और उनके हितके कार्य करता रहे॥ १॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नारद महर्षिगळु हेळुत्तारॆ — धर्मराजने! गुरुकुलदल्लि वासिसुव ब्रह्मचारियु तन्न इन्द्रियगळन्नु वशदल्लिरिसिकॊण्डु, दासनन्तॆ तन्नन्नु चिक्कवनॆन्दु तिळिदु, गुरुगळ चरणगळल्लि दृढवाद भक्तियन्निरिसि, अवर हितद कार्यवन्ने माडुत्ता इरबेकु. ॥1॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -129,7 +149,7 @@ Narada said:—A Bramhachari should dwell in the preceptor's house, control his 
 Morning and evening he should worship and wait upon the preceptor, sacred fire, the sun, and the great gods; both at dawn and at sun-set he should repeat Gayatri and contemplate the Lord observing perfect silence and keeping the mind thoroughly calm.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 सायं प्रातरुपासीत गुर्वग्न्यर्कसुरोत्तमान्।  
 सन्ध्ये उभे च यतवाक् जपन् ब्रह्म समाहितः॥ २ ॥
@@ -138,15 +158,15 @@ _________________
 उभे सन्ध्ये च यतवाग्जपन् ब्रह्म समाहितः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-सायंकाल और प्रातःकाल गुरु, अग्नि, सूर्य और श्रेष्ठ देवताओंकी उपासना करे और मौन होकर एकाग्रतासे गायत्रीका जप करता हुआ दोनों समयकी सन्ध्या करे॥ २॥
+<details><summary>वीरराघवः</summary>
+
+किञ्च सायम्प्रातश्च गुरुमग्नीनर्कं सूर्यं सुरोत्तमं भगवन्तञ्च उपासीत । उभे सन्ध्ये प्रातः सायं च, यतवाङ्मौनी समाहितचित्तो ब्रह्म गायत्रीं जपन् गुर्वादीनुपासीतेत्यन्वयः ॥ २ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-सायङ्काल मत्तु प्रातःकालगळल्लि गुरु, अग्नि, सूर्य मत्तु श्रेष्ठ देवतॆगळ उपासनॆ माडबेकु. मौनवागिद्दु एकाग्रतॆयिन्द गायत्रिय जपवन्नु माडुत्ता ऎरडू हॊत्तिनल्लि सन्ध्यावन्दनॆ माडबेकु. ॥2॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -154,13 +174,6 @@ _________________
 
 [^३७]:
     त्रिसन्ध्यम् इति उभे सन्ध्ये तु यत-वाग् भवेद् इत्य् उक्त्यैतत् फलितं भवति। [रा।ते।]
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-किञ्च सायम्प्रातश्च गुरुमग्नीनर्कं सूर्यं सुरोत्तमं भगवन्तञ्च उपासीत । उभे सन्ध्ये प्रातः सायं च, यतवाङ्मौनी समाहितचित्तो ब्रह्म गायत्रीं जपन् गुर्वादीनुपासीतेत्यन्वयः ॥ २ ॥
 </details>
 </details>
 
@@ -176,9 +189,33 @@ _________________
 **At both junctions of day and night, namely, in the early morning and in the evening, he should be fully absorbed in thoughts of the spiritual master, fire, the sun-god and Lord Viṣṇu and by chanting the Gāyatrī mantra he should worship them.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+सुरोत्तमान् दिगादिदेवान् । ब्रह्म गायत्रीम् । यतवाक् समाहितो मनसा ॥ २ ॥
 </details>
 
-#### श्लोक-३
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+गुरूपदेशकम् । अग्निमग्निकार्यार्थमर्कं प्रातः सायं वरुणं चेति ग्राह्यम् । सुरोत्तमान् प्राच्यादिदिक्स्थितदेवान् । सन्ध्ये सन्ध्यादेवते । ब्रह्म गायत्रीं जपन् ॥ २ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+सायंकाल और प्रातःकाल गुरु, अग्नि, सूर्य और श्रेष्ठ देवताओंकी उपासना करे और मौन होकर एकाग्रतासे गायत्रीका जप करता हुआ दोनों समयकी सन्ध्या करे॥ २॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+सायङ्काल मत्तु प्रातःकालगळल्लि गुरु, अग्नि, सूर्य मत्तु श्रेष्ठ देवतॆगळ उपासनॆ माडबेकु. मौनवागिद्दु एकाग्रतॆयिन्द गायत्रिय जपवन्नु माडुत्ता ऎरडू हॊत्तिनल्लि सन्ध्यावन्दनॆ माडबेकु. ॥2॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -193,7 +230,7 @@ _________________
 He should study the Vedas from the preceptor; if called he should be very prompt and prepared to do his bidding; in the beginning and at the end he should bow to him touching his feet with his head.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 छन्दांस्यधीयीत गुरोराहूत[^m2]श्चेत् सुयन्त्रितः।  
 उपक्रमेऽवसाने च चरणौ शिरसा नमेत्॥ ३ ॥
@@ -202,26 +239,19 @@ He should study the Vedas from the preceptor; if called he should be very prompt
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-गुरुजी जब बुलावें तभी पूर्णतया अनुशासनमें रहकर उनसे वेदोंका स्वाध्याय करे। पाठके प्रारम्भ और अन्तमें उनके चरणोंमें सिर टेककर प्रणाम करे॥ ३॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-गुरुगळु करॆदागले पूर्णवागि अनुशासनदल्लिद्दु कॊण्डु अवरिन्द वेदवन्नु कलियबेकु. वेदपाठद मॊदलिगॆ मत्तु कॊनॆयल्लि गुरुगळ चरणगळल्लि तलॆयन्निट्टु नमस्करिसबेकु. ॥3॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-उपक्रमे आदाव् अवसाने अन्ते गुरोश् चरणौ नमेत् ॥३॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
 
 आहूतश्चेत्सुयन्त्रितः समाहितो गुरोः छन्दांसि वेदानधीयीत नित्यमध्ययनोपक्रमसमाप्त्योः गुरोः चरणौ शिरसा नमेत् ॥ ३ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+उपक्रमे आदाव् अवसाने अन्ते गुरोश् चरणौ नमेत् ॥३॥
 </details>
 </details>
 
@@ -237,9 +267,33 @@ He should study the Vedas from the preceptor; if called he should be very prompt
 **Being called by the spiritual master, the student should study the Vedic mantras regularly. Every day, before beginning his studies and at the end of his studies, the disciple should respectfully offer obeisances unto the spiritual master.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+सुयन्त्रितोऽतिप्रह्वः । गुरोर् गुरुणेति वक्तव्ये गुरोरित्येकयोक्त्या चरणपदेनाप्यन्वयं बोधयति । षष्ठ्या बह्वर्थिकायाः कर्त्रर्थकता नानुपपन्ना ॥ ३ ॥
 </details>
 
-#### श्लोक-४
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+आहूतो गुरूणा । चरणौ । गुरोरिति शेषः ॥ ३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+गुरुजी जब बुलावें तभी पूर्णतया अनुशासनमें रहकर उनसे वेदोंका स्वाध्याय करे। पाठके प्रारम्भ और अन्तमें उनके चरणोंमें सिर टेककर प्रणाम करे॥ ३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+गुरुगळु करॆदागले पूर्णवागि अनुशासनदल्लिद्दु कॊण्डु अवरिन्द वेदवन्नु कलियबेकु. वेदपाठद मॊदलिगॆ मत्तु कॊनॆयल्लि गुरुगळ चरणगळल्लि तलॆयन्निट्टु नमस्करिसबेकु. ॥3॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -254,25 +308,10 @@ He should study the Vedas from the preceptor; if called he should be very prompt
 He should wear the Mekhala (a girdle made of some sacred grass), the skin of the black antelope for his garments, matted locks, carry the sacred staff, and a jar of water and also put on the sacred thread with darbha grass in his hand as laid down in the sastra.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 मेखलाजिनवासांसि जटादण्डकमण्डलून्।  
 बिभृयादुपवीतं च दर्भपाणिर्यथोदितम्॥ ४ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-शास्त्रकी आज्ञाके अनुसार मेखला, मृगचर्म, वस्त्र, जटा, दण्ड, कमण्डलु, यज्ञोपवीत तथा हाथमें कुश धारण करे॥ ४॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-शास्त्रद आज्ञॆयन्तॆ मेखलॆ, मृगचर्म, वस्त्र, जटॆ, दण्ड, कमण्डलु, यज्ञोपवीत हागू कैयल्लि दर्भॆगळ पवित्रकवन्नु धरिसबेकु. ॥4॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-यथोदितम् इति । पालाशो दण्डो ब्राह्मणस्येत्य्-आदि-नियमम् अनतिक्रम्य । जटा-धारणं तु केश-प्रसाधनाभाव-मात्रम् ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -283,6 +322,14 @@ He should wear the Mekhala (a girdle made of some sacred grass), the skin of the
 
 [^v3]: A,B,T नि
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+यथोदितम् इति । पालाशो दण्डो ब्राह्मणस्येत्य्-आदि-नियमम् अनतिक्रम्य । जटा-धारणं तु केश-प्रसाधनाभाव-मात्रम् ।
 </details>
 </details>
 
@@ -298,9 +345,33 @@ He should wear the Mekhala (a girdle made of some sacred grass), the skin of the
 **Carrying pure kuśa grass in his hand, the brahmacārī should dress regularly with a belt of straw and with deerskin garments. He should wear matted hair, carry a rod and waterpot and be decorated with a sacred thread, as recommended in the śāstras.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+मेखला मुञ्जाकाञ्ची । ‘‘मेखला काञ्ची शैलनितम्बयोरि’’ति विश्वः । अजिनं कृष्णाजिनम् । वास उपरि परिधानीयम् । कमण्डलुः करकः । ‘‘कमण्डलुस्तु करक’’ इति विश्वः । यथोदितं समित्पाणिरित्यादि श्रुतिशंसितम् । यथा तथा पालाशो ब्राह्मणस्येत्यादिनियममनतिक्रम्य दण्डं बिभृयात् ॥ ४ ॥
 </details>
 
-#### श्लोक-५
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+वासमुपरिवस्त्रम् । यथोदितं शास्त्रोक्तम् ॥ ४ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+शास्त्रकी आज्ञाके अनुसार मेखला, मृगचर्म, वस्त्र, जटा, दण्ड, कमण्डलु, यज्ञोपवीत तथा हाथमें कुश धारण करे॥ ४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+शास्त्रद आज्ञॆयन्तॆ मेखलॆ, मृगचर्म, वस्त्र, जटॆ, दण्ड, कमण्डलु, यज्ञोपवीत हागू कैयल्लि दर्भॆगळ पवित्रकवन्नु धरिसबेकु. ॥4॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -315,20 +386,10 @@ He should wear the Mekhala (a girdle made of some sacred grass), the skin of the
 Morning and evening he should obtain alms and offer it to the preceptor; if permitted, he may eat of it; if not, he should sometimes fast.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 सायं प्रातश्चरेद‍्भैक्षं गुरवे तन्निवेदयेत्।  
 भुञ्जीत यद्यनुज्ञातो नो चेदुपवसेत् क्वचित्॥ ५ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-सायंकाल और प्रातःकाल भिक्षा माँगकर लावे और उसे गुरुजीको समर्पित कर दे। वे आज्ञा दें, तब भोजन करे और यदि कभी आज्ञा न दें तो उपवास कर ले॥ ५॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-सायङ्काल मत्तु प्रातःकालगळल्लि भिक्षॆयन्नु ऎत्तितन्दु अदन्नु गुरुगळिगॆ अर्पिसबेकु. अवरु अप्पणॆ माडिदाग भोजन माडबेकु. इल्लदिद्दरॆ उपवासविरबेकु. ॥5॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -356,9 +417,38 @@ Morning and evening he should obtain alms and offer it to the preceptor; if perm
 **The brahmacārī should go out morning and evening to collect alms, and he should offer all that he collects to the spiritual master. He should eat only if ordered to take food by the spiritual master; otherwise, if the spiritual master does not give this order, he may sometimes have to fast.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+क्वचिद् अपराधे सति । एकान्नादनवर्जनार्थम् उपवसेदित्युक्तम् ॥ ५ ॥
 </details>
 
-#### श्लोक-६
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+यद्यनुज्ञातस्तर्हि भुञ्जीत नो चेदननुज्ञाने उपवसेत् । तदपि न बहुलवमित्याह ॥ क्वचिदिति । कुतस्तथेत्यस्यापीदमेवोत्तरं क्वचिदिति । न चैकान्तमनश्नत इत्युक्तेर्बहुतिथमुपोषणे चिज्ज्ञानं क्वेति । ततः क्वचिदेवेत्यर्थः ॥ ५ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+नो चेदपराधादिनाऽनुज्ञातो नो चेत् । क्वचित्सायमाशे प्रातराशे वा ॥ ५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+सायंकाल और प्रातःकाल भिक्षा माँगकर लावे और उसे गुरुजीको समर्पित कर दे। वे आज्ञा दें, तब भोजन करे और यदि कभी आज्ञा न दें तो उपवास कर ले॥ ५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+सायङ्काल मत्तु प्रातःकालगळल्लि भिक्षॆयन्नु ऎत्तितन्दु अदन्नु गुरुगळिगॆ अर्पिसबेकु. अवरु अप्पणॆ माडिदाग भोजन माडबेकु. इल्लदिद्दरॆ उपवासविरबेकु. ॥5॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -373,7 +463,7 @@ Morning and evening he should obtain alms and offer it to the preceptor; if perm
 He should be pious and pure in his habits and character, moderate in eating, skilful in doing any work, have faith and control over the senses, and only to the absolutely necessary extent he should talk to women or even to those who are under the influence of women.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 सुशीलो मितभुक्दक्षः श्रद्दधानो जितेन्द्रियः।  
 यावदर्थं व्यवहरेत् स्त्रीषु स्त्रीनिर्जितेषु च॥ ६ ॥
@@ -382,15 +472,15 @@ _________________
 यावदर्थं व्यवहरेत् सीषु सीनिर्जितेषु च ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-अपने शीलकी रक्षा करे। थोड़ा खाये। अपने कामोंको निपुणताके साथ करे। श्रद्धा रखे और इन्द्रियोंको अपने वशमें रखे। स्त्री और स्त्रियोंके वशमें रहनेवालोंके साथ जितनी आवश्यकता हो, उतना ही व्यवहार करे॥ ६॥
+<details><summary>वीरराघवः</summary>
+
+मितं भुङ्क्ते इति यथा सुशीलः सुस्वभावः सदाचारो वा दक्षोऽनलसः श्रद्दधानः गुरूपदिष्टार्थेषु विश्वासयुक्तः जितानीन्द्रियाणि येन स्त्रीषु, स्त्रीभिर्निर्जिता ये स्त्रीवश्यास्तेषु च यावदर्थं यावत्प्रयोजनं व्यवहरेन्नाधिकं ताभिस्तैश्च सम्भाषेतेत्यर्थः ॥ ६ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-तन्न शीलवन्नु कापाडिकॊळ्ळबेकु. मितवागि भोजन माडबेकु. तन्न कॆलसगळन्नु निष्ठॆयिन्द माडबेकु. श्रद्धॆ इरिसबेकु. इन्द्रियगळन्नु तन्न वशदल्लिरिसिकॊळ्ळबेकु. स्त्रीयरॊन्दिगॆ मत्तु स्त्रीयर वशदल्लिरुववरॊन्दिगॆ आवश्यकतॆ इद्दष्टे व्यवहारविट्टुकॊळ्ळबेकु.॥6॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -403,13 +493,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 सुशील इति ॥ सुशीलः सुस्वभावो भवेदिति सर्वत्र शेषः । मितं भुङ्क्त इति तथा मानं च उदरस्यार्द्धभागमन्नेन पूरयेत् तदर्थं जलेनेति ज्ञेयम् । दक्षः अनलसः श्रद्दधानः शास्त्रगुरुपदिष्टार्थेषु विश्वासवान् जितेन्द्रियश्च सन् स्त्रीषु स्त्रीनिर्जिता ये पुरुषास्तेषु च यावदर्थं यावत्प्रयोजनमेव भिक्षाग्रहणपर्यन्तं व्यवहरेन्नाधिकमित्यर्थः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-मितं भुङ्क्ते इति यथा सुशीलः सुस्वभावः सदाचारो वा दक्षोऽनलसः श्रद्दधानः गुरूपदिष्टार्थेषु विश्वासयुक्तः जितानीन्द्रियाणि येन स्त्रीषु, स्त्रीभिर्निर्जिता ये स्त्रीवश्यास्तेषु च यावदर्थं यावत्प्रयोजनं व्यवहरेन्नाधिकं ताभिस्तैश्च सम्भाषेतेत्यर्थः ॥ ६ ॥
 </details>
 </details>
 
@@ -435,9 +518,38 @@ _________________
 A *brahmacārī* should be very careful not to mix with women or with men addicted to women. Although when he goes out to beg alms it is necessary to talk with women and with men very much attached to women, this association should be very short, and he should talk with them only about begging alms, and not more. A *brahmacārī* should be very careful in associating with men who are attached to women.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+स्वार्थमात्रसिद्धिस् तन्मात्रं यावदिति ॥ ६ ॥
 </details>
 
-#### श्लोक-७
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+मितभुक् शरीरधारणोपयुक्तभक्तभोक्ता । स्त्रीषु स्त्रीनिर्जितेषु पुरुषेषु च । यावदर्थं यावत्प्रयोजनम् ॥ ६ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+यावदर्थं यावत्स्वप्रयोजनं गुरुप्रयोजनं वा । यावत्तावदेवेत्यर्थः । स्त्रीनिर्जितेषु स्त्रीवशेषु ॥ ६ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+अपने शीलकी रक्षा करे। थोड़ा खाये। अपने कामोंको निपुणताके साथ करे। श्रद्धा रखे और इन्द्रियोंको अपने वशमें रखे। स्त्री और स्त्रियोंके वशमें रहनेवालोंके साथ जितनी आवश्यकता हो, उतना ही व्यवहार करे॥ ६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+तन्न शीलवन्नु कापाडिकॊळ्ळबेकु. मितवागि भोजन माडबेकु. तन्न कॆलसगळन्नु निष्ठॆयिन्द माडबेकु. श्रद्धॆ इरिसबेकु. इन्द्रियगळन्नु तन्न वशदल्लिरिसिकॊळ्ळबेकु. स्त्रीयरॊन्दिगॆ मत्तु स्त्रीयर वशदल्लिरुववरॊन्दिगॆ आवश्यकतॆ इद्दष्टे व्यवहारविट्टुकॊळ्ळबेकु.॥6॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -452,30 +564,10 @@ A *brahmacārī* should be very careful not to mix with women or with men addict
 He who has taken up the vow of brahmacharin, not being a Grihastha (i.e. a householder) should avoid all talk of women; for the senses are naturally capable of spoiling reason and carry away with them the mind (heart) of an ascetic, too.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 वर्जयेत् प्रमदागाथामगृहस्थो बृहद्‍व्रतः।  
 इन्द्रियाणि प्रमाथीनि हरन्त्यपि यतेर्मनः॥ ७ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-जो गृहस्थ नहीं है और ब्रह्मचर्यका व्रत लिये हुए है, उसे स्त्रियोंकी चर्चासे ही अलग रहना चाहिये। इन्द्रियाँ बड़ी बलवान् हैं। ये प्रयत्नपूर्वक साधन करनेवालोंके मनको भी क्षुब्ध करके खींच लेती हैं॥ ७॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-गृहस्थनागदॆ ब्रह्मचर्य व्रतदल्ले इरुववनु स्त्रीयर चर्चॆगळिन्द दूरविरबेकु. इन्द्रियगळु अत्यन्त बलिष्ठवागिरुववु. इवु प्रयत्न पूर्वक साधनॆ माडुववर मनस्सन्नू कूड सॆळॆदुकॊळ्ळुववु. ॥7॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-बृहद्-व्रतो ब्रह्मचर्य-वान् गृहस्थ-व्यतिरिक्तः सर्वोऽपि प्रमदा-गाथां वर्जयेत् । तत्र हेतुः, इन्द्रियाणि बलवन्ति संयतस्यापि मनो हरन्तीति ॥७॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-वर्जयेदिति ॥ अगृहस्थो गृहस्थव्यतिरिक्तो बृहद्व्रतः ब्रह्मचर्यवांस्तु सर्वोऽपि प्रमदानां गाथामपि वर्जयेदित्यर्थः । यतः इन्द्रियाणि प्रमाथीनि प्रमथनशीलानि बलवन्ति अतः यतेः संयतचित्तस्यापि मनः हरन्ति । प्रमदा गाथाश्रवणादिना स्ववशीकुर्वन्तीत्यर्थः ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -486,6 +578,19 @@ He who has taken up the vow of brahmacharin, not being a Grihastha (i.e. a house
 
 [^v4]: W omits इत्यर्थः ।
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+बृहद्-व्रतो ब्रह्मचर्य-वान् गृहस्थ-व्यतिरिक्तः सर्वोऽपि प्रमदा-गाथां वर्जयेत् । तत्र हेतुः, इन्द्रियाणि बलवन्ति संयतस्यापि मनो हरन्तीति ॥७॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+वर्जयेदिति ॥ अगृहस्थो गृहस्थव्यतिरिक्तो बृहद्व्रतः ब्रह्मचर्यवांस्तु सर्वोऽपि प्रमदानां गाथामपि वर्जयेदित्यर्थः । यतः इन्द्रियाणि प्रमाथीनि प्रमथनशीलानि बलवन्ति अतः यतेः संयतचित्तस्यापि मनः हरन्ति । प्रमदा गाथाश्रवणादिना स्ववशीकुर्वन्तीत्यर्थः ।
 </details>
 </details>
 
@@ -511,9 +616,38 @@ He who has taken up the vow of brahmacharin, not being a Grihastha (i.e. a house
 *Brahmacarya* essentially means the vow not to marry but to observe strict celibacy (*bṛhad-vrata*). A *brahmacārī* or *sannyāsī* should avoid talking with women or reading literature concerning talks between man and woman. The injunction restricting association with women is the basic principle of spiritual life. Associating or talking with women is never advised in any of the Vedic literatures. The entire Vedic system teaches one to avoid sex life so that one may gradually progress from *brahmacarya* to *gṛhastha,* from *gṛhastha* to *vānaprastha,* and from *vānaprastha* to *sannyāsa* and thus give up material enjoyment, which is the original cause of bondage to this material world. The word *bṛhad-vrata* refers to one who has decided not to marry, or in other words, not to indulge in sex life throughout his entire life.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+बृहद्व्रतो ब्रह्मचारी । स्त्र्यादिव्यवहारवर्जननिमित्तमाह– इन्द्रियाणीति ॥ निर्जितेन्द्रियग्रामो यतिः । ‘ये निर्जितेन्द्रियग्रामा यतिनो यतयश्च ते’ इत्यभिधानात् ॥ ७ ॥
 </details>
 
-#### श्लोक-८
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+अगृहस्थो ब्रह्मचारी बृहद्व्रतो बृहन्महद्व्रतमाश्रमधर्मो यस्य स तथा । स्त्र्यादि-गाथा कुतस्त्याज्याऽनेनेत्यत आह ॥ इन्द्रियाणीति । यतेरपीत्यन्वयः । निर्जितेन्द्रियः । (‘‘निर्जि-तेन्द्रियस्य’’ इति पाठः स्यात्) ‘‘ये निर्जितेन्द्रियग्रामा यतयो यतिनश्च त’’ इत्यमरः ॥ ७ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+प्रमदागाथां वनितागीताम् । बृहद्व्रत इन्द्रियनिग्रहवतः । अगृहस्थ इत्यने-नाश्रमत्रयस्याप्ययं निषेधः ॥ ७ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जो गृहस्थ नहीं है और ब्रह्मचर्यका व्रत लिये हुए है, उसे स्त्रियोंकी चर्चासे ही अलग रहना चाहिये। इन्द्रियाँ बड़ी बलवान् हैं। ये प्रयत्नपूर्वक साधन करनेवालोंके मनको भी क्षुब्ध करके खींच लेती हैं॥ ७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+गृहस्थनागदॆ ब्रह्मचर्य व्रतदल्ले इरुववनु स्त्रीयर चर्चॆगळिन्द दूरविरबेकु. इन्द्रियगळु अत्यन्त बलिष्ठवागिरुववु. इवु प्रयत्न पूर्वक साधनॆ माडुववर मनस्सन्नू कूड सॆळॆदुकॊळ्ळुववु. ॥7॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -528,28 +662,13 @@ He who has taken up the vow of brahmacharin, not being a Grihastha (i.e. a house
 A brahmacharin being youthful should not get (allow) the women of the preceptor's family, especially those who are youthful, to comb his hair, to anoint him or wash him or to do any other thing like that.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 केशप्रसाधनोन्मर्दस्नपनाभ्यञ्जनादिकम्।  
 गुरुस्त्रीभिर्युवतिभिः कारयेन्नात्मनो युवा॥ ८ ॥
 _________________
 केशप्रसाधनोन्मर्दस्नपनाभ्यञ्जनादिकम् ।  
 गुरुसीभिर्युवतिभिः कारयेन्नात्मनो युवा ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-युवक ब्रह्मचारी युवती गुरुपत्नियोंसे बाल सुलझवाना, शरीर मलवाना, स्नान करवाना, उबटन लगवाना इत्यादि कार्य न करावे॥ ८॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-युवकनाद ब्रह्मचारियु युवतियराद गुरुपत्नियरिन्द कूदलु बाचिसिकॊळ्ळुवुदु, शरीर तिक्किसिकॊळ्ळुवुदु, स्नान माडिसिकॊळ्ळुवुदु, ऎण्णॆ हच्चिसिकॊळ्ळुवुदु मुन्ताद कार्यगळन्नु माडिसिकॊळ्ळबारदु. ॥8॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-केशेति ॥ युवा ब्रह्मचारी गुरुस्त्रीभिः अन्याभिश्च युवतिभिः स्त्रीभिः आत्मनः केशप्रसाधनादिकं न कारयेत् । गुरुपत्न्यो हि शिष्यं पुत्रवद्वात्सल्येन पश्यन्त्यो यदि केशप्रसाधनादिकं स्वेच्छयैव कुर्वन्ति तदपि न कारयेदित्यर्थः ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -560,6 +679,14 @@ _________________
 
 [^v5]: A,B,T omit स्त्रीभिः
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+केशेति ॥ युवा ब्रह्मचारी गुरुस्त्रीभिः अन्याभिश्च युवतिभिः स्त्रीभिः आत्मनः केशप्रसाधनादिकं न कारयेत् । गुरुपत्न्यो हि शिष्यं पुत्रवद्वात्सल्येन पश्यन्त्यो यदि केशप्रसाधनादिकं स्वेच्छयैव कुर्वन्ति तदपि न कारयेदित्यर्थः ।
 </details>
 </details>
 
@@ -592,9 +719,38 @@ saptaitā mātaraḥ smṛtāḥ*
 These mothers are the original mother, the wife of the teacher or spiritual master, the wife of a *brāhmaṇa,* the king’s wife, the cow, the nurse and the earth. Unnecessary association with women, even with one’s mother, sister or daughter, is strictly prohibited. This is human civilization. A civilization that allows men to mix unrestrictedly with women is an animal civilization. In Kali-yuga, people are extremely liberal, but mixing with women and talking with them as equals actually constitutes an uncivilized way of life.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+प्रसाधनं संस्करणम् । ‘मधुमांसोच्छुनोच्छिष्टं शुल्कस्त्रीप्राणिहिंसनम् । भास्करा-लोकनाशीलपरिवादांश्च वर्जयेत् ॥’ इत्यपव्याख्यानं न कर्तव्यम् ॥ ८ ॥
 </details>
 
-#### श्लोक-९
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+युवा । अष्टवर्षस्योपनयनं तदनन्तरं द्वादशसंवत्सरमध्ययनं तत उत्तरं संवत्सर-पर्यन्तं स्नातकव्रतमिति क्रमात्तारुण्यं बोध्यम् । केशप्रसाधनं दान्तकंकतिकया शोधनम् । ‘‘प्रसाधनी कङ्कतिके’’त्यमरः । अनेन न जटानैय्यत्यमिति सूचयति । उन्मर्दः शरीरमर्दनम् । स्नपनं जलमात्रेण । ग्नास्नेति मित्वेणौमिति ह्रस्वे स्नपनम् । अभ्यञ्जनं तैलजलादिना । गुरुस्त्रीभिः सामान्यतो मान्यत्वात् । युवतिभिस्तरुणीभिः । ‘‘तरुणी युवतिः समे’’त्यमरः । यौति पत्या मिश्रीभवतीति । यु मिश्रणेऽ-स्मात्कनिन् । यूनस्तिरिति युवतिरिति ज्ञेयम् । आदिपदेन मध्वादिप्रवादान्तं मानिकं ग्राह्यम् ॥ ८ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+विशेषतो निषेधमाह ॥ केशेति ॥ स्नपनं स्नानकरणम् ॥ ८ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+युवक ब्रह्मचारी युवती गुरुपत्नियोंसे बाल सुलझवाना, शरीर मलवाना, स्नान करवाना, उबटन लगवाना इत्यादि कार्य न करावे॥ ८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+युवकनाद ब्रह्मचारियु युवतियराद गुरुपत्नियरिन्द कूदलु बाचिसिकॊळ्ळुवुदु, शरीर तिक्किसिकॊळ्ळुवुदु, स्नान माडिसिकॊळ्ळुवुदु, ऎण्णॆ हच्चिसिकॊळ्ळुवुदु मुन्ताद कार्यगळन्नु माडिसिकॊळ्ळबारदु. ॥8॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -609,7 +765,7 @@ These mothers are the original mother, the wife of the teacher or spiritual mast
 Truly the woman is fire and man is like unto a pot of ghee; one should avoid the presence of even one's own daughter in secluded places; and even at other times (in public places) he should be at the place only so far as some necessary duty requires.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 नन्वग्निः प्रमदा नाम घृत[^m3]कुम्भपुमानतः।  
 सुतामपि रहो जह्यादन्यदा यावदर्थकृत्॥ ९ ॥
@@ -618,26 +774,6 @@ Truly the woman is fire and man is like unto a pot of ghee; one should avoid the
 _________________
 नन्वग्निः प्रमदा नाम घृतकुम्भसमः पुमान् ।  
 सुतामपि रहो जह्यादन्यदा यावदर्थकृत् ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-स्त्रियाँ आगके समान हैं और पुरुष घीके घड़ेके समान। एकान्तमें तो अपनी कन्याके साथ भी न रहना चाहिये। जब वह एकान्तमें न हो, तब भी आवश्यकताके अनुसार ही उसके पास रहना चाहिये॥ ९॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-स्त्रीयरु बॆङ्कियन्तिद्दु, पुरुषरु तुप्पद गडिगॆयन्तिद्दारॆ. एकान्तदल्लि तन्न मगळॊन्दिगू इरबारदु. आकॆयु एकान्तदल्लिरदिद्दरू अवळॊन्दिगॆ आवश्यकदष्टे इरबेकु. ॥9॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-न कारयेद् इत्य् अत्र हेतुः—नन्व् इति । रह एकान्ते । अन्यदा केश-प्रसाधनादि-व्यतिरिक्तावसरे अनेकान्तावसरे वा । यावद्-अर्थं तद् उक्तं कुर्यात् ॥९॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-नन्विति ॥ ननु निश्चितमेतत् नामेति विवेकिजनप्रसिद्धमपि प्रमदा अग्निसदृशी तथा पुमान् घृतकुम्भमयः तत्सदृशः । तथा च यथाऽग्निसमीपे घृतकुम्भः क्षरति तथा पुमानपि प्रमदासामीप्यात्क्षरति । अतः रहः एकान्ते सुतामपि जह्यात् त्यजेत् । अन्यदा केशप्रसाधनादिव्यतिरिक्तावसरे अनेकान्तावसरे वा यावदर्थं यावत्प्रयोजनं तावन्मात्रं करोति इति तादृशो भवेत् ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -654,6 +790,19 @@ _________________
 
 [^v9]: W तन्मा
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+न कारयेद् इत्य् अत्र हेतुः—नन्व् इति । रह एकान्ते । अन्यदा केश-प्रसाधनादि-व्यतिरिक्तावसरे अनेकान्तावसरे वा । यावद्-अर्थं तद् उक्तं कुर्यात् ॥९॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+नन्विति ॥ ननु निश्चितमेतत् नामेति विवेकिजनप्रसिद्धमपि प्रमदा अग्निसदृशी तथा पुमान् घृतकुम्भमयः तत्सदृशः । तथा च यथाऽग्निसमीपे घृतकुम्भः क्षरति तथा पुमानपि प्रमदासामीप्यात्क्षरति । अतः रहः एकान्ते सुतामपि जह्यात् त्यजेत् । अन्यदा केशप्रसाधनादिव्यतिरिक्तावसरे अनेकान्तावसरे वा यावदर्थं यावत्प्रयोजनं तावन्मात्रं करोति इति तादृशो भवेत् ।
 </details>
 </details>
 
@@ -679,9 +828,38 @@ _________________
 If a butter pot and fire are kept together, the butter within the pot will certainly melt. Woman is compared to fire, and man is compared to a butter pot. However advanced one may be in restraining the senses, it is almost impossible for a man to keep himself controlled in the presence of a woman, even if she is his own daughter, mother or sister. Indeed, his mind is agitated even if one is in the renounced order of life. Therefore, Vedic civilization carefully restricts mingling between men and women. If one cannot understand the basic principle of restraining association between man and woman, he is to be considered an animal. That is the purport of this verse.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+कुतो न कार्यम् ? अत्राह– नन्विति ॥ अन्यदा व्यवहारयोग्यसमये ॥ ९ ॥
 </details>
 
-#### श्लोक-१०
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+कुत एतन्न कार्यमित्यत आह ॥ नन्विति । प्रमदाऽग्निर्घृतकुम्भसमः पुमान् । अतश्चित्तद्रवणं युक्तमिति भावः । तदर्थं सुतामपि रह एकान्ते जह्यात् तया सह न संवसेत् । अन्यदा व्यवहारकरणकाले । यावदर्थकृदुक्तमात्रकृत् । भवेदिति शेषः ॥ ९ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+कुत इत्युक्ते मनोद्रवणस्यानिवार्यत्वं रूपकेणाह ॥ नन्विति ॥ कैमुत्यसिद्ध्यर्थं निषेधांतरमाह ॥ सुतामपीति ॥ एतच्च गृहस्थविषयमितरस्याप्रसक्तेः । अन्यदा व्यवहारयोग्यसमये ॥९॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+स्त्रियाँ आगके समान हैं और पुरुष घीके घड़ेके समान। एकान्तमें तो अपनी कन्याके साथ भी न रहना चाहिये। जब वह एकान्तमें न हो, तब भी आवश्यकताके अनुसार ही उसके पास रहना चाहिये॥ ९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+स्त्रीयरु बॆङ्कियन्तिद्दु, पुरुषरु तुप्पद गडिगॆयन्तिद्दारॆ. एकान्तदल्लि तन्न मगळॊन्दिगू इरबारदु. आकॆयु एकान्तदल्लिरदिद्दरू अवळॊन्दिगॆ आवश्यकदष्टे इरबेकु. ॥9॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -696,47 +874,13 @@ If a butter pot and fire are kept together, the butter within the pot will certa
 Till he comes to the firm conclusion that all this Universe is illusory, and he is a perfect master of his mind and senses, i. e., becomes one with the Supreme, the notion of duality would not come to an end and all the wrong course is due to it.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 कल्प[^m4]यित्वाऽऽत्मना[^m4] यावदाभासमिदमीश्वरः।  
 द्वैतं तावन्न विरमेत् ततो ह्यस्य विपर्ययः॥ १० ॥
 
 [^m4]: M,Ma येदाऽऽत्मनो; W यत्याऽऽत्मना
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-जबतक यह जीव आत्मसाक्षात्कारके द्वारा इन देह और इन्द्रियोंको प्रतीतिमात्र निश्चय करके स्वतन्त्र नहीं हो जाता, तबतक ‘मैं पुरुष हूँ और यह स्त्री है’—यह द्वैत नहीं मिटता और तबतक यह भी निश्चित है कि ऐसे पुरुष यदि स्त्रीके संसर्गमें रहेंगे, तो उनकी उनमें भोग्यबुद्धि हो ही जायगी॥ १०॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-जीवनु आत्मसाक्षात्कारद मूलक ई देह-इन्द्रियगळन्नु प्रतीति मात्रवॆन्दु निश्चयिसि स्वतन्त्रनागुववरॆगॆ ‘नानु पुरुषनागिद्देनॆ, ईकॆयु स्त्रीयागिद्दाळॆ’ ऎम्ब द्वैतवु अळियुवुदिल्ल. अल्लियवरॆगॆ इन्तह पुरुषरु स्त्रीय संसर्गदल्लि इद्दरॆ अवनिगॆ अवळल्लि भोग्यबुद्धियु उण्टागुवुदू निश्चितवागिदॆ. ॥10॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-बहुत्वेनैव वस्तूनां यथार्थ-ज्ञानम् उच्यते ।
-
-
-> अद्वित-ज्ञानम् इत्य् एतद् द्वैत-ज्ञानं तद् अन्यथा ॥  
-> यथा ज्ञानं तथा वस्तु यथा वस्तु तथा मतिः ।  
-> नैव ज्ञानार्थयोर् भेदस् तत एकत्व-वेदनम् ॥ इति च ॥१०॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-ननु मिथ्यात्वाद् अतिकश्मलत्वाच् च स्वयं त्यक्त-प्रायं स्त्र्य्-आदि जह्याद् इति कोऽयम् अतिनिर्बन्धः ? तत्राह—कल्पयित्वेति । आत्मना स्वरूप-साक्षात्कारेणेदं देहेन्द्रियाद्य्-आभास-मात्रं कल्पयित्वा निश्चित्य यावद् असौ जीव ईश्वरः स्वतन्त्रो न भवेत्, तावद् द्वैतम् अयं पुमान् इयं स्त्रीत्य्-आदि-भेदो न विरमेत् । ततः किम् ? अत आह—ततो हि द्वैतात् विपर्ययो गुणाध्यासेन भोग्यता-बुद्धिः । अतो जह्याद् एवेत्य् अर्थः ॥१०॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-वासकाले गुरोरनुज्ञाभावो वा तदा उपवसेत् उपवासं कुर्यात् ।  
-ननु जितेन्द्रियस्य युवतयः किं  
-कुर्यारित्याशङ्कयाह- कल्पयित्वेति ॥ यावदसौ जीवः आत्मना स्वरूपसाक्षात्कारेण इदं देहेन्द्रियादिकमाभासमात्रं कल्पयित्वा निश्चित्य ईश्वरः स्वतन्त्रो न भवेत् तावद्वैतं इयं स्त्री भोग्या अहं पुमान् भोक्तेत्यादिभेदो न विरमेत् । ततो हि द्वैतदर्शनादस्य पुरुषस्य विपर्ययो गुणाध्यासेन योग्यताबुद्धिर्भवति । अतो जहादेवेत्यर्थः ।  
-११ ॥ अञ्जनेति ॥ किं च ये धृतव्रताः गृहस्थास्तेऽपि अञ्जनादीनि स्रग्गन्धादींश्च त्यजेयुः । अञ्जनादीनामामिषान्तानां द्वन्द्वैक्यम् । अञ्जनं तैलादिना शरीरस्य अभ्यञ्जनं शिरसः । यद्वा । अञ्जनं कज्जलादिना नेत्रयोः अभ्यञ्जनं तैलोद्वर्त्तनादिना शरीरस्य उन्मर्दे हस्तादिना शरीरस्य स्त्रीणां कुड्यादाववलेखो निरीक्षणं वा । यद्वा । स्त्रियं च अवलेखं चित्रकर्म चेति आमिषं मांसं मधु पुष्पसः क्षत्रियाद्यभिप्रायेण मद्यं वा ब्राह्मणस्य प्राप्त्यभावात् अत्राञ्जनाभ्यङ्गादि स्वरूपतो निषिध्यते । केशप्रसाधनादि पूर्वं तु कथंचिदापदि प्राप्तमपि स्त्रीकर्तृकं निषिध्यत इति भेदः ।  
-१२ ॥ उषित्वेति युग्मम् ॥ द्विजस्त्रैवर्णिकः एवमुक्तप्रकारेण गुरुकुले उषित्वा अङ्गैः शिक्षादिभिः उपनिषद्भिश्च
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -755,6 +899,23 @@ Till he comes to the firm conclusion that all this Universe is illusory, and he 
 
 [^v14]: W omits न विरमेत्
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ननु मिथ्यात्वाद् अतिकश्मलत्वाच् च स्वयं त्यक्त-प्रायं स्त्र्य्-आदि जह्याद् इति कोऽयम् अतिनिर्बन्धः ? तत्राह—कल्पयित्वेति । आत्मना स्वरूप-साक्षात्कारेणेदं देहेन्द्रियाद्य्-आभास-मात्रं कल्पयित्वा निश्चित्य यावद् असौ जीव ईश्वरः स्वतन्त्रो न भवेत्, तावद् द्वैतम् अयं पुमान् इयं स्त्रीत्य्-आदि-भेदो न विरमेत् । ततः किम् ? अत आह—ततो हि द्वैतात् विपर्ययो गुणाध्यासेन भोग्यता-बुद्धिः । अतो जह्याद् एवेत्य् अर्थः ॥१०॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+वासकाले गुरोरनुज्ञाभावो वा तदा उपवसेत् उपवासं कुर्यात् ।  
+ननु जितेन्द्रियस्य युवतयः किं  
+कुर्यारित्याशङ्कयाह- कल्पयित्वेति ॥ यावदसौ जीवः आत्मना स्वरूपसाक्षात्कारेण इदं देहेन्द्रियादिकमाभासमात्रं कल्पयित्वा निश्चित्य ईश्वरः स्वतन्त्रो न भवेत् तावद्वैतं इयं स्त्री भोग्या अहं पुमान् भोक्तेत्यादिभेदो न विरमेत् । ततो हि द्वैतदर्शनादस्य पुरुषस्य विपर्ययो गुणाध्यासेन योग्यताबुद्धिर्भवति । अतो जहादेवेत्यर्थः ।  
+११ ॥ अञ्जनेति ॥ किं च ये धृतव्रताः गृहस्थास्तेऽपि अञ्जनादीनि स्रग्गन्धादींश्च त्यजेयुः । अञ्जनादीनामामिषान्तानां द्वन्द्वैक्यम् । अञ्जनं तैलादिना शरीरस्य अभ्यञ्जनं शिरसः । यद्वा । अञ्जनं कज्जलादिना नेत्रयोः अभ्यञ्जनं तैलोद्वर्त्तनादिना शरीरस्य उन्मर्दे हस्तादिना शरीरस्य स्त्रीणां कुड्यादाववलेखो निरीक्षणं वा । यद्वा । स्त्रियं च अवलेखं चित्रकर्म चेति आमिषं मांसं मधु पुष्पसः क्षत्रियाद्यभिप्रायेण मद्यं वा ब्राह्मणस्य प्राप्त्यभावात् अत्राञ्जनाभ्यङ्गादि स्वरूपतो निषिध्यते । केशप्रसाधनादि पूर्वं तु कथंचिदापदि प्राप्तमपि स्त्रीकर्तृकं निषिध्यत इति भेदः ।  
+१२ ॥ उषित्वेति युग्मम् ॥ द्विजस्त्रैवर्णिकः एवमुक्तप्रकारेण गुरुकुले उषित्वा अङ्गैः शिक्षादिभिः उपनिषद्भिश्च
 </details>
 </details>
 
@@ -808,9 +969,47 @@ tata ekatva-vedanam*
 Unity in variety is real knowledge, and therefore giving up variety artificially does not reflect perfect knowledge of monism. According to the *acintya-bhedābheda* philosophy of Śrī Caitanya Mahāprabhu, there are varieties, but all of them constitute one unit. Such knowledge is knowledge of perfect oneness.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+बहुत्वेनैव वस्तूनां यथार्थ-ज्ञानम् उच्यते ।
+
+> अद्वित-ज्ञानम् इत्य् एतद् द्वैत-ज्ञानं तद् अन्यथा ॥  
+> यथा ज्ञानं तथा वस्तु यथा वस्तु तथा मतिः ।  
+> नैव ज्ञानार्थयोर् भेदस् तत एकत्व-वेदनम् ॥ इति च ॥१०॥
 </details>
 
-#### श्लोक-११
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+ननु बन्धनिवृत्यर्थं भगवदर्पणबुद्ध्या धर्मोऽनुष्ठेय इति विधीयते । तस्य मिथ्यात्वेन स्वत एव निवृत्त्युपपत्तेर्न तद्विधानमत्रावश्यकमित्याशङ्क्य ईश्वरकल्पितस्य मिथ्यात्वासम्भवेन यद्बुद्ध्या यस्य शृृङ्खलाबन्धस् तस्य तत्प्रसादेन तन्निवृत्तिवद् ईश्वरप्रसादजनकधर्मग्रामो विधेयः । अन्यथा बन्धानु-त्थितिरित्याशयवान् तस्येश्वरकल्पितत्वमाह– कल्पयेदिति ॥ यावन्तं कालमीश्वर आत्मनो जीवस्य ज्ञानलक्षणरहितं नवदवभासमानम् इदमाभासम् अज्ञानं कल्पयेत् तावन्तं कालं द्वैतम् अयथार्थज्ञानं न विरमेन् नापगच्छेत् ततोऽज्ञानादस्य विपर्ययो बन्धः, अनुवर्तते इति शेषः । तदुक्तम्– ‘बहुत्वेनैव वस्तूनां यथार्थज्ञानमुच्यते । औतज्ञानमित्येव द्वैतज्ञानं तदन्यथा । यथा ज्ञानं तथा वस्तु यथा वस्तु तथा मतिः । नैव ज्ञानार्थयोर्भेदस्तत एकत्ववेदनम् ॥’ इति च । ननु वर्णादेर्विहितो धर्मग्रामः कियन्तं कालमनुष्ठेयः ? बहुसमयसाध्यत्वे दुःखप्रयासत्वेनाशक्त्याऽविरक्त्याऽनधिकारिकः स्यादित्याशङ्क्याह– कल्पयेदिति ॥ यावदीश्वर इदमाभासं मिथ्याभूतं जगत् कल्पयेत् तावद् द्वैतं वर्णाश्रमादिधर्मलक्षणं न विरमेन् नापगच्छेत् । ततोऽधिष्ठानज्ञानं स्यात् । ततो विहितधर्मग्रामस्य विपर्ययो निवृत्तिर् इत्ययमर्थो हिशब्दसूचितया ‘सत्यसृष्टावशक्ता हि मायासृष्टिं वितन्वते’ इति स्मृत्या विरुद्धत्वेनानुपपन्नः । ईश्वर इत्यनेन सत्यसृष्टिसामर्थ्यं सूचयति । तात्पर्येण विधानं चानुपपन्नं यत उक्त एवार्थः ॥ १० ॥
+</details>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+कल्पयेदात्मनो यावदिति श्लोके यावद्यावत्पर्यन्तमीश्वरो जीवस्य स्वस्य द्वैतं भेदमाभासं मिथ्या न कल्पयेत्तावत्पर्यन्तं द्वैतं न विरमेन्नोपशमं व्रजेत् । तत्सत्तायत्तो जीवस्य विपर्ययो बन्धो द्वैतज्ञानेन तद्विपर्ययविपर्यय इति मोक्षसाधनमद्वैतज्ञानमित्यन्यथाप्रतीतिं प्रच्यावयितुमद्वैतज्ञान-विपरीतत्वेन द्वैतज्ञानस्य क्रामिकं बोधनं मान इति तन्निरूपणाधीननिरूपणत्वेनादावद्वैतपदार्थं मानेन दर्शयति ॥ बहुत्वेनेति । बहुत्वेन स्थितानां नानावस्तूनां यत्तेनैव प्रकारेण ज्ञानमिदमेव तद्वति तत्प्रकारकज्ञानत्वाद्यथार्थज्ञानमित्यद्वैतज्ञानमुच्यते । अन्यथाऽतस्मिंस्तत्प्रकारकज्ञानं विषयाननुरूप्येण द्वैतज्ञानमुच्यते । औतज्ञानं परिष्कृतं विवरितुमाह ॥ यथेति । तत एकत्ववेदनमित्युच्यत इत्यनुकर्षः । इति चेति तन्त्रमालायामुक्तेरित्यर्थः ॥ ततश्चायं श्लोकार्थः ॥ बन्धदन्धनार्थं किल धर्मोऽनुष्ठातव्य इव भगवत्यर्पणीयश्चेत्यर्थे कुटुम्बनिकरुम्बावलम्बो विना तत्सत्यतां नो युज्यते । तस्य मिथ्यात्वे स्वत एव विनाश्यत्वान्न तन्निवृत्त्यै तस्यानुष्ठेयतेति दूरवर्ति तदर्पणं चेत्यतो न भागवती सृष्टिरियं सत्येतरा सत्यसृष्टावशक्ता हि मायासृष्टिं वितन्वत इत्यादेरस्य चेश्वरत्वात्सृष्टो बन्धः सत्योऽतस्तन्निवृत्तौ तत्प्रसादासादको धर्मोऽनुष्ठेयः समर्पणीयश्चेति पर्यवसाययितुं तस्येश्वरकल्पितत्वमाह ॥ कल्पयेदिति । ईश्वरः सत्यसृष्टिक्षमो यावद्यावदवसरपर्यन्तमिदमाभासं यथार्थज्ञानवदवभासमानमज्ञानमात्मनो जीव-जातस्य कल्पयेत्तावत्क्लृप्त्यनुसारं द्वैतमयथार्थज्ञानं न विरमेन्नापगच्छेत् । ततस्तदवस्थितेरस्य जीवस्य विपर्ययो बन्धः सत्योऽतस्तदुच्छ्रित्त्याऽनुष्ठेयो धर्मस्समर्प्यश्च भगवतीति भावः । हिना विश्वं सत्य-मित्यादिमानसिद्धतां द्योतयति । आ अभासमिति छेदेनाज्ञानमिदमिति वा ॥ १० ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+ननु बन्धनिवृत्त्यर्थं किल निवृत्तधर्मानुष्ठानम् । ज्ञानानन्दादिस्वरूपस्य जीवस्य तद्विपरीतदुःखादिलक्षणो बन्ध एव कुतः । न च स्वातन्त्र्यादिभ्रमाद्बन्ध इति वाच्यम् । तस्यापि स्वत एव विरामसम्भवादित्यत आह ॥ कल्पयेदिति ॥ आभास्यत इत्याभासमिदं शरीरादिकं यावदीश्वर आत्मनः स्वस्य कल्पयेत्सम्पादयेत्तावद्वैतं स्वातन्त्र्यभ्रमादिकं न विरमेन्न निरस्येत्ततो मिथ्याज्ञानादस्य ज्ञानानन्दादिस्वरूपस्य जीवस्य विपर्ययो दुःखादिलक्षणो बन्धोऽनुवर्तत इति योजना । यथा च भगवदिच्छयैव प्राप्तमिथ्याज्ञानादिनिबन्धनसत्यबन्धनिवृत्तेस्तत्प्रसादसाध्यत्वात्तत्प्रसादाय धर्मोऽनुष्ठेय इति भावः । अत्र द्वैतपदं मिथ्याज्ञानपरम् । द्विशब्दो विरुद्धवाची भावप्रधानश्च । तथा च द्वित्वेन विरुद्धत्वेन इतं युक्तं द्वीतम् । प्रज्ञादित्वात्स्वार्थे णिच् । तदेव द्वैतं विरोधश्चाविद्यमानाकारावगाहित्वेन । एवं सम्यग्ज्ञानमद्वैतमित्येकत्ववेदनमिति चोच्यते । एकत्वेनाविरद्धत्वेन युक्तं वेदनमेकत्ववेदनमिति मध्यम-पदलोपीसमासात् । तथा च द्वैतपदस्योक्तार्थमभिप्रेत्य तात्पर्यं प्रवृत्तम् । बहुत्वेनैव वस्तूनामित्यादि । वस्तूनां वस्तुतो बहूनामिति शेषः । एवमेकस्यैकत्वेनेत्यपि ध्येयम् । तथा च यद्वस्तुतो बहूनां वस्तूनां बहुत्वेनैवैकस्यैकत्वेनैव यथार्थज्ञानं तदैवाद्वैतज्ञानमुच्यते । औतं च तत्ज्ञानमिति विग्रहः । तदन्यथा बहूनामेकत्वेनैकस्य वा बहुत्वेन ज्ञानं तद् द्वैतज्ञानमुच्यते । यथा ज्ञानं येन प्रकारेण तथा तत्प्रकार-वद्वस्तु । यथा यत्प्रकारवद्वस्तु । तथा तत्प्रकारावगाहिनी मतिः । भेदो विरोधः । ततो विरोधाभावा-देकत्ववेदनमित्युच्यत इत्यर्थः ॥ १० ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जबतक यह जीव आत्मसाक्षात्कारके द्वारा इन देह और इन्द्रियोंको प्रतीतिमात्र निश्चय करके स्वतन्त्र नहीं हो जाता, तबतक ‘मैं पुरुष हूँ और यह स्त्री है’—यह द्वैत नहीं मिटता और तबतक यह भी निश्चित है कि ऐसे पुरुष यदि स्त्रीके संसर्गमें रहेंगे, तो उनकी उनमें भोग्यबुद्धि हो ही जायगी॥ १०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+जीवनु आत्मसाक्षात्कारद मूलक ई देह-इन्द्रियगळन्नु प्रतीति मात्रवॆन्दु निश्चयिसि स्वतन्त्रनागुववरॆगॆ ‘नानु पुरुषनागिद्देनॆ, ईकॆयु स्त्रीयागिद्दाळॆ’ ऎम्ब द्वैतवु अळियुवुदिल्ल. अल्लियवरॆगॆ इन्तह पुरुषरु स्त्रीय संसर्गदल्लि इद्दरॆ अवनिगॆ अवळल्लि भोग्यबुद्धियु उण्टागुवुदू निश्चितवागिदॆ. ॥10॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -825,7 +1024,7 @@ Unity in variety is real knowledge, and therefore giving up variety artificially
 All this is, it is said, applicable even to the householder and the ascetic; the only difference is that it is optional for the householder to dwell in the preceptor's house, for he is bound to be with his wife at particular seasons.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 एत[^m5]त्सर्वं [^m6]व्रतस्थस्य समाम्नातं यतेरपि।  
 गुरुवृत्तिर्विकल्पेन गृहस्थस्यर्तुगामिनः॥ ११ ॥
@@ -836,31 +1035,6 @@ All this is, it is said, applicable even to the householder and the ascetic; the
 _________________
 एतत्सर्वं गृहस्थस्य समाम्नातं यतेरपि ।  
 गुरुवृत्तिर्विकल्पेन गृहस्थस्यर्तुगामिनः ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-ये सब शील-रक्षादि गुण गृहस्थके लिये और संन्यासीके लिये भी विहित हैं। गृहस्थके लिये गुरुकुलमें रहकर गुरुकी सेवा-शुश्रूषा वैकल्पिक है, क्योंकि ऋतुगमनके कारण उसे वहाँसे अलग भी होना पड़ता है॥ ११॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-ई शीलरक्षणॆये मुन्ताद गुणगळु गृहस्थनिगू मत्तु सन्न्यासिगू कूड नियतवागिवॆ. गुरु कुलदल्लिद्दु गुरुविन सेवॆ, शुश्रूषॆगळल्ले निरतनागिरुवुदु गृहस्थनिगॆ वैकल्पिक, अनिवार्यवल्ल. एकॆन्दरॆ, ऋतुगमनदिन्दागि अवनिगॆ अल्लिन्द बेरॆयाग बेकागुत्तदॆ. ॥11॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-गुरोर् आज्ञानुरोधेन दूरस्थो वा गृही भवेत् इति च ॥११॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-एतत् सर्वं सुशीलम् इत्य् आद्य् उक्तम् । गृहस्थस्य विशेषम् आह—गुरु-वृत्तिर् इति ॥११॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-एतदिति ॥ एतत्सुशील इत्याद्युक्तं सर्वं गृहस्थस्य यतेरपि च समाम्नातम् । ऋतुगामिनः "ऋतौ भार्यामुपेयात्" इत्यादि शास्त्रानुसारेण ऋतौ भार्यामुपगच्छतस्ततो जातपुत्रादिफलनव्यग्रस्येत्यर्थः ! गृहस्थस्य गुरूणां वृत्तिः जीविका विकल्पेन ज्ञेया । सामर्थ्यं चेत्कल्पयितव्या नोचेन्नेत्यर्थः ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -877,6 +1051,19 @@ _________________
 
 [^v18]: A,B तं
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+एतत् सर्वं सुशीलम् इत्य् आद्य् उक्तम् । गृहस्थस्य विशेषम् आह—गुरु-वृत्तिर् इति ॥११॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+एतदिति ॥ एतत्सुशील इत्याद्युक्तं सर्वं गृहस्थस्य यतेरपि च समाम्नातम् । ऋतुगामिनः "ऋतौ भार्यामुपेयात्" इत्यादि शास्त्रानुसारेण ऋतौ भार्यामुपगच्छतस्ततो जातपुत्रादिफलनव्यग्रस्येत्यर्थः ! गृहस्थस्य गुरूणां वृत्तिः जीविका विकल्पेन ज्ञेया । सामर्थ्यं चेत्कल्पयितव्या नोचेन्नेत्यर्थः ।
 </details>
 </details>
 
@@ -912,9 +1099,45 @@ _________________
 It is sometimes misunderstood that a *gṛhastha,* a householder, is permitted to indulge in sex at any time. This is a wrong conception of *gṛhastha* life. In spiritual life, whether one is a *gṛhastha, vānaprastha, sannyāsī* or *brahmacārī,* everyone is under the control of the spiritual master. For *brahmacārīs* and *sannyāsīs* there are strong restrictions on sexual indulgence. Similarly, there are strong restrictions for *gṛhasthas.* *Gṛhasthas* should indulge in sex life only in accordance with the order of the *guru.* Therefore it is mentioned here that one must follow the orders of the spiritual master (*guru-vṛttir vikalpena*). When the spiritual master orders, the *gṛhastha* may accept sex life. This is confirmed in *Bhagavad-gītā* (7.11). *Dharmāviruddho bhūteṣu kāmo ’smi:* indulgence in sex life without disobedience to the religious rules and regulations constitutes a religious principle. The *gṛhastha* is allowed to indulge in sex life during the period favorable for procreation and in accordance with the spiritual master’s order. If the spiritual master’s orders allow a *gṛhastha* to engage in sex life at a particular time, then the *gṛhastha* may do so; otherwise, if the spiritual master orders against it, the *gṛhastha* should abstain. The *gṛhastha* must obtain permission from the spiritual master to observe the ritualistic ceremony of *garbhādhāna-saṁskāra.* Then he may approach his wife to beget children, otherwise not. A *brāhmaṇa* generally remains a *brahmacārī* throughout his entire life, but although some *brāhmaṇas* become *gṛhasthas* and indulge in sex life, they do so under the complete control of the spiritual master. The *kṣatriya* is allowed to marry more than one wife, but this also must be in accordance with the instructions of the spiritual master. It is not that because one is a *gṛhastha* he may marry as many times as he likes and indulge in sex life as he likes. This is not spiritual life. In spiritual life, one must conduct one’s whole life under the guidance of the *guru.* Only one who executes his spiritual life under the direction of the spiritual master can achieve the mercy of Kṛṣṇa. *Yasya prasādād bhagavat-prasādaḥ*. If one desires to advance in spiritual life but he acts whimsically, not following the orders of the spiritual master, he has no shelter. *Yasyāprasādān na gatiḥ kuto ’pi*. Without the spiritual master’s order, even the *gṛhastha* should not indulge in sex life.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+गुरोर् आज्ञानुरोधेन दूरस्थो वा गृही भवेत् इति च ॥११॥
 </details>
 
-#### श्लोक-१२
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+नन्वयं धर्मो ब्रह्मचारिणो भवेत्, उतान्यस्यापि सम्भवति ? नाद्यः, अतिव्याप्तेः । न द्वितीयः । पृथग्विधानानुपपत्तेरित्यतोऽतिदेशन्यायेन यथासम्भवमन्यस्यापीत्याह– एतदिति ॥ अन्यद् वक्ष्यमाणम् । न केवलं गृहस्थस्यैव । किन्तु यतेरपीत्याह– यतेरपीति ॥ यथासम्भवमित्युक्तं विवृणोति– गुरुवृत्तिरिति ॥ गुरुवृत्तिर् गुरौ वासः । ब्रह्मचर्यं भिक्षावृत्तिरित्येतत् सर्वं गृहस्थस्य निवर्तत इत्यर्थः । विकल्पेन व्यवस्थितविकल्पेन उदितानुदितहोमवदित्यर्थः । कुतो निवर्तत इति तत्राह– ऋतुगामिन इति
+
+॥ ११ ॥
+</details>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+ब्रह्मचारित्वावस्थां विना कस्याप्याश्रमान्तरस्यासम्भावितत्वात्पूर्वमनुभूता एत एतदितरे च तदितरेषामपि गृहस्थादीनां योग्या इत्यतिदिशति ॥ एतदिति । अन्यद्वक्ष्यमाणं गृहस्थस्य यतेरपि समाम्नातं यथासम्भवं तच्च ज्ञेयम् । तद्व्यवच्छेद्यं दर्शयति ॥ गुरुवृत्तिरिति । ऋतुगामिनः प्रतिऋतु- भार्यागामिनो गृहस्थस्य गुरुवृत्तिः प्रागुक्तो गुरुकुलवासो ब्रह्मचर्यं भिक्षेत्येतदिका । विकल्पे व्यवस्थिते विकल्पे सत्यङ्गीक्रियमाणे न कर्तव्या नेत्यर्थः ।१ ऋतुगामित्वं तद्वृत्त्यपगमकमिति भावः ॥ ११ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+ब्रह्मचारिण उक्तधर्मं गृहस्थादिष्वतिदिशति ॥ एतदिति ॥ एतदुक्तं यथा सम्भवं गृहस्थस्येति । तेन भिक्षाचरणाग्निकार्यादेरभावः । तथा च ब्रह्मचारिणो विशिष्यधर्मोक्तिर्युक्ता । अन्यच्चान्यदपि यज्ञप्रजनातिथिभोजनादि । अनेन गृहस्थस्यापि विशिष्यधर्मोक्तिर्युक्तेति । यतेरपीत्यत्रापि यथा सम्भवं बोध्यम् । अग्निकार्यादेरभावात् । अन्यदपीत्यनुवर्तनीयम् । प्रणवजपलयन्यासादेर्विद्य-मानत्वात् । गृहस्थस्य गुरकुलवृत्तिर्विकल्पितेत्याह ॥ गुरुवृत्तिरिति ॥ ऋतुगामिन इत्यनेन तदनिषिद्ध-मिति सूचितम् ॥ ११ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+ये सब शील-रक्षादि गुण गृहस्थके लिये और संन्यासीके लिये भी विहित हैं। गृहस्थके लिये गुरुकुलमें रहकर गुरुकी सेवा-शुश्रूषा वैकल्पिक है, क्योंकि ऋतुगमनके कारण उसे वहाँसे अलग भी होना पड़ता है॥ ११॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+ई शीलरक्षणॆये मुन्ताद गुणगळु गृहस्थनिगू मत्तु सन्न्यासिगू कूड नियतवागिवॆ. गुरु कुलदल्लिद्दु गुरुविन सेवॆ, शुश्रूषॆगळल्ले निरतनागिरुवुदु गृहस्थनिगॆ वैकल्पिक, अनिवार्यवल्ल. एकॆन्दरॆ, ऋतुगमनदिन्दागि अवनिगॆ अल्लिन्द बेरॆयाग बेकागुत्तदॆ. ॥11॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -929,7 +1152,7 @@ It is sometimes misunderstood that a *gṛhastha,* a householder, is permitted t
 Anointing the body and the head and washing it, transactions with women, pictures of women, flesh, wine, garlands, sandal pigment, ornaments—those who are in the vow of celibacy ought to avoid all these.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अञ्जनाभ्यञ्जनोन्मर्दस्त्र्यवले[^m7]ख्यामिषं मधु।  
 स्रग्गन्धलेपालङ्कारांस्त्यजेयुर्ये धृतव्रताः॥ १२ ॥
@@ -940,21 +1163,6 @@ _________________
 स्रग्गन्धलेपालङ्कारान्स्त्यजेयुर्ये धृतव्रताः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-जो ब्रह्मचर्यका व्रत धारण करें, उन्हें चाहिये कि वे सुरमा या तेल न लगावें। उबटन न मलें। स्त्रियोंके चित्र न बनावें। मांस और मद्यसे कोई सम्बन्ध न रखें। फूलोंके हार, इत्र-फुलेल, चन्दन और आभूषणोंका त्याग कर दें॥ १२॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-ब्रह्मचर्यव्रतवन्नु कैगॊण्डिरुववनु कण्णिगॆ काडिगॆ हच्चिकॊळ्ळबारदु. मैगॆ ऎण्णॆ हच्चिकॊळ्ळबारदु. स्त्रीयर चित्रगळन्नु बरॆयबारदु. मद्य-मांसवन्नु सेविसलेबारदु. हूमालॆ, अत्तरु, गन्ध मत्तु आभूषणगळन्नु तॊरॆयलेबेकु. ॥12॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-अञ्जनादीनाम् आमिषान्तानां द्वन्द्वैक्यम् । अञ्जनं शरीरस्य । अभ्यञ्जनं शिरसः। स्त्रियं चावलेखां च चित्र-कर्म स्त्रीणां कुड्यादौ लेखनं वा तन् निरीक्षणं वा । अत्राभ्यङ्गादि स्वरूपतो निषिध्यते । पूर्वं तु कथञ्चिद् आपदि प्राप्तम् अपि स्त्री-कर्तृकं निषिद्धम् इति भेदः ॥१२॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
@@ -963,6 +1171,14 @@ _________________
 
 [^v19]: A,B,T खा
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अञ्जनादीनाम् आमिषान्तानां द्वन्द्वैक्यम् । अञ्जनं शरीरस्य । अभ्यञ्जनं शिरसः। स्त्रियं चावलेखां च चित्र-कर्म स्त्रीणां कुड्यादौ लेखनं वा तन् निरीक्षणं वा । अत्राभ्यङ्गादि स्वरूपतो निषिध्यते । पूर्वं तु कथञ्चिद् आपदि प्राप्तम् अपि स्त्री-कर्तृकं निषिद्धम् इति भेदः ॥१२॥
 </details>
 </details>
 
@@ -988,9 +1204,38 @@ _________________
 **Brahmacārīs or gṛhasthas who have taken the vow of celibacy as described above should not indulge in the following: applying powder or ointment to the eyes, massaging the head with oil, massaging the body with the hands, seeing a woman or painting a woman’s picture, eating meat, drinking wine, decorating the body with flower garlands, smearing scented ointment on the body, or decorating the body with ornaments. These they should give up.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+पञ्चयज्ञाद्याचरणायासेन कालयापनं कुर्वतो गृहस्थस्यापि व्रतधारणे ब्रह्मचारिवद-भ्यञ्जनादिकं वर्जनीयमित्याह– अञ्जनेति ॥ अवलेपं दर्पम् ॥ १२ ॥
 </details>
 
-#### श्लोक-१३
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+गृहस्था अपि व्रतस्थाश्चेद्ब्रह्मचारिवदेव वर्जनीयैतत्का इत्याह ॥ अञ्जनेति । अञ्जनं नयनयोः कज्जलसमासज्जनम् । अभ्यञ्जनं तैलाभ्यङ्गादि । अञ्जनमञ्ज्यतेऽनेनेत्यञ्जनं तैलादि तेनाभ्यञ्जनमिति वा । स्त्रीचावलेपो दर्पश्च । ‘‘अवलेपस्तु गर्वे स्याल्लेपने दूषणेऽपि चे’’ति विश्वः । स्त्र्यवलेखेति सुखेन पठन्तु । तत्र स्त्रीप्रतिमा चित्रिता स्त्रीकृतचित्रणं वाऽर्थः । स्त्री चावलेप इतरदूषणं चेति वा । आमिषं मांसं मधु मद्यम् । द्वन्द्वैकवद्भाव उत्तरपदलोपीसमासः । स्रक् माला गन्धलेपो गन्धानां लेपोऽलङ्कारांश्च ये धृतव्रतास्ते त्यजेयुः ॥ १२ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+विकल्पश्च व्यवस्थित इत्याह ॥ अञ्जनेति ॥ ये गुरुकुले धृतव्रता ब्रह्मचारिवत्सङ्कल्पितव्रतास्तदांऽजनादींस्त्यजेयुः । यदि न धृतव्रतास्तदा कुर्युर्वा । स्त्र्यवलेपो मदकारी स्त्रीभोगार्थं सेवनीयः पदार्थः । आमिषं फले जम्बीरम् । धान्ये माषादि ॥ १२ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जो ब्रह्मचर्यका व्रत धारण करें, उन्हें चाहिये कि वे सुरमा या तेल न लगावें। उबटन न मलें। स्त्रियोंके चित्र न बनावें। मांस और मद्यसे कोई सम्बन्ध न रखें। फूलोंके हार, इत्र-फुलेल, चन्दन और आभूषणोंका त्याग कर दें॥ १२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+ब्रह्मचर्यव्रतवन्नु कैगॊण्डिरुववनु कण्णिगॆ काडिगॆ हच्चिकॊळ्ळबारदु. मैगॆ ऎण्णॆ हच्चिकॊळ्ळबारदु. स्त्रीयर चित्रगळन्नु बरॆयबारदु. मद्य-मांसवन्नु सेविसलेबारदु. हूमालॆ, अत्तरु, गन्ध मत्तु आभूषणगळन्नु तॊरॆयलेबेकु. ॥12॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1005,25 +1250,10 @@ _________________
 Having thus lived in the house of the preceptor, learnt the three Vedas, the six Angas and Upanishads and having understood their meaning as far as necessary for his purpose and to the extent of his power of understanding,
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 उषित्वैवं गुरुकुले द्विजोऽधीत्यावबुध्य च।  
 त्रयीं साङ्गोपनिषदं यावदर्थं यथाबलम्॥ १३ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-इस प्रकार गुरुकुलमें निवास करके द्विजातिको अपनी शक्ति और आवश्यकताके अनुसार वेद, उनके अंग—शिक्षा, कल्प आदि और उपनिषदोंका अध्ययन तथा ज्ञान प्राप्त करना चाहिये॥ १३॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-हीगॆ गुरुकुलदल्लि वासमाडि द्विजातियादवनु तन्न शक्ति मत्तु आवश्यकतॆगनुसार वेदवन्नु, वेदाङ्गगळाद शिक्षा, व्याकरण, छन्दस्सु, निरुक्त, ज्योतिष्य, कल्प इवुगळन्नू, उपनिषत्तुगळन्नू अध्ययन माडि ज्ञानवन्नु गळिसबेकु. ॥13॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-अङ्गैः शिक्षादिभिर् उपनिषड्भिश् च सहितां वेद-त्रयीम् अधीत्यावबुद्ध्य च तद् अर्थं च विचार्य । यावद् अर्थं स्वाधिकारानुसारेण ॥१३॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1031,6 +1261,14 @@ Having thus lived in the house of the preceptor, learnt the three Vedas, the six
 <details><summary>वीरराघवः</summary>
 
 एवं ब्रह्मचर्याश्रमधर्मानभिधाय, अथ आश्रमान्तरधर्मान् विवक्षुः तावदाश्रमान्तराणाम् उक्तविध ब्रह्मचर्याश्रमपूर्वकत्वमाह - **उषित्वैवमिति** द्वाभ्याम् । द्विजः त्रैवर्णिकः एवमित्थं गुरुकुले उषित्वा साङ्गोपनिषदं साङ्गसशिरस्कां त्रयीं यथा बुद्धिबलं यावत्स्वापेक्षितमधीत्य अवबुध्य तदर्थं ज्ञात्वा । अवबध्येति पाठस्तु उचितः । “वेदमधीत्य अभिसमावृत्य कुटुम्बे शुचौ देशे” (छान्दो. उ. 8-15-1) इति श्रुत्यर्थस्याऽत्र प्रत्यभिज्ञानादवबध्य समावर्तनं कृत्वा ॥ १३ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अङ्गैः शिक्षादिभिर् उपनिषड्भिश् च सहितां वेद-त्रयीम् अधीत्यावबुद्ध्य च तद् अर्थं च विचार्य । यावद् अर्थं स्वाधिकारानुसारेण ॥१३॥
 </details>
 </details>
 
@@ -1058,9 +1296,38 @@ To study the *Vedas* and understand them, of course, requires some special intel
 Another point to be observed from this verse is that from the *brahmacārī-āśrama* one may accept the *sannyāsa-āśrama, vānaprastha-āśrama* or *gṛhastha-āśrama.* It is not compulsory for a *brahmacārī* to become a *gṛhastha.* Because the ultimate aim is to understand the Absolute Truth, there is no necessity of going through all the different *āśramas.* Thus one may proceed to the *sannyāsa-āśrama* directly from the *brahmacārī-āśrama.* Śrīla Bhaktisiddhānta Sarasvatī Ṭhākura accepted the *sannyāsa-āśrama* directly from the *brahmacārī-āśrama.* In other words, His Divine Grace Bhaktisiddhānta Sarasvatī Ṭhākura did not think it compulsory to accept the *gṛhastha-āśrama* or *vānaprastha-āśrama.*
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अवबुद्ध्य अर्थविचारं कृत्वा तत्त्वं ज्ञात्वा ॥ १३ ॥
 </details>
 
-#### श्लोक-१४
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+एवमुक्तप्रकारेण गुरुकुले उषित्वा वासं कृत्वा साङ्गाः शिक्षाकल्पादिभिरुपेता उपनिषदस्ताभिः सहितां त्रयीं वेदमधीत्य द्विजो जन्मनोपनयनेन चेति द्विजोऽवबुध्य यावदर्थं स्वाधिकारानुसारमत्यर्थं विचार्य ॥ १३ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+गुरुकुलवासानान्तरं कर्तव्यमाह ॥ उषित्वेति ॥ अधीत्याक्षरावाप्तिफलकमध्ययनं कृत्वा यावदर्थं योग्यार्थं यथाबलं यथाबुद्धिबलम् । अवबुध्य विचार्य ॥ १३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इस प्रकार गुरुकुलमें निवास करके द्विजातिको अपनी शक्ति और आवश्यकताके अनुसार वेद, उनके अंग—शिक्षा, कल्प आदि और उपनिषदोंका अध्ययन तथा ज्ञान प्राप्त करना चाहिये॥ १३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+हीगॆ गुरुकुलदल्लि वासमाडि द्विजातियादवनु तन्न शक्ति मत्तु आवश्यकतॆगनुसार वेदवन्नु, वेदाङ्गगळाद शिक्षा, व्याकरण, छन्दस्सु, निरुक्त, ज्योतिष्य, कल्प इवुगळन्नू, उपनिषत्तुगळन्नू अध्ययन माडि ज्ञानवन्नु गळिसबेकु. ॥13॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1075,28 +1342,13 @@ Another point to be observed from this verse is that from the *brahmacārī-āś
 If he can afford, he should fulfil his preceptor's desire by giving him what he chooses and, having taken his permission, he may return to the house, go to the forest or become an ascetic, or he may continue to live there.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 दत्त्वा वरमनुज्ञातो गुरोः कामं यदीश्वरः।  
 गृहं वनं वा प्रविशेत् प्रवजेत् तत्र वा वसेत्॥ १४ ॥
 _________________
 दत्त्वा वरमनुज्ञातो गुरोः कामं यदीश्वरः ।  
 गृहं वनं वा प्रविशेत्प्रव्रजेत्तत्र वा वसेत् ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-फिर यदि सामर्थ्य हो तो गुरुको मुँहमाँगी दक्षिणा देनी चाहिये। इसके बाद उनकी आज्ञासे गृहस्थ, वानप्रस्थ अथवा संन्यास-आश्रममें प्रवेश करे या आजीवन ब्रह्मचर्यका पालन करते हुए उसी आश्रममें रहे॥ १४॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अनन्तर सामर्थ्यविद्दरॆ गुरुगळु केळिदष्टु गुरुदक्षिणॆयन्नु कॊडबेकु. मत्तॆ अवर अनुमतियन्नु पडॆदु गृहस्थाश्रम, वानप्रस्थ अथवा सन्न्यास आश्रमगळल्लि प्रवेशिसलि. अथवा आजीवन ब्रह्मचर्यवन्नु पालिसुत्ता अदे आश्रमदल्लि इरबहुदु.॥14॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-यदीश्वरः शक्तस् तर्हि गुरोः कामम् अपेक्षितं वरं दत्त्वा यथाधिकारं गृहस्थाद्य्-आश्रमं स्वीकुर्यात् प्रव्रजेत् वातत्रैव वा वसेत् नैष्ठिकः स्याद् इत्य् अर्थः ॥१४॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1110,6 +1362,14 @@ _________________
 </details>
 </details>
 
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+यदीश्वरः शक्तस् तर्हि गुरोः कामम् अपेक्षितं वरं दत्त्वा यथाधिकारं गृहस्थाद्य्-आश्रमं स्वीकुर्यात् प्रव्रजेत् वातत्रैव वा वसेत् नैष्ठिकः स्याद् इत्य् अर्थः ॥१४॥
+</details>
+</details>
+
 <details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
@@ -1117,9 +1377,45 @@ _________________
 यदीश्वरः शक्तस् तदा गुरोः कामम् अपेक्षितं वरं दत्त्वा गृहं प्रविशेत्, गृहस्थो भवेद् इत्य् अर्थः । तत्रैव वा वसेत् नैष्ठिक-ब्रह्मचारी स्यात् ॥१४॥
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+गुरोराज्ञानुरोधेन दूरस्थो वा गृही भवेत्’ इति च ॥ १४ ॥
 </details>
 
-#### श्लोक-१५
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+गार्हस्थ्यधर्मस्य वानप्रस्थधर्मस्य यतिधर्मस्य चानुष्ठानेन समर्थश्चेदेष्वभीष्टं कुर्या-दित्याह– यदीति ॥ ‘न्ैष्ठिको ब्रह्मचारी तु वसेदाचार्यसन्निधौ । तदभावेऽस्य तनये पत्न्यां वैश्वानरेऽपि च ॥’ इति वचनाद् एतादृशस्य गुरौ वासोऽनुज्ञायते । अन्यस्य तु गुरोराज्ञया दूरं गत्वा गृहस्थाश्रम इति । तदुक्तम्– ‘गुरोराज्ञानुरोधेन दूरस्थो वा गृही भवेत्’ इति चेति ॥ १४ ॥
+</details>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+दत्वा वरमिति श्लोके गुरोरनुज्ञातो ब्रह्मचारी यदि शक्तस्तर्हि कामं स्वेच्छयैव गृहं वा गहनं (गह्वरं) वा प्रविशेदिति तदाज्ञानपेक्षयैव विशेषाश्रमस्वीकार इति भ्रमभ्रंशं काममित्यस्य गुरुपदेनान्वयमर्थाच्छंसन्मानमुदाहृत्यातनोति ॥ गुरोरिति । गुरोराज्ञानुरोधेन तदनुसारेण दूरस्थो कान्तारस्थो गृही गृहस्थो भवेत् । मूले गृहं वनं वेति सति माने दूरस्थो गृहीति विश्वासातिशयं प्रकटयितुं कठिणपुरस्कृतिरनेनैव तत्र वनं वा गृहं वेत्यन्वयकरणीयताऽसूचीति मन्तव्यम् ॥ ततश्चायं श्लोकार्थः ॥ अनुज्ञात इति । पञ्चमी प्रथमा वा । वरं तद्वरं दत्वा गुरोः कामं तदिच्छामनुसृत्य यदीश्वर उक्तवक्ष्यमाणकार्यानुगुणसामर्थ्यवान्वनं गृहं वा प्रविशेत् । तत्र गुरुसमीपे वा वसेत् । प्रव्रजेद्वा । ‘‘नैष्ठिको ब्रह्मचारी तु वसेदाचार्यसन्निधौ । तदभावेऽस्य तनये पत्न््नयां वैश्वानरेऽपि वेति गुरुवासोऽपी-दृशस्यानुमतोऽन्यस्य वनं वेत्याद्युक्तो वास इति विवेकः ॥ १४ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+गुरोः काममपेक्षितं वरं दक्षिणां दातुं यदीश्वरस्तर्हि दत्वा गृहस्थाश्रम् । वनं वानप्रस्थाश्रमं वा प्रविशेत् । प्रव्रजेद्वा । नैष्ठिकः स्यात्तत्रैव गुरुकुल एव वासयेदिति योजना । नैष्ठिको ब्रह्मचारी तु वसेदाचार्यसंनिधौ । तदभावेऽस्य तनये पत्न््नयां वैश्वानरेऽपि च’’ ॥ इति वचनात् । नैष्ठिकादन्यस्य तु दूरस्थस्य गुरुकुलादन्यत्रस्थस्य गृहाश्रमादि ज्ञेयम् ॥ तदुक्तं तात्पर्ये ॥ गुरोराज्ञेत्यादि
+
+॥ १४ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+फिर यदि सामर्थ्य हो तो गुरुको मुँहमाँगी दक्षिणा देनी चाहिये। इसके बाद उनकी आज्ञासे गृहस्थ, वानप्रस्थ अथवा संन्यास-आश्रममें प्रवेश करे या आजीवन ब्रह्मचर्यका पालन करते हुए उसी आश्रममें रहे॥ १४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अनन्तर सामर्थ्यविद्दरॆ गुरुगळु केळिदष्टु गुरुदक्षिणॆयन्नु कॊडबेकु. मत्तॆ अवर अनुमतियन्नु पडॆदु गृहस्थाश्रम, वानप्रस्थ अथवा सन्न्यास आश्रमगळल्लि प्रवेशिसलि. अथवा आजीवन ब्रह्मचर्यवन्नु पालिसुत्ता अदे आश्रमदल्लि इरबहुदु.॥14॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1134,38 +1430,10 @@ _________________
 He should see (contemplate) the Lord Adhokshaja as present in his sacred fire, preceptor, himself, all the beings together with the creatures depending upon Him, though the Lord is not limited by them.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अग्नौ गुरावात्मनि च सर्वभूतेष्वधोक्षजम्।  
 भूतैः स्वधामभिः पश्येदप्रविष्टं प्रविष्टवत्॥ १५ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-यद्यपि भगवान् स्वरूपतः सर्वत्र एकरस स्थित हैं, अतएव उनका कहीं प्रवेश करना या निकलना नहीं हो सकता—फिर भी अग्नि, गुरु, आत्मा और समस्त प्राणियोंमें अपने आश्रित जीवोंके साथ वे विशेषरूपसे विराजमान हैं। इसलिये उनपर सदा दृष्टि जमी रहनी चाहिये॥ १५॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-भगवन्तनु स्वरूपतः सर्वत्र एकरसनागि नॆलॆसिद्दानॆ. आद्दरिन्द अवनु ऎल्लिगू प्रवेशिसुवुदु अथवा हॊरटुहोगुवुद आगलारदु. हीगिद्दरू अग्नि, गुरु, आत्मा मत्तु समस्त प्राणिगळल्लि तन्न आश्रित जीवरॊन्दिगॆ अवनु विशेषरूपदिन्द विराजिसुत्तिद्दानॆ. अदक्कागि इवुगळन्नु परमात्म भावदिन्द नोडबेकु.॥15॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-अप्रविष्टः सर्व-गतः प्रविष्टस् त्व् अनुरूपवान् ।
-
-
-> एवं द्विरूपो भगवान् हरिर् एको जनार्दनः ॥ इति ॥१५॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-स्व-धामभिः स्वाश्रयैर् भूतैर् जीवैः सह तन् नियन्तृतया ॥१५॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-अग्नाविति ॥ सर्वोपादानतया पूर्वमेव विद्यमानत्वात् अग्न्यादिषु वस्तुतः अप्रविष्टमप्युपासनारीत्या तेषु पंचमहाभूतैः स्वधामभिः स्वाश्रयैर्जीवैश्च सह तन्नियन्तृतया प्रविष्टवदधोक्षजं भगवन्तं पश्येत् ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1175,6 +1443,19 @@ He should see (contemplate) the Lord Adhokshaja as present in his sacred fire, p
 एवं यथेष्टं परिगृहीतानां सर्वाश्रमाणां अनुगतं धर्मं तत्फलञ्चाऽह-द्वाभ्याम् - **अग्नाविति** । अग्ग्राविति तुर्याश्रमव्यतिरिक्ताश्रमाभिप्रायकम्, तस्याऽनग्नित्वात् । गुरौ अग्रौ आत्मनि स्वस्मिन् सर्वभूतेषु च अन्तः प्रविश्य नियमनपूर्वकं धारकतया, स्थितमिति शेषः । स्थितमधोक्षजं भगवन्तं पश्येत् अद्योक्षजो धाम आधारो येषां तैः भूतैः अप्रविष्टं पश्येत् व्याप्यवस्तुगतदोषासंस्पृष्टं पश्येत् प्रविष्टवच्च पश्येत् अन्तर्बहिश्च व्याप्य स्थितत्वादिति 
 भावः ॥ १५ ॥
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+स्व-धामभिः स्वाश्रयैर् भूतैर् जीवैः सह तन् नियन्तृतया ॥१५॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+अग्नाविति ॥ सर्वोपादानतया पूर्वमेव विद्यमानत्वात् अग्न्यादिषु वस्तुतः अप्रविष्टमप्युपासनारीत्या तेषु पंचमहाभूतैः स्वधामभिः स्वाश्रयैर्जीवैश्च सह तन्नियन्तृतया प्रविष्टवदधोक्षजं भगवन्तं पश्येत् ।
 </details>
 </details>
 
@@ -1214,9 +1495,45 @@ na cāhaṁ teṣv avasthitaḥ*
 “By Me, in My unmanifested form, this entire universe is pervaded. All beings are in Me, but I am not in them.” The Lord can defy Himself. Thus there is variety in unity (*ekatvaṁ bahutvam*).
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+अप्रविष्टः सर्व-गतः प्रविष्टस् त्व् अनुरूपवान् ।
+
+> एवं द्विरूपो भगवान् हरिर् एको जनार्दनः ॥ इति ॥१५॥
 </details>
 
-#### श्लोक-१६
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+भगवदर्पणबुद्ध्याऽग्न्यादौ क्रियमाणं कर्म तस्य (सान्निध्य)बुद्ध्या कर्तव्यं,न तु तदैक्यबुद्ध्येत्याशयेनाह– अग्नाविति ॥ ‘स गुरुर्यः क्रियाः कृत्वा वेदमस्मै ददाति च । उपनीय वदेद् वेदमाचार्यः स उदाहृतः । एकदेश उपाध्याय ऋत्विक् यज्ञकृदुच्यते ॥ एते मान्या यथापूर्वमेभ्यो माता गरीयसी ॥’ इति वचनाद् गुरुशब्देन सर्वे एते विवक्ष्यन्ते । स्वधामभिर् आवासस्थानभूतैः । अप्रविष्टं सर्वगतं प्रविष्टवत् स्थितम् अनुरूपवन्तम् । ‘अप्रविष्टः सर्वगतः प्रविष्टस्त्वनुरुपवान् । एवं द्विरूपो भगवान् हरिरेको जनार्दनः ॥’ इति वचनात् ॥ १५ ॥
+</details>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+अग्नौ गुरावात्मनि चेति श्लोके लोकेशस्याप्रविष्टत्वं तत्त्वतः प्रविष्टत्वं त्वतत्त्वत इति भाति । तच्च योऽग्नौ तिष्ठन्नग्नेरन्तर इत्यादिमानविमानितमतः कथमित्यतस्तत्तात्पर्यमाचार्यः प्रमाणे-नैव दर्शयति ॥ अप्रविष्ट इति । सर्वगतो व्याप्तस्तेन रूपेणाप्रविष्टोऽपरिच्छिन्नत्वात् । अनुरूपवांस्त-त्तत्पदार्थरूपसदृशरूपवानन्तर्गतेन रूपेण प्रविष्टः । एवमपरिच्छिन्नपरिच्छिन्नत्वेन द्वे रूपे विशेषवशेन तत्त्वव्यवहारभागिनी यस्य स तथा । एकोऽन्तर्भेदहीनः ॥ अथ मूलार्थः ॥ अग्नौ गुरौ ‘‘असंशयः संशयच्छिद्गुरुरुक्तो मनीषिभिः । स गुरुर्यः क्रियाः कृत्वा वेदमस्मै ददाति च । उपनीय वदेद्वेदमाचार्यः स उदाहृतः । एकदेश उपाध्याय ऋत्विग्यज्ञकृदुच्यते । एते मान्या यथा पूर्वमेभ्यो माता गरीयसि’’ इत्यादिवचनाद्गुरौ तज्जात्यवच्छिन्ने वन्हौ चेति क्रियावानप्रबुद्धोऽपि । भूतैः । भू च बहौ बहुः पूर्णताया-मित्युक्तेर्व्याप्तैः स्वधामभिः स्वाश्रयैरप्रविष्टं भूतैस्तदाद्यैः स्वधामभिः स्वाश्रयभूतैः प्रविष्टवत्प्रविष्टमधोक्षजं पश्येत् । योगी आत्मनि स्वहृदये । पूर्ववदुर्वरितमत्रेवोत्तरत्रापि ज्ञेयम् । सर्वभूतेषु विदितात्मा । ‘‘अग्नौ क्रियावतां विष्णुर्योगिनां हृदये हरिः । प्रतिमास्वप्रबुद्धानां सर्वत्र विदितात्मनाम्’’ इत्यादेः ॥ १५ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+गुर्वग्न्यर्कसुरोत्तमानुपासीदित्यादौ गुर्वाद्युपासनमुक्तम् । तद्गुर्वादावधोक्षज संनिधानदर्शनपूर्वमेवेत्याह ॥ अग्नाविति ॥ अप्रविष्टं सर्वगतं भूतैः प्रभूतैः स्वधामभिः स्वसामर्थ्यैः । प्रविष्टवत् । नित्यवच्छ्रवणमित्यादौ इव स्वार्थे वतिः । प्रविष्टमनुरूपवन्तं तत्तद्धृदयान्तर्गतरूपवन्तमधोक्षजं पश्येदिति योजना । अप्रविष्टादि पदार्थस्तु अप्रविष्ट इत्यादि तात्पर्ये द्रष्टव्यः ॥ १५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+यद्यपि भगवान् स्वरूपतः सर्वत्र एकरस स्थित हैं, अतएव उनका कहीं प्रवेश करना या निकलना नहीं हो सकता—फिर भी अग्नि, गुरु, आत्मा और समस्त प्राणियोंमें अपने आश्रित जीवोंके साथ वे विशेषरूपसे विराजमान हैं। इसलिये उनपर सदा दृष्टि जमी रहनी चाहिये॥ १५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+भगवन्तनु स्वरूपतः सर्वत्र एकरसनागि नॆलॆसिद्दानॆ. आद्दरिन्द अवनु ऎल्लिगू प्रवेशिसुवुदु अथवा हॊरटुहोगुवुद आगलारदु. हीगिद्दरू अग्नि, गुरु, आत्मा मत्तु समस्त प्राणिगळल्लि तन्न आश्रित जीवरॊन्दिगॆ अवनु विशेषरूपदिन्द विराजिसुत्तिद्दानॆ. अदक्कागि इवुगळन्नु परमात्म भावदिन्द नोडबेकु.॥15॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1226,33 +1543,13 @@ na cāhaṁ teṣv avasthitaḥ*
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 एवंविधो ब्रह्मचारी वानप्रस्थो यतिर्गृही।  
 [^m8]चरन् विदितविज्ञानः[^m8] परं ब्रह्माऽधिगच्छति॥
 
 [^m8]: M,Ma परं विन्दति विज्ञानं
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-इस प्रकार आचरण करनेवाला ब्रह्मचारी, वानप्रस्थ, संन्यासी अथवा गृहस्थ विज्ञानसम्पन्न होकर परब्रह्मतत्त्वका अनुभव प्राप्त कर लेता है॥ १६॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-हीगॆ आचरिसुवुदरिन्द ब्रह्मचारियागली, वानप्रस्थनागली, सन्न्यासियागली अथवा गृहस्थनागली विज्ञानसम्पन्ननागि परब्रह्म तत्त्वद अनुभववन्नु पडॆदुकॊळ्ळुत्तानॆ. ॥16॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-चरन्न् एवम् आचरन् । विदितं विज्ञानं विज्ञेस्यं येन सः ॥१६॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-एवंविध इति ॥ एवंविधः सर्वत्र भगवद्दर्शी ब्रह्मचार्याद्यन्यतमः चरन् स्वाश्रमधर्मानाचरन् विदितं विज्ञानं विज्ञेयं येन स तथाविधः सन् परं ब्रह्माधिगच्छति प्राप्नोति ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1265,6 +1562,19 @@ na cāhaṁ teṣv avasthitaḥ*
 
 [^v22]: A,T omit
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+चरन्न् एवम् आचरन् । विदितं विज्ञानं विज्ञेस्यं येन सः ॥१६॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+एवंविध इति ॥ एवंविधः सर्वत्र भगवद्दर्शी ब्रह्मचार्याद्यन्यतमः चरन् स्वाश्रमधर्मानाचरन् विदितं विज्ञानं विज्ञेयं येन स तथाविधः सन् परं ब्रह्माधिगच्छति प्राप्नोति ।
 </details>
 </details>
 
@@ -1285,9 +1595,38 @@ na cāhaṁ teṣv avasthitaḥ*
 This is the beginning of self-realization. One must first understand how Brahman is present everywhere and how He is acting. This education is called *brahma-jijñāsā* and is the real concern of human life. Without such knowledge, one cannot claim to be a human being; rather, he remains in the animal kingdom. As it is said, *sa eva go-kharaḥ:* without such knowledge, one is no better than a cow or an ass.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+एवमाकारेण क्रियमाणस्य कर्मणः फलमाह– एवंविध इति ॥ १६ ॥
 </details>
 
-#### श्लोक-१७
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+एवंविध इति ब्रह्मचार्यादिचतुष्टयविशेषणम् । स्वस्वयोग्यकर्मकृत् । परं विज्ञानम-परोक्षज्ञानं विन्दति । तदनन्तरं परम्ब्रह्म परमात्मानमधिगच्छति प्राप्नोति ॥ १६ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+उक्तधर्मवतां फलमाह ॥ एवमिति ॥ परं विज्ञानमपरोक्षज्ञानं विन्दन्ति । अनन्तरं परं ब्रह्माधिगच्छतीति योजना ॥ १६ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इस प्रकार आचरण करनेवाला ब्रह्मचारी, वानप्रस्थ, संन्यासी अथवा गृहस्थ विज्ञानसम्पन्न होकर परब्रह्मतत्त्वका अनुभव प्राप्त कर लेता है॥ १६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+हीगॆ आचरिसुवुदरिन्द ब्रह्मचारियागली, वानप्रस्थनागली, सन्न्यासियागली अथवा गृहस्थनागली विज्ञानसम्पन्ननागि परब्रह्म तत्त्वद अनुभववन्नु पडॆदुकॊळ्ळुत्तानॆ. ॥16॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1304,7 +1643,7 @@ A brahmacharin or Vanaprastha, an ascetic or a householder who is possessed of t
 I shall next state the restrictions approved by sages, and enjoined, upon Vanaprastha who, observing them and becoming a contemplatist here, would certainly attain to the region of Rishis.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 [^m9]वानप्रस्थस्य[^m9] वक्ष्यामि[^m10] नियमान्मुनिसम्मतान्।  
 यानातिष्ठन्मुनिर्गच्छेदृषिलोकमिहाञ्जसा॥ १७ ॥
@@ -1315,15 +1654,15 @@ I shall next state the restrictions approved by sages, and enjoined, upon Vanapr
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-अब मैं ऋषियोंके मतानुसार वानप्रस्थ-आश्रमके नियम बतलाता हूँ। इनका आचरण करनेसे वानप्रस्थ-आश्रमीको अनायास ही ऋषियोंके लोक महर्लोककी प्राप्ति हो जाती है॥ १७॥
+<details><summary>वीरराघवः</summary>
+
+तावद्वानप्रस्थधर्मान् वक्तुं प्रतिजानीते - **वानप्रस्थस्येति** । मुनीनां सम्मतान् वानप्रस्थस्य नियमान् धर्मान् वक्ष्यामि । नियमान्विशिनष्टि - यान्नियमानिह लोकेऽनुतिष्ठन् मुनिरञ्जसा ऋषीणां लोकं महर्लोकं प्राप्यं भगवल्लोकं वा गच्छेत् ॥ १७ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-ईग नानु ऋषिगळ मतानुसारवागि वानप्रस्थ आश्रमद नियमगळन्नु हेळुत्तेनॆ. इवुगळ आचरणॆयिन्द वानप्रस्थ आश्रमियु अनायासवागि ऋषिगळ लोकवाद महर्लोकवन्नु हॊन्दुवनु. ॥17॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1333,13 +1672,6 @@ I shall next state the restrictions approved by sages, and enjoined, upon Vanapr
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 वानप्रस्थस्येति ॥ मुनीनां संमतान् तैरूक्तान् वानप्रस्थस्य नियमान् धर्मान् वक्ष्यामि । यान् धर्मानिह लोके आतिष्ठन् मुनिरञ्जसा सुखेनैव ऋषिलोकं क्रममुक्तिस्थानं महर्लोकं गच्छेत् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तावद्वानप्रस्थधर्मान् वक्तुं प्रतिजानीते - **वानप्रस्थस्येति** । मुनीनां सम्मतान् वानप्रस्थस्य नियमान् धर्मान् वक्ष्यामि । नियमान्विशिनष्टि - यान्नियमानिह लोकेऽनुतिष्ठन् मुनिरञ्जसा ऋषीणां लोकं महर्लोकं प्राप्यं भगवल्लोकं वा गच्छेत् ॥ १७ ॥
 </details>
 </details>
 
@@ -1355,9 +1687,38 @@ I shall next state the restrictions approved by sages, and enjoined, upon Vanapr
 **O King, I shall now describe the qualifications for a vānaprastha, one who has retired from family life. By rigidly following the rules and regulations for the vānaprastha, one can easily be elevated to the upper planetary system known as Maharloka.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+ब्रह्मचारिवानप्रस्थनियमानां कृच्छ्रसाध्यत्वेन साम्यात् प्रथमाश्रमधर्मकथनानन्तरं वानप्रस्थधर्मानाह– वानप्रस्थस्येति ॥ ऋषेः सर्वज्ञस्य लोकं वैकुण्ठम् । ‘त्वमग्रे प्रथमोऽङ्गिरा ऋषिः’ इति श्रुतेः । ‘ऋषिर्हरौ तापसे च ज्ञानवत्यपि कीर्तितः’ इति च ॥ १७ ॥
 </details>
 
-#### श्लोक-१८
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+ब्रह्मचार्याचारवद्दुःखसाध्याचारत्वेन तन्निरूपणानन्तरमवसरप्राप्तवानप्रस्थधर्मानाह ॥ वानप्रस्थस्येति । यान् धर्मानिहातिष्ठन्मुनिः । अञ्जसेति ऋषिपदात्पूर्वं योजनीयम् । अञ्जसा ऋषिः सर्वज्ञो हरिस्तल्लोकं वैकुण्ठमञ्जसा ऋषिरुत्तमदेवो ऋषिलोकं प्रकाशमानं लोकमिति । ‘‘ऋषिर्देवे वसिष्ठादौ दीधितावपि पठ््यत’’ इति विश्वः । ‘‘ऋषेर्हरेरिति वा । ऋषिर्हरौ तापसे च ज्ञानवत्यपि कीर्तित’’ इति कीर्तयन्ति । त्वमग्ने प्रथमोऽङ्गिरा ऋषिर्देवानामित्यृग्भाष्ये ज्ञानत एव चर्षिरित्युक्तेः । ऋषि गतावित्यस्मादिगुपधात् क्तिच्चेतीन्प्रत्यये तस्य किद्वद्भावोक्तेर्गुणाभावे च निष्पन्नस्यर्षिशब्दस्य ज्ञानित्वमर्थ इति तट्टिपणोक्तेश्च । असाधारण्येन व्यपदेशन्यायेन भाष्यमिति भावः ॥ १७ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+वानप्रस्थधर्मानाह ॥ वानप्रस्थेति ॥ ऋषिलोकं सप्तर्षिलोकम् ॥ १७ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+अब मैं ऋषियोंके मतानुसार वानप्रस्थ-आश्रमके नियम बतलाता हूँ। इनका आचरण करनेसे वानप्रस्थ-आश्रमीको अनायास ही ऋषियोंके लोक महर्लोककी प्राप्ति हो जाती है॥ १७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+ईग नानु ऋषिगळ मतानुसारवागि वानप्रस्थ आश्रमद नियमगळन्नु हेळुत्तेनॆ. इवुगळ आचरणॆयिन्द वानप्रस्थ आश्रमियु अनायासवागि ऋषिगळ लोकवाद महर्लोकवन्नु हॊन्दुवनु. ॥17॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1372,7 +1733,7 @@ I shall next state the restrictions approved by sages, and enjoined, upon Vanapr
 He should not eat of the produce raised by tillage or raw things or what is cooked as food or even what may naturally grow out of season: he should only eat what is ripe or cooked under the sun’s heat.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 न कृष्टपच्यमश्नीयादकृष्टं[^m11] वाऽप्यकालतः।  
 अग्निपक्वमथाऽमं वा [^m12]ह्यर्कपक्वमुताऽहरेत्॥ १८ ॥
@@ -1385,15 +1746,15 @@ _________________
 अग्निपक्वमथामं वा अर्कपक्वमुताहरेत् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-वानप्रस्थ-आश्रमीको जोती हुई भूमिमें उत्पन्न होनेवाले चावल, गेहूँ आदि अन्न नहीं खाने चाहिये। बिना जोते पैदा हुआ अन्न भी यदि असमयमें पका हो, तो उसे भी न खाना चाहिये। आगसे पकाया हुआ या कच्चा अन्न भी न खाय। केवल सूर्यके तापसे पके हुए कन्द, मूल, फल आदिका ही सेवन करे॥ १८॥
+<details><summary>वीरराघवः</summary>
+
+नियमानाह - **नेति** । कृष्टपच्यं कृष्याद्युपायैः निष्पन्नं शाल्यन्नादिकं नाऽश्नीयात्, वनस्थ इति शेषः । अकृष्टपच्यमपि फलमूलादिकमकालतः पाककालात्पूर्वमेव परिपाकावस्थायाः पूर्वमेव । तथा अग्निपक्वमामञ्च नाश्नीयात् । उत अपि तु अर्कपक्वं सूर्यकिरणपक्वं फलादिकमेव आहरेत् अश्नीयात् ॥ १८ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-वानप्रस्थाश्रमियु उत्तिरुव नॆलदल्लि बॆळॆद अक्कि, गोधि मुन्ताद धान्यगळन्नु तिन्नकूडदु. उळदे उत्पन्नवाद धान्यवू कूड अकालदल्लि बॆळॆदिद्दरॆ अदन्नु कूड तिन्नबारदु. बॆङ्कियल्लि बेयिसिद अथवा हसियाद धान्यवन्नू तिन्नबारदु. केवल सूर्यन तापदिन्द पक्ववाद कन्द, मूल, फल मुन्तादवुगळन्ने सेविसबेकु. ॥18॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1403,13 +1764,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 नेति ॥ कृष्टपच्यं कृष्याद्युपायैर्निष्पन्नं शाल्यन्नादिकं नाश्नीयात् । वनस्थ इति सर्वत्र शेषः । अकृष्टपच्यमपि फलमूलादिकमकालतः परिपाककालात्पूर्वमेव परिपक्वं नाश्नीयात् । अग्निपक्वमामं च नाश्नीयात् । उत अः तु स्वस्वकाले अर्कपक्वं सूर्यकिरणपक्वं फलादिकमेवाहरेत् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-नियमानाह - **नेति** । कृष्टपच्यं कृष्याद्युपायैः निष्पन्नं शाल्यन्नादिकं नाऽश्नीयात्, वनस्थ इति शेषः । अकृष्टपच्यमपि फलमूलादिकमकालतः पाककालात्पूर्वमेव परिपाकावस्थायाः पूर्वमेव । तथा अग्निपक्वमामञ्च नाश्नीयात् । उत अपि तु अर्कपक्वं सूर्यकिरणपक्वं फलादिकमेव आहरेत् अश्नीयात् ॥ १८ ॥
 </details>
 </details>
 
@@ -1430,9 +1784,38 @@ _________________
 **A person in vānaprastha life should not eat grains grown by tilling of the fields. He should also not eat grains that have grown without tilling of the field but are not fully ripe. Nor should a vānaprastha eat grains cooked in fire. Indeed, he should eat only fruit ripened by the sunshine.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+कृष्टपच्यं कर्षणादिना पक्वं व्रीह्यन्नम् । अकालतः विहितकालमुल्लङ्घ्य । आमम् अग्न्यादिनाऽनाप्तपाकम् आमलकादि ॥ १८ ॥
 </details>
 
-#### श्लोक-१९
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+कृष्टपच्यं कर्षणपक्वं नाश्नीयान्न भक्षयीत । तर्ह्यकृष्टस्य सर्वदाऽभ्यनुज्ञानं किमित्यत आह ॥ अकृष्टमपीति । अकालतः कालमुल्लङ्घ्य । आममामलकादिकम् ॥ १८ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+कृष्टपच्यं कर्षणादिना भूम्यादौ जायमानं धान्यादिकम् । अकृष्टमप्यकालतो जायमानम् । अग्निपक्कं वा नाश्नीयादिति योजना । आमं वाऽर्कपक्वमुत वाऽऽहरेदिति योजना ॥ १८ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+वानप्रस्थ-आश्रमीको जोती हुई भूमिमें उत्पन्न होनेवाले चावल, गेहूँ आदि अन्न नहीं खाने चाहिये। बिना जोते पैदा हुआ अन्न भी यदि असमयमें पका हो, तो उसे भी न खाना चाहिये। आगसे पकाया हुआ या कच्चा अन्न भी न खाय। केवल सूर्यके तापसे पके हुए कन्द, मूल, फल आदिका ही सेवन करे॥ १८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+वानप्रस्थाश्रमियु उत्तिरुव नॆलदल्लि बॆळॆद अक्कि, गोधि मुन्ताद धान्यगळन्नु तिन्नकूडदु. उळदे उत्पन्नवाद धान्यवू कूड अकालदल्लि बॆळॆदिद्दरॆ अदन्नु कूड तिन्नबारदु. बॆङ्कियल्लि बेयिसिद अथवा हसियाद धान्यवन्नू तिन्नबारदु. केवल सूर्यन तापदिन्द पक्ववाद कन्द, मूल, फल मुन्तादवुगळन्ने सेविसबेकु. ॥18॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1447,7 +1830,7 @@ _________________
 He should with grains of wild growth prepare and offer into the fire Charu and Purodasas which are of a permanent character. When a fresh supply of food and these things is obtained, he should avoid the use of the old (supply).
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 वन्यैश्चरुपुरोडाशान् निर्वपे[^m13]न्नित्यचोदितान्।  
 लब्धे [^m14]नवे नवेऽन्नाद्ये[^m14] पुराणन्तु परित्यजेत्॥ १९ ॥
@@ -1460,15 +1843,18 @@ _________________
 लब्धे नवे नवेन्नाद्ये पुराणं तुं परित्यजेत् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-जंगलोंमें अपने-आप पैदा हुए धान्योंसे नित्य-नैमित्तिक चरु और पुरोडाशका हवन करे। जब नये-नये अन्न, फल, फूल आदि मिलने लगें, तब पहलेके इकट्ठे किये हुए अन्नका परित्याग कर दे॥ १९॥
+<details><summary>वीरराघवः</summary>
+
+एवं [^v23]वानप्रस्थस्य धर्म उक्तः । अथ आवश्यकान्नियमानाह - **वन्यैरिति** । वन्यैः नीवारादिभिः चरुपुरोडाशान् कालचोदितान्नित्यान्निर्वपेत् । नीवारादिनिष्पन्नैरेव चरुपुरोडाशैः यथोदितधर्मान् कुर्यादित्यर्थः । नवे नवे नूतने नूतने अन्नाद्ये अन्ने लब्धे पुराणं पूर्वसञ्चितमन्नाद्यं परित्यजेत् ॥ १९ ॥
+
+[^v23]: B,W वानस्थो
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-काडिनल्लि तानागिये बॆळॆद धान्यगळिन्द नित्य-नैमित्तिक चरु मत्तु पुरोडाशवन्नु सिद्धगॊळिसि हवन माडबेकु. हॊसदागि अन्न, फल, पुष्प मुन्तादवुगळु सिगलु प्रारम्भवादाग सङ्ग्रहिसिट्ट हळॆय आहारवन्नु त्यजिसिबिडबेकु. ॥19॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1485,16 +1871,6 @@ _________________
 २२ ॥ द्वादशाब्दाद्यनन्तरमपि यदि धर्मानुष्ठाने शक्तस्तर्हि वन एव वसेत् । ज्ञानाभ्यासे योग्यश्चेत्संन्यसेदित्युत्तराध्याये वक्ष्यति तदुभयरहितस्य कृत्यमाह-यदेति ॥ यदा च स वानप्रस्थः एकाब्दाद्यनन्तरं व्याध्यादिभिर्जरया वा स्वकीयक्रियायामन्वीक्षिक्यामात्मविचाररूपायां विद्यायां तुरीयाश्रमधर्मे चाकल्पः असमर्थस्तदा अनशनादिकं कुर्यात् । आदिपदेनाग्नद्यारोहणादिकं वक्ष्यमाणं विवक्षितम् ।  
 २३ ॥ अनशनादिकं करिष्यतः पूर्वकृत्यमाह-आत्मनीति ॥ ज्वालापानैः अग्नीनात्मनि समारोप्य देहादावहंममात्मतां च संन्यस्य त्यक्त्वा यथार्हतः यथायोग्यं स्वस्वकारणे सङ्घातं देहेन्द्रियादिसमूहं सम्यक् न्यसेत् विलापयेत् ।  
 २४ ॥ विलापनं दर्शयति-ख इति ॥ ख आकाशे खानि शरीरमच्छिद्राणि
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-एवं [^v23]वानप्रस्थस्य धर्म उक्तः । अथ आवश्यकान्नियमानाह - **वन्यैरिति** । वन्यैः नीवारादिभिः चरुपुरोडाशान् कालचोदितान्नित्यान्निर्वपेत् । नीवारादिनिष्पन्नैरेव चरुपुरोडाशैः यथोदितधर्मान् कुर्यादित्यर्थः । नवे नवे नूतने नूतने अन्नाद्ये अन्ने लब्धे पुराणं पूर्वसञ्चितमन्नाद्यं परित्यजेत् ॥ १९ ॥
-
-[^v23]: B,W वानस्थो
-
 </details>
 </details>
 
@@ -1515,9 +1891,38 @@ _________________
 **A vānaprastha should prepare cakes to be offered in sacrifice from fruits and grains grown naturally in the forest. When he obtains some new grains, he should give up his old stock of grains.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+वन्यैर् देवव्रीह्यादिभिः । कालचोदितान् तत्तत्कालविहितान् ॥ १९ ॥
 </details>
 
-#### श्लोक-२०
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+वन्यैर्वनभवैर्दीर्घशूकादिकैः । कालचोदितांस्तत्तत्कालोक्तान् । नवे नवान्नाद्ये लब्धे उक्तरूपे पुराणं पूर्वं सङ्गृहीतं परित्यजेत् ॥ १९ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+वन्यैरारण्यकैर्देवव्रीह्यादिभिः । तदलाभेऽन्येन वा येन केनचिल्लब्धेन काल-चोदितान् दर्शपूर्णमासादिकाले विहितान् चरुपुरोडाशादीन्निर्वपेत् । पुराणं जीर्णं तु परित्यजेदिति योजना ॥ १९ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जंगलोंमें अपने-आप पैदा हुए धान्योंसे नित्य-नैमित्तिक चरु और पुरोडाशका हवन करे। जब नये-नये अन्न, फल, फूल आदि मिलने लगें, तब पहलेके इकट्ठे किये हुए अन्नका परित्याग कर दे॥ १९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+काडिनल्लि तानागिये बॆळॆद धान्यगळिन्द नित्य-नैमित्तिक चरु मत्तु पुरोडाशवन्नु सिद्धगॊळिसि हवन माडबेकु. हॊसदागि अन्न, फल, पुष्प मुन्तादवुगळु सिगलु प्रारम्भवादाग सङ्ग्रहिसिट्ट हळॆय आहारवन्नु त्यजिसिबिडबेकु. ॥19॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1532,7 +1937,7 @@ _________________
 Only for the sake of his fire he should seek after a house like a hut or a mountain cave; but he should himself bear (not fear to bear the severities of) wind, snow, fire, rain and sun’s heat.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अग्न्यर्थमेव शरणमुटजं वाऽद्रिकन्द[^m15]रम्।  
 श्रयेत हिमवाय्वग्निवर्षार्कातप[^m16]षाट् स्वयम्॥ २० ॥
@@ -1545,15 +1950,15 @@ _________________
 श्रयेत हिमवाय्वग्निवर्षार्कातपषाट्स्वयम् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-अग्निहोत्रके अग्निकी रक्षाके लिये ही घर, पर्णकुटी अथवा पहाड़की गुफाका आश्रय ले। स्वयं शीत, वायु, अग्नि, वर्षा और घामका सहन करे॥ २०॥
+<details><summary>वीरराघवः</summary>
+
+अग्न्यर्थमग्नीनां रक्षणार्थमेव उटजं पर्णशालात्मकं शरणं स्वगृहं कुर्यात् । अथवा अद्रिकन्दरं पर्वतगुहां वा श्रयेत, स्वयन्तु हिमञ्च वायुश्च अग्निश्च वर्षञ्च सूर्यातपश्च तान् सहत इति हिमवाय्वग्निवर्षार्कातपषाट् ॥ २० ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अग्निहोत्रद अग्निय रक्षणॆगागिये मनॆयन्नु, पर्णकुटियन्नु अथवा पर्वतद गुहॆयन्नु आश्रयिसबेकु. स्वतः चळि, गाळि, मळॆ बिसिलुगळन्नु सहिसिकॊळ्ळबेकु. ॥20॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1563,13 +1968,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 अग्नीति ॥ अग्न्यर्थमग्नीनां रक्षणार्थमेवोटजं पर्णशालात्मकं शरणं गृहं स्वीकुर्यात् । अथवा अद्रिकन्दरं पर्वतगुहामाश्रयेत । स्वयं तु हिमवाय्वादीन् सहत इति तथा भवेत् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-अग्न्यर्थमग्नीनां रक्षणार्थमेव उटजं पर्णशालात्मकं शरणं स्वगृहं कुर्यात् । अथवा अद्रिकन्दरं पर्वतगुहां वा श्रयेत, स्वयन्तु हिमञ्च वायुश्च अग्निश्च वर्षञ्च सूर्यातपश्च तान् सहत इति हिमवाय्वग्निवर्षार्कातपषाट् ॥ २० ॥
 </details>
 </details>
 
@@ -1590,9 +1988,38 @@ _________________
 **A vānaprastha should prepare a thatched cottage or take shelter of a cave in a mountain only to keep the sacred fire, but he should personally practice enduring snowfall, wind, fire, rain and the shining of the sun.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अग्न्यर्थम् अग्निरक्षणार्थम् । उटजं पर्णशालाम् । शरणं गृहम् अन्यदा हिमादिकं श्रयेत । आतपनम् आतपः ॥ २० ॥
 </details>
 
-#### श्लोक-२१
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+अग्न्यर्थमाशुशुक्षणि संरक्षार्थम् । शरणं गृहम् । तत्किमात्मकमित्यत आह ॥ उटजं वाऽद्रिकन्दरं वाश्रयेतेति । ‘‘पर्णशालोटजोऽस्त्रियामि’’त्यमरः । उटजस्तृणपर्णादिरिति देशी-कोशादुटजाज्जायते । अन्यत्रापीति डः । आतपनस्तापः । ‘‘तपनस्तरणौ तापे भल्लाते नरकान्तर’’ इति विश्वः । श्रयेत सहेतेत्यर्थः ॥ २० ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+अग्न्यर्थमेवाग्निरक्षणार्थमेवोटजं पर्णशालामद्रिकन्दरं वाऽऽश्रयेत् । स्वयं तु हिमादींस्तत्सहनवान् भवेदिति योजना ॥ २० ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+अग्निहोत्रके अग्निकी रक्षाके लिये ही घर, पर्णकुटी अथवा पहाड़की गुफाका आश्रय ले। स्वयं शीत, वायु, अग्नि, वर्षा और घामका सहन करे॥ २०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अग्निहोत्रद अग्निय रक्षणॆगागिये मनॆयन्नु, पर्णकुटियन्नु अथवा पर्वतद गुहॆयन्नु आश्रयिसबेकु. स्वतः चळि, गाळि, मळॆ बिसिलुगळन्नु सहिसिकॊळ्ळबेकु. ॥20॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1607,7 +2034,7 @@ _________________
 Wearing uncut the hair, beard, nails, without washing the dirt on his body and having matted locks, furnished with a jar of water and a deer skin and with the only furniture of a staff, barks and the utensils and things connected with his sacred fire, observing silence, he should live in the forest for twelve years or eight or four or two or at least one year,—to that length of time by which the mind is not brought to confusion through difficulties.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 केशरोमनखश्मश्रुमलानि जटिलो दधत्।  
 कमण्डल्वजिने दण्डवल्कला[^m17]दिपरिच्छदान्॥ २१ ॥
@@ -1618,21 +2045,6 @@ _________________
 कमण्डल्वजिने दण्डवल्कलाग्निपरिच्छदान् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-सिरपर जटा धारण करे और केश, रोम, नख एवं दाढ़ी-मूँछ न कटवाये तथा मैलको भी शरीरसे अलग न करे। कमण्डलु, मृगचर्म, दण्ड, वल्कल-वस्त्र और अग्निहोत्रकी सामग्रियोंको अपने पास रखे॥ २१॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-तलॆयल्लि जटॆयन्नु धरिसबेकु मत्तु कूदलु, रोम, उगुरु हागू गड्ड-मीसॆगळन्नु कत्तरिसबारदु. मैकॊळॆयन्नू कूड तॆगॆयबारदु. कमण्डलु, मृग चर्म, दण्ड, वल्कल-वस्त्र मत्तु अग्निहोत्रद सामग्रिगळन्नु मात्रवे तन्न बळि इरिसिकॊळ्ळबेकु. ॥21॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-केशादीन् मलं चाप्रक्षालनेन धारयन् । कमण्डल्व्-आदींश् च दधत् ॥२१॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
@@ -1641,6 +2053,14 @@ _________________
 
 [^v24]: W omits
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+केशादीन् मलं चाप्रक्षालनेन धारयन् । कमण्डल्व्-आदींश् च दधत् ॥२१॥
 </details>
 </details>
 
@@ -1661,9 +2081,38 @@ _________________
 **The vānaprastha should wear matted locks of hair on his head and let his body hair, nails and moustache grow. He should not cleanse his body of dirt. He should keep a waterpot, deerskin and rod, wear the bark of a tree as a covering, and use garments colored like fire.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अग्निपरिच्छदा दर्भादयः ॥ २१ ॥
 </details>
 
-#### श्लोक-२२
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+केशाः शिखाः । रोमाणि उरःस्थितानि । श्मश्रूणि मुखगानि । मलमेषु वा स्वतन्त्रं गात्राप्रक्षालनेन वा तानि दधत् । जटिलो जटावान् । ‘‘जटिलस्तु जटायुत’’ इति विश्वः । इलजन्तः । ‘‘वल्कलं चीरवासो वलतेर्बाहुलकात्कलः । वल्को वल्कलमस्त्रियाम्’’ इत्यमरः । वल्कं लातीति वा । अग्निपरिच्छदानरण्यादीन् दधत् ॥ २१ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+केशान् शिरसि विद्यमानान् रोमाणि कक्षोपस्थादौ विद्यमानान्नखान् श्मश्रूणि मुखे विद्यमानानि । एतद्रूपाणि मलानि देहसम्पृक्तमृदं वा । एवं कमण्डल्वादीनि वल्कलानि परिधानयोग्यानि वृक्षत्वग्रूपाणि । अग्निपरिच्छदान् दर्भान् दधत् ॥ २१ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+सिरपर जटा धारण करे और केश, रोम, नख एवं दाढ़ी-मूँछ न कटवाये तथा मैलको भी शरीरसे अलग न करे। कमण्डलु, मृगचर्म, दण्ड, वल्कल-वस्त्र और अग्निहोत्रकी सामग्रियोंको अपने पास रखे॥ २१॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+तलॆयल्लि जटॆयन्नु धरिसबेकु मत्तु कूदलु, रोम, उगुरु हागू गड्ड-मीसॆगळन्नु कत्तरिसबारदु. मैकॊळॆयन्नू कूड तॆगॆयबारदु. कमण्डलु, मृग चर्म, दण्ड, वल्कल-वस्त्र मत्तु अग्निहोत्रद सामग्रिगळन्नु मात्रवे तन्न बळि इरिसिकॊळ्ळबेकु. ॥21॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1673,25 +2122,10 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 चरेद्वनेद्वादशाब्दानष्टौ वा चतुरो मुनिः।  
 द्वावेकं वा यथा बुद्धिर्न विपद्येत कृच्छ्रतः॥ २२ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-विचारवान् पुरुषको चाहिये कि बारह, आठ, चार, दो या एक वर्षतक वानप्रस्थ-आश्रमके नियमोंका पालन करे। ध्यान रहे कि कहीं अधिक तपस्याका क्लेश सहन करनेसे बुद्धि बिगड़ न जाय॥ २२॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-विचार शीलनाद मनुष्यनु हन्नॆरडु, ऎण्टु, नाल्कु, ऎरडु अथवा ऒन्दु वर्षदवरॆगॆ वानप्रस्थाश्रमद नियमगळन्नु पालिसबेकु. ऎल्लादरू हॆच्चु तपस्सिन क्लेशगळन्नु सहिसुवुदरिन्द बुद्धियु कॆट्टुहोगदन्तॆ गमनविरिसबेकु. ॥22॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-कृच्छ्रतस् तपः-क्लेशाद् यथा बुद्धिर् न नश्येत्, तथा चरेत् ॥२२॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1707,6 +2141,14 @@ _________________
 </details>
 </details>
 
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+कृच्छ्रतस् तपः-क्लेशाद् यथा बुद्धिर् न नश्येत्, तथा चरेत् ॥२२॥
+</details>
+</details>
+
 <details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>अभय-चरणः - Synonyms</summary>
@@ -1719,9 +2161,38 @@ _________________
 **Being very thoughtful, a vānaprastha should remain in the forest for twelve years, eight years, four years, two years or at least one year. He should behave in such a way that he will not be disturbed or troubled by too much austerity.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+न विपद्येत क्लिष्टो न भवेत् ॥ २२ ॥
 </details>
 
-#### श्लोक-२३
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+द्वादशाब्दान् वत्सरान् । यथायथमन्वेत्यब्दपदम् । बुद्धिः कृच्छ्रतो यथा न विपद्येत न भवेन्नष्टा तथाचरेत् ॥ २२ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+मुनिर्वनस्थो बुद्धिः कष्टतो यथा न विपद्येत । तथा द्वादशाब्दानष्टौ चतुरो वा द्वावेकं वा वने चरेदिति श्लोकद्वययोजना ॥ २२ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+विचारवान् पुरुषको चाहिये कि बारह, आठ, चार, दो या एक वर्षतक वानप्रस्थ-आश्रमके नियमोंका पालन करे। ध्यान रहे कि कहीं अधिक तपस्याका क्लेश सहन करनेसे बुद्धि बिगड़ न जाय॥ २२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+विचार शीलनाद मनुष्यनु हन्नॆरडु, ऎण्टु, नाल्कु, ऎरडु अथवा ऒन्दु वर्षदवरॆगॆ वानप्रस्थाश्रमद नियमगळन्नु पालिसबेकु. ऎल्लादरू हॆच्चु तपस्सिन क्लेशगळन्नु सहिसुवुदरिन्द बुद्धियु कॆट्टुहोगदन्तॆ गमनविरिसबेकु. ॥22॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1736,7 +2207,7 @@ _________________
 When, through diseases or old age, he is not capable of that course of duties proper to him, he should observe fasts and other vows in trying to gain wisdom (knowledge of divine things).
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 यदाऽक[^m18]ल्यः स्वक्रियायां व्याधिभिर्जर[^m19]याऽथवा।  
 आन्वीक्षिक्यां [^m20]च विद्यायां कुर्यादनशनादिकम्॥ २३ ॥
@@ -1751,26 +2222,19 @@ _________________
 आन्वीक्षिक्यां वा विद्यायां कुर्यादनशनादिकम् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-वानप्रस्थी पुरुष जब रोग अथवा बुढ़ापेके कारण अपने कर्म पूरे न कर सके और वेदान्त-विचार करनेकी भी सामर्थ्य न रहे, तब उसे अनशन आदि व्रत करने चाहिये॥ २३॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-वानप्रस्थाश्रमवन्नु कैगॊण्ड मनुष्यनिगॆ रोगद अथवा मुप्पिन कारणदिन्द तन्न कर्मगळन्नु पूर्ण गॊळिसलु मत्तु वेदान्त विचार माडुव सामर्थ्यवु उळियदिद्दाग अवनु उपवासवे मुन्ताद व्रतवन्नु आचरिसबेकु. ॥23॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-द्वादशाब्दाद्य्-अनन्तरम् अपि यदि स्व-धर्मानुष्ठाने शक्तः, तर्हि वन एव वसेत्। यदि तु ज्ञानाभ्यासे योग्यः, तर्हि सन्न्यसेद् इत्य् उत्तराध्याये वक्ष्यति । तद् उभय-रहितस्य तु यत् कृत्यं, तद् आह—यदाऽकल्पोऽसमर्थः । आन्वीक्षिक्यां विद्यायां ज्ञानाभ्यासे॥२३॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
 
 यदा द्वादशाब्दाद्यनन्तरं, व्याध्यादिभिरुतजरया वा स्वक्रियायां स्वकीयधर्माचरणे आन्वीक्षिक्यां आत्मविचाररूपायां विद्यायां तुरीयाश्रमधर्मे च अशक्तस्तदा अनशनादिकम्, आदिशब्देनाग्न्यारोपणादिकं वक्ष्यमाणं विवक्षितम् । तत्कुर्यात् ॥ २३ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+द्वादशाब्दाद्य्-अनन्तरम् अपि यदि स्व-धर्मानुष्ठाने शक्तः, तर्हि वन एव वसेत्। यदि तु ज्ञानाभ्यासे योग्यः, तर्हि सन्न्यसेद् इत्य् उत्तराध्याये वक्ष्यति । तद् उभय-रहितस्य तु यत् कृत्यं, तद् आह—यदाऽकल्पोऽसमर्थः । आन्वीक्षिक्यां विद्यायां ज्ञानाभ्यासे॥२३॥
 </details>
 </details>
 
@@ -1791,9 +2255,38 @@ _________________
 **When because of disease or old age one is unable to perform his prescribed duties for advancement in spiritual consciousness or study of the Vedas, he should practice fasting, not taking any food.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अकल्पो ऽसमर्थः । आन्वीक्षिक्याम् आत्मविचारलक्षणायाम् अनशनम् अशनत्यागः । तत्राशक्तौ मासे गते पक्षे वा दिवसे वाऽश्नीयादित्यादिकमादिपदेन गृहीतम् । यथाऽऽह याज्ञवल्क्यः– ‘पक्षे गते वा प्राश्नीयान्मासे वाऽहनि चागते’ इति ॥ २३ ॥
 </details>
 
-#### श्लोक-२४
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+अकल्पोऽदक्ष आन्वीक्षिक्यां विद्यायाम् अनु श्रवणोत्तरमीक्षेक्षणमन्वीक्षा सा प्रयोजनमस्यास् तदस्य प्रयोजनमिति ठक् । ‘‘आन्वीक्षकी दण्डनीतिस्तर्कविद्ये’’त्यमरः । निरर्थिकाया आन्वीक्षिक्या इतरेयमिति ज्ञेयम् । दण्डश्च भगवांस्तन्नीतिरान्वीक्षकी । यथोक्तं शान्तौ राजधर्मेषु दण्डप्रजागरे भीष्मेण । ‘‘दण्डो हि भगवान् विष्णुर्यज्ञो नारायणः प्रभुः’’ इति । ‘‘दण्डनीतिर्जगद्धात्री दण्डो हि बहुविग्रह’’ इति च ब्रह्ममीमांसायाम् । तदाऽनशनादिकं कुर्यात् । आदिपदेन तत्रासामर्थ्ये मासे पक्षेऽहनि वाऽशनं कुर्यात् । यथोक्तं याज्ञवल्क्येन । ‘‘पक्षे गते वा प्राश्नीयान्मासे वाऽहनि चागत’’ इति ॥ २३ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+उक्तो वनस्थो यदा व्याधिभिर्जरया वा स्वक्रियायामग्निहोत्रेष्ट्यादि क्रियाया-मान्वीक्षिक्यां ब्रह्मापरोक्षहेतुभूतायां विद्यायां ब्रह्मविद्यायां तदुपदेशेऽकल्पोऽसमर्थस्तदा प्राणांस्त्यक्तु-मनशनादिकं कुर्यात् ॥ २३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+वानप्रस्थी पुरुष जब रोग अथवा बुढ़ापेके कारण अपने कर्म पूरे न कर सके और वेदान्त-विचार करनेकी भी सामर्थ्य न रहे, तब उसे अनशन आदि व्रत करने चाहिये॥ २३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+वानप्रस्थाश्रमवन्नु कैगॊण्ड मनुष्यनिगॆ रोगद अथवा मुप्पिन कारणदिन्द तन्न कर्मगळन्नु पूर्ण गॊळिसलु मत्तु वेदान्त विचार माडुव सामर्थ्यवु उळियदिद्दाग अवनु उपवासवे मुन्ताद व्रतवन्नु आचरिसबेकु. ॥23॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1808,7 +2301,7 @@ _________________
 He should withdraw the sacred fire into his own self, renounce the notions and attachments of “I” and “Mine,” and according to his fitness, contemplate all the gross effect as becoming one with its causes.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 आत्मन्य[^m21]ग्नीन् समारोप्य सन्न्यस्याऽहम्ममात्मताम्।  
 कारणेषु न्यसेत् सम्यक् सङ्घातं तु यथार्हतः॥ २४ ॥
@@ -1817,31 +2310,19 @@ He should withdraw the sacred fire into his own self, renounce the notions and a
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-अनशनके पूर्व ही वह अपने आहवनीय आदि अग्नियोंको अपनी आत्मामें लीन कर ले। ‘मैंपन’ और ‘मेरेपन’ का त्याग करके शरीरको उसके कारणभूत तत्त्वोंमें यथायोग्य भलीभाँति लीन करे॥ २४॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-उपवासद मॊदलिगॆ अवनु तन्न आहवनीय मुन्ताद अग्निगळन्नु तन्न आत्मनल्लि लीनगॊळिसिकॊळ्ळबेकु. ‘नानु मत्तु नन्नदु’ इवन्नु त्यागमाडि शरीरवन्नु अदर कारण भूत तत्त्वगळल्लि यथोचितवागि चॆन्नागि लीनगॊळिसबेकु. ॥24॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-कार्यस्याकारण-लय-ज्ञान-मात्रं विलापनम् इति च ॥२४॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
-
-अनशनादि करिष्यतः पूर्व-कृत्यम् आह—आत्मनीत्य्-आदि यावत्-समाप्ति । यथार्थतः यथा-योग्यम् । स्व-कारणेष्व् आकाशादिषु । सङ्घातं देहं न्यसेत् प्रविलापयेत् ॥२४॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
 
 तदेवाऽह - **आत्मनीति** । अग्नीनात्मनि समारोप्य अहङ्कारममकारौ सन्न्यस्य त्यक्त्वा यथायोग्यं स्वस्वकारणे सङ्घातं भूतसङ्घातरूपं शरीरेन्द्रियजातादिकं सम्यक् न्यसेत् लीनमनुसन्दधीत ॥ २४ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका), विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
+
+अनशनादि करिष्यतः पूर्व-कृत्यम् आह—आत्मनीत्य्-आदि यावत्-समाप्ति । यथार्थतः यथा-योग्यम् । स्व-कारणेष्व् आकाशादिषु । सङ्घातं देहं न्यसेत् प्रविलापयेत् ॥२४॥
 </details>
 </details>
 
@@ -1862,9 +2343,43 @@ He should withdraw the sacred fire into his own self, renounce the notions and a
 The body is an effect of a cause, namely the five material elements (earth, water, fire, air and sky). In other words, one should know perfectly well that the material body is nothing but a combination of the five elements. This knowledge constitutes merging of the material body and the five material elements. Merging into Brahman in perfect knowledge means understanding perfectly that one is not the body but a spiritual soul.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+कार्यस्याकारण-लय-ज्ञान-मात्रं विलापनम् इति च ॥२४॥
 </details>
 
-#### श्लोक-२५
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+म्रियमाणेन पुरुषेणाध्यात्मं कार्यकारणजातं यत् तत्रेदं कार्यमेतस्मिन् कारणे विलीयत इति ध्यानं कर्तव्यमित्यभिप्रायेणाह– कारणेष्विति ॥ सङ्घातं कार्यजातम् । न्यासो ज्ञानपूर्वकं ध्यानम् । ‘कार्यस्य कारणलयज्ञानमात्रं विलापनम्’ इति वचनात् ॥ २४ ॥
+</details>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+कारणेषु न्यसेत्सम्यगिति श्लोके कारणेषु सङ्घातं न्यसेदित्युक्तम् । न्यसनं किंरूप-मित्यतस्तदर्थं कथयन्मानमुदाहरति ॥ कार्यस्येति । सङ्घातमित्यस्य कार्यमित्यर्थः । कारणे लयज्ञानमात्रं न्यासशब्दार्थो विलापनमिति ॥ ततश्चायं श्लोकार्थः ॥ वानप्रस्थस्यानशनादिके कर्तव्ये तत्प्राक्कर्तव्यमाह ॥ आत्मनीति । अग्नीन्गार्हपत्यादीनात्मनि स्वस्मिन्नारोप्य देहगेहादावहंममात्मतां सन्न्यस्य त्यक्त्वा कारणेषु सङ्घातं कार्यम् । यथार्हतस्तत्तत्कार्यं तत्तत्कारणेषु सम्यङ्न्यसेल्लापयेत् । तत्र लीयते तदधीनं चेति सम्यक् चिन्तयेत् । कारणे लापयेदिति क्वचित्पाठः । स च विलापनमिति तात्पर्यश्लिष्ट इति श्लाघिष्ठ इति केचित् ॥ २४ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+अग्नीनाहवनीयादीन् आत्मनि देहे आरोप्याहं ममात्मतामहं स्वतन्त्रो ममेदं शरीरादिकमित्यहङ्कारममकारौ सन्न्यस्य सन्त्यज्य सङ्घातं कार्यम् । यथार्हतो यथायोग्यं कारणेषु सम्यक् न्यसेत् । तत्र लीनं चिन्तयेत् । यद्यपि योगिमृतकाले लयो नास्ति तथाऽपि तदज्ञानमेव विलापनम् । तदुक्तं तात्पर्ये ॥ यदज्ञानमित्यादि ॥ २४ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+अनशनके पूर्व ही वह अपने आहवनीय आदि अग्नियोंको अपनी आत्मामें लीन कर ले। ‘मैंपन’ और ‘मेरेपन’ का त्याग करके शरीरको उसके कारणभूत तत्त्वोंमें यथायोग्य भलीभाँति लीन करे॥ २४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+उपवासद मॊदलिगॆ अवनु तन्न आहवनीय मुन्ताद अग्निगळन्नु तन्न आत्मनल्लि लीनगॊळिसिकॊळ्ळबेकु. ‘नानु मत्तु नन्नदु’ इवन्नु त्यागमाडि शरीरवन्नु अदर कारण भूत तत्त्वगळल्लि यथोचितवागि चॆन्नागि लीनगॊळिसबेकु. ॥24॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1879,25 +2394,10 @@ The body is an effect of a cause, namely the five material elements (earth, wate
 Possessed of understanding he should see that all the special divisions of Akasa in the body are absorbed into Akasa (the sky), breaths into the air, all warmth into the principle of heat, blood, phlegm and puss into water and the remaining things of a hard character (characterised by hardness) into the earth, all in the (reverse) order of their origin;
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 खे खानि वायौ निःश्वासांस्तेजस्यूष्माणमात्मवान्।  
 अप्स्वसृक्श्लेष्मपूयानि क्षितौ शेषं यथोद‍्भवम्॥ २५ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-जितेन्द्रिय पुरुष अपने शरीरके छिद्राकाशोंको आकाशमें, प्राणोंको वायुमें, गरमीको अग्निमें, रक्त, कफ, पीब आदि जलीय तत्त्वोंको जलमें और हड्डी आदि ठोस वस्तुओंको पृथ्वीमें लीन करे॥ २५॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-जितेन्द्रियनादवनु तन्न शरीरद छिद्राकाशगळन्नु महाकाशदल्लि, प्राणगळन्नु वायुविनल्लि, उष्णतॆयन्नु अग्नियल्लि, रक्त, कफ, कीवु मुन्ताद जलक्कॆ सेरिद तत्त्वगळन्नु जलदल्लि मत्तु मूळॆये मुन्ताद घनपदार्थगळन्नु पृथिवियल्लि लीनगॊळिसबेकु.॥25॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-तद् एव विभज्य दर्शयति—खे आकाशे स्वानि देह-गत-च्छिद्राणि । आत्मवान् धिमान्। शेषम् अस्थि-मांसादि-कठिनांशम् ॥२५॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1905,6 +2405,14 @@ Possessed of understanding he should see that all the special divisions of Akasa
 <details><summary>वीरराघवः</summary>
 
 तदेव सविस्तारमाह - **ख** इत्यादिना खे आकाशे खानि शरीरगतच्छिद्राणि प्रलीनानि भावयेत् निःश्वासान् देहगतानुच्छ्वासादीन् प्राणान् वायौ तथा ऊष्माणं तेजसि न्यसेत् । आत्मवान् धीमान् असृग्रुधिरं च श्लेष्म च पूयं मूत्रादिकञ्चेत्येतानि अप्सु शेषमस्थिमांसादिकं कठिनांशं क्षितौ - इत्येवं यथोद्भवं यद्यत उत्पन्नं तथा तदनतिक्रमेण स्वकारणेषु प्रलीनानि अनुसन्दधीत ॥ २५ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तद् एव विभज्य दर्शयति—खे आकाशे स्वानि देह-गत-च्छिद्राणि । आत्मवान् धिमान्। शेषम् अस्थि-मांसादि-कठिनांशम् ॥२५॥
 </details>
 </details>
 
@@ -1930,9 +2438,52 @@ Possessed of understanding he should see that all the special divisions of Akasa
 To be self-realized, one must understand the original sources of the various elements of the body. The body is a combination of skin, bone, muscle, blood, semen, urine, stool, heat, breath and so on, which all come from earth, water, fire, air and sky. One must be well conversant with the sources of all the bodily constituents. Then one becomes a self-realized person, or *ātmavān,* one who knows the self.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+यथार्हत इत्युक्तं विवृणोति– खे खानीति ॥ खे आकाशे खानि शरीरा-वच्छिन्नाकाशानि श्वासं शरीरवायुं बाह्यवायौ । शारीरमूष्माणं कारणतेजसि । आत्मवान् परमात्म-ज्ञानवान् । वशीकृतमना वा । श्लेष्मपूयासृक्कार्याणि अप्सु लीयन्त इति चिन्तयेत् । शेषं गन्धं क्षितौ । नन्वाकाशादेर्लाघवादीनामुत्पत्तेः कथमीयतामेव लयश्चिन्त्यत इति तत्राह– यथोद्भवमिति ॥ ‘आकाश-ल्लाघवं सौक्ष्म्यं शब्दं श्रोत्रं तथा बलम् । वायोस्तु प्रेरणा चेष्टा व्यूहनं सौक्ष्म्यमेव च । अग्नेस्तु दर्शनं शक्तिरौष्ण्यं रूपप्रकाशनम् । रसेभ्यो रसनं शैत्यं स्नेहक्लेदनमार्दवम् । भूमेर्गन्धस्तथा घ्राणं गौरवं मूर्तिरेव च ॥’ इति वचनात् । उत्पत्त्यनुसारेण लयश्चिन्तनीय इत्यर्थः ॥ २५ ॥
 </details>
 
-#### श्लोक-२६
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+यथार्हत इत्युक्तं विशदयति ॥ ख इति । खे आकाशे खानि शरीराकाशानि । निःश्वासं शारीरं वायुं वायौ बाह्यो ऊष्माणं तेजसि । आत्मवान्मनस्वी । असृक्श्लेष्मपूयान्यप्सु । क्षितौ शेषं गन्धम् । लाघवादीनामाकाशोत्पन्नत्वात्कुतस्तदनुक्तिरित्यत आह । यथोद्भवम्– ‘‘आकाशाल्लाघवं सौक्ष्म्यं शब्दं श्रोत्रं तथा बलम् । वायोस्तु प्रेरणा चेष्टा व्यूहनं सौक्ष्म्यमेव च । अग्नेस्तु दर्शनं शक्तिरौष्ण्यं रूपप्रकाशनम् । रसेभ्यो रसनं शैत्यं स्नेहक्लेदनमार्दवम् । भूमेर्गन्धस्तथा घ्राणं गौरवं मूर्तिरेव च’’ इति वचनादुत्पत्त्यनुसारेण लयश्चिन्तनीय इत्यर्थः ॥ २५ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+तदेव विवृणोति ॥ ख इति ॥ खानि मुखनासिकाश्रोत्रोदरविवराणि । आत्म-वान् जितमनस्कः । शेषमुक्तादन्यत्कठिणभागशरीरं यथोद्भवं कार्यकारणभावमनुसृत्य । अनेनान्येषामपि पञ्चभूतकार्याणां लाघवादीनामाकाशादिषु लयसङ्ग्रहो वचनान्तरानुसारात्सूचितः ।
+
+वचनन्तु–
+
+आकाशाल्लाघवं सौक्ष्म्यं शब्दं श्रोत्रं तथा बलम् ।
+
+वायोस्तु प्रेरणा चेष्टा व्यूहनं सौक्ष्म्यमेव च ।
+
+अग्नेस्तु दर्शनं शक्तिरौष्ण्यं रूपप्रकाशनम् ।
+
+रसेभ्यो रसनं शैत्यं स्नेहक्लेदनमार्दवम् ।
+
+भूमेर्गन्धस्तथा घ्राणं गौरवं मूर्तिरेव च ॥
+
+इति टीकायामुदाहृतम् ॥ २५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जितेन्द्रिय पुरुष अपने शरीरके छिद्राकाशोंको आकाशमें, प्राणोंको वायुमें, गरमीको अग्निमें, रक्त, कफ, पीब आदि जलीय तत्त्वोंको जलमें और हड्डी आदि ठोस वस्तुओंको पृथ्वीमें लीन करे॥ २५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+जितेन्द्रियनादवनु तन्न शरीरद छिद्राकाशगळन्नु महाकाशदल्लि, प्राणगळन्नु वायुविनल्लि, उष्णतॆयन्नु अग्नियल्लि, रक्त, कफ, कीवु मुन्ताद जलक्कॆ सेरिद तत्त्वगळन्नु जलदल्लि मत्तु मूळॆये मुन्ताद घनपदार्थगळन्नु पृथिवियल्लि लीनगॊळिसबेकु.॥25॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1947,7 +2498,7 @@ To be self-realized, one must understand the original sources of the various ele
 The organ of speech together with whatever is spoken into fire, the handicraft and the hands into Indra, steps (or feet) along with their motion into Vishnu and the organ of pleasure together with pleasure into Prajapati, Daksha;
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 वाचमग्नौ स वक्तव्यामिन्द्रे शिल्पं करावपि।  
 [^m22]पदानि[^m23]गत्या वयसि[^m23] रत्योपस्थं प्रजापतौ॥ २६ ॥
@@ -1958,11 +2509,6 @@ The organ of speech together with whatever is spoken into fire, the handicraft a
 
 </details>
 
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-स्थूलशरीरस्य लयमुक्तवा लिङ्गशरीरस्याह-वाचमिति ॥ तत्र यद्यपि यथोद्भवं लयस्य युक्तत्वादध्यात्मवादीनां स्वस्वकारणेषु राजसाहङ्कारेषु लयो वाच्यः । अधिदैवेभ्यस्तु नेन्द्रियाणामुत्पत्तिरिति तत्र तेषां लयानुसन्धानकथनमसङ्गतं तथापि तेषां तत्र लयानुसन्धानमद्वितीयात्मप्रतिपत्तयेऽतो यथाकथंचिल्लये न भाव्ये देवानामिन्द्रियप्रवर्तकत्वेन प्राधान्यादिन्द्रियतद्विषययोर्देवतासु लयः कथ्यते । वक्तव्यम् उक्तिः । भावे तव्यः । सवक्तव्यां सोक्तिकां वाचं वागिन्द्रियमग्नौ विनिर्दिशेत् ततोऽभिनिवेशयेत् । करौ शिल्पमादानादिरूपं व्यापारं चेन्द्रे तदधिदैवते गत्या सह पादौ वयसि कालात्मके विष्णौ रत्या सहोपस्थेन्द्रियं प्रजापतौ विनिर्दिशेत् ततोऽभिनिवेशयेत् । अग्रेऽप्येवम् ।
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
@@ -1970,9 +2516,33 @@ The organ of speech together with whatever is spoken into fire, the handicraft a
 एवम्भूतसङ्घातात्मकशरीरावयवानां यथोद्भवं स्वस्वकारणे लयानुसन्धानमुक्तं, अथ सव्यापारणां वागादीन्द्रियाणां स्वाऽधिदैवतेषु लयानुसन्धानप्रकारमाह - **वाचमिति** । यद्यप्यधिदैवतेभ्यो नेन्द्रियाणामुत्पत्तिरिति तत्र तेषां लयानुसन्धानमसङ्गतं, तथाऽपि तेषां तत् प्रवर्तकत्वेन प्राधान्यात्तैः तावत्संश्लेषानुसन्धानं तेषामपि स्वकारणे लयानुसन्धानाय कथ्यते । वक्तव्यमुक्तिः भावेतव्यः सवक्तव्यां सोक्तिकां वाचं वागिन्द्रियमग्नौ अधिदैवते, विनिर्दिशेदित्युत्तरेणान्वयः । करौ शिल्पमादानादिरूपं व्यापारञ्च इन्द्रे तदधिदैवते गत्या सह पादौ वयसि कालात्मके विष्णौरत्या सह उपस्थमिन्द्रियं प्रजापती अधिदैवते ॥ २६ ॥
 </details>
 </details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+स्थूलशरीरस्य लयमुक्तवा लिङ्गशरीरस्याह-वाचमिति ॥ तत्र यद्यपि यथोद्भवं लयस्य युक्तत्वादध्यात्मवादीनां स्वस्वकारणेषु राजसाहङ्कारेषु लयो वाच्यः । अधिदैवेभ्यस्तु नेन्द्रियाणामुत्पत्तिरिति तत्र तेषां लयानुसन्धानकथनमसङ्गतं तथापि तेषां तत्र लयानुसन्धानमद्वितीयात्मप्रतिपत्तयेऽतो यथाकथंचिल्लये न भाव्ये देवानामिन्द्रियप्रवर्तकत्वेन प्राधान्यादिन्द्रियतद्विषययोर्देवतासु लयः कथ्यते । वक्तव्यम् उक्तिः । भावे तव्यः । सवक्तव्यां सोक्तिकां वाचं वागिन्द्रियमग्नौ विनिर्दिशेत् ततोऽभिनिवेशयेत् । करौ शिल्पमादानादिरूपं व्यापारं चेन्द्रे तदधिदैवते गत्या सह पादौ वयसि कालात्मके विष्णौ रत्या सहोपस्थेन्द्रियं प्रजापतौ विनिर्दिशेत् ततोऽभिनिवेशयेत् । अग्रेऽप्येवम् ।
+</details>
 </details>
 
-#### श्लोक-२७
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+इदानीं वागादीन्द्रियाणामग्न्यादिदेवताधीनत्वमपि चिन्तनीयमित्याह– वाच-मिति ॥ सवक्तव्यमिति क्रियाविशेषणम् । प्रजापतौ दक्षे । ‘यथास्थानमित्यनेनाभिमानिनामभिमन्यमानानां तत्तदुत्पत्तिकारणमनुसृत्येत्युच्यते । सनादेन श्रोतव्येन सह । त्वचं त्वगिन्द्रियं स्पर्शेन सह, वायाविति शेषः । ज्योतिषि आदित्ये निवेशयेन् निविशतीति चिन्तयेत् ॥ २६ ॥
+</details>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+इदानीं वागादीन्द्रियाणामग्न्यादिदेवताधारत्वमपि चिन्तनीयमित्याह ॥ वाचमिति । सवक्तव्यामिति पाठे क्रियाविशेषणम् । विशेषणं च वाचः सवक्तव्यमिति पाठ इति ज्ञेयम् । इन्द्रे शिल्पं करव्यापारम् । करावपि गतिभिर्गमनादिभिः कार्यैः सह पदानि पादौ अङ्गुल्याद्यवयवविवक्षया पदानीति बहुवचनम् । त्रिपादबहुपादसङ्ग्रहार्थं पदानीति बहुवचनं वा । ज्वरस्त्रिपाद इत्यादेः । विष्णौ यज्ञे । गतिभिः पदानि वयसीत्यपि क्वचित्पाठः । तत्र द्वासुपर्णा द्विखग इत्यादेर्वयोरूपिणि हरावित्येवार्थः । रत्या सहोपस्थं गुह्येन्द्रियं प्रजापतौ दक्षे ॥ २६ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+देहभागानां पञ्चभूतकार्याणां तत्तल्लयमुक्त्वा कर्मेन्द्रियाणां सव्यापाराणा-मभिमानिदेवतासु अधीनत्वरूपलयचिन्तनमाह ॥ वाचमिति ॥ सवक्तव्यमिति क्रियाविशेषणम् । वाचं वक्तव्यं स्वहितं यथास्थानम् । अधिष्ठातृतया स्वस्थितिमनुसृत्याग्नौ विनिर्दिशेत् । तदधीनत्वरूपलयं चिन्तयेदिति योजना । एवमुत्तरत्रापि दक्षापेक्षयेन्द्रस्य मुख्याभिमानित्वादिन्द्रे शिल्पं करावपीत्युक्तम् । विष्णौ दक्षिणपादाभिमानिनि जयन्ते एकम् । वामपादाभिमानिशम्भावित्यपि ज्ञेयम् । प्रजापतौ दक्षे तत्समे मनौ चेति ग्राह्यम् । तेन न प्रसिद्धिविरोधः ॥ २६ ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1987,7 +2557,7 @@ The organ of speech together with whatever is spoken into fire, the handicraft a
 The organ of discharging with the act into Mrityu; (he should direct them) to their proper places; the sense of hearing with the sound into the cardinal points, the sense of touch and the touch itself into the presiding Atman (Vayu);
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 मृत्यौ [^m24]पायुञ्च सोत्सर्गं[^m24] यथास्थानं विनिर्दिशेत्।  
 दिक्षुश्रोत्रं [^m25]सनादेन स्प[^m26]र्शेनाध्यात्मनि त्वचम्॥ २७ ॥
@@ -2002,6 +2572,8 @@ _________________
 दिक्षु श्रोत्रं सनादेन स्पर्शमध्यात्मनि त्वचम् ॥
 </details>
 
+<details><summary>शाङ्करादि</summary>
+
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 विनिर्दिशेत् इमानि खानि खे विलापयामीति प्रयुञ्जीत । ततः अभिनिवेशयेत् विलापयेदिति क्रियाद्वयेन सर्वेषामन्वयः । निश्वासान् प्राणापानादीन् वायौ ऊष्माणं तेजसि असृक् रुधिरं च श्लेष्माणं पूयं मूत्रादि च तान्यप्सु शेषमस्थिमांसादिकं कठिनांशं क्षितौ एवं यथोद्भवं यद्यत उत्पन्नं तत् तस्मिन् विनिर्दिशेत्ततोऽभिनिवेशयेत् ।  
@@ -2011,7 +2583,19 @@ _________________
 </details>
 </details>
 
-#### श्लोक-२८
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+मित्रे पायुं विसर्गं मेहनं च । यथास्थानमभिमानिष्वभिमन्यमानानां जनकेषु जन्यानां चेति यथास्थानं विनिर्दिशेत् । स वनगो नादेन शब्देन सह श्रोत्रं दिक्षु । स्पर्शेन सह त्वचं त्वगिन्द्रियम् । अध्यात्मनि वायौ ॥ २७ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+मित्रे तन्नामके सूर्ये । मृत्याविति पाठे मृत्युपदेन मित्र एवान्यो वा कश्चन देव इति ज्ञातव्यम् । ज्ञानेन्द्रियाणां यथास्थानं देवतासु लयमाह ॥ दिक्ष्विति ॥ सनादेन श्रोतव्येन । अध्यात्मनि प्राणे । तस्यैव त्वगभिमानितयाऽऽत्मशब्दवाच्यसर्वदेहव्यापित्वात् ॥ २७ ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2026,26 +2610,13 @@ _________________
 Colours with the sense of seeing, O king, into light he should direct; the tongue with Varuna into water, the sense of smell and the things appealing to that sense into the earth;
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 रूपाणि चक्षुषा राजन् ज्योतिष्यभिनिवेशयेत्।  
 अप्सु प्रचेतसा जिह्वां घ्रेयैर्घ्राणं क्षितौ न्यसेत्॥ २८ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-इसी प्रकार वाणी और उसके कर्म भाषणको उसके अधिष्ठातृदेवता अग्निमें, हाथ और उसके द्वारा होनेवाले कला-कौशलको इन्द्रमें, चरण और उसकी गतिको कालस्वरूप विष्णुमें, रति और उपस्थको प्रजापतिमें एवं पायु और मलोत्सर्गको उनके आश्रयके अनुसार मृत्युमें लीन कर दे। श्रोत्र और उसके द्वारा सुने जानेवाले शब्दको दिशाओंमें, स्पर्श और त्वचाको वायुमें, नेत्रसहित रूपको ज्योतिमें, मधुर आदि रसके सहित* रसनेन्द्रियको जलमें और युधिष्ठिर! घ्राणेन्द्रिय एवं उसके द्वारा सूँघे जानेवाले गन्धको पृथ्वीमें लीन कर दे॥ २६—२८॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-हीगॆये वाणि मत्तु अदर कर्म भाषणवन्नु अदर अधिष्ठातृ देवतॆ अग्नियल्लियू, कै मत्तु अदरिन्दागुव कला-कौशल्यवन्नु इन्द्रनल्लियू, कालु मत्तु अदर गति (नडॆ)यन्नु कालस्वरूपनाद विष्णुविनल्लियू, रति मत्तु उपस्थवन्नु प्रजापतियल्लियू, पायु मत्तु मलोत्सर्गवन्नु अदर आश्रयक्कनुसार मृत्युविनल्लियू लीनगॊळिसबेकु. श्रोत्र मत्तु अदरिन्द केळुव शब्दवन्नु दिक्कुगळल्लियू, स्पर्श मत्तु त्वचॆयन्नु वायुविनल्लियू, नेत्रसहित रूपवन्नु ज्योतियल्लियू, मधुरवे मुन्ताद रसगळ सहित* रसनेन्द्रियवन्नु जलदल्लि हागू युधिष्ठिरने! घ्राणेन्द्रिय हागू अदरन्द मूसलागु गन्धवन्नु पृथिवियल्लि लीनगॊळिसबेकु. ॥26-28॥
-</details>
-
-<details><summary>पादटिप्पनी</summary>
-
-* यहाँ मूलमें ‘प्रचेतसा’ पद है, जिसका अर्थ ‘वरुणके सहित’ होता है। वरुण रसनेन्द्रियके अधिष्ठाता हैं। श्रीधर-स्वामीने भी इसी मतको स्वीकार किया है। परन्तु इस प्रसंगमें सर्वत्र इन्द्रिय और उसके विषयका अधिष्ठातृदेवमें लय करना बताया गया है, फिर रसनेन्द्रियके लिये ही नया क्रम युक्तियुक्त नहीं जँचता। इसलिये यहाँ श्रीविश्वनाथ चक्रवर्तीके मतानुसार ‘प्रचेतसा’ पदका (‘प्रकृष्टं चेतो यत्र स प्रचेतो मधुरादिरसस्तेन’—जिसकी ओर चित्त अधिक आकृष्ट हो, वह मधुरादि रस ‘प्रचेतस्’ है, उसके सहित) इस विग्रहके अनुसार प्रस्तुत अर्थ किया गया है और यही युक्तियुक्त मालूम होता है।
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2059,6 +2630,7 @@ Colours with the sense of seeing, O king, into light he should direct; the tongu
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 रूपाणीति ॥ हे राजन् युधिष्ठिर ! चक्षुपेन्द्रियेण सह रूपाणि तद्विषयभूतानि ज्योतिषि सूर्ये तदधिदैवते अभिनिवेशयेत् विलयं भावयेत् । रसगन्धयोस्तु इन्द्रियाद्याकर्षकत्वेन प्राधान्यविवक्षया देवतासहितस्य विषये लयमाह । अप्स्विति । प्रचेतसा वरुणेनाधिदैवेन सह जिह्वां रसनेन्द्रियमप्सु अप्शब्दोपलक्षितरसेषु अभिनिवेशययेत् । घ्राणशब्देनाश्विनोरपि ग्रहणम् । अश्विभ्यां सह घ्राणं घ्रेयैर्गन्धैरुपलक्षितायां क्षितौ अभिनिवेशयेत् इत्युत्तरार्द्धं स्वामिपादाः व्याचक्षते । परे तु प्रकरणस्वारस्यात् प्रकृष्टं चेतो यत्र स प्रचेताः मधुरादिरसस्तेन सह जिह्वाम् अप्सु जलाधिष्ठातरि वरुणे न्यसेत् । घ्रेयैः विविधगन्धैः सह घ्राणेन्द्रियं क्षितौ क्षीयतेऽत्रेति क्षितिस्तदधिष्ठातृदेवता तस्यामश्विनोरित्यर्थ इति व्याचक्षते ।
+</details>
 </details>
 
 <details><summary>गौडीय-टीकाः</summary>
@@ -2080,9 +2652,43 @@ Colours with the sense of seeing, O king, into light he should direct; the tongu
 **Thereafter, the object of speech, along with the sense of speech \[the tongue\], should be bestowed upon fire. Craftsmanship and the two hands should be given to the demigod Indra. The power of movement and the legs should be given to Lord Viṣṇu. Sensual pleasure, along with the genitals, should be bestowed upon Prajāpati. The rectum, with the power of evacuation, should be bestowed, in its proper place, unto Mṛtyu. The aural instrument, along with sound vibration, should be given to the deities presiding over the directions. The instrument of touch, along with the sense objects of touch, should be given to Vāyu. Form, with the power of sight, should be bestowed upon the sun. The tongue, along with the demigod Varuṇa, should be bestowed upon water, and the power of smell, along with the two Aśvinī-kumāra demigods, should be bestowed upon the earth.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+जिह्नां, रसेनेति शेषः । परे कवौ बृहस्पतौ । उशनसोऽपि कविशब्दवाच्यत्वात् तद्व्यावृत्त्यर्थं परे इति ॥ २८ ॥
 </details>
 
-#### श्लोक-२९
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+ज्योतिषि सूर्येऽप्सु जिह्वां प्रवेशयेत् । रसेन सहेति ज्ञेयम् । घ्रैयैर्गन्धैः क्षितौ क्ष्मायाम् । मनः मनोरथैरभिलाषैः सह चन्द्रे इति श्लोके कविः किमुशना अथवा कविर्मनीषी, कविं पुराणमित्यादेर्हरिः कश्चिद्विपश्चित्काव्यकरो वेति सन्देहं मन्दयन्नत्र विवक्षितमर्थमनूद्याह ॥ परः कविरिति । बृहस्पतिः । कवति कुशब्दे । अच इः कौतीति वा परः कविः शुक्रभिन्नो गुरुत्वेन तत्सदृश इति बृहस्पतिर्ग्राह्य इत्यर्थः । परे कवौ बृहस्पतौ बुद्धिं बोद्ध्यैरर्थैः सह ॥ २८ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+ज्योतिषि सूर्येऽभिनिवेशयेदित्येतत्पूर्वत्राप्यन्वेति । जिह्वां रसनीयेन सहेति शेषः । अप्सु वरुणे । घ्रेयैर्घ्रातव्यैः क्षितावश्विनोर्मुख्याभिमानित्वेऽपि धराया अमुख्याभिमानित्वमस्तीत्येवमुक्तिः । मनो बुद्धिरहङ्कारश्चित्तं चेतनेति पञ्चविधमनसोऽभिमानिदेवतासु लयमाह ॥ मन इति ॥ परे कवाविति परशब्देन विशेषणाद्बृहस्पतिरेव ग्राह्यः ॥ तदुक्तं तात्पर्ये ॥ पर इत्यादि ॥ २८ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इसी प्रकार वाणी और उसके कर्म भाषणको उसके अधिष्ठातृदेवता अग्निमें, हाथ और उसके द्वारा होनेवाले कला-कौशलको इन्द्रमें, चरण और उसकी गतिको कालस्वरूप विष्णुमें, रति और उपस्थको प्रजापतिमें एवं पायु और मलोत्सर्गको उनके आश्रयके अनुसार मृत्युमें लीन कर दे। श्रोत्र और उसके द्वारा सुने जानेवाले शब्दको दिशाओंमें, स्पर्श और त्वचाको वायुमें, नेत्रसहित रूपको ज्योतिमें, मधुर आदि रसके सहित* रसनेन्द्रियको जलमें और युधिष्ठिर! घ्राणेन्द्रिय एवं उसके द्वारा सूँघे जानेवाले गन्धको पृथ्वीमें लीन कर दे॥ २६—२८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+हीगॆये वाणि मत्तु अदर कर्म भाषणवन्नु अदर अधिष्ठातृ देवतॆ अग्नियल्लियू, कै मत्तु अदरिन्दागुव कला-कौशल्यवन्नु इन्द्रनल्लियू, कालु मत्तु अदर गति (नडॆ)यन्नु कालस्वरूपनाद विष्णुविनल्लियू, रति मत्तु उपस्थवन्नु प्रजापतियल्लियू, पायु मत्तु मलोत्सर्गवन्नु अदर आश्रयक्कनुसार मृत्युविनल्लियू लीनगॊळिसबेकु. श्रोत्र मत्तु अदरिन्द केळुव शब्दवन्नु दिक्कुगळल्लियू, स्पर्श मत्तु त्वचॆयन्नु वायुविनल्लियू, नेत्रसहित रूपवन्नु ज्योतियल्लियू, मधुरवे मुन्ताद रसगळ सहित* रसनेन्द्रियवन्नु जलदल्लि हागू युधिष्ठिरने! घ्राणेन्द्रिय हागू अदरन्द मूसलागु गन्धवन्नु पृथिवियल्लि लीनगॊळिसबेकु. ॥26-28॥
+</details>
+</details>
+
+<details><summary>पादटिप्पनी</summary>
+
+* यहाँ मूलमें ‘प्रचेतसा’ पद है, जिसका अर्थ ‘वरुणके सहित’ होता है। वरुण रसनेन्द्रियके अधिष्ठाता हैं। श्रीधर-स्वामीने भी इसी मतको स्वीकार किया है। परन्तु इस प्रसंगमें सर्वत्र इन्द्रिय और उसके विषयका अधिष्ठातृदेवमें लय करना बताया गया है, फिर रसनेन्द्रियके लिये ही नया क्रम युक्तियुक्त नहीं जँचता। इसलिये यहाँ श्रीविश्वनाथ चक्रवर्तीके मतानुसार ‘प्रचेतसा’ पदका (‘प्रकृष्टं चेतो यत्र स प्रचेतो मधुरादिरसस्तेन’—जिसकी ओर चित्त अधिक आकृष्ट हो, वह मधुरादि रस ‘प्रचेतस्’ है, उसके सहित) इस विग्रहके अनुसार प्रस्तुत अर्थ किया गया है और यही युक्तियुक्त मालूम होता है।
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2098,7 +2704,7 @@ Colours with the sense of seeing, O king, into light he should direct; the tongu
 The mind with its activities and objects into Chandra; understanding with things of understanding into ParaBrahman and the actions with Ahankara into Rudra actuated by whom the activity associated with “I” and “Mine” proceeds, the faculty of feeling with Satva into the Kshetrajna and Vaikarika Ahankara along with the gunas into the unchanging Brahman;
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 मनो मनोरथैश्चन्द्रे बु[^m27]द्धिं बोध्यैः कवौ परे।  
 कर्माण्यध्यात्मना रुद्रे यदहं [^m28]ममता क्रि[^m29]याः।  
@@ -2115,40 +2721,19 @@ _________________
 सत्त्वेन चित्तं क्षेत्रज्ञे गुणैर्वैकारिकं परे ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-मनोरथोंके साथ मनको चन्द्रमामें, समझमें आनेवाले पदार्थोंके सहित बुद्धिको ब्रह्मामें तथा अहंता और ममतारूप क्रिया करनेवाले अहंकारको उसके कर्मोंके साथ रुद्रमें लीन कर दे। इसी प्रकार चेतना-सहित चित्तको क्षेत्रज्ञ (जीव)-में और गुणोंके कारण विकारी-से प्रतीत होनेवाले जीवको परब्रह्ममें लीन कर दे॥ २९॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-मनोरथगळॊन्दिगॆ मनस्सन्नु चन्द्रनल्लियू, अरिविगॆ बरुव पदार्थगळ सहित बुद्दियन्नु ब्रह्मनल्लियू हागू अहन्तॆ मत्तु ममतारूप क्रियॆगळन्नु माडुव अहङ्कारवन्नु अदर कर्मगळॊन्दिगॆ रुद्रनल्लियू लीनगॊळिसबेकु. हीगॆये चैतन्यसहित चित्तवन्नु क्षेत्रज्ञ (जीव) नल्लि मत्तु गुणगळ कारण विकारियन्तॆ कण्डु बरुव जीववन्नु परब्रह्मनल्लि लीनगॊळिसि बिडबेकु. ॥29॥
-</details>
-
-<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
-
-[^३९]: मनोर्थैर् मननीयैर् विषयैः बोध्यैर् बुद्धि-विषयैः। [रा।ते।]
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-परः कविर् बृहस्पतिः ।
-
-
-> चित्तं हिरण्यगर्भे तु विलाप्य परमात्मनि ।  
-> क्षेत्रज्ञान्ये लापयेच् च ततो नान्यत् स्मरेद् बुधः ॥ इति च ॥२९॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-परे कवौ ब्रह्मणि । अध्यात्मनाहङ्कारेण । अध्यात्मताम् इति पाठे कर्माण्य् अहङ्कारं चेत्य् अर्थः । कथं-भूते रुद्रे? यद् यस्माद् अहं ममता-पूर्विका क्रिया भवति, तस्मिन् । सत्त्वेन चेतनया । गुणैर् गुण-कार्यैः प्राग् अवशिष्टैर् देवैः सह । यद् वा, सत्त्वादिभिर् गुणैर् हेतु-भूतैः । वैकारिकं भोक्तृत्वादि-विकारवन्तं क्षेत्र-ज्ञं परे निर्विकारे ब्रह्मणि ॥२९॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
 
 जिह्वां रसनेन्द्रियमप्सु रसेषु विषयभूतेषु अप् शब्दो रसोपलक्षकः प्रचेतसा वरुणेन अधिदैवतेन सह, अभिनिवेशयेदित्यनुषङ्गः । त्रयाणां संश्लेषमात्रविवक्षया प्रचेतसेत्यप्रधाने तृतीया । घ्रेयैर्गन्धैर्विषयस्सह घ्राणमिन्द्रियं क्षितौ, क्षितिशब्दोपलक्षितयोरश्विनोः न्यसेत् । मनोरथैः व्यापारैस्सह मन इन्द्रियं चन्द्रेऽधिदैवते, बोध्यैः विषयैस्सह बुद्धिं परे श्रेष्ठे कवौ चतुर्मुखे, अध्यात्मना आत्मनि देहे वर्तमानेनाऽहङ्कारेण सह तत्कर्माणि देहात्माभिमान रूपाणि अहङ्काराधिदैवते रुद्रे न्यसेत् । अहङ्कारकर्माण्येव दर्शयति - यद्यस्मादहङ्कारात् अहम्ममताक्रियाः । देहेऽहम्बुद्धिः देहानुबन्धिषु ममकारः, तन्मूलाः क्रियाः प्रवृत्तयश्च भवन्ति । चित्तं चित्तावस्थमन्तःकरणं सत्त्वेन सत्त्वगुणकार्यभूतस्वच्छत्व प्रकाशत्वादिरूपचित्तवृत्त्या सह क्षेत्रज्ञेऽधिदैवते न्यसेत् ततो वैकारिकं सात्त्विकाहङ्कारं गुणैः स्वकार्यभूतैः इन्द्रियैस्सह परे तत्कारणे महत्तत्त्वे न्यसेत् ॥ २८, २९ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+परे कवौ ब्रह्मणि । अध्यात्मनाहङ्कारेण । अध्यात्मताम् इति पाठे कर्माण्य् अहङ्कारं चेत्य् अर्थः । कथं-भूते रुद्रे? यद् यस्माद् अहं ममता-पूर्विका क्रिया भवति, तस्मिन् । सत्त्वेन चेतनया । गुणैर् गुण-कार्यैः प्राग् अवशिष्टैर् देवैः सह । यद् वा, सत्त्वादिभिर् गुणैर् हेतु-भूतैः । वैकारिकं भोक्तृत्वादि-विकारवन्तं क्षेत्र-ज्ञं परे निर्विकारे ब्रह्मणि ॥२९॥
 </details>
 </details>
 
@@ -2169,9 +2754,51 @@ _________________
 **The mind, along with all material desires, should be merged in the moon demigod. All the subject matters of intelligence, along with the intelligence itself, should be placed in Lord Brahmā. False ego, which is under the influence of the material modes of nature and which induces one to think, “I am this body, and everything connected with this body is mine,” should be merged, along with material activities, in Rudra, the predominating deity of false ego. Material consciousness, along with the goal of thought, should be merged in the individual living being, and the demigods acting under the modes of material nature should be merged, along with the perverted living being, into the Supreme Being. The earth should be merged in water, water in the brightness of the sun, this brightness into the air, the air into the sky, the sky into the false ego, the false ego into the total material energy, the total material energy into the unmanifested ingredients \[the pradhāna feature of the material energy\], and at last the ingredient feature of material manifestation into the Supersoul.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+परः कविर् बृहस्पतिः ।
+
+> चित्तं हिरण्यगर्भे तु विलाप्य परमात्मनि ।  
+> क्षेत्रज्ञान्ये लापयेच् च ततो नान्यत् स्मरेद् बुधः ॥ इति च ॥२९॥
 </details>
 
-#### श्लोक-३०
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अध्यात्मना अहङ्कारेण सह कर्माणि रुद्रे । तत्र हेतुः– यदहमिति ॥ क्रिया अहंसंमता अहङ्कारादुत्पन्नत्वेन संमता इति यत्, तस्मादिति शेषः । सत्वेन साधुपुण्यकर्मणा सह चित्तं क्षेत्रज्ञे हिरण्यगर्भे निवेश्य । एतल्लक्षणं विलयं स्मृत्वा वैकारिकनामानं हिरण्यगर्भं गुणैः सह क्षेत्रज्ञाख्ये परे परमात्मनि लक्ष्मीद्वारा लयमार्गं चिन्तयेत् । ‘चित्तं हिरण्यगर्भे तु विलाप्य परमात्मनि । क्षेत्रज्ञाख्ये लापयेच्च ततो नान्यत् स्मरेद् बुधः ॥’ इति चात्र मानम् ॥ २९ ॥
+</details>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+सत्त्वेन चित्तं क्षेत्रज्ञ इति श्लोके क्षेत्रज्ञे हरौ चित्तस्य साक्षाल्लयः कथ्यते तदनु-पपन्नम् । साक्षादतत्कारणत्वात्तस्येत्यतो मानेनैव तदर्थमाह ॥ चित्तमिति । चित्तं तदभिमानिनं रुद्रं हिरण्यगर्भे तत्कारणे कार्यब्रह्मणि विलाप्यत्वात् । तं परमात्मनि मा चासावात्मा च परोक्षत्वेन च मात्मा च तस्मिन् । प्राणस्तेजसि तेजः परस्यां देवतायमित्यादेः । ततस्तां क्षेत्रज्ञाख्ये परदेवतायां विलापयेत् । स लयोऽपि न शर्वादिसर्ववद्गिलनं किन्तु हिरण्यगर्भस्य, प्राणस्य तेजसि लयो मार्गमात्रमुदाहृतम् । प्राणो हिरण्यगर्भ इति तत्त्वप्रकाशिकोक्तेः । ‘‘हरेरत्यन्तसामीप्यं लयो लक्ष्म्याः प्रकीर्तित’’ इत्या-द्युक्तोऽनुसन्धेयः । ततोऽन्यद्बुधो गृहादि न स्मरेत् । तुनाऽमुं लये विशेषं सूचयामासेति ज्ञेयम् । यद्यङ्गीकार्यो न साक्षात्त्र्यक्षस्य परमात्मनि लयः । तर्ह्ययमपि लक्ष्मीमतिहाय साक्षाद्भगवति लीयत इत्यङ्गीकर्तुमुचितं तत एव बाधकादिति शङ्कैवमन्वयेऽनन्वयिनीति मन्तव्यम् ॥ ततश्चायं मूलार्थः ॥ अध्यात्मनाऽहन्तत्त्वेन सह । तत्र हेतुमाह ॥ यदिति । यद्यस्मात्क्रियाः सर्वा अहं यत्प्रकृतिपरिणामवाचि मकारान्तमव्ययमहम्पदमिति सुधोक्तेरहमहङ्कारात् । ममता उत्पन्नास्ततो रुद्रेऽध्यात्मना सह कर्माणि लीयन्त इति चिन्तयेत् । सत्त्वेन साधुगुणेन महत्त्वेन सह चित्तं रुद्रं परे तत्कारणे चतुर्मुखे तं वैकारिकं ब्रह्माणं पर इत्यावर्तते श्रीतत्त्वे गुणैः सह चिन्तयेत् । तं परं क्षेत्रज्ञे भगवति चिन्तयेत् । अथवा क्षेत्रं च रमा तया सहितो ज्ञः सर्वज्ञस्तस्मिन्निति योजना । तात्पर्ये परमात्मनीत्युक्तिर्नातिरिक्ता भूमिकैवं व्याख्यानस्य भवतीति ज्ञेयम् । विकार एव वैकारस्तदस्यास्तीति वैकारी स चासौ कश्च ब्रह्मा चेति तमिति वा । मूले तात्पर्ये च रमाऽग्रहणं गिलनरूपमुख्यामुख्यलयमात्रविवक्षयेति परे क्षेत्रज्ञे परमात्मनि क्षेत्रज्ञ इति सामानाधिकरण्येनान्वय इति वा ॥ २९ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+अध्यात्मनाऽहङ्कारात्मकवृत्तियुक्तेन मनसा सह कर्माणि रुद्रे । कर्मणामहंकार-सम्बन्धमुपपादयति ॥ यदिति । अहं करिष्यामीत्यभिमानेन कृतत्वात्क्रियाणामहं सम्मतत्वम् । सत्वेन साधुपुण्येन सह चित्तं क्षेत्रज्ञे परमात्मनि । यद्यपि चित्तस्य स्वाभिमानिनि हिरण्यगर्भे लयः । तथाऽपि तद्वारा परमात्मनीति ज्ञातव्यम् ॥ तदुक्तं तात्पर्ये ॥ चित्तमित्यादि । वैकारिकं चेतनावृत्त्यभिमानिनं वैकारिकं तदाख्यं हिरण्यगर्भं गुणैः सह परे परमात्मनि ॥ २९ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+मनोरथोंके साथ मनको चन्द्रमामें, समझमें आनेवाले पदार्थोंके सहित बुद्धिको ब्रह्मामें तथा अहंता और ममतारूप क्रिया करनेवाले अहंकारको उसके कर्मोंके साथ रुद्रमें लीन कर दे। इसी प्रकार चेतना-सहित चित्तको क्षेत्रज्ञ (जीव)-में और गुणोंके कारण विकारी-से प्रतीत होनेवाले जीवको परब्रह्ममें लीन कर दे॥ २९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+मनोरथगळॊन्दिगॆ मनस्सन्नु चन्द्रनल्लियू, अरिविगॆ बरुव पदार्थगळ सहित बुद्दियन्नु ब्रह्मनल्लियू हागू अहन्तॆ मत्तु ममतारूप क्रियॆगळन्नु माडुव अहङ्कारवन्नु अदर कर्मगळॊन्दिगॆ रुद्रनल्लियू लीनगॊळिसबेकु. हीगॆये चैतन्यसहित चित्तवन्नु क्षेत्रज्ञ (जीव) नल्लि मत्तु गुणगळ कारण विकारियन्तॆ कण्डु बरुव जीववन्नु परब्रह्मनल्लि लीनगॊळिसि बिडबेकु. ॥29॥
+</details>
+</details>
+
+<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
+
+[^३९]: मनोर्थैर् मननीयैर् विषयैः बोध्यैर् बुद्धि-विषयैः। [रा।ते।]
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2186,7 +2813,7 @@ _________________
 The earth is absorbed into water, water into fire; fire into Vayu and Vayu into Akasa and Akasa into the principle of Aham and that into Mahat and that into Avyakta (Pradhana) and that into Paramatman.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अप्सु क्षितिमपो ज्योतिष्यदे वायौ नभस्यमुम्।  
 कूटस्थे तच्च महति तदव्यक्तेऽक्षरे [^m30]तु तत्॥ ३० ॥
@@ -2197,31 +2824,19 @@ _________________
 कूटस्थे तच्च महति तदव्यक्तेक्षरे च तत् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-साथ ही पृथ्वीका जलमें, जलका अग्निमें, अग्निका वायुमें, वायुका आकाशमें, आकाशका अहंकारमें, अहंकारका महत्तत्त्वमें, महत्तत्त्वका अव्यक्तमें और अव्यक्तका अविनाशी परमात्मामें लयकर दे॥ ३०॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-जॊतॆगॆ पृथिवियन्नु जलदल्लि, जलवन्नु अग्नियल्लि, अग्नियन्नु वायुविनल्लि, वायुवन्नु आकाशदल्लि, आकाशवन्नु अहङ्कारदल्लि, अहङ्कारवन्नु महत्तत्त्वदल्लि, महत्तत्त्ववन्नु अव्यक्तदल्लि मत्तु अव्यक्तवन्नु अविनाशियाद परमात्मनल्लि लयगॊळिसबेकु. ॥30॥
-</details>
-
-<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
-
-[^४०]: च-कारोऽनुक्त-समुच्चयार्थः ॥ [रा।ते।]
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-ननु विकारवतः कथं परेऽविकारे लयः स्यात् ? विकार-हेतूनां सर्वोपाधीनां लय-द्वारेणेत्य् आह—अप्स्व् इति । अदो ज्योतिः । तच् च नभः कूट-स्थेऽहं-तत्त्वे । तच् च कूट-स्थं महति महत्-तत्त्वे । तद्-अव्यक्ते प्रधाने । तच् च अव्यक्तम् अक्षरे परमात्मनि ॥३०॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
 
 एवं वैकारिकाहङ्कारस्य महति लयानुसन्धानमुक्तम्, पूर्वं खे खानीत्यादिना तत्तत्कार्यप्रलयानुसन्धानमुक्तम् । अथ तत्त्वैस्सह तत्कारणभूतस्य तामसाहङ्कारस्य महति लयानुसन्धानप्रकारमाह - **अप्स्वित्यादिना** । तावत्क्षितिमासु, अपो ज्योतिषि, अदः ज्योतिर्वायौ, अमुं वायुं नभसि आकाशे, तच्च कूटस्थे तामसाहङ्कारे, तञ्च महति महत्तत्त्वे, तच्च महत्तत्त्वं अव्यक्ते अचित्समष्टिसंसृष्टे अचित्समष्ट्यात्मके प्रधाने, तच्चाक्षरे परमात्मात्मके जीवे न्यसेत् ॥ ३० ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ननु विकारवतः कथं परेऽविकारे लयः स्यात् ? विकार-हेतूनां सर्वोपाधीनां लय-द्वारेणेत्य् आह—अप्स्व् इति । अदो ज्योतिः । तच् च नभः कूट-स्थेऽहं-तत्त्वे । तच् च कूट-स्थं महति महत्-तत्त्वे । तद्-अव्यक्ते प्रधाने । तच् च अव्यक्तम् अक्षरे परमात्मनि ॥३०॥
 </details>
 </details>
 
@@ -2232,9 +2847,43 @@ _________________
 ननु तद् अपि कथम् अद्वय-ब्रह्म-ज्ञानं स्यात्, समष्टि-तत्त्वानां पृथिव्य्-आदीनां वर्तमानत्वात् ? इति चेत्, तेषाम् अपि यथोद्भवं लयं ज्ञातवत एवेत्य् आह—अप्स्व् इति । अदो ज्योतिः । अमुं वायुम् । तच् च नभः कूट-स्थेऽहङ्कारे । तं च कूट-स्थं महति महत्-तत्त्वे । तद् अव्यक्ते प्रधाने । तद् अक्षरे परमात्मनि ॥३०॥
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+इदानीमबादीनां लयप्रकारं निरूपयति– अप्स्विति ॥ तच्च नभः । कूटस्थे वैकारिकतैजसतामसकूटरूपेऽहङ्कारतत्त्वे । तद् अहङ्कारतत्वं महति महतत्त्वे । तन् महत्तत्वम् अव्यक्ते । तद् अव्यक्तम् अक्षरे हरौ विलयप्रकारं स्मरेत् । जडस्य स्वकारणैक्यम्, अभिमानिनो जीवस्य प्रवेशलक्षणम् । तत्तत्कार्यस्थहिरण्यगर्भस्योत्तररूपेणैक्यम् । हिरण्यगर्भस्थहरेरप्युत्तरोत्तररूपैकीकरणमिति लयभेदं तुशब्दो ज्ञापयति ॥ ३० ॥
 </details>
 
-#### श्लोक-३१
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+इदानीमबादीनां लयप्रकारमालपति ॥ अप्स्विति । क्षितिं भूमिमप्सूदके । ता आपो ज्योतिषि वह्नौ अदस्तत् । वायौ । अमुं वायुं नभस्याकाशे । अमुमाकाशं कूटस्थे वैकारिकतैजस-तामससमूहरूपेऽहन्तत्त्वे । तच्च महति महत्तत्त्वे । तच्चाव्यक्ते तेजसि रमायाम् । तदव्यक्तमक्षरे नारायणे । तुश्च जडकार्यस्य कारणजडैकताप्रवेशोऽभिमानवतां तत्कार्यगतचेतनानां स्वांशिकारणगतचेतनताद्रूप्य-मित्याक्षरावसानं लयविशेषसूचकः ॥ ३० ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+क्षितिमारभ्याव्यक्तान्तं लयमाह ॥ अप्स्विति ॥ कूटस्थे वैकारिकादिभेदेन समुदायस्थेऽहङ्कारतत्त्वे ॥ ३० ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+साथ ही पृथ्वीका जलमें, जलका अग्निमें, अग्निका वायुमें, वायुका आकाशमें, आकाशका अहंकारमें, अहंकारका महत्तत्त्वमें, महत्तत्त्वका अव्यक्तमें और अव्यक्तका अविनाशी परमात्मामें लयकर दे॥ ३०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+जॊतॆगॆ पृथिवियन्नु जलदल्लि, जलवन्नु अग्नियल्लि, अग्नियन्नु वायुविनल्लि, वायुवन्नु आकाशदल्लि, आकाशवन्नु अहङ्कारदल्लि, अहङ्कारवन्नु महत्तत्त्वदल्लि, महत्तत्त्ववन्नु अव्यक्तदल्लि मत्तु अव्यक्तवन्नु अविनाशियाद परमात्मनल्लि लयगॊळिसबेकु. ॥30॥
+</details>
+</details>
+
+<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
+
+[^४०]: च-कारोऽनुक्त-समुच्चयार्थः ॥ [रा।ते।]
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2249,7 +2898,7 @@ _________________
 Having thus realised himself as Paramatman, nothing but consciousness, and been rid of the notion of duality, he may cease to be active like the fire that has consumed its own source.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 इत्यक्षरतयाऽऽत्मानं चिन्मात्रमवशेषितम्।  
 ज्ञात्वाऽद्वियोऽथ विरमेद् दग्धयोनि[^m31]र्यथाऽनलः॥ ३१ ॥
@@ -2258,37 +2907,6 @@ Having thus realised himself as Paramatman, nothing but consciousness, and been 
 _________________
 इत्यक्षरतयात्मानं चिन्मात्रमवशेषितम् ।  
 ज्ञात्वाद्वयोथ विरमेद्दग्धयोनिरिवानलः ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-इस प्रकार अविनाशी परमात्माके रूपमें अवशिष्ट जो चिद्वस्तु है, वह आत्मा है, वह मैं हूँ—यह जानकर अद्वितीय भावमें स्थित हो जाय। जैसे अपने आश्रय काष्ठादिके भस्म हो जानेपर अग्नि शान्त होकर अपने स्वरूपमें स्थित हो जाता है, वैसे ही वह भी उपरत हो जाय॥ ३१॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-ई विधवागि अविनाशियाद परमात्मन रूपदल्लि उळिदिरुव चिद्वस्तुवे आत्मा आगिदॆ. अदु नाने आगिद्देनॆ हीगॆ तिळिदुकॊण्डु अद्वितीय भावदल्लि नॆलॆगॊळ्ळ बेकु. तन्न आश्रयवाद काष्ठादिगळु भस्मवागि होदमेलॆ अग्नियु शान्तवागि तन्न स्वरूपदल्लि स्थितवागुवन्तॆ अवनू स्व-स्वरूपदल्लि नॆलॆगॊण्डु मुक्तनागबेकु. ॥31॥
-</details>
-
-<details><summary>अनुवाद (समाप्ति)</summary>
-
-इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां सप्तमस्कन्धे युधिष्ठिरनारदसंवादे सदाचारनिर्णयो नाम द्वादशोऽध्यायः॥ १२ ॥
-</details>
-
-<details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
-
-हन्नॆरडनॆय अध्यायवु मुगियितु. ॥12॥  
-इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां सप्तम स्कन्धे युधिष्ठिर-नारदसंवादे सदाचारनिर्णयो नाम द्वादशोऽध्यायः ॥12॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-आत्मानं परमात्मानम् अद्वयस् ततोऽन्यत् स्मृति-वर्जितः । दग्ध-योनिर् यथानल इति कृत्याभाव-मात्रम् । न हरिं स्मरतः कृत्यं दग्धेन्धन-हुताशवत् ॥ इति च ॥३१॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-इति सर्वोपाधि-लयाद् धेतोर् अवशेषितं चिन्-मात्रम् आत्मानं क्षेत्र-ज्ञम् अक्षरतया ज्ञात्वाऽद्वयः सन् विरमेत् । दग्ध-काष्ठो यथाऽनलः ॥३१॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2308,6 +2926,14 @@ _________________
 </details>
 </details>
 
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+इति सर्वोपाधि-लयाद् धेतोर् अवशेषितं चिन्-मात्रम् आत्मानं क्षेत्र-ज्ञम् अक्षरतया ज्ञात्वाऽद्वयः सन् विरमेत् । दग्ध-काष्ठो यथाऽनलः ॥३१॥
+</details>
+</details>
+
 <details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>अभय-चरणः - Synonyms</summary>
@@ -2323,6 +2949,65 @@ _________________
 <details><summary>अभय-चरणः - Purport</summary>
 
 *Thus end the Bhaktivedanta purports of the Seventh Canto, Twelfth Chapter, of the* Śrīmad-Bhāgavatam, *entitled “The Perfect Society: Four Spiritual Classes.”*
+</details>
+</details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+आत्मानं परमात्मानम् अद्वयस् ततोऽन्यत् स्मृति-वर्जितः । दग्ध-योनिर् यथानल इति कृत्याभाव-मात्रम् । न हरिं स्मरतः कृत्यं दग्धेन्धन-हुताशवत् ॥ इति च ॥३१॥
+</details>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+इतिशब्दो लयसमाप्तिसूचकः । कूटस्थोऽक्षर उच्यत इति वचनाद् अक्षरनाम््नयां चित्प्रकृतौ स्थित्वा अक्षरलक्षणनित्यत्वहेतुत्वादक्षरनामत्वेन स्थितम् आत्मानं परमात्मानं चिन्मात्रमव-शेषितं सृष्ट्यादिव्यापारोदासीनं ज्ञात्वा अद्वयः हरिव्यतिरिक्तवस्तुस्वातन्त्र्यस्मरणरहितोऽथ कृत्याद्विरमे-दित्यन्वयः । कृत्याद्विरामोक्तिरत्र कथमित्याह– दग्धयोनिरिति ॥ दग्धा योनिर् इन्धनलक्षणा येन स तथा । यथाग्नेरिन्धनदहनात् परं कृत्यं नास्ति तथा श्रीनारायणोपासकस्य सविकासं तत्वज्ञानात् परं कृत्यं नेति भावः । ‘न हरिं स्मरतः कृत्यं दग्धेन्धनहुताशवत्’ इति वचनात् ॥ ३१ ॥
+
+॥ इति श्रीमद्भागवतटीकायां विजयध्वजतीर्थभिक्षुकृतायां
+
+सप्तमस्कन्धे द्वादशोऽध्यायः ॥
+</details>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+इत्यक्षरतयाऽऽत्मानमिति श्लोके आत्मपदं न जीववाचीति बोधयितुमनूद्य व्याचक्रे ॥ आत्मानमिति । परमात्मानं हरिम् । तत्रैवाद्वय इति द्वितीयवस्तुविकल इत्यर्थमनर्थीकरोति ॥ अद्वय इति । ततः कार्यकारणलयचिन्तनादन्यस्य पुत्रादेः स्मृतिवर्जितः । एतदनुरूपं विवक्षितार्थ-वर्णनेन दग्धयोनिर्यथाऽनल इति निदर्शनं कृत्वा तत्र मानमान्दोलयच्छिर उदाहरति ॥ इति कृत्या-भावमात्रमिति । हरिस्मरणातिरिक्तकरणीयविरहाभिप्रायेण तन्निदर्शनप्रदर्शनमिति भावः । दग्धेन्धनहुता-शयस्य यथा दाह्यविरामादनुज्वलनं तथा हरिं स्मरतः कृत्यं नास्तीत्यर्थः ॥ ततश्चायं पद्यार्थः ॥ इत्येवं प्रकारेणाक्षरतया सर्वलयालयत्वेन स्वयं निर्लय इत्यक्षरत्वेनात्मानं परमात्मानं चिन्मात्रं ज्ञानानन्द-द्यात्मकमवशेषितं शिष्टं ज्ञात्वाऽथाद्वयो हरिव्यतिरिक्तस्मरणीयान्तररहितो दग्धयोनिर्दग्धा योनिः काष्ठलक्षणस्वकारणं येन सोऽनलो यथा निर्व्यापारस्तथाऽकृत्यादन्यदा कार्यत्वेन प्रसक्ताद्विरमेत् ॥३१॥
+
+॥ इति श्रीसत्यधर्मतीर्थकृतायां श्रीमद्भागवतविवृतौ
+
+सप्तमस्कन्धे द्वादशोऽध्यायः ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+अक्षरतयाऽक्षरलक्षणलयरहिततया । आत्मानं परमात्मानम् । जडस्यान्तर्लया-च्चिन्मात्रमवशेषितं ज्ञात्वाऽद्वयो भगवतोऽन्यत्स्मृतिवर्जितः । दग्धयोनिरिव दग्धारणिरनल इव कृत्यान्तराभावाद्विरमेत् । उपरतो भवेदिति योजना । अत्रात्मादि पदानां परमात्माद्याधारत्वे तात्पर्यम् ॥ आत्मानमित्यादि ॥ ३१ ॥
+
+**॥ इति श्रीभागवतटिप्पण्यां व्यासतत्वज्ञकृतायां मन्दनन्दिन्यां**
+
+**सप्तमस्कन्धे द्वादशोऽध्यायः ॥**
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इस प्रकार अविनाशी परमात्माके रूपमें अवशिष्ट जो चिद्वस्तु है, वह आत्मा है, वह मैं हूँ—यह जानकर अद्वितीय भावमें स्थित हो जाय। जैसे अपने आश्रय काष्ठादिके भस्म हो जानेपर अग्नि शान्त होकर अपने स्वरूपमें स्थित हो जाता है, वैसे ही वह भी उपरत हो जाय॥ ३१॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+ई विधवागि अविनाशियाद परमात्मन रूपदल्लि उळिदिरुव चिद्वस्तुवे आत्मा आगिदॆ. अदु नाने आगिद्देनॆ हीगॆ तिळिदुकॊण्डु अद्वितीय भावदल्लि नॆलॆगॊळ्ळ बेकु. तन्न आश्रयवाद काष्ठादिगळु भस्मवागि होदमेलॆ अग्नियु शान्तवागि तन्न स्वरूपदल्लि स्थितवागुवन्तॆ अवनू स्व-स्वरूपदल्लि नॆलॆगॊण्डु मुक्तनागबेकु. ॥31॥
+</details>
+
+<details><summary>अनुवाद (समाप्ति)</summary>
+
+इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां सप्तमस्कन्धे युधिष्ठिरनारदसंवादे सदाचारनिर्णयो नाम द्वादशोऽध्यायः॥ १२ ॥
+</details>
+
+<details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
+
+हन्नॆरडनॆय अध्यायवु मुगियितु. ॥12॥  
+इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां सप्तम स्कन्धे युधिष्ठिर-नारदसंवादे सदाचारनिर्णयो नाम द्वादशोऽध्यायः ॥12॥
 </details>
 </details>
 </details>

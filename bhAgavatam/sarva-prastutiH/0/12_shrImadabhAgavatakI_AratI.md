@@ -3,7 +3,6 @@ title = "१२ श्रीमदभागवतकी आरती"
 
 +++
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आरति अतिपावन पुरानकी।  
@@ -28,7 +27,7 @@ title = "१२ श्रीमदभागवतकी आरती"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 आरति अतिपावन पुरानकी।  
 धर्म-भक्ति-विज्ञान-खानकी॥ टेक॥  

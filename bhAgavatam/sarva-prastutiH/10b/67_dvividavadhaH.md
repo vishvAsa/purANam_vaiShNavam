@@ -5,6 +5,20 @@ title = "६७ द्विविदवधः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Chapter Summary</summary>
+
+This chapter describes how Lord Baladeva enjoyed the company of the young girls of Vraja on Raivataka Mountain and killed the ape Dvivida there.
+
+Narakāsura, a demon whom Lord Kṛṣṇa killed, had a friend named Dvivida, an ape. Dvivida wanted to avenge the death of his friend, so he set fire to the homes of the cowherds, devastated Lord Kṛṣṇa’s province of Ānarta and flooded coastal lands by churning the ocean’s water with his mighty arms. The rascal then tore down the trees in the *āśramas* of great sages and even passed stool and urine on their sacrificial fires. He kidnapped men and women and imprisoned them in mountain caves, which he sealed off with boulders. After thus disrupting the entire land and polluting many young women of respectable families, Dvivida came upon Raivataka Mountain, where he found Lord Baladeva enjoying in the company of a bevy of attractive women. Ignoring Lord Baladeva, who was apparently intoxicated from drinking *vāruṇī* liquor, Dvivida displayed his anus to the women right in front of the Lord and further insulted them by making crude gestures with his eyebrows and passing stool and urine.
+
+Dvivida’s outrageous behavior angered Lord Baladeva, and He threw a stone at the ape. But Dvivida managed to dodge it. He then ridiculed Lord Baladeva and tugged at the women’s dresses. Seeing this audacity, Lord Baladeva decided to kill Dvivida. Thus He took up His club and His plow weapon. Powerful Dvivida then armed himself by pulling up a *śāla* tree from the ground, and with this tree he struck the Lord on the head. Lord Baladeva, however, remained unmoved and smashed the tree trunk to pieces. Dvivida uprooted another tree, and yet another and another, until the forest was denuded. But although he struck Baladeva on the head with one tree after another, the Lord simply broke all the trees to pieces. Then the foolish ape started throwing a barrage of stones. Lord Baladeva crushed them all to powder, after which Dvivida charged the Lord and hit Him on the chest with his fists, infuriating Him. Putting aside His club and plow weapons, Lord Balarāma then struck Dvivida’s throat and shoulder, at which point the ape vomited blood and fell down dead.
+
+Having killed Dvivida, Lord Baladeva set off for Dvārakā as demigods and sages showered flowers from the sky and offered Him praises, prayers and obeisances.
+</details>
+</details>
+
 <details><summary>भागसूचना</summary>
 
 द्विविदका उद्धार
@@ -19,23 +33,7 @@ title = "६७ द्विविदवधः"
 
 Rama puts Dwivida to death.
 </details>
-
-<details><summary>गौडीय-टीकाः</summary>
-
-<details><summary>अभय-चरणः - Chapter Summary</summary>
-
-This chapter describes how Lord Baladeva enjoyed the company of the young girls of Vraja on Raivataka Mountain and killed the ape Dvivida there.
-
-Narakāsura, a demon whom Lord Kṛṣṇa killed, had a friend named Dvivida, an ape. Dvivida wanted to avenge the death of his friend, so he set fire to the homes of the cowherds, devastated Lord Kṛṣṇa’s province of Ānarta and flooded coastal lands by churning the ocean’s water with his mighty arms. The rascal then tore down the trees in the *āśramas* of great sages and even passed stool and urine on their sacrificial fires. He kidnapped men and women and imprisoned them in mountain caves, which he sealed off with boulders. After thus disrupting the entire land and polluting many young women of respectable families, Dvivida came upon Raivataka Mountain, where he found Lord Baladeva enjoying in the company of a bevy of attractive women. Ignoring Lord Baladeva, who was apparently intoxicated from drinking *vāruṇī* liquor, Dvivida displayed his anus to the women right in front of the Lord and further insulted them by making crude gestures with his eyebrows and passing stool and urine.
-
-Dvivida’s outrageous behavior angered Lord Baladeva, and He threw a stone at the ape. But Dvivida managed to dodge it. He then ridiculed Lord Baladeva and tugged at the women’s dresses. Seeing this audacity, Lord Baladeva decided to kill Dvivida. Thus He took up His club and His plow weapon. Powerful Dvivida then armed himself by pulling up a *śāla* tree from the ground, and with this tree he struck the Lord on the head. Lord Baladeva, however, remained unmoved and smashed the tree trunk to pieces. Dvivida uprooted another tree, and yet another and another, until the forest was denuded. But although he struck Baladeva on the head with one tree after another, the Lord simply broke all the trees to pieces. Then the foolish ape started throwing a barrage of stones. Lord Baladeva crushed them all to powder, after which Dvivida charged the Lord and hit Him on the chest with his fists, infuriating Him. Putting aside His club and plow weapons, Lord Balarāma then struck Dvivida’s throat and shoulder, at which point the ape vomited blood and fell down dead.
-
-Having killed Dvivida, Lord Baladeva set off for Dvārakā as demigods and sages showered flowers from the sky and offered Him praises, prayers and obeisances.
 </details>
-</details>
-</details>
-
-#### श्लोक-१
 
 <details open><summary>मूलम् (वचनम्)</summary>
 
@@ -50,12 +48,7 @@ Having killed Dvivida, Lord Baladeva set off for Dvārakā as demigods and sages
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-The king said:— Still more I wish to hear of Rama of infinite and incomprehensible power and wonderful deeds,—of whatever else the powerful Lord performed.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 भूयोऽहं श्रोतुमिच्छामि रामस्याद‍्भुतकर्मणः।  
 अनन्तस्याप्रमेयस्य यदन्यत् कृतवान् [^m1]प्रभुः[^m1]॥ १ ॥
@@ -64,15 +57,18 @@ The king said:— Still more I wish to hear of Rama of infinite and incomprehens
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-राजा परीक्षित् ने पूछा—भगवान् बलरामजी सर्वशक्तिमान् एवं सृष्टि-प्रलयकी सीमासे परे, अनन्त हैं। उनका स्वरूप, गुण, लीला आदि मन, बुद्धि और वाणीके विषय नहीं हैं। उनकी एक-एक लीला लोकमर्यादासे विलक्षण है, अलौकिक है। उन्होंने और जो कुछ अद‍्भुत कर्म किये हों, उन्हें मैं फिर सुनना चाहता हूँ॥ १॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+एवम् अन्तरा-गर्भिणीति न्यायेन श्रुत-कृष्ण-चरित्रः पुनर् बलभद्र-चेष्टित[^v1]-बुभुत्सया पृच्छति राजा — **भूय इति** । अद्भुतं कर्म चेष्टितं यस्य तस्य, **अनन्तस्य** अनन्तावतार-रूपस्य, **अप्रमेयस्य** अपार-महिम्नो रामस्य चेष्टितं **श्रोतुम् इच्छामि** । किं पूर्वोक्तम् ? नेत्य् आह — **यद् अन्यद् इति** । **प्रभुः** (विभुः) रामो यद् अन्यत् कृतवांस् तच्-चेष्टितम् ॥ १ ॥
+
+[^v1]: B चरित्र
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-परीक्षितराजनु केळिदनु — पूज्यरे! भगवान् बलरामनु अद्भुत कार्यगळन्नु माडुववनू, अनन्तनू, अप्रमेयनू आगिरुवनु. अन्तह बलभद्रनु माडिद इतर साहस कार्यगळन्नु केळलु बयसुत्तेनॆ. दयमाडि हेळिरि. ॥1॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -86,16 +82,6 @@ The king said:— Still more I wish to hear of Rama of infinite and incomprehens
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 द्विविदं वानरम् । तत्-पूर्वभावित्वेन द्विविद-वधात् प्राक्तनत्वेन । तद् एव राम-चरितम् एव । तत्राद्धुत-कर्मत्वे । तत्राप्य् अनन्तत्वेऽपि । अन्यत् कालिदीकर्षणेतरत् । यत्-कर्म ॥१॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-एवम् अन्तरा-गर्भिणीति न्यायेन श्रुत-कृष्ण-चरित्रः पुनर् बलभद्र-चेष्टित[^v1]-बुभुत्सया पृच्छति राजा — **भूय इति** । अद्भुतं कर्म चेष्टितं यस्य तस्य, **अनन्तस्य** अनन्तावतार-रूपस्य, **अप्रमेयस्य** अपार-महिम्नो रामस्य चेष्टितं **श्रोतुम् इच्छामि** । किं पूर्वोक्तम् ? नेत्य् आह — **यद् अन्यद् इति** । **प्रभुः** (विभुः) रामो यद् अन्यत् कृतवांस् तच्-चेष्टितम् ॥ १ ॥
-
-[^v1]: B चरित्र
-
 </details>
 </details>
 
@@ -135,9 +121,38 @@ The king said:— Still more I wish to hear of Rama of infinite and incomprehens
 **The glorious King Parīkṣit said: I wish to hear further about Śrī Balarāma, the unlimited and immeasurable Supreme Lord, whose activities are all astounding. What else did He do?**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अनन्तस्य शेषस्य । एन विष्णुना प्रमेयस्य ज्ञेयस्य ॥ १ ॥
 </details>
 
-#### श्लोक-२
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+प्रभू रामो यदन्यत्कृतवांस्तस्यानन्तस्य नाम्नाऽप्रमेयस्य सम्यग्ज्ञातुमयोग्य-स्याद्भुतकर्मणो रामस्य तद्भूयः । तदीयतया भूय इत्युक्तिर्न तु प्राक् प्रोक्तस्यैव शुश्रूषयेति ॥१॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+राजा परीक्षित् ने पूछा—भगवान् बलरामजी सर्वशक्तिमान् एवं सृष्टि-प्रलयकी सीमासे परे, अनन्त हैं। उनका स्वरूप, गुण, लीला आदि मन, बुद्धि और वाणीके विषय नहीं हैं। उनकी एक-एक लीला लोकमर्यादासे विलक्षण है, अलौकिक है। उन्होंने और जो कुछ अद‍्भुत कर्म किये हों, उन्हें मैं फिर सुनना चाहता हूँ॥ १॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+परीक्षितराजनु केळिदनु — पूज्यरे! भगवान् बलरामनु अद्भुत कार्यगळन्नु माडुववनू, अनन्तनू, अप्रमेयनू आगिरुवनु. अन्तह बलभद्रनु माडिद इतर साहस कार्यगळन्नु केळलु बयसुत्तेनॆ. दयमाडि हेळिरि. ॥1॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The king said:— Still more I wish to hear of Rama of infinite and incomprehensible power and wonderful deeds,—of whatever else the powerful Lord performed.
+</details>
+</details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
 
@@ -152,26 +167,21 @@ The king said:— Still more I wish to hear of Rama of infinite and incomprehens
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— A certain monkey called Dwivida was a friend of Naraka: he was a courtier of Sugriva and the powerful brother of Mainda.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 नरकस्य सखा कश्चिद् द्विविदो नाम वानरः।  
 सुग्रीवसचिवः सोऽथ भ्राता मैन्दस्य वीर्यवान्॥ २ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-श्रीशुकदेवजीने कहा—परीक्षित्! द्विविद नामका एक वानर था। वह भौमासुरका सखा, सुग्रीवका मन्त्री और मैन्दका शक्तिशाली भाई था॥ २॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+द्विविद-वधात्मकं कर्माख्यातुं तावद् द्विविदस्य दुश्चेष्टितम् आचष्टे — **नरकस्येत्यादिना** । द्विविदो नाम कश्चिद् वानरः, स च **नरकस्य सखा**, **सुग्रीव-सचिवो** मन्त्री, **मैन्दस्य भ्राता** च, **वीर्यवांश् चेति** रामायणादौ प्रसिद्ध इति तात्पर्यम् ॥ २ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-श्रीशुकमुनिगळु हेळुत्तारॆ — परीक्षित महाराज! द्विविदनॆम्ब ऒब्ब वानरनिद्दनु. अवनु भौमासुरन मित्रनू, सुग्रीवन मन्त्रियू, शक्तिशालियू, मैन्दनिगॆ सहोदरनू आगिद्दनु. ॥2॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -196,13 +206,6 @@ Sri Suka said:— A certain monkey called Dwivida was a friend of Naraka: he was
 ३ ॥ क्वचिदिति ॥ क्वचित्कदाचित्स द्विविदः शैलानुत्पाट्य तैः शैलैः देशान् समचूर्णयत् । आनर्त्तान् द्वारकासमीपदेशान् एत्य आगत्य तु सुतरां समचूर्णयत् । यत्र येषु आनर्त्तेषु मित्रहा तन्मित्रनरकासुरहन्ता हरिरास्त इति ।  
 ४ ॥ क्वचिदिति ॥ नागानां गजानाम् अयुतस्य दशंसहस्रस्य प्राणो बलं यस्य सः क्वचित्समुद्रमध्यस्थो दोर्भ्यां बाहुभ्यां तत्सामुद्रं जलमुद्धृत्योत्क्षिप्य वेलासमुद्रजलं तत्कूलभवान् । तत्र भव इत्यण् । संज्ञापूर्वकत्वान्न वृद्धिः । यद्वाऽत्र लक्षणा । पुंस्त्वं त्वार्षम् । कूलशब्दादर्श आद्यजित्यन्ये । कूले इत्यपि पाठः । देशान् संन्यमज्जयत् ।  
 ५ ॥ आश्रमानिति ॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-द्विविद-वधात्मकं कर्माख्यातुं तावद् द्विविदस्य दुश्चेष्टितम् आचष्टे — **नरकस्येत्यादिना** । द्विविदो नाम कश्चिद् वानरः, स च **नरकस्य सखा**, **सुग्रीव-सचिवो** मन्त्री, **मैन्दस्य भ्राता** च, **वीर्यवांश् चेति** रामायणादौ प्रसिद्ध इति तात्पर्यम् ॥ २ ॥
 </details>
 </details>
 
@@ -245,9 +248,33 @@ Sri Suka said:— A certain monkey called Dwivida was a friend of Naraka: he was
 Śrīla Viśvanātha Cakravartī Ṭhākura concurs with Śrīla Jīva Gosvāmī’s view that Dvivida was ruined by bad association, which was a punishment for his having disrespected Śrīmān Lakṣmaṇa. Śrīla Viśvanātha Cakravartī states, however, that the Mainda and Dvivida mentioned here are actually the eternally liberated devotees addressed as attendant deities during the worship of Lord Rāmacandra. The Lord arranged their degradation, he says, to show the evil of the bad association that results from offending great personalities. Thus Śrīla Viśvanātha Cakravartī compares the fall of Dvivida and Mainda to that of Jaya and Vijaya.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+बलबलं लपन्नृपं प्रति तदुपयुक्तं वक्ति । हे नर विशिष्टमनुष्य । देवांश भविष्यच्छेषांशेति वा । कस्य सखेत्यान्तरङ्गिकः प्रश्नः । तस्योत्तरं नरकस्य सखेति । नरकस्येति । द्विविदो विविद इति नामनी । तत्र यथावृत्ताविच्छित्ति ते ज्ञेये ॥ २ ॥
+</details>
 </details>
 
-#### श्लोक-३
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+श्रीशुकदेवजीने कहा—परीक्षित्! द्विविद नामका एक वानर था। वह भौमासुरका सखा, सुग्रीवका मन्त्री और मैन्दका शक्तिशाली भाई था॥ २॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+श्रीशुकमुनिगळु हेळुत्तारॆ — परीक्षित महाराज! द्विविदनॆम्ब ऒब्ब वानरनिद्दनु. अवनु भौमासुरन मित्रनू, सुग्रीवन मन्त्रियू, शक्तिशालियू, मैन्दनिगॆ सहोदरनू आगिद्दनु. ॥2॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— A certain monkey called Dwivida was a friend of Naraka: he was a courtier of Sugriva and the powerful brother of Mainda.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -257,12 +284,7 @@ Sri Suka said:— A certain monkey called Dwivida was a friend of Naraka: he was
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-The monkey. desirous of clearing his debt to his friend, caused a great havoc in the country by setting fire to cities, villages, hamlets and so on.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 [^m2]सख्युः सोऽपचितिं[^m2] कुर्वन् वानरो राष्ट्रविप्लवम्।  
 पुरग्रामाकरान् घोषानदहद् वह्निमुत्सृजन्॥ ३ ॥
@@ -271,15 +293,15 @@ The monkey. desirous of clearing his debt to his friend, caused a great havoc in
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-जब उसने सुना कि श्रीकृष्णने भौमासुरको मार डाला, तब वह अपने मित्रकी मित्रताके ऋणसे उऋण होनेके लिये राष्ट्र-विप्लव करनेपर उतारू हो गया। वह वानर बड़े-बड़े नगरों, गाँवों, खानों और अहीरोंकी बस्तियोंमें आग लगाकर उन्हें जलाने लगा॥ ३॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**सख्युरिति** । स द्विविदः **सख्युर्** नरकस्य **अपचितिं** आनृण्यं **कुर्वन्**, "लक्षण-हेत्वोः क्रियायाः" (अष्टा. ३.२.१२६) इति शतृ-प्रत्ययः, कर्तुम्, **राष्ट्र-विप्लवो** नाशो यथा तथा पुरादीन् **वह्निम् उत्सृजन्** ददाह ॥ ३ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-तन्न मित्रनाद भौमासुरनन्नु श्रीकृष्णनु संहरिसिदनॆम्ब वार्तॆयन्नु केळुत्तले द्विविदनु तन्न मित्रन मित्रऋणवन्नु तीरिसबेकॆन्दु राष्ट्रदल्लि विप्लववन्नुण्टुमाडलु तॊडगिदनु. आ वानरनु नगरगळन्नु, पट्टणगळन्नू, हळ्ळिगळन्नू, गोपालकर हट्टिगळन्नु सुडलु प्रारम्भिसिदनु. ॥3॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -294,13 +316,6 @@ The monkey. desirous of clearing his debt to his friend, caused a great havoc in
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 सख्युरिति ॥ स द्विविदो वानरः मृतस्य सख्युर्रनरकस्यापचितम् आनृण्यं कुर्वन् राष्ट्रस्य देशस्य विप्लवो नाशो यथा भवति तथा वह्निमुत्सृजन् प्रक्षिपन् पुरामादीनदहत् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**सख्युरिति** । स द्विविदः **सख्युर्** नरकस्य **अपचितिं** आनृण्यं **कुर्वन्**, "लक्षण-हेत्वोः क्रियायाः" (अष्टा. ३.२.१२६) इति शतृ-प्रत्ययः, कर्तुम्, **राष्ट्र-विप्लवो** नाशो यथा तथा पुरादीन् **वह्निम् उत्सृजन्** ददाह ॥ ३ ॥
 </details>
 </details>
 
@@ -336,9 +351,38 @@ The monkey. desirous of clearing his debt to his friend, caused a great havoc in
 Kṛṣṇa had killed Dvivida’s friend Naraka, and to retaliate the ape intended to destroy Lord Kṛṣṇa’s flourishing kingdom. In *Kṛṣṇa* Śrīla Prabhupāda writes: “His first business was to set fires in villages, towns and industrial and mining places, as well as in the residential quarters of the mercantile men who were busy dairy farming and protecting cows.”
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+सख्युर्नरकस्यापचितिं निष्कृतिम् ॥ ३,४ ॥
 </details>
 
-#### श्लोक-४
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+सख्युर्नरकस्य । अपचितिमेवमपचारेण तदनृणताम् । राष्ट्रविप्लव-मित्युक्तं विशदयति– पुरेत्यादिना ॥ ३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जब उसने सुना कि श्रीकृष्णने भौमासुरको मार डाला, तब वह अपने मित्रकी मित्रताके ऋणसे उऋण होनेके लिये राष्ट्र-विप्लव करनेपर उतारू हो गया। वह वानर बड़े-बड़े नगरों, गाँवों, खानों और अहीरोंकी बस्तियोंमें आग लगाकर उन्हें जलाने लगा॥ ३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+तन्न मित्रनाद भौमासुरनन्नु श्रीकृष्णनु संहरिसिदनॆम्ब वार्तॆयन्नु केळुत्तले द्विविदनु तन्न मित्रन मित्रऋणवन्नु तीरिसबेकॆन्दु राष्ट्रदल्लि विप्लववन्नुण्टुमाडलु तॊडगिदनु. आ वानरनु नगरगळन्नु, पट्टणगळन्नू, हळ्ळिगळन्नू, गोपालकर हट्टिगळन्नु सुडलु प्रारम्भिसिदनु. ॥3॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The monkey. desirous of clearing his debt to his friend, caused a great havoc in the country by setting fire to cities, villages, hamlets and so on.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -348,12 +392,7 @@ Kṛṣṇa had killed Dvivida’s friend Naraka, and to retaliate the ape inten
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Here he pulled out hills and with them powdered the territories, especially the dominions of Anarthas, where Hari the slayer of his friend, dwelt.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 क्वचित् स शैलानुत्पाट्य तैर्देशान् समचूर्णयत्।  
 आनर्तान् सुतरामेव यत्रास्ते [^m3]मित्रहा[^m3] हरिः॥ ४ ॥
@@ -362,15 +401,15 @@ Here he pulled out hills and with them powdered the territories, especially the 
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-कभी वह बड़े-बड़े पहाड़ोंको उखाड़कर उनसे प्रान्त-के-प्रान्त चकनाचूर कर देता और विशेष करके ऐसा काम वह आनर्त (काठियावाड़) देशमें ही करता था। क्योंकि उसके मित्रको मारनेवाले भगवान् श्रीकृष्ण उसी देशमें निवास करते थे॥ ४॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**क्वचिद् इति** । स द्विविदस् तैर् उत्पाटितैः शैलैर् देशान्, तत्राप्य् **आनर्तान् सुतराम्** अचूर्णयत् । तत्र हेतुत्वेन तान् विशिनष्टि — **यत्रास्ते मित्रहा हरिः**, आनर्तेषु मित्रहा नरक-घ्नो हरिर् आस्ते ॥ ४ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-कॆलवॊम्मॆ अवनु दॊड्ड-दॊड्ड पर्वतगळन्नु कित्तु ऊरुगळ मेलॆ, ग्रामगळ मेलॆ ऎसॆदु पुडि-पुडि माडिबिडुत्तिद्दनु. विशेषवागि अवनु आनर्त देशदल्लिये इन्तह उत्पातगळन्नु माडुत्तिद्दनु. एकॆन्दरॆ, तन्न मित्रहन्तकनाद श्रीकृष्णनु अल्लेवासिसुत्तिद्दनु. ॥4॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -380,13 +419,6 @@ Here he pulled out hills and with them powdered the territories, especially the 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 तैः शैलैः । यत्रानर्तेषु ॥४॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**क्वचिद् इति** । स द्विविदस् तैर् उत्पाटितैः शैलैर् देशान्, तत्राप्य् **आनर्तान् सुतराम्** अचूर्णयत् । तत्र हेतुत्वेन तान् विशिनष्टि — **यत्रास्ते मित्रहा हरिः**, आनर्तेषु मित्रहा नरक-घ्नो हरिर् आस्ते ॥ ४ ॥
 </details>
 </details>
 
@@ -412,9 +444,33 @@ Here he pulled out hills and with them powdered the territories, especially the 
 **Once Dvivida tore up a number of mountains and used them to devastate all the neighboring kingdoms, especially the province of Ānarta, wherein dwelt his friend’s killer, Lord Hari.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+तैः शैलैः । तत्रापि सुतरामानर्तान् । तत्र तन्त्रं यत्र शत्रुहा हरिरिति । अशत्रुर्मित्रं नरकस्तं हन्तीत्यशत्रुहा हरिर्यत्रास्त इत्यानर्तदेशस्यार्तिदाननिदानमनेन सूचयतीति वा । शत्रुहेति छेदपक्षे तन्मौर्ख्यं निरवधीति द्योत्यते ॥ ४ ॥
+</details>
 </details>
 
-#### श्लोक-५
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+कभी वह बड़े-बड़े पहाड़ोंको उखाड़कर उनसे प्रान्त-के-प्रान्त चकनाचूर कर देता और विशेष करके ऐसा काम वह आनर्त (काठियावाड़) देशमें ही करता था। क्योंकि उसके मित्रको मारनेवाले भगवान् श्रीकृष्ण उसी देशमें निवास करते थे॥ ४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+कॆलवॊम्मॆ अवनु दॊड्ड-दॊड्ड पर्वतगळन्नु कित्तु ऊरुगळ मेलॆ, ग्रामगळ मेलॆ ऎसॆदु पुडि-पुडि माडिबिडुत्तिद्दनु. विशेषवागि अवनु आनर्त देशदल्लिये इन्तह उत्पातगळन्नु माडुत्तिद्दनु. एकॆन्दरॆ, तन्न मित्रहन्तकनाद श्रीकृष्णनु अल्लेवासिसुत्तिद्दनु. ॥4॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Here he pulled out hills and with them powdered the territories, especially the dominions of Anarthas, where Hari the slayer of his friend, dwelt.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -424,12 +480,7 @@ Here he pulled out hills and with them powdered the territories, especially the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Possessed of the strength of ten thousand elephants, he there got into the sea and dashed up such a volume of water as drowned portions of the country adjoining the shore.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 क्वचित् समुद्रमध्यस्थो दोर्भ्याम्[^m4]उत्क्षिप्य[^m4] तज्जलम्।  
 देशान् नागायुतप्राणो [^m5]वेलाकूलानमज्जयत्[^m5]॥ ५ ॥
@@ -440,15 +491,15 @@ Possessed of the strength of ten thousand elephants, he there got into the sea a
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-द्विविद वानरमें दस हजार हाथियोंका बल था। कभी-कभी वह दुष्ट समुद्रमें खड़ा हो जाता और हाथोंसे इतना जल उछालता कि समुद्रतटके देश डूब जाते॥ ५॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**क्वचिद् इति** । **दोर्भ्यां** बाहुभ्यां तत् सामुद्रं जलम् उद्धृत्य उत्क्षिप्य, **वेलाकूलान्** वेलायाः कूले वर्तमानान् **देशान् अमज्जयत्** । तत्र हेतुत्वेन तं विशिनष्टि — **नागायुतप्राणः**, नागानां गजानाम् अयुतस्य दश-सहस्रस्य प्राणो बलं यस्य सः ॥ ५ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-द्विविदनल्लि हत्तु साविर आनॆगळ बलवित्तु. कॆलवॊम्मॆ आ दुष्टनु समुद्रदल्लि निन्तु कैगळिन्द नीरन्नु मॊगॆदु समुद्रतटदल्लिद्द ऊरुगळन्ने मुळुगिसि बिडुत्तिद्दनु. ॥5॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -458,13 +509,6 @@ Possessed of the strength of ten thousand elephants, he there got into the sea a
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 वेला समुद्र-जलं तस्य कूलं तटं समीपं तत्रत्यान् देशान् । तज्-जलं समुद्राम्बु । प्लावयामासानाशयद् इत्य् अर्थः ॥५॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**क्वचिद् इति** । **दोर्भ्यां** बाहुभ्यां तत् सामुद्रं जलम् उद्धृत्य उत्क्षिप्य, **वेलाकूलान्** वेलायाः कूले वर्तमानान् **देशान् अमज्जयत्** । तत्र हेतुत्वेन तं विशिनष्टि — **नागायुतप्राणः**, नागानां गजानाम् अयुतस्य दश-सहस्रस्य प्राणो बलं यस्य सः ॥ ५ ॥
 </details>
 </details>
 
@@ -490,9 +534,38 @@ Possessed of the strength of ten thousand elephants, he there got into the sea a
 **Another time he entered the ocean and, with the strength of ten thousand elephants, churned up its water with his arms and thus submerged the coastal regions.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+वेलया समुद्रजलाभिवृध्द्या कूलान् नीचभूमीः । समुद्रतीरनिकट-वर्तिदेशाननाशयदित्यर्थः ॥ ५ ॥
 </details>
 
-#### श्लोक-६
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+तज्जलं समुद्रोदकम् । दोर्भ्यां तदानीन्तनः स इति महद्भ्यां, नागायुतप्राणस्तत्समसामर्थ्यो वेलया नीरविकारेण सहितानि कूलानि तीराणि येषां तान् । वेलया तीरेण सहितानि कूलानि प्रतीराणि च येषां तानि वा । वेला काले जलधरे तीरनीरविकारयोः । ‘कूलं कूपे तटाके च सैन्यपृष्टप्रतीरयोः’ इत्युभयत्र विश्वः । अमज्जय-न्मज्जयामास ॥ ५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+द्विविद वानरमें दस हजार हाथियोंका बल था। कभी-कभी वह दुष्ट समुद्रमें खड़ा हो जाता और हाथोंसे इतना जल उछालता कि समुद्रतटके देश डूब जाते॥ ५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+द्विविदनल्लि हत्तु साविर आनॆगळ बलवित्तु. कॆलवॊम्मॆ आ दुष्टनु समुद्रदल्लि निन्तु कैगळिन्द नीरन्नु मॊगॆदु समुद्रतटदल्लिद्द ऊरुगळन्ने मुळुगिसि बिडुत्तिद्दनु. ॥5॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Possessed of the strength of ten thousand elephants, he there got into the sea and dashed up such a volume of water as drowned portions of the country adjoining the shore.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -502,26 +575,21 @@ Possessed of the strength of ten thousand elephants, he there got into the sea a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-The wicked monkey broke down (V. reduced to ashes) the trees in the hermitages of great sages and profaned their sacrificial fires with his dung and urine. 7. The haughty monkey put men and women into mountain caves and blocked their entrances with huge rocks, even as the wasp imprisons the worm.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 आश्रमानृषिमुख्यानां कृत्वा भग्नवनस्पतीन्।  
 अदूषयच्छकृन्मूत्रैरग्नीन् वैतानिकान् खलः॥ ६ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-वह दुष्ट बड़े-बड़े ऋषि-मुनियोंके आश्रमोंकी सुन्दर-सुन्दर लता-वनस्पतियोंको तोड़-मरोड़कर चौपट कर देता और उनके यज्ञसम्बन्धी अग्निकुण्डोंमें मलमूत्र डालकर अग्नियोंको दूषित कर देता॥ ६॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**आश्रमान् इति** । ऋषि-मुख्यानाम् आश्रमान् भस्मसात्-कृत्वा, **भग्नवनस्पतीन्** इति पाठे भग्ना वनस्पतयो येषु तथा-भूतान् कृत्वा, **शकृन्-मूत्रैर्** मल-मूत्रैः **वैतानिकान्** यज्ञीयान् आहवनीयादीन् **अग्नीन् अदूषयत्**, यतः स **खलः** दुरात्मा ॥ ६ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-आ दुष्टनु दॊड्ड दॊड्ड ऋषि मुनिगळ आश्रमद सुन्दरवाद लता-वनस्पतिगळन्नु कित्तु हाकुत्तिद्दनु. अवर यज्ञकुण्डगळल्लि मूत्र पुरीषगळन्नु विसर्जिसि अग्निगळन्नु कॆडिसुत्तिद्दनु. ॥6॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -531,13 +599,6 @@ The wicked monkey broke down (V. reduced to ashes) the trees in the hermitages o
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 भक्त्वा त्रोटयित्वा । आहवनीयाद्य् अग्निषु कुण्डस्थेषु । शकृत्-पुरीषम् । वितानो यज्ञस् तत्-सम्बन्धिनस् तथा तान् ॥६॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**आश्रमान् इति** । ऋषि-मुख्यानाम् आश्रमान् भस्मसात्-कृत्वा, **भग्नवनस्पतीन्** इति पाठे भग्ना वनस्पतयो येषु तथा-भूतान् कृत्वा, **शकृन्-मूत्रैर्** मल-मूत्रैः **वैतानिकान्** यज्ञीयान् आहवनीयादीन् **अग्नीन् अदूषयत्**, यतः स **खलः** दुरात्मा ॥ ६ ॥
 </details>
 </details>
 
@@ -558,9 +619,38 @@ The wicked monkey broke down (V. reduced to ashes) the trees in the hermitages o
 **The wicked ape tore down the trees in the hermitages of exalted sages and contaminated their sacrificial fires with his feces and urine.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+वैतानिकान् यज्ञसम्बन्धिनः ॥ ६ ॥
 </details>
 
-#### श्लोक-७
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+भग्ना वनस्पतयः पुष्पाणि विना फलवद्वृक्षा वृक्षमात्राणि वा येषां तान् । वैतानिकान् सवसम्बन्धिनः ॥ ६ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+वह दुष्ट बड़े-बड़े ऋषि-मुनियोंके आश्रमोंकी सुन्दर-सुन्दर लता-वनस्पतियोंको तोड़-मरोड़कर चौपट कर देता और उनके यज्ञसम्बन्धी अग्निकुण्डोंमें मलमूत्र डालकर अग्नियोंको दूषित कर देता॥ ६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+आ दुष्टनु दॊड्ड दॊड्ड ऋषि मुनिगळ आश्रमद सुन्दरवाद लता-वनस्पतिगळन्नु कित्तु हाकुत्तिद्दनु. अवर यज्ञकुण्डगळल्लि मूत्र पुरीषगळन्नु विसर्जिसि अग्निगळन्नु कॆडिसुत्तिद्दनु. ॥6॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The wicked monkey broke down (V. reduced to ashes) the trees in the hermitages of great sages and profaned their sacrificial fires with his dung and urine. 7. The haughty monkey put men and women into mountain caves and blocked their entrances with huge rocks, even as the wasp imprisons the worm.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -570,21 +660,26 @@ The wicked monkey broke down (V. reduced to ashes) the trees in the hermitages o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 पुरुषान् योषितो दृप्तः क्ष्माभृद्‍द्रोणीगुहासु सः।  
 निक्षिप्य चाप्यधाच्छैलैः पेशस्कारीव कीटकम्॥ ७ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-जैसे भृंगी नामका कीड़ा दूसरे कीड़ोंको ले जाकर अपने बिलमें बंद कर देता है, वैसे ही वह मदोन्मत्त वानर स्त्रियों और पुरुषोंको ले जाकर पहाड़ोंकी घाटियों तथा गुफाओंमें डाल देता। फिर बाहरसे बड़ी-बड़ी चट्टानें रखकर उनका मुँह बंद कर देता॥ ७॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**पुरुषान् इति** । दुष्टो द्विविदो **दृप्तः** पुरुषान् योषितश् च गिरेर् **द्रोणीगुहासु** कन्दरेषु गुहासु च **निक्षिप्य**, **शैलैर्** गिरि-शृङ्गैः **चाप्यधात्** पिहितवान्, **पेशस्कारीव कीटकम्** भ्रमरः कीटम् इव ॥ ७ ॥
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
+<details><summary>श्रीसुदर्शनसूरिः [यान्त्रिकम्]</summary>
 
-कणजद हुळवु बेरॊन्दु क्रिमियन्नु तन्दु तन्न गूडिनल्लिट्टु मुच्चिबिडुवन्तॆये आ मदोन्मत्तनाद वानरनु स्त्रीयरन्नु, पुरुषरन्नु ऎत्तिकॊण्डु होगि पर्वतगळ गुहॆगळल्लि कूडिहाकि बागिलिगॆ बण्डॆगळन्नु मुच्चिबिडुत्तिद्दनु. ॥7॥
+**अप्यधात्** पिहितवान् छादितवान् । पेशस्कारित्वम् अपि प्रकुर्वन् अपीडयत् ॥ ७-१४ ॥
 </details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -599,18 +694,6 @@ The wicked monkey broke down (V. reduced to ashes) the trees in the hermitages o
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 पुरुषानिति ॥ स दुष्टो द्विविदः । दृप्त इत्यपि पाठः । क्ष्माभृतः पर्वतस्य द्रोणीषु सन्धिषु गुहासु च पुरुषान् योषितश्च निक्षिप्य शैलैः शृङ्गैरप्यधात् पिहितवान् । यथा पेशस्कारी भ्रमरः कीटकंमपिदधाति तथा ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**पुरुषान् इति** । दुष्टो द्विविदो **दृप्तः** पुरुषान् योषितश् च गिरेर् **द्रोणीगुहासु** कन्दरेषु गुहासु च **निक्षिप्य**, **शैलैर्** गिरि-शृङ्गैः **चाप्यधात्** पिहितवान्, **पेशस्कारीव कीटकम्** भ्रमरः कीटम् इव ॥ ७ ॥
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः [यान्त्रिकम्]</summary>
-
-**अप्यधात्** पिहितवान् छादितवान् । पेशस्कारित्वम् अपि प्रकुर्वन् अपीडयत् ॥ ७-१४ ॥
 </details>
 </details>
 
@@ -641,9 +724,33 @@ The wicked monkey broke down (V. reduced to ashes) the trees in the hermitages o
 **Just as a wasp imprisons smaller insects, he arrogantly threw both men and women into caves in a mountain valley and sealed the caves shut with boulders.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+क्ष्माभृद्द्रोणीगुहासु पर्वतनितम्बगुहासु ॥ ७ ॥
 </details>
 
-#### श्लोक-८
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+क्ष्माभृतां द्रोण्यो नितम्बास्तत्सम्बन्धिगुहासु निक्षिप्य शृृङ्गैरप्यधात् पिदधे । पेशस्कारी मृगविशेषः ॥ ७ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जैसे भृंगी नामका कीड़ा दूसरे कीड़ोंको ले जाकर अपने बिलमें बंद कर देता है, वैसे ही वह मदोन्मत्त वानर स्त्रियों और पुरुषोंको ले जाकर पहाड़ोंकी घाटियों तथा गुफाओंमें डाल देता। फिर बाहरसे बड़ी-बड़ी चट्टानें रखकर उनका मुँह बंद कर देता॥ ७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+कणजद हुळवु बेरॊन्दु क्रिमियन्नु तन्दु तन्न गूडिनल्लिट्टु मुच्चिबिडुवन्तॆये आ मदोन्मत्तनाद वानरनु स्त्रीयरन्नु, पुरुषरन्नु ऎत्तिकॊण्डु होगि पर्वतगळ गुहॆगळल्लि कूडिहाकि बागिलिगॆ बण्डॆगळन्नु मुच्चिबिडुत्तिद्दनु. ॥7॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -653,12 +760,7 @@ The wicked monkey broke down (V. reduced to ashes) the trees in the hermitages o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Thus he made a great havoc of the countries (D. that country) and defiled noble-born women: (once) hearing very fine music, he went to the mount Raivataka.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 एवं [^m6]देशान्[^m6] विप्रकुर्वन् [^m7]दूषयंश्च[^m7] कुलस्त्रियः।  
 श्रुत्वा सुललितं गीतं गिरिं रैवतकं ययौ॥ ८ ॥
@@ -669,15 +771,15 @@ Thus he made a great havoc of the countries (D. that country) and defiled noble-
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-इस प्रकार वह देशवासियोंका तो तिरस्कार करता ही, कुलीन स्त्रियोंको भी दूषित कर देता था। एक दिन वह दुष्ट सुललित संगीत सुनकर रैवतक पर्वतपर गया॥ ८॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**एवम् इति** । **विप्रकुर्वन्** पीडयन्, तत्र तत्र **कुलस्त्रियो दूषयंश् च**, **सुललितं** मधुरं **गीतं श्रुत्वा** रैवतकं पर्वतं **ययौ** ॥ ८ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-हीगॆ अवनु देशवासिगळन्नु तिरस्करिसुत्ता कुलीन स्त्रीयरन्नु कॆडिसुत्तिद्दनु. ऒन्दु दिन आ दुष्टनु कर्णानन्द करवाद सङ्गीतवन्नु केळि रैवतक पर्वतक्कॆ होदनु. ॥8॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
@@ -692,13 +794,6 @@ Thus he made a great havoc of the countries (D. that country) and defiled noble-
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 एवमिति ॥ एवं देशान् विप्रकुर्वन् पीडयन् तत्र तत्र च कुलस्त्रीर्दूषयन् सुललितं मधुरं बलेन क्रियमाणं गीतं श्रुत्वा रैवतं पर्वतं ययौ ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**एवम् इति** । **विप्रकुर्वन्** पीडयन्, तत्र तत्र **कुलस्त्रियो दूषयंश् च**, **सुललितं** मधुरं **गीतं श्रुत्वा** रैवतकं पर्वतं **ययौ** ॥ ८ ॥
 </details>
 </details>
 
@@ -732,9 +827,33 @@ Thus he made a great havoc of the countries (D. that country) and defiled noble-
 **Once, while Dvivida was thus engaged in harassing the neighboring kingdoms and polluting women of respectable families, he heard very sweet singing coming from Raivataka Mountain. So he went there.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+रामसमीपे रामाभिः क्रियमाणं गीतम् ॥ ८ ॥
+</details>
 </details>
 
-#### श्लोक-९
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इस प्रकार वह देशवासियोंका तो तिरस्कार करता ही, कुलीन स्त्रियोंको भी दूषित कर देता था। एक दिन वह दुष्ट सुललित संगीत सुनकर रैवतक पर्वतपर गया॥ ८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+हीगॆ अवनु देशवासिगळन्नु तिरस्करिसुत्ता कुलीन स्त्रीयरन्नु कॆडिसुत्तिद्दनु. ऒन्दु दिन आ दुष्टनु कर्णानन्द करवाद सङ्गीतवन्नु केळि रैवतक पर्वतक्कॆ होदनु. ॥8॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Thus he made a great havoc of the countries (D. that country) and defiled noble-born women: (once) hearing very fine music, he went to the mount Raivataka.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -744,26 +863,13 @@ Thus he made a great havoc of the countries (D. that country) and defiled noble-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-There he saw Balarama, the Lord of Yadus, adorned with wreaths of flowers, charming in every limb and standing in the midst of beautiful damsels,
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तत्रापश्यद् यदुपतिं रामं पुष्करमालिनम्।  
 सुदर्शनीयसर्वाङ्गं ललनायूथमध्यगम्॥ ९ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-वहाँ उसने देखा कि यदुवंशशिरोमणि बलरामजी सुन्दर-सुन्दर युवतियोंके झुंडमें विराजमान हैं। उनका एक-एक अंग अत्यन्त सुन्दर और दर्शनीय है और वक्षःस्थलपर कमलोंकी माला लटक रही है॥ ९॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अल्लि यदुवंश शिरोमणि बलरामनु सुन्दरवाद युवतियरॊन्दिगॆ विराजिसुत्तिरुवुदन्नु अवनु नोडिदनु. बलरामन प्रतियॊन्दु अङ्गाङ्गगळु सुन्दरवू, दर्शनीयवू आगिद्दु कॊरळल्लि कमल पुष्पगळ मालॆयु शोभिसुत्तित्तु. ॥9॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
@@ -773,6 +879,7 @@ There he saw Balarama, the Lord of Yadus, adorned with wreaths of flowers, charm
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 तत्रेति युग्मम् ॥ तत्र रैवतकोपवने यदुपतिं यादवानां पालकं पुष्करं कमलं तस्य माला अस्यास्तीति तथा तं सुदर्शनीयानि सर्वाण्यङ्गानि यस्य तं ललनानां यूथस्य मध्यगं वारुणीं मदिरां पीत्वा गायन्तं मदिरोमदेन विह्वले घूर्णिते लोचने यस्य तं प्रभिन्नं मत्तं वारणं गजमिव वपुषा विभ्राजमानं राममपश्यत् ।
+</details>
 </details>
 
 <details><summary>गौडीय-टीकाः</summary>
@@ -802,9 +909,33 @@ There he saw Balarama, the Lord of Yadus, adorned with wreaths of flowers, charm
 **There he saw Śrī Balarāma, the Lord of the Yadus, adorned with a garland of lotuses and appearing most attractive in every limb. He was singing amidst a crowd of young women, and since He had drunk vāruṇī liquor, His eyes rolled as if He were intoxicated. His body shone brilliantly as He behaved like an elephant in rut.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+कमलमालोपेतम् ॥ ९ ॥
+</details>
 </details>
 
-#### श्लोक-१०
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+वहाँ उसने देखा कि यदुवंशशिरोमणि बलरामजी सुन्दर-सुन्दर युवतियोंके झुंडमें विराजमान हैं। उनका एक-एक अंग अत्यन्त सुन्दर और दर्शनीय है और वक्षःस्थलपर कमलोंकी माला लटक रही है॥ ९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अल्लि यदुवंश शिरोमणि बलरामनु सुन्दरवाद युवतियरॊन्दिगॆ विराजिसुत्तिरुवुदन्नु अवनु नोडिदनु. बलरामन प्रतियॊन्दु अङ्गाङ्गगळु सुन्दरवू, दर्शनीयवू आगिद्दु कॊरळल्लि कमल पुष्पगळ मालॆयु शोभिसुत्तित्तु. ॥9॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+There he saw Balarama, the Lord of Yadus, adorned with wreaths of flowers, charming in every limb and standing in the midst of beautiful damsels,
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -814,38 +945,13 @@ There he saw Balarama, the Lord of Yadus, adorned with wreaths of flowers, charm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-—Singing, drunk with Varuni, with eyes swimming in intoxication and with a glowing person like an elephant in rut.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 गायन्तं [^m8]वारुणीं[^m8] पीत्वा मदविह्वललोचनम्।  
 विभ्राजमानं वपुषा प्रभिन्नमिव वारणम्॥ १० ॥
 
 [^m8]: M,Ma मदिरां
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-वे मधुपान करके मधुर संगीत गा रहे थे और उनके नेत्र आनन्दोन्मादसे विह्वल हो रहे थे। उनका शरीर इस प्रकार शोभायमान हो रहा था, मानो कोई मदमत्त गजराज हो॥ १०॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अवनु मधुपान माडि मधुरवागि सङ्गीतवन्नु हाडुत्तिद्दनु. अवन कण्णुगळु आनन्दोन्माददिन्द विह्वलवागिद्दवु. अवन शरीरवु मत्तगजदन्तॆ शोभायमानवागित्तु. ॥10॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-प्रभिन्नं मत्तम् ॥१०-११॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-गलन्मदो गज्ः प्रभिन्नः ॥१०॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -856,6 +962,19 @@ There he saw Balarama, the Lord of Yadus, adorned with wreaths of flowers, charm
 
 [^v2]: K,T,W ०म
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+प्रभिन्नं मत्तम् ॥१०-११॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+गलन्मदो गज्ः प्रभिन्नः ॥१०॥
 </details>
 </details>
 
@@ -871,9 +990,38 @@ There he saw Balarama, the Lord of Yadus, adorned with wreaths of flowers, charm
 गायन्तम् इति । वैदग्धी विलासश् च मदेति तत्र स्वाभाविक विलासं वारुणीम् इति तत्र तत्रातिशयं विभ्राजमानम् इति तेजस्वित्वं दृष्टान्तस्तु प्राकृत-श्रोतृचित्ते तत्-तद्-विशेष-माधुरी-स्फूर्तिसोपानत्वाय ॥१०॥
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+प्रभिन्नं मदजलस्राविणम् ॥ १० ॥
 </details>
 
-#### श्लोक-११
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+प्रभिन्नं दानोदकस्राविगण्डम् ॥ १० ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+वे मधुपान करके मधुर संगीत गा रहे थे और उनके नेत्र आनन्दोन्मादसे विह्वल हो रहे थे। उनका शरीर इस प्रकार शोभायमान हो रहा था, मानो कोई मदमत्त गजराज हो॥ १०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अवनु मधुपान माडि मधुरवागि सङ्गीतवन्नु हाडुत्तिद्दनु. अवन कण्णुगळु आनन्दोन्माददिन्द विह्वलवागिद्दवु. अवन शरीरवु मत्तगजदन्तॆ शोभायमानवागित्तु. ॥10॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+—Singing, drunk with Varuni, with eyes swimming in intoxication and with a glowing person like an elephant in rut.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -883,26 +1031,21 @@ There he saw Balarama, the Lord of Yadus, adorned with wreaths of flowers, charm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-The wicked monkey climbed up the branches, shook the trees and loudly chattered with the object of advertising himself.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 दुष्टः शाखामृगः शाखामारूढः कम्पयन् द्रुमान्।  
 चक्रे किलकिलाशब्दमात्मानं सम्प्रदर्शयन्॥ ११ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-वह दुष्ट वानर वृक्षोंकी शाखाओंपर चढ़ जाता और उन्हें झकझोर देता। कभी स्त्रियोंके सामने आकर किलकारी भी मारने लगता॥ ११॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**दुष्ट इति** । दुष्टश् चासौ शाखामृगश् च, शाखामृग इत्य् अनेन स्वभावत एव दौष्ट्यं व्यज्यते । **शाखाम् आरूढः** द्रुमान् **कम्पयन्**, किल-किलेत्य् अनुकरणं, **किलकिलाशब्दम् आत्मानं** स्व-शरीरं **सम्प्रदर्शयन् चक्रे** ॥ ११ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-आ दुष्ट वानरनु बलरामनिद्दल्लिगॆ बन्दु मरद मेलॆ हत्ति कॊम्बॆगळन्नु रभसदिन्द अल्लाडिसुत्तिद्दनु. कॆलवॊम्मॆ स्त्रीयर मुन्दॆ निन्तु कल-कलशब्द माडुत्ता तानिरुवुदन्नु तोरिसिकॊळ्ळुवनु. ॥11॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
@@ -912,13 +1055,6 @@ The wicked monkey climbed up the branches, shook the trees and loudly chattered 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 दुष्ट इति ॥ स दुष्टः शाखामृगो वानरः शाखामारूढः सन् द्रुमान् कम्पयन् तेनात्मानं संप्रदर्शयन किलकिलेति वानरजातिशब्दं चक्रे ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**दुष्ट इति** । दुष्टश् चासौ शाखामृगश् च, शाखामृग इत्य् अनेन स्वभावत एव दौष्ट्यं व्यज्यते । **शाखाम् आरूढः** द्रुमान् **कम्पयन्**, किल-किलेत्य् अनुकरणं, **किलकिलाशब्दम् आत्मानं** स्व-शरीरं **सम्प्रदर्शयन् चक्रे** ॥ ११ ॥
 </details>
 </details>
 
@@ -949,9 +1085,33 @@ The wicked monkey climbed up the branches, shook the trees and loudly chattered 
 The word *śākhā-mṛga* indicates that the ape Dvivida, like ordinary apes, was naturally inclined to climb trees. Śrīla Prabhupāda writes: “This gorilla by the name Dvivida could climb up into the trees and jump from one branch to another. Sometimes he would jerk the branches, creating a particular type of sound — *kilakilā* — so that Lord Balarāma was greatly distracted from the pleasing atmosphere.”
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+किलकिलाशब्दम् । एवं किलकिलादय इति प्रागुदाहृततात्पर्यतोऽय-मनुकारशब्दो बोध्यः ॥ ११ ॥
+</details>
 </details>
 
-#### श्लोक-१२
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+वह दुष्ट वानर वृक्षोंकी शाखाओंपर चढ़ जाता और उन्हें झकझोर देता। कभी स्त्रियोंके सामने आकर किलकारी भी मारने लगता॥ ११॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+आ दुष्ट वानरनु बलरामनिद्दल्लिगॆ बन्दु मरद मेलॆ हत्ति कॊम्बॆगळन्नु रभसदिन्द अल्लाडिसुत्तिद्दनु. कॆलवॊम्मॆ स्त्रीयर मुन्दॆ निन्तु कल-कलशब्द माडुत्ता तानिरुवुदन्नु तोरिसिकॊळ्ळुवनु. ॥11॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The wicked monkey climbed up the branches, shook the trees and loudly chattered with the object of advertising himself.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -961,26 +1121,21 @@ The word *śākhā-mṛga* indicates that the ape Dvivida, like ordinary apes, w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Observing the officiousness (whimsical nature) of the monkey, the companions of Bala, (being women and of divided attention by nature and) fond of fun, now filled the place with their roaring laughter.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तस्य धार्ष्ट्यं कपेर्वीक्ष्य तरुण्यो जातिचापलाः।  
 हास्यप्रिया विजहसुर्बलदेवपरिग्रहाः॥ १२ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-युवती स्त्रियाँ स्वभावसे ही चंचल और हास-परिहासमें रुचि रखनेवाली होती हैं। बलरामजीकी स्त्रियाँ उस वानरकी ढिठाई देखकर हँसने लगीं॥ १२॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**तस्येति** । तस्य द्विविदस्य **धार्ष्ट्यं** दौष्ट्यं प्रागल्भ्यं वीक्ष्य, **जातिचापलाः** जात्या स्वभावेनैव चापलं यासां, **हास्यप्रियाः** हास्यं प्रियं यासां ताः, परिगृह्यन्त इति **परिग्रहाः**, **बलदेवपरिग्रहाः** तत्-परिगृहीता इत्य् अर्थः, हेतु-गर्भाण्य् एतानि । अतो **विजहसुः** प्रहसितवत्यः ॥ १२ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-युवतियरु स्वाभाविकवागि चञ्चलॆयरू हास्यप्रियरू आगिरुत्तारॆ. द्विविदन कपिचेष्टॆगळन्नु कण्डु बलरामन प्रेयसियरु पक-पकनॆ नगतॊडगिदरु. ॥12॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1002,13 +1157,6 @@ Observing the officiousness (whimsical nature) of the monkey, the companions of 
 १५ ॥ तमिति ॥ तस्य कपेः तमविनयं दौष्ट्यं दृष्ट्वा तेनोपद्रुतान् देशांश्च श्रुत्वा क्रुद्धो रामः अरेस्तस्य जिघांसया हलं मुसलं चादत्त ।  
 १६ ॥ द्विविद इति ॥ महावीर्यो द्विविदोऽपि पाणिना शालवृक्षमुत्पाट्य । उद्यम्येति च पाठः । तरसाऽभ्येत्य वेगेनागत्य बलं मूर्धन्यताडयत् ।  
 १७ ॥ तमिति ॥ स्वमूर्धनि पतन्तं शालं भगवान् संकर्षणः प्रतिजग्राह हस्तेन गृहीतवान् । अचलो यथेति पर्वतवत्त-
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**तस्येति** । तस्य द्विविदस्य **धार्ष्ट्यं** दौष्ट्यं प्रागल्भ्यं वीक्ष्य, **जातिचापलाः** जात्या स्वभावेनैव चापलं यासां, **हास्यप्रियाः** हास्यं प्रियं यासां ताः, परिगृह्यन्त इति **परिग्रहाः**, **बलदेवपरिग्रहाः** तत्-परिगृहीता इत्य् अर्थः, हेतु-गर्भाण्य् एतानि । अतो **विजहसुः** प्रहसितवत्यः ॥ १२ ॥
 </details>
 </details>
 
@@ -1039,9 +1187,38 @@ Observing the officiousness (whimsical nature) of the monkey, the companions of 
 **When Lord Baladeva’s consorts saw the ape’s impudence, they began to laugh. They were, after all, young girls who were fond of joking and prone to silliness.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+कपिजातिचापलं दृष्ट्वा ॥ १२ ॥
 </details>
 
-#### श्लोक-१३
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+धार्ष्ट्यं वैय्यात्यम् । बलदेवस्य परिग्रहा भार्याः ॥ १२ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+युवती स्त्रियाँ स्वभावसे ही चंचल और हास-परिहासमें रुचि रखनेवाली होती हैं। बलरामजीकी स्त्रियाँ उस वानरकी ढिठाई देखकर हँसने लगीं॥ १२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+युवतियरु स्वाभाविकवागि चञ्चलॆयरू हास्यप्रियरू आगिरुत्तारॆ. द्विविदन कपिचेष्टॆगळन्नु कण्डु बलरामन प्रेयसियरु पक-पकनॆ नगतॊडगिदरु. ॥12॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Observing the officiousness (whimsical nature) of the monkey, the companions of Bala, (being women and of divided attention by nature and) fond of fun, now filled the place with their roaring laughter.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1051,12 +1228,7 @@ Observing the officiousness (whimsical nature) of the monkey, the companions of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Under the very eyes of Rama the monkey ridiculed them by twisting his brows, making wry faces and showing them his hind part.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ता हेलयामास कपिर्भ्रूक्षेपैः सम्मुखादिभिः।  
 [^m9]दर्शयन् स्वगुदं[^m9] तासां रामस्य च निरीक्षतः॥ १३ ॥
@@ -1065,15 +1237,15 @@ Under the very eyes of Rama the monkey ridiculed them by twisting his brows, mak
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-अब वह वानर भगवान् बलरामजीके सामने ही उन स्त्रियोंकी अवहेलना करने लगा। वह उन्हें कभी अपनी गुदा दिखाता तो कभी भौंहें मटकाता, फिर कभी-कभी गरज-तरजकर मुँह बनाता, घुड़कता॥ १३॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**ता इति** । कपिर् द्विविदो **भ्रूक्षेपैः सम्मुखादिभिः**, आदि-शब्देन दन्त-प्रदर्शनादि-सङ्ग्रहः, तासां **स्वगुदं दर्शयन्**, **रामस्य च निरीक्षतः** पश्यत एव **ता हेलयामास** अवजज्ञे ॥ १३ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-ईग आ वानरनु बलरामनु नोडुत्तिरुवन्तॆये स्त्रीयरन्नु हल्लुकिरियुत्ता, गर्जिसुत्ता, हुब्बुगळन्नु हारिसुत्ता, अणकिसुत्तिद्दनु. कॆलवॊम्मॆ अवरिगॆ गुदवन्नु तोरिसि अवहेळन माडुत्तिद्दनु. ॥13॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1088,13 +1260,6 @@ Under the very eyes of Rama the monkey ridiculed them by twisting his brows, mak
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 ता इति ॥ स द्विविदः रामस्य निरीक्षतः पश्यत एव सतः । अनादराधिक्ये भावलक्षणे षष्ठी । श्ता आर्षः । तासां स्त्रीणां स्वगुदं दर्शयन् अविचेष्टैः संमुखागमनादिभिः आदिशब्देन दन्तप्रदर्शनादिभिश्च ताः स्त्रीहेलयामास अवजज्ञे ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**ता इति** । कपिर् द्विविदो **भ्रूक्षेपैः सम्मुखादिभिः**, आदि-शब्देन दन्त-प्रदर्शनादि-सङ्ग्रहः, तासां **स्वगुदं दर्शयन्**, **रामस्य च निरीक्षतः** पश्यत एव **ता हेलयामास** अवजज्ञे ॥ १३ ॥
 </details>
 </details>
 
@@ -1130,9 +1295,38 @@ Under the very eyes of Rama the monkey ridiculed them by twisting his brows, mak
 Śrīla Prabhupāda writes: “The gorilla was so rude that even in the presence of Balarāma he began to show the lower part of his body to the women, and sometimes he would come forward to show his teeth while moving his eyebrows.” Śrīla Viśvanātha Cakravartī states that Dvivida would come right up to the women and move about, urinate and so on.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+हेलयामास अवज्ञाताश्चक्रे । सम्मुखादिभिः पुरः स्थित्यादिभिः ॥ १३ ॥
 </details>
 
-#### श्लोक-१४
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+गुदमप्रदर्शनीयमपानद्वारम् । निरीक्षतो निरीक्षमाणस्य ॥ १३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+अब वह वानर भगवान् बलरामजीके सामने ही उन स्त्रियोंकी अवहेलना करने लगा। वह उन्हें कभी अपनी गुदा दिखाता तो कभी भौंहें मटकाता, फिर कभी-कभी गरज-तरजकर मुँह बनाता, घुड़कता॥ १३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+ईग आ वानरनु बलरामनु नोडुत्तिरुवन्तॆये स्त्रीयरन्नु हल्लुकिरियुत्ता, गर्जिसुत्ता, हुब्बुगळन्नु हारिसुत्ता, अणकिसुत्तिद्दनु. कॆलवॊम्मॆ अवरिगॆ गुदवन्नु तोरिसि अवहेळन माडुत्तिद्दनु. ॥13॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Under the very eyes of Rama the monkey ridiculed them by twisting his brows, making wry faces and showing them his hind part.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1142,20 +1336,18 @@ Under the very eyes of Rama the monkey ridiculed them by twisting his brows, mak
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-The enraged Balarama, the foremost warrior, hit the monkey with a stone: but the rogue of a monkey evaded it and took hold of the pot of wine and, ridiculed Rama, grinning at him and kindling his anger.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तं ग्राव्णा प्राहरत् क्रुद्धो बलः प्रहरतां वरः।  
 स वञ्चयित्वा ग्रावाणं मदिराकलशं कपिः॥ १४ ॥
 </details>
 
+<details><summary>शाङ्करादि</summary>
+
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 तं द्विविदम् । ग्राव्णा पाषाणेन पाषाण-ग्राव-प्रस्तराः इति कोशात् । स द्विविदः ॥१४॥
+</details>
 </details>
 
 <details><summary>गौडीय-टीकाः</summary>
@@ -1180,9 +1372,22 @@ The enraged Balarama, the foremost warrior, hit the monkey with a stone: but the
 **Angered, Lord Balarāma, the best of fighters, hurled a rock at him, but the cunning ape dodged the rock and grabbed the Lord’s pot of liquor. Further infuriating Lord Balarāma by laughing and by ridiculing Him, wicked Dvivida then broke the pot and offended the Lord even more by pulling at the girls’ clothing. Thus the powerful ape, puffed up with false pride, continued to insult Śrī Balarāma.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+त्रिशूली तद्वान् वृषो नन्दी ॥ ३७ ॥
+
+ग्राव्णा पाषाणेन । मदिराकलशं मद्यभाण्डम् ॥ १४ ॥
+</details>
 </details>
 
-#### श्लोक-१५
+<details><summary>Subba Rau</summary>
+
+The enraged Balarama, the foremost warrior, hit the monkey with a stone: but the rogue of a monkey evaded it and took hold of the pot of wine and, ridiculed Rama, grinning at him and kindling his anger.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1192,12 +1397,7 @@ The enraged Balarama, the foremost warrior, hit the monkey with a stone: but the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau (vv. 15–17)</summary>
-
-The wicked and powerful monkey broke the jar, tore the clothes of women, and caused infinite annoyance to Balarama; and elated with pride treated Balarama with great contempt. Considering its wicked and mischievous conduct and how it harrassed the country Balarama in a rage took up his bolt (mortar) and plough to kill the enemy: Dwivida too, being very powerful, pulled out a Sala tree (a hill) with his hand, suddenly sprang at him and dealt a blow on his head. 18—20. The powerful Sankarshana seeing that tree coming down like a hill (D. eying at the falling hill, in a rage) struck it down with his musala called Sunanda: the monkey (also) had its head split with the musala and, covered with torrents of blood, shone like a mountain covered with a solution of coloured earths: the monkey did not mind the stroke, pulled out another tree removing all its leaves by dint of his strength and with it in great rage struck Balarama.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 गृहीत्वा हेलयामास धूर्तस्तं कोपयन् हसन्।  
 निर्भिद्य कलशं [^m10]दुष्टो[^m10] [^m11]वासांस्यास्फालयद् बलम्[^m11]॥ १५ ॥
@@ -1212,26 +1412,6 @@ _________________
 (श्लोक-15)  
 गृहीत्वा हेलयामास धूर्तस्तं कोपयन्हसन् ।  
 निर्भिद्य कलशं दुष्टो वासांस्यास्फालयद्बलम् ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-वीरशिरोमणि बलरामजी उसकी यह चेष्टा देखकर क्रोधित हो गये। उन्होंने उसपर पत्थरका एक टुकड़ा फेंका। परन्तु द्विविदने उससे अपनेको बचा लिया और झपटकर मधुकलश उठा लिया तथा बलरामजीकी अवहेलना करने लगा। उस धूर्तने मधुकलशको तो फोड़ ही डाला, स्त्रियोंके वस्त्र भी फाड़ डाले और अब वह दुष्ट हँस-हँसकर बलरामजीको क्रोधित करने लगा॥ १४-१५॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-वीर शिरोमणि बलरामनु अवन इन्तह चेष्टॆगळन्नु नोडि क्रोधितनागि अवन मेलॆ ऒन्दु कल्लन्नु ऎसॆदनु. आदरॆ द्विविदनु अदन्नु तप्पिसिकॊण्डु, बलरामन बळियिद्द मधु कलशवन्नॆत्तिकॊण्डु होगि बलरामनन्नु अणकिसिदनु. आ धूर्तनु मधुकलशवन्नु ऒडॆदु हाकिदनु मत्तु स्त्रीयर वस्त्रगळन्नु हरिदु हाकिदनु. ईग अवनु गह-गहिसि नगुत्ता बलरामनन्नु क्रोधितगॊळिसतॊडगिदनु. ॥14-15॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-आस्फालयद् योषितां वासांस्याकृष्य पाटितवान् ॥१५॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-तं बलम् । स्फाल-कूर्दन-पाटनयोः चुरादिः ॥१५॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1250,6 +1430,19 @@ _________________
 </details>
 </details>
 
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+आस्फालयद् योषितां वासांस्याकृष्य पाटितवान् ॥१५॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+तं बलम् । स्फाल-कूर्दन-पाटनयोः चुरादिः ॥१५॥
+</details>
+</details>
+
 <details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (लघु-वैष्णव-तोषणी)</summary>
@@ -1262,9 +1455,33 @@ _________________
 वासांसि शय्योपरि-स्थितानि आस्फालयत् आकृष्य पाटितवान् ॥१५॥
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+हेलयामासानादृतवान् । तं बलम् । कलशं स्वनीतम् । वासांसि योषितां नीतानि । आस्फालयत् पटपटेति शब्दापयामास । बलाद्बलात्कारेण ॥ १५ ॥
+</details>
 </details>
 
-#### श्लोक-१६
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+वीरशिरोमणि बलरामजी उसकी यह चेष्टा देखकर क्रोधित हो गये। उन्होंने उसपर पत्थरका एक टुकड़ा फेंका। परन्तु द्विविदने उससे अपनेको बचा लिया और झपटकर मधुकलश उठा लिया तथा बलरामजीकी अवहेलना करने लगा। उस धूर्तने मधुकलशको तो फोड़ ही डाला, स्त्रियोंके वस्त्र भी फाड़ डाले और अब वह दुष्ट हँस-हँसकर बलरामजीको क्रोधित करने लगा॥ १४-१५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+वीर शिरोमणि बलरामनु अवन इन्तह चेष्टॆगळन्नु नोडि क्रोधितनागि अवन मेलॆ ऒन्दु कल्लन्नु ऎसॆदनु. आदरॆ द्विविदनु अदन्नु तप्पिसिकॊण्डु, बलरामन बळियिद्द मधु कलशवन्नॆत्तिकॊण्डु होगि बलरामनन्नु अणकिसिदनु. आ धूर्तनु मधुकलशवन्नु ऒडॆदु हाकिदनु मत्तु स्त्रीयर वस्त्रगळन्नु हरिदु हाकिदनु. ईग अवनु गह-गहिसि नगुत्ता बलरामनन्नु क्रोधितगॊळिसतॊडगिदनु. ॥14-15॥
+</details>
+</details>
+
+<details><summary>Subba Rau (vv. 15–17)</summary>
+
+The wicked and powerful monkey broke the jar, tore the clothes of women, and caused infinite annoyance to Balarama; and elated with pride treated Balarama with great contempt. Considering its wicked and mischievous conduct and how it harrassed the country Balarama in a rage took up his bolt (mortar) and plough to kill the enemy: Dwivida too, being very powerful, pulled out a Sala tree (a hill) with his hand, suddenly sprang at him and dealt a blow on his head. 18—20. The powerful Sankarshana seeing that tree coming down like a hill (D. eying at the falling hill, in a rage) struck it down with his musala called Sunanda: the monkey (also) had its head split with the musala and, covered with torrents of blood, shone like a mountain covered with a solution of coloured earths: the monkey did not mind the stroke, pulled out another tree removing all its leaves by dint of his strength and with it in great rage struck Balarama.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1274,23 +1491,13 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 कदर्थीकृत्य बलवान् विप्रचक्रे मदोद्धतः।  
 [^m12]तं तस्याविनयं[^m12] दृष्ट्वा देशांश्च तदुपद्रुतान्॥ १६ ॥
 
 [^m12]: M,Ma तस्याप्यविनयं
 
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-विप्रचक्रे एवम् अपकृतवान् ॥१६॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-कदर्थीकृत्य तिरस्कृत्य । तस्य द्विविदस्य । अविनयमौद्धत्यम् विनया तु कलायां स्त्री शिक्षायां प्रणतो पुमान् इति मेदिनी । तद् उपद्रुतान् द्विविद-कृतोपद्रवयुक्तान् ॥१६-१७॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1303,6 +1510,19 @@ _________________
 <details><summary>श्रीसुदर्शनसूरिः</summary>
 
 विप्रचक्रे विकारः अनिष्टाचरणम् ॥ १६-१८ ॥ 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+विप्रचक्रे एवम् अपकृतवान् ॥१६॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+कदर्थीकृत्य तिरस्कृत्य । तस्य द्विविदस्य । अविनयमौद्धत्यम् विनया तु कलायां स्त्री शिक्षायां प्रणतो पुमान् इति मेदिनी । तद् उपद्रुतान् द्विविद-कृतोपद्रवयुक्तान् ॥१६-१७॥
 </details>
 </details>
 
@@ -1340,9 +1560,15 @@ _________________
 The word *avinayam* means “without humility.” Dvivida, completely lacking in modesty and humility, shamelessly performed the most wicked activities. Lord Balarāma knew of the great disturbances Dvivida had caused to people in general, apart from the vulgar behavior the ape was exhibiting in the Lord’s own presence. The offensive ape would now have to die.
 </details>
 </details>
-</details>
 
-#### श्लोक-१७
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+विप्रचके विरुद्धं चक्रे । अपचकारेति यावत् । तस्य अविनयमपि दृष्ट्वा तदुपद्रुतान्देशांश्च दृष्ट्वा ॥ १६ ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1352,7 +1578,7 @@ The word *avinayam* means “without humility.” Dvivida, completely lacking in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 क्रुद्धो मुसलमादत्त हलं चारिजिघांसया।  
 द्विविदोऽपि महावीर्यः [^m13]शालमुद्यम्य[^m13] पाणिना॥ १७ ॥
@@ -1361,21 +1587,21 @@ The word *avinayam* means “without humility.” Dvivida, completely lacking in
 
 </details>
 
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-शालं वृक्षम् ॥१७॥
-
-
-
-
-**वंशीधरः, चैतन्य-मञ्जुषा,** *न व्याख्यातम्।*
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः [यान्त्रिकम्]</summary>
 
 **द्विविदोऽपीति** । महद् वीर्यं यस्य स द्विविदोऽपि **शालम्** उत्पाट्य (उद्यम्य), **तेन** शालेन **बलं मूर्धन्य् अताडयत्** राम-मूर्धन्य् अताडयत् ॥ १७ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+शालं वृक्षम् ॥१७॥
+
+**वंशीधरः, चैतन्य-मञ्जुषा,** *न व्याख्यातम्।*
 </details>
 </details>
 
@@ -1396,9 +1622,15 @@ The word *avinayam* means “without humility.” Dvivida, completely lacking in
 **Mighty Dvivida also came forward to do battle. Uprooting a śāla tree with one hand, he rushed toward Balarāma and struck Him on the head with the tree trunk.**
 </details>
 </details>
-</details>
 
-#### श्लोक-१८
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+क्रुद्धो रामोऽरिजिघांसया मुसलं हलं चादत्त । स कपिरपि न पलायित इति आलपति– विविदोऽपीति । तथा हि कस्त्यक्ष्यति सिद्धविद्यामिति । पूर्वं सेतुहेतोर्धरो धरोत्पाटनपाटववांस्तदानीमिदानीमपि तदेवातनोदित्याह– पाणिना शैलमुत्पाट्येति ॥१७॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1408,7 +1640,7 @@ The word *avinayam* means “without humility.” Dvivida, completely lacking in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अभ्येत्य तरसा तेन बलं मूर्धन्यताडयत्।  
 तं तु सङ्कर्षणो मूर्ध्नि पतन्तमचलो यथा।  
@@ -1420,6 +1652,16 @@ The word *avinayam* means “without humility.” Dvivida, completely lacking in
 
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**तम् इति** । मूर्ध्नि **पतन्तं** तं शालं **सङ्कर्षणः प्रतिजग्राह** गृहीतवान्, तत्-प्रहारम् अङ्गीकृतवान् इत्य् अर्थः, यथाऽचलो गिरिस् तद्-वत् । ततः **सुनन्देन** मुसलेन तं कपिम् **अहनच् च** ताडयामास ॥ १८ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 अभ्येत्य सम्मुखम् आगत्य । तेन शालेन तं वृक्षम् ॥१८॥
@@ -1428,13 +1670,6 @@ The word *avinayam* means “without humility.” Dvivida, completely lacking in
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 मुसलेति युग्मम् ॥ मुसलेनाहतो मस्तष्किओ मस्तकावयवविशेषो यस्य सः अत एव गैरिकया गैरिकधारया यथा गिरिः राजते तथा रक्तधारया रेजे । ततश्च तत्प्रहारं नानुचिन्तयन् सुसंक्रुद्धः पुनरन्यं शालं समुत्क्षिप्य उत्पाट्य तं च निष्पत्रं कृत्वा तेन शालेन ओजसा वेगेन तं बलमहनत् । तं प्रति चिक्षेप । शव्लुग्भाव आर्षः । तं च शालं बलः शतधाऽच्छिनत् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**तम् इति** । मूर्ध्नि **पतन्तं** तं शालं **सङ्कर्षणः प्रतिजग्राह** गृहीतवान्, तत्-प्रहारम् अङ्गीकृतवान् इत्य् अर्थः, यथाऽचलो गिरिस् तद्-वत् । ततः **सुनन्देन** मुसलेन तं कपिम् **अहनच् च** ताडयामास ॥ १८ ॥
 </details>
 </details>
 
@@ -1450,9 +1685,31 @@ The word *avinayam* means “without humility.” Dvivida, completely lacking in
 **But Lord Saṅkarṣaṇa remained as motionless as a mountain and simply grabbed the log as it fell upon His head. He then struck Dvivida with His club, named Sunanda.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+विसृज्य प्रक्षिप्य तूर्णं मागधमुरस्याहत्य बलिनमाश्लिष्य जग्राह ॥४९॥
+
+तरसा वेगेन बलेन वा ॥ १८ ॥
 </details>
 
-#### श्लोक-१९
+<details><summary>सत्याभिनवतीर्थः (दुर्घट-भाव-दीपिका)</summary>
+
+बलवान् रोहिणीसुतः स रामो गदया तूर्णं बलिनं मागध-मुरस्याहत्य गदां विसृज्य मागधमाश्लिष्य जग्राहेति । एतेनाहत्येत्युक्तहननसाधनं नोक्तमिति शङ्का परास्ता । गदामित्यस्यार्थवशात्तृतीयान्ततया विपरिणाममङ्गीकृत्य गदाया हनन-साधनत्वमुच्यत इत्यभ्युपगमात् ॥ ४९ ॥
+
+॥ इति श्रीसत्याभिनवतीर्थविरचितायां
+
+श्रीभागवतटिप्पण्याम् उत्तरार्धे पञ्चाशोऽध्यायः ॥ १०–५१ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+स रामः विसृज्य भूमौ क्षिप्त्वा । आहत्य स्वस्य उरसा आघातयित्वा ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1462,7 +1719,7 @@ The word *avinayam* means “without humility.” Dvivida, completely lacking in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 मुसलाहतमस्तिष्को विरेजे रक्तधारया।  
 गिरिर्यथा गैरिकया प्रहारं [^m16]नानुचिन्तयन्[^m16]॥ १९ ॥
@@ -1470,6 +1727,16 @@ The word *avinayam* means “without humility.” Dvivida, completely lacking in
 [^m16]: M,Ma ०न्यचिन्तयत्
 
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>श्रीसुदर्शनसूरिः</summary>
+
+सुनन्देनाहनत् मुसलेनाहनत् ॥ १९-२३ ॥ 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1479,13 +1746,6 @@ The word *avinayam* means “without humility.” Dvivida, completely lacking in
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 तं कपिम् । इत्य् अर्थ इति---शबार्षो\ऽत्रेति बोध्यम् । सुनन्दो बलदेवस्य मुशले विष्णुपार्षदे इति वारतान्तविः । मस्तिष्कं मस्तकान्तरम् इति धरणिः ॥१९॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-सुनन्देनाहनत् मुसलेनाहनत् ॥ १९-२३ ॥ 
 </details>
 </details>
 
@@ -1521,9 +1781,15 @@ The word *avinayam* means “without humility.” Dvivida, completely lacking in
 **Struck on the skull by the Lord’s club, Dvivida became brilliantly decorated by the outpour of blood, like a mountain beautified by red oxide. Ignoring the wound, Dvivida uprooted another tree, stripped it of leaves by brute force and struck the Lord again. Now enraged, Lord Balarāma shattered the tree into hundreds of pieces, upon which Dvivida grabbed yet another tree and furiously hit the Lord again. This tree, too, the Lord smashed into hundreds of pieces.**
 </details>
 </details>
-</details>
 
-#### श्लोक-२०
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+तमचलम् । मुसलेन जग्राह तेनैवाहनदहन् । मुसलेनाहतं मस्तिष्कं शिरोमांसग्रन्थिविशेषः । ‘मस्तिष्कं गोर्दं किट्टं मलोऽस्त्रियाम्’ इत्यमरः । मसी परिमाणो क्तिन् । मस्कगतौ । पृषोदरादितः षत्वादि ॥ १९ ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1533,7 +1799,7 @@ The word *avinayam* means “without humility.” Dvivida, completely lacking in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 पुनरन्यं [^m17]समुत्क्षिप्य[^m17] कृत्वा निष्पत्रमोजसा।  
 [^m18]तेनाहनत्[^m18] सुसंक्रुद्धस्तं बलः शतधाच्छिनत्॥ २० ॥
@@ -1542,16 +1808,6 @@ The word *avinayam* means “without humility.” Dvivida, completely lacking in
 
 [^m18]: M,Ma ०धारुजत्
 
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-गैरिकया लोहित-धातुना । नानुचिन्तयन्न् अगणयन् ॥२०-२३॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-अन्यं वृक्षम् । समुत्क्षिप्योत्पाट्य ॥२०॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1564,9 +1820,33 @@ The word *avinayam* means “without humility.” Dvivida, completely lacking in
 
 </details>
 </details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+गैरिकया लोहित-धातुना । नानुचिन्तयन्न् अगणयन् ॥२०-२३॥
 </details>
 
-#### श्लोक-२१
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+अन्यं वृक्षम् । समुत्क्षिप्योत्पाट्य ॥२०॥
+</details>
+</details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+गैरिकया गिरिधातुरसधारया ॥ २० ॥
+</details>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+गिरिः पर्वतो यथा । आगैरिकया रक्तधारयेति समस्तम्, धारयेति विश्लिष्टमन्वेतव्यम् । आ सम्यक् गैरिकं यस्याः स्रवकतया तया धारया राजत एवं रेज इत्यन्वयः । ‘गैरिकं तु विशेषत’ इत्यमरः । गैरिकाडनकासीसालोहसीसासहिङ्गुला । गन्धकोऽभ्रक इत्याद्या धातवो गिरिसम्भवा इत्यादेर्गिरौ भवमित्यर्थेऽध्यात्मादिष्ठञ् । यद्वा गिरिरेव गिरिकः । वेः क इतिवत्स्वार्थे, ततोऽण् । गौरिकं धातुरुक्मयोरित्युक्तेर्धातुरिति वा । प्रहारं बलमुसलकलितम् । निष्पन्न त्रुटितपत्रम् । अन्यथा मृदुलं तत्प्रहार आर्ति-पूर्तिकृत्स्यादिति छदच्छेदनम् ॥ २० ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1576,34 +1856,13 @@ The word *avinayam* means “without humility.” Dvivida, completely lacking in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Balarama cut it into a hundred pieces; again in rage, with another the monkey hit him, but Bala cut it also into a hundred pieces.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तेनाहनत् सुसंक्रुद्धस्तं बलः शतधाच्छिनत्।  
 [^m19]ततोऽन्येन रुषा जघ्ने तं चापि शतधाच्छिनत्[^m19]॥ २१ ॥
 
 [^m19]: B,G,J ततोऽन्येन रुषा जघ्ने तं चापि शतधाच्छिनत्; M,Ma,Mi,V ततोऽन्यमुत्पाट्य जघ्ने तं चापि श°; TTD ततोऽन्यं तरुमुत्पाट्य जघ्ने तं शतधाच्छिनत्
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-परीक्षित्! जब इस प्रकार बलवान् और मदोन्मत्त द्विविद बलरामजीको नीचा दिखाने तथा उनका घोर तिरस्कार करने लगा, तब उन्होंने उसकी ढिठाई देखकर और उसके द्वारा सताये हुए देशोंकी दुर्दशापर विचार करके उस शत्रुको मार डालनेकी इच्छासे क्रोधपूर्वक अपना हल-मूसल उठाया। द्विविद भी बड़ा बलवान् था। उसने अपने एक ही हाथसे शालका पेड़ उखाड़ लिया और बड़े वेगसे दौड़कर बलरामजीके सिरपर उसे दे मारा। भगवान् बलराम पर्वतकी तरह अविचल खड़े रहे। उन्होंने अपने हाथसे उस वृक्षको सिरपर गिरते-गिरते पकड़ लिया और अपने सुनन्द नामक मूसलसे उसपर प्रहार किया। मूसल लगनेसे द्विविदका मस्तक फट गया और उससे खूनकी धारा बहने लगी। उस समय उसकी ऐसी शोभा हुई, मानो किसी पर्वतसे गेरूका सोता बह रहा हो। परन्तु द्विविदने अपने सिर फटनेकी कोई परवा नहीं की। उसने कुपित होकर एक दूसरा वृक्ष उखाड़ा, उसे झाड़-झूड़कर बिना पत्तेका कर दिया और फिर उससे बलरामजीपर बड़े जोरका प्रहार किया।  
-बलरामजीने उस वृक्षके सैकड़ों टुकड़े कर दिये। इसके बाद द्विविदने बड़े क्रोधसे दूसरा वृक्ष चलाया, परन्तु भगवान् बलरामजीने उसे भी शतधा छिन्न-भिन्न कर दिया॥ १६—२१॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-परीक्षितने! ई प्रकारवागि बलिष्ठनू, मदोन्मत्तनू आद द्विविदनु बलरामनन्नु अणकिसुत्ता, तिरस्करिसतॊडगिदाग, बलरामनु अवन उद्धटतनवन्नु नोडि, अवनिन्द पीडिसल्पट्ट देशगळ दुर्दशॆय कुरितु विचार माडि आ शत्रुवन्नु कॊन्दुहाकुवुदॆन्दु क्रोधगॊण्डु हलायुधवन्नु ऎत्तिदनु. महावीर्यनाद द्विविदनु सालवृक्षवॊन्दन्नु कित्तुकॊण्डु रभसदिन्द बलरामन तलॆयमेलॆ प्रहरिसिदनु. पर्वतदन्तॆ अचलनागि निन्तुकॊण्डिद्द बलरामनु तन्न तलॆय मेलॆ बीळलिद्द मरवन्नु हिडिदनु. बळिक सुनन्दवॆम्ब मुसलायुधदिन्द द्विविदनन्नु प्रहरिसिदनु. मुसलायुधद एटिनिन्द द्विविदन तलॆयु ऒडॆदु रक्तद धारॆये हरियितु. आग अवनु गैरिकादि धातुगळिन्द कूडिद पर्वतदन्तॆ काणुत्तिद्दनु. तलॆयॊडॆदु रक्तवु हरियुत्तिद्दरू अदन्नु लॆक्किसदॆ कोपगॊण्डु इन्नॊन्दु मरवन्नु कित्तु तन्न भुजबलदिन्द अदन्नु पत्ररहितवन्नागि माडि अदरिन्द बलरामनन्नु जोरागि प्रहरिसिदनु. बलरामनु आ वृक्षवन्नु मुसलायुधदिन्द नूरु चूरुगळन्नागि माडिदनु. मत्तॆ द्विविदनु मत्तॊन्दु वृक्षवन्नॆत्तिकॊण्डु सिट्टिनिन्द प्रयोगिसिदनु. अदन्नु बलरामनु चूरु-चूरु माडिदनु. ॥16-21॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-तेन वृक्षेण । तं वृक्षम् । ततस् तद्-वृक्ष-च्छेदानन्तरम् ॥२१-२२॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1614,6 +1873,14 @@ Balarama cut it into a hundred pieces; again in rage, with another the monkey hi
 </details>
 </details>
 
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+तेन वृक्षेण । तं वृक्षम् । ततस् तद्-वृक्ष-च्छेदानन्तरम् ॥२१-२२॥
+</details>
+</details>
+
 <details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (लघु-वैष्णव-तोषणी)</summary>
@@ -1621,9 +1888,39 @@ Balarama cut it into a hundred pieces; again in rage, with another the monkey hi
 तत इत्य् अर्धकम् । जघ्ने द्विविदः अभिनद्-बलः ॥२१॥
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अरुजच् चूर्णयामास ॥ २१ ॥
 </details>
 
-#### श्लोक-२२
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+अरुजद्बभञ्ज । अन्यं वृक्षं जघ्ने जघान ॥ २१ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+परीक्षित्! जब इस प्रकार बलवान् और मदोन्मत्त द्विविद बलरामजीको नीचा दिखाने तथा उनका घोर तिरस्कार करने लगा, तब उन्होंने उसकी ढिठाई देखकर और उसके द्वारा सताये हुए देशोंकी दुर्दशापर विचार करके उस शत्रुको मार डालनेकी इच्छासे क्रोधपूर्वक अपना हल-मूसल उठाया। द्विविद भी बड़ा बलवान् था। उसने अपने एक ही हाथसे शालका पेड़ उखाड़ लिया और बड़े वेगसे दौड़कर बलरामजीके सिरपर उसे दे मारा। भगवान् बलराम पर्वतकी तरह अविचल खड़े रहे। उन्होंने अपने हाथसे उस वृक्षको सिरपर गिरते-गिरते पकड़ लिया और अपने सुनन्द नामक मूसलसे उसपर प्रहार किया। मूसल लगनेसे द्विविदका मस्तक फट गया और उससे खूनकी धारा बहने लगी। उस समय उसकी ऐसी शोभा हुई, मानो किसी पर्वतसे गेरूका सोता बह रहा हो। परन्तु द्विविदने अपने सिर फटनेकी कोई परवा नहीं की। उसने कुपित होकर एक दूसरा वृक्ष उखाड़ा, उसे झाड़-झूड़कर बिना पत्तेका कर दिया और फिर उससे बलरामजीपर बड़े जोरका प्रहार किया।  
+बलरामजीने उस वृक्षके सैकड़ों टुकड़े कर दिये। इसके बाद द्विविदने बड़े क्रोधसे दूसरा वृक्ष चलाया, परन्तु भगवान् बलरामजीने उसे भी शतधा छिन्न-भिन्न कर दिया॥ १६—२१॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+परीक्षितने! ई प्रकारवागि बलिष्ठनू, मदोन्मत्तनू आद द्विविदनु बलरामनन्नु अणकिसुत्ता, तिरस्करिसतॊडगिदाग, बलरामनु अवन उद्धटतनवन्नु नोडि, अवनिन्द पीडिसल्पट्ट देशगळ दुर्दशॆय कुरितु विचार माडि आ शत्रुवन्नु कॊन्दुहाकुवुदॆन्दु क्रोधगॊण्डु हलायुधवन्नु ऎत्तिदनु. महावीर्यनाद द्विविदनु सालवृक्षवॊन्दन्नु कित्तुकॊण्डु रभसदिन्द बलरामन तलॆयमेलॆ प्रहरिसिदनु. पर्वतदन्तॆ अचलनागि निन्तुकॊण्डिद्द बलरामनु तन्न तलॆय मेलॆ बीळलिद्द मरवन्नु हिडिदनु. बळिक सुनन्दवॆम्ब मुसलायुधदिन्द द्विविदनन्नु प्रहरिसिदनु. मुसलायुधद एटिनिन्द द्विविदन तलॆयु ऒडॆदु रक्तद धारॆये हरियितु. आग अवनु गैरिकादि धातुगळिन्द कूडिद पर्वतदन्तॆ काणुत्तिद्दनु. तलॆयॊडॆदु रक्तवु हरियुत्तिद्दरू अदन्नु लॆक्किसदॆ कोपगॊण्डु इन्नॊन्दु मरवन्नु कित्तु तन्न भुजबलदिन्द अदन्नु पत्ररहितवन्नागि माडि अदरिन्द बलरामनन्नु जोरागि प्रहरिसिदनु. बलरामनु आ वृक्षवन्नु मुसलायुधदिन्द नूरु चूरुगळन्नागि माडिदनु. मत्तॆ द्विविदनु मत्तॊन्दु वृक्षवन्नॆत्तिकॊण्डु सिट्टिनिन्द प्रयोगिसिदनु. अदन्नु बलरामनु चूरु-चूरु माडिदनु. ॥16-21॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Balarama cut it into a hundred pieces; again in rage, with another the monkey hit him, but Bala cut it also into a hundred pieces.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1633,30 +1930,10 @@ Balarama cut it into a hundred pieces; again in rage, with another the monkey hi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Thus he fought on with the glorious Balarama and, when each tree was cut to pieces, he pulled out one by one all the trees on every side and denuded the forest.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 एवं युध्यन् भगवता भग्ने भग्ने पुनः पुनः।  
 आकृष्य सर्वतो वृक्षान् निर्वृक्षमकरोद् वनम्॥ २२ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-इस प्रकार वह उनसे युद्ध करता रहा। एक वृक्षके टूट जानेपर दूसरा वृक्ष उखाड़ता और उससे प्रहार करनेकी चेष्टा करता। इस तरह सब ओरसे वृक्ष उखाड़-उखाड़कर लड़ते-लड़ते उसने सारे वनको ही वृक्षहीन कर दिया॥ २२॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-हीगॆ युद्धमाडुत्तिद्दाग ऒन्दु मर पुडि-पुडियागि होदरॆ मत्तॊन्दु, इन्नॊन्दु हीगॆ मरगळ मेलॆ मरगळन्नु कित्तु प्रहरिसुवनु. बलरामनु पुडि माडुवनु आग आ पर्वतवु वृक्षरहितवायितु. ॥22॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-तत इत्यर्धम् ॥ ततो द्विविदोऽन्येन शालेन रुषा क्रोधेन तं बलं जघ्ने । तडार्यः । तमपि शालं स बलः शतधाऽच्छिनत् कृत्तवानित्यर्थः ॥ एवमिति ॥ एवं भगवता सह युद्ध्यन् । श्ता आर्षः । प्रयुक्ते प्रयुक्ते अस्त्रे वृक्षे भग्ने भग्ने सति सर्वतो वृक्षानाकृष्य उत्पाट्य प्रक्षिपन् तद्वनं निर्वृक्षमकरोत् ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1664,6 +1941,14 @@ Thus he fought on with the glorious Balarama and, when each tree was cut to piec
 <details><summary>वीरराघवः [यान्त्रिकम्]</summary>
 
 **एवम् इति** । भगवता प्रयुक्ते शाले **भग्ने भग्ने** सति **सर्वतो वृक्षान् आकृष्य** तद् वनं **निर्वृक्षम् अकरोत्** ॥ २२ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तत इत्यर्धम् ॥ ततो द्विविदोऽन्येन शालेन रुषा क्रोधेन तं बलं जघ्ने । तडार्यः । तमपि शालं स बलः शतधाऽच्छिनत् कृत्तवानित्यर्थः ॥ एवमिति ॥ एवं भगवता सह युद्ध्यन् । श्ता आर्षः । प्रयुक्ते प्रयुक्ते अस्त्रे वृक्षे भग्ने भग्ने सति सर्वतो वृक्षानाकृष्य उत्पाट्य प्रक्षिपन् तद्वनं निर्वृक्षमकरोत् ।
 </details>
 </details>
 
@@ -1689,9 +1974,33 @@ Thus he fought on with the glorious Balarama and, when each tree was cut to piec
 **Thus fighting the Lord, who again and again demolished the trees He was attacked with, Dvivida kept on uprooting trees from all sides until the forest was left treeless.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+भग्ने भग्ने च वृक्षे सर्वतो वनावनेर्वृक्षानाकृष्य वनं निर्वृक्षमकरोत् ॥२२॥
+</details>
 </details>
 
-#### श्लोक-२३
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इस प्रकार वह उनसे युद्ध करता रहा। एक वृक्षके टूट जानेपर दूसरा वृक्ष उखाड़ता और उससे प्रहार करनेकी चेष्टा करता। इस तरह सब ओरसे वृक्ष उखाड़-उखाड़कर लड़ते-लड़ते उसने सारे वनको ही वृक्षहीन कर दिया॥ २२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+हीगॆ युद्धमाडुत्तिद्दाग ऒन्दु मर पुडि-पुडियागि होदरॆ मत्तॊन्दु, इन्नॊन्दु हीगॆ मरगळ मेलॆ मरगळन्नु कित्तु प्रहरिसुवनु. बलरामनु पुडि माडुवनु आग आ पर्वतवु वृक्षरहितवायितु. ॥22॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Thus he fought on with the glorious Balarama and, when each tree was cut to pieces, he pulled out one by one all the trees on every side and denuded the forest.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1701,26 +2010,21 @@ Thus he fought on with the glorious Balarama and, when each tree was cut to piec
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Then the enraged monkey rained rocks on Balarama, who with his weapon (musala) sportfully reduced them all to powder.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ततोऽमुञ्चच्छिलावर्षं बलस्योपर्यमर्षितः।  
 तत् सर्वं चूर्णयामास लीलया मुसलायुधः॥ २३ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-वृक्ष न रहे, तब द्विविदका क्रोध और भी बढ़ गया तथा वह बहुत चिढ़कर बलरामजीके ऊपर बड़ी-बड़ी चट्टानोंकी वर्षा करने लगा। परन्तु भगवान् बलरामजीने अपने मूसलसे उन सभी चट्टानोंको खेल-खेलमें ही चकनाचूर कर दिया॥ २३॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**तत इति** । अमर्षितः स कपिर् **बलस्योपरि शिलावर्षम् अमुञ्चत्** । **मुसलायुधो** लीलया **तत् सर्वं चूर्णयामास** ॥ २३ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-मरगळे सिगदिद्दाग द्विविदन क्रोधवु इन्नू हॆच्चितु. आग कॆरळि आतनु बलरामन मेलॆ दॊड्ड-दॊड्ड बण्डॆगळ मळॆयन्ने सुरिसिदनु. बलभद्रनु लीलाजालवागि तन्न मुसलायुधदिन्द अवॆल्लवन्नू नुच्चु-नूरागिसि बिट्टनु. ॥23॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
@@ -1730,13 +2034,6 @@ Then the enraged monkey rained rocks on Balarama, who with his weapon (musala) s
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 तत इति ॥ ततश्चामर्षितः क्रुद्धो द्विविदो बलस्योपरि शिलावर्षममुञ्चत् । तत्सर्वं शिलावर्षं मुसलायुधः रामो हलेन लीलया अनायासेनेव चूर्णयामास ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**तत इति** । अमर्षितः स कपिर् **बलस्योपरि शिलावर्षम् अमुञ्चत्** । **मुसलायुधो** लीलया **तत् सर्वं चूर्णयामास** ॥ २३ ॥
 </details>
 </details>
 
@@ -1767,9 +2064,33 @@ Then the enraged monkey rained rocks on Balarama, who with his weapon (musala) s
 Śrīla Prabhupāda writes: “When no more trees were available, Dvivida took help from the hills and threw large pieces of stone, like rainfall, upon the body of Balarāma. Lord Balarāma, in a great sporting mood, began to smash those big pieces of stone into mere pebbles.” Even today there are many sports wherein people enjoy striking a ball or similar object with a stick or bat. This sporting propensity exists originally in the Supreme Personality of Godhead, who playfully (*līlayā*) pulverized the deadly boulders hurled at Him by the powerful Dvivida.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+तत्सर्वं तदुत्सृष्टम् ॥ २३ ॥
+</details>
 </details>
 
-#### श्लोक-२४
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+वृक्ष न रहे, तब द्विविदका क्रोध और भी बढ़ गया तथा वह बहुत चिढ़कर बलरामजीके ऊपर बड़ी-बड़ी चट्टानोंकी वर्षा करने लगा। परन्तु भगवान् बलरामजीने अपने मूसलसे उन सभी चट्टानोंको खेल-खेलमें ही चकनाचूर कर दिया॥ २३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+मरगळे सिगदिद्दाग द्विविदन क्रोधवु इन्नू हॆच्चितु. आग कॆरळि आतनु बलरामन मेलॆ दॊड्ड-दॊड्ड बण्डॆगळ मळॆयन्ने सुरिसिदनु. बलभद्रनु लीलाजालवागि तन्न मुसलायुधदिन्द अवॆल्लवन्नू नुच्चु-नूरागिसि बिट्टनु. ॥23॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Then the enraged monkey rained rocks on Balarama, who with his weapon (musala) sportfully reduced them all to powder.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1779,12 +2100,7 @@ Then the enraged monkey rained rocks on Balarama, who with his weapon (musala) s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-The great monkey twisted his hands long like unto palm tree into fists and with them violently hit Rohini's son on the chest.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 [^m20]स बाहू[^m20] तालसङ्काशौ मुष्टीकृत्य कपीश्वरः।  
 आसाद्य रोहिणीपुत्रं ताभ्यां वक्षस्यरूरुजत्॥ २४ ॥
@@ -1793,15 +2109,22 @@ The great monkey twisted his hands long like unto palm tree into fists and with 
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-अन्तमें कपिराज द्विविद अपनी ताड़के समान लम्बी बाँहोंसे घूँसा बाँधकर बलरामजीकी ओर झपटा और पास जाकर उसने उनकी छातीपर प्रहार किया॥ २४॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**स बाहू इति** । ताभ्यां मुष्टीकृताभ्यां ताल-सङ्काशाभ्यां बाहुभ्याम् आसाद्य रोहिणी-पुत्रस्य **वक्षस्य् अरूरुजत्** अताडयत् ॥ २४ ॥
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
+<details><summary>श्रीसुदर्शनसूरिः</summary>
 
-बण्डॆगळू मुगिदु होदाग कपीश्वरनु ताळॆय मरक्किन्त उद्दवागिद्द तन्न कैगळ मुष्टि बिगिदुकॊण्डु बलरामन बळिगॆ होगि अवन ऎदॆगॆ प्रहरिसिदनु. ॥24॥
+अरूरुजत् अयोथवत् ॥ २४-२८ ॥ 
+
+इति श्रीमद्भागवतव्याख्याने दशमस्कन्वे श्रीसुदर्शनसूरिकृतशुकपक्षीये सप्तषष्टितमोऽध्यायः ॥ ६७ ॥ 
 </details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1821,20 +2144,6 @@ The great monkey twisted his hands long like unto palm tree into fists and with 
 २६ ॥ जयेति ॥ बलस्योपरि कुसुमानि वर्षन्ति इति तथा तेषां सुरादीनां यथायोग्यम् अम्बरे आकाशे जयशब्दो नमःशब्दः साधु साध्विति च शब्दः आसीत् ।  
 २७ ॥ एवमिति ॥ जगतो व्यतिकरं नाशमावहतीति तथा तं द्विविदं निहत्य तेन हेतुना जनैः संस्तूयमानो भगवान् बलः स्वपुरं द्वारकामाविशत् आजगाम ।  
 २८ ॥ इति श्रीकृष्णसेवार्थमन्वितार्थप्रकाशिकांम् ॥ गङ्गासहायो दशमे सप्तषष्टितमे व्यधात् ॥ इति श्रीभागवते दशमेऽन्विताथंप्रकाशिकायां सप्तषष्टितमोऽध्यायः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**स बाहू इति** । ताभ्यां मुष्टीकृताभ्यां ताल-सङ्काशाभ्यां बाहुभ्याम् आसाद्य रोहिणी-पुत्रस्य **वक्षस्य् अरूरुजत्** अताडयत् ॥ २४ ॥
-</details>
-
-<details><summary>श्रीसुदर्शनसूरिः</summary>
-
-अरूरुजत् अयोथवत् ॥ २४-२८ ॥ 
-
-इति श्रीमद्भागवतव्याख्याने दशमस्कन्वे श्रीसुदर्शनसूरिकृतशुकपक्षीये सप्तषष्टितमोऽध्यायः ॥ ६७ ॥ 
 </details>
 </details>
 
@@ -1865,9 +2174,33 @@ The great monkey twisted his hands long like unto palm tree into fists and with 
 **Dvivida, the most powerful of apes, now clenched his fists at the end of his palm-tree-sized arms, came before Lord Balarāma and beat his fists against the Lord’s body.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+वक्षसि अरूरुजद्बभञ्ज ॥ २४ ॥
+</details>
 </details>
 
-#### श्लोक-२५
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+अन्तमें कपिराज द्विविद अपनी ताड़के समान लम्बी बाँहोंसे घूँसा बाँधकर बलरामजीकी ओर झपटा और पास जाकर उसने उनकी छातीपर प्रहार किया॥ २४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+बण्डॆगळू मुगिदु होदाग कपीश्वरनु ताळॆय मरक्किन्त उद्दवागिद्द तन्न कैगळ मुष्टि बिगिदुकॊण्डु बलरामन बळिगॆ होगि अवन ऎदॆगॆ प्रहरिसिदनु. ॥24॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The great monkey twisted his hands long like unto palm tree into fists and with them violently hit Rohini's son on the chest.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1877,12 +2210,7 @@ The great monkey twisted his hands long like unto palm tree into fists and with 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-The great warrior of Yadavas threw down his musala and plough and in rage with both his hands hit him on the ankle-knots, so that the monkey fell vomiting blood.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 यादवेन्द्रोऽपि तं [^m21]दोर्भ्यां[^m21] त्यक्त्वा [^m22]मुसललाङ्गले[^m22]।  
 जत्राव[^m23]भ्यर्दयत्क्रुद्धः[^m23] सोऽपतद् रुधिरं वमन्॥ २५ ॥
@@ -1895,15 +2223,15 @@ The great warrior of Yadavas threw down his musala and plough and in rage with b
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-अब यदुवंश-शिरोमणि बलरामजीने हल और मूसल अलग रख दिये तथा क्रुद्ध होकर दोनों हाथोंसे उसके जत्रु–स्थान (हँसली) पर प्रहार किया। इससे वह वानर खून उगलता हुआ धरतीपर गिर पड़ा॥ २५॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**यादवेन्द्रोऽपीति** । यादवेन्द्रो रामोऽपि **मुसललाङ्गले त्यक्त्वा दोर्भ्याम्** एव तं कपिं **जत्राव् अभ्यर्दयत्**, जत्रौ कण्ठ-बाहु-मूले अताडयत् । स कपिः **रुधिरं वमन्** उद्गिरन् **अपतत्** ॥ २५ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-इदरिन्द परम क्रुद्धनाद यदुवंश शिरोमणि बलरामनु मुसलायुध मत्तु हलायुधगळिन्द द्विविदन हॆगलिगॆ बलवागि प्रहरिसिदनु. ऒडनॆये कपीश्वरनु रक्तवन्नु कारुत्ता कॆळगॆबिद्दनु. ॥25॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1918,13 +2246,6 @@ The great warrior of Yadavas threw down his musala and plough and in rage with b
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 यादवेति ॥ यादवेन्द्रो रामोऽपि द्विविदं निरायुधं दृष्ट्वा स्वयमपि मुसललाङ्गले त्यक्त्वा दोर्भ्यामेव तं कपिं जत्रौ कण्ठबाहुमूले अभ्यार्दयत् अताडयत् । आडभाववान्पाठ आर्षः । स कपी रुधिरं वमन् उद्विरन्पपात् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**यादवेन्द्रोऽपीति** । यादवेन्द्रो रामोऽपि **मुसललाङ्गले त्यक्त्वा दोर्भ्याम्** एव तं कपिं **जत्राव् अभ्यर्दयत्**, जत्रौ कण्ठ-बाहु-मूले अताडयत् । स कपिः **रुधिरं वमन्** उद्गिरन् **अपतत्** ॥ २५ ॥
 </details>
 </details>
 
@@ -1960,9 +2281,33 @@ The great warrior of Yadavas threw down his musala and plough and in rage with b
 In *Kṛṣṇa,* Śrīla Prabhupāda writes: “This time Lord Balarāma became most angry. Since the gorilla was striking Him with his hands, Lord Balarāma would not strike him back with His own weapons, the club or the plow. Simply with His fists He began to strike the collarbone of the gorilla. This striking proved to be fatal to Dvivida.”
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+मुसललाङ्गलावित्युक्त्या स स्वायुधं न दधारातो मयाऽऽयुधधारण-मधिरणमधर्मदमिति तत्त्याग इति भावः । जत्रौ शत्रुमताडयत् । स द्विविदो रुधिरं वमन्पपात मृत इति यावत् ॥ २५ ॥
+</details>
 </details>
 
-#### श्लोक-२६
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+अब यदुवंश-शिरोमणि बलरामजीने हल और मूसल अलग रख दिये तथा क्रुद्ध होकर दोनों हाथोंसे उसके जत्रु–स्थान (हँसली) पर प्रहार किया। इससे वह वानर खून उगलता हुआ धरतीपर गिर पड़ा॥ २५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+इदरिन्द परम क्रुद्धनाद यदुवंश शिरोमणि बलरामनु मुसलायुध मत्तु हलायुधगळिन्द द्विविदन हॆगलिगॆ बलवागि प्रहरिसिदनु. ऒडनॆये कपीश्वरनु रक्तवन्नु कारुत्ता कॆळगॆबिद्दनु. ॥25॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The great warrior of Yadavas threw down his musala and plough and in rage with both his hands hit him on the ankle-knots, so that the monkey fell vomiting blood.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1972,12 +2317,7 @@ In *Kṛṣṇa,* Śrīla Prabhupāda writes: “This time Lord Balarāma became
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-By his fall the mountain with its rocks and trees shook, O tiger of Kurus, like a ship on the sea blown in a tempest.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 चकम्पे तेन पतता [^m24]सटङ्कः सवनस्पतिः[^m24]।  
 पर्वतः [^m25]कुरुशार्दूल[^m25] वायुना नौरिवाम्भसि॥ २६ ॥
@@ -1988,15 +2328,15 @@ By his fall the mountain with its rocks and trees shook, O tiger of Kurus, like 
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-परीक्षित्! आँधी आनेपर जैसे जलमें डोंगी डगमगाने लगती है, वैसे ही उसके गिरनेसे बड़े-बड़े वृक्षों और चोटियोंके साथ सारा पर्वत हिल गया॥ २६॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**चकम्पे इति** । **पतता तेन** द्विविदेन सटङ्कः सवनस्पतिर् गिरिश्चकम्पे चचाल । हे कुरुशार्दूल ! यथा **वायुना नौरि वाम्भसि** कम्पते तद्-वत् ॥ २६ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-परीक्षितने! बिरुगाळि बन्दाग समुद्रदल्लिरुव नावॆयु अळ्ळाडुवन्तॆ अवनु नॆलक्कॆ बीळुत्तले वृक्षगळ सहितवागि रैवतक पर्वतवु नडुगिहोयितु. ॥26॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2007,13 +2347,6 @@ By his fall the mountain with its rocks and trees shook, O tiger of Kurus, like 
 
 > टङ्कस्सतोयविवरे कोपासिग्रावदारणे । >
 > मान-भेदे खनित्रे च जङ्घायां स्त्री ॥ इति धरणिः ॥२६-२७॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**चकम्पे इति** । **पतता तेन** द्विविदेन सटङ्कः सवनस्पतिर् गिरिश्चकम्पे चचाल । हे कुरुशार्दूल ! यथा **वायुना नौरि वाम्भसि** कम्पते तद्-वत् ॥ २६ ॥
 </details>
 </details>
 
@@ -2057,9 +2390,40 @@ By his fall the mountain with its rocks and trees shook, O tiger of Kurus, like 
 The word *ṭaṅka* here indicates not only the mountain cliffs but also the fissures and other spots where water had accumulated. All these mountainous areas shook and trembled when Dvivida fell.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+सकण्टका वनस्पतयो यस्मिन् स तथा ॥ २६ ॥
 </details>
 
-#### श्लोक-२७
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+सकण्टका वनस्पतयो यस्मिन्स पर्वतो, वायुना नौर्नौकेव चकम्पेऽकम्पत
+
+॥ २६ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+परीक्षित्! आँधी आनेपर जैसे जलमें डोंगी डगमगाने लगती है, वैसे ही उसके गिरनेसे बड़े-बड़े वृक्षों और चोटियोंके साथ सारा पर्वत हिल गया॥ २६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+परीक्षितने! बिरुगाळि बन्दाग समुद्रदल्लिरुव नावॆयु अळ्ळाडुवन्तॆ अवनु नॆलक्कॆ बीळुत्तले वृक्षगळ सहितवागि रैवतक पर्वतवु नडुगिहोयितु. ॥26॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+By his fall the mountain with its rocks and trees shook, O tiger of Kurus, like a ship on the sea blown in a tempest.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2069,25 +2433,10 @@ The word *ṭaṅka* here indicates not only the mountain cliffs but also the fi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Then was heard in the skies the shouting "Jaya, Jaya (victory) Namaha (salutation), Sadhu, Sadhu, (well done)", of the gods, Siddhas, great sages, who also showered flowers.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 जयशब्दो नमःशब्दः साधु साध्विति चाम्बरे।  
 सुरसिद्धमुनीन्द्राणामासीत् कुसुमवर्षिणाम्॥ २७ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-आकाशमें देवता लोग ‘जय-जय’, सिद्ध लोग ‘नमो नमः’ और बड़े-बड़े ऋषि-मुनि ‘साधु-साधु’ के नारे लगाने और बलरामजीपर फूलोंकी वर्षा करने लगे॥ २७॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-आकाशदल्लि देवतॆगळु बलरामनिगॆ जयवागली, जयवागली ऎन्दु जयघोष माडिदरु. सिद्धरु नमो नमः ऎन्दु नमस्करिसिदरु. ऋषि-मुनिगळु भले! बलराम! भले!! ऎन्दु प्रशंसिसुत्ता अवन मेलॆ हूमळॆगरॆदरु. ॥27॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2120,9 +2469,40 @@ Then was heard in the skies the shouting "Jaya, Jaya (victory) Namaha (salutatio
 **In the heavens the demigods, perfect mystics and great sages cried out, “Victory to You! Obeisances to You! Excellent! Well done!” and showered flowers upon the Lord.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+गहनकान्तारं केचिदम्भस्तम्भनज्ञा वनं जलं विविशुः । विजयस्वेत्यब्रुवंश्च ॥ २५ ॥
+
+साधु साध्विति । चशब्दः शब्दशब्दस्य विश्लेषान्वयसूचकः । कुसुम-वर्षिणामित्यनेन तद्वर्षं जयादिशब्दं च चक्रुरिति सूच्यते ॥ २७ ॥
 </details>
 
-#### श्लोक-२८
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+विजयस्वेत्याक्रोशवचनम् ॥ २५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+आकाशमें देवता लोग ‘जय-जय’, सिद्ध लोग ‘नमो नमः’ और बड़े-बड़े ऋषि-मुनि ‘साधु-साधु’ के नारे लगाने और बलरामजीपर फूलोंकी वर्षा करने लगे॥ २७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+आकाशदल्लि देवतॆगळु बलरामनिगॆ जयवागली, जयवागली ऎन्दु जयघोष माडिदरु. सिद्धरु नमो नमः ऎन्दु नमस्करिसिदरु. ऋषि-मुनिगळु भले! बलराम! भले!! ऎन्दु प्रशंसिसुत्ता अवन मेलॆ हूमळॆगरॆदरु. ॥27॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Then was heard in the skies the shouting "Jaya, Jaya (victory) Namaha (salutation), Sadhu, Sadhu, (well done)", of the gods, Siddhas, great sages, who also showered flowers.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2132,37 +2512,23 @@ Then was heard in the skies the shouting "Jaya, Jaya (victory) Namaha (salutatio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Having thus slain Dwivida that was desolating the land the glorious Balarama returned to the city, the people singing his praise.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 एवं निहत्य द्विविदं जगद्‍व्यतिकरावहम्।  
 संस्तूयमानो भगवाञ्जनैः स्वपुरमाविशत्॥ २८ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-परीक्षित्! द्विविदने जगत‍्में बड़ा उपद्रव मचा रखा था, अतः भगवान् बलरामजीने उसे इस प्रकार मार डाला और फिर वे द्वारकापुरीमें लौट आये। उस समय सभी पुरजन-परिजन भगवान् बलरामकी प्रशंसा कर रहे थे॥ २८॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**एवम् इति** । जगतो व्यतिकरं नाशम् आवहति आपादयतीति तथा-भूतं **द्विविदम् एवं निहत्य**, जनैः **संस्तूयमानो भगवान्** रामः **स्वपुरं** द्वारकाम् **आविशत्** प्रविवेश ॥ २८ ॥
+
+इति श्री-मद्-भागवते महा-पुराणे दशम-स्कन्धे उत्तरार्धे श्री-वीर-राघव-विदुषा लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां सप्त-षष्टितमोऽध्यायः ॥ ६७ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-परीक्षितने! जगत्तिनल्लि भारी उपद्रवन्नुण्टु माडिद द्विविदनन्नु भगवान् बलरामनु संहरिसि द्वारकॆगॆ हिन्दिरुगिदनु. आ समयदल्लि पुरजनरु-परिजनरु अवनन्नु विध-विधवागि कॊण्डाडिदरु. ॥28॥
-</details>
-
-<details><summary>अनुवाद (समाप्ति)</summary>
-
-इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां दशमस्कन्धे उत्तरार्धे द्विविदवधो नाम सप्तषष्टितमोऽध्यायः॥ ६७॥
-</details>
-
-<details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
-
-अरवत्तेळनॆय अध्यायवु मुगियितु. ॥67॥  
-इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे द्विविदवधोनाम सप्तषष्टितमोऽध्यायः ॥67॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2174,15 +2540,6 @@ Having thus slain Dwivida that was desolating the land the glorious Balarama ret
 > व्यतिकरस्तु सङ्घाते व्यसन-व्यतिषङ्गयोः ।
 
 अल्प-ग्राह्यकरे देशे नाशे क्षोभे विपर्यये ॥इति निरुक्तिः ॥२८॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**एवम् इति** । जगतो व्यतिकरं नाशम् आवहति आपादयतीति तथा-भूतं **द्विविदम् एवं निहत्य**, जनैः **संस्तूयमानो भगवान्** रामः **स्वपुरं** द्वारकाम् **आविशत्** प्रविवेश ॥ २८ ॥
-
-इति श्री-मद्-भागवते महा-पुराणे दशम-स्कन्धे उत्तरार्धे श्री-वीर-राघव-विदुषा लिखितायां भागवत-चन्द्र-चन्द्रिकायां व्याख्यायां सप्त-षष्टितमोऽध्यायः ॥ ६७ ॥
 </details>
 </details>
 
@@ -2212,5 +2569,55 @@ Having thus slain Dwivida that was desolating the land the glorious Balarama ret
 
 *Thus end the purports of the humble servants of His Divine Grace A.C. Bhaktivedanta Swami Prabhupāda to the Tenth Canto, Sixty-seventh Chapter, of the* Śrīmad-Bhāgavatam, *entitled “Lord Balarāma Slays Dvivida Gorilla.”*
 </details>
+</details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+जगद्व्यतिकरं नाशमावहति करोतीति जगद्व्यतिकरावहस्तम् ॥ २८ ॥
+
+॥ इति श्रीमद्भागवतटीकायां विजयध्वजतीर्थकृतायां पदरत्नावल्यां
+
+दशमस्कन्धे उत्तरार्धे एकनवतितमोऽध्यायः (स.धर्म.१०–९१) ॥
+</details>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+जगतो व्यतिकरो नाशस्तमावहतीति तम् । स्वपुरं द्वारकाम् ॥२८॥
+
+**॥ इति श्रीसत्यधर्मयतिकृतायां भागवतटिप्पण्यां दशमस्कन्ध उत्तरार्धेे**
+
+**एकनवतितमोऽध्यायः ॥ १०–९१ ॥**
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+परीक्षित्! द्विविदने जगत‍्में बड़ा उपद्रव मचा रखा था, अतः भगवान् बलरामजीने उसे इस प्रकार मार डाला और फिर वे द्वारकापुरीमें लौट आये। उस समय सभी पुरजन-परिजन भगवान् बलरामकी प्रशंसा कर रहे थे॥ २८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+परीक्षितने! जगत्तिनल्लि भारी उपद्रवन्नुण्टु माडिद द्विविदनन्नु भगवान् बलरामनु संहरिसि द्वारकॆगॆ हिन्दिरुगिदनु. आ समयदल्लि पुरजनरु-परिजनरु अवनन्नु विध-विधवागि कॊण्डाडिदरु. ॥28॥
+</details>
+
+<details><summary>अनुवाद (समाप्ति)</summary>
+
+इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां दशमस्कन्धे उत्तरार्धे द्विविदवधो नाम सप्तषष्टितमोऽध्यायः॥ ६७॥
+</details>
+
+<details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
+
+अरवत्तेळनॆय अध्यायवु मुगियितु. ॥67॥  
+इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे द्विविदवधोनाम सप्तषष्टितमोऽध्यायः ॥67॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Having thus slain Dwivida that was desolating the land the glorious Balarama returned to the city, the people singing his praise.
 </details>
 </details>

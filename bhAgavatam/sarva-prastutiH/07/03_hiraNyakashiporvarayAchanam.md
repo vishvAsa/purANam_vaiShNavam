@@ -5,16 +5,6 @@ title = "०३ हिरण्यकशिपोर्वरयाचनम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>भागसूचना</summary>
-
-हिरण्यकशिपुकी तपस्या और वरप्राप्ति
-</details>
-
-<details><summary>Subba Rau - विषयः</summary>
-
-Hiranyakasipu's tapas to propitiate Brahma and his prayers to Him.
-</details>
-
 <details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>अभय-चरणः - Chapter Summary</summary>
@@ -28,9 +18,17 @@ Upon hearing about the purpose of Hiraṇyakaśipu’s austere meditation, Lord 
 Hiraṇyakaśipu, the King of the Daityas, bowed down before Lord Brahmā, the creator of this universe, offering respectful obeisances again and again and offering prayers. When Lord Brahmā agreed to give him benedictions, he prayed not be killed by any living entity, not to be killed in any place, covered or uncovered, not to die in the daytime or at night, not to be killed by any weapon, on land or in the air, and not to be killed by any human being, animal, demigod or any other entity, living or nonliving. He further prayed for supremacy over the entire universe and requested the eight yogic perfections, such as *aṇimā* and *laghimā.*
 </details>
 </details>
+
+<details><summary>भागसूचना</summary>
+
+हिरण्यकशिपुकी तपस्या और वरप्राप्ति
 </details>
 
-#### श्लोक-१
+<details><summary>Subba Rau - विषयः</summary>
+
+Hiranyakasipu's tapas to propitiate Brahma and his prayers to Him.
+</details>
+</details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
 
@@ -50,32 +48,13 @@ Hiraṇyakaśipu, the King of the Daityas, bowed down before Lord Brahmā, the c
 Narada said:— O king, Hiranyakasipu wanted to make himself invincible and destitute of old age and mortality, an unequalled warrior and one absolute ruler.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 हिरण्यकशिपू राजन्नजेयमजरामरम्।  
 आत्मानमप्रतिद्वन्द्वमेकराजं व्यधित्सत॥ १ ॥
 _________________
 हिरण्यकशिपू राजन् अजेयमजरामरम् ।  
 आत्मानमप्रतिद्वन्द्वमेकराजं व्यधित्सत ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-नारदजीने कहा—युधिष्ठिर! अब हिरण्यकशिपुने यह विचार किया कि ‘मैं अजेय, अजर, अमर और संसारका एकछत्र सम्राट् बन जाऊँ, जिससे कोई मेरे सामने खड़ातक न हो सके’॥ १॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-नारदरु हेळुत्तारॆ — ऎलै युधिष्ठिरने! आ हिरण्य कशिपु तानु अजेयनागबेकु, मुप्पु-सावुगळिल्लदव नागबेकु. इडी जगत्तिगॆ एकच्छत्राधिपतियागबेकु. तनगॆ यारू ऎदुराळिगळु इरदन्तॆ माडिकॊळ्ळबेकु ऎन्दु सङ्कल्पमाडिदनु. ॥1॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-तृतीये तस्य तपसा तप्तं वीक्ष्य जगद्-विधिः ।
-
-आगत्य विस्मितस् तेन संस्तुतश् च वरान् अदात् ॥
-
-तद् एवं साधूनां कदने दानवान् आदिश्य बन्धूनां शोकं तत्त्व-निरूपणेनापनीय यत् कृतवांस् तद् आह—हिरण्यकशिपुर् इत्य्-आदिना । अप्रति-द्वन्द्वं प्रतिपक्ष-हीनम् एक-राजम् एकम् एव राजानं व्यधित्सत कर्तुम् ऐच्छत् ॥१॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -86,6 +65,18 @@ _________________
 
 [^v1]: W omits इति
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तृतीये तस्य तपसा तप्तं वीक्ष्य जगद्-विधिः ।
+
+आगत्य विस्मितस् तेन संस्तुतश् च वरान् अदात् ॥
+
+तद् एवं साधूनां कदने दानवान् आदिश्य बन्धूनां शोकं तत्त्व-निरूपणेनापनीय यत् कृतवांस् तद् आह—हिरण्यकशिपुर् इत्य्-आदिना । अप्रति-द्वन्द्वं प्रतिपक्ष-हीनम् एक-राजम् एकम् एव राजानं व्यधित्सत कर्तुम् ऐच्छत् ॥१॥
 </details>
 </details>
 
@@ -120,9 +111,38 @@ _________________
 Such are the goals of the austerities performed by demons. Hiraṇyakaśipu wanted to receive a benediction from Lord Brahmā so that in the future he would be able to conquer Lord Brahmā’s abode. Similarly, another demon received a benediction from Lord Śiva but later wanted to kill Lord Śiva through that same benediction. Thus self-interested persons, by demoniac austerity, want to kill even their benedictors, whereas the Vaiṣṇava wants to remain an ever-existing servant of the Lord and never to occupy the post of the Lord. Through *sāyujya-mukti,* which is generally demanded by *asuras,* one merges into the existence of the Lord, but although one sometimes thus achieves the goal of the theory of monism, one falls down again to struggle in material existence.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+बहुकोटिसंख्यातकालेनानेकसम्भारैराजितैरयोग्यं दुष्प्रापम्, योग्यं चानेकविध-साधनैः सुसाध्यं तूष्णीम्भावेनेत्यादिकं हिरण्यकशिपुतपश्चरणव्याजेनाभिप्रेयतेऽस्मिन्नध्याये । व्यधित्सत कर्तुमैच्छत् ॥ १ ॥
 </details>
 
-#### श्लोक-२
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+साधूनां कदने दानवानादिश्य, बन्धूनां शोकं तत्त्वनिरूपणेनापनीय हिरण्यकशिपु-र्यत्कृतवांस्तदाह ॥ हिरण्यकशिपुरित्यादिना ॥ अप्रतिद्वन्द्वं प्रतिपक्षहीनम् । एकराजमेकमेव राजानम् । व्यधित्सत कर्तुमैच्छत् ॥ १ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+साधनातिशयेनाप्ययोग्यं पदं न प्राप्यत इति हिरण्यकशिपुतपःकथनव्याजेन निरूप्यतेऽस्मिन्नध्याये । प्रायेण श्लोकाः स्फुटयोजनाः । हिरण्यकशिपुरात्मानमुक्तविशेषणविशिष्टम् । एकराजं त्रिलोक्या अपि मुख्यं राजानं व्यधित्सद्विधातुमैच्छत् ॥ १ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+नारदजीने कहा—युधिष्ठिर! अब हिरण्यकशिपुने यह विचार किया कि ‘मैं अजेय, अजर, अमर और संसारका एकछत्र सम्राट् बन जाऊँ, जिससे कोई मेरे सामने खड़ातक न हो सके’॥ १॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नारदरु हेळुत्तारॆ — ऎलै युधिष्ठिरने! आ हिरण्य कशिपु तानु अजेयनागबेकु, मुप्पु-सावुगळिल्लदव नागबेकु. इडी जगत्तिगॆ एकच्छत्राधिपतियागबेकु. तनगॆ यारू ऎदुराळिगळु इरदन्तॆ माडिकॊळ्ळबेकु ऎन्दु सङ्कल्पमाडिदनु. ॥1॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -137,21 +157,21 @@ Such are the goals of the austerities performed by demons. Hiraṇyakaśipu want
 (Accordingly) in the valley of the mountain Mandara he performed Tapas of a very fearful character with his arms stretched upwards, eyes fixed in the sky and standing on his great toes on the earth.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 स तेपे मन्दरद्रोण्यां तपः परमदारुणम्।  
 ऊर्ध्वबाहुर्नभोदृष्टिः पादाङ्गुष्ठाश्रितावनिः॥ २ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-इसके लिये वह मन्दराचलकी एक घाटीमें जाकर अत्यन्त दारुण तपस्या करने लगा। वहाँ हाथ ऊपर उठाकर आकाशकी ओर देखता हुआ वह पैरके अँगूठेके बल पृथ्वीपर खड़ा हो गया॥ २॥
+<details><summary>वीरराघवः</summary>
+
+तत्साधनानुष्ठानप्रकारमेव प्रपञ्चयति - **स** इति । सः दैत्यः मन्दरगिरेर्द्रोण्यां अत्युग्रं तपस्तेपे कृतवान् । कथम्भूतस्सन् ऊर्ध्वौ बाहू यस्य । नभसि दृष्टिः यस्य, पादाङ्गुष्ठेनाश्रिताऽवनिः भूमिः येन ॥ २ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अदक्कागि अवनु मन्दर पर्वतद तप्पलिगॆ होगि अल्लि अत्यन्त दारुणवाद तपस्सन्नु आचरिस तॊडगिदनु. कैगळन्नु मेलक्कॆ ऎत्तिकॊण्डु आकाशद कडॆगॆ नोडुत्ता कालिन हॆब्बॆरळिन बलदिन्द भूमिय मेलॆ निन्तुकॊण्डनु. ॥2॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -161,13 +181,6 @@ Such are the goals of the austerities performed by demons. Hiraṇyakaśipu want
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 स इति ॥ स हिरण्यकशिपुः ऊर्ध्वौ वाहू यस्य नभसि दृष्टियंस्य सः पादाङ्गुष्ठेनाश्रिता अवनिर्येन सः मन्दराचलस्य पर्वतस्य द्रोण्यां तत्समीपस्थगिरिद्वयान्तरालदेशे परमदारुणं दुष्करं तपस्तेपे ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तत्साधनानुष्ठानप्रकारमेव प्रपञ्चयति - **स** इति । सः दैत्यः मन्दरगिरेर्द्रोण्यां अत्युग्रं तपस्तेपे कृतवान् । कथम्भूतस्सन् ऊर्ध्वौ बाहू यस्य । नभसि दृष्टिः यस्य, पादाङ्गुष्ठेनाश्रिताऽवनिः भूमिः येन ॥ २ ॥
 </details>
 </details>
 
@@ -188,9 +201,33 @@ Such are the goals of the austerities performed by demons. Hiraṇyakaśipu want
 **In the valley of Mandara Hill, Hiraṇyakaśipu began performing his austerities by standing with his toes on the ground, keeping his arms upward and looking toward the sky. This position was extremely difficult, but he accepted it as a means to attain perfection.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+नभसि दृष्टिर्यस्य । पादाङ्गुष्ठेनाश्रितावनिर्येन ॥ २ ॥
 </details>
 
-#### श्लोक-३
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+तेपे तपः कृतवान् ॥ २ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इसके लिये वह मन्दराचलकी एक घाटीमें जाकर अत्यन्त दारुण तपस्या करने लगा। वहाँ हाथ ऊपर उठाकर आकाशकी ओर देखता हुआ वह पैरके अँगूठेके बल पृथ्वीपर खड़ा हो गया॥ २॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अदक्कागि अवनु मन्दर पर्वतद तप्पलिगॆ होगि अल्लि अत्यन्त दारुणवाद तपस्सन्नु आचरिस तॊडगिदनु. कैगळन्नु मेलक्कॆ ऎत्तिकॊण्डु आकाशद कडॆगॆ नोडुत्ता कालिन हॆब्बॆरळिन बलदिन्द भूमिय मेलॆ निन्तुकॊण्डनु. ॥2॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -205,21 +242,13 @@ Such are the goals of the austerities performed by demons. Hiraṇyakaśipu want
 With his glowing and radiant matted hair on his head he shone like the fire of Pralaya shooting off rays of light and heat; when he was (thus) engaged in Tapas, the gods went back to their places.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 जटादीधितिभी रेजे संवर्तार्क इवांशुभिः।  
 तस्मिंस्तपस्तप्यमाने देवाः स्थानानि भेजिरे॥ ३ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-उसकी जटाएँ ऐसी चमक रही थीं, जैसे प्रलयकालके सूर्यकी किरणें। जब वह इस प्रकार तपस्यामें संलग्न हो गया, तब देवतालोग अपने-अपने स्थानों और पदोंपर पुनः प्रतिष्ठित हो गये॥ ३॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-आग अवन जटॆगळु प्रळयकालद सूर्यकिरणगळन्तॆ हॊळॆयुत्तिद्दवु. अवनु हीगॆ तपस्सिनल्लि निरतनादाग देवतॆगळु हिन्दिनन्तॆ तम्म-तम्म स्थानगळल्लि नॆलॆगॊण्डरु. ॥3॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -229,6 +258,7 @@ With his glowing and radiant matted hair on his head he shone like the fire of P
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 जटानां दीधितिभिः कान्तिभिः रेजे । अंशुभिः रश्मिभिः संवर्तार्क इव प्रलयकर्ता. सूर्यो यथा राजते दीप्यते तद्वत् । तस्मिन् हिरण्यकशिपौ तपस्तप्यमाने सति तद्भयाभावात् पूर्वं ये देवाः तद्भयेनालचिताः सन्तो भुवि चेरुस्ते पुनः स्वानि स्थानानि भेजिरे ।
+</details>
 </details>
 
 <details><summary>गौडीय-टीकाः</summary>
@@ -248,9 +278,38 @@ With his glowing and radiant matted hair on his head he shone like the fire of P
 **From the hair on Hiraṇyakaśipu’s head there emanated an effulgent light as brilliant and intolerable as the rays of the sun at the time of dissolution. Seeing the performance of such austere penances, the demigods, who had been wandering throughout the planets, now returned to their respective homes.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+संवर्तार्कः प्रलयसूर्यः । स्थानानि गमनवर्जनानि इतस्ततो यात्रां मुक्त्वा स्वस्थानानि भेजुः ॥ ३ ॥
 </details>
 
-#### श्लोक-४
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+संवर्तार्कः प्रलयकालीनसूर्यः । पूर्वं येऽलक्षिताः सन्तो विचेरुस्ते देवा पुनः स्वानि स्थानानि भेजिरे ॥ ३ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+संवर्तार्क इव प्रलयसूर्य इव । स्थानान्यगम्यस्थानानि ॥ ३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उसकी जटाएँ ऐसी चमक रही थीं, जैसे प्रलयकालके सूर्यकी किरणें। जब वह इस प्रकार तपस्यामें संलग्न हो गया, तब देवतालोग अपने-अपने स्थानों और पदोंपर पुनः प्रतिष्ठित हो गये॥ ३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+आग अवन जटॆगळु प्रळयकालद सूर्यकिरणगळन्तॆ हॊळॆयुत्तिद्दवु. अवनु हीगॆ तपस्सिनल्लि निरतनादाग देवतॆगळु हिन्दिनन्तॆ तम्म-तम्म स्थानगळल्लि नॆलॆगॊण्डरु. ॥3॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -265,7 +324,7 @@ With his glowing and radiant matted hair on his head he shone like the fire of P
 The fire of Tapas, that issued forth with fumes from the crown of his head and spread everywhere, afflicted the world above, below and on the sides.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तस्य मूर्ध्नः समुद‍्भूतः स[^m1]धूमोऽग्निस्तपोमयः।  
 तिर्यगूर्ध्वमधोलोका न[^m2]तपद्विष्वगीरितः॥ ४ ॥
@@ -274,26 +333,6 @@ The fire of Tapas, that issued forth with fumes from the crown of his head and s
 
 [^m2]: H,V सकृ
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-बहुत दिनोंतक तपस्या करनेके बाद उसकी तपस्याकी आग धूएँके साथ सिरसे निकलने लगी। वह चारों ओर फैल गयी और ऊपर-नीचे तथा अगल-बगलके लोकोंको जलाने लगी॥ ४॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-बहळ कालदवरॆगॆ तपस्सु माडिदाग अवन तलॆयिन्द हॊगॆयॊन्दिगॆ तपोज्ञालॆयु हॊरटु ऎल्ल कडॆगळल्लियू हरडिकॊण्डितु मत्तु मेलू, कॆळगू, अक्कपक्कगळल्लियू इद्द लोकगळन्नु सुडलु तॊडगितु. ॥4॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-विष्वग् ईरितः सर्वतः प्रसृतं सन् ॥४॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-तस्येति ॥ तस्य मूर्ध्नः समुद्भूतो निःसृतः तपोमयः तपसैधितः सधूमोऽग्निः विष्वगीरितः सर्वतः प्रसृतः सन् तिर्यगूर्ध्वमधश्च स्थितान् लोकान् अतपत् तापयामास ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -309,6 +348,19 @@ The fire of Tapas, that issued forth with fumes from the crown of his head and s
 </details>
 </details>
 
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+विष्वग् ईरितः सर्वतः प्रसृतं सन् ॥४॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तस्येति ॥ तस्य मूर्ध्नः समुद्भूतो निःसृतः तपोमयः तपसैधितः सधूमोऽग्निः विष्वगीरितः सर्वतः प्रसृतः सन् तिर्यगूर्ध्वमधश्च स्थितान् लोकान् अतपत् तापयामास ।
+</details>
+</details>
+
 <details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>अभय-चरणः - Synonyms</summary>
@@ -321,9 +373,33 @@ The fire of Tapas, that issued forth with fumes from the crown of his head and s
 **Because of Hiraṇyakaśipu’s severe austerities, fire came from his head, and this fire and its smoke spread throughout the sky, encompassing the upper and lower planets, which all became extremely hot.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+विष्वगीरितः सर्वतः प्रसृतः सन् ॥ ४ ॥
 </details>
 
-#### श्लोक-५
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+विष्वगीरितः परितः सञ्चरन् ॥ ४ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+बहुत दिनोंतक तपस्या करनेके बाद उसकी तपस्याकी आग धूएँके साथ सिरसे निकलने लगी। वह चारों ओर फैल गयी और ऊपर-नीचे तथा अगल-बगलके लोकोंको जलाने लगी॥ ४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+बहळ कालदवरॆगॆ तपस्सु माडिदाग अवन तलॆयिन्द हॊगॆयॊन्दिगॆ तपोज्ञालॆयु हॊरटु ऎल्ल कडॆगळल्लियू हरडिकॊण्डितु मत्तु मेलू, कॆळगू, अक्कपक्कगळल्लियू इद्द लोकगळन्नु सुडलु तॊडगितु. ॥4॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -338,7 +414,7 @@ The fire of Tapas, that issued forth with fumes from the crown of his head and s
 Rivers and seas boiled; the earth tottered with its Dwipas and mountains; planets and stars dropped down: the ten cardinal points flamed forth.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 चुक्षुभुर्नद्युदन्वन्तः [^m3]साद्रिद्वीपा [^m3]चचाल भूः।  
 निपेतुः सग्रहास्तारा जज्वलुश्च दिशो दश॥ ५ ॥
@@ -349,26 +425,19 @@ _________________
 निपेतुः सग्रहास्तारा जज्वलुश्च दिशो दश ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-उसकी लपटसे नदी और समुद्र खौलने लगे। द्वीप और पर्वतोंके सहित पृथ्वी डगमगाने लगी। ग्रह और तारे टूट-टूटकर गिरने लगे तथा दसों दिशाओंमें मानो आग लग गयी॥ ५॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अदर ज्वालॆयिन्द नदिगळू, समुद्रगळू कुदिय तॊडगिदवु. द्वीप मत्तु पर्वतगळिन्दॊड गूडिद भूमियु नडुग तॊडगितु. ग्रह-नक्षत्रगळु उरुळिबिद्दवु. दशदिक्कुगळू उरिय तॊडगिदवु. ॥5॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-द्वीपैर् अद्रिभिश् च सहिता भूश् चलिता ॥५॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
 
 नद्यः उदन्वन्तः समुद्राश्च चुक्षुभुः द्वीपैरद्रिभिश्च सहिता भूः भूमिः चचाल, ग्रहैः सहिता स्ताराः नक्षत्राणि निपेतुः, दश दिशो जज्वलुश्च ॥ ५ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+द्वीपैर् अद्रिभिश् च सहिता भूश् चलिता ॥५॥
 </details>
 </details>
 
@@ -384,9 +453,28 @@ _________________
 **Because of the power of his severe austerities, all the rivers and oceans were agitated, the surface of the globe, with its mountains and islands, began trembling, and the stars and planets fell. All directions were ablaze.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+चुक्षुभुः क्षुब्धाः ॥ ५ ॥
+</details>
 </details>
 
-#### श्लोक-६
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उसकी लपटसे नदी और समुद्र खौलने लगे। द्वीप और पर्वतोंके सहित पृथ्वी डगमगाने लगी। ग्रह और तारे टूट-टूटकर गिरने लगे तथा दसों दिशाओंमें मानो आग लग गयी॥ ५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अदर ज्वालॆयिन्द नदिगळू, समुद्रगळू कुदिय तॊडगिदवु. द्वीप मत्तु पर्वतगळिन्दॊड गूडिद भूमियु नडुग तॊडगितु. ग्रह-नक्षत्रगळु उरुळिबिद्दवु. दशदिक्कुगळू उरिय तॊडगिदवु. ॥5॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -401,7 +489,7 @@ _________________
 Scorched by that fire the gods abandoned Swarga and went to Brahmaloka and there petitioned to Brahma thus: "O god of gods, Lord of the world, burnt by the Tapas of the great Daitya we are unable to stay in Swarga; be pleased to put it out, O perfect one, if it please thee, before the creatures that bear thee tribute perish, O conqueror.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तेन तप्ता दिवं त्यक्त्वा ब्रह्मलोकं ययुः सुराः।  
 धात्रे विज्ञापयामासुर्देवदेव जगत्पते॥ ६ ॥
@@ -427,9 +515,15 @@ Scorched by that fire the gods abandoned Swarga and went to Brahmaloka and there
 **Scorched and extremely disturbed because of Hiraṇyakaśipu’s severe penances, all the demigods left the planets where they reside and went to the planet of Lord Brahmā, where they informed the creator as follows: O lord of the demigods, O master of the universe, because of the fire emanating from Hiraṇyakaśipu’s head as a result of his severe austerities, we have become so disturbed that we could not stay in our planets but have come to you.**
 </details>
 </details>
-</details>
 
-#### श्लोक-७
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+तप्तास्तापिताः ॥ ६ ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -440,7 +534,7 @@ Scorched by that fire the gods abandoned Swarga and went to Brahmaloka and there
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 दैत्येन्द्रतपसा [^m4]तप्ते दिवि स्थातुं न शक्नुमः।  
 तस्यचोपशमं भूमन् विधेहि यदि मन्यसे।  
@@ -455,21 +549,6 @@ _________________
 लोका न यावन्नङ्क्ष्यन्ति बलिहारास्तवाभिभूः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-हिरण्यकशिपुकी उस तपोमयी आगकी लपटोंसे स्वर्गके देवता भी जलने लगे। वे घबराकर स्वर्गसे ब्रह्मलोकमें गये और ब्रह्माजीसे प्रार्थना करने लगे—‘हे देवताओंके भी आराध्यदेव जगत्पति ब्रह्माजी! हमलोग हिरण्यकशिपुके तपकी ज्वालासे जल रहे हैं। अब हम स्वर्गमें नहीं रह सकते। हे अनन्त! हे सर्वाध्यक्ष! यदि आप उचित समझें तो अपनी सेवा करनेवाली जनताका नाश होनेके पहले ही यह ज्वाला शान्त कर दीजिये॥ ६-७॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-हिरण्यकशिपुविन आ तपोमय अग्निज्वालॆगळिन्द स्वर्गद देवतॆगळू उरियतॊडगिदरु. अवरॆल्लरू गाबरि गॊण्डु स्वर्गदिन्द ब्रह्मलोकक्कॆ होगि ब्रह्म देवरल्लि प्रार्थिसतॊडगिदरु. ओ देवतॆगळिगू आराध्य देवनाद जगत्पितनाद ब्रह्मदेवरे! नावु गळु हिरण्यकशिपुविन तपोज्वालॆगळिन्द बॆन्दु होगुत्तिद्देवॆ. ईग नावु स्वर्गदल्लि इरलारॆवु. ओ अनन्तने सर्वाध्यक्षने! निनगॆ उचितवॆनिसिदरॆ निन्न सेवॆ माडुव जनतॆय नाशवागुव मॊदले आ ज्वालॆयन्नु शान्तगॊळिसु. ॥6-7॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-तव बलि-हाराः कर-प्रदाः पूजा-कारिण इति वा । अभितो भवतीत्य् अभिभूः । हे अभिभूः ! हे सर्वाधिपते ! पाठान्तरे, भो इति संबोधनम् । अभितो यावन् न नङ्क्ष्यन्तीति संबन्धः ॥७॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
@@ -478,6 +557,14 @@ _________________
 
 [^v4]: W omits
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तव बलि-हाराः कर-प्रदाः पूजा-कारिण इति वा । अभितो भवतीत्य् अभिभूः । हे अभिभूः ! हे सर्वाधिपते ! पाठान्तरे, भो इति संबोधनम् । अभितो यावन् न नङ्क्ष्यन्तीति संबन्धः ॥७॥
 </details>
 </details>
 
@@ -498,9 +585,44 @@ _________________
 **O great person, chief of the universe, if you think it proper, kindly stop these disturbances, meant to destroy everything, before all your obedient subjects are annihilated.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+उपशमं परिहारम् ॥ ७ ॥
+
+बलिहारा उपहारार्थकाः ॥ ८ ॥
 </details>
 
-#### श्लोक-८
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+उपशमं परिहारम् ॥ ७ ॥
+
+बलिहाराः पूजाकारिणः ब्रह्मणस्तस्मिन् द्वेषमुत्पादयितुं तत्सङ्कल्पमाहुः । तस्येति चतुर्भिः ॥ ८ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+न शक्नुमो न समर्थाः । उपशमं परिहारम् ॥ ७ ॥
+
+बलिहारा बलिप्रदाः । सङ्कल्पोऽभिप्रायः ॥ ८ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+हिरण्यकशिपुकी उस तपोमयी आगकी लपटोंसे स्वर्गके देवता भी जलने लगे। वे घबराकर स्वर्गसे ब्रह्मलोकमें गये और ब्रह्माजीसे प्रार्थना करने लगे—‘हे देवताओंके भी आराध्यदेव जगत्पति ब्रह्माजी! हमलोग हिरण्यकशिपुके तपकी ज्वालासे जल रहे हैं। अब हम स्वर्गमें नहीं रह सकते। हे अनन्त! हे सर्वाध्यक्ष! यदि आप उचित समझें तो अपनी सेवा करनेवाली जनताका नाश होनेके पहले ही यह ज्वाला शान्त कर दीजिये॥ ६-७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+हिरण्यकशिपुविन आ तपोमय अग्निज्वालॆगळिन्द स्वर्गद देवतॆगळू उरियतॊडगिदरु. अवरॆल्लरू गाबरि गॊण्डु स्वर्गदिन्द ब्रह्मलोकक्कॆ होगि ब्रह्म देवरल्लि प्रार्थिसतॊडगिदरु. ओ देवतॆगळिगू आराध्य देवनाद जगत्पितनाद ब्रह्मदेवरे! नावु गळु हिरण्यकशिपुविन तपोज्वालॆगळिन्द बॆन्दु होगुत्तिद्देवॆ. ईग नावु स्वर्गदल्लि इरलारॆवु. ओ अनन्तने सर्वाध्यक्षने! निनगॆ उचितवॆनिसिदरॆ निन्न सेवॆ माडुव जनतॆय नाशवागुव मॊदले आ ज्वालॆयन्नु शान्तगॊळिसु. ॥6-7॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -516,7 +638,7 @@ _________________
 In performing this austere Tapas this indeed is the purpose of the Daitya. (It is not unknown to Thee). Still be pleased to listen to it as described by us.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तस्याऽयं किल सङ्कल्पश्चरतो दुश्चरं तपः।  
 श्रूयतां [^m6]किन्न्वविदितं[^m6] तवाथापि निवे[^m7]द्यते॥ ८ ॥
@@ -529,21 +651,6 @@ _________________
 श्रूयतां किं न विदितस्तवाथापि निवेदितः ॥
 </details>
 
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-जानताम् अपि कर्तव्यं कर्मात्म-सदृशं सदा ।
-
-
-> तत्रात्म-सदृशाज्ञानाद् रागाद्यैर् वा विमोहिताः ॥  
-> जानन्तोऽपि ह्य् असदृशं कर्म कुर्यू ऋते विभुम् ।  
-> चतुरास्यं स् अनायोग्यं कर्म कुर्यात् कथञ्चन ॥ इति नारदीये ॥८॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-ब्रह्मणस् तस्मिन् द्वेषम् उत्पादयितुं तत् सङ्कल्पम् आहुः, तस्येति चतुर्भिः । तस्य सङ्कल्पस् तव किं न विदितोऽथाप्य् अस्माभिर् निवेदितस् त्वया श्रूयताम् ॥८॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
@@ -552,6 +659,14 @@ _________________
 
 [^v5]: W यन्ति
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ब्रह्मणस् तस्मिन् द्वेषम् उत्पादयितुं तत् सङ्कल्पम् आहुः, तस्येति चतुर्भिः । तस्य सङ्कल्पस् तव किं न विदितोऽथाप्य् अस्माभिर् निवेदितस् त्वया श्रूयताम् ॥८॥
 </details>
 </details>
 
@@ -572,9 +687,19 @@ _________________
 **Hiraṇyakaśipu has undertaken a most severe type of austerity. Although his plan is not unknown to you, kindly listen as we submit his intentions.**
 </details>
 </details>
-</details>
 
-#### श्लोक-९
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+जानताम् अपि कर्तव्यं कर्मात्म-सदृशं सदा ।
+
+> तत्रात्म-सदृशाज्ञानाद् रागाद्यैर् वा विमोहिताः ॥  
+> जानन्तोऽपि ह्य् असदृशं कर्म कुर्यू ऋते विभुम् ।  
+> चतुरास्यं स् अनायोग्यं कर्म कुर्यात् कथञ्चन ॥ इति नारदीये ॥८॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -589,23 +714,24 @@ _________________
 'Just as, having created this world of living and life-less things by virtue of his constant Tapas and Yoga, Brahma occupies his place (region) exalted over all other regions; so also will I work out and establish a place for myself by means of my growing power, Tapas and (Yajna), since Time and Atman are eternal and infinite.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 सृष्ट्वा चराचरमिदं तपोयोगसमाधिना।  
 अध्यास्ते सर्वधिष्ण्येभ्यः परमेष्ठी निजासनम्॥ ९ ॥
 </details>
 
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-तपसा विद्यया वापि ज्ञान-ध्यानादिनाथवा ।
+<details><summary>वीरराघवः</summary>
 
+कोऽसौ सङ्कल्पः, तत्राहुः - **सृष्ट्वेति** । सर्वधिष्ण्येभ्यः इन्द्रादिस्थानेभ्यः परमे स्थाने तिष्ठतीति परमेष्ठी ब्रह्मा, तपोयोगे यस्समाधिः निष्ठा तेन चराचरात्मकमिदं [^v6]कृत्स्नं जगत्सृष्ट्वा यन्निजासनं सर्वोत्कृष्टं सत्यलोकमध्यास्ते ॥ ९ ॥
 
-> व्यस्तैः समस्तैर् अपि वा कुर्वतां यत्नम् उत्तमम् ॥  
-> संहार-विक्षेप-शतैर् बहु-कोटिभिर् एव वा ।  
-> न शक्यन्ते समारोढुं स्वात्मायोग्या पदानि तु ॥  
-> तथाप्य् आचरतां कुर्युर् दैत्यानां सुर-नायकाः ।  
-> विन्नन्तु तप-आदीनां वैयर्थ्यस्यानुपत्तये ॥ इति प्रकाश-संहितायाम् ॥९-१०॥
+[^v6]: A,B,T सर्व
+
 </details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -620,16 +746,6 @@ _________________
 ६ ॥ तस्येति ॥ हे भूमन् ! हे अभिभूः ! अभितो भवतीत्यभिभूः सर्वाधिपतिस्तत्संबोधनम् । यावत् तव बलिहाराः पूजाकारिणः लोकाः न नङ्क्ष्यन्ति तावदेव यदि मन्यसे तर्हि तस्य सर्वलोकोपद्रवस्योपशमं निवारणं विधेहि कुरु । अभिभोः इति सविसर्गपाठे भो इति सम्बोधनम् । अभि अभितः यावद्य नङ्क्ष्यन्ति इति संबन्धः ।  
 ७ ॥ ब्रह्माणस्तस्मिन् द्वेषमुत्पादयितुमाहुः—तस्येति ॥ दुश्चरमितरैः कर्तुमशक्यं तपश्चरतस्तस्य योऽयं संकल्प इत्यर्थः । स सर्वज्ञस्य तव किं न विदितः । किलेत्यवधारणे । ज्ञात एव तथाप्यस्माभिर्निवेदितं त्वया श्रूयताम् ।  
 ८ ॥ सृष्ट्वेति युग्मम् ॥ परमेष्ठी ब्रह्मा तपसि व्रतोपवासादौ योगे आसनप्राणायामादौ च यः समाधिः निष्ठा तेन चराचरात्मकमिदं सर्वं जगत्सृष्ट्वा सर्वपूज्यः सन् सर्वधिष्ण्येभ्यः इन्द्रादिस्थानेभ्यः श्रेष्ठं यन्निजासनं सत्यलोकं यत् यथा अध्यास्ते अधितिष्ठति तथाऽहमपि देहस्य वारंवारं मरणेऽपि कालस्यात्मनश्च नित्यत्वाद्बहुभिर्जन्मभिस्तपस्तप्त्वा वर्धमानेन तपयोग-
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-कोऽसौ सङ्कल्पः, तत्राहुः - **सृष्ट्वेति** । सर्वधिष्ण्येभ्यः इन्द्रादिस्थानेभ्यः परमे स्थाने तिष्ठतीति परमेष्ठी ब्रह्मा, तपोयोगे यस्समाधिः निष्ठा तेन चराचरात्मकमिदं [^v6]कृत्स्नं जगत्सृष्ट्वा यन्निजासनं सर्वोत्कृष्टं सत्यलोकमध्यास्ते ॥ ९ ॥
-
-[^v6]: A,B,T सर्व
-
 </details>
 </details>
 
@@ -655,9 +771,36 @@ _________________
 Hiraṇyakaśipu’s determination was to occupy the post of Lord Brahmā, but this was impossible because Brahmā has a long duration of life. As confirmed in *Bhagavad-gītā* (8.17), *sahasra-yuga-paryantam ahar yad brahmaṇo viduḥ:* one thousand *yugas* equals one day of Brahmā. The duration of Brahmā’s life is extremely great, and consequently it was impossible for Hiraṇyakaśipu to occupy that post. Nonetheless, his decision was that since the self (*ātmā*) and time are both eternal, if he could not occupy that post in one lifetime he would continue to execute austerities life after life so that sometime he would be able to do so.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+तपसा विद्यया वापि ज्ञान-ध्यानादिनाथवा ।
+
+> व्यस्तैः समस्तैर् अपि वा कुर्वतां यत्नम् उत्तमम् ॥  
+> संहार-विक्षेप-शतैर् बहु-कोटिभिर् एव वा ।  
+> न शक्यन्ते समारोढुं स्वात्मायोग्या पदानि तु ॥  
+> तथाप्य् आचरतां कुर्युर् दैत्यानां सुर-नायकाः ।  
+> विन्नन्तु तप-आदीनां वैयर्थ्यस्यानुपत्तये ॥ इति प्रकाश-संहितायाम् ॥९-१०॥
 </details>
 
-#### श्लोक-१०
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+किं तद् विज्ञापनम् ? अत्राह– सृष्ट्वेति ॥ ब्रह्मा तपोज्ञानादिनेदं चराचरं सृष्ट्वा सर्वधिष्ण्येभ्यो रुद्रादिपदेभ्यः परं यन्निजासनमध्यास्ते । ‘अधिशीङ्स्थासां कर्म’ इति सप्तम्यर्थे द्वितीया । अहं तद् आत्मनः साधयिष्ये इत्यन्वयः ॥ ९ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+ब्रह्मा तप आदिना चराचरं सृष्ट्वा सर्वधिष्ण्येभ्यः परं यन्निजासनम् अध्यास्ते । अहं तत्तथैवात्मनः साधयिष्य इत्यन्वयः ॥ ९ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+निजासनमध्यास्ते सत्यलोकमधितिष्ठति । अधिशीङ्स्थासामित्यधिकरणस्य कर्मत्वम् ॥ ९ ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -667,25 +810,10 @@ Hiraṇyakaśipu’s determination was to occupy the post of Lord Brahmā, but t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तदहं वर्धमानेन तपोयोगसमाधिना।  
 कालात्मनोश्च नित्यत्वात्साधयिष्ये तथाऽऽत्मनः॥ १० ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-भगवन्! आप सब कुछ जानते ही हैं, फिर भी हम अपनी ओरसे आपसे यह निवेदन कर देते हैं कि वह किस अभिप्रायसे यह घोर तपस्या कर रहा है। सुनिये, उसका विचार है कि ‘जैसे ब्रह्माजी अपनी तपस्या और योगके प्रभावसे इस चराचर जगत‍्की सृष्टि करके सब लोकोंसे ऊपर सत्यलोकमें विराजते हैं, वैसे ही मैं भी अपनी उग्र तपस्या और योगके प्रभावसे वही पद और स्थान प्राप्त कर लूँगा। क्योंकि समय असीम है और आत्मा नित्य है। एक जन्ममें नहीं, अनेक जन्म; एक युगमें न सही, अनेक युगोंमें॥ ८—१०॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-ऎलै भगवन्तने! नीनु ऎल्लवन्नू बल्लवनु. हीगिद्दरू नावु नम्म कडॆयिन्द अवनु याव अभिप्रायदिन्द तपस्सन्नु माडुत्तिद्दानॆम्बुदन्नु निवेदिसिकॊळ्ळुवॆवु. केळोणवागलि. ‘ब्रह्मदेवरु तम्म तपस्सु मत्तु योगद प्रभावदिन्द ई चराचर जगत्तन्नु सृष्टिसि ऎल्ल लोकगळिगू मेलिन सत्यलोकदल्लि विराजिसुत्तिरुवन्तॆ नानू कूड नन्न उग्रवाद तपस्सु मत्तु योगद प्रभावदिन्द अदे पदवियन्नु हागू स्थानवन्नु पडॆदुकॊळ्ळुवॆनु. ऒन्दु जन्मदल्लि आगदिद्दरॆ अनेक जन्मगळल्लि, ऒन्दु युग दल्लागदिद्दरॆ अनेक युगगळल्लि अदन्नु गळिसियेकॊळ्ळुवॆनु. एकॆन्दरॆ समयवु असीमवागिदॆ हागू आत्मनु नित्यनागिद्दानॆ. ॥8-10॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-तेनेति सार्द्धम् ॥ तेनाग्निना दैत्येन्द्रस्य तपोवर्धिताग्नितापेन । स्पष्टमन्यत् ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -695,9 +823,68 @@ Hiraṇyakaśipu’s determination was to occupy the post of Lord Brahmā, but t
 तदेवासनमहमात्मनो मम वर्धमानेन तपोयोगसमाधिना साधयिष्ये इति । ननु ब्रह्मणा दीर्घायुषा तपस्तप्त्वा तत्साधितम् अन्यः कथं तत्साधयेत्, तत्राहुः - कालात्मनोश्च नित्यत्वादिति । यद्यप्यायुरल्पं तथाऽपि कालस्य आत्मनश्च नित्यत्वात् बहुभिर्जन्मभिः साधयिष्ये इत्यभिसन्धिरित्यर्थः ॥ १० ॥
 </details>
 </details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तेनेति सार्द्धम् ॥ तेनाग्निना दैत्येन्द्रस्य तपोवर्धिताग्नितापेन । स्पष्टमन्यत् ।
+</details>
 </details>
 
-#### श्लोक-११
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+स्वनाशे दुर्घटम् ? अत्राह– कालात्मनोरिति ॥ कालस्यात्मनश्चेतनस्य च नित्यत्वाद् अविनाशात् । अन्यथा तस्यासाध्यत्वे । हिरण्यकशिपोरीदृशं कर्म नाद्भुतम् । यतो ब्रह्माणमेकमन्तरेण आत्मयोग्याज्ञानेन रागादिना वा मोहिता जानन्तोऽपि स्वासदृशं कर्म चरन्तो दृश्यन्ते । तदुदितम्– ‘जानतामपि कर्तव्यं कर्मात्मसदृशं सदा । तत्रात्मसदृशाज्ञानाद्रागाद्यैर्वा विमोहिताः । जानन्तोऽपि ह्यसदृशं कर्म कुर्युर्ऋते विभुम् । चतुरास्यं स नायोग्यं कर्म कुर्यात् कथञ्चन ॥’ इति । न चैतत् तपआदिसाध्यम् । अयोग्यत्वात् । ‘तपसा विद्यया वाऽपि ज्ञानध्यानादिना तथा । व्यस्तैः समस्तैरथवा कुर्वता यत्नमुत्तम् । सम्भारविक्षेपशतैर्बहुकोटिभिरेव च । न शक्यन्ते समारोढुं स्वात्मायोग्यपदं त्विति । तस्माद् योग्यमेवानुष्ठेयं नायोग्यमिति सिद्धम् । एवं तत्त्वं चेत् तर्हि किमर्थं तपआदेर्विघ्नं कुर्वन्तीति चेन्न । तपआदीनां निष्फलत्वपरिहारार्थत्वात् । ‘तथाप्याचरतां कुर्युर्दैत्यानां सुरनायकाः । विघ्नं तु तपआदीनां वैयर्थ्यस्यापनुत्तये ॥’ इति वचनात् ॥ १० ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+स्वनाशो दुर्घटमिदमत्राह ॥ कालात्मनोरिति ॥ बहुभिर्जन्मभिः साधयिष्य इत्यन्वयः । ब्रह्मपदमन्येषामयोग्यमिति जानता हिरण्यकेन कथमिदं तपश्चरणरूपं कर्म कृतमित्याशङ्कां प्रमाणेनैव परिहरति ॥ जानतामपीति ॥ अपि यद्यपि जानतां ज्ञानवद्भिरात्मसदृशं स्वयोग्यं कर्म कर्तव्यमिति स्थितिः । तत एवं स्थितौ सत्यामपि केचिदात्मसदृशम् इदमित्यज्ञानादसदृशं कर्म कुर्यु-रित्यन्वयः । अस्यापवादमाह । ऋत इति । ततश्च हिरण्यकशिपुरिदं स्वात्मयोग्यमिति जानन्नपि रागद्वेषादिभिर्मोहितः सन्निदं कृतवानिति समाधानमनेनोक्तं भवतीति ज्ञातव्यम् । ब्रह्मपदमन्येषां यत्नसाध्यं नेति देवाः सम्यक् जानंत्येव तत्कुतो ब्रह्माणं प्रति विज्ञाप्य तत्तपो विघ्नं कारितवन्त इत्याशङ्कां प्रमाणेनैव परिहरति । तपसेति । व्यस्तैः समस्तैस्तपआदिभिः । संहार उपसंहारः पूरकमिति यावत् । विक्षेपशतैः प्राणायामशतैरित्यर्थः । बहुकोटिभिः संहारविक्षेपैः । तुशब्दोऽप्यर्थः । यद्यप्येवं जानन्तीत्यर्थः । आचरताम् अयोग्यपदमुद्दिश्य कर्मकुर्वताम् । कुतो विघ्नं कुर्युरित्यत आह । तपआदीनामिति । वैय्यर्थ्यस्य वैय्यर्थ्यशङ्कायाः । यदि देवास्तपआदीनां विघ्नं न कुर्युस्तर्हि दैत्यानामस्माभिर्ब्रह्माणं प्रति तपः कृतं फलं न जातम् । अतः केनापि तं प्रति तपो न कार्यं वैय्यर्थ्या-दिति बुद्धिः स्यात्तदपनुत्तये विघ्नं कुर्युः । विघ्ने कृते तु मध्ये विघ्नस्य देवैः कृतत्वात्फलं न जातमित्येव तेषां बुद्धिः स्यादित्याशयः ॥ १० ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+तत्तु ब्रह्मपदम् । तथा ब्रह्मवदात्मनः समाधियोगेन साधयिष्य इत्यन्वयः । अयोग्यपदकामना हिरण्यकशिपुप्रभृतीनामयोग्यत्वाज्ञानाद्रागाद्यौत्कण्ठ््याच्च युज्यते । अत एव तात्पर्यम् ॥
+
+‘‘जानतामपि कर्तव्यं कर्मात्मसदृशं सदा ।
+
+तत्रात्मसदृशाज्ञानाद्रागाद्यैर्वा विमोहिताः ।
+
+जानन्तोऽपि ह्यसदृशं कर्म कुर्युर्ऋते विभुम् ।
+
+चतुरास्यं स नायोग्यं कर्म कुर्यात्कथंचनेति नारदीये ॥
+
+तपसा विद्यया वाऽपि ज्ञानध्यानादिनाऽथवा ।
+
+व्यस्तैः समस्तैरपि वा कुर्वतां यत्नमुत्तमम् ।
+
+सम्भारविक्षेपशतैर्बहुकोटिभिरेव वा ।
+
+न शक्यन्ते समारोढुं स्वात्मायोग्यपदानि तु ।
+
+तथाऽप्याचरतां कुर्युर्दैत्यानां सुरनायकाः ।
+
+विघ्नं तु तप आदीनां वैयर्थ्यस्यापनुत्तये’’ ॥ इति प्रकाशसंहितायाम् ॥
+
+ब्रह्मज्ञानिनामप्यात्मसदृशमात्मयोग्यकर्म कर्तव्यम् । तत्र ब्रह्मज्ञानिष्वपि केचनात्मसदृशाज्ञानात् । सदृशपदमसदृशस्याप्युपलक्षणम् । तथा चेदं योग्यमिदमयोग्यमिति विवेकाभावात् । अयोग्यस्यापि योग्यत्वभ्रमात् । जानन्तोऽपि ब्रह्मज्ञानिनोऽपि असदृशमयोग्यकर्म कुर्युः । जानन्तोऽपीत्यस्यासदृश-मित्यनेनान्वयः । आत्मसदृशाज्ञानादित्यनेन व्याघातात् । केचन रागाद्यैर्विमोहिता ज्ञातामप्ययोग्यतां विस्मृत्य रागजनितयोग्यताभ्रान्तिमन्तः कर्म कुर्युः । उक्तस्यापवादमाह ॥ ऋते विभुं चतुरास्यमिति ॥ कथञ्चन योग्यायोग्यज्ञानाभावाद्रागौत्कण्ठ््यादित्यर्थः । अत्र यदि योग्यताभ्रांत्यादिना हिरण्यकशिप्वादयः कुर्युः । तर्ह्ययोग्यपदस्य सर्वथाऽप्यप्राप्तेः कुतो विघ्नं कुर्वन्ति सुरा इत्यत आह ॥ तपसेति ॥ विद्यया वेदविद्यया व्यस्तैः प्रत्येकमनुष्ठितैः समस्तैर्मिलितैः । बहुकोटिभिर्जन्मभिरार्जितैः सम्भारविक्षेपशतैः । सम्भारा यज्ञसाधनद्रव्याणि विक्षेपोऽग्नौ विक्षेपः । तथा च यागशतैरपीत्यर्थः । यद्यप्येवं तत्पदप्राप्तिभयं नास्ति । तथाऽपि वैयर्थ्यस्यापनुत्तये वैयर्थ्यज्ञानस्य परिहाराय यदि सम्पूर्णं तपआदिकम् । तदा पदाप्राप्त्या तपसोऽसाधनत्वे ज्ञातदैत्याः पुनरयोग्यपदोद्देशेन तपआदिकं न कुर्युः । विघ्ने तु कृतेऽविघ्नं चेत्तपस्तदा साधयेदेव पदमिति भ्रान्तिरनुवर्तत इति भावः ॥ १० ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+भगवन्! आप सब कुछ जानते ही हैं, फिर भी हम अपनी ओरसे आपसे यह निवेदन कर देते हैं कि वह किस अभिप्रायसे यह घोर तपस्या कर रहा है। सुनिये, उसका विचार है कि ‘जैसे ब्रह्माजी अपनी तपस्या और योगके प्रभावसे इस चराचर जगत‍्की सृष्टि करके सब लोकोंसे ऊपर सत्यलोकमें विराजते हैं, वैसे ही मैं भी अपनी उग्र तपस्या और योगके प्रभावसे वही पद और स्थान प्राप्त कर लूँगा। क्योंकि समय असीम है और आत्मा नित्य है। एक जन्ममें नहीं, अनेक जन्म; एक युगमें न सही, अनेक युगोंमें॥ ८—१०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+ऎलै भगवन्तने! नीनु ऎल्लवन्नू बल्लवनु. हीगिद्दरू नावु नम्म कडॆयिन्द अवनु याव अभिप्रायदिन्द तपस्सन्नु माडुत्तिद्दानॆम्बुदन्नु निवेदिसिकॊळ्ळुवॆवु. केळोणवागलि. ‘ब्रह्मदेवरु तम्म तपस्सु मत्तु योगद प्रभावदिन्द ई चराचर जगत्तन्नु सृष्टिसि ऎल्ल लोकगळिगू मेलिन सत्यलोकदल्लि विराजिसुत्तिरुवन्तॆ नानू कूड नन्न उग्रवाद तपस्सु मत्तु योगद प्रभावदिन्द अदे पदवियन्नु हागू स्थानवन्नु पडॆदुकॊळ्ळुवॆनु. ऒन्दु जन्मदल्लि आगदिद्दरॆ अनेक जन्मगळल्लि, ऒन्दु युग दल्लागदिद्दरॆ अनेक युगगळल्लि अदन्नु गळिसियेकॊळ्ळुवॆनु. एकॆन्दरॆ समयवु असीमवागिदॆ हागू आत्मनु नित्यनागिद्दानॆ. ॥8-10॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -712,38 +899,13 @@ Hiraṇyakaśipu’s determination was to occupy the post of Lord Brahmā, but t
 'And by my power I shall make it (the arrangement of the universe) a different thing by reversing the old order (by instituting a new arrangement different from what it was before). What is the use of other positions (occupied by) Dhruva, (Vishnu) and others, which are subject to peril under force of Time'.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अन्यथेदं विधास्येऽहमयथापूर्वमोजसा।  
 किमन्यैः कालनिर्धूतैः क[^m8]ल्पान्ते वैष्णवादिभिः॥ ११ ॥
 
 [^m8]: M,Ma ल्पान्तैः
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-अपनी तपस्याकी शक्तिसे मैं पाप-पुण्यादिके नियमोंको पलटकर इस संसारमें ऐसा उलट-फेर कर दूँगा, जैसा पहले कभी नहीं था। वैष्णवादि पदोंमें तो रखा ही क्या है। क्योंकि कल्पके अन्तमें उन्हें भी कालके गालमें चला जाना पड़ता है’*॥ ११॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-नन्न तपस्सिन शक्तियिन्द नानु पाप-पुण्यगळ नियमगळन्नु तलॆकॆळगागिसुवॆनु. ई जगत्तिनल्लि हिन्दॆ ऎन्दू इल्लद बदलावणॆयन्नु माडि बिडुवॆनु. वैष्णवादिलोकगळल्लादरो एनु महिमॆ यिद्दीतु? कल्पद कॊनॆयल्लि अवू कूड कालद दवडॆयल्लि सेरि होगुवुदु.* ॥11॥
-</details>
-
-<details><summary>पादटिप्पनी</summary>
-
-* यद्यपि वैष्णवपद (वैकुण्ठादि नित्यधाम) अविनाशी हैं, परन्तु हिरण्यकशिपु अपनी आसुरी बुद्धिके कारण उनको कल्पके अन्तमें नष्ट होनेवाला ही मानता था। तामसी बुद्धिमें सब बातें विपरीत ही दीखा करती हैं।
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-वर्धमाणेनेति यद् उक्तं, तद्-अभिप्रायम् आह—अन्यथेति । अन्यथा सुरासुरादि-व्यत्ययेन । अयथापूर्वं पुण्य-पापादि-व्यत्ययेन । इदं जगद् विधास्यामि । अन्यैर् वैष्णवादिभिर् ध्रुवादि-पदैः किं प्रयोजनम् अतस् तद् एव साधयिष्यामि ॥११॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-अन्यथेति ॥ ओजसा तपोवलेन इदं विश्वम् अन्यथा वैपरीत्येन अयथापूर्वं यथा पूर्वं नासीत्तथा विधास्ये पापमेव सुखसाधनम् पुण्यं दुःखसाधनं असुराणां स्थानं स्वर्गः देवानां च स्थानं पातालादित्येवं सर्वं पूर्वतो वैपरीत्यमेव यथेष्टं सम्पादयिष्यामि । अवान्तरकल्पान्ते कालेन निर्धूतैः कालेन विनाशैरन्यैर्वैष्णवादिभिः ध्रुवादिपदैः किं प्रयोजनम् अतो ब्रह्मलोकमेव साधयिष्यामि ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -756,6 +918,19 @@ Hiraṇyakaśipu’s determination was to occupy the post of Lord Brahmā, but t
 
 [^v8]: W omits अर्थः
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+वर्धमाणेनेति यद् उक्तं, तद्-अभिप्रायम् आह—अन्यथेति । अन्यथा सुरासुरादि-व्यत्ययेन । अयथापूर्वं पुण्य-पापादि-व्यत्ययेन । इदं जगद् विधास्यामि । अन्यैर् वैष्णवादिभिर् ध्रुवादि-पदैः किं प्रयोजनम् अतस् तद् एव साधयिष्यामि ॥११॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+अन्यथेति ॥ ओजसा तपोवलेन इदं विश्वम् अन्यथा वैपरीत्येन अयथापूर्वं यथा पूर्वं नासीत्तथा विधास्ये पापमेव सुखसाधनम् पुण्यं दुःखसाधनं असुराणां स्थानं स्वर्गः देवानां च स्थानं पातालादित्येवं सर्वं पूर्वतो वैपरीत्यमेव यथेष्टं सम्पादयिष्यामि । अवान्तरकल्पान्ते कालेन निर्धूतैः कालेन विनाशैरन्यैर्वैष्णवादिभिः ध्रुवादिपदैः किं प्रयोजनम् अतो ब्रह्मलोकमेव साधयिष्यामि ।
 </details>
 </details>
 
@@ -790,9 +965,52 @@ Hiraṇyakaśipu’s determination was to occupy the post of Lord Brahmā, but t
 Hiraṇyakaśipu’s demoniac determination was explained to Lord Brahmā by the demigods, who informed him that Hiraṇyakaśipu wanted to overturn all the established principles. After executing severe austerities, people within this material world are promoted to the heavenly planets, but Hiraṇyakaśipu wanted them to be unhappy, suffering because of the diplomatic feelings of the demigods, even in the heavenly planets. He wanted those who were harassed in this world by material transactions to be unhappy for the same reason, even in the heavenly planets. Indeed, he wanted to introduce such harassment everywhere. One might ask how this would be possible, since the universal order has been established since time immemorial, but Hiraṇyakaśipu was proud to declare that he would be able to do everything by the power of his *tapasya.* He even wanted to make the Vaiṣṇavas’ position insecure. These are some of the symptoms of asuric determination.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+वैष्णवादिभिर्ब्रह्मनिर्मितैः । ‘ब्रह्मा स्वयम्भूर्द्रुहिणो वैष्णवः शतदृक्तथा’ इति शब्दनिर्णये ॥ ११ ॥
 </details>
 
-#### श्लोक-१२
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+वैष्णवो ब्रह्मा आदिः कर्ता येषां ते तथा तैः । ब्रह्मनिर्मितैरित्यर्थः । ‘ब्रह्मा स्वयम्भूर्द्रुहिणो वैष्णवः शतधृत् तथा’ इति शब्दनिर्णये । तथाऽपि विष्णोः पदमत्रोच्यत इति किं न स्यात् ? अत्राह– कालनिर्धूतैरिति ॥ तर्हि कियन्तं कालं स्थितैरिति तत्राह– कल्पान्तैरिति ॥ मन्वन्तरादिकल्पावसानकैः । ‘न यत्र माया न रजस्तमश्च’ इत्यादिना विष्णोः पदस्य वैलक्षण्योक्तेः
+
+॥ ११ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+अन्यथेत्युक्तमेव विवृणोति । अन्यथेति । किमन्यैर्ध्रुवादिपदैः कल्पान्ते काल-निर्धूतैः कालेन विनाशितैर्वैष्णवादिभिरित्यस्य वैकुण्ठादिपरत्वे कालनिर्धूतैरिति विशेषणासम्भव-मालोच्यात्र विवक्षितमर्थं दर्शयति । वैष्णवादिभिरिति । तथाच वैष्णवो ब्रह्मा आदिः कारणं येषामिति व्याख्यानं सूचयति । ब्रह्मणो वैष्णवशब्दवाच्यत्वे प्रमाणं पठति । ब्रह्मेति ॥ ११ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+मूले पुनर्हिरण्यकशिपोरभिप्रायमाह ॥ अन्यथेति ॥ इदं जगदन्यथा विधास्ये । अन्यथेत्यस्य विवरणम् अयथापूर्वमिति । धातुर्ब्रह्मत्वकाले इन्द्रादयो दिक्पालाः स्वायम्भुवादयो मन्वन्त-राधिपा मम ब्रह्मत्वकाले तु दैत्या एव दिक्पालादय इत्येवमयथापूर्वमित्यर्थः । तर्हीन्द्रादयो विरुंध्युरित्यत आह ॥ किमिति ॥ वैष्णवादिभिर्ब्रह्मनिर्मितैः कल्पान्तैर् मनुकल्पाद्यायुष्कैः कालनिर्धूतैः क्लृप्त-कालावसितपदैरन्यैरिन्द्रादिभिः किं कार्यं भवतीति योजना । अत्र वैष्णवपदं ब्रह्मपरमिति साभिधानक-माह तात्पर्यकृत् ॥ वैष्णवादिभिर्ब्रह्मनिर्मितैः । ब्रह्मा स्वयम्भूर्द्रुहिणो वैष्णवः शतधृक्तथेति शब्दनिर्णये
+
+॥ ११ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+अपनी तपस्याकी शक्तिसे मैं पाप-पुण्यादिके नियमोंको पलटकर इस संसारमें ऐसा उलट-फेर कर दूँगा, जैसा पहले कभी नहीं था। वैष्णवादि पदोंमें तो रखा ही क्या है। क्योंकि कल्पके अन्तमें उन्हें भी कालके गालमें चला जाना पड़ता है’*॥ ११॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नन्न तपस्सिन शक्तियिन्द नानु पाप-पुण्यगळ नियमगळन्नु तलॆकॆळगागिसुवॆनु. ई जगत्तिनल्लि हिन्दॆ ऎन्दू इल्लद बदलावणॆयन्नु माडि बिडुवॆनु. वैष्णवादिलोकगळल्लादरो एनु महिमॆ यिद्दीतु? कल्पद कॊनॆयल्लि अवू कूड कालद दवडॆयल्लि सेरि होगुवुदु.* ॥11॥
+</details>
+</details>
+
+<details><summary>पादटिप्पनी</summary>
+
+* यद्यपि वैष्णवपद (वैकुण्ठादि नित्यधाम) अविनाशी हैं, परन्तु हिरण्यकशिपु अपनी आसुरी बुद्धिके कारण उनको कल्पके अन्तमें नष्ट होनेवाला ही मानता था। तामसी बुद्धिमें सब बातें विपरीत ही दीखा करती हैं।
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -807,30 +1025,10 @@ Hiraṇyakaśipu’s demoniac determination was explained to Lord Brahmā by the
 We are told that, with this obstinate purpose, he is engaged in very austere Tapas; may thou be thyself pleased, O lord of the three worlds, to do at once what is proper!
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 इति शुश्रुम निर्बन्धं तपः परममास्थितः।  
 विधत्स्वानन्तरं युक्तं स्वयं त्रिभुवनेश्वर॥ १२ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-हमने सुना है कि ऐसा हठ करके ही वह घोर तपस्यामें जुटा हुआ है। आप तीनों लोकोंके स्वामी हैं। अब आप जो उचित समझें, वही करें॥ १२॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-इन्तह हटवन्नु तॊट्टुकॊण्डे अवनु तपस्सु माडुत्तिद्दानॆ ऎन्दु नावु केळिद्देवॆ. नीवु मूरुलोकगळिगू ऒडॆयरागिद्दीरि. ईग तमगॆ उचितवागि कण्डन्तॆ माडिरि. ॥12॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-इति त्वत्-पदापहरणे तस्य निर्बन्धं शुश्रुम । अत एवासौ तपः परमम् आस्थितो वर्तते । यद् अत्र युक्तं तद् अनन्तरम् एव विधत्स्व ॥१२॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-इतीति ॥ इत्येवं त्वत्पदहरणे तस्य निर्बन्धमाग्रहं शुश्रुम तदर्थमेव परमं तपोऽयमास्थितः त्वमपि त्रिभुवनेश्वरः सर्वथा तत्प्रतीकारे समर्थोऽसि । अतो यदत्र युक्तं तदनन्तरमाश्वेव विधत्स्व निर्विसर्गपाठे हे त्रिभुवनेश्वर ! ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -841,6 +1039,19 @@ We are told that, with this obstinate purpose, he is engaged in very austere Tap
 
 [^v9]: A,B,T कुरु
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+इति त्वत्-पदापहरणे तस्य निर्बन्धं शुश्रुम । अत एवासौ तपः परमम् आस्थितो वर्तते । यद् अत्र युक्तं तद् अनन्तरम् एव विधत्स्व ॥१२॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+इतीति ॥ इत्येवं त्वत्पदहरणे तस्य निर्बन्धमाग्रहं शुश्रुम तदर्थमेव परमं तपोऽयमास्थितः त्वमपि त्रिभुवनेश्वरः सर्वथा तत्प्रतीकारे समर्थोऽसि । अतो यदत्र युक्तं तदनन्तरमाश्वेव विधत्स्व निर्विसर्गपाठे हे त्रिभुवनेश्वर ! ।
 </details>
 </details>
 
@@ -866,9 +1077,40 @@ We are told that, with this obstinate purpose, he is engaged in very austere Tap
 In the material world, a servant is provided for by the master but is always planning how to capture the master’s post. There have been many instances of this in history. Especially in India during the Mohammedan rule, many servants, by plans and devices, took over the posts of their masters. It is learned from Caitanya literature that one big Zamindar, Subuddhi Rāya, kept a Mohammedan boy as a servant. Of course, he treated the boy as his own child, and sometimes, when the boy would steal something, the master would chastise him by striking him with a cane. There was a mark on the boy’s back from this chastisement. Later, after that boy had by crooked means become Hussain Shah, Nawab of Bengal, one day his wife saw the mark on his back and inquired about it. The Nawab replied that in his childhood he had been a servant of Subuddhi Rāya, who had punished him because of some mischievous activities. Upon hearing this, the Nawab’s wife immediately became agitated and requested her husband to kill Subuddhi Rāya. Nawab Hussain Shah, of course, was very grateful to Subuddhi Rāya and therefore refused to kill him, but when his wife requested him to turn Subuddhi Rāya into a Mohammedan, the Nawab agreed. Taking some water from his waterpot, he sprinkled it upon Subuddhi Rāya and declared that Subuddhi Rāya had now become a Mohammedan. The point is that this Nawab had been an ordinary menial servant of Subuddhi Rāya but was somehow or other able to occupy the supreme post of Nawab of Bengal. This is the material world. Everyone is trying to become master through various devices, although everyone is servant of his senses. Following this system, a living entity, although servant of his senses, tries to become master of the whole universe. Hiraṇyakaśipu was a typical example of this, and Brahmā was informed by the demigods of his intentions.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+निर्बन्धम् असदाग्रहम् ॥ १२ ॥
 </details>
 
-#### श्लोक-१३
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+निर्बन्धमिति मूलम् । असदाग्रहमित्यर्थः । अत एवासौ तपः परममास्थितः । यदत्र युक्तं तदनन्तरमेव विधत्स्व ॥ १२ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+श्रुतं विज्ञाप्यानन्तरं यदुक्तं तत्कार्यमित्याह मूले ॥ इतीति ॥ निर्बन्धमाग्रहयुक्तम्
+
+॥ १२ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+हमने सुना है कि ऐसा हठ करके ही वह घोर तपस्यामें जुटा हुआ है। आप तीनों लोकोंके स्वामी हैं। अब आप जो उचित समझें, वही करें॥ १२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+इन्तह हटवन्नु तॊट्टुकॊण्डे अवनु तपस्सु माडुत्तिद्दानॆ ऎन्दु नावु केळिद्देवॆ. नीवु मूरुलोकगळिगू ऒडॆयरागिद्दीरि. ईग तमगॆ उचितवागि कण्डन्तॆ माडिरि. ॥12॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -883,45 +1125,13 @@ In the material world, a servant is provided for by the master but is always pla
 This exalted seat of thine, O Lord of the universe, is intended to promote the origin, welfare, prosperity, protection and exaltation (success) of Brahmins and kine.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तवासनं [^m9]द्विजगवां पारमेष्ठ्यं जगत्पते।  
 भवाय श्रेयसे भूत्यै क्षेमाय विजयाय च॥ १३ ॥
 
 [^m9]: M,Ma हि जगतां
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-ब्रह्माजी! आपका यह सर्वश्रेष्ठ परमेष्ठि-पद ब्राह्मण एवं गौओंकी वृद्धि, कल्याण, विभूति, कुशल और विजयके लिये है। (यदि यह हिरण्यकशिपुके हाथमें चला गया, तो सज्जनोंपर संकटोंका पहाड़ टूट पड़ेगा)’॥ १३॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-ब्रह्मदेवरे! तम्म ई सर्वश्रेष्ठवाद परमेष्ठिपदवु ब्राह्मणरु हागू गोवुगळ वृद्धि, कल्याण, विभूति, कुशल मत्तु विजयक्कागिये इदॆ. इदु ऎल्लादरू हिरण्यकशिपुविन कैगॆ सिक्किदरॆ सज्जनर मेलॆ सङ्कटद पर्वतवे बिद्दन्तागुवुदु. ॥13॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-भवाय श्रेयसे चैव न कश्चित् तद् अवेक्षते ।
-
-
-> मधुकैटभयोश् चैव हिरण्यादेस् तथैव च ॥  
-> नान्यो ब्रह्म-पदं वाञ्छत्य् ऋजून् योग्यान् विना क्वचित् ।  
-> ततः श्रेयांसि वाञ्छन्ति न तु तत्-पदम् आप्तये ॥ इति ब्रह्माण्डे ।  
-> भवो वृद्धिः समुद्दिष्टः श्रेयो मोक्ष उदाहृतः ।  
-> वृद्धस्य न पुनर् हासो भूतिर् इत्य् एव कथ्यते ॥ इति शब्द-निर्णये ॥१३॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-अन्यथा तव स्थान-भ्रंशे सति साधूनाम् अनिष्टं स्याद् इति शोचन्त आहुः, तव पारमेष्ठ्यम् इदम् आसनम् । द्विजानां गवां च भवायोद्भवाय । श्रेयसे सुखाय । भूत्यै ऐश्वर्याय । क्षेमाय लब्ध-पालनाय । विजयायोत्कर्षाय ॥१३॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-तव स्थानभ्रंशे द्विजादीनां कष्टं स्यादित्याशयेनाहुः—तवेति ॥ हे जगत्पते ! तवेदं पारमेष्ठ्यं सर्वोत्कृष्टमासनं स्थानं द्विजानां गवां च भवाय उद्भवाय श्रेयसे सुखाय भूत्यै ऐश्वर्याय क्षेमाय लब्धपालनाय विजयाय उत्कर्षाय चेति ॥ १३ इतीति ॥ हे नृप ! इत्येवं देवैर्विज्ञापितः भगवानात्मभूर्ब्रह्मा भृगुदक्षाद्यैः प्रजेश्वरैः परीतः दैत्येश्वरस्य आश्रमं तपश्चर्यास्थानं ययौ ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -932,6 +1142,19 @@ This exalted seat of thine, O Lord of the universe, is intended to promote the o
 
 [^v10]: W द्विजगवां
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अन्यथा तव स्थान-भ्रंशे सति साधूनाम् अनिष्टं स्याद् इति शोचन्त आहुः, तव पारमेष्ठ्यम् इदम् आसनम् । द्विजानां गवां च भवायोद्भवाय । श्रेयसे सुखाय । भूत्यै ऐश्वर्याय । क्षेमाय लब्ध-पालनाय । विजयायोत्कर्षाय ॥१३॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+तव स्थानभ्रंशे द्विजादीनां कष्टं स्यादित्याशयेनाहुः—तवेति ॥ हे जगत्पते ! तवेदं पारमेष्ठ्यं सर्वोत्कृष्टमासनं स्थानं द्विजानां गवां च भवाय उद्भवाय श्रेयसे सुखाय भूत्यै ऐश्वर्याय क्षेमाय लब्धपालनाय विजयाय उत्कर्षाय चेति ॥ १३ इतीति ॥ हे नृप ! इत्येवं देवैर्विज्ञापितः भगवानात्मभूर्ब्रह्मा भृगुदक्षाद्यैः प्रजेश्वरैः परीतः दैत्येश्वरस्य आश्रमं तपश्चर्यास्थानं ययौ ।
 </details>
 </details>
 
@@ -961,9 +1184,63 @@ In the beginning of creation, Lord Brahmā was attacked by two demons — Madhu 
 The word *bhūtyai* means “for increasing opulence,” and the word *śreyase* refers to ultimately returning home, back to Godhead. In spiritual advancement, one’s material position improves at the same time that the path of liberation becomes clear and one is freed from material bondage. If one is situated in an opulent position in spiritual advancement, his opulence never decreases. Therefore such a spiritual benediction is called *bhūti* or *vibhūti.* Kṛṣṇa confirms this in *Bhagavad-gītā* (10.41). *Yad yad vibhūtimat sattvaṁ … mama tejo-’ṁśa-sambhavam:* if a devotee advances in spiritual consciousness and thus becomes materially opulent also, his position is a special gift from the Lord. Such opulence is never to be considered material. At the present, especially on this planet earth, the influence of Lord Brahmā has decreased considerably, and the representatives of Hiraṇyakaśipu — the Rākṣasas and demons — have taken charge. Therefore there is no protection of brahminical culture and cows, which are the basic prerequisites for all kinds of good fortune. This age is very dangerous because society is being managed by demons and Rākṣasas.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+भवाय श्रेयसे चैव न कश्चित् तद् अवेक्षते ।
+
+> मधुकैटभयोश् चैव हिरण्यादेस् तथैव च ॥  
+> नान्यो ब्रह्म-पदं वाञ्छत्य् ऋजून् योग्यान् विना क्वचित् ।  
+> ततः श्रेयांसि वाञ्छन्ति न तु तत्-पदम् आप्तये ॥ इति ब्रह्माण्डे ।  
+> भवो वृद्धिः समुद्दिष्टः श्रेयो मोक्ष उदाहृतः ।  
+> वृद्धस्य न पुनर् हासो भूतिर् इत्य् एव कथ्यते ॥ इति शब्द-निर्णये ॥१३॥
 </details>
 
-#### श्लोक-१४
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+ननु हिरण्यकशिपोरन्येषां पदानि विहाय तव पदाकाङ्कायां को विशेषहेतुरत्राह– तवेति ॥ तवासनं सर्वदुःखानि निरस्य स्थातुं योग्यं पदं पारमेष्ठ्यम् अत्यन्तसुखकारणं यस्मात् तस्मा-ज्जगतां भवाय ज्ञानादिगुणसमृध्द्यै, भूत्यै समृद्धस्य पुनर्ह्रासादिराहित्याय, श्रेयसे संसारान्मुक्तये, क्षेमाय रक्षणाय, विजयाय इन्द्रियजयाय च भवति । तस्मादत्युत्तमपदत्वाद्धिरण्यकशिपुरचीक्लृपत् । तदुक्तम्– ‘भवाय श्रेयसे चैव न कश्चित्तदपेक्षते । मधुकैटभयोश्चैव हिरण्यादेस्तथैव च । नान्यो ब्रह्मपदं वाच्छत्यृजून् योग्यान् विना क्वचित् । ततः श्रैयांसि वाच्छन्ति न तु तत्पदमाप्तये’ ॥ इति । ‘भवो वृद्धिः समुद्दिष्टा श्रेयो मोक्ष उदाहृतः । वृद्धस्य न पुनर्ह्रासो भूतिरित्येव कथ्यते ॥’ इति शब्दनिर्णये । ‘दिवि स्थातुं न शक्नुमः’ इत्यतो हिरण्यकशिपुना ब्रह्मपदावाप्त्यै सकामं तपसि स्थितमिति ज्ञायते । यः सकामं तप आचरति तस्य तपसा तप्ते लोके स्थितिर्न घटते सन्तप्तकटाहान्तःस्थितिवत् । यस्तु निष्कामं तपः करोति तेन सुखावाप्तिः स्यात् । तदुक्तम्– ‘सकामं तु तपः क्रूरं लोकानां क्षोभकृद् भवेत् । इतर-च्छान्तये सर्वलोकानां भवति ध्रुवम् ॥’ इति । ‘ब्रह्माणमभजद् ब्रह्मपदार्थं स हिरण्यकः’ इति च ॥१३॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+हिरण्यकेनेतराणि पदानि विहाय तत्पदमेव कस्माद्वांच्छितमित्यत आह । तवासनमिति ॥ पदमित्यर्थः । तथा च त्वत्पदस्यात्युत्तमत्वात्तेन तद्वांछितमित्याशयः । ननु ब्रह्माणं प्रति तपः कृत्वा तत्पदमेव हिरण्यकेन वांछितमित्येतदसम्भावितमतो देवैर्ब्रह्मणस्तस्मिन्द्वेषजननार्थ-मविद्यमानमेवोक्तमित्याशङ्कापरिहाराय हिरण्यकेन तथा वांछा कृतेत्यत्र प्रमाणं पठति । भवायेति । भवाय लौकिकाभिवृध्यै श्रेयसे लौकिकसुखाय च । तद् ब्रह्मपदम् । मधुकैटभयोश्चान्यः हिरण्यादे-श्चान्यः । ब्रह्मपदं तथा मधुकैटभादिवन्नैव वांछति । अस्यापवादमाह । ऋजूनिति । योग्यानित्यनेनान्येषां तदयोग्यतां दर्शयति । ततो ब्रह्मण आप्तये पुरुषार्थप्राप्त्यर्थं तत्पदं तस्य ब्रह्मणः पदं न तु वांछति । भवाय श्रेयसे भूत्यै इति पदत्रयस्य पौनरुक्त्यशङ्कापरिहाराय विवक्षितमर्थं प्रमाणेनैव दर्शयति । भवो वृद्धिरिति । क्षेमाय प्राप्तपरिपालनाय । विजयाय वैरिपराभवायोत्कर्षाय वा इति प्रसिद्धमेवेति तत्पदद्वयं न व्याख्यातम् ॥ १३ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+इतरद्धित्वा मत्पदमेव कुत आकाङ्क्षत इत्यतः पदं स्तौति ॥ तवासनमिति ॥ हे जगत्पते तव पारमेष्ठ्यं चतुर्दशलोकाधिपत्यरूपमासनं पदं जगतां भवाय ज्ञानादिगुणवृद्धये श्रेयसे मोक्षाय भूत्यै ह्रासराहित्याय क्षेमाय प्राप्तपरिरक्षणाय विजयायाप्राप्तलाभाय भवतीति योजना । इतरान्विना कुतोऽयमेवाकाङ्क्षत इत्यतो ब्रह्मपदमाकाङ्क्षमाणानां परिगणनं प्रमाणेन भवादिपदार्थं चाभिधानेनाह तात्पर्यकृत् ॥
+
+भवाय श्रेयसे चैव न कश्चित्तदपेक्षते ।
+
+मधुकैटभयोश्चैव हिरण्यादेस्तथैव च ।
+
+नान्यो ब्रह्मपदं वांछत्यृजून्योग्यान्विना क्वचित् ।
+
+ततः श्रेयांसि वांछन्ति न तु तत्पदमाप्तये ॥ इति ब्रह्माण्डे ।
+
+भवो वृद्धिः समुद्दिष्टा श्रेयो मोक्ष उदाहृतः ।
+
+वृद्धस्य न पुनर्ह्रासो भूतिरित्येव कथ्यते ॥ इति शब्दनिर्णये ।
+
+भवायेत्यादिकमुक्तमात्रोपलक्षणम् । न कश्चिदित्येतद्विवृणोति ॥ मधुकैटभयोरिति ॥ हिरण्यादेः सकाशादिति शेषः । ऋजून्योग्यानित्यनेन मधुकैटभादेरयोग्यत्वं सूचयति । एवं च योग्या ऋजवोऽ-योग्यानां मध्ये मधुकैटभादयो ब्रह्मपदमाकाङ्क्षन्त इति परिगणना सूचिता ॥ १३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+ब्रह्माजी! आपका यह सर्वश्रेष्ठ परमेष्ठि-पद ब्राह्मण एवं गौओंकी वृद्धि, कल्याण, विभूति, कुशल और विजयके लिये है। (यदि यह हिरण्यकशिपुके हाथमें चला गया, तो सज्जनोंपर संकटोंका पहाड़ टूट पड़ेगा)’॥ १३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+ब्रह्मदेवरे! तम्म ई सर्वश्रेष्ठवाद परमेष्ठिपदवु ब्राह्मणरु हागू गोवुगळ वृद्धि, कल्याण, विभूति, कुशल मत्तु विजयक्कागिये इदॆ. इदु ऎल्लादरू हिरण्यकशिपुविन कैगॆ सिक्किदरॆ सज्जनर मेलॆ सङ्कटद पर्वतवे बिद्दन्तागुवुदु. ॥13॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -978,25 +1255,10 @@ The word *bhūtyai* means “for increasing opulence,” and the word *śreyase*
 When thus petitioned to by the gods, the venerable Brahma went accompanied by Bhrigu, Daksha, and others to the hermitage of the great Daitya, but did not find him, as he was covered over with ant-hill, grass, and bamboos and his skin, flesh, and blood had been preyed upon by ants.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 इति विज्ञापितो देवैर्भगवानात्मभूर्नृप।  
 परीतो भृगुदक्षाद्यैर्ययौ दैत्येश्वराश्रमम्॥ १४ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-युधिष्ठिर! जब देवताओंने भगवान् ब्रह्माजीसे इस प्रकार निवेदन किया, तब वे भृगु और दक्ष आदि प्रजापतियोंके साथ हिरण्यकशिपुके आश्रमपर गये॥ १४॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-युधिष्ठिरने! देवतॆगळु भगवान् ब्रह्मदेवरल्लि हीगॆ निवेदिसिकॊण्डाग अवरु भृगु, दक्षरे मुन्ताद प्रजापतिगळॊडनॆ हिरण्यकशिपुविन आश्रमक्कॆ होदरु. ॥14॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-वल्मीकादिभिः प्रतिच्छन्नं प्रथमं न ददर्श । पश्चात् कथञ्चिद् विलक्ष्य तं प्राहेति द्वयोर् अन्वयः । पिपीलिकाभिर् आचीर्णं समन्ताद् भक्षितं मेदश् च त्वक् च मांसं च शोणितं च यस्य ॥१५॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1007,6 +1269,14 @@ When thus petitioned to by the gods, the venerable Brahma went accompanied by Bh
 
 [^v11]: A,B,T भृग्याद्यैः
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+वल्मीकादिभिः प्रतिच्छन्नं प्रथमं न ददर्श । पश्चात् कथञ्चिद् विलक्ष्य तं प्राहेति द्वयोर् अन्वयः । पिपीलिकाभिर् आचीर्णं समन्ताद् भक्षितं मेदश् च त्वक् च मांसं च शोणितं च यस्य ॥१५॥
 </details>
 </details>
 
@@ -1032,9 +1302,28 @@ When thus petitioned to by the gods, the venerable Brahma went accompanied by Bh
 Lord Brahmā was waiting for the austerities performed by Hiraṇyakaśipu to mature so that he could go there and offer benedictions according to Hiraṇyakaśipu’s desire. Now, taking the opportunity of being accompanied by all the demigods and great saintly persons, Brahmā went there to award him the benediction he desired.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+अनन्तरं ब्रह्मणा कृतमाह ॥ इतीति ॥ परितः परिवृतः ॥ १४ ॥
+</details>
 </details>
 
-#### श्लोक-१५
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+युधिष्ठिर! जब देवताओंने भगवान् ब्रह्माजीसे इस प्रकार निवेदन किया, तब वे भृगु और दक्ष आदि प्रजापतियोंके साथ हिरण्यकशिपुके आश्रमपर गये॥ १४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+युधिष्ठिरने! देवतॆगळु भगवान् ब्रह्मदेवरल्लि हीगॆ निवेदिसिकॊण्डाग अवरु भृगु, दक्षरे मुन्ताद प्रजापतिगळॊडनॆ हिरण्यकशिपुविन आश्रमक्कॆ होदरु. ॥14॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1044,7 +1333,7 @@ Lord Brahmā was waiting for the austerities performed by Hiraṇyakaśipu to ma
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 [^m10]न ददर्श प्रतिच्छन्नं वल्मीकतृणकीचकैः।  
 पिपीलिकाभिरा[^m11]चीर्णमेदस्त्वङ्मांसशोणितम्॥ १५ ॥
@@ -1053,21 +1342,6 @@ Lord Brahmā was waiting for the austerities performed by Hiraṇyakaśipu to ma
 
 [^m11]: M,Ma कीर्ण
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-वहाँ जानेपर पहले तो वे उसे देख ही न सके; क्योंकि दीमककी मिट्टी, घास और बाँसोंसे उसका शरीर ढक गया था। चींटियाँ उसकी मेदा, त्वचा, मांस और खून चाट गयी थीं॥ १५॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अल्लिगॆ होदाग अवरिगॆ मॊदलु अवनु काणिसले इल्ल. एकॆन्दरॆ, हुत्तदिन्द मत्तु हुल्लु-बिदिरुमेळॆयिन्द अवन देहवु मुच्चिहोगित्तु. इरुवॆगळु अवन देहद मेदस्सु, चर्म, मांस, रक्त इवॆल्लवन्नु कबळिसि बिट्टिद्दवु. ॥15॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-नेति युग्मम् ॥ वल्मीकैस्तृणैः कीचकैर्वेणुभिश्च प्रतिच्छन्नं पिपीलिकाभिः
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1080,6 +1354,14 @@ Lord Brahmā was waiting for the austerities performed by Hiraṇyakaśipu to ma
 
 [^v13]: W omits प्र
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+नेति युग्मम् ॥ वल्मीकैस्तृणैः कीचकैर्वेणुभिश्च प्रतिच्छन्नं पिपीलिकाभिः
 </details>
 </details>
 
@@ -1102,9 +1384,38 @@ The living entity can live merely by his own power, without the help of skin, ma
 It is also to be noted that although Hiraṇyakaśipu performed this austerity for a long, long time, he was nonetheless known as a Daitya and Rākṣasa. It will be seen from verses to follow that even great saintly persons could not perform such a severe type of austerity. Why then was he called a Rākṣasa and Daitya? It is because whatever he did was for his own sense gratification. His son Prahlāda Mahārāja was only five years old, and so what could Prahlāda do? Yet simply by performing a little devotional service according to the instructions of Nārada Muni, Prahlāda became so dear to the Lord that the Lord came to save him, whereas Hiraṇyakaśipu, in spite of all his austerities, was killed. This is the difference between devotional service and all other methods of perfection. One who performs severe austerities for sense gratification is fearful to the entire world, whereas a devotee who performs even a slight amount of devotional service is a friend to everyone (*suhṛdaṁ sarva-bhūtānām*). Since the Lord is the well-wisher of every living entity and since a devotee assumes the qualities of the Lord, a devotee also acts for everyone’s good fortune by performing devotional service. Thus although Hiraṇyakaśipu performed such a severe austerity, he remained a Daitya and a Rākṣasa, whereas Prahlāda Mahārāja, although born of the same Daitya father, became the most exalted devotee and was personally protected by the Supreme Lord. *Bhakti* is therefore called *sarvopādhi-vinirmuktam,* indicating that a devotee is freed from all material designations, and *anyābhilāṣitā-śūnyam,* situated in a transcendental position, free from all material desires.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+कीचकैरनिलोद्धूतत्वेन स्वनद्वेणुभिः । पिपीलिकाभिर्व्याप्तत्वात् क्वचित् शरीरा-वयवैर्मेदसा क्वचित् त्वचा क्वचित् शोणितेन च युक्तम् ॥ १५ ॥
 </details>
 
-#### श्लोक-१६
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+पिपीलिकादिभिराकीर्णानि भक्षितानि मेदस्त्वङ्मांसशोणितानि यस्य तम् ॥१५॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+कीचकैरनिलेन स्वनवद्वेणुभिः । कीचका वेणवस्ते स्युर्ये स्वनन्त्यनिलोद्धता इत्यभिधानात् । आकीर्णमिति मेदःप्रभृतीनां विशेषणं बहुव्रीहिः ॥ १५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+वहाँ जानेपर पहले तो वे उसे देख ही न सके; क्योंकि दीमककी मिट्टी, घास और बाँसोंसे उसका शरीर ढक गया था। चींटियाँ उसकी मेदा, त्वचा, मांस और खून चाट गयी थीं॥ १५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अल्लिगॆ होदाग अवरिगॆ मॊदलु अवनु काणिसले इल्ल. एकॆन्दरॆ, हुत्तदिन्द मत्तु हुल्लु-बिदिरुमेळॆयिन्द अवन देहवु मुच्चिहोगित्तु. इरुवॆगळु अवन देहद मेदस्सु, चर्म, मांस, रक्त इवॆल्लवन्नु कबळिसि बिट्टिद्दवु. ॥15॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1119,7 +1430,7 @@ It is also to be noted that although Hiraṇyakaśipu performed this austerity f
 Discovering him like the sun under the cover of clouds, still scorching the world with the force of his Tapas, Brahma, riding on the swan, said in wonder:—
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तपन्तं तपसा लोकान् यथा[^m12]भ्रपिहितं रविम्।  
 विलक्ष्य विस्मितः प्राह [^m13]हसंस्तं हंसवाहनः॥ १६ ॥
@@ -1132,23 +1443,15 @@ _________________
 विलक्ष्य विस्मितः प्राह प्रहसन् हंसवाहनः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-बादलोंसे ढके हुए सूर्यके समान वह अपनी तपस्याके तेजसे लोकोंको तपा रहा था। उसको देखकर ब्रह्माजी भी विस्मित हो गये। उन्होंने हँसते हुए कहा॥ १६॥
+<details><summary>वीरराघवः</summary>
+
+तपसा तपोऽग्निना लोकां स्तपन्तं, कमिव विलक्ष्य ? अभ्रैः पिहितं छन्नं रविं यथा सूर्यमिव ॥ १६ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-मोडगळिन्द मुच्चल्पट्ट सूर्यनन्तॆ अवनु तन्न तपस्सिन तेजदिन्द लोकगळन्नु सुडुत्तिद्दनु. अवनन्नु नोडि, ब्रह्मदेवरू कूड विस्मितरागि, नगुत्ता इन्तॆन्दरु. ॥16॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-सकामस् तु ततः क्रूरं लोकानां भय-कृद् भवेत् ।
-
-
-> इतरच्-छान्तये सर्व-लोकानां भवति ध्रुवम् ॥ इति प्रकाशिकायाम् ॥१६॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1164,13 +1467,6 @@ _________________
 १९ ॥ व्यवसायेनेति ॥ हे दितिनन्दन ! मनस्विनाम् ऋष्यादीनामपि । शेषे । षष्ठी दुष्करेणानेन तपोविषयकेन ते तव व्यवसायेनैव तावदहं जितो वशीकृतोऽस्मि तपोनिष्ठेन भवता तु सुतरां जितोऽस्मि ।  
 २० ॥ तत इति ॥ ततस्तस्मात् हे असुरपुङ्गव ! ते तुभ्यं सर्वा आशिषः सर्वान् इष्टान् अर्थान् ददामि यतः मर्त्यस्य मरणधर्मकदेहवतस्तव अमर्त्यस्य देवस्य द्विपराधर्धा-
 </details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तपसा तपोऽग्निना लोकां स्तपन्तं, कमिव विलक्ष्य ? अभ्रैः पिहितं छन्नं रविं यथा सूर्यमिव ॥ १६ ॥
-</details>
 </details>
 
 <details><summary>गौडीय-टीकाः</summary>
@@ -1180,9 +1476,45 @@ _________________
 मेघाच्छादितं रविम् इव ॥१६॥
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+सकामस् तु ततः क्रूरं लोकानां भय-कृद् भवेत् ।
+
+> इतरच्-छान्तये सर्व-लोकानां भवति ध्रुवम् ॥ इति प्रकाशिकायाम् ॥१६॥
 </details>
 
-#### श्लोक-१७
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+तपन्तमित्यनेनापि तपसः क्रूरत्वमाह । भासा विततम् । अहो दैत्यानामयोग्ये वस्तुनि प्रयत्नातिशय इत्यालोच्य हसन् मन्दस्मितं कुर्वन् । हंसवाहनो ब्रह्मा । ‘विष्णुपद्मासनावुक्तौ पण्डितैर्हंसवाहनौ’ इत्यभिधानम् ॥ १६ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+तपंतं तपसा लोकानित्यत्र तपसो लोकतापकत्वमुच्यते । न हीदं सम्भवति । ऋष्यादिभिर्मोक्षार्थं क्रियमाणस्य तपसो लोकसन्तापकत्वाभावादतोऽत्र व्यवस्थां प्रमाणेनैव दर्शयति । सकाममिति । तुशब्दोऽवधारणे । सकाममेव तपः क्रूरं चेल्लोकानां क्षोभकृद्भवेत् । इतरन्निष्कामम् । शान्तये सुखाय । तथा च सकाममेव क्रूरेण तपसेति मूलं व्याख्येयमिति भावः । ननु हिरण्यकेन कृतमपि तपो निष्काममेव किन्न स्यादित्यतस्तस्य सकामत्वे प्रमाणं पठति । ब्रह्माणमिति । ब्रह्मपदार्थं ब्रह्मपदप्राप्त्यर्थम् । कया भासा विततम् ॥ १६ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+अभ्रपिहितं मेघेनावृतम् । लोकान् जनान् । तपसा तपंतं सन्तापयन्तं विलक्ष्य दृष्ट्वा हसन् अयोग्ये महाप्रयत्न इति हसन् हंसवाहनश्चतुर्मुखस्तं प्राह । मुनिषु तपत्सु२ प्राप्तौ लोकताप एतत्तपसा कुत इति चोद्यं निराकर्तुं तात्पर्यम् ॥ सकामं तु तपःक्रूरं लोकानां भयकृद्भवेत् । इतरच्छान्तये सर्वलोकानां भवति ध्रुवमिति प्रकाशिकायाम् ॥ १६ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+बादलोंसे ढके हुए सूर्यके समान वह अपनी तपस्याके तेजसे लोकोंको तपा रहा था। उसको देखकर ब्रह्माजी भी विस्मित हो गये। उन्होंने हँसते हुए कहा॥ १६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+मोडगळिन्द मुच्चल्पट्ट सूर्यनन्तॆ अवनु तन्न तपस्सिन तेजदिन्द लोकगळन्नु सुडुत्तिद्दनु. अवनन्नु नोडि, ब्रह्मदेवरू कूड विस्मितरागि, नगुत्ता इन्तॆन्दरु. ॥16॥
+</details>
+</details>
+</details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
 
@@ -1202,33 +1534,13 @@ _________________
 Brahma said:— Arise, O son of Kasyapa race. Arise. Be thou happy. Thou art accomplished of thy Tapas. I have come to confer boons on thee! Ask for any thing which thou wouldst have.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 उत्तिष्ठोत्तिष्ठ भद्रं ते तपस्सिद्धोऽसि काश्यप।  
 वरदोऽहमनुप्राप्तो व्रियतामीप्सितो वरः॥ १७ ॥
 _________________
 उत्तिष्ठोत्तिष्ठ भद्रं ते तपःसिद्धोसि काश्यप ।  
 वरदोहमनुप्राप्तो व्रियतामीप्सितो वरः ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-ब्रह्माजीने कहा—बेटा हिरण्यकशिपु! उठो, उठो। तुम्हारा कल्याण हो। कश्यपनन्दन! अब तुम्हारी तपस्या सिद्ध हो गयी। मैं तुम्हें वर देनेके लिये आया हूँ। तुम्हारी जो इच्छा हो, बेखटके माँग लो॥ १७॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-ब्रह्मदेवरु हेळिदरु — वत्स! हिरण्यकशिपुवे! एळु; मेलेळु! निनगॆ मङ्गळवागलि. कश्यप पुत्रने! ईग निन्न तपस्सु सिद्धिसितु. नानु निनगॆ वरवन्नु कॊडलु बन्दिरुवॆनु. निनगॆ इष्टवाद वरवन्नु केळिको.॥17॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-ब्रह्माणम् अभजद् ब्रह्म-पदार्थं स हिरण्यकः इति स्कान्धे ॥१७॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-उत्तिष्ठेति ॥ हे काश्यप ! त्वमुत्तिष्ठोत्तिष्ठ । वीप्सा आदरार्था । तव भद्रमेव भविष्यति । यतः तपसा सिद्धोऽसि फलसिद्धियोग्यतपःसंपन्नोऽसि इत्यर्थः । अत एवाहं वरदः अभीष्टदोऽनुप्राप्तोऽस्मि । अतस्त्वया स्वेप्सितो वरो व्रियताम् ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1239,6 +1551,14 @@ _________________
 
 [^v14]: A,B,T उक्त
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+उत्तिष्ठेति ॥ हे काश्यप ! त्वमुत्तिष्ठोत्तिष्ठ । वीप्सा आदरार्था । तव भद्रमेव भविष्यति । यतः तपसा सिद्धोऽसि फलसिद्धियोग्यतपःसंपन्नोऽसि इत्यर्थः । अत एवाहं वरदः अभीष्टदोऽनुप्राप्तोऽस्मि । अतस्त्वया स्वेप्सितो वरो व्रियताम् ।
 </details>
 </details>
 
@@ -1264,9 +1584,35 @@ _________________
 Śrīla Madhvācārya quotes from the *Skanda Purāṇa,* which says that Hiraṇyakaśipu, having become a devotee of Lord Brahmā, who is known as Hiraṇyagarbha, and having undergone a severe austerity to please him, is also known as Hiraṇyaka. Rākṣasas and demons worship various demigods, such as Lord Brahmā and Lord Śiva, just to take the post of these demigods. This we have already explained in previous verses.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+ब्रह्माणम् अभजद् ब्रह्म-पदार्थं स हिरण्यकः इति स्कान्धे ॥१७॥
 </details>
 
-#### श्लोक-१८
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+प्राहेत्युक्तोक्तिप्रकारमाह ॥ ब्रह्मोवाचेति ॥ अत्र ब्रह्मशब्देन हिरण्यगर्भ इति कथं निर्णयः । हंसवाहनशब्दस्य ‘‘विष्णुपद्मासनावुक्तौ पण्डितैर्हंसवाहनावि’’त्यभिधानेन विष्णुसाधारण्यात् । हिरण्यगर्भपदप्राप्तिकामं प्रति तस्यैव वरदत्वायोगाच्चेति चेन्न । तस्यैव तपसाऽराधितत्वेन वरदत्वोपपत्ते-रित्याशयेन तात्पर्यम् ॥ ब्रह्माणमभजद्ब्रह्म पदार्थं स हिरण्यक इति स्कान्दे ॥ मूले काश्यप कश्यपपुत्र
+
+॥ १७ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+ब्रह्माजीने कहा—बेटा हिरण्यकशिपु! उठो, उठो। तुम्हारा कल्याण हो। कश्यपनन्दन! अब तुम्हारी तपस्या सिद्ध हो गयी। मैं तुम्हें वर देनेके लिये आया हूँ। तुम्हारी जो इच्छा हो, बेखटके माँग लो॥ १७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+ब्रह्मदेवरु हेळिदरु — वत्स! हिरण्यकशिपुवे! एळु; मेलेळु! निनगॆ मङ्गळवागलि. कश्यप पुत्रने! ईग निन्न तपस्सु सिद्धिसितु. नानु निनगॆ वरवन्नु कॊडलु बन्दिरुवॆनु. निनगॆ इष्टवाद वरवन्नु केळिको.॥17॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1281,25 +1627,10 @@ _________________
 I have seen this strength of thy heart; most astonishing it is; in thy body eaten by worms life is sticking to the bones.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अद्राक्षमहमेतत्ते हृत्सारं महदद‍्भुतम्।  
 दंशभक्षितदेहस्य प्राणा ह्यस्थिषु शेरते॥ १८ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-मैंने तुम्हारे हृदयका अद‍्भुत बल देखा। अरे, डाँसोंने तुम्हारी देह खा डाली है। फिर भी तुम्हारे प्राण हड्डियोंके सहारे टिके हुए हैं॥ १८॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-नानु निन्न हृदयद अद्भुतवाद बलवन्नु नोडिदॆ. अय्या! इरुवॆ-सॊळ्ळॆगळु निन्न देहवन्नु तिन्दुबिट्टिवॆ. आदरू निन्न प्राणगळु अस्थिगतवागि उळिदिवॆ. ॥18॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-हृत्-सारं धैर्यम् । दंशैर् मक्षिकादि-विशेषैर् भक्षितो देहो यस्य ॥१८॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1310,6 +1641,14 @@ I have seen this strength of thy heart; most astonishing it is; in thy body eate
 
 [^v15]: A,B,T यन्तीत्यर्थः
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+हृत्-सारं धैर्यम् । दंशैर् मक्षिकादि-विशेषैर् भक्षितो देहो यस्य ॥१८॥
 </details>
 </details>
 
@@ -1340,9 +1679,38 @@ I have seen this strength of thy heart; most astonishing it is; in thy body eate
 It appears that the soul can exist even through the bones, as shown by the personal example of Hiraṇyakaśipu. When great *yogīs* are in *samādhi,* even when their bodies are buried and their skin, marrow, blood and so on have all been eaten, if only their bones remain they can exist in a transcendental position. Very recently an archaeologist published findings indicating that Lord Christ, after being buried, was exhumed and that he then went to Kashmir. There have been many actual examples of *yogīs’* being buried in trance and exhumed alive and in good condition several hours later. A *yogī* can keep himself alive in a transcendental state even if buried not only for many days but for many years.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+हृदो हृदस्य सारं दार्ढ्यम् । दंशाः सूचीमुखाः शूकाः । हि अस्थिष्वेव शेरते इति यस्मात् तस्मादूभुतम् ॥ १८ ॥
 </details>
 
-#### श्लोक-१९
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+हृत्सारं हृदयदार्ढ्यम् । दंशैर् मक्षिकाविशेषैर्भक्षितो देहो यस्य । हि यस्मादस्थिषु शेरते तस्मादद्भुतम् ॥ १८ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+हृत्सारं हृदयदार्ढ्यम् ॥ १८ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+मैंने तुम्हारे हृदयका अद‍्भुत बल देखा। अरे, डाँसोंने तुम्हारी देह खा डाली है। फिर भी तुम्हारे प्राण हड्डियोंके सहारे टिके हुए हैं॥ १८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नानु निन्न हृदयद अद्भुतवाद बलवन्नु नोडिदॆ. अय्या! इरुवॆ-सॊळ्ळॆगळु निन्न देहवन्नु तिन्दुबिट्टिवॆ. आदरू निन्न प्राणगळु अस्थिगतवागि उळिदिवॆ. ॥18॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1357,7 +1725,7 @@ It appears that the soul can exist even through the bones, as shown by the perso
 Rishis in the past did not do this; those of the future will not do it; who could even without water support life for a hundred divine years?
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 नैतत्पूर्वर्षयश्चक्रुः न करिष्यन्ति चापरे।  
 निर[^m14]म्बुर्धारयेत्प्राणान् को वै दिव्यसमाः शतम्॥ १९ ॥
@@ -1368,26 +1736,19 @@ _________________
 निरम्बुर्धारयेत्प्राणान्को वै दिव्यसमाः शतम् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-ऐसी कठिन तपस्या न तो पहले किसी ऋषिने की थी और न आगे ही कोई करेगा। भला ऐसा कौन है जो देवताओंके सौ वर्षतक बिना पानीके जीता रहे॥ १९॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-इन्तह कठिणवाद तपस्सन्नु हिन्दॆ याव ऋषियू माडिल्ल, मुन्दॆ यारू माडलाररु. देवतॆगळ दिव्यवाद नूरु वर्षगळवरॆगॆ नीरू कुडियदॆ जीविसियारु ताने इर बल्लरु? ॥19॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-निरम्बुर् निषिद्धम् अम्बु येन सः । त्यक्तोदक इत्य् अर्थः ॥१९॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
 
 पूर्वर्षयो भृग्यादयोऽपि नैवं विधाः तपश्चक्रुः अपरे अर्वाचीना न करिष्यन्तीति किम्पुनर्वक्तव्यम् । को वै पुमान् देवमानेन शतं समाः वर्षाणि निरम्बु त्यक्तोदकं यथा भवति तथा प्राणान् धारयेत् न कोऽपीत्यर्थः ॥ १९ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+निरम्बुर् निषिद्धम् अम्बु येन सः । त्यक्तोदक इत्य् अर्थः ॥१९॥
 </details>
 </details>
 
@@ -1408,9 +1769,38 @@ _________________
 It appears that even if a *yogī* does not drink a drop of water, he can live for many, many years by the yogic process, though his outer body be eaten by ants and moths.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+इतोऽप्यद्भुतमित्याह– नैतदिति ॥ निरम्बुर् जलपानरहितः । ‘निर्निश्चय-निषेधयोः’ इत्यमरः । ‘स्युरेवंतु पुनर्वैवेत्यवधारणवाचकाः’ इत्यभिधानाद् वा इत्यनेन दिव्यशतसमा-स्वेकापि किञ्चिदूना न भवतीत्याह ॥ १९ ॥
 </details>
 
-#### श्लोक-२०
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+निरम्बुर्जलपानरहितः ॥ १९ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+ब्रह्माणमिति प्रमाणेऽपि हिरण्यगर्भनिर्णायकान्तराभावाद्ब्रह्मपदस्य पूर्ववच्छङ्काव-कुण्ठितत्वेनानिर्णायकत्वात्कथमियं योजनेति विचार्यम् । ब्रह्माणं बृहस्पतिमित्यर्थोपपत्तेः । चतुर्मुखस्या-राधितत्वानिश्चायकत्वाच्च । वस्तुतस्तु सकामतपः क्रूरमस्त्विदं निष्काममेव किं न स्यादित्यत आहेति पूर्वसङ्गतत्वेन योज्यम् । अथवा हिरण्यकशिपुतपसो ब्रह्मपदेतरफलानुद्देशितत्वात् । ब्रह्मणः कोप-जननायैव देवैर्ब्रह्मपदोद्देशित्वमुक्तम् । वस्तुतस्तु न तथा तस्य काम इति मूलाशयकल्पनोपपत्तेः । तदुद्देशित्वस्याप्यभावान्निष्कामत्वमेव तस्य सन्तापकत्वोक्त्या निष्कामतपोऽपि सन्तापकरी प्रकाशिका वचने शान्तय इत्यस्य नाशायेत्यर्थोपपत्तेः । अत एव पूर्ववाक्यान्यपि तात्पर्यकृद्भिर्न वक्तव्यानीति मन्दाशङ्कानिरासायाहेत्यवतरणमिदं भवति । निरम्बु जलरहितं यथा भवति तथा ॥ १९ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+ऐसी कठिन तपस्या न तो पहले किसी ऋषिने की थी और न आगे ही कोई करेगा। भला ऐसा कौन है जो देवताओंके सौ वर्षतक बिना पानीके जीता रहे॥ १९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+इन्तह कठिणवाद तपस्सन्नु हिन्दॆ याव ऋषियू माडिल्ल, मुन्दॆ यारू माडलाररु. देवतॆगळ दिव्यवाद नूरु वर्षगळवरॆगॆ नीरू कुडियदॆ जीविसियारु ताने इर बल्लरु? ॥19॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1425,7 +1815,7 @@ It appears that even if a *yogī* does not drink a drop of water, he can live fo
 For thy resoluteness hard to be found even in those who control their minds, O Diti's son, I am really pleased with thee, who hast been so firm in thy Tapas!
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 व्यवसायेन [^m15]तेऽनैव दुष्करेण मनस्वि[^m16]भिः।  
 तपोनिष्ठेन भवता जितोऽहं दितिनन्दन॥ २० ॥
@@ -1438,26 +1828,6 @@ _________________
 तपोनिष्ठेन भवता जितोहं दितिनन्दन ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-बेटा हिरण्यकशिपु! तुम्हारा यह काम बड़े-बड़े धीर पुरुष भी कठिनतासे कर सकते हैं। तुमने इस तपोनिष्ठासे मुझे अपने वशमें कर लिया है॥ २०॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-वत्स हिरण्यकशिपु! निन्न इन्तह कार्यवन्नु दॊड्ड-दॊड्ड धीररु मात्र कष्टदिन्द माडबल्लरु. नीनु ई तपोनिष्ठॆयिन्द नन्नन्नु निन्न वशवागिसिकॊण्डु बिट्टिरुवॆ. ॥20॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-जितः वशीकृतः । पराभूतं वशस्थं च जितभिद् उच्यते बुधैः इति शब्द-निर्णये ॥२०॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-ते त्वया अनेन व्यवसायेनैव तावज् जितोऽहम् । तपो-निष्ठेन भवता तु सुतरां जितः ॥२०॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
@@ -1466,6 +1836,14 @@ _________________
 
 [^v16]: W व्यवसाये नैव
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ते त्वया अनेन व्यवसायेनैव तावज् जितोऽहम् । तपो-निष्ठेन भवता तु सुतरां जितः ॥२०॥
 </details>
 </details>
 
@@ -1486,9 +1864,43 @@ _________________
 In regard to the word *jitaḥ,* Śrīla Madhva Muni gives the following quotation from the *Śabda-nirṇaya:* *parābhūtaṁ vaśa-sthaṁ ca jitabhid ucyate budhaiḥ.* “If one comes under someone else’s control or is defeated by another, he is called *jitaḥ.*” Hiraṇyakaśipu’s austerity was so great and wonderful that even Lord Brahmā agreed to be conquered by him.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+जितः वशीकृतः । पराभूतं वशस्थं च जितभिद् उच्यते बुधैः इति शब्द-निर्णये ॥२०॥
 </details>
 
-#### श्लोक-२१
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+इनः समर्थः । तेन व्यवसायेन अमनस्विभिर् मनोबलरहितैर् दुष्करेण दुःसाधनेन जितो वशीकृतः । ‘पराभूतं वशस्थं च जितमित्युच्यते बुधैः’ इति शब्दनिर्णये ॥ २० ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+अमनस्विभिर् मनोदार्ढ्यरहितैः । दुष्करेण ते तवानेन व्यवसायेन कारणेन भवता कर्त्रा जितः । अत्र पराजित इत्यर्थप्रतीतिवारणाय विवक्षितमर्थं दर्शयति ॥ जित इति ॥ अत्र प्रमाणं पठति ॥ पराभूतमिति ॥ २० ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+अनेन तेन तपसा विजितो वशीकृतः । न तु पराजितः । अत्र तात्पर्यम् ॥ जितो वशीकृतः । पराभूतं वशस्थं च जितमित्युच्यते बुधैरिति शब्दनिर्णये ॥ २० ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+बेटा हिरण्यकशिपु! तुम्हारा यह काम बड़े-बड़े धीर पुरुष भी कठिनतासे कर सकते हैं। तुमने इस तपोनिष्ठासे मुझे अपने वशमें कर लिया है॥ २०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+वत्स हिरण्यकशिपु! निन्न इन्तह कार्यवन्नु दॊड्ड-दॊड्ड धीररु मात्र कष्टदिन्द माडबल्लरु. नीनु ई तपोनिष्ठॆयिन्द नन्नन्नु निन्न वशवागिसिकॊण्डु बिट्टिरुवॆ. ॥20॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1503,7 +1915,7 @@ In regard to the word *jitaḥ,* Śrīla Madhva Muni gives the following quotati
 Therefore, O bull among Rakshasas (Asuras), I confer on thee all blessings, the sight of myself, an immortal, cannot be fruitless to thee a mortal.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ततस्त आशिषः सर्वा ददाम्यसुरपुङ्गव।  
 मर्त्यस्य ते [^m17]ह्यमर्त्यस्य दर्शनं [^m18]नाफलं मम[^m18]॥ २१ ॥
@@ -1516,21 +1928,6 @@ _________________
 मर्त्यस्य ते अमर्त्यस्य दर्शनं नालं मम ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-दैत्यशिरोमणे! इसीसे प्रसन्न होकर मैं तुम्हें जो कुछ माँगो, दिये देता हूँ। तुम हो मरनेवाले और मैं हूँ अमर! अतः तुम्हें मेरा यह दर्शन निष्फल नहीं हो सकता॥ २१॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-दैत्यशिरोमणिये! इदरिन्द प्रसन्ननाद नानु नीनु बेडिद वरवन्नु कॊट्टे बिडुवॆनु. सायुववनु नीनु, सायदे इरुव अमरनु नानु. आद्दरिन्द निनगाद नन्न दर्शनवु निष्फलवागलारदु. ॥21॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-मर्त्यस्य तवामर्त्यस्य मम दर्शनम् अफलं निष्फलं न भवति ॥२१॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
@@ -1541,6 +1938,14 @@ _________________
 
 [^v18]: W omits
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+मर्त्यस्य तवामर्त्यस्य मम दर्शनम् अफलं निष्फलं न भवति ॥२१॥
 </details>
 </details>
 
@@ -1566,9 +1971,38 @@ _________________
 It appears that human beings and *asuras* are subject to death, whereas demigods are not. The demigods who reside with Lord Brahmā in Satyaloka go to Vaikuṇṭhaloka in their present bodily constructions at the time of the dissolution. Therefore although Hiraṇyakaśipu had undergone severe austerities, Lord Brahmā predicted that he had to die; he could not become immortal or even gain equal status with the demigods. The great austerities and penances he had performed for so many years could not give him protection from death. This was foretold by Lord Brahmā.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+ददामि दास्यामीतीच्छामि । मर्त्यस्य मरणशीलमनुष्यशरीरं प्राप्तस्य ते तव अमर्त्यस्य जरामरणशून्यस्य देवस्य मम दर्शनमभूद् हि (यस्मात् तस्मात्) निष्फलं नैव ॥ २१ ॥
 </details>
 
-#### श्लोक-२२
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+अमर्त्यस्य मरणशून्यस्य देवस्य मम दर्शनं निष्फलं नैव ॥ २१ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+ते तुभ्यम् । अमर्त्यस्य मम ॥ २१ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+दैत्यशिरोमणे! इसीसे प्रसन्न होकर मैं तुम्हें जो कुछ माँगो, दिये देता हूँ। तुम हो मरनेवाले और मैं हूँ अमर! अतः तुम्हें मेरा यह दर्शन निष्फल नहीं हो सकता॥ २१॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+दैत्यशिरोमणिये! इदरिन्द प्रसन्ननाद नानु नीनु बेडिद वरवन्नु कॊट्टे बिडुवॆनु. सायुववनु नीनु, सायदे इरुव अमरनु नानु. आद्दरिन्द निनगाद नन्न दर्शनवु निष्फलवागलारदु. ॥21॥
+</details>
+</details>
+</details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
 
@@ -1588,21 +2022,21 @@ It appears that human beings and *asuras* are subject to death, whereas demigods
 Narada said:—Having spoken thus, the First-born God sprinkled the body eaten by moths with the water, in his jar, of divine unfailing virtue.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 इत्युक्त्वाऽऽदिभवो देवो भक्षिताङ्गं पिपीलिकैः।  
 कमण्डलुजलेनौक्षद्दिव्येनामोघराधसा॥ २२ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-नारदजी कहते हैं—युधिष्ठिर! इतना कहकर ब्रह्माजीने उसके चींटियोंसे खाये हुए शरीरपर अपने कमण्डलुका दिव्य एवं अमोघ प्रभावशाली जल छिड़क दिया॥ २२॥
+<details><summary>वीरराघवः</summary>
+
+इतीत्थमुक्त्वा आदिदेवो ब्रह्मा, अमोघराधसा अमोघप्रभावेन दिव्येन कमण्डलुजलेन पिपीलिकैर्भक्षितमङ्गं यस्य तं दैत्यम् औक्षत्प्रोक्षितवान् ॥ २२ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-नारदरु हेळुत्तारॆ — धर्मनन्दना! इष्टु हेळि ब्रह्मदेवरु इरुवॆगळिन्द तिन्दिरुव अवन शरीरद मेलॆ तन्न कमण्डलुविन दिव्यवू, अमोघवू आद प्रभावशालि नीरन्नु चिमुकिसिदरु. ॥22॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1612,13 +2046,6 @@ Narada said:—Having spoken thus, the First-born God sprinkled the body eaten b
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 इतीति ॥ आदौ भवति इति आदिभवो देवो ब्रह्मा एवमुक्त्वा तेनाप्रार्थितत्वात्कृपावशात् अमोघम् इष्टार्थसाधकं राधः प्रभावो यस्य तेन दिव्येन कमण्डलुजलेन पिपीलिकैर्भक्षितमङ्गं यस्य तं दैत्यमङ्गादिसम्पत्त्यर्थमौक्षत् प्रोक्षितवान् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-इतीत्थमुक्त्वा आदिदेवो ब्रह्मा, अमोघराधसा अमोघप्रभावेन दिव्येन कमण्डलुजलेन पिपीलिकैर्भक्षितमङ्गं यस्य तं दैत्यम् औक्षत्प्रोक्षितवान् ॥ २२ ॥
 </details>
 </details>
 
@@ -1644,9 +2071,40 @@ Narada said:—Having spoken thus, the First-born God sprinkled the body eaten b
 Lord Brahmā is the first created being within this universe and is empowered by the Supreme Lord to create. *Tene brahma hṛdā ya ādi-kavaye:* the *ādi-deva,* or *ādi-kavi* — the first living creature — was personally taught by the Supreme Personality of Godhead through the heart. There was no one to teach him, but since the Lord is situated within Brahmā’s heart, Brahmā was educated by the Lord Himself. Lord Brahmā, being especially empowered, is infallible in doing whatever he wants. This is the meaning of the word *amogha-rādhasā.* He desired to restore Hiraṇyakaśipu’s original body, and therefore, by sprinkling transcendental water from his waterpot, he immediately did so.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+आदेर्हरेर्भवो जन्म यस्य स तथा, विष्णुभूरित्यर्थः । सर्वस्यादौ भवतीति वा । औक्षत् प्रोक्षितवान् । दिव्यत्वमाह– अमोघेति ॥ २२ ॥
 </details>
 
-#### श्लोक-२३
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+आदेर्भवो जन्म यस्य स तथा । सर्वस्यादौ भवतीति वा । औक्षत् प्रेक्षितवान् ॥२२॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+आदौ भवो यस्य स आदिभवो ब्रह्मा । औक्षदसिञ्चत् । अमोघराधसाऽव्यर्थ-सिद्धिमता ॥ २२ ॥
+
+स तत्कीचकवल्मीकात् सह ओजोबलान्वितः ।
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+नारदजी कहते हैं—युधिष्ठिर! इतना कहकर ब्रह्माजीने उसके चींटियोंसे खाये हुए शरीरपर अपने कमण्डलुका दिव्य एवं अमोघ प्रभावशाली जल छिड़क दिया॥ २२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नारदरु हेळुत्तारॆ — धर्मनन्दना! इष्टु हेळि ब्रह्मदेवरु इरुवॆगळिन्द तिन्दिरुव अवन शरीरद मेलॆ तन्न कमण्डलुविन दिव्यवू, अमोघवू आद प्रभावशालि नीरन्नु चिमुकिसिदरु. ॥22॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1662,7 +2120,7 @@ Lord Brahmā is the first created being within this universe and is empowered by
 From that bamboo-bush and ant-hill he rose a youth perfect in all his limbs, endowed with energy, endurance and strength, and adamantine frame brilliant like burning gold and like fire from fuel.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 [^m19]ततः कीचकवल्मीकात् सह ओजो बलान्वितः।  
 सर्वावयवसम्पन्नो वज्रसंहननो युवा।  
@@ -1675,26 +2133,6 @@ _________________
 उत्थितस्तप्तहेमाभो विभावसुरिवैधसः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-जैसे लकड़ीके ढेरमेंसे आग जल उठे, वैसे ही वह जल छिड़कते ही बाँस और दीमकोंकी मिट्टीके बीचसे उठ खड़ा हुआ। उस समय उसका शरीर सब अवयवोंसे पूर्ण एवं बलवान् हो गया था, इन्द्रियोंमें शक्ति आ गयी थी और मन सचेत हो गया था। सारे अंग वज्रके समान कठोर एवं तपाये हुए सोनेकी तरह चमकीले हो गये थे। वह नवयुवक होकर उठ खड़ा हुआ॥ २३॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-आ जलवन्नु प्रोक्षिसुत्तले कट्टिगॆय राशियिन्द बॆङ्कियु उरिदेळुवन्तॆ अवनु बदिरुमेळॆ मत्तु हुत्तद मण्णिनिन्द ऎद्दु निन्तनु. आग अवन देहवु ऎल्ल अवयवगळिन्द परिपूर्णवागि बलिष्ठवागित्तु. इन्द्रियगळिगॆ शक्तियु बन्दु, मनस्सु ऎच्चर गॊण्डित्तु. ऎल्ल अङ्गाङ्गगळु वज्रदन्तॆ कठोर हागू काद चिन्नदन्तॆ थळ-थळिसुत्तिद्दवु. ॥23॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-वज्रवत् संहननम् अङ्ग-दार्ढ्यं यस्य । तप्तस्य हेम्न इवाभा देह-कान्तिर् यस्य ॥२३॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-स इति सार्द्धम् ॥ तत् ततः प्रोक्षणादेव सहः मनःशक्तिः ओजः इन्द्रियशक्तिः बलं देहशक्तिः तैरन्वितः सर्वैरवयवैः पाणिपादादिभिः सम्पन्नो युक्तः वज्रसंहननः वज्रवद्दृढगात्रः युवा युवावस्थां प्राप्तः तप्तस्य हेम्न इवाभा कान्तिर्यस्य सः हिरण्यकशिपुः कीचकाच्छन्नाद्वल्मीकात् कीटादिसम्पादितमृत्चयात् उत्थितः विनिःसृतः एधसः काष्ठाद्यथा विभावसुः अग्निः प्रादुर्भवति तद्वदित्यर्थः ।
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
@@ -1705,6 +2143,19 @@ _________________
 
 [^v20]: W omits इत्यर्थः
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+वज्रवत् संहननम् अङ्ग-दार्ढ्यं यस्य । तप्तस्य हेम्न इवाभा देह-कान्तिर् यस्य ॥२३॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+स इति सार्द्धम् ॥ तत् ततः प्रोक्षणादेव सहः मनःशक्तिः ओजः इन्द्रियशक्तिः बलं देहशक्तिः तैरन्वितः सर्वैरवयवैः पाणिपादादिभिः सम्पन्नो युक्तः वज्रसंहननः वज्रवद्दृढगात्रः युवा युवावस्थां प्राप्तः तप्तस्य हेम्न इवाभा कान्तिर्यस्य सः हिरण्यकशिपुः कीचकाच्छन्नाद्वल्मीकात् कीटादिसम्पादितमृत्चयात् उत्थितः विनिःसृतः एधसः काष्ठाद्यथा विभावसुः अग्निः प्रादुर्भवति तद्वदित्यर्थः ।
 </details>
 </details>
 
@@ -1730,9 +2181,33 @@ _________________
 Hiraṇyakaśipu was revitalized, so much so that his body was quite competent to tolerate the striking of thunderbolts. He was now a young man with a strong body and a very beautiful bodily luster resembling molten gold. This is the rejuvenation that took place because of his severe austerity and penance.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+एधस इन्धनात् ॥ २३ ॥
 </details>
 
-#### श्लोक-२४
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+वज्रसंहननो वज्रवद्दृढः । एधस इन्धनात् ॥ २३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जैसे लकड़ीके ढेरमेंसे आग जल उठे, वैसे ही वह जल छिड़कते ही बाँस और दीमकोंकी मिट्टीके बीचसे उठ खड़ा हुआ। उस समय उसका शरीर सब अवयवोंसे पूर्ण एवं बलवान् हो गया था, इन्द्रियोंमें शक्ति आ गयी थी और मन सचेत हो गया था। सारे अंग वज्रके समान कठोर एवं तपाये हुए सोनेकी तरह चमकीले हो गये थे। वह नवयुवक होकर उठ खड़ा हुआ॥ २३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+आ जलवन्नु प्रोक्षिसुत्तले कट्टिगॆय राशियिन्द बॆङ्कियु उरिदेळुवन्तॆ अवनु बदिरुमेळॆ मत्तु हुत्तद मण्णिनिन्द ऎद्दु निन्तनु. आग अवन देहवु ऎल्ल अवयवगळिन्द परिपूर्णवागि बलिष्ठवागित्तु. इन्द्रियगळिगॆ शक्तियु बन्दु, मनस्सु ऎच्चर गॊण्डित्तु. ऎल्ल अङ्गाङ्गगळु वज्रदन्तॆ कठोर हागू काद चिन्नदन्तॆ थळ-थळिसुत्तिद्दवु. ॥23॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1747,7 +2222,7 @@ Hiraṇyakaśipu was revitalized, so much so that his body was quite competent t
 In the sky saw he the god riding on the swan and was transported with joy to see him; he bowed to him bending his head to (so as to touch) the earth.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 स निरीक्ष्याम्बरे देवं हंसवाह[^m20]मधिष्टितम्।  
 ननाम शिरसा भूमौ तद्दर्शनमहोत्सवः॥ २४ ॥
@@ -1758,25 +2233,15 @@ _________________
 ननाम शिरसा भूवौ तद्दर्शनमहोत्सवः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-उसने देखा कि आकाशमें हंसपर चढ़े हुए ब्रह्माजी खड़े हैं। उन्हें देखकर उसे बड़ा आनन्द हुआ। अपना सिर पृथ्वीपर रखकर उसने उनको नमस्कार किया॥ २४॥
+<details><summary>वीरराघवः</summary>
+
+एवं विधः उत्थायाम्बरे हंसवाहनमवस्थितमधिष्टितं देवं ब्रह्माणं निरीक्ष्य स दैत्यस्तस्य ब्रह्मणो दर्शनेन महानुत्सवः सन्तोषो यस्य तादृशः शिरसा भूमौ ननाम ॥ २४ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-तन्न मुन्दॆ अन्तरिक्षदल्लि हंसवाहनरागि ब्रह्मदेवरु निन्तिरुवुदन्नु अवनु नोडि, अवनिगॆ बहळ आनन्द वायितु. तन्न शिरस्सन्नु भूमिय मेलिरिसि अवनु ब्रह्मदेवरिगॆ नमस्कार माडिदनु. ॥24॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-प्रायस् तु स्तुति-शब्देषु मिश्रा वाचो हरिं विना ।
-
-
-> केचिज् जीव-गुणास् तत्र तन्-नियन्तर् हरेः परे ॥  
-> एक-स्थानैक-कार्यत्वाद् विष्णोः प्राधान्यतस् तथा ।  
-> जीवस्य तद्-अधीनत्वान् न भिन्नाधिकृतं वचः ॥ इति ब्रह्म-तर्के ॥२४॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1786,13 +2251,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 स इति ॥ स एवंविधः हंसवाहं देवं ब्रह्माणम् अम्बरे आकाशे अवस्थितं निरीक्ष्य तस्य दर्शनेन महान् उत्सवः आह्लादो यस्य स तथाभूतः शिरसा भूमौ ननाम ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-एवं विधः उत्थायाम्बरे हंसवाहनमवस्थितमधिष्टितं देवं ब्रह्माणं निरीक्ष्य स दैत्यस्तस्य ब्रह्मणो दर्शनेन महानुत्सवः सन्तोषो यस्य तादृशः शिरसा भूमौ ननाम ॥ २४ ॥
 </details>
 </details>
 
@@ -1845,9 +2303,37 @@ na bhinnādhikṛtaṁ vacaḥ*
 Since Viṣṇu is the Supreme, by worshiping Viṣṇu one can fulfill all one’s desires. There is no need to divert one’s attention to any demigod.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+प्रायस् तु स्तुति-शब्देषु मिश्रा वाचो हरिं विना ।
+
+> केचिज् जीव-गुणास् तत्र तन्-नियन्तर् हरेः परे ॥  
+> एक-स्थानैक-कार्यत्वाद् विष्णोः प्राधान्यतस् तथा ।  
+> जीवस्य तद्-अधीनत्वान् न भिन्नाधिकृतं वचः ॥ इति ब्रह्म-तर्के ॥२४॥
 </details>
 
-#### श्लोक-२५
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+अम्बरे स्थितमिति योजना ॥ २४ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उसने देखा कि आकाशमें हंसपर चढ़े हुए ब्रह्माजी खड़े हैं। उन्हें देखकर उसे बड़ा आनन्द हुआ। अपना सिर पृथ्वीपर रखकर उसने उनको नमस्कार किया॥ २४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+तन्न मुन्दॆ अन्तरिक्षदल्लि हंसवाहनरागि ब्रह्मदेवरु निन्तिरुवुदन्नु अवनु नोडि, अवनिगॆ बहळ आनन्द वायितु. तन्न शिरस्सन्नु भूमिय मेलिरिसि अवनु ब्रह्मदेवरिगॆ नमस्कार माडिदनु. ॥24॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1862,7 +2348,7 @@ Since Viṣṇu is the Supreme, by worshiping Viṣṇu one can fulfill all one�
 Folding his hands in a suppliant posture he rose looking at the Lord with wide open eyes. With tears of joy in his eyes, with his hair standing on end, he offered his praises in faltering accents.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 उत्थाय प्राञ्जलिः [^m21]प्रह्व प्रेक्षमाणो दृशा विभुम्।  
 हर्षाश्रुपुलकोद‍्भेदो गिरा गद‍्गद[^m22]याऽगृणात्[^m22]॥ २५ ॥
@@ -1875,15 +2361,18 @@ _________________
 हर्षाश्रुपुलकोद्भेदो गिरा गद्गदयागृणात् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-फिर अंजलि बाँधकर नम्रभावसे खड़ा हुआ और बड़े प्रेमसे अपने निर्निमेष नयनोंसे उन्हें देखता हुआ गद‍्गद वाणीसे स्तुति करने लगा। उस समय उसके नेत्रोंमें आनन्दके आँसू उमड़ रहे थे और सारा शरीर पुलकित हो रहा था॥ २५॥
+<details><summary>वीरराघवः</summary>
+
+तत उत्थाय प्राञ्जलिः बद्धाञ्जलिः प्रह्नः नम्रः, दृशा चक्षुषा, विभुं ब्रह्माणं निरीक्षमाणः हर्षेण अश्रूणि पुलकोद्भेदो रोमोद्गमञ्च यस्य तादृशः गद्गदया गिरा अगृणात् [^v21]अस्तौषीत् ॥ २५ ॥
+
+[^v21]: W अस्तावीत
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-मत्तॆ अञ्जलि बद्धनागि विनम्रभावदिन्द निन्तुकॊण्डु, तुम्बुप्रेमदिन्द तन्न कण्णुगळन्नु मिटुकिसदॆ अवनन्नु नोडुत्ता, गद्गद वाणियिन्द स्तुतिस तॊडगिदनु. आग अवन कण्णुगळिन्द आनन्दाश्रुगळु हरियुत्तिद्दु, शरीरवु पुळकितवागित्तु. ॥25॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1893,16 +2382,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 उत्थायेति ॥ तत उत्थाय दृशा नेत्रेण विभुं ब्रह्माणमीक्षमाणः हर्षेणाश्रूणि पुलकोद्भेदो रोमोद्गमश्च यस्य तादृशः प्राञ्जलिः प्रह्वः नम्रश्च सन् गद्गदया स्खलिताक्षरया अगृणात् अस्तावीत् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तत उत्थाय प्राञ्जलिः बद्धाञ्जलिः प्रह्नः नम्रः, दृशा चक्षुषा, विभुं ब्रह्माणं निरीक्षमाणः हर्षेण अश्रूणि पुलकोद्भेदो रोमोद्गमञ्च यस्य तादृशः गद्गदया गिरा अगृणात् [^v21]अस्तौषीत् ॥ २५ ॥
-
-[^v21]: W अस्तावीत
-
 </details>
 </details>
 
@@ -1918,9 +2397,38 @@ _________________
 **Then, getting up from the ground and seeing Lord Brahmā before him, the head of the Daityas was overwhelmed by jubilation. With tears in his eyes, his whole body shivering, he began praying in a humble mood, with folded hands and a faltering voice, to satisfy Lord Brahmā.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+प्रह्वः प्रवणः ॥ २५ ॥
 </details>
 
-#### श्लोक-२६
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+प्रह्वः प्रवणः ॥ २५ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+प्रह्वः प्रवणः । अगृणादस्तौत् ॥ २५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+फिर अंजलि बाँधकर नम्रभावसे खड़ा हुआ और बड़े प्रेमसे अपने निर्निमेष नयनोंसे उन्हें देखता हुआ गद‍्गद वाणीसे स्तुति करने लगा। उस समय उसके नेत्रोंमें आनन्दके आँसू उमड़ रहे थे और सारा शरीर पुलकित हो रहा था॥ २५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+मत्तॆ अञ्जलि बद्धनागि विनम्रभावदिन्द निन्तुकॊण्डु, तुम्बुप्रेमदिन्द तन्न कण्णुगळन्नु मिटुकिसदॆ अवनन्नु नोडुत्ता, गद्गद वाणियिन्द स्तुतिस तॊडगिदनु. आग अवन कण्णुगळिन्द आनन्दाश्रुगळु हरियुत्तिद्दु, शरीरवु पुळकितवागित्तु. ॥25॥
+</details>
+</details>
+</details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
 
@@ -1940,30 +2448,10 @@ _________________
 Hiranyakasipu said:—Salutation to the greatest and perfect one who is the support of Rajas, Satva and Tamas who, at the end of Pralaya, by means of his own lustre, manifested this universe enveloped in blinding darkness produced by time, who is light himself and who, himself associated with the three gunas, creates, protects, and destroys this.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 कल्पान्तेकालसृष्टेन योऽन्धेन तमसाऽऽवृतम्।  
 अभिव्यनग् जगदिदं स्वयंज्योतिः स्वरोचिषा॥ २६ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-हिरण्यकशिपुने कहा—कल्पके अन्तमें यह सारी सृष्टि कालके द्वारा प्रेरित तमोगुणसे, घने अन्धकारसे ढक गयी थी। उस समय स्वयंप्रकाशस्वरूप आपने अपने तेजसे पुनः इसे प्रकट किया॥ २६॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-हिरण्यकशिपु हेळिदनु — कल्पान्त्यदल्लि ई ऎल्ल सृष्टियु कालनिन्द प्रेरितवाद तमोगुणदिन्द, घोर अन्धकारदिन्द मुच्चिहोगित्तु. आ समयदल्लि स्वयं प्रकाशस्वरूपनाद नीने निन्न तेजदिन्द पुनः इदन्नु प्रकटिसिदॆ. ॥26॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-त्रिवृता प्रकृत्या ॥२७॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-अन्धेन निबिडेन । तत्र हेतुः**—**काल-सृष्टेन प्रकृति-गुण-रूपेण न तु ध्वान्तेन । तमसावृतम् इदं जगद्योऽभिव्यक्तम् अकरोत् । यश् च त्रि-गुणेनात्मना इदं जगत् सृजत्य् अवति पालयति लुम्पति संहरति च तस्मै रजः-सत्त्व-तमसां धाम्ने आश्रयाय महते पराय परमेश्वराय नम इति द्वयोर् अन्वयः ॥२६॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1976,6 +2464,14 @@ Hiranyakasipu said:—Salutation to the greatest and perfect one who is the supp
 
 [^v23]: W omits
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अन्धेन निबिडेन । तत्र हेतुः**—**काल-सृष्टेन प्रकृति-गुण-रूपेण न तु ध्वान्तेन । तमसावृतम् इदं जगद्योऽभिव्यक्तम् अकरोत् । यश् च त्रि-गुणेनात्मना इदं जगत् सृजत्य् अवति पालयति लुम्पति संहरति च तस्मै रजः-सत्त्व-तमसां धाम्ने आश्रयाय महते पराय परमेश्वराय नम इति द्वयोर् अन्वयः ॥२६॥
 </details>
 </details>
 
@@ -2003,9 +2499,43 @@ The words *abhivyanag jagad idam* refer to he who creates this cosmic manifestat
 *Trīn guṇān vṛṇoti:* Lord Brahmā takes advantage of the three modes of material nature. *Prakṛti,* material nature, is described here as *tri-vṛtā,* the source of the three material modes. Śrīla Madhvācārya comments in this connection that *tri-vṛtā* means *prakṛtyā.* Thus Lord Kṛṣṇa is the original creator, and Lord Brahmā is the original engineer.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+त्रिवृता प्रकृत्या ॥२७॥
 </details>
 
-#### श्लोक-२७
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+मिश्रामिश्रभेदेन द्विविधा स्तुतिर्वर्तते । तत्र हिरण्यकशिपुर्मिश्रया परोक्षात्मगतया स्तुत्या देवतातृप्तिर्भवतीति तादृश्या स्तौति– कल्पान्त इत्यादिना ॥ अत्र ये चतुर्मुखस्यासम्भाविता गुणास् ते तदन्तर्यामिण्येककार्यत्वेनैकस्थानस्थिते सर्वोत्तमे हरौ योज्याः । १न चैतावता स्तुतेर्भिन्नाधि-करणत्वमापन्नम् । तस्य तदधीनत्वेन नित्योपसंह्रियमाणगुणान्तर्भूतत्वेन तच्छ्रवणस्मरणाभ्यामन्तः-करणस्योल्लाससम्भवात् । तदुक्तम्– ‘प्रायस्तु स्तुतिशब्देषु मिश्रा वाचो हरिं विना । केचिज्जीवगुणास्तत्र तन्नियन्तुहरेः परे । एकस्थानैककार्यत्वाद् विष्णोः प्राधान्यतस्तथा । जीवस्य तदधीनत्वान्न भिन्नाधिकृतं वचः ॥’ इति । प्रलयकालप्रवर्तकेण हरिणा सृष्टेनान्धेन तमसा दुर्गाभिमन्यमानेन आवृतमिदं जगद् अभिव्यनक् अभिव्यक्तं कृतवान् । स्वरोचिषा स्वसामर्थ्येन ॥ २आत्मना क्षोभितया त्रिवृता त्रिगुणात्मिकया तेजोबन्नात्मिकया वा प्रकृत्या चेदं जगत् सर्जनादिक्रियाविशिष्टं करोति तस्मै नम इत्यन्वयः । रजःसत्वतमोधाम्न इत्यनेन सृष्ट्यादौ रजआदिगुणानां प्राधान्यं सूचयति । पराय महत इत्यनेन ‘अणोरणीयान् महतो महीयान्’ इति श्रुतिसिद्धोभयविधानं संस्मारयति । दृश्यविषययाऽनया स्तुत्या किं स्यादिति नाश्रद्धेयम् । तथा हि आत्मना परमात्मना प्रेरितो वा उपादानभूतया प्रकृत्या रजःप्रधानयेदं सृजति । सत्वप्रधानतया जातैर्मन्वादिभिरिदमवति । तमःप्रधान(त)या जातेन रुद्रेण संहरति । तस्मै महते महत्तत्वाभिमानिने पराय रुद्राच्छ्रेष्ठाय भगवते नमः ॥ २६,२७ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+कल्पान्त इत्यादिना ब्रह्मस्तुतिर्हिरण्यकेन क्रियते । तत्र ब्रह्मण्यसम्भाविता विष्णुमात्रनिष्ठाः केचन धर्माः कथ्यन्तेऽतः कथं ब्रह्मस्तुतिरियमित्यतोऽत्राभिप्रायं प्रमाणेनैव दर्शयति । प्रायस्त्विति । तुशब्दोऽवधारणे । मिश्रा जीवेश्वरप्रतिपादकाः । प्राय एवेत्युक्तस्य व्यावर्त्यं दर्शयति । विनेति । केवलं हरिस्तुतिं विनेत्यर्थः । मिश्रत्वे कथं तत्र योजनेत्यपेक्षायामाह । केचिदिति । अत्र मिश्रस्तुतिषु केचिज्जीवगुणा जीवेऽप्यमुख्यया वृत्त्या सम्भाविता गुणा उच्यन्ते । परे ये जीवेष्व-सम्भावितास्ते तन्नियन्तृहरेरेवोच्यन्त इत्यर्थः । सर्वापि स्तुतिर् मुख्यया वृत्या ईश्वरविषयैव फलदाने तस्यैव स्वातन्त्र्यात् । अमुख्यया वृत्या जीवे सम्भाविताश्चेत्केचिद्गुणास्ते जीवेऽपि योज्या इत्याशयः । ननूक्तरीत्या मिश्राः स्तुतयो जीवांतर्यामिपराः कुतः प्रवृत्ताः पृथक्स्थितहरिजीवपराः कुतो न ज्ञाता इत्यत आह । एकेति । एकस्मिन् स्थाने शरीररूपे स्थित्वोभयोरपि स्तोतृपुरुषार्थप्रदानादिरूपैककार्य-कर्तृत्वाद्वचः मिश्रस्तुतिरूपं वाक्यं भिन्नौ पृथक् स्थितौ हरिजीवावधिकृतौ प्रतिपाद्यौ यस्य तत्तथा । पृथक्स्थितहरिजीवप्रतिपादकं न भवति । ननु तर्हि हरिजीवौ तत्र किं साम्येन प्रतिपाद्यौ नेत्याह । विष्णोः प्राधान्यतः । तथा जीवस्य तदधीनत्वादेकस्थानैककार्यत्वादित्यन्वयः । अतः न तयोः साम्येन प्रतिपाद्यत्वमित्याशयः ॥ त्रिवृतेत्यस्य प्रकृतसङ्गतमर्थं दर्शयति । त्रिवृतेति । त्रिगुणान् वृणोतीति त्रिवृत् । सा च प्रकृतिरेवेत्याशयः । ततश्च कल्पान्त इत्यादिमूलस्यायमर्थः । प्रलयकालप्रवर्तकेन हरिणा सृष्टेनान्धेन तमसा दुर्गाभिमन्यमानेनावृतमिदं जगदभिव्यनक् अभिव्यक्तमकरोत् । आत्मना कर्त्रा । त्रिवृता प्रधानेनोपादानेन । इदं श्लोकद्वयं हरिमात्रपरम् । प्रलयकालीनतमोनाशनस्य प्रधानोपादानकसृष्टेः पालननाशनयोश्च ब्रह्मकृतत्वासम्भवात् ॥ २६,२७ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+स्तौति ॥ कल्पान्त इति ॥ महाकल्पान्ते कालसृष्टेन तत्कालव्यक्तेन । अन्धेनान्धयतीत्यन्धं तेन तमसाऽऽवृतम् । तुच्छेनाश्वपिहितं यदासीदित्यादेः । इदं जगत् । जग-त्सर्जकादिरूपं प्रद्युम्नादिकम् । स्वयं ज्योतिः स्वतन्त्रज्योतिः स्वरोचिषा स्वतेजसा । तमो व्यक्ती-कृत्याभिव्यनगभिव्यक्तमकरोत् । तथाऽऽत्मना स्वेन कार्योन्मुखीकृतया त्रिवृता जडप्रकृत्योपादानभूतयेदं महत्तत्त्वादिकं सृजत्यवति लुम्पति च । यत्तदोर्नित्यसम्बन्धात्तस्मै रजः सत्त्वतमोधाम्ने । सृष्ट्यादि-क्रमानुसारेणेत्थमुक्तिः । पराय च स्वतन्त्राय महते पूज्याय नम इति श्लोकद्वये इति योजना । अत्र चतुर्मुखेऽसम्भाव्यमाना गुणाश्चतुर्मुखनियामके भगवति । इतरे चतुर्मुखे योज्याः । हरिस्तुतिं विना देवतांतरस्तुतेः प्रायेण मिश्रस्तुतित्वात् । प्रकृतेस्त्रिभिर्गुणैर्वर्तत इति व्युत्पत्त्या त्रिवृच्छब्दवाच्यत्वम् । एतदभिप्रेत्य तात्पर्यकृदाह ॥ ‘‘प्रायस्तु स्तुतिशब्देषु मिश्रा वाचो हरिं विना । केचिज्जीवगुणास्तत्र तन्नियन्तुर्हरेः परे । एकस्थानैककार्यत्वाद्विष्णोः प्राधान्यतस्तथा । जीवस्य तदधीनत्वान्न भिन्नाधिकृतं वचः’’ इति ब्रह्मतर्के ॥ हरिं विना हरिस्तुतिं विना । मिश्रत्वं स्पष्टयति ॥ केचिदिति ॥ परेऽन्ये कुत एव मिश्रत्वमित्यत आह ॥ एकेति ॥ एकदेहस्थितत्वाद्वरदानादिलक्षणैक कार्यकरत्वात् । एककार्य-करत्वेऽप्याराधितस्य देवतान्तरस्यैव स्तुतिः किं न स्यादित्यत आह ॥ विष्णोरिति ॥ वचः स्तुतिवचः । भिन्नाधिकृतं प्रत्येकमात्रविषयं न । त्रिवृच्छब्देति तात्पर्यं त्रिवृता प्रकृत्येति ॥ २६,२७ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+हिरण्यकशिपुने कहा—कल्पके अन्तमें यह सारी सृष्टि कालके द्वारा प्रेरित तमोगुणसे, घने अन्धकारसे ढक गयी थी। उस समय स्वयंप्रकाशस्वरूप आपने अपने तेजसे पुनः इसे प्रकट किया॥ २६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+हिरण्यकशिपु हेळिदनु — कल्पान्त्यदल्लि ई ऎल्ल सृष्टियु कालनिन्द प्रेरितवाद तमोगुणदिन्द, घोर अन्धकारदिन्द मुच्चिहोगित्तु. आ समयदल्लि स्वयं प्रकाशस्वरूपनाद नीने निन्न तेजदिन्द पुनः इदन्नु प्रकटिसिदॆ. ॥26॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2015,33 +2545,13 @@ The words *abhivyanag jagad idam* refer to he who creates this cosmic manifestat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 आत्मना त्रिवृता चेदं सृजत्यवति लुम्पति।  
 रजस्सत्त्वतमोधाम्ने पराय महते नमः॥ २७ ॥
 _________________
 आत्मना त्रिवृता चेदं सृजत्यवति लुम्पति ।  
 रजःसत्त्वतमोधाम्ने पराय महते नमः ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-आप ही अपने त्रिगुणमय रूपसे इसकी रचना, रक्षा और संहार करते हैं। आप रजोगुण, सत्त्वगुण और तमोगुणके आश्रय हैं। आप ही सबसे परे और महान् हैं। आपको मैं नमस्कार करता हूँ॥ २७॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-नीने निन्न त्रिगुणमय रूपदिन्द इदन्नु रचिसि, रक्षिसि, संहरिसुत्तिरुवॆ. नीने गुणत्रयगळिगॆ आश्रयनागिरुवॆ. ऎल्लरिगिन्तलू श्रेष्ठनू दॊड्डवनू नीने आगिरुवॆ. अन्तह निनगॆ नमस्करिसुत्तेनॆ. ॥27॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-युषो मम दर्शनमफलं निष्फलं न भवति किंतु सफलमेवेत्यर्थः । अतो वरं वृणीष्व ।  
-कल्पान्त इति युग्मम् ॥  
-कल्पान्ते दैनंदिनप्रलये कालेन निमित्तेन सृष्टेन प्रेरितेन अन्धेन तमसा प्रकृत्यवयवेन तमोगुणेन नतु ध्वान्तेन आवृतमिदं जगत् यः स्वयंज्योतिः स्वयंप्रकाशरूपः स्वरोचिषा स्वप्रकाशेन पुनरभिव्यनक् अभिव्यक्तमकरोत् । यश्च त्रिवृता त्रीन् गुणान् वृणोति सृष्ट्यादिकार्यार्थं स्वीकरोति इति तथा तेन आत्मना इदं विश्वं सृजति अवति रक्षति लुम्पति संहरति च तस्मै रजःसत्त्वतमसां धाम्ने आश्रयाय पराय परमेश्वराय महंते व्यापकाय नमः ।  
-२७ ॥ नम इति ॥ आद्याय बीजाय सर्वेषामादिकारणाय ज्ञानं ज्ञप्तिः विज्ञानं विशेषज्ञानं विषयाकारं ते मूर्ती यस्य प्राणाश्च उभयविधेन्द्रियाणि च मनश्च बुद्धिश्च विकाराश्च पृथ्व्यादयस्तैर्यक्तिं कायरूपतामीयुषे प्राप्तवते नमः । एतेन स्वप्रकाशत्वं जगत्प्रकाशकत्वं निमित्तत्वमुपादानत्वं चोक्तम् ।  
-२८ ॥ त्वमिति ॥ मुख्येन प्राणेन सूत्रात्मकेन जगतो जङ्गमस्य तस्थुषः स्थावरस्य च त्वमेवेशिषे नियन्ता भवसि । प्राणेनैव रूपेण प्रजानां पतिर्भवसि तथा चित्तस्य चित्तेस्तत्परिणामभूतायाश्चेतनायाश्च मनसश्च तन्नियम्यानामिन्द्रियाणां च पतिः पालकश्च महांश्च त्वमेव यतो भूतानामाकाशादीनां तद्गुणानां शब्दादिविषयाणाम् आशयानामन्तःकरणानां तद्वासनानां चेशः स्रष्टा एतेन महत्त्वमीश्वरत्वं स्रष्टृत्वं च दर्शितम् ।  
-२९ ॥ त्वमिति ॥ त्रय्या तन्वा वेदत्रयरूपेण चत्वारो होतारो होता उद्गाता अध्वर्युर्ब्रह्मेति यत्र तच्चातुर्होत्रिकं कर्म
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2054,9 +2564,33 @@ _________________
 
 </details>
 </details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+युषो मम दर्शनमफलं निष्फलं न भवति किंतु सफलमेवेत्यर्थः । अतो वरं वृणीष्व ।  
+कल्पान्त इति युग्मम् ॥  
+कल्पान्ते दैनंदिनप्रलये कालेन निमित्तेन सृष्टेन प्रेरितेन अन्धेन तमसा प्रकृत्यवयवेन तमोगुणेन नतु ध्वान्तेन आवृतमिदं जगत् यः स्वयंज्योतिः स्वयंप्रकाशरूपः स्वरोचिषा स्वप्रकाशेन पुनरभिव्यनक् अभिव्यक्तमकरोत् । यश्च त्रिवृता त्रीन् गुणान् वृणोति सृष्ट्यादिकार्यार्थं स्वीकरोति इति तथा तेन आत्मना इदं विश्वं सृजति अवति रक्षति लुम्पति संहरति च तस्मै रजःसत्त्वतमसां धाम्ने आश्रयाय पराय परमेश्वराय महंते व्यापकाय नमः ।  
+२७ ॥ नम इति ॥ आद्याय बीजाय सर्वेषामादिकारणाय ज्ञानं ज्ञप्तिः विज्ञानं विशेषज्ञानं विषयाकारं ते मूर्ती यस्य प्राणाश्च उभयविधेन्द्रियाणि च मनश्च बुद्धिश्च विकाराश्च पृथ्व्यादयस्तैर्यक्तिं कायरूपतामीयुषे प्राप्तवते नमः । एतेन स्वप्रकाशत्वं जगत्प्रकाशकत्वं निमित्तत्वमुपादानत्वं चोक्तम् ।  
+२८ ॥ त्वमिति ॥ मुख्येन प्राणेन सूत्रात्मकेन जगतो जङ्गमस्य तस्थुषः स्थावरस्य च त्वमेवेशिषे नियन्ता भवसि । प्राणेनैव रूपेण प्रजानां पतिर्भवसि तथा चित्तस्य चित्तेस्तत्परिणामभूतायाश्चेतनायाश्च मनसश्च तन्नियम्यानामिन्द्रियाणां च पतिः पालकश्च महांश्च त्वमेव यतो भूतानामाकाशादीनां तद्गुणानां शब्दादिविषयाणाम् आशयानामन्तःकरणानां तद्वासनानां चेशः स्रष्टा एतेन महत्त्वमीश्वरत्वं स्रष्टृत्वं च दर्शितम् ।  
+२९ ॥ त्वमिति ॥ त्रय्या तन्वा वेदत्रयरूपेण चत्वारो होतारो होता उद्गाता अध्वर्युर्ब्रह्मेति यत्र तच्चातुर्होत्रिकं कर्म
+</details>
 </details>
 
-#### श्लोक-२८
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+आप ही अपने त्रिगुणमय रूपसे इसकी रचना, रक्षा और संहार करते हैं। आप रजोगुण, सत्त्वगुण और तमोगुणके आश्रय हैं। आप ही सबसे परे और महान् हैं। आपको मैं नमस्कार करता हूँ॥ २७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नीने निन्न त्रिगुणमय रूपदिन्द इदन्नु रचिसि, रक्षिसि, संहरिसुत्तिरुवॆ. नीने गुणत्रयगळिगॆ आश्रयनागिरुवॆ. ऎल्लरिगिन्तलू श्रेष्ठनू दॊड्डवनू नीने आगिरुवॆ. अन्तह निनगॆ नमस्करिसुत्तेनॆ. ॥27॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2071,7 +2605,7 @@ _________________
 Salutation to the First Cause, the embodiment of knowledge and wisdom, that becomes manifest through the modifications of Prana (breath), Indriyas (senses), Manas (mind) and Buddhi (thought).
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 नम आद्याय बीजाय [^m23]नमोविज्ञानमूर्तये।  
 प्राणेन्द्रियमनोबुद्धिविकारैर्व्यक्तिमीयुषे॥ २८ ॥
@@ -2082,28 +2616,21 @@ _________________
 प्राणेन्द्रियमनोबुद्धि विकारैर्व्यक्तिमीयुषे ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-आप ही जगत‍्के मूल कारण हैं। ज्ञान और विज्ञान आपकी मूर्ति हैं। प्राण, इन्द्रिय, मन और बुद्धि आदि विकारोंके द्वारा आपने अपनेको प्रकट किया है॥ २८॥
+<details><summary>वीरराघवः</summary>
+
+यत एवमत एवं आद्याय बीजाय कारणकारणाय ज्ञानविज्ञानमूर्तये शास्त्रविवेकोत्थज्ञानगम्यमृर्तये प्राणैरिन्द्रियैरुभयेन्द्रियैः मनसा बुद्ध्या विकारैः पृथिव्यादिभूतैश्च व्यक्तिं कार्यरूपताम् ईयुषे प्राप्तवते तुभ्यं नमः ॥ २८ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-नीने जगत्तिन मूलकारणनु. ज्ञान-विज्ञान गळु निन्न मूर्तिये आगिदॆ. प्राण, इन्द्रियगळु, मनस्सु, बुद्धिमुन्ताद विकारगळिन्द प्रकटगॊळ्ळुव निनगॆ नमस्कारवु. ॥28॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 अत्र च स्व-प्रकाशत्वं, जगत्-प्रकाशकत्वं, तत्-कारणत्वं, तत् मृष्ट्य्-आदि-कर्तृत्वं, महत्त्वं, परमेश्वरत्वं, चेति षड्-विधत्वम् उक्तं तद् एव प्रपञ्चयन् नमस्करोति—नम इति चतुर्भिः ।
 
 बीजाय कारणाय । तत्र हेतुः—आद्याय । ज्ञानं ज्ञप्तिर् विज्ञानं विषयाकारं ज्ञानं मूर्तिर् यस्य तस्मै । अनेन स्व-प्रकाशत्वं जगत्-प्रकाशकत्वं च दर्शितं बीजायेति निमित्तत्वम् उक्तम् । उपादानत्वम् आह—प्राणादयो ये विकारास् तै रूपैर् व्यक्तिं कार्याकारम् ईयुषे प्राप्तवते ॥२८॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-यत एवमत एवं आद्याय बीजाय कारणकारणाय ज्ञानविज्ञानमूर्तये शास्त्रविवेकोत्थज्ञानगम्यमृर्तये प्राणैरिन्द्रियैरुभयेन्द्रियैः मनसा बुद्ध्या विकारैः पृथिव्यादिभूतैश्च व्यक्तिं कार्यरूपताम् ईयुषे प्राप्तवते तुभ्यं नमः ॥ २८ ॥
 </details>
 </details>
 
@@ -2131,9 +2658,40 @@ The *Vedānta-sūtra* begins by declaring that the Absolute Person is the origin
 Lord Brahmā is described in this verse as the original cause of the cosmic manifestation, and this applies to his position in the material world. There are many, many such controllers, all of whom are created by the Supreme Lord, Viṣṇu. This is illustrated by an incident described in *Caitanya-caritāmṛta.* When the Brahmā of this particular universe was invited by Kṛṣṇa to Dvārakā, he thought that he was the only Brahmā. Therefore when Kṛṣṇa inquired from His servant which Brahmā was at the door to visit, Lord Brahmā was surprised. He replied that of course Lord Brahmā, the father of the four Kumāras, was waiting at the door. Later, Lord Brahmā asked Kṛṣṇa why He had inquired which Brahmā had come. He was then informed that there are millions of other Brahmās because there are millions of universes. Kṛṣṇa then called all the Brahmās, who immediately came to visit Him. The *catur-mukha* Brahmā, the four-headed Brahmā of this universe, thought himself a very insignificant creature in the presence of so many Brahmās with so many heads. Thus although there is a Brahmā who is the engineer of each universe, Kṛṣṇa is the original source of all of them.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+आद्याय पुरुषरूपेण जगदादौ व्यक्ताय । अन्यत्र आदिकर्ता श्रीनारायणः, तस्माज् जाताय । बीजाय व्यञ्जकाय, फलरूपायेति वा, जगदुत्पत्तौ बीजशक्तियुक्ताय वा । ज्ञानविज्ञाने एव मूर्तिर् विग्रहो यस्य स तथा तस्मै । अन्यत्र ज्ञानविज्ञानयोरुपदेष्टृविग्रहाय । प्राणेन्द्रियमनोबुद्धि-लक्षणैर्विकारैः सप्तदशकैर्व्यक्तिमीयुषे । ब्रह्माण्डान्तर्विराट्पुरुषतयेति शेषः । उभयत्र समम् ॥ २८ ॥
 </details>
 
-#### श्लोक-२९
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+आद्याय वासुदेवरूपेण जगदादौ व्यक्तायान्यत्र तस्मात्पुंनाम्ना जाताय । बीजाय व्यञ्जकाय कारणायेति यावत् । उभयत्र समम् । ज्ञानविज्ञाने मूर्तिर् विग्रहो यस्यान्यत्र ज्ञानविज्ञान-प्रवर्तकमूर्तये । प्राणेन्द्रियमनोबुद्धिलक्षणैर्विकारैर्ब्रह्माण्डान्तर्विराट्पुरुषतया व्यक्तिमीयुषे । उभयत्र समम्
+
+॥ २८ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+आद्याय बीजाय कारणाय । ज्ञानविज्ञानमूर्तये सामान्यविशेषज्ञानोपदेष्टृशरीराय । प्राणेन्द्रियमनोबुद्धिलक्षणैर्विकारैः । ब्रह्माण्डान्तर्व्यक्तिं शरीरमीयुषे । प्राप्तायेति योजना ॥ २८ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+आप ही जगत‍्के मूल कारण हैं। ज्ञान और विज्ञान आपकी मूर्ति हैं। प्राण, इन्द्रिय, मन और बुद्धि आदि विकारोंके द्वारा आपने अपनेको प्रकट किया है॥ २८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नीने जगत्तिन मूलकारणनु. ज्ञान-विज्ञान गळु निन्न मूर्तिये आगिदॆ. प्राण, इन्द्रियगळु, मनस्सु, बुद्धिमुन्ताद विकारगळिन्द प्रकटगॊळ्ळुव निनगॆ नमस्कारवु. ॥28॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2150,7 +2708,7 @@ Lord Brahmā is described in this verse as the original cause of the cosmic mani
 Thou art the controller of the mobile and the immobile through _Mukhya Prana_ and hence Thou art the protector of all beings, the ruler of the mind, of the life principle, of the heart and the senses. Thou art Mahat and also the director of the Bhutas and Gunas and Vasanas (reminiscences).
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 त्वमीशिषे जगतस्तस्थुषश्च प्राणेन मुख्येन पतिः प्रजानाम्।  
 चित्तस्य [^m24]चित्तेर्मन इन्द्रियाणां पतिर्म[^m25]हान् भूतगुणाशयेशः॥ २९ ॥
@@ -2161,21 +2719,6 @@ Thou art the controller of the mobile and the immobile through _Mukhya Prana_ an
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-आप मुख्यप्राण सूत्रात्माके रूपसे चराचर जगत‍्को अपने नियन्त्रणमें रखते हैं। आप ही प्रजाके रक्षक भी हैं। भगवन्! चित्त, चेतना, मन और इन्द्रियोंके स्वामी आप ही हैं। पंचभूत, शब्दादि विषय और उनके संस्कारोंके रचयिता भी महत्तत्त्वके रूपमें आप ही हैं॥ २९॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-नीने मुख्य प्राण सूत्रात्मन रूपदल्लि चराचर जगत्तन्नु निन्न नियन्त्रणदल्लि इरिसिकॊळ्ळुवॆ. नीने प्रजॆय रक्षकनागिरुवॆ. भगवन्ता! चित्त, चैतन्य, मनस्सु, इन्द्रियगळ स्वामियू नीने आगिरुवॆ. पञ्च भूतगळु, शब्दादि विषयगळु मत्तु अवुगळ संस्कार गळन्नु रचिसुववनू, महत्तत्त्वद रूपदल्लियू नीने इरुवॆ. ॥29॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-एवम् आत्मना त्रि-वृता चेत्य् अनेनोक्तं कारणत्वं द्वेधा दर्शितम्, महत्त्वम् ईश्वरत्वं चाह—त्वम् इति । त्वम् एव जगतो जङ्गमस्य तस्थुषः स्थावरस्य च ईशिषे नियन्ता भवसि । केन ? मुख्येन प्राणेन सूत्रात्म-रूपेण । अतस् त्वं प्रजानां पतिः । तासां चित्तस्य चित्तैश् च तत्-परिणाम-भूतायाश् चेतनाया मनसश् च तन्-नियम्यानाम् इन्द्रियाणां च पतिः । अतस् त्वम् एव महान् । भूतानाम् आकाशादीनां तद्-गुणानां शब्दादि-विषयाणाम् आशयानां तद्-वासनानाम् ईशश् च । एतेनैव स्रष्टृत्वं दर्शितम् ॥२९॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
@@ -2184,6 +2727,14 @@ Thou art the controller of the mobile and the immobile through _Mukhya Prana_ an
 
 [^v25]: W सर्वेन्द्रिय
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+एवम् आत्मना त्रि-वृता चेत्य् अनेनोक्तं कारणत्वं द्वेधा दर्शितम्, महत्त्वम् ईश्वरत्वं चाह—त्वम् इति । त्वम् एव जगतो जङ्गमस्य तस्थुषः स्थावरस्य च ईशिषे नियन्ता भवसि । केन ? मुख्येन प्राणेन सूत्रात्म-रूपेण । अतस् त्वं प्रजानां पतिः । तासां चित्तस्य चित्तैश् च तत्-परिणाम-भूतायाश् चेतनाया मनसश् च तन्-नियम्यानाम् इन्द्रियाणां च पतिः । अतस् त्वम् एव महान् । भूतानाम् आकाशादीनां तद्-गुणानां शब्दादि-विषयाणाम् आशयानां तद्-वासनानाम् ईशश् च । एतेनैव स्रष्टृत्वं दर्शितम् ॥२९॥
 </details>
 </details>
 
@@ -2209,9 +2760,38 @@ Thou art the controller of the mobile and the immobile through _Mukhya Prana_ an
 In this verse it is clearly indicated that the original source of everything is life. Brahmā was instructed by the supreme life, Kṛṣṇa. Kṛṣṇa is the supreme living entity (*nityo nityānāṁ cetanaś cetanānām*), and Brahmā is also a living entity, but the original source of Brahmā is Kṛṣṇa. Therefore Kṛṣṇa says in *Bhagavad-gītā* (7.7), *mattaḥ parataraṁ nānyat kiñcid asti dhanañjaya:* “O Arjuna, there is no truth superior to Me.” Kṛṣṇa is the original source of Brahmā, who is the original source of this universe. Brahmā is a representative of Kṛṣṇa, and therefore all the qualities and activities of Kṛṣṇa are also present in Lord Brahmā.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+मुख्येन प्राणेन सह त्वं स्थावरजङ्गमात्मकस्य ईशिषे प्रवर्तकोऽसि । चित्तस्य चित्तिः स्मरणशक्तिप्रदः, साक्षी वा । महाभूतानां गुणानां शब्दादीनाम् आशयस्य अन्तःकरणस्य प्रवर्तकः । पुनर्वचनं दैनन्दिनप्रवृत्त्यर्थम् ॥ २९ ॥
 </details>
 
-#### श्लोक-३०
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+त्वमेव जगतो जङ्गमस्य तस्थुषः स्थावरस्य चेशिषे नियन्ता भवसि । प्राणेनेत्ये-तत्प्राणेन निमित्तेनेत्यन्यथा प्रतीतिवारणाय व्याख्याति । प्राणेनेति । तथा च सहार्थे तृतीयेति भावः ॥ चित्तिः स्मरणशक्तिप्रदः । पतिः पालकः । महाभूतानां गुणानां शब्दादीनाम् आशयस्यांतः करणस्येशः प्रवर्तकः । पालनेशनयोर्भेदान्नाशयांशेन पौनरुक्त्यम् । एतच्छ्लोकोक्तमुभयत्र समम् ॥ २९ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+मुख्येन प्राणेन सह । तस्य चतुर्मुखसमत्वात् । ईशितृकोटिप्रवेशः । न त्वीशितव्यकोटौ । हरिपरत्वे त्वीशितव्यत्वमेव । जगतो जङ्गमस्य तस्थुषः स्थावरस्य त्वमीशिषे ईश्वराकाररूपं यद्ब्रह्माण्डं तस्येश इत्यर्थः । अत एव तात्पर्यम् ॥ प्राणेन सहेति ॥ २९ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+आप मुख्यप्राण सूत्रात्माके रूपसे चराचर जगत‍्को अपने नियन्त्रणमें रखते हैं। आप ही प्रजाके रक्षक भी हैं। भगवन्! चित्त, चेतना, मन और इन्द्रियोंके स्वामी आप ही हैं। पंचभूत, शब्दादि विषय और उनके संस्कारोंके रचयिता भी महत्तत्त्वके रूपमें आप ही हैं॥ २९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नीने मुख्य प्राण सूत्रात्मन रूपदल्लि चराचर जगत्तन्नु निन्न नियन्त्रणदल्लि इरिसिकॊळ्ळुवॆ. नीने प्रजॆय रक्षकनागिरुवॆ. भगवन्ता! चित्त, चैतन्य, मनस्सु, इन्द्रियगळ स्वामियू नीने आगिरुवॆ. पञ्च भूतगळु, शब्दादि विषयगळु मत्तु अवुगळ संस्कार गळन्नु रचिसुववनू, महत्तत्त्वद रूपदल्लियू नीने इरुवॆ. ॥29॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2228,7 +2808,7 @@ In this verse it is clearly indicated that the original source of everything is 
 Thou conductest sacrifices affording them larger scope by thy body in the form of the three Vedas and by the process of offering the oblations! Thou art the Atman of all the living things, eternal without a beginning or end, omniscient (omnipotent) and Antaryamin.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 त्वं सप्ततन्तून् वितनोषि तन्वा त्रय्या [^m26]चतुर्होत्रकविद्यया च।  
 त्वमेक[^m27] आत्माऽऽत्मवता मनादिरनन्तपारः कवि[^m28]रन्तरात्मा॥ ३० ॥
@@ -2245,26 +2825,6 @@ _________________
 रनन्तपारः कविरन्तरात्मा ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-जो वेद होता, अध्वर्यु, ब्रह्मा और उद‍्गाता—इन ऋत्विजोंसे होनेवाले यज्ञका प्रतिपादन करते हैं, वे आपके ही शरीर हैं। उन्हींके द्वारा अग्निष्टोम आदि सात यज्ञोंका आप विस्तार करते हैं। आप ही सम्पूर्ण प्राणियोंके आत्मा हैं। क्योंकि आप अनादि, अनन्त, अपार, सर्वज्ञ और अन्तर्यामी हैं॥ ३०॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-होता, अध्वर्यु, ब्रह्मा, उद्गाता ई नाल्कु ऋत्विजरिन्द नॆरवेरुव यज्ञद प्रतिपादनॆ माडुव वेदवे निन्न शरीर वागिदॆ. अवुगळ मूलक अग्निष्टोम मुन्ताद एळु यज्ञगळन्नु नीने विस्तारमाडुवॆ. नीने समस्त प्राणिगळ आत्मनागिरुवॆ. एकॆन्दरॆ, नीनु अनादियू, अनन्तनू, अपारनू, सर्वज्ञनू, सर्वान्तर्यामियू आगिरुवॆ. ॥30॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-प्राणेन सह सप्त-तन्तून् सप्त-क्रतून् ॥३०॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-इदानीं यज्ञ-प्रवर्तकत्वेनान्तर्यामित्वेन जगत्-पालकत्वम् आह । त्वम् एव सप्त-तन्तून् अग्निष्टोमादि-यज्ञान् विस्तारयसि । कथम् ? त्रय्या तन्वा वेद-त्रय-रूपेण । कथं-भूतया ? चत्वारो होतारो यत्र तच् चातुर्-होत्रकं कर्म तद् विषयया विद्यया । आत्म-वतां प्राणिनाम् आत्म-भूतस् त्वम् एवान्तर्-आत्मा चान्तर्यामी । कुतः ? यतः कविः सर्व-ज्ञः । तत् कुतः ? एकोऽखण्डः । तत्र हेतुः—अनादिर् अनन्त-पारश् चेति । नास्त्य् अन्तः कालतः पारश् च देशतो यस्य सः ॥३०॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
@@ -2273,6 +2833,14 @@ _________________
 
 [^v26]: A,B,T omit व्याप्य
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+इदानीं यज्ञ-प्रवर्तकत्वेनान्तर्यामित्वेन जगत्-पालकत्वम् आह । त्वम् एव सप्त-तन्तून् अग्निष्टोमादि-यज्ञान् विस्तारयसि । कथम् ? त्रय्या तन्वा वेद-त्रय-रूपेण । कथं-भूतया ? चत्वारो होतारो यत्र तच् चातुर्-होत्रकं कर्म तद् विषयया विद्यया । आत्म-वतां प्राणिनाम् आत्म-भूतस् त्वम् एवान्तर्-आत्मा चान्तर्यामी । कुतः ? यतः कविः सर्व-ज्ञः । तत् कुतः ? एकोऽखण्डः । तत्र हेतुः—अनादिर् अनन्त-पारश् चेति । नास्त्य् अन्तः कालतः पारश् च देशतो यस्य सः ॥३०॥
 </details>
 </details>
 
@@ -2298,9 +2866,43 @@ _________________
 The Vedic ritualistic ceremonies, the knowledge thereof, and the person who agrees to perform them are inspired by the Supreme Soul. As confirmed in *Bhagavad-gītā,* *mattaḥ smṛtir jñānam apohanaṁ ca:* from the Lord come remembrance, knowledge and forgetfulness. The Supersoul is situated in everyone’s heart (*sarvasya cāhaṁ hṛdi sanniviṣṭaḥ, īśvaraḥ sarva-bhūtānāṁ hṛd-deśe ’rjuna tiṣṭhati*), and when one is advanced in Vedic knowledge, the Supersoul gives him directions. Acting as Supersoul, the Lord gives inspiration to a suitable person to perform the Vedic ritualistic ceremonies. In this connection, four classes of priests, known as *ṛtvik,* are required. They are mentioned as *hotā, adhvaryu, brahma* and *udgātā.*
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+प्राणेन सह सप्त-तन्तून् सप्त-क्रतून् ॥३०॥
 </details>
 
-#### श्लोक-३१
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+त्रय्या तन्वा प्रतिमास्थानीयेन वेदत्रयेण । चातुर्होत्राख्यमन्त्रप्रकाश्यं चतुर्होत्रकं तद्विषयया विद्यया च सप्ततन्तून् सप्तक्रतून् वितनोषि विस्तृत्य करोषि । द्रव्यमन्त्रक्रियादेवतास्थत्वेन बहिरुपदेष्टृत्वेन कर्तृत्वेन कारयितृत्वेन शस्त्रेज्यास्तुतिप्रायश्चित्तादिरूपया च । ‘अग्निमीे पुरोहितं यज्ञस्य देवमृत्विजम् । होतारं रत्नधातमम्’ इत्यादिश्रुतेः ‘यज्ञः सवोऽध्वरो यागः सप्ततन्तुर्मखः क्रतुः’ इति । आत्मवताम् आत्मज्ञानिनां प्रेष्ठः । ‘आत्मा प्रेष्ठे स्वरूपे च जीवे ज्ञातरि केशवे । वायौ देहे स्वयं स्वान्ते नवसु प्रोच्यते बुधैः ॥’ इति । अनादिः कारणशून्यः । पुरातनो वा । अनन्तपारो ऽप्रमेयः । अव्यये हरौ आत्मा मनो यस्य स तथा । ‘न भारती मेऽङ्ग मृषोपलक्ष्यते’ इत्यादेः । अन्यत्र अव्ययानां मुक्तानाम् आत्मा स्वामी । ‘असंसार्यव्ययो मुक्त अचिरानन्द उच्यते’ इति च ॥ ३० ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+सप्ततन्तूनित्यस्य विवक्षितमर्थं दर्शयति । सप्ततन्तूनिति । अग्निष्टोमादि-सप्तयज्ञानित्यर्थः । नन्वत्र तन्वाश्रितया त्रय्या वेदत्रयेण चत्वारो होतारो यत्र तच्चतुर्होतृकं कर्म तद्विषयया विद्यया च वितनोषि । विस्तारयसि । इदमुभयत्र समम् । आत्मवतां प्राणिनामन्तर्यामी । नास्त्यन्तः कालतः पारञ्च देशतो यस्य स तथा । कविः सर्वज्ञः । अव्ययानां मुक्तानाम् आत्मा स्वामी अन्यत्राव्यये हरावात्मा मनो यस्य ॥ ३० ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+मूले तन्वा भगवतः प्रतिमास्थानीयया त्रय्या वेदत्रयेण । स त्रिभिर्विधीयतेति श्रुतेः । चतुर्होतृकविद्यया च ब्रह्महोतृअध्वर्याग्नीध्रलक्षणर्त्विक्चतुष्टयव्यापारप्रतिपादिकया कल्पसूत्रादि-विद्यया च त्वं सप्ततंतून् क्रतून् वितनोषि । आत्मवतां ब्रह्मज्ञानिनाम् आत्मा प्रेष्ठः । ‘‘आत्मा प्रेष्ठे स्वरूपे च जीवज्ञातरि केशवे । वायौ देहे स्वयं स्वान्ते नवसु प्रोच्यते बुधैः’’ इत्युक्तेः । अनादिरादिशून्याय । अनन्तपारोऽनन्तान् संसारान्पारयतीत्यनन्तपारः । अव्यये हरावात्मा मनो यस्याव्ययात्मा । अत्र तात्पर्यम् ॥ सप्ततन्तून् क्रतूनिति ॥ सप्तक्रतूनित्यपपाठः । ‘‘यज्ञः सत्रोऽध्वरो यागः सप्ततन्तुर्मखः क्रतुः’’ इति कोशात् ॥ ३० ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जो वेद होता, अध्वर्यु, ब्रह्मा और उद‍्गाता—इन ऋत्विजोंसे होनेवाले यज्ञका प्रतिपादन करते हैं, वे आपके ही शरीर हैं। उन्हींके द्वारा अग्निष्टोम आदि सात यज्ञोंका आप विस्तार करते हैं। आप ही सम्पूर्ण प्राणियोंके आत्मा हैं। क्योंकि आप अनादि, अनन्त, अपार, सर्वज्ञ और अन्तर्यामी हैं॥ ३०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+होता, अध्वर्यु, ब्रह्मा, उद्गाता ई नाल्कु ऋत्विजरिन्द नॆरवेरुव यज्ञद प्रतिपादनॆ माडुव वेदवे निन्न शरीर वागिदॆ. अवुगळ मूलक अग्निष्टोम मुन्ताद एळु यज्ञगळन्नु नीने विस्तारमाडुवॆ. नीने समस्त प्राणिगळ आत्मनागिरुवॆ. एकॆन्दरॆ, नीनु अनादियू, अनन्तनू, अपारनू, सर्वज्ञनू, सर्वान्तर्यामियू आगिरुवॆ. ॥30॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2317,26 +2919,21 @@ The Vedic ritualistic ceremonies, the knowledge thereof, and the person who agre
 Thou art time without a winking; Thou reducest the life of beings by parts of time called *Lava, Nimesha, etc.* Thou art changeless Atman occupying the most exalted position, unborn, and unlimited; Thou art the (support of) life and the guide for the living world.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 त्वमेव कालोऽनिमिषो जनानामायुर्लवाद्यावयवैः क्षिणोषि।  
 कूटस्थ आत्मा परमेष्ठ्यजो महांस्त्वं जीवलोकस्य च जीव आत्मा॥ ३१ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-आप ही काल हैं। आप प्रतिक्षण सावधान रहकर अपने क्षण, लव आदि विभागोंके द्वारा लोगोंकी आयु क्षीण करते रहते हैं। फिर भी आप निर्विकार हैं। क्योंकि आप ज्ञानस्वरूप, परमेश्वर, अजन्मा, महान् और सम्पूर्ण जीवोंके जीवनदाता अन्तरात्मा हैं॥ ३१॥
+<details><summary>वीरराघवः</summary>
+
+अथ कालान्तरात्मतया तन्नियन्तृत्वमाह - **त्वमेवेति** । त्वमेव अनिमिषः, कालः कालशरीरकस्तन्नियन्ता, अत एव लवाद्यैः कालावयवैस्त्वमेव जनानामायुर्जीवनं क्षिणोषि क्षपयसि, त्वमेव कूटस्थो निर्विकारः, आत्मा परमात्मा, परमेष्ठी निरतिशयस्थानवर्ती, अजः कर्मायत्तजन्मादिशून्यः । “महानज आत्मा" इति श्रुत्यर्थोऽत्राभिसंहितः कृस्त्नस्य जीवलोकस्य जीवः जीवयिता आत्मा त्वमेव "को ह्येवान्यात्कः प्राण्यात्" ( तैत्ति. उ. 2-7) इति श्रुत्यर्थोऽत्राभिसंहितः ॥ ३१ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-नीने कालनागिरुवॆ. नीनु प्रतिक्षणवू ऎच्चरवागिद्दु तन्न क्षण, लव मुन्ताद विभागगळिन्द जनर आयुष्य वन्नु क्षीणगॊळिसुत्तिरुवॆ. हीगिद्दरू नीनु निर्विकार नागिरुवॆ. एकॆन्दरॆ, ज्ञानस्वरूपनू, परमेश्वरनू, जन्मरहितनू, महान् आगिरुव नीनु समस्त जीविगळिगू जीवनवन्नु कॊडुव अन्तरात्मनागिरुवॆ. ॥31॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-जीवानां प्राण-धारकः ॥३१॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2346,13 +2943,6 @@ Thou art time without a winking; Thou reducest the life of beings by parts of ti
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 त्वमेवेति ॥ अनिमिषः निमेषोन्मेषादिरहितः सर्वद्रष्टा कालोऽपि त्वमेव अतो लवाद्यैरवयवैर्जनानामायुः क्षिणोषि क्षपयसि तथा त्वमेव कूटस्थो निर्विकारः आत्मा परमेष्ठी परमे स्वस्वरूपे स्थानशीलः अजः जन्मशून्यः महान् व्यापकः जीवलोकस्य जीवयिता तस्य आत्मा च ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-अथ कालान्तरात्मतया तन्नियन्तृत्वमाह - **त्वमेवेति** । त्वमेव अनिमिषः, कालः कालशरीरकस्तन्नियन्ता, अत एव लवाद्यैः कालावयवैस्त्वमेव जनानामायुर्जीवनं क्षिणोषि क्षपयसि, त्वमेव कूटस्थो निर्विकारः, आत्मा परमात्मा, परमेष्ठी निरतिशयस्थानवर्ती, अजः कर्मायत्तजन्मादिशून्यः । “महानज आत्मा" इति श्रुत्यर्थोऽत्राभिसंहितः कृस्त्नस्य जीवलोकस्य जीवः जीवयिता आत्मा त्वमेव "को ह्येवान्यात्कः प्राण्यात्" ( तैत्ति. उ. 2-7) इति श्रुत्यर्थोऽत्राभिसंहितः ॥ ३१ ॥
 </details>
 </details>
 
@@ -2378,9 +2968,45 @@ Thou art time without a winking; Thou reducest the life of beings by parts of ti
 In this verse the word *kūṭa-stha* is very important. Although the Supreme Personality of Godhead is situated everywhere, He is the central unchanging point. *Īśvaraḥ sarva-bhūtānāṁ hṛd-deśe ’rjuna tiṣṭhati:* the Lord is situated in full in the core of everyone’s heart. As indicated in the *Upaniṣads* by the word *ekatvam,* although there are millions and millions of living entities, the Lord is situated as the Supersoul in every one of them. Nonetheless, He is one in many. As stated in the *Brahma-saṁhitā, advaitam acyutam anādim ananta-rūpam:* He has many forms, yet they are *advaita* — one and unchanging. Since the Lord is all-pervading, He is also situated in eternal time. The living entities are described as parts and parcels of the Lord because He is the life and soul of all living entities, being situated within their hearts as the *antaryāmī,* as enunciated by the philosophy of inconceivable oneness and difference (*acintya-bhedābheda*). Since the living entities are part of God, they are one in quality with the Lord, yet they are different from Him. The Supersoul, who inspires all living entities to act, is one and changeless. There are varieties of subjects, objects and activities, yet the Lord is one.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+जीवानां प्राण-धारकः ॥३१॥
 </details>
 
-#### श्लोक-३२
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अनिमिष इत्यनेन नित्यं जाग्रत्स्वभाव उच्यते । कूटस्थो निर्विकारः । १आत्म-वलोकस्य व्याप्तः । परमेष्ठी सर्वोत्तमः । महानजः ब्रह्मणोप्यधिक इत्यनेन सर्वोत्तमत्त्वं निर्णयति । अन्यत्र आज् जातोऽत एव महान् अव्यवधानेन तत्पुत्रत्वात् । जीव जीवराशेः प्राणधारकः । ‘जीव प्राणधारण’ इति धातोः । कथं धत्त इत्यत उक्तम्– आत्मेति ॥ इष्टादानादिकर्ता । ‘अव सन्तर्पण’ इति धातोः । अवतिरूपोऽयं शब्दः सामान्यविशेषाभ्यां योजनीयः ॥ ३१ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+कालः कालनामा । अनिमिषः जाग्रद्रूपः । आत्मा आदानादिकर्ता । परमेष्टी सर्वोत्तमस्थानः । अज उत्पत्तिशून्यः । अन्यत्राज्जातः । महान् सर्वोत्तमः । अन्यत्र महत्तत्वाभिमानी । जीवलोकस्य जीवः । अत्र जीवादभेदप्रतीतिवारणाय प्रमाणमाह । जीवानामिति । तथा च लोकशब्दः समुदायपरः । द्वितीयो जीवशब्दः योगवृत्या प्राणधारकपर इत्युक्तं भवति । आत्मेति मूलं स्वामीत्यर्थः
+
+॥ ३१ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+अनिमिषो जाग्रत्स्वभावः कालः कालनियामकः कूटस्थो निर्विकारः । आत्मा व्याप्तः परमेष्ठी सर्वोत्तमः । न जायत इत्यजः । महान्परममहान् । महत्तत्वमानी वा । जीवलोकस्य जीवजातस्य जीवः प्राणधारकः । जीवप्राणधारण इति धातोः । त्वं लवाद्यवयवैर्जनानामायुः क्षिणोषीति योजना । अत्र चतुर्मुखेऽसम्भवन्ति विशेषणानि तन्नियन्तरि हरौ योज्यानि । अत्र तात्पर्यम् ॥ ‘‘जीवानां प्राणधारकः’’ इति ॥ ३१ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+आप ही काल हैं। आप प्रतिक्षण सावधान रहकर अपने क्षण, लव आदि विभागोंके द्वारा लोगोंकी आयु क्षीण करते रहते हैं। फिर भी आप निर्विकार हैं। क्योंकि आप ज्ञानस्वरूप, परमेश्वर, अजन्मा, महान् और सम्पूर्ण जीवोंके जीवनदाता अन्तरात्मा हैं॥ ३१॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नीने कालनागिरुवॆ. नीनु प्रतिक्षणवू ऎच्चरवागिद्दु तन्न क्षण, लव मुन्ताद विभागगळिन्द जनर आयुष्य वन्नु क्षीणगॊळिसुत्तिरुवॆ. हीगिद्दरू नीनु निर्विकार नागिरुवॆ. एकॆन्दरॆ, ज्ञानस्वरूपनू, परमेश्वरनू, जन्मरहितनू, महान् आगिरुव नीनु समस्त जीविगळिगू जीवनवन्नु कॊडुव अन्तरात्मनागिरुवॆ. ॥31॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2397,7 +3023,7 @@ In this verse the word *kūṭa-stha* is very important. Although the Supreme Pe
 Other than Thyself there is no cause or effect, no immobile or mobile creature; the sciences and the arts are all Thy forms; Thou holdest in Thy womb the golden egg of the Universe; Thou art the perfect Brahman far different from Prakriti consisting of three gunas.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 त्वत्तः परं नापरमप्यने[^m29]जज्जगच्च किञ्चित् व्यतिरिक्तमस्ति।  
 विद्याः कलास्ते तनवश्च सर्वा हिरण्यगर्भोऽसि बृहत्रिपृष्ठः॥ ३२ ॥
@@ -2406,44 +3032,6 @@ Other than Thyself there is no cause or effect, no immobile or mobile creature; 
 _________________
 त्वत्तः परं नापरमप्यनेजदेजच्च किञ्चिद्व्यतिरिक्तमस्ति ।  
 विद्याः कलास्ते तनवश्च सर्वा हिरण्यगर्भोसि बृहतिपृष्ठः ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-प्रभो! कार्य, कारण, चल और अचल ऐसी कोई भी वस्तु नहीं है, जो आपसे भिन्न हो। समस्त विद्या और कलाएँ आपके शरीर हैं। आप त्रिगुणमयी मायासे अतीत स्वयं ब्रह्म हैं। यह स्वर्णमय ब्रह्माण्ड आपके गर्भमें स्थित है। आप इसे अपनेमेंसे ही प्रकट करते हैं॥ ३२॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-प्रभो! निन्निन्द बेरॆयाद कार्य, कारण, चल मत्तु अचलवाद याव वस्तुवू इल्ल. समस्त विद्यॆगळू कलॆगळू निन्न शरीरगळे आगिवॆ. त्रिगुणमयवाद मायॆयन्नु मीरिरुव स्वयं ब्रह्मनु नीने आगिरुवॆ. ई स्वर्णमय ब्रह्माण्डवु निन्न गर्भदल्ले अडगिदॆ. नीनु इदन्नु निन्निन्दले प्रकटगॊळिसिरुवॆ. ॥32॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-परावरेषु यस्मात् त्वं व्याप्तो विष्णुः सनातनः ।
-
-
-> तस्मान् न व्यतिरिक्तत्वम् इत्य् आहुर् वेद-वेदिनः ॥ इति पाद्मे ।
-
-विद्याश् च कलाश् च विद्या-कलाः ।
-
-
-> महा-विद्याः कलाश् चैव त्वप्तनावाश्रिता यतः ।  
-> विद्या तनुर् इति प्राहुर् अतस् त्वां तत्त्व-वेदिः ॥ इति ।
-
-त्रिपृष्ठः तुरीयः ॥३२॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-तत् कुतस् तत्राह—त्वत्त इति । त्वत्तो व्यतिरिक्तं यदि किञ्चिद् भवेत् तर्हि तस्मात् तव जन्मादि-विकारो नियम्यत्वादिकं वा भवेत् तत् तु नास्तीत्य् आह—परं कारणम् अपरं कार्यम् । तत्र चैजज् जङ्गमम्, अनेजत् स्थावरं च तद् व्यतिरिक्तं नास्ति ।
-
-ननु मद्-बोधक-शास्त्रं व्यतिरिक्तम् अस्तीति चेत्, न, यतो विद्या वेदोपवेदादि-विद्या-स्थानानि कलाश् च तद् अङ्गानि तवैव तनवो न तु त्वद् व्यतिरिक्ताः । तत् कुतः ? यतस् त्वं बृहद्-ब्रह्मैवासि । तद् अपि कुतस् तत्राह—हिरण्य-रूपं ब्रह्माण्डं गर्भे यस्य सः । त्रि-पृष्ठस् त्रि-गुणात्मकस्य प्रधानस्य पृष्ठे परतः स्थितः । अक्षरात् परतः परः इत्य्-आदि-श्रुतेः ॥३२॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-त्वत्त इति ॥ परं कारणमुत्कृष्टं वा अपरं कार्यं निकृष्टं वा तत्रापि राजत् जङ्गमम् अनेजत् स्थावरं च यत्किञ्चिदपि वस्तु त्वत्तो व्यतिरिक्तं नास्ति सर्वाः विद्या वेदोपवेदादयः कलास्तदङ्गानि व्याकरणादीनि च तवैव तनवः शरीरभूताः हिरण्यरूपं प्रकाशमानं ब्रह्माण्डं गर्भे यस्य सः बृहद् ब्रह्मासीति त्रिपृष्ठः त्रिगुणात्मकस्य प्रधानस्य पृष्ठे परतः बहिरपि स्थित इत्यर्थः ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2456,6 +3044,21 @@ _________________
 
 [^v28]: W omits पृष्ठो
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तत् कुतस् तत्राह—त्वत्त इति । त्वत्तो व्यतिरिक्तं यदि किञ्चिद् भवेत् तर्हि तस्मात् तव जन्मादि-विकारो नियम्यत्वादिकं वा भवेत् तत् तु नास्तीत्य् आह—परं कारणम् अपरं कार्यम् । तत्र चैजज् जङ्गमम्, अनेजत् स्थावरं च तद् व्यतिरिक्तं नास्ति ।
+
+ननु मद्-बोधक-शास्त्रं व्यतिरिक्तम् अस्तीति चेत्, न, यतो विद्या वेदोपवेदादि-विद्या-स्थानानि कलाश् च तद् अङ्गानि तवैव तनवो न तु त्वद् व्यतिरिक्ताः । तत् कुतः ? यतस् त्वं बृहद्-ब्रह्मैवासि । तद् अपि कुतस् तत्राह—हिरण्य-रूपं ब्रह्माण्डं गर्भे यस्य सः । त्रि-पृष्ठस् त्रि-गुणात्मकस्य प्रधानस्य पृष्ठे परतः स्थितः । अक्षरात् परतः परः इत्य्-आदि-श्रुतेः ॥३२॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+त्वत्त इति ॥ परं कारणमुत्कृष्टं वा अपरं कार्यं निकृष्टं वा तत्रापि राजत् जङ्गमम् अनेजत् स्थावरं च यत्किञ्चिदपि वस्तु त्वत्तो व्यतिरिक्तं नास्ति सर्वाः विद्या वेदोपवेदादयः कलास्तदङ्गानि व्याकरणादीनि च तवैव तनवः शरीरभूताः हिरण्यरूपं प्रकाशमानं ब्रह्माण्डं गर्भे यस्य सः बृहद् ब्रह्मासीति त्रिपृष्ठः त्रिगुणात्मकस्य प्रधानस्य पृष्ठे परतः बहिरपि स्थित इत्यर्थः ।
 </details>
 </details>
 
@@ -2486,9 +3089,52 @@ _________________
 The word *param* means “the supreme cause,” and *aparam* means “the effect.” The supreme cause is the Supreme Personality of Godhead, and the effect is material nature. The living entities, both moving and nonmoving, are controlled by the Vedic instructions in art and science, and therefore they are all expansions of the external energy of the Supreme Personality of Godhead, who is the center as the Supersoul. The *brahmāṇḍas,* the universes, exist during the duration of a breath of the Supreme Lord (*yasyaika-niśvasita-kālam athāvalambya jīvanti loma-vilajā jagad-aṇḍa-nāthāḥ*). Thus they are also within the womb of the Supreme Personality of Godhead, Mahā-Viṣṇu. Nothing, therefore, is separate from the Supreme Lord. This is the philosophy of *acintya-bhedābheda-tattva.*
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+परावरेषु यस्मात् त्वं व्याप्तो विष्णुः सनातनः ।
+
+> तस्मान् न व्यतिरिक्तत्वम् इत्य् आहुर् वेद-वेदिनः ॥ इति पाद्मे ।
+
+विद्याश् च कलाश् च विद्या-कलाः ।
+
+> महा-विद्याः कलाश् चैव त्वप्तनावाश्रिता यतः ।  
+> विद्या तनुर् इति प्राहुर् अतस् त्वां तत्त्व-वेदिः ॥ इति ।
+
+त्रिपृष्ठः तुरीयः ॥३२॥
 </details>
 
-#### श्लोक-३३
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अत्र बृहच्चासि महत्तत्वात्मकं चासि इत्येकदेशीयैर्व्याख्यातम् । तत् सम्प्रदायज्ञैर् हरेर्महत्तत्वात्मकगुणत्वेन सङ्गच्छत इति निरूप्य ‘ब्रह्माणं तद्गुणैः स्तौति तद्गविष्णुविवक्षया’ इत्युक्त-त्वान् न च तद्व्यापित्वेन तदात्मकत्वमुच्यत इति वाच्यम्, तर्ह्ययं व्याख्याता चतुर्मुखस्य तदभिमानित्वेन घटतां तस्याप्युक्तदोषानिस्तारादिति ॥ ३२ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+त्वत्तः परं नापरमित्यत्र जगदभेदो ब्रह्मांतर्यामिण उच्यत इति भाति । अतोऽत्र विवक्षितं तात्पर्यं प्रमाणेनैवाह । परावरेष्विति । विद्याकला इत्येतद्विद्यानां कला एकदेशा इत्यन्यथा-प्रतीतिवारणाय व्याख्याति । विद्याश्चेति । तथाच विद्या वेदादिरूपाः कला गन्धर्वाद्युपवेदरूपा इत्यर्थः । ननु विद्यानां कलानां च कथं च तनुत्वमित्याशङ्कां प्रमाणेनैव परिहरति । महाविद्या इति । त्रिपृष्ट इत्यस्य विवक्षितमर्थं दर्शयति । त्रिपृष्ट इति । तथा च तिसॄणां जाग्रदाद्यवस्थानां पृष्ठः परतः स्थितस् ता अतिक्रम्य वर्तमान इति यावत् । स च तुरीय एवेत्युक्तं भवति । ततश्चायं श्लोकार्थः । परमतीतं परमेष्यद्वर्तमानं च यत्किंचिदनेजत् स्थावरमेजज्जङ्गमं च वस्तु तत्सर्वं त्वत्तो व्यतिरिक्तं नास्ति त्वयैव व्याप्तमित्यर्थः ॥ विद्या महावेदादिरूपाः कला गन्धर्वाद्युपवेदरूपाः सर्वास्ते तनवस् त्वत्त-नावाश्रिताः । हिरण्यं ब्रह्माण्डं गर्भे उदरे यस्य स तथा । त्रिपृष्ठो ऽवस्थात्रयातीतस् तुरीयः ॥ ३२ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+मूले । परमतीतम् अपरमनागतं वर्तमानमपि । अनेजत्स्थावरम् । एजज् जङ्गमं च । किञ्चित्सर्वं त्वया व्याप्यत्वात्त्वत्तो व्यतिरिक्तं नास्ति । सर्वा विद्याः कलाश्च विद्याकलाः । विद्या महा-विद्याः कलाः कलाविद्यास्ते तनवस्तन्वाश्रिताः । तास्थ्यात्तच्छब्दम् । हिरण्यगर्भोऽसि हिरण्यात्मकं ब्रह्माण्डं गर्भे उदरे यस्य सोऽसि । बृहद्गुणपूर्णं वस्त्वसि । त्रिपृष्ठस्तिसृभ्योऽवस्थाभ्यः पृष्ठोऽतिक्रान्तः । तुरीय इति यावत् । एतादृशोऽसीति योजना । अत्र विष्णुगुणैर्ब्रह्मणो स्तोत्रं तद्गतविष्णुविवक्षयेति ज्ञातव्यम् । एतदेवाभिप्रेत्य तात्पर्यम् ॥ ‘‘परावरेषु यस्मात्त्वं व्याप्तो विष्णुः सनातनः । तस्मान्न व्यतिरिक्तं त्वदित्याहुर्वेदवेदिः’’ इति पाद्मे ॥ विद्याश्च कलाश्च विद्याकलाः । ‘‘महाविद्याः कलाश्चैव त्वत्तनावाश्रिता यतः । विद्यातनुरिति प्राहुरतस्त्वां तत्त्ववेदिनः’’ इति च । त्रिपृष्ठस्तुरीयः । ब्रह्मणोऽ-प्यधिकं विष्णुं जानन्नपि हिरण्यकः । ब्रह्माणं तद्गुणैः स्तौति तद्गविष्णुविवक्षयेति च ॥ ३२ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+प्रभो! कार्य, कारण, चल और अचल ऐसी कोई भी वस्तु नहीं है, जो आपसे भिन्न हो। समस्त विद्या और कलाएँ आपके शरीर हैं। आप त्रिगुणमयी मायासे अतीत स्वयं ब्रह्म हैं। यह स्वर्णमय ब्रह्माण्ड आपके गर्भमें स्थित है। आप इसे अपनेमेंसे ही प्रकट करते हैं॥ ३२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+प्रभो! निन्निन्द बेरॆयाद कार्य, कारण, चल मत्तु अचलवाद याव वस्तुवू इल्ल. समस्त विद्यॆगळू कलॆगळू निन्न शरीरगळे आगिवॆ. त्रिगुणमयवाद मायॆयन्नु मीरिरुव स्वयं ब्रह्मनु नीने आगिरुवॆ. ई स्वर्णमय ब्रह्माण्डवु निन्न गर्भदल्ले अडगिदॆ. नीनु इदन्नु निन्निन्दले प्रकटगॊळिसिरुवॆ. ॥32॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2505,7 +3151,7 @@ The word *param* means “the supreme cause,” and *aparam* means “the effect
 This gross and huge world is Thy body through which Thou enjoyest the objects of the senses, the vital energy and the mind; still Thou remainest in Thy unchanging and unmanifest supreme state; therefore Thou art the subtle Atman, the most Ancient and Perfect Person.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 व्यक्तं विभो स्थूलमिदं शरीरं येनेन्द्रियप्राणमनोगुणांस्त्वम्।  
 [^m30]भुङ्क्षे स्थितो धामनि पारमे[^m31]ष्ट्ये ह्यव्यक्त आत्मा पुरुषः पुराणः॥ ३३ ॥
@@ -2520,15 +3166,15 @@ _________________
 अव्यक्त आत्मा पुरुषः पुराणः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-प्रभो! यह व्यक्त ब्रह्माण्ड आपका स्थूल शरीर है। इससे आप इन्द्रिय, प्राण और मनके विषयोंका उपभोग करते हैं। किन्तु उस समय भी आप अपने परम ऐश्वर्यमय स्वरूपमें ही स्थित रहते हैं। वस्तुतः आप पुराणपुरुष, स्थूल-सूक्ष्मसे परे ब्रह्मस्वरूप ही हैं॥ ३३॥
+<details><summary>वीरराघवः</summary>
+
+यदुक्तं कृत्स्नस्य तच्छरीरत्वं तस्य सर्वान्तरात्मत्वञ्च तदुपसंहरन् नमस्करोति - **व्यक्तमिति** द्वाभ्याम् । हे विभो ! देव ! स्थूलं चिदचिदात्मकमिदं जगत्तव व्यक्तं शरीरं स्थूलशरीरमित्यर्थः । तर्हि किं सूक्ष्मं शरीरम् ? तत्राह - अव्यक्तः प्राकृतैरिन्द्रियेरगम्यः आत्मा सर्वान्तरात्मा जगत्कारणपुरुषः । एवं विधस्त्वं येन शरीरेण चतुर्मुखशरीरेण परमेष्ट्ये स्थाने स्थितः इन्द्रियादीनां गुणान् विषयान् शब्दादीन् भुङ्क्षे, तत्सूक्ष्ममिति शेषः । येन शरीरेण जीवानामिन्द्रियादीन् सृष्ट्वा तद्व्यापारान् लीलारसत्वेन भुङ्क्षे अनुभवसि तत्सूक्ष्मं शरीरमित्यर्थः ॥ ३३ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-प्रभो! ई व्यक्तवाद ब्रह्माण्डवु निन्न स्थूलशरीरवागिदॆ. इदरिन्द नीनु इन्द्रियगळु, प्राण मत्तु मनस्सिन विषयगळन्नु उपभोगिसुत्तिरुवॆ. आदरॆ आगलू नीने निन्न परम ऐश्वर्यमय स्वरूपदल्ले स्थितनागिरुवॆ. वास्तववागि नीने पुराण पुरुषनु. स्थूल-सूक्ष्मगळन्नु मीरिरुव ब्रह्मस्वरूपने आगिद्दीयॆ. ॥33॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2538,13 +3184,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 व्यक्तम् इति ॥ हे विभो ! येन शरीरेण पारमेष्ठ्ये सर्वोत्कृष्टे स्वधामनि स्वस्वरूपे स्थित एव त्वम् इन्द्रियप्राणमनसां, गुणान् विषयान् भुङ्क्ते न त्वस्मदादिवत्स्वरूपतिरोधानेन तदिदं तव शरीरं व्यक्तं वैराजारूख्यं कार्यभूतमेव यतः स्थूलं वस्तुतस्तु त्वमव्यक्तः अतीन्द्रियः आत्मा सर्वव्या-
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-यदुक्तं कृत्स्नस्य तच्छरीरत्वं तस्य सर्वान्तरात्मत्वञ्च तदुपसंहरन् नमस्करोति - **व्यक्तमिति** द्वाभ्याम् । हे विभो ! देव ! स्थूलं चिदचिदात्मकमिदं जगत्तव व्यक्तं शरीरं स्थूलशरीरमित्यर्थः । तर्हि किं सूक्ष्मं शरीरम् ? तत्राह - अव्यक्तः प्राकृतैरिन्द्रियेरगम्यः आत्मा सर्वान्तरात्मा जगत्कारणपुरुषः । एवं विधस्त्वं येन शरीरेण चतुर्मुखशरीरेण परमेष्ट्ये स्थाने स्थितः इन्द्रियादीनां गुणान् विषयान् शब्दादीन् भुङ्क्षे, तत्सूक्ष्ममिति शेषः । येन शरीरेण जीवानामिन्द्रियादीन् सृष्ट्वा तद्व्यापारान् लीलारसत्वेन भुङ्क्षे अनुभवसि तत्सूक्ष्मं शरीरमित्यर्थः ॥ ३३ ॥
 </details>
 </details>
 
@@ -2570,9 +3209,40 @@ _________________
 It is said that the Absolute Truth appears in three features — namely, impersonal Brahman, localized Supersoul and ultimately the Supreme Personality of Godhead, Kṛṣṇa. The cosmic manifestation is the gross material body of the Supreme Personality of Godhead, who enjoys the taste of the material mellows by expanding His parts and parcels, the living entities, who are qualitatively one with Him. The Supreme Personality of Godhead, however, is situated in the Vaikuṇṭha planets, where He enjoys the spiritual mellows. Therefore the one Absolute Truth, Bhagavān, pervades all by His material cosmic manifestation, the spiritual Brahman effulgence, and His personal existence as the Supreme Lord.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+इदानीं भगवत्येव सम्भाव्यमानैर्विशेषणैर्विशिष्टं तदन्तर्यामिणमभिष्टौति– त्वत्त इति ॥ परम् अतीतम् अपरम् एष्यद् अपि वर्तमानं यत् किंचिद् अनेजत् स्थावरम् । एजज् जङ्गमं च वस्तु तत् सर्वं त्वत्तो व्यतिरिक्तं नास्ति । त्वयैवान्तर्बहिश्च व्याप्तत्वात् । त्वामन्तरेण स्वातन्त्र्येण स्थितं नास्तीत्यर्थः । ‘अन्तर्बहिश्च तत् सर्वं व्याप्य नारायणः स्थितः’ इति श्रुतेः । ‘सर्वं खल्विदं ब्रह्म’ इति च । ‘परावरेषु यस्मात् त्वं व्याप्तो विष्णुः सनातनः । तस्मान्न व्यतिरिक्तं त्वदित्याहुर्वेदवादिनः ॥’ इत्यतः, त्वत्तो भिन्नं नास्ति किन्तु त्वमेवेत्यर्थो न घटत इति । अत उक्त एवार्थः । ज्ञानं वेदादि-विद्ययैव, तदवाप्तिरपि तस्यास्त्वत्तनावाश्रितत्वात् त्वदनुग्रहमन्तरेण सुशका न स्यादित्यभिप्रेत्याह– विद्येति ॥ विद्याश्च कलाश्च विद्याकलाः परविद्याऽपरविद्येति तव तनवस् ते वपुषि स्थितत्वात् तथोच्यन्ते । कलाश् चतुःषष्टिलक्षणा वा । विद्याकला वेदाङ्गानीत्यन्यथाप्रतीतिनिरासायाचार्यैर् विद्याश्च कलाश्चेति विगृहीतम् । एतस्मिन्नर्थे ‘महाविद्याः कलाश्चैव त्वत्तनावाश्रितायतः । विद्यातनुरिति प्राहु-रतस्त्वां तत्त्ववेदिनः’ इति मानं चोदाहरन्ति । तस्मादयमेवार्थः । इदं च माहात्म्यं हरेरेव युक्तमित्याह– हिरण्यगर्भेति ॥ हिरण्यमण्डं गर्भे यस्य स तथा । गर्भीकृतानन्तब्रह्माण्डत्वात् तन्नाम तवैव युक्तम् । ‘हिरण्यकोशं रजसा परीवृतम्’ इति श्रुतेः । हिरण्यमयब्रह्माण्डोदराभिव्यक्तत्वाद्वा तन्नामाऽसि । निर्गुणस्य हरेरेते गुणाः कथं सम्भवेयुः ? अत्राह– बृहदिति ॥ गुणपूर्तित्वाद् बृहद् ब्रह्म । ‘अथ कस्मादुच्यते ब्रह्मेति । बृहन्तो ह्यस्मिन् गुणाः’ इति श्रुतेः । ननु तर्हीदं शबलं किं न स्यात् ? अत्राह– त्रिपृष्ट इति ॥ जाग्रदाद्यवस्थाम् अतिक्रम्य स्थितत्वात् त्रिपृष्ठ इत्युच्यते । त्रयाणां लोकानां पृष्ठे वर्तमान इत्यपव्याख्याननिरासाय तुरीय इत्याचख्युराचार्य इति । चतुर्मुखादप्यधिकं विष्णुं जानता हिरण्य-कशिपुना तदन्तर्यामियोग्यगुणैरयं ब्रह्मा न स्तूयते किन्त्वन्तर्यामी स्तूयते इति ज्ञापनाय । तदुक्तम्– ‘ब्रह्मणोप्यधिकं विष्णुं जानन्नपि हिरण्यकः । ब्रह्माणं तद्गुणैः स्तौति तद्गविष्णुविवक्षया ॥’ इति ।
+
+ज्ञानानन्दादिलक्षणगुणमूर्तिं निरूप्याधुनाऽव्यक्तमूर्तिं निरूपयति– व्यक्तमिति ॥ हिरण्यगर्भ इत्यनेन ब्रह्माण्डस्य शरीरस्थानीयत्वं सूचितम् । तत्र तिष्ठन् हरिः सुखलक्षणान् गुणान् भुङ्क्ते न तु देवदत्तवद् दुःखलक्षणानित्यतो वाह– व्यक्तमिति ॥ पारमेष्ठ्ये धामनि वैकुण्ठादिस्थाने, सत्यलोके वा, स्वरूपभूते महिमि्न वा, स्थितः पुराणः पुरुषस् त्वं येन शरीरेणेन्द्रियप्राणमनसां गुणान् (शुभ) विषया-नेव भुङ्क्ते न तु दुःखलक्षणान् ? कुत एतत् ? अत्राह– आत्मेति ॥ ‘एष ह्यानन्दमादत्तेऽत आत्मा’ इति श्रुतेर् आनन्दस्वभावत्वात् । तह्येतद्विषयज्ञानं कथं नोत्पद्यत इति तत्राह– अव्यक्त इति ॥ ‘तदव्यक्तमाह हि’ इति सूत्रात् । हे विभो तदिदं व्यक्तं ब्रह्माण्डलक्षणं तव स्थूलशरीरम्, आचक्षत इति शेषः । यद्वाऽनेन ब्रह्माणमेव तद्योग्यैर्विशेषणैः स्तौति । तथा हि– पुरं शरीरमणतीति पुराणः । आत्मेत्यभिधानादात्मा चतुर्मुखः । अवतारेण व्यक्तिर्नास्तीत्यव्यक्तः । जगत्सृष्ट्याद्यैश्वर्यलक्षणाद् गुणान् । इतरत् स्पष्टम् ॥ ३३ ॥
 </details>
 
-#### श्लोक-३४
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+हे विभो इदं स्थूलं ब्रह्माण्डाख्यं व्यक्तं यथा स्यात्तवैव शरीरम् । कुतः येन कारणेन तदन्तर्गते पारमेष्ट्ये धामनि स्थितस्त्वमिन्द्रियप्राणमनसां गुणान्विषयान् भुङ्क्ते । अव्यक्तः स्वप्रसादमन्तरेण न व्यक्तः । आत्मा स्वामी ॥ ३३ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+मूले । हे विभो समर्थ । हिरण्यगर्भः पुराणपुरुष आदिपुरुष आत्मा स्वामी अव्ययस्त्वम् । येन यदधिष्ठायेन्द्रियप्राणमनसां गुणान्विषयान् भुङ्क्ते । इदं ब्रह्माण्डाख्यं व्यक्तं स्पष्टं तव स्थूलशरीरं शरीरस्थानापन्नम् । ब्रह्मणो विराड्शरीरत्वादिति योजना ॥ ३३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+प्रभो! यह व्यक्त ब्रह्माण्ड आपका स्थूल शरीर है। इससे आप इन्द्रिय, प्राण और मनके विषयोंका उपभोग करते हैं। किन्तु उस समय भी आप अपने परम ऐश्वर्यमय स्वरूपमें ही स्थित रहते हैं। वस्तुतः आप पुराणपुरुष, स्थूल-सूक्ष्मसे परे ब्रह्मस्वरूप ही हैं॥ ३३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+प्रभो! ई व्यक्तवाद ब्रह्माण्डवु निन्न स्थूलशरीरवागिदॆ. इदरिन्द नीनु इन्द्रियगळु, प्राण मत्तु मनस्सिन विषयगळन्नु उपभोगिसुत्तिरुवॆ. आदरॆ आगलू नीने निन्न परम ऐश्वर्यमय स्वरूपदल्ले स्थितनागिरुवॆ. वास्तववागि नीने पुराण पुरुषनु. स्थूल-सूक्ष्मगळन्नु मीरिरुव ब्रह्मस्वरूपने आगिद्दीयॆ. ॥33॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2587,29 +3257,21 @@ It is said that the Absolute Truth appears in three features — namely, imperso
 Salutation to that Glorious Lord who combines in Himself the intelligent and unintelligent forces and by whom in His unlimited and unmanifest state all this Universe is pervaded.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अनन्ताव्यक्तरूपेण येनेदमखिलं ततम्।  
 चिदचिच्छक्तियुक्ताय तस्मै भगवते नमः॥ ३४ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-आप अपने अनन्त और अव्यक्त स्वरूपसे सारे जगत‍्में व्याप्त हैं। चेतन और अचेतन दोनों ही आपकी शक्तियाँ हैं। भगवन्! मैं आपको नमस्कार करता हूँ॥ ३४॥
+<details><summary>वीरराघवः</summary>
+
+अनन्तं त्रिविधपरिच्छेदरहितमतीन्द्रियं यत्स्वरूपं तदनन्ताव्यक्तरूपं, येनानन्ताव्यक्तरूपेण इदमखिलं जगदन्तरात्मतया ततं व्याप्तं तस्मै चिदचिच्छक्तभ्यां कार्योपयुक्ताऽपृथक् सिद्धस्वविशेषेण भूताभ्यां चेतनाचेतनाभ्यां युक्ताय, तच्छरीरकायेत्यर्थः । भगवते पूर्णषाड्गुण्याय तुभ्यं नमः ॥ ३४ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-नीनु अनन्तनागिद्दु, अव्यक्तस्वरूपदिन्द इडी जगत्तन्नु व्यापिसिकॊण्डिरुवॆ. चेतन मत्तु अचेतन ऎरडू निन्न शक्तिगळे आगिवॆ. इन्तह भगवन्ता! नानु निनगॆ नमस्करिसुत्तेनॆ. ॥34॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-ब्रह्मणोऽप्य् अधिकं विष्णुं जानन्न् अपि हिरण्यकः ।
-
-
-> ब्रह्माणं तद्-गुणैः स्तौति तद्-विष्णु-विवक्षया ॥ इति च ॥३४॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2622,13 +3284,6 @@ Salutation to that Glorious Lord who combines in Himself the intelligent and uni
 पकः पुरुषः सर्वान्तर्यामी पुराणः सर्वकारणकारणभूतो जन्मादिविकाररहितो नित्यश्च ।  
 अनन्तेति ॥ अनन्तम् अव्यक्तं च यद्रूपं स्वरूपं तेन येनाखिलमिदं विश्वं ततं मृत्सुवर्णादिना घटकुण्डलादिवद्वासं तस्मै चिच्छक्तिः विद्या अचिच्छक्तिर्माया ताभ्यां युक्ताय तस्मै भगवते नमः ।  
 ३५ ॥ मृत्योः स्वतोऽपि संभवादत आह-नेति ॥ गृहादीनामन्तः तेभ्यो बहिश्च दिवा अहनि नक्तं रात्रौ चेति सर्वदेशकालनिरकरणम् अन्यस्मात् त्वसृष्टान्यतिरिक्तादर्थात् त्वत्तोऽपि कालाच्च आयुधैः खड्गादिभिः भूमौ पृथिव्याम् अम्बरे आकाशे अन्तरालप्रदेशे न नरैर्न मृगैरपीति मृत्युर्मा भूदिति देहीति नरमृगयोः ब्रह्मसृष्टत्वेऽपि व्याकुलतावशात्पुनरूक्तिः दक्षादिसृष्टत्वशङ्कया वा एवमग्रेऽपि । विष्णुरुद्रयोस्तु मोहाद् ब्रह्मसृष्टयन्तःपातित्वं मत्वा न तयोर्नामग्रहणम् ॥ व्यसुभिरिति ॥ व्यसुभिः प्राणरहितैः पाषाणादिभिः असुमद्भिः सप्राणैरिति सामान्येन चराचरवस्तुमात्रैर्वा सुरैरसुरैर्महोरगैः सर्वैश्च मृत्युर्मा भूदित्यन्तमेको वरः युद्धे अप्रतिद्वन्द्वतां प्रतिपक्षराहित्यं देहि इति द्वितीयः । तथा देहिनामेकपत्यमेकाधिपतित्वं च देहीति
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-अनन्तं त्रिविधपरिच्छेदरहितमतीन्द्रियं यत्स्वरूपं तदनन्ताव्यक्तरूपं, येनानन्ताव्यक्तरूपेण इदमखिलं जगदन्तरात्मतया ततं व्याप्तं तस्मै चिदचिच्छक्तभ्यां कार्योपयुक्ताऽपृथक् सिद्धस्वविशेषेण भूताभ्यां चेतनाचेतनाभ्यां युक्ताय, तच्छरीरकायेत्यर्थः । भगवते पूर्णषाड्गुण्याय तुभ्यं नमः ॥ ३४ ॥
 </details>
 </details>
 
@@ -2664,9 +3319,40 @@ Salutation to that Glorious Lord who combines in Himself the intelligent and uni
 The Lord is endowed with unlimited potencies (*parāsya śaktir vividhaiva śrūyate*), which are summarized as three, namely external, internal and marginal. The external potency manifests this material world, the internal potency manifests the spiritual world, and the marginal potency manifests the living entities, who are mixtures of internal and external. The living entity, being part and parcel of Parabrahman, is actually internal potency, but because of being in contact with the material energy, he is an emanation of material and spiritual energies. The Supreme Personality of Godhead is above the material energy and is engaged in spiritual pastimes. The material energy is only an external manifestation of His pastimes.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+ब्रह्मणोऽप्य् अधिकं विष्णुं जानन्न् अपि हिरण्यकः ।
+
+> ब्रह्माणं तद्-गुणैः स्तौति तद्-विष्णु-विवक्षया ॥ इति च ॥३४॥
 </details>
 
-#### श्लोक-३५
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+स्थावरजङ्गमात्मकं जगत् त्वद्व्यतिरिक्तं नास्ति । त्वया व्याप्तत्वादित्यर्थतो व्याप्तिरुक्ता । तदिदं कीदृशेन रूपेण व्याप्तमिति मन्दाशङ्कापरिहाराय स्पष्टमाह– अनन्तेति ॥ अनेन परिच्छिन्नस्य सर्वस्यापरिच्छिन्नाद्धरेर्बहिष्ट्वं युक्तिविरुद्धमित्युक्तं भवति । ‘तम आसीत्तमसा गू•मग्रे’ इति श्रुतेः प्रकृत्या व्याप्तत्वप्रतीतेः कथं हरेरेव विशिष्योक्तिर्घटत इति तत्राह– चितचिदिति ॥ शक्तिपदस्य द्विरावृत्तिः कर्तव्या । ‘शक्यत्वात् शक्तयो भार्याः’ इति वचनात् । उभयविधा या शक्तिः प्रकृतिस् तस्या या कार्येषु शक्तिस् तस्या अपि भगवच्छक्त्यविनाभूतत्वात् तद्व्याप्तिस्तन्नियतेत्यत एव युक्त्येत्युक्तम् । न चानेन गुणभूतत्वं हरेरिति वाच्यम् ? शिष्येणोपाध्याय आगत इत्यत्रोपाध्यायप्राधान्यवदुपपत्तेः । ननु लोके प्रतिवस्त्वेकनियतत्वादर्शनाच् चिदचिदात्मकप्रपञ्चे कस्यचित् तदनियतत्वसम्भवेन स्वातन्त्र्येण सर्वव्याप्तत्वं हरेः कथं युज्यत इत्यतो वाह– चिदचिदिति ॥ ‘द्रव्यं कर्म च कालश्च’ इत्यादेः परमाणु-मात्रवस्तुनोऽपि भगवदनियतत्वासम्भवात् । एतादृशीशक्तिरस्यास्तीति कुत इत्यत उक्तम्– भगवत इति ॥ उक्तार्थं पदम् । ‘भूयिष्ठां ते नमउक्तिं विधेम’ इति वाक्यार्थं स्मरता हिरण्यकेन नम इत्युक्तम् । तदुक्तेः फलाधिकत्वात् ॥ ३४ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+स्थावरादिरूपं जगत् हरिणा व्याप्तमित्युक्तं तत्कीदृशेन रूपेणेत्यपेक्षायामाह । अनन्तेति । देशतः कालतो गुणतश्चानन्तं स्वप्रसादमन्तरेणाव्यक्तं च यद्रूपं तेनेत्यर्थः । चिदचिच्छक्ति-युक्ताय चिदचित्प्रेरकशक्तियुक्ताय ॥ ३४ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+आप अपने अनन्त और अव्यक्त स्वरूपसे सारे जगत‍्में व्याप्त हैं। चेतन और अचेतन दोनों ही आपकी शक्तियाँ हैं। भगवन्! मैं आपको नमस्कार करता हूँ॥ ३४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नीनु अनन्तनागिद्दु, अव्यक्तस्वरूपदिन्द इडी जगत्तन्नु व्यापिसिकॊण्डिरुवॆ. चेतन मत्तु अचेतन ऎरडू निन्न शक्तिगळे आगिवॆ. इन्तह भगवन्ता! नानु निनगॆ नमस्करिसुत्तेनॆ. ॥34॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2681,18 +3367,13 @@ The Lord is endowed with unlimited potencies (*parāsya śaktir vividhaiva śrū
 If Thou wilt confer on me the desired boons, O foremost among those that confer boons, (the first is) that I may not meet death at the hands of any being of Thy creation, O Lord!
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 यदि दास्यस्याभिमतान् वरान्मे वरदोत्तम।  
 भूतेभ्यस्त्वद्विसृष्टेभ्यो मृत्युर्माभून्मम प्रभो॥ ३५ ॥
 _________________
 यदि दास्यस्यभिमतान् वरान्मे वरदोत्तम ।  
 भूतेभ्यस्त्वद्विसृष्टेभ्यो मृत्युर्मा भून्मम प्रभो ॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-यदीति ॥ हे वरदोत्तम ! हे प्रभो ! यदि ममाभिमतान् वरान् त्वं दास्यसि तदा त्वया विसृष्टेभ्यो भूतेभ्यः सकाशान्मम मृत्युर्मा भूदिति । अत्रामरत्वप्रार्थने ब्रह्मा ऽत्यारूपास्यति । अतः युक्त्या अमरत्वं वरणीयमिति दैत्याशयः । ब्रह्मणैव सर्वभूतानां सृष्टत्वादंपरः कोऽवशिष्ट इति भावः ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2705,6 +3386,14 @@ _________________
 
 [^v30]: W omits इत्यर्थः
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+यदीति ॥ हे वरदोत्तम ! हे प्रभो ! यदि ममाभिमतान् वरान् त्वं दास्यसि तदा त्वया विसृष्टेभ्यो भूतेभ्यः सकाशान्मम मृत्युर्मा भूदिति । अत्रामरत्वप्रार्थने ब्रह्मा ऽत्यारूपास्यति । अतः युक्त्या अमरत्वं वरणीयमिति दैत्याशयः । ब्रह्मणैव सर्वभूतानां सृष्टत्वादंपरः कोऽवशिष्ट इति भावः ।
 </details>
 </details>
 
@@ -2737,9 +3426,25 @@ After being created from the navel of Garbhodakaśāyī Viṣṇu, Lord Brahmā,
 Thus far, Hiraṇyakaśipu has adored Lord Brahmā as the Supreme Personality of Godhead and has expected to become immortal by the benediction of Lord Brahmā. Now, however, having come to understand that even Lord Brahmā is not immortal because at the end of the millennium Lord Brahmā will also die, Hiraṇyakaśipu is very carefully asking him for benedictions that will be almost as good as immortality. His first proposal is that he not be killed by any of the different forms of living entities created by Lord Brahmā within this material world.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+किं बहुनोक्तेन त्वदभीष्टं वदेत्याशङ्कित आह– यदीति ॥ विविधत्वेन सृष्टेभ्यः । अन्यस्मादपि कालाद् अथवा भावाद् अवयवविशिष्टात् । भूतेभ्य इत्युक्तेप्यन्येभ्यः किमित्यतो विशिनष्टि– न नरैरिति ॥ व्यसुभिर् विगतप्राणैः पाषाणादिभिः । असुमद्भिर् ग्रहादिभिः । ऐकपत्यम् ऐकाधिपत्यम् ॥ ३५–३७ ॥
 </details>
 
-#### श्लोक-३६
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+नन्वस्त्वियं मिश्रस्तुतिरिति वस्तुगतिस्तथापि हिरण्यकस्य तदैवमनुसन्धानं स्थित-मिति कुत इत्यतोऽत्र प्रमाणं पठति । ब्रह्मणोऽपीति । मूलेऽन्यस्मादपीति । नित्यात्प्रकृत्यादेः । त्वद्विसृष्टेभ्य इत्युक्तानेव प्रपञ्चयति । न नरैरिति ॥ ३६ ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+वरान्वृणोति ॥ यदि दास्यसीत्यादि चतुःश्लोक्या ॥ योजना तु स्फुटा । त्वद्विसृष्टेभ्यस्त्वन्निमित्तेभ्यः ॥ नान्तरिति नञ् । आयुधैरित्यन्तं प्रत्येकं सम्बध्यते । अपिचशब्दौ समुच्चये । अन्यस्माद् विभक्तिवचनव्यत्ययः । देहावयवभिन्नैरायुधैः खड्गादिभिः ॥ ३५,३६ ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2754,18 +3459,13 @@ Thus far, Hiraṇyakaśipu has adored Lord Brahmā as the Supreme Personality of
 The second is that I may not meet death inside or outside, during the day or the night, from any other, and by means of weapons, on the earth, in the sky, at the hands of men or beasts, by means of the dead or the living, be they Suras, or Asuras, or the great Nagas. Thirdly, let me have the boon of being without an equal and an opponent in combat and let me be the one Ruler of all embodied creatures.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 नान्तर्बहिर्दिवा नक्त मन्यस्मादपि चायुधैः।  
 न भूमौ नाऽम्बरे मृत्युर्न नरैर्न मृगैरपि॥ ३६ ॥
 _________________
 नान्तर्बहिर्दिवा नक्तमन्यस्मादपि चायुधैः ।  
 न भूवौ नाम्बरे मृत्युर्न नरैर्न मृगैरपि ॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-अन्यस्मात् त्वत्-मृष्ट-व्यतिरिक्ताद् अपि । आयुधैर् मृत्युर् मा भूत् ॥३६॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2776,6 +3476,14 @@ _________________
 
 [^v31]: W omits पृथिव्याम्
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अन्यस्मात् त्वत्-मृष्ट-व्यतिरिक्ताद् अपि । आयुधैर् मृत्युर् मा भूत् ॥३६॥
 </details>
 </details>
 
@@ -2808,8 +3516,6 @@ Hiraṇyakaśipu was very much afraid of Viṣṇu’s becoming an animal to kil
 </details>
 </details>
 
-#### श्लोक-३७
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 व्यसुभिर्वासुमद‍्भिर्वा सुरासुरमहोरगैः।  
@@ -2818,7 +3524,7 @@ Hiraṇyakaśipu was very much afraid of Viṣṇu’s becoming an animal to kil
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 व्यसुभिर्वाऽसुमद‍्भिर्वा सुरासुरमहोरगैः।  
 अप्रतिद्वन्द्व[^m32]तां युद्धे [^m33]ह्यैकपत्यं च देहिनाम्॥ ३७ ॥
@@ -2831,21 +3537,6 @@ _________________
 अप्रतिद्वन्द्वतां युद्धे ऐकपत्यं च देहिनाम् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-प्रभो! आप समस्त वरदाताओंमें श्रेष्ठ हैं। यदि आप मुझे अभीष्ट वर देना चाहते हैं, तो ऐसा वर दीजिये कि आपके बनाये हुए किसी भी प्राणीसे—चाहे वह मनुष्य हो या पशु, प्राणी हो या अप्राणी, देवता हो या दैत्य अथवा नागादि किसीसे भी मेरी मृत्यु न हो। भीतर-बाहर,दिनमें, रात्रिमें, आपके बनाये प्राणियोंके अतिरिक्त और भी किसी जीवसे, अस्त्र-शस्त्रसे, पृथ्वी या आकाशमें—कहीं भी मेरी मृत्यु न हो। युद्धमें कोई मेरा सामना न कर सके। मैं समस्त प्राणियोंका एकच्छत्र सम्राट् होऊँ॥ ३५—३७॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-प्रभुवे! नीने वरकॊडुववरल्लि सर्वश्रेष्ठनागिरुवॆ. नीनु ननगॆ अभीष्टवाद वरवन्नु कॊडुवुदादरॆ नीनु सृषिसिरुव यावुदे प्राणियिन्दलू, बेकादरॆ मनुष्यनिरलि, पशु, प्राणियागिरलि, अप्राणियागिरलि, देवतॆ, दैत्य, नागगळु मुन्ताद यारिन्दलू नन्न मृत्युवु आगदिरलि. ऒळगॆ-हॊरगॆ, हगलल्लि-रात्रियल्लि, यावुदे अस्त्र-शस्त्रगळिन्दागली, भूमियल्लागली, आकाशदल्लागली, यावुदरिन्दलू, ऎल्लॆयागली, यावागले आगली ननगॆ मरणवुण्टागदिरलि. युद्धदल्लि ननगॆ ऎदुराळिगळु यारू इल्लदिरलि. नानु ऎल्ल प्राणिगळिगू एकच्छत्राधिपतियागुवन्तॆ वरवन्नु करुणिसु. ॥35-37॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-व्यसुभिर् अप्राणैः । असुमद्भिः सप्राणैः । यथा आत्मनस् तवास्ति महिमा तथाऽप्रतिद्वन्द्वतादिकं देहीति शेषः ॥३७॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
@@ -2856,6 +3547,14 @@ _________________
 
 [^v33]: W omits मम
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+व्यसुभिर् अप्राणैः । असुमद्भिः सप्राणैः । यथा आत्मनस् तवास्ति महिमा तथाऽप्रतिद्वन्द्वतादिकं देहीति शेषः ॥३७॥
 </details>
 </details>
 
@@ -2888,9 +3587,33 @@ Lord Brahmā obtained his supreme position due to long austerities and penances,
 *Thus end the Bhaktivedanta purports of the Seventh Canto, Third Chapter, of the* Śrīmad-Bhāgavatam, *entitled “Hiraṇyakaśipu’s Plan to Become Immortal.”*
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+व्यसुभिर्विगतप्राणैः पाषाणादिभिः । असुमद्भिर्ग्रहादिभिः । सुरासुरमहोरगरूपै-रसुमद्भिरिति वा । ऐकपत्यमेकाधिपत्यम् ॥ ३७ ॥
 </details>
 
-#### श्लोक-३८
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+व्यसुभिर्वा व्यसुभिः शिलादिभिः । असुमद्भिः शत्रुनियुक्तैः श्वानादिभिः । वाशब्दान्नञनुवर्तते । सुरासुरमहोरगैरित्यत्रापि वाशब्देन नञनुवर्तते । मृत्युरिति सर्वत्रान्वेति । भवेदिति शेषः ॥ ३७ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+प्रभो! आप समस्त वरदाताओंमें श्रेष्ठ हैं। यदि आप मुझे अभीष्ट वर देना चाहते हैं, तो ऐसा वर दीजिये कि आपके बनाये हुए किसी भी प्राणीसे—चाहे वह मनुष्य हो या पशु, प्राणी हो या अप्राणी, देवता हो या दैत्य अथवा नागादि किसीसे भी मेरी मृत्यु न हो। भीतर-बाहर,दिनमें, रात्रिमें, आपके बनाये प्राणियोंके अतिरिक्त और भी किसी जीवसे, अस्त्र-शस्त्रसे, पृथ्वी या आकाशमें—कहीं भी मेरी मृत्यु न हो। युद्धमें कोई मेरा सामना न कर सके। मैं समस्त प्राणियोंका एकच्छत्र सम्राट् होऊँ॥ ३५—३७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+प्रभुवे! नीने वरकॊडुववरल्लि सर्वश्रेष्ठनागिरुवॆ. नीनु ननगॆ अभीष्टवाद वरवन्नु कॊडुवुदादरॆ नीनु सृषिसिरुव यावुदे प्राणियिन्दलू, बेकादरॆ मनुष्यनिरलि, पशु, प्राणियागिरलि, अप्राणियागिरलि, देवतॆ, दैत्य, नागगळु मुन्ताद यारिन्दलू नन्न मृत्युवु आगदिरलि. ऒळगॆ-हॊरगॆ, हगलल्लि-रात्रियल्लि, यावुदे अस्त्र-शस्त्रगळिन्दागली, भूमियल्लागली, आकाशदल्लागली, यावुदरिन्दलू, ऎल्लॆयागली, यावागले आगली ननगॆ मरणवुण्टागदिरलि. युद्धदल्लि ननगॆ ऎदुराळिगळु यारू इल्लदिरलि. नानु ऎल्ल प्राणिगळिगू एकच्छत्राधिपतियागुवन्तॆ वरवन्नु करुणिसु. ॥35-37॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2905,7 +3628,7 @@ Lord Brahmā obtained his supreme position due to long austerities and penances,
 Lastly, bestow on me the great power of all the protectors of the world and of their own and of thine who are powerful by Tapas and Yoga, in fine, that power which will never diminish.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 सर्वेषां लोकपालानां महिमानं [^m34]तथाऽऽत्मनः।  
 तपोयोगप्रभा[^m35]वाणां यन्नरिष्यति कर्हिचित्॥ ३८ ॥
@@ -2916,32 +3639,6 @@ Lastly, bestow on me the great power of all the protectors of the world and of t
 _________________
 सर्वेषां लोकपालानां महिमानं यथात्मनः ।  
 तपोयोगप्रभावाणां यन्न रिष्यति कर्हिचित् ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-इन्द्रादि समस्त लोकपालोंमें जैसी आपकी महिमा है, वैसी ही मेरी भी हो। तपस्वियों और योगियोंको जो अक्षय ऐश्वर्य प्राप्त है, वही मुझे भी दीजिये॥ ३८॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-इन्द्रादि समस्त लोकपालकरल्लि यावमहिमॆयुण्टो अन्तह महिमॆयु ननगू इरलि. तपस्विगळल्लि योगिगळल्लि इरुव अक्षयवाद ऐश्वर्यवन्नु ननगू अनुग्रहिसु. ॥38॥
-</details>
-
-<details><summary>अनुवाद (समाप्ति)</summary>
-
-इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां सप्तमस्कन्धे हिरण्यकशिपोर्वरयाचनं नाम तृतीयोऽध्यायः॥ ३ ॥
-</details>
-
-<details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
-
-मूरनॆय अध्यायवु मुगियितु. ॥3॥  
-इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां सप्तम स्कन्धेहिरण्यकशिपोर्वरयाचनं नाम तृतीयोऽध्यायः ॥3॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-तपसा योगेन च प्रभावो येषां तेषाम् । यद् अणिमाद्य्-ऐश्वर्यं न रिष्यति न नश्यति तच् च देहीत्य् अर्थः ॥३८॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2957,12 +3654,19 @@ _________________
 </details>
 </details>
 
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+तपसा योगेन च प्रभावो येषां तेषाम् । यद् अणिमाद्य्-ऐश्वर्यं न रिष्यति न नश्यति तच् च देहीत्य् अर्थः ॥३८॥
+</details>
+</details>
+
 <details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 यथा आत्मनस् तवास्ति, तथा तपो-योगाभ्याम् प्रभावो येषां तेषाम् अणिमाद्य्-ऐश्वर्यं न रिष्यति न नश्यति, तच् च देहीति ॥३८॥
-
 
 इति सारार्थ-दर्शिन्यां हर्षिण्यां भक्त-चेतसाम् ।
 
@@ -2979,6 +3683,64 @@ _________________
 ॥ ७.३ ॥
 
 (७.४)
+</details>
+</details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+महिमानम्, वृण इति शेषः । आत्मनस् तव यो महिमा स यथा न रिष्यति न नश्यति तथा मम महिमा अस्तु । यो महिमा यथा कर्हिचिन् न रिष्यति तथाऽऽत्मनो मम महिमा न नश्यत्विति च ॥ ३८ ॥
+
+॥ इति श्रीमद्भागवतटीकायां विजयध्वजतीर्थभिक्षुकृतायां
+
+सप्तमस्कन्धे तृतीयोऽध्यायः ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+तथाशब्दः समुच्चये । सर्वेषां लोकपालानां महिमानमात्मनो मम वृण इति शेषः । यो महिमा अन्येषां तपोयोगप्रभावेन कर्हिचिदपि न रिष्यति न नश्यति तं वृण इत्यन्वयः ॥ ३८ ॥
+
+॥ इति श्रीमद्वेदेशपूज्यपादशिष्येण यदुपतिना विरचितायां
+
+श्रीमद्भागतटिप्पण्यां सप्तमस्कन्धे तृतीयोऽध्यायः ॥
+</details>
+
+<details><summary>व्यासतत्त्वज्ञः (मन्दनन्दिनी)</summary>
+
+यो महिमा कर्हिचित्कदाचिदपि न रिष्यति न नश्यति तं महिमानमित्यन्वयः । द्वितीयान्तानां देहीत्यध्याहृतेनान्वयः ॥ ३८ ॥
+
+**॥ इति श्रीमद्भागवतटिप्पण्यां श्रीव्यासतत्वज्ञविरचितायां**
+
+**मन्दनन्दिन्यां सप्तमस्कन्धे तृतीयोऽध्यायः ॥**
+
+****
+
+****
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इन्द्रादि समस्त लोकपालोंमें जैसी आपकी महिमा है, वैसी ही मेरी भी हो। तपस्वियों और योगियोंको जो अक्षय ऐश्वर्य प्राप्त है, वही मुझे भी दीजिये॥ ३८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+इन्द्रादि समस्त लोकपालकरल्लि यावमहिमॆयुण्टो अन्तह महिमॆयु ननगू इरलि. तपस्विगळल्लि योगिगळल्लि इरुव अक्षयवाद ऐश्वर्यवन्नु ननगू अनुग्रहिसु. ॥38॥
+</details>
+
+<details><summary>अनुवाद (समाप्ति)</summary>
+
+इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां सप्तमस्कन्धे हिरण्यकशिपोर्वरयाचनं नाम तृतीयोऽध्यायः॥ ३ ॥
+</details>
+
+<details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
+
+मूरनॆय अध्यायवु मुगियितु. ॥3॥  
+इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां सप्तम स्कन्धेहिरण्यकशिपोर्वरयाचनं नाम तृतीयोऽध्यायः ॥3॥
 </details>
 </details>
 </details>

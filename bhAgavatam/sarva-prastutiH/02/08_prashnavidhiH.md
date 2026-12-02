@@ -5,8 +5,6 @@ title = "०८ प्रश्नविधिः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-
-
 <details><summary>भागसूचना</summary>
 
 राजा परीक्षित् के विविध प्रश्न
@@ -22,8 +20,6 @@ title = "०८ प्रश्नविधिः"
 Parikshit enquires about the relations between the Soul and God, the Soul and the Body, God and the Body, and many other points.
 </details>
 </details>
-
-#### श्लोक-१
 
 <details open><summary>मूलम् (वचनम्)</summary>
 
@@ -43,11 +39,24 @@ Parikshit enquires about the relations between the Soul and God, the Soul and th
 1-2. The king said:—O Brahman, when Narada who has the vision and the wisdom of the gods was required by Brahma to tell other people of the excellent qualities of the Supreme Being, destitute of gunas, I wish to know truly, O foremost of those that know the purport of the Vedas, the various persons to whom he (Narada) expounded the truth and what he did and how he did it; for the discourses upon Hari who is of wonderful power are very auspicious for men to hear.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ब्रह्मणा चोदितो ब्रह्मन् गुणाख्यानेऽगुणस्य च।  
 यस्मै यस्मै यथा प्राह नारदो देवदर्शनः॥ १ ॥
 </details>
+
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः</summary>
+
+त्वमेतद्विपुलीकुर्वित्युक्तं विपुली[^v1]करणं राजा पृच्छति **ब्रह्मणेति** । हे ब्रह्मन्! शुक! देवदर्शनः परमात्मदर्शी नारदः ब्रह्मणा चतुर्मुखेन अगुणस्य सत्वादीप्राकृतगुणरहितस्य भगवतः गुणाख्याने गुणानुकथने चोदितः प्रवर्तितः यस्मै यस्मै प्रश्नायेति शेषः । यद्वा पृच्छते इति । यथा प्राह, यादृशमित्यर्थः ॥ १ ॥
+
+[^v1]: A ल
+
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -61,16 +70,6 @@ Parikshit enquires about the relations between the Soul and God, the Soul and th
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 आक्षिपन्नीशस्य देहसम्बन्धः कथं कथं च जीवस्येत्यादिशङ्कां कुर्वन् । बुभुत्सितान् ज्ञातुमीप्सितान् १ हे ब्रह्मन्निति साक्षाद्वेदरूप एव त्वमतो मत्सन्देहमपाकर्तुं समर्थोसीति भावः। देवं सर्वत्र द्योतमानं भगवन्तं दर्शयति निजसेविनां तत्त्वोपदेशेनेति देवदर्शनः । यद् वा, देवस्य हरेर्दर्शनं साक्षात्कारो यस्य स तथा देवैस्तपआदिना द्योतमानैर्दृश्यत इति वा तथा अकारो वासुदेवः स एव देव उपास्यो येषां तेऽदेवा भगवद्भक्तास्तैर्दृश्यते इति वाकारप्रश्लेषेऽर्थः ॥ हेवेदविदां वर पैलादीनां मध्ये वरेति यत्तत्त्वं त्वया ज्ञायते तद्वेदविद्भिर् अपि ज्ञातुमशक्यम् इति भावः। एतत्तत्त्वं नारदव्याससंवादोत्तरव्यासस्याम्बुजोद्भुतश्री-भागवतमकरन्दपानम् एव मन्मनश्चञ्चरीकाभिमतं तत्त्वं तद् एव वेदितुं पातुमिच्छामीत्य् अर्थः । अतो हरेः कथाः कथयस्वेत्यग्रिमेणान्वयः । तत्र हेतुः अद्भुतं मनआल्हादकरं वीर्यं यस्य तस्य ॥१-२॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-त्वमेतद्विपुलीकुर्वित्युक्तं विपुली[^v1]करणं राजा पृच्छति **ब्रह्मणेति** । हे ब्रह्मन्! शुक! देवदर्शनः परमात्मदर्शी नारदः ब्रह्मणा चतुर्मुखेन अगुणस्य सत्वादीप्राकृतगुणरहितस्य भगवतः गुणाख्याने गुणानुकथने चोदितः प्रवर्तितः यस्मै यस्मै प्रश्नायेति शेषः । यद्वा पृच्छते इति । यथा प्राह, यादृशमित्यर्थः ॥ १ ॥
-
-[^v1]: A ल
-
 </details>
 </details>
 
@@ -121,9 +120,20 @@ Devarṣi Nārada was directly instructed by Brahmājī, who was also directly i
 It will appear also that the Lord existed prior to the material creation, and therefore His transcendental name, quality, etc., do not represent any material quality. Whenever, therefore, the Lord is described as *aguṇa,* or without any quality, it does not mean that He has no quality, but that He has no material quality, such as the modes of goodness, passion or ignorance, as the conditioned souls have. He is transcendental to all material conceptions, and thus He is described as *aguṇa.*
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अस्मिन्नध्याये परीक्षिद् भागवतपुराणप्रतिपाद्यं शुकं पृच्छति । तत्र प्रथमं नारदेन विरिञ्चाज्ञापालनं कथमकारि इति भावेन पृच्छति- ब्रह्मणेति ॥ अगुणस्य नित्यनिर्मुक्तसत्वादिगुणस्य सर्वत्र प्रधानस्येति वा । गुणाख्याने इति तादर्थ्ये सप्तमी । व्यासादन्यस्मै यस्मै ॥ १ ॥
 </details>
 
-#### श्लोक-२
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+विपुलीकुर्वित्युक्तं विपुलीकरणं राजा पृच्छति सार्धश्लोकेन । अगुणस्य सत्त्वादिगुण-शून्यस्य । देववद्दर्शनं यस्य स देवदर्शनः ॥ १ ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -133,7 +143,7 @@ It will appear also that the Lord existed prior to the material creation, and th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 एतद् वेदितुमिच्छामि तत्त्वं वे[^m1]दविदां वर!  
 हरेरद‍्भुतवीर्यस्य कथा लो[^m2]कसुमङ्गलाः॥ २ ॥
@@ -144,21 +154,6 @@ It will appear also that the Lord existed prior to the material creation, and th
 _________________
 एतद्वेदितुमिच्छामि तत्त्वं वेदविदां वर ।  
 हरेरद्भुतवीर्यस्य कथा लोकसुमङ्गलाः ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-राजा परीक्षित् ने कहा—भगवन्! आप वेदवेत्ताओंमें श्रेष्ठ हैं। मैं आपसे यह जानना चाहता हूँ कि जब ब्रह्माजीने निर्गुण भगवान‍्के गुणोंका वर्णन करनेके लिये नारदजीको आदेश दिया, तब उन्होंने किन-किनको किस रूपमें उपदेश किया? एक तो अचिन्त्य शक्तियोंके आश्रय भगवान‍्की कथाएँ ही लोगोंका परम मंगल करनेवाली हैं, दूसरे देवर्षि नारदका सबको भगवद्दर्शन करानेका स्वभाव है। अवश्य ही आप उनकी बातें मुझे सुनाइये॥ १-२॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अवरु - यारिगॆ हागू याव रूपदल्लि उपदेश माडिदरु ? ऎम्बुदन्नु तिळिसिरि. अद्भुतवाद शक्तिगळिगॆ आश्रयनागिरुव भगवन्तन कथॆगळु लोकक्कॆ परममङ्गळवन्नु उण्टु माडुववु. आतन विषयवागियू तिळिसिरि. ॥ 2 ॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-परीक्षिद्राजनु हेळिदनु ब्राह्मणोत्तमरे ! देवऋषि नारदरु देवसाक्षात्कार सम्पन्नरु. अवर दर्शन देवर दर्शनक्कॆ समवादुदु. आ महात्मरिगॆ ब्रह्मदेवरु ‘‘वत्सा ! नारदा ! गुणातीतनाद पर मात्मन कल्याणगुणगळन्नु लोकक्कॆ वर्णनॆमाडु’’ ऎन्दु प्रेरणॆ माडिदुदागि हेळिदिरि. ॥ 1 ॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -191,9 +186,25 @@ _________________
 *Śrīmad-Bhāgavatam,* which is full of narrations of the activities of the Supreme Lord, is auspicious for all living beings residing in every planet. One who takes it as belonging to a particular sect is certainly mistaken. *Śrīmad-Bhāgavatam* is certainly a very dear scripture for all the devotees of the Lord, but it is auspicious even for the nondevotees also because it explains that even the nondevotees hovering under the spell of material energy can be delivered from such clutches if they hear the narration of the *Śrīmad-Bhāgavatam* with devotion and attention from the right source representing the Lord by disciplic succession.
 </details>
 </details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+राजा परीक्षित् ने कहा—भगवन्! आप वेदवेत्ताओंमें श्रेष्ठ हैं। मैं आपसे यह जानना चाहता हूँ कि जब ब्रह्माजीने निर्गुण भगवान‍्के गुणोंका वर्णन करनेके लिये नारदजीको आदेश दिया, तब उन्होंने किन-किनको किस रूपमें उपदेश किया? एक तो अचिन्त्य शक्तियोंके आश्रय भगवान‍्की कथाएँ ही लोगोंका परम मंगल करनेवाली हैं, दूसरे देवर्षि नारदका सबको भगवद्दर्शन करानेका स्वभाव है। अवश्य ही आप उनकी बातें मुझे सुनाइये॥ १-२॥
 </details>
 
-#### श्लोक-३
+<details><summary>कन्नड</summary>
+
+अवरु - यारिगॆ हागू याव रूपदल्लि उपदेश माडिदरु ? ऎम्बुदन्नु तिळिसिरि. अद्भुतवाद शक्तिगळिगॆ आश्रयनागिरुव भगवन्तन कथॆगळु लोकक्कॆ परममङ्गळवन्नु उण्टु माडुववु. आतन विषयवागियू तिळिसिरि. ॥ 2 ॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+परीक्षिद्राजनु हेळिदनु ब्राह्मणोत्तमरे ! देवऋषि नारदरु देवसाक्षात्कार सम्पन्नरु. अवर दर्शन देवर दर्शनक्कॆ समवादुदु. आ महात्मरिगॆ ब्रह्मदेवरु ‘‘वत्सा ! नारदा ! गुणातीतनाद पर मात्मन कल्याणगुणगळन्नु लोकक्कॆ वर्णनॆमाडु’’ ऎन्दु प्रेरणॆ माडिदुदागि हेळिदिरि. ॥ 1 ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -208,7 +219,7 @@ _________________
 O Highly blessed sage, be pleased to discourse upon them so fully that I may settle my mind, freed from attachments, on Krishna who is the Atman of all, and cast off my body.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 क[^m3]थयस्व महाभाग! यथाऽहमखिलात्मनि।  
 कृष्णे निवेश्य निःसङ्गं मनस्त्यक्ष्ये कलेवरम्॥ ३ ॥
@@ -219,15 +230,15 @@ _________________
 कृष्णे निवेश्य निःसङ्गं मनस्त्यक्ष्ये कलेवरम् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-महाभाग्यवान् शुकदेवजी! आप मुझे ऐसा उपदेश कीजिये कि मैं अपने आसक्तिरहित मनको सर्वात्मा भगवान् श्रीकृष्णमें तन्मय करके अपना शरीर छोड़ सकूँ॥ ३॥
+<details><summary>वीरराघवः</summary>
+
+कथयस्व, हे महाभाग! बुद्धिमन्! सर्वान्तरात्मनि कृष्णे निस्सङ्गं मनो निवेशेय कलेबरं त्यक्ष्ये भगवत्कथाः शृण्वन् तमेवावसाने स्मरन् देहं त्यक्ष्यामि अतः कथयस्वेत्यर्थः ॥ ३ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-शुकमहात्मरे ! तावु वेदज्ञरल्लियू श्रेष्ठरादवरु. सङ्गरहितवाद नन्न मनस्सु सर्वात्मकवाद श्रीकृष्णनल्लि तन्मयवागिसि शरीरवन्नु बिडबेकॆन्दिरुव ननगॆ भगवद्विष यवन्नु वर्णिसिरि. ॥ 3 ॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -237,13 +248,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 हरेरिति सार्द्धम् ॥ अतः हे महाभाग ! लोकानां सर्वेषां सुमङ्गलाः अद्भुतवीर्यस्य हरेः कथाः कथयस्वेति । यथाहंममतास्पदानि राज्यादीनि त्यक्तवानेव तथा निःसङ्गं मनः अखिलात्मनि कृष्णे निवेश्य अहंतास्पदं कलेवरं त्यक्ष्ये त्यक्ष्यामि । इति स्वप्रयत्नो दर्शितः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-कथयस्व, हे महाभाग! बुद्धिमन्! सर्वान्तरात्मनि कृष्णे निस्सङ्गं मनो निवेशेय कलेबरं त्यक्ष्ये भगवत्कथाः शृण्वन् तमेवावसाने स्मरन् देहं त्यक्ष्यामि अतः कथयस्वेत्यर्थः ॥ ३ ॥
 </details>
 </details>
 
@@ -277,9 +281,33 @@ It is the duty of the sane to hear *Śrīmad-Bhāgavatam* from a self-realized s
 Mahārāja Parīkṣit had already given up all his connections with his kingdom and family, the most attractive features of materialism, but still he was conscious of his material body. He wanted to be free of such bondage also by the constant association of the Lord.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+नारदव्याससंवादानन्तरं व्यासमुखविगलितभागवतोक्तहरिकथाप्रथनमेव मदभीष्ट-मितीदमेव तत्वं वेदितुमिच्छामीत्युक्तमिति भावेनाह- हरेरिति ॥ यथा प्रथितश्रुतगुणोपसंहारपूर्वकं निःसङ्गं मनः कृष्णे निवेश्य अहम् इदं कलेवरं त्यक्ष्ये तथा प्रथयस्वेत्यन्वयः ॥ २-३ ॥
 </details>
 
-#### श्लोक-४
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+तत्त्वं यथा स्यात्तथा । हरिकथाप्रस्तावायान्यांश्चार्थान्प्रष्टुं तावत्स्वस्य हरिकथा-साध्यप्रयोजनं दर्शयंस्ताः प्रथयस्वेति प्रार्थयते ॥ हरेरिति ॥ व्यासोपदिष्टभागवतोक्ता हरिकथाः प्रथयस्व विस्तारेण कथयस्व । यतो लोकानां सुष्टु मङ्गलं याभ्यस्ताः । भग एव भागो, महान् भागो यस्य, हे महाभाग ॥ २-३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+महाभाग्यवान् शुकदेवजी! आप मुझे ऐसा उपदेश कीजिये कि मैं अपने आसक्तिरहित मनको सर्वात्मा भगवान् श्रीकृष्णमें तन्मय करके अपना शरीर छोड़ सकूँ॥ ३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+शुकमहात्मरे ! तावु वेदज्ञरल्लियू श्रेष्ठरादवरु. सङ्गरहितवाद नन्न मनस्सु सर्वात्मकवाद श्रीकृष्णनल्लि तन्मयवागिसि शरीरवन्नु बिडबेकॆन्दिरुव ननगॆ भगवद्विष यवन्नु वर्णिसिरि. ॥ 3 ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -294,7 +322,7 @@ Mahārāja Parīkṣit had already given up all his connections with his kingdom
 For, the Glorious Lord soon (before long) enters the heart of that man who daily listens with faith to discourses on His deeds and also sings of them.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 शृण्वतः श्रद्धया नित्यं गृणतश्च स्वचेष्टितम्।  
 कालेन[^m4] नातिदीर्घेण भगवान् विशते हृदि॥ ४ ॥
@@ -305,15 +333,18 @@ _________________
 कालेन नातिदीर्घेण भगवान्विशते हृदि ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-जो लोग उनकी लीलाओंका श्रद्धाके साथ नित्य श्रवण और कथन करते हैं, उनके हृदयमें थोड़े ही समयमें भगवान् प्रकट हो जाते हैं॥ ४॥
+<details><summary>वीरराघवः</summary>
+
+अल्पकालकथाश्रवणेन कथमवसाने स्मृतिः सम्पद्यते इत्यत आह - **शृण्वत** इति । भगवान् स्वचेष्टितं नित्यं श्रद्धया शृण्वतो गृणतः क[^v4]थयतश्च पुंसः हृदये नातिदीर्घेणाल्पेन कालेन विशति शृण्वतो गृणतश्च चित्तं तत्स्मरणप्रवणमेव भवतीत्यर्थः ॥ ४ ॥
+
+[^v4]: W Omits कथयतश्च पुंसः
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-भगवन्तन दिव्यलीलॆगळन्नु दिन-दिनवू श्रद्धॆयिन्द श्रवणिसुववर, सङ्कीर्तनॆ माडुववर हृदयदल्लि अवनु शीघ्रवागि प्रवेशिसि अल्ले प्रगटनागुत्तानॆ. ॥ 4 ॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -333,16 +364,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 शृण्वत इति ॥ भगवान् स्वचेष्टितं श्रद्धया नित्यं शृण्वतो गृणतो वर्णयतश्च पुरुषस्य हृदि स्वप्रयत्नं विनापि नातिदीर्घेण स्वल्पेनैव कालेन स्वयमेव विशते । तडार्थः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-अल्पकालकथाश्रवणेन कथमवसाने स्मृतिः सम्पद्यते इत्यत आह - **शृण्वत** इति । भगवान् स्वचेष्टितं नित्यं श्रद्धया शृण्वतो गृणतः क[^v4]थयतश्च पुंसः हृदये नातिदीर्घेणाल्पेन कालेन विशति शृण्वतो गृणतश्च चित्तं तत्स्मरणप्रवणमेव भवतीत्यर्थः ॥ ४ ॥
-
-[^v4]: W Omits कथयतश्च पुंसः
-
 </details>
 </details>
 
@@ -382,9 +403,33 @@ Cheap devotees or materialistic devotees of the Lord are very much desirous to s
 The pseudodevotee, however, is very anxious to see the Lord according to his whims, not making any serious effort to hear *Śrīmad-Bhāgavatam* regularly and without detachment from material benefit. That is not the way recommended by an authority like Mahārāja Parīkṣit, who heard and benefited by hearing *Śrīmad-Bhāgavatam.*
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+श्रवणादिनेदं फलं स्यादित्याह- शृृण्वत इति ॥ ४ ॥
 </details>
 
-#### श्लोक-५
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+हरिकथाश्रवणादिनाऽन्येषामपि फलं दर्शयति ॥ शृण्वत इति ॥ ४ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जो लोग उनकी लीलाओंका श्रद्धाके साथ नित्य श्रवण और कथन करते हैं, उनके हृदयमें थोड़े ही समयमें भगवान् प्रकट हो जाते हैं॥ ४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+भगवन्तन दिव्यलीलॆगळन्नु दिन-दिनवू श्रद्धॆयिन्द श्रवणिसुववर, सङ्कीर्तनॆ माडुववर हृदयदल्लि अवनु शीघ्रवागि प्रवेशिसि अल्ले प्रगटनागुत्तानॆ. ॥ 4 ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -399,49 +444,10 @@ The pseudodevotee, however, is very anxious to see the Lord according to his whi
 Krishna enters the lotus of His devotees' heart through the path of the ear, and rids it of all impurity, just as the season called Sarat turns the water clear.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 प्रविष्टः कर्णरन्ध्रेण स्वानां भावसरोरुहम्।  
 धुनोति शमलं कृष्णः सलिलस्य यथा शरत्॥ ५ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-श्रीकृष्ण कानके छिद्रोंके द्वारा अपने भक्तोंके भावमय हृदयकमलपर जाकर बैठ जाते हैं और जैसे शरद् ऋतु जलका गँदलापन मिटा देती है, वैसे ही वे भक्तोंके मनोमलका नाश कर देते हैं॥ ५॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-भगवान् श्रीकृष्णनु किविगळ रन्ध्रगळ मूलक भक्तर भावमय हृदयकमलवन्नु प्रवेशिसि अल्लि बॆळगुत्तानॆ. शरदृतुवु बग्गडवाद नीरिन कॆसरु-कॊळॆयन्नु होगलाडिसुवन्तॆ भक्तर मनस्सिन कश्मलवन्नु होगलाडिसुत्तानॆ. ॥ 5 ॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-भाव-सरोरुहंहृदय-कमलं प्रविष्टश् च तद्-गतं सर्वं[^२१४] मलं धुनोति। सलिलस्येति । द्रव्यान्तर-व्यामिश्रणादिना कुम्भ-स्थे जले शोधिते तद् एव केवलं शुध्यति न तु नदी-तडागादि-गतम्, स च मलः कुम्भस्यान्तस् तिष्ठत्य् एव न तु सर्वथा विलीयते । अत एव किंचिच् चलनेन पुनः क्षुभ्यति च । एवं तपोदानादि प्रायश्चित्तं न सर्वथा सर्वेषां सर्वं पापं धुनोति, किन्तु सावशेषम्, तच् च कस्यचिद् एव, किंचिद् एव, हृदि प्रविष्ट-मात्रस् तु श्री-कृष्णः सर्वेषां[^२१५] सर्वं पापं निःशेषं हरतीत्य् अनेन दृष्टान्तेनोक्तं—सलिलस्य मलं यथा शरद् इति ॥५॥
-
-[^२१४]:
-    सर्वं मलम् इति मूल-स्थ-शमलम् इत्य् अस्यार्थः ।
-
-
-[^२१५]:
-    सर्वेषाम् इत्य्-आदि । अत्र सर्वेषाम् एव सर्वम् एव निःशेषम् एव हरत्य् एव इत्य् अवधारण-चतुष्टयं ज्ञेयम् ।
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-कथारूपेण भगवानेव प्रविष्टः सन्भावसरोरुहं हृदयकमलं तत्रान्तर्यामी सदा स्थितोप्युदासीन एव कर्णप्रविष्टः । कृष्णश् च जीवमामज्जयति स्वस्मिन्निति ध्वनितं भावो दास्यसख्यादिस्तद्रूपम् एव कमलम् इति वा शमलं कामक्रोधादि धुनोति ननु नात्यद्भुतम् इदं यतो ज्ञानयोगादयोप्येतत्कर्तुं प्रभवन्त्यत आह सलिलस्येति । द्रव्यान्तरमिश्रणादिना कुम्भस्थे जले शोधिते तद् एव केवलं शुध्यति न तु तडागादिगतं स च मलः कुम्भस्यान्तस्तिष्ठत्येव न तु सर्वथा विलीयतेऽत एव किचिच्चलने क्षुभ्यति च एवम् एव ज्ञानयोगतपआदयो न सर्वेषां किं तु कस्यचिदेव तस्यापि न सर्वथा किं तु किञ्चिदेव न तु सावशेषं कथञ्चिदेव हृदयमालिन्यं धुन्वन्ति तद् उक्तं—
-
-
-> यमादिभिर्योगपथैः कामलोमहतो मुहुः । 
-
-मुकुन्दसेवया यद्वत्तथाद्धात्मा न शाम्यति ॥ 
-
-इति हृदि प्रविष्टमात्रस्तु कृष्णः सर्वेषाम् अपि सर्वम् अपि निःशेषम् एवेति शरदृष्टान्तः सर्वेषाम् एव सर्वम् एव निःशेषम् एव हरत्येवेत्यवधारणचतुष्टयमत्र बोध्यम् ॥५॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-प्रविष्ट इति ॥ कथाश्रवणद्वारा कर्णरन्ध्रेण स्वानां भक्तानां भावसरोरुहं हृदयकमलं प्रविष्टः कृष्णस्तत्रत्यं शमलं पापं यथा सलिलस्य निःशेषं मलं शरद्धरति तथा धुनोति निरस्यति । अयं भावः । कतकादिना कुम्भस्थे जले शोधिते तदेव केवलं शुद्धयति नतु तडागादिगतम् । स च मलः कुम्भस्यान्तस्स्तिष्ठत्येव किंचित्चलने क्षुभ्यति च । एवं तपोदानादिकं न सर्वथा सर्वेषां सर्वं पापं धुनोति किन्तु सावशेषं कस्यचित्कञ्चिदेव । श्रीकृष्णस्तु हृदि प्रविष्टमात्रः सर्वेषां सर्वं पापं निःशेषं हरतीति
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -454,6 +460,36 @@ Krishna enters the lotus of His devotees' heart through the path of the ear, and
 
 [^v6]: W मलं
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+भाव-सरोरुहंहृदय-कमलं प्रविष्टश् च तद्-गतं सर्वं[^२१४] मलं धुनोति। सलिलस्येति । द्रव्यान्तर-व्यामिश्रणादिना कुम्भ-स्थे जले शोधिते तद् एव केवलं शुध्यति न तु नदी-तडागादि-गतम्, स च मलः कुम्भस्यान्तस् तिष्ठत्य् एव न तु सर्वथा विलीयते । अत एव किंचिच् चलनेन पुनः क्षुभ्यति च । एवं तपोदानादि प्रायश्चित्तं न सर्वथा सर्वेषां सर्वं पापं धुनोति, किन्तु सावशेषम्, तच् च कस्यचिद् एव, किंचिद् एव, हृदि प्रविष्ट-मात्रस् तु श्री-कृष्णः सर्वेषां[^२१५] सर्वं पापं निःशेषं हरतीत्य् अनेन दृष्टान्तेनोक्तं—सलिलस्य मलं यथा शरद् इति ॥५॥
+
+[^२१४]:
+    सर्वं मलम् इति मूल-स्थ-शमलम् इत्य् अस्यार्थः ।
+
+[^२१५]:
+    सर्वेषाम् इत्य्-आदि । अत्र सर्वेषाम् एव सर्वम् एव निःशेषम् एव हरत्य् एव इत्य् अवधारण-चतुष्टयं ज्ञेयम् ।
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+कथारूपेण भगवानेव प्रविष्टः सन्भावसरोरुहं हृदयकमलं तत्रान्तर्यामी सदा स्थितोप्युदासीन एव कर्णप्रविष्टः । कृष्णश् च जीवमामज्जयति स्वस्मिन्निति ध्वनितं भावो दास्यसख्यादिस्तद्रूपम् एव कमलम् इति वा शमलं कामक्रोधादि धुनोति ननु नात्यद्भुतम् इदं यतो ज्ञानयोगादयोप्येतत्कर्तुं प्रभवन्त्यत आह सलिलस्येति । द्रव्यान्तरमिश्रणादिना कुम्भस्थे जले शोधिते तद् एव केवलं शुध्यति न तु तडागादिगतं स च मलः कुम्भस्यान्तस्तिष्ठत्येव न तु सर्वथा विलीयतेऽत एव किचिच्चलने क्षुभ्यति च एवम् एव ज्ञानयोगतपआदयो न सर्वेषां किं तु कस्यचिदेव तस्यापि न सर्वथा किं तु किञ्चिदेव न तु सावशेषं कथञ्चिदेव हृदयमालिन्यं धुन्वन्ति तद् उक्तं—
+
+> यमादिभिर्योगपथैः कामलोमहतो मुहुः । 
+
+मुकुन्दसेवया यद्वत्तथाद्धात्मा न शाम्यति ॥ 
+
+इति हृदि प्रविष्टमात्रस्तु कृष्णः सर्वेषाम् अपि सर्वम् अपि निःशेषम् एवेति शरदृष्टान्तः सर्वेषाम् एव सर्वम् एव निःशेषम् एव हरत्येवेत्यवधारणचतुष्टयमत्र बोध्यम् ॥५॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+प्रविष्ट इति ॥ कथाश्रवणद्वारा कर्णरन्ध्रेण स्वानां भक्तानां भावसरोरुहं हृदयकमलं प्रविष्टः कृष्णस्तत्रत्यं शमलं पापं यथा सलिलस्य निःशेषं मलं शरद्धरति तथा धुनोति निरस्यति । अयं भावः । कतकादिना कुम्भस्थे जले शोधिते तदेव केवलं शुद्धयति नतु तडागादिगतम् । स च मलः कुम्भस्यान्तस्स्तिष्ठत्येव किंचित्चलने क्षुभ्यति च । एवं तपोदानादिकं न सर्वथा सर्वेषां सर्वं पापं धुनोति किन्तु सावशेषं कस्यचित्कञ्चिदेव । श्रीकृष्णस्तु हृदि प्रविष्टमात्रः सर्वेषां सर्वं पापं निःशेषं हरतीति
 </details>
 </details>
 
@@ -474,7 +510,6 @@ Krishna enters the lotus of His devotees' heart through the path of the ear, and
 प्रविष्ट इति । कथा-रूपेण भगवान् एव प्रविष्टः सन् भाव-सरोरुहं हृदय-कमलम् इति तत्रान्तर्यामी सदा स्थितोऽप्य् उदासीन एव कर्ण-प्रविष्टः कृष्ण एव जीवं स्वस्मिन्न् आसञ्जयतीति ध्वनितम् । भावो दास्य-सख्यादिः । तद्-रूपम् एव कमलम् इति वा । शमलं काम-क्रोधादि धुनोति ।
 
 ननु, नात्यद्भुतम् इदं यतो ज्ञान-योगादयोऽप्य् एतं कर्तुं प्रभवन्ति ? इत्य् अत आह—सलिलस्येति । द्रव्यान्तर-व्यामिश्रणादिना कुम्भस्थे जले शोधिते तद् एव केवलं शुद्ध्यति, न तु सर्वथा विलीयते । अत एव किञ्चिच् चलने पुनः क्षुभ्यति च । एवम् एव ज्ञान-योग-तप-आदयो न सर्वेषाम्, किन्तु कस्यचिद् एव । तस्यापि न सर्वथा किन्तु किञ्चिद् एव न तु स-विशेषम् । कथञ्चिद् एव हृदय-मालिन्यं धुन्वन्ति । यद् उक्तम्—
-
 
 > यमादिभिर् योग-पथैः काम-लोभ-हतो मुहुः ।  
 > मुकुन्द-सेवया यद्वत् तथात्माद्धा न शाम्यति ॥ [भा।पु। १.६.३६] इति ।
@@ -505,9 +540,33 @@ By sincere efforts to hear *Śrīmad-Bhāgavatam* one realizes his constitutiona
 Purification of the heart by culture of knowledge or mystic *yoga* may be all right for the time being for an individual person, but it is like the cleansing of a small quantity of stagnant water by chemical processes. Such clarification of water may stand for the time being and the sediments settle down, but by a slight agitation everything becomes muddy. The idea is that devotional service to the Lord is the only method of cleansing the heart for good. Whereas other methods may be superficially good for the time being, there is a risk of becoming muddy again due to agitation of the mind. Devotional service to the Lord, with specific attention for hearing *Śrīmad-Bhāgavatam* regularly and always, is the best recommended method for liberation from the clutches of illusion.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+ततः किं तत्राह- प्रविष्ट इति ॥ ५ ॥
 </details>
 
-#### श्लोक-६
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+भावसरोरुहं हृदयकमलम् ॥ ५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+श्रीकृष्ण कानके छिद्रोंके द्वारा अपने भक्तोंके भावमय हृदयकमलपर जाकर बैठ जाते हैं और जैसे शरद् ऋतु जलका गँदलापन मिटा देती है, वैसे ही वे भक्तोंके मनोमलका नाश कर देते हैं॥ ५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+भगवान् श्रीकृष्णनु किविगळ रन्ध्रगळ मूलक भक्तर भावमय हृदयकमलवन्नु प्रवेशिसि अल्लि बॆळगुत्तानॆ. शरदृतुवु बग्गडवाद नीरिन कॆसरु-कॊळॆयन्नु होगलाडिसुवन्तॆ भक्तर मनस्सिन कश्मलवन्नु होगलाडिसुत्तानॆ. ॥ 5 ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -522,7 +581,7 @@ Purification of the heart by culture of knowledge or mystic *yoga* may be all ri
 The man whose mind is thus purified, becomes free from all afflictions of Samsara and does not thereafter leave (forget) the feet of Sri Krishna, just as a traveller who has at last (after all his wanderings), returned home, would not leave it.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 धौतात्मा पुरुषः कृष्णपादमूलं न मुञ्चति।  
 मु[^m5]क्तसर्वपरिक्लेशः पान्थः स्वशरणं यथा॥ ६ ॥
@@ -531,15 +590,15 @@ The man whose mind is thus purified, becomes free from all afflictions of Samsar
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-जिसका हृदय शुद्ध हो जाता है, वह श्रीकृष्णके चरणकमलोंको एक क्षणके लिये भी नहीं छोड़ता—जैसे मार्गके समस्त क्लेशोंसे छूटकर घर आया हुआ पथिक अपने घरको नहीं छोड़ता॥ ६॥
+<details><summary>वीरराघवः</summary>
+
+ततश्च कृतार्थो भवतीत्याह - **धौतात्मेति** । धौतातेमा शुद्धमनाः पुरुषः कृष्णस्य पादमूलं न मुञ्चति ? तदेव स्मरतीति भावः । कथम्भूतो न मुञ्चति ? मुक्तसर्वपरिक्लेशः मुक्ताः सर्वे रागद्वेषादयः परिक्लेशः येन सः । यथा पान्थः प्रवासादागतः स्वशरणं स्वगृहं न मुञ्चति तथा इत्यर्थः ॥ ६ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-दारियल्लि ऒदगिद ऎल्ल कष्ट-कार्पण्यगळन्नू दाटि मनॆगॆ हिन्दिरुगिदवनु हेगॆ तन्न मनॆयन्नु बिट्टुहोगुवुदिल्लवो हागॆये भगवन्तन प्रवेशदिन्द हृदयशुद्धियन्नु पडॆद सुकृ तियु श्रीकृष्णपरमात्मन चरणकमलगळन्नु क्षणकालवू तॊरॆयुवुदिल्ल. ॥ 6 ॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -557,13 +616,6 @@ The man whose mind is thus purified, becomes free from all afflictions of Samsar
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 धौतात्मेति ॥ धौतात्मा निष्पापः मुक्तास्त्यक्ताः सर्वे परिक्लेशाः अविद्यास्मितादयो धनार्जनाद्याश्च येन सः पुरुषः पान्थः प्रवासादागतः स्वशरणं गृहं यथा न त्यजति तथा कृष्णपादमूलं न मुञ्चति ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-ततश्च कृतार्थो भवतीत्याह - **धौतात्मेति** । धौतातेमा शुद्धमनाः पुरुषः कृष्णस्य पादमूलं न मुञ्चति ? तदेव स्मरतीति भावः । कथम्भूतो न मुञ्चति ? मुक्तसर्वपरिक्लेशः मुक्ताः सर्वे रागद्वेषादयः परिक्लेशः येन सः । यथा पान्थः प्रवासादागतः स्वशरणं स्वगृहं न मुञ्चति तथा इत्यर्थः ॥ ६ ॥
 </details>
 </details>
 
@@ -605,9 +657,33 @@ The example set herein is very appropriate. A traveler leaves home to search for
 A pure devotee of the Lord is exactly in a family tie with the Lord, and therefore he is undeterred in discharging his duty in a full affectionate tie with the Lord.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+तत्फलमाह- धौतात्मेति ॥ पान्थः पथिकः । स्वशरणं स्वगृहम् । शरणं गृहरक्षित्रोरित्यभिधानात् ॥ ६ ॥
 </details>
 
-#### श्लोक-७
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+पान्थः पथिकः । प्रवासादागत इति यावत् । स्वशरणं स्वगृहं यथा न मुञ्चति तद्वत् ॥ ६ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जिसका हृदय शुद्ध हो जाता है, वह श्रीकृष्णके चरणकमलोंको एक क्षणके लिये भी नहीं छोड़ता—जैसे मार्गके समस्त क्लेशोंसे छूटकर घर आया हुआ पथिक अपने घरको नहीं छोड़ता॥ ६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+दारियल्लि ऒदगिद ऎल्ल कष्ट-कार्पण्यगळन्नू दाटि मनॆगॆ हिन्दिरुगिदवनु हेगॆ तन्न मनॆयन्नु बिट्टुहोगुवुदिल्लवो हागॆये भगवन्तन प्रवेशदिन्द हृदयशुद्धियन्नु पडॆद सुकृ तियु श्रीकृष्णपरमात्मन चरणकमलगळन्नु क्षणकालवू तॊरॆयुवुदिल्ल. ॥ 6 ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -622,21 +698,30 @@ A pure devotee of the Lord is exactly in a family tie with the Lord, and therefo
 You truly know how Atman (jiva) has none of the bhutas in his self, and is invested with a body made of the bhutas, by chance or through any cause, (and so be pleased to tell me of the truth).
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 यदधातुमतो ब्रह्मन् देहारम्भोऽस्य धातुभिः।  
 यदृच्छया हेतुना वा भवन्तो जानते यथा॥ ७ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-भगवन्! जीवका पंचभूतोंके साथ कोई सम्बन्ध नहीं है। फिर भी इसका शरीर पंचभूतोंसे ही बनता है। तो क्या स्वभावसे ही ऐसा होता है, अथवा किसी कारणवश—आप इस बातका मर्म पूर्णरीतिसे जानते हैं॥ ७॥
+<details><summary>वीरराघवः</summary>
+
+एवं श्रवणौत्सुक्यमाविष्कृत्य अज्ञातानर्थान् प्रष्टव्यान् क्रमेण प्र[^v7]वक्ष्यमाणः तावत् सन्दि[^v8]ग्धानर्थान् पृच्छति - यदिति । हे ब्रह्मन्! अधातुमतः स्वरूपतः भौतिकदोषहीनस्य अस्य जीवस्य देहारम्भश्च धातुभिरेव स्यदिति तु ज्ञातमित्यर्थः । इदन्तु संशयविषयमित्याह स च देहारम्भः किं यदृच्छयाऽहै[^v9]तुकः, हेतुना वा[^v10] सहेतुको वा इत्यर्थः । एतद्भवन्तो यथावत् जानते । अतः कथयन्तु इति शेषः ॥ ७ ॥
+
+[^v7]: A,B Omit प्र
+
+[^v8]: W ग्धार्थान्
+
+[^v9]: A,B हे
+
+[^v10]: W ऽपि
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-पूज्यरे! जीवक्कॆ पञ्चभूतगळ सम्बन्धवु किञ्चित्तू इल्ल. आदरू आतन शरीरवु पञ्च-भूतगळिन्दले निर्मितवागुवुदु. इदु स्वाभाविकवागिये हीगॆ आगुवुदो अथवा यावुदादरू कारणक्कॆ वशवागि हीगॆ आगुवुदो ? ई रहस्यवु तमगॆ तिळिदे इदॆ. ॥ 7 ॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -656,22 +741,6 @@ You truly know how Atman (jiva) has none of the bhutas in his self, and is inves
 ८ ॥ अवश्यं च विशेषो वाच्य इत्याह—अज इति ॥ भूतानां व्यष्ट्युपाधीनामात्मा नियन्ता समष्ट्युपाधित्वात् अजो ब्रह्मा यस्य नाभिद्मात्समुद्भूतः सन् येनानुगृह्लीता तस्य रूपं ददृशे दृष्टवान् । तदार्षः । एतच्च तस्यापि द्रष्टुरीशस्येति श्लोकोक्तमनूद्यते अग्रे च स्पष्टीभविष्यति । ततश्च यस्यानुग्रहादेव भूतानि व्यष्ट्युपाधिप्राणिनः सृजति तं कथय ।  
 ९ ॥ स चापीति ॥ विश्वस्य स्थितिः उद्भवः अप्ययश्च यस्मात्सः मायया ईशः सर्वगुहाशयः अन्तर्यामी स पुरुषोऽपि आत्ममायां मुक्त्वा त्यक्त्वा यत्र शेते येन रूपेणावतिष्ठते सृष्ट्यादिलीलात उपरतो भवति तत्कथय ।  
 १० ॥ पुरुषेति ॥ पुरुषावयवैः सपालाः लोकाः पूर्वं कल्पिता इति । “यस्येहावयवै-
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-एवं श्रवणौत्सुक्यमाविष्कृत्य अज्ञातानर्थान् प्रष्टव्यान् क्रमेण प्र[^v7]वक्ष्यमाणः तावत् सन्दि[^v8]ग्धानर्थान् पृच्छति - यदिति । हे ब्रह्मन्! अधातुमतः स्वरूपतः भौतिकदोषहीनस्य अस्य जीवस्य देहारम्भश्च धातुभिरेव स्यदिति तु ज्ञातमित्यर्थः । इदन्तु संशयविषयमित्याह स च देहारम्भः किं यदृच्छयाऽहै[^v9]तुकः, हेतुना वा[^v10] सहेतुको वा इत्यर्थः । एतद्भवन्तो यथावत् जानते । अतः कथयन्तु इति शेषः ॥ ७ ॥
-
-[^v7]: A,B Omit प्र
-
-[^v8]: W ग्धार्थान्
-
-[^v9]: A,B हे
-
-[^v10]: W ऽपि
-
 </details>
 </details>
 
@@ -708,9 +777,33 @@ Indirectly it is confirmed that the Supreme Being, the Lord, makes no such mater
 In the process of devotional service, the first step is to take shelter of the spiritual master and then inquire from the spiritual master all about the process. This inquiry is essential for immunity to all kinds of offenses on the path of devotional service. Even if one is fixed in devotional service like Mahārāja Parīkṣit, he must still inquire from the realized spiritual master all about this. In other words, the spiritual master must also be well versed and learned so that he may be able to answer all these inquiries from the devotees. Thus one who is not well versed in the authorized scriptures and not able to answer all such relevant inquiries should not pose as a spiritual master for the matter of material gain. It is illegal to become a spiritual master if one is unable to deliver the disciple.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+इत्थं भागवतार्थकथनश्रवणादेः पुरुषार्थहेतुत्वमुक्त्वा स्वतश्चिद्रूपस्य ओहस्य देह-सम्बन्धहेतुं पृच्छति- यदिति ॥ अधातुमतः स्वतः प्रकृत्यादिधातुसम्बन्धरहितस्य नित्यस्य जीवस्यास्य धातुभिः प्रकृत्यादिभिर् उपादानकारणैर् देहारम्भोऽस्तीति यत् तत् किं यदृच्छया केवलेश्वरेच्छया निमित्तभूतया उतान्येन हेतुना कर्मणा ? अत्र हरीच्छैव हेतुः । तां विना हेत्वन्तरमप्यस्तीति प्रश्नतात्पर्यम् । भवन्तस् तदेतद् यथा यथावज् जानते तदस्माकं वदन्त्विति शेषः । धातुभिर् नित्ययोगो नास्तीति अधातुमद् इत्युक्तम् । ‘धातुर्वातादिशब्दादिगैरिकादित्वगादिषु । महाभूतेष्विन्द्रियेषु शब्दयोनिस्वभावयोः’ इत्याभिधानम् ॥ ७ ॥
 </details>
 
-#### श्लोक-८
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+एवं हरिकथाश्रवणस्य पुरुषार्थहेतुत्वमुपपाद्य सन्दिग्धार्थान्पृच्छति ॥ यदधातुमत इत्यादिना ॥ अधातुमतः । अत्र पृथिव्यादयो धातुशब्दवाच्यास्तद्विकारी देहो(तद्विकारात्तद्देहः) धातुमानित्युच्यते । जीवस्तु नित्यचिद्रूपो न धातुमान् । अतो धातुमद्भिन्नस्यास्य जीवस्य धातुभिः पृथिव्यादिभिर्देहारम्भः देहोत्पत्तिरिति यत् तत्किं यदृच्छया केवलेश्वरेच्छयोतान्येनाप्यनादिना हेतुना । भवन्तस्तदेतद्यथा यथावज्जानते । अतस्तद्वदन्तु इति शेषः । ईश्वरेच्छातिरिक्तं स्वतश्चिद्रूपस्य जीवस्य देहसम्बन्धापादकं प्रधानं कारणं किञ्चिदस्ति न वेति प्रश्नाशयः ॥ ७ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+भगवन्! जीवका पंचभूतोंके साथ कोई सम्बन्ध नहीं है। फिर भी इसका शरीर पंचभूतोंसे ही बनता है। तो क्या स्वभावसे ही ऐसा होता है, अथवा किसी कारणवश—आप इस बातका मर्म पूर्णरीतिसे जानते हैं॥ ७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+पूज्यरे! जीवक्कॆ पञ्चभूतगळ सम्बन्धवु किञ्चित्तू इल्ल. आदरू आतन शरीरवु पञ्च-भूतगळिन्दले निर्मितवागुवुदु. इदु स्वाभाविकवागिये हीगॆ आगुवुदो अथवा यावुदादरू कारणक्कॆ वशवागि हीगॆ आगुवुदो ? ई रहस्यवु तमगॆ तिळिदे इदॆ. ॥ 7 ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -726,7 +819,7 @@ In the process of devotional service, the first step is to take shelter of the s
 So also Iswara from whose navel sprang the lotus which represents the formation and the arrangements of the world, was described as having the same forms and the same number of members of the body as man, only the measurements being His own and separate; (then) what is the difference between Him and the man of limited nature?
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 आसीद्यदुदरात् पद्मं लोकसंस्थानलक्षणम्।  
 यावानयं वै पुरुष इयत्तावयवैः[^m6] पृथक्।  
@@ -738,33 +831,6 @@ So also Iswara from whose navel sprang the lotus which represents the formation 
 
 [^m8]: M,Ma तथाऽ
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-(आपने बतलाया कि) भगवान‍्की नाभिसे वह कमल प्रकट हुआ, जिसमें लोकोंकी रचना हुई। यह जीव अपने सीमित अवयवोंसे जैसे परिच्छिन्न है, वैसे ही आपने परमात्माको भी सीमित अवयवोंसे परिच्छिन्न-सा वर्णन किया (यह क्या बात है?)॥ ८॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-भगवन्तन नाभियिन्द ऒन्दु कमलवु उण्टायितु मत्तु अदरिन्द लोकगळ सृष्टियायितु ऎन्दु तावु हेळिदिरि. ई जीवियु तन्न सीमित अवयवगळिन्द परिच्छिन्नविरुवन्तॆये परमात्मनन्नू कूड सीमित अवयवगळिन्द परिच्छिन्नदन्तॆ नीवु वर्णिसिदिरि. इदु हेगॆ हॊन्दुत्तदॆ ? ॥ 8 ॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-यश् चासाव् ईश्वरः, सोऽप्य् एतत्-तुल्य-देहवान् प्रोक्तः, अतस् तस्य को विशेषः ? इत्य् आशयेन पृच्छति—आसीद् इति सार्धेन । लोकानां संस्थानं रचना, तद् एव लक्षणं स्वरूपं यस्य, तत् त्रैलोक्यात्मकं पद्मं यस्योदराद् आसीत् । असाव् ईश्वर इयत्ता-युक्तैः स्व-परिमितैर् अवयवैर् अयं लौकिकः पुरुषो यावान् यत्-सङ्ख्याकावयव-युक्तः, तावान् प्रोक्तः संस्थावान्, अवयववान् इव च प्रोक्तः । अतः को विशेषस् तस्य ? इति ॥८॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-अतो जीवतुल्यदेहवत्त्वात् तस्येशस्य ॥८॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-आसीदिति सार्द्धम् ॥ लोकानां संस्थानं रचना तदेव लक्षणं स्वरूपं यस्य तत्पद्मं यस्योदरादासीत् असावीश्वरः इयत्तायुक्तैः परिमितैरेवयवैः करचरणादिभिश्शयं प्राकृतः पुरुषो यावान् यावत्सङ्ख्याकावयवयुक्तः तावान् प्रोक्तः । तथा संस्थानावयववानिव च प्रोक्तः । अतः को विशेषस्तस्य इवशब्देन ईश्वरस्य करचरणादयः स्वरूपातिरिक्ता न सन्तीति ।
-
-यावानिति ॥ कल्पो महाकल्पः अवान्तरकल्पो वा यावान् यावत्परिमाणकः कल्पितः भूतभव्यभवच्छब्दवाच्यः कालो यथाऽनुमीयते सतः कार्यस्य देवपितृमनुष्यादिदेहेस्यायुषो मानं प्रमाणं च यदस्ति तत्कथय ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -781,6 +847,26 @@ So also Iswara from whose navel sprang the lotus which represents the formation 
 
 [^v14]: W निति च
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+यश् चासाव् ईश्वरः, सोऽप्य् एतत्-तुल्य-देहवान् प्रोक्तः, अतस् तस्य को विशेषः ? इत्य् आशयेन पृच्छति—आसीद् इति सार्धेन । लोकानां संस्थानं रचना, तद् एव लक्षणं स्वरूपं यस्य, तत् त्रैलोक्यात्मकं पद्मं यस्योदराद् आसीत् । असाव् ईश्वर इयत्ता-युक्तैः स्व-परिमितैर् अवयवैर् अयं लौकिकः पुरुषो यावान् यत्-सङ्ख्याकावयव-युक्तः, तावान् प्रोक्तः संस्थावान्, अवयववान् इव च प्रोक्तः । अतः को विशेषस् तस्य ? इति ॥८॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+अतो जीवतुल्यदेहवत्त्वात् तस्येशस्य ॥८॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+आसीदिति सार्द्धम् ॥ लोकानां संस्थानं रचना तदेव लक्षणं स्वरूपं यस्य तत्पद्मं यस्योदरादासीत् असावीश्वरः इयत्तायुक्तैः परिमितैरेवयवैः करचरणादिभिश्शयं प्राकृतः पुरुषो यावान् यावत्सङ्ख्याकावयवयुक्तः तावान् प्रोक्तः । तथा संस्थानावयववानिव च प्रोक्तः । अतः को विशेषस्तस्य इवशब्देन ईश्वरस्य करचरणादयः स्वरूपातिरिक्ता न सन्तीति ।
+
+यावानिति ॥ कल्पो महाकल्पः अवान्तरकल्पो वा यावान् यावत्परिमाणकः कल्पितः भूतभव्यभवच्छब्दवाच्यः कालो यथाऽनुमीयते सतः कार्यस्य देवपितृमनुष्यादिदेहेस्यायुषो मानं प्रमाणं च यदस्ति तत्कथय ।
 </details>
 </details>
 
@@ -813,9 +899,33 @@ So also Iswara from whose navel sprang the lotus which represents the formation 
 One should note how Mahārāja Parīkṣit intelligently put questions before his spiritual master for scientific understanding of the transcendental body of the Lord. It has been described in many places before this that the Lord assumed a gigantic body, like that of Kāraṇodakaśāyī Viṣṇu, from whose hair pores innumerable universes have generated. The body of Garbhodakaśāyī Viṣṇu is described as sprouting the lotus stem within which all the planets of the universe remain, and at the top of the stem is the lotus flower on which Lord Brahmā is born. In the creation of the material world the Supreme Lord undoubtedly assumes a gigantic body, and living entities also get bodies, big or small, according to necessity. For example, an elephant gets a gigantic body according to its needs, and so also an ant gets its body according to its needs. Similarly, if the Personality of Godhead assumes a gigantic body to accommodate the universes or the planets of a particular universe, there is no difference in the principle of assuming or accepting a particular type of body in terms of necessity. A living being and the Lord cannot be distinguished simply by the difference in the magnitude of the body. So the answer depends on the specific significance of the body of the Lord, as distinguished from the body of the common living being.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+पुराणाधिकारिलब्धये जीवानां बन्धहेतुं पृष्ट्वा श्रुतार्थमनुवदति- आसीदिति ॥ आदौ महाप्रलये श्रीसहायतया शयानस्य नारायणस्य सिसृक्षोः परमपुरुषतयाऽवतीर्य तत्वसृष्टिपूर्वकमण्डं सृष्ट्वा तैस्तत्वैः सह अण्डं प्रविश्य अण्डोदेऽपि शेषपर्यङ्के शयानस्य यस्योदराल्लोकसंस्थानलक्षणं चतुर्दशभुवनसन्निवेशरूपं पद्ममासीत् स एवाण्डान्तर्वैराजाख्यो अवतीर्ण इति यावत् । अयं पुरुषो ऽण्डकोशः पुरुषाकारभगवद्रूपेणाधिष्ठितत्वात् पुरुष इत्युच्यते । पातालादिभिर् इयत्तावयवैर् इयत्तावच्छिन्नावयवैर् यावान् तावत्परिमाणो ऽसावपि वैराजाख्यस् तावान् तावत्परिमाण इति प्रोक्तस् तथाऽवयववानिव तदन्तःस्थितत्वात् तद्भिन्नत्वेऽपि तथा तादृशावयववानिव प्रोक्त इत्यन्वयः । वा इत्यनेन प्रोक्तार्थस्य प्रमाणप्रसिद्धिं, ‘अयमाध्यात्मिकः शिरःपाण्यादिमान् अस्मदादिदेहः पृथगियत्तावयवैर् यावत् परिमाणो ऽसौ आधिदैविको विराड्देहोऽपि तावत्परिमाण’ इत्यपव्याख्यानस्य पापहेतुत्वञ्च सूचयति । ‘समुच्चये च वै पापे वाक्यारम्भप्रसिद्धयोः’ इति ॥ ८ ॥
 </details>
 
-#### श्लोक-९
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+एवं जीवविषयकं प्रश्नं कृत्वेश्वरविषयेऽपि पृच्छति ॥ आसीदिति ॥ लोकानां संस्थानं विक्रिया तदेव लक्षणं स्वरूपं यस्य तत्पद्मं यस्योदरादासीत् । असावीश्वरः पृथक् प्रत्येक-मियत्तायुक्तैः स्वपरिमितैरवयवैरयं प्रसिद्धो लौकिकः पुरुषो यावान् यत्संस्थानविशेषवान् तावान् तादृशसंस्थानविशेषवान् । तथाऽवयववानिति प्रोक्तः । अतो जीववदीश्वरस्यापि देहित्वेन त्वयोक्तत्वादीश्वरस्य को विशेष इति प्रश्नाशयः । विशेषोऽपि त्वयैवोक्त इति दर्शयितुमासीद्यदुदरा-त्पद्ममित्युक्तम् । अतः प्रश्नमूलभूतः संशय इति भावः ॥ ८ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+(आपने बतलाया कि) भगवान‍्की नाभिसे वह कमल प्रकट हुआ, जिसमें लोकोंकी रचना हुई। यह जीव अपने सीमित अवयवोंसे जैसे परिच्छिन्न है, वैसे ही आपने परमात्माको भी सीमित अवयवोंसे परिच्छिन्न-सा वर्णन किया (यह क्या बात है?)॥ ८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+भगवन्तन नाभियिन्द ऒन्दु कमलवु उण्टायितु मत्तु अदरिन्द लोकगळ सृष्टियायितु ऎन्दु तावु हेळिदिरि. ई जीवियु तन्न सीमित अवयवगळिन्द परिच्छिन्नविरुवन्तॆये परमात्मनन्नू कूड सीमित अवयवगळिन्द परिच्छिन्नदन्तॆ नीवु वर्णिसिदिरि. इदु हेगॆ हॊन्दुत्तदॆ ? ॥ 8 ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -830,21 +940,10 @@ One should note how Mahārāja Parīkṣit intelligently put questions before hi
 Through His grace Brahma creates the several beings and is the ruler of his creatures; being born of the lotus of His navel, he saw the propitious form of the Lord through His grace.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अजः सृजति भूतानि भूतात्मा यदनुग्रहात्।  
 ददृशे येन तद्रूपं नाभिपद्मसमुद‍्भवः॥ ९ ॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-अवश्यं च विशेषो वाच्य इत्य् आह । अजो ब्रह्मा भूतानां व्यष्ट्य्-उपाधीनाम् आत्मा नियन्ता, समष्ट्य्-उपाधित्वात् । येन चानुगृह्णता तस्य रूपं ददृशे दृष्टवान् । एतच् च
-
-
-> तस्यापिद्रष्टुर् ईशस्य कूटस्थस्याखिलात्मनः ।  
-> सृज्यं सृजामि सृष्टोऽहम् ईक्षयैवाभिचोदितः ॥ [भा।पु। २.५.१७]
-
-इत्य् आदिनोक्तम् अनूद्यते । अग्रे तु स्पष्टं भविष्यति ॥९॥ \
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -860,6 +959,19 @@ Through His grace Brahma creates the several beings and is the ruler of his crea
 </details>
 </details>
 
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अवश्यं च विशेषो वाच्य इत्य् आह । अजो ब्रह्मा भूतानां व्यष्ट्य्-उपाधीनाम् आत्मा नियन्ता, समष्ट्य्-उपाधित्वात् । येन चानुगृह्णता तस्य रूपं ददृशे दृष्टवान् । एतच् च
+
+> तस्यापिद्रष्टुर् ईशस्य कूटस्थस्याखिलात्मनः ।  
+> सृज्यं सृजामि सृष्टोऽहम् ईक्षयैवाभिचोदितः ॥ [भा।पु। २.५.१७]
+
+इत्य् आदिनोक्तम् अनूद्यते । अग्रे तु स्पष्टं भविष्यति ॥९॥ \
+</details>
+</details>
+
 <details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
@@ -870,7 +982,6 @@ Through His grace Brahma creates the several beings and is the ruler of his crea
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 अवश्यं च विशेषो वाच्य इत्य् आह । अजो ब्रह्मा भूतानां व्यष्ट्य्-उपाधीनाम् आत्मा नियन्ता, समष्ट्य्-उपाधित्वात् । सोऽपि नाभि-पद्म-समुद्भवः सन् यद्-अनुग्रहात् भूतानि सृजतीत्य् अन्वयः । न च स निराकार एव वाच्यो यतः अजेन तद्-रूपं ददृशे, स च अजोऽपि यन्-नाभि-पद्मोद्भवः । अतः स ब्रह्मणोऽपीश्वरो मायिक-पुरुष-तुल्याकारः किं मायिकाकारो न वेत्य् एतद् अपि वाच्यम् इति भावः ॥९॥ \
-
 
 > ———————————————————————————————————————
 </details>
@@ -890,9 +1001,20 @@ Through His grace Brahma creates the several beings and is the ruler of his crea
 The first living creature, Brahmā, is called *ajaḥ* because he did not take his birth from the womb of a mother materially born. He was directly born from the bodily expansion of the lotus flower of the Lord. Thus it is not readily understandable whether the body of the Lord and that of Brahmā are of the same quality or different. This must also be clearly understood. One thing is, however, certain: Brahmā was completely dependent on the mercy of the Lord because after his birth he could create living beings by the Lord’s grace only, and he could see the form of the Lord. Whether the form seen by Brahmā is of the same quality as that of Brahmā is a bewildering question, and Mahārāja Parīkṣit wanted to get clear answers from Śrīla Śukadeva Gosvāmī.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+आसीद्यदुदरादित्युक्तभगवद्रूपदर्शनप्रकारं तदवस्थितिप्रदेशञ्च पृच्छति- अज इति ॥ भूतात्मा स्वसृष्टतत्तत्कार्यव्यापी सर्वविलक्षणाद् आद् विष्णोर्जातत्वाद् अजो ब्रह्मा तानि अहङ्कारादिजीवान् तदभिमन्यमानानि च तत्वानि सृजति । सृष्टिरपि न स्वातन्त्र्यादित्युक्तम्- यदनु-ग्रहादिति ॥ पाद्मकल्पे च नाभिपद्मसमुद्भवो विरिञ्चः स्वकारणं पद्मनाभं दिदृक्षुः, येन प्रकारेण तद्रूपं ददृशे । तस्योत्तरत्रान्वयः ॥ ९ ॥
 </details>
 
-#### श्लोक-१०
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+विशेषान्तरमपि पूर्वोक्तमनुवदति ॥ अजः सृजतीति ॥ भूतात्मा स्वसृष्टकार्य-व्यापी । आद्विष्णोर्जातत्वादजो ब्रह्मा । यस्येश्वरस्यानुग्रहात् । तथा चैवमादिविशेष ईश्वरस्यापि जीववद्देहित्वे कथमुपपद्यत इति भावः । ईश्वरस्य जीववच्छिरःकराद्युपेतदेहवत्त्वेऽपि न जीवसाम्यं तच्छरीरस्याप्राकृतत्वादिति यत उत्तरत्र निरूपणं भविष्यति तदेवास्योत्तरमिति ज्ञातव्यम् ॥ ९ ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -907,7 +1029,7 @@ The first living creature, Brahmā, is called *ajaḥ* because he did not take h
 Where does that Person who is the cause of the creation, the preservation and the destruction of the world and who is in the heart of all, rest after throwing off His Maya?
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 स चाऽपि यत्र पुरुषो विश्वस्थित्युद‍्भवाप्ययः।  
 मुक्त्वाऽऽत्ममायां मायेशः शेते सर्वगु[^m9]हाशयः॥ १० ॥
@@ -916,15 +1038,15 @@ Where does that Person who is the cause of the creation, the preservation and th
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-जिनकी कृपासे सर्वभूतमय ब्रह्माजी प्राणियोंकी सृष्टि करते हैं, जिनके नाभिकमलसे पैदा होनेपर भी जिनकी कृपासे ही ये उनके रूपका दर्शन कर सके थे, वे संसारकी स्थिति, उत्पत्ति और प्रलयके हेतु, सर्वान्तर्यामी और मायाके स्वामी परमपुरुष परमात्मा अपनी मायाका त्याग करके किसमें किस रूपसे शयन करते हैं?॥ ९-१०॥
+<details><summary>वीरराघवः</summary>
+
+स भगवान् विश्वस्थित्युद्भवाप्ययः विश्वस्य स्थित्युद्भवाप्यया यस्मात्तथाभूतः मायाया नियन्ता आत्ममायां मुक्त्वा प्रकृतिमतीत्य जगद्व्यापारादुपरतः सर्वगुणाश्रयः पूर्णषाड्गुण्यः यत्र शेते, वसति तं देशं कथयस्वेत्यन्वयः ॥ १० ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-यार कृपॆयिन्द सर्वभूत मय ब्रह्मदेवरु प्राणिगळन्नु सृष्टिसुत्तारो, यार नाभिकमलदिन्दले हुट्टिदरो आतन कृपॆयिन्दले ब्रह्मदेवरिगॆ आतन रूपवन्नु सन्दर्शिसलु साध्य वायिते ? अन्तह विश्वद सृष्टि, स्थिति, लयगळिगॆ कारणनू, सर्वान्तर्यामियू, मायॆगॆ अपतियू आद परमपुरुष परमात्मनू कूड तन्न मायॆयन्नु त्यजिसि यावुदरल्लि, याव रूपदिन्द मलगुत्तानॆ ? ॥ 9-10 ॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -934,13 +1056,6 @@ Where does that Person who is the cause of the creation, the preservation and th
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 येन भगवतानुग्रहं कुर्वता तस्यैव भगवतः एतच्च भगवद्रूपदर्शनवृत्तं च अनूद्यतेऽनुवादः क्रियतेऽग्रे नवमाध्याये ॥९॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-स भगवान् विश्वस्थित्युद्भवाप्ययः विश्वस्य स्थित्युद्भवाप्यया यस्मात्तथाभूतः मायाया नियन्ता आत्ममायां मुक्त्वा प्रकृतिमतीत्य जगद्व्यापारादुपरतः सर्वगुणाश्रयः पूर्णषाड्गुण्यः यत्र शेते, वसति तं देशं कथयस्वेत्यन्वयः ॥ १० ॥
 </details>
 </details>
 
@@ -973,9 +1088,33 @@ Where does that Person who is the cause of the creation, the preservation and th
 Undoubtedly the form of the Lord who was seen by Brahmā must be transcendental; otherwise how could He simply look upon the creative energy without being touched? It is understood also that the same *puruṣa* lies in the heart of every living entity. This also requires proper explanation.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+विश्वस्य स्थित्युद्भवाप्यया यस्मात्स तथोक्तः । मायाया बन्धकशक्तेर् लक्ष्म्या वा ईशः । ज्ञानानन्दादिसर्वगुणानाम् आश्रयः । सृष्ट्यादौ गुणभूतानां ब्रह्मादीनाम् आश्रयो वा । पुरुषः पुरुषाकारवान् सः पद्मनाभ आत्ममायां स्वेच्छाधीनां बन्धकशक्तिं मुक्त्वा तत्प्रवर्तकत्वं विरम्य मुक्तप्रवर्तकत्वेन यत्र यस्मिन् लोके शेते ॥ १० ॥
 </details>
 
-#### श्लोक-११
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+पुनः प्रश्नान्तरं करोति ॥ ददृशे येन इत्यादिना ॥(अयं पादः विजयध्वजीये पूर्वश्लोके पठितः) येनानुगृह्णता येन च प्रकारेण तस्य रूपं ददृशे स चापि पुरुषो यत्र यस्मिन् लोके शेते तं पुरुषं तं प्रकारं तल्लोकं चोदाहर्तुमर्हसीत्युत्तरेणान्वयः । चापिशब्दौ परस्परसमुच्चये । विश्वस्य स्थित्युद्भवाप्यया यस्मात्स तथोक्तः ॥ मायेशो लक्ष्मीशः । आत्ममायामात्मनो बन्धकशक्तिं मुक्त्वा तत्रत्यान् जीवान् बन्धवर्जितान् कृत्वेति यावत् । सर्वेषां गुणानां ज्ञानानन्दादीनां तद्रूपाणां मुक्तानां वाऽऽश्रयः ॥ १० ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+जिनकी कृपासे सर्वभूतमय ब्रह्माजी प्राणियोंकी सृष्टि करते हैं, जिनके नाभिकमलसे पैदा होनेपर भी जिनकी कृपासे ही ये उनके रूपका दर्शन कर सके थे, वे संसारकी स्थिति, उत्पत्ति और प्रलयके हेतु, सर्वान्तर्यामी और मायाके स्वामी परमपुरुष परमात्मा अपनी मायाका त्याग करके किसमें किस रूपसे शयन करते हैं?॥ ९-१०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+यार कृपॆयिन्द सर्वभूत मय ब्रह्मदेवरु प्राणिगळन्नु सृष्टिसुत्तारो, यार नाभिकमलदिन्दले हुट्टिदरो आतन कृपॆयिन्दले ब्रह्मदेवरिगॆ आतन रूपवन्नु सन्दर्शिसलु साध्य वायिते ? अन्तह विश्वद सृष्टि, स्थिति, लयगळिगॆ कारणनू, सर्वान्तर्यामियू, मायॆगॆ अपतियू आद परमपुरुष परमात्मनू कूड तन्न मायॆयन्नु त्यजिसि यावुदरल्लि, याव रूपदिन्द मलगुत्तानॆ ? ॥ 9-10 ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -990,30 +1129,10 @@ Undoubtedly the form of the Lord who was seen by Brahmā must be transcendental;
 We have been told by you that the worlds with their rulers were first created and that with the worlds and their rulers His members are arranged (formed).
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 पुरुषावयवैर्लोकाः सपालाः पूर्वकल्पिताः।  
 लोकैरमुष्यावयवाः सपालैरिति शुश्रुम॥ ११ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-पहले आपने बतलाया था कि विराट् पुरुषके अंगोंसे लोक और लोकपालोंकी रचना हुई और फिर यह भी बतलाया कि लोक और लोकपालोंके रूपमें उसके अंगोंकी कल्पना हुई। इन दोनों बातोंका तात्पर्य क्या है?॥ ११॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-विराट्पुरुषन अङ्गगळिन्द लोकगळू मत्तु लोक पालरू उण्टादरॆन्दु मॊदलु हेळिदिरि, अनन्तर आतन अङ्गगळन्नु लोकगळ मत्तु लोकपालकर रूपदल्लि कल्पिसिकॊळ्ळबेकॆन्दू उपदेशिसिदिरि. इवॆरडू मातुगळ तात्पर्यवेनु ? ॥ 11 ॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-निजावयवेभ्यः सृष्टाः । बाह्यावयवा लोकैः कल्पान्ते ॥११॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-प्रश्नान्तरम् आह । पुरुषस्यावयवैः पूर्वं कल्पिताः यस्येहावयवैर् लोकान् कल्पयन्ति[भा।पु। २.५.३६] इत्य् आदौ । लोकैश् चामुष्यावयवा इति पातालम् एतस्यहि पाद-मूलं [भा।पु। २.१.२६] इत्य् आदौ च त्वन्-मुखाच् छ्रुतवन्तो वयम् ॥११॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1029,6 +1148,14 @@ We have been told by you that the worlds with their rulers were first created an
 </details>
 </details>
 
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+प्रश्नान्तरम् आह । पुरुषस्यावयवैः पूर्वं कल्पिताः यस्येहावयवैर् लोकान् कल्पयन्ति[भा।पु। २.५.३६] इत्य् आदौ । लोकैश् चामुष्यावयवा इति पातालम् एतस्यहि पाद-मूलं [भा।पु। २.१.२६] इत्य् आदौ च त्वन्-मुखाच् छ्रुतवन्तो वयम् ॥११॥
+</details>
+</details>
+
 <details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>जीव-गोस्वामी (क्रम-सन्दर्भः)</summary>
@@ -1039,7 +1166,6 @@ We have been told by you that the worlds with their rulers were first created an
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 प्रश्नान्तरम् आह । पुरुषस्यावयवैः पूर्व-कल्पिताः । यस्येहावयवैर् लोकान् कल्पयन्ति[भा।पु। २.५.३६] इत्य् आदौ । तथा लोकैर् अमुष्यावयवाः कल्पिताः, पातालम् एतस्यहि पाद-मूलं [भा।पु। २.१.२६] इत्य् आदौ च त्वन्-मुखात् श्रुतवन्तो वयम् । अत्रान्यो विशेषश् चेद् अस्ति ? तम् अपि कथयेति भावः । अत्र यद् अधातु-मतः [भा।पु। २.८.७] इतीशितव्यं जीवं पृच्छामि । आसीद् यद्-उदरात् [भा।पु। २.८.७] इत्य्-आदिना ईश्वरं द्वितीयम् अण्ड-संस्थितं पुरुषं पृच्छामि । स चापि यत्र पुरुषः [भा।पु। २.८.१०] इति प्रथमं महत्-स्रष्टारं पुरुषं पृच्छामि । शेते सर्व-गुहाशयः [भा।पु। २.८.१०] इति तृतीयं सर्व-भूत-स्थं च पुरुषं पृच्छामि ।
-
 
 > विष्णोस् तु त्रीणि रूपाणि पुरुषाख्यान्य् अथो विदुः ।  
 > एकं तु महतः स्रष्टृ द्वितीयं तन्तु-संस्थितम् ।  
@@ -1060,9 +1186,38 @@ We have been told by you that the worlds with their rulers were first created an
 **O learned brāhmaṇa, it was formerly explained that all the planets of the universe with their respective governors are situated in the different parts of the gigantic body of the virāṭ-puruṣa. I have also heard that the different planetary systems are supposed to be in the gigantic body of the virāṭ-puruṣa. But what is their actual position? Will you please explain that?**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+निजावयवेभ्यः सृष्टाः । बाह्यावयवा लोकैः कल्पान्ते ॥११॥
 </details>
 
-#### श्लोक-१२
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अधुना पुनरपि श्रुतार्थमनुवदति- पुरुषेति ॥ अण्डस्थितस्य वैराजाख्यस्य पुरुषस्य हरेर्निजावयवैः सपाला इन्द्रादिलोकपालैः सहिताः पातालादयो लोकाः पूर्वकल्पिता प्रथमं सृष्टाः । सपालैः पातालादिलोकैर् अमुष्य वैराजाख्यस्य हरेर् बाह्यावयवाः कल्पिताः । प्रतिमात्मकब्रह्माण्डा-वयवैः क्लृप्ता इत्यन्वयः । सपालैर् लोकैर् अमुष्यावयवाः प्रतिमावत् सङ्कल्पिता इति वा ॥ ११ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+प्रश्नान्तरमाह ॥ पुरुषावयवैरिति ॥ लोका इत्युपलक्षणम् । ब्रह्माण्डान्तर्गता-ध्यात्मिकादिकं सर्वं ग्राह्यम् । पुरुषस्य ब्रह्मगतस्य वैराजस्यावयवैः पूर्वकल्पिता ‘यस्येहावयवैरि’त्यादिना पूर्वं कल्पितत्वेनोक्ताः सर्वं ब्रह्माण्डान्तर्गतं पदार्थजातं वैराजावयवेभ्यो जातमिति त्वया पूर्वमुक्तं तद्यथाऽऽसीत्तथोदाहर्तुमर्हसीति वक्ष्यमाणेनान्वयः ॥ किं तद्वचनेनेत्यत आह ॥ लोकैरिति ॥ लोकादिभिरित्यर्थः । अमुष्य वैराजस्य पातालमेतस्येत्यादिना कल्पिता धारणाविषयतयोक्ताः । सम्यग्वचनाभावे उक्तधारणाऽन्नुपपन्नाऽतस्तद्वचनमावश्यकमिति भावः । अत्र यथाश्रुतेऽन्योन्या-श्रयत्वा-शङ्कापरिहाराय पूर्वोक्तं स्मारयति ॥ निजावयवेभ्य इति ॥ स्वरूपभूतावयवेभ्य इत्यर्थः । तथा च यस्येहावयवैरित्यत्र स्वरूपभूतावयवैरित्यर्थो विवक्षित इति भावः । बाह्यावयवा ब्रह्माण्डरूपप्रतिमा-वयवाः । लोकैः पातालादिसत्यान्तैः कल्प्यन्ते लोकात्मकतया पातालमेतस्येत्यादिना धारणाविषयतया निरूप्यन्तेऽतो न कोऽपि दोष इति भावः ॥ ११ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+पहले आपने बतलाया था कि विराट् पुरुषके अंगोंसे लोक और लोकपालोंकी रचना हुई और फिर यह भी बतलाया कि लोक और लोकपालोंके रूपमें उसके अंगोंकी कल्पना हुई। इन दोनों बातोंका तात्पर्य क्या है?॥ ११॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+विराट्पुरुषन अङ्गगळिन्द लोकगळू मत्तु लोक पालरू उण्टादरॆन्दु मॊदलु हेळिदिरि, अनन्तर आतन अङ्गगळन्नु लोकगळ मत्तु लोकपालकर रूपदल्लि कल्पिसिकॊळ्ळबेकॆन्दू उपदेशिसिदिरि. इवॆरडू मातुगळ तात्पर्यवेनु ? ॥ 11 ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1077,7 +1232,7 @@ We have been told by you that the worlds with their rulers were first created an
 What is the extent of kalpa and that of vikalpa (Avantarakalpa)? How is time known? What is the meaning of the words Bhuta, Bhavya, and Bhavat (Past, future and present)? What is the length of life in the case of beings endowed with the bodies of men, the Pitris, the gods, etc., O foremost one among the Brahmins?
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 यावा[^m10]न् कल्पो विकल्पो वा यथा कालोऽनुमीयते।  
 भूतभव्यभवच्छब्द आयुर्मानञ्च यत् स[^m11]तः॥ १२ ॥
@@ -1088,20 +1243,18 @@ What is the extent of kalpa and that of vikalpa (Avantarakalpa)? How is time kno
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-महाकल्प और उनके अन्तर्गत अवान्तर कल्प कितने हैं? भूत, भविष्यत् और वर्तमान कालका अनुमान किस प्रकार किया जाता है? क्या स्थूल देहाभिमानी जीवोंकी आयु भी बँधी हुई है॥ १२॥
+<details><summary>वीरराघवः</summary>
+
+अथ अज्ञातान् अर्थान् बहून् पृच्छति **यावानित्यादिना** । कल्पो महाकल्पः यावान् यावत्परिमाण[^v19]कः विकल्पः अवान्तरकल्पकालभागः यावान् भूतभव्यभवदादिशब्दवाच्यः कालः यथाऽनुमीयते ग्रहसञ्चारादिनेति भावः । सतः कार्यस्य देवपितृमनुष्यादेरायुर्मानं आयुः परिमाणञ्च यत् तदप्युदाहर्तुमर्हसीत्यन्वयः ॥ १२ ॥
+
+[^v19]: W णः
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-महाकल्पगळु मत्तु अवुगळॊळगिन अवान्तर कल्पगळु ऎष्टु ? भूत, भविष्य, वर्तमान कालगळ अनुमान हेगॆ माडलागुत्तदॆ ? स्थूल देहाभिमानिगळाद जीवर आयुस्सिन अळतॆ ऎष्टु ? ॥ 12 ॥
-</details>
-
-<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
-
-[^२१७]: यावान् इति । अत्र कल्प-विकल्प-पदाभ्याम् उत्पत्ति-प्रलययोर् मध्य-कालस्यैव टीकोक्त-महद्-अवान्तर-भेदेन ग्राह्यत्वंऽसंप्लवः सर्व-भूतानाम्ऽ इत्य् अग्रिमैकविंश-श्लोके सृष्टि-स्थिति-प्रलयानाम् उक्तत्वाद् इति दीपि॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1111,16 +1264,6 @@ What is the extent of kalpa and that of vikalpa (Avantarakalpa)? How is time kno
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 अनुमानप्रकारो भूतकालाद्यनुमानप्रकारः वस्तुतः कालस्यैकरूपत्वात्तत्र भूतादित्वं कथमनुमेयम् इति पृष्टमत्रेति ॥१२॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-अथ अज्ञातान् अर्थान् बहून् पृच्छति **यावानित्यादिना** । कल्पो महाकल्पः यावान् यावत्परिमाण[^v19]कः विकल्पः अवान्तरकल्पकालभागः यावान् भूतभव्यभवदादिशब्दवाच्यः कालः यथाऽनुमीयते ग्रहसञ्चारादिनेति भावः । सतः कार्यस्य देवपितृमनुष्यादेरायुर्मानं आयुः परिमाणञ्च यत् तदप्युदाहर्तुमर्हसीत्यन्वयः ॥ १२ ॥
-
-[^v19]: W णः
-
 </details>
 </details>
 
@@ -1153,9 +1296,38 @@ What is the extent of kalpa and that of vikalpa (Avantarakalpa)? How is time kno
 Past, present and future are different features of time to indicate the duration of life for the universe and all its paraphernalia, including the different living beings in different planets.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+श्रुतार्थमनूद्याधुना प्रस्तुतपुराणार्थं पृच्छति- यावानित्यादिना ॥ कल्पः ब्रह्मकल्पः द्विपरार्धाख्यः । ब्रह्मणो दिनं वा । यावान् यावत्परिमितः । विकल्पः मन्वादिकालः । वाराहादिर्वा । भूतो भव्यो भवन्निति शब्दो यस्मिन् स तथोक्तः । अतीतानागतवर्तमानाख्य इत्यर्थः । यथा यथार्थतया अनुमीयते ज्ञायते । कथं वा । आयुषो मानं प्रमाणञ्च येन कालेन कृतं स कालः ॥ १२ ॥
 </details>
 
-#### श्लोक-१३
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+पुनरप्यज्ञातान् बहून् अर्थान्पृच्छति ॥ यावानित्यादिना ॥ यावान्यावत्परिमितः कल्पो ब्रह्मकल्पो द्विपरार्धाख्यः । विकल्पो दैनन्दिनो मन्वादिकल्पो वा ॥ भूतो भव्यो भवन्निति शब्दो यस्मिन्स भूतभव्यभवच्छब्दोऽतीतानागतवर्तमानशब्दवाच्य इत्यर्थः । यथा यथावदनुमीयते ज्ञायते कथं च आयुषो मानं प्रमाणं च येन कालेन कृतम् ॥ १२ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+महाकल्प और उनके अन्तर्गत अवान्तर कल्प कितने हैं? भूत, भविष्यत् और वर्तमान कालका अनुमान किस प्रकार किया जाता है? क्या स्थूल देहाभिमानी जीवोंकी आयु भी बँधी हुई है॥ १२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+महाकल्पगळु मत्तु अवुगळॊळगिन अवान्तर कल्पगळु ऎष्टु ? भूत, भविष्य, वर्तमान कालगळ अनुमान हेगॆ माडलागुत्तदॆ ? स्थूल देहाभिमानिगळाद जीवर आयुस्सिन अळतॆ ऎष्टु ? ॥ 12 ॥
+</details>
+</details>
+
+<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
+
+[^२१७]: यावान् इति । अत्र कल्प-विकल्प-पदाभ्याम् उत्पत्ति-प्रलययोर् मध्य-कालस्यैव टीकोक्त-महद्-अवान्तर-भेदेन ग्राह्यत्वंऽसंप्लवः सर्व-भूतानाम्ऽ इत्य् अग्रिमैकविंश-श्लोके सृष्टि-स्थिति-प्रलयानाम् उक्तत्वाद् इति दीपि॥
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1170,7 +1342,7 @@ Past, present and future are different features of time to indicate the duration
 What is the nature of time which is observed to have two aspects, the subtle and the gross (short and long)? How many are the places to be reached by karma and what is their character (or nature)?
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 कालस्यानुग[^m12]तिर्या तु लक्ष्यतेऽण्वी बृह[^m13]त्यपि।  
 यावत्यः[^m14] कर्मगतयो यादृशी द्विजसत्तम!॥ १३ ॥
@@ -1185,15 +1357,15 @@ _________________
 यावत्यः कर्मगतयो यादृशीर्द्विजसत्तम ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-ब्राह्मणश्रेष्ठ! कालकी सूक्ष्म गति त्रुटि आदि और स्थूल गति वर्ष आदि किस प्रकारसे जानी जाती है? विविध कर्मोंसे जीवोंकी कितनी और कैसी गतियाँ होती हैं॥ १३॥
+<details><summary>वीरराघवः</summary>
+
+कालस्य या अण्वी सूक्ष्मा निमेषादिरूपा बृहती संवत्सरादिरूपा याऽनुगतिः प्रवृत्तिः लक्ष्यते साऽपि कथनीयेत्यर्थः । कर्मगतयः कर्मणः प्राप्यानि फलानि यावत्यः यावत्सङ्ख्याकाः यादृश्यः यत्प्रकारकाः । हे द्विजसत्तम ! ॥ १३ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-ब्राह्मणश्रेष्ठरे ! कालद सूक्ष्मगतिगळाद त्रुटि मुन्तादुवन्नू, स्थूलगतिगळाद वर्षवे मुन्तादवुगळन्नू तिळियुवुदु हेगॆ ? बगॆ- बगॆयाद कर्मगळिगॆ तक्कन्तॆ जीविगळिगॆ ऎष्टु गतिगळु मत्तु ऎन्तह गतिगळू आगुत्तवॆ ? ॥ 13 ॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1208,13 +1380,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 कालस्येति ॥ हे द्विजसत्तम ! अण्वी सूक्ष्मा निमेषादिरूपा बृहती संवत्सरादिरूपाऽपि च या कालस्यानुगतिः प्रवृत्तिर्लक्ष्यते निमेषमात्रेण गतः महता कालेन गत इत्यादिनाव्यवहारे प्रतीयते । तथा कर्मगतयः कर्मभिः प्राप्यानि स्थानानि यावत्यो यावत्सङ्ख्याकाः यादृशीर्यादृश्यो यत्रकारकाश्च । आर्षः प्रयोगः । ताः कथय ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-कालस्य या अण्वी सूक्ष्मा निमेषादिरूपा बृहती संवत्सरादिरूपा याऽनुगतिः प्रवृत्तिः लक्ष्यते साऽपि कथनीयेत्यर्थः । कर्मगतयः कर्मणः प्राप्यानि फलानि यावत्यः यावत्सङ्ख्याकाः यादृश्यः यत्प्रकारकाः । हे द्विजसत्तम ! ॥ १३ ॥
 </details>
 </details>
 
@@ -1237,9 +1402,33 @@ _________________
 **O purest of the brāhmaṇas, please also explain the cause of the different durations of time, both short and long, as well as the beginning of time, following the course of action.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अण्वी परमाणुलक्षणा । महती परममहत्परिमिता कालस्य गतिः । सापि कथं लक्ष्यते । कर्मगतयः कर्मफलानि । यावतीः कतिसङ्ख्याकानि । यादृशीः कीदृशानि ॥ १३ ॥
 </details>
 
-#### श्लोक-१४
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+अण्वी परमाणुलक्षणा । महती परममहती कालस्यानुगतिः प्रवृत्तिः साऽपि वा कथं लक्ष्यते ज्ञायते । कर्मगतयः कर्मप्राप्यस्थानानि यावतीर्यावत्यः कति संख्याकानि । यादृशीर्यादृश्यः कीदृशानि ॥ १३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+ब्राह्मणश्रेष्ठ! कालकी सूक्ष्म गति त्रुटि आदि और स्थूल गति वर्ष आदि किस प्रकारसे जानी जाती है? विविध कर्मोंसे जीवोंकी कितनी और कैसी गतियाँ होती हैं॥ १३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+ब्राह्मणश्रेष्ठरे ! कालद सूक्ष्मगतिगळाद त्रुटि मुन्तादुवन्नू, स्थूलगतिगळाद वर्षवे मुन्तादवुगळन्नू तिळियुवुदु हेगॆ ? बगॆ- बगॆयाद कर्मगळिगॆ तक्कन्तॆ जीविगळिगॆ ऎष्टु गतिगळु मत्तु ऎन्तह गतिगळू आगुत्तवॆ ? ॥ 13 ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1254,7 +1443,7 @@ _________________
 In the case of jivas who wish for the modification of the qualities of Satva, Rajas and Tamas, that is, for the attainment of the forms of the gods and others, in what state do the actions both righteous and unrighteous collectively work, by what combination and actions, by what method of performance and by what qualification does one attain to the state of being a god or such other states?
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 यस्मिन् कर्मसमा[^m15]वायो यथा येनोपगृह्यते।  
 गुणानां गुणिनाञ्चैव परिणा[^m16]ममभीप्सताम्॥ १४ ॥
@@ -1263,49 +1452,6 @@ In the case of jivas who wish for the modification of the qualities of Satva, Ra
 
 [^m16]: M,Ma माणं सुविस्तरम्; W णामं सविस्तरम्
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-देव, मनुष्य आदि योनियाँ सत्त्व, रज, तम—इन तीन गुणोंके फलस्वरूप ही प्राप्त होती हैं। उनको चाहनेवाले जीवोंमेंसे कौन-कौन किस-किस योनिको प्राप्त करनेके लिये किस-किस प्रकारसे कौन-कौन कर्म स्वीकार करते हैं?॥ १४॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-देवतॆगळु, मनुष्यरु मुन्ताद योनिगळु, सत्त्व, रज, तमो गुणगळ लवागिये दॊरॆयुत्तवॆ. अवुगळन्नु बयसुव जीविगळु याव-याव योनियन्नु पडॆयलिक्कागि याव-याव प्रकारदिन्द याव-याव कर्मगळन्नु स्वीकरिसुत्तारॆ ? ॥ 14 ॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-जीवे कर्म-समावापः । परमेश्वरेण गृह्यते । गुणिनां महद्-आदि जीवानां सामर्थ्ये परिमाणम् । देवासुरेभ्यो मघवान् इत्य् आदि ॥१४॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-गुणानां सत्त्वादीनां परिणामं देवादि-रूपम् इच्छतां गुणिनां जीवानां मध्ये यस्मिन् परिणामे कर्मणां पुण्य-पापानां समावायः समुदायः । केन कर्म-समुदायेन कथं कृतेन कोऽधिकारी देवादि-भावं प्राप्नोतीत्य् अर्थः ॥१४॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-इत्य् अर्थ इति ।
-
-
-> सत्त्वसङ्गादृषीन्देवानजसासुरमानुषान् । 
-
-तमसा भूततिर्यक्त्वं भ्रामितो याति कर्मभिः ॥ 
-
-इत्य्-आदिभगवदुक्तेः केन सात्त्विककर्मणा को देवो भवति कथं वा भवतीत्यादि मत्सन्दिग्धमज्ञातञ्च त्वं ब्रूहीति भावः ॥१४॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-र्लोकान् कल्पयन्ति मनीषिणः । ” इति ब्रह्मणोक्तं तदपि त्वत्तः शुश्रुम । सपालैर्लोकैर्मुख्यावयवाः कल्पिता इत्यापि “पातालमेतस्य हि पादमूलम् । ” इति वदतस्त्वत्त एव शुश्रुम श्रुतवन्तो वयं तत्रान्यो विशेषश्चेत्तमाप कथय । इति श्रीस्वामिपादानुसारण यदधातुमत इत्यादीनामाश्यः । अत्र भक्ताः । यदधातुमत इति जीवविषयकः प्रश्नः आसीद्यदुदरात्पद्ममित्यण्डसंस्थितेश्वरप्रश्नः स चापि यत्र पुरुष इति महत्तत्त्वष्टृपुरुषप्रश्नः । शेते सर्वगुहाशय इति सर्वभूतस्थेश्वरप्रश्नः । “विष्णोस्तु त्रीणि रूपाणि पुरुषाख्यान्यथो विदुः ॥ प्रथमं महतः स्रष्टृ द्वितीयं त्वण्डसंस्थितम् ॥ तृतीयं सर्वभूतस्थं तानि ज्ञात्वा विमुच्यते । ” इत्युक्तेः । पुरुषांचयवैरिति समष्टिजीवप्रश्नः । इति प्रश्नपञ्चकं शान्तभक्तौ पर्यवस्यति इत्याहुः ।  
-यस्मिन्निति ॥ गुणानां सत्त्वादीनां परिणामं देवादिरूपमभीप्सता-  
-मिच्छतां गुणिनां जीवानां मध्ये येनाधिकारिणा यस्मिन्देवादिस्वरूपे निमित्ते ये वा कर्मणां पुण्यपापानां समवायः समुदायो यथा येन प्रकारेणोपगृह्यते अनुष्ठीयते केन कर्मसमुदायेन कथं कृतेन कोऽधिकारी देवादिभावं प्राप्नोति तत्कथय ।  
-१५ ॥ प्रमाणमिति ॥ बाह्याभ्यन्तरभेदतः बाह्ये अभ्यन्तरे च कियत्प्रमाण इत्यण्डकोशस्य प्रमाणं महतां भागवतानामनुचरितं च वर्णानाश्रमाणां च विनिश्चयः तत्तत्स्वभावेन निर्धारः तत् कथ्यताम् ।  
-१६ ॥ अवतारेति ॥ यत् आश्चर्यतमं हरेः अवताराणाम् अनुचरितं युगानि कानि कियन्ति च तेषां युगानां मानं परिमाणं च युगे युगे प्रतियुगं च यो धर्मः तत्कथय ।  
-१७ ॥ नृणामिति ॥ सविशेषः वर्णाश्रमनिबन्धनरूपविशेषसहितो यादृशो नृणां साधारणो मनुष्यमात्रेणानुष्ठेयो धर्मः श्रेणीनां तत्तद्द्रव्यवसायोपजीविनां व्यवहारनियमलक्षणो धर्मः राजर्षीणां राजोत्तमानां प्रजापालनाधिकारिणां यो धर्मः तथा कृच्छ्रेषु आपत्सु जीवतां यो धर्मः तं कथय ।  
-१८ ॥ तत्त्वानामिति ॥ तत्त्वानां प्रकृतिमहदादीनां परिसङ्ख्यानं गणना तेषामेव लक्षणम् । असाधारणो धर्मः हेतु ब्रद्बुर्य् लक्षणं तत्कार्यहेतुत्वेन च लक्षणं पुरुषाराधनविधिः भगवत्सेवाप्रकारः योगस्याष्टाङ्गस्य विधिः आध्यात्मिकस्य प्रकृतिविविक्तात्मविषयस्य च
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1324,6 +1470,36 @@ In the case of jivas who wish for the modification of the qualities of Satva, Ra
 
 [^v24]: A,B सीति
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+गुणानां सत्त्वादीनां परिणामं देवादि-रूपम् इच्छतां गुणिनां जीवानां मध्ये यस्मिन् परिणामे कर्मणां पुण्य-पापानां समावायः समुदायः । केन कर्म-समुदायेन कथं कृतेन कोऽधिकारी देवादि-भावं प्राप्नोतीत्य् अर्थः ॥१४॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+इत्य् अर्थ इति ।
+
+> सत्त्वसङ्गादृषीन्देवानजसासुरमानुषान् । 
+
+तमसा भूततिर्यक्त्वं भ्रामितो याति कर्मभिः ॥ 
+
+इत्य्-आदिभगवदुक्तेः केन सात्त्विककर्मणा को देवो भवति कथं वा भवतीत्यादि मत्सन्दिग्धमज्ञातञ्च त्वं ब्रूहीति भावः ॥१४॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+र्लोकान् कल्पयन्ति मनीषिणः । ” इति ब्रह्मणोक्तं तदपि त्वत्तः शुश्रुम । सपालैर्लोकैर्मुख्यावयवाः कल्पिता इत्यापि “पातालमेतस्य हि पादमूलम् । ” इति वदतस्त्वत्त एव शुश्रुम श्रुतवन्तो वयं तत्रान्यो विशेषश्चेत्तमाप कथय । इति श्रीस्वामिपादानुसारण यदधातुमत इत्यादीनामाश्यः । अत्र भक्ताः । यदधातुमत इति जीवविषयकः प्रश्नः आसीद्यदुदरात्पद्ममित्यण्डसंस्थितेश्वरप्रश्नः स चापि यत्र पुरुष इति महत्तत्त्वष्टृपुरुषप्रश्नः । शेते सर्वगुहाशय इति सर्वभूतस्थेश्वरप्रश्नः । “विष्णोस्तु त्रीणि रूपाणि पुरुषाख्यान्यथो विदुः ॥ प्रथमं महतः स्रष्टृ द्वितीयं त्वण्डसंस्थितम् ॥ तृतीयं सर्वभूतस्थं तानि ज्ञात्वा विमुच्यते । ” इत्युक्तेः । पुरुषांचयवैरिति समष्टिजीवप्रश्नः । इति प्रश्नपञ्चकं शान्तभक्तौ पर्यवस्यति इत्याहुः ।  
+यस्मिन्निति ॥ गुणानां सत्त्वादीनां परिणामं देवादिरूपमभीप्सता-  
+मिच्छतां गुणिनां जीवानां मध्ये येनाधिकारिणा यस्मिन्देवादिस्वरूपे निमित्ते ये वा कर्मणां पुण्यपापानां समवायः समुदायो यथा येन प्रकारेणोपगृह्यते अनुष्ठीयते केन कर्मसमुदायेन कथं कृतेन कोऽधिकारी देवादिभावं प्राप्नोति तत्कथय ।  
+१५ ॥ प्रमाणमिति ॥ बाह्याभ्यन्तरभेदतः बाह्ये अभ्यन्तरे च कियत्प्रमाण इत्यण्डकोशस्य प्रमाणं महतां भागवतानामनुचरितं च वर्णानाश्रमाणां च विनिश्चयः तत्तत्स्वभावेन निर्धारः तत् कथ्यताम् ।  
+१६ ॥ अवतारेति ॥ यत् आश्चर्यतमं हरेः अवताराणाम् अनुचरितं युगानि कानि कियन्ति च तेषां युगानां मानं परिमाणं च युगे युगे प्रतियुगं च यो धर्मः तत्कथय ।  
+१७ ॥ नृणामिति ॥ सविशेषः वर्णाश्रमनिबन्धनरूपविशेषसहितो यादृशो नृणां साधारणो मनुष्यमात्रेणानुष्ठेयो धर्मः श्रेणीनां तत्तद्द्रव्यवसायोपजीविनां व्यवहारनियमलक्षणो धर्मः राजर्षीणां राजोत्तमानां प्रजापालनाधिकारिणां यो धर्मः तथा कृच्छ्रेषु आपत्सु जीवतां यो धर्मः तं कथय ।  
+१८ ॥ तत्त्वानामिति ॥ तत्त्वानां प्रकृतिमहदादीनां परिसङ्ख्यानं गणना तेषामेव लक्षणम् । असाधारणो धर्मः हेतु ब्रद्बुर्य् लक्षणं तत्कार्यहेतुत्वेन च लक्षणं पुरुषाराधनविधिः भगवत्सेवाप्रकारः योगस्याष्टाङ्गस्य विधिः आध्यात्मिकस्य प्रकृतिविविक्तात्मविषयस्य च
 </details>
 </details>
 
@@ -1366,9 +1542,38 @@ Even on this planet of our present residence, one cannot achieve a good position
 According to the statement of the *Bhagavad-gītā* (9.25), persons trying to qualify themselves for promotion to the higher, heavenly planets can go there; similarly, persons trying for the Pitṛlokas can go there; similarly, persons trying to improve the conditions on this earth can also do that, and persons who are engaged in going back home, back to Godhead, can achieve that result. The various actions and reactions of work in the mode of goodness are generally known as pious work with devotional service, culture of knowledge with devotional service, mystic powers with devotional service and (at last) devotional service unmixed with any other varieties of goodness. This unmixed devotional service is transcendental and is called *parā bhakti.* It alone can promote a person to the transcendental kingdom of God. Such a transcendental kingdom is not a myth, but is as factual as the moon. One must have transcendental qualities to understand the kingdom of God and God Himself.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+जीवे कर्म-समावापः । परमेश्वरेण गृह्यते । गुणिनां महद्-आदि जीवानां सामर्थ्ये परिमाणम् । देवासुरेभ्यो मघवान् इत्य् आदि ॥१४॥
 </details>
 
-#### श्लोक-१५
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+यस्मिन् कस्मिन् ? जीवे किं कर्मसमावापः ? यथा कथं ? येन केन । स कर्मसमावाप उपगृह्यते ? कर्मसमावापकर्ता कः ? सत्वादिगुणानां परिमाणं गुणिनां महदादिजीवानां सामर्थ्यपरिमाणम् । ‘गुणानां शब्दादीनां गुणिनाम् आकाशादीनां’ इति व्याख्यानमयुक्तम् । परिमाणानुक्तेः । ‘देवासुरेभ्यो मघवान्’ इत्यादिनोक्तेश्चान्यत्र ॥ १४ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+यस्मिन्कर्मणां सम्यगावापः संग्रहः कर्मसङ्ग्रहकर्ता क इत्यर्थः । तत्कर्म येन केन स्वामिना यथा कथमुपगृह्यते । एतत्प्रश्नद्वयस्योत्तरमुत्तरत्र कुत्रोक्तमिति न प्रतीयतेऽतस्तदुत्तरस्थानं दर्शयति ॥ जीव इति ॥ एवं च जीव ईश्वरसेवारूपं कर्म करोति । तदीश्वरः स्वपूजात्वेन गृह्णातीति यत्राग्रे भविष्यति तदेवास्य प्रश्नद्वयस्योत्तरस्थानमिति भावः ॥ गुणानां महदादिकार्याणां परिमाणं तृतीयादौ कथ्यत इति स्पष्टम् । गुणिनस्तु के, किं विषयं परिमाणं कुत्र च तदुक्तमित्यत आह ॥ गुणिनामिति ॥ महदादिजीवानां महत्तत्त्वाद्यभिमानिब्रह्मादिजीवानां सामर्थ्यविषयं परिमाणं परिमितिः । देवासुरेभ्यो मघवनित्यादि यथा स्यात्तथा । कथ्यत इति शेषः ॥ १४ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+देव, मनुष्य आदि योनियाँ सत्त्व, रज, तम—इन तीन गुणोंके फलस्वरूप ही प्राप्त होती हैं। उनको चाहनेवाले जीवोंमेंसे कौन-कौन किस-किस योनिको प्राप्त करनेके लिये किस-किस प्रकारसे कौन-कौन कर्म स्वीकार करते हैं?॥ १४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+देवतॆगळु, मनुष्यरु मुन्ताद योनिगळु, सत्त्व, रज, तमो गुणगळ लवागिये दॊरॆयुत्तवॆ. अवुगळन्नु बयसुव जीविगळु याव-याव योनियन्नु पडॆयलिक्कागि याव-याव प्रकारदिन्द याव-याव कर्मगळन्नु स्वीकरिसुत्तारॆ ? ॥ 14 ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1383,7 +1588,7 @@ According to the statement of the *Bhagavad-gītā* (9.25), persons trying to qu
 What is the origin of the earth, of the nether world, of the eight quarters, of the sky, of planets, of stars, of mountains, rivers, seas, and islands, and of those that inhabit them?
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 भूपातालककुब्व्योमग्रहनक्षत्रभूभृताम्।  
 सरित्समुद्रद्वीपानां सम्भ[^m17]वश्चैतदोकसाम्॥ १५ ॥
@@ -1392,15 +1597,18 @@ What is the origin of the earth, of the nether world, of the eight quarters, of 
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-पृथ्वी, पाताल, दिशा, आकाश, ग्रह, नक्षत्र, पर्वत, नदी, समुद्र, द्वीप और उनमें रहनेवाले जीवोंकी उत्पत्ति कैसे होती है?॥ १५॥
+<details><summary>वीरराघवः</summary>
+
+ककुभः दिशः, भूभृतः पर्वताः भूपातालादीनां सम्भवः एतानि भ्वा[^v25]दीनि ओकांसि येषां तेषां प्राणिनां च सम्भवः । यथेति सर्वत्रानुषङ्गः ॥ १५ ॥
+
+[^v25]: A भूम्या
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-पृथ्वि, पाताळ, दिक्कुगळु, आकाश, ग्रह, नक्षत्र, पर्वत, नदी, समुद्र, द्वीपगळु मत्तु अवुगळल्लि वासिसुव जीवर उत्पत्तियु हेगागुत्तदॆ ? ॥ 15 ॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1415,16 +1623,6 @@ What is the origin of the earth, of the nether world, of the eight quarters, of 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 भूपातालेति ॥ यथा भूपातालादीनां सम्भवः भूभृतः पर्वताः यथा च एतानि भूपातालादीनि ओकांसि येषां प्राणिनां तेषां च संभवः कथ्यताम् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-ककुभः दिशः, भूभृतः पर्वताः भूपातालादीनां सम्भवः एतानि भ्वा[^v25]दीनि ओकांसि येषां तेषां प्राणिनां च सम्भवः । यथेति सर्वत्रानुषङ्गः ॥ १५ ॥
-
-[^v25]: A भूम्या
-
 </details>
 </details>
 
@@ -1452,9 +1650,33 @@ What is the origin of the earth, of the nether world, of the eight quarters, of 
 The inhabitants of different varieties of land, etc., are differently situated, and not all of them are equal in all respects. The inhabitants of the land are different from the inhabitants of the water or the sky, and similarly the inhabitants of the different planets and stars in the sky are also different from one another. By the laws of the Lord, no place is vacant, but the creatures of one particular place are different from those of other places. Even in human society the inhabitants of the jungles or the deserts are different from those of the cities and villages. They are so made according to different qualities of the modes of nature. Such adjustment by the laws of nature is not blind. There is a great plan behind the arrangement. Mahārāja Parīkṣit requests the great sage Śukadeva Gosvāmī to explain all these authoritatively, in accordance with proper understanding.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+भूपातालादीनां च परिमाणम् । एतानि भूम्यादीनि ओकांसि येषां ते तथा तेषां संभवम् उत्पत्तिश्च ॥ १५ ॥
 </details>
 
-#### श्लोक-१६
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+भूपातालादीनां च परिमाणम् । एतानि भूम्यादीन्योकांसि येषां प्राणिनां तेषां संभवमुत्पत्तिं च ॥ १५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+पृथ्वी, पाताल, दिशा, आकाश, ग्रह, नक्षत्र, पर्वत, नदी, समुद्र, द्वीप और उनमें रहनेवाले जीवोंकी उत्पत्ति कैसे होती है?॥ १५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+पृथ्वि, पाताळ, दिक्कुगळु, आकाश, ग्रह, नक्षत्र, पर्वत, नदी, समुद्र, द्वीपगळु मत्तु अवुगळल्लि वासिसुव जीवर उत्पत्तियु हेगागुत्तदॆ ? ॥ 15 ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1469,7 +1691,7 @@ The inhabitants of different varieties of land, etc., are differently situated, 
 What are the dimensions of the egg of the universe, separately, as they are, within and without? The history of the great souls in them? How to arrive at a correct knowledge regarding Varnas and Asramas?
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 प्रमाणमण्डकोशस्य बाह्याभ्यन्तरभे[^m18]दतः।  
 महताञ्चानु[^m19]चरितं वर्णाश्रमविनि[^m20]श्चयः॥ १६ ॥
@@ -1486,15 +1708,18 @@ _________________
 अवतारानुचरितं यदाश्चर्यतमं हरेः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-ब्रह्माण्डका परिमाण भीतर और बाहर—दोनों प्रकारसे बतलाइये। साथ ही महापुरुषोंके चरित्र, वर्णाश्रमके भेद और उनके धर्मका निरूपण कीजिये॥ १६॥
+<details><summary>वीरराघवः</summary>
+
+अण्डकोशस्य तद्बाह्याभ्यन्तरवस्तुनश्च प्रमाणम् अण्डात् बाह्यवस्त्वावरणं महतां भागवताना मनुचरितं चरित्रं वर्णानामाश्रमाणाञ्च विनिश्चयः त[^v26]त्स्वभावेन निर्धारः ॥ १६ ॥
+
+[^v26]: A तु तत्स्वरूपभावेन; B तत्तत्स्वरूपभावेन
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-ब्रह्माण्डद परिमाणवेनु ? अदर ऒळगिन- हॊरगिन परिमाणवॆष्टु ? जॊतॆगॆ महापुरुषर चरित्रॆ, वर्णाश्रमगळ भेदगळू मत्तु अवुगळ धर्मवन्नु निरूपणॆ माडिरि. ॥ 16 ॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1504,16 +1729,6 @@ _________________
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 एतत्स्वभाववान्विप्रादिरेतत्स्वभाववान्ब्रह्मचर्यादिश् च ज्ञेयस्तथा च तेषां स्वाभाविकधर्मान् ब्रूहीति समागतम् ॥१६॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-अण्डकोशस्य तद्बाह्याभ्यन्तरवस्तुनश्च प्रमाणम् अण्डात् बाह्यवस्त्वावरणं महतां भागवताना मनुचरितं चरित्रं वर्णानामाश्रमाणाञ्च विनिश्चयः त[^v26]त्स्वभावेन निर्धारः ॥ १६ ॥
-
-[^v26]: A तु तत्स्वरूपभावेन; B तत्तत्स्वरूपभावेन
-
 </details>
 </details>
 
@@ -1545,9 +1760,37 @@ Mahārāja Parīkṣit is not satisfied with only material knowledge. He is inqu
 The very idea of the scientific divisions of four classes of human society and four orders of life is also inquired about herewith on the basis of individual personal quality. The four divisions are exactly like the four divisions of one’s personal body. The parts and parcels of the body are nondifferent from the body, but by themselves they are only parts. That is the significance of the whole scientific system of four castes and four social orders. The value of such scientific divisions of human society can be ascertained only in terms of the proportionate development of devotional service to the Lord. Any person employed in government service, including the president, is a part and parcel of the entire government. Everyone is a government servant, but no one is the government himself. That is the position of all living entities in the government of the Supreme Lord. No one can artificially claim the supreme position of the Lord, but everyone is meant to serve the purpose of the supreme whole.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+बाह्याभ्यन्तरे च वर्तमानस्य वस्तुनः हरेः परमाण्वादिपरममहदन्तानां रूपाणाञ्च परिमाणम् । सत एवेत्यादिना वक्ष्यमाणत्वात् । महतां मरीचिकर्दमादीनाम् अनुचरितम् । वर्णानाम् आश्रमाणां विशेषतो निर्णयम् ॥ १६ ॥
+
+यद् आश्चर्यतमम् । अन्येषामिति शेषः । हरेरवतारानुचरितं तच्च । कति युगानि । युगमानं वर्षैरियत्तायाः परिच्छेदः । अनुयुगं यो यो धर्मस् तं तञ्च ॥ १७ ॥
 </details>
 
-#### श्लोक-१७
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+यच्छब्दस्य सर्वत्रानुषङ्गः । बाह्याभ्यन्तरे वर्तमानस्य वस्तुनो हरेःप्रमाणं परिमाणम् । सत एव पदार्थस्येत्यादिना वक्ष्यमाणम् । महतां मरीचिकर्दमादीनाम् । वर्णानामाश्रमाणां च विशेषतो निर्णयम् ॥ १६ ॥
+
+आश्चर्यतमम् । अन्येषामिति शेषः ॥ युगानि कति ॥ १७ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+ब्रह्माण्डका परिमाण भीतर और बाहर—दोनों प्रकारसे बतलाइये। साथ ही महापुरुषोंके चरित्र, वर्णाश्रमके भेद और उनके धर्मका निरूपण कीजिये॥ १६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+ब्रह्माण्डद परिमाणवेनु ? अदर ऒळगिन- हॊरगिन परिमाणवॆष्टु ? जॊतॆगॆ महापुरुषर चरित्रॆ, वर्णाश्रमगळ भेदगळू मत्तु अवुगळ धर्मवन्नु निरूपणॆ माडिरि. ॥ 16 ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1562,28 +1805,13 @@ The very idea of the scientific divisions of four classes of human society and f
 What is the wonderful history of the Avataras of Hari? What are the yugas? What is the length of a yuga? What is the course of duty peculiar to each yuga?
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 युगानि युगमानञ्च धर्मो यश्च युगे युगे।  
 अवतारानुचरितं यदाश्चर्यत[^m21]मं हरेः॥ १७ ॥
 
 [^m21]: AF,GF मयं
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-युगोंके भेद, उनके परिमाण और उनके अलग-अलग धर्म तथा भगवान‍्के विभिन्न अवतारोंके परम आश्चर्यमय चरित्र भी बतलाइये॥ १७॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-युगगळ भेद, अवुगळ परि माण, अवुगळ बेरॆ-बेरॆ धर्मगळु, हागू भगवन्तन नाना अवतारगळ परमाश्चर्यमय चरित्रॆगळन्नु हेळिरि. ॥ 17 ॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-युगे युगे प्रतियुगं यो धर्मो यच् च हरेर् अवतारानुचरितम् ॥१७॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1594,6 +1822,14 @@ What is the wonderful history of the Avataras of Hari? What are the yugas? What 
 
 [^v27]: A,B Omit यो धर्मः
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+युगे युगे प्रतियुगं यो धर्मो यच् च हरेर् अवतारानुचरितम् ॥१७॥
 </details>
 </details>
 
@@ -1626,9 +1862,20 @@ What is the wonderful history of the Avataras of Hari? What are the yugas? What 
 Lord Kṛṣṇa is the original Personality of Godhead, and all the incarnations of the Supreme Lord, although nondifferent from Him, are emanations from the Supreme. Mahārāja Parīkṣit inquired from the great and learned sage Śukadeva Gosvāmī about the different activities of such incarnations so that the incarnation of the Lord might be confirmed by His activities in the authoritative scriptures. Mahārāja Parīkṣit was not to be carried away by the sentiments of the common man to accept an incarnation of the Lord very cheaply. Instead he wished to accept the incarnation of the Lord by symptoms mentioned in the Vedic literatures and confirmed by an *ācārya* like Śukadeva Gosvāmī. The Lord descends by His internal energy without any obligation to the laws of material nature, and thus His activities are also uncommon. The specific activities of the Lord are mentioned, and one should know that the activities of the Lord and the Lord Himself are identical due to being on the absolute plane. Thus to hear the activities of the Lord means to associate with the Lord directly, and association with the Lord directly means purification from material contamination. We have already discussed this point in the previous volume.
 </details>
 </details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+युगोंके भेद, उनके परिमाण और उनके अलग-अलग धर्म तथा भगवान‍्के विभिन्न अवतारोंके परम आश्चर्यमय चरित्र भी बतलाइये॥ १७॥
 </details>
 
-#### श्लोक-१८
+<details><summary>कन्नड</summary>
+
+युगगळ भेद, अवुगळ परि माण, अवुगळ बेरॆ-बेरॆ धर्मगळु, हागू भगवन्तन नाना अवतारगळ परमाश्चर्यमय चरित्रॆगळन्नु हेळिरि. ॥ 17 ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1643,38 +1890,13 @@ Lord Kṛṣṇa is the original Personality of Godhead, and all the incarnation
 What is the common course of duties for men? What is the nature of the special course for men who follow different trades (of different pursuits) and for the great kings that are qualified for governing mankind? What is the course of righteousness to be followed by those that are placed in adverse circumstances?
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 नृ[^m22]णां साधारणो धर्मः सविशेषश्च यादृशः।  
 श्रेणीनां राजर्षीणाञ्च धर्मः कृच्छ्रेषु जीवताम्॥ १८ ॥
 
 [^m22]: V नृृणां
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-मनुष्योंके साधारण और विशेष धर्म कौन-कौन-से हैं? विभिन्न व्यवसायवाले लोगोंके, राजर्षियोंके और विपत्तिमें पड़े हुए लोगोंके धर्मका भी उपदेश कीजिये॥ १८॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-मनुष्यर साधारण मत्तु विशेष धर्म गळु यावु-याववु ? बेरॆ-बेरॆ व्यवसायवुळ्ळ जनर, राजर्षिगळ मत्तु विपत्तुगळिगॆ सिलुकिद जनर धर्मगळन्नू उपदेशिसिरि. ॥ 18 ॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-श्रेणीनाम् अङ्ग-रक्षकाणां युद्धेषूच्यते ॥१८॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-स-विशेषो वर्णाश्रम-निबन्धनः । श्रेणीनां तत्-तद्-व्यवसायोपजीविनां व्यवहार-नियम-लक्षणो धर्मः । राजर्षीणां प्रजापालनाधिकारिणाम् । कृच्छ्रेष्व् आपत्सु जीवतां सर्वेषाम् ॥१८॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-युगानीति । सङ्ख्याप्रश्नः युगमानं वर्षैरियत्तया परिच्छेदः ॥१७॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1687,6 +1909,19 @@ What is the common course of duties for men? What is the nature of the special c
 
 [^v29]: A,B विनां
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+स-विशेषो वर्णाश्रम-निबन्धनः । श्रेणीनां तत्-तद्-व्यवसायोपजीविनां व्यवहार-नियम-लक्षणो धर्मः । राजर्षीणां प्रजापालनाधिकारिणाम् । कृच्छ्रेष्व् आपत्सु जीवतां सर्वेषाम् ॥१८॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+युगानीति । सङ्ख्याप्रश्नः युगमानं वर्षैरियत्तया परिच्छेदः ॥१७॥
 </details>
 </details>
 
@@ -1718,9 +1953,38 @@ Religious affiliation in terms of different countries and cultural circumstances
 The occupational duties of the castes and the orders of society, following the principles of livelihood, also depend on the principle of devotional service. In the *Bhagavad-gītā* it is stated that a person can achieve the highest perfection of life simply by awarding the results of his occupational duty unto the devotional service of the Lord. People following the principles of devotional service to the Lord can never be put into difficulty, and thus there cannot be any question of *āpad-dharma,* or religion in distress. As will be explained in this book by the greatest authority, Śrīla Śukadeva Gosvāmī, there is no religion save and except the devotional service of the Lord, though this may be presented in different forms.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+श्रेणीनाम् अङ्ग-रक्षकाणां युद्धेषूच्यते ॥१८॥
 </details>
 
-#### श्लोक-१९
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+साधारणो धर्मः जातिमात्रप्रयुक्तो ऽहिंसादिलक्षणः यः धर्मः विशेषसहितः, यादृशः कीदृशः । श्रेणीनाम् अङ्गरक्षकाणां धर्मो युद्धेषूच्यते । राजर्षिणां प्रियव्रतादीनां कृच्छ्रेषु आपत्सु जीवताम् ॥ १८ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+साधारणो धर्मः सर्ववर्णाश्रमाणामिति शेषः । सविशेषो विशेषेण सहितः । ब्राह्मणादीनां यत्यादीनां चासाधारणो धर्मश्च यादृशः कीदृश इत्यर्थः ॥ श्रेणीनां धर्मः पृच्छ्यते । तत्र के श्रेणयः कुत्र च तेषां धर्म उक्त इत्यत आह ॥ श्रेणीनामिति ॥ अङ्गरक्षकाः श्रेणीशब्दवाच्यास्तेषां धर्मः । युद्धेषूत्तरत्र कथ्यमानेषूच्यते तदेवास्योत्तरमिति भावः । राजर्षीणां प्रियव्रतादीनाम् । कृच्छ्रे-ष्वापत्सु जीवतां च धर्मो यः क इत्यर्थः ॥ १८ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+मनुष्योंके साधारण और विशेष धर्म कौन-कौन-से हैं? विभिन्न व्यवसायवाले लोगोंके, राजर्षियोंके और विपत्तिमें पड़े हुए लोगोंके धर्मका भी उपदेश कीजिये॥ १८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+मनुष्यर साधारण मत्तु विशेष धर्म गळु यावु-याववु ? बेरॆ-बेरॆ व्यवसायवुळ्ळ जनर, राजर्षिगळ मत्तु विपत्तुगळिगॆ सिलुकिद जनर धर्मगळन्नू उपदेशिसिरि. ॥ 18 ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1735,7 +1999,7 @@ The occupational duties of the castes and the orders of society, following the p
 How many are the Tatvas or ultimate principles? What is their character or nature? How should they be distinguished with reference to their effects? What is the method of worshipping the Supreme Person? And what is the way to the practice of yoga relating to the mind and body?
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तत्त्वानां परिसङ्ख्यानं लक्षणं हेतुलक्षणम्।  
 पुरुषाराधनविधिर्योगस्याध्यात्मिकस्य च॥ १९ ॥
@@ -1744,20 +2008,15 @@ _________________
 पुरुषाराधनविर्योगस्याध्यात्मिकस्य च ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-तत्त्वोंकी संख्या कितनी है, उनके स्वरूप और लक्षण क्या हैं? भगवान‍्की आराधनाकी और अध्यात्मयोगकी विधि क्या है?॥ १९॥
+<details><summary>वीरराघवः</summary>
+
+तत्त्वानां महदादीनां परिसङ्ख्यानं सङ्ख्यालक्षणं स्वरूपं हेतुलक्षणं तत्त्वकाराणलक्षणं पुरुषाराधनविधिः परमपुरुषाराधनप्रकारः आध्यात्मिकस्य प्रकृतिविविक्तात्मस्वरूपविषयस्य योगस्य ज्ञान योगस्य प्रकारः ॥ १९ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-तत्त्वगळ सङ्ख्यॆ ऎष्टु ? अवुगळ स्वरूप हागू लक्षणगळाववु? भग वन्तन आराधनॆय मत्तु आध्यात्मयोगद विधानवेनु ? ॥ 19 ॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-हेतु-लक्षणं ब्रह्म-लक्षणम् ॥१९॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1767,13 +2026,6 @@ _________________
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 सङ्ख्यालक्षणं स्वरूपं कति तत्त्वानीति । इत्य् अर्थ इति । यस्मादेतत्कार्यमुत्पद्यते तदेतन्नामकं तत्त्वम् इति भावः । अष्टाङ्गयोगस्य यमनियमासनप्राणायामप्रत्याहारधारणाध्यानसमाधिरूपस्य लक्षणम् ॥१९॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-तत्त्वानां महदादीनां परिसङ्ख्यानं सङ्ख्यालक्षणं स्वरूपं हेतुलक्षणं तत्त्वकाराणलक्षणं पुरुषाराधनविधिः परमपुरुषाराधनप्रकारः आध्यात्मिकस्य प्रकृतिविविक्तात्मस्वरूपविषयस्य योगस्य ज्ञान योगस्य प्रकारः ॥ १९ ॥
 </details>
 </details>
 
@@ -1796,9 +2048,38 @@ _________________
 **Kindly explain all about the elementary principles of creation, the number of such elementary principles, their causes, and their development, and also the process of devotional service and the method of mystic powers.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+हेतु-लक्षणं ब्रह्म-लक्षणम् ॥१९॥
 </details>
 
-#### श्लोक-२०
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+तत्वानां महदादीनां परिसङ्ख्यानं सामान्यविशेषसङ्ख्या, तेषां लक्षणं व्यावर्तक-धर्मम् । हेतोः कारणस्य ब्रह्मणः लक्षणं स्वरूपम् । पुरुषस्य विष्णोः, आध्यात्मिकस्य परमात्म-संबन्धिनः । यमादियोगस्य भक्तियोगस्य च विधिस् तञ्च ॥ १९ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+तत्त्वानां प्रकृत्यादीनां परिसङ्ख्यानं गणनं तेषां लक्षणं स्वरूपम् । हेतुलक्षण-मित्येतदप्रतीत्या व्याचष्टे ॥ हेतुलक्षणमिति ॥ पुरुषस्य विष्णोः पूजाप्रकारः । आध्यात्मिकस्य परमात्मसम्बन्धिनो योगस्य ध्यानादिरूपस्य ॥ १९ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+तत्त्वोंकी संख्या कितनी है, उनके स्वरूप और लक्षण क्या हैं? भगवान‍्की आराधनाकी और अध्यात्मयोगकी विधि क्या है?॥ १९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+तत्त्वगळ सङ्ख्यॆ ऎष्टु ? अवुगळ स्वरूप हागू लक्षणगळाववु? भग वन्तन आराधनॆय मत्तु आध्यात्मयोगद विधानवेनु ? ॥ 19 ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1813,7 +2094,7 @@ _________________
 What is the course or goal which is reached by means of supernatural powers (Siddhis eight in kind) by those who are the lords of yoga, that is, who are thoroughly accomplished in the yoga practices? How is the destruction of the linga-sareera brought about in the case of yogins? What is the nature of the Vedas (Rik, Sama and Atharvan), of the subsidiary Vedas such as Ayurveda, of the Dharma Sastras and of Itihasas and Puranas?
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 योगेश्वरैश्वर्यगति[^m23]र्लिङ्गभ[^m24]ङ्गस्तु योगिनाम्।  
 वेदोपवेदधर्माणामितिहासपुराणयोः॥ २० ॥
@@ -1824,20 +2105,20 @@ What is the course or goal which is reached by means of supernatural powers (Sid
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-योगेश्वरोंको क्या-क्या ऐश्वर्य प्राप्त होते हैं, तथा अन्तमें उन्हें कौन-सी गति मिलती है? योगियोंका लिंगशरीर किस प्रकार भंग होता है? वेद, उपवेद, धर्मशास्त्र, इतिहास और पुराणोंका स्वरूप एवं तात्पर्य क्या है?॥ २०॥
+<details><summary>वीरराघवः</summary>
+
+योगे[^v30]श्वराणामैश्वर्याणि अणिमादीनि तेषां गतिः स्वरूपं योगिनां लिङ्गभङ्गः शरीरपातः । वेदाः ऋग्वेदादयः । उपवेदाः धनुर्वेदादयः, तदुक्त[^v31]धर्माश्च तेषामितिहासपुराणयोश्च गतिः ॥ २० ॥
+
+[^v30]: गी
+
+[^v31]: W क्ताः धि
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-योगेश्वररिगॆ याव-याव सिद्धिगळु दॊर कुत्तवॆ ? अवरिगॆ कडॆयल्लि याव गति सिगुत्तदॆ? योगिगळ लिङ्ग शरीरगळ भङ्ग हेगॆ आगुत्तदॆ? वेद, उपवेद, धर्मशास , इतिहास मत्तु पुराणगळ स्वरूप हागू तात्पर्यवेनु ? ॥ 20 ॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-योगतो लिङ्ग-भङ्गः पूर्वोक्तः । पानेन ते देवेत्य् आदि पश्चात् ॥२०॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1852,18 +2133,6 @@ What is the course or goal which is reached by means of supernatural powers (Sid
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 योगेति ॥ योगेश्वराणामैश्वर्याणि अणिमादीनि तेषां गतिः स्वरूपं योगेश्वराणामैश्वर्येण या गतिरर्चिरादिरिति वा योगिनां लिङ्गशरीरस्य भङ्गः प्रलयः वेदा ऋग्वेदादयः उपवेदा आयुर्वेदादयः धर्माः धर्मशास्त्राणि तेषामितिहासपुराणयोश्च गतिः स्वरूपं तान् कथय ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-योगे[^v30]श्वराणामैश्वर्याणि अणिमादीनि तेषां गतिः स्वरूपं योगिनां लिङ्गभङ्गः शरीरपातः । वेदाः ऋग्वेदादयः । उपवेदाः धनुर्वेदादयः, तदुक्त[^v31]धर्माश्च तेषामितिहासपुराणयोश्च गतिः ॥ २० ॥
-
-[^v30]: गी
-
-[^v31]: W क्ताः धि
-
 </details>
 </details>
 
@@ -1893,9 +2162,38 @@ The *yogeśvara,* or the master of mystic powers, can exhibit eight kinds of won
 Mahārāja Parīkṣit inquired from the learned *brāhmaṇa* Śukadeva Gosvāmī about the ultimate destination of such great mystics or how they attain such extraordinary powers by their own efforts or by the grace of the Lord. He inquired also about their detachment from the subtle and gross material bodies. He inquired also about the purports of the Vedic knowledge. As stated in the *Bhagavad-gītā* (15.15), the whole purport of all the *Vedas* is to know the Supreme Personality of Godhead and thus become a transcendental loving servant of the Lord.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+योगतो लिङ्ग-भङ्गः पूर्वोक्तः । पानेन ते देवेत्य् आदि पश्चात् ॥२०॥
 </details>
 
-#### श्लोक-२१
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+योगेश्वरैश्वर्यगतिं योगेश्वराणामणिमाद्यष्टैश्वर्यप्राप्तिं तेषां स्वरूपञ्च । योगिनां यमादियोगाभ्याससिद्धानां वेदान्तादिशास्त्राभ्याससिद्धानाञ्च योगतो लिङ्गभङ्गं सूक्ष्मशरीरनाशप्रकारञ्च । स्थिरं सुखञ्चेत्यादिनोक्तोऽयम् । ‘पानेन ते देवकथासुधायाः’ इत्यादि पश्चाच्च । ऋगादिवेदानाम् आयुर्वेदाद्युपवेदानां वेदादिविहितवर्णाश्रमधर्माणाञ्च यः सम्भव उद्धारादिस्तञ्च । इतिहासपुराणयोः सम्भव उत्पत्तिः ॥ २० ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+योगेश्वराणामैश्वर्यगतिमणिमाद्यष्टैश्वर्यप्राप्तिम् । लिङ्गभङ्गमिति ॥ ननु योगिनां लिङ्गभङ्गश्चरमशरीरत्यागः ‘स्थिरं सुखं चासनम्’ इत्यादिना पूर्वमेवोक्तः । अतो व्यर्थोऽयं प्रश्न इत्यत आह ॥ योगत इति ॥ अयमाशयः । द्विविधा योगिनः । यमादियोगाभ्यासप्रधानाः । भक्तिपूर्व-कश्रवणाद्यभ्यासप्रधानाश्चेति । तत्राद्यानामेव योगतः स्थिरं सुखं चासनमित्यादिनोक्ताद्योगाल्लिङ्ग-भङ्गश्चरमदेहत्यागः पूर्वोक्तो न तु द्वितीयानामतोऽयं प्रश्नो द्वितीययोगिलिङ्गभङ्गविषयः । तदुत्तरं च ‘पानेन ते देव कथासुधाया’ इत्यादिरूपं पश्चादुत्तरत्रैव भविष्यति अतो न कोऽपि दोष इति । वेदा ऋगादयः । उपवेदा आयुर्वेदादयः । धर्मा धर्मशास्त्राणि तेषामितिहासपुराणयोश्च ॥ २० ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+योगेश्वरोंको क्या-क्या ऐश्वर्य प्राप्त होते हैं, तथा अन्तमें उन्हें कौन-सी गति मिलती है? योगियोंका लिंगशरीर किस प्रकार भंग होता है? वेद, उपवेद, धर्मशास्त्र, इतिहास और पुराणोंका स्वरूप एवं तात्पर्य क्या है?॥ २०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+योगेश्वररिगॆ याव-याव सिद्धिगळु दॊर कुत्तवॆ ? अवरिगॆ कडॆयल्लि याव गति सिगुत्तदॆ? योगिगळ लिङ्ग शरीरगळ भङ्ग हेगॆ आगुत्तदॆ? वेद, उपवेद, धर्मशास , इतिहास मत्तु पुराणगळ स्वरूप हागू तात्पर्यवेनु ? ॥ 20 ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1910,7 +2208,7 @@ Mahārāja Parīkṣit inquired from the learned *brāhmaṇa* Śukadeva Gosvām
 What is the nature of the intermediate deluges, (the creation, the preservation and the destruction of all the created beings)? What is the unobjectionable method of doing charitable works such as sacrificial worship and constructing lakes and tanks and of performing Agnihotra and other duties towards temporary ends, and in short what is the method of working for Dharma, Artha and Kama?
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 सम्प्ल[^m25]वस्सर्वभूतानां विक्रमः प्रतिसङ्क्रमः।  
 इष्टापूर्तस्य काम्या[^m26]नां त्रिवर्गस्य च यो विधिः॥ २१ ॥
@@ -1921,32 +2219,6 @@ What is the nature of the intermediate deluges, (the creation, the preservation 
 _________________
 सम्प्लवः सर्वभूतानां विक्रमः प्रतिसङ्क्रमः ।  
 इष्टा पूर्तस्य काम्यानां त्रिवर्गस्य च यो विः ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-समस्त प्राणियोंकी उत्पत्ति, स्थिति और प्रलय कैसे होता है? बावली, कुआँ खुदवाना आदि स्मार्त्त, यज्ञ-यागादि वैदिक एवं काम्य कर्मोंकी तथा अर्थ-धर्म-कामके साधनोंकी विधि क्या है?॥ २१॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-समस्त प्राणिगळ उत्पत्ति, स्थिति, प्रळय हेगागुत्तदॆ ? यज्ञयागादि वैदिक इष्टकर्म गळू, बावि तॊडिसुवुदे मुन्ताद पूर्तकर्मगळू, काम्यकर्मगळू हागू धर्म, अर्थ, काम इवुगळन्नु सासुव वियेनु ? ॥ 21 ॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-सम्प्लवोऽवान्तर-प्रलयः । यद् वा, सम्यक् प्लवनम् उद्भवः, विक्रमः स्थितिः, प्रतिसंक्रमो महा-प्रलयः, इष्टं वैदिकं कर्म, पूर्तं स्मार्तं—
-
-
-> वापी-कूप-तडागादि देवता-यतनानि च ।  
-> अन्न-प्रदानम् आरामः पूर्तम् इत्य् अभिधीयते ॥ इति । 
-
-तत्र च काम्यानाम् अग्नि-होत्रादीनां विधिः । त्रि-वर्गस्य धर्मार्थ-कामस्य विधिर् अविरोध-प्रकारः ॥२१॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-संप्लव इति ॥ सर्वभूतानां संप्लवः अवान्तरप्रलयः यद्वा सम्यक् लवनमुत्पत्तिः विक्रमः स्थितिः प्रतिसंक्रमः स्थितिः प्रतिसंक्रमः महाप्रलय इष्टं वैदिकं कर्म पूर्तं "वापीकूपतडागादिदेवतायतनानि च ॥ अन्नप्रदानमारामः पूर्वमित्यभिधीयते ॥ " इति स्मृत्युक्तं स्मार्त्तं कर्म तयोर्द्वन्द्वैक्यं तस्य तथा काम्यानां तत्तत्कामनयाऽनुष्ठेयानां कर्मणां तथा धर्मार्थकामरूपत्रिवर्गस्य च यो विधिः अविरोधप्रकारः सः कथ्यताम् ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1962,12 +2234,29 @@ _________________
 </details>
 </details>
 
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+सम्प्लवोऽवान्तर-प्रलयः । यद् वा, सम्यक् प्लवनम् उद्भवः, विक्रमः स्थितिः, प्रतिसंक्रमो महा-प्रलयः, इष्टं वैदिकं कर्म, पूर्तं स्मार्तं—
+
+> वापी-कूप-तडागादि देवता-यतनानि च ।  
+> अन्न-प्रदानम् आरामः पूर्तम् इत्य् अभिधीयते ॥ इति । 
+
+तत्र च काम्यानाम् अग्नि-होत्रादीनां विधिः । त्रि-वर्गस्य धर्मार्थ-कामस्य विधिर् अविरोध-प्रकारः ॥२१॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+संप्लव इति ॥ सर्वभूतानां संप्लवः अवान्तरप्रलयः यद्वा सम्यक् लवनमुत्पत्तिः विक्रमः स्थितिः प्रतिसंक्रमः स्थितिः प्रतिसंक्रमः महाप्रलय इष्टं वैदिकं कर्म पूर्तं "वापीकूपतडागादिदेवतायतनानि च ॥ अन्नप्रदानमारामः पूर्वमित्यभिधीयते ॥ " इति स्मृत्युक्तं स्मार्त्तं कर्म तयोर्द्वन्द्वैक्यं तस्य तथा काम्यानां तत्तत्कामनयाऽनुष्ठेयानां कर्मणां तथा धर्मार्थकामरूपत्रिवर्गस्य च यो विधिः अविरोधप्रकारः सः कथ्यताम् ।
+</details>
+</details>
+
 <details><summary>गौडीय-टीकाः</summary>
 
 <details><summary>विश्वनाथ-चक्रवर्ती (सारार्थ-दर्शिनी)</summary>
 
 सम्यक् प्लवः संसार-सिद्धान्त-रण-साधनं किम् ? विक्रमः । तत्र शौर्यः किम् ? प्रतिसङ्क्रमः । तत्र नाशः कः ? इति भक्तेर् अनुकूल-प्रतिकूल-वस्तु-जिज्ञासायाम् । यद् वा, सम्प्लव-विक्रम-प्रतिसङ्क्रमः सृष्टि-स्थिति-संहाराः । इष्टं वैदिकं कर्म, पूर्तं स्मार्तम् ।
-
 
 > वापी-कूप-तडागादि देवता-यतनानि च ।  
 > अन्न-प्रदानम् आरामः पूर्तम् इत्य् अभिधीयते ॥ इति वा । 
@@ -2000,9 +2289,35 @@ Mahārāja Parīkṣit inquired about the process of creation, maintenance and d
 Similarly, the process of fulfilling the natural desires for sense gratification was also inquired about by the King for the benefit of all concerned.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+विक्रमः विविधचरित्रलक्षणः । प्रतिसंक्रमः संहारः । इष्टस्य यागादेः । पूर्तस्य वापीकूपादेः । काम्यानां कारीर्यादीनाम् । त्रिवर्गस्य च धर्मार्थकामलक्षणस्य ॥ २१ ॥
 </details>
 
-#### श्लोक-२२
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+सम्भवः यथासम्भवम् उद्धार उत्पत्तिश्च । विक्रमो विशिष्टक्रमः स्थितिः प्रतिसङ्क्रमः संहारः । इष्टस्य यागादेः । पूर्तस्य ‘वापीकूपतटकादिदेवताऽऽयतनानि च । अन्नप्रदानमारामः पूर्तमित्यभिधीयत’ इति वचनाद् वापीकूपादेः । काम्यानां कारीर्यादीनां, त्रिवर्गस्य धर्मार्थकामलक्षणस्य
+
+॥ २१ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+समस्त प्राणियोंकी उत्पत्ति, स्थिति और प्रलय कैसे होता है? बावली, कुआँ खुदवाना आदि स्मार्त्त, यज्ञ-यागादि वैदिक एवं काम्य कर्मोंकी तथा अर्थ-धर्म-कामके साधनोंकी विधि क्या है?॥ २१॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+समस्त प्राणिगळ उत्पत्ति, स्थिति, प्रळय हेगागुत्तदॆ ? यज्ञयागादि वैदिक इष्टकर्म गळू, बावि तॊडिसुवुदे मुन्ताद पूर्तकर्मगळू, काम्यकर्मगळू हागू धर्म, अर्थ, काम इवुगळन्नु सासुव वियेनु ? ॥ 21 ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2017,7 +2332,7 @@ Similarly, the process of fulfilling the natural desires for sense gratification
 What is the nature of (the course of) the creation of the jivas whose conditions (Upadhis) are suppressed (who abide only in the Linga-Sareera)? How does the Pakhanda (heritic or atheist) come into existence? How are the bondage and the liberation of Atman brought about? How does he attain to the state of being restored to his essential nature?
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 य[^m27]श्चानुशायिनां सर्गः पाष[^m28]ण्डस्य च सम्भवः।  
 आत्मनो बन्धमोक्षौ च व्यवस्थानं स्वरूपतः॥ २२ ॥
@@ -2028,31 +2343,6 @@ What is the nature of (the course of) the creation of the jivas whose conditions
 _________________
 यश्चानुशायिनां सर्गः पाखण्डस्य च सम्भवः ।  
 आत्मनो बन्धमोक्षौ च व्यवस्थानं स्वरूपतः ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-प्रलयके समय जो जीव प्रकृतिमें लीन रहते हैं, उनकी उत्पत्ति कैसे होती है? पाखण्डकी उत्पत्ति कैसे होती है? आत्माके बन्ध-मोक्षका स्वरूप क्या है? और वह अपने स्वरूपमें किस प्रकार स्थित होता है?॥ २२॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-प्रळय कालद प्रकृतियल्लि लीनवागिद्द जीवर उत्पत्ति हेगागुत्तदॆ ? पाषण्डद उत्पत्ति हेगागुत्तदॆ ? आत्मन बन्ध-मोक्षगळ स्वरूपवेनु ? अवनु तन्न स्वरूपदल्लि हेगॆ नॆलॆगॊळ्ळुवनु ? ॥ 22 ॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-अनुशायिनां लीनोपाधीनां जीवानाम् । आत्मनो जीवस्य । व्यवस्थानं बन्ध-मोक्षातिरिक्त-स्वरूपेणावस्थानम् ॥२२॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-संप्लवशब्दस्यावान्तरप्रलयग्राहकत्वे नैयत्यं दृष्ट्वाह—यद् वेति । अग्निहोत्रादिकं वैदिकं कर्म स्मार्तं स्मृतिविहितम् । तत्रेष्टापूर्तयोर् मध्ये । त्रिवर्गो धर्मकामार्थैः इत्यमरः ॥२१-२२॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-यश्चेति ॥ यश्चानुशयिनां महाप्रलये ईश्वरे लीनोपाधीनां जीवानां सर्ग उत्पत्तिप्रकारः पाखण्डस्य वेदविरुद्धमार्गस्य च संभवः प्रवृत्तिः आत्मनो जीवस्य वन्धमोक्षौ च मुक्तिदशायां स्वरूपतो व्यवस्थानं तत्कथ्यताम् ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2067,6 +2357,24 @@ _________________
 
 [^v36]: W अव
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अनुशायिनां लीनोपाधीनां जीवानाम् । आत्मनो जीवस्य । व्यवस्थानं बन्ध-मोक्षातिरिक्त-स्वरूपेणावस्थानम् ॥२२॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+संप्लवशब्दस्यावान्तरप्रलयग्राहकत्वे नैयत्यं दृष्ट्वाह—यद् वेति । अग्निहोत्रादिकं वैदिकं कर्म स्मार्तं स्मृतिविहितम् । तत्रेष्टापूर्तयोर् मध्ये । त्रिवर्गो धर्मकामार्थैः इत्यमरः ॥२१-२२॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+यश्चेति ॥ यश्चानुशयिनां महाप्रलये ईश्वरे लीनोपाधीनां जीवानां सर्ग उत्पत्तिप्रकारः पाखण्डस्य वेदविरुद्धमार्गस्य च संभवः प्रवृत्तिः आत्मनो जीवस्य वन्धमोक्षौ च मुक्तिदशायां स्वरूपतो व्यवस्थानं तत्कथ्यताम् ।
 </details>
 </details>
 
@@ -2094,9 +2402,33 @@ _________________
 The progressive devotee of the Lord must inquire from the bona fide spiritual master how living entities merged in the body of the Lord again come back at the time of creation. There are two kinds of living entities. There are the ever-liberated, unconditioned living beings as well as the ever-conditioned living beings. Of the ever-conditioned living beings, there are two divisions. They are the faithful and the infidels. Of the faithful there are again two divisions, namely the devotees and the mental speculators. The mental speculators desire to merge into the existence of the Lord, or to become one with the Lord, whereas the devotees of the Lord desire to keep separate identities and constantly engage in the service of the Lord. The devotees who are not fully purified, as well as the empiric philosophers, become conditioned again during the next creation for further purification. Such conditioned souls become liberated by further progress of devotional service to the Lord. Mahārāja Parīkṣit asked all these questions from the bona fide spiritual master in order to become fully equipped in the science of God.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+प्रकृतावनुशयनाद् अनुशयिनः संसारिणस् तेषाम् । स्वर्गादेः परिभ्रष्टानां संभवः । आत्मनो जीवस्य । मोक्षं विशिनष्टि- व्यवस्थानमिति ॥ यद्वा तारतम्येनावस्थानम् ॥ २२ ॥
 </details>
 
-#### श्लोक-२३
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+अनुशयिनां कर्मानुसारेण गर्भवासिनाम् । आत्मनो जीवस्य । मोक्षो बन्धध्वंसः स्वरूपतो व्यवस्थानं स्वरूपानन्दानुभवेन स्थितिः ॥ २२ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+प्रलयके समय जो जीव प्रकृतिमें लीन रहते हैं, उनकी उत्पत्ति कैसे होती है? पाखण्डकी उत्पत्ति कैसे होती है? आत्माके बन्ध-मोक्षका स्वरूप क्या है? और वह अपने स्वरूपमें किस प्रकार स्थित होता है?॥ २२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+प्रळय कालद प्रकृतियल्लि लीनवागिद्द जीवर उत्पत्ति हेगागुत्तदॆ ? पाषण्डद उत्पत्ति हेगागुत्तदॆ ? आत्मन बन्ध-मोक्षगळ स्वरूपवेनु ? अवनु तन्न स्वरूपदल्लि हेगॆ नॆलॆगॊळ्ळुवनु ? ॥ 22 ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2111,7 +2443,7 @@ The progressive devotee of the Lord must inquire from the bona fide spiritual ma
 How does the Supreme Lord who depends upon nothing else sport in association with His own Maya? Or how does the All-pervading Lord leave off Maya and remain indifferent like a mere witness?
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 यथाऽऽत्मतन्त्रो भगवान् विक्रीडत्यात्ममायया।  
 विसृज्य वा[^m29] यथा मायामुदास्ते साक्षिवद्विभुः॥ २३ ॥
@@ -2120,20 +2452,15 @@ How does the Supreme Lord who depends upon nothing else sport in association wit
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-भगवान् तो परम स्वतन्त्र हैं। वे अपनी मायासे किस प्रकार क्रीड़ा करते हैं और उसे छोड़कर साक्षीके समान उदासीन कैसे हो जाते हैं?॥ २३॥
+<details><summary>वीरराघवः</summary>
+
+आत्मतन्त्रः स्वतन्त्रः विभुः सर्वान्तरो भगवान् आत्ममायया स्वनियाम्यमायया यथा विक्रीडति पुनश्च मायां विसृज्य यथा येन प्रकारेण साक्षिवत् साक्षाद्द्रष्टृवत् उदास्ते प्रलये उदासीन आस्ते ॥ २३ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-भगवन्तनादरो परम स्वतन्त्रनागिद्दानॆ. अवनु तन्न मायॆयॊडनॆ हेगॆ क्रीडिसुत्तानॆ मत्तु अदन्नु बिट्टु साक्षियन्तॆ उदासीन हेगागुत्तानॆ ? ॥ 23 ॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-द्वेधा वा आत्म-माया तद्-रूपा तद्-वशा चेति । तद्-वशया संसारयति । स्वरूपया विमोचयत्य् उदास्ते तद्-वशां विमुक्तस्य इतरयैवं रमयत्य् एष आत्मेष आनन्द इति सौकारायण-श्रुतिः ॥२३॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2148,13 +2475,6 @@ How does the Supreme Lord who depends upon nothing else sport in association wit
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 यथेति ॥ आत्मतन्त्रः स्वतन्त्रः विभुर्भगवान् आत्मनः मायया यथा विक्रीडति यथा वा प्रलये मायां विसृज्य साक्षिवदुदास्ते उदासीन आस्ते तं प्रकारं कथय ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-आत्मतन्त्रः स्वतन्त्रः विभुः सर्वान्तरो भगवान् आत्ममायया स्वनियाम्यमायया यथा विक्रीडति पुनश्च मायां विसृज्य यथा येन प्रकारेण साक्षिवत् साक्षाद्द्रष्टृवत् उदास्ते प्रलये उदासीन आस्ते ॥ २३ ॥
 </details>
 </details>
 
@@ -2182,9 +2502,38 @@ How does the Supreme Lord who depends upon nothing else sport in association wit
 Lord Śrī Kṛṣṇa, being the Supreme Personality of Godhead and fountainhead of all other incarnations, is the only independent person. He enjoys His pastimes by creation as He desires and gives them up to the external energy at the time of annihilation. By His internal potency only, He kills the demon Pūtanā, even though enjoying His pastimes in the lap of His mother Yaśodā. And when He desires to leave this world He creates the pastimes of killing His own family members (Yadu-kula) and remains unaffected by such annihilation. He is the witness of everything that is happening, and yet He has nothing to do with anything. He is independent in every respect. Mahārāja Parīkṣit desired to know more perfectly, for a pure devotee ought to know well.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+द्वेधा वा आत्म-माया तद्-रूपा तद्-वशा चेति । तद्-वशया संसारयति । स्वरूपया विमोचयत्य् उदास्ते तद्-वशां विमुक्तस्य इतरयैवं रमयत्य् एष आत्मेष आनन्द इति सौकारायण-श्रुतिः ॥२३॥
 </details>
 
-#### श्लोक-२४
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+आत्मतन्त्रो भगवान् । आत्ममायया स्वेच्छया चित्प्रकृत्या च जगत्सृष्ट्यादिना यथा येन प्रकारेण विक्रीडति । द्विविधा आत्ममाया अस्ति स्वरूपभूता तद्वशा चेति । तत्र तद्वशया जीवं संसारयन्, स्वरूपभूतया भक्त्यादिसाधनसम्पन्नं साधयन् संसाराद्विमोचयन् सुखेन रमयन् पुनस्तद्वशां बन्धकशक्तिं विसृज्य साक्षिरूपपुरुषवन्निर्लेपो यथोदास्ते प्रवृत्तिं मुक्त्वा तिष्ठति । ‘द्वेधा वा वात्ममाया तद्रूपा तद्वशेति । तद्वशया संसारयति । स्वरूपया विमोचयत्युदास्ते’ इत्यादिश्रुतेर् नानिर्वाच्या मायाऽत्रोच्यते ॥ २३ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+यथाऽऽत्मतन्त्रो भगवानिति श्लोके आत्ममाययेत्युच्यमाना मायाऽनिर्वाच्याविद्येति प्रतीतिवारणाय श्रुत्यैव दर्शयति ॥ द्वेधेति ॥ तद्रूपा तदिच्छारूपा । तद्वशा प्रकृत्यादिरूपा । संसार-यति । जीवमिति शेषः । विमुक्तस्थो मुक्तजीवे नियामकतया विद्यमानः परमात्मा तद्वशां तद्वशेति निर्दिष्टां स्ववशां बन्धकप्रकृत्यादिरूपामुदास्ते । तस्या बन्धनकरणत्वं तत्र न ददातीत्यर्थः । इतरया स्वेच्छारूपया । एनं मुक्तजीवम् ॥ ततश्चायं श्लोकार्थः ॥ आत्मतन्त्रः स्वतन्त्र आत्ममायया स्वात्मभूतयेच्छारूपया स्वाधीनया प्रकृत्यादिरूपमायया जीवम् । बद्ध्वेति शेषः । विशेषेण क्रीडति । जीवं संसारयतीति यावत् । मायां प्रकृत्यादिरूपां स्ववशामात्ममायया स्वस्वरूपभूतेच्छया विसृज्य विमुच्योदास्ते तस्या बन्धनकरणत्वं पुनर्न प्रयच्छति । तत्कृतलेपाभावं वक्तुं साक्षिपुरुषवदित्युक्तम् । आत्ममायया स्वरूपेच्छया विक्रीडति मुक्तजीवस्थस्तं विशेषेण क्रीडयति रमयतीति ॥ २३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+भगवान् तो परम स्वतन्त्र हैं। वे अपनी मायासे किस प्रकार क्रीड़ा करते हैं और उसे छोड़कर साक्षीके समान उदासीन कैसे हो जाते हैं?॥ २३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+भगवन्तनादरो परम स्वतन्त्रनागिद्दानॆ. अवनु तन्न मायॆयॊडनॆ हेगॆ क्रीडिसुत्तानॆ मत्तु अदन्नु बिट्टु साक्षियन्तॆ उदासीन हेगागुत्तानॆ ? ॥ 23 ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2199,7 +2548,7 @@ Lord Śrī Kṛṣṇa, being the Supreme Personality of Godhead and fountainhea
 O great and glorious sage, be pleased to explain the truth of all this in regular order to me who enquire of you and have sought you for knowledge.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 सर्वमेतच्च भगवन् पृच्छते मेऽनुपूर्वशः।  
 तत्त्वतोऽर्हस्युदाहर्तुं प्रपन्नाय महामु[^m30]ने॥ २४ ॥
@@ -2208,15 +2557,20 @@ O great and glorious sage, be pleased to explain the truth of all this in regula
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-भगवन्! मैं यह सब आपसे पूछ रहा हूँ। मैं आपकी शरणमें हूँ। महामुने! आप कृपा करके क्रमशः इनका तात्त्विक निरूपण कीजिये॥ २४॥
+<details><summary>वीरराघवः</summary>
+
+एतत्सर्वं चकारादपृष्टमपि गुह्यं यत् तच्च पृच्छते प्रपन्नाय च मे मह्यं हे भगवन्! हे महामते! तत्त्वतः उदाहर्तुं उत्तरं वक्तुं त्वमर्हसि । अर्हताद्योतकमिदं विशेषणद्वयं भगवन्, महामते इति च । "उत्पतिं प्र[^v37]लयञ्चैव भूतानामागतिं गतिम् । वेत्ति विद्यामविद्याञ्च स वाच्यो भगवान्" इति हि स्मर्यते । महामतित्वञ्च त्रैकालिकवस्तुवि[^v38]षययाथात्म्यज्ञानवत्त्वम् ॥ २४ ॥
+
+[^v37]: W च विनाशं च भू
+
+[^v38]: A,B Omit विषय
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-पूज्यराद महामुनिगळे ! शरणागतनागिरुव नानु तम्मल्लि अरिकॆमाडिकॊण्डिरुव ई ऎल्ल प्रश्नॆगळिगू क्रमवागि उत्तरिसुव कृपॆमाडबेकु. तात्त्विकवागि अवुगळन्नु निरूपणॆ माडिरि. ॥ 24 ॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2236,18 +2590,6 @@ O great and glorious sage, be pleased to explain the truth of all this in regula
 २५ ॥ न मे इति ॥ हे ब्रह्मन् ! अच्युतस्य पीयूषं कथामृतं पिबतो मे मम कुपिताद् द्विजाद्धेतोर्यन्मरणं ततोऽन्यत्र तद्विना अमी असवः प्राणाः अनशनान्न परायन्ति नापगच्छन्ति न व्याकुलीभवन्ति । द्विजशापादेव मरणं भवतु अनशनेन तु नाहं म्रिये ।  
 २६ ॥ स इति द्वयम् ॥ इत्येवं सतां पत्युः भगवतः कथायां विष्णुरातेन परीक्षिता राज्ञा उपामन्त्रितः प्रार्थितः ब्रह्मरातः शुकः भृशं प्रीतः सन् संसदि तत्सभायां ब्रह्मकल्पे सर्वादिस्ये सृष्ट्युपक्रमकल्पे उपागते सति ब्रह्मणे भगवता प्रोक्तं ब्रह्मसम्मितं वेदतुल्यं भागवतं नाम पुराणं प्राह स्म ।  
 २८ ॥ यद्यदिति ॥ पाण्डूनां वंश ऋषभः
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-एतत्सर्वं चकारादपृष्टमपि गुह्यं यत् तच्च पृच्छते प्रपन्नाय च मे मह्यं हे भगवन्! हे महामते! तत्त्वतः उदाहर्तुं उत्तरं वक्तुं त्वमर्हसि । अर्हताद्योतकमिदं विशेषणद्वयं भगवन्, महामते इति च । "उत्पतिं प्र[^v37]लयञ्चैव भूतानामागतिं गतिम् । वेत्ति विद्यामविद्याञ्च स वाच्यो भगवान्" इति हि स्मर्यते । महामतित्वञ्च त्रैकालिकवस्तुवि[^v38]षययाथात्म्यज्ञानवत्त्वम् ॥ २४ ॥
-
-[^v37]: W च विनाशं च भू
-
-[^v38]: A,B Omit विषय
-
 </details>
 </details>
 
@@ -2275,9 +2617,33 @@ O great and glorious sage, be pleased to explain the truth of all this in regula
 The spiritual master is always prepared to impart knowledge to the disciple and specifically when the disciple is very inquisitive. Inquisitiveness on the part of a disciple is greatly necessary for the progressive disciple. Mahārāja Parīkṣit is a typical disciple because he is perfectly inquisitive. If one is not very inquisitive about self-realization, one need not approach a spiritual master simply to make a show of discipleship. Not only is Mahārāja Parīkṣit inquisitive concerning all he has inquired about, but he is also anxious to know about what he has not been able to inquire. Factually it is not possible for a man to inquire about everything from the spiritual master, but the bona fide spiritual master is able to enlighten the disciple in every way for the disciple’s benefit.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+प्रश्नराशिमुपसंहरति- सर्वमिति ॥ चशब्दादन्यदपृष्टञ्च । यदनुपूर्वशः पूर्वं वक्तव्य-मिति प्रतीयते तत्क्रमेण उदाहर्तुमर्हसि । इतिहासं पुरस्कृत्य । प्रपन्नायेत्यनेन ‘आनुकूल्यस्य सङ्कल्पः प्रातिकूल्यस्य वर्जनम् । रक्षिष्यतीति विश्वासो गोप्तृत्ववरणं तथा । आत्मतर्पणकार्पण्ये षडि्वधा शरणागतिः’ इत्युक्तमर्थमात्मनः सूचयति । महामुने इत्यनेन शुकस्य स्वप्रश्नप्रतिवचनसामर्थ्यसद्भावं सूचयति ॥ २४ ॥
 </details>
 
-#### श्लोक-२५
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+प्रश्नराशिमुपसंहरति ॥ सर्वमिति ॥ चशब्दादन्यदपृष्टं च ॥ २४ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+भगवन्! मैं यह सब आपसे पूछ रहा हूँ। मैं आपकी शरणमें हूँ। महामुने! आप कृपा करके क्रमशः इनका तात्त्विक निरूपण कीजिये॥ २४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+पूज्यराद महामुनिगळे ! शरणागतनागिरुव नानु तम्मल्लि अरिकॆमाडिकॊण्डिरुव ई ऎल्ल प्रश्नॆगळिगू क्रमवागि उत्तरिसुव कृपॆमाडबेकु. तात्त्विकवागि अवुगळन्नु निरूपणॆ माडिरि. ॥ 24 ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2292,7 +2658,7 @@ The spiritual master is always prepared to impart knowledge to the disciple and 
 Indeed you are an authority in these matters like Brahma, the highest of the gods, who is born of the Paramatman; for all other people in the world only follow what was done by the oldest of the old (by those who were born before all others, _i.e._, by those who were first created).
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अत्र प्रमाणं हि[^m31] भवान् परमेष्ठी यथाऽऽत्मभूः।  
 प[^m32]रे चेहानुतिष्ठन्ति पूर्वेषां पूर्वजैः[^m33] कृतम्॥ २५ ॥
@@ -2305,20 +2671,18 @@ Indeed you are an authority in these matters like Brahma, the highest of the god
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-इस विषयमें आप स्वयम्भू ब्रह्माके समान परम प्रमाण हैं। दूसरे लोग तो अपनी पूर्वपरम्परासे सुनी-सुनायी बातोंका ही अनुष्ठान करते हैं॥ २५॥
+<details><summary>वीरराघवः</summary>
+
+योग्यतामेव उपपादयति **अत्र** इति । अत्र पृष्टेष्वर्थेषु भवान् प्रमाणं सम्यक् ज्ञाता । तत्र दृष्टान्तः - आत्मनः परमात्मनः भूः जातः परमेष्ठी ब्रह्मा यथा प्रमाणं तद्वत् । ब्रह्मनारदव्यासक्रमेण सम्प्रदायोऽप्यस्तीत्याह - पूर्वेषामपि पूर्वजैः[^v39] कृतं परेऽर्वाञ्चः अनुतिष्ठन्ति ॥ २५ ॥
+
+[^v39]: W कैः
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-ई विषयदल्लि तावादरो स्वयम्भुवाद ब्रह्मदेवरन्तॆ परमप्रमाणरागिरुविरि. इतररु तम्म पूर्वपरम्परॆयिन्द केळि बन्दन्तॆ अनुष्ठान माडुवरु. ॥ 25 ॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-यस्माद् अनुतिष्ठन्ति तस्मात् परमेष्ठी प्रमाणम् ॥२५ ॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2333,16 +2697,6 @@ Indeed you are an authority in these matters like Brahma, the highest of the god
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 अत्रेति ॥ अत्र हि पृष्टेषु पदार्थेषु सभायां वा यथा आत्मभूः परमेष्ठी ब्रह्मा सर्वज्ञः तथा भवानेव प्रमाणं सम्यक् ज्ञाता यतस्तव ब्रह्मनारदव्यासक्रमेण संप्रदायोऽस्तीति सामान्यन्यायेनाहापरे चेति । इह सभायां वर्तमानाः परेऽपि पूर्वेषां पूर्वजैः कृतमेव दृष्ट्वा श्रुत्वा वाऽनुतिष्ठन्ति नतु कपोलकल्पितं वदन्ति । यद्वा । त्वदन्ये गतानुगतिका एव नतु स्वयं सर्वज्ञाः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः</summary>
-
-योग्यतामेव उपपादयति **अत्र** इति । अत्र पृष्टेष्वर्थेषु भवान् प्रमाणं सम्यक् ज्ञाता । तत्र दृष्टान्तः - आत्मनः परमात्मनः भूः जातः परमेष्ठी ब्रह्मा यथा प्रमाणं तद्वत् । ब्रह्मनारदव्यासक्रमेण सम्प्रदायोऽप्यस्तीत्याह - पूर्वेषामपि पूर्वजैः[^v39] कृतं परेऽर्वाञ्चः अनुतिष्ठन्ति ॥ २५ ॥
-
-[^v39]: W कैः
-
 </details>
 </details>
 
@@ -2377,9 +2731,40 @@ It may be argued that Śukadeva Gosvāmī is not the only authority of perfect k
 Vedic transcendental knowledge descends directly from the Personality of Godhead. By His mercy, Brahmā, the first living being in the universe, was enlightened, and from Brahmājī, Nārada was enlightened, and from Nārada, Vyāsa was enlightened. Śukadeva Gosvāmī received such transcendental knowledge directly from his father, Vyāsadeva. Thus the knowledge, being received from the chain of disciplic succession, is perfect. One cannot be a spiritual master in perfection unless and until one has received the same by disciplic succession. That is the secret of receiving transcendental knowledge. The six great sages mentioned above may be great thinkers, but their knowledge by mental speculation is not perfect. However perfect an empiric philosopher may be in presenting a philosophical thesis, such knowledge is never perfect because it is produced by an imperfect mind. Such great sages also have their disciplic successions, but they are not authorized because such knowledge does not come directly from the independent Supreme Personality of Godhead, Nārāyaṇa. No one can be independent except Nārāyaṇa; therefore no one’s knowledge can be perfect, for everyone’s knowledge is dependent on the flickering mind. Mind is material and thus knowledge presented by material speculators is never transcendental and can never become perfect. Mundane philosophers, being imperfect in themselves, disagree with other philosophers because a mundane philosopher is not a philosopher at all unless he presents his own theory. Intelligent persons like Mahārāja Parīkṣit do not recognize such mental speculators, however great they may be, but hear from the authorities like Śukadeva Gosvāmī, who is nondifferent from the Supreme Personality of Godhead by the *paramparā* system, as is specially stressed in the *Bhagavad-gītā.*
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+यस्माद् अनुतिष्ठन्ति तस्मात् परमेष्ठी प्रमाणम् ॥२५ ॥
 </details>
 
-#### श्लोक-२६
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+सर्वज्ञस्यापि केनचिन्निमित्तेनान्यथावचनं सम्भाव्यत इति मन्दमत्याशङ्कां परिहरति- अत्रेति ॥ यथा आत्मभूः परमात्मन उपन्नः परमेष्ठी सर्वजीवोत्तमो ब्रह्मा सर्वजनानां सर्वशास्त्रार्थेषु प्रमाणं सम्यग्वक्तृत्वेनाप्ततमस् तथा व्यासपुत्रो भवानपि अत्र अस्मदर्थे प्रमाणं हि यस्मात्तस्मादुक्तं युक्तमिति । एतदेवोपपादयति- अपर इति ॥ अपरे अन्ये पूर्वेषां मरीच्यादीनामपि पूर्वजैर् ब्रह्म-भवादिभिः कृतं शास्त्रमनुतिष्ठन्ति । हि प्रसिद्धम् । ‘यद्यदाचरति श्रेष्ठः’ इत्यादौ । अनेन अपरे अनुतिष्ठन्तीत्यादि यस्मात् तस्मात् परमेष्ठी प्रमाणम् । अतो भवानप्यत्र प्रमाणमिति वाक्यार्थ उक्तो भवतीति ॥ २५ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+महामुनीनामपि बृहस्पत्यादीनामिव विप्रलम्भकत्वं संभावितं तदपि त्वयि नास्तीत्याह ॥ अत्र प्रमाणमिति ॥ अत्र पृष्टेष्वर्थेषु भवान् प्रमाणमाप्तो न विप्रलम्भकः । कुतः । हि यस्मादत्रान्यत्र चार्थेष्वात्मभूः परमात्मपुत्रः परमेष्ठी प्रमाणमाप्ततमः । तथात्वेऽपि कुतो यथा परमेष्ठी अत्र प्रमाणं तथा भवानपि नारदव्यासद्वारागतपरमेष्ठिसम्प्रदायवक्तृत्वात्तवेति भावः ।
+
+नन्वेवमुत्तरार्धवैय्यर्थ्यमित्याशङ्कायां परमेष्ठिनः सर्वशास्त्रार्थेष्वाप्तत्वसमर्थनाय तदुपयोग इत्याशयेन तद्योजनां दर्शयति ॥ यस्मादिति ॥ अनेन हिशब्दार्थो दर्शितः । पूर्वेषां मरीच्यादीनां पूर्वजैर्ब्रह्मादिभिः कृतं शास्त्रार्थमपरेऽन्येऽपि ऋषयोऽनुतिष्ठन्ति तस्मात्परमेष्ठी प्रमाणम् । न हि परमेष्ठिन आप्तत्वाभावे सर्वेषां शिष्टानामविगानेन तदुक्तानुष्ठानं सम्भवति । अतो यथा परमेष्ठी अत्र प्रमाणं तथा तत्सम्प्रदाय-वक्ता भवानप्यत्र प्रमाणमिति पूर्वोक्तं युक्तमिति भावः ॥ २५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इस विषयमें आप स्वयम्भू ब्रह्माके समान परम प्रमाण हैं। दूसरे लोग तो अपनी पूर्वपरम्परासे सुनी-सुनायी बातोंका ही अनुष्ठान करते हैं॥ २५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+ई विषयदल्लि तावादरो स्वयम्भुवाद ब्रह्मदेवरन्तॆ परमप्रमाणरागिरुविरि. इतररु तम्म पूर्वपरम्परॆयिन्द केळि बन्दन्तॆ अनुष्ठान माडुवरु. ॥ 25 ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2394,7 +2779,7 @@ Vedic transcendental knowledge descends directly from the Personality of Godhead
 O Brahman, these Pranas (vital airs) in me will not pass away, that is, will not be thrown into confusion though I abstain from all food, while I drink the nectar of the blessed stories of Achyuta; though they may (be soon lost) on account of the rage of the Brahmin (the enraged Brahmin).
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 न मेऽसवः परायन्ति ब्रह्मन्ननशनादमी।  
 पिबतोऽच्युतपीयूषं[^m34] अन्य[^m35]त्र कुपिताद्द्विजात्॥ २६ ॥
@@ -2405,35 +2790,6 @@ O Brahman, these Pranas (vital airs) in me will not pass away, that is, will not
 _________________
 न मेसवः परायन्ति ब्रह्मन्ननशनादमी ।  
 पिबतोच्युतपीयूषमन्यत्र कुपिताद्वजात् ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-ब्रह्मन्! आप मेरी भूख-प्यासकी चिन्ता न करें। मेरे प्राण कुपित ब्राह्मणके शापके अतिरिक्त और किसी कारणसे निकल नहीं सकते; क्योंकि मैं आपके मुखारविन्दसे निकलनेवाली भगवान‍्की अमृतमयी लीला-कथाका पान कर रहा हूँ॥ २६॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-परम पूज्यरे ! नन्न हसिवु-बायारिकॆगळ बग्गॆ चिन्तिसदिरि. क्रुद्धनाद ब्राह्मणन शापवल्लदॆ नन्न प्राणगळु होगलारवु. एकॆन्दरॆ, नानु तम्म मुखारविन्ददिन्द सूसुत्तिरुव भगवन्तन अमृतमय लीलाकथॆगळन्नु पान माडुत्तिद्देनॆ. ॥ 26 ॥
-</details>
-
-<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
-
-[^२१८]: ‘कुपित-द्विजात्ऽ इति पाठः । कुपिताद् द्विजाद् इति द्विज-क्रोध-हेतुर् मरण-कालो लक्ष्यते । अन्यत्रेति द्विज-कोप-निदान-भूतः सप्तम-दिन-मृत्यु-कालाद् अन्यत्रान्यस्मिन् कालेऽच्युत-पीयूषं पिबतो मेऽसवोऽनशनान् न परायन्ति । न व्याकुलीभवन्तीत्य् अर्थः । ननु यथेदम् अमृतं क्षुधां निवारयति तथा शापम् अपि निवारयिष्यतीत्य् आह—अन्यत्र कुपिताद् इति । सुबो॥ यद् वा, मेऽसवोऽ नशनाद् द्विज-कोपाच् च न परायन्ति, किन्तु अन्यत्र अच्युत-पीयूष-पानाभावे परायन्तीत्य् अर्थः । अथ वा अच्युत-पीयूषं पिबतो मेऽसवः प्राणाःऽतम् उत्क्रामन्तं “सर्वे प्राणा उत्क्रामन्तिऽ इति श्रुत्य्-उक्तानीन्द्रिय-लक्षणानि करणानि अन्यत्र अच्युत-पीयूषातिरिक्ते विषये अनशनाद् धेतोः भोजनादौ, कुपित-द्विजाद् धेतोः मरण-प्रतीकारे धन-कलत्रादौ च न परायन्ति न गच्छन्ति । अच्युत-कथामृत-पाने निश्चला भवन्तीति भावः । सिद्धान्त॥
-
-[^२१९]: “अनाशनादिभिः” इति पाठान्तरम्।
-
-[^२२०]: “तन्-मुखाब्ज-“ इति पाठान्तरम्।
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-ननु तवानशन-द्विज-कोपाभ्यां व्याकुलस्य कुतः श्रवनम् ? तत्राह—नेति । न परायन्ति नापगच्छन्ति । न व्याकुलीभवन्तीत्य् अर्थः । अच्युत-कीर्ति-पीयूषम् ॥२६॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-इत्य् अर्थ इति । अशनाद् अप्य् अतिबलहेतुरसायनपानाद् इति भावः । कुपिताद्विजादित्य् अनेन द्विजकोपहेतुको मरणकालो लक्ष्यते । तथा च द्विजकोपहेतुकमरणाधिकरणसप्तमदिनरूपकालादन्यत्र कालेऽच्युतपीयूषं पिबतो मेऽसवोऽनशनान्न परायन्तीत्यन्वयः । सप्तमदिने मरणस्य शापबलेनावश्यम्भावित्वात्ततः पूर्वमच्युतपीयूषपानं कुर्वतोऽन्याननुसंधानाच्चोभयनिमित्तापि व्याकुलता नास्तीति भावः। यद्वाच्युतपीयूषं पिबतो मेऽसवोऽनशनाद्द्विजकोपाच् च न परायन्ति किंत्वन्यत्राच्युतपीयूषपानाभावे परायन्तीत्य् अर्थः । बालबोधिन्यां तु—कुपितद्विजावेतोर्यन्मरणं ततोन्यत्र तद्विना तस्य निवृत्तिस् तु नास्तीत्यर्थ इति व्याख्यातम् । चक्रवर्ती तु—कुपितद्विजात्सप्तमदिवसे तक्षकरूपो द्विज आयास्यति तस्मादन्यत्र तदागमने सत्यसवः पारस्यत्येवेति व्याचख्यौ ॥२६॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2448,6 +2804,19 @@ _________________
 
 [^v42]: A,B Omit अमी
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ननु तवानशन-द्विज-कोपाभ्यां व्याकुलस्य कुतः श्रवनम् ? तत्राह—नेति । न परायन्ति नापगच्छन्ति । न व्याकुलीभवन्तीत्य् अर्थः । अच्युत-कीर्ति-पीयूषम् ॥२६॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+इत्य् अर्थ इति । अशनाद् अप्य् अतिबलहेतुरसायनपानाद् इति भावः । कुपिताद्विजादित्य् अनेन द्विजकोपहेतुको मरणकालो लक्ष्यते । तथा च द्विजकोपहेतुकमरणाधिकरणसप्तमदिनरूपकालादन्यत्र कालेऽच्युतपीयूषं पिबतो मेऽसवोऽनशनान्न परायन्तीत्यन्वयः । सप्तमदिने मरणस्य शापबलेनावश्यम्भावित्वात्ततः पूर्वमच्युतपीयूषपानं कुर्वतोऽन्याननुसंधानाच्चोभयनिमित्तापि व्याकुलता नास्तीति भावः। यद्वाच्युतपीयूषं पिबतो मेऽसवोऽनशनाद्द्विजकोपाच् च न परायन्ति किंत्वन्यत्राच्युतपीयूषपानाभावे परायन्तीत्य् अर्थः । बालबोधिन्यां तु—कुपितद्विजावेतोर्यन्मरणं ततोन्यत्र तद्विना तस्य निवृत्तिस् तु नास्तीत्यर्थ इति व्याख्यातम् । चक्रवर्ती तु—कुपितद्विजात्सप्तमदिवसे तक्षकरूपो द्विज आयास्यति तस्मादन्यत्र तदागमने सत्यसवः पारस्यत्येवेति व्याचख्यौ ॥२६॥
 </details>
 </details>
 
@@ -2484,9 +2853,42 @@ One can indulge in hearing the mental speculators, but such hearing cannot endur
 In some editions of the *Śrīmad-Bhāgavatam,* the text of the last line of this verse reads *anyatra kupitād dvijāt,* which means that the King might be overwhelmed by the thought of his imminent death by snakebite. The snake is also twice-born, and its anger is compared to the cursing *brāhmaṇa* boy who was without good intelligence. Mahārāja Parīkṣit was not at all afraid of death, for he was fully encouraged by the message of the Lord. One who is fully absorbed in *acyuta-kathā* can never be afraid of anything in this world.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अनश्नतस्तव मनआदीन्द्रियदौर्बल्यादस्मदुक्तावधारणाऽशक्तेररण्यरोदनवद्व्यर्थ-मापद्यते इति तत्राह- न म इति ॥ न परायन्ति मृतप्राया न भवन्ति । अशनादप्यतिबलहेतुरसायन-पानादित्याह- पिबत इति ॥ अच्युतकथापीयूषम् ॥ २६ ॥
 </details>
 
-#### श्लोक-२७
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+अनश्नतस्तव मनआदीन्द्रियदौर्बल्यादस्मदुक्तावधारणमशक्यमित्यत आह ॥ न मेऽसव इति ॥ असव इन्द्रियाणि न परायन्ति नापगच्छन्ति न व्याकुलीभवन्तीत्यर्थः । अशनाद-प्यतिबलहेतुपीयूषपानादित्याह ॥ पिबत इति ॥ अच्युतकथापीयूषम् ॥ २६ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+ब्रह्मन्! आप मेरी भूख-प्यासकी चिन्ता न करें। मेरे प्राण कुपित ब्राह्मणके शापके अतिरिक्त और किसी कारणसे निकल नहीं सकते; क्योंकि मैं आपके मुखारविन्दसे निकलनेवाली भगवान‍्की अमृतमयी लीला-कथाका पान कर रहा हूँ॥ २६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+परम पूज्यरे ! नन्न हसिवु-बायारिकॆगळ बग्गॆ चिन्तिसदिरि. क्रुद्धनाद ब्राह्मणन शापवल्लदॆ नन्न प्राणगळु होगलारवु. एकॆन्दरॆ, नानु तम्म मुखारविन्ददिन्द सूसुत्तिरुव भगवन्तन अमृतमय लीलाकथॆगळन्नु पान माडुत्तिद्देनॆ. ॥ 26 ॥
+</details>
+</details>
+
+<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
+
+[^२१८]: ‘कुपित-द्विजात्ऽ इति पाठः । कुपिताद् द्विजाद् इति द्विज-क्रोध-हेतुर् मरण-कालो लक्ष्यते । अन्यत्रेति द्विज-कोप-निदान-भूतः सप्तम-दिन-मृत्यु-कालाद् अन्यत्रान्यस्मिन् कालेऽच्युत-पीयूषं पिबतो मेऽसवोऽनशनान् न परायन्ति । न व्याकुलीभवन्तीत्य् अर्थः । ननु यथेदम् अमृतं क्षुधां निवारयति तथा शापम् अपि निवारयिष्यतीत्य् आह—अन्यत्र कुपिताद् इति । सुबो॥ यद् वा, मेऽसवोऽ नशनाद् द्विज-कोपाच् च न परायन्ति, किन्तु अन्यत्र अच्युत-पीयूष-पानाभावे परायन्तीत्य् अर्थः । अथ वा अच्युत-पीयूषं पिबतो मेऽसवः प्राणाःऽतम् उत्क्रामन्तं “सर्वे प्राणा उत्क्रामन्तिऽ इति श्रुत्य्-उक्तानीन्द्रिय-लक्षणानि करणानि अन्यत्र अच्युत-पीयूषातिरिक्ते विषये अनशनाद् धेतोः भोजनादौ, कुपित-द्विजाद् धेतोः मरण-प्रतीकारे धन-कलत्रादौ च न परायन्ति न गच्छन्ति । अच्युत-कथामृत-पाने निश्चला भवन्तीति भावः । सिद्धान्त॥
+
+[^२१९]: “अनाशनादिभिः” इति पाठान्तरम्।
+
+[^२२०]: “तन्-मुखाब्ज-“ इति पाठान्तरम्।
+</details>
+</details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
 
@@ -2506,7 +2908,7 @@ In some editions of the *Śrīmad-Bhāgavatam,* the text of the last line of thi
 Thus requested by king Vishnu-rata (Parikshit) to hold discourses upon the great and good Lord in the midst of the assembly, Brahma-rata (the sage Suka) was highly pleased with him.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 स उपामन्त्रितो राज्ञा कथा[^m36]यामिति सत्पतेः।  
 ब्रह्मरातो भृशं प्रीतो विष्णुरातेन संसदि॥ २७ ॥
@@ -2516,39 +2918,6 @@ _________________
 सूत उवाच  
 स उपामन्त्रितो राज्ञा कथायामिति सत्पतेः ।  
 ब्रह्मरातो भृशं प्रीतो विष्णुरातेन संसदि ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-सूतजी कहते हैं—शौनकादि ऋषियो! जब राजा परीक्षित् ने संतोंकी सभामें भगवान‍्की लीला-कथा सुनानेके लिये इस प्रकार प्रार्थना की, तब श्रीशुकदेवजीको बड़ी प्रसन्नता हुई॥ २७॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-सूतपुराणिकरु हेळुत्तारॆ शौनकादि ऋषिगळे! विष्णुरात परीक्षिद्राजनु सन्त-सत्पुरुषर सभॆयल्लि भगवन्तन लीलाकथॆयन्नु केळलु हीगॆ प्रार्थिसिदाग, ब्रह्मरात श्रीशुकमहामुनिगळिगॆ बहळ सन्तोषवायितु. ॥ 27 ॥
-</details>
-
-<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
-
-[^२२१]: बालोऽपि स गुरुत्वेन मुनिभ्यो ब्रह्मणा यतः । दत्तोऽतो ब्रह्म-रातेति नाम वैयासकेर् अभूत्ऽ इति वचनाच् छुकस्य ब्रह्म-रातत्वं नान्यस्येति विज॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-बाल्येऽपि स गुरुत्वेन मुनिभ्यो ब्रह्मणो यतः ।
-
-
-> दत्तोऽतो ब्रह्म-रातेति नाम वैयासकेर् अभूत् ॥ इति ब्राह्मे ॥२७ ॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-उपामन्त्रितः पृष्टः । संश् चासौ पतिश् च तस्य ॥२७॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-उपामन्त्रितः सत्कृत्य व्यापारितोऽत एव भृशं प्रीतः सतां ब्रह्मादीनां पत्युः ब्रह्मणा श्रीकृष्णेन मुनये गर्भान्निष्कास्य रातो दत्त इति ब्रह्मरातः शुकः । कृष्णेन ब्रह्मणा दत्तो व्यासाय मुनये स्वयम् निष्कास्य गर्भाद्वीटाया भूत्वाथ प्रतिभूर्येतः ॥ ब्रह्मरातो ह्यतः प्रोक्तः श्रीव्यासतनयो मुनिः इति परमब्रह्मवैवर्तादिवसेयम् । सभा संसत्सदः स्त्रियाम् इति धरणिः ॥२७॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2570,6 +2939,19 @@ _________________
 
 [^v48]: W Omits श्रीशुकः
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+उपामन्त्रितः पृष्टः । संश् चासौ पतिश् च तस्य ॥२७॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+उपामन्त्रितः सत्कृत्य व्यापारितोऽत एव भृशं प्रीतः सतां ब्रह्मादीनां पत्युः ब्रह्मणा श्रीकृष्णेन मुनये गर्भान्निष्कास्य रातो दत्त इति ब्रह्मरातः शुकः । कृष्णेन ब्रह्मणा दत्तो व्यासाय मुनये स्वयम् निष्कास्य गर्भाद्वीटाया भूत्वाथ प्रतिभूर्येतः ॥ ब्रह्मरातो ह्यतः प्रोक्तः श्रीव्यासतनयो मुनिः इति परमब्रह्मवैवर्तादिवसेयम् । सभा संसत्सदः स्त्रियाम् इति धरणिः ॥२७॥
 </details>
 </details>
 
@@ -2604,9 +2986,45 @@ _________________
 Śrīla Śukadeva Gosvāmī was protected by Lord Kṛṣṇa (vide *Brahma-vaivarta Purāṇa*), and therefore he is known as Brahmarāta, and Śrīmān Parīkṣit Mahārāja was protected by Viṣṇu, and thus he is known as Viṣṇurāta. As devotees of the Lord, they are always protected by the Lord. It is clear also in this connection that a Viṣṇurāta should hear *Śrīmad-Bhāgavatam* from Brahmarāta and no one else because others misrepresent the transcendental knowledge and thus spoil one’s valuable time.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+बाल्येऽपि स गुरुत्वेन मुनिभ्यो ब्रह्मणो यतः ।
+
+> दत्तोऽतो ब्रह्म-रातेति नाम वैयासकेर् अभूत् ॥ इति ब्राह्मे ॥२७ ॥
 </details>
 
-#### श्लोक-२८
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+सूतस्तावन् मुनिसंसदि राज्ञा पृष्टः शुकः किं प्रत्यवोचदिति शौनकादिमुनीनां मानसीं शङ्कां परिहरति- स इति ॥ मुनिसंसदि विष्णुरातेन विष्णुदत्तेन परीक्षिता सतां ब्रह्मादीनां पत्युर् हरेः कथायामित्युपामन्त्रितः सत्कृत्य व्याख्यातुं व्यापारितोऽत एव भृशं प्रीतः ब्रह्मरातः शुकः । ‘बालोऽपि स गुरुत्वेन मुनिभ्यो ब्रह्मणा यतः । दत्तोऽतो ब्रह्मरातेति नाम वैय्यासकेरभूत् ॥’ इति वचनात् शुकस्य ब्रह्मरातत्वं नान्यस्येति ॥ २७ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+उपामन्त्रितः पृष्टः । सतां ब्रह्मादीनां पतेर्हरेः । ब्रह्मरातः शुको विष्णुरातेन परीक्षिता । अत्र शुकस्य ब्रह्मरातनामवत्त्वं केन निमित्तेनेत्यतस्तत्र निमित्तं प्रमाणेनैव दर्शयति ॥ बालोऽपीति ॥ सः शुको गुरुत्वेन गुरुत्वाभिप्रायेण दत्तः । रा दान इति धातोरिति भावः । वैय्यासकेर्व्यासपुत्रस्य । विष्णुना कृष्णरूपेण रातो दत्त इति परीक्षितो विष्णुरात इति नाम प्रसिद्धमिति नात्र निमित्तमुक्तम् ॥ २७ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+सूतजी कहते हैं—शौनकादि ऋषियो! जब राजा परीक्षित् ने संतोंकी सभामें भगवान‍्की लीला-कथा सुनानेके लिये इस प्रकार प्रार्थना की, तब श्रीशुकदेवजीको बड़ी प्रसन्नता हुई॥ २७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+सूतपुराणिकरु हेळुत्तारॆ शौनकादि ऋषिगळे! विष्णुरात परीक्षिद्राजनु सन्त-सत्पुरुषर सभॆयल्लि भगवन्तन लीलाकथॆयन्नु केळलु हीगॆ प्रार्थिसिदाग, ब्रह्मरात श्रीशुकमहामुनिगळिगॆ बहळ सन्तोषवायितु. ॥ 27 ॥
+</details>
+</details>
+
+<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
+
+[^२२१]: बालोऽपि स गुरुत्वेन मुनिभ्यो ब्रह्मणा यतः । दत्तोऽतो ब्रह्म-रातेति नाम वैयासकेर् अभूत्ऽ इति वचनाच् छुकस्य ब्रह्म-रातत्वं नान्यस्येति विज॥
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2621,7 +3039,7 @@ _________________
 Sri Suka expounded the famous _Purana_ called the Bhagavata which is equal unto the Vedas and which had been on the approach of _Brahma kalpa_ taught by the Glorious Lord to Brahma.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 प्रा[^m37]ह भागवतं नाम पुराणं ब्रह्मसम्मितम्।  
 ब्रह्मणे भगवत्प्रो[^m38]क्तं ब्रह्मकल्प उपा[^m39]गते॥ २८ ॥
@@ -2634,31 +3052,6 @@ Sri Suka expounded the famous _Purana_ called the Bhagavata which is equal unto 
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-उन्होंने उन्हें वही वेदतुल्य श्रीमद‍्भागवत-महापुराण सुनाया, जो ब्राह्मकल्पके आरम्भमें स्वयं भगवान‍्ने ब्रह्माजीको सुनाया था॥ २८॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अवरु अवनिगॆ ब्रह्मकल्पद प्रारम्भदल्लि स्वयं भगवन्तने ब्रह्मदेवरिगॆ करुणिसिद्द वेदतुल्यवाद श्रीमद्भागवतमहापुराणवन्नु हेळिदरु. ॥ 28 ॥
-</details>
-
-<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
-
-यत्र ब्रह्मान्तरोत्पत्तिः ब्रह्म-कल्पः स ईरितः इति च ॥२८ ॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-ब्रह्म-कल्पे सृष्ट्य्-उपक्रम-कल्पे । भागवताख्यानेनैव प्रश्नानाम् उत्तरं दातुम् उपक्रान्तवान् इत्य् अर्थः ॥२८॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-इत्य् अर्थ इति राजप्रश्नोत्तरमिषेण श्री-भागवतं यत्संक्षेपतः सृष्ट्यादौ चतुःश्लोक्या ब्रह्मणे प्रोक्तं तद् एव श्रीव्यासविस्तारितं राज्ञे प्राहेति भावः ॥२८॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः</summary>
@@ -2669,6 +3062,19 @@ Sri Suka expounded the famous _Purana_ called the Bhagavata which is equal unto 
 
 [^v50]: A,B प्रापकं
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+ब्रह्म-कल्पे सृष्ट्य्-उपक्रम-कल्पे । भागवताख्यानेनैव प्रश्नानाम् उत्तरं दातुम् उपक्रान्तवान् इत्य् अर्थः ॥२८॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+इत्य् अर्थ इति राजप्रश्नोत्तरमिषेण श्री-भागवतं यत्संक्षेपतः सृष्ट्यादौ चतुःश्लोक्या ब्रह्मणे प्रोक्तं तद् एव श्रीव्यासविस्तारितं राज्ञे प्राहेति भावः ॥२८॥
 </details>
 </details>
 
@@ -2701,9 +3107,38 @@ Sri Suka expounded the famous _Purana_ called the Bhagavata which is equal unto 
 *Śrīmad-Bhāgavatam* is the science of the Personality of Godhead. The impersonalist always tries to misrepresent the personal feature of the Lord, not knowing the science of this great knowledge, and *Śrīmad-Bhāgavatam* is in pursuance of the *Vedas* and scientific knowledge of the Personality of Godhead. To learn this science one should take shelter of the representative of Śrī Śukadeva and follow in the footsteps of Mahārāja Parīkṣit without foolishly attempting to interpret, thereby committing a great offense at the feet of the Lord. The dangerous ways of interpretations by the nondevotee class of men have played havoc in understanding the *Śrīmad-Bhāgavatam,* and the careful student should be always alert in this matter if he at all wants to learn the science of Godhead.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>मध्वाचार्यः (भागवत-तात्पर्यम्)</summary>
+
+यत्र ब्रह्मान्तरोत्पत्तिः ब्रह्म-कल्पः स ईरितः इति च ॥२८ ॥
 </details>
 
-#### श्लोक-२९
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+भागवतं नाम पुराणं तत्प्रश्नोत्तरत्वेनाहेत्यन्वयः । आप्तिमूलत्वमाह- ब्रह्मण इति ॥ अतीतब्रह्मप्रलयानन्तरं ब्रह्मकल्पे ब्रह्मान्तरोत्पत्तिनिमित्ते प्राप्ते सति स्वपुत्राय ब्रह्मणे भगवता नारायणेन प्रोक्तमाहेति शेषः ॥ २८ ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+ब्रह्मसम्मितं वेदसंवादि वेदसमानमिति वा । ब्रह्मण आप्तत्वं प्रकारान्तरेणापि साधयति ॥ ब्रह्मण इति ॥ तथा च ब्रह्मा पूर्वं पृष्टेष्वर्थेष्वाप्तस्तद्विषये परमाप्ततमेन भगवतो-पदिष्टत्वादिति साधनं सूचितमिति ज्ञातव्यम् । अत्र ब्रह्मकल्पशब्दस्य विवक्षितमर्थं प्रमाणेनैव दर्शयति ॥ यत्रेति ॥ यस्मिन्काल इत्यर्थः । ब्रह्मान्तरोत्पत्तिः पूर्वब्रह्मप्रलयानन्तरमन्यस्य ब्रह्मण उत्पत्तिरित्यर्थः । तथा च ब्रह्मकल्पे ब्रह्मान्तरोत्पत्तिसमये उपागते प्राप्ते सत्यादिसृष्ट्युपक्रमकाल इति यावत् । तथा च पुन्नामकब्रह्मणे वासुदेवेन प्रोक्तमेव चतुर्मुखाय पद्मनाभेनोपदिष्टमित्याशयान्न कश्चित्क्षुद्रोपद्रवः ॥ २८ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उन्होंने उन्हें वही वेदतुल्य श्रीमद‍्भागवत-महापुराण सुनाया, जो ब्राह्मकल्पके आरम्भमें स्वयं भगवान‍्ने ब्रह्माजीको सुनाया था॥ २८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अवरु अवनिगॆ ब्रह्मकल्पद प्रारम्भदल्लि स्वयं भगवन्तने ब्रह्मदेवरिगॆ करुणिसिद्द वेदतुल्यवाद श्रीमद्भागवतमहापुराणवन्नु हेळिदरु. ॥ 28 ॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2718,44 +3153,10 @@ Sri Suka expounded the famous _Purana_ called the Bhagavata which is equal unto 
 He began to answer in order all the questions (points) about which (Parikshit), the best of the Pandu race, enquired.
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 यद्यत् परीक्षिदृषभः पाण्डूनामनुपृच्छति।  
 आनुपूर्व्येण तत्सर्वमाख्यातुमुपचक्रमे॥ २९ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-पाण्डुवंशशिरोमणि परीक्षित् ने उनसे जो-जो प्रश्न किये थे, वे उन सबका उत्तर क्रमशः देने लगे॥ २९॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-पाण्डवकुलतिलकनाद परीक्षितनु याव-याव प्रश्नॆगळन्नु तम्म मुन्दॆ इट्टिद्दनो अवॆल्लवुगळिगॆ श्रीशुक मुनिगळु क्रमवागि उत्तरिसतॊडगिदरु. ॥ 29 ॥
-</details>
-
-<details><summary>अनुवाद (समाप्ति)</summary>
-
-इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां द्वितीयस्कन्धे प्रश्नविधिर्नाम अष्टमोऽध्यायः॥ ८॥
-</details>
-
-<details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
-
-ऎण्टनॆय अध्यायवु मुगियितु. ॥8॥  
-इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां द्वितीयस्कन्धे प्रश्न विर्नामाष्टमोऽध्यायः॥8॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-पाण्डूनाम् ऋषभः श्रेष्ठः । आनुपूर्व्येणेति प्रस्ताव-क्रमोऽत्र विवक्षितो न प्रश्न-क्रमः ॥२९॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-एवं स्वाभिमतशुद्धभक्तेः प्रथमाङ्गीभूतकृष्णकथाश्रवणौत्सुक्यमाविष्कृत्य निर्गुणशुद्धभक्त्योर्यावत्स्वर्थेषु व्याप्तिः सम्भवति तावन्त एवार्थास्तत्तद्भक्त्यधिकारिणां जिज्ञासितार्थसिद्ध्यर्थं पृष्टाः। किं च,  यत्रयत्र भक्तेर्गन्धोऽपि तत्रतत्र निरपराधतयैव स्थेयमन्यथा श्रीभक्तिदेव्या अप्रसाद एव स्वसाध्यभक्तेरभ्युदयार्थं शुद्धभक्तैर् अपि स्वाभीष्टश्रवणकीर्तनादिषु लब्धनिष्ठैर् अपि तानि तानि भक्तेरुदाहरणप्रत्युदाहरणानि जिज्ञास्यान्येवेति यदधातुमतः इत्यारभ्य शेते सर्वगुहाशयः इत्यन्तेन प्रश्नपञ्चकं शान्तप्रीतिभक्तौ पर्याप्नोति जीवाद्विशेषब्रह्मदृष्टभगवद्रूपप्रश्नोऽपि प्रीतिभक्तौ पर्याप्नोति कर्मप्राप्यस्थानानि सूक्ष्मस्थूलविकल्पकल्पैरवश्यं प्रस्यन्त इति कर्मनिर्वेदार्थं प्रश्नद्वयं शुद्धभक्तावेव पर्याप्नोति जातश्रद्धो मत्कथासु निर्विण्णः सर्वकर्मसु इति भगवदुक्तेः । यस्मिन्कर्मसमावाय इत्य्-आदिप्रश्नोऽपि कर्मज्ञानयोगमिश्रशुद्धभक्तिषु पर्याप्नोति । भुवादीनां बहुविधभक्तास्पदत्वात्तदोकसां च प्रायोधिकृतादिभक्तत्वाप्रश्नोयं भक्तेषु पर्याप्नोति । प्रमाणमण्डकोशस्येत्यैश्वर्यप्रधानायां भक्तौ कीदृशान्यण्डानि हरिकुक्षौ सन्तीति जिज्ञासायां वर्णाश्रमधर्मा भक्तिमिश्रतयैव सिद्ध्यन्ति तदन्यथा वेति जिज्ञासायां च भक्तौ प्रश्नोयं पर्याप्नोति । युगानीति युगावताराणां तत्प्रवर्तितभक्ति विशेषाणां च जिज्ञासायां नृणामन्त्रजपर्यन्तानाम् अपि साधारणो धर्मो भक्तिर् एव सर्वेषां मदपासनम इत्य्-उक्तेः। विशेषधर्मस्तत्तज्जातिधर्म इति तद्धर्मवत्त्वेऽपि ते भक्ता भवन्ति किरातहूणान्ध्रेत्यायुक्तेः । श्रेणिराजर्षिध्वपि भक्तिमत्सु निरपराधतयैव स्थेयम् इति विवक्षायां कृच्छ्रेष्वित्यापद्धर्मप्रश्नः सर्वविधभक्तौ पर्याप्नोति । तत्त्वानाम् इति । पुरुषावतारलीलायां योगस्येति योगमिश्रायां योगेश्वराणां शंभुप्रभृतिमहानुभावभक्तानामैश्वर्यरूपा या गतिः लिङ्गभङ्ग इति शान्तभक्तौ वेदादीनां तात्पर्यम् इति शेषः। तच्च भक्तिरेवेति भक्तौ संप्लवः सम्यक् प्लवः संसारसिन्धोस्तरणसाधनं किं विक्रमस्तत्र शौर्यं किं प्रतिसंक्रमस्तु नाशः क इति भक्तेरनुकूलप्रतिकूलवस्तुजिज्ञासायाम । यता सृष्टिस्थितिप्रलयाः क्रमेण पृष्टाः काम्यकर्मेष्टापूर्तादीनां कर्ममिश्रायां भक्तौ अनुशायिनां महाप्रलये ईश्रर लीनोपाधीनां सर्ग इति साधकभक्तानां साधनसिद्धिजिज्ञासायां पाखण्डस्येति । भक्त्यसम्भवजिज्ञासायामात्मनो मायास्पृष्टजीवस्य बन्धमोक्षाव् इति भक्तिमिश्रज्ञाने ज्ञानमिश्रायां वा भक्तौ स्वरूपतो व्यवस्थानम् । सदा मायास्पर्शशून्यस्य नित्यमुक्तस्य विष्वक्सेनादेर्जीवस्य नित्यभक्तौ विविधं क्रीडति। सृष्ट्यादिसमये विसृज्य महाप्रलये । त्यक्त्वा यद्वात्मतन्त्रो भगवान्कृष्ण एवान्येषामवताराणामवतारिणश्चात्मतन्त्रत्वेऽपि विप्रबालकहरणादौ कृष्णैकपारतन्त्र्यदर्शनात् । आत्ममायया योगमायया पूतनावधादौ यथा वा विसृज्य विशेषेण सृष्ट्वा मौशलादावुदास्ते साक्षिवन्न तु साक्षीति सर्वस्य प्रश्नजातस्य भक्त्युपयोगित्वम् ॥२९॥
-
-
-> इति श्रीमद्-भागवते भावार्थदीपिकाप्रकाशे द्वितीयस्कन्धेऽष्टमोऽध्यायः ॥८॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2766,6 +3167,21 @@ He began to answer in order all the questions (points) about which (Parikshit), 
 
 इति श्रीमद्भागवते द्वितीयस्कन्धे श्रीवीरराघवविदुषा लिखितायां भागवतचन्द्रचन्द्रिकायां व्याख्यायां अष्टमोऽध्यायः ॥ ८ ॥
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+पाण्डूनाम् ऋषभः श्रेष्ठः । आनुपूर्व्येणेति प्रस्ताव-क्रमोऽत्र विवक्षितो न प्रश्न-क्रमः ॥२९॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+एवं स्वाभिमतशुद्धभक्तेः प्रथमाङ्गीभूतकृष्णकथाश्रवणौत्सुक्यमाविष्कृत्य निर्गुणशुद्धभक्त्योर्यावत्स्वर्थेषु व्याप्तिः सम्भवति तावन्त एवार्थास्तत्तद्भक्त्यधिकारिणां जिज्ञासितार्थसिद्ध्यर्थं पृष्टाः। किं च,  यत्रयत्र भक्तेर्गन्धोऽपि तत्रतत्र निरपराधतयैव स्थेयमन्यथा श्रीभक्तिदेव्या अप्रसाद एव स्वसाध्यभक्तेरभ्युदयार्थं शुद्धभक्तैर् अपि स्वाभीष्टश्रवणकीर्तनादिषु लब्धनिष्ठैर् अपि तानि तानि भक्तेरुदाहरणप्रत्युदाहरणानि जिज्ञास्यान्येवेति यदधातुमतः इत्यारभ्य शेते सर्वगुहाशयः इत्यन्तेन प्रश्नपञ्चकं शान्तप्रीतिभक्तौ पर्याप्नोति जीवाद्विशेषब्रह्मदृष्टभगवद्रूपप्रश्नोऽपि प्रीतिभक्तौ पर्याप्नोति कर्मप्राप्यस्थानानि सूक्ष्मस्थूलविकल्पकल्पैरवश्यं प्रस्यन्त इति कर्मनिर्वेदार्थं प्रश्नद्वयं शुद्धभक्तावेव पर्याप्नोति जातश्रद्धो मत्कथासु निर्विण्णः सर्वकर्मसु इति भगवदुक्तेः । यस्मिन्कर्मसमावाय इत्य्-आदिप्रश्नोऽपि कर्मज्ञानयोगमिश्रशुद्धभक्तिषु पर्याप्नोति । भुवादीनां बहुविधभक्तास्पदत्वात्तदोकसां च प्रायोधिकृतादिभक्तत्वाप्रश्नोयं भक्तेषु पर्याप्नोति । प्रमाणमण्डकोशस्येत्यैश्वर्यप्रधानायां भक्तौ कीदृशान्यण्डानि हरिकुक्षौ सन्तीति जिज्ञासायां वर्णाश्रमधर्मा भक्तिमिश्रतयैव सिद्ध्यन्ति तदन्यथा वेति जिज्ञासायां च भक्तौ प्रश्नोयं पर्याप्नोति । युगानीति युगावताराणां तत्प्रवर्तितभक्ति विशेषाणां च जिज्ञासायां नृणामन्त्रजपर्यन्तानाम् अपि साधारणो धर्मो भक्तिर् एव सर्वेषां मदपासनम इत्य्-उक्तेः। विशेषधर्मस्तत्तज्जातिधर्म इति तद्धर्मवत्त्वेऽपि ते भक्ता भवन्ति किरातहूणान्ध्रेत्यायुक्तेः । श्रेणिराजर्षिध्वपि भक्तिमत्सु निरपराधतयैव स्थेयम् इति विवक्षायां कृच्छ्रेष्वित्यापद्धर्मप्रश्नः सर्वविधभक्तौ पर्याप्नोति । तत्त्वानाम् इति । पुरुषावतारलीलायां योगस्येति योगमिश्रायां योगेश्वराणां शंभुप्रभृतिमहानुभावभक्तानामैश्वर्यरूपा या गतिः लिङ्गभङ्ग इति शान्तभक्तौ वेदादीनां तात्पर्यम् इति शेषः। तच्च भक्तिरेवेति भक्तौ संप्लवः सम्यक् प्लवः संसारसिन्धोस्तरणसाधनं किं विक्रमस्तत्र शौर्यं किं प्रतिसंक्रमस्तु नाशः क इति भक्तेरनुकूलप्रतिकूलवस्तुजिज्ञासायाम । यता सृष्टिस्थितिप्रलयाः क्रमेण पृष्टाः काम्यकर्मेष्टापूर्तादीनां कर्ममिश्रायां भक्तौ अनुशायिनां महाप्रलये ईश्रर लीनोपाधीनां सर्ग इति साधकभक्तानां साधनसिद्धिजिज्ञासायां पाखण्डस्येति । भक्त्यसम्भवजिज्ञासायामात्मनो मायास्पृष्टजीवस्य बन्धमोक्षाव् इति भक्तिमिश्रज्ञाने ज्ञानमिश्रायां वा भक्तौ स्वरूपतो व्यवस्थानम् । सदा मायास्पर्शशून्यस्य नित्यमुक्तस्य विष्वक्सेनादेर्जीवस्य नित्यभक्तौ विविधं क्रीडति। सृष्ट्यादिसमये विसृज्य महाप्रलये । त्यक्त्वा यद्वात्मतन्त्रो भगवान्कृष्ण एवान्येषामवताराणामवतारिणश्चात्मतन्त्रत्वेऽपि विप्रबालकहरणादौ कृष्णैकपारतन्त्र्यदर्शनात् । आत्ममायया योगमायया पूतनावधादौ यथा वा विसृज्य विशेषेण सृष्ट्वा मौशलादावुदास्ते साक्षिवन्न तु साक्षीति सर्वस्य प्रश्नजातस्य भक्त्युपयोगित्वम् ॥२९॥
+
+> इति श्रीमद्-भागवते भावार्थदीपिकाप्रकाशे द्वितीयस्कन्धेऽष्टमोऽध्यायः ॥८॥
 </details>
 </details>
 
@@ -2789,7 +3205,6 @@ He began to answer in order all the questions (points) about which (Parikshit), 
 
 ॥८॥
 
-
 (२.९)
 </details>
 
@@ -2808,6 +3223,49 @@ He began to answer in order all the questions (points) about which (Parikshit), 
 Mahārāja Parīkṣit asked many questions, some of them very curiously, to know things as they are, but it is not necessary for the master to answer them in the order of the disciple’s inquiries, one after the other. But Śukadeva Gosvāmī, experienced teacher that he was, answered all the questions in a systematic way as they were received from the chain of disciplic succession. And he answered all of them without exception.
 
 *Thus end the Bhaktivedanta purports of the Second Canto, Eighth Chapter, of the* Śrīmad-Bhāgavatam, *entitled “Questions by King Parīkṣit.”*
+</details>
+</details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+परीक्षित्प्रश्नप्रतिवचनतया शुकेनोक्तम् उत अन्यद् यत्किञ्चिदिति शङ्कां परिहर्तुमाह- यद्यदिति ॥ २९ ॥
+
+॥ इति श्रीमद्भागवतटीकायां विजयध्वजतीर्थभिक्षुकृतायां
+
+द्वितीयस्कन्धे अष्टमोऽध्यायः ॥
+</details>
+
+<details><summary>यादवार्यः (भागवत-प्रकाशिका)</summary>
+
+ननु राज्ञा पृष्टस्योत्तरमनुक्त्वा भागवतपुराणकथनमसङ्गतमित्यत आह ॥ यद्यदिति ॥ पाण्डूनामृषभः श्रेष्ठः । आनुपूर्व्येण क्रमेण । प्रस्तावक्रम एवात्र विवक्षितो न प्रश्नक्रमः । तत्सर्वं तस्य सर्वस्योत्तरम् । उपचक्रमे । भागवतमिति शेषः । भागवताख्यानेनैव प्रश्नानामुत्तरं दातुं भागवतपुराणमारब्धमतो नासङ्गतिरिति भावः ॥ २९ ॥
+
+**॥ इति श्रीभागवतटिप्पण्यामष्टमोऽध्यायः ॥ २-८ ॥**
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+पाण्डुवंशशिरोमणि परीक्षित् ने उनसे जो-जो प्रश्न किये थे, वे उन सबका उत्तर क्रमशः देने लगे॥ २९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+पाण्डवकुलतिलकनाद परीक्षितनु याव-याव प्रश्नॆगळन्नु तम्म मुन्दॆ इट्टिद्दनो अवॆल्लवुगळिगॆ श्रीशुक मुनिगळु क्रमवागि उत्तरिसतॊडगिदरु. ॥ 29 ॥
+</details>
+
+<details><summary>अनुवाद (समाप्ति)</summary>
+
+इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां द्वितीयस्कन्धे प्रश्नविधिर्नाम अष्टमोऽध्यायः॥ ८॥
+</details>
+
+<details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
+
+ऎण्टनॆय अध्यायवु मुगियितु. ॥8॥  
+इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां द्वितीयस्कन्धे प्रश्न विर्नामाष्टमोऽध्यायः॥8॥
 </details>
 </details>
 </details>

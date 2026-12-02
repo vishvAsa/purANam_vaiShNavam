@@ -5,6 +5,20 @@ title = "७५ दुर्योधनमानभङ्गः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गौडीय-टीकाः</summary>
+
+<details><summary>अभय-चरणः - Chapter Summary</summary>
+
+This chapter describes the glorious conclusion of the Rājasūya sacrifice, and how Prince Duryodhana was humiliated in King Yudhiṣṭhira’s palace.
+
+At the time of Mahārāja Yudhiṣṭhira’s Rājasūya sacrifice, many of his relatives and well-wishers endeavored to please him by performing necessary services. When the sacrifice was complete, the King adorned the priests, the exalted members of the assembly and his own relatives with fragrant sandalwood paste, flower garlands and fine clothing. Then they all went to the banks of the Ganges to perform the ritual bathing that marks the end of the sponsor’s period of initiation for the sacrifice. Before the final bathing, there was much sporting in the river among the male and female participants. Sprinkled with aromatic water and other liquids, Draupadī and the other ladies appeared most beautiful, their faces shining with bashful laughter.
+
+After the priests had executed the final rituals, the King and his queen, Śrīmatī Draupadī, bathed in the Ganges. Then all those present who belonged to the orders of *varṇāśrama* bathed. Yudhiṣṭhira put on new clothes and worshiped the learned *brāhmaṇas,* his family, friends and well-wishers, each in the particular manner suitable for them, and offered them all various gifts. The guests then departed for their homes. But King Yudhiṣṭhira was so anxious about his imminent separation from those who were dear to him that he compelled several of his relatives and closest friends, including Lord Kṛṣṇa, to remain in Indraprastha a bit longer.
+
+King Yudhiṣṭhira’s royal palace had been constructed by Maya Dānava, who had endowed it with many wonderful features and opulences. King Duryodhana burned with envy when he saw these riches. One day, Yudhiṣṭhira was seated with Lord Kṛṣṇa in his royal assembly hall. Attended by his subordinates and family members, he was manifesting magnificence equal to that of Lord Indra. At that time Duryodhana entered the hall in a fitful mood. Bewildered by the mystic craft of Maya Dānava, Duryodhana mistook parts of the solid floor for water and thus lifted his garment, while in one place he fell into the water, mistaking it for the solid floor. When Bhīmasena, the ladies of the court and the royal princes present saw this, they began to laugh. Although Mahārāja Yudhiṣṭhira tried to stop them, Lord Kṛṣṇa encouraged their laughter. Thoroughly embarrassed, Duryodhana left the assembly hall in a fury and immediately departed for Hastināpura.
+</details>
+</details>
+
 <details><summary>भागसूचना</summary>
 
 राजसूय यज्ञकी पूर्ति और दुर्योधनका अपमान
@@ -19,23 +33,7 @@ title = "७५ दुर्योधनमानभङ्गः"
 
 Duryodhana's vanity piqued by his mistakes in the sabha.
 </details>
-
-<details><summary>गौडीय-टीकाः</summary>
-
-<details><summary>अभय-चरणः - Chapter Summary</summary>
-
-This chapter describes the glorious conclusion of the Rājasūya sacrifice, and how Prince Duryodhana was humiliated in King Yudhiṣṭhira’s palace.
-
-At the time of Mahārāja Yudhiṣṭhira’s Rājasūya sacrifice, many of his relatives and well-wishers endeavored to please him by performing necessary services. When the sacrifice was complete, the King adorned the priests, the exalted members of the assembly and his own relatives with fragrant sandalwood paste, flower garlands and fine clothing. Then they all went to the banks of the Ganges to perform the ritual bathing that marks the end of the sponsor’s period of initiation for the sacrifice. Before the final bathing, there was much sporting in the river among the male and female participants. Sprinkled with aromatic water and other liquids, Draupadī and the other ladies appeared most beautiful, their faces shining with bashful laughter.
-
-After the priests had executed the final rituals, the King and his queen, Śrīmatī Draupadī, bathed in the Ganges. Then all those present who belonged to the orders of *varṇāśrama* bathed. Yudhiṣṭhira put on new clothes and worshiped the learned *brāhmaṇas,* his family, friends and well-wishers, each in the particular manner suitable for them, and offered them all various gifts. The guests then departed for their homes. But King Yudhiṣṭhira was so anxious about his imminent separation from those who were dear to him that he compelled several of his relatives and closest friends, including Lord Kṛṣṇa, to remain in Indraprastha a bit longer.
-
-King Yudhiṣṭhira’s royal palace had been constructed by Maya Dānava, who had endowed it with many wonderful features and opulences. King Duryodhana burned with envy when he saw these riches. One day, Yudhiṣṭhira was seated with Lord Kṛṣṇa in his royal assembly hall. Attended by his subordinates and family members, he was manifesting magnificence equal to that of Lord Indra. At that time Duryodhana entered the hall in a fitful mood. Bewildered by the mystic craft of Maya Dānava, Duryodhana mistook parts of the solid floor for water and thus lifted his garment, while in one place he fell into the water, mistaking it for the solid floor. When Bhīmasena, the ladies of the court and the royal princes present saw this, they began to laugh. Although Mahārāja Yudhiṣṭhira tried to stop them, Lord Kṛṣṇa encouraged their laughter. Thoroughly embarrassed, Duryodhana left the assembly hall in a fury and immediately departed for Hastināpura.
 </details>
-</details>
-</details>
-
-#### श्लोक-१
 
 <details open><summary>मूलम् (वचनम्)</summary>
 
@@ -50,12 +48,7 @@ King Yudhiṣṭhira’s royal palace had been constructed by Maya Dānava, who 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau (vv. 1–2)</summary>
-
-The king said:— At the splendid success in the Rajasuya of Ajatasatru all the kings who had met there were rejoiced, O sage, — all the kings except Duryodhana, Rishis and the gods, so we are told; O worshipful one, be pleased to tell us of its cause.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अजातशत्रोस्तं दृष्ट्वा राजसूयमहोदयम्।  
 सर्वे मुमुदिरे ब्रह्मन् [^m1]नृदेवा ये[^m1] समागताः॥ १ ॥
@@ -63,6 +56,8 @@ The king said:— At the splendid success in the Rajasuya of Ajatasatru all the 
 [^m1]: M,Ma देवा ये च
 
 </details>
+
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -76,6 +71,7 @@ The king said:— At the splendid success in the Rajasuya of Ajatasatru all the 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 सम्भ्रम उत्सवः । अजामविद्यां तनोति विस्तारयतीत्यजातः कलिस्तद्रूपो दुर्योधनः स एव शत्रुर्यस्य सो\ऽजातशत्रुः । यद् वा, -अजातः श्री-कृष्णस्तेन हताः शत्रवो यस्य स तथा । मध्यमपदलोपी समासः । यद् वा, -शत्रुर् इति भावप्रधानो निर्देशः । तथा च न जातं शत्रुत्वं यस्य स तथा । तस्य युधिष्ठिरस्य । तमलौकिकम् ॥१॥
+</details>
 </details>
 
 <details><summary>गौडीय-टीकाः</summary>
@@ -109,9 +105,25 @@ The king said:— At the splendid success in the Rajasuya of Ajatasatru all the 
 **Mahārāja Parīkṣit said: O brāhmaṇa, according to what I have heard from you, all the assembled kings, sages and demigods were delighted to see the wonderful festivities of King Ajātaśatru’s Rājasūya sacrifice, with the sole exception of Duryodhana. Please tell me why this was so, my lord.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अनेनानन्तराध्यायोक्तमेव प्रश्नपूर्वकं विस्तृत्य कथयति– अजातशत्रो-रित्यादिना ॥ १ ॥
 </details>
 
-#### श्लोक-२
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+क्वचित्पुस्तके राज्ञा सभाजिता इति श्लोकोत्तरं ‘दुर्योधनमृते पापं कलिं कुरुकुलामयम् । यो न सेहे श्रियं स्फीतां दृष्ट्वा पाण्डुसुतस्य ताम् ॥’ इति श्लोको वर्तते । तत्पक्षे सर्वे तुतुषुः कुतः, कुतो दुर्योधनो न तुतोषेति कारणमजानानो राजा पृच्छति– अजातशत्रोरिति । बहुषु पुस्तकेषु न श्लोक इति पक्षे दुर्योधनो नैव तुतोषेति किंवदन्तीं श्रुत्वा राजा तत्कारणं पृच्छति राजेतीत्यवतारणमिति ज्ञेयम् । समागताः सर्वे राजानो ये च समागता देवा ब्रह्माद्याः ॥ १ ॥
+</details>
+</details>
+
+<details><summary>Subba Rau (vv. 1–2)</summary>
+
+The king said:— At the splendid success in the Rajasuya of Ajatasatru all the kings who had met there were rejoiced, O sage, — all the kings except Duryodhana, Rishis and the gods, so we are told; O worshipful one, be pleased to tell us of its cause.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -121,7 +133,7 @@ The king said:— At the splendid success in the Rajasuya of Ajatasatru all the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 दुर्योधनं वर्जयित्वा [^m2]राजान ऋषयः[^m2] सुराः।  
 इति श्रुतं नो [^m3]भगवन्नत्र[^m3] कारणमुच्यताम्॥ २ ॥
@@ -137,21 +149,6 @@ _________________
 इति श्रुतं नो भगवंस्तत्र कारणमुच्यताम् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-राजा परीक्षित् ने पूछा—भगवन्! अजातशत्रु धर्मराज युधिष्ठिरके राजसूय यज्ञमहोत्सवको देखकर, जितने मनुष्य, नरपति, ऋषि, मुनि और देवता आदि आये थे, वे सब आनन्दित हुए। परन्तु दुर्योधनको बड़ा दुःख, बड़ी पीड़ा हुई; यह बात मैंने आपके मुखसे सुनी है। भगवन्! आप कृपा करके इसका कारण बतलाइये॥ १-२॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-परीक्षिद्राजनु केळिदनु — पूज्यरे! अजातशत्रुवाद युधिष्ठिरन राजसूय यज्ञवन्नु नोडलु बन्दिरुव मनुष्यरू, राजरू, ऋषि-मुनिगळू, देवतॆगळू मुन्तादवरॆल्लरू आनन्दितरादरु. आदरॆ दुर्योधननिगॆ मात्र सन्तोषवागलिल्ल, दुःखवायितु ऎन्दु नीवु हेळिदिरि. इदर कारणवन्नु दयविट्टु हेळिरि. ॥1-2॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-**तत्र** दुर्योधनाप्रसन्नतायाम् ॥२॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः [यान्त्रिकम्]</summary>
@@ -160,6 +157,14 @@ _________________
 
 [^v1]: T,W °य महोत्सवं
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+**तत्र** दुर्योधनाप्रसन्नतायाम् ॥२॥
 </details>
 </details>
 
@@ -175,9 +180,40 @@ _________________
 यो न सेहे श्रियं स्फीताम् इत्य् अनेनोक्तं मात्सर्यम् एकं कारणं कारणान्तरम् अपि विवक्षुः स्मृत्य्-आरूढम् अवर्णितं राजसूय-परिशिष्ट-भागम् अपि सिंहावलोक-न्यायेन वर्णयति---पितामहस्येत्य् आदिना ॥२॥
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+जनक्षय आसीत् ॥ ३३ ॥
 </details>
 
-#### श्लोक-३
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+इति श्रुतमुपपादितरीत्या । तत्र तदसहने कारणं त्वयोच्यताम् ॥ २ ॥
+
+ततः कैलासादागमनान्तरम् । जनानां क्षयो यस्मिंस्तत् । मम्रुर्मम्रिरे मृताः ॥ ३३ ॥
+</details>
+
+<details><summary>सत्याभिनवतीर्थः (दुर्घट-भाव-दीपिका)</summary>
+
+सुरा इत्यस्य भूसुरा ब्राह्मणा इत्यर्थः । एतेन सुरा इत्येतद्देवा इत्यनेन पुनरुक्तमिति चोद्यस्यानवकाशः । सुरा इत्यस्य भूशब्दाध्याहारेण ब्राह्मणा इत्यर्थ-स्योक्तत्वात् ॥ २ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+राजा परीक्षित् ने पूछा—भगवन्! अजातशत्रु धर्मराज युधिष्ठिरके राजसूय यज्ञमहोत्सवको देखकर, जितने मनुष्य, नरपति, ऋषि, मुनि और देवता आदि आये थे, वे सब आनन्दित हुए। परन्तु दुर्योधनको बड़ा दुःख, बड़ी पीड़ा हुई; यह बात मैंने आपके मुखसे सुनी है। भगवन्! आप कृपा करके इसका कारण बतलाइये॥ १-२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+परीक्षिद्राजनु केळिदनु — पूज्यरे! अजातशत्रुवाद युधिष्ठिरन राजसूय यज्ञवन्नु नोडलु बन्दिरुव मनुष्यरू, राजरू, ऋषि-मुनिगळू, देवतॆगळू मुन्तादवरॆल्लरू आनन्दितरादरु. आदरॆ दुर्योधननिगॆ मात्र सन्तोषवागलिल्ल, दुःखवायितु ऎन्दु नीवु हेळिदिरि. इदर कारणवन्नु दयविट्टु हेळिरि. ॥1-2॥
+</details>
+</details>
+</details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
 
@@ -195,26 +231,21 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Rishi said:— During the Rajasuya sacrifice of Thy nobleminded grandfather all his relations bound to him with affection, engaged themselves in rendering him service (in different departments).
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 पितामहस्य ते यज्ञे राजसूये महात्मनः।  
 बान्धवाः परिचर्यायां तस्यासन् प्रेमबन्धनाः॥ ३ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-श्रीशुकदेवजी महाराजने कहा—परीक्षित्! तुम्हारे दादा युधिष्ठिर बड़े महात्मा थे। उनके प्रेमबन्धनसे बँधकर सभी बन्धु-बान्धवोंने राजसूय यज्ञमें विभिन्न सेवाकार्य स्वीकार किया था॥ ३॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+तद् वक्तुं प्रस्तौति — **पितामहस्येति** । ते तव पितामहस्य महात्मनो राज्ञो युधिष्ठिरस्य राज-सूये तस्य राज्ञो बान्धवाः प्रेम-बन्धनाः प्रेम-यन्त्रिताः परिचर्यायाम् आसन् परिचेरुर् इत्य् अर्थः ॥ ३ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-श्रीशुकमहामुनिगळु हेळिदरु — परीक्षितने! निन्न पितामह युधिष्ठिरनु महात्मनागिद्दनु. अवन प्रेमबन्धनक्कॆ सिलुकिद ऎल्ल बन्धुबान्धवरु राजसूय यज्ञदल्लि बेरॆ-बेरॆ सेवाकार्यगळन्नु वहिसिकॊण्डिद्दरु. ॥3॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -229,13 +260,6 @@ Rishi said:— During the Rajasuya sacrifice of Thy nobleminded grandfather all 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 प्रश्नमुत्तरयिष्यन् पूर्ववर्णितयागमहोत्सवशेषं वर्णयति-पितामहस्येति ॥ महात्मनः ते तव पितामहस्य युधिष्ठिरस्य राजसूये यज्ञे प्रेमबन्धनाः प्रेमैव बन्धनं येषां ते तस्य बान्धवाः परिचर्यायामासन् । तत्तत्कार्यसाधका बभूवुरित्यर्थः । प्रेमबन्धना इत्यनेन ते स्वयमेव तत्तत्कर्मणि प्रवृत्ताः नतु राज्ञा प्रवर्त्तिताः । अतः साभिमानानामशक्ये पादावनेजनकर्मणि कृष्णः स्वयमेव प्रवृत्तः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-तद् वक्तुं प्रस्तौति — **पितामहस्येति** । ते तव पितामहस्य महात्मनो राज्ञो युधिष्ठिरस्य राज-सूये तस्य राज्ञो बान्धवाः प्रेम-बन्धनाः प्रेम-यन्त्रिताः परिचर्यायाम् आसन् परिचेरुर् इत्य् अर्थः ॥ ३ ॥
 </details>
 </details>
 
@@ -271,9 +295,33 @@ Rishi said:— During the Rajasuya sacrifice of Thy nobleminded grandfather all 
 King Yudhiṣṭhira did not force his relatives to accept different tasks at the sacrifice. Rather, out of their love for him they volunteered for such duties.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+ते पितामहस्य महात्मनो धर्मस्य यज्ञे राजसूये तन्नामके प्रेमबन्धनाः प्रेम्णैव बन्धनं येषां ते स्नेहबद्धा बान्धवास्तस्य परिचर्यायामासन् ॥ ३ ॥
+</details>
 </details>
 
-#### श्लोक-४
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+श्रीशुकदेवजी महाराजने कहा—परीक्षित्! तुम्हारे दादा युधिष्ठिर बड़े महात्मा थे। उनके प्रेमबन्धनसे बँधकर सभी बन्धु-बान्धवोंने राजसूय यज्ञमें विभिन्न सेवाकार्य स्वीकार किया था॥ ३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+श्रीशुकमहामुनिगळु हेळिदरु — परीक्षितने! निन्न पितामह युधिष्ठिरनु महात्मनागिद्दनु. अवन प्रेमबन्धनक्कॆ सिलुकिद ऎल्ल बन्धुबान्धवरु राजसूय यज्ञदल्लि बेरॆ-बेरॆ सेवाकार्यगळन्नु वहिसिकॊण्डिद्दरु. ॥3॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Rishi said:— During the Rajasuya sacrifice of Thy nobleminded grandfather all his relations bound to him with affection, engaged themselves in rendering him service (in different departments).
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -283,31 +331,26 @@ King Yudhiṣṭhira did not force his relatives to accept different tasks at th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau (vv. 4–7)</summary>
-
-Bhima was the superintendent of the culinary department, Duryodhana of treasures; Sahadeva was engaged in doing honour to the visitors, Nakula in procuring supplies of required things, Arjuna in waiting on the elders and preceptors and Krishna in washing their feet, Draupadi in distributing food, the munificent Karna in bestowing gifts, Yuyudhana, Vikarna, Hardikya, Vidura and others, Bhuri and other sons of Balhika, Santardana and others were directed to superintend various other departments of work during the great sacrifice; and all these, O great king, endeavoured to do what pleased the king.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 भीमो महानसाध्यक्षो धनाध्यक्षः सुयोधनः।  
 सहदेवस्तु पूजायां नकुलो द्रव्यसाधने॥ ४ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-भीमसेन भोजनालयकी देख-रेख करते थे। दुर्योधन कोषाध्यक्ष थे। सहदेव अभ्यागतोंके स्वागत-सत्कारमें नियुक्त थे और नकुल विविध प्रकारकी सामग्री एकत्र करनेका काम देखते थे॥ ४॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+तद् एव प्रपञ्चयति — **भीम इति** । महानसाध्यक्षः पाकशालाध्यक्षो बभूव । सुयोधनो [^v2]दुर्योधनः[^v2] धनाध्यक्ष आस, पूजायां सम्मानने [^v3]सहदेवः[^v3], द्रव्य-साधने नाना-वस्तु-सम्पादने नकुलो ऽभवद् इत्य् अर्थः ॥ ४ ॥
+
+[^v2]: B omits दुर्योधनः
+
+[^v3]: T,W omit सहदेवः
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-भीमसेननु पाकशालॆगॆ अध्यक्षनागिद्दनु. दुर्योधननु धनाक्षनागिद्दनु. सहदेवनु अभ्यागतर स्वागत-सत्कारदल्लि नियुक्तनागिद्दनु. नकुलनु सामग्रिगळन्नु सङ्ग्रहिसुव कार्यवन्नु नोडिकॊळ्ळुत्तिद्दनु. ॥4॥
-</details>
-
-<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
-
-[^८]: सतां
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -322,18 +365,6 @@ Bhima was the superintendent of the culinary department, Duryodhana of treasures
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 भीम इति ॥ भीमो महानसं पाकशाला तत्र अध्यक्षो नियोक्ता क्वापि पाककर्त्ता च
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-तद् एव प्रपञ्चयति — **भीम इति** । महानसाध्यक्षः पाकशालाध्यक्षो बभूव । सुयोधनो [^v2]दुर्योधनः[^v2] धनाध्यक्ष आस, पूजायां सम्मानने [^v3]सहदेवः[^v3], द्रव्य-साधने नाना-वस्तु-सम्पादने नकुलो ऽभवद् इत्य् अर्थः ॥ ४ ॥
-
-[^v2]: B omits दुर्योधनः
-
-[^v3]: T,W omit सहदेवः
-
 </details>
 </details>
 
@@ -363,9 +394,40 @@ Bhima was the superintendent of the culinary department, Duryodhana of treasures
 **Bhīma supervised the kitchen, Duryodhana looked after the treasury, while Sahadeva respectfully greeted the arriving guests. Nakula procured needed items, Arjuna attended the respectable elders, and Kṛṣṇa washed everyone’s feet, while Draupadī served food, and generous Karṇa gave out the gifts. Many others, such as Yuyudhāna; Vikarṇa, Hārdikya; Vidura; Bhūriśravā and other sons of Bāhlīka; and Santardana, similarly volunteered for various duties during the elaborate sacrifice. They did so because of their eagerness to please Mahārāja Yudhiṣṭhira, O best of kings.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+के के कां कां चक्रुरित्यतो विशदमुपदिशति– भीम इति । महान-साध्यक्षो रसवतीनियन्ता । सुयोधनो धनाध्यक्षः । पूजायामागतानाम् । द्रव्यसाधने तन्मेलने
+
+॥ ४ ॥
+</details>
 </details>
 
-#### श्लोक-५
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+भीमसेन भोजनालयकी देख-रेख करते थे। दुर्योधन कोषाध्यक्ष थे। सहदेव अभ्यागतोंके स्वागत-सत्कारमें नियुक्त थे और नकुल विविध प्रकारकी सामग्री एकत्र करनेका काम देखते थे॥ ४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+भीमसेननु पाकशालॆगॆ अध्यक्षनागिद्दनु. दुर्योधननु धनाक्षनागिद्दनु. सहदेवनु अभ्यागतर स्वागत-सत्कारदल्लि नियुक्तनागिद्दनु. नकुलनु सामग्रिगळन्नु सङ्ग्रहिसुव कार्यवन्नु नोडिकॊळ्ळुत्तिद्दनु. ॥4॥
+</details>
+</details>
+
+<details><summary>Subba Rau (vv. 4–7)</summary>
+
+Bhima was the superintendent of the culinary department, Duryodhana of treasures; Sahadeva was engaged in doing honour to the visitors, Nakula in procuring supplies of required things, Arjuna in waiting on the elders and preceptors and Krishna in washing their feet, Draupadi in distributing food, the munificent Karna in bestowing gifts, Yuyudhana, Vikarna, Hardikya, Vidura and others, Bhuri and other sons of Balhika, Santardana and others were directed to superintend various other departments of work during the great sacrifice; and all these, O great king, endeavoured to do what pleased the king.
+</details>
+
+<details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
+
+[^८]: सतां
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -375,7 +437,7 @@ Bhima was the superintendent of the culinary department, Duryodhana of treasures
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 [^m5]सतां[^m5] शुश्रूषणे जिष्णुः कृष्णः पादावनेजने।  
 परिवेषणे द्रुपदजः कर्णो दाने महामनाः॥ ५ ॥
@@ -384,15 +446,18 @@ Bhima was the superintendent of the culinary department, Duryodhana of treasures
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-अर्जुन गुरुजनोंकी सेवा-शुश्रूषा करते थे और स्वयं भगवान् श्रीकृष्ण आये हुए अतिथियोंके पाँव पखारनेका काम करते थे। देवी द्रौपदी भोजन परसनेका काम करतीं और उदार-शिरोमणि कर्ण खुले हाथों दान दिया करते थे॥ ५॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+जिष्णुर् अर्जुनः सतां शुश्रूषणे चन्दनाऽऽलेपनादौ, कृष्णः [[प्रादावनेजने|पादावनेजने]] पाद-प्रक्षालने, द्रुपदजः धृष्टद्युम्नः परिवेषणे भक्ष्य-भोज्यादि-विनियोगे, कर्णस् तु दाने निरूपितः इति वचन-परिणामेन उत्तरत्र सम्बन्धः [^v4]॥ ५ ॥
+
+[^v4]: T,W omit इति वचनपरिणामेन उत्तरत्र सम्बन्धः
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अर्जुननु गुरुजनर सेवा-शुश्रूषॆगळ हॊणॆयन्नु हॊत्तिद्दनु. भगवान् श्रीकृष्णनु अतिथिगळ कालुगळन्नु तॊळॆयुव कॆलसमाडुत्तिद्दनु. द्रौपदादेवियु ऊट बडिसुव व्यवस्थॆयन्नु नोडिकॊळ्ळुत्तिद्दळु. उदारशिरोमणियाद कर्णनु मुक्तहस्तदिन्द दानमाडुत्तिद्दनु. ॥5॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
@@ -406,20 +471,29 @@ Bhima was the superintendent of the culinary department, Duryodhana of treasures
 ७ ॥ ऋत्विगिति ॥ ऋत्विजश्च सदस्याश्च बहुविदः सर्वज्ञाश्च तेषु सुहृत्तमेषु मित्रसंवन्धिवान्धवादिषु च सूनृतं प्रियवचः समर्हणमलंकारादिदक्षिणा च ताभिः यथोचितं स्विष्टेषु सम्यक् पूजितेषु सत्सु चैद्ये सात्वतपतेः श्रीकृष्णस्य चरणं प्रविष्टे सति सर्वे ततो धुनद्यां गङ्गायामवभृथसंज्ञकस्नपनं चक्रुः ।  
 ८ ॥ मृदङ्गेति ॥ अवभृथसंबन्धिनि उत्सवे मृदङ्गादयोऽन्यानि च विचित्राणि वादित्राणि नेदुः । धुन्धुरी आनद्ववाद्यभेदः ।
 </details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-जिष्णुर् अर्जुनः सतां शुश्रूषणे चन्दनाऽऽलेपनादौ, कृष्णः [[प्रादावनेजने|पादावनेजने]] पाद-प्रक्षालने, द्रुपदजः धृष्टद्युम्नः परिवेषणे भक्ष्य-भोज्यादि-विनियोगे, कर्णस् तु दाने निरूपितः इति वचन-परिणामेन उत्तरत्र सम्बन्धः [^v4]॥ ५ ॥
-
-[^v4]: T,W omit इति वचनपरिणामेन उत्तरत्र सम्बन्धः
-
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+सतां शुश्रूषणे सेवायाम् । पादावनेजने पादप्रक्षालने । द्रुपदजा द्रौपदी । महामनाः स्वतो दाता ॥ ५ ॥
 </details>
 </details>
 
-#### श्लोक-६
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+अर्जुन गुरुजनोंकी सेवा-शुश्रूषा करते थे और स्वयं भगवान् श्रीकृष्ण आये हुए अतिथियोंके पाँव पखारनेका काम करते थे। देवी द्रौपदी भोजन परसनेका काम करतीं और उदार-शिरोमणि कर्ण खुले हाथों दान दिया करते थे॥ ५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अर्जुननु गुरुजनर सेवा-शुश्रूषॆगळ हॊणॆयन्नु हॊत्तिद्दनु. भगवान् श्रीकृष्णनु अतिथिगळ कालुगळन्नु तॊळॆयुव कॆलसमाडुत्तिद्दनु. द्रौपदादेवियु ऊट बडिसुव व्यवस्थॆयन्नु नोडिकॊळ्ळुत्तिद्दळु. उदारशिरोमणियाद कर्णनु मुक्तहस्तदिन्द दानमाडुत्तिद्दनु. ॥5॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -429,7 +503,7 @@ Bhima was the superintendent of the culinary department, Duryodhana of treasures
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 युयुधानो विकर्णश्च [^m6]हार्दिक्य[^m6] विदुरादयः।  
 बाह्लीकपुत्रा भूर्याद्या ये च सन्तर्दनादयः॥ ६ ॥
@@ -438,9 +512,12 @@ Bhima was the superintendent of the culinary department, Duryodhana of treasures
 
 </details>
 
+<details><summary>शाङ्करादि</summary>
+
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 युयुधान इति ॥ युयुधानः सात्यकिः विकर्णो दुर्योधनभ्राता हार्दिक्यः कृतवर्मा बाह्लीकपौत्रो भूरि आदिना भूरिश्रवःप्रमुखाः पुत्रा इति पुत्रपौत्रयोरभेदात् ये च सन्तर्दनः पृथाभागिनेयः तद्भ्रातृप्रमुखाः तदादयः स्वस्वकर्मसु आसन् ।
+</details>
 </details>
 
 <details><summary>गौडीय-टीकाः</summary>
@@ -457,8 +534,6 @@ Bhima was the superintendent of the culinary department, Duryodhana of treasures
 </details>
 </details>
 
-#### श्लोक-७
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निरूपिता महायज्ञे नानाकर्मसु ते तदा।  
@@ -467,7 +542,7 @@ Bhima was the superintendent of the culinary department, Duryodhana of treasures
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 निरूपिता महायज्ञे नानाकर्मसु ते तदा।  
 प्रवर्तन्ते स्म राजेन्द्र राज्ञः [^m7]प्रियचिकीर्षवः[^m7]॥ ७ ॥
@@ -482,26 +557,19 @@ _________________
 प्रवर्तन्ते स्म राजेन्द्र राज्ञः प्रियचिकीर्षवः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-परीक्षित्! इसी प्रकार सात्यकि, विकर्ण, हार्दिक्य, विदुर, भूरिश्रवा आदि बाह्लीकके पुत्र और सन्तर्दन आदि राजसूय यज्ञमें विभिन्न कर्मोंमें नियुक्त थे। वे सब-के-सब वैसा ही काम करते थे, जिससे महाराज युधिष्ठिरका प्रिय और हित हो॥ ६-७॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-परीक्षितने! हीगॆये सात्यकि, विकर्ण, हार्दिक्य, विदुर, भूरिश्रवा मॊदलाद बाह्लिकन मक्कळु, सन्तर्दनरे मुन्तादवरॆल्लरू राजसूय यज्ञदल्लि बेरॆ-बेरॆ कार्यदल्लि नियुक्तरादरु. ऎल्लर आशयवू कूड युधिष्ठिरनिगॆ प्रिय मत्तु हितवन्नुण्टुमाडबेकॆन्दे इत्तु. ॥6-7॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**निरूपिताः** नियुक्ताः सन्तो **नाना-कर्मसु प्रवर्तन्ते** **स्म** ॥७॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः [यान्त्रिकम्]</summary>
 
 युयुधानः सात्यकिः तत्-प्रभृतयः महा-यज्ञे नाना-कर्मसु निरूपिताः सन्तः राज्ञो युधिष्ठिरस्य प्रियं कर्तुम् इच्छवः यथा-नियोगं प्रवर्तन्ते स्म प्रावर्तन्त ॥ ६,७ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**निरूपिताः** नियुक्ताः सन्तो **नाना-कर्मसु प्रवर्तन्ते** **स्म** ॥७॥
 </details>
 </details>
 
@@ -522,9 +590,42 @@ _________________
 कृष्णः पादावनेजने ॥५-७॥
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+अर्दयद् अर्दयामास ॥ २८ ॥
+
+विकर्णो दुर्योधनानुजः भूर्याद्या भूरिर्भूरिश्रवाः शल इति त्रयः । सन्तर्दन आदिर्येषां ते ॥ ६ ॥
+
+प्रवर्तन्ते स्म प्रावर्तन्त ॥ ७ ॥
 </details>
 
-#### श्लोक-८
+<details><summary>सत्याभिनवतीर्थः (दुर्घट-भाव-दीपिका)</summary>
+
+महायज्ञे विशारदा दक्षा धर्मराजेन निरूपिता राज्ञः प्रियचिकीर्षया नानाकर्म कर्तुं प्रवर्तन्ते स्मेति । एतेन कुत्र प्रवर्तन्त इति शङ्कापरिहारार्थं नानाकर्मणीति वक्तव्यम् । तदभावान्न्यूनतेति शङ्कानवकाशः । कर्तुमिति शब्दाध्याहारेण नानाकर्म कर्तंु प्रवर्तन्त इत्यर्थस्योक्तत्वात् ॥ ७ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+शैनेयः सात्यकिः ॥ २८ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+परीक्षित्! इसी प्रकार सात्यकि, विकर्ण, हार्दिक्य, विदुर, भूरिश्रवा आदि बाह्लीकके पुत्र और सन्तर्दन आदि राजसूय यज्ञमें विभिन्न कर्मोंमें नियुक्त थे। वे सब-के-सब वैसा ही काम करते थे, जिससे महाराज युधिष्ठिरका प्रिय और हित हो॥ ६-७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+परीक्षितने! हीगॆये सात्यकि, विकर्ण, हार्दिक्य, विदुर, भूरिश्रवा मॊदलाद बाह्लिकन मक्कळु, सन्तर्दनरे मुन्तादवरॆल्लरू राजसूय यज्ञदल्लि बेरॆ-बेरॆ कार्यदल्लि नियुक्तरादरु. ऎल्लर आशयवू कूड युधिष्ठिरनिगॆ प्रिय मत्तु हितवन्नुण्टुमाडबेकॆन्दे इत्तु. ॥6-7॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -536,12 +637,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-When the priests, members of the assembly and those who were known for extensive knowledge and great friends were well honoured with kind words, valuable presents and Dakshinas and Chaidya had entered the feet of the Lord of Satvatas, they (Pandavas) performed the concluding ablutions (Avabhrita) in the celestial river (Ganga).
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ऋत्विक्सदस्यबहुवित्सु सुहृत्तमेषु  
 स्विष्टेषु [^m8]सूनृतसमर्हण[^m8]दक्षिणाभिः।  
@@ -552,15 +648,15 @@ When the priests, members of the assembly and those who were known for extensive
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-परीक्षित्! जब ऋत्विज्, सदस्य और बहुज्ञ पुरुषोंका तथा अपने इष्ट-मित्र एवं बन्धु-बान्धवोंका सुमधुर वाणी, विविध प्रकारकी पूजा-सामग्री और दक्षिणा आदिसे भलीभाँति सत्कार हो चुका तथा शिशुपाल भक्तवत्सल भगवान‍्के चरणोंमें समा गया, तब धर्मराज युधिष्ठिर गंगाजीमें यज्ञान्त-स्नान करने गये॥ ८॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**ऋत्विगिति** । ऋत्विजश् च सदस्याश् च बहुविदश् च तेषु सुहृत्तमेषु च सूनृतादिभिः स्विष्टेषु सम्यक् पूजितेषु सत्सु तत्र सूनृतं प्रिय-वाक्यम्, अर्हणम् अलङ्कारादि, सात्वत-पतेः श्री-कृष्णस्य चरणं प्रविष्टे सति च द्यु-नद्यां गङ्गायाम् अवभृथ-स्नपनं चक्रुः ॥ ८ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-परीक्षितने! हीगॆ ऋत्विजरु, सदस्यरु, विद्वांसरु, इष्ट-मित्ररु, बन्धु-बान्धवरु समस्तरू प्रिय वचनगळिन्दलू, मर्यादॆगळिन्दलू, दक्षिणॆगळिन्दलू यथायोग्यवागि पूजिसल्पट्टु. शिशुपालनु भक्तवत्सलनाद भगवन्तन चरणगळल्लि सेरिहोदनु. बळिक धर्मराजनु देवगङ्गॆयल्लि अवभृतस्नानक्कागि हॊरटनु. ॥8॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -570,13 +666,6 @@ When the priests, members of the assembly and those who were known for extensive
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 ततः कालव्यवधानाभावेन ॥८-९॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**ऋत्विगिति** । ऋत्विजश् च सदस्याश् च बहुविदश् च तेषु सुहृत्तमेषु च सूनृतादिभिः स्विष्टेषु सम्यक् पूजितेषु सत्सु तत्र सूनृतं प्रिय-वाक्यम्, अर्हणम् अलङ्कारादि, सात्वत-पतेः श्री-कृष्णस्य चरणं प्रविष्टे सति च द्यु-नद्यां गङ्गायाम् अवभृथ-स्नपनं चक्रुः ॥ ८ ॥
 </details>
 </details>
 
@@ -612,9 +701,38 @@ When the priests, members of the assembly and those who were known for extensive
 The gifts offered to the distinguished guests included valuable jewelry.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+ऋत्विजश्च सदस्याश्च बहुविदश्च ते तथा । तेषु तत्समेषु सुहृत्तमेषु स्विष्टेषु सुपूजितेषु सत्सु । ततः कालव्यवधानमन्तरेण ॥ ८ ॥
 </details>
 
-#### श्लोक-९
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+ऋत्विजश्च सदस्याश्च ते च ते बहुविदश्च तेषु । तथा सुहृत्तमेषु च सूनृतं वचो, महार्हणं दक्षिणातिरिक्तं, दक्षिणाभिः स्वेष्टेषु सम्यग्जितेषु सत्सु । चैद्ये शिशुपाले सात्त्वतपतेः श्रीकृष्णस्य चरणं चक्रं निमित्तीकृत्य प्रविष्टेऽन्तर्निविष्टे सत्यतो न चैद्यदेहस्थितं ज्योतिर्वासुदेवं समाविशदिति विसंवादः । ततोऽन्तरायापायानन्तरम् । ‘शान्तविघ्नः सुसंरम्भ’ इति सभापर्वोक्तेः । यद्वा चरणादीनामङ्गानामभेदाच्चरणमित्युक्तमिति । अतोऽपि न विसंवादः । द्युनद्यामवभृथस्नपनं चक्रुः ॥ ८ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+परीक्षित्! जब ऋत्विज्, सदस्य और बहुज्ञ पुरुषोंका तथा अपने इष्ट-मित्र एवं बन्धु-बान्धवोंका सुमधुर वाणी, विविध प्रकारकी पूजा-सामग्री और दक्षिणा आदिसे भलीभाँति सत्कार हो चुका तथा शिशुपाल भक्तवत्सल भगवान‍्के चरणोंमें समा गया, तब धर्मराज युधिष्ठिर गंगाजीमें यज्ञान्त-स्नान करने गये॥ ८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+परीक्षितने! हीगॆ ऋत्विजरु, सदस्यरु, विद्वांसरु, इष्ट-मित्ररु, बन्धु-बान्धवरु समस्तरू प्रिय वचनगळिन्दलू, मर्यादॆगळिन्दलू, दक्षिणॆगळिन्दलू यथायोग्यवागि पूजिसल्पट्टु. शिशुपालनु भक्तवत्सलनाद भगवन्तन चरणगळल्लि सेरिहोदनु. बळिक धर्मराजनु देवगङ्गॆयल्लि अवभृतस्नानक्कागि हॊरटनु. ॥8॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+When the priests, members of the assembly and those who were known for extensive knowledge and great friends were well honoured with kind words, valuable presents and Dakshinas and Chaidya had entered the feet of the Lord of Satvatas, they (Pandavas) performed the concluding ablutions (Avabhrita) in the celestial river (Ganga).
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -624,12 +742,7 @@ The gifts offered to the distinguished guests included valuable jewelry.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-At (the festive occasion of) Avabhrita (ablutions) Mridangas, Sankhas, Panavas, Dundubhi, Anakas, Gomukhas, and similar musical instruments of great variety were played upon.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 मृदङ्गशङ्खपणव[^m9]स्तूर्याश्वानक[^m9]गोमुखाः।  
 वादित्राणि विचित्राणि [^m10]नेदुरावभृथोत्सवे[^m10]॥ ९ ॥
@@ -638,16 +751,6 @@ At (the festive occasion of) Avabhrita (ablutions) Mridangas, Sankhas, Panavas, 
 
 [^m10]: M,Ma रारान्महो
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-उस समय जब वे अवभृथ-स्नान करने लगे, तब मृदंग, शंख, ढोल, नौबत, नगारे और नरसिंगे आदि तरह-तरहके बाजे बजने लगे॥ ९॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अवनु अवभृत स्नान माडतॊडगिदाग मृदङ्ग, शङ्ख, पणव, आनक, नगारि, ढक्कॆ गोमुख मॊदलाद मङ्गळवाद्यगळु मॊळगिदवु. ॥9॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -680,9 +783,38 @@ At (the festive occasion of) Avabhrita (ablutions) Mridangas, Sankhas, Panavas, 
 **During the avabhṛtha celebration, the music of many kinds of instruments resounded, including mṛdaṅgas, conchshells, panavas, dhundhuris, kettledrums and gomukha horns.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+आराद् दूरे समीपे च ॥ ९१३ ॥
 </details>
 
-#### श्लोक-१०
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+धुन्धुर्यानकगोमुखा मृदङ्गादिकम् । धुन्धुरीति वाद्यविशेषः । आराद्दूरे दिवि भुवि समीपे च ॥ ९ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उस समय जब वे अवभृथ-स्नान करने लगे, तब मृदंग, शंख, ढोल, नौबत, नगारे और नरसिंगे आदि तरह-तरहके बाजे बजने लगे॥ ९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अवनु अवभृत स्नान माडतॊडगिदाग मृदङ्ग, शङ्ख, पणव, आनक, नगारि, ढक्कॆ गोमुख मॊदलाद मङ्गळवाद्यगळु मॊळगिदवु. ॥9॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+At (the festive occasion of) Avabhrita (ablutions) Mridangas, Sankhas, Panavas, Dundubhi, Anakas, Gomukhas, and similar musical instruments of great variety were played upon.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -692,30 +824,10 @@ At (the festive occasion of) Avabhrita (ablutions) Mridangas, Sankhas, Panavas, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Courtesans danced in great joy, songsters sang in accompaniment to lofty tunes of music evolved from their Veenas, flutes and cymbals which filled the sky.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 नर्तक्यो ननृतुर्हृष्टा गायका यूथशो जगुः।  
 वीणावेणुतलोन्नादस्तेषां स दिवमस्पृशत्॥ १० ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-नर्तकियाँ आनन्दसे झूम-झूमकर नाचने लगीं। झुंड-के-झुंड गवैये गाने लगे और वीणा, बाँसुरी तथा झाँझ-मँजीरे बजने लगे। इनकी तुमुल ध्वनि सारे आकाशमें गूँज गयी॥ १०॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-नर्तकियरु नर्तनमाडिदरु. गायकरु गुम्पु-गुम्पागि हाडतॊडगिदरु. वीणॆ, कॊळलु, ताळगळु नुडिसल्पट्टवु. इवुगळ शब्दवु आकाशदल्लॆल्ल प्रतिध्वनिसितु. ॥10॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-तेषां वाद्यानाम् । स वाद्यगायननृत्यादिध्वनिः ॥१०-१३॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -726,6 +838,14 @@ Courtesans danced in great joy, songsters sang in accompaniment to lofty tunes o
 
 [^v5]: T,W व्याप्तम्
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+तेषां वाद्यानाम् । स वाद्यगायननृत्यादिध्वनिः ॥१०-१३॥
 </details>
 </details>
 
@@ -751,9 +871,33 @@ Courtesans danced in great joy, songsters sang in accompaniment to lofty tunes o
 **Female dancers danced with great joy, and choruses sang, while the loud vibrations of vīnās, flutes and hand cymbals reached all the way to the heavenly regions.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+गायका यूथशः सङ्घशो जगुः । वीणावेणुतलानामुन्नादो दिवं सहस्र-धनुःप्रमाणोत्तरप्रदेशमस्पृशत् ॥ १० ॥
+</details>
 </details>
 
-#### श्लोक-११
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+नर्तकियाँ आनन्दसे झूम-झूमकर नाचने लगीं। झुंड-के-झुंड गवैये गाने लगे और वीणा, बाँसुरी तथा झाँझ-मँजीरे बजने लगे। इनकी तुमुल ध्वनि सारे आकाशमें गूँज गयी॥ १०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नर्तकियरु नर्तनमाडिदरु. गायकरु गुम्पु-गुम्पागि हाडतॊडगिदरु. वीणॆ, कॊळलु, ताळगळु नुडिसल्पट्टवु. इवुगळ शब्दवु आकाशदल्लॆल्ल प्रतिध्वनिसितु. ॥10॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Courtesans danced in great joy, songsters sang in accompaniment to lofty tunes of music evolved from their Veenas, flutes and cymbals which filled the sky.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -763,12 +907,7 @@ Courtesans danced in great joy, songsters sang in accompaniment to lofty tunes o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Adorned with golden wreaths the kings issued forth with their regiments of well-adorned soldiers, elephants, chariots and horses and with wonderful flags and pendants waving in the air and proceeded towards the Ganga.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 चित्रध्वजपताकाग्रैरिभेन्द्रस्यन्दनार्वभिः।  
 स्वलङ्कृतैर्भटैः [^m11]भूपाः[^m11] निर्ययू [^m12]रुक्ममालिनः[^m12]॥ ११ ॥
@@ -779,6 +918,16 @@ Adorned with golden wreaths the kings issued forth with their regiments of well-
 
 </details>
 
+<details><summary>रामानुजीयाः</summary>
+
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**चित्रेति** । रुक्म-मालाः स्वर्ण-मालाः एषां सन्तीति तथा व्रीह्यादित्वात् मत्वर्थीय इनिः । ते भूपाः चित्राः ध्वजादयो येषां तैः इभेन्द्रादिभिः स्वलङ्कृतैः भटैश् च सह निर्जग्मुः ॥ ११ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
 चित्राणि ध्वज-पताकाग्राणि येषु तैर् इभेन्द्रैः स्यन्दनैर् अर्वभिर् अश्वरि भटैश् च । एवं चतुरङ्गैः सैन्यैर् निर्ययुः ॥११॥
@@ -787,13 +936,6 @@ Adorned with golden wreaths the kings issued forth with their regiments of well-
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 चित्रेति ॥ रुक्मस्य स्वर्णस्य माला एषां सन्ति ते भूपाः चित्राणि ध्वजपाकाग्रयाणि येषां तैरभेन्द्रैः स्यन्दनैः रथैः अर्वभिः अश्वैः स्वलंकृतैर्भटैश्च एवं चतुरङ्गसैन्यैर्निर्ययुः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**चित्रेति** । रुक्म-मालाः स्वर्ण-मालाः एषां सन्तीति तथा व्रीह्यादित्वात् मत्वर्थीय इनिः । ते भूपाः चित्राः ध्वजादयो येषां तैः इभेन्द्रादिभिः स्वलङ्कृतैः भटैश् च सह निर्जग्मुः ॥ ११ ॥
 </details>
 </details>
 
@@ -824,9 +966,12 @@ Adorned with golden wreaths the kings issued forth with their regiments of well-
 **All the kings, wearing gold necklaces, then set off for the Yamunā. They had flags and banners of various colors and were accompanied by infantrymen and well-adorned soldiers riding lordly elephants, chariots and horses.**
 </details>
 </details>
-</details>
 
-#### श्लोक-१२
+<details><summary>Subba Rau</summary>
+
+Adorned with golden wreaths the kings issued forth with their regiments of well-adorned soldiers, elephants, chariots and horses and with wonderful flags and pendants waving in the air and proceeded towards the Ganga.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -836,12 +981,7 @@ Adorned with golden wreaths the kings issued forth with their regiments of well-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Also Yadus, Srinjayas, Kambojas, Kauravas, Kekayas and Kosalas, with the sacrificer in the front and with their armies made the earth shake under their feet.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 यदुसृञ्जय[^m13]काम्भोज[^m13]कुरुकेकयकोसलाः।  
 [^m14]कम्पयन्तो[^m14] भुवं सैन्यैर्यजमान[^m15]पुरःसराः[^m15]॥ १२ ॥
@@ -860,26 +1000,19 @@ _________________
 कम्पयन्तो भुवं सैन्यैर्यजमानपुरस्सराः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-सोनेके हार पहने हुए यदु, सृंजय, कम्बोज, कुरु, केकय और कोसल देशके नरपति रंग-बिरंगी ध्वजा-पताकाओंसे युक्त और खूब सजे-धजे गजराजों, रथों, घोड़ों तथा सुसज्जित वीर सैनिकोंके साथ महाराज युधिष्ठिरको आगे करके पृथ्वीको कँपाते हुए चल रहे थे॥ ११-१२॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-सुवर्णद हारगळिन्द समलङ्कृतराद यदु, सृञ्जय, काम्बोज, कुरु, केकय मत्तु कोसल देशगळ राजरु बण्ण-बण्णद ध्वजपताकॆगळिन्द अलङ्कृतवागिद्द महागजगळ मेलू, कुदुरॆगळ मेलू, रथगळल्लियू कुळितु पदाति सैनिकरॊडनॆ भूमियन्ने नडुगिसुत्ता युधिष्ठिर महाराजनन्नु मुन्दुमाडिकॊण्डु अवभृतक्कॆ होगुत्तिद्दरु. ॥11-12॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-यजमानो युधिष्ठिरः पुरःसरो येषां ते ॥१२॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः [यान्त्रिकम्]</summary>
 
 **यदूर् इति** । यजमानो युधिष्ठिरः पुरस्सरः पुरो-यायी येषां ते यद्वादयः सैन्यैः भुवं कम्पयन्तो निर्ययुर् इति पूर्वेण सम्बन्धः ॥ १२ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+यजमानो युधिष्ठिरः पुरःसरो येषां ते ॥१२॥
 </details>
 </details>
 
@@ -905,9 +1038,40 @@ _________________
 **The massed armies of the Yadus, Sṛñjayas, Kāmbojas, Kurus, Kekayas and Kośalas made the earth tremble as they followed Yudhiṣṭhira Mahārāja, the performer of the sacrifice, in procession.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+चित्रध्वजपताकाढ्यैरिति पताकाग्य्रैरिति वा पाठौ । भटैः सह रुग्ममालिनो रुग्मात्ममाला येषामस्ति ते व्रीह्यादिः ॥ ११ ॥
+
+यजमानो धर्मराजः पुरःसरो येषां ते तैः ॥ १२ ॥
 </details>
 
-#### श्लोक-१३
+<details><summary>सत्याभिनवतीर्थः (दुर्घट-भाव-दीपिका)</summary>
+
+यजमानपुरःसरैरित्यस्य यजमानापेक्षया पुरःसरैर्गच्छद्भिरित्यर्थः । अनेन यजमानपुरोभागे यदुसंृजयादीनां सैन्यानि, पृष्ठभागे यदुसंृजादय इत्युक्तं भवति ॥ १२ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+सोनेके हार पहने हुए यदु, सृंजय, कम्बोज, कुरु, केकय और कोसल देशके नरपति रंग-बिरंगी ध्वजा-पताकाओंसे युक्त और खूब सजे-धजे गजराजों, रथों, घोड़ों तथा सुसज्जित वीर सैनिकोंके साथ महाराज युधिष्ठिरको आगे करके पृथ्वीको कँपाते हुए चल रहे थे॥ ११-१२॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+सुवर्णद हारगळिन्द समलङ्कृतराद यदु, सृञ्जय, काम्बोज, कुरु, केकय मत्तु कोसल देशगळ राजरु बण्ण-बण्णद ध्वजपताकॆगळिन्द अलङ्कृतवागिद्द महागजगळ मेलू, कुदुरॆगळ मेलू, रथगळल्लियू कुळितु पदाति सैनिकरॊडनॆ भूमियन्ने नडुगिसुत्ता युधिष्ठिर महाराजनन्नु मुन्दुमाडिकॊण्डु अवभृतक्कॆ होगुत्तिद्दरु. ॥11-12॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Also Yadus, Srinjayas, Kambojas, Kauravas, Kekayas and Kosalas, with the sacrificer in the front and with their armies made the earth shake under their feet.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -917,12 +1081,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-The members of the sacrificial assembly, the priests, great brahmins with immense roar of Vedic recitation, and the gods, Rishis, Pitris, Gandharvas, showered flowers and sang hymns of praise.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 सदस्यर्त्विग्द्विजश्रेष्ठा ब्रह्मघोषेण भूयसा।  
 देवर्षिपितृगन्धर्वास्तुष्टुवुः [^m16]पुष्पवर्षिणः[^m16]॥ १३ ॥
@@ -931,15 +1090,15 @@ The members of the sacrificial assembly, the priests, great brahmins with immens
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-यज्ञके सदस्य ऋत्विज् और बहुत-से श्रेष्ठ ब्राह्मण वेदमन्त्रोंका ऊँचे स्वरसे उच्चारण करते हुए चले। देवता, ऋषि, पितर, गन्धर्व आकाशसे पुष्पोंकी वर्षा करते हुए उनकी स्तुति करने लगे॥ १३॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**सदस्येति** । सदस्यादयो भूयसा ब्रह्म-घोषेण निर्ययुः, तदा देवादयः पुष्प-वर्षिणः तुष्टुवुश् च ॥ १३ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-यज्ञद सदस्यरु, ऋत्विजरु, बहळष्टु मन्दि ब्राह्मणश्रेष्ठरु उच्चस्वरदल्लि, मन्त्रगळन्नु पठिसतॊडगिदरु. देवतॆगळु, ऋषिगळु, पितृगळु, गन्धर्वरु आकाशदिन्द हूमळॆगरॆयुत्ता युधिष्ठिरनन्नु हॊगळुत्तिद्दरु. ॥13॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -954,13 +1113,6 @@ The members of the sacrificial assembly, the priests, great brahmins with immens
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 सदस्येति ॥ सदस्याश्च ऋत्विजश्च अन्ये च द्विजश्रेष्ठा भूयसा महता ब्रह्मघोषेण वेदपाठघोषेण सह निर्ययुः । देवादयस्तु पुष्पवर्षिणः सन्तस्तुष्टुवुः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**सदस्येति** । सदस्यादयो भूयसा ब्रह्म-घोषेण निर्ययुः, तदा देवादयः पुष्प-वर्षिणः तुष्टुवुश् च ॥ १३ ॥
 </details>
 </details>
 
@@ -991,9 +1143,33 @@ The members of the sacrificial assembly, the priests, great brahmins with immens
 **The assembly officials, the priests and other excellent brāhmaṇas resoundingly vibrated Vedic mantras, while the demigods, divine sages, Pitās and Gandharvas sang praises and rained down flowers.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+ब्रह्मघोषो वेदघोषस्तेन ॥ १३ ॥
+</details>
 </details>
 
-#### श्लोक-१४
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+यज्ञके सदस्य ऋत्विज् और बहुत-से श्रेष्ठ ब्राह्मण वेदमन्त्रोंका ऊँचे स्वरसे उच्चारण करते हुए चले। देवता, ऋषि, पितर, गन्धर्व आकाशसे पुष्पोंकी वर्षा करते हुए उनकी स्तुति करने लगे॥ १३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+यज्ञद सदस्यरु, ऋत्विजरु, बहळष्टु मन्दि ब्राह्मणश्रेष्ठरु उच्चस्वरदल्लि, मन्त्रगळन्नु पठिसतॊडगिदरु. देवतॆगळु, ऋषिगळु, पितृगळु, गन्धर्वरु आकाशदिन्द हूमळॆगरॆयुत्ता युधिष्ठिरनन्नु हॊगळुत्तिद्दरु. ॥13॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The members of the sacrificial assembly, the priests, great brahmins with immense roar of Vedic recitation, and the gods, Rishis, Pitris, Gandharvas, showered flowers and sang hymns of praise.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1003,30 +1179,10 @@ The members of the sacrificial assembly, the priests, great brahmins with immens
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Men and women well adorned with spices and flowers, ornaments and cloths sported on, smearing and sprinkling one another with various colours.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 स्वलङ्कृता नरा नार्यो गन्धस्रग्भूषणाम्बरैः।  
 विलिम्पन्त्योऽभिषिञ्चन्त्यो विजह्रुर्विविधै रसैः॥ १४ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-इन्द्रप्रस्थके नर-नारी इत्र-फुलेल, पुष्पोंके हार, रंग-बिरंगे वस्त्र और बहुमूल्य आभूषणोंसे सज-धजकर एक-दूसरेपर जल, तेल, दूध, मक्खन आदि रस डालकर भिगो देते, एक-दूसरेके शरीरमें लगा देते और इस प्रकार क्रीडा करते हुए चलने लगे॥ १४॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-गन्धमाल्याभरण वस्त्रगळिन्द समलङ्कृतरागिद्द इन्द्रप्रस्थद नर-नारियरु ओकुळिय नीरु, हालु, ऎण्णॆ, बॆण्णॆ मुन्तादवुगळन्नु ऒब्बर मेलॊब्बरु ऎरचाडुत्ता, आटवाडुत्ता हिम्बालिसुत्तिद्दरु. ॥14॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-स्वलंकृता इति ॥ गन्धादिभिः स्वलंकृता नरा नार्यश्च विविधै रसैः परस्परं विलिम्पन्त्योऽभिषिञ्चन्त्यश्च विजह्रुः ।
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1034,6 +1190,14 @@ Men and women well adorned with spices and flowers, ornaments and cloths sported
 <details><summary>वीरराघवः [यान्त्रिकम्]</summary>
 
 **स्वलङ्कृता इति** । किञ्च गन्धादिभिः स्वलङ्कृताः नराः नार्यश् च विविधैः रसैः विलिम्पन्तो ऽभिषिञ्चन्तश् च मिथो विजह्रुः ॥ १४ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+स्वलंकृता इति ॥ गन्धादिभिः स्वलंकृता नरा नार्यश्च विविधै रसैः परस्परं विलिम्पन्त्योऽभिषिञ्चन्त्यश्च विजह्रुः ।
 </details>
 </details>
 
@@ -1049,9 +1213,38 @@ Men and women well adorned with spices and flowers, ornaments and cloths sported
 **Men and women, all adorned with sandalwood paste, flower garlands, jewelry and fine clothing, sported by smearing and sprinkling one another with various liquids.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+रसैश्च हरिद्रादिरागजलैः ॥ १४ ॥
 </details>
 
-#### श्लोक-१५
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+विविधै रसैर्हरिद्राकुङ्कुमकेसरजलैर्विलिम्पन्त्यश्च विलिम्पन्त एनमभि-षिञ्चन्तः ॥ १४ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इन्द्रप्रस्थके नर-नारी इत्र-फुलेल, पुष्पोंके हार, रंग-बिरंगे वस्त्र और बहुमूल्य आभूषणोंसे सज-धजकर एक-दूसरेपर जल, तेल, दूध, मक्खन आदि रस डालकर भिगो देते, एक-दूसरेके शरीरमें लगा देते और इस प्रकार क्रीडा करते हुए चलने लगे॥ १४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+गन्धमाल्याभरण वस्त्रगळिन्द समलङ्कृतरागिद्द इन्द्रप्रस्थद नर-नारियरु ओकुळिय नीरु, हालु, ऎण्णॆ, बॆण्णॆ मुन्तादवुगळन्नु ऒब्बर मेलॊब्बरु ऎरचाडुत्ता, आटवाडुत्ता हिम्बालिसुत्तिद्दरु. ॥14॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Men and women well adorned with spices and flowers, ornaments and cloths sported on, smearing and sprinkling one another with various colours.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1061,26 +1254,21 @@ Men and women well adorned with spices and flowers, ornaments and cloths sported
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Courtesans sported, being smeared with and themselves smearing others with, oil and milk, pigments, saffron and thick solution of Kunkuma.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तैलगोरसगन्धोदहरिद्रासान्द्रकुङ्कुमैः।  
 पुम्भिर्लिप्ताः प्रलिम्पन्त्यो विजह्रुर्वारयोषितः॥ १५ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-वाराङ्गनाएँ पुरुषोंको तेल, गोरस, सुगन्धित जल, हल्दी और गाढ़ी केसर मल देतीं और पुरुष भी उन्हें उन्हीं वस्तुओंसे सराबोर कर देते॥ १५॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+रसान् एवाह — **तैलेति** । पुम्भिः कर्तृभिः तैलादिभिः लिप्ताः वार-योषितः पुनस् तैः विलिम्पन्त्यः विजह्रुः । गो-रसो दधि-क्षीरादिः, गन्धोदिकं चन्दनोदकम् ॥ १५ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-वाराङ्गनॆयरु ऎण्णॆ, हालु, तुप्प, बॆण्णॆ, पन्नीरु, अरसिन इवे मुन्तादुवन्नु बॆरसिद केसरी मिश्रितवाद कॆम्पुनीरन्नु पुरुषर मेलॆ ऎरचुत्ता मत्तु पुरुषरू अवर मेलॆ ऎरचुत्ता ओकुळिय आटवन्नाडुत्तिद्दरु. ॥15॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1095,13 +1283,6 @@ Courtesans sported, being smeared with and themselves smearing others with, oil 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 रसानेवाह—तैलेति ॥ पुंभिः कर्त्तृभिस्तैलादिभिर्लिप्ता वारयोषितो वेश्यास्तैरेव तान् प्रलिम्पन्त्यो विजह्रुः । गोरसो दधिक्षीरादिः गन्धोदकं चन्दनाद्युदकम् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-रसान् एवाह — **तैलेति** । पुम्भिः कर्तृभिः तैलादिभिः लिप्ताः वार-योषितः पुनस् तैः विलिम्पन्त्यः विजह्रुः । गो-रसो दधि-क्षीरादिः, गन्धोदिकं चन्दनोदकम् ॥ १५ ॥
 </details>
 </details>
 
@@ -1137,9 +1318,39 @@ Courtesans sported, being smeared with and themselves smearing others with, oil 
 Śrīla Prabhupāda describes this scene as follows: “The men and women of Indraprastha, their bodies smeared with scents and floral oils, were nicely dressed in colorful garments and decorated with garlands, jewels and ornaments. They were all enjoying the ceremony, and they threw on each other liquid substances like water, oil, milk, butter and yogurt. Some even smeared these on each other’s bodies. In this way, they were enjoying the occasion. The professional prostitutes were also engaged by jubilantly smearing these liquid substances on the bodies of the men, and the men reciprocated in the same way. All the liquid substances had been mixed with turmeric and saffron, and their color was a lustrous yellow.”
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+एतदेवाह– तैलेत्यादिना ॥ १५ ॥
 </details>
 
-#### श्लोक-१६
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+तैलं गन्धोदः पुम्भिः परैर्लिप्ताः स्वयं प्रतिलिम्पन्त्यो वारयोषितो वेश्या
+विजह्रुः ॥ १५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+वाराङ्गनाएँ पुरुषोंको तेल, गोरस, सुगन्धित जल, हल्दी और गाढ़ी केसर मल देतीं और पुरुष भी उन्हें उन्हीं वस्तुओंसे सराबोर कर देते॥ १५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+वाराङ्गनॆयरु ऎण्णॆ, हालु, तुप्प, बॆण्णॆ, पन्नीरु, अरसिन इवे मुन्तादुवन्नु बॆरसिद केसरी मिश्रितवाद कॆम्पुनीरन्नु पुरुषर मेलॆ ऎरचुत्ता मत्तु पुरुषरू अवर मेलॆ ऎरचुत्ता ओकुळिय आटवन्नाडुत्तिद्दरु. ॥15॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Courtesans sported, being smeared with and themselves smearing others with, oil and milk, pigments, saffron and thick solution of Kunkuma.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1151,12 +1362,7 @@ Courtesans sported, being smeared with and themselves smearing others with, oil 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Escorted by guards the consorts of kings, curious to have a look at the grand procession and festivity, went out like goddesses in the skies seated in their best vehicles, and, being sprinkled over with water by the friends of their uncle's son, shone with faces blooming with bashful smiles.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 गुप्ता नृभिर्निरगमन्नुपलब्धुमेतद्  
 देव्यो यथा दिवि [^m17]विमानवरैर्नृदेव्यः[^m17]।  
@@ -1167,15 +1373,18 @@ Escorted by guards the consorts of kings, curious to have a look at the grand pr
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-उस समय इस उत्सवको देखनेके लिये जैसे उत्तम-उत्तम विमानोंपर चढ़कर आकाशमें बहुत-सी देवियाँ आयी थीं, वैसे ही सैनिकोंके द्वारा सुरक्षित इन्द्रप्रस्थकी बहुत-सी राजमहिलाएँ भी सुन्दर-सुन्दर पालकियोंपर सवार होकर आयी थीं। पाण्डवोंके ममेरे भाई श्रीकृष्ण और उनके सखा उन रानियोंके ऊपर तरह-तरहके रंग आदि डाल रहे थे। इससे रानियोंके मुख लजीली मुसकराहटसे खिल उठते थे और उनकी बड़ी शोभा होती थी॥ १६॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**गुप्ता इति** । दिवि यथा विमान-श्रेष्ठैः [^v6]देव्यो देवपत्न्यो[^v6] देवस्त्रियः तथा नृ-देव्यः राज्ञां स्त्रियः नृभिः भटैः गुप्ताः रथादि-यानैः एतद् अवभृथ-स्नपनम् उपलब्धुं द्रष्टुं निरगमन् निर्जग्मुः, ताः नृ-देव्यः मातुलेयैः सखिभिश्च सिच्यमानाः सव्रीडेन हासेन विकसन्ति वदनानि यासां ताः विरेजुः ॥ १६ ॥
+
+[^v6]: K,T,W omit देवपत्न्यः
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-आ समयदल्लि अवभृतोत्सववन्नु नोडुव सलुवागि श्रेष्ठवाद विमानगळल्लि कुळितु आकाशदल्लि असङ्ख्यात देवियरु उपस्थितरागिरुवन्तॆये इन्द्रप्रस्थद राजमहिषियरु सैनिकरिन्द संरक्षितरागि सुन्दरवाद पल्लक्किगळल्लि कुळितु आगमिसिद्दरु. पाण्डवर सोदरमावन मगनाद श्रीकृष्ण मत्तु अवन स्नेहितरु आ राणियर मेलॆ ओकुळियन्नु चॆल्लुत्तिद्दरु. इदरिन्द राजमहिषियर मुखवु नाचिकॆयिन्दलू, मन्दहासदिन्दलू विकसितवागि अत्यन्त शोभायमानवागि काणुत्तित्तु. ॥16॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1194,16 +1403,6 @@ Escorted by guards the consorts of kings, curious to have a look at the grand pr
 णादिभिः सखिभिर्भार्गाजर्जुनादिभिश्च परिषिच्यमानाः सव्रीडेन लज्जासहितेन हासेन विकसन्ति वदनानि यासां ता विरेजुः । अत्र यथा पत्युर्भागिनेये भागिनेयशब्दः प्रयुज्यते तथा पत्युर्मातुलेये मातुलेयशब्दः प्रयुक्तः । तस्य देवरत्वेन परिहासौचित्यात् स्वमातुलेयस्य तु भ्रातृत्वेन परिहासानौचित्यात् ।  
 १७ ॥ स इति ॥ सन्तः समीचीना अश्वा यस्य तं रुक्ममाला अस्य सन्तीति तथा तं रथमारूढः स सम्राट् युधिष्ठिरः स्वपत्नीभिर्द्रौपदीयादिभिः व्यरोचत । क्रियाभिः प्रयाजादिभिर्यथा क्रतुराट् मूर्त्तिमान् राजसूयो व्यरोचत तथेति ।  
 १८ ॥ पत्नीति ॥ पत्नीसंयाजो यागविशेषः अवभृथसंवन्धिकर्माण अवभृथ्यानि तैश्चरित्वा ताननुष्ठाय ते
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**गुप्ता इति** । दिवि यथा विमान-श्रेष्ठैः [^v6]देव्यो देवपत्न्यो[^v6] देवस्त्रियः तथा नृ-देव्यः राज्ञां स्त्रियः नृभिः भटैः गुप्ताः रथादि-यानैः एतद् अवभृथ-स्नपनम् उपलब्धुं द्रष्टुं निरगमन् निर्जग्मुः, ताः नृ-देव्यः मातुलेयैः सखिभिश्च सिच्यमानाः सव्रीडेन हासेन विकसन्ति वदनानि यासां ताः विरेजुः ॥ १६ ॥
-
-[^v6]: K,T,W omit देवपत्न्यः
-
 </details>
 </details>
 
@@ -1239,9 +1438,38 @@ Escorted by guards the consorts of kings, curious to have a look at the grand pr
 The maternal cousins referred to here are Lord Kṛṣṇa and such brothers of His as Gada and Sāraṇa, and the friends mentioned are such persons as Bhīma and Arjuna.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+नृदेव्यो राज्ञ्य एतदुपलब्धंु चक्षुर्विषयं स्थलं निरगमन्नित्यन्वयः । देव्यो देवस्त्रियः । मातुलेयैः सखिभिश्च ॥ १६ ॥
 </details>
 
-#### श्लोक-१७
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+नृदेव्यो राजराजीवाक्ष्यः । नृभिर्भटैर्गुप्ता देव्यः । यथा विमानवरै-र्दिव्यागमंस्तथा । एतदुपलब्धुं चक्षुर्विषयं कर्तुं निरगमन् यास्ता मातुलेयैर्मातुलपुत्रैः सखिभिश्च परिषिच्यमानाः प्रागुक्ततैलादिभिः । सव्रीडं हासेन विकसद्वदनं यासां ताः सत्यो विरेजुः ॥ १६ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उस समय इस उत्सवको देखनेके लिये जैसे उत्तम-उत्तम विमानोंपर चढ़कर आकाशमें बहुत-सी देवियाँ आयी थीं, वैसे ही सैनिकोंके द्वारा सुरक्षित इन्द्रप्रस्थकी बहुत-सी राजमहिलाएँ भी सुन्दर-सुन्दर पालकियोंपर सवार होकर आयी थीं। पाण्डवोंके ममेरे भाई श्रीकृष्ण और उनके सखा उन रानियोंके ऊपर तरह-तरहके रंग आदि डाल रहे थे। इससे रानियोंके मुख लजीली मुसकराहटसे खिल उठते थे और उनकी बड़ी शोभा होती थी॥ १६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+आ समयदल्लि अवभृतोत्सववन्नु नोडुव सलुवागि श्रेष्ठवाद विमानगळल्लि कुळितु आकाशदल्लि असङ्ख्यात देवियरु उपस्थितरागिरुवन्तॆये इन्द्रप्रस्थद राजमहिषियरु सैनिकरिन्द संरक्षितरागि सुन्दरवाद पल्लक्किगळल्लि कुळितु आगमिसिद्दरु. पाण्डवर सोदरमावन मगनाद श्रीकृष्ण मत्तु अवन स्नेहितरु आ राणियर मेलॆ ओकुळियन्नु चॆल्लुत्तिद्दरु. इदरिन्द राजमहिषियर मुखवु नाचिकॆयिन्दलू, मन्दहासदिन्दलू विकसितवागि अत्यन्त शोभायमानवागि काणुत्तित्तु. ॥16॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Escorted by guards the consorts of kings, curious to have a look at the grand procession and festivity, went out like goddesses in the skies seated in their best vehicles, and, being sprinkled over with water by the friends of their uncle's son, shone with faces blooming with bashful smiles.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1253,12 +1481,7 @@ The maternal cousins referred to here are Lord Kṛṣṇa and such brothers of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Those queens also sprinkled with their syringes their brothers-in-law and friends. The moist clothes made their body, their breast and hips visible (as through transparent glass). In the hurry of the sport their braids got loosened and flowers dropped therefrom. Thus by their winning sportful ways they caused agitation in impious hearts.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ता देवरानुत सखीन् सिषिचुर्दृतीभिः  
 क्लिन्नाम्बरा विवृतगात्रकुचोरुमध्याः।  
@@ -1269,15 +1492,18 @@ Those queens also sprinkled with their syringes their brothers-in-law and friend
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-उन लोगोंके रंग आदि डालनेसे रानियोंके वस्त्र भीग गये थे। इससे उनके शरीरके अंग-प्रत्यंग—वक्षःस्थल, जंघा और कटिभाग कुछ-कुछ दीख-से रहे थे। वे भी पिचकारी और पात्रोंमें रंग भर-भरकर अपने देवरों और उनके सखाओंपर उड़ेल रही थीं। प्रेमभरी उत्सुकताके कारण उनकी चोटियों और जूड़ोंके बन्धन ढीले पड़ गये थे तथा उनमें गुँथे हुए फूल गिरते जा रहे थे। परीक्षित्! उनका यह रुचिर और पवित्र विहार देखकर मलिन अन्तःकरणवाले पुरुषोंका चित्त चंचल हो उठता था, काममोहित हो जाता था॥ १७॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**ता इति** । ताः नृ-देव्यः दृतीभिः उदक-नोदन-चर्म-यन्त्रैः । देवरान् पति-भ्रातॄन् उत सखीन् सखीन् अपि सिषिचुः । स्वयं च [^v7]सिक्ताः क्लिष्टानि सिक्तानि[^v7] अम्बराणि यासां ताः, अत एव विवृतं व्यक्तं गात्रं शरीरम् । कुचौ ऊरू मध्य-प्रदेशश् च यासां ताः, औत्सुक्यात् तत्-प्रयुक्त-जल-क्रीडातिशयात् मुक्तेभ्यः श्लथेभ्यः कबरेभ्यः केश-बन्धेभ्यः च्यवमानानि गलन्ति माल्यानि पुष्पाणि यासां ताः, रुचिरैः विहारैः मल-धियां कामिनां क्षोभं चित्त-चाञ्चल्यं कामोद्रेकम् इति यावत् दधुश् चक्रुः ॥ १७ ॥
+
+[^v7]: B omits
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-हागॆये पल्लक्किगळल्लि कुळितिद्द राणियरू कूड भावमैदुनर मेलू, सखियर मेलू जीर्कॊळवॆयिन्द ओकुळियन्नु ऎरचुत्तिद्दरु. हीगॆ परस्पर ओकुळिय आटवन्नाडुत्तिद्दाग स्त्रीयर बट्टॆगळॆल्लवू ऒद्दॆयागिद्दवु. आटवाडुव सम्भ्रमदल्लि अवर मुडिगळु सडिलवागि मुडिद हूवुगळु नक्षत्रगळन्तॆ उदुरुत्तिद्दवु. परीक्षितने! अवर इन्तह सुन्दरवाद मत्तु पवित्रवाद विहारवन्नु कण्डु मलिनवाद अन्तःकरणवुळ्ळ पुरुषर मनस्सु क्षोभॆगॊण्डवु. ॥17॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1292,16 +1518,6 @@ Those queens also sprinkled with their syringes their brothers-in-law and friend
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 ता इति ॥ क्लिन्नानि सिक्तानि अम्बराणि यासां ताः अत एव विवृतं व्यक्तं गात्रं शरीरं कुचावूरू मध्यप्रदेशश्च यासां ता औत्सुक्यात्तत्तत्प्रयुक्तजलक्रीडातिशयात् मुक्तेभ्यः श्लथद्वन्धेभ्यः कबरेभ्यः च्यवमानानि गलन्ति माल्यानि पुष्पाणि यासां तादृश्यस्तादृतीभिरुदकनोदनचर्ममन्त्रैर्देवरान् पतिभ्रातॄन् उत अपि सखीनपि सिषिचुः । एवं च रुचिरैर्विहारैः मलधियां काममलवासितान्तःकरणानां दुर्योधनादीनां नतु साधूनां क्षोभं चित्तचाञ्चल्यं कामोद्रेकं दधुः चक्रुः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**ता इति** । ताः नृ-देव्यः दृतीभिः उदक-नोदन-चर्म-यन्त्रैः । देवरान् पति-भ्रातॄन् उत सखीन् सखीन् अपि सिषिचुः । स्वयं च [^v7]सिक्ताः क्लिष्टानि सिक्तानि[^v7] अम्बराणि यासां ताः, अत एव विवृतं व्यक्तं गात्रं शरीरम् । कुचौ ऊरू मध्य-प्रदेशश् च यासां ताः, औत्सुक्यात् तत्-प्रयुक्त-जल-क्रीडातिशयात् मुक्तेभ्यः श्लथेभ्यः कबरेभ्यः केश-बन्धेभ्यः च्यवमानानि गलन्ति माल्यानि पुष्पाणि यासां ताः, रुचिरैः विहारैः मल-धियां कामिनां क्षोभं चित्त-चाञ्चल्यं कामोद्रेकम् इति यावत् दधुश् चक्रुः ॥ १७ ॥
-
-[^v7]: B omits
-
 </details>
 </details>
 
@@ -1342,9 +1558,42 @@ Those queens also sprinkled with their syringes their brothers-in-law and friend
 Śrīla Prabhupāda writes: “Such behavior between pure males and females is enjoyable, but persons who are materially contaminated become lustful.”
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+दृतीभिर्जलसेचनपात्रैः । मलधियां विषयाविष्टानाम् । रुचिरैर्भूषणैः समेताः
+
+॥ १७,१८ ॥
 </details>
 
-#### श्लोक-१८
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+ता देवरान्पतिभ्रातृन् दृतीभिश्चर्मपुटैः । यद्यपि दृतिश्चर्मपुटे स इति विश्वस्तथाऽपि क्तिचि कृदिकारङीषि दृतीत्यपि भवतीति ज्ञेयम् । सखींश्च सखीनपि सिषिचुः । ताश्चैतादृश्य इति शंसति । क्लिन्नाम्बराः क्लिन्नं जलादिनाऽङ्गसंलग्नं चाम्बरं यासां ताः । अत एव विवृतगात्रकुचोरुमध्या गात्राणीतराङ्गानि च कुचाश्चोरवश्च मध्यानि च गात्रकुचोरुमध्यं विवृतं प्रकाशितं गात्रकुचोरुमध्यं यासां ताः । औत्सुक्यान्मुक्ताश्च ते कबराश्च केशपाशास्तेभ्यश्च्यवमानानि गलन्ति माल्यानि माला वा प्रसूनानि वा यासां ताः । रुचिरैरलङ्कारैः समेता किञ्चित्समेता मिलिता मलधियां कामिनां क्षोभं चित्तचाञ्चल्यं दधुः
+
+॥ १७ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उन लोगोंके रंग आदि डालनेसे रानियोंके वस्त्र भीग गये थे। इससे उनके शरीरके अंग-प्रत्यंग—वक्षःस्थल, जंघा और कटिभाग कुछ-कुछ दीख-से रहे थे। वे भी पिचकारी और पात्रोंमें रंग भर-भरकर अपने देवरों और उनके सखाओंपर उड़ेल रही थीं। प्रेमभरी उत्सुकताके कारण उनकी चोटियों और जूड़ोंके बन्धन ढीले पड़ गये थे तथा उनमें गुँथे हुए फूल गिरते जा रहे थे। परीक्षित्! उनका यह रुचिर और पवित्र विहार देखकर मलिन अन्तःकरणवाले पुरुषोंका चित्त चंचल हो उठता था, काममोहित हो जाता था॥ १७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+हागॆये पल्लक्किगळल्लि कुळितिद्द राणियरू कूड भावमैदुनर मेलू, सखियर मेलू जीर्कॊळवॆयिन्द ओकुळियन्नु ऎरचुत्तिद्दरु. हीगॆ परस्पर ओकुळिय आटवन्नाडुत्तिद्दाग स्त्रीयर बट्टॆगळॆल्लवू ऒद्दॆयागिद्दवु. आटवाडुव सम्भ्रमदल्लि अवर मुडिगळु सडिलवागि मुडिद हूवुगळु नक्षत्रगळन्तॆ उदुरुत्तिद्दवु. परीक्षितने! अवर इन्तह सुन्दरवाद मत्तु पवित्रवाद विहारवन्नु कण्डु मलिनवाद अन्तःकरणवुळ्ळ पुरुषर मनस्सु क्षोभॆगॊण्डवु. ॥17॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Those queens also sprinkled with their syringes their brothers-in-law and friends. The moist clothes made their body, their breast and hips visible (as through transparent glass). In the hurry of the sport their braids got loosened and flowers dropped therefrom. Thus by their winning sportful ways they caused agitation in impious hearts.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1354,12 +1603,7 @@ Those queens also sprinkled with their syringes their brothers-in-law and friend
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Having mounted the chariot drawn by best horses and decked with gold ornaments, the emperor looked very glorious with his consorts like the great sacrifice with its various ritualistic processes.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 स सम्राड् रथमारूढः सदश्वं रुक्ममालिनम्।  
 व्यरोचत [^m19]स्वपत्नीभिः[^m19] [^m20]क्रियाभिः[^m20] क्रतुराडिव॥ १८ ॥
@@ -1370,15 +1614,15 @@ Having mounted the chariot drawn by best horses and decked with gold ornaments, 
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-चक्रवर्ती राजा युधिष्ठिर द्रौपदी आदि रानियोंके साथ सुन्दर घोड़ोंसे युक्त एवं सोनेके हारोंसे सुसज्जित रथपर सवार होकर ऐसे शोभायमान हो रहे थे, मानो स्वयं राजसूय यज्ञ प्रयाज आदि क्रियाओंके साथ मूर्तिमान् होकर प्रकट हो गया हो॥ १८॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**स इति** । सन्तः समीचीनाः अश्वाः यस्य रुक्म-माला अस्य सन्तीति तथा तं रथम् आरूढः सम्राड् युधिष्ठिरः क्रियाभिः अङ्ग-क्रियाभिः प्रयाजादिभिः क्रतु-राट् राज-सूय इव स्वपत्नीभिः व्यरोचत रराज ॥ १८ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-चक्रवर्ति महाराज युधिष्ठिरनु द्रौपदिये मॊदलाद तन्न पत्नियरॊडनॆ सुन्दरवाद कुदुरॆ गळन्नु हूडल्पट्ट, सुवर्णमालॆगळिन्द समलङ्कृतवाद दिव्यरथदल्लि कुळितु प्रयाजवे मॊदलाद यज्ञक्रियॆगळिन्द कूडि मूर्तिवत्तागि आविर्भविसिद राजसूय यज्ञदन्तॆये प्रकाशिसिदनु. ॥18॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1388,13 +1632,6 @@ Having mounted the chariot drawn by best horses and decked with gold ornaments, 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 **स** युधिष्ठिरः ॥१८॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**स इति** । सन्तः समीचीनाः अश्वाः यस्य रुक्म-माला अस्य सन्तीति तथा तं रथम् आरूढः सम्राड् युधिष्ठिरः क्रियाभिः अङ्ग-क्रियाभिः प्रयाजादिभिः क्रतु-राट् राज-सूय इव स्वपत्नीभिः व्यरोचत रराज ॥ १८ ॥
 </details>
 </details>
 
@@ -1425,9 +1662,33 @@ Having mounted the chariot drawn by best horses and decked with gold ornaments, 
 King Yudhiṣṭhira with his queens appeared like the personified Rājasūya sacrifice surrounded by its beautiful rituals.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+सदश्वं रुग्ममालिनं रथं स सम्राट् । क्रियाभिः क्रतुराट् प्रस्तुत-राजसूयादिरिव स्वपत्नीभिः स्वकर्तृकयज्ञफलभोक्त्रीभिरारूढो व्यरोचत । रुग्ममालिनमिति न सरसलग्नं विशेष्येणेति तद्विशेषणाश्वपदार्थेन सम्बद्ध्यते । रुग्ममालिसमीचीनाश्वोपेतमित्यर्थः । पूर्वं विवृतमेतत्सजातीयस्थानप्रदर्शनेनास्माभिरेतत्प्रकारस्ततोऽनुसन्धेयः ॥ १८ ॥
+</details>
 </details>
 
-#### श्लोक-१९
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+चक्रवर्ती राजा युधिष्ठिर द्रौपदी आदि रानियोंके साथ सुन्दर घोड़ोंसे युक्त एवं सोनेके हारोंसे सुसज्जित रथपर सवार होकर ऐसे शोभायमान हो रहे थे, मानो स्वयं राजसूय यज्ञ प्रयाज आदि क्रियाओंके साथ मूर्तिमान् होकर प्रकट हो गया हो॥ १८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+चक्रवर्ति महाराज युधिष्ठिरनु द्रौपदिये मॊदलाद तन्न पत्नियरॊडनॆ सुन्दरवाद कुदुरॆ गळन्नु हूडल्पट्ट, सुवर्णमालॆगळिन्द समलङ्कृतवाद दिव्यरथदल्लि कुळितु प्रयाजवे मॊदलाद यज्ञक्रियॆगळिन्द कूडि मूर्तिवत्तागि आविर्भविसिद राजसूय यज्ञदन्तॆये प्रकाशिसिदनु. ॥18॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Having mounted the chariot drawn by best horses and decked with gold ornaments, the emperor looked very glorious with his consorts like the great sacrifice with its various ritualistic processes.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1437,35 +1698,10 @@ King Yudhiṣṭhira with his queens appeared like the personified Rājasūya sa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-After conducting the sacrificial rites of Patnī-Samyaja and Avabhṛtya, the king performed Achamana and then, directed by the priests, he bathed along with Draupadi.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 पत्नीसंयाजावभृथ्यैश्चरित्वा ते तमृत्विजः।  
 आचान्तं स्नापयाञ्चक्रुर्गङ्गायां सह कृष्णया॥ १९ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-ऋत्विजोंने पत्नी-संयाज (एक प्रकारका यज्ञकर्म) तथा यज्ञान्त-स्नानसम्बन्धी कर्म करवाकर द्रौपदीके साथ सम्राट् युधिष्ठिरको आचमन करवाया और इसके बाद गंगास्नान॥ १९॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अनन्तर ऋत्विजरु पत्नीसंयाज (ऒन्दु यज्ञक्रियॆ)वॆम्ब विशेषयागवन्नू मत्तु यज्ञान्त-स्नानद सम्बन्धवाद कर्मगळन्नु युधिष्ठिरनिन्द माडिसि, अवनिन्द शुद्धाचमन माडिसिदनन्तर द्रौपदियॊडनॆ गङ्गास्नानवन्नु माडिसिदरु. ॥19॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-पत्नी संयाजो याग-विशेषः अवभृथ-सम्बन्धि आवभृथ्यं च तैश् चरित्वा तान् अनुष्ठायेत्य् अर्थः ॥१९-२१॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-*इत्य् अर्थ* इति छान्दसत्वात् कर्मणि तृतीयेति भावः । तं युधिष्ठिरम् । आचान्तं कारिताचमनम् । णिज्-अन्ताच् चमेः क्तः ॥१९-२०॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -1476,6 +1712,19 @@ After conducting the sacrificial rites of Patnī-Samyaja and Avabhṛtya, the ki
 
 [^v8]: K,T,W omit ते
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+पत्नी संयाजो याग-विशेषः अवभृथ-सम्बन्धि आवभृथ्यं च तैश् चरित्वा तान् अनुष्ठायेत्य् अर्थः ॥१९-२१॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+*इत्य् अर्थ* इति छान्दसत्वात् कर्मणि तृतीयेति भावः । तं युधिष्ठिरम् । आचान्तं कारिताचमनम् । णिज्-अन्ताच् चमेः क्तः ॥१९-२०॥
 </details>
 </details>
 
@@ -1506,9 +1755,38 @@ After conducting the sacrificial rites of Patnī-Samyaja and Avabhṛtya, the ki
 **The priests led the King through the execution of the final rituals of patnī-saṁyāja and avabhṛthya. Then they had him and Queen Draupadī sip water for purification and bathe in the Ganges.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+पत्नीसंयाजावभृथ्याख्येष्टिभिश्चरित्वा कृत्वा ॥ १९,२० ॥
 </details>
 
-#### श्लोक-२०
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+पत्नीसंयाजो यागविशेषो जाघन्यादिनिवर्त्यः । आवभृथ्यैर् अवभृथ-सम्बद्धिकर्मभिस्तदादिकं चरित्वा कृत्वा । ते ऋृत्विज आचान्तं कृताचमनम् । गङ्गायां सह कृष्णया स्नापयाञ्चकु्रः ॥ १९ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+ऋत्विजोंने पत्नी-संयाज (एक प्रकारका यज्ञकर्म) तथा यज्ञान्त-स्नानसम्बन्धी कर्म करवाकर द्रौपदीके साथ सम्राट् युधिष्ठिरको आचमन करवाया और इसके बाद गंगास्नान॥ १९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अनन्तर ऋत्विजरु पत्नीसंयाज (ऒन्दु यज्ञक्रियॆ)वॆम्ब विशेषयागवन्नू मत्तु यज्ञान्त-स्नानद सम्बन्धवाद कर्मगळन्नु युधिष्ठिरनिन्द माडिसि, अवनिन्द शुद्धाचमन माडिसिदनन्तर द्रौपदियॊडनॆ गङ्गास्नानवन्नु माडिसिदरु. ॥19॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+After conducting the sacrificial rites of Patnī-Samyaja and Avabhṛtya, the king performed Achamana and then, directed by the priests, he bathed along with Draupadi.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1518,12 +1796,7 @@ After conducting the sacrificial rites of Patnī-Samyaja and Avabhṛtya, the ki
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-The celestial Dundubhis as well as Dundubhis of human make simultanously sounded, the gods, Rishis, Pitris as also men let fall showers of flowers.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 देवदुन्दुभयो नेदुर्नरदुन्दुभिभिः सह।  
 मुमुचुः पुष्पवर्षाणि [^m21]देवर्षिपितृमानवाः[^m21]॥ २० ॥
@@ -1532,26 +1805,19 @@ The celestial Dundubhis as well as Dundubhis of human make simultanously sounded
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-उस समय मनुष्योंकी दुन्दुभियोंके साथ ही देवताओंकी दुन्दुभियाँ भी बजने लगीं। बड़े-बड़े देवता, ऋषि-मुनि, पितर और मनुष्य पुष्पोंकी वर्षा करने लगे॥ २०॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-आ समयदल्लि नुडिसिद दुन्दुभिगळॊडनॆ देवदुन्दुभिगळू मॊळगिदवु. देवर्षि-पितृ-मनुष्यरु धर्मराजन मेलॆ पुष्पवृष्टियन्नु सुरिसिदरु. ॥20॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-देवेति ॥ नराणां दुन्दुभिभिः समं सह देवानां दुन्दुभयो नेदुः । देवादयः पुष्पवर्षाणि मुमुचुः ।
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः [यान्त्रिकम्]</summary>
 
 **देवदुन्दुभय इति** । नराणां दुन्दुभिभिः समं सह देवानां दुन्दुभयो नेदुः, देवादयः पुष्प-वर्षाणि मुमुचुः ॥ २० ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+देवेति ॥ नराणां दुन्दुभिभिः समं सह देवानां दुन्दुभयो नेदुः । देवादयः पुष्पवर्षाणि मुमुचुः ।
 </details>
 </details>
 
@@ -1577,9 +1843,33 @@ The celestial Dundubhis as well as Dundubhis of human make simultanously sounded
 **The kettledrums of the gods resounded, along with those of human beings. Demigods, sages, forefathers and humans all poured down showers of flowers.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+दिवि दुन्दुभयो नेदुः स्वयमेवावाद्यन्त । नरदुन्दुभिरत्रेतरवादितैः समं साकम् ॥ २० ॥
+</details>
 </details>
 
-#### श्लोक-२१
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उस समय मनुष्योंकी दुन्दुभियोंके साथ ही देवताओंकी दुन्दुभियाँ भी बजने लगीं। बड़े-बड़े देवता, ऋषि-मुनि, पितर और मनुष्य पुष्पोंकी वर्षा करने लगे॥ २०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+आ समयदल्लि नुडिसिद दुन्दुभिगळॊडनॆ देवदुन्दुभिगळू मॊळगिदवु. देवर्षि-पितृ-मनुष्यरु धर्मराजन मेलॆ पुष्पवृष्टियन्नु सुरिसिदरु. ॥20॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The celestial Dundubhis as well as Dundubhis of human make simultanously sounded, the gods, Rishis, Pitris as also men let fall showers of flowers.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1589,12 +1879,7 @@ The celestial Dundubhis as well as Dundubhis of human make simultanously sounded
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-At that hour in that Ganga all the people following Varnasrama rules bathed, for even the most sinful bathing at the time get at once rid of all sin.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 सस्नुस्तत्र ततस्सर्वे वर्णाश्रमयुता [^m22]जनाः[^m22]।  
 महापातक्यपि यतः सद्यो मुच्येत किल्बिषात्॥ २१ ॥
@@ -1603,15 +1888,15 @@ At that hour in that Ganga all the people following Varnasrama rules bathed, for
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-महाराज युधिष्ठिरके स्नान कर लेनेके बाद सभी वर्णों एवं आश्रमोंके लोगोंने गंगाजीमें स्नान किया; क्योंकि इस स्नानसे बड़े-से-बड़ा महापापी भी अपनी पाप-राशिसे तत्काल मुक्त हो जाता है॥ २१॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**सस्नुरिति** । ततः स्नापनानन्तरं चातुर्वर्ण्य-चातुराश्रम्य-व्यवस्थया ऽवस्थिताः सर्वे जनाः सस्नुः स्नानं चक्रुः । तत्र कारणम् आह — **महापातकीति** । यतः स्नानात् महापातक्य् अपि किल्बिषात् ब्रह्म-हत्यादि-पातकात् मुच्येत, किं पुनर् इतरे पातकिनस् ततो मुच्येरन्न् इति कैमुत्य-न्याय-द्योतनार्थो ऽपिशब्दः, पाप-निवृत्तये सस्नुर् इति भावः ॥ २१ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-महाराज युधिष्ठिरनु द्रौपदियॊडनॆ अवभृत स्नानमाडिद नन्तर इतर समस्त वर्णदवरू गङ्गॆयल्लि स्नानमाडिदरु. ई पवित्र स्नानदिन्द महापातकियादरू तन्न पापगळिन्द क्षणदल्ले मुक्तनागि होगुत्तानॆ. ॥21॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
@@ -1621,13 +1906,6 @@ At that hour in that Ganga all the people following Varnasrama rules bathed, for
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 सस्नुरिति ॥ यजमानस्नानानन्तरं चातुर्वर्ण्यचातुराश्रम्यवन्तः सर्वे नरास्तत्र गङ्गायां सस्नुः स्नानं चक्रुः । यतः स्नानात् महापातकी ब्रह्महत्यावानपि किल्बिषात् ततः पातकात् सद्यो विमुच्येत । अतः पातकनिवृत्त्यर्थं सर्वे सस्नुः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**सस्नुरिति** । ततः स्नापनानन्तरं चातुर्वर्ण्य-चातुराश्रम्य-व्यवस्थया ऽवस्थिताः सर्वे जनाः सस्नुः स्नानं चक्रुः । तत्र कारणम् आह — **महापातकीति** । यतः स्नानात् महापातक्य् अपि किल्बिषात् ब्रह्म-हत्यादि-पातकात् मुच्येत, किं पुनर् इतरे पातकिनस् ततो मुच्येरन्न् इति कैमुत्य-न्याय-द्योतनार्थो ऽपिशब्दः, पाप-निवृत्तये सस्नुर् इति भावः ॥ २१ ॥
 </details>
 </details>
 
@@ -1653,9 +1931,38 @@ At that hour in that Ganga all the people following Varnasrama rules bathed, for
 **All the citizens belonging to the various orders of varṇa and āśrama then bathed in that place, where even the most grievous sinner can immediately be freed from all sinful reactions.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+अहते अधौते ॥ २१ ॥
 </details>
 
-#### श्लोक-२२
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+आहते आहूते वा नूतने क्षौमे परिधाय वसित्वा ॥ २१ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+महाराज युधिष्ठिरके स्नान कर लेनेके बाद सभी वर्णों एवं आश्रमोंके लोगोंने गंगाजीमें स्नान किया; क्योंकि इस स्नानसे बड़े-से-बड़ा महापापी भी अपनी पाप-राशिसे तत्काल मुक्त हो जाता है॥ २१॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+महाराज युधिष्ठिरनु द्रौपदियॊडनॆ अवभृत स्नानमाडिद नन्तर इतर समस्त वर्णदवरू गङ्गॆयल्लि स्नानमाडिदरु. ई पवित्र स्नानदिन्द महापातकियादरू तन्न पापगळिन्द क्षणदल्ले मुक्तनागि होगुत्तानॆ. ॥21॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+At that hour in that Ganga all the people following Varnasrama rules bathed, for even the most sinful bathing at the time get at once rid of all sin.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1665,26 +1972,21 @@ At that hour in that Ganga all the people following Varnasrama rules bathed, for
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Then the king wore two new silk cloths and was well-adorned and he honoured the ritvicks (priests), Sadasyas, brahmins and others with ornaments and cloths.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अथ राजाहते क्षौमे परिधाय स्वलङ्कृतः।  
 ऋत्विक्सदस्यविप्रादीनानर्चाभरणाम्बरैः॥ २२ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-तदनन्तर धर्मराज युधिष्ठिरने नयी रेशमी धोती और दुपट्टा धारण किया तथा विविध प्रकारके आभूषणोंसे अपनेको सजा लिया। फिर ऋत्विज्, सदस्य, ब्राह्मण आदिको वस्त्राभूषण दे-देकर उनकी पूजा की॥ २२॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**अथेति** । राजा युधिष्ठिरः अहते नूतने क्षौमे दुकूले परिधाय आभरणादिभिः ऋत्विगादीन् आनर्च अर्चितवान् ॥ २२ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-बळिक युधिष्ठिरनु नवीन रेष्मॆय पञ्चॆ-उत्तरीयवन्नु धरिसिकॊण्डु विध-विधवाद आभरणगळिन्द अलङ्कृतनादनु. मत्तॆ ऋत्विजरिगॆ, सदस्यरिगॆ, ब्राह्मणरिगॆ वस्त्राभूषणगळन्नु कॊट्टु सत्करिसिदनु. ॥22॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1699,13 +2001,6 @@ Then the king wore two new silk cloths and was well-adorned and he honoured the 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 अथेति ॥ अथ स्नानानन्तरम् अहते नूतने क्षौमे वस्त्रे परिधाय स्वलंकृतो राजा आभरणादिभिः ऋत्विगादीन् आनर्च पूजितवान् ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**अथेति** । राजा युधिष्ठिरः अहते नूतने क्षौमे दुकूले परिधाय आभरणादिभिः ऋत्विगादीन् आनर्च अर्चितवान् ॥ २२ ॥
 </details>
 </details>
 
@@ -1736,9 +2031,25 @@ Then the king wore two new silk cloths and was well-adorned and he honoured the 
 Śrīla Prabhupāda writes: “The King not only dressed himself and decorated himself, but he also gave clothing and ornaments to all the priests and to the others who had participated in the *yajñas.* In this way he worshiped them all.”
 </details>
 </details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+तदनन्तर धर्मराज युधिष्ठिरने नयी रेशमी धोती और दुपट्टा धारण किया तथा विविध प्रकारके आभूषणोंसे अपनेको सजा लिया। फिर ऋत्विज्, सदस्य, ब्राह्मण आदिको वस्त्राभूषण दे-देकर उनकी पूजा की॥ २२॥
 </details>
 
-#### श्लोक-२३
+<details><summary>कन्नड</summary>
+
+बळिक युधिष्ठिरनु नवीन रेष्मॆय पञ्चॆ-उत्तरीयवन्नु धरिसिकॊण्डु विध-विधवाद आभरणगळिन्द अलङ्कृतनादनु. मत्तॆ ऋत्विजरिगॆ, सदस्यरिगॆ, ब्राह्मणरिगॆ वस्त्राभूषणगळन्नु कॊट्टु सत्करिसिदनु. ॥22॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Then the king wore two new silk cloths and was well-adorned and he honoured the ritvicks (priests), Sadasyas, brahmins and others with ornaments and cloths.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1748,12 +2059,7 @@ Then the king wore two new silk cloths and was well-adorned and he honoured the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-The king devoted to Sri Narayana honoured at every step all the relations and princes, friends and well-wishers and also others.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 [^m23]बन्धुज्ञातिनृपान् मित्रसुहृदोऽन्यांश्च सर्वशः[^m23]।  
 अभीक्ष्णं पूजयामास नारायणपरो नृपः॥ २३ ॥
@@ -1762,15 +2068,15 @@ The king devoted to Sri Narayana honoured at every step all the relations and pr
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-महाराज युधिष्ठिर भगवत्परायण थे, उन्हें सबमें भगवान‍्के ही दर्शन होते। इसलिये वे भाई-बन्धु , कुटुम्बी, नरपति, इष्ट-मित्र, हितैषी और सभी लोगोंकी बार-बार पूजा करते॥ २३॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**बन्धूनिति** । मित्रान् इति पुंस्त्वम् आर्षम् । तन् नृपान् इत्यस्य विशेषणम् । अभीक्ष्णं पुनः पुनः पूजयामास । तत्र हेतुत्वेन विशिनष्टि — नारायणः परो यस्य सः, सर्वस्य नारायणात्मकत्व-बुद्धि-युक्त इत्य् अर्थः ॥ २३ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-नारायण परायणनू, ऎल्लरल्लियू भगवन्तनन्ने काणुववनू, श्रीकृष्णन परमभक्तनू आद युधिष्ठिरनु बन्धुगळन्नू, ज्ञातिगळन्नू, राजरन्नू, सुहृदरन्नू, समस्तरन्नू पुनःपुनः पूजिसि सत्करिसिदनु. ॥23॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
@@ -1780,13 +2086,6 @@ The king devoted to Sri Narayana honoured at every step all the relations and pr
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 बन्ध्विति ॥ नारायणपरायणो नृपो युधिष्ठिरः बन्ध्वादीन् सर्वानभीक्ष्णं पुनः पुनः पूजयामास ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**बन्धूनिति** । मित्रान् इति पुंस्त्वम् आर्षम् । तन् नृपान् इत्यस्य विशेषणम् । अभीक्ष्णं पुनः पुनः पूजयामास । तत्र हेतुत्वेन विशिनष्टि — नारायणः परो यस्य सः, सर्वस्य नारायणात्मकत्व-बुद्धि-युक्त इत्य् अर्थः ॥ २३ ॥
 </details>
 </details>
 
@@ -1814,9 +2113,35 @@ The king devoted to Sri Narayana honoured at every step all the relations and pr
 **In various ways King Yudhiṣṭhira, who had totally dedicated his life to Lord Nārāyaṇa, continuously honored his relatives, his immediate family, the other kings, his friends and well-wishers, and all others present as well.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+मित्रसुहृदोऽन्यांश्चेति पाठो हि मित्रम् । मित्रानिति पाठे मित्राणामित्यर्थः । आनर्चापूजयत् ॥ २२ ॥
+
+नारायणपर इत्यनेनर्त्विगादिषु सन्निहितो भगवांस्तुष्यत्वित्यनुसन्धानं तस्य ध्वन्यते ॥ २३ ॥
+</details>
 </details>
 
-#### श्लोक-२४
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+महाराज युधिष्ठिर भगवत्परायण थे, उन्हें सबमें भगवान‍्के ही दर्शन होते। इसलिये वे भाई-बन्धु , कुटुम्बी, नरपति, इष्ट-मित्र, हितैषी और सभी लोगोंकी बार-बार पूजा करते॥ २३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+नारायण परायणनू, ऎल्लरल्लियू भगवन्तनन्ने काणुववनू, श्रीकृष्णन परमभक्तनू आद युधिष्ठिरनु बन्धुगळन्नू, ज्ञातिगळन्नू, राजरन्नू, सुहृदरन्नू, समस्तरन्नू पुनःपुनः पूजिसि सत्करिसिदनु. ॥23॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The king devoted to Sri Narayana honoured at every step all the relations and princes, friends and well-wishers and also others.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1828,12 +2153,7 @@ The king devoted to Sri Narayana honoured at every step all the relations and pr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-All men looked like celestials wearing jewelled ear-rings, wreaths of flowers, turbans, coats, silks and costly wreaths of pearls, and women shone with the grace of their face enhanced by their ear-ornaments and overhanging curls of locks and with zones of gold.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 सर्वे जनाः सुररुचो मणिकुण्डलस्र-  
 गुष्णीषकञ्चुकदुकूलमहार्घ्यहाराः।  
@@ -1847,15 +2167,15 @@ _________________
 वक श्रियः कनकमेखलया विरेजुः ॥ 24 ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-उस समय सभी लोग जड़ाऊ कुण्डल, पुष्पोंके हार, पगड़ी, लंबी अँगरखी, दुपट्टा तथा मणियोंके बहुमूल्य हार पहनकर देवताओंके समान शोभायमान हो रहे थे। स्त्रियोंके मुखोंकी भी दोनों कानोंके कर्णफूल और घुँघराली अलकोंसे बड़ी शोभा हो रही थी तथा उनके कटिभागमें सोनेकी करधनियाँ तो बहुत ही भली मालूम हो रही थीं॥ २४॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**सर्व इति** । सर्वे जनाः नराः सुराणाम् इव रुक् कान्तिर् येषां ते, मणि-कुण्डलादीनां द्वन्द्वः, ततो मत्वर्थीयो ऽच्, मणि-कुण्डलाभ्यां सहिताः स्रगादयो येषाम् इति वा, तथा-भूताः विरेजुः । नार्यस् तु कुण्डल-युगेन अलक-बृन्देन च जुष्टा वक्त्रस्य श्रीर् यासां तथा-भूताः कनक-मेखलया उपलक्षिताश् च विरेजुः ॥ २४ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-आ समयदल्लि समस्त जनरू रत्नकुण्डलगळिन्दलू, पुष्पहारगळिन्दलू, रुमालुगळिन्दलू, कवचगळिन्दलू, पट्टॆवस्त्रगळिन्दलू, बहुमूल्य रत्नहारगळिन्दलू समलङ्कृतरागि देवतॆगळन्तॆ शोभिसुत्तिद्दरु. स्त्रीयरू कूड थळ-थळिसुव ओलॆगळन्नु धरिसि, गुङ्गुरु कूदलुगळिन्द अलङ्कृतवाद मुखकमलगळिन्दलू, सुवर्णमयवाद सॊण्टपट्टियिन्दलू कूडि अत्यन्त शोभायमानरागि काणुत्तिद्दरु. ॥24॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -1865,13 +2185,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 सर्वे इति ॥ सुराणामिव रुक् कान्तिर्येषां ते तथा मणिकुण्डभ्यां सहिताः स्रगादयो येषां ते सर्वे जना विरेजुः तथा कुण्डलयुगेन अलकवृन्देन च जुष्टस्य वक्त्रस्य श्रीर्यासां ता नार्यश्च कनकमय्या मेखलया कटिसूत्रेण विरेजुः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**सर्व इति** । सर्वे जनाः नराः सुराणाम् इव रुक् कान्तिर् येषां ते, मणि-कुण्डलादीनां द्वन्द्वः, ततो मत्वर्थीयो ऽच्, मणि-कुण्डलाभ्यां सहिताः स्रगादयो येषाम् इति वा, तथा-भूताः विरेजुः । नार्यस् तु कुण्डल-युगेन अलक-बृन्देन च जुष्टा वक्त्रस्य श्रीर् यासां तथा-भूताः कनक-मेखलया उपलक्षिताश् च विरेजुः ॥ २४ ॥
 </details>
 </details>
 
@@ -1897,9 +2210,33 @@ _________________
 **All the men there shone like demigods. They were adorned with jeweled earrings, flower garlands, turbans, waistcoats, silk dhotīs and valuable pearl necklaces. The lovely faces of the women were beautified by their matched earrings and locks of hair, and they all wore golden belts.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+कुण्डलयुगैरलकवृन्दैर्जुष्टं च तद्वक्त्रं च तस्य श्रीर्यासां ताः । कनकमेखलया च विरेजुः ॥ २४ ॥
+</details>
 </details>
 
-#### श्लोक-२५
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उस समय सभी लोग जड़ाऊ कुण्डल, पुष्पोंके हार, पगड़ी, लंबी अँगरखी, दुपट्टा तथा मणियोंके बहुमूल्य हार पहनकर देवताओंके समान शोभायमान हो रहे थे। स्त्रियोंके मुखोंकी भी दोनों कानोंके कर्णफूल और घुँघराली अलकोंसे बड़ी शोभा हो रही थी तथा उनके कटिभागमें सोनेकी करधनियाँ तो बहुत ही भली मालूम हो रही थीं॥ २४॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+आ समयदल्लि समस्त जनरू रत्नकुण्डलगळिन्दलू, पुष्पहारगळिन्दलू, रुमालुगळिन्दलू, कवचगळिन्दलू, पट्टॆवस्त्रगळिन्दलू, बहुमूल्य रत्नहारगळिन्दलू समलङ्कृतरागि देवतॆगळन्तॆ शोभिसुत्तिद्दरु. स्त्रीयरू कूड थळ-थळिसुव ओलॆगळन्नु धरिसि, गुङ्गुरु कूदलुगळिन्द अलङ्कृतवाद मुखकमलगळिन्दलू, सुवर्णमयवाद सॊण्टपट्टियिन्दलू कूडि अत्यन्त शोभायमानरागि काणुत्तिद्दरु. ॥24॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+All men looked like celestials wearing jewelled ear-rings, wreaths of flowers, turbans, coats, silks and costly wreaths of pearls, and women shone with the grace of their face enhanced by their ear-ornaments and overhanging curls of locks and with zones of gold.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1909,12 +2246,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau (vv. 25–26)</summary>
-
-Then the priests of great virtue, the *sadasyas* versed in the Vedas, brahmins, kshatriyas, vaisyas, sudras and kings—all who had met there, the gods, Rishis, Pitris and Bhutas, Indra and other protectors of the world with their attendants---all, being honoured, requested leave of the king and returned to their home.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 अथर्त्विजो महाशीलाः सदस्या [^m24]ब्रह्मवादिनः[^m24]।  
 विप्रक्षत्रियविट्च्छूद्रा राजानो ये समागताः॥ २५ ॥
@@ -1923,16 +2255,19 @@ Then the priests of great virtue, the *sadasyas* versed in the Vedas, brahmins, 
 
 </details>
 
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-अथावभृथस्नानानन्तरम् ॥२५॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः [यान्त्रिकम्]</summary>
 
 **अथेति** । महत् शीलं सुस्वभावः सद्वृत्तिर् वा येषां ते ऋत्विगादयः पूजिताः सन्तः, हे नृप ! तम् अनुज्ञाप्य तद्-अनुज्ञाम् उपादायेत्य् अर्थः, स्व-धामानि स्व-गृहाणि ययुः ॥ २५ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+अथावभृथस्नानानन्तरम् ॥२५॥
 </details>
 </details>
 
@@ -1953,9 +2288,12 @@ Then the priests of great virtue, the *sadasyas* versed in the Vedas, brahmins, 
 **महा-शीलाः** परम-कुलीनाः ॥२५-३०॥
 </details>
 </details>
-</details>
 
-#### श्लोक-२६
+<details><summary>Subba Rau (vv. 25–26)</summary>
+
+Then the priests of great virtue, the *sadasyas* versed in the Vedas, brahmins, kshatriyas, vaisyas, sudras and kings—all who had met there, the gods, Rishis, Pitris and Bhutas, Indra and other protectors of the world with their attendants---all, being honoured, requested leave of the king and returned to their home.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1965,7 +2303,7 @@ Then the priests of great virtue, the *sadasyas* versed in the Vedas, brahmins, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 देवर्षिपितृभूतानि लोकपालाः सहानुगाः।  
 पूजितास्तमनुज्ञाप्य स्वधामानि [^m25]ययुर्मुदा[^m25]॥ २६ ॥
@@ -1980,15 +2318,7 @@ _________________
 पूजितास्तमनुज्ञाप्य स्वधामानि ययुर्नृप ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-परीक्षित्! राजसूय यज्ञमें जितने लोग आये थे—परम शीलवान् ऋत्विज्, ब्रह्मवादी सदस्य, ब्राह्मण, क्षत्रिय, वैश्य, शूद्र, राजा, देवता, ऋषि, मुनि, पितर तथा अन्य प्राणी और अपने अनुयायियोंके साथ लोकपाल—इन सबकी पूजा महाराज युधिष्ठिरने की। इसके बाद वे लोग धर्मराजसे अनुमति लेकर अपने-अपने निवासस्थानको चले गये॥ २५-२६॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-परीक्षितने! राजसूय यज्ञक्कॆ आगमिसिद्द शीलवन्तराद ऋत्विजरु, वेदपाठिगळाद सदस्यरु, ब्राह्मण क्षत्रिय-वैश्य-शूद्ररु, राजरुगळु, देवतॆगळु, ऋषिगळु, मुनिगळु, पितृदेवतॆगळु, इतर प्राणिगळू तम्म-तम्म अनुयायिगळॊन्दिगॆ आगमिसिद्द लोकपालरु-इवरॆल्लरन्नू धर्मराजनाद युधिष्ठिरनु यथोचितवागि पूजिसि सत्करिसिदनु. अनन्तर अवरॆल्लरू राजन अनुमतियन्नु पडॆदु तम्म-तम्म निवासस्थानगळिगॆ हॊरटुहोदरु. ॥25-26॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
@@ -1998,6 +2328,7 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 अथेति युग्मम् ॥ हे नृप ! ये समागताः पूजिताश्च ते महाशीलाः सुस्वभावाः महाशाला इति पाठे परमकूलीनाः ऋत्विगादयः अथानन्तरं तं राजानमनुज्ञाप्य पृष्ट्वा स्वधामानि ययुः ।
+</details>
 </details>
 
 <details><summary>गौडीय-टीकाः</summary>
@@ -2022,9 +2353,30 @@ _________________
 **Then the highly cultured priests, the great Vedic authorities who had served as sacrificial witnesses, the specially invited kings, the brāhmaṇas, kṣatriyas, vaiśyas, śūdras, demigods, sages, forefathers and mystic spirits, and the chief planetary rulers and their followers — all of them, having been worshiped by King Yudhiṣṭhira, took his permission and departed, O King, each for his own abode.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+महती शिक्षा येषां ते तथा ॥ २५ ॥
+
+तं धर्मराजम् ॥ २६ ॥
+</details>
 </details>
 
-#### श्लोक-२७
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+परीक्षित्! राजसूय यज्ञमें जितने लोग आये थे—परम शीलवान् ऋत्विज्, ब्रह्मवादी सदस्य, ब्राह्मण, क्षत्रिय, वैश्य, शूद्र, राजा, देवता, ऋषि, मुनि, पितर तथा अन्य प्राणी और अपने अनुयायियोंके साथ लोकपाल—इन सबकी पूजा महाराज युधिष्ठिरने की। इसके बाद वे लोग धर्मराजसे अनुमति लेकर अपने-अपने निवासस्थानको चले गये॥ २५-२६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+परीक्षितने! राजसूय यज्ञक्कॆ आगमिसिद्द शीलवन्तराद ऋत्विजरु, वेदपाठिगळाद सदस्यरु, ब्राह्मण क्षत्रिय-वैश्य-शूद्ररु, राजरुगळु, देवतॆगळु, ऋषिगळु, मुनिगळु, पितृदेवतॆगळु, इतर प्राणिगळू तम्म-तम्म अनुयायिगळॊन्दिगॆ आगमिसिद्द लोकपालरु-इवरॆल्लरन्नू धर्मराजनाद युधिष्ठिरनु यथोचितवागि पूजिसि सत्करिसिदनु. अनन्तर अवरॆल्लरू राजन अनुमतियन्नु पडॆदु तम्म-तम्म निवासस्थानगळिगॆ हॊरटुहोदरु. ॥25-26॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2034,26 +2386,21 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-They were not satiated with praising the great splendour and success of the Rajasuya of the saintly king, a humble votary of Hari.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 हरिदासस्य राजर्षे राजसूयमहोदयम्।  
 नैवातृप्यन् प्रशंसन्तः पिबन् मर्त्योऽमृतं यथा॥ २७ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-परीक्षित्! जैसे मनुष्य अमृतपान करते-करते कभी तृप्त नहीं हो सकता, वैसे ही सब लोग भगवद‍्भक्त राजर्षि युधिष्ठिरके राजसूय महायज्ञकी प्रशंसा करते-करते तृप्त न होते थे॥ २७॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**हरिदासस्येति** । राज-सूय-महोत्सवं प्रशंसन्तो नातृप्यन्, यथा मर्त्यः अमृतं पिबन् न तृप्यति तद्-वत् ॥ २६,२७ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-परीक्षिद्राजने! अमृतपान माडुत्ता-माडुत्ता मनुष्यनु तृप्तनागदिरुवन्तॆये हरिदासनाद, राजर्षियाद युधिष्ठिरन राजसूय यागवन्नु ऎष्टु हॊगळिदरू जनरिगॆ तृप्तिये आगुत्तिरलिल्ल. ॥27॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
@@ -2063,13 +2410,6 @@ They were not satiated with praising the great splendour and success of the Raja
 २९ ॥ इत्थमिति ॥ इत्थं धर्मसुतो राजा युधिष्ठिरः अन्यैर्दुस्तरमपि मनोरथं राजसूयसमाप्तीच्छारूपं महार्णवं कृष्णेन कर्णधारस्थानीयेन समुत्तीर्य समाप्य गतज्वरो निश्चिन्त आसीत् ।  
 ३० ॥ एकदेति ॥ एकदा अच्युते आत्मा मनो यस्य तस्य युधिष्ठिरस्यान्तःपुरे श्रियं सम्पदं तथा राजसूयस्य महित्वं च वीक्ष्य स्वस्य तदभावात् दुर्योधनः अतप्यत् ।  
 ३१ ॥ यस्मिन्निति ॥ यस्मिन्नन्तःपुरे विश्वसृजा विश्वकर्मणा मयेन भगवता वा उपक्लृप्ता रचिता नानाविधा नरेन्द्रार्दीनां योग्या लक्ष्मीर्लक्ष्म्योभोग्या विभूतयो भान्ति । पूर्वसवर्णदीर्घः आर्षः । ताभिर्विभूतिभिः सह द्रुपदराजसुता द्रौपदी पतीन्
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**हरिदासस्येति** । राज-सूय-महोत्सवं प्रशंसन्तो नातृप्यन्, यथा मर्त्यः अमृतं पिबन् न तृप्यति तद्-वत् ॥ २६,२७ ॥
 </details>
 </details>
 
@@ -2090,9 +2430,33 @@ They were not satiated with praising the great splendour and success of the Raja
 **As they all glorified the wonderful Rājasūya-yajña performed by that great saintly King and servant of Lord Hari, they were not satiated, just as an ordinary man is never satiated when drinking nectar.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+मर्त्योऽमृतं पिबंश्चेद्यथा न तृप्येत्तथा प्रशंसन्तो नैवातृप्यन् ॥ २७ ॥
+</details>
 </details>
 
-#### श्लोक-२८
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+परीक्षित्! जैसे मनुष्य अमृतपान करते-करते कभी तृप्त नहीं हो सकता, वैसे ही सब लोग भगवद‍्भक्त राजर्षि युधिष्ठिरके राजसूय महायज्ञकी प्रशंसा करते-करते तृप्त न होते थे॥ २७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+परीक्षिद्राजने! अमृतपान माडुत्ता-माडुत्ता मनुष्यनु तृप्तनागदिरुवन्तॆये हरिदासनाद, राजर्षियाद युधिष्ठिरन राजसूय यागवन्नु ऎष्टु हॊगळिदरू जनरिगॆ तृप्तिये आगुत्तिरलिल्ल. ॥27॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+They were not satiated with praising the great splendour and success of the Rajasuya of the saintly king, a humble votary of Hari.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2102,12 +2466,7 @@ They were not satiated with praising the great splendour and success of the Raja
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-But the closer friends as well as the kith and kin and also Krishna were importuned out of affection to stay longer by king Yudhishtira who was unwilling to lose their company.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 ततो युधिष्ठिरो राजा सुहृत्सम्बन्धिबान्धवान्।  
 प्रेम्णा [^m26]निवारयामास[^m26] कृष्णं च त्यागकातरः॥ २८ ॥
@@ -2116,15 +2475,15 @@ But the closer friends as well as the kith and kin and also Krishna were importu
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-इसके बाद धर्मराज युधिष्ठिरने बड़े प्रेमसे अपने हितैषी सुहृद्-सम्बन्धियों, भाई-बन्धुओं और भगवान् श्रीकृष्णको भी रोक लिया, क्योंकि उन्हें उनके विछोहकी कल्पनासे ही बड़ा दुःख होता था॥ २८॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**तत इति** । सुहृदश् च सम्बन्धिनो ज्ञातींश् च बान्धवांश् च जिगमिषून् प्रेम्णा निवारयामास, त्यागाद् विश्लेषात् कातरः प्रेम्णा च कृष्णं वारयामास ॥ २८ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-बळिक युधिष्ठिरनु प्रयाण हॊरटिद्द तन्न सुहृदरन्नु, नॆण्टरिष्टरन्नु, बन्धुगळन्नु मत्तु श्रीकृष्णनन्नु अवर वियोगवन्नु सहिसिकॊळ्ळलारदॆ प्रेमदिन्द अवरॆल्लरन्नू तडॆहिडिदु इरिसिकॊण्डनु. ॥28॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
@@ -2134,13 +2493,6 @@ But the closer friends as well as the kith and kin and also Krishna were importu
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 तत इति ॥ ततः त्यागात् विश्लेषात् कातरो भीतः राजा युधिष्ठिरः सुहृदो मित्राणि संबन्धिनो विवाहाः बान्धवा गोत्रिणः तान् कृष्णं च प्रेम्णा निवासयामास ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**तत इति** । सुहृदश् च सम्बन्धिनो ज्ञातींश् च बान्धवांश् च जिगमिषून् प्रेम्णा निवारयामास, त्यागाद् विश्लेषात् कातरः प्रेम्णा च कृष्णं वारयामास ॥ २८ ॥
 </details>
 </details>
 
@@ -2171,9 +2523,33 @@ But the closer friends as well as the kith and kin and also Krishna were importu
 **At that time Rājā Yudhiṣṭhira stopped a number of his friends, immediate family members and other relatives from departing, among them Lord Kṛṣṇa. Out of love Yudhiṣṭhira could not let them go, for he felt the pain of imminent separation.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+त्यागहेतुककातर्ययुतो विरहभीरुरिति यावत् ॥ २८ ॥
+</details>
 </details>
 
-#### श्लोक-२९
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इसके बाद धर्मराज युधिष्ठिरने बड़े प्रेमसे अपने हितैषी सुहृद्-सम्बन्धियों, भाई-बन्धुओं और भगवान् श्रीकृष्णको भी रोक लिया, क्योंकि उन्हें उनके विछोहकी कल्पनासे ही बड़ा दुःख होता था॥ २८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+बळिक युधिष्ठिरनु प्रयाण हॊरटिद्द तन्न सुहृदरन्नु, नॆण्टरिष्टरन्नु, बन्धुगळन्नु मत्तु श्रीकृष्णनन्नु अवर वियोगवन्नु सहिसिकॊळ्ळलारदॆ प्रेमदिन्द अवरॆल्लरन्नू तडॆहिडिदु इरिसिकॊण्डनु. ॥28॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+But the closer friends as well as the kith and kin and also Krishna were importuned out of affection to stay longer by king Yudhishtira who was unwilling to lose their company.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2183,12 +2559,7 @@ But the closer friends as well as the kith and kin and also Krishna were importu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-The Lord also, O dear prince, stayed there for the pleasure of the king, having sent away to Dwaraka Samba and other Yadava warriors.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 भगवानपि तत्रा[^m27]ब्दं[^m27] न्यवात्सीत्तत्प्रियङ्करः।  
 प्रस्थाप्य यदुवीरां[^m28]श्च[^m28] साम्बादीं[^m29]श्च[^m29] कुशस्थलीम्॥ २९ ॥
@@ -2201,26 +2572,19 @@ The Lord also, O dear prince, stayed there for the pleasure of the king, having 
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-परीक्षित्! भगवान् श्रीकृष्णने यदुवंशी वीर साम्ब आदिको द्वारकापुरी भेज दिया और स्वयं राजा युधिष्ठिरकी अभिलाषा पूर्ण करनेके लिये, उन्हें आनन्द देनेके लिये वहीं रह गये॥ २९॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-परीक्षितने! भगवान् श्रीकृष्णनु यदुवंशद वीरराद साम्बरे मॊदलादवरन्नु द्वारकॆगॆ कळिसि कॊट्टु, तानु युधिष्ठिरराजन अभिलाषॆयन्नु पूर्णगॊळिसलिक्कागि, अवनिगॆ आनन्दवन्नुण्टु माडुवुदक्कागि स्वल्पकाल अल्ले इरलु बयसिदनु. ॥29॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-तत्र युधिष्ठिर-नगरे । युधिष्ठिर-प्रियार्थम् ॥२९॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः [यान्त्रिकम्]</summary>
 
 **भगवानिति** । तस्य युधिष्ठिरस्य प्रियङ्करः प्रियं चिकीर्षुर् इति यावत्, कुशस्थलीं द्वारकां प्रति साम्बादीन् यदु-वीरान् प्रस्थाप्य प्रयाप्य, स्वयं तत्रैव अन्यानि कतिचिद् दिनानि अवात्सीत् उषितवान् ॥ २९ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+तत्र युधिष्ठिर-नगरे । युधिष्ठिर-प्रियार्थम् ॥२९॥
 </details>
 </details>
 
@@ -2246,9 +2610,33 @@ The Lord also, O dear prince, stayed there for the pleasure of the king, having 
 **My dear Parīkṣit, the Supreme Lord remained there for some time to please the King, after first sending Sāmba and the other Yadu heroes back to Dvārakā.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+तत्प्रियङ्करः साम्बादीन्यदुवीरान् कुशस्थलीं प्रति प्रस्थाप्य स्वयं तत्र न्यवात्सीत् ॥ २९ ॥
+</details>
 </details>
 
-#### श्लोक-३०
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+परीक्षित्! भगवान् श्रीकृष्णने यदुवंशी वीर साम्ब आदिको द्वारकापुरी भेज दिया और स्वयं राजा युधिष्ठिरकी अभिलाषा पूर्ण करनेके लिये, उन्हें आनन्द देनेके लिये वहीं रह गये॥ २९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+परीक्षितने! भगवान् श्रीकृष्णनु यदुवंशद वीरराद साम्बरे मॊदलादवरन्नु द्वारकॆगॆ कळिसि कॊट्टु, तानु युधिष्ठिरराजन अभिलाषॆयन्नु पूर्णगॊळिसलिक्कागि, अवनिगॆ आनन्दवन्नुण्टु माडुवुदक्कागि स्वल्पकाल अल्ले इरलु बयसिदनु. ॥29॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The Lord also, O dear prince, stayed there for the pleasure of the king, having sent away to Dwaraka Samba and other Yadava warriors.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2258,12 +2646,7 @@ The Lord also, O dear prince, stayed there for the pleasure of the king, having 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Thus king Yudhishtira crossed, with the help of Krishna, the impassable sea of his long-cherished purpose and was freed from all anxiety.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 इत्थं राजा धर्मसुतो मनोरथमहार्णवम्।  
 [^m30]सुदुस्तरं[^m30] समुत्तीर्य कृष्णेनासीद् गतज्वरः॥ ३० ॥
@@ -2272,15 +2655,15 @@ Thus king Yudhishtira crossed, with the help of Krishna, the impassable sea of h
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-इस प्रकार धर्मनन्दन महाराज युधिष्ठिर मनोरथोंके महान् समुद्रको, जिसे पार करना अत्यन्त कठिन है, भगवान् श्रीकृष्णकी कृपासे अनायास ही पार कर गये और उनकी सारी चिन्ता मिट गयी॥ ३०॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**इत्थमिति** । सुदुस्तरं मनोरथं राज-सूय-चिकीर्षा-रूपं महार्णवं कृष्णेन कर्णधार-स्थानीयेन समुत्तीर्य गत-ज्वरो निश्चिन्त आसीत् ॥ ३० ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-हीगॆ धर्मनन्दननाद युधिष्ठिरनु दाटलु अत्यन्त दुस्तरवागिद्द मनोरथवॆम्ब महासमुद्रवन्नु भगवान् श्रीकृष्णन कृपाविशेषदिन्द सुलभवागि दाटि निश्चिन्तनादनु. ॥30॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2290,13 +2673,6 @@ Thus king Yudhishtira crossed, with the help of Krishna, the impassable sea of h
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 इत्थं पूर्वोक्त-रीत्या ॥३०॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**इत्थमिति** । सुदुस्तरं मनोरथं राज-सूय-चिकीर्षा-रूपं महार्णवं कृष्णेन कर्णधार-स्थानीयेन समुत्तीर्य गत-ज्वरो निश्चिन्त आसीत् ॥ ३० ॥
 </details>
 </details>
 
@@ -2329,9 +2705,40 @@ The previous chapters of *Śrīmad-Bhāgavatam* clearly explain that King Yudhi�
 Śrīla Prabhupāda writes in this connection: “In the material world, everyone has a particular type of desire to be fulfilled, but one is never able to fulfill his desires to his full satisfaction. But King Yudhiṣṭhira, because of his unflinching devotion to Kṛṣṇa, could fulfill all his desires successfully by the performance of the Rājasūya sacrifice. From the description of the Rājasūya yajña, it appears that such a function is a great ocean of opulent desires. It is not possible for an ordinary man to cross over such an ocean; nevertheless, by the grace of Lord Kṛṣṇa, King Yudhiṣṭhira was able to cross over it very easily, and thus he became freed from all anxieties.”
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+राजसूययागसम्पत्तिरूपमनोरथमहार्णवं कृष्णेन समुत्तीर्य गतज्वर आसीत् ॥
 </details>
 
-#### श्लोक-३१
+<details><summary>सत्याभिनवतीर्थः (दुर्घट-भाव-दीपिका)</summary>
+
+मनोरथमहार्णवमित्यस्य मनोरथविषयप्राप्तिचिन्तामहार्णवमित्यर्थः । एतेन मनोरथनिष्ठत्वाभावान्मनोरथमहार्णवं समुत्तीर्येति कथनमयुक्तमिति चोद्यं प्रत्युक्तम् । मनोरथशब्देन मनोरथविषयप्राप्तिचिन्ताया ग्रहणात् ॥ ३० ॥
+
+॥ इति श्रीभागवतटिप्पण्यां पञ्चाशीतितमोऽध्यायः ॥ १०–८५ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इस प्रकार धर्मनन्दन महाराज युधिष्ठिर मनोरथोंके महान् समुद्रको, जिसे पार करना अत्यन्त कठिन है, भगवान् श्रीकृष्णकी कृपासे अनायास ही पार कर गये और उनकी सारी चिन्ता मिट गयी॥ ३०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+हीगॆ धर्मनन्दननाद युधिष्ठिरनु दाटलु अत्यन्त दुस्तरवागिद्द मनोरथवॆम्ब महासमुद्रवन्नु भगवान् श्रीकृष्णन कृपाविशेषदिन्द सुलभवागि दाटि निश्चिन्तनादनु. ॥30॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Thus king Yudhishtira crossed, with the help of Krishna, the impassable sea of his long-cherished purpose and was freed from all anxiety.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2341,38 +2748,13 @@ The previous chapters of *Śrīmad-Bhāgavatam* clearly explain that King Yudhi�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-On a certain day, Duryodhana was greatly troubled at heart to note the splendour of the harem and the greatness and grandeur of the Rajasuya of Yudhishtira who was devoted to Achyuta.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 एकदान्तःपुरे तस्य वीक्ष्य दुर्योधनः श्रियम्।  
 अतप्यद् राजसूयस्य [^m31]महत्त्वं[^m31] चाच्युतात्मनः॥ ३१ ॥
 
 [^m31]: B,G,J,M,Ma हि
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-एक दिनकी बात है, भगवान‍्के परमप्रेमी महाराज युधिष्ठिरके अन्तःपुरकी सौन्दर्य-सम्पत्ति और राजसूय यज्ञद्वारा प्राप्त महत्त्वको देखकर दुर्योधनका मन डाहसे जलने लगा॥ ३१॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-हागॆ उळिदुकॊण्डवरल्लि दुर्योधननू ऒब्बनु. ऒन्दु दिन भगवन्तन परमप्रेमि युधिष्ठिर राजन अन्तःपुरद सौन्दर्य-सम्पत्तन्नू, राजसूय यज्ञदिन्द प्राप्तवाद महत्ववन्नु नोडिद दुर्योधनन मनस्सु मत्सरदिन्द कुदियतॊडगितु. ॥31॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-अच्युते आत्मा यस्य तस्य ॥३१॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-अन्तःपुरे पुरवद् विस्तीर्णे विमाने\ऽतस् तन्-मध्ये । तस्य युधिष्ठिरस्य ॥३१॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2383,6 +2765,19 @@ On a certain day, Duryodhana was greatly troubled at heart to note the splendour
 
 [^v9]: B आलोक्य
 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+अच्युते आत्मा यस्य तस्य ॥३१॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+अन्तःपुरे पुरवद् विस्तीर्णे विमाने\ऽतस् तन्-मध्ये । तस्य युधिष्ठिरस्य ॥३१॥
 </details>
 </details>
 
@@ -2413,9 +2808,33 @@ On a certain day, Duryodhana was greatly troubled at heart to note the splendour
 **One day Duryodhana, while observing the riches of King Yudhiṣṭhira’s palace, felt greatly disturbed by the magnificence of both the Rājasūya sacrifice and its performer, the King, whose life and soul was Lord Acyuta.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+अच्युतात्मनो हरिमनस्कस्य राजसूयस्य महित्वं महित्वमस्त्विति व्याख्यातं महत्त्वं तथा श्रियं च वीक्ष्यातप्यत्सन्तप्तोऽभूत् ॥ ३१ ॥
+</details>
 </details>
 
-#### श्लोक-३२
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+एक दिनकी बात है, भगवान‍्के परमप्रेमी महाराज युधिष्ठिरके अन्तःपुरकी सौन्दर्य-सम्पत्ति और राजसूय यज्ञद्वारा प्राप्त महत्त्वको देखकर दुर्योधनका मन डाहसे जलने लगा॥ ३१॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+हागॆ उळिदुकॊण्डवरल्लि दुर्योधननू ऒब्बनु. ऒन्दु दिन भगवन्तन परमप्रेमि युधिष्ठिर राजन अन्तःपुरद सौन्दर्य-सम्पत्तन्नू, राजसूय यज्ञदिन्द प्राप्तवाद महत्ववन्नु नोडिद दुर्योधनन मनस्सु मत्सरदिन्द कुदियतॊडगितु. ॥31॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+On a certain day, Duryodhana was greatly troubled at heart to note the splendour of the harem and the greatness and grandeur of the Rajasuya of Yudhishtira who was devoted to Achyuta.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2427,12 +2846,7 @@ On a certain day, Duryodhana was greatly troubled at heart to note the splendour
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-In that harem shine all phases of splendour that may be found in the cities of princes, the great daityas and exalted celestials, variously arranged and appointed by the Maker: in the midst of those splendid surroundings the brilliant Draupadi waited on her consorts and the Kaurava king Duryodhana set his heart on her and felt greatly troubled.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 यस्मिन् नरेन्द्रदितिजेन्द्रसुरेन्द्र[^m32]लक्ष्म्यो नाना विभान्ति[^m32] किल विश्वसृजोपक्लृप्ताः।  
 ताभिः [^m33]पतीन्[^m33] द्रुपदराजसुतोपतस्थे यस्यां विषक्तहृदयः कुरुराडतप्यत्॥ ३२ ॥
@@ -2441,16 +2855,6 @@ In that harem shine all phases of splendour that may be found in the cities of p
 
 [^m33]: K,M,Ma,T,W तिं
 
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-नरेन्द्रादीनां लक्ष्मीर् लक्ष्म्यो विभूतयो विश्वसृजा मयेनोपकॢप्ता विरचिताः । ताभिः सह । कुरु-राड् दुर्योधनोऽतप्यत् ॥३२॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-यस्मिन्नन्तःपुरे । ताभिर्नरेन्द्रादिविभूतिभिः । यस्यां द्रुपदराजसुतायाम् । कुरुराट् कुरुनगरहस्तिनापुरेश इत्य् अर्थः ॥३२॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2466,6 +2870,19 @@ In that harem shine all phases of splendour that may be found in the cities of p
 <details><summary>श्रीसुदर्शनसूरिः</summary>
 
 यस्मिन्नन्तःपुरे लक्ष्मीः सम्पदः ताभिरुपलक्षिताः पतीन् कुरुराट् दुर्योधनः ॥३२ ॥ 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+नरेन्द्रादीनां लक्ष्मीर् लक्ष्म्यो विभूतयो विश्वसृजा मयेनोपकॢप्ता विरचिताः । ताभिः सह । कुरु-राड् दुर्योधनोऽतप्यत् ॥३२॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+यस्मिन्नन्तःपुरे । ताभिर्नरेन्द्रादिविभूतिभिः । यस्यां द्रुपदराजसुतायाम् । कुरुराट् कुरुनगरहस्तिनापुरेश इत्य् अर्थः ॥३२॥
 </details>
 </details>
 
@@ -2496,9 +2913,12 @@ In that harem shine all phases of splendour that may be found in the cities of p
 **In that palace all the collected opulences of the kings of men, demons and gods were brilliantly manifest, having been brought there by the cosmic inventor, Maya Dānava. With those riches Draupadī served her husbands, and Duryodhana, the prince of the Kurus, lamented because he was very much attracted to her.**
 </details>
 </details>
-</details>
 
-#### श्लोक-३३
+<details><summary>Subba Rau</summary>
+
+In that harem shine all phases of splendour that may be found in the cities of princes, the great daityas and exalted celestials, variously arranged and appointed by the Maker: in the midst of those splendid surroundings the brilliant Draupadi waited on her consorts and the Kaurava king Duryodhana set his heart on her and felt greatly troubled.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2510,12 +2930,7 @@ In that harem shine all phases of splendour that may be found in the cities of p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-There, at that time, were a thousand queens of Sri Krishna, on whose feet the anklets charmingly jingled when they slowly walked on account of their heavy hips: the apartment was specially charming with that company whose wreaths of pearls were red with saffron on the breast, whose faces were gracefully radiant with curly locks and looked full with rocking ear-rings.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 यस्मिंस्तदा [^m34]मधुपतेर्महिषीसहस्रं[^m34]  
 श्रोणीभरेण शनकैः क्वणदङ्घ्रिशोभम्।  
@@ -2538,31 +2953,6 @@ _________________
 श्रीमन्मुखं प्रचलकुण्डलकुन्तलाढ्यम् ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-परीक्षित्! पाण्डवोंके लिये मय दानवने जो महल बना दिये थे, उनमें नरपति, दैत्यपति और सुरपतियोंकी विविध विभूतियाँ तथा श्रेष्ठ सौन्दर्य स्थान-स्थानपर शोभायमान था। उनके द्वारा राजरानी द्रौपदी अपने पतियोंकी सेवा करती थीं। उस राजभवनमें उन दिनों भगवान् श्रीकृष्णकी सहस्रों रानियाँ निवास करती थीं। नितम्बके भारी भारके कारण जब वे उस राजभवनमें धीरे-धीरे चलने लगती थीं, तब उनके पायजेबोंकी झनकार चारों ओर फैल जाती थी। उनका कटिभाग बहुत ही सुन्दर था तथा उनके वक्षःस्थलपर लगी हुई केसरकी लालिमासे मोतियोंके सुन्दर श्वेत हार भी लाल-लाल जान पड़ते थे। कुण्डलोंकी और घुँघराली अलकोंकी चंचलतासे उनके मुखकी शोभा और भी बढ़ जाती थी। यह सब देखकर दुर्योधनके हृदयमें बड़ी जलन होती। परीक्षित्! सच पूछो तो दुर्योधनका चित्त द्रौपदीमें आसक्त था और यही उसकी जलनका मुख्य कारण भी था॥ ३२-३३॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-परीक्षितने! पाण्डवरिगागि मयनिन्द निर्मिसिकॊट्टिद्द आ सभाभवनदल्लि नरेन्द्रर, दैत्येन्द्रर मत्तु सुरेन्द्रर वैभववु ऎद्दुकाणुत्तित्तु. नाना प्रकारद भोगसामग्रिगळु आ सभाभवनदल्लिद्दु, अवुगळ मूलक द्रौपदियु तन्न पतिगळ सेवॆ माडुत्तिद्दळु. अन्तह राजभवनदल्लि आ दिनगळल्लि श्रीकृष्णन साविरारु राणियरु वासिसुत्तिद्दरु. अवरु नितम्बगळ भार दिन्द निधानवागि नडॆयुत्तिद्दरु. आग अवर काल्गॆज्जॆगळ झण-झण निनादवु ऎल्लॆडॆ व्यापिसित्तु. सुन्दरवाद कटिभागवुळ्ळ अवरु धरिसिद्द बिळिय मुत्तिन हारगळु कुचगळिगॆ लेपितवाद कुङ्कुम केसरियिन्दागि कॆम्पागि काणुत्तिद्दवु. कुण्डलगळु मत्तु मुङ्गुरुळुगळ नलिदाटदिन्द अवर मुखद शोभॆयु इन्नू हॆच्चागुत्तित्तु. इन्तह वैभववन्नु कण्ड दुर्योधननु अन्तह वैभववु तनगिल्लवल्ल ऎन्दु परितपिसिदनु. परीक्षितने! निज हेळबेकॆन्दरॆ, दुर्योधनन मनस्सु द्रौपदियल्लि आसक्तवागिद्दुदे अवन सन्तापक्कॆ मुख्य कारणवागित्तु. ॥32-33॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**महिषी-सहस्रम्** इति बहुत्वोपलक्षणम् । **क्वणद्भिर्** **अङ्घ्रिभिः शोभा** यस्य । **मध्ये** **सुचारु** सुचारु-मध्यम् इत्य् अर्थः । **कुच-कुङ्कुमैः शोणा हारा** यस्य तत् । **श्रीमन्ति मुखानि** यस्य तत् । **चलैः कुण्डलैः कुन्तलैश् चाढ्यं** सम्पन्नम् अशोभतेति शेषः ॥३३॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-*तदा* यज्ञान्तोत्सवे । *इत्य् अर्थ* इति-मध्य-शब्दस्यैद्-अन्तत्वं निपात्यते । **मध्यं सुचारु** यस्य तन्-मध्ये सुचारु इति विग्रहाद् इति ध्येयम् ॥३३-३५॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-यस्मिन्निति ॥ यस्मिंश्चान्तःपुरे तदा दुर्योधनपरिहासकाले श्रोणीभरेण नितम्बभरेण च हेतुना शनकैर्गच्छदिति शेषः । क्वणद्भिः आभरणैः शब्दं कुर्वद्भिरङ्घ्रिभिः शोभा यस्य तत् मध्ये सुचारु चारुमध्यमित्यर्थः । कुचकुङ्कुमैः शोणा हारा यस्य तत् श्रीमन्ति मुखानि यस्य तत् प्रचलैः चपलैः कुण्डलैः कुन्तलैश्चाढ्यं सम्पन्नं मधुपतेः श्रीकृष्णस्य महिषीणां सहस्रमशोभतेति शेषः । इदं च बहुत्वोपलक्षणम् ।
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः [यान्त्रिकम्]</summary>
@@ -2578,6 +2968,24 @@ _________________
 <details><summary>श्रीसुदर्शनसूरिः</summary>
 
 मधुपतेः कृष्णस्य महिषीसहस्रम् आस्ते इत्यर्थः । अनेन महत्त्वं कथितं तस्मिन् अन्तःपुरे श्रियं दृष्ट्वा दुर्योधनः अतप्यदिति पूर्वेणान्वयः ॥ ३३ ॥ स्
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**महिषी-सहस्रम्** इति बहुत्वोपलक्षणम् । **क्वणद्भिर्** **अङ्घ्रिभिः शोभा** यस्य । **मध्ये** **सुचारु** सुचारु-मध्यम् इत्य् अर्थः । **कुच-कुङ्कुमैः शोणा हारा** यस्य तत् । **श्रीमन्ति मुखानि** यस्य तत् । **चलैः कुण्डलैः कुन्तलैश् चाढ्यं** सम्पन्नम् अशोभतेति शेषः ॥३३॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+*तदा* यज्ञान्तोत्सवे । *इत्य् अर्थ* इति-मध्य-शब्दस्यैद्-अन्तत्वं निपात्यते । **मध्यं सुचारु** यस्य तन्-मध्ये सुचारु इति विग्रहाद् इति ध्येयम् ॥३३-३५॥
+</details>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+यस्मिन्निति ॥ यस्मिंश्चान्तःपुरे तदा दुर्योधनपरिहासकाले श्रोणीभरेण नितम्बभरेण च हेतुना शनकैर्गच्छदिति शेषः । क्वणद्भिः आभरणैः शब्दं कुर्वद्भिरङ्घ्रिभिः शोभा यस्य तत् मध्ये सुचारु चारुमध्यमित्यर्थः । कुचकुङ्कुमैः शोणा हारा यस्य तत् श्रीमन्ति मुखानि यस्य तत् प्रचलैः चपलैः कुण्डलैः कुन्तलैश्चाढ्यं सम्पन्नं मधुपतेः श्रीकृष्णस्य महिषीणां सहस्रमशोभतेति शेषः । इदं च बहुत्वोपलक्षणम् ।
 </details>
 </details>
 
@@ -2613,9 +3021,44 @@ _________________
 Śrīla Prabhupāda writes: “After looking at such beauties in the palace of King Yudhiṣṭhira, Duryodhana became envious. He became especially envious and lustful upon seeing the beauty of Draupadī because he had cherished a special attraction for her from the very beginning of her marriage with the Pāṇḍavas. In the marriage selection assembly of Draupadī, Duryodhana had also been present, and with other princes he had been very much captivated by the beauty of Draupadī, but he had failed to achieve her.”
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+ताभिः श्रीभिः सहद्रुपदराजसुता पतिमुपतस्थ इत्यन्वयः ॥ ३२ ॥
 </details>
 
-#### श्लोक-३४
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+भीषणाकारं मकरमारुह्य वरुणस्त्वरन् पाशोद्यतकरः शचीपतिमनु युद्धाय प्रायात् ॥ ४३ ॥
+
+बृहस्पतिः पुरोधाः । तत्पुरोगमैस्तदाद्यैर्लोकपालैरुपासीनैर्दिवि वज्रधर इन्द्रो यथा तथा सभामध्ये काञ्चने परमासने उपविष्टो रराज । ननु पुरोधसां च मुख्यं मां विद्धि पार्थ बृहस्पतिमिति गीतायां बृहस्पतेः पुरोधोऽग््रयत्वम् । तथाऽन्यत्र च वसिष्ठस्य पुरोहितवैशिष्ट्यमुच्यते । तत्र कथं समाधिरिति चेत् । दैवपुरोधसां मध्ये बृहस्पतिर्मानुष-पुरोधसां वसिष्ठ इति विवेकसम्भवात् । यथोक्तमेकादशतात्पर्ये । वसिष्ठोऽभ्यधिकस्तेषां मानुषाणां पुरोधसामिति त्रैकाल्य इति । प्र्रसङ्गादिदमुक्तमिति ज्ञेयम् ॥ ४४ ॥
+
+विश्वसृजा कृष्णेनोपक्लृप्ताः । नरेन्द्रदितिजेन्द्रसुरेन्द्रलक्ष्म्यः नानाः प्रातिस्विकमेतत्सम्पदो विभान्ति । ताभिः पतिं द्रुपदराजसुता यस्मिन्निन्द्रप्रस्थे उपतस्थे । यस्यां लक्ष्म्यां ताभिरित्युक्त्वा पुनर्यस्यामित्येकवचनप्रयोगतोऽयं कुरुराज एकैकस्यां विषक्त-हृदयोऽतप्यत् । एकैका सम्पद्व्यक्तिर्यदा तापदा किमु वक्तव्यं समवेताः सर्वा इति कैमुत्यं सूचयतीति मन्तव्यम् ॥ ३२ ॥
+
+यस्मिन्पुरे । महिषीणां सहस्रं षोडशसहस्रं श्रोणीभरेण नितम्ब-बिम्बभरेण शनकैः क्वणन्तो मञ्जीरादिभिरङ्घ्रयः पादास्तैः शोभा यस्य तत् । व्यस्तं समस्तं वा । शनकैरिति चलनाबलत्वादिति भावः । वक्षःसुचारुकुचकुङ्कुमशोणहारं वक्षसि सुचारवः कुचास्तेषु कुङ्कुमा वा कुङ्कुमं वा तेन शोणो रक्तवर्णो हारो मुक्तामाला यस्य तत् । व्यधिकरणो बहुव्रीहिः । यद्वा यस्य वक्ष इत्यन्वयः । हारो मुक्तावलाविति विश्वः । कुङ्कुमो-पाधिकस्तत्र रक्तिमेति भावः । चलकुण्डलकुन्तलाढ्यं चलेत्युभयविशेषणम् । श्रीमन्ति मुखानि यस्य तत् । व्यभादिति वा तमुपतस्थ इति वा ॥ ३३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+परीक्षित्! पाण्डवोंके लिये मय दानवने जो महल बना दिये थे, उनमें नरपति, दैत्यपति और सुरपतियोंकी विविध विभूतियाँ तथा श्रेष्ठ सौन्दर्य स्थान-स्थानपर शोभायमान था। उनके द्वारा राजरानी द्रौपदी अपने पतियोंकी सेवा करती थीं। उस राजभवनमें उन दिनों भगवान् श्रीकृष्णकी सहस्रों रानियाँ निवास करती थीं। नितम्बके भारी भारके कारण जब वे उस राजभवनमें धीरे-धीरे चलने लगती थीं, तब उनके पायजेबोंकी झनकार चारों ओर फैल जाती थी। उनका कटिभाग बहुत ही सुन्दर था तथा उनके वक्षःस्थलपर लगी हुई केसरकी लालिमासे मोतियोंके सुन्दर श्वेत हार भी लाल-लाल जान पड़ते थे। कुण्डलोंकी और घुँघराली अलकोंकी चंचलतासे उनके मुखकी शोभा और भी बढ़ जाती थी। यह सब देखकर दुर्योधनके हृदयमें बड़ी जलन होती। परीक्षित्! सच पूछो तो दुर्योधनका चित्त द्रौपदीमें आसक्त था और यही उसकी जलनका मुख्य कारण भी था॥ ३२-३३॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+परीक्षितने! पाण्डवरिगागि मयनिन्द निर्मिसिकॊट्टिद्द आ सभाभवनदल्लि नरेन्द्रर, दैत्येन्द्रर मत्तु सुरेन्द्रर वैभववु ऎद्दुकाणुत्तित्तु. नाना प्रकारद भोगसामग्रिगळु आ सभाभवनदल्लिद्दु, अवुगळ मूलक द्रौपदियु तन्न पतिगळ सेवॆ माडुत्तिद्दळु. अन्तह राजभवनदल्लि आ दिनगळल्लि श्रीकृष्णन साविरारु राणियरु वासिसुत्तिद्दरु. अवरु नितम्बगळ भार दिन्द निधानवागि नडॆयुत्तिद्दरु. आग अवर काल्गॆज्जॆगळ झण-झण निनादवु ऎल्लॆडॆ व्यापिसित्तु. सुन्दरवाद कटिभागवुळ्ळ अवरु धरिसिद्द बिळिय मुत्तिन हारगळु कुचगळिगॆ लेपितवाद कुङ्कुम केसरियिन्दागि कॆम्पागि काणुत्तिद्दवु. कुण्डलगळु मत्तु मुङ्गुरुळुगळ नलिदाटदिन्द अवर मुखद शोभॆयु इन्नू हॆच्चागुत्तित्तु. इन्तह वैभववन्नु कण्ड दुर्योधननु अन्तह वैभववु तनगिल्लवल्ल ऎन्दु परितपिसिदनु. परीक्षितने! निज हेळबेकॆन्दरॆ, दुर्योधनन मनस्सु द्रौपदियल्लि आसक्तवागिद्दुदे अवन सन्तापक्कॆ मुख्य कारणवागित्तु. ॥32-33॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+There, at that time, were a thousand queens of Sri Krishna, on whose feet the anklets charmingly jingled when they slowly walked on account of their heavy hips: the apartment was specially charming with that company whose wreaths of pearls were red with saffron on the breast, whose faces were gracefully radiant with curly locks and looked full with rocking ear-rings.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2625,12 +3068,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-In some part of the sabha constructed by Maya the emperor Dharmaraja was seen in the company of his brothers, relations and Krishna, his own eye and he was seated in a golden chair like Indra himself on his seat, in his imperial glory attended and praised by bards. (Waited upon by great brahmins come from various parts of the country and being fanned with many white chamaras the great king shone like the lord of the celestials in Swarga).
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 सभायां [^m36]मयक्लृप्तायां[^m36] क्वापि धर्मसुतोऽधिराट्।  
 वृतोऽनुजैर्बन्धुभिश्च कृष्णेनापि [^m37]स्वचक्षुषा[^m37]॥ ३४ ॥
@@ -2639,11 +3077,6 @@ In some part of the sabha constructed by Maya the emperor Dharmaraja was seen in
 
 [^m37]: K,M,Ma,Mi,V विराट्
 
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-**क्वापि** कदाचित् स विरेज इति शेषः । **स्वस्य चक्षुषा** हिताहित-ज्ञापकेन ॥३४-३५॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -2656,6 +3089,14 @@ In some part of the sabha constructed by Maya the emperor Dharmaraja was seen in
 <details><summary>श्रीसुदर्शनसूरिः</summary>
 
 स्वचक्षुषा नेत्रभूतेन ॥ ३४-३७॥ 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+**क्वापि** कदाचित् स विरेज इति शेषः । **स्वस्य चक्षुषा** हिताहित-ज्ञापकेन ॥३४-३५॥
 </details>
 </details>
 
@@ -2716,9 +3157,25 @@ In some part of the sabha constructed by Maya the emperor Dharmaraja was seen in
 Śrīla Śrīdhara Svāmī explains that Lord Kṛṣṇa is described here as Yudhiṣṭhira’s special eye since He advised the King on what was beneficial and what was not.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+स्वचक्षुषा स्वदृष्टिभूतेन ॥ ३४,३५ ॥
 </details>
 
-#### श्लोक-३५
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+विराजत इति विराट् । अधिराडिति पाठे नाधिः । स्वचक्षुषा तत्समेन । क्वापि कस्मिंश्चित्प्रदेशे कदाचिदिति वा ॥ ३४ ॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+In some part of the sabha constructed by Maya the emperor Dharmaraja was seen in the company of his brothers, relations and Krishna, his own eye and he was seated in a golden chair like Indra himself on his seat, in his imperial glory attended and praised by bards. (Waited upon by great brahmins come from various parts of the country and being fanned with many white chamaras the great king shone like the lord of the celestials in Swarga).
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2728,7 +3185,7 @@ In some part of the sabha constructed by Maya the emperor Dharmaraja was seen in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 आसीनः काञ्चने साक्षादासने मघवानिव।  
 पारमेष्ठ्यश्रिया जुष्टः स्तूयमानश्च वन्दिभिः॥ ३५ ॥
@@ -2741,21 +3198,6 @@ _________________
 पारमेष्ठ्यश्रिया जुष्टः स्तूयमानश्च वन्दिभिः ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-एक दिन राजाधिराज महाराज युधिष्ठिर अपने भाइयों, सम्बन्धियों एवं अपने नयनोंके तारे परम हितैषी भगवान् श्रीकृष्णके साथ मयदानवकी बनायी सभामें स्वर्णसिंहासनपर देवराज इन्द्रके समान विराजमान थे। उनकी भोग-सामग्री, उनकी राज्यलक्ष्मी ब्रह्माजीके ऐश्वर्यके समान थी। वंदीजन उनकी स्तुति कर रहे थे॥ ३४-३५॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-ऒन्दु दिन राजाधिराजनाद युधिष्ठिर महाराजनु तन्न अनुजरिन्दलू, सम्बन्धिगळिन्दलू, तन्न कण्मणियू, परमहितैषियू आद भगवान् श्रीकृष्णनॊडनॆ मयसभॆयल्लि स्वर्णसिंहासनदल्लि देवेन्द्रनन्तॆ विराजमाननागिद्दनु. अवनल्लिद्द भोग-सामग्रिगळू, राज्यलक्ष्मियू ब्रह्मन ऐश्वर्यक्कॆ समानवागित्तु. वन्दीजनरु अवनन्नु स्तुतिसुत्तिद्दरु. ॥34-35॥
-</details>
-
-<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
-
-सभायामिति युग्मम् ॥ तस्मिन्नन्तःपुरे मयदानवेन क्लृप्तायां सभायां क्वापि कदाचित् अनुजैर्बन्धुभिश्च स्वचक्षुषा चक्षुर्वद्वर्द्धिता हितज्ञापकेन श्रीकृष्णेनापि परिवृतः पारमेष्ठ्यश्रिया चक्रवर्तियोग्यछत्रचामरादिशोभया जुष्टः सेवितः वन्दिभिश्च स्तूयमानः काञ्चने आसने आसीनः अधिराज् राजा धर्मसुतो युधिष्ठिरः साक्षात् मघवानिन्द्र इव विरेजे ।
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः [यान्त्रिकम्]</summary>
@@ -2763,9 +3205,44 @@ _________________
 किञ्च **आसीन इति** । पारमेष्ठ्य-श्रिया चतुर्मुख-सम्पत्-सदृशा श्रिया जुष्टः सेवितः इन्द्र इव आसीनः उपविष्टवान् ॥ ३५ ॥
 </details>
 </details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
+
+सभायामिति युग्मम् ॥ तस्मिन्नन्तःपुरे मयदानवेन क्लृप्तायां सभायां क्वापि कदाचित् अनुजैर्बन्धुभिश्च स्वचक्षुषा चक्षुर्वद्वर्द्धिता हितज्ञापकेन श्रीकृष्णेनापि परिवृतः पारमेष्ठ्यश्रिया चक्रवर्तियोग्यछत्रचामरादिशोभया जुष्टः सेवितः वन्दिभिश्च स्तूयमानः काञ्चने आसने आसीनः अधिराज् राजा धर्मसुतो युधिष्ठिरः साक्षात् मघवानिन्द्र इव विरेजे ।
+</details>
 </details>
 
-#### श्लोक-३६
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+सभां सुधर्माम् ॥ १४ ॥
+
+साक्षान्मघवान्कृष्णः स इव । कर्मनिर्णयाद्युदाहृत्य स्कन्धान्तरे विवृत-मस्माभिरवलोकनीयम् । यस्य साक्षान्मघवानर्जुनः यश्च पारमेष्ठ्यश्रिया भाविस्वायम्भुवसम्पदा जुष्टो भीमश्च
+ताभ्यां पुनर्द्वाभ्यां चेत्यनुजैः साक्षान्मघवानिन्द्र इव । पारमेष्ठ्यश्रियाऽ-मुख्यतया राजसूयफलरूपसम्पदेति वा जुष्टः । बन्दिभिः स्तूयमानः ॥ ३५ ॥
+</details>
+
+<details><summary>सुमनोरञ्जिनी (गूढकर्तृका)</summary>
+
+काञ्चने काञ्चनमये ॥ १४ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+एक दिन राजाधिराज महाराज युधिष्ठिर अपने भाइयों, सम्बन्धियों एवं अपने नयनोंके तारे परम हितैषी भगवान् श्रीकृष्णके साथ मयदानवकी बनायी सभामें स्वर्णसिंहासनपर देवराज इन्द्रके समान विराजमान थे। उनकी भोग-सामग्री, उनकी राज्यलक्ष्मी ब्रह्माजीके ऐश्वर्यके समान थी। वंदीजन उनकी स्तुति कर रहे थे॥ ३४-३५॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+ऒन्दु दिन राजाधिराजनाद युधिष्ठिर महाराजनु तन्न अनुजरिन्दलू, सम्बन्धिगळिन्दलू, तन्न कण्मणियू, परमहितैषियू आद भगवान् श्रीकृष्णनॊडनॆ मयसभॆयल्लि स्वर्णसिंहासनदल्लि देवेन्द्रनन्तॆ विराजमाननागिद्दनु. अवनल्लिद्द भोग-सामग्रिगळू, राज्यलक्ष्मियू ब्रह्मन ऐश्वर्यक्कॆ समानवागित्तु. वन्दीजनरु अवनन्नु स्तुतिसुत्तिद्दरु. ॥34-35॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2775,12 +3252,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-(Sri Suka said:---) There with his brothers the proud Duryodhana adorned with crowns and garlands, sword in hand, entered in rage, threatening the guards and others. 37. Taking a certain part of the floor for a sheet of water he drew up his clothes and stumbled on it. (When he mistook the bare ground for a pond of water, all people laughed at him; similarly the king going forward to a pond of water, took it for a floor of crystals and tumbled into it) and, deluded by the skill of Maya, he mistook water for bare ground.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 तत्र दुर्योधनो मानी [^m38]परीतो[^m38] भ्रातृभिर्नृप।  
 किरीटमाली न्यविशदसिहस्तः क्षिपन् [^m39]रुषा[^m39]॥ ३६ ॥
@@ -2791,15 +3263,18 @@ _________________
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-उसी समय अभिमानी दुर्योधन अपने दुःशासन आदि भाइयोंके साथ वहाँ आया। उसके सिरपर मुकुट, गलेमें माला और हाथमें तलवार थी। परीक्षित्! वह क्रोधवश द्वारपालों और सेवकोंको झिड़क रहा था॥ ३६॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**तत्रेति** । किरीट-माले अस्य स्त इति तथा, मानी साहङ्कारः, असिः खड्गो हस्ते यस्य सः, भ्रातृभिः दुश्शासनादिभिः [^v13]परीतः[^v13] परिवृतः, नृपान् क्षिपन् निन्दन्, तत्र सभायां न्यविशत् विवेश । रुषेति पाठे द्वार-पालान् क्षिपन्न् इत्य् अर्थः ॥ ३६ ॥
+
+[^v13]: K,T,W omit परीतः
+
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अदे समयक्कॆ अभिमानियाद दुर्योधननु तन्न तम्मन्दिराद दुःशासनरे मॊदलादवरॊन्दिगॆ अल्लिगॆ बन्दनु. अवन तलॆयल्लि किरीट, कत्तिनल्लि हारगळु, कैयल्लि खड्गविद्दु, अवनु क्रोधगॊण्डु द्वारपालकरन्नु तिरस्करिसुत्ता प्रवेशिसिदनु. ॥36॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2814,16 +3289,6 @@ _________________
 <details><summary>गङ्गासहायः (अन्वितार्थ-प्रकाशिका)</summary>
 
 तत्रेति ॥ मानी साहंकारः भ्रातृभिर्दुःशासनादिभिः परीतः परिवृतः असिहस्तः किरीटं च माला च विद्येते यस्येति किरीटमाली । यद्वा । महार्घ्यकिरीटमालाः किरीटाग्राणि तद्वान् । प्रशंसायामिनिः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**तत्रेति** । किरीट-माले अस्य स्त इति तथा, मानी साहङ्कारः, असिः खड्गो हस्ते यस्य सः, भ्रातृभिः दुश्शासनादिभिः [^v13]परीतः[^v13] परिवृतः, नृपान् क्षिपन् निन्दन्, तत्र सभायां न्यविशत् विवेश । रुषेति पाठे द्वार-पालान् क्षिपन्न् इत्य् अर्थः ॥ ३६ ॥
-
-[^v13]: K,T,W omit परीतः
-
 </details>
 </details>
 
@@ -2861,9 +3326,38 @@ _________________
 Śrīla Prabhupāda writes that Duryodhana “was always in an envious and angry mood, and therefore, on a slight provocation, he spoke sharply with the doorkeepers and became angry.”
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+द्वित्रेष्वध्यायेषु साल्ववधमाहात्म्यं कथयति । तत्रादौ भूभारहरण-हेतुदुर्योधनस्य तेजः क्षतिं च वक्ति– तत्रेत्यादिना ॥ तत्र सभायाम् ॥ १ ॥
 </details>
 
-#### श्लोक-३७
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+साल्वादिवधो द्वित्रिष्वध्यायेषु निरूप्यते । तत्रादौ सर्वसर्वंसहाभार-भूतदुर्भूपतिहिंसासाधनं दुर्योधनमानहानिं तावदाह– तत्रेति । रुषा ज्ञातज्ञातिसम्पज्जनितया रुषा । असिहस्त इति तं क्षिपन्भ्रातृभिः प्रियैः परीतः । अनेन पाण्डवानामप्रियभ्रातृत्वं ध्वन्यते । किरीटं च माला चास्य स्त इति किरीटमाली । व्रीह्यादित्वादाकारान्ताद पीन्प्रत्ययः । परिस्फुरत्कुण्डलमौलिमालिनामित्येतद्व्याख्यासुधायां परिस्फुरत्कुण्डलमौलयश्च ते मालिनश्चेति विग्रह इत्यभिधाय यद्वा परिस्फुरन्त्यश्च ताः कुण्डलमौलिमालाश्चेति कर्मधारयं विधाय पश्चादिनिरुत्पाद्य इति । तथा तट्टिपणे ननु परिस्फुरन्त्य इत्यारभ्य सर्वबीजी सर्वकेशी नट इत्याद्यभियुक्तप्रयोगानुपपत्तिप्रसङ्गात्तदुपपादनार्थं प्रवृत्तात्सर्वादेः कर्मधारयादि-निरिति महाभाष्यवचनं चोपन्यस्य मध्ये शून्यमायिनोरित्यत्र द्वन्द्वात्तदन्तविध्यभ्युपगमेन प्रागिनिः समर्थित इति द्रष्टव्यमित्यन्तेनोक्तोचितप्रकारेण ज्ञेयः । किरीटं मलतेरिति णिनिर्वा । मल मल्ल धारणे । धत्त इति किरीटमाली । क्षिपन्मार्गान् मार्गार्थं वा ॥ १ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उसी समय अभिमानी दुर्योधन अपने दुःशासन आदि भाइयोंके साथ वहाँ आया। उसके सिरपर मुकुट, गलेमें माला और हाथमें तलवार थी। परीक्षित्! वह क्रोधवश द्वारपालों और सेवकोंको झिड़क रहा था॥ ३६॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अदे समयक्कॆ अभिमानियाद दुर्योधननु तन्न तम्मन्दिराद दुःशासनरे मॊदलादवरॊन्दिगॆ अल्लिगॆ बन्दनु. अवन तलॆयल्लि किरीट, कत्तिनल्लि हारगळु, कैयल्लि खड्गविद्दु, अवनु क्रोधगॊण्डु द्वारपालकरन्नु तिरस्करिसुत्ता प्रवेशिसिदनु. ॥36॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+(Sri Suka said:---) There with his brothers the proud Duryodhana adorned with crowns and garlands, sword in hand, entered in rage, threatening the guards and others. 37. Taking a certain part of the floor for a sheet of water he drew up his clothes and stumbled on it. (When he mistook the bare ground for a pond of water, all people laughed at him; similarly the king going forward to a pond of water, took it for a floor of crystals and tumbled into it) and, deluded by the skill of Maya, he mistook water for bare ground.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2873,7 +3367,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 स्थलेऽ[^m40]भ्यगृह्णाद्[^m40] वस्त्रान्तं जलं मत्वा स्थलेऽपतत्।  
 जले च स्थलवद् भ्रान्त्या मयमायाविमोहितः॥ ३७ ॥
@@ -2882,15 +3376,15 @@ _________________
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-उस सभामें मय दानवने ऐसी माया फैला रखी थी कि दुर्योधनने उससे मोहित हो स्थलको जल समझकर अपने वस्त्र समेट लिये और जलको स्थल समझकर वह उसमें गिर पड़ा॥ ३७॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**स्थल इति** । शत्रूणां जल-स्थल-बुद्धि-विपर्यास-कारिणीं सभां आविशन् दुर्योधनस् तावत् स्थले जल-भ्रान्त्येति शेषः, वस्त्रान्तम् अभ्यगृह्णाद् उद्धृतवान्, तथा क्वचित् स्थले जलं मत्वा न्यपतत्, तथा जले च स्थल-वद्-भ्रान्त्या न्यपतत् । जल-विषयक-ज्ञानस्य स्थल-विषयक-ज्ञान-सारूप्य-ज्ञापनाय वत्-करणम् । तद्-आत्मिकया भ्रान्त्येत्य् अर्थः । भ्रान्तौ कारणं वदन् विशिनष्टि — मयस्य मायया विमोहित इति ॥ ३७ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-आ सभा भवनदल्लि मयनु निर्मिसिद मायॆयिन्दागि दुर्योधननु मोहितनागि नॆलवन्नु जलवॆन्दू भ्रमिसि तन्न बट्टॆगळन्नु ऎत्ति हिडिदनु हागू जलवन्नु नॆलवॆन्दु तिळिदु अदरल्लि बिद्दुबिट्टनु. ॥37॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -2900,13 +3394,6 @@ _________________
 <details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
 
 आकुञ्चितवान् सङ्कोचितवान् । तत्र हेतुमाशङ्कते---कुत इति । भ्रान्तिर् अपि कुतस् तत्राह---मयमायेत्यादि ॥३७॥
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**स्थल इति** । शत्रूणां जल-स्थल-बुद्धि-विपर्यास-कारिणीं सभां आविशन् दुर्योधनस् तावत् स्थले जल-भ्रान्त्येति शेषः, वस्त्रान्तम् अभ्यगृह्णाद् उद्धृतवान्, तथा क्वचित् स्थले जलं मत्वा न्यपतत्, तथा जले च स्थल-वद्-भ्रान्त्या न्यपतत् । जल-विषयक-ज्ञानस्य स्थल-विषयक-ज्ञान-सारूप्य-ज्ञापनाय वत्-करणम् । तद्-आत्मिकया भ्रान्त्येत्य् अर्थः । भ्रान्तौ कारणं वदन् विशिनष्टि — मयस्य मायया विमोहित इति ॥ ३७ ॥
 </details>
 </details>
 
@@ -2973,9 +3460,37 @@ _________________
 **Bewildered by the illusions created through Maya Dānava’s magic, Duryodhana mistook the solid floor for water and lifted the end of his garment. And elsewhere he fell into the water, mistaking it for the solid floor.**
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+‘आचितं निचितं व्याप्तम्’ इति हलायुधः ॥ २ ॥
+
+पुरो ऽग्रतः । स्फटिकमणिनिबद्धाम् ॥ ३ ॥
 </details>
 
-#### श्लोक-३८
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+स्थलेऽपि निर्जलप्रदेशे । हरिनीलोपलैरिन्द्रनीलमणिभिराचिते व्याप्ते । जलमिति भ्रमेण वस्त्रान्तमगृह्णाद् आर्द्रं भवेदित्युपरि धृतवान् । स्थलं पुष्करिणीं मत्वा एवं कृतवानिति सर्वे जनास्तं जहसुरपाहसन् ॥ २ ॥
+
+एवमेवागच्छन्क्वचित्पुष्करिणीं विलोक्य । स्फाटिकां स्फटिकस्येयं स्फाटिका णप्रत्ययान्तो, भूमिं मन्यमानो जले न्यपतत्पपात ॥ ३ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उस सभामें मय दानवने ऐसी माया फैला रखी थी कि दुर्योधनने उससे मोहित हो स्थलको जल समझकर अपने वस्त्र समेट लिये और जलको स्थल समझकर वह उसमें गिर पड़ा॥ ३७॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+आ सभा भवनदल्लि मयनु निर्मिसिद मायॆयिन्दागि दुर्योधननु मोहितनागि नॆलवन्नु जलवॆन्दू भ्रमिसि तन्न बट्टॆगळन्नु ऎत्ति हिडिदनु हागू जलवन्नु नॆलवॆन्दु तिळिदु अदरल्लि बिद्दुबिट्टनु. ॥37॥
+</details>
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2985,16 +3500,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Bheema saw and laughed at him: so also did the ladies and other princes, though they were asked to refrain from it by the king: Krishna was pleased with them.
-
-[1. Ajatasatru, informed of it, sent him clothes, wreaths, ornaments etc. and conciliatingly sent for him and that through Krishna, the great master of Yoga.
-
-2. Despising that kind attention, cast down with shame and with a burning heart, he did not go into the presence of Dharmaraja].
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 जहास भीमस्तं दृष्ट्वा [^m41]स्त्रियो नृपतयोऽपरे[^m41]।  
 निवार्यमाणा अप्यङ्ग राज्ञा कृष्णानुमोदिताः॥ ३८ ॥
@@ -3003,26 +3509,19 @@ Bheema saw and laughed at him: so also did the ladies and other princes, though 
 
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-उसको गिरते देखकर भीमसेन, राजरानियाँ तथा दूसरे नरपति हँसने लगे। यद्यपि युधिष्ठिर उन्हें ऐसा करनेसे रोक रहे थे, परन्तु प्यारे परीक्षित्! उन्हें इशारेसे श्रीकृष्णका अनुमोदन प्राप्त हो चुका था॥ ३८॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-अवनु बिद्दुदन्नु नोडि भीमसेन, राणियरु हागू नॆरॆदिद्द राजरॆल्लरू नगतॊडगिदरु. युधिष्ठिरनु नगबारदॆन्दु तडॆयत्तिद्दरू, अवरिगॆ श्रीकृष्णन सङ्केत-अनुमोदनॆयू दॊरकित्तु. ॥38॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-तं दुर्योधनम् ॥३८॥
-</details>
-
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>वीरराघवः [यान्त्रिकम्]</summary>
 
 **जहासेति** । तम् एवम्-भूतं दुर्योधनं दृष्ट्वा भीमः जहास हसितवान् । तथा अन्ये नृपाश् च राज्ञा युधिष्ठिरेण निवार्यमाणा अपि भगवता अनुमोदिताः “तं पश्यत” इत्य् एवं प्रबोधिताः जहसुः ॥ ३८ ॥
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+तं दुर्योधनम् ॥३८॥
 </details>
 </details>
 
@@ -3062,9 +3561,37 @@ Bheema saw and laughed at him: so also did the ladies and other princes, though 
 Śrīla Viśvanātha Cakravartī mentions that King Yudhiṣṭhira tried to check the laughter by glancing at the women and Bhīma. Lord Kṛṣṇa, however, gave approval with a gesture of His eyebrows. The Lord had come to the earth to remove the burden of wicked kings, and this incident was not unrelated to the Lord’s purpose.
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+निवार्यमाणा अपि कृष्णानुमोदिताः, भूभारावतारमूलमित्यनुमोदनं माधवस्येति ज्ञेयम् । भीमो जहास । ‘भूभारहरणे विष्णोः प्रधानाङ्गं हि मारुतिः । तस्याङ्गं प्रथमं वायुः’ इत्युक्तेर्हि सहेतुरयं हास इति ज्ञेयम् । स्त्रियो भूपाश्च केचन जहसुः ॥ ४ ॥
+</details>
 </details>
 
-#### श्लोक-३९
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+उसको गिरते देखकर भीमसेन, राजरानियाँ तथा दूसरे नरपति हँसने लगे। यद्यपि युधिष्ठिर उन्हें ऐसा करनेसे रोक रहे थे, परन्तु प्यारे परीक्षित्! उन्हें इशारेसे श्रीकृष्णका अनुमोदन प्राप्त हो चुका था॥ ३८॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+अवनु बिद्दुदन्नु नोडि भीमसेन, राणियरु हागू नॆरॆदिद्द राजरॆल्लरू नगतॊडगिदरु. युधिष्ठिरनु नगबारदॆन्दु तडॆयत्तिद्दरू, अवरिगॆ श्रीकृष्णन सङ्केत-अनुमोदनॆयू दॊरकित्तु. ॥38॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Bheema saw and laughed at him: so also did the ladies and other princes, though they were asked to refrain from it by the king: Krishna was pleased with them.
+
+[1. Ajatasatru, informed of it, sent him clothes, wreaths, ornaments etc. and conciliatingly sent for him and that through Krishna, the great master of Yoga.
+
+2. Despising that kind attention, cast down with shame and with a burning heart, he did not go into the presence of Dharmaraja].
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3078,12 +3605,7 @@ Bheema saw and laughed at him: so also did the ladies and other princes, though 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Abashed, with face cast down, burning with rage, he went away silently and journeyed on to Hastina: great was the uproar of the good people and Dharmaraja was greatly concerned: the Almighty Lord, intent upon reducing the burden of the earth, kept quiet, and by His glance indeed Duryodhana was led into this mistake.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 स व्रीडितोऽवाग्वदनो रुषा ज्वलन्  
 निष्क्रम्य तूष्णीं प्रययौ गजाह्वयम्।  
@@ -3105,15 +3627,15 @@ _________________
 समुज्जिहीर्षुर्भ्रमति स्म यद्दृशा ॥ 39 ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>रामानुजीयाः</summary>
 
-इससे दुर्योधन लज्जित हो गया, उसका रोम-रोम क्रोधसे जलने लगा। अब वह अपना मुँह लटकाकर चुपचाप सभाभवनसे निकलकर हस्तिनापुर चला गया। इस घटनाको देखकर सत्पुरुषोंमें हाहाकार मच गया और धर्मराज युधिष्ठिरका मन भी कुछ खिन्न-सा हो गया। परीक्षित्! यह सब होनेपर भी भगवान् श्रीकृष्ण चुप थे। उनकी इच्छा थी कि किसी प्रकार पृथ्वीका भार उतर जाय; और सच पूछो तो उन्हींकी दृष्टिसे दुर्योधनको वह भ्रम हुआ था॥ ३९॥
+<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
+
+**स इति** । स दुर्योधनः लज्जितो ऽधोमुखः गजाह्वयं हास्तिनपुरं ययौ । तदा सुमहान् उच्चैः “हा हा दुर्योधनो ऽवमानितः” इति शेषः, इत्य् एवं-विधः शब्दो बभूव । विमना इवाऽभवत्, इव-शब्दो ऽनतिरिक्तार्थकः ॥ ३९ ॥
+</details>
 </details>
 
-<details><summary>अनुवाद (कन्नड)</summary>
-
-इदरिन्द दुर्योधननु नाचिकॊण्डु अवन रोम रोमगळॆल्ल क्रोधदिन्द उरियतॊडगितु. अवनु तलॆतग्गिसिकॊण्डु, एनन्नू मातनाडदॆ हस्तिनापुरक्कॆ हॊरटु होदनु. ई घटनॆयन्नु नोडि सत्पुरुषरल्लि हाहाकारवॆद्दितु. धर्मराज युधिष्ठिरन मनस्सु खिन्नवायितु. परीक्षितने! इदॆल्लवू नडॆदरू श्रीकृष्णनु सुम्मनिद्दनु. यावुदे प्रकारदिन्द भूभारवु तग्ग बेकॆम्बुदे अवन इच्छॆयित्तु. निजहेळबेकादरॆ अवन मायॆयिन्दले दुर्यो धननिगॆ अन्तह भ्रमॆ उण्टागित्तु. ॥39॥
-</details>
+<details><summary>शाङ्करादि</summary>
 
 <details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
 
@@ -3136,13 +3658,6 @@ _________________
 ३९ ॥ बभूवेत्यर्द्धम् ॥ भुवो भरं भारं समुज्जिहीर्षुः अद्य सम्पादितेन कलहबीजेन कुरूणां संहारं करिष्यामीति मत्वा भगवान् श्रीकृष्णस्तु तूष्णीमेव बभूव । यस्य
 
 जहासेति ॥ अङ्ग हे राजन् ! तमेवंभूतं दुर्योधनं दृष्ट्वा भीमो जहास् तथा स्त्रियः परे नृपतयश्च राज्ञा युधिष्ठिरेण निवार्यमाणा अपि कृष्णेनानुमोदिताः कटाक्षेण प्रेरिताः सन्तो जहसुः ।
-</details>
-
-<details><summary>रामानुजीयाः</summary>
-
-<details><summary>वीरराघवः [यान्त्रिकम्]</summary>
-
-**स इति** । स दुर्योधनः लज्जितो ऽधोमुखः गजाह्वयं हास्तिनपुरं ययौ । तदा सुमहान् उच्चैः “हा हा दुर्योधनो ऽवमानितः” इति शेषः, इत्य् एवं-विधः शब्दो बभूव । विमना इवाऽभवत्, इव-शब्दो ऽनतिरिक्तार्थकः ॥ ३९ ॥
 </details>
 </details>
 
@@ -3178,9 +3693,74 @@ _________________
 Śrīla Prabhupāda writes: “When Duryodhana left in such an angry mood, everyone regretted the incident, and King Yudhiṣṭhira also became very sorry. But despite all occurrences, Kṛṣṇa was silent. He did not say anything against or in favor of the incident. It appeared that Duryodhana had been put into illusion by the supreme will of Lord Kṛṣṇa, and this was the beginning of the enmity between the two sects of the Kuru dynasty. This appeared to be a part of Kṛṣṇa’s plan in His mission to decrease the burden of the world.”
 </details>
 </details>
+
+<details><summary>माध्व-टीकाः</summary>
+
+<details><summary>विजयध्वजः (पद-रत्नावली)</summary>
+
+योगेश्वरेण श्रीकृष्णेनानुज्ञातः । साम्ना सान्त्ववचनेन ॥ ५ ॥
+
+आत्मना स्वेनैवेहितं चेष्टितम् । आत्मनि मनसि स्मरन्, भद्रमिति शेषः । तत्र कथान्तरं वक्तंु नारदागमनमाह– तदेति ॥ ८ ॥
+
+रुक्म्यादीन् राज्ञः । समाजं सम्मेलनम् । आनृण्यमृणाभावकरणम्
+
+॥ १६ ॥
+
+तथा महोत्सवसमेतत्वेन ॥ १ ॥
 </details>
 
-#### श्लोक-४०
+<details><summary>सत्यधर्मतीर्थः (भागवत-टिप्पनी)</summary>
+
+सम्प्रेष्य यत्र पतितस्तत्रैव दूतैर्योगेश्वरेण कृष्णेन च बोधित आह्वा-पया मासाकारयामास । आतामिति णिजन्तात्पुगागमः ॥ ५ ॥
+
+सत्कारं धर्मप्रेषितं भूषणादिकमनादृत्य न्यक्कृत्य । व्रीडया व्रीडेन वा । नता कन्धरा यस्य सः । जाज्वल्यमानं हृदयं यस्य सः । यतस्ततस्तदन्तिकं धर्मसमीपं न जगाम ॥ ६ ॥
+
+व्रीडितः पातायातव्रीडावान् । अवाग्वदनो हसतो विलोक्यावाक्कृतं वदनं यस्य । केऽपि न न्यवारयन्निति रुषा ज्वलन्निष्क्रम्य परस्परम् । ततस्तूष्णीं किमप्य-वदन्गजाह्वयं प्रययौ । तदा सुमहान्हाहेति शब्दोऽभूत् । मरणकारणमिदमेवेति हेतिशब्द आयुधध्वनिरभूत् । हा इति हाहेतिशब्द इत्यावृत्त्याऽप्यन्वेतव्यम् । अजातशत्रुर्विमना दुर्मना इवाभवत् । इवेत्यनेन यद्भावि तद्भवत्येवेत्यपि चामरपामरमिति निष्कर्षोऽन्तरङ्गतोऽस्या-स्तीति ध्वन्यते ॥ ७ ॥
+
+किमिति मतिमान्कृष्णः स्वयं तत्समाधिनाऽतनुताधिं धर्मराजस्य दृष्ट्वाऽपीत्यत आह– बभूवेति । आत्मनि मनस्यात्मेहितं स्वेप्सितमिति स्मरन् । तत्कुत इत्यत आह– भुवो भरं जिहीर्षुर् हर्तुकाम इति भगवांस्तूष्णीं बभूव यदा तदा सुराराधित-पादपङ्कजो मुनिर्जगदीशसन्निधावाविरासीत् । सुराराधितपादपङ्कजस्त्वं जगदीशेति सन्निधौ समीपे आविरासीत्प्रादुरभूदिति वा । सुराराधितपादपं कल्पवृक्षमिव विद्यमानब्रह्मसुतो मुनि-रुपेत्येत्युत्तरेणान्वयः । नारदो यद्यपि पूर्वं सबल एवायातस्तथाऽपि बहुकालं नैकत्र स्थातेति गत्वाऽऽगतिरूह्या । यथोक्तं सभापर्वणि–
+
+‘अन्तर्वेदी प्रविविशुः सत्कारार्हा महर्षयः ।
+
+नारदप्रमुखास्तथा .........’ इति ॥ ८ ॥
+
+कृष्णेन लोकमनुकुर्वता ॥ ९ ॥
+
+सर्वत्रगोऽन्तात्यन्तेत्यत्र सर्वत्र पन्नयोरुपसङ्ख्यानमित्युक्तेर्गमेर्डः । सर्वत्र गच्छतीति स तथा । एतस्मिन्काले गन्तव्यमेतस्मिन्काले न गन्तव्यमित्यसज्यमानत्वात् । कतमोऽखण्डशब्दः । स्वार्थेऽयं प्रत्ययः । को नित्योद्योगेन वर्तते वदेति शेेषः । वा बहूनां जातिपरिप्रश्ने डतमच् । बहूनां मध्ये निर्धारणे डतमच् वा स्यात् । किमादीनीं द्विबह्वर्थे प्रत्ययविधानादुपाधिग्रहणमनर्थकम् । किं कारणम् । बहिर्धारणं निर्धारणमिति । यावता द्वयोरेकस्यैव बहिर्धारणं भवति । अपर आह । बहूनां जातिपरिप्रश्ने डतमजित्यत्र बहुग्रहण-मनर्थकम् । किं कारणम् । किमित्येतत्परिप्रश्ने वर्तते । परिप्रश्नश्चानिर्ज्ञातेऽनिर्ज्ञातं च बहुषु । द्व्येकयोः पुनर्निर्ज्ञातम् । निर्ज्ञातत्वाद् द्व्येकयोः परिप्रश्नो न परिप्रश्नाभावात्किमेव नास्ति कुतः प्रत्यय इति महाभाष्ये उपाध्यानर्थक्यमिति । अयं भावः । द्वयोरित्यनर्थकम् । बहूनामपि निर्धारणे डतच इष्टत्वात् । अजातिपरिप्रश्नेऽपि कतमशब्ददर्शनाद् वा बहूनामित्यत्र जाति-परिप्रश्नग्रहणं न कर्तव्यम् । अथवा द्वयोरित्यस्य निर्धारणषष्ठ्यन्तत्वादेकस्येति न वक्तव्यम् । बहुग्रहणमिति । डतमच उत्सर्गस्य द्वयोरेकस्य निर्धारणे डतरचोऽपवादस्य विधा बहूनामेव निर्धारणे डतमच् भविष्यतीत्यर्थः । किं कारणम् । किमेतदित्यादि परिहारग्रन्थः । किमः सङ्ख्यापरिमाणे डति चेत्यत्रत्य एवायं ग्रन्थ इत्याहुः । न हीह सङ्ख्याग्रहणमस्ति । येनास्य ग्रन्थस्योपयोगः स्यात् । अत्यन्तासम्बद्धश्चेहायं ग्रन्थः । एकद्विविषयस्यापि परिप्रश्नस्य सम्भवात् । को भवान्कतरो भवतोः कट इतीति च जातिपरिप्रश्न इत्यस्य प्रत्याख्यानात्तथा व्याख्यानाच्च । कतमाकतमर्क् इति छान्दोग्यपरभाष्ये ।
+
+ननु वा बहूनां जातिपरिप्रश्ने डतमच् तर्ह्यत्र न जातिबहुत्वं कथं डतमच्प्रयोगः । नैष दोेषः । जातेः परिप्रश्नो जातिपरिप्रश्न इति विग्रहे जातिव्यक्तेर्बहुत्वोपपत्तेः । अतो न जातिश्च परिप्रश्नश्चेति विगृह्यते । ननु जातेः परिप्रश्न इति विग्रहे कथं कतमः कट इत्याद्युदाहरणम् । तत्रापि कटादिजातावेव व्यक्तिबहुत्वाभिप्रायेण परिप्रश्न इत्यस्मिन्विग्रहे कतमः कट इत्यद्युदाहरण-मुपपन्नमिति विग्रहान्तरग्रहणेन समाध्यभिधानं महीनमहीयसश्चरणे यत्र तत्र शरासनस्थिरासनं क्व कर्तव्यमित्याभाणकमनुकरोतीति मन्तव्यम् । न च सूत्रमात्रविवृतिपरोऽयं ग्रन्थ इति शक्यं वक्तुम् । यथोत्तरं मुनीनां प्रामाण्यमित्यङ्गीकृतिभङ्गीभङ्गापदापत्तेः । अत एव कौमुद्यां जातिपरिप्रश्न इति प्रख्यातमित्याकर इत्युक्तमिति दिक् । आस्माकीनव्याख्यायां तु कतमः क इत्येवोक्तमिति तथा व्याख्यातम् ॥ ११ ॥
+
+तेन धर्मेण ॥ १२ ॥
+
+भग्नदर्पाः स्वे स्वे विषये स्वस्वदेशे ॥ १३ ॥
+
+दुर्दुष्टश्चासावाग्रहोऽभिनिवेशश्च सोऽस्यास्तीति स तथा । साल्वेषु तद्देशेषु । नृपती राजा बहुपादातिवाहनो जातः । दुराग्रहवान्वर्तत इत्यर्थः ॥ १४ ॥
+
+भ्रातरि हंसे । ब्रह्मदत्तसुत इति भ्रातृत्वानुबन्धसूचकम् । उपरते मृते सति ॥ १५ ॥
+
+इति कृष्णद्विट् तद्द्वेषी । रुग्म्यादीन् राज्ञ एत्य भ्रातुर्हंसस्यानृण्य-काङ्क्षया हरिं हत्वा तदृणापहारेच्छया । समाजं मेलनम् ॥ २६ ॥
+
+कृतकृत्ये अनुष्ठितेष्टौ ॥ १ ॥
+</details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+इससे दुर्योधन लज्जित हो गया, उसका रोम-रोम क्रोधसे जलने लगा। अब वह अपना मुँह लटकाकर चुपचाप सभाभवनसे निकलकर हस्तिनापुर चला गया। इस घटनाको देखकर सत्पुरुषोंमें हाहाकार मच गया और धर्मराज युधिष्ठिरका मन भी कुछ खिन्न-सा हो गया। परीक्षित्! यह सब होनेपर भी भगवान् श्रीकृष्ण चुप थे। उनकी इच्छा थी कि किसी प्रकार पृथ्वीका भार उतर जाय; और सच पूछो तो उन्हींकी दृष्टिसे दुर्योधनको वह भ्रम हुआ था॥ ३९॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+इदरिन्द दुर्योधननु नाचिकॊण्डु अवन रोम रोमगळॆल्ल क्रोधदिन्द उरियतॊडगितु. अवनु तलॆतग्गिसिकॊण्डु, एनन्नू मातनाडदॆ हस्तिनापुरक्कॆ हॊरटु होदनु. ई घटनॆयन्नु नोडि सत्पुरुषरल्लि हाहाकारवॆद्दितु. धर्मराज युधिष्ठिरन मनस्सु खिन्नवायितु. परीक्षितने! इदॆल्लवू नडॆदरू श्रीकृष्णनु सुम्मनिद्दनु. यावुदे प्रकारदिन्द भूभारवु तग्ग बेकॆम्बुदे अवन इच्छॆयित्तु. निजहेळबेकादरॆ अवन मायॆयिन्दले दुर्यो धननिगॆ अन्तह भ्रमॆ उण्टागित्तु. ॥39॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Abashed, with face cast down, burning with rage, he went away silently and journeyed on to Hastina: great was the uproar of the good people and Dharmaraja was greatly concerned: the Almighty Lord, intent upon reducing the burden of the earth, kept quiet, and by His glance indeed Duryodhana was led into this mistake.
+</details>
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -3190,12 +3770,7 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Subba Rau</summary>
-
-Thus I have told thee what you asked me about on this point, how the ill-will of Duryodhana sprang during the great sacrifice of Rajasuya.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>मूलम्</summary>
 
 एतत्तेऽभिहितं राजन् [^m44]यत् पृष्टोऽहमिह त्वया[^m44]।  
 [^m45]सुयोधनस्य[^m45] दौरात्म्यं राजसूये महाक्रतौ॥ ४० ॥
@@ -3204,40 +3779,6 @@ Thus I have told thee what you asked me about on this point, how the ill-will of
 
 [^m45]: K,T,W दुर्यो
 
-</details>
-
-<details><summary>अनुवाद (हिन्दी)</summary>
-
-परीक्षित्! तुमने मुझसे यह पूछा था कि उस महान् राजसूय-यज्ञमें दुर्योधनको डाह क्यों हुआ? जलन क्यों हुई? सो वह सब मैंने तुम्हें बतला दिया॥ ४०॥
-</details>
-
-<details><summary>अनुवाद (कन्नड)</summary>
-
-परीक्षितने! आ महा राजसूय यज्ञदल्लि दुर्योधननिगॆ एकॆ मत्सरवुण्टागित्तु? ऎन्दु नीनु केळिद्दॆयल्ल! अदॆल्लवन्नु नानु निनगॆ विस्तारवागि तिळिसिद्देनॆ. ॥40॥
-</details>
-
-<details><summary>अनुवाद (समाप्ति)</summary>
-
-इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां दशमस्कन्धे उत्तरार्धे दुर्योधनमानभङ्गो नाम पञ्चसप्ततितमोऽध्यायः॥ ७५॥
-</details>
-
-<details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
-
-ऎप्पत्तैदनॆय अध्यायवु मुगियितु. ॥75॥  
-इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे  
-दुर्योधनमानभङ्गो नाम पञ्चसप्ततितमोऽध्यायः ॥75॥
-</details>
-
-<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
-
-इति श्रीमद्-भागवते महा-पुराणे दशम-स्कन्धे उत्तरार्धे श्रीधर-स्वामि-विरचितायां भावार्थ-दीपिकायाम् पञ्चसप्ततितमो\ऽध्यायः ॥७५॥
-</details>
-
-<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
-
-यत्त्वया दुर्योधनस्य दौरात्म्यमुद्दिश्येति शेषः । अहं पृष्ट एतद् इति योज्यम् ॥४०॥
-
-इति श्रीमद्-भागवत-भावार्थ-दीपिका-प्रकाशे दशम-स्कन्धोत्तरार्धे पञ्चसप्ततितमो\ऽध्यायः ॥७५॥
 </details>
 
 <details><summary>रामानुजीयाः</summary>
@@ -3252,6 +3793,21 @@ Thus I have told thee what you asked me about on this point, how the ill-will of
 <details><summary>श्रीसुदर्शनसूरिः</summary>
 
 ॥ इति श्रीमद्भागवतव्याख्याने दशमस्कन्धे श्रीसुदर्शनसूरिकृतशुकपक्षीये पञ्चसप्ततितमोऽध्यायः ॥ ७५ ॥ 
+</details>
+</details>
+
+<details><summary>शाङ्करादि</summary>
+
+<details><summary>श्रीधर-स्वामी (भावार्थ-दीपिका)</summary>
+
+इति श्रीमद्-भागवते महा-पुराणे दशम-स्कन्धे उत्तरार्धे श्रीधर-स्वामि-विरचितायां भावार्थ-दीपिकायाम् पञ्चसप्ततितमो\ऽध्यायः ॥७५॥
+</details>
+
+<details><summary>वंशीधरः (भावार्थ-दीपिका-प्रकाशः)</summary>
+
+यत्त्वया दुर्योधनस्य दौरात्म्यमुद्दिश्येति शेषः । अहं पृष्ट एतद् इति योज्यम् ॥४०॥
+
+इति श्रीमद्-भागवत-भावार्थ-दीपिका-प्रकाशे दशम-स्कन्धोत्तरार्धे पञ्चसप्ततितमो\ऽध्यायः ॥७५॥
 </details>
 </details>
 
@@ -3299,9 +3855,6 @@ Thus I have told thee what you asked me about on this point, how the ill-will of
 
 पञ्चसप्ततितमो\ऽध्यायो दशमे\ऽजनि सङ्गतः ॥७५॥
 
-
-
-
 (१०.७६)
 </details>
 
@@ -3319,5 +3872,35 @@ Thus I have told thee what you asked me about on this point, how the ill-will of
 
 *Thus end the purports of the humble servants of His Divine Grace A.C. Bhaktivedanta Swami Prabhupāda to the Tenth Canto, Seventy-fifth Chapter, of the* Śrīmad-Bhāgavatam, *entitled “Duryodhana Humiliated.”*
 </details>
+</details>
+
+<details><summary>गोरक्षपुरानुवादः</summary>
+
+<details><summary>हिन्दी</summary>
+
+परीक्षित्! तुमने मुझसे यह पूछा था कि उस महान् राजसूय-यज्ञमें दुर्योधनको डाह क्यों हुआ? जलन क्यों हुई? सो वह सब मैंने तुम्हें बतला दिया॥ ४०॥
+</details>
+
+<details><summary>कन्नड</summary>
+
+परीक्षितने! आ महा राजसूय यज्ञदल्लि दुर्योधननिगॆ एकॆ मत्सरवुण्टागित्तु? ऎन्दु नीनु केळिद्दॆयल्ल! अदॆल्लवन्नु नानु निनगॆ विस्तारवागि तिळिसिद्देनॆ. ॥40॥
+</details>
+
+<details><summary>अनुवाद (समाप्ति)</summary>
+
+इति श्रीमद‍्भागवते महापुराणे पारमहंस्यां संहितायां दशमस्कन्धे उत्तरार्धे दुर्योधनमानभङ्गो नाम पञ्चसप्ततितमोऽध्यायः॥ ७५॥
+</details>
+
+<details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
+
+ऎप्पत्तैदनॆय अध्यायवु मुगियितु. ॥75॥  
+इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे  
+दुर्योधनमानभङ्गो नाम पञ्चसप्ततितमोऽध्यायः ॥75॥
+</details>
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Thus I have told thee what you asked me about on this point, how the ill-will of Duryodhana sprang during the great sacrifice of Rajasuya.
 </details>
 </details>

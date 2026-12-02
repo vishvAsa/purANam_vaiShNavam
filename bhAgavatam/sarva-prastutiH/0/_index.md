@@ -21,7 +21,9 @@ unicode_script = "devanagari"
 त्वमेव सर्वं मम देवदेव॥
 </details>
 
-<details><summary>मूलम् (गोरक्षपुरम्)</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
 
 त्वमेव माता च पिता त्वमेव  
 त्वमेव बन्धुश्च सखा त्वमेव।  
@@ -32,4 +34,5 @@ unicode_script = "devanagari"
 <details><summary>Misc Detail</summary>
 
 गीता सेवा ट्रस्ट
+</details>
 </details>
