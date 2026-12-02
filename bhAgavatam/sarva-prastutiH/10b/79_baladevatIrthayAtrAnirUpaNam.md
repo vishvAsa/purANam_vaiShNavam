@@ -48,6 +48,11 @@ Balarama destroys Balvala. Rama bids Bhima and Duryodhana desist from their comb
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:- On the next Full moon day a violent and formidable wind blew showering dust and wafting very bad odour on all sides.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^m1]अथ पर्वण्युपावृत्ते प्रचण्डः पांसुवर्षणः।  
@@ -134,11 +139,6 @@ Balarama destroys Balvala. Rama bids Bhima and Duryodhana desist from their comb
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! पर्वदिवसवु बन्दाग भयङ्कर गाळियु बीस तॊडगितु. धूळिन मळॆयु सुरियतॊडगितु. ऎल्ल कडॆयिन्द कीविन दुर्गन्धवु हरडिकॊण्डितु. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:- On the next Full moon day a violent and formidable wind blew showering dust and wafting very bad odour on all sides.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -148,6 +148,11 @@ Sri Suka said:- On the next Full moon day a violent and formidable wind blew sho
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Next followed a shower of impurities caused by Balvala, all over the sacrificial ground and he also appeared with a trident in his hand. 3. Seeing the asura who, with his huge body, looked like a heap of well-mixed collyrium, with hair and mustashes like red-hot copper, with a face terrific with tusks and knit brows.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -224,11 +229,6 @@ Sri Suka said:- On the next Full moon day a violent and formidable wind blew sho
 बळिक बल्वल राक्षसनु यज्ञशालॆयल्लि मल-मूत्रादि अपवित्र वस्तुगळन्नु सुरिसिदनु. अनन्तर कैयल्लि त्रिशूलवन्नु हिडिदुकॊण्डु काणिसिकॊण्डनु. ॥2॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Next followed a shower of impurities caused by Balvala, all over the sacrificial ground and he also appeared with a trident in his hand. 3. Seeing the asura who, with his huge body, looked like a heap of well-mixed collyrium, with hair and mustashes like red-hot copper, with a face terrific with tusks and knit brows.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -287,6 +287,11 @@ Next followed a shower of impurities caused by Balvala, all over the sacrificial
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+At once Balarama remembered his Musala (rod) that shatters enemies' army and the plough that puts down the Daityas; and they both instantly presented themselves.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -367,11 +372,6 @@ _________________
 दॊड्डदाद शरीरवन्नु हॊन्दिद्दु अवनु काडिगॆय बॆट्टदन्तॆ कप्पागिद्दु, कायिसिद ताम्रदन्तॆ कॆम्पाद तलॆदूदलु, गड्ड-मीसॆगळन्नु हॊन्दिद्दनु. दॊड्ड-दॊड्ड कोरॆदाडॆगळिन्दलू, गण्टक्किद हुब्बुगळिन्दलू अवन मुखवु भयङ्करवागि काणुत्तित्तु. अवनन्नु नोडिदॊडनॆ बलरामनु शत्रुसैन्यवन्नु ध्वंसगॊळिसुव मुसलायुधवन्नु, दैत्यरन्नु संहरिसुव हलायुधवन्नु स्मरिसिकॊण्डनु. स्मरिसिदाक्षणदल्ले आ दिव्यायुधगळु बलरामन कैगळन्नु अलङ्करिसिदुवु. ॥3-4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-At once Balarama remembered his Musala (rod) that shatters enemies' army and the plough that puts down the Daityas; and they both instantly presented themselves.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -381,6 +381,11 @@ At once Balarama remembered his Musala (rod) that shatters enemies' army and the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With the point of his plough he Bala drew down Balvala (Palvala) who was walking through the sky and in a rage hit him, the sinner against brahmins, on his head with his musala—
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -432,11 +437,6 @@ At once Balarama remembered his Musala (rod) that shatters enemies' army and the
 **With the tip of His plow Lord Balarāma caught hold of the demon Balvala as he flew through the sky, and with His club the Lord angrily struck that harasser of brāhmaṇas on the head.**
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With the point of his plough he Bala drew down Balvala (Palvala) who was walking through the sky and in a rage hit him, the sinner against brahmins, on his head with his musala—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -446,6 +446,11 @@ With the point of his plough he Bala drew down Balvala (Palvala) who was walking
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With his forehead split open and bleeding profusely he (the asura) fell on the ground, uttering a helpless cry and looked like a (red) mountain struck down with Vajra.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -541,11 +546,6 @@ According to the *ācāryas,* the demon appeared reddish with blood, like a moun
 बलरामनु आकाशदल्लि सञ्चरिसुव बल्वल दैत्यनन्नु तन्न हलायुधदिन्द सॆळॆदुकॊण्डु आ ब्रह्मद्रोहिय शिरस्सिनल्लि अत्यन्त क्रोधगॊण्डु मुसलायुधदिन्द बलवागि हॊडॆदनु. इदरिन्द अवन हणॆ ऒडॆदु, रक्तवन्नु उगुळुत्ता वज्रघातदिन्द गैरिकादि धातुगळिन्द कॆम्पाद पर्वतवु उरुळुवन्तॆ आर्तस्वरदिन्द बॊब्बिरिदु सत्तु नॆलक्कॆ उरुळिदनु. ॥5-6॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With his forehead split open and bleeding profusely he (the asura) fell on the ground, uttering a helpless cry and looked like a (red) mountain struck down with Vajra.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -555,6 +555,11 @@ With his forehead split open and bleeding profusely he (the asura) fell on the g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The blessed sages applauded him and pronounced true benedictions; and sprinkled holy waters on him, just as the gods did on Indra who vanquished Vritra.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -631,11 +636,6 @@ With his forehead split open and bleeding profusely he (the asura) fell on the g
 नैमिषारण्य निवासिगळाद महाभाग्य शालिगळाद मुनिगळु बलरामनन्नु स्तुतिसि, ऎन्दू व्यर्थवागदिरुव आशीर्वादगळन्नु कॊट्टरु. मत्तॆ देवतॆगळु इन्द्रनिगॆ अभिषेक माडिदन्तॆये बलरामनिगॆ अभिषेक माडिदरु. ॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The blessed sages applauded him and pronounced true benedictions; and sprinkled holy waters on him, just as the gods did on Indra who vanquished Vritra.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -645,6 +645,11 @@ The blessed sages applauded him and pronounced true benedictions; and sprinkled 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+To Rama they gave a most beautiful garland, of unfading lotuses, called Vaijayanti and two excellent clothes and most valuable ornaments.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -721,11 +726,6 @@ The blessed sages applauded him and pronounced true benedictions; and sprinkled 
 अनन्तर ऋषिगळु बलरामनिगॆ दिव्यवाद वस्त्राभूषणगळन्नु समर्पिसि, ऎन्दू बाडदिरुव, सौन्दर्यक्कॆ आश्रयवाद कमल पुष्पगळिन्द कूडिद वैजयन्ति मालॆयन्नु अर्पिसिदरु. ॥8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-To Rama they gave a most beautiful garland, of unfading lotuses, called Vaijayanti and two excellent clothes and most valuable ornaments.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -735,6 +735,11 @@ To Rama they gave a most beautiful garland, of unfading lotuses, called Vaijayan
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Next, with their leave he went to the Kausiki, together with the brahmins and having bathed in it, he journeyed on to the fountain-head from which Sarayu issues.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -818,11 +823,6 @@ To Rama they gave a most beautiful garland, of unfading lotuses, called Vaijayan
 अनन्तर नैमिषारण्यवासिगळाद ऋषिगळिन्द बीळ्कॊण्डु, अवर आज्ञॆयन्तॆ बलरामनु ब्राह्मणरॊडनॆ कौशिकी नदिय तीरक्कॆ बन्दनु. अल्लि स्नान माडि, सरयू नदिय उगमवाद मानस सरोवरक्कॆ होदनु. ॥9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Next, with their leave he went to the Kausiki, together with the brahmins and having bathed in it, he journeyed on to the fountain-head from which Sarayu issues.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -832,6 +832,11 @@ Next, with their leave he went to the Kausiki, together with the brahmins and ha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+From the source, travelling alongside of the Sarayu, he reached Prayaga; there he bathed and poured oblations to the gods and others and then repaired to the hermitage of Pulaha.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -926,11 +931,6 @@ Pulahāśrama is also known as Hari-kṣetra.
 अल्लिन्द सरयू तीरदल्ले मुन्दरियुत्ता तीर्थराज प्रयागक्कॆ बन्दरु. अल्लि स्नानमाडि, देव-ऋषि पितृ तर्पणगळन्नु माडि अल्लिन्द पुलहाश्रमक्कॆ होदनु. ॥10॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-From the source, travelling alongside of the Sarayu, he reached Prayaga; there he bathed and poured oblations to the gods and others and then repaired to the hermitage of Pulaha.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -940,6 +940,11 @@ From the source, travelling alongside of the Sarayu, he reached Prayaga; there h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He bathed in Gomati, Gandaki, Vipasa, Sona and visited Gaya, and there made offerings to the Pitris, at the mouth of the Ganges where she meets the sea.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1033,11 +1038,6 @@ Usually one goes to Gayā to worship deceased forefathers. But as Śrīla Viśva
 ॥ इति श्रीभागवतटिप्पण्यां सप्तनवतितमोऽध्यायः ॥ १०–९९ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He bathed in Gomati, Gandaki, Vipasa, Sona and visited Gaya, and there made offerings to the Pitris, at the mouth of the Ganges where she meets the sea.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1047,6 +1047,11 @@ He bathed in Gomati, Gandaki, Vipasa, Sona and visited Gaya, and there made offe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having bathed in the holy waters of the Mahendra hill and met Parasurama and bowed to him, he then, went to the tract watered by the seven branches of the Godavari, to the Vena, Pampa, and Bhimarathi.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1099,11 +1104,6 @@ He bathed in Gomati, Gandaki, Vipasa, Sona and visited Gaya, and there made offe
 शून्यं योद्धृविरहितम् । प्रयातुं हस्तिनावतीम् ॥ २ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having bathed in the holy waters of the Mahendra hill and met Parasurama and bowed to him, he then, went to the tract watered by the seven branches of the Godavari, to the Vena, Pampa, and Bhimarathi.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1113,6 +1113,11 @@ Having bathed in the holy waters of the Mahendra hill and met Parasurama and bow
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Rama paid a visit to Skanda, and then Srisaila, the abode of Siva; and the lordly Rama saw the holy mountain of Venkata in the Dravida country.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1166,11 +1171,6 @@ Having bathed in the holy waters of the Mahendra hill and met Parasurama and bow
 स्कन्दं षण्मुखं गिरिशालयं श्रीशैलं द्रुमिलेषु देशेषु वेङ्कटमद्रिं वेङ्कटाचलं दृष्ट्वा ॥ १३ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Rama paid a visit to Skanda, and then Srisaila, the abode of Siva; and the lordly Rama saw the holy mountain of Venkata in the Dravida country.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1180,6 +1180,11 @@ Rama paid a visit to Skanda, and then Srisaila, the abode of Siva; and the lordl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+And the city of Kanchi known as Kamakoshneem (Kamakoti) and the Kaveri, one of the great rivers and the very holy place of Sriranga which Hari fills with His special presence. 15. Rishabhadri, a holy place dedicated to Hari and the southern Mathura and visited the Setu or the dam across the sea where people are purged of all sorts of heinous sin.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1235,11 +1240,6 @@ Rama paid a visit to Skanda, and then Srisaila, the abode of Siva; and the lordl
 
 अल्लिन्द मुन्दॆ गण्डकी, गोमती, विपाशा, शोणा मुन्ताद पुण्यनदिगळल्लि स्नानमाडि, गया क्षेत्रक्कॆ बन्दु अल्लि पितृगळिगॆ श्राद्धमाडि, तर्पणादिगळन्नित्तु मुन्दॆ प्रयाण माडुत्ता गङ्गा-सागर सङ्गमक्कॆ होगि अल्लि स्नानादि तीर्थ कर्मगळन्नाचरिसि, महेन्द्र पर्वतक्कॆ होदनु. अल्लि परशुरामर दर्शन मत्तु अभिवादन माडिदनु. अनन्तर सप्तगोदावरी, वेणा, पम्पा भीमरथी मुन्तादवुगळल्लि स्नानमाडि, कार्तिक स्वामियन्नु दर्शिसि परशिवन निवासवाद श्रीशैलक्कॆ तलुपिदनु. बळिक बलरामनु द्रविड देशद परम पुण्यमय वेङ्कटाद्रि क्षेत्रवन्नु दर्शनमाडि अल्लिन्द अवनु कञ्चि कामाक्षि, शिवकाञ्चि, विष्णुकाञ्चि दर्शन माडुत्ता श्रेष्ठवाद कावेरि नदियल्लि स्नानमाडि, पुण्यप्रदवाद, श्रीहरिय साक्षात् सान्निध्यविरुव श्रीरङ्गक्षेत्रक्कॆ आगमिसिदनु. ॥11-14॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-And the city of Kanchi known as Kamakoshneem (Kamakoti) and the Kaveri, one of the great rivers and the very holy place of Sriranga which Hari fills with His special presence. 15. Rishabhadri, a holy place dedicated to Hari and the southern Mathura and visited the Setu or the dam across the sea where people are purged of all sorts of heinous sin.
 </details>
 </details>
 
@@ -1333,6 +1333,11 @@ And the city of Kanchi known as Kamakoshneem (Kamakoti) and the Kaveri, one of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+There Balarama gave to brahmins ten thousand cows; then visited Kritamala, Tamraparni and Mount Malaya, a chain of mountains.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत्रायुतमदाद् धेनूर्ब्राह्मणेभ्यो हलायुधः।  
@@ -1409,11 +1414,6 @@ And the city of Kanchi known as Kamakoshneem (Kamakoti) and the Kaveri, one of t
 अल्लि बलरामनु ब्राह्मणरिगॆ हत्तु साविर गोवुगळन्नु दानमाडिदनु. पुनः अल्लिन्द कृतमाला, ताम्रपर्णि नदिगळल्लि स्नानमाडि मत्तॆ मलयाचलक्कॆ होदनु. आ पर्वतवु एळु कुलपर्वतगळल्लि ऒन्दागिदॆ. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-There Balarama gave to brahmins ten thousand cows; then visited Kritamala, Tamraparni and Mount Malaya, a chain of mountains.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1424,6 +1424,11 @@ There Balarama gave to brahmins ten thousand cows; then visited Kritamala, Tamra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+There he bowed (also) to Agastya seated on the mountain and having received his blessings and permission, he went to the sea on the south and there he visited the goddess Durga, known by the name Kanya.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1501,11 +1506,6 @@ There Balarama gave to brahmins ten thousand cows; then visited Kritamala, Tamra
 अल्लि विराजमानराद अगस्त्य मुनिगळन्नु अभिवादन - नमस्कारमाडि, अवरिन्द आशीर्वाद-अनुज्ञॆयन्नु पडॆदु बलरामनु दक्षिण समुद्रद यात्रॆगैदनु. अल्लि अवनु दुर्गादेवियन्नु कन्याकुमारिय रूपदल्लि दर्शिसिदनु. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-There he bowed (also) to Agastya seated on the mountain and having received his blessings and permission, he went to the sea on the south and there he visited the goddess Durga, known by the name Kanya.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1515,6 +1515,11 @@ There he bowed (also) to Agastya seated on the mountain and having received his 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Next he went to the holy waters called Phalguna and the great lake of Panchapsaras (five Apsaras) wherein Vishnu is specially present; he bathed in this and gave ten thousand cows to brahmins. [Also the holy place called _Syanamdur_ where Hari's presence is specially felt].
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1615,11 +1620,6 @@ There he bowed (also) to Agastya seated on the mountain and having received his 
 अनन्तर अवनु फाल्गुणतीर्थवाद अनन्तशयन क्षेत्रक्कॆ होगि अल्लिय पञ्चाप्सरस तीर्थदल्लि स्नान माडिदनु. आ तीर्थदल्लि भगवान् विष्णुविन सदा सान्निध्यविरुत्तदॆ. अल्लि बलरामनु हत्तु साविर गोवुगळन्नु ब्राह्मणरिगॆ दान माडिदनु. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Next he went to the holy waters called Phalguna and the great lake of Panchapsaras (five Apsaras) wherein Vishnu is specially present; he bathed in this and gave ten thousand cows to brahmins. [Also the holy place called _Syanamdur_ where Hari's presence is specially felt].
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1629,6 +1629,11 @@ Next he went to the holy waters called Phalguna and the great lake of Panchapsar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 19–20)</summary>
+
+Then he went forward to the Keralas, Trigartas, (Satagartas) Gokarna sacred to Siva where Siva's presence is special; and having visited Parvati in the island, Balarama went to Surparaka; having bathed in the Tapi, Payoshni and Nirvindhya he entered Dandaka.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1699,11 +1704,6 @@ Next he went to the holy waters called Phalguna and the great lake of Panchapsar
 
 अनन्तर भगवान् बलरामनु अल्लिन्द हॊरटु केरळ मत्तु त्रिगर्तदेशगळन्नु सञ्चरिसि सदा- सर्वदा श्रीशङ्करन सान्निध्यविरुव गोकर्णक्षेत्रक्कॆ होगि महाबलेश्वरनदर्शन माडिदनु. ॥19॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 19–20)</summary>
-
-Then he went forward to the Keralas, Trigartas, (Satagartas) Gokarna sacred to Siva where Siva's presence is special; and having visited Parvati in the island, Balarama went to Surparaka; having bathed in the Tapi, Payoshni and Nirvindhya he entered Dandaka.
 </details>
 </details>
 
@@ -1790,6 +1790,11 @@ Then he went forward to the Keralas, Trigartas, (Satagartas) Gokarna sacred to S
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Having crossed the Narmada on the banks of which stands the city of Mahishmati and having bathed in the Manu-teertha, he came back to Prabhasa.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रविश्य रेवामगमद् यत्र माहिष्मती पुरी।  
@@ -1858,11 +1863,6 @@ Then he went forward to the Keralas, Trigartas, (Satagartas) Gokarna sacred to S
 अल्लिन्द नर्मदा तीरदल्लिरुव माहिष्मतिपुरिगॆ होगि अल्लि मनुतीर्थदल्लि स्नानमाडि मत्तॆ प्रभास क्षेत्रक्कॆ हॊरटुबन्दनु. ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having crossed the Narmada on the banks of which stands the city of Mahishmati and having bathed in the Manu-teertha, he came back to Prabhasa.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1872,6 +1872,11 @@ Having crossed the Narmada on the banks of which stands the city of Mahishmati a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When he heard of the destruction of all the princes in the Kuru-Pandava war described by brahmins, Balarama thought that the earth's burden was removed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1946,11 +1951,6 @@ Having crossed the Narmada on the banks of which stands the city of Mahishmati a
 अल्लि अवनु कौरव-पाण्डवर युद्धदल्लि अधिकांश क्षत्रियर संहारवागिदॆ ऎन्दु ब्राह्मणरिन्द केळिदनु. ईग बहळष्टु भूभारवु तग्गितॆन्दु अवनु अन्दुकॊण्डनु.॥22॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When he heard of the destruction of all the princes in the Kuru-Pandava war described by brahmins, Balarama thought that the earth's burden was removed.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1960,6 +1960,11 @@ When he heard of the destruction of all the princes in the Kuru-Pandava war desc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Balarama, the delight of Yadus, went to Kurukshetra with the hope of stopping Bhima and Duryodhana from the single combat they were engaged in with their maces.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2062,11 +2067,6 @@ When he heard of the destruction of all the princes in the Kuru-Pandava war desc
 महाभारत सङ्ग्रामद कॊनॆयदिन रणरङ्गदल्लि भीमसेन मत्तु दुर्योधनर गदायुद्ध नडॆयुत्तिद्दागले बलरामनु अवरन्नु तडॆयलु कुरुक्षेत्रक्कॆ होदनु. ॥23॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Balarama, the delight of Yadus, went to Kurukshetra with the hope of stopping Bhima and Duryodhana from the single combat they were engaged in with their maces.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2076,6 +2076,11 @@ Balarama, the delight of Yadus, went to Kurukshetra with the hope of stopping Bh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Yudhishtira, Nakula, Sahadeva, Krishna and Arjuna bowed to him as soon as they saw him and kept silent to see what he had come thither to say.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2170,11 +2175,6 @@ Balarama, the delight of Yadus, went to Kurukshetra with the hope of stopping Bh
 बलरामनन्नु नोडि महाराज युधिष्ठिर, नकुल, सहदेव, भगवान् श्रीकृष्ण, अर्जुन - इवरॆल्लरू अवनिगॆ नमस्कार माडि सुम्मने इद्दरु. इवनु एनु हेळलु इल्लिगॆ बन्दिरुवनो ऎन्दु हॆदरुत्तले मनस्सिनल्लि योचिसुत्तिद्दरु. ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Yudhishtira, Nakula, Sahadeva, Krishna and Arjuna bowed to him as soon as they saw him and kept silent to see what he had come thither to say.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2184,6 +2184,11 @@ Yudhishtira, Nakula, Sahadeva, Krishna and Arjuna bowed to him as soon as they s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He saw both with gada in their hands, burning with rage, bent on victory, making their wonderful manouvres and said this.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2258,11 +2263,6 @@ Yudhishtira, Nakula, Sahadeva, Krishna and Arjuna bowed to him as soon as they s
 आ समयदल्लि भीमसेन मत्तु दुर्योधन इब्बरू कैगळल्लि गदॆगळन्नु हिडिदुकॊण्डु क्रोधाभि भूतरागि ऒब्बरु मत्तॊब्बरन्नु गॆल्लबेकॆम्ब आशयदिन्द मण्डलाकारवागि हॆज्जॆयन्निडुत्ता नाना रीतिय पट्टुगळन्नु प्रयोगिसुत्ता कादाडुत्तिद्दरु. अवरन्नु नोडि बलरामनु हेळिदनु - ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He saw both with gada in their hands, burning with rage, bent on victory, making their wonderful manouvres and said this.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2272,6 +2272,11 @@ He saw both with gada in their hands, burning with rage, bent on victory, making
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"O Warriors, both of you are equal in strength, O king, O Vrikodara, one I think great by strength and one great by training.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2353,11 +2358,6 @@ Bhīma was physically more powerful, but Duryodhana was more advanced in terms o
 भीम दुर्योधनरे! नीविब्बरु वीररिद्दीरि. निम्मिब्बरल्लियू बल-पौरुषगळु समानवागिवॆ. भीमसेननल्लि बलवु हॆच्चागिदॆ मत्तु दुर्योधननु गदायुद्धदल्लि हॆच्चिन शिक्षण पडॆदिरुवनॆन्दु नानु तिळियुत्तेनॆ. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"O Warriors, both of you are equal in strength, O king, O Vrikodara, one I think great by strength and one great by training.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2367,6 +2367,11 @@ Bhīma was physically more powerful, but Duryodhana was more advanced in terms o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Therefore to either of you of equal strength there seems to be no possibility of victory or defeat; so let the fruitless combat stop."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2458,11 +2463,6 @@ Bhīma was physically more powerful, but Duryodhana was more advanced in terms o
 आद्दरिन्द निम्मन्तह समान बलशालिगळल्लि यारे ऒब्बन विजय अथवा पराजयवागुवुदु काणुवुदिल्ल. आद्दरिन्द नीवु व्यर्थवागि युद्धमाड बेडि. ईग इदन्नु निल्लिसि बिडिरि. ॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"Therefore to either of you of equal strength there seems to be no possibility of victory or defeat; so let the fruitless combat stop."
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2472,6 +2472,11 @@ Bhīma was physically more powerful, but Duryodhana was more advanced in terms o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Full of deep-seated enmity, both (the princes) did not accept his word though full of meaning, as they remembered their mutual reproaches and cruel treatment. 29 Balarama thought that it was their destiny and returned to Dwaraka, where he was received by Ugrasena and other relations who were delighted at his return:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2579,11 +2584,6 @@ Bhīma was physically more powerful, but Duryodhana was more advanced in terms o
 
 परीक्षितने! बलरामन मातु इब्बरिगू हितकरवागित्तु. आदरॆ अवरिब्बर वैरभाववु अतीवदृढवागिद्दरिन्द अवरु बलरामन मातन्नु पुरस्करिसलिल्ल. अवरु हिन्दिन दुर्व्यवहारगळन्नु नॆनॆयुत्ता कटुमातुगळन्नाडुत्ता उन्मत्तरागिये इद्दरु. ॥28॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Full of deep-seated enmity, both (the princes) did not accept his word though full of meaning, as they remembered their mutual reproaches and cruel treatment. 29 Balarama thought that it was their destiny and returned to Dwaraka, where he was received by Ugrasena and other relations who were delighted at his return:
 </details>
 </details>
 
@@ -2700,6 +2700,11 @@ Full of deep-seated enmity, both (the princes) did not accept his word though fu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Balarama went a second time to Naimisha where the Rishis gladly acting as his priests, assisted Balarama, who had completely kept aloof from the war, in performing all the sacrifices.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तं पुनर्नैमिषं प्राप्तमृषयोऽयाजयन् मुदा।  
@@ -2780,11 +2785,6 @@ Full of deep-seated enmity, both (the princes) did not accept his word though fu
 अल्लिन्द पुनः बलरामनु नैमिषारण्य क्षेत्रक्कॆ होदनु. अल्लिय ऋषिगळु युद्धादिगळिन्द निवृत्तनाद बलरामनिन्द तुम्बु प्रेमदिन्द ऎल्ल प्रकारद यज्ञगळन्नु माडिसिदरु. परीक्षितने! निजहेळबेकॆन्दरॆ, इरुव ऎल्ल यज्ञगळु बलरामन अङ्गभूतवे आगिवॆ. अदक्कागि अवन ई यज्ञानुष्ठानवु केवल लोकसङ्ग्रहक्कागिये इत्तु. ॥30॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Balarama went a second time to Naimisha where the Rishis gladly acting as his priests, assisted Balarama, who had completely kept aloof from the war, in performing all the sacrifices.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2794,6 +2794,11 @@ Balarama went a second time to Naimisha where the Rishis gladly acting as his pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 31–32)</summary>
+
+To those sages the almighty Balarama imparted pure wisdom by virtue of which they realised in themselves all this Universe and the Atman present in all the Universe: with his consort, with all his kith and kin and friends, he performed Avabhrita ablutions, dressed in fine clothes and being well-adorned, shone like the moon in her own light.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2871,11 +2876,6 @@ Balarama went a second time to Naimisha where the Rishis gladly acting as his pr
 
 सर्वसमर्थनाद बलभद्रनु आ ऋषिगळिगॆ विशुद्ध तत्त्वज्ञानद उपदेश माडिदनु. इदरिन्द आ जनरॆल्लरू ई समस्त विश्ववु तन्नल्लि मत्तु तन्नन्नु समस्त विश्वदल्लि अनुभविसतॊडगिदरु. ॥31॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 31–32)</summary>
-
-To those sages the almighty Balarama imparted pure wisdom by virtue of which they realised in themselves all this Universe and the Atman present in all the Universe: with his consort, with all his kith and kin and friends, he performed Avabhrita ablutions, dressed in fine clothes and being well-adorned, shone like the moon in her own light.
 </details>
 </details>
 
@@ -2965,6 +2965,11 @@ To those sages the almighty Balarama imparted pure wisdom by virtue of which the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Innumerable are the exploits and deeds of this kind, of the powerful Balarama of infinite and incomprehensible nature, a mortal only in form.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^m35]ईदृग्विधान्यसंख्यानि बलस्य बलशालिनः।  
@@ -3048,11 +3053,6 @@ To those sages the almighty Balarama imparted pure wisdom by virtue of which the
 परीक्षितने! भगवान् बलरामनु साक्षात् अनन्तने आगिद्दानॆ. अवन स्वरूपवु मन-वचनगळिगॆ अतीतवादुदु. अवनु लीलॆगागियॆ मनुष्य शरीरवन्नु धरिसिरुवनु. आ महाबलशालियाद बलरामन इन्तह अनन्त चरित्रॆगळन्नु यारु ताने ऎणिसबल्लरु? ॥33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Innumerable are the exploits and deeds of this kind, of the powerful Balarama of infinite and incomprehensible nature, a mortal only in form.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3062,6 +3062,11 @@ Innumerable are the exploits and deeds of this kind, of the powerful Balarama of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He who remembers the deeds of Balarama of wonderful work, both morning and evening, would become the most beloved of the unlimited Lord Vishnu.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3210,10 +3215,5 @@ Innumerable are the exploits and deeds of this kind, of the powerful Balarama of
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे  
 बलदेवतीर्थयात्रा निरूपणं नाम एकोनाशीतितमोध्यायः ॥79॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-He who remembers the deeds of Balarama of wonderful work, both morning and evening, would become the most beloved of the unlimited Lord Vishnu.
 </details>
 </details>

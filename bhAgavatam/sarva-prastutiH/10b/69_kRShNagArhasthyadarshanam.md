@@ -50,6 +50,11 @@ Narada visits every house at Dwaraka, to see how Sri Krishna played the true hou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— On hearing that Naraka was slain and that one individual Krishna married numerous women, Narada was curious to see how it was.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नरकं निहतं श्रुत्वा तथोद्वाहं च योषिताम्।  
@@ -148,11 +153,6 @@ Narada visits every house at Dwaraka, to see how Sri Krishna played the true hou
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — ऎलै परीक्षितने! भगवान् श्रीकृष्णनु नरकासुरनन्नु कॊन्दु ऒब्बने साविरारु राजकुमारियरॊन्दिगॆ विवाहवादनॆन्दु केळिद नारदमहर्षिगळिगॆ भगवन्तनु अवरॊन्दिगॆ गृहचर्यॆयन्नु हेगॆ नडॆसुवनॆन्दु नोडुव बयकॆ उण्टायितु. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— On hearing that Naraka was slain and that one individual Krishna married numerous women, Narada was curious to see how it was.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -162,6 +162,11 @@ Sri Suka said:— On hearing that Naraka was slain and that one individual Krish
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Really a wonder it is that He with one personality, at the same time, lived with the sixteen thousand wives severally in their houses.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -269,11 +274,6 @@ Sri Suka said:— On hearing that Naraka was slain and that one individual Krish
 अवरु हीगॆ योचिसतॊडगिदरु भगवान् श्रीकृष्णनु ऒन्दे शरीरदल्लि ऒन्दे समयदल्लि हदिनारु साविर अरमनॆयल्लि बेरॆ-बेरॆयागि हदिनारु साविर राजकुमारियरॊन्दिगॆ हेगॆ पाणिग्रहण माडिदनु? इदु परमाश्चर्यवागिदॆ. ॥2॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Really a wonder it is that He with one personality, at the same time, lived with the sixteen thousand wives severally in their houses.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -283,6 +283,11 @@ Really a wonder it is that He with one personality, at the same time, lived with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus full of curiosity and eager to see with his own eyes the divine sage went to Dwaravati adorned with gardens in full blossom, resonant with swarms of humming bees.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -354,11 +359,6 @@ Really a wonder it is that He with one personality, at the same time, lived with
 देवऋषि नारदरु ई उत्सुकतॆयिन्द प्रेरितरागि भगवन्तन लीलॆगळन्नु नोडलिक्कागि द्वारकॆगॆ बन्दरु. अल्लिन वन-उपवनगळल्लि बण्ण-बण्णद अरळिद पुष्पगळिन्द तुम्बिद वृक्षगळु तुम्बिकॊण्डिद्दवु. अवुगळल्लि नाना रीतिय पक्षिगळु चिलि-पिलि गुट्टुत्तिद्दवु. दुम्बिगळु झेङ्करिसुत्तिद्दवु. ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus full of curiosity and eager to see with his own eyes the divine sage went to Dwaravati adorned with gardens in full blossom, resonant with swarms of humming bees.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -368,6 +368,11 @@ Thus full of curiosity and eager to see with his own eyes the divine sage went t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The city that was imposing with swans and other water fowls sweetly warbling in high pitch in the ponds and pools ever covered with full blown lilies, lotuses, Kalharas, Kumudas and Utpalas. 5. The city studded with nine hundred thousand mansions built of crystals and silver and of excellent emeralds and furniture chased with gold and precious stones;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -438,11 +443,6 @@ Thus full of curiosity and eager to see with his own eyes the divine sage went t
 
 निर्मलवाद नीरिनिन्द तुम्बिद सरोवरगळल्लि नीलि, कॆम्पु, बिळि बण्णगळ कमल नैदिलॆ, कॆन्नैदिलॆ मॊदलाद सुगन्धयुक्तवाद पुष्पगळिद्दवु. आ पुष्पगळ मध्यदल्लि हंस-कारण्डव मॊदलाद पक्षिगळु कलरव माडुत्तिद्दवु. ॥4॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-The city that was imposing with swans and other water fowls sweetly warbling in high pitch in the ponds and pools ever covered with full blown lilies, lotuses, Kalharas, Kumudas and Utpalas. 5. The city studded with nine hundred thousand mansions built of crystals and silver and of excellent emeralds and furniture chased with gold and precious stones;
 </details>
 </details>
 
@@ -556,6 +556,11 @@ In *Kṛṣṇa,* Śrīla Prabhupāda beautifully describes the city of Dvārak�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+The city very delightful with streets, roads, quadrangles well laid out, with stalls and halls and with edifices dedicated to the gods, with paths, yards, streets and thresholds sprinkled with water, where the sun's heat was warded off by ever-flying flags and pennons.
+</details>
+
 <details><summary>मूलम्</summary>
 
 विभक्तरथ्यापथचत्वरापणैः  
@@ -635,11 +640,6 @@ In *Kṛṣṇa,* Śrīla Prabhupāda beautifully describes the city of Dvārak�
 अल्लिय राजबीदिगळु, गल्लिगळु, चौकगळु, पेटॆगळु अत्यन्त सुन्दरवागिद्दवु. अश्वशालॆगळु, गोशालॆगळु, सभाभवनगळु, देव मन्दिरगळु इवुगळिन्दागि अदर सौन्दर्यवु इन्नू बॆळगुत्तित्तु. द्वारकॆय बीदिगळल्लि, चौकगळल्लि, ओणिगळल्लि, बागिलुगळल्लि सुगन्ध द्रव्यगळन्नु सिम्पडिसित्तु. हाराडुत्तिद्द ध्वज-पताकॆगळु बिसिलिन तापवन्नु तडॆयुत्तिद्दवु. ॥6॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The city very delightful with streets, roads, quadrangles well laid out, with stalls and halls and with edifices dedicated to the gods, with paths, yards, streets and thresholds sprinkled with water, where the sun's heat was warded off by ever-flying flags and pennons.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -649,6 +649,11 @@ The city very delightful with streets, roads, quadrangles well laid out, with st
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In that city there was the spelendid palace of Hari applauded by all the Protectors of the world, in which the celestial architect Tvashtri had displayed all his skill.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -748,11 +753,6 @@ The city very delightful with streets, roads, quadrangles well laid out, with st
 आ द्वारकॆय मध्यभागदल्लि भगवान् श्रीकृष्णन विशालवाद सुन्दरवाद लोकपालरिन्द पूजिसल्पडुत्तिद्द अन्तःपुरवित्तु. अदन्नु निर्मिसलु विश्व कर्मनु तन्न ऎल्ल कला-कौशल्यवन्नु उपयोगिसिद्दनु. ॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-In that city there was the spelendid palace of Hari applauded by all the Protectors of the world, in which the celestial architect Tvashtri had displayed all his skill.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -762,6 +762,11 @@ In that city there was the spelendid palace of Hari applauded by all the Protect
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+And in the palatial city adorned with sixteen thousand mansions of Krishna's wives, Narada entered into one splendid mansion.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -802,11 +807,6 @@ In that city there was the spelendid palace of Hari applauded by all the Protect
 अत्यन्त दॊड्डदाद आ अन्तःपुरवु हदिनारु साविर उपान्तःपुरगळिन्द समलङ्कृतवागित्तु. शौरिय अष्टु अन्तःपुरगळल्लि दॊड्डदाद भवनदल्लि नारदरु प्रवेशिसिदरु. ॥8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-And in the palatial city adorned with sixteen thousand mansions of Krishna's wives, Narada entered into one splendid mansion.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -816,6 +816,11 @@ And in the palatial city adorned with sixteen thousand mansions of Krishna's wiv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+It was supported on columns of coral under the ceiling of Vaidurya slabs and on walls (with windows) of Indraneela stones and with stones of undiminished lustre (on posts of best emeralds);
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -895,11 +900,6 @@ And in the palatial city adorned with sixteen thousand mansions of Krishna's wiv
 आ भवनदल्लि वैढूर्यद बोदिगॆगळिन्द कूडिद हवळद कम्बगळु, इन्द्रनीलमणिय गोडॆगळु मत्तु नॆलगळु थळ-थळिसुत्तिद्दवु. ॥9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-It was supported on columns of coral under the ceiling of Vaidurya slabs and on walls (with windows) of Indraneela stones and with stones of undiminished lustre (on posts of best emeralds);
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -909,6 +909,11 @@ It was supported on columns of coral under the ceiling of Vaidurya slabs and on 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+—Furnished with canopies designed by Twashtri, from which wreaths of pearls were dangling, with ivory seats and cots chased with precious jewels.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -997,11 +1002,6 @@ It was supported on columns of coral under the ceiling of Vaidurya slabs and on 
 मुत्तिन सरगळिन्द समलङ्कृतवाद अनेक चप्परगळु विश्व कर्मनिन्द निर्मिसल्पट्टित्तु. हस्तिदन्तदिन्द माडिद आसनगळू मत्तु मञ्चगळिद्दु, अवुगळल्लि श्रेष्ठ वाद मणि-रत्नगळन्नु जोडिसिद्दरु. ॥10॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-—Furnished with canopies designed by Twashtri, from which wreaths of pearls were dangling, with ivory seats and cots chased with precious jewels.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1011,6 +1011,11 @@ It was supported on columns of coral under the ceiling of Vaidurya slabs and on 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+—Attended by servants-maid adorned with gold neck-laces and dressed in fine clothes, and with men-servants that wore coats, turbans and fine clothes and jewelled ear-rings.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1067,11 +1072,6 @@ It was supported on columns of coral under the ceiling of Vaidurya slabs and on 
 सुन्दरवाद वस्त्रगळन्नुट्टु चिन्नद सरगळन्नु धरिसिद्द नूरारु दासियरिन्द आ भवनवु समलङ्कृतवागित्तु. अङ्गि-पेट-सुन्दरवाद समवस्त्र मत्तु मणि कुण्डलगळन्नु धरिसिद्द सेवकरू तम्म-तम्म कॆलसदल्लि व्यस्तरागिद्दु भवनद शोभॆयन्नु हॆच्चिसिद्दरु. ॥11॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-—Attended by servants-maid adorned with gold neck-laces and dressed in fine clothes, and with men-servants that wore coats, turbans and fine clothes and jewelled ear-rings.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1083,6 +1083,11 @@ It was supported on columns of coral under the ceiling of Vaidurya slabs and on 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+There darkness is dispelled by the lustre of jewels glowing like lights: there in the picturesque caves peacocks scream loudly and dance thinking that clouds are up when they see the clouds of smoke of burning Aguru issue out of the windows.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1170,11 +1175,6 @@ It was supported on columns of coral under the ceiling of Vaidurya slabs and on 
 अनेक रत्नदीपगळु तम्म प्रभॆयिन्द कत्तलन्नु ओडिसुत्तिद्दवु. अगरु धूपद हॊगॆयु किडिकिगळिन्द हॊरसूसुत्तित्तु. अदन्नु नोडिद नविलुगळु मोडगळॆन्दु भ्रमिसि केकॆहाकि कुणियुत्तिद्दवु. ॥12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-There darkness is dispelled by the lustre of jewels glowing like lights: there in the picturesque caves peacocks scream loudly and dance thinking that clouds are up when they see the clouds of smoke of burning Aguru issue out of the windows.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1186,6 +1186,11 @@ There darkness is dispelled by the lustre of jewels glowing like lights: there i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+There Narada saw the Lord of Satvatas along with the house-wife who fanned Him with a fan of Chamara furnished with a golden hilt, (and was herself every hour) waited upon by a thousand women-servants who were all of the same good nature, beauty, age and neat dress.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1274,11 +1279,6 @@ There darkness is dispelled by the lustre of jewels glowing like lights: there i
 अन्तह दिव्यवाद अन्तःपुरदल्लि रूप-गुण वयस्सु-वेष-इवुगळल्लि तनगॆ समानरागिद्द साविरारु दासियरिन्द परिवृतळाद रुक्मिणी देवियु चिन्नद हिडियुळ्ळ बीसणिकॆयन्नु हिडिदु पर्यङ्कदल्लि कुळित्तिद्द श्रीकृष्णनिगॆ गाळि बीसुत्तिरुवुदन्नु नारदरु नोडिदरु. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-There Narada saw the Lord of Satvatas along with the house-wife who fanned Him with a fan of Chamara furnished with a golden hilt, (and was herself every hour) waited upon by a thousand women-servants who were all of the same good nature, beauty, age and neat dress.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1290,6 +1290,11 @@ There Narada saw the Lord of Satvatas along with the house-wife who fanned Him w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On seeing the sage the glorious Lord, first among those that observe all the rules of Dharma, instantly rose from His splendid cot, bowed at his feet with His head adorned with a crown and with folded hands requested him to occupy His own seat. 15. Though the supreme father of the Universe, the Lord, being the first example of the righteous, washed the sags's feet and bore that water on His head: so to Him alone most appropriate and full of import is the appellation Brahmanya Deva (God who is devoted to the welfare of the Brahmin); for, the waters that wash His feet become Ganga, the holiest of waters.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1372,11 +1377,6 @@ There Narada saw the Lord of Satvatas along with the house-wife who fanned Him w
 
 नारद महर्षिगळन्नु काणुत्तले समस्त धार्मिकर मुकुटमणियाद भगवान् श्रीकृष्णनु रुक्मिणिय पर्यङ्कदिन्द मेलॆद्दु मुन्दॆ होगि अवर चरण कमलगळिगॆ किरीटदिन्द कूडिद तलॆयिन्द नमस्करिसि, कैजोडिसिकॊण्डु अवरन्नु तन्न आसनदल्लि कुळ्ळिरिसिदनु. ॥14॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-On seeing the sage the glorious Lord, first among those that observe all the rules of Dharma, instantly rose from His splendid cot, bowed at his feet with His head adorned with a crown and with folded hands requested him to occupy His own seat. 15. Though the supreme father of the Universe, the Lord, being the first example of the righteous, washed the sags's feet and bore that water on His head: so to Him alone most appropriate and full of import is the appellation Brahmanya Deva (God who is devoted to the welfare of the Brahmin); for, the waters that wash His feet become Ganga, the holiest of waters.
 </details>
 </details>
 
@@ -1500,6 +1500,11 @@ Since Lord Kṛṣṇa’s own lotus feet are the source of the most holy Ganges
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord who is the ancient sage Narayana, the friend of Nara, worshipped the great divine sage Narada in the manner laid down and spoke to him in measured words sweet like (sweet with) nectar and said, "O worshipful sage, what service shall we render thee?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1634,11 +1639,6 @@ In this verse the words *nārāyaṇo nara-sakhaḥ* indicate that Kṛṣṇa i
 हीगॆ अर्जुनन मित्रनू, समदर्शियू पुराणपुरुषनू आद भगवान् श्रीनारायणनु शासोक्तविधियिन्द देवर्षि श्रेष्ठराद नारदरन्नु पूजिसिदनु. अनन्तर अमृतक्किन्तलू मधुरवाद, मितवाद मातुगळिन्द अवरन्नु स्वागतिसि-सत्करिसि, केळिदनु - प्रभुगळे! षड्गुणैश्वर्य सम्पन्नराद निमगॆ नानु याव सेवॆ माडलि? ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord who is the ancient sage Narayana, the friend of Nara, worshipped the great divine sage Narada in the manner laid down and spoke to him in measured words sweet like (sweet with) nectar and said, "O worshipful sage, what service shall we render thee?
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -1655,6 +1655,11 @@ The Lord who is the ancient sage Narayana, the friend of Nara, worshipped the gr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Narada said: — O Almighty Lord, it is no wonder in Thee, the Lord of all the Universe, that Thou art the friend to all creatures and the chastiser of the wicked. Indeed to lead the creatures to final happiness, by maintaining and protecting the world, Thou appearest of Thine own accord, O Lord, sung as the Supreme in all the Vedas; and this we know well.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1783,11 +1788,6 @@ pañca-viṁśaḥ prakīrtitaḥ*
 देवर्षि नारदरु हेळिदरु — भगवन्ता! नीनु समस्त लोकगळिगॆ एकमात्र स्वामियागिरुवॆ. भक्तरल्लि प्रेम, दुष्टरल्लि दण्डवॆम्बुदु निन्नल्लि हॊसदाद विषयवेनू अल्ल. परम यशस्वियाद प्रभो! नीनु जगत्तिन स्थिति मत्तु रक्षणॆय मूलक समस्त प्राणिगळिगू कल्याणवन्नुण्टुमाडुव सलुवागिये स्वॆच्छॆयिन्द अवतारवॆत्तुवॆ. उरुगायने! नावु ई विषयवन्नु चॆन्नागि तिळिदिरुत्तेवॆ. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Narada said: — O Almighty Lord, it is no wonder in Thee, the Lord of all the Universe, that Thou art the friend to all creatures and the chastiser of the wicked. Indeed to lead the creatures to final happiness, by maintaining and protecting the world, Thou appearest of Thine own accord, O Lord, sung as the Supreme in all the Vedas; and this we know well.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1799,6 +1799,11 @@ Narada said: — O Almighty Lord, it is no wonder in Thee, the Lord of all the U
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+I have now seen Thy feet, the blissful final resort to all creatures and always contemplated at heart by Brahma and others of vast understanding and the one float (hold) to those that have fallen in the (deep) well of samsara and seek to cross it. I am going about contemplating Thy feet; pray be so gracious unto me that Thy memory may never fail me.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1925,11 +1930,6 @@ Lord Kṛṣṇa had asked Nārada Muni, “What can We do for you?” and here 
 इन्दु ननगॆ निन्न चरण कमलगळ दर्शनवादुदु दॊड्ड सौभाग्यद मातागिदॆ. निन्न ई चरणकमलगळु समस्त जनरिगॆ मोक्षवन्नु कॊडुवुदरल्लि समर्थवागिवॆ. असीमवाद ज्ञानवुळ्ळ ब्रह्मा, शङ्कररे मॊदलादवरु सदाकाल तम्म हृदयदल्लि अवुगळन्नु चिन्तिसुत्ता इरुत्तारॆ. वास्तववागि आ श्रीचरणगळे संसारवॆम्ब बावियल्लि बिद्दिरुव जनरन्नु मेलक्कॆत्तलू आधारभूतवागिदॆ. निन्न आ चरणकमलगळ स्मरणॆयु ननगिरलि मत्तु नानु ऎल्ले इद्दरू, हेगिद्दरू अवुगळ ध्यानदल्ले तन्मयनागिरुवन्तॆ अनुग्रहिसु. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-I have now seen Thy feet, the blissful final resort to all creatures and always contemplated at heart by Brahma and others of vast understanding and the one float (hold) to those that have fallen in the (deep) well of samsara and seek to cross it. I am going about contemplating Thy feet; pray be so gracious unto me that Thy memory may never fail me.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1939,6 +1939,11 @@ I have now seen Thy feet, the blissful final resort to all creatures and always 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then Narada went into another consort's house of Krishna in order to study the yogic power of the great Lord of great yogins.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2025,11 +2030,6 @@ I have now seen Thy feet, the blissful final resort to all creatures and always 
 परीक्षितने! अनन्तर नारद महर्षिगळु योगेश्वररिगू ईश्वरनाद भगवान् श्रीकृष्णन योगमायॆय रहस्यवन्नु तिळियलु मत्तॊब्ब पत्निय अन्तःपुरक्कॆ होदरु. ॥19॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then Narada went into another consort's house of Krishna in order to study the yogic power of the great Lord of great yogins.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2039,6 +2039,11 @@ Then Narada went into another consort's house of Krishna in order to study the y
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Even there he saw Krishna playing at dice with His beloved and and Uddhava. There also he was worshipped with great devotion by rising forth and offering seat and so on.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2133,11 +2138,6 @@ In *Kṛṣṇa,* Śrīla Prabhupāda explains that when Nārada arrived at the 
 अल्लि श्रीकृष्णनु तन्न प्रियॆयॊन्दिगॆ मत्तु उद्धवनॊन्दिगॆ पगडॆयाडुत्तिद्दुदन्नु नोडिदरु. अल्लियू भगवन्तनु ऎद्दुनिन्तु, नारदरन्नु स्वागतिसि, आसनदल्लि कुळ्ळिरिसि बगॆ-बगॆय सामग्रिगळिन्द भक्तियिन्द पूजिसिदनु. ॥20॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Even there he saw Krishna playing at dice with His beloved and and Uddhava. There also he was worshipped with great devotion by rising forth and offering seat and so on.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2147,6 +2147,11 @@ Even there he saw Krishna playing at dice with His beloved and and Uddhava. Ther
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 21–22)</summary>
+
+Narada was enquired by Krishna as if he knew nothing, "When did you come, what is there to be done to the perfect by those that are like me imperfect? Still please command us, O sage, and make this birth an auspicious one'', Narada was astonished, silently rose and went on to some other house.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2218,11 +2223,6 @@ Even there he saw Krishna playing at dice with His beloved and and Uddhava. Ther
 बळिक भगवन्तनु एनू तिळियदवनन्तॆ केळिदनु. महर्षिगळे! यावाग तावु दयमाडिसिदिरि? नीवादरो परिपूर्ण आत्मारामरागिरुविरि. अपूर्णराद नावु निम्म याव सेवॆ माडबल्लॆवु? ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau (vv. 21–22)</summary>
-
-Narada was enquired by Krishna as if he knew nothing, "When did you come, what is there to be done to the perfect by those that are like me imperfect? Still please command us, O sage, and make this birth an auspicious one'', Narada was astonished, silently rose and went on to some other house.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2284,6 +2284,11 @@ Narada was enquired by Krishna as if he knew nothing, "When did you come, what i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+There also he saw Govinda caressing infant sons; again in another house He found Him preparing for His bath. 24. He saw Him in various houses pouring oblations in the sacrificial fire, worshipping the Lord with the five kinds of daily sacrifices, somewhere feeding Brahmins, somewhere else messing what remained after distribution to Brahmins.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2366,11 +2371,6 @@ This translation is from Śrīla Prabhupāda’s *Kṛṣṇa,* *the Supreme Per
 
 आ अन्तःपुरदल्लि भगवान् श्रीकृष्णनु ऎळॆय मक्कळन्नु आडिसुत्ता कुळितिरुवुदन्नु नोडिदरु. अल्लिन्द मत्तॆ मत्तॊन्दु अन्तःपुरक्कॆ होदरॆ अल्लि श्रीकृष्णनु स्नानद सिद्धतॆ माडुत्तिरुवुदन्नु नोडिदरु. ॥23॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-There also he saw Govinda caressing infant sons; again in another house He found Him preparing for His bath. 24. He saw Him in various houses pouring oblations in the sacrificial fire, worshipping the Lord with the five kinds of daily sacrifices, somewhere feeding Brahmins, somewhere else messing what remained after distribution to Brahmins.
 </details>
 </details>
 
@@ -2490,6 +2490,11 @@ The five *mahā-yajñas,* or great sacrifices, are defined as follows: *pāṭho
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+— Somewhere offering morning or evening prayers or silently contemplating the Gayatri; here taking exercise with the sword and sheild. (D. Visiting the ways travelled by His pupils).
+</details>
+
 <details><summary>मूलम्</summary>
 
 क्वापि सन्ध्यामुपासीनं जपन्तं ब्रह्म वाग्यतम्।  
@@ -2583,11 +2588,6 @@ According to Śrīla Viśvanātha Cakravartī, the words *sandhyām upāsīnam* 
 कॆलवॆडॆ सन्ध्यावन्दनॆ माडुत्तिद्दरॆ, कॆलवॆडॆ मौनवागि गायत्री जपमाडुत्तिद्दनु. कॆलवॆडॆ कत्ति-गुराणि हिडिदु शस्त्राभ्यास माडुत्तिद्दनु. ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-— Somewhere offering morning or evening prayers or silently contemplating the Gayatri; here taking exercise with the sword and sheild. (D. Visiting the ways travelled by His pupils).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2597,6 +2597,11 @@ According to Śrīla Viśvanātha Cakravartī, the words *sandhyām upāsīnam* 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+There he saw Gadagraja (Krishna) marching with horses, elephants and chariots, still in another place lying down on His bed or being praised by bards;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2678,11 +2683,6 @@ According to Śrīla Viśvanātha Cakravartī, the words *sandhyām upāsīnam* 
 कॆलवुकडॆ आनॆ, कुदुरॆ, रथगळल्लि कुळितु श्रीकृष्णनु सञ्चरिसुत्तिद्दनु. कॆलवॆडॆ मञ्चदल्लि पवडिसिद्दरॆ, कॆलवॆडॆ वन्दि-मागधरु सुत्तिसुत्ता इद्दारॆ. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-There he saw Gadagraja (Krishna) marching with horses, elephants and chariots, still in another place lying down on His bed or being praised by bards;
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2692,6 +2692,11 @@ There he saw Gadagraja (Krishna) marching with horses, elephants and chariots, s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In some other house, conferring with Uddhava and other ministers: somewhere sporting in water surrounded by courtesans;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2785,11 +2790,6 @@ This translation is based on Śrīla Prabhupāda’s *Kṛṣṇa.* According to
 यावुदो अन्तःपुरदल्लि उद्धवादि मन्त्रिगळॊडनॆ गम्भीरवाद मन्त्रावलोचनॆ माडुत्तिद्दरॆ, कॆलवॆडॆ उत्तमोत्तम वाराङ्गनॆयरॊडनॆ जलक्रीडॆयाडुत्तिद्दनु. ॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-In some other house, conferring with Uddhava and other ministers: somewhere sporting in water surrounded by courtesans;
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2799,6 +2799,11 @@ In some other house, conferring with Uddhava and other ministers: somewhere spor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Elsewhere giving well-adorned cows to great brahmins, somewhere-else listening to the exposition of Itihasas and Puranas and to auspicious recitations;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2892,11 +2897,6 @@ In some other house, conferring with Uddhava and other ministers: somewhere spor
 कॆलवॆडॆ श्रेष्ठवाद ब्राह्मणरिगॆ वस्त्राभूषगळिन्द अलङ्कृतवाद गोवुगळन्नु दानमाडुत्तिद्द, कॆलवॆडॆ मङ्गलमय इतिहास पुराणगळन्नु श्रवणिसुत्तिद्दनु. ॥28॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Elsewhere giving well-adorned cows to great brahmins, somewhere-else listening to the exposition of Itihasas and Puranas and to auspicious recitations;
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2906,6 +2906,11 @@ Elsewhere giving well-adorned cows to great brahmins, somewhere-else listening t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Now laughing and joking in the company of His beloved one, now carefully attending to Dharma and now to Artha and Kama.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2984,11 +2989,6 @@ Joking conversations take place during the nighttime, whereas religious rituals,
 कॆलवु पत्नियर अन्तःपुरगळल्लि तन्न प्रेयसियरॊडनॆ हास्य-विनोदद मातुगळन्नाडुत्ता नगुत्तिद्दनु. कॆलवॆडॆ धर्मक्कॆ सम्बन्धिसिद कार्यगळल्लि निरतनागिद्दरॆ, कॆलवॆडॆ अर्थसङ्ग्रहद विषयवागि मन्त्रिगळॊडनॆ समालोचिसुत्तिद्दनु. कॆलवुकडॆ धर्मानुकूल गृहस्थोचित विषय भोगगळन्नु अनुभविसुत्तिद्दनु. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Now laughing and joking in the company of His beloved one, now carefully attending to Dharma and now to Artha and Kama.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2998,6 +2998,11 @@ Now laughing and joking in the company of His beloved one, now carefully attendi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In one place he finds Him seated alone contemplating the Perfect Person (Himself) beyond Prakriti, somewhere doing service to the preceptors and elders, affording them the desired enjoyments and pleasure with His acts of honouring them;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3080,11 +3085,6 @@ This activity of meditation indicates the *brāhma-muhūrta,* the early morning 
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-In one place he finds Him seated alone contemplating the Perfect Person (Himself) beyond Prakriti, somewhere doing service to the preceptors and elders, affording them the desired enjoyments and pleasure with His acts of honouring them;
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^२०]: आत्मानं
@@ -3098,6 +3098,11 @@ In one place he finds Him seated alone contemplating the Perfect Person (Himself
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Deciding on war with some, with some others treating for peace; at some other place thinking with Balarama about the safety and prosperity of the righteous;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3164,11 +3169,6 @@ In one place he finds Him seated alone contemplating the Perfect Person (Himself
 देवऋषि नारदरु नोडुत्तारॆ भगवान् श्रीकृष्णनु यारॊन्दिगो युद्धद मातन्नाडुत्तिद्दरॆ, यारॊन्दिगो सन्धिय प्रस्तापवन्नु माडुत्तिद्दनु. कॆलवु कडॆ बलरामनॊन्दिगॆ कुळितुकॊण्डु सत्पुरुषर कल्याणद कुरितु योचिसुत्तिद्दनु. ॥31॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Deciding on war with some, with some others treating for peace; at some other place thinking with Balarama about the safety and prosperity of the righteous;
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3178,6 +3178,11 @@ Deciding on war with some, with some others treating for peace; at some other pl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Somewhere performing marriage and other rites in due time for sons and daughters, arranging for worthy brides and bridegrooms as may be proper to their royal fortune.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3272,11 +3277,6 @@ The word *kāle* here means that Kṛṣṇa arranged for His sons and daughters
 कॆलवॆडॆ उचित समयदल्लि पुत्र-पुत्रियरु अवरिगॆ अनुरूपराद वधू-वररॊन्दिगॆ सम्भ्रदिन्द विधिवत्तागि विवाह माडुत्तिद्दनु. ॥32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Somewhere performing marriage and other rites in due time for sons and daughters, arranging for worthy brides and bridegrooms as may be proper to their royal fortune.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3286,6 +3286,11 @@ Somewhere performing marriage and other rites in due time for sons and daughters
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Now conducting festivities at the time of giving His children a send off, or in receiving those that returned, or at the hour of initiating them, to see which all the world was astonished;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3339,11 +3344,6 @@ Somewhere performing marriage and other rites in due time for sons and daughters
 कॆलवुकडॆ विवाहित कन्यॆयन्नु अत्तॆ मनॆगॆ कळिसुत्तिद्दरॆ, कॆलवॆडॆ कन्यॆयरन्नु करॆसुव सिद्धतॆ माडुत्तिद्दनु. योगेश्वर भगवान् श्रीकृष्णन ई विराट् उत्सववन्नु नोडि ऎल्ल जनरु आश्चर्यचकितरागुत्तिद्दरु. ॥33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Now conducting festivities at the time of giving His children a send off, or in receiving those that returned, or at the hour of initiating them, to see which all the world was astonished;
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3353,6 +3353,11 @@ Now conducting festivities at the time of giving His children a send off, or in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Somewhere worshipping all the gods, his own amsas, with well arranged sacrifices, somewhere establishing Dharma in the form of wells, groves, choultries raising plantations and the like. 35. Somewhere, riding on the back of a sea-born horse and running after a game, somewhere striking at sacrificial animals kept at bay by important Yadavas;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3438,11 +3443,6 @@ Now conducting festivities at the time of giving His children a send off, or in 
 
 कॆलवॆडॆ दॊड्ड-दॊड्ड यज्ञगळ मूलक देवतॆगळन्नु पूजिसुत्तिद्दरॆ, कॆलवु कडॆ बावि, उद्यान, अग्रहार मुन्तादुवन्नु माडिसि इष्टापूर्त धर्मवन्नु आचरिसुत्तिद्दनु. ॥34॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Somewhere worshipping all the gods, his own amsas, with well arranged sacrifices, somewhere establishing Dharma in the form of wells, groves, choultries raising plantations and the like. 35. Somewhere, riding on the back of a sea-born horse and running after a game, somewhere striking at sacrificial animals kept at bay by important Yadavas;
 </details>
 
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
@@ -3554,6 +3554,11 @@ Somewhere worshipping all the gods, his own amsas, with well arranged sacrifices
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Somewhere, the Lord of yoga desirous of observing their inward feelings going about *incognito* among His own ministers (chief officers), harem and house and through other places.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^m19]अव्यक्तलिङ्गं[^m19] प्रकृतिष्व्[^m20]अन्तःपुरगृहादिषु[^m20]।  
@@ -3654,11 +3659,6 @@ Although Lord Kṛṣṇa is all-knowing, while executing His pastimes as a typi
 कॆलवॆडॆ अन्तःपुरगळल्लि हागू प्रजॆगळ मध्यदल्लियू वेषवन्नु बदलिसि अडगिकॊण्डु ऎल्लर अभिप्रायवन्नु तिळियलु सञ्चरिसुत्तिद्द महायोगियाद श्रीकृष्णनन्नु नोडि नारदरु मूकरादरु. ॥36॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Somewhere, the Lord of yoga desirous of observing their inward feelings going about *incognito* among His own ministers (chief officers), harem and house and through other places.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3668,6 +3668,11 @@ Somewhere, the Lord of yoga desirous of observing their inward feelings going ab
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then having thus observed Krishna's display of His vast powers of yoga and at the same time His exhibiting the course of human conduct Narada smilingly said to Hrishikesa:—
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3768,11 +3773,6 @@ According to Śrīla Viśvanātha Cakravartī, Nārada fully understood the Lord
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Then having thus observed Krishna's display of His vast powers of yoga and at the same time His exhibiting the course of human conduct Narada smilingly said to Hrishikesa:—
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^२२]: गतिम्
@@ -3786,6 +3786,11 @@ Then having thus observed Krishna's display of His vast powers of yoga and at th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O Master of the great Yogins, having received light through the worship of Thy feet, we are able to see Thy wonderful Yoga-powers, though not easy to be seen even by Mayins (Yogins),
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3913,11 +3918,6 @@ According to the *ācāryas,* this verse indicates that even great mystics like 
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-O Master of the great Yogins, having received light through the worship of Thy feet, we are able to see Thy wonderful Yoga-powers, though not easy to be seen even by Mayins (Yogins),
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^२३]: योगिनाम्
@@ -3931,6 +3931,11 @@ O Master of the great Yogins, having received light through the worship of Thy f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Be pleased to give me leave, O Lord, to go about the worlds flooded with Thy glory and let me loudly sing Thy sportful work that purifies the world.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4017,11 +4022,6 @@ Even Nārada Muni was bewildered to see Lord Kṛṣṇa’s amazing pastimes as
 देव देवने! ननगॆ होगलु अनुमतियन्नु दयपालिसु. निन्न यशस्सिनिन्द तुम्बिहोगिरुव मूरुलोकगळल्लियू, त्रिभुवन पावनियाद निन्न लीलॆगळन्नु हाडुत्ता सञ्चरिसुत्तेनॆ. ॥39॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Be pleased to give me leave, O Lord, to go about the worlds flooded with Thy glory and let me loudly sing Thy sportful work that purifies the world.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -4036,6 +4036,11 @@ Be pleased to give me leave, O Lord, to go about the worlds flooded with Thy glo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord said:— O sage, I teach Dharma, I practice it, and I approve of it, O son, I have been in this world teaching it by example: O son, do not be troubled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4162,11 +4167,6 @@ Be pleased to give me leave, O Lord, to go about the worlds flooded with Thy glo
 भगवान् श्रीकृष्णनु हेळिदनु — ब्राह्मण श्रेष्ठने! नाने धर्मद उपदेशकनू, पालनॆ माडुववनू, अदन्नु अनुष्ठान माडुववरन्नु अनु मोदिसुववनू आगिद्देनॆ. प्रपञ्चक्कॆ धर्मद शिक्षणवन्नु कॊडबेकॆन्नुव उद्देशदिन्दले नानु ई प्रकार धर्मवन्नु आचरिसुत्तिद्देनॆ. प्रियपुत्रने! नीनु नन्न ई योगमायॆयन्नु नोडि मोहितनागबेड. ॥40॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord said:— O sage, I teach Dharma, I practice it, and I approve of it, O son, I have been in this world teaching it by example: O son, do not be troubled.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -4181,6 +4181,11 @@ The Lord said:— O sage, I teach Dharma, I practice it, and I approve of it, O 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Thus the sage saw the one and the same Krishna observing in all the houses the house-holder's righteous duties that lead to his purity.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4326,11 +4331,6 @@ As stated in text 2 of this chapter, all the Lord’s activities in the many pal
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! हीगॆ भगवान् श्रीकृष्णनु गृहस्थाश्रमिगळन्नु पवित्रगॊळिसुव श्रेष्ठवाद धर्मगळन्नु आचरिसुत्तिद्दनु - अवनु ऒब्बने आगिद्दरू नारद महर्षिगळु अवनन्नु अवन प्रतियॊब्ब पत्नियर अन्तःपुरगळल्लि बेरॆ-बेरॆयागि नोडिदरु. ॥41॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— Thus the sage saw the one and the same Krishna observing in all the houses the house-holder's righteous duties that lead to his purity.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4340,6 +4340,11 @@ Sri Suka said:— Thus the sage saw the one and the same Krishna observing in al
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having seen over and again the vast display of the yoga powers of Krishna of unlimited energy, the sage who had the curiosity was filled with astonishment.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4391,11 +4396,6 @@ Sri Suka said:— Thus the sage saw the one and the same Krishna observing in al
 अनन्तशक्ति युळ्ळ भगवान् श्रीकृष्णन योगमायॆय परमैश्वर्यवन्नु पदे-पदे नोडि देवर्षि नारदरु कुतूहलविष्टरागि विस्मितरादरु. ॥42॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having seen over and again the vast display of the yoga powers of Krishna of unlimited energy, the sage who had the curiosity was filled with astonishment.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4405,6 +4405,11 @@ Having seen over and again the vast display of the yoga powers of Krishna of unl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Well honoured by Krishna who exemplified genuine faith in seeking Artha, Kama and Dharma, the sage was delighted and went about constantly thinking of Him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4499,11 +4504,6 @@ As Śrīla Prabhupāda points out in *Kṛṣṇa,* the phrase *artha-kāma-dhar
 द्वारकॆयल्लि भगवान् श्रीकृष्णनु गृहस्थरन्तॆये धर्म, अर्थ, कामगळॆम्ब पुरुषार्थगळन्नु अत्यन्त श्रद्धॆयिन्द आचरिसुत्तिद्दनु. अवनु देवर्षि नारदरन्नु बहळवागि सन्मानिसिदनु. नारदरु सुप्रीतरागि भगवन्तनन्नु स्मरिसुत्ता अल्लिन्द हॊरटु होदरु. ॥43॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Well honoured by Krishna who exemplified genuine faith in seeking Artha, Kama and Dharma, the sage was delighted and went about constantly thinking of Him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4515,6 +4515,11 @@ Well honoured by Krishna who exemplified genuine faith in seeking Artha, Kama an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus adopting the course of human life, Narayana appeared in various forms for the good of the whole world and delightfully spent the time worshipped by the fifteen thousand excellent damsels with their bashful and friendly looks and smiles.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4615,11 +4620,6 @@ Well honoured by Krishna who exemplified genuine faith in seeking Artha, Kama an
 परीक्षित महाराज! भगवान् नारायणनु अखिल जगत्तिन कल्याणक्कागि तन्न अचिन्त्य महाशक्तियाद योगमायॆयन्नु स्वीकरिसिकॊण्डु मनुष्यरन्तॆ लीलॆ माडुत्तिद्दनु. हदिनारु साविरक्किन्तलू हॆच्चागिद्द पत्नियरु लज्जॆ, सौहार्द, कटाक्षवीक्षणॆ, मन्दहास इवुगळिन्द अवन सेवॆ माडुत्तिद्दरु. अन्तह तन्न प्रेयसियरॊडनॆ श्रीकृष्णनु विहरिसुत्तिद्दनु. ॥44॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus adopting the course of human life, Narayana appeared in various forms for the good of the whole world and delightfully spent the time worshipped by the fifteen thousand excellent damsels with their bashful and friendly looks and smiles.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4631,6 +4631,11 @@ Thus adopting the course of human life, Narayana appeared in various forms for t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He who sings of, or listens to, or views with approbation those exploits impossible for others, which Hari, the cause of the world, its origin, destruction and existence, performed, will acquire devotion to the Almighty Lord who leads him to Moksha.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4775,10 +4780,5 @@ Thus adopting the course of human life, Narayana appeared in various forms for t
 अरवत्तॊम्भत्तनॆय अध्यायवु मुगियितु. ॥69॥  
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे कृष्णगार्हस्थ्यदर्शनं नामैकोनसप्ततितमोऽध्यायः ॥69॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-He who sings of, or listens to, or views with approbation those exploits impossible for others, which Hari, the cause of the world, its origin, destruction and existence, performed, will acquire devotion to the Almighty Lord who leads him to Moksha.
 </details>
 </details>

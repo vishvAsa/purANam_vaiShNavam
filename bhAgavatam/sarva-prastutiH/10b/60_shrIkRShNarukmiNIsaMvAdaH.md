@@ -52,6 +52,11 @@ Love quarrel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau (vv. 1–2)</summary>
+
+[The king said: Though every one of His consorts devoted her heart to Krishna and every one had the conviction that Krishna was extremely loving to herself alone, was He equal unto all or was He particularly attached to any one? Be pleased to tell me this. I long very much to know the truth.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कर्हिचित् सुखमासीनं स्वतल्पस्थं जगद‍्गुरुम्।  
@@ -160,11 +165,6 @@ Love quarrel
 
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — ऎलै परीक्षितने! हीगॆ इरुत्तिरलागि ऒन्दु दिन समस्त जगत्तिगू गुरुवाद भगवान् श्रीकृष्णनु रुक्मिणिय मञ्चद मेलॆ सुखवागि कुळितिद्दनु. रुक्मिणीदेवियु तन्न सखियरॊन्दिगॆ स्वामिगॆ गाळि बीसुत्ता उपचरिसुत्तिद्दळु. ॥1॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 1–2)</summary>
-
-[The king said: Though every one of His consorts devoted her heart to Krishna and every one had the conviction that Krishna was extremely loving to herself alone, was He equal unto all or was He particularly attached to any one? Be pleased to tell me this. I long very much to know the truth.
 </details>
 </details>
 
@@ -284,6 +284,11 @@ A further note on the word *setu:* Earth that is raised up to separate agricultu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:—"Of all His consorts Bhishma's daughter was the first and most beloved; His affection to her was more than to any other." So goes the wide report.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -429,11 +434,6 @@ According to Śrīla Śrīdhara Svāmī, Rukmiṇī’s palace was quite famous 
 परीक्षितने! रुक्मिणिय आ अन्तःपुरवु बहुसुन्दरवागित्तु. वस्त्रगळिन्द कल्पिसिद्द मेलु छावणियल्लि थळ-थळिसुव मुत्तिन सरगळन्नु तूगुहाकिद्दरु. मणिमयवाद दीपगळु झग-झगसुत्तिद्दवु. ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:—"Of all His consorts Bhishma's daughter was the first and most beloved; His affection to her was more than to any other." So goes the wide report.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -443,6 +443,11 @@ Sri Suka said:—"Of all His consorts Bhishma's daughter was the first and most 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Once Sri Krishna cut a joke in pretended displeasure with her. Listen to it, O son of Kuru race, I shall tell you the whole story.] 1. Sri Suka said:— On a certain day Rukmini waited upon her Lord, the Father of the Universe, who was comfortably seated on His cot, the servants fanning them. 2. The Unborn Almighty Lord who sportfully creates, sustains and destroys all this Universe, appeared in the race of Yadus, for the protection of the Laws ordained by Himself. 3. to 6. That inmost apartment was decorated with a brilliant canopy hung with strings of lustrous pearls. Here the precious jewels were lights, wreaths of jasmine were hung, flowers were strewn, swarms of bees filled it with their music: clear rays of the moon entered into it through windows; from the parks breezes bore the fragrance of Parijata into the apartment; fragrant fumes escaped through the windows. There on the royal sofa white like the foam of milk, the Lord of the Universe was seated and Rukmini waited on her beloved Lord.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -491,11 +496,6 @@ _________________
 
 दुम्बिगळ निनाददिन्द कूडिद जाजि, मल्लिगॆ हूवुगळ हारगळिन्दलू अन्तःपुरवु समलङ्कृतवागित्तु. पूर्णचन्द्रन शुभ्रवाद किरणगळु किटकिगळ मूलकवागि अन्तःपुदल्लि हरडिद्दवु.॥4॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Once Sri Krishna cut a joke in pretended displeasure with her. Listen to it, O son of Kuru race, I shall tell you the whole story.] 1. Sri Suka said:— On a certain day Rukmini waited upon her Lord, the Father of the Universe, who was comfortably seated on His cot, the servants fanning them. 2. The Unborn Almighty Lord who sportfully creates, sustains and destroys all this Universe, appeared in the race of Yadus, for the protection of the Laws ordained by Himself. 3. to 6. That inmost apartment was decorated with a brilliant canopy hung with strings of lustrous pearls. Here the precious jewels were lights, wreaths of jasmine were hung, flowers were strewn, swarms of bees filled it with their music: clear rays of the moon entered into it through windows; from the parks breezes bore the fragrance of Parijata into the apartment; fragrant fumes escaped through the windows. There on the royal sofa white like the foam of milk, the Lord of the Universe was seated and Rukmini waited on her beloved Lord.
 </details>
 </details>
 
@@ -613,6 +613,11 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+From the hand of a servant she took a chamara of golden hilt and stood fanning beside her Lord.
+</details>
+
 <details><summary>मूलम्</summary>
 
 वालव्यजनमादाय रत्नदण्डं सखीकरात्।  
@@ -670,11 +675,6 @@ _________________
 लक्ष्मीस्वरूपिणियाद रुक्मिणि देवियु रत्नखचितवाद हिडियुळ्ळ मनोहरवाद चामरवन्नु सखिय कैयिन्द तॆगॆदुकॊण्डु ताने श्रीकृष्णनिगॆ बीसुत्ता अवन सेवॆयन्नु माडुत्तिद्दळु.॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-From the hand of a servant she took a chamara of golden hilt and stood fanning beside her Lord.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -686,6 +686,11 @@ From the hand of a servant she took a chamara of golden hilt and stood fanning b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+By the side of Achyuta stood she, her jewelled anklets sweetly jingling, holding the chamara in her hand adorned with rings and bangles and wearing about her waist a zone of unsurpassed value. And she looked charming to the extreme, with the dazzling shine of the garland made reddish with Kumkuma on the bosom under her upper garment (bodice).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -786,11 +791,6 @@ _________________
 आकॆय करकमलगळल्लि कैगडगगळू, उङ्गुरगळू, रत्न खचित बळॆगळू, चामरवू शोभिसुत्तिद्दवु. चरणगळल्लि मणिखचित नूपुरगळु झण-झणिसुत्तिद्दवु. सॆरगिनल्लि अडगिद्द स्तनगळ कुङ्कुमकेसरद बण्णदिन्द कॊरळ हारगळु कॆम्पागि काणुत्ता, चामर बीसुवाग स्पन्दिसुत्तिद्दवु. सॊण्टदल्लि धरिसिद्द रत्न खचितवाद डाबिन सरगळु नितम्बगळ मेलॆ जोलाडुत्तिद्दवु. हीगॆ आकॆयु भगवन्तन बळियल्ले इद्दु अवन सेवॆयल्लि तल्लीनळागिद्दळु. ॥8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-By the side of Achyuta stood she, her jewelled anklets sweetly jingling, holding the chamara in her hand adorned with rings and bangles and wearing about her waist a zone of unsurpassed value. And she looked charming to the extreme, with the dazzling shine of the garland made reddish with Kumkuma on the bosom under her upper garment (bodice).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -802,6 +802,11 @@ By the side of Achyuta stood she, her jewelled anklets sweetly jingling, holding
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Turning to her who is Lakshmi herself in another form to whom He is the one resort, who always follows Him in a form suitable to any sportful forms He assumes, who looked so charming with her looks, ear-rings, gold necklaces and face brilliant with smiles sweet as nectar, Hari in great affection smiled and said:—
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -947,11 +952,6 @@ karoty eṣātmanas tanum*
 लीलॆगागि मनुष्यरूपवन्नु धरिसि बन्दिरुव तनगॆ अनुरूपळागिरुव, अनन्य शरणागिरुव, कडु चॆलुवॆयाद, लक्ष्मिय स्वरूपळे आगिरुव, मुङ्गुरुळुगळिन्दलू, कुण्डलगळिन्दलू, कनक हारगळिन्दलू विराजिसुत्तिद्द मुखदल्लि मन्दहासवॆम्ब अमृतवन्नु सुरिसुत्तिरुव रुक्मिणीदेवियन्नु नोडि सुप्रीतनाद श्रीहरियु अवळल्लि इन्तॆन्दनु - ॥9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Turning to her who is Lakshmi herself in another form to whom He is the one resort, who always follows Him in a form suitable to any sportful forms He assumes, who looked so charming with her looks, ear-rings, gold necklaces and face brilliant with smiles sweet as nectar, Hari in great affection smiled and said:—
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -969,6 +969,11 @@ Turning to her who is Lakshmi herself in another form to whom He is the one reso
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 10–11)</summary>
+
+The Lord said:— "Why didst thou abandon those suitors, Chaidya and others, proud of their intense passion of love, though thou wast desired and sought after, O princess, by the kings who vie in wealth and splendour with the protectors of the world, who were all distinguished for their glory, wealth and beauty and well established in their strength and to whom thou wast given by thy brother and father, and why didst thou choose Us that are not in any sense of equal status?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1113,11 +1118,6 @@ Turning to her who is Lakshmi herself in another form to whom He is the one reso
 भगवान् श्रीकृष्णनु हेळिदनु — राजकुमारि! ऐश्वर्यदल्लि लोकपालरन्तिद्द, हॆच्चु प्रभावशालिगळागिद्द, श्रीमन्तरागिद्द, रूप-औदार्य-बलदल्लि अधिकरागिद्द हलवारु राजरु निन्नन्नु विवाहवागलु अपेक्षिसिद्दरु. ॥10॥
 </details>
 </details>
-
-<details><summary>Subba Rau (vv. 10–11)</summary>
-
-The Lord said:— "Why didst thou abandon those suitors, Chaidya and others, proud of their intense passion of love, though thou wast desired and sought after, O princess, by the kings who vie in wealth and splendour with the protectors of the world, who were all distinguished for their glory, wealth and beauty and well established in their strength and to whom thou wast given by thy brother and father, and why didst thou choose Us that are not in any sense of equal status?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1240,6 +1240,11 @@ The Lord said:— "Why didst thou abandon those suitors, Chaidya and others, pro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+"—Us who, O beautiful one, afraid of other kings, sought shelter in the sea and have made enemies of powerful kings and have almost relinquished the royal throne?
+</details>
+
 <details><summary>मूलम्</summary>
 
 राजभ्यो बिभ्यतः [^m12]सुभ्रूः समुद्रं शरणं गतान्।  
@@ -1304,11 +1309,6 @@ Finally Śrīla Viśvanātha Cakravartī points out that the word *tyakta-nṛp�
 निन्न तन्दॆ मत्तु अण्णन्दिरु शिशुपालनॊन्दिगॆ निन्न मदुवॆ माडुवुदागि वाग्दानवन्नू माडिद्दरु. कामोन्मत्तराद शिशुपालने मॊदलादवरु निन्नन्नु याचिसलू बन्दिद्दरु. अन्तहवरॆल्लरन्नु त्यजिसि, निनगॆ सरिदूगदिरुव नन्नन्नेकॆ नीनु मदुवॆयादॆ? सुन्दरि! नोडु, जरासन्धने मॊदलाद शत्रुराजरिगॆ हॆदरि नावु समुद्रदल्लि मनॆमाडिकॊण्डु इद्देवॆ. बलिष्ठरॊडनॆ नावु वैरवन्नु कट्टिकॊण्डिद्देवॆ. मेलागि नावु राजसिंहासनद अधिकारदिन्दलू वञ्चितरागिद्देवॆ. ॥11-12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"—Us who, O beautiful one, afraid of other kings, sought shelter in the sea and have made enemies of powerful kings and have almost relinquished the royal throne?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1318,6 +1318,11 @@ Finally Śrīla Viśvanātha Cakravartī points out that the word *tyakta-nṛp�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"O one of beautiful brows, generally those women suffer who resort to the path of those men whose ways are not distinctly known and who often tread the path not recognised by the world.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1422,11 +1427,6 @@ Finally Śrīla Viśvanātha Cakravartī points out that the word *tyakta-nṛp�
 सुन्दरिये! अस्पष्ट मार्गवुळ्ळ, लोकद जनर मार्गवन्नु अनुसरिसदॆ, विलक्षणवाद मार्गवन्नु हिडिदिरुव नम्मन्तह पुरुषर मार्गवन्नु हिडिद स्त्रीयरु प्रायशः कष्टक्कॆ ऒळगागुत्तारॆ. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"O one of beautiful brows, generally those women suffer who resort to the path of those men whose ways are not distinctly known and who often tread the path not recognised by the world.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1436,6 +1436,11 @@ Finally Śrīla Viśvanātha Cakravartī points out that the word *tyakta-nṛp�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"We are poor and we are always beloved of poor people; therefore indeed, rich people do not generally resort to Me, O beautiful one.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1548,11 +1553,6 @@ Like the Lord, His devotees are uninterested in material sense gratification, be
 सुन्दरळे! नावु यावागलू यावुदे कामनॆ इल्लदवरु आदुदरिन्द नमगॆ अन्थ निष्कञ्चनरन्नु कण्डरॆ बहळ प्रीति. ई कारणदिन्दले प्रायशः धनिकरादवरु नन्नन्नु आश्रयिसुवुदिल्ल. ॥14॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"We are poor and we are always beloved of poor people; therefore indeed, rich people do not generally resort to Me, O beautiful one.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1562,6 +1562,11 @@ Like the Lord, His devotees are uninterested in material sense gratification, be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Marriage or friendship is properly contracted only between those who are equals by wealth, by birth, power, form and income (future prosperity), but not between the high and the low.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1662,11 +1667,6 @@ Lord Kṛṣṇa here presents Himself as materially unqualified. In fact, the L
 धन, कुल, ऐश्वर्य, सौन्दर्य, आदाय - इवुगळल्लि तमगॆ समानरादवरॊन्दिगॆ विवाह मत्तु मैत्रिय सम्बन्धवन्नु बॆळॆसबेकु. तन्निन्द श्रेष्ठ अथवा कनिष्ठरॊन्दिगॆ सम्बन्ध बॆळॆसबारदु. ॥15॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"Marriage or friendship is properly contracted only between those who are equals by wealth, by birth, power, form and income (future prosperity), but not between the high and the low.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1676,6 +1676,11 @@ Lord Kṛṣṇa here presents Himself as materially unqualified. In fact, the L
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"O Vaidarbhi, without knowing the fact and without seeing far into things, We have been chosen by thee; and We are destitute of all qualities and praised for nothing.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1769,11 +1774,6 @@ Lord Kṛṣṇa here presents Himself as materially unqualified. In fact, the L
 विदर्भराजकुमारी! नीनु दूरदृष्टियिल्लदॆ ई विषयगळ कुरितु विचार माडलिल्ल. एनू तिळियद भिक्षुकरिन्द नन्न प्रशंसॆयन्नु केळि, गुणहीननाद नन्नन्नु वरिसिदॆ. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"O Vaidarbhi, without knowing the fact and without seeing far into things, We have been chosen by thee; and We are destitute of all qualities and praised for nothing.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1783,6 +1783,11 @@ Lord Kṛṣṇa here presents Himself as materially unqualified. In fact, the L
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Even now thou mayest choose some foremost Kshatriya worthy of thyself, so that thou mayst attain all real blessings both here and there.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1892,11 +1897,6 @@ Lord Kṛṣṇa continues to tease His beautiful wife, trying to provoke her lo
 देवि! ईगलू कालमिञ्चि होगिल्ल. नीनु निनगॆ अनुरूपनाद, श्रेष्ठनाद क्षत्रिय कुमारनन्नु ईगलू वरिसबहुदु. इदरिन्द इहलोक-परलोकगळ समस्त आसॆ-आकाङ्क्षॆगळु ईडेरुत्तवॆ. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"Even now thou mayest choose some foremost Kshatriya worthy of thyself, so that thou mayst attain all real blessings both here and there.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1906,6 +1906,11 @@ Lord Kṛṣṇa continues to tease His beautiful wife, trying to provoke her lo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Chaidya, Salva, Jarasandha, Dantavaktra and other kings as well as thy brother Rukmi hate Me, O beautiful one.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1994,11 +1999,6 @@ _________________
 सुन्दरी! शिशुपाल, शाल्व, जरासन्ध, दन्तवक्त्र मुन्ताद राजरु मत्तु निम्मण्ण रुक्मियू सदा काल नन्नन्नु द्वेषिसुत्तारॆ - इदु निनगॆ तिळिदे इदॆ. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"Chaidya, Salva, Jarasandha, Dantavaktra and other kings as well as thy brother Rukmi hate Me, O beautiful one.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2008,6 +2008,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Only to put down the pride of those haughty kings blinded with their prowess and intoxication, thou wast brought away by Me, as I am bent upon breaking down the pride of the wicked, O good one.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2094,11 +2099,6 @@ _________________
 कल्याणी! अवरॆल्लरू बल-पराक्रमद मददिन्द कुरुडरागिद्दरु. तम्म मुन्दॆ यारन्नू लॆक्किसुत्तिरलिल्ल. अन्तह दुष्टर गर्ववन्नू मुरियलिक्कागिये नानु निन्नन्नु अपहरिसि तन्दिरुवॆनु. इदल्लदॆ बेरॆ याव कारणवू इल्ल. ॥19॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"Only to put down the pride of those haughty kings blinded with their prowess and intoxication, thou wast brought away by Me, as I am bent upon breaking down the pride of the wicked, O good one.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2108,6 +2108,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Indeed, We are indifferent, we are no passionate lovers of women, children and wealth. We are full and satisfied with our self-realisation. We are like a light unconnected with the house or a body; We have nothing to work for''.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2215,11 +2220,6 @@ _________________
 निश्चयवागियू नावु उदासीनरु. नमगॆ पत्नी-पुत्ररल्लागली, धनदल्लागली लालसॆयिल्ल. पत्नी-पुत्ररन्नु पडॆयबेकॆम्ब कामनॆयू इल्ल. ई मनॆयल्लियू, देहदल्लियू दीपशिखॆयन्तॆ साक्षिभूतरागि निष्क्रियरागि कुळितिद्देवॆ. आत्म साक्षात्कारवन्नु पडॆदु पूर्णकामरागि कृतकृतरागिद्देवॆ. ॥20॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"Indeed, We are indifferent, we are no passionate lovers of women, children and wealth. We are full and satisfied with our self-realisation. We are like a light unconnected with the house or a body; We have nothing to work for''.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -2237,6 +2237,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Having said this, the Almighty Lord intending to remove her pride, withdrew His arms with which He had embraced her who had thought (till then) that she was the one most beloved of Him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2345,11 +2350,6 @@ _________________
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! भगवान् श्रीकृष्णनन्नु अरॆक्षणवू बिट्टिरलारदे इरुव रुक्मिणियल्लि - नानु ऎल्लरिगिन्त हॆच्चु नन्न इनियनिगॆ प्रियळागिद्देनॆ’ ऎम्ब अभिमान उण्टागित्तु. इन्तह गर्ववन्नु कळॆयलिक्कागिये भगवन्तनु इष्टन्नु हेळि सुम्मनादनु. ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— Having said this, the Almighty Lord intending to remove her pride, withdrew His arms with which He had embraced her who had thought (till then) that she was the one most beloved of Him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2361,6 +2361,11 @@ Sri Suka said:— Having said this, the Almighty Lord intending to remove her pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus hearing from the lips of the Lord, words most unpleasant and never before heard of, the queen shuddered at heart, trembled and wept in bitter anxiety.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2461,11 +2466,6 @@ _________________
 राजेन्द्रने! रुक्मिणीदेवियु तन्न परम प्रियतमनू, त्रैलोक्यनाथनू आद भगवन्तन इन्तह अप्रियवाद मातन्नु हिन्दॆ ऎन्दू केळिरलिल्ल. इन्दु केळिदाग अत्यन्त भयगॊण्डळु. हृदयवु नडुगतॊडगितु. बिक्कि-बिक्कि अळुत्ता अगाधवाद चिन्तासागरदल्लि मुळुगिहोदळु. ॥22॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus hearing from the lips of the Lord, words most unpleasant and never before heard of, the queen shuddered at heart, trembled and wept in bitter anxiety.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2477,6 +2477,11 @@ Thus hearing from the lips of the Lord, words most unpleasant and never before h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Scratching the earth with her well-formed foot graceful with rosy nails, sprinkling her breast painted with saffron, with tears coloured with collyrium she stood, her face cast down and her speech curbed by grief.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2568,11 +2573,6 @@ Thus hearing from the lips of the Lord, words most unpleasant and never before h
 आकॆयु कमलदन्तॆ कोमलवाद हागू नसुगॆम्पाद उगुरुगळुळ्ळ पाददिन्द नॆलवन्नु कॆरॆयुत्ता, काडिगॆयिन्द कप्पाद कण्णीरिनिन्द कुङ्कुमाङ्कितवाद स्तनगळन्नु नॆनॆसुत्ता, तलॆयन्नु तग्गिसि निन्तिद्दळु. अतीव दुःखदिन्दागि आकॆय कण्ठवु बिगिदु मातुनिन्तु होगित्तु. ॥23॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Scratching the earth with her well-formed foot graceful with rosy nails, sprinkling her breast painted with saffron, with tears coloured with collyrium she stood, her face cast down and her speech curbed by grief.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2584,6 +2584,11 @@ Scratching the earth with her well-formed foot graceful with rosy nails, sprinkl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The fan (chamara) dropped from the hand of Lakshmi who became insensible in extreme pain, fear and grief; her bracelets dropped from the arm that grew thinner. Her body became insensible as she was puzzled in mind and she stood with dishevelled hair like a plantain tree tossed by winds.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2696,11 +2701,6 @@ Shocked by Lord Kṛṣṇa’s words, Rukmiṇī could not understand that the 
 अत्यन्त व्यथॆ, भय, शोकद कारणगळिन्दागि विचार शक्तियु लुप्तवागित्तु. पतिय वियोगवु सम्भविसबहुदॆम्ब कारणदिन्द क्षणमात्रदल्लि कृशळागि, कैय, कङ्कणगळु उदुरिहोदवु. हिडिदिद्द चामरवु कैयिन्द जारितु. तलॆयु कॆदरित्तु. कळवळगॊण्ड बुद्धियिन्द कूडिद्द देहवु बिरुगाळिगॆ सिक्किद बाळॆयगिडवु बुडमेलागि बीळुवन्तॆ प्रज्ञाहीनळागि नॆलक्कुरुळिदळु. ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The fan (chamara) dropped from the hand of Lakshmi who became insensible in extreme pain, fear and grief; her bracelets dropped from the arm that grew thinner. Her body became insensible as she was puzzled in mind and she stood with dishevelled hair like a plantain tree tossed by winds.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2710,6 +2710,11 @@ The fan (chamara) dropped from the hand of Lakshmi who became insensible in extr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Almighty Lord Krishna observed that deep-rooted love of His consort and, being merciful, took pity on her who did not understand the superb character of the joke.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2806,11 +2811,6 @@ The fan (chamara) dropped from the hand of Lakshmi who became insensible in extr
 हास्यद हिरिमॆयन्नरियद प्रेयसिय प्रेमपाशद दार्ढ्यवन्नु कण्डु परम कारुणिकनाद भगवान् श्रीकृष्णन हृदयवु रुक्मिणिय कुरितु करुणॆयिन्द तुम्बि होयितु. ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Almighty Lord Krishna observed that deep-rooted love of His consort and, being merciful, took pity on her who did not understand the superb character of the joke.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2820,6 +2820,11 @@ The Almighty Lord Krishna observed that deep-rooted love of His consort and, bei
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Soon stepping down from the cot Krishna lifted her up with His four arms, gathered up her locks and wiped her face with His lotus hand.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2921,11 +2926,6 @@ The Lord manifested four hands so He could do all of these things simultaneously
 मरक्षणदल्ले मञ्चदिन्द कॆळगिळिदु तन्न नाल्कु कैगळिन्दलू प्रेयसियन्नु हिडिदॆत्ति कॆदरिहोगिद्द आकॆय केशपाशगळन्नु सरिपडिसि तन्न शीतलवाद करकमलगळिन्द आकॆय मुखवन्नु नेवरिसिदनु. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Soon stepping down from the cot Krishna lifted her up with His four arms, gathered up her locks and wiped her face with His lotus hand.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2935,6 +2935,11 @@ Soon stepping down from the cot Krishna lifted her up with His four arms, gather
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He also wiped her eyes full of tears and her bosom soiled with tears of grief, and embraced with His arms His true consort who never dreamt of another.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3017,11 +3022,6 @@ Soon stepping down from the cot Krishna lifted her up with His four arms, gather
 भगवन्तनु रुक्मिणिय कण्णुगळन्नु मत्तु कण्णीरिनिन्द नॆनॆदिद्द स्तनगळन्नु ऒरॆसि, तन्नल्लि अनन्य प्रेमभाववुळ्ळ आ साध्वियाद रुक्मिणियन्नु गाढवागि आलिङ्गिसिकॊण्डनु. ॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He also wiped her eyes full of tears and her bosom soiled with tears of grief, and embraced with His arms His true consort who never dreamt of another.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3031,6 +3031,11 @@ He also wiped her eyes full of tears and her bosom soiled with tears of grief, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The powerful Lord, who knows how to soothe, mercifully comforted her that was helpless, whose mind was bewildered by the superb joke and who did not (however) deserve it; for He is the resort of the righteous.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3077,11 +3082,6 @@ He also wiped her eyes full of tears and her bosom soiled with tears of grief, a
 भगवान् श्रीकृष्णनु सान्त्वनगॊळिसुवुदरल्लि, अत्यन्त कुशलनागिद्दनु मत्तु तन्न प्रेमि भक्तरिगॆ एकमात्र आश्रयनागिद्दनु. हास्यद गम्भीरतॆयिन्दागि रुक्मिणिय बुद्धियु भ्रमिसि, अत्यन्त दीनळागिरुवुदन्नु कण्डु श्रीकृष्णनु तन्न प्रेयसियन्नु नयद मातुगळिन्द समाधान गॊळिसिदनु. ॥28॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The powerful Lord, who knows how to soothe, mercifully comforted her that was helpless, whose mind was bewildered by the superb joke and who did not (however) deserve it; for He is the resort of the righteous.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -3099,6 +3099,11 @@ The powerful Lord, who knows how to soothe, mercifully comforted her that was he
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord said:—No. Do not, O Vaidarbhi, think ill of Me. I know Thee absolutely devoted to Me, O beautiful lady; merely fond of hearing thee talk, I devised a joke.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3204,11 +3209,6 @@ According to Śrīla Viśvanātha Cakravartī, Lord Kṛṣṇa spoke the presen
 भगवान् श्रीकृष्णनु हेळिदनु — विदर्भनन्दिनिये! नन्नल्लि नीनु दोषवॆणिसबेड. नीनु एकमात्र नन्नल्ले परायणळागिरुवॆ ऎम्बुदन्नु नानु बल्लॆनु. प्रिय सहचरिये! निन्न प्रेमपूर्णवाद मातन्नु केळलॆन्दे नानु विनोदक्कागि, हीगॆ मातनाडिदॆ. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord said:—No. Do not, O Vaidarbhi, think ill of Me. I know Thee absolutely devoted to Me, O beautiful lady; merely fond of hearing thee talk, I devised a joke.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3218,6 +3218,11 @@ The Lord said:—No. Do not, O Vaidarbhi, think ill of Me. I know Thee absolutel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+—Merely to see Thy face with the lips quivering in impatient love, with the corners of the eyes red while darting thy glances and with thy beautiful brows knit together.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3367,11 +3372,6 @@ The Lord said:—No. Do not, O Vaidarbhi, think ill of Me. I know Thee absolutel
 सुन्दरिये! प्रणयकोपदिन्द निन्न कॆम्पाद तुटिगळु अदुरुवुदन्नू, नसुगॆम्पाद कडॆगण्ण नोटवन्नू, गण्टिक्किद सुन्दरवाद हुब्बुगळन्नु, मुनिसिनिन्द कूडिद मुद्दु मुखवन्नू नोडबेकॆन्दे नानु हीगॆ हेळिदॆ. ॥30॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-—Merely to see Thy face with the lips quivering in impatient love, with the corners of the eyes red while darting thy glances and with thy beautiful brows knit together.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3381,6 +3381,11 @@ The Lord said:—No. Do not, O Vaidarbhi, think ill of Me. I know Thee absolutel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+This, indeed, O timid damsel, is the supreme gain in the household life to those that live as householders that some hours are spent jocularly with their better halves.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3450,11 +3455,6 @@ The word *bhāmini* indicates an angry, passionate, temperamental woman. Since l
 परमप्रियळाद भामिनिये! मनॆय कॆलस-कार्यगळल्लि हगलु-रात्रियू तॊडगिरुव गृहस्थरिगॆ तन्न प्रियतमॆयाद अर्धाङ्गियॊडनॆ स्वल्प कालवादरू परिहास-विनोददल्लि कळॆयुवुदे महत्तरवाद ऒन्दु लाभवल्लवे? ॥31॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-This, indeed, O timid damsel, is the supreme gain in the household life to those that live as householders that some hours are spent jocularly with their better halves.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -3472,6 +3472,11 @@ This, indeed, O timid damsel, is the supreme gain in the household life to those
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:—O king, thus soothed by the Lord she understood that to be but a joke and got over the fear of being forsaken by the Lord.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3566,11 +3571,6 @@ This, indeed, O timid damsel, is the supreme gain in the household life to those
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — राजेन्द्रने! भगवान् श्रीकृष्णनु तन्न प्रेयसियन्नु हीगॆ नय विनयवाद मातुगळिन्द समाधानगॊळिसलु, तन्न प्रियकरनु हेळिदुदु हास्यक्कागि ऎन्दु तिळिद रुक्मिणियु तन्नन्नु परित्याग माडिबिडुवनो ऎम्ब भयवन्नु त्यजिसि निश्चिन्तळादळु. ॥32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:—O king, thus soothed by the Lord she understood that to be but a joke and got over the fear of being forsaken by the Lord.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3580,6 +3580,11 @@ Sri Suka said:—O king, thus soothed by the Lord she understood that to be but 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Observing the countenance of the Almighty Lord she spoke to Purushottama with bashful smiles and fascinating glances.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3646,11 +3651,6 @@ Sri Suka said:—O king, thus soothed by the Lord she understood that to be but 
 परीक्षितने! ईग आकॆयु नाचिकॆयिन्द कूडिद प्रेमपूर्णवाद कडॆगण्ण नोटदिन्द पुरुष श्रेष्ठनाद भगवान् श्रीकृष्णनन्नु वीक्षिसुत्ता मधुरवाद मातिनिन्द इन्तॆन्दळु. ॥33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Observing the countenance of the Almighty Lord she spoke to Purushottama with bashful smiles and fascinating glances.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -3670,6 +3670,11 @@ Observing the countenance of the Almighty Lord she spoke to Purushottama with ba
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Rukmini said:—True, indeed, O Lord of lotus eyes, is what Thou tellest me that I am not a proper match for Thy Almighty absolutely perfect self, for Thou art the Almighty Ruler of the three (Brahma, Rudra etc)., ever blessed in Thine own greatness (glory), whereas invested with the gunas of Prakriti am I whose feet are sought after only by the ignorant.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3875,11 +3880,6 @@ First she responds to Śrī Kṛṣṇa’s statement in text 11 of this chapter
 रुक्मिणीदेवियु हेळिदळु — कमलाक्षने! नीनु हेळिरुवुदु सरियागिये इदॆ. बहळ दॊड्डवनाद निनगॆ नानु खण्डितवागियू समानळल्ल. अपारवाद महिमॆयुळ्ळ, स्वस्वरूपदल्लि आनन्दवन्नु हॊन्दुव, त्रिगुणगळिगॆ स्वामियाद, ब्रह्मादि देवतॆगळिन्द सेवितनाद षड्गुणैश्वर्य सम्पन्ननाद नीनॆल्लि? त्रिगुणात्मक प्रकृतियागि, लापेक्षिगळाद मूढरिन्द वन्दिसल्पडुव पादगळुळ्ळ नानॆल्लि? ॥34॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Rukmini said:—True, indeed, O Lord of lotus eyes, is what Thou tellest me that I am not a proper match for Thy Almighty absolutely perfect self, for Thou art the Almighty Ruler of the three (Brahma, Rudra etc)., ever blessed in Thine own greatness (glory), whereas invested with the gunas of Prakriti am I whose feet are sought after only by the ignorant.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3891,6 +3891,11 @@ Rukmini said:—True, indeed, O Lord of lotus eyes, is what Thou tellest me that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+True, O Lord of surpassing activity, of mighty strides, Thou, as if afraid of the objects of sense, abidest in the sea and in the heart. Being pure Atman of infinite consciousness Thou art eternally at war with the wicked senses, with those that are under their influence; for even by Thy worshippers, the position of a king is avoided as one of blinding darkness.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4067,11 +4072,6 @@ In the same verse Kṛṣṇa stated, *tyakta-nṛpāsanān:* “We renounced th
 त्रिविक्रमस्वरूपने! ‘राजरिगॆ हॆदरि समुद्रवन्नु सेरिकॊण्डिरुवॆवु’ ऎन्दु नीनु हेळिदुदु सरिये; आदरॆ राजरॆन्दरॆ भूमण्डलदराजरल्ल. सत्त्वरजस्तमगळॆम्ब मूवरु राजरु. अवरिगॆ हॆदरि नीनु अन्तःकरणरूपवाद समुद्रदल्लि, सच्चिदानन्दमयवाद आत्मस्वरूपदल्लि राराजिसुत्तिरुवॆ. ‘बलिष्ठरॊडनॆ द्वेषवन्नु कट्टिकॊण्डवरु’ ऎन्दु हेळिकॊण्डॆ. इदू निजवे. महाबलिष्ठवादुदु ई इन्द्रियगळे. अवरॊन्दिगॆ निन्न वैरविद्दे इदॆ. ‘राजसिंहासनदिन्द वञ्चितरादवरु’ ऎन्दु हेळिदुदू सरिये. निन्न पाद सेवकरू कूड राजपदवियन्नु अज्ञानान्धकार मयवादुदॆन्दु धिक्करिसुवाग, नित्यतृप्तनू आप्त कामनू आद निन्न विषयदल्लि हेळुवुदेनिदॆ? ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-True, O Lord of surpassing activity, of mighty strides, Thou, as if afraid of the objects of sense, abidest in the sea and in the heart. Being pure Atman of infinite consciousness Thou art eternally at war with the wicked senses, with those that are under their influence; for even by Thy worshippers, the position of a king is avoided as one of blinding darkness.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4083,6 +4083,11 @@ True, O Lord of surpassing activity, of mighty strides, Thou, as if afraid of th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Not distinctly discernible is the way of the sages that are constantly drinking of the honey of Thy lotus feet. It is indeed difficult even to conceive for those of bestial nature. (More so is Thy course). For, O Perfect one, the course of the Supreme Being, Thyself, is not of this world; and naturally so that of those who are devoted to Thee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4210,11 +4215,6 @@ In the present verse Rukmiṇī is taking the term *aloka-patham* to mean “unw
 नावु स्पष्टवाद मार्गविल्लदवरॆन्दू, लौकक व्यवहारगळन्नु पालिसतक्क वरल्लवॆन्दू, हेळिकॊण्डॆ; इदू यथार्थवे आगिदॆ. एकॆन्दरॆ, निन्न पादपद्मगळ मकरन्दवन्नु सेविसुववर मार्गवू अस्पष्टवागिरुत्तदॆ मत्तु विषयगळल्लि मैमरॆत नरपशुगळिन्द अदन्नु ऊहिसलु साध्यवागुवुदिल्ल. ओ अनन्तने! निन्न मार्गदल्लि नडॆयुव निन्न भक्तर चेष्टॆगळू प्रायशः अलौकिकवागिरुवाग समस्त शक्तिगळ मत्तु ऐश्वर्यगळ आश्रयनाद निन्न चेष्टॆगळु अलौकिवागिरुवुदरल्लि हेळुवुदेनिदॆ? ॥36॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Not distinctly discernible is the way of the sages that are constantly drinking of the honey of Thy lotus feet. It is indeed difficult even to conceive for those of bestial nature. (More so is Thy course). For, O Perfect one, the course of the Supreme Being, Thyself, is not of this world; and naturally so that of those who are devoted to Thee.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4226,6 +4226,11 @@ Not distinctly discernible is the way of the sages that are constantly drinking 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Poor art Thou? Certainly not. For to Thee Brahma and others who accept the offerings (at sacrifices) bear tributes; those who are given to nourish their own life and are blinded by their worldly wealth, do not know Thee as the chastiser. Thou art the most beloved of the gods and they are beloved of Thee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4404,11 +4409,6 @@ In more conventional terms, people who are proud of their great wealth do not bo
 नावु अकिञ्चनरु ऎन्दु हेळिकॊण्डॆ, आदरॆ निन्न अकिञ्चनतॆ दरिद्रतॆयल्ल. नीनल्लदॆ बेरॆ याव वस्तुवू इल्लदिरुवुदरिन्द ऎल्लवू नीने आगिरुवॆ ऎम्बुदे अर्थवागिदॆ. निन्न बळियल्लि इट्टुकॊळ्ळलिक्कागि एनू इल्ल. आदरॆ यारु ब्रह्मादि देवतॆगळन्नु पूजिसुवरो, काणिकॆगळन्नु अर्पिसुवरो आ जनरे निन्नन्नू पूजिसुत्तले इरुत्तारॆ. नीनु अवरिगॆ प्रियनागिरुवॆ, अवरु निनगॆ प्रियरागिरुवरु. धनाढ्यरादवरु नन्नन्नु भजिसुवुदिल्ल ऎन्दु नीनु हेळिदुदू उचितवे आगिदॆ. तम्म श्रीमन्तिकॆय अभिमानदिन्द कुरुडरागि, इन्द्रियगळन्नु तृप्तिपडिसुवुदरल्ले तॊडगिरुववरु निन्नन्नु भजिसुवुदिल्ल, सेविसुवुदिल्ल. नीने मृत्यु(काल)रूपदिन्द अवर तलॆय मेलॆ कुळितिरुवॆ ऎम्बुदन्नू अवरु तिळियरु. ॥37॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Poor art Thou? Certainly not. For to Thee Brahma and others who accept the offerings (at sacrifices) bear tributes; those who are given to nourish their own life and are blinded by their worldly wealth, do not know Thee as the chastiser. Thou art the most beloved of the gods and they are beloved of Thee.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4420,6 +4420,11 @@ Poor art Thou? Certainly not. For to Thee Brahma and others who accept the offer
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thou art indeed the embodiment of all the purposes of man and the very fruit, seeking after which wise men renounce everything else; and of them, O Lord, association with Thee is most deserved, but not of the man and the woman given to enjoyments and doomed to pleasure and pain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4574,11 +4579,6 @@ nottamādhamayoḥ kvacit*
 जगत्तिनल्लि जीविय वाञ्छनीयवाद धर्म, अर्थ, काम, मोक्ष - इवॆल्लदर रूपदल्लि नीने प्रकटनागिरुवॆ. समस्त वृत्ति-प्रवृत्तिगळु, साधनॆगळु, सिद्धिगळु मत्तु साध्यगळु इवॆल्लदर फलस्वरूप नीनॆ आगिरुवॆ. विचार शीलराद जनरु निन्नन्नु पडॆयलिक्कागि, ऎल्लवन्नू बिट्टुबिडुत्तारॆ. भगवन्ता! अन्तह विवेकी जनरॊन्दिगॆ निन्न सम्बन्धवागबेकु. स्त्री-पुरुषर सहवासदिन्द दॊरकुव सुख अथवा दुःखगळिगॆ वशीभूतराद जनरु ऎन्दिगू निन्नॊन्दिगॆ सम्बन्ध बॆळॆसलु योग्यरागिरुवुदिल्ल. ॥38॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thou art indeed the embodiment of all the purposes of man and the very fruit, seeking after which wise men renounce everything else; and of them, O Lord, association with Thee is most deserved, but not of the man and the woman given to enjoyments and doomed to pleasure and pain.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4590,6 +4590,11 @@ Thou art indeed the embodiment of all the purposes of man and the very fruit, se
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thou art of that supreme glory which is described by sages of perfect self-discipline. Thou art the most beloved thing, being Atman; so by me Thou hast been chosen as the one that bestows Atman on the devotees when Brahma, Rudra and Indra whose fortune and blessings are terminated by the force of time which is directed by a slight motion of Thy brows, were abandoned (as unfit), why reckon others?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4707,11 +4712,6 @@ This is Queen Rukmiṇī’s refutation of Lord Kṛṣṇa’s statement in tex
 भिक्षुकरिन्द व्यर्थवागि प्रशंसिसल्पडुववनु ऎन्दु हेळिकॊण्डिरुवॆ. आदरॆ याव भिक्षुकरु? परम शान्तरू, सन्न्यासिगळू, महापराधियन्नु शिक्षिसबारदॆन्दु निश्चयिसिकॊण्डवरू आद महात्मरु निन्न महिमॆयन्नु वर्णिसिरुवरु. नानु दूरदर्शित्वविल्लदॆ निन्नन्नु वरिसलिल्ल. नीनु समस्त जगत्तिन आत्मनागिरुवॆ. निन्न प्रेमिगळिगॆ निन्नन्ने कॊट्टु कॊळ्ळुवॆ. नीनु केवल हुब्बन्नु हारिसिद मात्रदिन्द प्रेरितवाद कालवु ब्रह्मेन्द्रादिगळ ऐश्वर्यवन्नू, आकाङ्क्षॆगळन्नू ध्वंसमाडिबिडुत्तदॆ. इदन्नु तिळिदे नानु अवरन्नु त्यागमाडिरुवॆनु. हागिरुवाग बेरॆ यवर विषयदल्लि हेळुवुदेनिदॆ? ॥39॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thou art of that supreme glory which is described by sages of perfect self-discipline. Thou art the most beloved thing, being Atman; so by me Thou hast been chosen as the one that bestows Atman on the devotees when Brahma, Rudra and Indra whose fortune and blessings are terminated by the force of time which is directed by a slight motion of Thy brows, were abandoned (as unfit), why reckon others?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4723,6 +4723,11 @@ Thou art of that supreme glory which is described by sages of perfect self-disci
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+That word of Thine has no meaning, O elder brother of Gada, who by the mere twanging of the Sarnga bow, puttest kings to flight and broughtest me away, just like a lion that puts other beasts to flight and appropriates his own prey. Is it true that afraid of them Thou hast sought shelter in the sea?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4830,11 +4835,6 @@ In text 12 of this chapter Lord Kṛṣṇa said, *rājabhyo bibhyataḥ su-bhru
 गदाग्रजने! सिंहवु तन्न गर्जनॆयिन्द काडिन मृगगळन्नु ओडिसि, अदर भागवन्नु कच्चिकॊण्डु होगुवन्तॆ केवल शार्ङ्गधनुस्सिन टङ्कारदिन्दले समस्त राजरन्नु ओडिसि, निन्न दासियाद नन्नन्नु अपहरिसिकॊण्डु बन्दिरुवॆ. इदक्कॆ नाने साक्षियागिद्देनॆ. हीगिरुवाग राजरिगॆ हॆदरि समुद्रवन्नु आश्रयिसिरुवॆनु ऎम्ब निन्न मातु युक्तियुक्तवागि काणुवुदिल्ल. ॥40॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-That word of Thine has no meaning, O elder brother of Gada, who by the mere twanging of the Sarnga bow, puttest kings to flight and broughtest me away, just like a lion that puts other beasts to flight and appropriates his own prey. Is it true that afraid of them Thou hast sought shelter in the sea?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4846,6 +4846,11 @@ That word of Thine has no meaning, O elder brother of Gada, who by the mere twan
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O Ambujaksha, are those great kings, viz., Prithu, Rishabha, Nahusha, Gaya and others who, yearning after Thee, abandoned their kingdom of undivided authority and went into the forest—are those kings put to suffering for having sought Thy feet?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4952,11 +4957,6 @@ Here Queen Rukmiṇī refutes the ideas put forth by Lord Kṛṣṇa in text 13
 कमलनयन! ‘नन्नन्नु अनुसरिसिदवरु प्रायशः कष्टवन्ने पडुत्तारॆ’ ऎन्दु नीनु हेगॆ हेळबल्लॆ? हिन्दॆ अङ्ग, पृथु, भरत, ययाति, गय इवे मॊदलाद राजाधिराजरु तम्म एकच्छत्र साम्राज्यवन्नु परित्यजिसि केवल निन्नन्नु सेरबेकॆम्ब महत्वाकाङ्क्षॆयिन्द तपस्सु माडलु अरण्यक्कॆ होदरु. निन्नन्नु अनुसरणॆ माडिद अवरु एनादरू कष्टवन्नु अनुभविसुत्तिरुवरे? ॥41॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O Ambujaksha, are those great kings, viz., Prithu, Rishabha, Nahusha, Gaya and others who, yearning after Thee, abandoned their kingdom of undivided authority and went into the forest—are those kings put to suffering for having sought Thy feet?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4968,6 +4968,11 @@ O Ambujaksha, are those great kings, viz., Prithu, Rishabha, Nahusha, Gaya and o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Who having a clear insight into the real purpose, mortal as she may be, would after once enjoying the fragrance of Thy lotus feet sung by the righteous and the heaven to all creatures, the abode of Lakshmi and all excellent qualities—who would neglect Thee and resort to any other that is ever subject to the great fear (of Samsara, for every one other than Thyself is subject to the fear of Samsara).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5112,11 +5117,6 @@ In text 16 Lord Kṛṣṇa claimed that He was *guṇair hīnāḥ,* “bereft 
 बेरॆ यारादरू राजकुमारनन्नु वरिसॆन्दु नीनु ननगॆ सलहॆ माडिदॆ. भगवन्ता! नीनु समस्त गुणगळिगॆ एकमात्र आश्रयनागिरुवॆ. सत्पुरुषरु निन्न चरण कमलगळ गन्धवन्नु आघ्राणिसि अवन्नु गान माडुत्तले इरुत्तारॆ. दिव्यवाद आ निन्न चरण कमलगळ आश्रयवन्नु हॊन्दिदॊडनॆये संसारद पाप-तापगळिन्द मुक्ति सिगुत्तदॆ. लक्ष्मियु सदाकाल अवुगळल्ले निवासमाडिकॊण्डिद्दाळॆ. तन्न स्वार्थ परमार्थगळन्नु चॆन्नागि तिळिदिरुव याव स्त्रीयु ताने ऒम्मॆ अन्तह चरणकमलगळ गन्धवन्नु आघ्राणिसिद बळिक अदन्नु तिरस्करिसि, हुट्टु-सावुगळ, रोग-रुजिनगळ भयदिन्द पीडितराद मनुष्यरन्नु वरिसियाळु? बुद्धिवन्तॆयाद याव स्त्रीयू हागॆ माडलारळु. ॥42॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Who having a clear insight into the real purpose, mortal as she may be, would after once enjoying the fragrance of Thy lotus feet sung by the righteous and the heaven to all creatures, the abode of Lakshmi and all excellent qualities—who would neglect Thee and resort to any other that is ever subject to the great fear (of Samsara, for every one other than Thyself is subject to the fear of Samsara).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5128,6 +5128,11 @@ Who having a clear insight into the real purpose, mortal as she may be, would af
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O Supreme Ruler of the worlds, I resorted to Thee as the most suitable one (most worthy of me); Thou art the Atman that can shower all the desired blessings both here and hereafter. May I, wandering through many courses, have for my asylum Thy feet that stand by Thy worshipper and release him from the false life here (Samsara).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5262,11 +5267,6 @@ It is understood that Śrīmatī Rukmiṇī-devī is the eternally liberated con
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-O Supreme Ruler of the worlds, I resorted to Thee as the most suitable one (most worthy of me); Thou art the Atman that can shower all the desired blessings both here and hereafter. May I, wandering through many courses, have for my asylum Thy feet that stand by Thy worshipper and release him from the false life here (Samsara).
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^४]: श्रुतिभिर्
@@ -5282,6 +5282,11 @@ O Supreme Ruler of the worlds, I resorted to Thee as the most suitable one (most
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O destroyer of foes, let those kings mentioned by Thee who in their homes behave towards their women like the donkey, the bull, the dog, the cat, or the slave, be the lot of that (unfortunate) woman whose ears Thy story sung in the courts of Siva and Brahma has not reached.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5422,11 +5427,6 @@ According to Śrīla Śrīdhara Svāmī, these fiery words of Queen Rukmiṇī�
 अच्युतने! शत्रुध्वंसने! कत्तॆगळन्तॆ, ऎत्तुगळन्तॆ, कुदुरॆगळन्तॆ, बॆक्कुगळन्तॆ मत्तु भृत्यरन्तॆ अरमनॆयल्लि हॆङ्गसर सेवॆ माडिकॊण्डिरुव राजर कुरितु वरिसलु नीनु सङ्केत माडिरुवॆ. आदरॆ शङ्कर, ब्रह्मादि देवतॆगळ सभॆयल्लि गानमाडल्पडुव निन्न लीलाकथॆगळु यार किविगळल्लि प्रवेश माडलिल्लवो अन्तह दुर्भाग्यराद स्त्रीयरे आ राजरन्नु वरिसलि. ॥44॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O destroyer of foes, let those kings mentioned by Thee who in their homes behave towards their women like the donkey, the bull, the dog, the cat, or the slave, be the lot of that (unfortunate) woman whose ears Thy story sung in the courts of Siva and Brahma has not reached.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5438,6 +5438,11 @@ O destroyer of foes, let those kings mentioned by Thee who in their homes behave
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+That woman who has not at all known the fragrance of honey in the lotus of Thy feet, resorts in her ignorance, to one whom she mistakes for her beloved one and who is verily a living corpse, covered with skin, moustache, hair, nails and filled with flesh, bones, blood, worms, refuse, phlegm, bile and wind.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5613,11 +5618,6 @@ Those who have no practical experience of the beauty and purity of Kṛṣṇa o
 ई मनुष्य शरीरवु जीविसिद्दरू हॆणदन्तॆ इदॆ. मेलिनिन्द चर्म, गड्ड-मीसॆ, रोम, नख, कूदलुगळिन्द मुच्चिरुत्तदॆ. आदरॆ इदरॊळगॆ मांस, ऎलुबु, रक्त, क्रिमि, मलमूत्र, कफ-पित्त वातगळिन्द तुम्बिदॆ. ऎन्दिगू निन्न चरणारविन्दद मकरन्दवन्नु आघ्राणिसद मूढ स्त्रीयरे इन्तहवरन्नु तम्म प्रियतमनॆन्दु तिळिदु सेविसुत्तिरुवरु. ॥45॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-That woman who has not at all known the fragrance of honey in the lotus of Thy feet, resorts in her ignorance, to one whom she mistakes for her beloved one and who is verily a living corpse, covered with skin, moustache, hair, nails and filled with flesh, bones, blood, worms, refuse, phlegm, bile and wind.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5629,6 +5629,11 @@ That woman who has not at all known the fragrance of honey in the lotus of Thy f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O Ambujaksha, pray, let me cherish love to Thy feet, as Thou art blessed in Thyself and dost not see any thing higher than Thyself. That Thou, who hast for the prosperity of this world largely assumed Rajas, lookest on me, is indeed the highest grace shown unto us (me).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5877,11 +5882,6 @@ Here, however, Queen Rukmiṇī humbly identifies herself with the Lord’s exte
 कमलाक्षने! नीनु आत्मारामनागिरुवॆ. नानु सुन्दरळागिद्देनॆ, गुणवतियागिद्देनॆ इदर कडॆगॆ निन्न दृष्टिये होगुवुदिल्ल. आद्दरिन्द नीनु उदासीननागिरुवुदु स्वाभाविकवे आगिदॆ. हीगिद्दरू निन्न चरणकमलगळल्लि नन्न अनुरागवु सुदृढवागिरलॆन्दे ननगॆ अभिलाषॆयु. नीनु ई जगत्तिन अभिवृद्धिगॆ उत्कट रजोगुणवन्नु स्वीकरिसि नन्न कडॆगॆ नोडिदागले निन्न परमानुग्रहवागिदॆ.॥46॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O Ambujaksha, pray, let me cherish love to Thy feet, as Thou art blessed in Thyself and dost not see any thing higher than Thyself. That Thou, who hast for the prosperity of this world largely assumed Rajas, lookest on me, is indeed the highest grace shown unto us (me).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5891,6 +5891,11 @@ O Ambujaksha, pray, let me cherish love to Thy feet, as Thou art blessed in Thys
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+I do not think, O Madhusudana, Thy words are without real sense. In some cases one may, even as a girl, conceive true love as Amba did.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6042,11 +6047,6 @@ Having refuted everything Lord Kṛṣṇa said, Śrīmatī Rukmiṇī, in a gra
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-I do not think, O Madhusudana, Thy words are without real sense. In some cases one may, even as a girl, conceive true love as Amba did.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^७]: एव इति श्रीधरः
@@ -6060,6 +6060,11 @@ I do not think, O Madhusudana, Thy words are without real sense. In some cases o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+But though married, the heart of an unchaste woman goes every moment after a new object. Therefore a sensible man ought not to choose such a woman, and, if he should do, he falls from either world.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6142,11 +6147,6 @@ _________________
 कुलटॆयाद स्त्रीयळ मनस्सु विवाहवाद बळिकवू हॊस-हॊस पुरुषर कडॆगॆ सॆळॆयल्पडुत्तदॆ. बुद्धिवन्तनादवनु इन्तह कुलटॆयाद स्त्रीयन्नु इट्टुकॊळ्ळबारदु. अन्तहवळन्नु तन्नवळन्नागिसिकॊळ्ळुववरु इह-पर ऎरडू लोकगळन्नु कळॆदुकॊळ्ळुवरु. उभय भ्रष्टरागुवरु. ॥48॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-But though married, the heart of an unchaste woman goes every moment after a new object. Therefore a sensible man ought not to choose such a woman, and, if he should do, he falls from either world.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -6161,6 +6161,11 @@ But though married, the heart of an unchaste woman goes every moment after a new
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord said:— "O chaste one, O princess, only with the desire to hear such expressions from thee, we put thee to test. And now thou hast rightly interpreted all that I said.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6265,11 +6270,6 @@ _________________
 भगवान् श्रीकृष्णनु हेळिदनु — साध्विये! राजकुमारिये! निन्न इन्तह मातुगळन्नु केळ बेकॆन्दे नानु निन्नल्लि हीगॆ परिहासद मातुगळन्नाडिदॆ. नानु हेळिदुदक्कॆ निन्न व्याख्यानवु समञ्जसवागिदॆ. सत्यवागियू इदॆ. ॥49॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord said:— "O chaste one, O princess, only with the desire to hear such expressions from thee, we put thee to test. And now thou hast rightly interpreted all that I said.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6279,6 +6279,11 @@ The Lord said:— "O chaste one, O princess, only with the desire to hear such e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“Whatever blessings thou seekest of Me for the purpose of eschewing desires, O brilliiant one, always thou hast them all, O auspicious one, as thou art absolutely devoted to Me.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6414,11 +6419,6 @@ The Lord said:— "O chaste one, O princess, only with the desire to hear such e
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-“Whatever blessings thou seekest of Me for the purpose of eschewing desires, O brilliiant one, always thou hast them all, O auspicious one, as thou art absolutely devoted to Me.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^८]: भामिनि
@@ -6432,6 +6432,11 @@ The Lord said:— "O chaste one, O princess, only with the desire to hear such e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“O faultless one, evident is thy love to thy Lord and thy truthfulness to Him: for though tried to be shaken by My word thy heart was not drawn away from Me.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6567,11 +6572,6 @@ sa premā parikīrtitaḥ*
 पुण्यात्मळे! नानु निन्न पतिप्रेमवन्नू, पातिव्रत्यवन्नू चॆन्नागि कण्डुकॊण्डॆ. बुद्धियन्नु कदलिसबहुदाद नन्न मातुगळिन्दलू निन्न बुद्धियु नन्निन्द स्वल्पवादरू विचलितवागलिल्ल. ॥51॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“O faultless one, evident is thy love to thy Lord and thy truthfulness to Him: for though tried to be shaken by My word thy heart was not drawn away from Me.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6581,6 +6581,11 @@ sa premā parikīrtitaḥ*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“By My Maya deluded indeed are those who by Tapas, and austere vows, worship Me, the Lord of Moksha, for the trifling joys of married life here, having given their heart to pleasures.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6742,11 +6747,6 @@ The word *dāmpatye* indicates the relationship between husband and wife. Lusty 
 प्रिये! नानु मोक्षक्कॆ स्वामियागिरुवॆनु. जनरन्नु संसार सागरदिन्द पारु माडुत्तेनॆ. नाना विधद व्रत, तपस्सु माडुत्ता दाम्पत्य जीवनद विषय-सुखद अभिलाषॆयिन्द नन्न भजनॆ माडुव सकाम पुरुषरु नन्न मायॆयिन्द मोहितरागिद्दारॆ. ॥52॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“By My Maya deluded indeed are those who by Tapas, and austere vows, worship Me, the Lord of Moksha, for the trifling joys of married life here, having given their heart to pleasures.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6758,6 +6758,11 @@ The word *dāmpatye* indicates the relationship between husband and wife. Lusty 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“O blessed one, those who having propitiated Me who can grant Moksha and wealth, desire only wealth of Me, the bestower thereof, are really a poor lot: those enjoyments may be had for men even in hell, i. e., in the lowest orders of life. For such men as are given to sense-gratification, even the attainment of hell would be most appropriate.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6886,11 +6891,6 @@ According to Śrīla Viśvanātha Cakravartī, one can easily obtain female asso
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-“O blessed one, those who having propitiated Me who can grant Moksha and wealth, desire only wealth of Me, the bestower thereof, are really a poor lot: those enjoyments may be had for men even in hell, i. e., in the lowest orders of life. For such men as are given to sense-gratification, even the attainment of hell would be most appropriate.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^९]: भामिन्य्
@@ -6906,6 +6906,11 @@ According to Śrīla Viśvanātha Cakravartī, one can easily obtain female asso
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“Fortunately, O Deity of the house, thou hast constantly proved on thy part that attachment to Me which would lead to release from Samsara. It is impracticable for the wicked and especially for the deceitful woman full of wicked (low) thoughts and seeking to gratify her (physical) life.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7017,11 +7022,6 @@ _________________
 गृहेश्वरिये! प्राणप्रियळे! नीनु अदृष्टवशदिन्द संसारबन्धनदिन्द विमुक्तगॊळिसुव नन्न सेवॆयन्नु निरन्तरवागि माडुत्तिरुवॆ. दुष्टरादवरु हीगॆन्दू माडलाररु. अदरल्लियू दुष्टवाद कामनॆगळिन्द तुम्बिहोगुव मनस्सुळ्ळ. इन्द्रियगळ तृप्तिगागि अनेक वञ्चनॆगळन्नु माडुव हॆङ्गसिगॆ इन्तह निष्काम सेवॆयन्नन्तू माडलु साध्यवे आगुवुदिल्ल. ॥54॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“Fortunately, O Deity of the house, thou hast constantly proved on thy part that attachment to Me which would lead to release from Samsara. It is impracticable for the wicked and especially for the deceitful woman full of wicked (low) thoughts and seeking to gratify her (physical) life.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7033,6 +7033,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“I do not, O proud one, think that in the range of domestic life there is a love or wife like unto thee who despised, at the time of marriage, the kings that had assembled for the purpose and sent a Brahmin with a confidential message to Me of whom thou hadst but heard good accounts.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7149,11 +7154,6 @@ _________________
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-“I do not, O proud one, think that in the range of domestic life there is a love or wife like unto thee who despised, at the time of marriage, the kings that had assembled for the purpose and sent a Brahmin with a confidential message to Me of whom thou hadst but heard good accounts.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१०]: रहो हरो, रहो अहो
@@ -7169,6 +7169,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“For fear of separation from me, Thou spokest no word, but patiently borest the grief caused by My deforming thy brother defeated in battle and his punishment while playing at dice on the occasion of (Aniruddha's) marriage. And by character thou hast won Me over.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7272,11 +7277,6 @@ Here Lord Kṛṣṇa refers to an event that will be described in the next chap
 निन्नन्नु अपहरिसिकॊण्डु बरुवाग निन्न अण्णनन्नु युद्धदल्लि गॆद्दु विरूपगॊळिसिद्दॆ हागू अनिरुद्धन विवाह महोत्सवदल्लि पगडॆ याडुवाग बलरामनु रुक्मियन्नु कॊन्दुहाकिदनु. आदरॆ नन्निन्द वियोगवागुव भयदिन्द नीनु मौनवागि ऎल्ल दुःखवन्नु नुङ्गिकॊण्डॆ. नन्नल्लि ऒन्दु मातू आडलिल्ल. निन्न ई गुणदिन्द नानु निन्न वशनागिबिट्टिद्देनॆ. ॥56॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“For fear of separation from me, Thou spokest no word, but patiently borest the grief caused by My deforming thy brother defeated in battle and his punishment while playing at dice on the occasion of (Aniruddha's) marriage. And by character thou hast won Me over.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7288,6 +7288,11 @@ Here Lord Kṛṣṇa refers to an event that will be described in the next chap
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"With a very clear message, a messenger was despatched by thee for the sake of My favour: when I was delaying thou thoughtest all this world void and wast prepared to cast off thy body as another was not worthy of it and it is that we appreciate in thee''
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7388,11 +7393,6 @@ Here Lord Kṛṣṇa refers to an event that will be described in the next chap
 नीनु नन्न प्राप्तिगागि ब्राह्मणन मूलक गुप्त सन्देशवन्नु कळिसिद्दॆ, आदरॆ नानु तलुपलु स्वल्प तडवादाग निनगॆ इडी जगत्ते शून्यवादन्तागित्तु. आ समयदल्लि निन्न ई सर्वाङ्ग सुन्दर शरीरवन्नु बेरॆ यारिगू अर्पिसुवुदु योग्यवल्लवॆन्दु तिळिदु अदन्नु बिट्टु बिडुव सङ्कल्पवन्नु माडिदॆ. निन्न ई प्रेमभाववु निन्नॊळगॆ इरलि. इदक्कॆ बदलागि नानु एनन्नू कॊडलारॆ. सर्वोच्चवाद निन्न ई प्रेमभाववन्नु नानु अभिनन्दिसुत्तेनॆ. ॥57॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"With a very clear message, a messenger was despatched by thee for the sake of My favour: when I was delaying thou thoughtest all this world void and wast prepared to cast off thy body as another was not worthy of it and it is that we appreciate in thee''
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -7407,6 +7407,11 @@ Here Lord Kṛṣṇa refers to an event that will be described in the next chap
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:—The glorious Lord of the Universe, who is blessed in Himself, sported with Rama, imitating the human world in these love-conversations.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7534,11 +7539,6 @@ The word *viḍambayan* means “imitating” and also “ridiculing.” The Lor
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:—The glorious Lord of the Universe, who is blessed in Himself, sported with Rama, imitating the human world in these love-conversations.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^११]: देवकी-सुतः इति तोषणी-सम्मत-पाठः ।
@@ -7552,6 +7552,11 @@ Sri Suka said:—The glorious Lord of the Universe, who is blessed in Himself, s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+So also He was present severally in the mansions of other queens as if each was His particular home and there Hari, the Teacher of the world, fulfilled all the righteous acts ordained for the house - holder.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7682,11 +7687,6 @@ Sri Suka said:—The glorious Lord of the Universe, who is blessed in Himself, s
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे  
 कृष्णरुक्मिणीसंवादो नाम षष्टितमोध्यायः ॥60॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-So also He was present severally in the mansions of other queens as if each was His particular home and there Hari, the Teacher of the world, fulfilled all the righteous acts ordained for the house - holder.
 </details>
 
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>

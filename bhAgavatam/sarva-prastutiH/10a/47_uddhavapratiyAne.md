@@ -60,6 +60,11 @@ As instructed by Krishna Uddhava imparts to Gopis a true knowledge of the Lord a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau (vv. 1–2)</summary>
+
+Sri Suka said:—Beholding that disciple of Krishna, Uddhava, with long arms and eyes like fresh-blown lotus wearing pitambara and garlands of flowers, with a cheerful face like unto lotus, ear-rings set with cut jewels (of high workmanship), the women of Vraja of bright smiles inquired, “who is it that looks so bewitching? Whence is he? Whose son is he that should put on the dress and ornaments of Achyuta? So enquiring, all of them in great curiosity surrounded that Uddhava who is devoted to the feet of the most glorious Lord.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तं वीक्ष्य कृष्णानुचरं व्रजस्त्रियः प्रलम्बबाहुं नवकञ्जलोचनम्।  
@@ -172,11 +177,6 @@ _________________
 
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — ऎलै परीक्षितने! श्रीकृष्णानुचरनाद उद्धवन आकृति, वेष-भूषगळिन्द श्रीकृष्णनन्तॆये इरुवुदन्नु गोपियरु नोडिदरु. अवनिगॆ दीर्घबाहुगळिद्दवु. नूतन कमलद ऎसळिनन्तॆ कोमल नेत्रगळिद्दवु. शरीरदल्लि पीताम्बरवन्नु धरिसिद्दनु. कॊरळल्लि कमलपुष्पगळ मालॆयित्तु. किविगळल्लि मणिमय कुण्डलगळिद्दु मुखारविन्दवु प्रुल्लितवागित्तु. ॥1॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 1–2)</summary>
-
-Sri Suka said:—Beholding that disciple of Krishna, Uddhava, with long arms and eyes like fresh-blown lotus wearing pitambara and garlands of flowers, with a cheerful face like unto lotus, ear-rings set with cut jewels (of high workmanship), the women of Vraja of bright smiles inquired, “who is it that looks so bewitching? Whence is he? Whose son is he that should put on the dress and ornaments of Achyuta? So enquiring, all of them in great curiosity surrounded that Uddhava who is devoted to the feet of the most glorious Lord.
 </details>
 </details>
 
@@ -296,6 +296,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With bashful smiles and looks and with kind words they respectfully and modestly received him and when he took his seat, perceiving that he came as a messenger from the Lord of Sri, privately enquired of him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -418,11 +423,6 @@ The chaste *gopīs* were enlivened to see that a messenger had come from Kṛṣ
 इवनु रमारमण भगवान् श्रीकृष्णन सन्देशवन्नॆत्तिकॊण्डु बन्दिरुवनॆन्दु तिळिदाग, अवरु विनयदिन्द बागि लज्जॆयिन्द कूडिद मन्दहासदिन्द, कुडिनोटदिन्द हागू सुमधुरवाद मातुगळिन्द उद्धवनन्नु सत्करिसि, सुखासनदल्लि कुळ्ळिरिसि एकान्तदल्लि अवन बळि केळिदरु. ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With bashful smiles and looks and with kind words they respectfully and modestly received him and when he took his seat, perceiving that he came as a messenger from the Lord of Sri, privately enquired of him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -432,6 +432,11 @@ With bashful smiles and looks and with kind words they respectfully and modestly
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+We understand that thou art the venerable attendant of Yadus’ Lord come here, being sent by Him to convey happy news to His parents.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -546,11 +551,6 @@ _________________
 उद्धवने! नीनु यदुनाथन पार्षदनॆन्दु नावु तिळियुत्तेवॆ. अवन सन्देशवन्ने हॊत्तु नीनु इल्लिगॆ आगमिसिरुवॆ. निन्न स्वामियाद श्यामसुन्दरनु तन्न तन्दॆ-तायियरन्नु सन्तोषपडिसलॆन्दु निम्मन्नु कळिसिरुवनल्ल? ॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-We understand that thou art the venerable attendant of Yadus’ Lord come here, being sent by Him to convey happy news to His parents.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -560,6 +560,11 @@ We understand that thou art the venerable attendant of Yadus’ Lord come here, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Otherwise we do not see anything at Gokula worth remembering for Him. It is impossible even for a sage to shake off the ties of attachment to his kith and kin.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -669,11 +674,6 @@ We understand that thou art the venerable attendant of Yadus’ Lord come here, 
 अदर हॊरतागि ई गॊल्लरहळ्ळियल्लि अवनु स्मरिसबेकाद बेरॆयाव वस्तुवू काणुवुदिल्ल. तन्दॆ-तायियर, नॆण्टरिष्टर स्नेहसम्बन्धवन्नु कडिदुहाकुवुदु महा-महामुनिगळिगू बहळ कष्टवे सरि. ॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Otherwise we do not see anything at Gokula worth remembering for Him. It is impossible even for a sage to shake off the ties of attachment to his kith and kin.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -683,6 +683,11 @@ Otherwise we do not see anything at Gokula worth remembering for Him. It is impo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In the case of other selves, the friendship that one cherishes lasts as long as there is semblance of purpose to be achieved: especially the love professed by men to women resembles the relation of bees to flowers.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -814,11 +819,6 @@ These are the transcendental pastimes of the Lord. Both Lord Kṛṣṇa and the
 इतररॊडनॆ माडुव प्रेम-सम्बन्धद नाटकवु यावुदादरू स्वार्थक्कागिये इरुत्तदॆ. हूवुगळॊडनॆ भ्रमरगळ मत्तु स्त्रीयरॊडनॆ पुरुषर प्रेम सम्बन्धवु स्वार्थदिन्दले इरुत्तदॆ. ॥6॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-In the case of other selves, the friendship that one cherishes lasts as long as there is semblance of purpose to be achieved: especially the love professed by men to women resembles the relation of bees to flowers.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -828,6 +828,11 @@ In the case of other selves, the friendship that one cherishes lasts as long as 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Public women abandon the impoverished man, subjects the disabled king, the students that have completed their studies their preceptor and the priests in a sacrifice the sacrificer who has given away dakshinas.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -936,11 +941,6 @@ _________________
 तन्न बळिगॆ बरुव विटपुरुषरल्लि हणविल्लवॆन्दु तिळिदाग वेश्यॆयु अवरन्नु त्यजिसि बिडुत्ताळॆ. राजनु तम्मन्नु रक्षिसलारनॆन्दु तिळिदाग प्रजॆगळु अवनन्नु त्यजिसुत्तारॆ. अध्ययन मुगिदाद बळिक ऎष्टु जन शिष्यरु गुरुविन सेवॆ माडुत्तारॆ? यज्ञद दक्षिणॆ दॊरॆताक्षण ऋत्विजरु हॊरटु होगुत्तारॆ. ॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Public women abandon the impoverished man, subjects the disabled king, the students that have completed their studies their preceptor and the priests in a sacrifice the sacrificer who has given away dakshinas.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -950,6 +950,11 @@ Public women abandon the impoverished man, subjects the disabled king, the stude
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Birds quit the tree without fruits, guests the house after the feast, animals the forest burnt with fire, paramours the woman whom they have used for their pleasure: 9. Thus the Gopis, whose thought, word, and deed were all devoted to Krishna, forgot all their worldly relations when Uddhava, Krishna’s messenger, was at Vraja.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1065,11 +1070,6 @@ _________________
 वृक्षदल्लि फलगळु तीरिहोदाग पक्षिगळु हेळदॆ केळदॆ हारिहोगुत्तवॆ. ऊट माडिद बळिक अतिथियु गृहस्थन कडॆगॆ नोडुत्तानॆये? काडिगॆ बॆङ्किबिद्दाग मृगगळु ओडि होगुत्तवॆ. नवयुवतियल्लि ऎष्टे अनुरागवन्नु हॊन्दिद्दरू जारपुरुषरु अवळन्नु उपभोगिसिद बळिक तिरुगियू अवळत्त नोडुवुदिल्ल. ॥8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Birds quit the tree without fruits, guests the house after the feast, animals the forest burnt with fire, paramours the woman whom they have used for their pleasure: 9. Thus the Gopis, whose thought, word, and deed were all devoted to Krishna, forgot all their worldly relations when Uddhava, Krishna’s messenger, was at Vraja.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -1179,6 +1179,11 @@ Birds quit the tree without fruits, guests the house after the feast, animals th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+They sang the deeds of their beloved Krishna: they wept, forgetting their bashfulness, as they remembered over and over His sportful activities as a child and as a boy.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1298,11 +1303,6 @@ The word *bālyayoḥ* here indicates that ever since their childhood, the *gop�
 परीक्षितने! हीगॆ गोपियरु कृष्णदूतनाद उद्धवनु व्रजक्कॆ बन्दाग, कृष्णनु तम्मन्नु स्मरिसलिल्लवॆन्दे भाविसि हीगॆल्ल उद्धवनल्लि दूरिदरु. आ समयदल्लि अवर मातु, मनस्सु, शरीरगळु गोविन्दनल्ले लीनवागिबिट्टिद्दवु. बालमुकुन्दन बाल्य किशोरावस्थॆगळन्नु अडिगडिगॆ स्मरिसुत्ता, अवन अतिप्रियवाद लीलाप्रसङ्गगळन्नु हाडुत्ता, याव विधवाद नाचिकॆयू इल्लदॆ अवरॆल्लरू उद्धवन मुन्दॆ गळ-गळनॆ अत्तुबिट्टरु. ॥9-10॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-They sang the deeds of their beloved Krishna: they wept, forgetting their bashfulness, as they remembered over and over His sportful activities as a child and as a boy.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1312,6 +1312,11 @@ They sang the deeds of their beloved Krishna: they wept, forgetting their bashfu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+One of them who was musing on a meeting with the beloved Krishna, saw a bee, supposed it to be a messenger from Him and spoke thus:—
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1504,11 +1509,6 @@ Having quoted the above verses from the *Agni Purāṇa,* Śrīla Jīva Gosvām�
 आ समयदल्लि श्रीकृष्णनॊडनॆ सेरुविकॆयन्ने बहळवागि चिन्तिसुत्तिद्द गोपियॊब्बळु तन्न बळिगॆ हारिकॊण्डु बन्द दुम्बियन्ने कृष्णदूतनॆन्दु भाविसिकॊण्डु आ दुम्बियॊडनॆ हेळतॊडगिदळु.॥11॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-One of them who was musing on a meeting with the beloved Krishna, saw a bee, supposed it to be a messenger from Him and spoke thus:—
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -1525,6 +1525,11 @@ One of them who was musing on a meeting with the beloved Krishna, saw a bee, sup
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Gopis said:— O bee, O friend of the cheat, let not thy beard touch our feet,—thy beard tinged with the saffron of the garlands that wallowed on the bosom of our rival. Let the Lord of Madhus be the recipient of the grace of those proud women. Why should he care for what would be ridiculed in the court of Yadus? Thou art like Him as His messenger.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1762,11 +1767,6 @@ prajalpaḥ sa tu kīrtyate*
 गोपियु हेळिदळु — ऎलै मधुपने! नीनु महा कपटियाद मुकुन्दन स्नेहितनाद्दरिन्द नीनू कपटिये आगिरुवॆ. नीनु नम्म कालुगळन्नु मुट्टबेड. निन्न तोरिकॆय विनयवन्नु तोरबेड. नम्म सवतियर कुचगळ स्पर्शदिन्द कॆम्पाद नम्म इनियन वनमालॆयिन्द निन्न मीसॆगळू कॆम्पागिवॆ. नीनू कूड यावुदे हूविनॊन्दिगॆ प्रेमविरिसिकॊळ्ळुवुदिल्ल, इल्लिन्द अल्लिगॆ हाराडुत्ता इरुवॆ. निन्न स्वामियन्तॆ नीनू आगिद्दियॆ. यादवर सभॆयल्लि परिहास्यक्कॆ कारणवागुव, मथुरॆय मानिनियर कुङ्कुमप्रसादवन्नु अवने इट्टुकॊळ्ळलि. अदु नमगॆ बेड. निन्न मूलकवागि आ प्रसादवन्नु नमगॆ कळिसुवुदुबेड. ॥12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Gopis said:— O bee, O friend of the cheat, let not thy beard touch our feet,—thy beard tinged with the saffron of the garlands that wallowed on the bosom of our rival. Let the Lord of Madhus be the recipient of the grace of those proud women. Why should he care for what would be ridiculed in the court of Yadus? Thou art like Him as His messenger.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1778,6 +1778,11 @@ The Gopis said:— O bee, O friend of the cheat, let not thy beard touch our fee
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having but once allowed us to taste of the enchanting nectar of His lips, He at once abandoned us. He is like thyself that leavest flowers. How is it, O pity, that Padma waits upon, and worships, His lotus feet? Perhaps (I see) her mind is captivated with the fine talk of the most glorious One.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1963,11 +1968,6 @@ bhaṅgyā syāt parijalpitam*
 भ्रमरवे! निन्नन्तॆये निन्न आ प्रभुवू श्यामल वर्णनु. पुष्परसवन्नु हीरिकॊण्डनन्तर नीनु मत्तॊन्दु पुष्पक्कॆ हारि होगुवन्तॆ निन्न स्वामियू माडुत्तानॆ. निन्न आ स्वामियू नमगॆ ऒन्दे ऒन्दु बारिगॆ, निजवागि ऒन्दे ऒन्दु बारिगॆ तन्न मनमोहकवाद मत्तुबरिसुव अधरामृतवन्नु कुडिसि, निन्न हागॆये हळ्ळिगराद नम्मन्नु परित्यजिसि पट्टणक्कॆ हॊरटुहोदनु. इन्तहवन पाद कमलगळ सेवॆयन्नु आ लक्ष्मीदेवियु हेगॆ माडुवळो तिळियदागिदॆ. अवन कीर्ति, यशस्सु, चाटु नुडिगळिगॆ मनसोतु अवळु आ धूर्तन सेवॆयन्नु माडुत्तिरबहुदु. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having but once allowed us to taste of the enchanting nectar of His lips, He at once abandoned us. He is like thyself that leavest flowers. How is it, O pity, that Padma waits upon, and worships, His lotus feet? Perhaps (I see) her mind is captivated with the fine talk of the most glorious One.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1979,6 +1979,11 @@ Having but once allowed us to taste of the enchanting nectar of His lips, He at 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Why dost thou, O six-footed one, sing to us the homeless at such length the old story of the Lord of Yadus? Let all His stories be sung before His (present) companions the complaint at whose heart He has soothed and who, being pleased, would grant thee thy desire.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2184,11 +2189,6 @@ vijalpo viduṣāṁ mataḥ*
 ऎलै षट्पदवे! नावु वनवासिगळु. नमगॆ मनॆमठगळू इल्ल. अन्तह नम्म मुन्दॆ नीनु यदुकुल शिरोमणियाद श्रीकृष्णन गुणगानवन्नेकॆ माडुत्तिरुवॆ? इदु नमगॆल्ल हळॆयदागि होगिदॆ. अवन गुण-गणगळॆल्लवन्नू नावु बल्लॆवु. निन्न कुतन्त्रवु नम्म बळि नडॆयदु. नीनु इल्लिन्द हॊरटुहोगु. विजयवु सदा जॊतॆयिरुव श्रीकृष्णन गुणगानवन्नु मधुरापुरवासिनियराद सखियर मुन्दॆ हाडु. अवरु हॊसबरु. अवरिगॆ अवन लीलॆगळु इन्नू अष्टागि तिळियवु. ई समयदल्लि अवरु अवनिगॆ प्रियरागिद्दारॆ. अवर हृदयद पीडॆयन्नु अवनु परिहरिसिरुवनु. अवरु निन्न प्रार्थनॆयन्नु स्वीकरिसुवरु. निन्न चातुर्यदिन्द सन्तोषगॊण्डु अवरु निनगॆ बेकाद्दन्नु कॊडुवरु. ॥14॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Why dost thou, O six-footed one, sing to us the homeless at such length the old story of the Lord of Yadus? Let all His stories be sung before His (present) companions the complaint at whose heart He has soothed and who, being pleased, would grant thee thy desire.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2200,6 +2200,11 @@ Why dost thou, O six-footed one, sing to us the homeless at such length the old 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Who are the women in heaven, on earth, in the nether world that He cannot (easily) gain over with the charm of that cunning and sweet smile and those dancing brows? Of what value are we to Him the dust on whose feet even Lakshmi worships? Still the epithet, ‘the most glorious’, cannot but go to Him who is compassionate to the helpless.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2391,11 +2396,6 @@ dhīrair ujjalpa īryate*
 ऎलै कपटियाद दुम्बिये! स्वर्गदल्लागली, पाताळ लोकदल्लागली, मनोहरवाद नगॆ, हुब्बु- हारिसुवुदु, कडॆगण्णनोट इत्यादिगळुळ्ळ मुकुन्दनिगॆ वशवागदिरुव स्त्रीयरु यारु ताने इद्दारॆ? महालक्ष्मिये यार चरणकमलगळन्नु सदा सेविसुवळो अन्तह श्यामसुन्दरनिगॆ नावु ऎष्टु मात्रदवरु. आदरॆ दीनर विषयदल्लि अवनिगिरुव पुण्यकीर्ति ऎम्बर्थद उत्तमश्लोक शब्दवु अन्वर्थवागुवुदेनु? ॥15॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Who are the women in heaven, on earth, in the nether world that He cannot (easily) gain over with the charm of that cunning and sweet smile and those dancing brows? Of what value are we to Him the dust on whose feet even Lakshmi worships? Still the epithet, ‘the most glorious’, cannot but go to Him who is compassionate to the helpless.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2407,6 +2407,11 @@ Who are the women in heaven, on earth, in the nether world that He cannot (easil
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Take away thy feet off my head. I know well what, as a messenger from Mukunda, thou, skilled in the art of conciliation, wouldst do with these fine words. Indeed with an inconstant heart He has left us who for His sake abandoned our husbands, children and other relations. What is here to be achieved by way of conciliation?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2587,11 +2592,6 @@ sañjalpaḥ kathito budhaiḥ*
 भ्रमरवे! तलॆय मेलिट्टिरुव निन्न पादवन्नु तॆगि; दूरसरि. चमत्कारद मातुगळन्नाडि सन्धानमाडुवुदरल्लि नीनु निपुणनॆन्दु नावु बल्लॆवु. चमत्कारवागि मातनाडुवुदन्नु नीनु श्रीकृष्णनिन्दले कलितिरुवॆ ऎन्दॆनिसुत्तदॆ. आदरॆ निन्न मातुगळु नम्मल्लि परिणाम बीरलावु. एकॆन्दरॆ, निन्न प्रभुविगागिये नावु पति-पुत्ररन्नु, बन्धुगळन्नु, परलोकक्कॆ साधनवाद समस्त धर्मगळन्नु त्यजिसिदॆवु. आदरॆ कृतज्ञतॆयिल्लद अवनु नम्मन्नु बिट्टु हॊरटेहोद. अन्तहवन विषयदल्लि मैत्रिमाडिकॊळ्ळुवुदेनिदॆ? ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Take away thy feet off my head. I know well what, as a messenger from Mukunda, thou, skilled in the art of conciliation, wouldst do with these fine words. Indeed with an inconstant heart He has left us who for His sake abandoned our husbands, children and other relations. What is here to be achieved by way of conciliation?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2603,6 +2603,11 @@ Take away thy feet off my head. I know well what, as a messenger from Mukunda, t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Like a hunter of cruel purpose He hit with an arrow the great monkey (Vali). Influenced by one woman He deformed another that came to him love-stricken. Having accepted his worship He bound hand and foot Bali as if he were a crow. Enough of the efforts to enter into His friendship: but it is impossible to give up the wealth of His stories.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2804,11 +2809,6 @@ so ’vajalpaḥ satāṁ mataḥ*
 भ्रमरवे! निन्न प्रभुविन निर्दयतॆयन्नु ऎष्टॊन्दु वर्णिसोण. इवनु श्रीरामनागिद्दाग कपिराजनाद वालियन्नु व्याधनन्तॆ अडगिकॊण्डु निर्दयतॆयिन्द कॊन्दुबिट्टिद्दनु. अदे अवतारदल्लि स्त्रीजितनाद इवनु कामिसिबन्द शूर्पणखिय किवि-मूगुगळन्नु कत्तरिसि अवळन्नु विरूपगॊळिसिद्दनु. वामनावातारदल्लि ताने माडिद्देनु? वटुविन वेषदिन्द बन्द इवनन्नु बलिचक्रवर्तियु यथोचितवागि सत्करिसिदनु. बेडिद्दन्नु कॊट्टु बिट्टनु. आदरॆ इवनु आ बलियन्नु वरुण पाशदिन्द बन्धिसि पाताळक्कट्टिदनु. बलियन्नु भक्षिसिद कागॆयु बलियन्नित्तवनन्ने परिवारदॊन्दिगॆ मुत्तुवन्तॆ अल्लवे इदु. होगलिबिडु. ई करियनॊडनॆ स्नेहवे साकॆनिसिदॆ. आदरू एनु माडुवुदु? अवन लीलाप्रसङ्गगळन्नु गानमाडदे इरलागुवुदिल्ल. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Like a hunter of cruel purpose He hit with an arrow the great monkey (Vali). Influenced by one woman He deformed another that came to him love-stricken. Having accepted his worship He bound hand and foot Bali as if he were a crow. Enough of the efforts to enter into His friendship: but it is impossible to give up the wealth of His stories.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2820,6 +2820,11 @@ Like a hunter of cruel purpose He hit with an arrow the great monkey (Vali). Inf
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having but once tasted a little of His sportive deeds, nectar to the ears, many here have cast off the conflicting qualities of like and dislike, loss and gain etc., and ceased to be entities, and many too having suddenly renounced the base domestic life have like Hamsas chosen to live on alms (what they find abroad).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3009,11 +3014,6 @@ tad bhaved abhijalpitam*
 श्रीकृष्णन लीलारूपवाद कर्णामृतद ऒन्दु तॊट्टन्नु पान माडिदवरू कूड राग, द्वेष, सुख-दुःखवे मॊदलाद द्वन्द्वगळिन्द बिडुगडॆ हॊन्दुवरु. दयनीयवाद संसारवन्नू, मनॆ-मठगळन्नु तॊरॆदु अत्यन्त दीनरागि सङ्ग्रह-परिग्रहगळन्नु माडदॆ प्राणधारणॆगॆ बेकादष्टु मात्रवे आहारवन्नु सेविसुव पक्षिगळन्तॆ - ई वृन्दावनदल्लि बहुमन्दि भिक्षाटनॆयिन्द जीविसुत्तिद्दारॆ. हीगिद्दरू श्रीकृष्णन लीलाकथॆगळन्नु बिडलिक्कागुवुदिल्ल. नम्म अवस्थॆयू हीगॆ आगिदॆ. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having but once tasted a little of His sportive deeds, nectar to the ears, many here have cast off the conflicting qualities of like and dislike, loss and gain etc., and ceased to be entities, and many too having suddenly renounced the base domestic life have like Hamsas chosen to live on alms (what they find abroad).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3025,6 +3025,11 @@ Having but once tasted a little of His sportive deeds, nectar to the ears, many 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O messenger, we foolishly put faith into His cunning words which sounded as true like the She-deer that mistakes the music of the hunter. We have often seen and experienced the smarting pain of love engendered by the touch of His nails! So do thou talk to us on some other topic.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3218,11 +3223,6 @@ sa ājalpa udīritaḥ*
 श्रीकृष्णन उपमन्त्रिये! कृष्णसारमृगद पत्नियराद हॆण्णु जिङ्कॆगळु व्याधन सुमधुर सङ्गीतक्कॆ मरुळागि अवनु बीसिद बलॆयल्लि बिद्दु प्राणनीगुवन्तॆ श्रीकृष्णन पत्नियराद नावू (गोपियरू) कुटिलनाद कृष्णन अमृतमयवाद मातन्नु सत्यवॆन्दे बगॆदु आ कृष्णन नखस्पर्शदिन्द उण्टाद कामबाधॆयन्नु हलवारु बारि अनुभविसिदॆवु. आदुदरिन्द अवन विषयदल्लि बेरॆ याव मातन्नू आडबेड. बेरेनादरू वार्तॆयिद्दरॆ तिळिसु. ॥19॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O messenger, we foolishly put faith into His cunning words which sounded as true like the She-deer that mistakes the music of the hunter. We have often seen and experienced the smarting pain of love engendered by the touch of His nails! So do thou talk to us on some other topic.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3234,6 +3234,11 @@ O messenger, we foolishly put faith into His cunning words which sounded as true
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O friend of our beloved Lord, hast thou come again sent by Him? Thou art my respectable guest: please ask what thou wouldst: how art thou going to take us to the side of our inseparable Lord, O gentle one? His consort Sri is always with Him and abides in His bosom.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3418,11 +3423,6 @@ Here Śrīmatī Rādhārāṇī has given up Her harsh feelings and humbly ackno
 नम्म प्रियतमन प्रियसखने! नीनु निन्न स्वामिय बळिगॆ होगि पुनः आगमिसिदन्तॆ काणुत्तदॆ. नम्मन्नल्लिगॆ करॆदुकॊण्डु होगलु नम्म प्रियतमनु पुनः निन्नन्नु कळिसिरबेकल्ल? प्रियभ्रमरवे! नीनु नमगॆ माननीयनागिरुवॆ. निन्न इच्छॆ एनॆम्बुदन्नु हेळु. नीनु हेळिदन्तॆ माडुत्तेवॆ. नावल्लिगॆ बरलु नीनु अपेक्षिसुवॆया? आदरॆ अवन बळिगॆ होदरू मरळबेकागुवुदु. नावू अवन बळिगॆ होगिद्दॆवु. आदरॆ नीनु नम्मन्नल्लिगॆ करॆदुकॊण्डु होगि एनु माडुवॆ? सौम्यने अवन वक्षःस्थळदल्लादरो अवन प्रियपत्नी लक्ष्मियु सदाकाल इरुवळल्ल! हागिरुवाग अल्लि नम्मदेनु नडॆदीतु? ॥20॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O friend of our beloved Lord, hast thou come again sent by Him? Thou art my respectable guest: please ask what thou wouldst: how art thou going to take us to the side of our inseparable Lord, O gentle one? His consort Sri is always with Him and abides in His bosom.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3434,6 +3434,11 @@ O friend of our beloved Lord, hast thou come again sent by Him? Thou art my resp
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Does our Lord still stay in the city of Mathura? Does He, O gentle one, remember His father's house, other relations and the Gopas? Does He at any time talk about us, His servants? When would He place on our crown His arm charmingly fragrant with the pigment of Aguru?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3669,11 +3674,6 @@ Finally, some authorities say that Kṛṣṇa Himself, eager to drink the sweet
 नम्म प्रियतमन प्रियसखनाद मधुकरने! आर्य पुत्रनाद भगवान् श्रीकृष्णनु गुरुकुलदिन्द मरळि बन्दु ईग मथुरॆयल्लि सुखदिन्द इरुवनल्ल? अवनु ऎन्दादरू नन्द-यशोदॆयरन्नु, इल्लिय मनॆयन्नु, सम्बन्धिगळन्नु गॊल्लबालकरन्नु स्मरिसिकॊळ्ळुवने? दासियराद नम्म सम्बन्धवागियू यावागलादरू मातुगळन्नु आडुत्तिरुवने? मुन्दॆ ऎन्दादरू अगरु सुगन्धयुक्तवाद तन्न तोळन्नु नम्म तलॆय मेलॆ इरिसुवने? हेळु? भ्रमरवे! ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Does our Lord still stay in the city of Mathura? Does He, O gentle one, remember His father's house, other relations and the Gopas? Does He at any time talk about us, His servants? When would He place on our crown His arm charmingly fragrant with the pigment of Aguru?
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -3688,6 +3688,11 @@ Does our Lord still stay in the city of Mathura? Does He, O gentle one, remember
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Having heard the Gopis thus thirsting to see Krishna, he comforted them with the message of their beloved (Krishna) and spoke to them as follows:—
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3818,11 +3823,6 @@ _________________
 श्रीशुकदेवजी कहते हैं—परीक्षित्! गोपियाँ भगवान् श्रीकृष्णके दर्शनके लिये अत्यन्त उत्सुक—लालायित हो रही थीं, उनके लिये तड़प रही थीं। उनकी बातें सुनकर उद्धवजीने उन्हें उनके प्रियतमका सन्देश सुनाकर सान्त्वना देते हुए इस प्रकार कहा—॥ २२॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— Having heard the Gopis thus thirsting to see Krishna, he comforted them with the message of their beloved (Krishna) and spoke to them as follows:—
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -3840,6 +3840,11 @@ Sri Suka said:— Having heard the Gopis thus thirsting to see Krishna, he comfo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Uddhava said:— Highly blessed, accomplished of all purpose and lauded are you by all the world: for you have so dedicated your heart and mind to the Almighty Lord Vasudeva.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3938,11 +3943,6 @@ Although other devotees have certainly surrendered their minds unto the Lord, th
 उद्धवनु हेळुत्तानॆ — गोपियरे! नीवु कृतकृत्यरु. निम्म जीवनवु सलवागिदॆ. नीवु मूरु लोकगळल्लियू पूज्यरागिरुविरि. नीवु निम्म सर्वस्ववन्नु भगवान् श्रीकृष्णनिगॆ अर्पिसिकॊण्डु बिट्टिरुविरि. नीवे धन्यरु. ॥23॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Uddhava said:— Highly blessed, accomplished of all purpose and lauded are you by all the world: for you have so dedicated your heart and mind to the Almighty Lord Vasudeva.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3952,6 +3952,11 @@ Uddhava said:— Highly blessed, accomplished of all purpose and lauded are you 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Devotion to Krishna is indeed sought after and gained by means of charitable gifts, austere vows, Tapas, sacrificial offerings, secret repetition and contemplation of sacred texts and His holy names, study of Vedas, self-control,—in many other righteous ways.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4064,11 +4069,6 @@ _________________
 दान, व्रत, तप, होम, जप, वेदाध्ययन, ध्यान, धारण, समाधि मत्तु श्रेयस्करवाद विध-विधवाद इतर साधनॆगळ मूलक भगवन्तनल्लि भक्तियु हुट्टलु साध्यवागुत्तदॆ. ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Devotion to Krishna is indeed sought after and gained by means of charitable gifts, austere vows, Tapas, sacrificial offerings, secret repetition and contemplation of sacred texts and His holy names, study of Vedas, self-control,—in many other righteous ways.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4078,6 +4078,11 @@ Devotion to Krishna is indeed sought after and gained by means of charitable gif
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+It has been your happy lot to develope towards the Almighty and glorious Lord an unsurpassed devotion not easily possible even for ascetics.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4187,11 +4192,6 @@ The term *pravartitā* indicates that the *gopīs* brought to this world a stand
 आदरॆ उत्तमकीर्तियुळ्ळ भगवन्तन सर्वोत्तमवाद प्रेमभक्तियन्नु नीवॆल्लरू पडॆदुकॊण्डु अदर आदर्शवन्नु स्थापिसिरुविरि. इदु निश्चयवागियू सौभाग्यवे सरि. आ भक्तियु महा-महा ऋषि-मुनिगळिगू अत्यन्त दुर्लभवादुदु. ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-It has been your happy lot to develope towards the Almighty and glorious Lord an unsurpassed devotion not easily possible even for ascetics.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4201,6 +4201,11 @@ It has been your happy lot to develope towards the Almighty and glorious Lord an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+It has been your happy lot to seek the Highest and Perfect Person under the name of Krishna, having severed your attachment to your children, husbands, relations and houses.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4313,11 +4318,6 @@ It has been your happy lot to develope towards the Almighty and glorious Lord an
 नीवुगळु निम्म पति-पुत्ररन्नू, देह स्वजनरन्नू, मनॆ-मठगळन्नु बिट्टु समस्तर परमपतियाद पुरुषोत्तम भगवान् श्रीकृष्णनन्नु पतियन्नागि वरिसिरुविरि. निजवागियू इदु सौभाग्यद माते सरि. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-It has been your happy lot to seek the Highest and Perfect Person under the name of Krishna, having severed your attachment to your children, husbands, relations and houses.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4327,6 +4327,11 @@ It has been your happy lot to seek the Highest and Perfect Person under the name
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Absolute is the devotion you have gained towards Adhokshaja, great is the favour you have done me, O blessed ladies, by this account of separation.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4454,11 +4459,6 @@ The *gopīs* showed not only Uddhava but the whole world the joy of love of Godh
 महाभाग्यवतियराद गोपियरे! भगवान् श्रीकृष्णन वियोगदिन्द नीवु-समस्त वस्तुगळ रूपदल्लि अवन दर्शनवागुवन्तह इन्द्रियातीत परमात्मन कुरितु आ भाववन्नु पडॆदुकॊण्डिरुविरि. नीवॆल्लरू आ भाववन्नु नन्न मुन्दॆये प्रकटिसिरुविरि. इदु नन्न मेलॆ देवियराद नीवु तोरिद महत्कृपॆये आगिदॆ. ॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Absolute is the devotion you have gained towards Adhokshaja, great is the favour you have done me, O blessed ladies, by this account of separation.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4468,6 +4468,11 @@ Absolute is the devotion you have gained towards Adhokshaja, great is the favour
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Do you listen to the Lord’s message which brings you delight. I have borne it here, O blessed women, and I am a confidential servant of the Lord.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4580,11 +4585,6 @@ Absolute is the devotion you have gained towards Adhokshaja, great is the favour
 नानु नन्न स्वामिय रहस्यवाद कार्यमाडुवन्तह दूतनागिद्देनॆ. निम्म प्रियतमनाद श्रीकृष्णनु परम सुखदायकवाद सन्देशवन्नु निमगॆ कळिसिकॊट्टिरुवनु. मङ्गळाङ्गियरे! अदन्नु हॊत्तुकॊण्डु नानु निम्म बळिगॆ बन्दिरुवॆनु. ईग अदन्नु लालिसिरि. ॥28॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Do you listen to the Lord’s message which brings you delight. I have borne it here, O blessed women, and I am a confidential servant of the Lord.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -4600,6 +4600,11 @@ Do you listen to the Lord’s message which brings you delight. I have borne it 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord says:— “There could never be separation between you and Myself. Just as the five Bhutas, Akasa, Vayu, etc., are inseparably found in all beings, so am I always present in the mind, in the breaths, in the five Bhutas, the senses and organs and the qualities.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4879,11 +4884,6 @@ In *Kṛṣṇa, the Supreme Personality of Godhead* and other books, Śrīla Pr
 भगवान् श्रीकृष्णनु हेळिरुवनु — नानु ऎल्लक्कू मूलकारणनाद्दरिन्द सर्वरिगू आत्मस्वरूपनागिद्देनॆ. ऎल्लदरल्लियू नाने इद्देनॆ. आदुदरिन्द ननगॆ निम्मॊडनॆ वियोगवु ऎन्दिगू उण्टागलारदु. प्रपञ्चद ऎल्ल भौतिक पदार्थगळल्लि आकाश, वायु, अग्नि, जल, पृथिवि ऎम्ब पञ्चभूतगळू सेरिकॊण्डे इरुत्तवॆ. इवुगळिन्दले समस्त वस्तुगळु उण्टागिवॆ. इवे आ वस्तुगळ रूपदल्लिवॆ. हागॆये मनस्सु, पञ्चभूत इन्द्रियगळु मत्तु अवुगळ विषयगळु - इवुगळ आश्रय नाने आगिद्देनॆ. अवु नन्नल्लिवॆ, नानु अवुगळल्लिद्देनॆ. निजवागि हेळबेकादरॆ नाने अवुगळ रूपदल्लि प्रकटनागिद्देनॆ. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord says:— “There could never be separation between you and Myself. Just as the five Bhutas, Akasa, Vayu, etc., are inseparably found in all beings, so am I always present in the mind, in the breaths, in the five Bhutas, the senses and organs and the qualities.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4893,6 +4893,11 @@ The Lord says:— “There could never be separation between you and Myself. Jus
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“In Myself I create Myself into various forms, destroy them, and watch them by the power of My own Maya or will and by being the director of Bhutas (Budhi), the senses and their objects.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5056,11 +5061,6 @@ Although the Lord is the supreme entity, there is no absolute duality between Hi
 नाने नन्न मायॆय मूलक प्राणिगळु, इन्द्रियगळु मत्तु अवुगळ विषयगळ रूपनागि अवुगळ आश्रयनागुत्तेनॆ. स्वयं निमित्तनागियू नाने नन्नन्नु रचिसि, पालिसि, तिरोधाननागुत्तेनॆ. ॥30॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“In Myself I create Myself into various forms, destroy them, and watch them by the power of My own Maya or will and by being the director of Bhutas (Budhi), the senses and their objects.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5070,6 +5070,11 @@ Although the Lord is the supreme entity, there is no absolute duality between Hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“Atman is unlimited, consciousness, pure and distinct and does not become one with the gunas: but He appears as Visva, Taijasa and Prajna through the states of sleep, dreams and wakefulness which are the aspects of the mind produced by Maya.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5250,11 +5255,6 @@ It is clearly stated here that the soul, *ātmā,* is constituted of pure knowle
 आत्मनु मायॆ मत्तु मायॆय कार्यगळिन्द पृथक्कागिरुवनु. अवनु विशुद्ध ज्ञान स्वरूपनागिद्दु, जड प्रकृति, अनन्त जीवरु हागू तन्नदे अवान्तर भेदगळिन्द रहितनागि शुद्धनागिद्दानॆ. यावुदे गुणवु अवनन्नु स्पर्शिसलारदु. सुषुप्ति, स्वप्न, जाग्रत् ऎम्ब मायॆय मूरु वृत्तिगळिन्द अतीतनाद अखण्ड, अनन्त, बोधस्वरूपनाद आत्मनु कॆलवॊम्मॆ प्राज्ञनागियू, कॆलवॊम्मॆ तैजसनागियू, कॆलवॊम्मॆ विश्वनागियू कण्डु बरुत्तानॆ. ॥31॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“Atman is unlimited, consciousness, pure and distinct and does not become one with the gunas: but He appears as Visva, Taijasa and Prajna through the states of sleep, dreams and wakefulness which are the aspects of the mind produced by Maya.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5264,6 +5264,11 @@ It is clearly stated here that the soul, *ātmā,* is constituted of pure knowle
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“Man must be ever vigilant to control that mind with which, like one risen from sleep, he may be thinking of the objects unreal like his dream vision, and with which he goes to the senses in the walkful state.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5387,11 +5392,6 @@ The verb *pratipad* means “to be perceived or restored.” The soul that is *v
 स्वप्नदल्लि कण्डुबरुव पदार्थगळन्तॆ जाग्रदवस्थॆयल्लि कण्डुबरुव इन्द्रिय विषयगळू मिथ्यॆये आगिवॆ ऎन्दु भाविसिकॊण्डु विषयगळ कडॆगॆ हरिदुहोगुव मनस्सन्नु मत्तु इन्द्रिगळन्नु तडॆगट्टबेकु. स्वप्नदिन्द ऎच्चॆत्त बळिक कण्ड स्वप्नवु सुळ्ळॆन्दु भाविसुवन्तॆये जगत्तिन विषयगळू मिथ्यॆयॆन्दु त्यजिसि नन्न साक्षात्कारवन्नु पडॆयबेकु. ॥32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“Man must be ever vigilant to control that mind with which, like one risen from sleep, he may be thinking of the objects unreal like his dream vision, and with which he goes to the senses in the walkful state.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5401,6 +5401,11 @@ The verb *pratipad* means “to be perceived or restored.” The soul that is *v
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“In the view of the wise this is the end to which tend all the Vedas, Yoga or Sankhya (knowledge), Sanyasa, Tapas (observance of one's own duty), control of the senses and truthfulness, just as all the rivers find their goal in the sea.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5545,11 +5550,6 @@ Lord Kṛṣṇa here assures the *gopīs* that by fixing their minds in self-re
 ऎल्ल नदिगळू हरिदुकॊण्डु कॊनॆगॆ समुद्रवन्ने सेरुवन्तॆये महात्मरु माडुव वेदाभ्यास, योग-साधनॆ, आत्मानात्म विवेक, त्याग, तपस्सु, इन्द्रिय संयम, सत्य मुन्ताद समस्त धर्मगळु नन्न प्राप्तियल्ले परि समाप्तवागुत्तवॆ. ऎल्लदर निजवाद फलवु नन्न साक्षात्कारवे आगिदॆ. एकॆन्दरॆ, अवॆल्लवू मनस्सन्नु निग्रहिसि नन्न कडॆगॆ ऒय्युत्तवॆ. ॥33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“In the view of the wise this is the end to which tend all the Vedas, Yoga or Sankhya (knowledge), Sanyasa, Tapas (observance of one's own duty), control of the senses and truthfulness, just as all the rivers find their goal in the sea.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5559,6 +5559,11 @@ Lord Kṛṣṇa here assures the *gopīs* that by fixing their minds in self-re
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"But that I, beloved of you, am now far away from your eyes is only intended to draw your minds together through eagerness to contemplate Me.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5708,11 +5713,6 @@ Sometimes that which is close to our eyes is far from our heart and mind, and co
 गोपियरे! नानु निम्म कण्णुगळ ध्रुवतारॆयागिद्देनॆ. निम्म जीवन सर्वस्वनागिरुवॆनु ऎम्बुदरल्लि सन्देहवे इल्ल. नानु इष्टु दूरविद्दरू नीवु निरन्तरवागि नन्न ध्यानवन्नु माडुत्तिरुविरि. नीवु शरीरदिन्द दूरविद्दरू मनस्सिनिन्द नन्न सन्निधानवन्नु अनुभविसुत्तिरि. निम्म मनस्सन्नु नन्न बळिये इरिसिरुविरि - इदे नन्न आशयवू आगिदॆ. ॥34॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"But that I, beloved of you, am now far away from your eyes is only intended to draw your minds together through eagerness to contemplate Me.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5722,6 +5722,11 @@ Sometimes that which is close to our eyes is far from our heart and mind, and co
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"For, the heart of women is not so intensely and devoutly drawn to their beloved, present by the side and before their eyes, as it is to the beloved who is in a far-off place.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5847,11 +5852,6 @@ According to Śrīla Viśvanātha Cakravartī, the same holds true for men, who 
 स्त्रीयर मत्तु बेरॆ प्रेमियर मनस्सु दूरदल्लि इरुव प्रियतमन मेलॆ नॆलॆसिरुवन्तॆ, हत्तिरवे यावागलू कण्णॆदुरिगॆ इरुव प्रियतमनल्लि नॆलॆसिरुवुदिल्ल. ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"For, the heart of women is not so intensely and devoutly drawn to their beloved, present by the side and before their eyes, as it is to the beloved who is in a far-off place.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5861,6 +5861,11 @@ According to Śrīla Viśvanātha Cakravartī, the same holds true for men, who 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Since you have resigned all other thoughts and given your heart completely to Me by constantly thinking of Me, you will before long attain unto Me.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5977,11 +5982,6 @@ _________________
 नन्नल्लिये मनस्सन्नु नॆलॆगॊळिसि, इतर समस्त व्यवहारगळिन्द निवृत्तरागि नित्यनिरन्तरवागि नन्नन्नु ध्यानिसुत्तिद्दरॆ बहळ बेगने नन्नन्नु हॊन्दुविरि. ॥36॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"Since you have resigned all other thoughts and given your heart completely to Me by constantly thinking of Me, you will before long attain unto Me.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5991,6 +5991,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"O good ladies, those attained to Me by their contemplation of My exploits who stayed away in Vraja, prevented from having a share in the Rasa when I was sporting in the woods during the nights."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6125,11 +6130,6 @@ _________________
 कल्याणियरे! शरत्कालद हुण्णिमॆय रात्रियल्लि नानु निम्मॊडनॆ रासक्रीडॆयन्नाडिदॆनु. आ समयदल्लि स्वजनरिन्द तडॆयल्पट्टु, नन्नॊडनॆ रास-विहारदल्लि सम्मिळितवागलु साध्यवागदिरुव गोपियरु मनॆयल्ले उळिदु नन्न लीलॆगळन्नु स्मरिसुत्ता नन्नन्ने सेरिहोदरु. निमगू नानु अवश्यवागि दॊरॆयुवॆनु. निराशरागुव माते इल्ल. ॥37॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"O good ladies, those attained to Me by their contemplation of My exploits who stayed away in Vraja, prevented from having a share in the Rasa when I was sporting in the woods during the nights."
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -6144,6 +6144,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Having thus listened to the message of their beloved Krishna, the women of Vraja were rejoiced and, with their memory kindled by it, they said to Uddhava.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6261,11 +6266,6 @@ _________________
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! तम्म प्रियतमनाद श्रीकृष्णन ई सन्देशवन्नु केळि गोपियरिगॆ महदानन्दवायितु. अवन सन्देशदिन्द अवरु श्रीकृष्णन स्वरूपवन्नु मत्तु ऒन्दॊन्दे लीलॆगळन्नु स्मरिसिकॊण्डु प्रेममग्नरागि उद्धवनल्लि इन्तॆन्दरु. ॥38॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— Having thus listened to the message of their beloved Krishna, the women of Vraja were rejoiced and, with their memory kindled by it, they said to Uddhava.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -6280,6 +6280,11 @@ Sri Suka said:— Having thus listened to the message of their beloved Krishna, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Gopis said:— Fortunately has been killed the enemy Kamsa, with all his followers, who harassed Yadus and fortunately Achyuta is now happy with His relations that have all their objects accomplished.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6390,11 +6395,6 @@ Sri Suka said:— Having thus listened to the message of their beloved Krishna, 
 गोपियरु हेळुत्तारॆ — ओ उद्धवने! यदुवंशीयरिगॆ उपटळवन्नु कॊडुत्तिद्द पापियाद कंसनु तन्न अनुयायिगळॊन्दिगॆ सत्तु होदुदु सौभाग्यद मत्तु आनन्दद विषयवागिदॆ. श्रीकृष्णन नॆण्टरिष्टर गुरुहिरियर मनोरथगळॆल्ल पूर्णगॊण्डु, नम्म प्रियतम श्यामसुन्दरनु अवरॊन्दिगॆ कुशलनागिद्दानॆ ऎम्बुदन्नु केळि नावु सन्तोषगॊण्डिद्देवॆ. ॥39॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Gopis said:— Fortunately has been killed the enemy Kamsa, with all his followers, who harassed Yadus and fortunately Achyuta is now happy with His relations that have all their objects accomplished.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6404,6 +6404,11 @@ The Gopis said:— Fortunately has been killed the enemy Kamsa, with all his fol
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O gentle Uddhava, does the brother of Gada, worshipped with our affectionate and bashful smiles and side-long looks (give) the same delight to the women of the city as He did unto us?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6515,11 +6520,6 @@ The name Gadāgraja indicates Kṛṣṇa, the elder brother (*agraja*) of Gada,
 आदरॆ उद्धवने! अवन कुरिताद ऒन्दु मातन्नु केळबयसुत्तेवॆ. नावु स्नेहपूर्णवाद नाचिकॆयिन्द कूडिद मन्दहासदिन्दलू, उदारवाद नोटदिन्दलू अवन सेवॆयन्नु माडुत्तिद्दॆवु. अवनू नम्मन्नु हागॆये प्रेमिसुत्तिद्दनु. इदे रीतियागि मथुरॆय स्त्रीयरन्नु अवनु प्रेमिसुत्तिरुवनो, इल्लवो? ॥40॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O gentle Uddhava, does the brother of Gada, worshipped with our affectionate and bashful smiles and side-long looks (give) the same delight to the women of the city as He did unto us?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6529,6 +6529,11 @@ O gentle Uddhava, does the brother of Gada, worshipped with our affectionate and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He knows what real delight is. He is also beloved of excellent women: then how is it possible for Him not to be won over, by their words and grace, when they devoutly wait on Him?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6663,11 +6668,6 @@ According to Śrīdhara Svāmī, each of these verses is spoken by a different *
 मत्तॊब्ब गोपियु हेळुत्ताळॆ - गॆळतियरे! नम्म प्रियतमनाद श्यामसुन्दरनु प्रेमद कलॆयल्लि विशेषज्ञनागिद्दानॆ. श्रेष्ठराद स्त्रीयरॆल्लरू अवनन्नु प्रीतिसुत्तारॆ. हीगिरुवाग नगरद स्त्रीयराडुव मधु मधुरवाद मातुगळिन्दलू, हाव-भावगळिन्दलू अवन कडॆगॆ नोडुवाग अवनु प्रेमपाशदल्लि बन्धिसदॆ इरुवने? ॥41॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He knows what real delight is. He is also beloved of excellent women: then how is it possible for Him not to be won over, by their words and grace, when they devoutly wait on Him?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6677,6 +6677,11 @@ He knows what real delight is. He is also beloved of excellent women: then how i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Does He, Govinda, O good one, remember us, rustic creatures, occasionally, remember us in any connection when, in the company of the ladies of the city, He indulges in past stories?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6797,11 +6802,6 @@ The *gopīs* might say, “Surely Kṛṣṇa has abandoned us because we deserv
 इन्नॊब्ब गोपियु हेळिदळु-साधु पुरुषने! नगरद नारियरु गुम्पु कट्टिकॊण्डु मातनाडि कॊण्डिरुवाग नम्म प्रियतमनु स्वच्छन्दवागि कामिनियर मनस्सन्नु तणिसुव मातन्नाडुवाग गोकुलद गॊल्लतियराद नम्मन्नु ऎन्दादरू स्मरिसुवने? ॥42॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Does He, Govinda, O good one, remember us, rustic creatures, occasionally, remember us in any connection when, in the company of the ladies of the city, He indulges in past stories?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6813,6 +6813,11 @@ Does He, Govinda, O good one, remember us, rustic creatures, occasionally, remem
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Does He ever remember those nights when He sported with His beloved companions in Brindavana charming with lilies, Kunda blossoms, and with the bright moon in the Rasa circle resonant with anklets as we now and then sang His delightful stories?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6930,11 +6935,6 @@ Does He, Govinda, O good one, remember us, rustic creatures, occasionally, remem
 मगदॊब्ब गोपियु केळुत्ताळॆ - उद्धवने! श्रीकृष्णनु ऎन्दादरू आ दिव्यरात्रिगळन्नु स्मरिसुवनो? विकसितवाद बिळिय नैदिलॆगळिन्दलू, मल्लिगॆ हूवुगळिन्दलू, शरत्कालद बॆळदिङ्गळिन्दलू व्याप्तवाद वृन्दावनदल्लि आ रात्रिगळल्लि नम्म प्रियतमनु रासमण्डलदल्लि नम्मॊडनॆ नृत्यवाडुत्तिद्दनु. निश्चयवागियू ऎष्टु सुन्दरवादद्दु आ रासलीलॆ! नन्दकिशोरन जॊतॆयल्लि नावु नृत्यवाडुवाग नम्म कालन्दुगॆगळु झण-झणिसुत्तिद्दवु. नावॆल्लरू सेरि अवन लीलाप्रसङ्गगळन्नु हाडुत्तिद्दॆवु. हीगॆ अवनु नम्मॊडनॆ नाना प्रकारदिन्द विहरिसुत्तिद्दनु. अन्तह रात्रिगळन्नु नावु मरॆयलारॆवु. अवनिगॆ अदर स्मरणॆ इदॆये? ॥43॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Does He ever remember those nights when He sported with His beloved companions in Brindavana charming with lilies, Kunda blossoms, and with the bright moon in the Rasa circle resonant with anklets as we now and then sang His delightful stories?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6944,6 +6944,11 @@ Does He ever remember those nights when He sported with His beloved companions i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Will Dasarha ever go over here to revive us that are put to it on account of grief for which He is the cause and refresh us with His personality, like Indra that refreshes the woods with clouds?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7067,11 +7072,6 @@ _________________
 इन्नॊब्ब गोपियु केळिदळु-उद्धवने! नावॆल्लरू अवन विरहाग्नियिन्द बेयुत्तिद्देवॆ. देवॆन्द्रनु मळॆयन्नु सुरिसि वनवन्नु हच्च-हसिरागिसुवन्तॆ श्रीकृष्णनु ऎन्दादरू तन्न करस्पर्शादिगळिन्द नमगू जीवनदान माडलु इल्लिगॆ बरुवने? ॥44॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Will Dasarha ever go over here to revive us that are put to it on account of grief for which He is the cause and refresh us with His personality, like Indra that refreshes the woods with clouds?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7081,6 +7081,11 @@ Will Dasarha ever go over here to revive us that are put to it on account of gri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Why would Krishna go here? He has obtained the kingdom, routed out the enemy, has wedded princesses and remains delighted in the midst of all His friends!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7205,11 +7210,6 @@ _________________
 अष्टॊत्तिगॆ ओर्व गोपियु हेळिदळु - ऎलै सखियरे! ईगलादरो अवनु शत्रुगळन्नु संहरिसि राज्यवन्नु पडॆदिरुवनु. राजकुमारियन्नु विवाहवागि, समस्त सहृदयरिन्दलू परिवृतनागि नम्म प्रियतमनु आनन्ददिन्द इरुवनु. नम्मन्तह गॊल्लतियर बळिगॆ अवनेकॆ बरुवनु? ॥45॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Why would Krishna go here? He has obtained the kingdom, routed out the enemy, has wedded princesses and remains delighted in the midst of all His friends!
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7219,6 +7219,11 @@ Why would Krishna go here? He has obtained the kingdom, routed out the enemy, ha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+What purpose could there be for the Perfect Atman, the Lord of Sri, eternally blessed, to be served by us living in the forest or even by others?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7342,11 +7347,6 @@ Although the *gopīs* lamented that Kṛṣṇa was associating with the city wo
 मत्तॊब्बळु हेळिदळु-सखियरे! हागेनिल्ल. महात्मनाद श्रीकृष्णनु साक्षात् लक्ष्मीपतियागिद्दानॆ. आप्तकामनवनु. कृत्यकृत्यनु. गोकुलद गॊल्लतियराद नम्मिन्द अथवा इतर राजकुमारियरिन्द अवनिगेनु आगबेकु? नाविल्लदॆ अवन याव कार्य उळिदिदॆ? ॥46॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-What purpose could there be for the Perfect Atman, the Lord of Sri, eternally blessed, to be served by us living in the forest or even by others?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7356,6 +7356,11 @@ What purpose could there be for the Perfect Atman, the Lord of Sri, eternally bl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Even the free Pingala says that it is the happiest thing to be rid of all desires and hopes. Though we know it, still our longing for Krishna cannot be got over!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7484,11 +7489,6 @@ The story of Piṅgalā is narrated in the Eleventh Canto, Eighth Chapter, of *�
 नोडिरि! पिङ्गळॆ ऎम्ब वेश्यॆयु - ‘प्रपञ्चदल्लि यावुदर मेलॆयू आशॆयन्नु इट्टुकॊळ्ळदिरुवुदे परम सुखवादुदु ऎन्दु ऎष्टु सरियागि हेळिरुवळु. इदन्नु नावु तिळिदिद्दरू भगवान् श्रीकृष्णनु मरळि बरुव आसॆयन्नु बिडुवुदरल्लि असमर्थरागिद्देवॆ. अवन शुभागमनद आसॆयिन्दले नावु बदुकिद्देवल्ल ॥47॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Even the free Pingala says that it is the happiest thing to be rid of all desires and hopes. Though we know it, still our longing for Krishna cannot be got over!
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7498,6 +7498,11 @@ Even the free Pingala says that it is the happiest thing to be rid of all desire
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Who could bear to lose the secret conversations of the most glorious Lord from whose bosom Sri would never go, though He may not care for her?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7604,11 +7609,6 @@ Even the free Pingala says that it is the happiest thing to be rid of all desire
 दॊड्ड-दॊड्ड महात्मरु सदाकाल कीर्तिसुवन्तह नम्म प्रियकर श्यामसुन्दरनु नम्मॊन्दिगॆ एकान्तदल्लि ऎन्तॆन्तह मधुरवाद प्रेमद मातुगळन्नाडिरुवनु. अवन्नु हेगॆ तानॆ मरॆयलु साध्य? अवनिगॆ इच्छॆयिल्लदिद्दरू लक्ष्मीदेवियु सदाकाल अवर चरणकमलगळिगॆ अण्टिकॊण्डन्तॆ इरुत्ताळॆ. अवन वक्षःस्थळवन्नु क्षणकालवू बिट्टगलुवुदे इल्ल. ॥48॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Who could bear to lose the secret conversations of the most glorious Lord from whose bosom Sri would never go, though He may not care for her?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7618,6 +7618,11 @@ Who could bear to lose the secret conversations of the most glorious Lord from w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O good Uddhava, here are the hills, streams and woods, the cattle, the notes of the flute, associated with Krishna along with Sankarshana.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7744,11 +7749,6 @@ _________________
 उद्धवजी! यह वही नदी है, जिसमें वे विहार करते थे। यह वही पर्वत है, जिसके शिखरपर चढ़कर वे बाँसुरी बजाते थे। ये वे ही वन हैं, जिनमें वे रात्रिके समय रासलीला करते थे, और ये वे ही गौएँ हैं, जिनको चरानेके लिये वे सुबह-शाम हमलोगोंको देखते हुए जाते-आते थे। और यह ठीक वैसी ही वंशीकी तान हमारे कानोंमें गूँजती रहती है, जैसी वे अपने अधरोंके संयोगसे छेड़ा करते थे। बलरामजीके साथ श्रीकृष्णने इन सभीका सेवन किया है॥ ४९॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O good Uddhava, here are the hills, streams and woods, the cattle, the notes of the flute, associated with Krishna along with Sankarshana.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7758,6 +7758,11 @@ O good Uddhava, here are the hills, streams and woods, the cattle, the notes of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Again and again they put us irresistibly in mind of Nanda's son, with His foot-prints which are the resort of Sri, and we are unable to forget Him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7843,11 +7848,6 @@ O good Uddhava, here are the hills, streams and woods, the cattle, the notes of 
 उद्धवने! ऎष्टॊन्दु हेळलि? इल्लिय प्रतियॊन्दु प्रदेशवू, प्रतियॊन्दु धूळिन कणवु लक्ष्मीदेविगॆ नॆलॆमनॆयाद अवन परम सुन्दर चरण चिह्नॆगळिन्द अङ्कितवागिवॆ. इवन्नु नोडिदागलॆल्ल, केळिदागलॆल्ल इवु नम्म प्रियकर श्यामसुन्दर नन्दनन्दननन्नु नम्म कण्मुन्दॆ तन्दु निल्लिसुवुदु. उद्धवा! नावु इदन्नु हेगॆ मरॆयबल्लॆवु? सत्तरू मरॆयलारॆवु. ॥50॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Again and again they put us irresistibly in mind of Nanda's son, with His foot-prints which are the resort of Sri, and we are unable to forget Him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7857,6 +7857,11 @@ Again and again they put us irresistibly in mind of Nanda's son, with His foot-p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+By His sportful gait, by His honeyed accents, our hearts were stolen. How could we forget Him, O friend?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7951,11 +7956,6 @@ Again and again they put us irresistibly in mind of Nanda's son, with His foot-p
 उद्धवने! नम्म इनियन हंसद नडिगॆयन्तह सुन्दर नडिगॆ, मनोहरवाद किरुनगॆ, चेतोहारियाद कुडिनोट, मधुरमय मातुगळु, ऎल्लक्किन्त हॆच्चागि कॊळलिन करॆ-इवुगळिन्द नम्म मनस्सन्ने अपहरिसिबिट्टिरुवनु. नम्म मनस्सु नम्मवशदल्लिल्ल; अवनल्ले सेरिहोगिदॆ. हागिरुवाग अवनन्नु मरॆयलु साध्यवे? ॥51॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-By His sportful gait, by His honeyed accents, our hearts were stolen. How could we forget Him, O friend?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7965,6 +7965,11 @@ By His sportful gait, by His honeyed accents, our hearts were stolen. How could 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O Lord, O Lord of Sri, O Lord of Vraja that removest our affliction, O Govinda, lift up Gokula from the sea of grief!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -8106,11 +8111,6 @@ Now in the present verse the feelings of the *gopīs* become so strong that they
 नम्मॆल्लरिगू एकैकस्वामियागिरतक्कवने! प्राणनाथनॆ! लक्ष्मीरमणने! गोकुलनाथने! तन्दॆ-तायियरिन्दलू, सुहृदयरिन्दलू, नम्मन्तह विरहिणियरिन्दलू, निनगॆ अति प्रियवाद गोवुगळिन्दलू कूडिद गोकुलवु ईग निन्नन्नु काणदॆ दुःखसागरदल्लि मुळुगिदॆ. अदन्नु रक्षिसु. नम्मन्नु कापाडु. ॥52॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O Lord, O Lord of Sri, O Lord of Vraja that removest our affliction, O Govinda, lift up Gokula from the sea of grief!
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -8128,6 +8128,11 @@ O Lord, O Lord of Sri, O Lord of Vraja that removest our affliction, O Govinda, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Cured of their fever of separation by these messages of Krishna, the Gopis realised Him to be Adhokshaja and paid their respects to Him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -8290,11 +8295,6 @@ _________________
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षिद्राजने! भगवान् श्रीकृष्णन प्रियसन्देशवन्नु केळिद गोपियर विरहव्यथॆयु शान्तवायितु. अवरु इन्द्रियातीत भगवान् श्रीकृष्णनन्नु तम्म आत्मस्वरूपनॆन्दु तिळिदुकॊण्डरु. अत्यन्त प्रेमादरगळिन्द उद्धवनन्नु सत्करिसतॊडगिदरु. ॥53॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— Cured of their fever of separation by these messages of Krishna, the Gopis realised Him to be Adhokshaja and paid their respects to Him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8304,6 +8304,11 @@ Sri Suka said:— Cured of their fever of separation by these messages of Krishn
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He stayed there for a few months, removing the grief of Gopis and giving delight to Gokula by singing of the blissful acts of Krishna.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -8408,11 +8413,6 @@ The great *ācārya* Jīva Gosvāmī comments in this regard that Uddhava, durin
 उद्धवनु गोपियर विरह व्यथॆयन्नु कळॆयलु कॆलवु तिङ्गळु गोकुलदल्ले इद्दुबिट्टनु. अवनु भगवन्तन अनन्त लीलॆगळन्नु मत्तु अवन मातुगळन्नु तिळिसुत्ता व्रजवासिगळन्नु आनन्दपडिसुत्तिद्दनु. ॥54॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He stayed there for a few months, removing the grief of Gopis and giving delight to Gokula by singing of the blissful acts of Krishna.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8422,6 +8422,11 @@ He stayed there for a few months, removing the grief of Gopis and giving delight
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+As many days as Uddhava stayed at Nanda’s Vraja, the time passed away as so many minutes for the folk of Vraja in conversations about Krishna.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -8521,11 +8526,6 @@ He stayed there for a few months, removing the grief of Gopis and giving delight
 नन्दगोकुलदल्लि उद्धवनु इरुवष्टु दिनवू भगवान् श्रीकृष्णन लीलाविनोदद चर्चॆये नडॆयुत्तिद्दु, व्रजवासिगळिगॆ तिङ्गळुगळु ऒन्दु क्षणदन्तॆ भासवायितु. ॥55॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-As many days as Uddhava stayed at Nanda’s Vraja, the time passed away as so many minutes for the folk of Vraja in conversations about Krishna.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8535,6 +8535,11 @@ As many days as Uddhava stayed at Nanda’s Vraja, the time passed away as so ma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The devout servant of Hari saw the streams, hills the mountain valleys, and the trees in blossom, and spent the time in delight, stimulating the memory of the people of Vraja.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -8649,11 +8654,6 @@ As many days as Uddhava stayed at Nanda’s Vraja, the time passed away as so ma
 भगवन्तन परमप्रेमि उद्धवनु कॆलवॊम्मॆ यमुनातीरक्कॆ होगुत्तानॆ, कॆलवॊम्मॆ वृन्दावनदल्लि सञ्चरिसुत्तानॆ, कॆलवॊम्मॆ गोवर्धनद तप्पलिनल्लि ऒडाडुवनु. कॆलवॊम्मॆ बण्ण-बण्णद हूवुगळिन्द कङ्गॊळिसुव वृक्षगळन्नु नोडि मैमरॆयुवनु. आया स्थळगळन्नु तोरिसुत्ता इल्लि श्रीकृष्णनु याव लीलॆयन्नाडिदनु? ऎन्दु व्रजवासिगळल्लि केळुत्ता भगवन्तन लीलॆगळल्लि अवरन्नु तन्मयगॊळिसुत्तिद्दनु. ॥56॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The devout servant of Hari saw the streams, hills the mountain valleys, and the trees in blossom, and spent the time in delight, stimulating the memory of the people of Vraja.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8663,6 +8663,11 @@ The devout servant of Hari saw the streams, hills the mountain valleys, and the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+To observe such yearning disappointment felt by the Gopis in their devotion to Krishna, Uddhava was very much delighted and with a feeling of high esteem sang of them as follows:—
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -8795,11 +8800,6 @@ The devout servant of Hari saw the streams, hills the mountain valleys, and the 
 उद्धवनु व्रजदल्लि इरुत्ता गोपियर इन्तह प्रेम विह्वलतॆयन्नु हागू बहळष्टु प्रेम चेष्टॆगळन्नु नोडिदनु. अवरिगॆ श्रीकृष्णनल्लि इरुव ई प्रकारद तन्मयतॆयन्नु नोडि अवनु प्रेमानन्ददल्लि मुळुगिहोगि प्रेममूर्तिगळाद गोपियरन्नु नमस्करिसि ई प्रकार हाडतॊडगिदनु. ॥57॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-To observe such yearning disappointment felt by the Gopis in their devotion to Krishna, Uddhava was very much delighted and with a feeling of high esteem sang of them as follows:—
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -8819,6 +8819,11 @@ To observe such yearning disappointment felt by the Gopis in their devotion to K
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Really these Gopa women have a most worthy human life (body) on the earth, since their heart is (thus) rooted only in Govinda, the Atman of all—a state which sages as well as we, His devotees afraid of samsara, seek to attain. What necessity is there for one to be born many a time as a brahmin or even as the four-faced Brahma, if he only feel such fascination for the accounts of the Unlimited Lord?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -9029,11 +9034,6 @@ To observe such yearning disappointment felt by the Gopis in their devotion to K
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Really these Gopa women have a most worthy human life (body) on the earth, since their heart is (thus) rooted only in Govinda, the Atman of all—a state which sages as well as we, His devotees afraid of samsara, seek to attain. What necessity is there for one to be born many a time as a brahmin or even as the four-faced Brahma, if he only feel such fascination for the accounts of the Unlimited Lord?
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१०४]: एव निखिलात्मनि
@@ -9049,6 +9049,11 @@ Really these Gopa women have a most worthy human life (body) on the earth, since
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Where are these women of the woods condemned for their unchaste life and where is their absolute devotion to Krishna, the Supreme Lord? (How incompatible it seems!). Indeed the Supreme Lord confers the highest blessing on His devout servants, however ignorant, like the king of medicines (Elixir) that is used.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -9242,11 +9247,6 @@ The use of the word *kva* in the first two lines indicates a sharp contrast betw
 वनचरियरू, आचार, ज्ञानहीनरू मत्तु जातियिन्द हीनरू आद ई गॊल्लतियरॆल्लि! परमात्मनाद श्रीकृष्णनल्लि अवरिगिरुव गाढवाद प्रेमभाववॆल्लि! आहा! धन्य! धन्य! अमृतवन्नु तिळियदॆ कुडिदरू अदु अमरनन्नागिसुवन्तॆ, दयामयनाद भगवन्तनु तन्नन्ने अनन्य शरणागि भजिसुव मूढजनरिगू श्रेयस्सन्नुण्टु माडुवनु. ॥59॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Where are these women of the woods condemned for their unchaste life and where is their absolute devotion to Krishna, the Supreme Lord? (How incompatible it seems!). Indeed the Supreme Lord confers the highest blessing on His devout servants, however ignorant, like the king of medicines (Elixir) that is used.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -9258,6 +9258,11 @@ Where are these women of the woods condemned for their unchaste life and where i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Perhaps this grace is not enjoyed even by Sri with whom the Lord is so intimately associated, not even by the celestial damsels whose complexion and fragrance of person vie with lotus—What need be said then of others?—the grace which flowed on to the Gopis of Vraja who enjoyed in the Rasa festival the blessing of having about their necks the charming arms of the Lord.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -9426,11 +9431,6 @@ The word meanings and translation for this verse are taken from Śrīla Prabhup�
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Perhaps this grace is not enjoyed even by Sri with whom the Lord is so intimately associated, not even by the celestial damsels whose complexion and fragrance of person vie with lotus—What need be said then of others?—the grace which flowed on to the Gopis of Vraja who enjoyed in the Rasa festival the blessing of having about their necks the charming arms of the Lord.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१०७]: वल्लभीनाम्
@@ -9446,6 +9446,11 @@ Perhaps this grace is not enjoyed even by Sri with whom the Lord is so intimatel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+(How blessed I should be to live as) one of the bushes, creepers, plants, or herbs that in Brindavana come in contact with the dust on the feet of these Gopis who abandoned their relations and the path of the Aryas hard to give up and resorted to the feet of Mukunda sought after through the Vedas!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -9604,11 +9609,6 @@ The word meanings and translation for this verse are taken from Śrīla Prabhup�
 परित्यजिसलागद पति-सुत-बन्धुगळन्नु, पातिव्रत्यवे मॊदलाद आर्यधर्मगळन्नु परित्यजिसि, श्रुति-स्मृतिगळिन्द हुडुकल्पडुव मुकुन्दन परमपदवन्नु सेरिबिट्टिरुव गोपियर पादधूळियन्नु सततवागि सेविसुव वृन्दावनद यावुदादरू पॊदॆगळ अथवा मर-गिड-बळ्ळिगळ रूपदल्लि नानु हुट्टुवन्तागली. भगवन्तन परमभक्तॆयराद गोपियर पादधूळिय सतत सेवनॆयिन्दलादरू नानु धन्यनागि होगुवॆनु. ॥61॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-(How blessed I should be to live as) one of the bushes, creepers, plants, or herbs that in Brindavana come in contact with the dust on the feet of these Gopis who abandoned their relations and the path of the Aryas hard to give up and resorted to the feet of Mukunda sought after through the Vedas!
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -9620,6 +9620,11 @@ The word meanings and translation for this verse are taken from Śrīla Prabhup�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+—These Gopis who embraced the lotus-like feet of the glorious Krishna, set on their bosom in the Rasa dance and were rid of all troubles—the feet which are worshipped by Sri, Brahma and others who are accomplished of all purposes, and also worshipped by the great Yogins in their heart.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -9794,11 +9799,6 @@ The word meanings and translation for this verse are taken from Śrīla Prabhup�
 भगवतियाद लक्ष्मियिन्द अर्चिसल्पडुव याव पादारविन्दगळन्नु पूर्णकामराद ब्रह्मादिगळू मत्तु योगेश्वररू केवल तम्म हृदयदल्लि ध्यानमाडुवरो - अन्तह दिव्यवाद चरणारविन्दगळन्नु रासक्रीडॆय समयदल्लि गोपियरु तम्म वक्षःस्थळदल्लिरिसिकॊण्डु, अदन्ने आलिङ्गिसिकॊण्डु विरहतापवन्नु कळॆदुकॊण्डरु. ॥62॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-—These Gopis who embraced the lotus-like feet of the glorious Krishna, set on their bosom in the Rasa dance and were rid of all troubles—the feet which are worshipped by Sri, Brahma and others who are accomplished of all purposes, and also worshipped by the great Yogins in their heart.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -9808,6 +9808,11 @@ The word meanings and translation for this verse are taken from Śrīla Prabhup�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+I praise the dust under the feet of the women of Nanda's Vraja, whose constant singing of Hari's accounts purifies the three worlds.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -9967,11 +9972,6 @@ _________________
 नन्दगोकुलदल्लिरुव गोपियर पादधूळिगॆ नानु पुनः पुनः नमस्करिसुत्तेनॆ. अदन्नु शिरदल्लि धरिसिकॊळ्ळुत्तेनॆ. आ गोपियरु तन्मयरागि हाडुव श्रीकृष्णन लीलाप्रसङ्गद गीतॆगळु मूरु लोकगळन्नु पावनगॊळिसुवन्तहुदु. ॥63॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-I praise the dust under the feet of the women of Nanda's Vraja, whose constant singing of Hari's accounts purifies the three worlds.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -9986,6 +9986,11 @@ I praise the dust under the feet of the women of Nanda's Vraja, whose constant s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:—Then taking leave of the Gopis, Yasoda and Nanda and the Gopas, the Dasarha (Uddhava) mounted the chariot, bound on his return journey.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -10106,11 +10111,6 @@ _________________
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! हीगॆ उद्धवनु नन्दगोकुलदल्लि अनेक तिङ्गळिद्दु मथुरॆगॆ होगलु नन्द-यशोदॆयर, गोपियर, गोपालकर अनुज्ञॆयन्नु पडॆदु रथवन्नेरिदनु. ॥64॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:—Then taking leave of the Gopis, Yasoda and Nanda and the Gopas, the Dasarha (Uddhava) mounted the chariot, bound on his return journey.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -10120,6 +10120,11 @@ Sri Suka said:—Then taking leave of the Gopis, Yasoda and Nanda and the Gopas,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When he just started from Vraja, Nanda and others came up to him with many presents in their hands and said to him in great affection and with tears in their eyes;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -10227,11 +10232,6 @@ Sri Suka said:—Then taking leave of the Gopis, Yasoda and Nanda and the Gopas,
 प्रयाण हॊरट उद्धवन रथद बळिगॆ नन्दगोपने मॊदलाद गोपालरु हलवारु बगॆय उपायनगळन्नु (काणिकॆगळन्नु) तॆगॆदुकॊण्डु बन्दरु. कण्णुगळल्लि आनन्दबाष्पगळन्नु तुम्बिकॊण्डु प्रेमपुरस्सरवागि हीगॆ हेळिदरु. ॥65॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When he just started from Vraja, Nanda and others came up to him with many presents in their hands and said to him in great affection and with tears in their eyes;
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -10241,6 +10241,11 @@ When he just started from Vraja, Nanda and others came up to him with many prese
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+'May the activities of our mind and heart be always in uttering His names and may our body be engaged in bowing to Him and in similar worshipful services!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -10400,11 +10405,6 @@ The residents of Vṛndāvana were firmly convinced that even if they could not 
 उद्धवने! नम्म मनस्सिन सकल वृत्तिगळु, प्रतियॊन्दु सङ्कल्पवू श्रीकृष्णन चरणगळन्ने आश्रयिसिरलि. नम्म वाणियु नित्य निरन्तरवागि अवन शुभनामगळन्नु हाडुत्तिरलि. नम्म शरीरवु अवनिगॆ नमस्करिसलु मत्तु अवन सेवॆ माडुवुदक्कॆ मीसलागि इरलि. ॥66॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-'May the activities of our mind and heart be always in uttering His names and may our body be engaged in bowing to Him and in similar worshipful services!
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -10414,6 +10414,11 @@ The residents of Vṛndāvana were firmly convinced that even if they could not 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Wherever (in whatever life) we may be, tossed by Karma and the Lord's will, may our delight be found only in the Supreme Ruler, Krishna, as the result of our good works and charitable gifts!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -10475,11 +10480,6 @@ The residents of Vṛndāvana were firmly convinced that even if they could not 
 पाप-पुण्यगळ फलवागि परमात्मन इच्छॆयिन्द नावु यावुदे योनियल्लि जनिसिद्दरू नावु शुभ आचरणॆयन्ने माडुत्ता, दानादिगळन्नु माडुत्ता इरुवन्तागलि. अदर फलवागि सर्वेश्वरनाद श्रीकृष्णनल्लिये नमगॆ अचलवाद भक्तियुण्टागलि. ॥67॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"Wherever (in whatever life) we may be, tossed by Karma and the Lord's will, may our delight be found only in the Supreme Ruler, Krishna, as the result of our good works and charitable gifts!
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -10489,6 +10489,11 @@ The residents of Vṛndāvana were firmly convinced that even if they could not 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus honoured by the Gopas in their devotion to Krishna, O king, Uddhava returned to Mathura protected by the Lord.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -10592,11 +10597,6 @@ The word *kṛṣṇa-pālitām* indicates that even though Uddhava became quite
 परीक्षितने! हीगॆ उद्धवनु श्रीकृष्णन परमभक्तनॆम्ब कारणदिन्द नन्दनिन्दलू, गोपालरिन्दलू सम्मानितनागि श्रीकृष्णनिन्द परिपालिसुत्तिरुव मथुरापट्टणक्कॆ हिन्दिरुगिदनु. ॥68॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus honoured by the Gopas in their devotion to Krishna, O king, Uddhava returned to Mathura protected by the Lord.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -10606,6 +10606,11 @@ Thus honoured by the Gopas in their devotion to Krishna, O king, Uddhava returne
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He bowed to Krishna and described to Him, to Vasudeva and Rama and to the king also, the intense love and devotion of the people of Vraja and placed the presents before them. 48 ADHYAYA.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -10777,10 +10782,5 @@ Thus honoured by the Gopas in their devotion to Krishna, O king, Uddhava returne
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे पूर्वार्धे  
 उद्धवप्रतियाने सप्तचत्वारिंशोऽध्यायः ॥47॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-He bowed to Krishna and described to Him, to Vasudeva and Rama and to the king also, the intense love and devotion of the people of Vraja and placed the presents before them. 48 ADHYAYA.
 </details>
 </details>

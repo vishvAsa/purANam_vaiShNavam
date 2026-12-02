@@ -59,6 +59,11 @@ The story of the Syamantaka jewel which Jambavan presents it to Krishna along wi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Satrajit who had offended Krishna, tried of his own accord to bestow on Him his daughter together with the jewel Syamantaka.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सत्रा[^m1]जितः स्वतनयां[^m1] कृष्णाय कृतकिल्बिषः।  
@@ -159,11 +164,6 @@ The story of the Syamantaka jewel which Jambavan presents it to Krishna along wi
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — ऎलै परीक्षितने सत्राजितनु श्रीकृष्णन मेलॆ मिथ्यापवादवन्नु हॊरिसिद्दनु. मत्तॆ आ अपराधदिन्द मुक्तनागलु अवनु तानागिये स्यमन्तक मणियॊडनॆ तन्न मगळाद सत्यभामॆयन्नु श्रीकृष्णनिगॆ विवाहमाडि कॊट्टनु. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— Satrajit who had offended Krishna, tried of his own accord to bestow on Him his daughter together with the jewel Syamantaka.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -180,6 +180,11 @@ Sri Suka said:— Satrajit who had offended Krishna, tried of his own accord to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The king said:— O sage, what was the wrong that Satrajit had done to Krishna? Whence did he get Syamantaka and why did he give his daughter to Hari?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -256,11 +261,6 @@ Sri Suka said:— Satrajit who had offended Krishna, tried of his own accord to 
 परीक्षिद्राजनु केळिदनु — पूज्यरे! सत्राजितनु श्रीकृष्णनिगॆ याव अपराधवन्नु माडिद्दनु? अवनिगॆ स्यमन्तकमणियु हेगॆ दॊरकित्तु. तन्न कन्यॆयन्नु श्रीकृष्णनिगॆ एकॆ मदुवॆ माडि कॊट्टनु? ॥2॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The king said:— O sage, what was the wrong that Satrajit had done to Krishna? Whence did he get Syamantaka and why did he give his daughter to Hari?
-</details>
 </details>
 
 ## स्यमन्तक-मणि-प्राप्तिः
@@ -279,6 +279,11 @@ The king said:— O sage, what was the wrong that Satrajit had done to Krishna? 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said— Surya was a great friend to his own votary Satrajit and was so pleased and well-disposed towards him as to bestow on him a jewel called Syamantaka.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -421,11 +426,6 @@ The king said:— O sage, what was the wrong that Satrajit had done to Krishna? 
 श्रीशुकमहामुनिगळु हेळिदरु — परीक्षित महाराज! सत्राजितनु सूर्यन परमभक्तनागिद्दनु. सूर्यदेवनु अवन भक्तिगॆ ऒलिदु अवन परम मित्रनू आदनु. सूर्यनारायणने प्रसन्ननागि प्रीतियिन्द अवनिगॆ स्यमन्तकमणियन्नु अनुग्रहिसिद्दनु. ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said— Surya was a great friend to his own votary Satrajit and was so pleased and well-disposed towards him as to bestow on him a jewel called Syamantaka.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -437,6 +437,11 @@ Sri Suka said— Surya was a great friend to his own votary Satrajit and was so 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With that jewel about his neck, brilliant like the sun, he entered Dwaraka, O king; and in the dazzling light he could not be seen (distinctly).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -533,11 +538,6 @@ Sri Suka said— Surya was a great friend to his own votary Satrajit and was so 
 सुत्राजितनु आ मणियन्नु कॊरळिनल्लि धरिसि सूर्यनन्तॆये प्रकाशिसुत्तिद्दनु. परीक्षितने! सत्राजितनु द्वारकॆगॆ बन्दाग अत्यन्त तेजस्सिनिन्दागि अवनन्नु गुरुतिसहोदरु. ॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With that jewel about his neck, brilliant like the sun, he entered Dwaraka, O king; and in the dazzling light he could not be seen (distinctly).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -549,6 +549,11 @@ With that jewel about his neck, brilliant like the sun, he entered Dwaraka, O ki
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Those who saw him from a distance had their eyes dazed with the splendour and took him for Surya (the sun) himself, and they informed of it to the Lord who was playing at dice.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -615,11 +620,6 @@ With that jewel about his neck, brilliant like the sun, he entered Dwaraka, O ki
 दूरदिन्दले अवनन्नु नोडि जनरिगॆ कण्णु कत्तलॆबन्तु. साक्षात् सूर्यनारायणने बन्दिरबहुदे? ऎन्दु जनरु तिळिदरु. अवरॆल्लरू ई विषयवन्नु पगडॆयाडुत्तिद्द श्रीकृष्णनिगॆ हेळिदरु. ॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Those who saw him from a distance had their eyes dazed with the splendour and took him for Surya (the sun) himself, and they informed of it to the Lord who was playing at dice.
-</details>
 </details>
 
 ### कृष्णसूचनम्
@@ -633,6 +633,11 @@ Those who saw him from a distance had their eyes dazed with the splendour and to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 6–7)</summary>
+
+“O Narayana: Salutation to Thee: O Thou that weildest Sankha, Chakra, Gada in Thy hands: O Damodara: O Pundarikaksha: O Govinda: O the delight of Yadus: here comes the glorious Sun on a visit to Thee, O Lord of the Universe: by his rays he deprives men of their eye-sight.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -747,11 +752,6 @@ Those who saw him from a distance had their eyes dazed with the splendour and to
 
 शङ्ख-चक्र गदाधरनाद नारायणने! कमलाक्षने! दामोदरने! यदुवंश शिरोमणियाद गोविन्दने! निनगॆ नमस्कार माडुत्तेवॆ. ॥6॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 6–7)</summary>
-
-“O Narayana: Salutation to Thee: O Thou that weildest Sankha, Chakra, Gada in Thy hands: O Damodara: O Pundarikaksha: O Govinda: O the delight of Yadus: here comes the glorious Sun on a visit to Thee, O Lord of the Universe: by his rays he deprives men of their eye-sight.
 </details>
 </details>
 
@@ -877,6 +877,11 @@ Those who saw him from a distance had their eyes dazed with the splendour and to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+“Indeed, the great gods are ever trying to find Thee in all the worlds and having now known that Thou remainest concealed among Yadus, the Sun comes to see Thee, O Lord.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^m6]नन्वन्विच्छन्ति[^m6] ते मार्गं त्रिलोक्यां विबुधर्षभाः।  
@@ -974,11 +979,6 @@ Those who saw him from a distance had their eyes dazed with the splendour and to
 समस्त श्रेष्ठदेवतॆगळु मूरु लोकगळल्लियू निन्नन्नु हॊन्दुव मार्गवन्नु हुडुकुत्तले इद्दारॆ. आदरॆ नीनु अवरिगॆ सिगुवुदिल्ल. नीनु यादवरल्लि निगूढनागिरुवॆनॆन्दु तिळिदु सूर्यनारायणने निन्न दर्शनक्कागि बरुत्तिद्दानॆ. ॥8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“Indeed, the great gods are ever trying to find Thee in all the worlds and having now known that Thou remainest concealed among Yadus, the Sun comes to see Thee, O Lord.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -995,6 +995,11 @@ Those who saw him from a distance had their eyes dazed with the splendour and to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:—Hearing the words of the boys, Krishna of lotus eyes laughed loudly and said, “He is not the god Surya, it is only Satrajit glowing with a jewel.”
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1091,11 +1096,6 @@ Those who saw him from a distance had their eyes dazed with the splendour and to
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! तिळिवळिकॆयिल्लद जनर ई मातन्नु केळि नसुनगुत्ता कमलाक्षनाद श्रीकृष्णनु हेळिदनु - बन्धुगळे! इवनु सूर्यदेवनल्ल. सूर्यमणियन्नु धरिसिद्दरिन्द सत्राजितनु हीगॆ प्रकाशमाननागिद्दानॆ. ॥9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:—Hearing the words of the boys, Krishna of lotus eyes laughed loudly and said, “He is not the god Surya, it is only Satrajit glowing with a jewel.”
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -1115,6 +1115,11 @@ Sri Suka said:—Hearing the words of the boys, Krishna of lotus eyes laughed lo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Satrajit entered his splendid mansion which was decorated with auspicious things (for the festive occasion of his return) and, in the apartment intended for the gods, he got the brahmins to set up the jewel (as an object of worship).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1212,11 +1217,6 @@ Sri Suka said:—Hearing the words of the boys, Krishna of lotus eyes laughed lo
 बळिक सत्राजितनु समृद्धवाद तन्न मनॆयॊळगॆ प्रवेशिसिदनु. अवन शुभागमनक्कागि मनॆयल्लि मङ्गळोत्सववन्नु आचरिसिदरु. अवनु ब्राह्मणर मूलक स्यमन्तकमणियन्नु देवर मनॆयल्लि प्रतिष्ठापिसिदनु. ॥10॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Satrajit entered his splendid mansion which was decorated with auspicious things (for the festive occasion of his return) and, in the apartment intended for the gods, he got the brahmins to set up the jewel (as an object of worship).
-</details>
 </details>
 
 ## अर्थलाभः
@@ -1232,6 +1232,11 @@ Satrajit entered his splendid mansion which was decorated with auspicious things
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Every day, it yields gold weighing eight bharas (cwts), O king: where the jewel is placed and worshipped, (there) no famine, plague and other evil conditions or serpents, anxieties, — diseases and (all) other evils or hypocrites make their appearance.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1385,11 +1390,6 @@ bhāraḥ syād viṁśatis tulāḥ*
 राजेन्द्रने! आ मणियु अनुदिनवू ऎण्टु भारगळष्टु चिन्नवन्नु कॊडुत्तित्तु. आ मणियु पूजिसल्पडुत्तिद्द प्रदेशदल्लि दुर्भिक्ष्य, महामारि, ग्रहपीडॆ, सर्पभय, मानसिक मत्तु शारीरिकवाद रोगगळु, माट-मन्त्रगळ उपद्रव इन्तह अशुभ प्रसङ्गगळु यावुवू इरुत्तिरलिल्ल. ॥11॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Every day, it yields gold weighing eight bharas (cwts), O king: where the jewel is placed and worshipped, (there) no famine, plague and other evil conditions or serpents, anxieties, — diseases and (all) other evils or hypocrites make their appearance.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1401,6 +1401,11 @@ Every day, it yields gold weighing eight bharas (cwts), O king: where the jewel 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On a certain occasion he was requested by Krishna to give that jewel over to the king of Yadus: but Satrajit, fond of wealth, did not give it, without considering the effect of non-compliance of the request.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1501,11 +1506,6 @@ _________________
 एक बार भगवान् श्रीकृष्णने प्रसंगवश कहा—‘सत्राजित्! तुम अपनी मणि राजा उग्रसेनको दे दो।’ परन्तु वह इतना अर्थलोलुप—लोभी था कि भगवान‍्की आज्ञाका उल्लंघन होगा, इसका कुछ भी विचार न करके उसे अस्वीकार कर दिया॥ १२॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On a certain occasion he was requested by Krishna to give that jewel over to the king of Yadus: but Satrajit, fond of wealth, did not give it, without considering the effect of non-compliance of the request.
-</details>
 </details>
 
 ## प्रसेन-मरणम्
@@ -1519,6 +1519,11 @@ On a certain occasion he was requested by Krishna to give that jewel over to the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On a certain day, Prasena (brother of Satrajit) wore about his neck that Jewel of surpassing lustre, and went ahunting on horse-back to the forest.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1623,11 +1628,6 @@ The inauspicious result of Satrājit’s refusal of Lord Kṛṣṇa’s request
 ऒम्मॆ भगवान् श्रीकृष्णनु प्रसङ्गवशात् सत्राजितनिगॆ हेळिदनु - ‘नीनु निन्न ई मणियन्नु रक्षणॆय दृष्टियिन्द उग्रसेन महाराजनिगॆ कॊट्टुबिडु.’ आदरॆ अर्थलुब्धनागिद्द सत्राजितनु भगवन्तन आज्ञॆय उल्लङ्घनॆ यादीतॆन्दू याव विचारवन्नु माडदॆ मणियन्नु महाराजनिगॆ कॊडलिल्ल.॥12-13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On a certain day, Prasena (brother of Satrajit) wore about his neck that Jewel of surpassing lustre, and went ahunting on horse-back to the forest.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1639,6 +1639,11 @@ On a certain day, Prasena (brother of Satrajit) wore about his neck that Jewel o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+A lion killed Prasena and his horse and, snatching the Jewel returned to the hill (cave); (on the way) it was killed by Jambavan who wanted to have it.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1717,11 +1722,6 @@ _________________
 ऒन्दु दिन सत्राजितन तम्मनाद प्रसेननु आ परम प्रकाशमय मणियन्नु कॊरळल्लि धरिसिकॊण्डु कुदुरॆयन्नेरि बेटॆयाडुत्ता काडिनल्लि सञ्चरिसुत्तिद्दनु. ॥14॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-A lion killed Prasena and his horse and, snatching the Jewel returned to the hill (cave); (on the way) it was killed by Jambavan who wanted to have it.
-</details>
 </details>
 
 ## अपवादः
@@ -1736,6 +1736,11 @@ A lion killed Prasena and his horse and, snatching the Jewel returned to the hil
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+And Jambavan used that Jewel as a toy for his child. Not finding his brother, Satrajit was greatly distressed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1822,11 +1827,6 @@ A lion killed Prasena and his horse and, snatching the Jewel returned to the hil
 अल्लि ऒन्दु सिंहवु कुदुरॆ सहितवागि प्रसेननन्नु कॊन्दु आ मणियन्नु कित्तुकॊण्डितु. अदु इन्नेनु मणियॊडनॆ गुहॆयन्नु प्रवेशिसबेकॆन्नुवष्टरल्लि ऋक्षराजनाद जाम्बवन्तनु मणिगागि आ सिंहवन्नु कॊन्दु हाकिदनु. ॥15॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-And Jambavan used that Jewel as a toy for his child. Not finding his brother, Satrajit was greatly distressed.
-</details>
 </details>
 
 ## अपवादः
@@ -1840,6 +1840,11 @@ And Jambavan used that Jewel as a toy for his child. Not finding his brother, Sa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+(And he lamented him saying), "Most probably he is killed by Krishna; for my brother repaired to the forest with the Jewel about his neck." Hearing this, people passed on the rumour from one to another in whispers.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1937,11 +1942,6 @@ And Jambavan used that Jewel as a toy for his child. Not finding his brother, Sa
 इदु (कर्णाकर्णिकॆयागि) श्रीकृष्णन किविगू बित्तु. सुळ्ळु अपवादवु तन्न मेलॆ बन्दिरुवुदन्नु तिळिदाग श्रीकृष्णनु अपवाददिन्द पारागलु हलवारु नागरीकरॊडनॆ प्रसेननन्नु हुडुकलु वनक्कॆ हॊरटनु.॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-(And he lamented him saying), "Most probably he is killed by Krishna; for my brother repaired to the forest with the Jewel about his neck." Hearing this, people passed on the rumour from one to another in whispers.
-</details>
 </details>
 
 ## सत्यप्रतिपादनयत्नः
@@ -1955,6 +1955,11 @@ And Jambavan used that Jewel as a toy for his child. Not finding his brother, Sa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On hearing of that, the Almighty Krishna wanted to wipe off the stain of bad name cast on Him and, along with many citizens, began to track the path of Prasena.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2033,11 +2038,6 @@ And Jambavan used that Jewel as a toy for his child. Not finding his brother, Sa
 जब भगवान् श्रीकृष्णने सुना कि यह कलंकका टीका मेरे ही सिर लगाया गया है, तब वे उसे धो-बहानेके उद्देश्यसे नगरके कुछ सभ्य पुरुषोंको साथ लेकर प्रसेनको ढूँढ़नेके लिये वनमें गये॥ १७॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On hearing of that, the Almighty Krishna wanted to wipe off the stain of bad name cast on Him and, along with many citizens, began to track the path of Prasena.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2049,6 +2049,11 @@ On hearing of that, the Almighty Krishna wanted to wipe off the stain of bad nam
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+These citizens first saw Prasena and his horse killed by a lion in the forest and the lion also in his turn killed by a bear on the mountain side.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2108,11 +2113,6 @@ On hearing of that, the Almighty Krishna wanted to wipe off the stain of bad nam
 वहाँ खोजते-खोजते लोगोंने देखा कि घोर जंगलमें सिंहने प्रसेन और उसके घोड़ेको मार डाला है। जब वे लोग सिंहके पैरोंका चिह्न देखते हुए आगे बढ़े, तब उन लोगोंने यह भी देखा कि पर्वतपर एक रीछने सिंहको भी मार डाला है॥ १८॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-These citizens first saw Prasena and his horse killed by a lion in the forest and the lion also in his turn killed by a bear on the mountain side.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2124,6 +2124,11 @@ These citizens first saw Prasena and his horse killed by a lion in the forest an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+And approaching the fearful cave of the great bear filled with dense (blinding) darkness, the Almighty Krishna singly entered it, asking his followers to wait on the outside (at its mouth.)
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2200,11 +2205,6 @@ These citizens first saw Prasena and his horse killed by a lion in the forest an
 आ करडिय कालुगळ गुरुतन्नु अनुसरिसि ऒन्दु गुहाद्वारक्कॆ बन्दाग श्रीकृष्णनु जनरॆल्लरन्नु अल्लॆ निल्लिसि ऒब्बण्टिगनागि आ घोर अन्धकारदिन्द तुम्बिद ऋक्षराजन भयङ्कर गुहॆयन्नु प्रवेशिसिदनु. ॥19॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-And approaching the fearful cave of the great bear filled with dense (blinding) darkness, the Almighty Krishna singly entered it, asking his followers to wait on the outside (at its mouth.)
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2216,6 +2216,11 @@ And approaching the fearful cave of the great bear filled with dense (blinding) 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+There he found the excellent Jewel used as a toy for the child: Krishna intending to take possession of it, just stood near the child.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2293,11 +2298,6 @@ And approaching the fearful cave of the great bear filled with dense (blinding) 
 अल्लि आ श्रेष्ठवाद मणियु मगुविन आटिकॆयागिरुवुदन्नु नोडिद भगवन्तनु अदन्नु तॆगॆदुकॊण्डु होगुव इच्छॆयिन्द आ मगुविन हत्तिर होगि निन्तनु. ॥20॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-There he found the excellent Jewel used as a toy for the child: Krishna intending to take possession of it, just stood near the child.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2309,6 +2309,11 @@ There he found the excellent Jewel used as a toy for the child: Krishna intendin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Seeing that extra-ordinary person the nurse (its mother) screamed in terror: hearing the cry Jambavan, foremost among the strong, came up in a rage.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2405,11 +2410,6 @@ There he found the excellent Jewel used as a toy for the child: Krishna intendin
 आ गुहॆयल्लि अपरिचितनाद मनुष्यनॊब्बनन्नु कण्डु आ मगुविन साकु तायियु भयगॊण्डु गट्टियागि किरुचिकॊण्डळु. आकॆय कूगन्नु केळि महाबलिष्ठनाद ऋक्षराज जाम्बवन्तनु कोपगॊण्डु अल्लिगॆ धाविसि बन्दनु. ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Seeing that extra-ordinary person the nurse (its mother) screamed in terror: hearing the cry Jambavan, foremost among the strong, came up in a rage.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2421,6 +2421,11 @@ Seeing that extra-ordinary person the nurse (its mother) screamed in terror: hea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Indeed, in his rage failing to perceive His greatness, Jambavan thought Him to be an ordinary mortal and fought with the glorious Krishna, his own Lord and Supreme Being.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2508,11 +2513,6 @@ The words *puruṣaṁ prākṛtaṁ matvā,* “thinking Him a mundane person,�
 परीक्षितने! अत्यन्त क्रुद्धनागिद्द जाम्बवन्तनु आग भगवन्तन महिमॆ, प्रभाव इवुगळन्नु तिळियदे होदनु. अवनन्नु ऒब्ब साधारणनॆन्दु तिळिदु जाम्बवन्तनु तन्न स्वामियाद श्रीकृष्णनॊडनॆ युद्धमाडतॊडगिदनु. ॥22॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Indeed, in his rage failing to perceive His greatness, Jambavan thought Him to be an ordinary mortal and fought with the glorious Krishna, his own Lord and Supreme Being.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2524,6 +2524,11 @@ Indeed, in his rage failing to perceive His greatness, Jambavan thought Him to b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+As between two eagles for pieces of flesh, a fierce combat raged between the two as each tried to overthrow the other with weapons, stones, trees and arms.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2592,11 +2597,6 @@ Indeed, in his rage failing to perceive His greatness, Jambavan thought Him to b
 मांसद आसॆयिन्द ऎरडु गिडुग पक्षिगळु कादाडुवन्तॆये विजयाभिलाषिगळागि श्रीकृष्णनु मत्तु जाम्बवन्तनु परस्पर घोरवाद युद्धदल्लि तॊडगिदरु. मॊदलिगॆ अवरु अस्त्र-शस्त्रगळिन्द प्रहरिसिदरॆ, मत्तॆ शिलॆगळिन्द, बळिक वृक्षगळिन्द कादाडुत्तिद्दरु. कॊनॆगॆ अवरल्लि बाहुयुद्ध प्रारम्भवायितु. ॥23॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-As between two eagles for pieces of flesh, a fierce combat raged between the two as each tried to overthrow the other with weapons, stones, trees and arms.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2608,6 +2608,11 @@ As between two eagles for pieces of flesh, a fierce combat raged between the two
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The combat lasted for twenty-eight days without a pause, day and night, as they strove hitting each other with their fists, violent like the strokes of the Vajrayudha.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2694,11 +2699,6 @@ As between two eagles for pieces of flesh, a fierce combat raged between the two
 परीक्षितने! वज्राघातदन्तॆ कठोर मुष्ठिगळिन्द परस्परवागि हॊडॆयुत्ता इप्पत्तॆण्टु दिनगळवरॆगॆ अविश्रान्तवागि हगलु-रात्रि युद्धमाडिदरु. ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The combat lasted for twenty-eight days without a pause, day and night, as they strove hitting each other with their fists, violent like the strokes of the Vajrayudha.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2710,6 +2710,11 @@ The combat lasted for twenty-eight days without a pause, day and night, as they 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having his joints crushed and dislocated by the blows of Krishna's fists, Jambavan became reduced in strength, perspired and in great astonishment said to Him:---
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2799,11 +2804,6 @@ The combat lasted for twenty-eight days without a pause, day and night, as they 
 कॊनॆगॆ भगवान् श्रीकृष्णन वज्रमुष्ठिय एटुगळिन्द जाम्बवन्तन शरीरद मूळॆगळु सडिलगॊण्डवु. अङ्गाङ्गवॆल्लवू शिथिलवायितु. उत्साहवु उडुगितु. मै बॆवतु कॊण्डितु. आग अवनु अत्यन्त विस्मितनागि श्रीकृष्णनल्लि हेळिदनु. ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having his joints crushed and dislocated by the blows of Krishna's fists, Jambavan became reduced in strength, perspired and in great astonishment said to Him:---
-</details>
 </details>
 
 ## कृष्णस्तुतिः
@@ -2817,6 +2817,11 @@ Having his joints crushed and dislocated by the blows of Krishna's fists, Jambav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘I (now) understand Thee to be the breath of all beings, the energy, the power of endurance, and strength, i. e., Vishnu, the most Ancient Person of unlimited powers and the one Supreme Ruler of all.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2915,11 +2920,6 @@ _________________
 ‘प्रभो! मैं जान गया। आप ही समस्त प्राणियोंके स्वामी, रक्षक, पुराणपुरुष भगवान् विष्णु हैं। आप ही सबके प्राण, इन्द्रियबल, मनोबल और शरीरबल हैं॥ २६॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘I (now) understand Thee to be the breath of all beings, the energy, the power of endurance, and strength, i. e., Vishnu, the most Ancient Person of unlimited powers and the one Supreme Ruler of all.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2931,6 +2931,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘Thou art indeed the creator of the progenitors of the world and of those yet to be created and whatever exists: Thou art Time (Kala), the Lord of those that control all other things, Thou art the perfect Atman of all Atmans.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3046,11 +3051,6 @@ As Lord Kapila states in the *Śrīmad-Bhāgavatam* (3.25.42): *mṛtyuś carati
 प्रभो! नीने समस्त प्राणिगळ स्वामियू, रक्षकनू, पुराणपुरुष भगवान् श्रीविष्णुवे आगिरुवॆ ऎम्बुदन्नु नानु तिळिदुकॊण्डॆ. नीने ऎल्लर प्राण, इन्द्रियबल, मनोबल मत्तु शरीर बलवू आगिरुवॆ. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘Thou art indeed the creator of the progenitors of the world and of those yet to be created and whatever exists: Thou art Time (Kala), the Lord of those that control all other things, Thou art the perfect Atman of all Atmans.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3062,6 +3062,11 @@ As Lord Kapila states in the *Śrīmad-Bhāgavatam* (3.25.42): *mṛtyuś carati
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘Thou art indeed that Rama whose glances, slightly kindled with anger, threw into agitation the sea with all its crocodiles and whales and compelled it to make way, by whom across the sea a dam was made to proclaim Thy glory, and Lanka was set on fire, and struck down with whose arrows the heads of the Rakshasa fell to the ground!’
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3158,11 +3163,6 @@ As Lord Kapila states in the *Śrīmad-Bhāgavatam* (3.25.42): *mṛtyuś carati
 प्रभो! नीनु निन्न कण्णुगळ स्वल्पवे क्रोधभावदिन्द समुद्रद कडॆगॆ नोडिदाग समुद्रदॊळगॆ वासिसुव तिमिङ्गिलगळू, मॊसळॆगळू, दॊड्ड-दॊड्ड मीनुगळू तल्लणिसि हॊदुवु मत्तु समुद्रराजनु निनगॆ दारिकॊट्टनु. आग नीनु अदर मेलॆ सेतुवन्नु निर्मिसि सुन्दर यशस्सन्नु स्थापिसि लङ्कॆयन्नु ध्वंसगॊळिसुत्ता निन्न बाणगळु राक्षसर तलॆगळन्नु कडि-कडिदु भूमिगॆ उरुळिसुत्तिद्दुदु नन्न स्मरणॆगॆ बरुत्ता इदॆ. (खण्डितवागियू नीनु नन्न स्वामियाद श्रीरामने ईग श्रीकृष्णनागि अवतरिसिरुवॆ.) ॥28॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘Thou art indeed that Rama whose glances, slightly kindled with anger, threw into agitation the sea with all its crocodiles and whales and compelled it to make way, by whom across the sea a dam was made to proclaim Thy glory, and Lanka was set on fire, and struck down with whose arrows the heads of the Rakshasa fell to the ground!’
-</details>
 </details>
 
 ## कृष्णायार्पणम्
@@ -3176,6 +3176,11 @@ As Lord Kapila states in the *Śrīmad-Bhāgavatam* (3.25.42): *mṛtyuś carati
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+To the great bear (Jambavan) who had thus attained the required insight into the truth, O king, the Almighty Achyuta, son of Devaki, spoke.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3250,11 +3255,6 @@ As Lord Kapila states in the *Śrīmad-Bhāgavatam* (3.25.42): *mṛtyuś carati
 इति विज्ञातविज्ञानं ज्ञाततत्वम् । ऋक्षराजानम् ऋक्षराजम् । समासान्तविधेरनित्यत्वात् ॥ २९ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-To the great bear (Jambavan) who had thus attained the required insight into the truth, O king, the Almighty Achyuta, son of Devaki, spoke.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3266,6 +3266,11 @@ To the great bear (Jambavan) who had thus attained the required insight into the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Krishna touched him with His soothing hand, in infinite mercy and in accents deep like thunder, said to His devotee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3321,11 +3326,6 @@ To the great bear (Jambavan) who had thus attained the required insight into the
 परीक्षितने! ऋक्षराजनाद जाम्बवन्तनु भगवन्तनन्नु गुरुतिसिकॊण्डाग कमलनयन श्रीकृष्णनु तन्न परम कल्याणकारवाद, शीतलवाद कर कमलगळिन्द अवन शरीरवन्नु नेवरिसिदनु. बळिक श्रीकृष्णनु भक्तन विषयदल्लि परमकृपॆयन्नु तोरुत्ता, प्रेमपूर्णवाद गम्भीर वाणियिन्द भक्तनाद जाम्बवन्तनलि हेळिदनु. ॥29-30॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Krishna touched him with His soothing hand, in infinite mercy and in accents deep like thunder, said to His devotee.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3337,6 +3337,11 @@ Sri Krishna touched him with His soothing hand, in infinite mercy and in accents
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O king of bears, we came to this cave in quest of the jewel, in order to wipe off the false imputation in respect of it.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3452,11 +3457,6 @@ Sri Krishna touched him with His soothing hand, in infinite mercy and in accents
 ऋक्षराजनाद जाम्बवन्तने! नानु मणिगागिये निन्न ई गुहॆगॆ बन्दिरुवॆनु. ई मणियिन्दागि नन्न मेलॆ बन्दिरुव सुळ्ळु अपवादवन्नु होगलाडिसलु बयसुत्तेनॆ. ॥31॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O king of bears, we came to this cave in quest of the jewel, in order to wipe off the false imputation in respect of it.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3468,6 +3468,11 @@ O king of bears, we came to this cave in quest of the jewel, in order to wipe of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus spoken to, Jambavan gladly offered to Krishna by way of worship his daughter Jambavati along with the jewel. 1. (Then the Lord very kind to His devotees was worshipped with many other excellent jewels. He gave him the final release (Mukti) whence one does not return to Samsara).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3560,11 +3565,6 @@ O king of bears, we came to this cave in quest of the jewel, in order to wipe of
 भगवन्तनु हीगॆ हेळिदाग जाम्बवन्तनु अत्यन्त आनन्ददिन्द अवनन्नु पूजिसि, तन्न कन्यॆयाद जाम्बवतियन्नु मणियॊन्दिगॆ श्रीकृष्णन चरणगळल्लि समर्पिसिदनु. ॥32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus spoken to, Jambavan gladly offered to Krishna by way of worship his daughter Jambavati along with the jewel. 1. (Then the Lord very kind to His devotees was worshipped with many other excellent jewels. He gave him the final release (Mukti) whence one does not return to Samsara).
-</details>
 </details>
 
 ## पौरसान्त्वनम्
@@ -3578,6 +3578,11 @@ Thus spoken to, Jambavan gladly offered to Krishna by way of worship his daughte
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+His followers left at the mouth of the cave waited for twelve days and seeing that He did not issue out of it, went back in grief to their city.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3662,11 +3667,6 @@ Thus spoken to, Jambavan gladly offered to Krishna by way of worship his daughte
 गुहॆय बागिलल्लि श्रीकृष्णनु बरुवुदन्ने निरीक्षिसुत्ता निन्तिद्द पुरजनरु हन्नॆरडु दिवसगळवरॆगॆ कादिद्दरु. ऒळहोद शौरियु गुहॆयिन्द हॊरगॆ बारदिरलु अतिदुःखितरागि द्वारकॆगॆ हिन्दिरुगिदरु. ॥33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-His followers left at the mouth of the cave waited for twelve days and seeing that He did not issue out of it, went back in grief to their city.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3678,6 +3678,11 @@ His followers left at the mouth of the cave waited for twelve days and seeing th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When they heard of the news, Devaki, Queen Rukmini and Vasudeva, His friends, well-wishers and relations felt very sorry for the non-return of Krishna from the cave.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3751,11 +3756,6 @@ His followers left at the mouth of the cave waited for twelve days and seeing th
 हन्नॆरडु दिवसगळु कळॆदरू श्रीकृष्णनु गुहॆयिन्द हॊरक्कॆ बारदिरुवुदन्नु तिळिद तायियाद देवकीदेवि, तन्दॆयाद वसुदेव, रुक्मिणी, सुहृदरु, ज्ञाति बान्धवरु - ऎल्लरू बहळवागि दुःखिसिदरु. ॥34॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When they heard of the news, Devaki, Queen Rukmini and Vasudeva, His friends, well-wishers and relations felt very sorry for the non-return of Krishna from the cave.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3767,6 +3767,11 @@ When they heard of the news, Devaki, Queen Rukmini and Vasudeva, His friends, we
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The citizens of Dwaraka were also sorry; they blamed Satrajit and worshipped Durga of great powers praying for the safe return of Krishna.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3862,11 +3867,6 @@ When they heard of the news, Devaki, Queen Rukmini and Vasudeva, His friends, we
 द्वारकावासिगळॆल्लरू अत्यन्त दुःखितरागि सत्राजितनन्नु शपिसतॊडगिदरु. भगवान् श्रीकृष्णनु क्षेमदिन्द बेगबरलॆन्दु महामायॆयाद दुर्गादेवियन्नु प्रार्थिसुत्ता, उपासनॆ माडिदरु. ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The citizens of Dwaraka were also sorry; they blamed Satrajit and worshipped Durga of great powers praying for the safe return of Krishna.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3878,6 +3878,11 @@ The citizens of Dwaraka were also sorry; they blamed Satrajit and worshipped Dur
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The very moment they received the blessings of the goddess in response to their worship, Sri Krishna made His appearance with His new wife, having accomplished His purpose and bringing them joy.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3993,11 +3998,6 @@ _________________
 अवर उपासनॆयिन्द दुर्गादेवियु प्रसन्नळागि अवरिगॆ आशीर्वादवन्नु कॊट्टळु. अदे समयदल्लि अवर नडुवॆये स्यमन्तकमणि मत्तु नववधू जाम्बवतियॊन्दिगॆ सफल मनोरथनाद श्रीकृष्णनु प्रकटनागि ऎल्लरन्नु सन्तोष गॊळिसिदनु. ॥36॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The very moment they received the blessings of the goddess in response to their worship, Sri Krishna made His appearance with His new wife, having accomplished His purpose and bringing them joy.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4009,6 +4009,11 @@ The very moment they received the blessings of the goddess in response to their 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On seeing Krishna as one recovered from death, now returned with a wife and the jewel about His neck, all were transported with joy.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4113,11 +4118,6 @@ According to Śrīla Viśvanātha Cakravartī, Jāmbavān had placed the jewel o
 स्यमन्तक मणियन्नु कॊरळिनल्लि धरिसिकॊण्ड भगवान् श्रीकृष्णनु पत्नियॊन्दिगॆ बन्दिरुवुदन्नु कण्डु सत्तवनु मरळि बदुकि बन्दन्तॆ द्वारकावासिगळॆल्लरू परमानन्ददल्लि मुळुगि होदरु. ॥37॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On seeing Krishna as one recovered from death, now returned with a wife and the jewel about His neck, all were transported with joy.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4129,6 +4129,11 @@ On seeing Krishna as one recovered from death, now returned with a wife and the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He sent for Satrajit and in the court, in the presence of the king, the Almighty Krishna explained how He found and recovered the jewel, and handed it over to him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4210,11 +4215,6 @@ On seeing Krishna as one recovered from death, now returned with a wife and the 
 भगवान् श्रीकृष्णनु सत्राजितनन्नु उग्रसेन महाराजर राजसभॆगॆ करॆसिदनु हागू मणियु हेगॆ प्राप्तवायितॆम्ब ऎल्ल कथॆयन्नू ऎल्लरॆदुरिगॆ हेळि आ मणियन्नु सत्राजितनिगॆ ऒप्पिसिदनु. ॥38॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He sent for Satrajit and in the court, in the presence of the king, the Almighty Krishna explained how He found and recovered the jewel, and handed it over to him.
-</details>
 </details>
 
 ## सत्राजित्-पश्चात्-तापः
@@ -4228,6 +4228,11 @@ He sent for Satrajit and in the court, in the presence of the king, the Almighty
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In great astonishment he received the jewel, with his head cast down, and returned home full of regret for his guilt.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4319,11 +4324,6 @@ He sent for Satrajit and in the court, in the presence of the king, the Almighty
 इदरिन्द सत्राजितनु अत्यन्त लज्जितनागि मणियन्नेनो तॆगॆदुकॊण्डनु; आदरॆ अवन कत्तु ऎल्लरॆदुरिगॆ बागिहोयितु. तन्न अपराधदिन्द अवनिगॆ पश्चात्ताप उण्टागि हेगो मनॆयन्नु सेरिकॊण्डनु. ॥39॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-In great astonishment he received the jewel, with his head cast down, and returned home full of regret for his guilt.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4335,6 +4335,11 @@ In great astonishment he received the jewel, with his head cast down, and return
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Brooding over his own sinful act and perpelxed with the great conflict at his heart he thought, “How could I wipe off my fault and how would Achyuta become gracious unto me?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4423,11 +4428,6 @@ In great astonishment he received the jewel, with his head cast down, and return
 अवन मनस्सिनल्लि निरन्तरवागि तन्न अपराधवु कुणियुत्तित्तु. जॊतॆगॆ बलिष्ठरॊन्दिगॆ उण्टाद विरोधदिन्दागि भय-भीतनू आदनु. ‘नानु नन्न अपराधवन्नु हेगॆ कळॆदुकॊळ्ळलि? भगवान् श्रीकृष्णनु नन्न मेलॆ हेगॆ प्रसन्ननादानु?’ ऎम्बुदागि सदा योचिसुत्ता इद्दनु. ॥40॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Brooding over his own sinful act and perpelxed with the great conflict at his heart he thought, “How could I wipe off my fault and how would Achyuta become gracious unto me?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4439,6 +4439,11 @@ Brooding over his own sinful act and perpelxed with the great conflict at his he
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“What course would be good to take, that the world may not reproach me who am wanting in foresight, full of littleness and ignorance and fond of wealth.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4515,11 +4520,6 @@ Brooding over his own sinful act and perpelxed with the great conflict at his he
 नन्न श्रेयस्सु उण्टागि, जनरु नन्नन्नु निन्दिसदे इरुवन्तह याव कार्यवन्नु माडलि? निजवागि नानु मुन्दालोचनॆयिल्लदॆ क्षुद्रनागिद्देनॆ. धन लोभदिन्द नानु बहुदॊड्ड मूढतनद कार्यवन्नु माडिबिट्टॆनल्ल! ॥41॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“What course would be good to take, that the world may not reproach me who am wanting in foresight, full of littleness and ignorance and fond of wealth.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4531,6 +4531,11 @@ Brooding over his own sinful act and perpelxed with the great conflict at his he
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“I shall give Him my daughter, the best jewel among women and that Jewel as well: this is the best expedient; there is no other course of expiation for it (my sin).”
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4610,11 +4615,6 @@ _________________
 ईग नानु रमणियर रत्नदन्तिरुव नन्न कन्यॆयाद सत्यभामॆयन्नु स्यमन्तक मणियॊन्दिगॆ श्रीकृष्णनिगॆ कॊट्टु बिडुत्तेनॆ. समीचीनवाद ई उपायदिन्द नन्न अपराधवु परिहारवागुत्तदॆ. इदल्लदॆ बेरॆ उपायवे इल्ल. ॥42॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“I shall give Him my daughter, the best jewel among women and that Jewel as well: this is the best expedient; there is no other course of expiation for it (my sin).”
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4626,6 +4626,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having thus considered and decided, Satrajit himself moved in the matter and presented his beautiful daughter and the Jewel to Krishna.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4700,11 +4705,6 @@ _________________
 सत्राजितनु तन्न विवेक बुद्धियिन्द हीगॆ निश्चयिसि कार्यप्रवृत्तनादनु. तन्न कन्यामणियन्नु मत्तु स्यमन्तक मणियन्नु कॊण्डुहोगि श्रीकृष्णनिगॆ अर्पिसि बिट्टनु. ॥43॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having thus considered and decided, Satrajit himself moved in the matter and presented his beautiful daughter and the Jewel to Krishna.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4716,6 +4716,11 @@ Having thus considered and decided, Satrajit himself moved in the matter and pre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Almighty Lord duly married Satyabhama, so offered, endowed with great beauty and virtue and other excellent qualities, though many were the suitors to her hand.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4800,11 +4805,6 @@ _________________
 शील-स्वभाव, सौन्दर्य, औदार्य मॊदलाद सद्गुणगळिन्द सम्पन्नळागिद्द सत्यभामॆयु नमगॆ सिगलि ऎन्दु बहळष्टु जनरु आशिसुत्तिद्दरु हागू बेडिकॆयन्नू मुन्दिट्टिद्दरु. आदरॆ ईग भगवान् श्रीकृष्णनु विधिपूर्वकवागि आकॆय पाणिग्रहण माडिदनु. ॥44॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Almighty Lord duly married Satyabhama, so offered, endowed with great beauty and virtue and other excellent qualities, though many were the suitors to her hand.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4816,6 +4816,11 @@ The Almighty Lord duly married Satyabhama, so offered, endowed with great beauty
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Almighty Krishna said, “We don’t accept the jewel. Have it for thyself, the votary of god Surya and we would enjoy the fruit of it, O king.”
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4963,10 +4968,5 @@ Satrājit should have worshiped Lord Kṛṣṇa, the Supreme God. Thus there is
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे  
 स्यमन्तकोपाख्याने षट् पञ्चाशत्तमोऽध्यायः ॥56॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-The Almighty Krishna said, “We don’t accept the jewel. Have it for thyself, the votary of god Surya and we would enjoy the fruit of it, O king.”
 </details>
 </details>

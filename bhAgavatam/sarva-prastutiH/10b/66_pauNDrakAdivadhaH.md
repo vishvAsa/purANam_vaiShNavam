@@ -52,6 +52,11 @@ Paundraka Vasudeva's parentage, — Krishna puts an end to him as well as Sudaks
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau (vv. 1–3)</summary>
+
+Sri Suka said:— At that time, O best of Kurus, king Paundraka with a larg army surrounded Dwaraka, the home of Vrishnis; and knowing that Krishna was absent from it he made during the night violent attacks on the city. Kamapala, Saineya, Vasudeva, Udhava, Ugrasena and other great Yadavas who were there, served the incoming enemy (with their weapons) as they would do unto a guest that arrives in time.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नन्दव्रजं गते रामे [^m1]करूषाधिपतिर्नृप[^m1]।  
@@ -165,11 +170,6 @@ Since Lord Rāma had gone to Nanda-vraja, Pauṇḍraka foolishly thought that L
 
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — ऎलै परीक्षितने! बलरामनु नन्दगोकुलक्कॆ होगिद्द समयदल्लि करूष देशद मूर्खनाद पौण्ड्रकनॆम्ब राजनु ताने वासुदेवनॆन्दु हेळिकॊण्डु श्रीकृष्णन बळिगॆ दूतनॊब्बनन्नु कळुहिसिकॊट्टनु. ॥1॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 1–3)</summary>
-
-Sri Suka said:— At that time, O best of Kurus, king Paundraka with a larg army surrounded Dwaraka, the home of Vrishnis; and knowing that Krishna was absent from it he made during the night violent attacks on the city. Kamapala, Saineya, Vasudeva, Udhava, Ugrasena and other great Yadavas who were there, served the incoming enemy (with their weapons) as they would do unto a guest that arrives in time.
 </details>
 </details>
 
@@ -381,6 +381,11 @@ According to Śrīla Viśvanātha Cakravartī Ṭhākura, the reason Śukadeva G
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+The king said:— Who was that Paundraka? Of what country was he the ruler? Whose son is he? O sage, be pleased to tell me all about him.
+</details>
+
 <details><summary>मूलम्</summary>
 
 दूतस्तु द्वारकामेत्य सभायामास्थितं प्रभुम्।  
@@ -451,11 +456,6 @@ According to Śrīla Viśvanātha Cakravartī Ṭhākura, the reason Śukadeva G
 पौण्ड्रकन दूतनु द्वारकॆगॆ बन्दु, राजसभॆयल्लि कुळितिरुव कमलाक्षनाद भगवान् श्रीकृष्णनिगॆ तन्न राजन सन्देशवन्नु तिळिसिदनु. ॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The king said:— Who was that Paundraka? Of what country was he the ruler? Whose son is he? O sage, be pleased to tell me all about him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -465,6 +465,11 @@ The king said:— Who was that Paundraka? Of what country was he the ruler? Whos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— The king of Kasis had no son: he gave his daughter Sutanu to Vasudeva (Anakadundubhi) with a kingdom as dowry.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -548,11 +553,6 @@ Inspired by Goddess Sarasvatī, Śrīla Viśvanātha Cakravartī gives the real 
 वासुदेवनॆम्बुवनु नानॊब्बने आगिद्देनॆ. बेरॆयावनू इल्ल. प्राणिगळ मेलॆ कृपॆदोरलु नाने अवतरिसिरुवॆनु. नीनु सुळ्ळु-सुळ्ळने निन्न हॆसरन्नु वासुदेवनॆन्दु इट्टु कॊण्डिरुवॆ. ईग अदन्नु बिट्टुबिडु. ॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— The king of Kasis had no son: he gave his daughter Sutanu to Vasudeva (Anakadundubhi) with a kingdom as dowry.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -562,6 +562,11 @@ Sri Suka said:— The king of Kasis had no son: he gave his daughter Sutanu to V
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Of them was born a son of long arms, brilliant like the sun, named Paundraka, full of strength, prowess and pride.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -658,11 +663,6 @@ Sri Suka said:— The king of Kasis had no son: he gave his daughter Sutanu to V
 यदुवंशीयने! नीनु मूर्खतॆयिन्द शङ्खचक्र मॊदलाद नन्न चिह्नॆगळन्नु धरिसिकॊण्डिरुवॆ. अवुगळन्नु बिट्टु ननगॆ शरणुबा. नन्न मातु निनगॆ ऒप्पिगॆयागलिल्लवादरॆ नन्नॊन्दिगॆ युद्धमाडु. ॥6॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Of them was born a son of long arms, brilliant like the sun, named Paundraka, full of strength, prowess and pride.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -677,6 +677,11 @@ Of them was born a son of long arms, brilliant like the sun, named Paundraka, fu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 7–8)</summary>
+
+Being the son of Vasudeva he was also called Vasudeva: and (when he came of age) the great and illustrious Vasudeve handed over to him that kingdom with all the treasures, army and vehicles: (then) he married Kamsa's younger sister, Devaki like unto a goddess.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -755,11 +760,6 @@ Of them was born a son of long arms, brilliant like the sun, named Paundraka, fu
 
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! मन्दमतियाद पौण्ड्रकन ई मातन्नु केळि उग्रसेनरे मॊदलाद सभासदरु गह-गहिसि नगतॊडगिदरु. ॥7॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 7–8)</summary>
-
-Being the son of Vasudeva he was also called Vasudeva: and (when he came of age) the great and illustrious Vasudeve handed over to him that kingdom with all the treasures, army and vehicles: (then) he married Kamsa's younger sister, Devaki like unto a goddess.
 </details>
 </details>
 
@@ -871,6 +871,11 @@ In *Kṛṣṇa, the Supreme Personality of Godhead,* Śrīla Prabhupāda nicely
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Kept under restrictions by Kamsa, the king of Bhojas, Vasudeva could not even but once go to Karaveerapura.
+</details>
+
 <details><summary>मूलम्</summary>
 
 मुखं [^m6]तदपिधायाज्ञ[^m6] [^m7]कङ्कगृध्रवटैर्वृतः[^m7]।  
@@ -971,11 +976,6 @@ Pauṇḍraka foolishly told the Supreme Lord to come to him for shelter, but he
 अवरॆल्लर नगुवु निन्त मेलॆ भगवान् श्रीकृष्णनु दूतनल्लि हेळिदनु - नीनु होगि निम्म राजनल्लि हीगॆ हेळु - ‘ऎलै मूर्खने! नानु नन्न चिह्नॆगळन्नु निन्न मेलॆ बिडुत्तेनॆ मत्तु नीनु यार प्रेरणॆयिन्द ई प्रकारगळहुत्तिरुवॆयो अवर मेलॆयू प्रयोगिसुवॆनु. ऎलै मूढने! आ समयदल्लि नीनु नन्निन्द हतनागि मुखवन्नु मुच्चिकॊण्डु हद्दु, रणहद्दु मुन्ताद मांसवन्नु तिन्नुव पक्षिगळिन्द सुत्तुवरिदु मलगिबिडुवॆ. नीनु ननगॆ रक्षकनागुवुदिरलि, नायिगळिगन्तू रक्षकनागुवुदु निज. निन्न मांसवन्नु नायिगळु तिन्दु तेगुववु’. ॥8-9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Kept under restrictions by Kamsa, the king of Bhojas, Vasudeva could not even but once go to Karaveerapura.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -985,6 +985,11 @@ Kept under restrictions by Kamsa, the king of Bhojas, Vasudeva could not even bu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Ever mindful of the unbearable relation of a step-mother and of his having no brother of his own, that king of Kasis was always in fear of Yadus.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1074,11 +1079,6 @@ In *Kṛṣṇa,* Śrīla Prabhupāda describes this incident as follows: “The
 परीक्षितने! भगवन्तन इन्तह तिरस्कार पूर्ण सन्देशवन्नु हॊत्तुकॊण्डु पौण्ड्रकन दूतनु तन्न ऒडॆयन बळिगॆ होगि निवेदिसिकॊण्डनु. इत्त भगवान् श्रीकृष्णनू कूड रथदल्लि कुळितु काशि पट्टणक्कॆ प्रयाण माडिदनु. एकॆन्दरॆ, आ समयदल्लि करूषद राजनु तन्न मित्रनाद काशिराजन जॊतॆयल्लिद्दनु. ॥10॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Ever mindful of the unbearable relation of a step-mother and of his having no brother of his own, that king of Kasis was always in fear of Yadus.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1088,6 +1088,11 @@ Ever mindful of the unbearable relation of a step-mother and of his having no br
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Hearing that from Dwaraka Krishna was absent, he went thither by night: but he was well beaten and vanquished by Balarama and Saineya.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1162,11 +1167,6 @@ Ever mindful of the unbearable relation of a step-mother and of his having no br
 भगवान् श्रीकृष्णन आक्रमणद समाचार तिळिद महारथि पौण्ड्रकनू कूड ऎरडु अक्षौहिणि सैन्यदॊन्दिगॆ शीघ्रवागि नगरदिन्द हॊरबिद्दनु. ॥11॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Hearing that from Dwaraka Krishna was absent, he went thither by night: but he was well beaten and vanquished by Balarama and Saineya.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1176,6 +1176,11 @@ Hearing that from Dwaraka Krishna was absent, he went thither by night: but he w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having lost very many thousands of horses, elephants and foot-soldiers, he quietly returned, in the latter part of the night, to the city of Benares (Varanasi).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1252,11 +1257,6 @@ Hearing that from Dwaraka Krishna was absent, he went thither by night: but he w
 काशिराजनु पौण्ड्रकन मित्रनागिद्दनु. आद्दरिन्द अवनू कूड मित्रनिगॆ सहायमाडलु मूरु अक्षौहिणि सेनॆयॊडनॆ पौण्ड्रकनन्नु हिम्बालिसुत्ता बन्दनु. परीक्षितने! आग श्रीकृष्णनु पौण्ड्रकनन्नु नोडिदनु. ॥12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having lost very many thousands of horses, elephants and foot-soldiers, he quietly returned, in the latter part of the night, to the city of Benares (Varanasi).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1266,6 +1266,11 @@ Having lost very many thousands of horses, elephants and foot-soldiers, he quiet
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When the night passed and the sun rose, Hari returned from Badarikasrama on the back of Tarkshya to Dwaraka protected by Balarama.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1322,11 +1327,6 @@ Having lost very many thousands of horses, elephants and foot-soldiers, he quiet
 पौण्ड्रकनू शङ्ख, चक्र, खड्ग, गदॆ, शार्ङ्गधनुस्सन्नु, श्रीवत्स चिह्नॆ मॊदलादुवन्नु धरिसिद्दनु. अवनु वक्षःस्थळदल्लि कृत्रिमवाद कौस्तुभ मणियिन्दलू वनमालॆयिन्दलू विभूषितनागिद्दनु. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When the night passed and the sun rose, Hari returned from Badarikasrama on the back of Tarkshya to Dwaraka protected by Balarama.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1336,6 +1336,15 @@ When the night passed and the sun rose, Hari returned from Badarikasrama on the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Welcomed with flags, with water for Arghya and Padya, by Yadus, Vrishnis, Andhakas and others who told Him the whole story, Krishna entered the council hall.
+
+[15. Once Paundraka, the war-like king of Kasi—] 1. Sri Suka said:— When Rama had gone to Nanda's Vraja, the ruler of Karusha, steeped in ignorance, sent a messenger to Krishna with the message "I am Vasudeva". 2. "Thou art the glorious Lord Vasudeva, Lord of the Universe that hast appeared on earth". Thus he was flattered by childish men and he thought himself to be really Achyuta. 3. And the dull fellow sent a messenger also to Krishna at Dwaraka, whose ways are too subtle to be known, just as a foolish boy set up as a king in play by other boys may do. 4. However the messenger went to Dwaraka and delivered the royal message directly to Krishna of lotus-like eyes, who was sitting on the throne in the council hall:— 5. & 6. "I am the one Vasudeva come down on earth and no other, to show mercy to beings: so do thou give up that false name: O Satvata set aside all those insignia of mine which thou in ignorance (fearlessly) wearest and go to Me for shelter: if not, give me battle.” 7. Sri Suka said:— On hearing that prattle of Paundraka, poor of sense, Ugrasena and others, in the council loudly laughed. 8. After some funny conversation the glorious Lord replied through the messenger, “I shall rid thee, O foolish one!, of the insignia regarding which thou thus prattlest.” 9. “O foolish one, with that mouth shut, surrounded by kites, hawks, etc., thou wilt lie dead and be the resort (food) of dogs”. 10. The messenger conveyed to his master the retort as a whole. And Krishna mounted His chariot and went to Benares (with His army. D.) 11. Having received intelligence of Krishna's preparation against him the great warrior soon issued forth from his city with two Akshauhinis of army. 12. The king of Kasis, his friend, became his ally and followed him. (Then) Hari saw Paundraka coming with three Akshauhinis—: [As he came, Hari saw Paundraka seated on a golden Garuda in a chariot, providing himself with two additional arms of gold]. 13 to 15. Hari saw him like an actor on the stage, putting on artificial dress and ornaments like those of His own, to wit, a conch, a sword, a gada, a sarnga bow, the marks of Srivatsa and Kaustubha jewel, Vanamala, two pieces of yellow silks, the emblem of Garuda on his flag, a priceless crown adorning his head, brilliant makara-shaped ear-rings, and loudly laughed at him.
+
+[1. The soldiers of the king of Kasis possessed of strong bows covered Him (Krishna) in a moment with arrows just as clouds cover a mountain with water, and advanced to the front of the field, some seated on elephants, some in chariots and some on horses.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1401,15 +1410,6 @@ When the night passed and the sun rose, Hari returned from Badarikasrama on the 
 
 अवनु पीताम्बरवन्नु उट्टिद्दनु. रथद ध्वजदल्लियू गरुडन चिह्नॆये इत्तु. अवन तलॆय मेलॆ बहुमूल्य किरीटवू, किविगळल्लि मकराकृतिय कुण्डलगळू हॊळॆयुत्तित्तु. ॥14॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Welcomed with flags, with water for Arghya and Padya, by Yadus, Vrishnis, Andhakas and others who told Him the whole story, Krishna entered the council hall.
-
-[15. Once Paundraka, the war-like king of Kasi—] 1. Sri Suka said:— When Rama had gone to Nanda's Vraja, the ruler of Karusha, steeped in ignorance, sent a messenger to Krishna with the message "I am Vasudeva". 2. "Thou art the glorious Lord Vasudeva, Lord of the Universe that hast appeared on earth". Thus he was flattered by childish men and he thought himself to be really Achyuta. 3. And the dull fellow sent a messenger also to Krishna at Dwaraka, whose ways are too subtle to be known, just as a foolish boy set up as a king in play by other boys may do. 4. However the messenger went to Dwaraka and delivered the royal message directly to Krishna of lotus-like eyes, who was sitting on the throne in the council hall:— 5. & 6. "I am the one Vasudeva come down on earth and no other, to show mercy to beings: so do thou give up that false name: O Satvata set aside all those insignia of mine which thou in ignorance (fearlessly) wearest and go to Me for shelter: if not, give me battle.” 7. Sri Suka said:— On hearing that prattle of Paundraka, poor of sense, Ugrasena and others, in the council loudly laughed. 8. After some funny conversation the glorious Lord replied through the messenger, “I shall rid thee, O foolish one!, of the insignia regarding which thou thus prattlest.” 9. “O foolish one, with that mouth shut, surrounded by kites, hawks, etc., thou wilt lie dead and be the resort (food) of dogs”. 10. The messenger conveyed to his master the retort as a whole. And Krishna mounted His chariot and went to Benares (with His army. D.) 11. Having received intelligence of Krishna's preparation against him the great warrior soon issued forth from his city with two Akshauhinis of army. 12. The king of Kasis, his friend, became his ally and followed him. (Then) Hari saw Paundraka coming with three Akshauhinis—: [As he came, Hari saw Paundraka seated on a golden Garuda in a chariot, providing himself with two additional arms of gold]. 13 to 15. Hari saw him like an actor on the stage, putting on artificial dress and ornaments like those of His own, to wit, a conch, a sword, a gada, a sarnga bow, the marks of Srivatsa and Kaustubha jewel, Vanamala, two pieces of yellow silks, the emblem of Garuda on his flag, a priceless crown adorning his head, brilliant makara-shaped ear-rings, and loudly laughed at him.
-
-[1. The soldiers of the king of Kasis possessed of strong bows covered Him (Krishna) in a moment with arrows just as clouds cover a mountain with water, and advanced to the front of the field, some seated on elephants, some in chariots and some on horses.
 </details>
 </details>
 
@@ -1523,6 +1523,13 @@ Welcomed with flags, with water for Arghya and Padya, by Yadus, Vrishnis, Andhak
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+The enemies aimed at Hari their tridents, gadas, Parighas, Saktis, Rishtis, Prasas, Tomaras, swords, Pattisas and shafts.
+
+[1. Another king, a friend of Kasi, came as an ally with three Akshauhinis to the battle - field.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 शूलैर्गदाभिः परिघैः [^m12]शक्त्यृष्टिप्रासतोमरैः[^m12]।  
@@ -1603,13 +1610,6 @@ Welcomed with flags, with water for Arghya and Padya, by Yadus, Vrishnis, Andhak
 आग शत्रुगळु भगवान् श्रीकृष्णन मेलॆ त्रिशूल, गदॆ, मुद्गर, शक्ति, ऋष्टि, प्रास, तोमर, खड्ग, पट्टिश, बाण मुन्ताद अस्त्र-शस्त्रगळिन्द प्रहार माडिदरु. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The enemies aimed at Hari their tridents, gadas, Parighas, Saktis, Rishtis, Prasas, Tomaras, swords, Pattisas and shafts.
-
-[1. Another king, a friend of Kasi, came as an ally with three Akshauhinis to the battle - field.]
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1621,6 +1621,11 @@ The enemies aimed at Hari their tridents, gadas, Parighas, Saktis, Rishtis, Pras
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Like the fire flaming forth at the end of the world and destroying creatures, Krishna completely struck down with His gada, sword, chakra and shafts, that army of elephants, chariots, horses and footmen belonging to both Paundraka and the king of Kasis.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1715,11 +1720,6 @@ The enemies aimed at Hari their tridents, gadas, Parighas, Saktis, Rishtis, Pras
 प्रळयकालदल्लि अग्नियु ऎल्ल रीतिय प्राणिगळन्नु सुट्टु हाकुवन्तॆये भगवान् श्रीकृष्णनू कूड गदॆ, खड्ग, चक्र मत्तु बाणगळे मॊदलाद शस्त्रास्त्रगळिन्द पौण्ड्रक हागू काशी राजन आनॆ, कुदुरॆ, रथ, पदातिगळिन्द कूडिद चतुरङ्ग सैन्यवन्नु क्षणमात्रदल्लि ध्वंसमाडिबिट्टनु. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Like the fire flaming forth at the end of the world and destroying creatures, Krishna completely struck down with His gada, sword, chakra and shafts, that army of elephants, chariots, horses and footmen belonging to both Paundraka and the king of Kasis.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1731,6 +1731,11 @@ Like the fire flaming forth at the end of the world and destroying creatures, Kr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+That field of battle strewn with those chariots, horses, elephants, footmen, donkeys and camels that were cut down by the Chakra (enemy), shone giving delight to the brave, like the fearful dance of Rudra, the ruler of Pramathas.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1825,11 +1830,6 @@ Like the fire flaming forth at the end of the world and destroying creatures, Kr
 भगवन्तन चक्रदिन्द तुण्डु-तुण्डाद रथ, आनॆ, कुदुरॆ, मनुष्यरु, कत्तॆ, ऒण्टे मुन्तादवुगळिन्द रणरङ्गवु तुम्बिहोयितु. अदु भूतनाथनाद शिवन भयङ्करवाद आडुम्बॊलदन्तॆ कण्डुबरुत्तित्तु. अदन्नु नोडिद शूरर उत्साहवु इन्नू हॆच्चुत्तित्तु. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-That field of battle strewn with those chariots, horses, elephants, footmen, donkeys and camels that were cut down by the Chakra (enemy), shone giving delight to the brave, like the fearful dance of Rudra, the ruler of Pramathas.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1839,6 +1839,11 @@ That field of battle strewn with those chariots, horses, elephants, footmen, don
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then Krishna said to Paundraka "O Paundraka, those weapons of which thou informedst Me through thy messenger I take from thee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1913,11 +1918,6 @@ That field of battle strewn with those chariots, horses, elephants, footmen, don
 बळिक भगवान् श्रीकृष्णनु पौण्ड्रकनल्लि हेळिदनु ऎलवो पौण्ड्रकने! नन्न अस्त्र-शस्त्रादिगळन्नु बिट्टु बिडलु नीनु दूतन मूलक हेळिकळिसिद्दॆ. सरि ईग नानु अवन्नु निन्न मेलॆ बिडुत्तिद्देनॆ. ॥19॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then Krishna said to Paundraka "O Paundraka, those weapons of which thou informedst Me through thy messenger I take from thee.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1927,6 +1927,11 @@ Then Krishna said to Paundraka "O Paundraka, those weapons of which thou informe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"I shall now make thee give up My name which, O ignorant one, thou hast in vain assumed and I would seek thee as protector, if I do not like to battle."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2005,11 +2010,6 @@ Then Krishna said to Paundraka "O Paundraka, those weapons of which thou informe
 नीनु सुळ्ळु-सुळ्ळॆ नन्न हॆसरन्नु इट्टुकॊण्डिरुवॆ. आद्दरिन्द मूर्खने! ईग नानु निन्निन्द आ हॆसरुगळन्नु बिडिसिबिडुत्तेनॆ. इन्नु उळिदिरुवुदु शरणागुव मातु - नानु निन्नॊडनॆ युद्धमाडलागदिद्दाग निनगॆ शरणु बरुवॆनु. ॥20॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"I shall now make thee give up My name which, O ignorant one, thou hast in vain assumed and I would seek thee as protector, if I do not like to battle."
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2019,6 +2019,11 @@ Then Krishna said to Paundraka "O Paundraka, those weapons of which thou informe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With these jokes Krishna deprived Paundraka of his chariot with his sharp arrows and with his chakra chopped off his head just as Indra did the wings of mountains with his Vajra.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2090,11 +2095,6 @@ Then Krishna said to Paundraka "O Paundraka, those weapons of which thou informe
 श्रीकृष्णनु हीगॆ पौण्ड्रकनन्नु तिरस्करिसुत्ता तन्न तीक्ष्णवाद बाणगळिन्द अवन रथवन्नु मुरिदुहाकि, इन्द्रनु वज्रायुधदिन्द पर्वतगळन्नु कत्तरिसिहाकुवन्तॆ सुदर्शन चक्रदिन्द अवन तलॆयन्नु हारिसिबिट्टनु. ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With these jokes Krishna deprived Paundraka of his chariot with his sharp arrows and with his chakra chopped off his head just as Indra did the wings of mountains with his Vajra.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2104,6 +2104,11 @@ With these jokes Krishna deprived Paundraka of his chariot with his sharp arrows
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Similarly Krishna severed with His shafts the head from the body of the king of Kasi and caused it to fall into the city of Kasi, like a lotus bud drifted by wind.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2188,11 +2193,6 @@ With these jokes Krishna deprived Paundraka of his chariot with his sharp arrows
 हागॆये भगवन्तनु तन्न बाणगळिन्द काशीनरेशन तलॆयन्नु हारिसि गाळियु कमलद हूवन्नु हारिसिकॊण्डु होगुवन्तॆ काशीनगरदल्लि बीळिसिदनु. ॥22॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Similarly Krishna severed with His shafts the head from the body of the king of Kasi and caused it to fall into the city of Kasi, like a lotus bud drifted by wind.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2202,6 +2202,11 @@ Similarly Krishna severed with His shafts the head from the body of the king of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Hari thus put down the jealous Paundraka and his friend and returned te Dwaraka, Siddhas extolling His exploits which are delightful like nectar.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2273,11 +2278,6 @@ Similarly Krishna severed with His shafts the head from the body of the king of 
 ई प्रकारवागि तन्नॊडनॆ द्वेषवन्नु साधिसुत्तिद्द पौण्ड्रकनन्नु मत्तु अवन स्नेहितनाद काशीराजनन्नु संहरिसिद भगवान् श्रीकृष्णनु तन्न राजधानियाद द्वारकॆगॆ हिन्दिरुगिदनु. आ समयदल्लि सिद्धरु भगवन्तन कथामृतवन्नु हाडुत्तिद्दरु. ॥23॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Hari thus put down the jealous Paundraka and his friend and returned te Dwaraka, Siddhas extolling His exploits which are delightful like nectar.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2287,6 +2287,11 @@ Hari thus put down the jealous Paundraka and his friend and returned te Dwaraka,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O king, that Paundraka who had every day intensely thought of the Almighty Krishna and thereby cut asunder all ties, bore Hari's similarity and became Hari himself.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2370,11 +2375,6 @@ Hari thus put down the jealous Paundraka and his friend and returned te Dwaraka,
 परीक्षितने! पौण्ड्रकनु भगवन्तन रूपवन्नु यावुदे भावदिन्दलू सदाकाल चिन्तिसुत्तले इद्दनु. इदरिन्द अवन ऎल्ल बन्धनगळु हरिदुहोयितु. अवनु भगवन्तनन्तॆये वेषवन्नु धरिसुत्तिद्दनु. इदरिन्द पदे-पदे अवन स्मरणॆयागुवुदरिन्द अवनु भगवन्तन सारूप्यमुक्तियन्नु हॊन्दिदनु.॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O king, that Paundraka who had every day intensely thought of the Almighty Krishna and thereby cut asunder all ties, bore Hari's similarity and became Hari himself.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2384,6 +2384,11 @@ O king, that Paundraka who had every day intensely thought of the Almighty Krish
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+His people saw the head with ear-rings fallen at the gates of his palace and were at a loss to know what it was and'whose face it was.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2483,11 +2488,6 @@ O king, that Paundraka who had every day intensely thought of the Almighty Krish
 इत्त काशिय अरमनॆय महाद्वारदल्लि बिद्दिद्द कुण्डल मण्डितवाद ऒन्दु मुण्डवन्नु नोडि जनरु ‘इदु यार तलॆयागिरबहुदु? ऎन्दु नानारीतियिन्द तर्किसतॊडगिदरु. ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-His people saw the head with ear-rings fallen at the gates of his palace and were at a loss to know what it was and'whose face it was.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2497,6 +2497,11 @@ His people saw the head with ear-rings fallen at the gates of his palace and wer
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Recognising it to be the head of their king his queens, sons, and relations and citizens loudly wailed (D. came up) crying, "Ha! undone we are, O king, O lord, O Master."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2571,11 +2576,6 @@ His people saw the head with ear-rings fallen at the gates of his palace and wer
 इदादरो काशि राजन तलॆ ऎन्दु तिळिदाग राणियरु, राजकुमाररु, राजपरिवारद जनरु हागू नागरिकरु अळुत्ता अय्यो! स्वामि! नम्म सर्वनाशवायितॆन्दु गोळाडिदरु. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Recognising it to be the head of their king his queens, sons, and relations and citizens loudly wailed (D. came up) crying, "Ha! undone we are, O king, O lord, O Master."
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2585,6 +2585,11 @@ Recognising it to be the head of their king his queens, sons, and relations and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 27–28)</summary>
+
+His son Sudakshina performed the funeral rites to his father and having resolved, "I shall repay my debt to my father by slaying his slayer," he with the help of his priest, worshipped Maheswara with the utmost concentration.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2657,11 +2662,6 @@ Recognising it to be the head of their king his queens, sons, and relations and 
 
 पितुः संस्था मरणं तदनन्तरं क्रियमाणं विधिमावश्यकं कर्म कृत्वा पितृहन्तारं निहत्य पितुरपचितिमानृण्यम् । अर्चनायामपचितिप्रक्षये निष्कृतौ व्यय इति च ।
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 27–28)</summary>
-
-His son Sudakshina performed the funeral rites to his father and having resolved, "I shall repay my debt to my father by slaying his slayer," he with the help of his priest, worshipped Maheswara with the utmost concentration.
 </details>
 </details>
 
@@ -2761,6 +2761,11 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+In the holy place of Avimukta (V. in a lonely place) the worshipful Iswara was pleased to confer a boon on him: he asked for that boon as most desired of him, which was the means of killing his father's slayer.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रीतोऽविमुक्ते भगवांस्तस्मै वरमदाद् भवः।  
@@ -2841,11 +2846,6 @@ _________________
 काशी नगरदल्लि अवन आराधनॆयिन्द प्रसन्ननाद भगवान् शङ्करनु अवनल्लि वरवन्नु बेडलु हेळिदनु. सुदक्षिणनु - ‘ननगॆ नन्न पितृघातिय वधॆय उपायवन्नु तिळिसबेकॆम्ब वरवन्नु बेडिदनु. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-In the holy place of Avimukta (V. in a lonely place) the worshipful Iswara was pleased to confer a boon on him: he asked for that boon as most desired of him, which was the means of killing his father's slayer.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2855,6 +2855,11 @@ In the holy place of Avimukta (V. in a lonely place) the worshipful Iswara was p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 30–31)</summary>
+
+With the help of brahmins do thou worship Dakshina Agni the sacrificial priest and brahmins; and that god worshipped by the Abhichara method, will, accompanied by Pramathas, accomplish thy purpose, if directed against those that are hated of brahmins and Paramatman. Thus commanded he (the wicked person) observed the rite directing the force against Krishna.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2912,11 +2917,6 @@ In the holy place of Avimukta (V. in a lonely place) the worshipful Iswara was p
 
 दक्षिणाग्निमन्वाहार्यनामानं परिचर पूजय । आभिचारविधानेन क्षुद्रप्रयोगप्रकारेण ॥ ४४ ॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 30–31)</summary>
-
-With the help of brahmins do thou worship Dakshina Agni the sacrificial priest and brahmins; and that god worshipped by the Abhichara method, will, accompanied by Pramathas, accomplish thy purpose, if directed against those that are hated of brahmins and Paramatman. Thus commanded he (the wicked person) observed the rite directing the force against Krishna.
 </details>
 </details>
 
@@ -3029,6 +3029,11 @@ It is clearly stated here that the powerful Dakṣiṇāgni fire could be direct
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+There upon the god Agni rose in a concrete yet very terrible form from the fountain of fire with his locks and beard like red-hot copper and with eyes emitting sparks.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततोऽग्निरुत्थितः कुण्डान्मूर्तिमानतिभीषणः।  
@@ -3104,11 +3109,6 @@ It is clearly stated here that the powerful Dakṣiṇāgni fire could be direct
 अभिचार होमवु पूर्णवागुत्तिद्दन्तॆ यज्ञ कुण्डदिन्द अति भीषणवाद अग्नियु मूर्तिमत्तागि प्रकटनादनु. अवन कूदलु, गड्ड-मीसॆगळु कायिसिद ताम्रदन्तॆ कॆम्पागिद्दवु. कण्णुगळु कॆण्डवन्नु उगुळुत्तिवॆयो ऎम्बन्तॆ इत्तु. ॥32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-There upon the god Agni rose in a concrete yet very terrible form from the fountain of fire with his locks and beard like red-hot copper and with eyes emitting sparks.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3118,6 +3118,11 @@ There upon the god Agni rose in a concrete yet very terrible form from the fount
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With a very terrific mouth, with long tusks and fearful brows, licking the sides of the mouth with his tongue, naked and shaking the glowing trident.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3191,11 +3196,6 @@ There upon the god Agni rose in a concrete yet very terrible form from the fount
 कोरॆदाडॆगळिद्दु, वक्रवाद हुब्बुगळिन्दागि मुखवु अत्युग्रवागित्तु. अवनु तन्न कॆन्नालिगॆयिन्द कटवायिगळन्नु नॆक्किकॊळ्ळुत्तिद्दनु. बॆत्तलागिद्दनु. कैयल्लि बॆङ्किय ज्वालॆगळु हॊरहॊम्मुत्तिद्द त्रिशूलवॊन्दन्नु हिडिदुकॊण्डु तिरुगिसुत्ता इद्दनु. ॥33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With a very terrific mouth, with long tusks and fearful brows, licking the sides of the mouth with his tongue, naked and shaking the glowing trident.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3205,6 +3205,11 @@ With a very terrific mouth, with long tusks and fearful brows, licking the sides
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With legs as high as a palm-tree, making the earth tremble, burning the cardinal points and surrounded by the Bhutas, the god Agni rushed towards Dwaraka.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3285,11 +3290,6 @@ With a very terrific mouth, with long tusks and fearful brows, licking the sides
 ताळॆ मरदन्तॆ दॊड्ड-दॊड्ड कालुगळिद्दवु. अवनु नडॆयुवाग भूमियन्नु नडुगिसुत्ता, तन्न ज्वालॆगळिन्द हत्तु दिक्कुगळन्नु सुडुत्ता द्वारकॆय कडॆगॆ धाविसिदनु. अवनॊडनॆ अनेक भूतगळू इद्दवु. ॥34॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With legs as high as a palm-tree, making the earth tremble, burning the cardinal points and surrounded by the Bhutas, the god Agni rushed towards Dwaraka.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3299,6 +3299,11 @@ With legs as high as a palm-tree, making the earth tremble, burning the cardinal
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The citizens of Dwaraka were all frightened at the sight of Abhichara fire rushing towards them, like beasts at the sight of a forest fire.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3373,11 +3378,6 @@ With legs as high as a palm-tree, making the earth tremble, burning the cardinal
 आ अभिचारिकवाद अग्नियु बरुत्तिरुवुदन्नु नोडि द्वारका निवासिगळु काडिनल्लि बॆङ्कियु हॊत्तिकॊण्डाग जिङ्कॆगळु हॆदरुवन्तॆ हॆदरिहोदरु. ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The citizens of Dwaraka were all frightened at the sight of Abhichara fire rushing towards them, like beasts at the sight of a forest fire.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3387,6 +3387,11 @@ The citizens of Dwaraka were all frightened at the sight of Abhichara fire rushi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Protect us, O Ruler of the three worlds, protect us, from the fire that burns the city: so they complained in anxious fear to the Lord that was playing at dice at His court.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3473,11 +3478,6 @@ The citizens of Dwaraka were all frightened at the sight of Abhichara fire rushi
 अवरॆल्लरू भयगॊण्डु भगवन्तन बळिगॆ ओडि बन्दरु. श्रीकृष्णनु आग सभॆयल्लि कुळितु पगडॆयाडुत्तिद्दनु. अवरॆल्लरू प्रार्थिसिदरु - त्रिलोकेशने! भयङ्करवाद अग्नियिन्द द्वारका पट्टणवु सुडुत्तिदॆ. कापाडु! कापाडु! ॥36॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Protect us, O Ruler of the three worlds, protect us, from the fire that burns the city: so they complained in anxious fear to the Lord that was playing at dice at His court.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3487,6 +3487,11 @@ Protect us, O Ruler of the three worlds, protect us, from the fire that burns th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Hearing of that discomfort of His people and noticing the cause of their fear, Hari, the asylum of fugitives, laughed and said, "Do not be afraid, I shall save you".
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3575,11 +3580,6 @@ Protect us, O Ruler of the three worlds, protect us, from the fire that burns th
 द्वारकावासिगळू स्वजनरू दुःखपडुत्तिरुवुदन्नु, भयदिन्द नडुगुत्ता कूगिकॊळ्ळुवुदन्नु नोडिद शरणागतवत्सलनाद भगवन्तनु नगुत्ता हेळिदनु - हॆदरबेडिरि. नानु निम्मॆल्लरन्नु रक्षिसुत्तेनॆ. ॥37॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Hearing of that discomfort of His people and noticing the cause of their fear, Hari, the asylum of fugitives, laughed and said, "Do not be afraid, I shall save you".
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3589,6 +3589,11 @@ Hearing of that discomfort of His people and noticing the cause of their fear, H
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The witness of all, inside and outside, He knew it to be the force of Maheswara and to put it down, he orderd Chakra that lay by His side.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3674,11 +3679,6 @@ Hearing of that discomfort of His people and noticing the cause of their fear, H
 परीक्षितने! भगवन्तनु समस्तर हॊरगिन-ऒळगिन व्यापारगळिगॆ साक्षियागिद्दानॆ. इदु काशियिन्द बन्दिरुव माहेश्वरी कृत्यॆयागिदॆ ऎन्दु तिळिदु अवनु अदर प्रतीकारक्कागि बळियल्ले विराजमानवागिद्द सुदर्शन चक्रक्कॆ आज्ञापिसिदनु. ॥38॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The witness of all, inside and outside, He knew it to be the force of Maheswara and to put it down, he orderd Chakra that lay by His side.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3690,6 +3690,11 @@ The witness of all, inside and outside, He knew it to be the force of Maheswara 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Brilliant like a million Suryas (suns) and flaming forth like the fire of deluge and pervading all the directions, heaven and earth, with his lustre and force, Chakra, the weapon of Mnkunda,, beat down that Maheswara fire.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3781,11 +3786,6 @@ _________________
 भगवान् मुकुन्दन प्रियवाद अस्त्र सुदर्शन चक्रवु कोटि-कोटि सूर्यनन्तॆ तेजस्सुळ्ळद्दु, प्रळयकालद अग्नियन्तॆ जाज्वल्य मानवागित्तु. अदर तेजदिन्द आकाश, दिक्कुगळु मत्तु अन्तरिक्षवु बॆळगुत्तिद्दवु. श्रीकृष्णन अप्पणॆयन्तॆ अदु अभिचार अग्नियन्नु क्षणमात्रदल्लि हिम्मॆट्टिसिदनु. ॥39॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Brilliant like a million Suryas (suns) and flaming forth like the fire of deluge and pervading all the directions, heaven and earth, with his lustre and force, Chakra, the weapon of Mnkunda,, beat down that Maheswara fire.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3797,6 +3797,11 @@ Brilliant like a million Suryas (suns) and flaming forth like the fire of deluge
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O king! thus beaten by the force of Sri Krishna's weapon the magic fire had its force blunted: and returning abashed to Benares and being started by them, it burnt up Sudakshina and his priests. 41. Following it Vishnu's Chakra entered the city of Varanasi, traversed its upper stories, balconeys, halls, mansions, markets, towers, enclosures with which the city was overfull, through the treasuries, stalls, arches and yards of elephants horses and chariots, kitchens and dining halls.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3905,11 +3910,6 @@ _________________
 
 रथाङ्गपाणियाद श्रीकृष्णन अस्त्रवाद सुदर्शन चक्रद शक्तियिन्द कृत्याग्निय मुखभङ्गवायितु. अदर तेजवु नष्टवागि, शक्तियु कुन्दिहोगि अदु अल्लिन्द हिन्दिरुगि काशिगॆ बन्दु ऋत्विज आचार्यरॊन्दिगॆ सुदक्षिणनन्नु सुट्टु बूदिमाडितु. हीगॆ अभिचारवु अवनिगॆ मुळुवायितु. ॥40॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-O king! thus beaten by the force of Sri Krishna's weapon the magic fire had its force blunted: and returning abashed to Benares and being started by them, it burnt up Sudakshina and his priests. 41. Following it Vishnu's Chakra entered the city of Varanasi, traversed its upper stories, balconeys, halls, mansions, markets, towers, enclosures with which the city was overfull, through the treasuries, stalls, arches and yards of elephants horses and chariots, kitchens and dining halls.
 </details>
 </details>
 
@@ -4028,6 +4028,11 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Having burnt the whole city of Benares Vishnu's Sudarsana returned and stood by the side of Krishna who does everything without any effort.
+</details>
+
 <details><summary>मूलम्</summary>
 
 दग्ध्वा वाराणसीं सर्वां विष्णोश्चक्रं सुदर्शनम्।  
@@ -4077,11 +4082,6 @@ _________________
 कृत्याग्निय बॆन्निगे सुदर्शनवु काशिगॆ बन्दु, विशालवाद आ नगरिय दॊड्ड - दॊड्ड उप्परिगॆ मनॆगळन्नू, सभाभवनगळन्नु, अङ्गडिमुङ्गट्टुगळन्नु, नगर द्वारगळन्नू, गोपुरगळन्नू, प्राकारगळन्नू, भण्डारगळन्नू, आनॆ, कुदुरॆ, रथगळन्नु, अन्न शालॆगळन्नू क्षणार्धदल्लि बूदिमाडि, मत्तॆ अदु परमानन्द मयवाद लीलॆगळन्नु माडुवन्तह भगवान् श्रीकृष्णन बळिगॆ बन्दु कुळितु कॊण्डितु. ॥41-42॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having burnt the whole city of Benares Vishnu's Sudarsana returned and stood by the side of Krishna who does everything without any effort.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4091,6 +4091,11 @@ Having burnt the whole city of Benares Vishnu's Sudarsana returned and stood by 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The mortal man who relates the account of this work of the most glorious Lord, or who attentively listens to it, is absolved from all sin. [They both get absolved from all sin and from Brahma-hatya and other evils and on the fall of their body, attain to the heaven of Vishnu.]
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4205,10 +4210,5 @@ Having burnt the whole city of Benares Vishnu's Sudarsana returned and stood by 
 अरवत्तारनॆय अध्यायवु मुगियितु. ॥66॥  
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे पौण्ड्रकादिवधो नाम षट्षष्टितमोऽध्यायः ॥66॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-The mortal man who relates the account of this work of the most glorious Lord, or who attentively listens to it, is absolved from all sin. [They both get absolved from all sin and from Brahma-hatya and other evils and on the fall of their body, attain to the heaven of Vishnu.]
 </details>
 </details>

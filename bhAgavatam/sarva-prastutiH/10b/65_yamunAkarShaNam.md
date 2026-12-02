@@ -52,6 +52,11 @@ Balarama visits Nanda's Gokula-drags Kalindi (Yamuna).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Longing to see his friends and well-wishers the glorious Balabhadra set out in his chariot and paid a visit to Nanda's Gokula, O best of Kurus.
+</details>
+
 <details><summary>मूलम्</summary>
 
 बलभद्रः कुरुश्रेष्ठ भगवान् [^m1]रथमास्थितः[^m1]।  
@@ -207,11 +212,6 @@ līlādhīnatvam īyuṣaḥ*
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — कुरुश्रेष्ठ नाद परीक्षितने! भगवान् बलभद्रनु नन्दगोपने मॊदलाद सुहृदरन्नु नोडुव तवकदिन्द रथदल्लि कुळितु द्वारकॆयिन्द नन्दगोकुलक्कॆ प्रयाण माडिदनु. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— Longing to see his friends and well-wishers the glorious Balabhadra set out in his chariot and paid a visit to Nanda's Gokula, O best of Kurus.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -221,6 +221,11 @@ Sri Suka said:— Longing to see his friends and well-wishers the glorious Balab
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Embraced by long yearning Gopas and Gopis, Balarama bowed to his parents who welcomed him with blessings.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -323,11 +328,6 @@ yas taṁ rāmaṁ muhuḥ stumaḥ*
 इत्त बलराम - श्रीकृष्णनन्नु नोडबेकॆन्दु व्रजवासिगळाद गोप-गोपियरू बहळ दिवसगळिन्द उत्कण्ठितरागिद्दरु. अवरॆल्लरू बलरामनन्नु नोडुत्तले आनन्द तुन्दिलरागि बलरामनन्नु गाढवागि आलिङ्गिसिकॊण्डरु. बलरामनू कूड तायियाद यशोदॆगू, नन्दराजनिगू नमस्कार माडिदनु. अवरु आशीर्वदिसुत्ता अवनन्नु अभिनन्दिसिदरु. ॥2॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Embraced by long yearning Gopas and Gopis, Balarama bowed to his parents who welcomed him with blessings.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -337,6 +337,11 @@ Embraced by long yearning Gopas and Gopis, Balarama bowed to his parents who wel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"O Dasarha, may Thou, Lord of the Universe, and Thy brother, protect us for many years"; so saying they placed him on their lap and sprinkled him with their tears.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -445,11 +450,6 @@ Embraced by long yearning Gopas and Gopis, Balarama bowed to his parents who wel
 ‘दाशार्हने! नीनु जगदीश्वरनागिरुवॆ. निन्न तम्मनाद श्रीकृष्णनॊडनॆ सदा नीनु नम्मन्नु रक्षिसुत्तिरु’ ऎन्दु हेळुत्ता अवनन्नु तॊडॆयल्लि कुळ्ळिसिकॊण्डु आनन्द बाष्पदिन्द अवनिगॆ अभिषेक माडिदरु. ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"O Dasarha, may Thou, Lord of the Universe, and Thy brother, protect us for many years"; so saying they placed him on their lap and sprinkled him with their tears.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -459,6 +459,11 @@ Embraced by long yearning Gopas and Gopis, Balarama bowed to his parents who wel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He honoured the elderly Gopas in the due form and was bowed to by the younger members, according to age, intimacy and relation to himself.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -570,11 +575,6 @@ Embraced by long yearning Gopas and Gopis, Balarama bowed to his parents who wel
 बळिक बलरामनु हिरिय गोपरिगॆ नमस्करिसिदनु. किरियरु अवनिगॆ नमस्कार माडिदरु. हीगॆ बलरामनु गोपालकर वयस्सिगॆ अनुसारवागि, अवरॊडनॆ तनगिद्द मैत्रिगॆ अनुसारवागि नॆण्टस्तिकॆगॆ तक्कन्तॆ ऎल्लरन्नु समादरिसिदनु. ॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He honoured the elderly Gopas in the due form and was bowed to by the younger members, according to age, intimacy and relation to himself.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -584,6 +584,11 @@ He honoured the elderly Gopas in the due form and was bowed to by the younger me
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He mingled with Gopalas, cut jokes and took them by the hand and so on: When he refreshed himself and was comfortably seated, all gathered round him and made inquiries.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -618,11 +623,6 @@ He honoured the elderly Gopas in the due form and was bowed to by the younger me
 हास्येन विनोदेन हस्तग्रह आदिर्येषां परिरम्भणादीनां तैः । परित उपासिता उपविष्टा ये ते ॥ ५ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He mingled with Gopalas, cut jokes and took them by the hand and so on: When he refreshed himself and was comfortably seated, all gathered round him and made inquiries.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -632,6 +632,11 @@ He mingled with Gopalas, cut jokes and took them by the hand and so on: When he 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+They were also enquired about the welfare among themselves, in accents faltering through affection: for they all had renounced all pleasures for the sake of Krishna of lotus-eyes. (V. He enquired about the welfare among His own relations etc. D. Enquired about the welfare He told everything to His relations etc). 7. O Rama, are all our kith and kin prosperous and happy? Do you remember us now and then? You are now married and blessed with children?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -675,11 +680,6 @@ _________________
 
 बलरामनु गोपालकर बळिगॆ हॊगि कॆलवरन्नु कैकुलुकिदनु. कॆलवरल्लि विनोदद मातुगळन्नाडिदनु. कॆलवरन्नु नगु-नगुत्ता अप्पिकॊण्डनु. इदाद बळिक बलरामनु बळलिकॆयन्नु कळॆदुकॊण्डु सुखासनदल्लि कुळितिरुवाग, कमलनयन भगवान् श्रीकृष्णनिगागि समस्त भोगगळन्नू, स्वर्ग, मोक्षवन्नू त्यजिसिद गोपालकरु बलरामन बळिगॆ बन्दरु. बलरामनु अवर मनॆयवर कुरितु कुशल प्रश्नॆगळन्नु केळिदाग अवरु प्रेमदिन्द उक्किबरुत्तिद्द कण्णिरिनिन्दागि, गद्गदवागिद्द स्वरदिन्द अवनल्लि प्रश्निसिदरु. ॥5-6॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-They were also enquired about the welfare among themselves, in accents faltering through affection: for they all had renounced all pleasures for the sake of Krishna of lotus-eyes. (V. He enquired about the welfare among His own relations etc. D. Enquired about the welfare He told everything to His relations etc). 7. O Rama, are all our kith and kin prosperous and happy? Do you remember us now and then? You are now married and blessed with children?
 </details>
 </details>
 
@@ -788,6 +788,11 @@ They were also enquired about the welfare among themselves, in accents faltering
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Fortunately, the wicked Kamsa was removed and fortunately all friends are set free: having destroyed and vanquished enemies you have fortunately taken up an inaccessible fortress for your abode.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -903,11 +908,6 @@ They were also enquired about the welfare among themselves, in accents faltering
 पापियाद कंसनन्नु नीवु संहारमाडिदिरि. इदु दॊड्ड सौभाग्यद मातागिदॆ. निम्म सुहृद्-सम्बन्धिगळन्नु कष्ट-कार्पण्यगळिन्द कापाडिदिरि. नीवु इन्नू अनेक शत्रुगळन्नु कॊन्दु हाकिदिरि, गॆद्दुकॊण्डिरि इदु बहुदॊड्ड आनन्दद विषयवे आगिदॆ. ईग नीवुगळु अत्यन्त सुरक्षितवाद समुद्र मध्यद द्वारकॆयल्लि वासिसुत्तिरुविरि. ॥8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Fortunately, the wicked Kamsa was removed and fortunately all friends are set free: having destroyed and vanquished enemies you have fortunately taken up an inaccessible fortress for your abode.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -917,6 +917,11 @@ Fortunately, the wicked Kamsa was removed and fortunately all friends are set fr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Very eager to see Rama the Gopa women came smiling and asked him, whether Krishna was happy and beloved of the women of the city.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1023,11 +1028,6 @@ According to the *ācāryas,* Lord Kṛṣṇa’s beloved girlfriends were smil
 परीक्षितने! भगवान् बलरामन दर्शनदिन्द, अवन प्रेमपूर्ण नोटदिन्द गोपियरु मारुहोदरु. अवरु नगुत्ता केळुत्तारॆ - बलरामने! नगरद नारियरिगॆ प्राणवल्लभनाद श्रीकृष्णनु कुशलियागिरुवनल्ल? ॥9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Very eager to see Rama the Gopa women came smiling and asked him, whether Krishna was happy and beloved of the women of the city.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1038,6 +1038,11 @@ Very eager to see Rama the Gopa women came smiling and asked him, whether Krishn
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 10–11)</summary>
+
+"Does He remember His relations, father and mother? Would He but once go over here to see His mother, or does the long-armed one, of His own accord, remember our humble service, for whose sake we forsook our parents, brothers, lords, children, sisters and all kith and kin, hard to wrench ourselves from, O Dasarha, O powerful one.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1140,11 +1145,6 @@ Very eager to see Rama the Gopa women came smiling and asked him, whether Krishn
 ऎन्दादरू अवनिगॆ तन्न बन्धुगळ, तन्दॆ-तायियर नॆनपु बरुत्तदॆये? अवनु तन्न तायिय दर्शनक्कागि ऒम्मॆयादरू इल्लिगॆ बरबल्लने? महाबाहुवाद श्रीकृष्णनु ऎन्दादरू नावॆल्लरू माडिद सेवॆयन्नु स्मरिसुत्तिरुवने? ॥10॥
 </details>
 </details>
-
-<details><summary>Subba Rau (vv. 10–11)</summary>
-
-"Does He remember His relations, father and mother? Would He but once go over here to see His mother, or does the long-armed one, of His own accord, remember our humble service, for whose sake we forsook our parents, brothers, lords, children, sisters and all kith and kin, hard to wrench ourselves from, O Dasarha, O powerful one.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1212,6 +1212,11 @@ Very eager to see Rama the Gopa women came smiling and asked him, whether Krishn
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Us who so beloved of Him He left, and in a moment renounced all ties of friendship: those (fine) words—how could women fail to put faith in?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1315,11 +1320,6 @@ _________________
 बलभद्रने! स्वजरन्नु परित्यजिसुवुदु ऎष्टु दुस्तरवादुदु ऎम्बुदु निनगॆ तिळिदॆ इदॆ. आदरू नावु नम्म प्रियतमनाद श्रीकृष्णनिगागि तन्दॆ-तायियरन्नू, अण्ण तम्मन्दिरन्नू, पति-पुत्र मत्तु सहोदरियरन्नु, पुत्रियरन्नु त्यजिसि बिट्टॆवु. आदरॆ प्रभो! अवनु नम्मॆल्लरन्नू क्षणमात्रदल्लि परित्यजिसि, नम्म सौहार्दवन्नू, प्रेम बन्धनवन्नू कत्तरिसिहाकि हॊरटे होदनु. आ समयदल्लि नावु बयसिद्दरॆ तडॆयुत्तिद्दॆवु. आदरॆ अवनु ‘नानु निम्म ऋणियागिद्देनॆ. निम्म उपकारवन्नु ऎन्दिगू तीरिसलारॆनु. बेगने निम्म बळिगॆ बरुवॆनु’ ऎन्दु हेळिद बिन्नाणद मातुगळन्नु केळिद याव स्त्रीयु ताने विश्वासवन्निडदे इद्दाळु? ॥ 11-12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Us who so beloved of Him He left, and in a moment renounced all ties of friendship: those (fine) words—how could women fail to put faith in?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1331,6 +1331,11 @@ Us who so beloved of Him He left, and in a moment renounced all ties of friendsh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+How would the intelligent women of the city receive the words of the ungrateful and fickle minded person? Surely they too must with faith receive the words of one that can talk so wonderfully, when they are under the sway of Smara (Cupid) roused by his winning smiles and looks. (D. How would other women uselessly receive the words of one etc).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1440,11 +1445,6 @@ According to Śrīdhara Svāmī, some *gopīs* speak the first two lines of this
 आग ऒब्ब गोपियु हेळिदळु - बलरामने नावेनो हळ्ळिगरु. एनू तिळियदवरु. अवन मृदु मधुरवाद मातन्नु नम्बि बिडबहुदु. आदरॆ चतुरराद नगरद स्त्रीयरु चञ्चलनू, कृतघ्ननू आद श्रीकृष्णन मातुगळन्नु एकॆ नम्बुत्तारॆ? अवरन्नु इवनु मोसगॊळिसलारनु. मत्तॊब्ब गोपियु हेळिदळु - सखीयरे! यारादरेनु? नम्म प्रियतमनु किरुनगॆयन्नु बीरुत्ता, कडॆगण्णनोटदिन्द नोडिदाक्षण नगरद स्त्रीयरू कूड प्रेमवशरागि व्याकुलरागुवरु. अवरु खण्डितवागि अवन मातन्नु नम्बि तम्मन्नु अर्पिसिकॊळ्ळुवरु. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-How would the intelligent women of the city receive the words of the ungrateful and fickle minded person? Surely they too must with faith receive the words of one that can talk so wonderfully, when they are under the sway of Smara (Cupid) roused by his winning smiles and looks. (D. How would other women uselessly receive the words of one etc).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1454,6 +1454,11 @@ How would the intelligent women of the city receive the words of the ungrateful 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O Gopis, of what use is it to us to talk of it? Tell some other stories. If His time goes without us, so does our time without Him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1554,11 +1559,6 @@ How would the intelligent women of the city receive the words of the ungrateful 
 मूरनॆय गोपियु हेळिदळु - गोपियरे! अवन कथॆयिन्द नमगेनु आगबेकागिदे? बेरॆ यावुदादरू प्रसङ्गविद्दरॆ हेळिरि. नाविल्लदॆ अवनु कालवन्नु कळॆयबहुदादरॆ अवनिल्लदॆ नावू कालवन्नु कळॆयोण. ॥14॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O Gopis, of what use is it to us to talk of it? Tell some other stories. If His time goes without us, so does our time without Him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1568,6 +1568,11 @@ O Gopis, of what use is it to us to talk of it? Tell some other stories. If His 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus remembering Krishna's smile, His talk, His sweet looks, His loving embraces, the women wept.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1659,11 +1664,6 @@ O Gopis, of what use is it to us to talk of it? Tell some other stories. If His 
 हीगॆ हेळुत्तिद्द गोपियरु प्रियतमनाद श्रीकृष्णन नगु, सवि नुडिगळु, चेतोहारियाद सुन्दरनोट, अन्दवाद नडिगॆ, प्रेमालिङ्गन इवुगळन्नु स्मरिसिकॊण्डु बिक्कि-बिक्कि अत्तुबिट्टरु. ॥15॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus remembering Krishna's smile, His talk, His sweet looks, His loving embraces, the women wept.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1673,6 +1673,11 @@ Thus remembering Krishna's smile, His talk, His sweet looks, His loving embraces
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Almighty Sankarshana, well skilled in consoling, in various ways pacified them with Krishna's messages, most soothing to their heart.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1818,11 +1823,6 @@ kṛṣṇasyāti-manoharaiḥ*
 परीक्षितने! बगॆ-बगॆय सान्त्वनद मातुगळन्नु हेळि समाधानगॊळिसुवुदरल्लि चतुरनाद बलरामनु श्रीकृष्णनु कळुहिसिद्द हृदयङ्गमवाद सन्देशगळिन्द आ गोपिकॆयरन्नु समाधान पडिसिदनु. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Almighty Sankarshana, well skilled in consoling, in various ways pacified them with Krishna's messages, most soothing to their heart.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1832,6 +1832,11 @@ The Almighty Sankarshana, well skilled in consoling, in various ways pacified th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Balarama spent two months there, Chaitra and Vaisakha delightfully entertaining them during the nights
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1943,11 +1948,6 @@ The Almighty Sankarshana, well skilled in consoling, in various ways pacified th
 हीगॆ वसन्त ऋतुविन चैत्र-वैशाख ई तिङ्गळु पूर्तियागि बलरामनु रात्रियल्लि गोपियरिगॆ सन्तोषवन्नुण्टुमाडुत्ता गोकुलदल्लिद्दनु. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Balarama spent two months there, Chaitra and Vaisakha delightfully entertaining them during the nights
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1957,6 +1957,11 @@ Balarama spent two months there, Chaitra and Vaisakha delightfully entertaining 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In the gardens, on the banks of the Yamuna illumined by the rays of the full moon, and agreeable with the breezes that wafted the fragrance of lilies, Balarama spent pleasantly the nights in the midst of Gopis that came in crowds.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2055,11 +2060,6 @@ Balarama spent two months there, Chaitra and Vaisakha delightfully entertaining 
 आग कुमुद पुष्पद सुगन्धवन्नु हॊत्तु तङ्गाळियु मॆल्ल-मॆल्लनॆ बीसुत्तिरलागि, पूर्णचन्द्रन बॆळदिङ्गळिनिन्द जाज्वल्यमानागि काणुत्तिद्द यमुना तटद उपवनदल्लि भगवान् बलरामनु गोपियरॊन्दिगॆ विहरिसुत्तिद्दनु. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-In the gardens, on the banks of the Yamuna illumined by the rays of the full moon, and agreeable with the breezes that wafted the fragrance of lilies, Balarama spent pleasantly the nights in the midst of Gopis that came in crowds.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2069,6 +2069,11 @@ In the gardens, on the banks of the Yamuna illumined by the rays of the full moo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The divine beverage called Varuni sent by Varuna flowed out of the hollows in the trees, and filled the whole forest with its smell.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2210,11 +2215,6 @@ In the gardens, on the banks of the Yamuna illumined by the rays of the full moo
 वरुणदेवनु कळिसिद वारुणियु ऒन्दु मरद पॊटरॆयिन्द हरिदुकॊण्डु बरुत्ता आ उपवनवॆल्लवन्नु सुगन्धदिन्द सुवासितगॊळिसिदळु. ॥19॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The divine beverage called Varuni sent by Varuna flowed out of the hollows in the trees, and filled the whole forest with its smell.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2224,6 +2224,11 @@ The divine beverage called Varuni sent by Varuna flowed out of the hollows in th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Perceiving the smell of the stream of that honey, borne by the wind, Balarama went to the trees and drank of it along with those women.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2282,11 +2287,6 @@ The divine beverage called Varuni sent by Varuna flowed out of the hollows in th
 वायुविनिन्द तरल्पट्ट आ मधुधारॆय वासनॆयन्नु बलरामनु आघ्राणिसि वारुणिमधुवु सुरियुत्तिद्दल्लिगॆ होगि गोपियरॊन्दिगॆ अदन्नु पानमाडिदनु. ॥20॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Perceiving the smell of the stream of that honey, borne by the wind, Balarama went to the trees and drank of it along with those women.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2296,6 +2296,11 @@ Perceiving the smell of the stream of that honey, borne by the wind, Balarama we
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+His exploits being sung by women, Balarama roamed through the forest with eyes swimming in intoxication (like Iravata). (1). V. Being sung and singing in the company, of beautiful damsels he sported like Indra’s elephant in the midst of she-elephants. (2). V. D. Dundubhis were sounded in the sky, they (celestials) let down showers of flowers in joy; Gandharvas and sages sung his exploits in great joy.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2383,11 +2388,6 @@ Perceiving the smell of the stream of that honey, borne by the wind, Balarama we
 आ समयदल्लि गोपियरु बलरामन सुत्तलू नॆरॆदु अवन चरित्रवन्नु हाडुत्तिद्दरु. मधुपानदिन्द अमलेरि बन्दु बलरामनु आ वनदल्लि सञ्चरिसुत्तिद्दनु. अवन कण्णुगळु आनन्दमददिन्द विह्वलवागिद्दवु. ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-His exploits being sung by women, Balarama roamed through the forest with eyes swimming in intoxication (like Iravata). (1). V. Being sung and singing in the company, of beautiful damsels he sported like Indra’s elephant in the midst of she-elephants. (2). V. D. Dundubhis were sounded in the sky, they (celestials) let down showers of flowers in joy; Gandharvas and sages sung his exploits in great joy.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2397,6 +2397,11 @@ His exploits being sung by women, Balarama roamed through the forest with eyes s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With wreaths of flowers and one (with one brilliant) ear-ring, intoxicated, adorned with a Vaijayanti garland, with his lotus-like face bright with smiles and decked with the dewy drops of sweat, he called upon Yamuna to be ready for his sport in water.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2453,11 +2458,6 @@ His exploits being sung by women, Balarama roamed through the forest with eyes s
 मत्तनाद अवनु कॊरळल्लि वैजयन्ति मालॆयन्नु धरिसिद्दनु. अवन ऒन्दे किवियल्लि कुण्डलवित्तु. हिमद हनिगळन्तॆ काणुत्तिद्द बॆवरिनिन्द विभूषितनागि, मन्दहासदिन्द कूडिद मुखकमलदिन्द बलरामनु अत्यन्त शोभायमाननागि काणुत्तिद्दनु. ॥22॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With wreaths of flowers and one (with one brilliant) ear-ring, intoxicated, adorned with a Vaijayanti garland, with his lotus-like face bright with smiles and decked with the dewy drops of sweat, he called upon Yamuna to be ready for his sport in water.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2468,6 +2468,11 @@ With wreaths of flowers and one (with one brilliant) ear-ring, intoxicated, ador
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 23–24)</summary>
+
+Bala in his intoxicated state thought that she did not mind his words and in anger dragged the Yamuna that did not obey him, with the point of his plough-share and said, “O sinful One, since thou indifferent to my call goest thine own way; I shall take thee into a hundred ways with the end of my plough-share.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2523,11 +2528,6 @@ _________________
 
 सर्वशक्ति सम्पन्ननाद बलरामनु जल क्रीडॆगागि यमुनॆयन्नु आह्वानिसिदनु. आदरॆ यमुनॆयु इवनु मदमत्तनागिरुवनॆन्दु तिळिदु अवन आज्ञॆयन्नु उल्लङ्घिसि अवन बळिगॆ बरलिल्ल. आग बलरामनु क्रोधगॊण्डु तन्न हलायुधदिन्द आकॆयन्नु तन्नत्त सॆळॆदुकॊण्डनु. ॥23॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 23–24)</summary>
-
-Bala in his intoxicated state thought that she did not mind his words and in anger dragged the Yamuna that did not obey him, with the point of his plough-share and said, “O sinful One, since thou indifferent to my call goest thine own way; I shall take thee into a hundred ways with the end of my plough-share.
 </details>
 </details>
 
@@ -2598,6 +2598,11 @@ Bala in his intoxicated state thought that she did not mind his words and in ang
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus threatened, the frightened Yamuna fell on his feet and in a trembling voice, said to the son of Yadu’s race, O king:—
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2715,11 +2720,6 @@ According to Śrīla Jīva Gosvāmī, the goddess who appeared before Lord Balar
 बलरामनु यमुनॆयन्नु हीगॆ गदरिसिदाग भयगॊण्डु आकॆयु बलभद्रन कालिगॆ बिद्दु दैन्यदिन्द प्रार्थिसिदळु. ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus threatened, the frightened Yamuna fell on his feet and in a trembling voice, said to the son of Yadu’s race, O king:—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2729,6 +2729,11 @@ Thus threatened, the frightened Yamuna fell on his feet and in a trembling voice
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“O Rama, O long-armed Rama, I am not sensible of thy prowess! By an amsa of thine the whole Universe is supported, O Lord of the Universe!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2820,11 +2825,6 @@ The phrase *ekāṁśena* (“with a single portion”) refers to the Lord’s e
 यमुनॆयु हेळिदळु — महाबाहुवाद बलरामने! नानु निन्न पराक्रमवन्नु मरॆतु होगिद्दॆ. जगत्पतिये! निन्न ऒन्दंशनाद शेषनु इडी जगत्तन्ने धरिसिद्दानॆ. हागिरुवाग पूर्णांशनाद निन्न सामर्थ्यक्कॆ मितियुण्टॆ? ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“O Rama, O long-armed Rama, I am not sensible of thy prowess! By an amsa of thine the whole Universe is supported, O Lord of the Universe!
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2834,6 +2834,11 @@ The phrase *ekāṁśena* (“with a single portion”) refers to the Lord’s e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O glorious One, may thou be pleased, O master of all, kind to Thy votaries, to give me my freedom as I am ignorant of Thy greatness. 28. Thus entreated, the glorious Balarama let go Yamuna and he himself entered into her waters like a great elephant with his mates.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2937,11 +2942,6 @@ The phrase *ekāṁśena* (“with a single portion”) refers to the Lord’s e
 भगवन्ता! नीनु परम ऐश्वर्यशालियागिरुवॆ. निन्न निजवाद स्वरूपवन्नु तिळियद कारणदिन्दले नन्निन्द इन्तह अपराध नडॆदुहोयितु. सर्वस्व रूपनाद भक्तवत्सलने! नानु निन्नल्लि शरणागिद्देनॆ. नीनु नन्न तप्पन्नु मन्निसि, क्षमिसि नन्नन्नु बिट्टु बिडु. ॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O glorious One, may thou be pleased, O master of all, kind to Thy votaries, to give me my freedom as I am ignorant of Thy greatness. 28. Thus entreated, the glorious Balarama let go Yamuna and he himself entered into her waters like a great elephant with his mates.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3016,6 +3016,11 @@ O glorious One, may thou be pleased, O master of all, kind to Thy votaries, to g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+To Balarama who, having sported to his heart's content, rose from her waters, Yamnna presented two cloths of blue colour and priceless (wonderful) ornaments and a radiant wreath.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3218,11 +3223,6 @@ paurāṇīṁ bhūṣaṇa-kriyām*
 यथेच्छवागि जलक्रीडॆयाडि बलरामनु नीरिनिन्द हॊरगॆ बन्दाग, वरुणनिन्द कळुहल्पट्ट कान्तीदेवियु अवनिगॆ नीलाम्बरवन्नु, बहुमूल्यवाद आभरणगळन्नु सुन्दरवाद चिन्नद हारवन्नु अर्पिसिदळु. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-To Balarama who, having sported to his heart's content, rose from her waters, Yamnna presented two cloths of blue colour and priceless (wonderful) ornaments and a radiant wreath.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3232,6 +3232,11 @@ To Balarama who, having sported to his heart's content, rose from her waters, Ya
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Putting on the two azure cloths, wearing the golden wreath, he shone like Indra's elephant adorned and painted with colours.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3315,11 +3320,6 @@ Anointed with sandalwood paste and other pure, fragrant substances, Balarāma re
 बलरामनु नीलाम्बरवन्नुट्टु बङ्गारद मालॆयन्नु तॊट्टुकॊण्डनु. अङ्गरागवन्नु मैगॆ पूसिकॊण्डु, सुन्दर भूषणगळिन्द अलङ्करिसिकॊण्डु इन्द्रन बिळियाद ऐरावतदन्तॆ शोभिसिदनु. ॥30॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Putting on the two azure cloths, wearing the golden wreath, he shone like Indra's elephant adorned and painted with colours.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3329,6 +3329,11 @@ Putting on the two azure cloths, wearing the golden wreath, he shone like Indra'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Even now Yamuna is seen flowing through that way so as to indicate the strength and prowess of Balarama of infinite energy.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3423,11 +3428,6 @@ Putting on the two azure cloths, wearing the golden wreath, he shone like Indra'
 परीक्षितने! अनन्तवीर्यनाद बलरामन वीर्य-पराक्रमवन्नु सूचिसुत्तिदॆयो ऎम्बन्तॆ ईगलू यमुनानदियु नेगिलिनिन्द सॆळॆयल्पट्ट मार्गदल्ले हरियुत्तिदॆ. ॥31॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Even now Yamuna is seen flowing through that way so as to indicate the strength and prowess of Balarama of infinite energy.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3437,6 +3437,11 @@ Even now Yamuna is seen flowing through that way so as to indicate the strength 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus all the nights passed away as if one night, when charmed with the sweet qualities of the damsels of Vraja Rama was sporting there.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3595,10 +3600,5 @@ Lord Balarāma was enchanted by the charming pastimes of the beautiful young lad
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे  
 बलदेवविजये यमुनाकर्षणं नाम पञ्चषष्टितमोऽध्यायः ॥65॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Thus all the nights passed away as if one night, when charmed with the sweet qualities of the damsels of Vraja Rama was sporting there.
 </details>
 </details>

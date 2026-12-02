@@ -52,6 +52,11 @@ Krishna visit's Pandu's sons in the forest— brings home Subhadhra and others,�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Once the sentinel at the gate armed with a cane, came in and informed Krishna who was seated in Sudharma in the midst of Kshatriyas, and said:
+</details>
+
 <details><summary>मूलम्</summary>
 
 एकदोपवनं राजन् जग्मुर्यदुकुमारकाः।  
@@ -145,11 +150,6 @@ Krishna visit's Pandu's sons in the forest— brings home Subhadhra and others,�
 श्रीशुकमुनिगळु हेळुत्तारॆ — परीक्षित महाराज! ऒन्दुदिन साम्ब, प्रद्युम्न, चारुभानु मत्तु गद मॊदलाद यदुवंशीय राजकुमाररु विहारार्थवागि उपवनक्कॆ होदरु. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Once the sentinel at the gate armed with a cane, came in and informed Krishna who was seated in Sudharma in the midst of Kshatriyas, and said:
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -159,6 +159,11 @@ Once the sentinel at the gate armed with a cane, came in and informed Krishna wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+A certain brahmin from Indraprastha waits at the door; may he be Ushered in or not, O Lord, the the foremost of Yadus?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -250,11 +255,6 @@ Once the sentinel at the gate armed with a cane, came in and informed Krishna wh
 अवरु अल्लि बहळ हॊत्तिनवरॆगॆ आटवाडुत्ता बळलि, बायारिकॆ उण्टागि, नीरन्नु हुडुकिकॊण्डु हॊरटरु. अवरु ऒन्दु बाविय बळिगॆ होगि नोडिदाग अदरल्लि नीरिरलिल्ल. ऒन्दु दॊड्डदाद विचित्रवाद जीववु कण्डुबन्तु. ॥2॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-A certain brahmin from Indraprastha waits at the door; may he be Ushered in or not, O Lord, the the foremost of Yadus?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -264,6 +264,11 @@ A certain brahmin from Indraprastha waits at the door; may he be Ushered in or n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Enter," said Krishna. Permitted by the guard the Brahmin quickly entered, bowed and said to Krishna.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -363,11 +368,6 @@ A certain brahmin from Indraprastha waits at the door; may he be Ushered in or n
 आ जीवियु पर्वताकारद ऒन्दु ओतिकेतवागित्तु. अदन्नु नोडि आश्चर्यचकितरागि मरुकगॊण्डु अवरु आ प्राणियन्नु मेलक्कॆत्तलु प्रयत्निसिदरु. ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"Enter," said Krishna. Permitted by the guard the Brahmin quickly entered, bowed and said to Krishna.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -377,6 +377,11 @@ A certain brahmin from Indraprastha waits at the door; may he be Ushered in or n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Dharma's son defeated in gambling by the vicious and foolish son of Dhritarashtra, has gone to the forest with his wife and brothers.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -471,11 +476,6 @@ A certain brahmin from Indraprastha waits at the door; may he be Ushered in or n
 राज कुमाररु तॊगलु मिणिगळिन्द, नूलु हग्गगळिन्द आ प्राणियन्नु कट्टि मेलक्कॆ ऎत्तलारदॆ होदरु. आग कुतूहलदिन्द अवरु ई आश्चर्यकर सङ्गतियन्नु श्रीकृष्णन बळिगॆ बन्दु निवेदिसिकॊण्डरु. ॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Dharma's son defeated in gambling by the vicious and foolish son of Dhritarashtra, has gone to the forest with his wife and brothers.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -485,6 +485,11 @@ Dharma's son defeated in gambling by the vicious and foolish son of Dhritarashtr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Hearing that message, most painful to the ear, brought by the Brahmin, Hari with a heart excited with anger, at once rose from His seat.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -568,11 +573,6 @@ Dharma's son defeated in gambling by the vicious and foolish son of Dhritarashtr
 विश्वभावननाद, कमलाक्षनाद श्रीकृष्णनु बाविय बळिगॆ बन्दु आ महाप्राणियन्नु ऎडगैयिन्द लीलाजालवागि मेलक्कॆत्तिदनु. ॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Hearing that message, most painful to the ear, brought by the Brahmin, Hari with a heart excited with anger, at once rose from His seat.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -584,6 +584,11 @@ Hearing that message, most painful to the ear, brought by the Brahmin, Hari with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With Satya He mounted His chariot brought in by Daruka and with a large army proceeded to the spot where Kunti's sons were.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -669,11 +674,6 @@ Hearing that message, most painful to the ear, brought by the Brahmin, Hari with
 भगवान् श्रीकृष्णन करकमलगळ स्वर्शवागुत्तले अदर ओतिक्यातद रूपवु हॊरटु होगि ऒब्ब स्वर्गीय देवतॆयन्तॆ रूपवन्तनादनु. अवन शरीरद बण्णवु काद चिन्नदन्तॆ हॊळॆयुत्तित्तु. शरीरद मेलॆ अद्भुतवाद वस्त्रगळु, आभूषणगळु मत्तु पुष्पहारगळु शोभिसुत्तिद्दवु. ॥6॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With Satya He mounted His chariot brought in by Daruka and with a large army proceeded to the spot where Kunti's sons were.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -685,6 +685,11 @@ With Satya He mounted His chariot brought in by Daruka and with a large army pro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Krishna, the delight of Yadus, was very much grieved to see the king Yudhishtira with his brothers in the forest, surrounded by Brahmins.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -748,11 +753,6 @@ With Satya He mounted His chariot brought in by Daruka and with a large army pro
 अन्तह दिव्यपुरुषनिगॆ ओतिक्यात जन्मवु एकॆ बन्तु ऎम्बुदु भगवान् श्रीकृष्णनिगॆ तिळिदित्तादरू समस्तरिगू ई विषयवु तिळियलॆम्ब आशयदिन्द श्रीकृष्णनु आ दिव्य पुरुषनन्नु प्रश्निसिदनु - महाभागने! नीनु यारु? निन्न रूपवादरो बहळ सुन्दरवागिदॆ. नीनु श्रेष्ठदेवतॆयागिरबहुदॆन्दु नानु भाविसुत्तेनॆ. ॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Krishna, the delight of Yadus, was very much grieved to see the king Yudhishtira with his brothers in the forest, surrounded by Brahmins.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -764,6 +764,11 @@ Krishna, the delight of Yadus, was very much grieved to see the king Yudhishtira
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having mutually talked about the difficulties experienced by them Krishna spent that night there with the Pandavas.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -852,11 +857,6 @@ Krishna, the delight of Yadus, was very much grieved to see the king Yudhishtira
 कल्याण मूर्तिये! नीनु याव कर्मविपाकदिन्द इन्तह जन्मवन्नु हॊन्दिदॆ? वास्तववागि नीनु इन्तह योनियल्लि हुट्टबारदित्तु. निन्न जन्म वृत्तान्तवन्नु तिळिसलु निनगॆ उचितवॆनिसिदरॆ नमगॆ अदन्नु तिळिसु. नावु अदन्नु केळबयसुत्तेवॆ. ॥8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having mutually talked about the difficulties experienced by them Krishna spent that night there with the Pandavas.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -871,6 +871,11 @@ Having mutually talked about the difficulties experienced by them Krishna spent 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Krishna comforted Yudhishtira, the righteous king, Bhimasena and Arjuna and the twins by the force of reasoning.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -950,11 +955,6 @@ Having mutually talked about the difficulties experienced by them Krishna spent 
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! अनन्तमूर्ति भगवान् श्रीकृष्णनु नृगनल्लि (एकॆन्दरॆ अवनु अदे रूपदल्लि प्रकटनागिद्दनु) हीगॆ प्रश्निसिदाग सूर्यतेजस्सिनन्तॆ जग-जगिसुत्तिरुव किरीटदॊडनॆ श्रीकृष्णनिगॆ नमस्करिसि देवसदृशनाद अवनु इन्तॆन्दनु. ॥9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Krishna comforted Yudhishtira, the righteous king, Bhimasena and Arjuna and the twins by the force of reasoning.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -969,6 +969,11 @@ Krishna comforted Yudhishtira, the righteous king, Bhimasena and Arjuna and the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Along with Satyabhama He consoled Draupadi, the truthful Panchali, taking leave of those thousand Brahmins. 11. Placing Subhadra and Abhimanyu in His own car Madhava, the powerful Lord, returned from the forest to His city Dwaravati.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1067,11 +1072,6 @@ The *ācāryas* point out here that although a tentative expression is used — 
 
 नृगराजनु हेळिदनु — प्रभो! नानु इक्षाकु महाराजन पुत्रनाद नृगनागिरुवॆनु. विश्वविख्यातराद दानिगळ हॆसरुगळन्नु हेळुवाग नन्न हॆसरन्नु नीनु केळिरबहुदु. ॥10॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Along with Satyabhama He consoled Draupadi, the truthful Panchali, taking leave of those thousand Brahmins. 11. Placing Subhadra and Abhimanyu in His own car Madhava, the powerful Lord, returned from the forest to His city Dwaravati.
 </details>
 </details>
 
@@ -1178,6 +1178,35 @@ Since the Lord knows everything, there is no need to inform Him about anything. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+On His return to the city, with a cheerless mind on account of the separation from Kunti's sons, the Lord spent some time ruling the earth in the righteous way and turning out the unrighteous.
+
+[1. Sri Suka said:—On a certain occasion, O king, Yadava princes, Samba, Pradyumna, Charu, Bhanu, Gada and others, went out for sport to a garden far away from the town (to an adjacent forest).
+
+2. Having sported there for a long time they grew thirsty and going in search of water and looking into a well without water, they noticed a strange animal in it.
+
+3. Moved with pity at the sight of the lizard, big like a hill, and with wondering minds they made efforts to lift it up.
+
+4. The boys tied it with leather straps and ropes of fibres, and tried but could not lift up the fallen creature; and full of curiosity and anxiety they informed Krishna of the fact.
+
+5. The Almighty creator and protector of the world, Krishna of lotus-like eyes, went to the spot, saw the animal and easily with his left hand, lifted it up.
+
+6. Touched by the hand of the most glorious Lord the animal at once cast off that lizard body and stood a celestial adorned with jewels, clothes and wreaths of flowers and by his complexion charming like molten gold.
+
+(Then he fell prostrate with his head down on the ground and bowed to the feet of Mukunda).
+
+7. Though aware of it, Mukunda asked him the cause of it (his fall) in order to make it known to the people, "Who art thou, O blessed one, possessed of this excellent personality? I think thou art certainly a great celestial.
+
+8. "By what karma wast thou reduced to this plight, though thou didst not merit it, O good one: explain thyself to us who are curious to know it, if thou thinkest us fit to be told.
+
+9. Sri Suka said:—Thus asked by Krishna of infinite forms, the king bowed with his crown brilliant like the sun and said 10. Nriga said:— O Lord, I am a king known as Nriga, son of Ikshuvaku, if my name had reached Thy ears, when liberal donors were talked about.
+
+11. O Lord, what is there unknown to Thee that art the witness of every mind: Thy vision is uninterrupted by Time: still under Thy command I shall relate.
+
+12. I gave to brahmins cows as many as there are particles of sand on the earth and as many as there are stars in the heavens and as many as there are drops of rain.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यावत्यः सिकता [^m10]भूमेर्[^m10]यावत्यो दिवि तारकाः।  
@@ -1266,35 +1295,6 @@ The idea here is that the King gave innumerable cows in charity.
 भगवन्ता! पृथिवियल्लि इरुव धूळिन कणगळष्टु, आकाशदल्लिरुव तारॆगळष्टु, मळॆयल्लि बीळुव नीरधारॆगळष्टु सङ्ख्यॆय गोवुगळन्नु नानु दानमाडिद्दॆनु. ॥12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On His return to the city, with a cheerless mind on account of the separation from Kunti's sons, the Lord spent some time ruling the earth in the righteous way and turning out the unrighteous.
-
-[1. Sri Suka said:—On a certain occasion, O king, Yadava princes, Samba, Pradyumna, Charu, Bhanu, Gada and others, went out for sport to a garden far away from the town (to an adjacent forest).
-
-2. Having sported there for a long time they grew thirsty and going in search of water and looking into a well without water, they noticed a strange animal in it.
-
-3. Moved with pity at the sight of the lizard, big like a hill, and with wondering minds they made efforts to lift it up.
-
-4. The boys tied it with leather straps and ropes of fibres, and tried but could not lift up the fallen creature; and full of curiosity and anxiety they informed Krishna of the fact.
-
-5. The Almighty creator and protector of the world, Krishna of lotus-like eyes, went to the spot, saw the animal and easily with his left hand, lifted it up.
-
-6. Touched by the hand of the most glorious Lord the animal at once cast off that lizard body and stood a celestial adorned with jewels, clothes and wreaths of flowers and by his complexion charming like molten gold.
-
-(Then he fell prostrate with his head down on the ground and bowed to the feet of Mukunda).
-
-7. Though aware of it, Mukunda asked him the cause of it (his fall) in order to make it known to the people, "Who art thou, O blessed one, possessed of this excellent personality? I think thou art certainly a great celestial.
-
-8. "By what karma wast thou reduced to this plight, though thou didst not merit it, O good one: explain thyself to us who are curious to know it, if thou thinkest us fit to be told.
-
-9. Sri Suka said:—Thus asked by Krishna of infinite forms, the king bowed with his crown brilliant like the sun and said 10. Nriga said:— O Lord, I am a king known as Nriga, son of Ikshuvaku, if my name had reached Thy ears, when liberal donors were talked about.
-
-11. O Lord, what is there unknown to Thee that art the witness of every mind: Thy vision is uninterrupted by Time: still under Thy command I shall relate.
-
-12. I gave to brahmins cows as many as there are particles of sand on the earth and as many as there are stars in the heavens and as many as there are drops of rain.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1306,6 +1306,11 @@ On His return to the city, with a cheerless mind on account of the separation fr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+I gave milch cows, young, of good nature, form and breed, red cows with golden crowns for their horns, well-gotten, hoofs shod with silver, together with their calves, all decorated with silks and garlands.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1424,11 +1429,6 @@ On His return to the city, with a cheerless mind on account of the separation fr
 अवॆल्ल गोवुगळू हालु करॆयुत्तिद्दु, ऎळॆप्रायद, शील, रूप गुणगळिन्द सम्पन्नवाद कपिला गोवुगळागिद्दवु. अवॆल्लवन्नु नानु न्यायदिन्दले सम्पादिसिद्दॆनु. ऎल्लवू करुगळिन्द कूडिद्दवु. अवुगळ कॊम्बुगळिगॆ चिन्नद कलशगळिद्दु, गॊरसुगळिगॆ बॆळ्ळिय कवचगळिरुत्तिद्दवु. अवन्नु वस्त्राभरणगळिन्दलू, हूविन हारगळिन्दलू अलङ्करिसलागित्तु. अन्तह गोवुगळन्नु नानु दानमाडिद्दॆनु. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-I gave milch cows, young, of good nature, form and breed, red cows with golden crowns for their horns, well-gotten, hoofs shod with silver, together with their calves, all decorated with silks and garlands.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1440,6 +1440,11 @@ I gave milch cows, young, of good nature, form and breed, red cows with golden c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+I gave them to the best brahmins adorned and honoured, possessed of good qualities and character, of a family suffering from poverty, of tapas, learning, Vedic knowledge and generosity and also youthful.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1566,11 +1571,6 @@ I gave milch cows, young, of good nature, form and breed, red cows with golden c
 भगवन्ता! युवकराद, सद्गुणिगळाद, शीलसम्पन्नराद, संसारवन्नु निर्वहिसलारदॆ कष्टपडुत्तिद्द, अदाम्भिकराद, तपस्विगळाद, वेदाध्ययन शीलराद, शिष्यरिगॆ विद्यादानवन्नु माडुत्तिद्द सत्पुरुषरिगॆ अवरन्नु वस्त्राभरण मालॆगळिन्द अलङ्करिसि दानमाडुत्तिद्दॆनु. ॥14॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-I gave them to the best brahmins adorned and honoured, possessed of good qualities and character, of a family suffering from poverty, of tapas, learning, Vedic knowledge and generosity and also youthful.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1582,6 +1582,11 @@ I gave them to the best brahmins adorned and honoured, possessed of good qualiti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+I also gave cows, lands, gold, houses, horses, elephants, girls with servants-maid, sesamum seeds, silver, beds, cloths, jewels, blankets and chariots. I performed sacrifices, constructed wells and tanks.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1682,11 +1687,6 @@ I gave them to the best brahmins adorned and honoured, possessed of good qualiti
 गोदान मात्रवल्लदॆ भूमि, चिन्न, मनॆ, कुदुरॆ, आनॆ, कन्यॆ, ऎळ्ळु, बॆळ्ळि, हासिगॆ, वस्त्र, रत्नगळिन्द समलङ्कृतवाद रथ - इवे मॊदलादुवन्नु आयाय कालगळल्लि दानमाडुत्तिद्दॆनु. यज्ञयागादिगळन्नु, इष्टापूर्त कर्मगळन्नु माडुत्तिद्दॆनु. ॥15॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-I also gave cows, lands, gold, houses, horses, elephants, girls with servants-maid, sesamum seeds, silver, beds, cloths, jewels, blankets and chariots. I performed sacrifices, constructed wells and tanks.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1696,6 +1696,11 @@ I also gave cows, lands, gold, houses, horses, elephants, girls with servants-ma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+A cow of a great brahmin that had strayed, mingled with my cattle and I, ignorant of it, bestowed her on some other brahmin.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1785,11 +1790,6 @@ _________________
 ऒन्दु दिन यारो ब्राह्मण श्रेष्ठनॊब्बन ऒन्दु हसुवु तप्पिसिकॊण्डु नन्न हसुगळल्लि बन्दु सेरिकॊण्डितु. इदन्नु तिळियद नानु आ गोवन्नु मत्तॊब्ब ब्राह्मणनिगॆ दानमाडिबिट्टॆ. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-A cow of a great brahmin that had strayed, mingled with my cattle and I, ignorant of it, bestowed her on some other brahmin.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1799,6 +1799,11 @@ A cow of a great brahmin that had strayed, mingled with my cattle and I, ignoran
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When she was being led out, the (first) owner of the cow saw her and said, “This is mine”; the brahmin, who (subsequently) received her from me, said, “King Nriga gave her to me.”
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1870,11 +1875,6 @@ A cow of a great brahmin that had strayed, mingled with my cattle and I, ignoran
 नन्निन्द दान पडॆद आ ब्राह्मणनु हसुवन्नु हॊडॆदुकॊण्डु होगुत्तिद्दाग, आ गोविन हिन्दिन ऒडॆयनु ‘इदु नन्न हसु’ ऎन्दु हेळिदनु. दानपडॆदवनु - इदु नन्नदे हसु आगिदॆ. एकॆन्दरॆ, नृगराजनु ननगॆ इदन्नु दानमाडिरुवनु. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When she was being led out, the (first) owner of the cow saw her and said, “This is mine”; the brahmin, who (subsequently) received her from me, said, “King Nriga gave her to me.”
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1884,6 +1884,11 @@ When she was being led out, the (first) owner of the cow saw her and said, “Th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The disputant brahmins bent upon establishing their respective claims came up and said, “Thou gavest her to me and thou takest her away from me”; I was perplexed to hear it.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1965,11 +1970,6 @@ When she was being led out, the (first) owner of the cow saw her and said, “Th
 अवरु इब्बरू ब्राह्मणरु परस्पर जगळाडुत्ता तम्म-तम्म वादवन्नु समर्थिसिकॊळ्ळुत्ता नन्न बळिगॆ बन्दरु. नन्निन्द दान पडॆद ब्राह्मणनु तन्न वादवन्नु मुन्दिडुत्ता - ई हसुवन्नु ईगागले नीनु दान माडिरुवॆ. इदु ननगॆ सेरिद्दागिदॆ. इन्नॊब्बनु हेळिदनु. - ब्राह्मणनु हेळुत्तिरुवुदु निश्वयवादरॆ नीनु नन्न हसुवन्नु कद्दिरुवॆ. भगवन्ता! आ ब्राह्मणरिब्बर मातु केळि नन्न चित्तवु भ्रमिसिहोयितु. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The disputant brahmins bent upon establishing their respective claims came up and said, “Thou gavest her to me and thou takest her away from me”; I was perplexed to hear it.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1979,6 +1979,11 @@ The disputant brahmins bent upon establishing their respective claims came up an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Placed in a critical situation regarding the question of the righteous course, I tried to conciliate both the brahmins and said to (the latter), “I will give thee one lakh of excellent cows: please give this over to the owner.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2058,11 +2063,6 @@ The disputant brahmins bent upon establishing their respective claims came up an
 नानु धर्मसङ्कटदल्लि बिद्दु अवरिब्बरल्लि तुम्बा अनुनयगळिन्द बेडिकॊण्डॆनु - ‘नानु इदर बदलिगॆ ऒन्दु लक्ष उत्तम गोवुगळन्नु कॊडुत्तेनॆ. तावु आ हसुवन्नु ननगॆ कॊट्टु बिडिरि. ॥19॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Placed in a critical situation regarding the question of the righteous course, I tried to conciliate both the brahmins and said to (the latter), “I will give thee one lakh of excellent cows: please give this over to the owner.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2072,6 +2072,13 @@ Placed in a critical situation regarding the question of the righteous course, I
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“May you be pleased to excuse me, your ignorant servant, pray lift me up from this difficulty by which I am falling into a horrible hell.” 21. The (first) owner said he would not receive and went away: the other also departed saying I do not like even ten thousand cows other than this!
+
+[1. Then under the force of time and as ordained by the Maya of the Supreme Lord, I died and carried away by force of destiny. And this my story I tell in Thy presence.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2143,13 +2150,6 @@ Placed in a critical situation regarding the question of the righteous course, I
 
 नानु निम्म सेवकनागिद्देनॆ. अज्ञानदिन्द ई अपराधवु नन्निन्द नडॆदु होयितु. नन्न मेलॆ कृपॆदोरि, ई घोर कष्टदिन्द मत्तु नरकदिन्द नन्नन्नु कापाडिरि. ॥20॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-“May you be pleased to excuse me, your ignorant servant, pray lift me up from this difficulty by which I am falling into a horrible hell.” 21. The (first) owner said he would not receive and went away: the other also departed saying I do not like even ten thousand cows other than this!
-
-[1. Then under the force of time and as ordained by the Maya of the Supreme Lord, I died and carried away by force of destiny. And this my story I tell in Thy presence.
 </details>
 </details>
 
@@ -2305,6 +2305,11 @@ In *Kṛṣṇa, the Supreme Personality of Godhead,* Śrīla Prabhupāda commen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau (vv. 22–23)</summary>
+
+O God of gods, O Lord of the Universe, I had been meanwhile taken by Yama's messengers to his court and he asked me, "Wouldst thou first suffer the punishment or enjoy the fruit of thy good deeds. I see no limit to thy charitable gifts and thy merit of righteousness and the brilliant region thou hast earned thereby.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एतस्मिन्नन्तरे याम्यैर्दूतैर्नीतो यमक्षयम्।  
@@ -2397,11 +2402,6 @@ According to the *ācāryas,* the King’s performance of fruitive activities ha
 
 देवाधिदेव! जगदीश्वरने! इदाद बळिक नन्न आयुस्सु मुगिदाग यमदूतरु बन्दु नन्नन्नु यमपुरिगॆ कॊण्डु होदरु. अल्लि यमनु नन्नल्लि केळिदनु. ॥22॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 22–23)</summary>
-
-O God of gods, O Lord of the Universe, I had been meanwhile taken by Yama's messengers to his court and he asked me, "Wouldst thou first suffer the punishment or enjoy the fruit of thy good deeds. I see no limit to thy charitable gifts and thy merit of righteousness and the brilliant region thou hast earned thereby.
 </details>
 </details>
 
@@ -2515,6 +2515,11 @@ O God of gods, O Lord of the Universe, I had been meanwhile taken by Yama's mess
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+I said, "First I shall suffer the evil consequence". 'Fall', said he; and falling at once I found myself a lizard: O Lord."
+</details>
+
 <details><summary>मूलम्</summary>
 
 पूर्वं देवाशुभं भुञ्ज इति प्राह पतेति सः।  
@@ -2590,11 +2595,6 @@ O God of gods, O Lord of the Universe, I had been meanwhile taken by Yama's mess
 भगवन्ता! अदक्कॆ नानु मॊदलिगॆ पापद फलवन्नु अनुभविसुवॆ ऎन्दु यमराजनिगॆ हेळिदॆनु. यमराजनु - निन्न पापद फलवागि ‘नीनु नीच योनियल्लि बीळु’ ऎन्दु हेळिदॊडनॆये नानु ओतिक्यातनागि ई बावियल्लि बिद्दॆनु. ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-I said, "First I shall suffer the evil consequence". 'Fall', said he; and falling at once I found myself a lizard: O Lord."
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2604,6 +2604,11 @@ I said, "First I shall suffer the evil consequence". 'Fall', said he; and fallin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O Kesava, as Thy servant, liberal and devoted to brahmins, and ever praying for a direct revelation of Thyself, I am not deprived of my memory.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2717,11 +2722,6 @@ I said, "First I shall suffer the evil consequence". 'Fall', said he; and fallin
 प्रभो! नानु ब्राह्मणर सेवकनू, उदारदानियू, निन्न भक्तनू आगिद्दॆ. निन्न दर्शनवाग बेकॆम्ब उत्कट अभिलाषॆयित्तु. हीगॆ निन्न कृपॆयिन्द नन्न हिन्दिन जन्मद स्मृतियु नाशवागलिल्ल. ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O Kesava, as Thy servant, liberal and devoted to brahmins, and ever praying for a direct revelation of Thyself, I am not deprived of my memory.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2733,6 +2733,11 @@ O Kesava, as Thy servant, liberal and devoted to brahmins, and ever praying for 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+I do not know how, O Lord, Thou camest to be in the range of my vision, since Thou art Paramatman contemplated and realised in the pure heart through the eye of Sruti; how Thy revealest Thyself to me whose reason is blinded by infinite miseries: for Thou art visible to him whom Thou wouldst release from Samsara.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2874,11 +2879,6 @@ Even in the body of a lizard, King Nṛga could remember his previous life. And 
 प्रभुवे! नीनु परमात्मने आगिरुवॆ. शुद्ध हृदयराद महायोगिगळु वेदान्तज्ञानवॆम्ब कण्णिनिन्द तम्म हृदयदल्लि निन्नन्नु ध्यानिसुत्ता इरुत्तारॆ. इन्द्रियातीतनाद परमात्मने! नीनु साक्षात्तागि ननगॆ हेगॆ काणिसिकॊण्डॆ? नानादरो अनेक प्रकारद व्यसनगळिन्द कुरुडनागि बिट्टिद्दॆनु. संसारसागरदिन्द बिडुगडॆय समयवु सन्निहितवादागले निन्न दर्शनवागुवुदु. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-I do not know how, O Lord, Thou camest to be in the range of my vision, since Thou art Paramatman contemplated and realised in the pure heart through the eye of Sruti; how Thy revealest Thyself to me whose reason is blinded by infinite miseries: for Thou art visible to him whom Thou wouldst release from Samsara.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2888,6 +2888,11 @@ I do not know how, O Lord, Thou camest to be in the range of my vision, since Th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 27–28)</summary>
+
+O God of gods, O Lord of the Universe, O Govinda, O Purushothama, O Narayana, O Hrishikesa, O most glorious Achyuta, O undecaying One, O Krishna! Pray let me return to the celestial estate; whereever I may be, may my mind abide on Thy feet.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3001,11 +3006,6 @@ I do not know how, O Lord, Thou camest to be in the range of my vision, since Th
 देवतॆगळ आराध्यनाद देवादेवने! जगन्नाथने, गोविन्दने, पुरुषोत्तमने! नारायणने! हृषिकेशने! पुण्य श्लोकने! अच्युतने! अव्ययने! नीने समस्त इन्द्रियगळिगॆ स्वामियागिरुवॆ. ॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau (vv. 27–28)</summary>
-
-O God of gods, O Lord of the Universe, O Govinda, O Purushothama, O Narayana, O Hrishikesa, O most glorious Achyuta, O undecaying One, O Krishna! Pray let me return to the celestial estate; whereever I may be, may my mind abide on Thy feet.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3089,6 +3089,11 @@ O God of gods, O Lord of the Universe, O Govinda, O Purushothama, O Narayana, O 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Salutatiou to Thee, the Creator of all, Perfect one of infinite powers, to Krishna, Vasudeva, the Lord of all Yogas, I bow to Thee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3210,11 +3215,6 @@ King Nṛga offers the above prayers as he is about to leave the personal associ
 सर्वस्वरूपने! ब्रह्मस्वरूपने! अनन्तवाद शक्तियुळ्ळवने! निनगॆ नमस्करिसुत्तेनॆ. सच्चिदानन्द स्वरूपनाद सर्वान्तर्यामि वासुदेव श्रीकृष्णने! समस्त योगिगळिगू स्वामियाद योगेश्वरने! नानु निनगॆ पुनः पुनः नमस्करिसुत्तेनॆ. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Salutatiou to Thee, the Creator of all, Perfect one of infinite powers, to Krishna, Vasudeva, the Lord of all Yogas, I bow to Thee.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3224,6 +3224,11 @@ Salutatiou to Thee, the Creator of all, Perfect one of infinite powers, to Krish
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having spoken thus, he went round, touched the Lord's feet with his crown: and with His permission he mounted the aerial car; and men witnessed it.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3308,11 +3313,6 @@ _________________
 नृगराजनु हीगॆ भगवन्तनिगॆ प्रदक्षिणॆमाडि तन्न किरीटदिन्द अवन चरणगळन्नु स्पर्शिसि नमस्करिसिदनु. मत्तॆ श्रीकृष्णनिन्द अनुमतियन्नु पडॆदु ऎल्लरू नोडुत्तिरुवन्तॆये श्रेष्ठवाद विमानदल्लि कुळितु देवलोकक्कॆ हॊरटु होदनु. ॥30॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having spoken thus, he went round, touched the Lord's feet with his crown: and with His permission he mounted the aerial car; and men witnessed it.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3322,6 +3322,11 @@ Having spoken thus, he went round, touched the Lord's feet with his crown: and w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+To those around Him in order to teach those born of Kshtriya races. The glorious Devaki's son, Krishna, spoke thus. 32. 'Brahmins' property, ever so little it may be, when misappropriated, is not digestible even for Agni though he is so powerful: certainly then it is impossible for kings who are but conceited as being rulers.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3397,11 +3402,6 @@ Having spoken thus, he went round, touched the Lord's feet with his crown: and w
 
 परीक्षितने! नृगराजनु हॊरटुहोद बळिक ब्राह्मणरिगॆ परमप्रियनाद, धर्मात्मनाद देवकिनन्दन भगवान् श्रीकृष्णनु क्षत्रियरिगॆ उपदेशवन्नु कॊडुव सलुवागि अल्लि नॆरॆदिद्द तन्न कुटुम्ब वर्गद जनरल्लि हेळिदनु. ॥31॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-To those around Him in order to teach those born of Kshtriya races. The glorious Devaki's son, Krishna, spoke thus. 32. 'Brahmins' property, ever so little it may be, when misappropriated, is not digestible even for Agni though he is so powerful: certainly then it is impossible for kings who are but conceited as being rulers.
 </details>
 </details>
 
@@ -3523,6 +3523,11 @@ Even those made powerful by austerity, mystic *yoga* and so on cannot enjoy prop
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+'I do not think that the poison called Halahala is poison because it has an antidote: on the other hand a brahmin's property is the real poison, since there is no remedy for it in the world.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नाहं हालाहलं मन्ये विषं यस्य प्रतिक्रिया।  
@@ -3618,11 +3623,6 @@ One who takes a *brāhmaṇa’s* property, thinking to enjoy it, has actually t
 नानु हालाहल विषवन्नू विषवॆन्दु भाविसुवुदिल्ल. एकॆन्दरॆ, अदर चिकित्सॆयू आगुत्तदॆ. वास्तववागि ब्राह्मणर धनवे परम विषवागिदॆ. अदन्नु अरगिसिकॊळ्ळुवन्तह यावुदे औषधवू, उपायू भूमियलिल्ल. ॥33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-'I do not think that the poison called Halahala is poison because it has an antidote: on the other hand a brahmin's property is the real poison, since there is no remedy for it in the world.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3632,6 +3632,11 @@ One who takes a *brāhmaṇa’s* property, thinking to enjoy it, has actually t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Poison kills him who swallows it, fire is put out with water; but the fire of Arani of Brahmin's property burns a race with all its roots.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3730,11 +3735,6 @@ One who takes a *brāhmaṇa’s* property, thinking to enjoy it, has actually t
 हालाहल विषवु केवल तिन्दवनन्ने कॊल्लुत्तदॆ मत्तु बॆङ्कियन्नु नीरिनिन्द आरिसलागुत्तदॆ. आदरॆ ब्राह्मण धनरूपवाद अरणियिन्द उण्टाद अग्नियु इडी कुलवन्ने समूलवागि सुट्टुबिडुत्तदॆ. ॥34॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Poison kills him who swallows it, fire is put out with water; but the fire of Arani of Brahmin's property burns a race with all its roots.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3744,6 +3744,11 @@ Poison kills him who swallows it, fire is put out with water; but the fire of Ar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Brahmins' property made use of without permission affects people for three generations: and what is taken and enjoyed by force will affect them for ten generations before and after.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3842,11 +3847,6 @@ According to Śrīla Śrīdhara Svāmī, *tri-pūruṣa* refers to oneself, one�
 ब्राह्मणन अनुमतियन्नु पडॆयदॆ अवन धनवन्नु उपभोगिसिदवरु मक्कळु, मॊम्मक्कळु हीगॆ मूरु तलॆमारुगळु विनाशहॊन्दुवरु. इन्नु बलात्कारवागि कित्तुकॊण्डु अदन्नु भोगिसिदरॆ हिन्दिन हत्तु तलॆमारिनवरु, मुन्दिन हत्तु तलॆमारिनवरु नरकक्कॆ होगुत्तारॆ. ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Brahmins' property made use of without permission affects people for three generations: and what is taken and enjoyed by force will affect them for ten generations before and after.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3856,6 +3856,11 @@ Brahmins' property made use of without permission affects people for three gener
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 36–38)</summary>
+
+'Kings blinded by their royal fortune are incapable of seeing their own fall (from it)- Those are foolish men who covet brahmins' property as good, which is really hell. Kings, their descendants and relations who, unchecked, deprive liberal-minded brahmins of large family of their means of living and their property, are cooked in the regions of hell called Kumbhipaka for as many years as there are particles of earth moistened with their tears.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3946,11 +3951,6 @@ Brahmins' property made use of without permission affects people for three gener
 
 मूर्खनाद राजनु तन्न राज्यलक्ष्मिय मददिन्द कुरुडनागि ब्राह्मणर धनवन्नु कबळिसलु बयसुववनु नरकद दारियन्नु कण्डुकॊण्डनॆन्दे तिळियबेकु. अवरु ऎन्तह अधःपतनद हॊण्डदल्लि बीळलिद्देवॆ ऎम्बुदन्नू नोडुवुदिल्ल. ॥36॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 36–38)</summary>
-
-'Kings blinded by their royal fortune are incapable of seeing their own fall (from it)- Those are foolish men who covet brahmins' property as good, which is really hell. Kings, their descendants and relations who, unchecked, deprive liberal-minded brahmins of large family of their means of living and their property, are cooked in the regions of hell called Kumbhipaka for as many years as there are particles of earth moistened with their tears.
 </details>
 </details>
 
@@ -4081,6 +4081,11 @@ Brahmins' property made use of without permission affects people for three gener
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+'He who appropriates to himself the means of living of a brahmin, whether given by himself or by another, lives as a worm in offal for sixty thousand years.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वदत्तां परदत्तां वा ब्रह्मवृत्तिं हरेच्च यः।  
@@ -4146,11 +4151,6 @@ Brahmins' property made use of without permission affects people for three gener
 ब्राह्मणरिगॆ तानु कॊट्टद्दागली, बेरॆयवरु कॊट्टद्दागलि जीवनाधारवाद वृत्तियन्नु (धनवन्नु) कित्तुकॊळ्ळुव राजनु अरवत्तु साविर वर्षगळवरॆगॆ मलद क्रिमियागुत्तानॆ. ॥39॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-'He who appropriates to himself the means of living of a brahmin, whether given by himself or by another, lives as a worm in offal for sixty thousand years.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4160,6 +4160,11 @@ Brahmins' property made use of without permission affects people for three gener
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+May I not touch a brahmin's property! By coveting it people cut short their life: kings suffer defeat, lose their kingdom and become formidable serpents.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4246,11 +4251,6 @@ _________________
 ब्राह्मणन स्वत्तिगॆ आसॆपडुवुदरिन्दले राजनु अल्पायुवागुत्तानॆ. शत्रुगळिन्द पराजितनागुत्तानॆ. राज्यभ्रष्टनागुत्तानॆ. सत्तनन्तरवू बेरॆयवरिगॆ कष्टकॊडुवन्तह हावागुत्तानॆ. आदुदरिन्द यावुदे कारणदिन्दलू ननगॆ ब्राह्मणर स्वत्तु बेड. ॥40॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-May I not touch a brahmin's property! By coveting it people cut short their life: kings suffer defeat, lose their kingdom and become formidable serpents.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4260,6 +4260,11 @@ May I not touch a brahmin's property! By coveting it people cut short their life
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 41–42)</summary>
+
+"O my kinsmen, do no wrong at all even to the brahmin that does an offence, kill or reproach he may: always worship him; just as I every hour, with perfect control over My mind, bow to him, so do you. And whosoever may violate this, shall be the recipient of My punishment.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4345,11 +4350,6 @@ Lord Kṛṣṇa offers this instruction not only to His personal associates but
 
 आद्दरिन्द नन्न आत्मीयरे! ब्राह्मणनु अपराधवन्नु माडिदरू अवनन्नु द्वेषिसबेडिरि. अवनु हॊडॆदरू, बहळवागि बैदरू, शपिसिदरू नीवु अवनिगॆ नमस्कारवन्ने माडुत्ता इरि. ॥41॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 41–42)</summary>
-
-"O my kinsmen, do no wrong at all even to the brahmin that does an offence, kill or reproach he may: always worship him; just as I every hour, with perfect control over My mind, bow to him, so do you. And whosoever may violate this, shall be the recipient of My punishment.
 </details>
 </details>
 
@@ -4467,6 +4467,11 @@ Lord Kṛṣṇa offers this instruction not only to His personal associates but
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+'A brahmin's property, if appropriated, makes the sinful man fall down just as the brahmin's cow made this Nriga fall, though he was ignorant of it.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ब्राह्मणार्थो ह्यपहृतो हर्तारं पातयत्यधः।  
@@ -4557,11 +4562,6 @@ The Lord here demonstrates that His instructions are not theoretical but practic
 अपहरिसल्पट्ट ब्राह्मणन ऐश्वर्यवु अपहारियन्नु ब्राह्मणन स्वत्तॆम्बुदन्नु तिळियदॆ अवनु आ अपराधवन्नु माडिद्दरू ब्राह्मणन हसुवु नृगमहाराजनन्नु नरकक्कॆ तळ्ळिदन्तॆ अधः पतनगॊळिसुत्तदॆ. ॥43॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-'A brahmin's property, if appropriated, makes the sinful man fall down just as the brahmin's cow made this Nriga fall, though he was ignorant of it.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4571,6 +4571,17 @@ The Lord here demonstrates that His instructions are not theoretical but practic
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Mukunda, the glorious Lord and the Purifier of all the worlds (creatures) thus taught (a moral to) the residents of Dwaraka and retired to His palace.
+
+[1. Sri Suka said:— O king, association with the righteous would never be fruitless: king Nriga was rescued from hell, when he came in contact with the righteous.
+
+2. To see, to touch, to name, to remember or to do anything in relation to, the righteous or holy waters, leads to purification.
+
+3. Having listened to this do thou always wait upon the wise and righteous. A brahmin's property should never be apppropriated, if thou seekest after the happy goal.]
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4675,16 +4686,5 @@ The Lord here demonstrates that His instructions are not theoretical but practic
 अरवत्तनाल्कनॆय अध्यायवु मुगियितु. ॥64॥  
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे नृगोपाख्यानं नाम चतुःषष्टितमोऽध्यायः ॥64॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Mukunda, the glorious Lord and the Purifier of all the worlds (creatures) thus taught (a moral to) the residents of Dwaraka and retired to His palace.
-
-[1. Sri Suka said:— O king, association with the righteous would never be fruitless: king Nriga was rescued from hell, when he came in contact with the righteous.
-
-2. To see, to touch, to name, to remember or to do anything in relation to, the righteous or holy waters, leads to purification.
-
-3. Having listened to this do thou always wait upon the wise and righteous. A brahmin's property should never be apppropriated, if thou seekest after the happy goal.]
 </details>
 </details>

@@ -52,6 +52,11 @@ Kauravas take captive of Samba who carried away Lakshmana, Duryodhana's daughter
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Samba, Jambavati's son, victorious in battle, carried away Lakshmana, Duryodhana's daughter, at the hour of Swayamvara. 2. Kauravas were enraged and said, "Unruly is this boy who insults us in taking away by force the maiden that did not indicate her love to him.
+</details>
+
 <details><summary>मूलम्</summary>
 
 दुर्योधनसुतां राजन् लक्ष्मणां समितिञ्जयः।  
@@ -166,11 +171,6 @@ In *Kṛṣṇa,* Śrīla Prabhupāda explains this event as follows: “Duryodh
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — ऎलै परीक्षितने! हलवारु वीररन्नु गॆद्दिरुव महाशूरनाद जाम्ब वतिय मगनाद साम्बनु स्वयंवर मण्टप दिन्द कौरवन मगळाद लक्ष्मणा ऎम्बुवळन्नु अपहरिसिकॊण्डु होदनु. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— Samba, Jambavati's son, victorious in battle, carried away Lakshmana, Duryodhana's daughter, at the hour of Swayamvara. 2. Kauravas were enraged and said, "Unruly is this boy who insults us in taking away by force the maiden that did not indicate her love to him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -269,6 +269,11 @@ Sri Suka said:— Samba, Jambavati's son, victorious in battle, carried away Lak
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Bind down this wicked and unruly boy. What could Vrishnis do who live now on a piece of land which we graciously conferred on them (and which we got by our prowess)?
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^m3]बध्नीतैनं[^m3] दुर्विनीतं किं करिष्यन्ति वृष्णयः।  
@@ -354,11 +359,6 @@ Sri Suka said:— Samba, Jambavati's son, victorious in battle, carried away Lak
 आद्दरिन्द दुर्विनीतनाद इवनन्नु ईगले बन्धिसिरि. वृष्णिवंशीयरादरू एनु माडुवरु? नोडोण. अवरादरो नावु कॊट्टिरुव धन-धान्यगळिन्द समृद्धवाद राज्यवन्नु नम्म कृपॆयिन्दले आळुत्तिद्दारॆ. ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Bind down this wicked and unruly boy. What could Vrishnis do who live now on a piece of land which we graciously conferred on them (and which we got by our prowess)?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -368,6 +368,11 @@ Bind down this wicked and unruly boy. What could Vrishnis do who live now on a p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+If Vrishnis come here hearing of his captivity they will (only) have their pride put down and be silenced like breaths under yogic control. (like serpents deprived of their fangs D.)
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -457,11 +462,6 @@ Bind down this wicked and unruly boy. What could Vrishnis do who live now on a p
 तम्म पुत्रन बन्धनवन्नु केळि वृष्णिगळेनादरू इल्लिगॆ बन्दरॆ नावुगळु अवर दर्पवन्नु पुडि-पुडिमाडि बिडुवॆवु. संयमिगळाद जनर इन्द्रियगळु प्राणायामदिन्द शान्तवागुवन्तॆ अवर अहङ्कारवु शान्त वागुवुदु. ॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-If Vrishnis come here hearing of his captivity they will (only) have their pride put down and be silenced like breaths under yogic control. (like serpents deprived of their fangs D.)
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -471,6 +471,11 @@ If Vrishnis come here hearing of his captivity they will (only) have their pride
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus Karna, Sala, Bhuri, Yagnaketu, Duryodhana (D. Having thus observed to Karna, Bhurisravas and Duryodhana and also Dussasana and Sakuni naturally skilled in giving bad counsel— these neglecting Vidura and the glorious Gandhari) attempted to fetter Samba, with (without D.) the approval of the aged Kurus.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -579,11 +584,6 @@ If Vrishnis come here hearing of his captivity they will (only) have their pride
 कर्ण, शल, भूरिश्रव, यज्ञकेतु, सुयोधन मॊदलाद वीररु हीगॆ योचिसि, कुरुवृद्धर अनुमतियन्नु पडॆदु साम्बनन्नु बन्धिसलु अनुवादरु. ॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus Karna, Sala, Bhuri, Yagnaketu, Duryodhana (D. Having thus observed to Karna, Bhurisravas and Duryodhana and also Dussasana and Sakuni naturally skilled in giving bad counsel— these neglecting Vidura and the glorious Gandhari) attempted to fetter Samba, with (without D.) the approval of the aged Kurus.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -593,6 +593,11 @@ Thus Karna, Sala, Bhuri, Yagnaketu, Duryodhana (D. Having thus observed to Karna
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Seeing Dritarashtra's sons, pursuing him, the warrior Samba took a fine bow and like a lion singly stood at bay.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -672,11 +677,6 @@ Thus Karna, Sala, Bhuri, Yagnaketu, Duryodhana (D. Having thus observed to Karna
 धृतराष्ट्रन पुत्ररु तन्नन्नु हिम्बालिसि बरुत्तिद्दारॆन्दु नोडिदाग महारथियाद साम्बनु सुन्दरवाद धनुस्सन्नु सिद्धपडिसिकॊण्डु सिंहदन्तॆ एकाकियागि कौरवरन्नु ऎदुरिसि निन्तनु. ॥6॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Seeing Dritarashtra's sons, pursuing him, the warrior Samba took a fine bow and like a lion singly stood at bay.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -686,6 +686,11 @@ Seeing Dritarashtra's sons, pursuing him, the warrior Samba took a fine bow and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In rage and in their eagerness to catch hold of him, and led on by Karna they cried out, 'stod, stop', and approaching the warrior showered arrows on him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -772,11 +777,6 @@ Seeing Dritarashtra's sons, pursuing him, the warrior Samba took a fine bow and 
 कर्णनन्नु मुन्दाळागिट्टु कॊण्डु कौरववीररु धनुस्सन्नॆत्तिकॊण्डु साम्बन बळिगॆ बन्दु, अवनन्नु हिडियलिक्कागि निल्लु! निल्लु! ऎन्दु कूगुत्ता परमक्रुद्धरागि अवन मेलॆ बाणगळ मळॆयन्ने सुरिसिदरु. ॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-In rage and in their eagerness to catch hold of him, and led on by Karna they cried out, 'stod, stop', and approaching the warrior showered arrows on him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -786,6 +786,11 @@ In rage and in their eagerness to catch hold of him, and led on by Karna they cr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O best of Kurus, beaten by the Kurus (like a lion attacked by weak animals) that son of Yadu's race, the child of the incomprehensible Lord, did not brook it (like a serpent beaten with a club).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -889,11 +894,6 @@ Commenting on the word *acintyārbha,* Śrīla Prabhupāda writes in *Kṛṣṇ
 परीक्षितने! यदुनन्दन साम्बनु अचिन्त्यमहिमॆयुळ्ळ भगवान् श्रीकृष्णन पुत्रनागिद्दनु. कौरवर प्रहारगळिन्द अवनु क्षुद्र मृगगळिन्द आक्रमिसल्पट्ट सिंहदन्तॆ कॆरळि परम क्रुद्धनादनु. ॥8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O best of Kurus, beaten by the Kurus (like a lion attacked by weak animals) that son of Yadu's race, the child of the incomprehensible Lord, did not brook it (like a serpent beaten with a club).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -903,6 +903,11 @@ O best of Kurus, beaten by the Kurus (like a lion attacked by weak animals) that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 9–10)</summary>
+
+Twanging his fine bow, he hit one and all with his shafts headed by Karna, the six chariots, the six heroes, (the leading combotants with him). hitting each simultaneously with the same number of shafts i.e., the four horses with four, the charioteeers and warriors in the chariot of renowned bows each with one: and they all lauded his skill.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -980,11 +985,6 @@ O best of Kurus, beaten by the Kurus (like a lion attacked by weak animals) that
 
 साम्बनु तन्न सुन्दरवाद धनुस्सन्नु टङ्कारमाडि बेरॆ-बेरॆ रथगळल्लिद्द कर्णने मॊदलाद आरुवीरर मेलॆ ऒन्दे बारिगॆ आरारु बाणगळन्नु प्रत्येक-प्रत्येकवागि प्रयोगिसिदनु. ॥9॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 9–10)</summary>
-
-Twanging his fine bow, he hit one and all with his shafts headed by Karna, the six chariots, the six heroes, (the leading combotants with him). hitting each simultaneously with the same number of shafts i.e., the four horses with four, the charioteeers and warriors in the chariot of renowned bows each with one: and they all lauded his skill.
 </details>
 </details>
 
@@ -1086,6 +1086,11 @@ Twanging his fine bow, he hit one and all with his shafts headed by Karna, the s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Four of them made him lose his chariot, each killing one of the four horses: one his charioteer: and the remaining one cut off his bow.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तं तु ते विरथं चक्रुश्चत्वारश्चतुरो हयान्।  
@@ -1164,11 +1169,6 @@ Twanging his fine bow, he hit one and all with his shafts headed by Karna, the s
 बळिक कुपितराद आ आरु मन्दि वीररु ऒट्टिगॆ सेरि साम्बनन्नु रथहीनन्नागिसिदरु. नाल्कुवीररु ऒन्दॊन्दु बाणदिन्द अवन कुदुरॆगळन्नु कॊन्दु हाकिदरु. ऒब्बनु सारथियन्नु कॊन्दु मत्तॊब्बनु साम्बन धनुस्सन्नु तुण्डरिसिदनु. ॥11॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Four of them made him lose his chariot, each killing one of the four horses: one his charioteer: and the remaining one cut off his bow.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1178,6 +1178,11 @@ Four of them made him lose his chariot, each killing one of the four horses: one
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus with difficulty the Kauravas deprived him of his chariot in battle and bound him and took him, as well as the maiden, triumphantly to their city.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1266,11 +1271,6 @@ Four of them made him lose his chariot, each killing one of the four horses: one
 ई प्रकारवागि कौरवरु युद्धदल्लि बहळ कष्टपट्टु साम्बनन्नु रथविहीनन्नागिसि बन्धिसिदरु. अनन्तर अवनन्नू हागू तम्म मगळाद लक्ष्मणॆयन्नू करकॊण्डु हस्तिनावतिगॆ मरळिदरु. ॥12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus with difficulty the Kauravas deprived him of his chariot in battle and bound him and took him, as well as the maiden, triumphantly to their city.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1280,6 +1280,11 @@ Thus with difficulty the Kauravas deprived him of his chariot in battle and boun
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On hearing of it from Narada, O king, Yadavas filled with rage and directed by Ugrasena, made preparations to march against the Kurus.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1359,11 +1364,6 @@ Thus with difficulty the Kauravas deprived him of his chariot in battle and boun
 परीक्षितने! नारद महर्षिगळिन्द ई समाचारवन्नु केळिद यादववीररु परमक्रुद्धरादरु. अवरु उग्रसेन महाराजर प्रेरणॆयन्तॆ कौरवरॊडनॆ युद्धमाडलु सिद्धरादरु. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On hearing of it from Narada, O king, Yadavas filled with rage and directed by Ugrasena, made preparations to march against the Kurus.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1373,6 +1373,11 @@ On hearing of it from Narada, O king, Yadavas filled with rage and directed by U
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+But Balarama appeased the great Vrishnis that were prepared for war (enraged); for Rama, who removes the dirt of Kali, (was averse to difference) did not like a quarrel between Kurus and Vrishnis.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1438,11 +1443,6 @@ On hearing of it from Narada, O king, Yadavas filled with rage and directed by U
 तान्कुपितानुग्रसेनादीन् । कुरूणां वृष्णीनां च कलिं युद्धं नैच्छत् । तत्र तन्त्रं कलहशङ्कित इति । अत्रोद्यमं श्रुत्वा पुनर्बालेन कलहं कुर्युरनार्या इति शङ्कितः । कलिरन्त्ययुगे युधीति विश्वः ॥ १५ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-But Balarama appeased the great Vrishnis that were prepared for war (enraged); for Rama, who removes the dirt of Kali, (was averse to difference) did not like a quarrel between Kurus and Vrishnis.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1452,6 +1452,11 @@ But Balarama appeased the great Vrishnis that were prepared for war (enraged); f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In his chariot brilliant like the sun he rode to Hastina accompanied by brahmins and the elderly members of the family like the moon in the midst of planets.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1531,11 +1536,6 @@ _________________
 कलह प्रधानवाद कलियुगद समस्त पापगळन्नु होगलाडिसुवुदरल्लि अत्यन्त समर्थनाद बलरामनिगॆ वृष्णि-कौरवरॊळगॆ युद्धवागुवुदु इष्टवागलिल्ल. यदुवंशीयरु युद्धद सिद्दतॆ माडिकॊण्डिद्दरु. अवरन्नु समाधान पडिसि, सूर्यन तेजस्सिगॆ समानवाद रथदल्लि कुळितु ग्रहगळिन्द परिवृतनाद चन्द्रनन्तॆ ब्राह्मणरिन्दलू, कुलवृद्धरिन्दलू कूडिकॊण्डु हस्तिनावतिगॆ प्रयाण माडिदनु. ॥14-15॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-In his chariot brilliant like the sun he rode to Hastina accompanied by brahmins and the elderly members of the family like the moon in the midst of planets.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1545,6 +1545,11 @@ In his chariot brilliant like the sun he rode to Hastina accompanied by brahmins
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Reaching Hastina, Balarama stopped in a garden outside the city and sent Uddhava to Dritarashtra to know the truth (to conciliate him).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1627,11 +1632,6 @@ In his chariot brilliant like the sun he rode to Hastina accompanied by brahmins
 हस्तिनापुर पहुँचकर बलरामजी नगरके बाहर एक उपवनमें ठहर गये और कौरवलोग क्या करना चाहते हैं, इस बातका पता लगानेके लिये उन्होंने उद्धवजीको धृतराष्ट्रके पास भेजा॥ १६॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Reaching Hastina, Balarama stopped in a garden outside the city and sent Uddhava to Dritarashtra to know the truth (to conciliate him).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1641,6 +1641,11 @@ Reaching Hastina, Balarama stopped in a garden outside the city and sent Uddhava
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He duly saluted the son of Ambika, Bhishma, Drona, Balhika and Duryodhana and told them of Balarama's arrival.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1737,11 +1742,6 @@ Reaching Hastina, Balarama stopped in a garden outside the city and sent Uddhava
 हस्तिनापुरक्कॆ तलुपि नगरद हॊर उद्यानदल्लि तङ्गिद बलरामनु कौरवर आशयवेनॆम्बुदन्नु तिळियलु उद्धवनन्नु धृतराष्ट्रन बळिगॆ कळिसिकॊट्टनु. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He duly saluted the son of Ambika, Bhishma, Drona, Balhika and Duryodhana and told them of Balarama's arrival.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1751,6 +1751,11 @@ He duly saluted the son of Ambika, Bhishma, Drona, Balhika and Duryodhana and to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+They were very much pleased to hear of the arrival of Balarama, their best friend: they came forth to meet him and duly worshipped him, all bringing in their hands some auspicious present.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1835,11 +1840,6 @@ In *Kṛṣṇa,* Śrīla Prabhupāda writes: “The leaders of the Kuru dynasty
 तमगॆ परम हितैषियू, प्रियतमनू आद बलरामन बरवन्नु केळि कौरवरु आनन्दगॊण्डरु. अवरु उद्धवनन्नु सत्करिसि, बलरामनन्नु स्वागतिसलु मङ्गळ द्रव्यगळन्नॆत्तिकॊण्डु अवनिद्दल्लिगॆ बन्दरु. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-They were very much pleased to hear of the arrival of Balarama, their best friend: they came forth to meet him and duly worshipped him, all bringing in their hands some auspicious present.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1849,6 +1849,11 @@ They were very much pleased to hear of the arrival of Balarama, their best frien
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having received him with proper honours they offered him water and Argha; and such of them as knew his greatness, saluted him bowing their head.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1930,11 +1935,6 @@ The *ācāryas* explain that even the elders, like Bhīṣmadeva, also bowed dow
 बलरामनन्नु कण्डु कौरव प्रमुखरु अवनिगॆ यथाविधियागि गोवन्नु अर्पिसि, अर्घ्यपाद्यादिगळिन्द अवनन्नु सत्करिसिदरु. अवन प्रभाववन्नु चॆन्नागि तिळिदिद्द कौरव प्रमुखरु बलरामनिगॆ तलॆबागि नमस्करिसिदरु. ॥19॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having received him with proper honours they offered him water and Argha; and such of them as knew his greatness, saluted him bowing their head.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1944,6 +1944,11 @@ Having received him with proper honours they offered him water and Argha; and su
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having enquired after the welfare of his relations and their happiness and health and after friendly conversation, Rama spoke fearlessly these words.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2037,11 +2042,6 @@ Having received him with proper honours they offered him water and Argha; and su
 अनन्तर अवरॆल्लरू परस्पर कुशलप्रश्नॆगळन्नु माडि ज्ञाति-बन्धुगळल्लि प्रतियॊब्बर योग-क्षेमवन्नु विचारिसिद बळिक बलरामनु गम्भीरवागि दिट्टतनदिन्दले, हीगॆ हेळिदनु. ॥20॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having enquired after the welfare of his relations and their happiness and health and after friendly conversation, Rama spoke fearlessly these words.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2051,6 +2051,11 @@ Having enquired after the welfare of his relations and their happiness and healt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+'What the great king and lord Ugrasena commands you to do,—listen to it with attention and do it without delay.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2128,11 +2133,6 @@ Having enquired after the welfare of his relations and their happiness and healt
 सर्वसमर्थनाद उग्रसेन महाराजनु निमगॆ आज्ञॆयन्नु कळिसिरुवनु. नीवॆल्लरू एकाग्रतॆयिन्दलू सावधानतॆयिन्दलू केळिरि हागू विळम्बविल्लदॆ अदन्नु पालिसिरि. ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-'What the great king and lord Ugrasena commands you to do,—listen to it with attention and do it without delay.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2142,6 +2142,11 @@ Having enquired after the welfare of his relations and their happiness and healt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+That you, many, unjustly vanquished the single-handed and righteous warrior and bound him down. I put up with it for the sake of harmony among relations.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2243,11 +2248,6 @@ Here Ugrasena implies that the Kurus should immediately bring Sāmba and present
 उग्रसेननु हेळिरुवनु - हलवारु मन्दि महारथरु ऒट्टिगॆ सेरि एकाकियागिद्द धार्मिकनाद साम्बनन्नु अधर्मदिन्द पराजयगॊळिसि बन्धिसिरिविरि. बन्धुगळल्लि परस्पर ऐक्य मत्यविरबेकॆम्ब आशयदिन्द ई तिरस्कारवन्नु इष्टरवरॆगॆ नावु सहिसिकॊण्डॆवु. साम्बनन्नु कूडले बिडुगडॆ माडि नववधुविनॊडनॆ अवनन्नु कळिसिकॊडदॆ इद्दरॆ नम्म सैरणॆयु हीगॆये उळियलारदु. ॥22॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-That you, many, unjustly vanquished the single-handed and righteous warrior and bound him down. I put up with it for the sake of harmony among relations.'
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2257,6 +2257,11 @@ That you, many, unjustly vanquished the single-handed and righteous warrior and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 23–24)</summary>
+
+On hearing from (the lips of) Balarama of immense strength, prowess and energy, words truly worthy of his powers, Kurus were angry and said, "Ha, what great wonder is this? By the inevitable force of time, indeed the slipper would usurp the place of the crown on the head!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2342,11 +2347,6 @@ That you, many, unjustly vanquished the single-handed and righteous warrior and 
 
 परीक्षितने! बलरामन वाणियु आतन वीर्य शौर्य-बल-पौरुष-उत्साह मत्तु शक्तिगळिगॆ अनुरूपवागित्तु. बलरामन निष्ठुरवाद ई मातन्नु केळि कुपितराद कौरवरु आतनल्लि हेळिदरु- ॥23॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 23–24)</summary>
-
-On hearing from (the lips of) Balarama of immense strength, prowess and energy, words truly worthy of his powers, Kurus were angry and said, "Ha, what great wonder is this? By the inevitable force of time, indeed the slipper would usurp the place of the crown on the head!
 </details>
 </details>
 
@@ -2480,6 +2480,11 @@ By the words *kāla-gatyā duratyayā,* “the insurmountable movement of time,�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+"These related to us by affinity and having with us shared the bed, the seat and food,—these Vrishnis raised to our rank with a royal seat favoured by us.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एते [^m27]यौनेन[^m27] [^m28]सम्बद्धाः[^m28] सहशय्यासनाशनाः।  
@@ -2562,11 +2567,6 @@ By the words *kāla-gatyā duratyayā,* “the insurmountable movement of time,�
 यदुवंशीयरु राजमनॆतनक्कॆ सेरिदवरल्लवादरू नावु इवरॊडनॆ विवाह सम्बन्धवन्नु बॆळॆसिदॆवु. इदरिन्द इवरु नम्मॊन्दिगॆ मलगुवुदु-कुळितुकॊळ्ळुवुदु मत्तु सहपङ्क्तिभोजनवन्नु माड तॊडगिदरु. इवरिगॆ नावे राजसिंहासनवन्नित्तु नमगॆ समानरन्नागिसिदॆवु. ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"These related to us by affinity and having with us shared the bed, the seat and food,—these Vrishnis raised to our rank with a royal seat favoured by us.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2576,6 +2576,11 @@ By the words *kāla-gatyā duratyayā,* “the insurmountable movement of time,�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"The chamara and fan, Sankha and the white umbrella, a crown, a seat and a bed—these they enjoy because we care not to disturb them through our indulgence.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2676,11 +2681,6 @@ By the words *kāla-gatyā duratyayā,* “the insurmountable movement of time,�
 ई यदुवंशीयरु राजोचितवाद चामर, व्यजन, शङ्ख, श्वेतच्छत्र, किरीट, राजसिंहासन, राजोचितवाद हंसतूलिकातल्प - हीगॆ ऎल्लवन्नु उपभोगिसुत्तिद्दारॆ. नावुगळु बेकॆन्तले ई विषयदल्लि उपेक्षॆयिन्द इद्देवॆ. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"The chamara and fan, Sankha and the white umbrella, a crown, a seat and a bed—these they enjoy because we care not to disturb them through our indulgence.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2692,6 +2692,11 @@ By the words *kāla-gatyā duratyayā,* “the insurmountable movement of time,�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Let the Yadus to-day lay down the royal insignia with which they stand opposed to the giver, like serpents fed with milk: Do those Yadavas who grew through our own grace unhesitatingly to-day lay their commands on us.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2793,11 +2798,6 @@ By the words *kāla-gatyā duratyayā,* “the insurmountable movement of time,�
 इन्नु साकु! साकु! यदुवंशीयरल्लि राजचिह्नॆगळु इरुवुदु आवश्यकतॆयिल्ल. अदन्नु कित्तुकॊळ्ळलेबेकु. हाविगॆ हालुणिसुववनिगे घातकवागुवन्तॆये नावु कॊट्टिरुव राजचिह्नॆगळन्नु पडॆदु ई यदुवंशीयरु नमगॆ प्रतिकार माडुत्तिद्दारल्ल! अय्यो! नम्म अनुग्रहदिन्दले अभिवृद्धियन्नु हॊन्दिद इवरु निर्लज्जरागि नमगॆ आज्ञॆ माडुव मट्टक्कॆ बन्दिरुवरल्ल! ॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Let the Yadus to-day lay down the royal insignia with which they stand opposed to the giver, like serpents fed with milk: Do those Yadavas who grew through our own grace unhesitatingly to-day lay their commands on us.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2807,6 +2807,11 @@ Let the Yadus to-day lay down the royal insignia with which they stand opposed t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"How could even Indra think of owning what is not offered to him by Kurus viz., Bhishma, Drona, Arjuna and others, or how could a ram touch what is in the grasp of the lion?"
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2893,11 +2898,6 @@ Let the Yadus to-day lay down the royal insignia with which they stand opposed t
 सिंहद पालन्नु कुरि मरियु हेगॆ कित्तुकॊळ्ळलारदो हागॆये भीष्म द्रोणार्जुनरे मॊदलाद कौरवरु बिट्टु कॊडदे इरुव वस्तुवन्नु देवेन्द्रनादरू हेगॆ ताने कसिदुकॊण्डु होदानु? हागिरुवाग साम्बनन्नु बिडिसिकॊण्डु होगुवुदु यादवरिगॆ हेगॆ साध्यवागुवुदु? ॥28॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"How could even Indra think of owning what is not offered to him by Kurus viz., Bhishma, Drona, Arjuna and others, or how could a ram touch what is in the grasp of the lion?"
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -2912,6 +2912,11 @@ Let the Yadus to-day lay down the royal insignia with which they stand opposed t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:—Full of inordinate pride on account of their birth, high relations, fortune and prosperity and (in the garden) having spoken unpalatable words in the hearing of Balarama, the unworthy Kauravas retired into the city.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2995,11 +3000,6 @@ Let the Yadus to-day lay down the royal insignia with which they stand opposed t
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षिद्राजने! कौरवरु तम्म कुलीनतॆयिन्द, तमगिद्द महाशूरराद बन्धुवर्गदवरिन्द, बलदिन्द, सम्पत्तिनिन्द मदोद्धतरागि बिट्टिरुवरु. अवरु साधारण शिष्टाचारवन्नु लॆक्किसदॆ असभ्यवर्तनॆयिन्द कूडिदवरागि बलरामनॊन्दिगॆ इन्तह दुर्वचनगळन्नाडि हस्तिनापुरक्कॆ हिन्दिरुगिदरु. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:—Full of inordinate pride on account of their birth, high relations, fortune and prosperity and (in the garden) having spoken unpalatable words in the hearing of Balarama, the unworthy Kauravas retired into the city.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3009,6 +3009,11 @@ Sri Suka said:—Full of inordinate pride on account of their birth, high relati
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Noting the wicked behaviour of Kurus and having heard the reproaches, Achyuta burned and looked terrific with indignation and laughed and said repeatedly:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3103,11 +3108,6 @@ Sri Suka said:—Full of inordinate pride on account of their birth, high relati
 बलरामनु कौरवर दुष्टतॆयन्नू अशिष्टतॆयन्नु नोडि, दुर्वचनगळन्नु केळि अवनु कॆरळि कोपदिन्द किडि-किडियादनु. अवनन्नु नोडलू कूड आगुत्तिरलिल्ल. पुनः पुनः गट्टियागि नगुत्ता हेळतॊडगिदनु - ॥30॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Noting the wicked behaviour of Kurus and having heard the reproaches, Achyuta burned and looked terrific with indignation and laughed and said repeatedly:
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3117,6 +3117,11 @@ Noting the wicked behaviour of Kurus and having heard the reproaches, Achyuta bu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+'Certainly the wicked are mad with pride that has grown in various ways and do not like peacefulness; to such indeed good thrashing is the best means of securing it, just as a club is to the beasts.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3208,11 +3213,6 @@ Noting the wicked behaviour of Kurus and having heard the reproaches, Achyuta bu
 निज! असत्पुरुषरु कुलमद, धनमद, वीर्यमद मॊदलाद मदगळिन्द कॊब्बिदवरागि शान्तियन्नु बयसुवुदिल्ल. पशुगळन्नु हतोटियल्लिडलु दॊण्णॆये आवश्यक विरुवन्तॆ, इन्तह दुष्टरन्नु हतोटिगॆ तरलु दण्डोपायवे सूक्तवादुदु. ॥31॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-'Certainly the wicked are mad with pride that has grown in various ways and do not like peacefulness; to such indeed good thrashing is the best means of securing it, just as a club is to the beasts.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3222,6 +3222,11 @@ Noting the wicked behaviour of Kurus and having heard the reproaches, Achyuta bu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+What! I have gently pacified the enraged Yadus and the angry Krishna, I am hither hoping to secure them peace!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3298,11 +3303,6 @@ Noting the wicked behaviour of Kurus and having heard the reproaches, Achyuta bu
 नोडिरल्ल! ऎल्ल यदुवीररू मत्तु श्रीकष्णनू कूड कोपगॊण्डु युद्धक्कॆ सिद्धरागिद्दरु. नानु अवरॆल्लरन्नु समाधानपडिसि शान्तियन्नु बयसि इल्लिगॆ बन्दॆनु. ॥32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-What! I have gently pacified the enraged Yadus and the angry Krishna, I am hither hoping to secure them peace!
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3312,6 +3312,11 @@ What! I have gently pacified the enraged Yadus and the angry Krishna, I am hithe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+These are foolish, wicked and bent on discord; having scornfully treated me, proud wretches uttered reproaches beyond measure.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3392,11 +3397,6 @@ What! I have gently pacified the enraged Yadus and the angry Krishna, I am hithe
 आदरॆ ई कौरवरु शान्तिप्रियरल्ल. मन्द बुद्धियवरु. कलहप्रियरु. नीचरु. दुरभिमानिगळु. नन्नन्नु तिरस्करिसुत्ता कॆट्ट-कॆट्ट मातुगळन्ने आडिदरु. ॥33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-These are foolish, wicked and bent on discord; having scornfully treated me, proud wretches uttered reproaches beyond measure.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3406,6 +3406,11 @@ These are foolish, wicked and bent on discord; having scornfully treated me, pro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 34–36)</summary>
+
+Indeed, in their view, Ugrasena is no ruler and lord of Bhojas, Vrishnis aud Andhakas: and that Lord of Sree does not deserve the royal insignia and throne at whose beck and call are Indra and other protectors of the world, by whom Sudharma is occupied and the celestial tree Parijata is brought down and enjoyed—He indeed is not deserving of the high seat, whose feet Sri, the Ruler of all is directly worshipping.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3481,11 +3486,6 @@ These are foolish, wicked and bent on discord; having scornfully treated me, pro
 
 इन्द्रने मॊदलाद लोकपालरु यार आदेशवन्नु शिरसावहिसिकॊण्डु पालिसुवरो अन्तह भोज, वृष्णि, अन्धकवंशीयरिगॆ राजनाद उग्रसेन महाराजरु राजनल्लवन्तॆ! इदॆन्तह मातु! ॥34॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 34–36)</summary>
-
-Indeed, in their view, Ugrasena is no ruler and lord of Bhojas, Vrishnis aud Andhakas: and that Lord of Sree does not deserve the royal insignia and throne at whose beck and call are Indra and other protectors of the world, by whom Sudharma is occupied and the celestial tree Parijata is brought down and enjoyed—He indeed is not deserving of the high seat, whose feet Sri, the Ruler of all is directly worshipping.
 </details>
 </details>
 
@@ -3687,6 +3687,11 @@ Here Lord Balarāma angrily states, “Never mind the Yadus — these rascal Kau
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+What is the value of a royal seat to Him the dust on whose feet like unto lotus is borne on their crown by all the protectors of the world and confers sacredness on all the holy waters resorted by all and is eternally borne by us Brahma, Rudra and I, only amsas of His amsa as well as Sri. 38 & 39. Indeed (do they say) Vrishnis enjoy a piece of land granted by Kurus and we the slipper and the Kurus the head: Ah! haughty incoherent words of those that are mad with power and wealth—inebriate and insolent fellows—who would put up with such harsh words if able enough to deal punishment?
+</details>
+
 <details><summary>मूलम्</summary>
 
 यस्याङ्घ्रिपङ्कजरजोऽखिललोकपालै-  
@@ -3804,11 +3809,6 @@ The above translation is based on Śrīla Prabhupāda’s *Kṛṣṇa,* *the Su
 
 सरियप्पा! सरि! यार चरण कमलगळ धूळियु सत्पुरुषरिन्द सेविसल्पडुव गङ्गॆये मॊदलाद तीर्थगळिगू तीर्थरूपवागिरुवुदो अन्तह पादधूळियन्नु समस्त लोकपालरू तम्म-तम्म किरीटगळल्लि धरिसुवरो, नानु, ब्रह्म, शङ्कर, लक्ष्मीदेवि इवरे मॊदलाद विभूतिगळु यार अंशांश भूतरागिरुवॆवो हागू यार चरणधूळियन्नु सदा शिरदल्लि धरिसुवॆवो अन्तह श्रीकृष्णनिगॆ सिंहासनदल्लि कुळितुकॊळ्ळुव अर्हतॆयिल्लवन्तॆ! ऎन्तह सॊगसाद मातु! ॥37॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-What is the value of a royal seat to Him the dust on whose feet like unto lotus is borne on their crown by all the protectors of the world and confers sacredness on all the holy waters resorted by all and is eternally borne by us Brahma, Rudra and I, only amsas of His amsa as well as Sri. 38 & 39. Indeed (do they say) Vrishnis enjoy a piece of land granted by Kurus and we the slipper and the Kurus the head: Ah! haughty incoherent words of those that are mad with power and wealth—inebriate and insolent fellows—who would put up with such harsh words if able enough to deal punishment?
 </details>
 </details>
 
@@ -3991,6 +3991,11 @@ What is the value of a royal seat to Him the dust on whose feet like unto lotus 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+To-day I will rid the earth of Kurus:--with this resolve in wild wrath, Balarama raised his plough as if he would burn the three worlds.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अद्य [^m46]निष्कौरवीं[^m46] पृथ्वीं करिष्यामीत्यमर्षितः।  
@@ -4041,11 +4046,6 @@ What is the value of a royal seat to Him the dust on whose feet like unto lotus 
 ‘इन्दु नानु भूमण्डलवन्नु कौरवरिन्द रहितनन्नागिसिबिडुत्तेनॆ’ ऎन्दॆन्नुत्ता अत्यन्त क्रुद्धनाद बलरामनु मूरु लोकगळन्नु सुट्टु बिडुवनो ऎम्बन्तॆ हलायुधवन्नु हिडिदु मेलक्कॆद्दनु. ॥40॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-To-day I will rid the earth of Kurus:--with this resolve in wild wrath, Balarama raised his plough as if he would burn the three worlds.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4055,6 +4055,11 @@ To-day I will rid the earth of Kurus:--with this resolve in wild wrath, Balarama
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In rage, with the point of the plough, he lifted up the whole city of Hastina and dragged it to be thrown into the Ganga.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4143,11 +4148,6 @@ To-day I will rid the earth of Kurus:--with this resolve in wild wrath, Balarama
 बळिक आतनु नेगिलतुदियिन्द हस्तिनापट्टणवन्नु कित्तु अदन्नु मुळुगिसिबिडबेकॆन्दु गङ्गॆय कडॆगॆ सॆळॆयतॊडगिदनु. ॥41॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-In rage, with the point of the plough, he lifted up the whole city of Hastina and dragged it to be thrown into the Ganga.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4157,6 +4157,11 @@ In rage, with the point of the plough, he lifted up the whole city of Hastina an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 42–43)</summary>
+
+Shaken like a raft the city was falling into the Ganga. When the Kauravas saw it so dragged they were confounded in terror. They, eager to save their lives, with their families, sought protection of Balarama himself with joined hands and with Samba and Lakshmana (the bride) in their front.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4254,11 +4259,6 @@ The city of Hastināpura began to roll about like a raft in a stormy sea. The fr
 हलायुधदिन्द सॆळॆयल्पट्टाग हस्तिनावतियु नीरिनल्लिरुव दोणियु अल्लाडुवन्तॆ नडुग तॊडगितु. तम्म नगरवादरो गङ्गॆयल्लि मुळुगुत्ता इदॆ; ऎन्दु नोडिद कौरवरु गाबरिगॊण्डरु. ॥42॥
 </details>
 </details>
-
-<details><summary>Subba Rau (vv. 42–43)</summary>
-
-Shaken like a raft the city was falling into the Ganga. When the Kauravas saw it so dragged they were confounded in terror. They, eager to save their lives, with their families, sought protection of Balarama himself with joined hands and with Samba and Lakshmana (the bride) in their front.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4341,6 +4341,11 @@ Shaken like a raft the city was falling into the Ganga. When the Kauravas saw it
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+They said, O Rama, Rama, the supporter of all, we do not know Thy power and greatness. Mayest thou be pleased to forgive the violation of our foolish and wicked selves.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4429,11 +4434,6 @@ Shaken like a raft the city was falling into the Ganga. When the Kauravas saw it
 लोकाभिरामनाद बलरामने! नीनु समस्त जगत्तिगू आधारभूतनाद शेषने आगिरुवॆ. नावु निन्न प्रभाववन्नु तिळिदवरल्ल. नावु निश्चयवागियू मूर्खरु. कुत्सितवाद बुद्धियुळ्ळवरु. नावु माडिद अपराधवन्नु क्षमिसिबिडु. ॥44॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-They said, O Rama, Rama, the supporter of all, we do not know Thy power and greatness. Mayest thou be pleased to forgive the violation of our foolish and wicked selves.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4443,6 +4443,11 @@ They said, O Rama, Rama, the supporter of all, we do not know Thy power and grea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘Thyself dependent on nothing, Thou art the one cause of creation, protection and destruction and truly say they that the three worlds are the toys of Thy sport (are borne by Thee).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4536,11 +4541,6 @@ They said, O Rama, Rama, the supporter of all, we do not know Thy power and grea
 प्रभुवे! नीनु जगत्तिन उत्पत्ति, स्थिति, लयगळिगॆ एकमात्र कारणनागिरुवॆ. नीनु निराधारनु. लोकगळन्ने आटिकॆगळन्नागिसिकॊण्डु नीनु आटवाडुवॆयॆन्दु ज्ञानिगळाद ऋषि-मुनिगळु हेळुत्तारॆ. ॥45॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘Thyself dependent on nothing, Thou art the one cause of creation, protection and destruction and truly say they that the three worlds are the toys of Thy sport (are borne by Thee).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4552,6 +4552,11 @@ They said, O Rama, Rama, the supporter of all, we do not know Thy power and grea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘It is Thou, O Ananta of thousand heads, that bearest without any effort this globe of the earth on Thy head and at the end withdrawest the Universe into Thyself and restest as the one unabsorbed existence without a second.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4654,11 +4659,6 @@ They said, O Rama, Rama, the supporter of all, we do not know Thy power and grea
 अनन्तने! निनगॆ साविर तलॆगळिवॆ. नीनु आटवाडुत्तले ई अखण्ड भूमण्डलवन्नु निन्न तलॆयल्लि धरिसिरुवॆ. प्रळयकालवु सन्निहितवादाग समस्त जगत्तन्नु निन्नल्लिये लीनगॊळिसिकॊळ्ळुवॆ. आ समयदल्लि उळिदिरुव नीनॊब्बने अद्वितीय रूपदिन्द पवडिसुवॆ. ॥46॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘It is Thou, O Ananta of thousand heads, that bearest without any effort this globe of the earth on Thy head and at the end withdrawest the Universe into Thyself and restest as the one unabsorbed existence without a second.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4668,6 +4668,11 @@ They said, O Rama, Rama, the supporter of all, we do not know Thy power and grea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘Thy anger is only to teach (a lesson to) all, not caused by hatred or envy: when Thou art, O glorious one, intent on maintaining and protecting the world, Thou assumest the Satva quality.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4769,11 +4774,6 @@ The Kurus admit that Lord Balarāma’s anger was entirely appropriate and in fa
 भगवन्तने! नीनु जगत्तिन स्थिति मत्तु पालनॆगागि शुद्धसत्त्वमयवाद शरीरवन्नु ग्रहणमाडुवॆ. निन्न ई क्रोधवु द्वेष अथवा मत्सरद कारणदिन्द उण्टादुदल्ल. इदादरो समस्त प्राणिगळ शिक्षणार्थवागिये इदॆ. ॥47॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘Thy anger is only to teach (a lesson to) all, not caused by hatred or envy: when Thou art, O glorious one, intent on maintaining and protecting the world, Thou assumest the Satva quality.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4783,6 +4783,11 @@ The Kurus admit that Lord Balarāma’s anger was entirely appropriate and in fa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘We bow to Thee, O Ruler of all beings, omnipotent, and subject to no decay, O Maker of all, we bow to Thee: with Thee we have sought refuge.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4876,11 +4881,6 @@ The Kauravas clearly realized that their lives and destinies were in the hands o
 समस्त शक्तिगळन्नु धरिसतक्कवने! समस्त प्राणिगळ आत्मस्वरूपने अविनाशिये! भगवन्तने! नावु निनगॆ नमस्करिसुत्तेवॆ. समस्त विश्ववन्नू सृष्टिसुव देवने! नावु पुनः पुनः निनगॆ नमस्करिसुत्तेवॆ. नावु निनगॆ शरणागिद्देवॆ. नीनु दयमाडि नम्मन्नु रक्षिसु. ॥48॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘We bow to Thee, O Ruler of all beings, omnipotent, and subject to no decay, O Maker of all, we bow to Thee: with Thee we have sought refuge.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -4898,6 +4898,11 @@ The Kauravas clearly realized that their lives and destinies were in the hands o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— By the Kauravas thus reduced to a wretched plight, confounded and trembling, Balarama was prayed to be gracious; then pleased with them he promised protection and bid them be fearless.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4978,11 +4983,6 @@ The Kauravas clearly realized that their lives and destinies were in the hands o
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! कौरवर गजपुरियु नडुगुत्ता इद्दु अवरु अत्यन्त गाबरिगॊण्डिद्दरु. समस्त कुरुवंशीयरु हीगॆ भगवान् बलरामनिगॆ शरणागि, अवनन्नु प्रार्थिसिदाग अवनु प्रसन्ननागि - ‘हॆदरबेडिरि’ ऎन्दु हेळि अवरिगॆ अभयवन्नु नीडिदनु. ॥49॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— By the Kauravas thus reduced to a wretched plight, confounded and trembling, Balarama was prayed to be gracious; then pleased with them he promised protection and bid them be fearless.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4992,6 +4992,11 @@ Sri Suka said:— By the Kauravas thus reduced to a wretched plight, confounded 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Duryodhana gave presents of twelve hundred elephants each sixty years old, and ten thousand horses; 51.—Six thousand golden chariots glowing like the sun, and a thousand servants-maid adorned with gold, as he was very affectionate to his daughter.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5042,11 +5047,6 @@ Sri Suka said:— By the Kauravas thus reduced to a wretched plight, confounded 
 
 द्वे दशसहस्रे येषां ते तान् कुञ्जरान् । तुरङ्गमान्नियुतानि ॥ ५१ ॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Duryodhana gave presents of twelve hundred elephants each sixty years old, and ten thousand horses; 51.—Six thousand golden chariots glowing like the sun, and a thousand servants-maid adorned with gold, as he was very affectionate to his daughter.
 </details>
 </details>
 
@@ -5139,6 +5139,11 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Having accepted all that the glorious Balarama, the fore most of the Satvatas set out with his son and daughter-in-law with the congratulations of friends and well-wishers.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रतिगृह्य तु तत् सर्वं भगवान् सात्वतर्षभः।  
@@ -5207,11 +5212,6 @@ _________________
 यदुवंश शिरोमणियाद बलरामनु समस्तवाद बळुवळियन्नु स्वीकरिसि लक्ष्मणॆ मत्तु साम्बरॊन्दिगॆ कौरवर अभिनन्दनॆगळन्नु स्वीकरिसि द्वारकॆगॆ प्रयाण बॆळॆसिदनु. ॥52॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having accepted all that the glorious Balarama, the fore most of the Satvatas set out with his son and daughter-in-law with the congratulations of friends and well-wishers.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5223,6 +5223,11 @@ Having accepted all that the glorious Balarama, the fore most of the Satvatas se
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then, on his return to his city, Balarama met all his affectionate relations and in the council-hall narrated to the great Yadavas, how he dealt with the Kurus.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5299,11 +5304,6 @@ Having accepted all that the glorious Balarama, the fore most of the Satvatas se
 बलरामनु द्वारकॆगॆ होगि तन्नल्लिये अनुरक्तरागिद्द हागू समाचारवन्नु तिळियलु उत्सुकराद बन्धुगळॊडनॆ सेरि, यदुपुङ्गवर सभा मध्यदल्लि तानु कौरवरॊन्दिगॆ व्यवहरिसिद सकल वृत्तान्तवन्नु सविस्तारवागि हेळिदनु. ॥53॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then, on his return to his city, Balarama met all his affectionate relations and in the council-hall narrated to the great Yadavas, how he dealt with the Kurus.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5313,6 +5313,11 @@ Then, on his return to his city, Balarama met all his affectionate relations and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Even now the city indicates this supreme exploit of Balarama, being raised high on the south and sloping down the Ganga.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5424,10 +5429,5 @@ Then, on his return to his city, Balarama met all his affectionate relations and
 अरवत्तॆण्टनॆय अध्यायवु मुगियितु. ॥68॥  
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे हस्तिनापुरकर्षणरूपसङ्कर्षणविजयो नाम अष्टषष्टितमोऽध्यायः ॥68॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Even now the city indicates this supreme exploit of Balarama, being raised high on the south and sloping down the Ganga.
 </details>
 </details>

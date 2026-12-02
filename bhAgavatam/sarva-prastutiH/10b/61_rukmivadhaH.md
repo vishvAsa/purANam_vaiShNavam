@@ -50,6 +50,11 @@ Krishna's descendants. Aniruddha married. Rukmi killed.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— To Krishna every one of those women bore ten sons who were, by all their excellent qualities, in no manner inferior to their Father.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एकैकशस्ताः कृष्णस्य पुत्रान् दश दशाबलाः।  
@@ -149,11 +154,6 @@ Lord Kṛṣṇa had 16,108 wives, and thus this verse indicates that the Lord b
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — ऎलै परीक्षितने! भगवान् श्रीकृष्णन प्रतियोर्व पत्नियल्लि हत्तत्तु पुत्ररु हुट्टिदरु. अवरॆल्लरू रूप, बलादिगळल्लि तन्दॆयाद श्रीकृष्णनिगिन्त यावुदरल्लियू कडिमॆयागिरलिल्ल. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— To Krishna every one of those women bore ten sons who were, by all their excellent qualities, in no manner inferior to their Father.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -163,6 +163,11 @@ Sri Suka said:— To Krishna every one of those women bore ten sons who were, by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Those princesses, seeing that Achyuta was never absent from homes, thought severally, 'Krishna is my own beloved consort and He is most beloved of me'; but they were not aware of His true nature.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -286,11 +291,6 @@ _________________
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Those princesses, seeing that Achyuta was never absent from homes, thought severally, 'Krishna is my own beloved consort and He is most beloved of me'; but they were not aware of His true nature.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१३]: "स्थिरम्" इति केचित् पठन्ति।
@@ -306,6 +306,11 @@ Those princesses, seeing that Achyuta was never absent from homes, thought sever
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Those women only were fascinated with the charming face like unto the blooming lotus, long arms, broad (beautiful) eyes and looks that were sweet with love and smiles and the winning conversation of the Almighty Lord; but they were not for all their charms able to conquer and influence the mind of the Perfect One.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -424,11 +429,6 @@ The previous verse stated that Lord Kṛṣṇa’s queens could not understand 
 आ सुन्दरियरु-तम्म आत्मानन्ददल्ले नॆलॆसिरुव भगवान् श्रीकृष्णन कमलद मॊग्गिनन्तह सुन्दर मुख, नीळवाद बाहुगळु, कमलदन्थ विशालनेत्रगळु, प्रेम तुम्बिद मन्दहास, रसमय कुडिनोट, मधुरवाद मातु-इवुगळिन्द स्वतः मोहितरागुत्तिद्दरु. अवरु तम्म शृङ्गार सम्बन्धवाद हाव-भावगळिन्द अवन मनस्सन्नु तन्न कडॆगॆ सॆळॆदुकॊळ्ळलु समर्थरागलिल्ल. ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Those women only were fascinated with the charming face like unto the blooming lotus, long arms, broad (beautiful) eyes and looks that were sweet with love and smiles and the winning conversation of the Almighty Lord; but they were not for all their charms able to conquer and influence the mind of the Perfect One.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -440,6 +440,11 @@ Those women only were fascinated with the charming face like unto the blooming l
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Also (armed as they were) with Manmatha's arrows powerful messengers of love despatched by their brows that were charming with the sentiment expressed by their suppressed smiles and stealthy glances, those sixteen thousand women were not in any degree able to shake the strength of the Almighty Lord. [1. From behind the pillars, through the shyness of their new friendship, those virtuous queens sent their side-long glances, from their eyes overflowing with love, at their Lord, the Lord of the righteous, the abode of Lakshmi, enthroned now high in their mansions and very ardently loved by them. 2. With their eyes blind-folded from behind with the hands of their beloved Lord, the damsels laughed in joy and, lest they should interrupt, they stayed, only setting right the garment on their body, (person), though it might not be liked by Him].
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -572,11 +577,6 @@ Those women only were fascinated with the charming face like unto the blooming l
 अवरु हदिनारु साविरक्किन्तलू हॆच्चिन सङ्ख्यॆयल्लिद्दरु. अवरॆल्लरू तम्म मन्दवाद मुगुळ्नगॆयिन्द, ओरॆनोटदिन्द कूडिद हुब्बुगळ सङ्केतदिन्द, काम-कलॆयभावगळिन्द तुम्बिद प्रेम बाणगळन्नु प्रयोगिसुत्तिद्दरु. आदरॆ यावुदे विधदिन्द, यावुदे साधनॆयिन्द अवरु भगवन्तन मन-इन्द्रियगळल्लि चञ्चलतॆयन्नु उण्टु माडलु असमर्थरागिद्दरु. ॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Also (armed as they were) with Manmatha's arrows powerful messengers of love despatched by their brows that were charming with the sentiment expressed by their suppressed smiles and stealthy glances, those sixteen thousand women were not in any degree able to shake the strength of the Almighty Lord. [1. From behind the pillars, through the shyness of their new friendship, those virtuous queens sent their side-long glances, from their eyes overflowing with love, at their Lord, the Lord of the righteous, the abode of Lakshmi, enthroned now high in their mansions and very ardently loved by them. 2. With their eyes blind-folded from behind with the hands of their beloved Lord, the damsels laughed in joy and, lest they should interrupt, they stayed, only setting right the garment on their body, (person), though it might not be liked by Him].
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -588,6 +588,11 @@ Also (armed as they were) with Manmatha's arrows powerful messengers of love des
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having thus gained Lakshmi's Consort for their Lord whose ways even Brahma and others do not realise, those women enjoyed in ever-growing delight His affection, smiling looks and attractions of newly wedded life.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -687,11 +692,6 @@ This text describes the intense conjugal attraction the queens felt for Lord K�
 परीक्षितने! ब्रह्मादि महा-महा देवतॆगळू कूड भगवन्तन वास्तविक स्वरूपवन्नु अथवा अवनन्नु पडॆयुव मार्गवन्नु तिळियुत्तिरलिल्ल. अन्तह रमारमण भगवान् श्रीकृष्णनु आ स्त्रीयरिगॆ पतियागि दॊरकिद्दनु. ईग नित्य-निरन्तर अवर प्रेम-आनन्दद अभिवृद्धियागुत्तले इत्तु. अवरु प्रेमतुम्बिद मन्दहासदिन्द, कुडिनोटदिन्द, नव समागमद लालसॆगळिन्द भगवन्तन सेवॆ माडुत्ता इद्दरु. ॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having thus gained Lakshmi's Consort for their Lord whose ways even Brahma and others do not realise, those women enjoyed in ever-growing delight His affection, smiling looks and attractions of newly wedded life.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -703,6 +703,11 @@ Having thus gained Lakshmi's Consort for their Lord whose ways even Brahma and o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In going forth to meet, readily offering a seat and articles of worship, washing the feet, refreshing with fans, presenting betel-nut, pigments of sandal and wreaths of flowers, combing His hair, arranging the beds and baths and other attentions, hundreds of servants-maid readily did service to the Lord.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -810,11 +815,6 @@ Having thus gained Lakshmi's Consort for their Lord whose ways even Brahma and o
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-In going forth to meet, readily offering a seat and articles of worship, washing the feet, refreshing with fans, presenting betel-nut, pigments of sandal and wreaths of flowers, combing His hair, arranging the beds and baths and other attentions, hundreds of servants-maid readily did service to the Lord.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१५]: १०.५९.४५
@@ -828,6 +828,11 @@ In going forth to meet, readily offering a seat and articles of worship, washing
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Of Krishna's consorts who severally bore Him ten sons, - eight were already mentioned as chief queens: now I shall tell thee of Pradyumna and other sons of these eight.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -935,11 +940,6 @@ _________________
 परीक्षितने! भगवान् श्रीकृष्णन प्रतियोर्व पत्नियरल्लि हत्तत्तु पुत्ररु हुट्टिदरॆन्दु नानु हेळिबिट्टिद्दॆ. आ राणियरल्लि ऎण्टु मन्दि पट्टदरसियरिद्दरु. अवर विवाहद कथॆयन्नु मॊदले वर्णिसिरुवॆनु. ईग प्रद्युम्नने मुन्ताद अवन पुत्ररन्नु वर्णिसुवॆनु. ॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Of Krishna's consorts who severally bore Him ten sons, - eight were already mentioned as chief queens: now I shall tell thee of Pradyumna and other sons of these eight.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -949,6 +949,11 @@ Of Krishna's consorts who severally bore Him ten sons, - eight were already ment
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 8–9)</summary>
+
+The powerful Charudeshna, Sudeshna, Charudeha, Sucharu, Charugupta Bhadracharu, Charuchandra, Vicharu and Charu the tenth; Pradyumna being the eldest, were born of Rukmini in no way inferior to the Father.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -991,11 +996,6 @@ Of Krishna's consorts who severally bore Him ten sons, - eight were already ment
 
 गृणन्तु ते । भवतु तन्नामाय गमस्तेषां मम किमन्यस्योदरशूला मूलिकाद्यदनमन्यस्येतिवद् वद स्वामिन्नित्यस्यावसरमवितरन् मुनिस्तदभिधा अभिधत्ते । प्रद्युम्नः, पूर्वं प्रद्युम्नादीनित्यनेनाम्नात इति पुरस्कृतश्चारुदेष्ण इति ज्ञेयम् । वीर्यवानित्यादावीर्यमाणानां च विशेषणम् । अपरे इति योग्यान्वयि ॥ ८ ॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 8–9)</summary>
-
-The powerful Charudeshna, Sudeshna, Charudeha, Sucharu, Charugupta Bhadracharu, Charuchandra, Vicharu and Charu the tenth; Pradyumna being the eldest, were born of Rukmini in no way inferior to the Father.
 </details>
 </details>
 
@@ -1079,6 +1079,11 @@ The powerful Charudeshna, Sudeshna, Charudeha, Sucharu, Charugupta Bhadracharu, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Bhanu, Subhanu, Swarbhanu, Prabhanu, Bhanuman, Chandrabhanu, Brihatbhanu, Atibhanu the eighth, Sribhanu and Pratibhanu are the ten sons by Satyabhama.
+</details>
+
 <details><summary>मूलम्</summary>
 
 भानुः सुभानुः स्वर्भानुः प्रभानुर्भानुमांस्तथा।  
@@ -1126,11 +1131,6 @@ The powerful Charudeshna, Sudeshna, Charudeha, Sucharu, Charugupta Bhadracharu, 
 Śrīla Jīva Gosvāmī translates the compound *pitṛ-sammatāḥ* in this verse as “highly regarded by their father.” The word also indicates that these sons, like the others already mentioned, were regarded as being just like their glorious father, Lord Kṛṣṇa.
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Bhanu, Subhanu, Swarbhanu, Prabhanu, Bhanuman, Chandrabhanu, Brihatbhanu, Atibhanu the eighth, Sribhanu and Pratibhanu are the ten sons by Satyabhama.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1140,6 +1140,11 @@ Bhanu, Subhanu, Swarbhanu, Prabhanu, Bhanuman, Chandrabhanu, Brihatbhanu, Atibha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 11–12)</summary>
+
+Samba, Sumitra, Purujit, Satrajit, Sahasrajit, Vijaya, Chitraketu, Vasuman, Dravida (Dravina) and Kratu-these ten beginning with Samba are the sons of Jambavati, most agreeable to the Father.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1184,11 +1189,6 @@ Bhanu, Subhanu, Swarbhanu, Prabhanu, Bhanuman, Chandrabhanu, Brihatbhanu, Atibha
 
 भान्वाद्या दश सत्यभामात्मजाः । पितृसम्मताः साम्बाद्या दश जाम्बवत्याः सुताः ॥ १०-१२ ॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 11–12)</summary>
-
-Samba, Sumitra, Purujit, Satrajit, Sahasrajit, Vijaya, Chitraketu, Vasuman, Dravida (Dravina) and Kratu-these ten beginning with Samba are the sons of Jambavati, most agreeable to the Father.
 </details>
 </details>
 
@@ -1245,6 +1245,11 @@ Samba, Sumitra, Purujit, Satrajit, Sahasrajit, Vijaya, Chitraketu, Vasuman, Drav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Veera, (Bhanu) Chandra, Aswasena, Chitragu, Vegavan, Vrisha, Ama, Sanku, the beautiful Vasu and Kunti were the sons of Nagnajiti.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1333,11 +1338,6 @@ _________________
 नाग्नजिति सत्यॆयल्लियू वीर, चन्द्र, अश्वसेन, चित्रगु, वेगवान्, वृष, आम, शङ्कु, वसु मत्तु परम तेजस्वियाद कुन्ति ऎम्ब हत्तु मक्कळादरु. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Veera, (Bhanu) Chandra, Aswasena, Chitragu, Vegavan, Vrisha, Ama, Sanku, the beautiful Vasu and Kunti were the sons of Nagnajiti.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1347,6 +1347,11 @@ Veera, (Bhanu) Chandra, Aswasena, Chitragu, Vegavan, Vrisha, Ama, Sanku, the bea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sruta, Kavi, Vrisha, Veera, Subahu, Badhra, Ekala, Santi, Darsa, Purnamasa, Somaka the youngest are the sons of Kalindi.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1438,11 +1443,6 @@ Veera, (Bhanu) Chandra, Aswasena, Chitragu, Vegavan, Vrisha, Ama, Sanku, the bea
 कालिन्दिगॆ श्रुत, कवि, वृष, वीर, सुबाहु, भद्र, शान्ति, दर्श, पूर्णमास मत्तु सोमक ऎम्ब पुत्ररिद्दरु. ॥14॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sruta, Kavi, Vrisha, Veera, Subahu, Badhra, Ekala, Santi, Darsa, Purnamasa, Somaka the youngest are the sons of Kalindi.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1452,6 +1452,11 @@ Sruta, Kavi, Vrisha, Veera, Subahu, Badhra, Ekala, Santi, Darsa, Purnamasa, Soma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Praghosha, Gatravat, Simha, Bala, Prabala, Urdhwaga, Mahasakti, Saha, Oja, Aparajita are the sons of Madri, (or Lakshmana).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1547,11 +1552,6 @@ Mādrā is also known as Lakṣmaṇā.
 मद्रदेशद राजकुमारि लक्ष्मणॆय गर्भदल्लि-प्रघोष, गात्रवान्, सिंह, बल, प्रबल, ऊर्ध्वग, महाशक्ति, सह, ओज मत्तु अपराजितरॆम्ब हत्तु मक्कळु हुट्टिद्दरु. ॥15॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Praghosha, Gatravat, Simha, Bala, Prabala, Urdhwaga, Mahasakti, Saha, Oja, Aparajita are the sons of Madri, (or Lakshmana).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1561,6 +1561,11 @@ Praghosha, Gatravat, Simha, Bala, Prabala, Urdhwaga, Mahasakti, Saha, Oja, Apara
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Vrika, Harsha (Arka), Anila, Gridhra, Vardhana, Annada, Mahasa, Pavana, Vahni and Kshudhi are the sons of Mitravinda.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1641,11 +1646,6 @@ Praghosha, Gatravat, Simha, Bala, Prabala, Urdhwaga, Mahasakti, Saha, Oja, Apara
 मित्र विन्दॆयल्लि वृक, हर्ष, अनिल, गृध्र, वर्धन, अन्नाद, महाश, पावन, वह्नि मत्तु क्षुधि ऎम्ब हत्तु पुत्ररु हुट्टिद्दरु. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Vrika, Harsha (Arka), Anila, Gridhra, Vardhana, Annada, Mahasa, Pavana, Vahni and Kshudhi are the sons of Mitravinda.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1655,6 +1655,11 @@ Vrika, Harsha (Arka), Anila, Gridhra, Vardhana, Annada, Mahasa, Pavana, Vahni an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sangramajit, Brihatsena, Sura, Praharana, Arijit, Jaya, Subhadra, Vama, Ayu, Satyaka are the sons of Bhadra.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1734,11 +1739,6 @@ Vrika, Harsha (Arka), Anila, Gridhra, Vardhana, Annada, Mahasa, Pavana, Vahni an
 भद्रा ऎम्बुवळल्लि - सङ्ग्रामजित्, बृहत्सेन, शूर, प्रहरण, अरिजित्, जय, सुभद्र, वाम, आयु मत्तु सत्यक ऎम्ब हत्तु पुत्ररु हुट्टिदरु. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sangramajit, Brihatsena, Sura, Praharana, Arijit, Jaya, Subhadra, Vama, Ayu, Satyaka are the sons of Bhadra.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1748,6 +1748,11 @@ Sangramajit, Brihatsena, Sura, Praharana, Arijit, Jaya, Subhadra, Vama, Ayu, Sat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Diptimat, Tamratapta and others were Hari's sons by Rohini. Of Pradyumna, Anirudha was born by Rukmavati and he was endowed with great strength.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1824,11 +1829,6 @@ Lord Kṛṣṇa’s eight principal queens are Rukmiṇī, Satyabhāmā, Jāmba
 यदर्थमेतत्कीर्तनं तत्र परीक्षिताऽनुयोगयित्वोत्तरं वक्तुं बीजावापं कुर्वन् किञ्चित्तदुपोद्धातं रचयति ॥ प्रद्युम्नादिति । रुग्मिणो मातुलस्य । भोजकटे पुर इति पुनरनु-बन्धदौर्घट्यहेतुवचनम् ॥ १८ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Diptimat, Tamratapta and others were Hari's sons by Rohini. Of Pradyumna, Anirudha was born by Rukmavati and he was endowed with great strength.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1839,6 +1839,11 @@ Diptimat, Tamratapta and others were Hari's sons by Rohini. Of Pradyumna, Anirud
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Rukmavati was the daughter of Rukmin born in the city of Bhojakata. The sons and grandsons of these were many millions, O king; sixteen thousand were the mothers of Krishna's sons.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1929,11 +1934,6 @@ Diptimat, Tamratapta and others were Hari's sons by Rohini. Of Pradyumna, Anirud
 ई ऎण्टु पट्टराणियरल्लदॆ भगवन्तनिगॆ रोहिणिये मॊदलाद हदिनारु साविरद ऒन्दु नूरु इन्नू पत्नियरिद्दरु. रोहिणिय गर्भदल्लि दीप्तमान्, ताम्रतप्त मॊदलाद हत्तु-हत्तु मन्दि पुत्ररु हुट्टिदरु. रुक्मिणी नन्दननाद प्रद्युम्ननिगॆ मायावतियल्लदॆ भोजकट निवासियाद रुक्मिय मगळाद रुक्मवतियॊडनॆयू विवाहवागित्तु. परीक्षितने! श्रीकृष्णन मक्कळ तायन्दिरे हदिनारु साविरक्किन्तलू हॆच्चागिद्दरु. अदरिन्द अवन पुत्ररु-पौत्ररु इवर सङ्ख्यॆयु कोटियन्नू मीरित्तु. ॥18-19॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Rukmavati was the daughter of Rukmin born in the city of Bhojakata. The sons and grandsons of these were many millions, O king; sixteen thousand were the mothers of Krishna's sons.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -1949,6 +1949,11 @@ Rukmavati was the daughter of Rukmin born in the city of Bhojakata. The sons and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The king said:—How did Rukmin defeated by Krishna in battle and ever looking for an occasion to kill Him, give his daughter to the son of his enemy? Please tell me of this, O sage, how marital relations came about between enemies.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2037,11 +2042,6 @@ Rukmavati was the daughter of Rukmin born in the city of Bhojakata. The sons and
 परीक्षिद्राजनु केळिदनु — महामुनिगळे! नीवीग रुक्मिय मगळॊडनॆ प्रद्युम्नन विवाहवायितॆन्दु हेळिदिरि. परम शत्रुवाद श्रीकृष्णन मगनिगॆ एकॆ रुक्मियु तन्न मगळन्नु कॊट्टनु? श्रीकृष्णनिन्द पराजितनागि अवमानितनागिद्द अवनु श्रीकृष्णनन्ने संहरिसलु समय कायुत्तिद्दनु. इब्बरु वैरिगळ नडुवॆ विवाह सम्बन्धवु हेगॆ एर्पट्टितॆम्बुदन्नु दयमाडि हेळिरि. ॥20॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The king said:—How did Rukmin defeated by Krishna in battle and ever looking for an occasion to kill Him, give his daughter to the son of his enemy? Please tell me of this, O sage, how marital relations came about between enemies.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2051,6 +2051,11 @@ The king said:—How did Rukmin defeated by Krishna in battle and ever looking f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Yogins distinctly see what is beyond the range of the senses, (whether it is of) the future, the past or the present, distant or screened off.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2139,11 +2144,6 @@ Here King Parīkṣit encourages Śukadeva Gosvāmī to explain why Rukmī gave 
 ब्राह्मण श्रेष्ठरे! योगिगळादवरु भूत-भविष्य द्वर्तमानगळन्नु तिळिदवरागिरुत्तारॆ. इन्द्रियगळिगॆ गोचरिसदे इरुवुदन्नु, दूरदल्लिरुवुदन्नू, मरॆयागिरुवुदन्नू तिळियलु अवरु समर्थरु. तम्मन्तह योगिगळिगॆ तिळियदे इरुव विषयवे इल्ल. आद्दरिन्द निगूढवागिरुव ई विषयवन्नु ननगॆ हेळिरि. ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Yogins distinctly see what is beyond the range of the senses, (whether it is of) the future, the past or the present, distant or screened off.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -2158,6 +2158,11 @@ Yogins distinctly see what is beyond the range of the senses, (whether it is of)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— In Swayamvara Manmatha endowed with a body was chosen by her (Rukmavati). The kings that had assembled there the warrior vanquished in battle, riding but in one chariot, and carried her away.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2221,11 +2226,6 @@ Yogins distinctly see what is beyond the range of the senses, (whether it is of)
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! प्रद्युम्ननु मूर्तिमन्तनाद कामदेवने आगिद्दनु. अवन सौन्दर्य मत्तु गुणगळिगॆ मारुहोगि रुक्मवतियु स्वयंवरदल्लि अवनिगॆ वरमालॆयन्नु हाकिदळु. प्रद्युम्ननु ऒब्बण्टिगनागि युद्धदल्लि अल्लि नॆरॆद राजरन्नु गॆद्दु, रुक्मवतियन्नु अपहरिसिकॊण्डु बन्दनु. ॥22॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— In Swayamvara Manmatha endowed with a body was chosen by her (Rukmavati). The kings that had assembled there the warrior vanquished in battle, riding but in one chariot, and carried her away.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2235,6 +2235,27 @@ Sri Suka said:— In Swayamvara Manmatha endowed with a body was chosen by her (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Disgraced by Krishna, Rukmin did constantly cherish inimical feelings towards Him, but to please his sister he bestowed his daughter on his nephew.
+
+[1. Put to shame by Krishna Rukmin continued to cherish that enmity and by tapas propitiated the god Siva abiding on Sri Saila.
+
+2. & 3. Propitiated by the tapas of Rukmin, Rudra, first among those that confer boons, asked him to choose a boon: he
+
+asked for a strong bow invincible for the enemies and not possible to be cut even by the gods. Accordingly Sankara gave him a bow and said thus.
+
+[4. When thou hatest Vishnu, (then) this bow will leave thee and undoubtedly go back to myself.
+
+[5. With these words Sankara gave him the bow and vanished out of sight: having obtained this boon the king returned to his city of Bhojakata.
+
+[6. With that bow he brought under his power in battles all the kings celebrated for their prowess except Krishna.
+
+[7. & 8. Therefore Rukmin did not make up his mind to stand opposed to Vasudeva, for fear of losing the bow, O great king: still he never conceived an unmixed friendship for Him, though he remembered the words of Siva. In a swayamvara Manmatha himself restored to his body was chosen by her (Rukmavati); putting down the assembled kings with a single chariot he (Pradyumna) took her away: of that Rukmavati the great warrior Anirudha was born.
+
+[9. At the instance of Bana's daughter, Chitraleka stole him (Anirudha) away and on his account Banasura of thousand arms became Bana of but two arms.]
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2359,27 +2380,6 @@ The answer to King Parīkṣit’s question is given here. Ultimately Rukmī app
 श्रीकृष्णनिन्द अपमानितनाद कारण रुक्मिय हृदयदल्लि क्रोधाग्नियु इन्नू आरिरलिल्ल. इन्नू अवनॊन्दिगॆ वैरवन्नु साधिसुत्तले इद्दनु. हीगिद्दरू तन्न तङ्गि रुक्मिणियन्नु सन्तोषगॊळिसलिक्कागि अवनु तन्न सोदरळियनाद प्रद्युम्ननिगॆ तन्न मगळन्नु विवाह माडिकॊट्टनु. ॥23॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Disgraced by Krishna, Rukmin did constantly cherish inimical feelings towards Him, but to please his sister he bestowed his daughter on his nephew.
-
-[1. Put to shame by Krishna Rukmin continued to cherish that enmity and by tapas propitiated the god Siva abiding on Sri Saila.
-
-2. & 3. Propitiated by the tapas of Rukmin, Rudra, first among those that confer boons, asked him to choose a boon: he
-
-asked for a strong bow invincible for the enemies and not possible to be cut even by the gods. Accordingly Sankara gave him a bow and said thus.
-
-[4. When thou hatest Vishnu, (then) this bow will leave thee and undoubtedly go back to myself.
-
-[5. With these words Sankara gave him the bow and vanished out of sight: having obtained this boon the king returned to his city of Bhojakata.
-
-[6. With that bow he brought under his power in battles all the kings celebrated for their prowess except Krishna.
-
-[7. & 8. Therefore Rukmin did not make up his mind to stand opposed to Vasudeva, for fear of losing the bow, O great king: still he never conceived an unmixed friendship for Him, though he remembered the words of Siva. In a swayamvara Manmatha himself restored to his body was chosen by her (Rukmavati); putting down the assembled kings with a single chariot he (Pradyumna) took her away: of that Rukmavati the great warrior Anirudha was born.
-
-[9. At the instance of Bana's daughter, Chitraleka stole him (Anirudha) away and on his account Banasura of thousand arms became Bana of but two arms.]
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2389,6 +2389,11 @@ asked for a strong bow invincible for the enemies and not possible to be cut eve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The powerful son of Kritavarman married, it is said, Charumati, a maiden of broad eyes and daughter of Rukmin.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2470,11 +2475,6 @@ asked for a strong bow invincible for the enemies and not possible to be cut eve
 परीक्षितने! हत्तु पुत्ररल्लदॆ रुक्मिणिगॆ परम सुन्दरळाद, दॊड्ड-दॊड्ड कण्णुगळुळ्ळ चारुमति ऎम्ब कन्यॆयोर्वळिद्दळु. कृतवर्मन पुत्रनाद बलियु आकॆयॊन्दिगॆ विवाहवागिद्दनु. ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The powerful son of Kritavarman married, it is said, Charumati, a maiden of broad eyes and daughter of Rukmin.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2485,6 +2485,11 @@ The powerful son of Kritavarman married, it is said, Charumati, a maiden of broa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Though of unquenched enmity and though aware that marital relation is not righteous, still on account of ties of affection and his desire to do the wishes of his sister, Rukmin gave his grand-daughter Rochana to his grandson Anirudha (daughter's son.)
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2610,11 +2615,6 @@ Still, someone may argue that the members of the Kṛṣṇa consciousness movem
 परीक्षितने! रुक्मिगॆ भगवान् श्रीकृष्णनॊन्दिगॆ हळॆय वैरविद्दरू तन्न तङ्गिगॆ सन्तोषवन्नुण्टु माडलु अवनु तन्न मॊम्मगळाद रोचनॆय विवाहवन्नु रुक्मिणिय मॊम्मगनाद अनिरुद्धनॊन्दिगॆ माडिबिट्टनु. ई प्रकारद विवाहवु धर्मक्कॆ अनुकूलविल्लदिद्दरू स्नेहसम्बन्धदल्लि बन्धितनाद रुक्मियु हीगॆ माडिद्दनु. ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Though of unquenched enmity and though aware that marital relation is not righteous, still on account of ties of affection and his desire to do the wishes of his sister, Rukmin gave his grand-daughter Rochana to his grandson Anirudha (daughter's son.)
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2624,6 +2624,11 @@ Though of unquenched enmity and though aware that marital relation is not righte
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+For that festive occasion, Rukmini, Rama and Krishna, Samba, Pradyumna and others were at Bhojakata.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2695,11 +2700,6 @@ Though of unquenched enmity and though aware that marital relation is not righte
 राजेन्द्रने! अनिरुद्धन विवाह महोत्सवदल्लि पाल्गॊळ्ळलु भगवान् श्रीकृष्ण, बलराम, रुक्मिणी, प्रद्युम्न, साम्ब मॊदलाद द्वारका निवासिगळु भोजकट नगरक्कॆ बन्दिद्दरु. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-For that festive occasion, Rukmini, Rama and Krishna, Samba, Pradyumna and others were at Bhojakata.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2709,6 +2709,11 @@ For that festive occasion, Rukmini, Rama and Krishna, Samba, Pradyumna and other
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 27–28)</summary>
+
+When the marriage was over, Kalinga and other kings, full of insolence, advised Rukmin to overthrow Balarama in a game at dice: for they told him, "though Bala is ignorant of it, O king, great is Balaram's passion for it." Thus advised, he invited Balarama and with him played at dice.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2810,11 +2815,6 @@ For that festive occasion, Rukmini, Rama and Krishna, Samba, Pradyumna and other
 विवाह महोत्सववु साङ्गवागि नॆरवेरिद नन्तर गर्विष्ठरागिद्द कळिङ्गने मॊदलाद राजरु पगडॆयाटदल्लि बलरामनन्नु सोलिसुवन्तॆ रुक्मियन्नु प्रचोदिसिदरु. ॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau (vv. 27–28)</summary>
-
-When the marriage was over, Kalinga and other kings, full of insolence, advised Rukmin to overthrow Balarama in a game at dice: for they told him, "though Bala is ignorant of it, O king, great is Balaram's passion for it." Thus advised, he invited Balarama and with him played at dice.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2915,6 +2915,11 @@ When the marriage was over, Kalinga and other kings, full of insolence, advised 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+In the play Balarama staked hundreds and thousands and tens of thousands and all that Rukmi won over: then Kalinga laughed out at Balarama, showing his teeth and Halayuda could not put up with it.
+</details>
+
 <details><summary>मूलम्</summary>
 
 शतं सहस्रमयुतं रामस्तत्राददे पणम्।  
@@ -3005,11 +3010,6 @@ When the marriage was over, Kalinga and other kings, full of insolence, advised 
 बलरामनु पगडॆयाटदल्लि चतुरनागिरलिल्ल, आदरॆ अवनिगॆ आटवाडुवुदरल्लि आसक्ति इत्तु. कळिङ्गरे मॊदलाद राजर प्रेरणॆयिन्द रुक्मियु बलरामनन्नु आटक्कॆ आह्वानिसि बलरामनॊन्दिगॆ पगडॆयाडतॊडगिदनु. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-In the play Balarama staked hundreds and thousands and tens of thousands and all that Rukmi won over: then Kalinga laughed out at Balarama, showing his teeth and Halayuda could not put up with it.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3019,6 +3019,11 @@ In the play Balarama staked hundreds and thousands and tens of thousands and all
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then Rukmi staked a lakh and in that turn Balarama won it: but Rukmin fraudulently said, "I have won."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3100,11 +3105,6 @@ In the play Balarama staked hundreds and thousands and tens of thousands and all
 अनन्तर रुक्मियु ऒन्दु लक्ष वरह पणक्कॊड्डिदनु. अदन्नु बलरामनु गॆद्दुकॊण्डनु. आदरॆ धूर्तनाद रुक्मियु ‘नाने गॆद्दॆ’ ऎन्दु हेळ तॊडगिद ॥30॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then Rukmi staked a lakh and in that turn Balarama won it: but Rukmin fraudulently said, "I have won."
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3114,6 +3114,11 @@ Then Rukmi staked a lakh and in that turn Balarama won it: but Rukmin fraudulent
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Like the sea under the full moon, agitated with rage, the glorious Balarama, naturally of fiery eyes, now much more so in anger, staked Nyarbuda. (V. as before).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3209,11 +3214,6 @@ Then Rukmi staked a lakh and in that turn Balarama won it: but Rukmin fraudulent
 इदरिन्द बलरामनु कॆण्डामण्डलनादनु. पूर्णिमॆय दिन समुद्रक्कॆ भर्तिबरुवन्तॆ अवनु क्षोभॆगॊण्डनु. स्वाभाविकवागिये कॆम्पागिद्द अवन कण्णुगळु क्रोधदिन्द किडिकारिदवु. ईग अवनु हत्तु कोटि वरहगळन्नु पणक्कॆ ऒड्डिदनु. ॥31॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Like the sea under the full moon, agitated with rage, the glorious Balarama, naturally of fiery eyes, now much more so in anger, staked Nyarbuda. (V. as before).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3223,6 +3223,13 @@ Like the sea under the full moon, agitated with rage, the glorious Balarama, nat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Balarama rightly won that also, but Rukmin putting forward a false pretext, said, "That also is won by me, let these umpires give their judgment."
+
+[1. 'It is so,' said Kalinga too grinning at Balarama; thereupon Bala burned with anger and still kept silence.]
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3319,13 +3326,6 @@ Rukmī undoubtedly had his friends in mind when he called for the witnesses to s
 ई बारियू द्यूतद नियमदन्तॆ बलरामने गॆद्दनु. आदरॆ रुक्मियु ‘नानेगॆद्दॆ’ ऎन्दु बॊब्बॆ हाकुत्ता ई विषयद विशेषज्ञनाद कळिङ्गराजने इदन्नु निर्णयिसलि ऎन्दु हटहिडिदनु. ॥32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Balarama rightly won that also, but Rukmin putting forward a false pretext, said, "That also is won by me, let these umpires give their judgment."
-
-[1. 'It is so,' said Kalinga too grinning at Balarama; thereupon Bala burned with anger and still kept silence.]
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3335,6 +3335,11 @@ Balarama rightly won that also, but Rukmin putting forward a false pretext, said
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then a heavenly voice declared that the wager was rightly won only by Balarama and that Rukmi utters a falsehood (in fraud).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3444,11 +3449,6 @@ Balarama rightly won that also, but Rukmin putting forward a false pretext, said
 आ समयदल्लि आकाशवाणियॊन्दु मॊळगितु - धर्म पूर्वकवागि हेळबेकादरॆ बलरामने ई आटवन्नु गॆद्दिरुवनु. नानु गॆद्दॆ ऎन्दु हेळुव रुक्मिय मातु पूर्णवागि सुळ्ळागिदॆ’. ॥33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then a heavenly voice declared that the wager was rightly won only by Balarama and that Rukmi utters a falsehood (in fraud).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3458,6 +3458,11 @@ Then a heavenly voice declared that the wager was rightly won only by Balarama a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Neglecting that voice and prompted by wicked princes as well as his bad time, Vaidarbha (Rukmin) ridiculed Balarama and said.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3534,11 +3539,6 @@ Then a heavenly voice declared that the wager was rightly won only by Balarama a
 रुक्मिय तलॆय मेलॆ मृत्यु कुणियुत्तित्तु. जॊतॆगॆ सङ्गडिगराद दुष्टराजरु अवनन्नु ऎत्ति कट्टिदरु. इदरिन्द अवनु आकाशवाणियन्नु निर्लक्षिसि बलरामनन्नु अपहास्य माडुत्ता हीगॆ हेळिदनु. ॥34॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Neglecting that voice and prompted by wicked princes as well as his bad time, Vaidarbha (Rukmin) ridiculed Balarama and said.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3548,6 +3548,11 @@ Neglecting that voice and prompted by wicked princes as well as his bad time, Va
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+You cowherds roaming in forests are no experts at dice: only born princes play at dice and with arrows and not those like thee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3626,11 +3631,6 @@ Neglecting that voice and prompted by wicked princes as well as his bad time, Va
 ऎलै बलरामा! काडिनल्लि हसुगळन्नु मेयिसुत्ता सञ्चरिसुव नीवु अक्षविद्यॆयन्नु बल्लवरल्ल. पगडॆकायिगळिन्द मत्तु बाणगळिन्द नम्मन्थ राजरे आटवाडुत्ता इरुत्तेवॆ. निम्मन्थ गोपालकरल्ल. ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-You cowherds roaming in forests are no experts at dice: only born princes play at dice and with arrows and not those like thee.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3640,6 +3640,11 @@ You cowherds roaming in forests are no experts at dice: only born princes play a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus reproached and scorned by Rukmin and ridiculed (laughed at) by the kings, the enraged Balarama took up a bolt (the chess-board) and struck him down in that festive assembly.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3728,11 +3733,6 @@ You cowherds roaming in forests are no experts at dice: only born princes play a
 रुक्मियु माडिद आक्षेपदिन्द मत्तु राजरुगळ उपहासदिन्द बलरामनु अत्यन्त क्रुद्धनागि ऒन्दु परिघायुधवन्नॆत्ति आ विवाहद सभॆयल्ले रुक्मियन्नु कॊन्दु हाकिदनु. ॥36॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus reproached and scorned by Rukmin and ridiculed (laughed at) by the kings, the enraged Balarama took up a bolt (the chess-board) and struck him down in that festive assembly.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3742,6 +3742,11 @@ Thus reproached and scorned by Rukmin and ridiculed (laughed at) by the kings, t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In ten paces he overtook, and with force caught hold of, the king of Kalingas and made his teeth drop down which he showed in laughing at him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3816,11 +3821,6 @@ Thus reproached and scorned by Rukmin and ridiculed (laughed at) by the kings, t
 कळिङ्ग राजनु मॊदलु हल्किरिदु नक्किद्दनु. बलरामन सिट्टन्नु नोडि अल्लिन्द ओडिदनु; आदरॆ बलरामनु हत्ते हॆज्जॆगळल्लि अवनन्नु हिडिदु क्रोधदिन्द अवन हल्लुगळन्नु उदुरिसिबिट्टनु. ॥37॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-In ten paces he overtook, and with force caught hold of, the king of Kalingas and made his teeth drop down which he showed in laughing at him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3830,6 +3830,11 @@ In ten paces he overtook, and with force caught hold of, the king of Kalingas an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Many others had their arms, thighs, heads, broken, were bathed in blood and struck by Balarama with Parigha and took to flight in fear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3896,11 +3901,6 @@ In ten paces he overtook, and with force caught hold of, the king of Kalingas an
 बलरामनु तन्न परिघायुधद एटुगळिन्द इतर राजर भुज, तॊडॆ, तलॆगळन्नु बडिदु हाकिदनु. अवरॆल्लरू रक्तदिन्द तॊय्दुहोगि भयदिन्द अल्लिन्द ओडि होदरु. ॥38॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Many others had their arms, thighs, heads, broken, were bathed in blood and struck by Balarama with Parigha and took to flight in fear.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3910,6 +3910,11 @@ Many others had their arms, thighs, heads, broken, were bathed in blood and stru
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When Rukmin, the brother-in-law, was thus down, Hari did not say anything for or against lest the affection of Rukmini or Bala should be lost.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3995,11 +4000,6 @@ Many others had their arms, thighs, heads, broken, were bathed in blood and stru
 परीक्षितने! भगवान् श्रीकृष्णनु - बलरामनन्नु समर्थिसिदरॆ रुक्मिणिगॆ आसमाधानवागबहुदु. रुक्मिय वधॆयु सरियल्लवॆन्दु हेळिदरॆ बलरामनु सिट्टागुवनु. ऎन्दु योचिसि भाव मैदुनन मृत्युविन विषयदल्लि एनन्नू हेळदॆ मौनवागिद्दनु. ॥39॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When Rukmin, the brother-in-law, was thus down, Hari did not say anything for or against lest the affection of Rukmini or Bala should be lost.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4011,6 +4011,11 @@ When Rukmin, the brother-in-law, was thus down, Hari did not say anything for or
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Being accomplished of all their purposes, then they set Anirudha with the new bride in a chariot and made their journey to Dwaraka: Balarama and all other Dasarhas, dependents of Madhusudana, departed from Bhojakata.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4142,10 +4147,5 @@ Even though Rukmiṇī was very dear to all the Dāśārhas, her brother Rukmī 
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे  
 अनिरुद्धविवाहे रुक्मिवधो नामैकषष्टितमोऽध्यायः ॥61॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Being accomplished of all their purposes, then they set Anirudha with the new bride in a chariot and made their journey to Dwaraka: Balarama and all other Dasarhas, dependents of Madhusudana, departed from Bhojakata.
 </details>
 </details>

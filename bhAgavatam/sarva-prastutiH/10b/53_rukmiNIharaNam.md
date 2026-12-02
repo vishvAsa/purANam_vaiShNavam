@@ -54,6 +54,11 @@ Sri Krishna visits the city of Vidarbha and carries away Rukmini.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Having listened to the message of Vaidarbhi, He took the brahmin by the hand and with a smile said this (to the brahmin):—
+</details>
+
 <details><summary>मूलम्</summary>
 
 वैदर्भ्याः स तु सन्देशं निशम्य यदुनन्दनः।  
@@ -148,11 +153,6 @@ Sri Krishna visits the city of Vidarbha and carries away Rukmini.
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! विदर्भ राजपुत्रियाद रुक्मिणिय ई सन्देशवन्नु केळि यदुवंशजनाद श्रीकृष्णनु तन्न कैयिन्द ब्राह्मणन कैयन्नु हिडिदुकॊण्डु नगुत्ता इन्तॆन्दनु. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— Having listened to the message of Vaidarbhi, He took the brahmin by the hand and with a smile said this (to the brahmin):—
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -167,6 +167,11 @@ Sri Suka said:— Having listened to the message of Vaidarbhi, He took the brahm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord said:--- (O good brahmin: just as Rukmini has always set her heart on Me), so also My heart is with. her and I have no wink of sleep in the night: I know that, through hatred, Rukmi obstructs her marrying Me.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -274,11 +279,6 @@ Sri Suka said:— Having listened to the message of Vaidarbhi, He took the brahm
 भगवान् श्रीकृष्णनु हेळिदनु — ब्राह्मणोत्तमरे! विदर्भराजकुमारियु नन्नन्नु बयसुवन्तॆये नानु आकॆयन्नु बयसुत्तिरुवॆनु. नन्न मनस्सु अवळल्ले नॆलॆसिबिट्टिदॆ. रात्रियल्लि ननगॆ निद्दॆये बरुवुदिल्ल. रुक्मियु द्वेषदिन्द नन्न विवाहवन्नु तडॆयुत्तिद्दानॆ ऎम्बुदन्नु नानु बल्लॆनु. ॥2॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord said:--- (O good brahmin: just as Rukmini has always set her heart on Me), so also My heart is with. her and I have no wink of sleep in the night: I know that, through hatred, Rukmi obstructs her marrying Me.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -288,6 +288,11 @@ The Lord said:--- (O good brahmin: just as Rukmini has always set her heart on M
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+I shall crush the wicked princes in battle, and, as the flaming fire is churned out of the wood, bring away Rukmini who is devoted to Me and faultless.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -394,11 +399,6 @@ When latent fire is aroused in wood, the fire bursts forth, consuming the wood i
 आदरॆ विप्रोत्तमरे! ऎरडु अरणिगळन्नु मथिसि अग्नियन्नु हॊरतरुवन्तॆये युद्धदल्लि हॆसरान्त क्षत्रिय कुलकलङ्कराद शिशुपाल, जरासन्धरे मॊदलादवरन्नु मथिसि नन्नल्लिये आसक्तळागिरुव परमसुन्दरियाद रुक्मिणियन्नु करॆतरुत्तेनॆ. ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-I shall crush the wicked princes in battle, and, as the flaming fire is churned out of the wood, bring away Rukmini who is devoted to Me and faultless.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -416,6 +416,11 @@ I shall crush the wicked princes in battle, and, as the flaming fire is churned 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:- Ascertaining the star under which the marriage was to take place, Madhusudana ordered the charioteer, ‘O Daruka, get My car ready at once’.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -524,11 +529,6 @@ I shall crush the wicked princes in battle, and, as the flaming fire is churned 
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — मधुसूदन श्रीकृष्णनु ब्राह्मणनिगॆ हीगॆ हेळि रुक्मिणिय विवाहद मुहूर्तवन्नु अवनिन्द तिळिदुकॊण्डु प्रयाणक्कागि रथवन्नु बेगने सिद्धगॊळिसुवन्तॆ सारथियाद दारुकनिगॆ हेळिदनु. ॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:- Ascertaining the star under which the marriage was to take place, Madhusudana ordered the charioteer, ‘O Daruka, get My car ready at once’.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -538,6 +538,11 @@ Sri Suka said:- Ascertaining the star under which the marriage was to take place
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He brought up the chariot with the four horses Saibya, Sugriva, Meghapushpa and Balahaka and stood before Him with his hands folded.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -647,11 +652,6 @@ pāṇḍuro hi balāhakaḥ*
 दारुकनु भगवन्तन रथक्कॆ शैब्य-सुग्रीव-मेघ पुष्प मत्तु बलाहकगळॆम्ब दिव्य कुदुरॆगळन्नु हूडि, सज्जुगॊळिसि कै जोडिसिकॊण्डु श्रीकृष्णन मुन्दॆ निन्तुकॊण्डनु.॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He brought up the chariot with the four horses Saibya, Sugriva, Meghapushpa and Balahaka and stood before Him with his hands folded.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -661,6 +661,11 @@ He brought up the chariot with the four horses Saibya, Sugriva, Meghapushpa and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Krishna mounted the chariot with the brahmin, and with His swift horses marched in one night from Anartas to Vidarbhas.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -750,11 +755,6 @@ _________________
 शौरियु मॊदलु ब्राह्मणनन्नु रथदल्लि हत्तिसि, तानू रथारूढनागि शीघ्रगामिगळाद कुदुरॆगळ मूलक ऒन्दे रात्रियल्लि आनर्तदेशदिन्द विदर्भदेशक्कॆ बन्दु तलुपिदनु. ॥6॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Krishna mounted the chariot with the brahmin, and with His swift horses marched in one night from Anartas to Vidarbhas.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -764,6 +764,11 @@ Krishna mounted the chariot with the brahmin, and with His swift horses marched 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Yielding through affection to his son’s wishes, the king of Kundina caused all the ritualistic processes to be observed with the idea of giving her to Sisupala.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -858,11 +863,6 @@ Krishna mounted the chariot with the brahmin, and with His swift horses marched 
 कुण्डिननरेशनाद भीष्मकनु तन्न मगनाद रुक्मिय मेलिन व्यामोहदिन्द अवन मातिनन्तॆ तन्न कन्यॆयाद रुक्मिणियन्नु शिशुपालनिगॆ कॊट्टु मदुवॆमाडलु विवाहोत्सवद सिद्धतॆगळन्नु माडतॊडगिदनु. ॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Yielding through affection to his son’s wishes, the king of Kundina caused all the ritualistic processes to be observed with the idea of giving her to Sisupala.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -872,6 +872,11 @@ Yielding through affection to his son’s wishes, the king of Kundina caused all
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 8–9)</summary>
+
+The streets of the city were well moistened with water and decorated with banners and pennons, crowded with men and women, the inmates of splendid mansions, perfumed with smokes of Aguru, who also decked themselves with garlands, spices and sandal, flowers and ornaments and were clad in spotless white silks.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -979,11 +984,6 @@ When earthen roads are sprinkled with water, the dust settles down and the road 
 कुण्डिन नगरद राजबीदिगळन्नु, नाल्कु बीदिगळु सेरुव चौकगळन्नु, गुडिसि सारिसि, गन्धोदकवन्नु ऎरचलागित्तु. चित्र-विचित्रवाद ध्वजगळिन्दलू, पताकॆगळिन्दलू, तोरणगळिन्दलू सिङ्गरिसित्तु. ॥80॥
 </details>
 </details>
-
-<details><summary>Subba Rau (vv. 8–9)</summary>
-
-The streets of the city were well moistened with water and decorated with banners and pennons, crowded with men and women, the inmates of splendid mansions, perfumed with smokes of Aguru, who also decked themselves with garlands, spices and sandal, flowers and ornaments and were clad in spotless white silks.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1061,6 +1061,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 10–11)</summary>
+
+Having worshipped the Pitris and the gods as well as brahmins according to sastra, O king, and properly fed the brahmins, he made them pronounce their benedictions over the beautiful bride, after she had her bath and gone through other auspicious preliminaries and been adorned with two new cloths and excellent ornaments.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1164,11 +1169,6 @@ _________________
 
 परीक्षितने! महाराजनाद भीष्मकनु देव-पितृगळन्नु यथाविधियागि पूजिसि ब्राह्मणरिगॆ भोजनवन्नु माडिसि, नियमानुसार स्वस्तिवाचनवन्नु माडिसिदनु. ॥10॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 10–11)</summary>
-
-Having worshipped the Pitris and the gods as well as brahmins according to sastra, O king, and properly fed the brahmins, he made them pronounce their benedictions over the beautiful bride, after she had her bath and gone through other auspicious preliminaries and been adorned with two new cloths and excellent ornaments.
 </details>
 </details>
 
@@ -1326,6 +1326,11 @@ According to Śrīla Viśvanātha Cakravartī, only spotless clothing fresh off 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Great brahmins pronounced mantras of the three Vedas, Sama, Rig and Yajus, for the welfare of the bride, and the family priest, versed in Atharvaveda, poured oblations into the fire for the prosperity of the house and to ward off all evil influences.
+</details>
+
 <details><summary>मूलम्</summary>
 
 चक्रुः सामर्ग्यजुर्मन्त्रैर्वध्वा रक्षां द्विजोत्तमाः।  
@@ -1424,11 +1429,6 @@ According to Śrīla Viśvanātha Cakravartī, only spotless clothing fresh off 
 द्विजश्रेष्ठरु ऋग्यजुः साम मन्त्रगळिन्द नववधुविगॆ रक्षाबन्धनवन्नु माडिदरु. अथर्व वेदद विद्वांसराद पुरोहितरु ग्रहशान्तिगागि होमवन्नु माडिदरु. ॥12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Great brahmins pronounced mantras of the three Vedas, Sama, Rig and Yajus, for the welfare of the bride, and the family priest, versed in Atharvaveda, poured oblations into the fire for the prosperity of the house and to ward off all evil influences.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1438,6 +1438,11 @@ Great brahmins pronounced mantras of the three Vedas, Sama, Rig and Yajus, for t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The king, who was first among those versed in sastras, bestowed on brahmins gold, silver, cloths and sesamum seeds mixed with sugar and also cows.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1524,11 +1529,6 @@ _________________
 विधिनियमगळन्नु बल्लवरल्लि श्रेष्ठनाद भीष्मकमहाराजनु ब्राह्मणरिगॆ चिन्नवन्नु, बॆळ्ळियन्नु, वस्त्रगळन्नु, बॆल्लदॊडनॆ सेरिसिद ऎळ्ळन्नु, गोवुगळन्नु दानमाडिदनु.॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The king, who was first among those versed in sastras, bestowed on brahmins gold, silver, cloths and sesamum seeds mixed with sugar and also cows.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1538,6 +1538,11 @@ The king, who was first among those versed in sastras, bestowed on brahmins gold
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Similarly Damaghosha, king of Chedis, got brahmins versed in mantras to do for his son all that was proper and auspicious for the festive occasion of his marriage.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1643,11 +1648,6 @@ The king, who was first among those versed in sastras, bestowed on brahmins gold
 इदे रीतियल्लि चेदिराजनाद दमघोषनू तन्न मगनाद शिशुपालन विवाहद सम्बन्धवागि मन्त्रज्ञराद ब्राह्मणरिन्द माङ्गलिक कर्मगळन्नु माडिसिदनु. ॥14॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Similarly Damaghosha, king of Chedis, got brahmins versed in mantras to do for his son all that was proper and auspicious for the festive occasion of his marriage.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1657,6 +1657,11 @@ Similarly Damaghosha, king of Chedis, got brahmins versed in mantras to do for h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+And He went to the city of Kundina, followed by regiments of proud elephants and chariots hung with wreaths of gold and by numerous footmen and horses.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1745,11 +1750,6 @@ Similarly Damaghosha, king of Chedis, got brahmins versed in mantras to do for h
 
 अनन्तर मदोदकवन्नु सुरिसुत्तिद्द गजसैन्यदिन्दलू, सुवर्णमालॆगळिन्द विभूषितवागिद्द रथसैन्यदिन्दलू, पदाति, अश्वसैन्यदिन्दलू कूडिकॊण्डु कुण्डिननगरक्कॆ बन्दु तलुपिदनु. ॥15॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-And He went to the city of Kundina, followed by regiments of proud elephants and chariots hung with wreaths of gold and by numerous footmen and horses.
 </details>
 </details>
 
@@ -1861,6 +1861,13 @@ And He went to the city of Kundina, followed by regiments of proud elephants and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau (vv. 16–17)</summary>
+
+The king of Vidarbhas went forth to meet him and gladly gave him due reception and lodged him in a separate mansion appointed for the purpose.
+
+Thither came Salva, Jarasandha, Dantavaktra, Viduratha, Paundraka and others in thousands, all who formed Chaidya's party.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत्र [^m24]साल्वो जरासन्धो दन्तवक्त्रो वि[^m25]दूरथः।  
@@ -1943,13 +1950,6 @@ Those familiar with the history of Lord Kṛṣṇa’s life will immediately re
 शिशुपालन कडॆयवरागि शाल्व, जरासन्ध, दन्तवक, विदूरथ, पौण्ड्रक मॊदलाद साविरारु राजरु आगमिसिद्दरु. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau (vv. 16–17)</summary>
-
-The king of Vidarbhas went forth to meet him and gladly gave him due reception and lodged him in a separate mansion appointed for the purpose.
-
-Thither came Salva, Jarasandha, Dantavaktra, Viduratha, Paundraka and others in thousands, all who formed Chaidya's party.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1959,6 +1959,11 @@ Thither came Salva, Jarasandha, Dantavaktra, Viduratha, Paundraka and others in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+All those that hated Krishna and Rama were prepared to secure the bride to Chaidya: and they said to themselves, "If with Rama and other Yadus, Krishna should come and take her away, 19. “We shall all jointly fight with him.”—Having thus made up their mind, all those kings arrived with their complete complement of strength (forces) and vehicles.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2035,11 +2040,6 @@ The word *saṁhatāḥ,* which normally means “bound tightly together,” may
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-All those that hated Krishna and Rama were prepared to secure the bride to Chaidya: and they said to themselves, "If with Rama and other Yadus, Krishna should come and take her away, 19. “We shall all jointly fight with him.”—Having thus made up their mind, all those kings arrived with their complete complement of strength (forces) and vehicles.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१८]: समर्थ-
@@ -2104,6 +2104,11 @@ All those that hated Krishna and Rama were prepared to secure the bride to Chaid
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 20–21)</summary>
+
+The glorious (powerful) Balarama heard of the great preparations of the opposite party and of Krishna’s going alone to bring away the bride, and expecting strife and confusion and full of fraternal affection, he made haste to Kundina with a very large army of elephants, horses, chariots and infantry.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2195,11 +2200,6 @@ All those that hated Krishna and Rama were prepared to secure the bride to Chaid
 </details>
 </details>
 
-<details><summary>Subba Rau (vv. 20–21)</summary>
-
-The glorious (powerful) Balarama heard of the great preparations of the opposite party and of Krishna’s going alone to bring away the bride, and expecting strife and confusion and full of fraternal affection, he made haste to Kundina with a very large army of elephants, horses, chariots and infantry.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१९]: बलोद्यमम्
@@ -2278,6 +2278,11 @@ The glorious (powerful) Balarama heard of the great preparations of the opposite
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+The most beautiful daughter of Bhishma, yearning for the arrival of Hari and not seeing the brahmin return, began to think with great anxiety.
+</details>
+
 <details><summary>मूलम्</summary>
 
 भीष्मकन्या वरारोहा काङ्क्षन्त्यागमनं हरेः।  
@@ -2354,11 +2359,6 @@ _________________
 इत्त परमसुन्दरियाद रुक्मिणियु भगवान् श्रीकृष्णन शुभागमनद प्रतीक्षॆ माडुत्तिद्दळु. श्रीकृष्णन समाचारवन्नु ननगॆ यारु तिळिसुवरु? सन्देशवन्नु कॊण्डुहोद ब्राह्मणनु इन्नू बन्दिल्ल! हीगॆ योचिसुत्ता चिन्तातुरळादळु. ॥22॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The most beautiful daughter of Bhishma, yearning for the arrival of Hari and not seeing the brahmin return, began to think with great anxiety.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2369,6 +2369,11 @@ The most beautiful daughter of Bhishma, yearning for the arrival of Hari and not
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“Ah! There is but a space of nine hours before celebration; I am of poor merit: Pundarikaksha has not as yet come: I do not know the cause; that brahmin, too, who bore my message has not yet returned.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2485,11 +2490,6 @@ It is apparent from this verse, as confirmed by Śrīla Śrīdhara Svāmī, that
 अय्यो! निर्भाग्यळाद नन्न विवाहक्कॆ केवल ऒन्दु रात्रिमात्र उळिदिदॆ. आदरॆ नन्न जीवनसर्वस्वनाद कमलनयन भगवन्तनु इन्नू आगमिसलिल्लवल्ल! इदर कारणवेनिरबहुदु? तिळियदागिदॆ. इष्टे अल्ल; नन्न सन्देशवन्नु कॊण्डु होद विप्रोत्तमनु इन्नू बन्दिल्लवल्ल! ॥23॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“Ah! There is but a space of nine hours before celebration; I am of poor merit: Pundarikaksha has not as yet come: I do not know the cause; that brahmin, too, who bore my message has not yet returned.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2499,6 +2499,11 @@ It is apparent from this verse, as confirmed by Śrīla Śrīdhara Svāmī, that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“Is it possible that the faultless Lord sees some defect in me and so would not come with proper preparations to take my hand?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2595,11 +2600,6 @@ Princess Rukmiṇī boldly invited Śrī Kṛṣṇa to kidnap her. When Rukmi�
 परिशुद्ध हृदयनाद भगवान् श्रीकृष्णनेनादरू नन्नल्लि यावुदादरू जुगुप्सितवाद व्यवहारवन्नु कण्डु नन्न पाणिग्रहणक्कॆ, प्रयत्निसदॆ इरुवुदु अवनु इल्लिगॆ बारदिरुव कारणवागिरबहुदे? ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“Is it possible that the faultless Lord sees some defect in me and so would not come with proper preparations to take my hand?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2609,6 +2609,11 @@ Princess Rukmiṇī boldly invited Śrī Kṛṣṇa to kidnap her. When Rukmi�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“To my unfortunate self, the Maker, the Supreme Lord, is not favourable: nor does the goddess Gauri, the better half of Rudra, the chaste Parvati, look on me with favour.”
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2730,11 +2735,6 @@ Thus the *ācārya,* with realized poetic sensitivity, interprets the various na
 निश्चयवागियू नानु दुर्भाग्यळे सरि. ब्रह्मनागली, परशिवनागली ननगॆ अनुकूलरागिल्ल. रुद्रपत्नियाद गिरिराज कुमारियाद पार्वतियू नन्न विषयदल्लि विमुखळागिद्दाळॆयो एनो? ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“To my unfortunate self, the Maker, the Supreme Lord, is not favourable: nor does the goddess Gauri, the better half of Rudra, the chaste Parvati, look on me with favour.”
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2744,6 +2744,11 @@ Thus the *ācārya,* with realized poetic sensitivity, interprets the various na
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With such anxious thoughts, the young bride with her heart possessed by Govinda, still quite aware of the time, shut her eyes confused with tears.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2862,11 +2867,6 @@ Thus the *ācārya,* with realized poetic sensitivity, interprets the various na
 परीक्षितने! गोविन्दनिन्द अपहरिसल्पट्ट मनस्सुळ्ळ रुक्मिणीदेवियु हीगॆ चिन्तिसुत्ता, ‘इन्नू समयविदॆयल्ल!’ ऎन्दु तिळिदु कण्णीरिनिन्द तुम्बिद तन्न कङ्गळन्नु हागॆये मुच्चिकॊण्डळु. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With such anxious thoughts, the young bride with her heart possessed by Govinda, still quite aware of the time, shut her eyes confused with tears.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2876,6 +2876,11 @@ With such anxious thoughts, the young bride with her heart possessed by Govinda,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Of the bride that was so anxiously expecting the arrival of Govinda, the left thigh, arm and eyes throbbed, auguring happy news.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2980,11 +2985,6 @@ With such anxious thoughts, the young bride with her heart possessed by Govinda,
 परीक्षितने! हीगॆ रुक्मिणियु भगवान् श्रीकृष्णन शुभागमनवन्नु प्रतीक्षॆ माडुत्तिद्दाले आकॆय ऎडतॊडॆ, भुज, कण्णुगळु अदुरतॊडगिदवु. अवु प्रियतमन आगमनद प्रियवार्तॆयन्नु सूचिसुत्तिद्दवु.॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Of the bride that was so anxiously expecting the arrival of Govinda, the left thigh, arm and eyes throbbed, auguring happy news.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2994,6 +2994,11 @@ Of the bride that was so anxiously expecting the arrival of Govinda, the left th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Instantly the same brahmin, directed by Krishna, stood before the princess in the harem.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3096,11 +3101,6 @@ According to Śrīla Śrīdhara Svāmī, Śrī Kṛṣṇa had reached the garde
 अष्टरल्लिये भगवान् श्रीकृष्णनु कळिसिरुव आ ब्राह्मणनु बन्दु अन्तःपुरदल्लिद्द राजकुमारि रुक्मिणियन्नु ध्यानमग्नळाद यारो देविये आगिरुवळो ऎम्बन्तॆ नोडिदनु. ॥28॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Instantly the same brahmin, directed by Krishna, stood before the princess in the harem.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3110,6 +3110,11 @@ Instantly the same brahmin, directed by Krishna, stood before the princess in th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Versed in reading indications she observed him to be cheerful in his face and steps and asked him with a bright smile.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3196,11 +3201,6 @@ Instantly the same brahmin, directed by Krishna, stood before the princess in th
 साध्वियाद रुक्मिणियु - ब्राह्मणन मुखवु प्रफुल्लितवागिदॆ. मुखदल्लि, मनस्सिनल्लि यावुदे अळुकू इल्लद अवनन्नु नोडि लक्षण शास्त्रवन्नु तिळिदिद्द आकॆयु तन्न कार्यवु सिद्धि यागिरुवुदॆन्दु निश्वयिसि, प्रसन्नवदनॆयागि ब्राह्मणोत्तमनल्लि होद कार्यवेनायितॆन्दु केळिदळु. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Versed in reading indications she observed him to be cheerful in his face and steps and asked him with a bright smile.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3210,6 +3210,11 @@ Versed in reading indications she observed him to be cheerful in his face and st
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He informed her that Yadu’s son (Krishna) was come and assured her of His firm promise to accept her and that he himself was actually brought by Krishna in His car.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3301,11 +3306,6 @@ Versed in reading indications she observed him to be cheerful in his face and st
 आग भूसुरोत्तमनु - ‘भगवान् श्रीकृष्णनु इल्लिगॆ दयमाडिसिरुवनु’ ऎन्दु निवेदिसिकॊण्डु श्रीकृष्णनन्नु बहळवागि प्रशंसिसिदनु. राजकुमारिये! निन्नन्नु कॊण्डुहोगुवुदागि सत्यप्रतिज्ञॆयन्नु माडिरुवनॆन्दू तिळिसिदनु. ॥30॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He informed her that Yadu’s son (Krishna) was come and assured her of His firm promise to accept her and that he himself was actually brought by Krishna in His car.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3315,6 +3315,11 @@ He informed her that Yadu’s son (Krishna) was come and assured her of His firm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Perfectly certain of His arrival, Vaidarbhi of joyous heart, could not find anything worth conferring on the brahmin and only made her obeisance to him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3406,11 +3411,6 @@ He informed her that Yadu’s son (Krishna) was come and assured her of His firm
 भगवन्तन शुभागमनद वार्तॆयन्नु केळि रुक्मिणीदेविय हृदय आनन्द तुन्दिलवायितु. आकॆयु इदक्कॆ बदलागि ब्राह्मणनिगॆ भगवन्तनल्लदॆ बेरॆ यावुदू प्रियवल्लद कारणदिन्द अवनिगॆ केवल भक्तियिन्द नमस्कारवन्नु माडिदळु. ॥31॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Perfectly certain of His arrival, Vaidarbhi of joyous heart, could not find anything worth conferring on the brahmin and only made her obeisance to him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3420,6 +3420,11 @@ Perfectly certain of His arrival, Vaidarbhi of joyous heart, could not find anyt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On hearing that Rama and Krishna had come desirous of witnessing the marriage of his daughter, Bhishmaka went forth, with proper presents and with blowing trumpets, to receive them.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3501,11 +3506,6 @@ Perfectly certain of His arrival, Vaidarbhi of joyous heart, could not find anyt
 भगवान् श्रीकृष्ण मत्तु बलरामरु तन्न मगळ विवाहवन्नु नॊडुव उत्सुकतॆयिन्द कुण्डिन नगरक्कॆ आगविसिरुवरॆन्दु केळिद भीष्मकनु मङ्गळ वाद्यगळ पुरस्सरवागि अवरन्नु इदिर्गॊण्डनु. ॥32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On hearing that Rama and Krishna had come desirous of witnessing the marriage of his daughter, Bhishmaka went forth, with proper presents and with blowing trumpets, to receive them.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3515,6 +3515,11 @@ On hearing that Rama and Krishna had come desirous of witnessing the marriage of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He brought Madhuparka, well washed (beautiful) cloths, and other desirable presents and duly honoured them.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3594,11 +3599,6 @@ On hearing that Rama and Krishna had come desirous of witnessing the marriage of
 मत्तॆ मधुपर्कदिन्दलू, शुभ्र वस्त्रगळिन्दलू, अभीष्टवाद काणिकॆगळिन्दलू अवरन्नु विधिपूर्वकवागि पूजिसिदनु. ॥33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He brought Madhuparka, well washed (beautiful) cloths, and other desirable presents and duly honoured them.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3608,6 +3608,11 @@ He brought Madhuparka, well washed (beautiful) cloths, and other desirable prese
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The noble-minded Bhishmaka arranged for their accomodation sufficiently spacious lodgings in the garden on the outskirts of Kundina for the reason that the city was overcrowded with Jarasandha and other kings, as well as for due hospitality to them and to their forces.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3722,11 +3727,6 @@ He brought Madhuparka, well washed (beautiful) cloths, and other desirable prese
 मेधावियाद भीष्मकनु श्रीकृष्ण-बलरामरिगू मत्तु अवरॊडनॆ बन्दिद्द सैनिकरिगू समस्त सामग्रिगळिन्द कूडिद सुन्दरवाद बिडारगळन्नु कल्पिसिकॊट्टु योग्यरीतियिन्द आतिथ्य-सत्कार माडिदनु. ॥34॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The noble-minded Bhishmaka arranged for their accomodation sufficiently spacious lodgings in the garden on the outskirts of Kundina for the reason that the city was overcrowded with Jarasandha and other kings, as well as for due hospitality to them and to their forces.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3736,6 +3736,11 @@ The noble-minded Bhishmaka arranged for their accomodation sufficiently spacious
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Similarly, for the convenience and comforts of all the princes that had assembled, the king Bhishmaka arranged according to their rank, age, importance and wealth (custom), affording them all that was desired.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3802,11 +3807,6 @@ The noble-minded Bhishmaka arranged for their accomodation sufficiently spacious
 हीगॆ भीष्मक महाराजनु तन्न आह्वानदन्तॆ बन्दिरुव राजरॆल्लरन्नू अवरवर पराक्रम, वयस्सु, बल, धन इवुगळिगनुसारवागि अवरु बयसिद वस्तुगळॆल्लवन्नु कॊट्टु बहळवागि सत्करिसिदनु. ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Similarly, for the convenience and comforts of all the princes that had assembled, the king Bhishmaka arranged according to their rank, age, importance and wealth (custom), affording them all that was desired.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3816,6 +3816,11 @@ Similarly, for the convenience and comforts of all the princes that had assemble
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On hearing of Krishna's arrival the citizens of Vidarbha went out and drank of His lotus-like face with their eyes as if with their joined hands.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3894,11 +3899,6 @@ Similarly, for the convenience and comforts of all the princes that had assemble
 भगवान् श्रीकृष्णनु तम्म नगरक्कॆ बन्दिरुवनॆन्दु केळिदाग नगरवासिगळु भगवन्तन निवासस्थानक्कॆ बन्दु तम्म कण्णुगळॆम्ब बॊगसॆगळिन्द श्रीकृष्णन मुखारविन्दद मधुर मकरन्दरसवन्नु पानमाडतॊडगिदरु. ॥36॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On hearing of Krishna's arrival the citizens of Vidarbha went out and drank of His lotus-like face with their eyes as if with their joined hands.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3908,6 +3908,11 @@ On hearing of Krishna's arrival the citizens of Vidarbha went out and drank of H
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+They said, "Rukmini is fit to be the consort only of this Krishna and not of any other, and He alone, of faultless nature, is the most worthy consort of Bhaishmi.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3987,11 +3992,6 @@ According to Śrīla Viśvanātha Cakravartī, this text combines statements mad
 अवरु परस्पर हीगॆ मातनाडिकॊळ्ळुत्तिद्दरु - नम्म रुक्मिणियु इवन अर्धाङ्गियागलु योग्यळे आगिद्दाळॆ. ई परम पवित्रमूर्तियाद श्यामसुन्दरने रुक्मिणिगॆ योग्यपतियागिद्दानॆ. ॥37॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-They said, "Rukmini is fit to be the consort only of this Krishna and not of any other, and He alone, of faultless nature, is the most worthy consort of Bhaishmi.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4001,6 +4001,11 @@ They said, "Rukmini is fit to be the consort only of this Krishna and not of any
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"For the sake of any little merit we have, may Achyuta, the Creator of the three worlds, be gracious unto us and accept the hand of Vaidarbhi!"
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4097,11 +4102,6 @@ The devoted citizens of Vidarbha lovingly offered their entire stock of pious cr
 नावेनादरू हिन्दिन जन्मदल्लि अथवा ई जन्मदल्लि एनादरू सत्कर्म माडिद्दरॆ, त्रैलोक्य विधातनाद भगवन्तनु नम्म मेलॆ प्रसन्ननागि श्यामसुन्दर श्रीकृष्णने विदर्भ राजकुमारि रुक्मिणिय पाणिग्रहण माडि अनुग्रहिसलि. ॥38॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"For the sake of any little merit we have, may Achyuta, the Creator of the three worlds, be gracious unto us and accept the hand of Vaidarbhi!"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4111,6 +4111,11 @@ The devoted citizens of Vidarbha lovingly offered their entire stock of pious cr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Bound to her with ties of affection the citizens expressed themselves thus and the bride went from the harem to the shrine of Ambika guarded by soldiers.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4194,11 +4199,6 @@ The devoted citizens of Vidarbha lovingly offered their entire stock of pious cr
 परीक्षितने! कुण्डिनपुर निवासिगळॆल्लरू प्रेम परवशरागि मातनाडिकॊळ्ळुत्तिरुवागले राजभटरिन्द रक्षिसल्पडुत्तिद्द मदुवणगित्तियु अन्तःपुरदिन्द हॊरटु अम्बिकालयक्कॆ देविय पूजॆगागि हॊरटळु. ॥39॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Bound to her with ties of affection the citizens expressed themselves thus and the bride went from the harem to the shrine of Ambika guarded by soldiers.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4208,6 +4208,11 @@ Bound to her with ties of affection the citizens expressed themselves thus and t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Deeply contemplating the lotus-like feet of Mukunda she walked on foot to see (and worship) the tender feet of Parvati, (and Krishna also came in attended by a few followers).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4311,11 +4316,6 @@ Bound to her with ties of affection the citizens expressed themselves thus and t
 रुक्मिणियादरो श्रीकृष्णन चरणकमगळन्ने ध्यानिसुत्ता, भगवति भवानिय पद पल्लवगळन्नु सन्दर्शिसलु काल्नडिगॆयिन्दले देवालयक्कॆ होदळु. ॥40॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Deeply contemplating the lotus-like feet of Mukunda she walked on foot to see (and worship) the tender feet of Parvati, (and Krishna also came in attended by a few followers).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4326,6 +4326,11 @@ Deeply contemplating the lotus-like feet of Mukunda she walked on foot to see (a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Together with the mothers, in perfect silence, with companions, guarded by soldiers heroic, well-prepared and with drawn-up swords, (and with chamberlains bent with age, with their noisily rattling canes): then Mridanga, Sankha, Panava, and Toorya (trumpets) were beaten and sounded.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4394,11 +4399,6 @@ Deeply contemplating the lotus-like feet of Mukunda she walked on foot to see (a
 मौनवागिद्द आकॆयु मातृवर्गदवरिन्द परिवृतळागिद्दळु. आयुधगळन्नुधरिसि सन्नद्धराद शूर राजभटरु सुत्तलू आकॆयन्नु रक्षिसुत्तिद्दरु. भेरि, मृदङ्ग, शङ्ख, पणव, तूर्य - मॊदलाद मङ्गळवाद्यगळु मॊळगुत्तिद्दवु. ॥41॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Together with the mothers, in perfect silence, with companions, guarded by soldiers heroic, well-prepared and with drawn-up swords, (and with chamberlains bent with age, with their noisily rattling canes): then Mridanga, Sankha, Panava, and Toorya (trumpets) were beaten and sounded.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4408,6 +4408,11 @@ Together with the mothers, in perfect silence, with companions, guarded by soldi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thousands of dancing women carried various offerings and articles of worship; and also brahmins' wives well adorned with garlands of flowers, perfumes, cloths and ornaments went with her.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4492,11 +4497,6 @@ _________________
 हलवारु ब्राह्मणपत्नियरु पुष्पमालॆगळिन्दलू, चन्दनादि सुगन्ध द्रव्यगळिन्दलू, वस्त्राभरणगळिन्दलू अलङ्करिसिकॊण्डु जॊतॆ-जॊतॆयल्ले होगुत्तिद्दरु. अनेक प्रकारद काणिकॆगळन्नु, पूजा सामग्रिगळन्नु ऎत्तिकॊण्डु साविरारु वाराङ्गनॆयरु वधुवन्नु हिम्बालिसुत्तिद्दरु. ॥42॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thousands of dancing women carried various offerings and articles of worship; and also brahmins' wives well adorned with garlands of flowers, perfumes, cloths and ornaments went with her.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4506,6 +4506,11 @@ Thousands of dancing women carried various offerings and articles of worship; an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Songsters, musicians went playing upon their instruments and Vandins, Sutas, Magadhas were singing and praising round the bride.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4546,11 +4551,6 @@ Thousands of dancing women carried various offerings and articles of worship; an
 गायकरु गान माडुत्तिद्दरु. वाद्यगाररु वाद्यगळन्नु नुडिसुत्ता सागिद्दरु. सूत-मागध-वन्दीजनरु वधुविन सुत्तलू जयकार माडुत्ता बिरुदावळिगळन्नु उघ्घडिसुत्तिद्दरु. ॥43॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Songsters, musicians went playing upon their instruments and Vandins, Sutas, Magadhas were singing and praising round the bride.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4560,6 +4560,11 @@ Songsters, musicians went playing upon their instruments and Vandins, Sutas, Mag
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On reaching the shrine of the goddess, she washed her tender hands and feet; purified with Achamana, with a serene mind, she went into the presence of the goddess (and prayed thus):
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4649,11 +4654,6 @@ Songsters, musicians went playing upon their instruments and Vandins, Sutas, Mag
 देविय मन्दिरवन्नु तलुपिद रुक्मिणियु कमलदन्तिरुव सुकोमलवाद कै-कालुगळन्नु तॊळॆदु, आचमन माडि, अन्तर्बाह्यशुद्धळागि, शान्तभावदिन्द कूडिकॊण्डु अम्बिकॆय मन्दिरवन्नु प्रवेशिसिदळु. ॥44॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On reaching the shrine of the goddess, she washed her tender hands and feet; purified with Achamana, with a serene mind, she went into the presence of the goddess (and prayed thus):
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4663,6 +4663,11 @@ On reaching the shrine of the goddess, she washed her tender hands and feet; pur
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"O Ambika, I constantly worship Thee, the auspicious goddess, and Thy children: May the glorious Krishna become my consort! May that wish of mine meet with Thy approval."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4751,11 +4756,6 @@ According to the *ācāryas,* here the term *bhavānvitām* indicates that in th
 जॊतॆगिद्द अनेक विधि-विधानगळन्नु बल्ल हिरिय ब्राह्मण मुत्तैदॆयरु भगवान् शङ्करन अर्धाङ्गिनियाद भवानिगॆ मत्तु भगवान् परशिवनिगॆ रुक्मिणियिन्द नमस्कारवन्नु माडिसिदरु. ॥45॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"O Ambika, I constantly worship Thee, the auspicious goddess, and Thy children: May the glorious Krishna become my consort! May that wish of mine meet with Thy approval."
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4765,6 +4765,11 @@ According to the *ācāryas,* here the term *bhavānvitām* indicates that in th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Aged brahmin ladies well aware of the due course, guided the bride in worshipping Gauri, the consort of Siva, along with Siva. [Thus praying to the god and goddess, Siva and Uma, she duly performed her worship, helped by the wives of brahmins.]
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4869,11 +4874,6 @@ According to the *ācāryas,* here the term *bhavānvitām* indicates that in th
 रुक्मिणियु भगवतियल्लि प्रार्थिसुत्ताळॆ — जगदम्बे! निन्न मडिलल्लि कुळितिरुव गणपतिगॆ मत्तु निनगॆ नानु पदे-पदे नमस्करिसुत्तेनॆ. तायॆ! भगवान् श्रीकृष्णने नन्न पतियागुवन्तॆ अनुग्रहिसि आशीर्वदिसु. ॥46॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Aged brahmin ladies well aware of the due course, guided the bride in worshipping Gauri, the consort of Siva, along with Siva. [Thus praying to the god and goddess, Siva and Uma, she duly performed her worship, helped by the wives of brahmins.]
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4883,6 +4883,11 @@ Aged brahmin ladies well aware of the due course, guided the bride in worshippin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With water, sandal, unbroken rice, with burning frankincense, with cloths, wreaths of flowers and ornaments, various offerings and articles of worship, with rows of lights, all separately arranged.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4974,11 +4979,6 @@ Aged brahmin ladies well aware of the due course, guided the bride in worshippin
 बळिक रुक्मिणियु जल, गन्ध, अक्षतॆ, वस्त्र, पुष्पहार, आभूषणगळु, धूप, दीपादिगळिन्दलू, नाना विधवाद नैवेद्यगळिन्दलू, काणिकॆगळिन्दलू, मङ्गळ आरतिगळिन्दलू अम्बिकॆयन्नु पूजिसिदळु. ॥47॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With water, sandal, unbroken rice, with burning frankincense, with cloths, wreaths of flowers and ornaments, various offerings and articles of worship, with rows of lights, all separately arranged.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4988,6 +4988,11 @@ With water, sandal, unbroken rice, with burning frankincense, with cloths, wreat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+She also worshipped *Suvasinee* women with the same things and presented to them salt, cakes, betel-leaf, sacred thread to be worn on the neck, fruits and pieces of sugarcane.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5072,11 +5077,6 @@ _________________
 अनन्तर सुमङ्गलियराद ब्राह्मण स्त्रीयरिगॆ मेलॆ हेळिद पूजा-सामग्रिगळिन्दलू, उप्पु, अपूप, ताम्बूल, कण्ठसूत्र, हण्णुगळु, कब्बु इत्यादिगळिन्दलू विधिवत्तागि पूजॆयन्नु सल्लिसिदळु. ॥48॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-She also worshipped *Suvasinee* women with the same things and presented to them salt, cakes, betel-leaf, sacred thread to be worn on the neck, fruits and pieces of sugarcane.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5086,6 +5086,11 @@ She also worshipped *Suvasinee* women with the same things and presented to them
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+To her those women gave certain things used in worshipping the goddess and added their own benedictions; and the bride bowed to them and to the queen and accepted the things offered in worship.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5196,11 +5201,6 @@ _________________
 ब्राह्मण स्त्रीयरु राजकुमारिगॆ प्रसादवन्नित्तु आशीर्वदिसिदरु. मदुमगळु ब्राह्मणियरिगू, जगदम्बॆगू नमस्करिसि प्रसादवन्नु स्वीकरिसिदळु. ॥49॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-To her those women gave certain things used in worshipping the goddess and added their own benedictions; and the bride bowed to them and to the queen and accepted the things offered in worship.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5210,6 +5210,11 @@ To her those women gave certain things used in worshipping the goddess and added
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having concluded her vow of silence she issued out of the goddess's shrine: [1 & 2. Close by there was the temple of Indra and Sachi who were also the family Deities of kings born of Vidarbha race: she went into the presence of Sachi, the beloved consort of Indra, whose feet had not been worshipped for a long time made her obeisance and returned, holding a maid servant (her nurse) with her hand radiant with a ring of rubies, (many umbrellas being held over her and many fans and chauris waving about her.) 51. Her, like unto God's *maya* captivating the heroes, with slender waist, with face looking most charming with ear-rings, a youth of eighteen, with a zone of precious jewels about her waist, with budding breast, with eyes tremulous under overhanging curls;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5320,11 +5325,6 @@ To her those women gave certain things used in worshipping the goddess and added
 
 बळिक राजकुमारियु मौनवन्नु मुरिदु रत्नखचितवाद उङ्गुरदिन्द शोभायमानवाद तन्न कैयिन्द सेवकियॊब्बळ कैयन्नु हिडिदुकॊण्डु अम्बिकागुडियिन्द हॊर बिद्दळु. ॥50॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Having concluded her vow of silence she issued out of the goddess's shrine: [1 & 2. Close by there was the temple of Indra and Sachi who were also the family Deities of kings born of Vidarbha race: she went into the presence of Sachi, the beloved consort of Indra, whose feet had not been worshipped for a long time made her obeisance and returned, holding a maid servant (her nurse) with her hand radiant with a ring of rubies, (many umbrellas being held over her and many fans and chauris waving about her.) 51. Her, like unto God's *maya* captivating the heroes, with slender waist, with face looking most charming with ear-rings, a youth of eighteen, with a zone of precious jewels about her waist, with budding breast, with eyes tremulous under overhanging curls;
 </details>
 </details>
 
@@ -5443,6 +5443,11 @@ Finally, Śrīmatī Rukmiṇī-devī felt shy as she looked from the corners of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Her, bright with pure smiles, with pearl-like teeth seeming to be tinged with red by the splendour of the lips like unto well-ripe *Bimba* fruits, walking on foot like the royal swan and most attractive by the splendour of the sonant anklets;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5583,11 +5588,6 @@ _________________
 आकॆय तुटिगळल्लि मनोहरवाद मुगुळ्नगॆ इत्तु, तॊण्डॆहण्णिनन्तिद्द अवळ तुटिय कॆम्पिनिन्द मल्लिगॆ मॊग्गुगळन्तिद्द आकॆय हल्लुगळु स्वल्प कॆम्पागि काणुत्तिद्दवु. झण-झणिसुत्तिद्द कालन्दुगॆगळ कान्तियिन्द मनोहरवागि काणुत्तिद्द कोमलवाद कालुगळिन्द राजहंसदन्तॆ नडॆयुत्तिद्दळु. रुक्मिणिय अन्तह अनुपमवाद अङ्गकान्तियन्नु नोडि अल्लिगॆ बन्द दॊड्ड-दॊड्ड यशस्वी वीररॆल्लरू मोहितरादरु. मन्मथनू भगवन्तन कार्यवन्नु साधिसिकॊडलु तन्न हूबाणगळिन्द अवर हृदयगळन्नु जर्जरितवागिसिद्दनु. ॥52॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Her, bright with pure smiles, with pearl-like teeth seeming to be tinged with red by the splendour of the lips like unto well-ripe *Bimba* fruits, walking on foot like the royal swan and most attractive by the splendour of the sonant anklets;
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5599,6 +5599,11 @@ Her, bright with pure smiles, with pearl-like teeth seeming to be tinged with re
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Her, the heroic and famous warriors who had met there to see, were severely tried by the passion she kindled in them, and were in a state of perplexity, and being deprived of their heart by her sublime smiles and bashful looks, stood, dropping down their weapons.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5690,11 +5695,6 @@ _________________
 रुक्मिणियु हीगॆ यात्रॆय व्याजदिन्द मन्दगतियिन्द नडॆयुत्ता भगवान् श्रीकृष्णनिगॆ तन्न सौन्दर्यवन्नु अर्पिसुत्तिद्दळु. आकॆय लोकोत्तरवाद मुक्तमन्दहासवन्नु हागू कुडि नोटवन्नु कण्डु बुद्धिगॆट्ट नरपतिगळु तावु हिडिदिद्द आयुधगळन्नु बिसाडि तावु कुळितिद्द रथाश्व-गजगळ मेलिन्द कॆळक्कॆ बिद्दु होदरु.॥53॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Her, the heroic and famous warriors who had met there to see, were severely tried by the passion she kindled in them, and were in a state of perplexity, and being deprived of their heart by her sublime smiles and bashful looks, stood, dropping down their weapons.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5706,6 +5706,13 @@ Her, the heroic and famous warriors who had met there to see, were severely trie
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 54–55)</summary>
+
+On seeing her who, under the pretext of pilgrimage to the shrine, was offering her beauty to Hari, those kings grew senseless and dropped down to the ground from their seats on elephants and horses, and in chariots.
+
+Thus slowly wending her steps with her feet like unto two moving lotuses and anxious to ascertain the arrival of her Lord slowly removed the overhanging locks with her left-hand fingers and, through her side-long looks took bashfully a survey of the kings that had gathered, and (there) she saw Achyuta.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5826,13 +5833,6 @@ Her, the heroic and famous warriors who had met there to see, were severely trie
 हीगॆ रुक्मिणियु भगवान् श्रीकृष्णन शुभागम नवन्नु प्रतीक्षॆ माडुत्ता कमलदन्तह सुकोमलवाद पादपद्मगळिन्द मॆल्ल-मॆल्लनॆ नडॆदुकॊण्डु होगुत्तिद्दळु. मुखवन्नु मुच्चुत्तिद्द मुङ्गुरुळुगळन्नु ऎडगै बॆरळुगळिन्द हिन्दक्कॆ, सरिसि, अल्लि बन्दिरुव राजरन्नु लज्जॆयिन्द कूडिद कडॆगण्णिनिन्द नोडुत्तिद्दळु. हागॆये आकॆगॆ श्यामसुन्दरनाद श्रीकृष्णन दर्शनवायितु. ॥54॥
 </details>
 </details>
-
-<details><summary>Subba Rau (vv. 54–55)</summary>
-
-On seeing her who, under the pretext of pilgrimage to the shrine, was offering her beauty to Hari, those kings grew senseless and dropped down to the ground from their seats on elephants and horses, and in chariots.
-
-Thus slowly wending her steps with her feet like unto two moving lotuses and anxious to ascertain the arrival of her Lord slowly removed the overhanging locks with her left-hand fingers and, through her side-long looks took bashfully a survey of the kings that had gathered, and (there) she saw Achyuta.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5844,6 +5844,11 @@ Thus slowly wending her steps with her feet like unto two moving lotuses and anx
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 55–56)</summary>
+
+The enemies looking on, Krishna bore away the princess that was eager to mount His chariot—and, having placed her in His car distinguished with Suparna and setting at naught the whole host of kings, Madhava departed thence slowly along with Rama and others, like the lion that seizes his own share and gets away from the herd of jackals.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5876,11 +5881,6 @@ Thus slowly wending her steps with her feet like unto two moving lotuses and anx
 
 राजकुमारि रुक्मिणियु रथदल्लि हत्तलु अपेक्षिसुत्तिद्दागले भगवान् श्रीकृष्णनु समस्त शत्रुगळु नोडु नोडुत्तिरुवन्तॆ रुक्मिणियन्नु ऎत्तिकॊण्डु, नूरारु राजर तलॆयन्नु मॆट्टि, गरुडध्वजदिन्द शोभिसुव तन्न रथदल्लि कुळ्ळिरिसिकॊण्डनु. ॥55॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 55–56)</summary>
-
-The enemies looking on, Krishna bore away the princess that was eager to mount His chariot—and, having placed her in His car distinguished with Suparna and setting at naught the whole host of kings, Madhava departed thence slowly along with Rama and others, like the lion that seizes his own share and gets away from the herd of jackals.
 </details>
 </details>
 
@@ -6027,6 +6027,11 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+The other kings, full of arrogance, being under the influence of Jarasandha, could not put up with that discomfiture and loss of reputation and said, "Fie upon us who, armed as we are with our bows, are deprived of our reputation by cowherds and are like unto the lions that are by deer kind deprived of their lordly position."
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^m63][^m64]तं मानिनः स्वाभिभवं यशःक्षयं परे जरासन्ध[^m65]मुखा न सेहिरे।  
@@ -6171,10 +6176,5 @@ From the last two verses of this chapter it is clear that the perverted intellig
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे  
 रुक्मिणीहरणं नाम त्रिपञ्चाशत्तमोध्यायः ॥53॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-The other kings, full of arrogance, being under the influence of Jarasandha, could not put up with that discomfiture and loss of reputation and said, "Fie upon us who, armed as we are with our bows, are deprived of our reputation by cowherds and are like unto the lions that are by deer kind deprived of their lordly position."
 </details>
 </details>

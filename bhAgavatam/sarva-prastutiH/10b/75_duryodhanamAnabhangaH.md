@@ -48,6 +48,11 @@ Duryodhana's vanity piqued by his mistakes in the sabha.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau (vv. 1–2)</summary>
+
+The king said:— At the splendid success in the Rajasuya of Ajatasatru all the kings who had met there were rejoiced, O sage, — all the kings except Duryodhana, Rishis and the gods, so we are told; O worshipful one, be pleased to tell us of its cause.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अजातशत्रोस्तं दृष्ट्वा राजसूयमहोदयम्।  
@@ -117,11 +122,6 @@ Duryodhana's vanity piqued by his mistakes in the sabha.
 
 क्वचित्पुस्तके राज्ञा सभाजिता इति श्लोकोत्तरं ‘दुर्योधनमृते पापं कलिं कुरुकुलामयम् । यो न सेहे श्रियं स्फीतां दृष्ट्वा पाण्डुसुतस्य ताम् ॥’ इति श्लोको वर्तते । तत्पक्षे सर्वे तुतुषुः कुतः, कुतो दुर्योधनो न तुतोषेति कारणमजानानो राजा पृच्छति– अजातशत्रोरिति । बहुषु पुस्तकेषु न श्लोक इति पक्षे दुर्योधनो नैव तुतोषेति किंवदन्तीं श्रुत्वा राजा तत्कारणं पृच्छति राजेतीत्यवतारणमिति ज्ञेयम् । समागताः सर्वे राजानो ये च समागता देवा ब्रह्माद्याः ॥ १ ॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 1–2)</summary>
-
-The king said:— At the splendid success in the Rajasuya of Ajatasatru all the kings who had met there were rejoiced, O sage, — all the kings except Duryodhana, Rishis and the gods, so we are told; O worshipful one, be pleased to tell us of its cause.
 </details>
 </details>
 
@@ -231,6 +231,11 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Rishi said:— During the Rajasuya sacrifice of Thy nobleminded grandfather all his relations bound to him with affection, engaged themselves in rendering him service (in different departments).
+</details>
+
 <details><summary>मूलम्</summary>
 
 पितामहस्य ते यज्ञे राजसूये महात्मनः।  
@@ -316,11 +321,6 @@ King Yudhiṣṭhira did not force his relatives to accept different tasks at th
 श्रीशुकमहामुनिगळु हेळिदरु — परीक्षितने! निन्न पितामह युधिष्ठिरनु महात्मनागिद्दनु. अवन प्रेमबन्धनक्कॆ सिलुकिद ऎल्ल बन्धुबान्धवरु राजसूय यज्ञदल्लि बेरॆ-बेरॆ सेवाकार्यगळन्नु वहिसिकॊण्डिद्दरु. ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Rishi said:— During the Rajasuya sacrifice of Thy nobleminded grandfather all his relations bound to him with affection, engaged themselves in rendering him service (in different departments).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -330,6 +330,11 @@ Rishi said:— During the Rajasuya sacrifice of Thy nobleminded grandfather all 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 4–7)</summary>
+
+Bhima was the superintendent of the culinary department, Duryodhana of treasures; Sahadeva was engaged in doing honour to the visitors, Nakula in procuring supplies of required things, Arjuna in waiting on the elders and preceptors and Krishna in washing their feet, Draupadi in distributing food, the munificent Karna in bestowing gifts, Yuyudhana, Vikarna, Hardikya, Vidura and others, Bhuri and other sons of Balhika, Santardana and others were directed to superintend various other departments of work during the great sacrifice; and all these, O great king, endeavoured to do what pleased the king.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -416,11 +421,6 @@ Rishi said:— During the Rajasuya sacrifice of Thy nobleminded grandfather all 
 
 भीमसेननु पाकशालॆगॆ अध्यक्षनागिद्दनु. दुर्योधननु धनाक्षनागिद्दनु. सहदेवनु अभ्यागतर स्वागत-सत्कारदल्लि नियुक्तनागिद्दनु. नकुलनु सामग्रिगळन्नु सङ्ग्रहिसुव कार्यवन्नु नोडिकॊळ्ळुत्तिद्दनु. ॥4॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 4–7)</summary>
-
-Bhima was the superintendent of the culinary department, Duryodhana of treasures; Sahadeva was engaged in doing honour to the visitors, Nakula in procuring supplies of required things, Arjuna in waiting on the elders and preceptors and Krishna in washing their feet, Draupadi in distributing food, the munificent Karna in bestowing gifts, Yuyudhana, Vikarna, Hardikya, Vidura and others, Bhuri and other sons of Balhika, Santardana and others were directed to superintend various other departments of work during the great sacrifice; and all these, O great king, endeavoured to do what pleased the king.
 </details>
 
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
@@ -637,6 +637,11 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+When the priests, members of the assembly and those who were known for extensive knowledge and great friends were well honoured with kind words, valuable presents and Dakshinas and Chaidya had entered the feet of the Lord of Satvatas, they (Pandavas) performed the concluding ablutions (Avabhrita) in the celestial river (Ganga).
+</details>
+
 <details><summary>मूलम्</summary>
 
 ऋत्विक्सदस्यबहुवित्सु सुहृत्तमेषु  
@@ -727,11 +732,6 @@ The gifts offered to the distinguished guests included valuable jewelry.
 परीक्षितने! हीगॆ ऋत्विजरु, सदस्यरु, विद्वांसरु, इष्ट-मित्ररु, बन्धु-बान्धवरु समस्तरू प्रिय वचनगळिन्दलू, मर्यादॆगळिन्दलू, दक्षिणॆगळिन्दलू यथायोग्यवागि पूजिसल्पट्टु. शिशुपालनु भक्तवत्सलनाद भगवन्तन चरणगळल्लि सेरिहोदनु. बळिक धर्मराजनु देवगङ्गॆयल्लि अवभृतस्नानक्कागि हॊरटनु. ॥8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When the priests, members of the assembly and those who were known for extensive knowledge and great friends were well honoured with kind words, valuable presents and Dakshinas and Chaidya had entered the feet of the Lord of Satvatas, they (Pandavas) performed the concluding ablutions (Avabhrita) in the celestial river (Ganga).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -741,6 +741,11 @@ When the priests, members of the assembly and those who were known for extensive
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+At (the festive occasion of) Avabhrita (ablutions) Mridangas, Sankhas, Panavas, Dundubhi, Anakas, Gomukhas, and similar musical instruments of great variety were played upon.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -809,11 +814,6 @@ When the priests, members of the assembly and those who were known for extensive
 अवनु अवभृत स्नान माडतॊडगिदाग मृदङ्ग, शङ्ख, पणव, आनक, नगारि, ढक्कॆ गोमुख मॊदलाद मङ्गळवाद्यगळु मॊळगिदवु. ॥9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-At (the festive occasion of) Avabhrita (ablutions) Mridangas, Sankhas, Panavas, Dundubhi, Anakas, Gomukhas, and similar musical instruments of great variety were played upon.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -823,6 +823,11 @@ At (the festive occasion of) Avabhrita (ablutions) Mridangas, Sankhas, Panavas, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Courtesans danced in great joy, songsters sang in accompaniment to lofty tunes of music evolved from their Veenas, flutes and cymbals which filled the sky.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -892,11 +897,6 @@ At (the festive occasion of) Avabhrita (ablutions) Mridangas, Sankhas, Panavas, 
 नर्तकियरु नर्तनमाडिदरु. गायकरु गुम्पु-गुम्पागि हाडतॊडगिदरु. वीणॆ, कॊळलु, ताळगळु नुडिसल्पट्टवु. इवुगळ शब्दवु आकाशदल्लॆल्ल प्रतिध्वनिसितु. ॥10॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Courtesans danced in great joy, songsters sang in accompaniment to lofty tunes of music evolved from their Veenas, flutes and cymbals which filled the sky.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -906,6 +906,11 @@ Courtesans danced in great joy, songsters sang in accompaniment to lofty tunes o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Adorned with golden wreaths the kings issued forth with their regiments of well-adorned soldiers, elephants, chariots and horses and with wonderful flags and pendants waving in the air and proceeded towards the Ganga.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -966,11 +971,6 @@ Courtesans danced in great joy, songsters sang in accompaniment to lofty tunes o
 **All the kings, wearing gold necklaces, then set off for the Yamunā. They had flags and banners of various colors and were accompanied by infantrymen and well-adorned soldiers riding lordly elephants, chariots and horses.**
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Adorned with golden wreaths the kings issued forth with their regiments of well-adorned soldiers, elephants, chariots and horses and with wonderful flags and pendants waving in the air and proceeded towards the Ganga.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -980,6 +980,11 @@ Adorned with golden wreaths the kings issued forth with their regiments of well-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Also Yadus, Srinjayas, Kambojas, Kauravas, Kekayas and Kosalas, with the sacrificer in the front and with their armies made the earth shake under their feet.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1066,11 +1071,6 @@ _________________
 सुवर्णद हारगळिन्द समलङ्कृतराद यदु, सृञ्जय, काम्बोज, कुरु, केकय मत्तु कोसल देशगळ राजरु बण्ण-बण्णद ध्वजपताकॆगळिन्द अलङ्कृतवागिद्द महागजगळ मेलू, कुदुरॆगळ मेलू, रथगळल्लियू कुळितु पदाति सैनिकरॊडनॆ भूमियन्ने नडुगिसुत्ता युधिष्ठिर महाराजनन्नु मुन्दुमाडिकॊण्डु अवभृतक्कॆ होगुत्तिद्दरु. ॥11-12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Also Yadus, Srinjayas, Kambojas, Kauravas, Kekayas and Kosalas, with the sacrificer in the front and with their armies made the earth shake under their feet.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1080,6 +1080,11 @@ Also Yadus, Srinjayas, Kambojas, Kauravas, Kekayas and Kosalas, with the sacrifi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The members of the sacrificial assembly, the priests, great brahmins with immense roar of Vedic recitation, and the gods, Rishis, Pitris, Gandharvas, showered flowers and sang hymns of praise.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1164,11 +1169,6 @@ Also Yadus, Srinjayas, Kambojas, Kauravas, Kekayas and Kosalas, with the sacrifi
 यज्ञद सदस्यरु, ऋत्विजरु, बहळष्टु मन्दि ब्राह्मणश्रेष्ठरु उच्चस्वरदल्लि, मन्त्रगळन्नु पठिसतॊडगिदरु. देवतॆगळु, ऋषिगळु, पितृगळु, गन्धर्वरु आकाशदिन्द हूमळॆगरॆयुत्ता युधिष्ठिरनन्नु हॊगळुत्तिद्दरु. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The members of the sacrificial assembly, the priests, great brahmins with immense roar of Vedic recitation, and the gods, Rishis, Pitris, Gandharvas, showered flowers and sang hymns of praise.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1178,6 +1178,11 @@ The members of the sacrificial assembly, the priests, great brahmins with immens
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Men and women well adorned with spices and flowers, ornaments and cloths sported on, smearing and sprinkling one another with various colours.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1239,11 +1244,6 @@ The members of the sacrificial assembly, the priests, great brahmins with immens
 गन्धमाल्याभरण वस्त्रगळिन्द समलङ्कृतरागिद्द इन्द्रप्रस्थद नर-नारियरु ओकुळिय नीरु, हालु, ऎण्णॆ, बॆण्णॆ मुन्तादवुगळन्नु ऒब्बर मेलॊब्बरु ऎरचाडुत्ता, आटवाडुत्ता हिम्बालिसुत्तिद्दरु. ॥14॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Men and women well adorned with spices and flowers, ornaments and cloths sported on, smearing and sprinkling one another with various colours.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1253,6 +1253,11 @@ Men and women well adorned with spices and flowers, ornaments and cloths sported
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Courtesans sported, being smeared with and themselves smearing others with, oil and milk, pigments, saffron and thick solution of Kunkuma.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1345,11 +1350,6 @@ Men and women well adorned with spices and flowers, ornaments and cloths sported
 वाराङ्गनॆयरु ऎण्णॆ, हालु, तुप्प, बॆण्णॆ, पन्नीरु, अरसिन इवे मुन्तादुवन्नु बॆरसिद केसरी मिश्रितवाद कॆम्पुनीरन्नु पुरुषर मेलॆ ऎरचुत्ता मत्तु पुरुषरू अवर मेलॆ ऎरचुत्ता ओकुळिय आटवन्नाडुत्तिद्दरु. ॥15॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Courtesans sported, being smeared with and themselves smearing others with, oil and milk, pigments, saffron and thick solution of Kunkuma.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1361,6 +1361,11 @@ Courtesans sported, being smeared with and themselves smearing others with, oil 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Escorted by guards the consorts of kings, curious to have a look at the grand procession and festivity, went out like goddesses in the skies seated in their best vehicles, and, being sprinkled over with water by the friends of their uncle's son, shone with faces blooming with bashful smiles.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1464,11 +1469,6 @@ The maternal cousins referred to here are Lord Kṛṣṇa and such brothers of 
 आ समयदल्लि अवभृतोत्सववन्नु नोडुव सलुवागि श्रेष्ठवाद विमानगळल्लि कुळितु आकाशदल्लि असङ्ख्यात देवियरु उपस्थितरागिरुवन्तॆये इन्द्रप्रस्थद राजमहिषियरु सैनिकरिन्द संरक्षितरागि सुन्दरवाद पल्लक्किगळल्लि कुळितु आगमिसिद्दरु. पाण्डवर सोदरमावन मगनाद श्रीकृष्ण मत्तु अवन स्नेहितरु आ राणियर मेलॆ ओकुळियन्नु चॆल्लुत्तिद्दरु. इदरिन्द राजमहिषियर मुखवु नाचिकॆयिन्दलू, मन्दहासदिन्दलू विकसितवागि अत्यन्त शोभायमानवागि काणुत्तित्तु. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Escorted by guards the consorts of kings, curious to have a look at the grand procession and festivity, went out like goddesses in the skies seated in their best vehicles, and, being sprinkled over with water by the friends of their uncle's son, shone with faces blooming with bashful smiles.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1480,6 +1480,11 @@ Escorted by guards the consorts of kings, curious to have a look at the grand pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Those queens also sprinkled with their syringes their brothers-in-law and friends. The moist clothes made their body, their breast and hips visible (as through transparent glass). In the hurry of the sport their braids got loosened and flowers dropped therefrom. Thus by their winning sportful ways they caused agitation in impious hearts.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1588,11 +1593,6 @@ Escorted by guards the consorts of kings, curious to have a look at the grand pr
 हागॆये पल्लक्किगळल्लि कुळितिद्द राणियरू कूड भावमैदुनर मेलू, सखियर मेलू जीर्कॊळवॆयिन्द ओकुळियन्नु ऎरचुत्तिद्दरु. हीगॆ परस्पर ओकुळिय आटवन्नाडुत्तिद्दाग स्त्रीयर बट्टॆगळॆल्लवू ऒद्दॆयागिद्दवु. आटवाडुव सम्भ्रमदल्लि अवर मुडिगळु सडिलवागि मुडिद हूवुगळु नक्षत्रगळन्तॆ उदुरुत्तिद्दवु. परीक्षितने! अवर इन्तह सुन्दरवाद मत्तु पवित्रवाद विहारवन्नु कण्डु मलिनवाद अन्तःकरणवुळ्ळ पुरुषर मनस्सु क्षोभॆगॊण्डवु. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Those queens also sprinkled with their syringes their brothers-in-law and friends. The moist clothes made their body, their breast and hips visible (as through transparent glass). In the hurry of the sport their braids got loosened and flowers dropped therefrom. Thus by their winning sportful ways they caused agitation in impious hearts.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1602,6 +1602,11 @@ Those queens also sprinkled with their syringes their brothers-in-law and friend
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having mounted the chariot drawn by best horses and decked with gold ornaments, the emperor looked very glorious with his consorts like the great sacrifice with its various ritualistic processes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1683,11 +1688,6 @@ King Yudhiṣṭhira with his queens appeared like the personified Rājasūya sa
 चक्रवर्ति महाराज युधिष्ठिरनु द्रौपदिये मॊदलाद तन्न पत्नियरॊडनॆ सुन्दरवाद कुदुरॆ गळन्नु हूडल्पट्ट, सुवर्णमालॆगळिन्द समलङ्कृतवाद दिव्यरथदल्लि कुळितु प्रयाजवे मॊदलाद यज्ञक्रियॆगळिन्द कूडि मूर्तिवत्तागि आविर्भविसिद राजसूय यज्ञदन्तॆये प्रकाशिसिदनु. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having mounted the chariot drawn by best horses and decked with gold ornaments, the emperor looked very glorious with his consorts like the great sacrifice with its various ritualistic processes.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1697,6 +1697,11 @@ Having mounted the chariot drawn by best horses and decked with gold ornaments, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+After conducting the sacrificial rites of Patnī-Samyaja and Avabhṛtya, the king performed Achamana and then, directed by the priests, he bathed along with Draupadi.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1781,11 +1786,6 @@ Having mounted the chariot drawn by best horses and decked with gold ornaments, 
 अनन्तर ऋत्विजरु पत्नीसंयाज (ऒन्दु यज्ञक्रियॆ)वॆम्ब विशेषयागवन्नू मत्तु यज्ञान्त-स्नानद सम्बन्धवाद कर्मगळन्नु युधिष्ठिरनिन्द माडिसि, अवनिन्द शुद्धाचमन माडिसिदनन्तर द्रौपदियॊडनॆ गङ्गास्नानवन्नु माडिसिदरु. ॥19॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-After conducting the sacrificial rites of Patnī-Samyaja and Avabhṛtya, the king performed Achamana and then, directed by the priests, he bathed along with Draupadi.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1795,6 +1795,11 @@ After conducting the sacrificial rites of Patnī-Samyaja and Avabhṛtya, the ki
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The celestial Dundubhis as well as Dundubhis of human make simultanously sounded, the gods, Rishis, Pitris as also men let fall showers of flowers.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1864,11 +1869,6 @@ After conducting the sacrificial rites of Patnī-Samyaja and Avabhṛtya, the ki
 आ समयदल्लि नुडिसिद दुन्दुभिगळॊडनॆ देवदुन्दुभिगळू मॊळगिदवु. देवर्षि-पितृ-मनुष्यरु धर्मराजन मेलॆ पुष्पवृष्टियन्नु सुरिसिदरु. ॥20॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The celestial Dundubhis as well as Dundubhis of human make simultanously sounded, the gods, Rishis, Pitris as also men let fall showers of flowers.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1878,6 +1878,11 @@ The celestial Dundubhis as well as Dundubhis of human make simultanously sounded
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+At that hour in that Ganga all the people following Varnasrama rules bathed, for even the most sinful bathing at the time get at once rid of all sin.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1957,11 +1962,6 @@ The celestial Dundubhis as well as Dundubhis of human make simultanously sounded
 महाराज युधिष्ठिरनु द्रौपदियॊडनॆ अवभृत स्नानमाडिद नन्तर इतर समस्त वर्णदवरू गङ्गॆयल्लि स्नानमाडिदरु. ई पवित्र स्नानदिन्द महापातकियादरू तन्न पापगळिन्द क्षणदल्ले मुक्तनागि होगुत्तानॆ. ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-At that hour in that Ganga all the people following Varnasrama rules bathed, for even the most sinful bathing at the time get at once rid of all sin.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1971,6 +1971,11 @@ At that hour in that Ganga all the people following Varnasrama rules bathed, for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then the king wore two new silk cloths and was well-adorned and he honoured the ritvicks (priests), Sadasyas, brahmins and others with ornaments and cloths.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2044,11 +2049,6 @@ At that hour in that Ganga all the people following Varnasrama rules bathed, for
 बळिक युधिष्ठिरनु नवीन रेष्मॆय पञ्चॆ-उत्तरीयवन्नु धरिसिकॊण्डु विध-विधवाद आभरणगळिन्द अलङ्कृतनादनु. मत्तॆ ऋत्विजरिगॆ, सदस्यरिगॆ, ब्राह्मणरिगॆ वस्त्राभूषणगळन्नु कॊट्टु सत्करिसिदनु. ॥22॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then the king wore two new silk cloths and was well-adorned and he honoured the ritvicks (priests), Sadasyas, brahmins and others with ornaments and cloths.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2058,6 +2058,11 @@ Then the king wore two new silk cloths and was well-adorned and he honoured the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The king devoted to Sri Narayana honoured at every step all the relations and princes, friends and well-wishers and also others.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2136,11 +2141,6 @@ Then the king wore two new silk cloths and was well-adorned and he honoured the 
 नारायण परायणनू, ऎल्लरल्लियू भगवन्तनन्ने काणुववनू, श्रीकृष्णन परमभक्तनू आद युधिष्ठिरनु बन्धुगळन्नू, ज्ञातिगळन्नू, राजरन्नू, सुहृदरन्नू, समस्तरन्नू पुनःपुनः पूजिसि सत्करिसिदनु. ॥23॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The king devoted to Sri Narayana honoured at every step all the relations and princes, friends and well-wishers and also others.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2152,6 +2152,11 @@ The king devoted to Sri Narayana honoured at every step all the relations and pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+All men looked like celestials wearing jewelled ear-rings, wreaths of flowers, turbans, coats, silks and costly wreaths of pearls, and women shone with the grace of their face enhanced by their ear-ornaments and overhanging curls of locks and with zones of gold.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2231,11 +2236,6 @@ _________________
 आ समयदल्लि समस्त जनरू रत्नकुण्डलगळिन्दलू, पुष्पहारगळिन्दलू, रुमालुगळिन्दलू, कवचगळिन्दलू, पट्टॆवस्त्रगळिन्दलू, बहुमूल्य रत्नहारगळिन्दलू समलङ्कृतरागि देवतॆगळन्तॆ शोभिसुत्तिद्दरु. स्त्रीयरू कूड थळ-थळिसुव ओलॆगळन्नु धरिसि, गुङ्गुरु कूदलुगळिन्द अलङ्कृतवाद मुखकमलगळिन्दलू, सुवर्णमयवाद सॊण्टपट्टियिन्दलू कूडि अत्यन्त शोभायमानरागि काणुत्तिद्दरु. ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-All men looked like celestials wearing jewelled ear-rings, wreaths of flowers, turbans, coats, silks and costly wreaths of pearls, and women shone with the grace of their face enhanced by their ear-ornaments and overhanging curls of locks and with zones of gold.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2245,6 +2245,11 @@ All men looked like celestials wearing jewelled ear-rings, wreaths of flowers, t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 25–26)</summary>
+
+Then the priests of great virtue, the *sadasyas* versed in the Vedas, brahmins, kshatriyas, vaisyas, sudras and kings—all who had met there, the gods, Rishis, Pitris and Bhutas, Indra and other protectors of the world with their attendants---all, being honoured, requested leave of the king and returned to their home.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2287,11 +2292,6 @@ All men looked like celestials wearing jewelled ear-rings, wreaths of flowers, t
 
 **महा-शीलाः** परम-कुलीनाः ॥२५-३०॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 25–26)</summary>
-
-Then the priests of great virtue, the *sadasyas* versed in the Vedas, brahmins, kshatriyas, vaisyas, sudras and kings—all who had met there, the gods, Rishis, Pitris and Bhutas, Indra and other protectors of the world with their attendants---all, being honoured, requested leave of the king and returned to their home.
 </details>
 </details>
 
@@ -2386,6 +2386,11 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+They were not satiated with praising the great splendour and success of the Rajasuya of the saintly king, a humble votary of Hari.
+</details>
+
 <details><summary>मूलम्</summary>
 
 हरिदासस्य राजर्षे राजसूयमहोदयम्।  
@@ -2451,11 +2456,6 @@ _________________
 परीक्षिद्राजने! अमृतपान माडुत्ता-माडुत्ता मनुष्यनु तृप्तनागदिरुवन्तॆये हरिदासनाद, राजर्षियाद युधिष्ठिरन राजसूय यागवन्नु ऎष्टु हॊगळिदरू जनरिगॆ तृप्तिये आगुत्तिरलिल्ल. ॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-They were not satiated with praising the great splendour and success of the Rajasuya of the saintly king, a humble votary of Hari.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2465,6 +2465,11 @@ They were not satiated with praising the great splendour and success of the Raja
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+But the closer friends as well as the kith and kin and also Krishna were importuned out of affection to stay longer by king Yudhishtira who was unwilling to lose their company.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2544,11 +2549,6 @@ They were not satiated with praising the great splendour and success of the Raja
 बळिक युधिष्ठिरनु प्रयाण हॊरटिद्द तन्न सुहृदरन्नु, नॆण्टरिष्टरन्नु, बन्धुगळन्नु मत्तु श्रीकृष्णनन्नु अवर वियोगवन्नु सहिसिकॊळ्ळलारदॆ प्रेमदिन्द अवरॆल्लरन्नू तडॆहिडिदु इरिसिकॊण्डनु. ॥28॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-But the closer friends as well as the kith and kin and also Krishna were importuned out of affection to stay longer by king Yudhishtira who was unwilling to lose their company.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2558,6 +2558,11 @@ But the closer friends as well as the kith and kin and also Krishna were importu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord also, O dear prince, stayed there for the pleasure of the king, having sent away to Dwaraka Samba and other Yadava warriors.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2631,11 +2636,6 @@ But the closer friends as well as the kith and kin and also Krishna were importu
 परीक्षितने! भगवान् श्रीकृष्णनु यदुवंशद वीरराद साम्बरे मॊदलादवरन्नु द्वारकॆगॆ कळिसि कॊट्टु, तानु युधिष्ठिरराजन अभिलाषॆयन्नु पूर्णगॊळिसलिक्कागि, अवनिगॆ आनन्दवन्नुण्टु माडुवुदक्कागि स्वल्पकाल अल्ले इरलु बयसिदनु. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord also, O dear prince, stayed there for the pleasure of the king, having sent away to Dwaraka Samba and other Yadava warriors.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2645,6 +2645,11 @@ The Lord also, O dear prince, stayed there for the pleasure of the king, having 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus king Yudhishtira crossed, with the help of Krishna, the impassable sea of his long-cherished purpose and was freed from all anxiety.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2733,11 +2738,6 @@ The previous chapters of *Śrīmad-Bhāgavatam* clearly explain that King Yudhi�
 हीगॆ धर्मनन्दननाद युधिष्ठिरनु दाटलु अत्यन्त दुस्तरवागिद्द मनोरथवॆम्ब महासमुद्रवन्नु भगवान् श्रीकृष्णन कृपाविशेषदिन्द सुलभवागि दाटि निश्चिन्तनादनु. ॥30॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus king Yudhishtira crossed, with the help of Krishna, the impassable sea of his long-cherished purpose and was freed from all anxiety.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2747,6 +2747,11 @@ Thus king Yudhishtira crossed, with the help of Krishna, the impassable sea of h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On a certain day, Duryodhana was greatly troubled at heart to note the splendour of the harem and the greatness and grandeur of the Rajasuya of Yudhishtira who was devoted to Achyuta.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2829,11 +2834,6 @@ Thus king Yudhishtira crossed, with the help of Krishna, the impassable sea of h
 हागॆ उळिदुकॊण्डवरल्लि दुर्योधननू ऒब्बनु. ऒन्दु दिन भगवन्तन परमप्रेमि युधिष्ठिर राजन अन्तःपुरद सौन्दर्य-सम्पत्तन्नू, राजसूय यज्ञदिन्द प्राप्तवाद महत्ववन्नु नोडिद दुर्योधनन मनस्सु मत्सरदिन्द कुदियतॊडगितु. ॥31॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On a certain day, Duryodhana was greatly troubled at heart to note the splendour of the harem and the greatness and grandeur of the Rajasuya of Yudhishtira who was devoted to Achyuta.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2845,6 +2845,11 @@ On a certain day, Duryodhana was greatly troubled at heart to note the splendour
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In that harem shine all phases of splendour that may be found in the cities of princes, the great daityas and exalted celestials, variously arranged and appointed by the Maker: in the midst of those splendid surroundings the brilliant Draupadi waited on her consorts and the Kaurava king Duryodhana set his heart on her and felt greatly troubled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2913,11 +2918,6 @@ On a certain day, Duryodhana was greatly troubled at heart to note the splendour
 **In that palace all the collected opulences of the kings of men, demons and gods were brilliantly manifest, having been brought there by the cosmic inventor, Maya Dānava. With those riches Draupadī served her husbands, and Duryodhana, the prince of the Kurus, lamented because he was very much attracted to her.**
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-In that harem shine all phases of splendour that may be found in the cities of princes, the great daityas and exalted celestials, variously arranged and appointed by the Maker: in the midst of those splendid surroundings the brilliant Draupadi waited on her consorts and the Kaurava king Duryodhana set his heart on her and felt greatly troubled.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2929,6 +2929,11 @@ In that harem shine all phases of splendour that may be found in the cities of p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+There, at that time, were a thousand queens of Sri Krishna, on whose feet the anklets charmingly jingled when they slowly walked on account of their heavy hips: the apartment was specially charming with that company whose wreaths of pearls were red with saffron on the breast, whose faces were gracefully radiant with curly locks and looked full with rocking ear-rings.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3053,11 +3058,6 @@ _________________
 परीक्षितने! पाण्डवरिगागि मयनिन्द निर्मिसिकॊट्टिद्द आ सभाभवनदल्लि नरेन्द्रर, दैत्येन्द्रर मत्तु सुरेन्द्रर वैभववु ऎद्दुकाणुत्तित्तु. नाना प्रकारद भोगसामग्रिगळु आ सभाभवनदल्लिद्दु, अवुगळ मूलक द्रौपदियु तन्न पतिगळ सेवॆ माडुत्तिद्दळु. अन्तह राजभवनदल्लि आ दिनगळल्लि श्रीकृष्णन साविरारु राणियरु वासिसुत्तिद्दरु. अवरु नितम्बगळ भार दिन्द निधानवागि नडॆयुत्तिद्दरु. आग अवर काल्गॆज्जॆगळ झण-झण निनादवु ऎल्लॆडॆ व्यापिसित्तु. सुन्दरवाद कटिभागवुळ्ळ अवरु धरिसिद्द बिळिय मुत्तिन हारगळु कुचगळिगॆ लेपितवाद कुङ्कुम केसरियिन्दागि कॆम्पागि काणुत्तिद्दवु. कुण्डलगळु मत्तु मुङ्गुरुळुगळ नलिदाटदिन्द अवर मुखद शोभॆयु इन्नू हॆच्चागुत्तित्तु. इन्तह वैभववन्नु कण्ड दुर्योधननु अन्तह वैभववु तनगिल्लवल्ल ऎन्दु परितपिसिदनु. परीक्षितने! निज हेळबेकॆन्दरॆ, दुर्योधनन मनस्सु द्रौपदियल्लि आसक्तवागिद्दुदे अवन सन्तापक्कॆ मुख्य कारणवागित्तु. ॥32-33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-There, at that time, were a thousand queens of Sri Krishna, on whose feet the anklets charmingly jingled when they slowly walked on account of their heavy hips: the apartment was specially charming with that company whose wreaths of pearls were red with saffron on the breast, whose faces were gracefully radiant with curly locks and looked full with rocking ear-rings.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3067,6 +3067,11 @@ There, at that time, were a thousand queens of Sri Krishna, on whose feet the an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In some part of the sabha constructed by Maya the emperor Dharmaraja was seen in the company of his brothers, relations and Krishna, his own eye and he was seated in a golden chair like Indra himself on his seat, in his imperial glory attended and praised by bards. (Waited upon by great brahmins come from various parts of the country and being fanned with many white chamaras the great king shone like the lord of the celestials in Swarga).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3170,11 +3175,6 @@ There, at that time, were a thousand queens of Sri Krishna, on whose feet the an
 विराजत इति विराट् । अधिराडिति पाठे नाधिः । स्वचक्षुषा तत्समेन । क्वापि कस्मिंश्चित्प्रदेशे कदाचिदिति वा ॥ ३४ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-In some part of the sabha constructed by Maya the emperor Dharmaraja was seen in the company of his brothers, relations and Krishna, his own eye and he was seated in a golden chair like Indra himself on his seat, in his imperial glory attended and praised by bards. (Waited upon by great brahmins come from various parts of the country and being fanned with many white chamaras the great king shone like the lord of the celestials in Swarga).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3251,6 +3251,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+(Sri Suka said:---) There with his brothers the proud Duryodhana adorned with crowns and garlands, sword in hand, entered in rage, threatening the guards and others. 37. Taking a certain part of the floor for a sheet of water he drew up his clothes and stumbled on it. (When he mistook the bare ground for a pond of water, all people laughed at him; similarly the king going forward to a pond of water, took it for a floor of crystals and tumbled into it) and, deluded by the skill of Maya, he mistook water for bare ground.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3351,11 +3356,6 @@ _________________
 
 अदे समयक्कॆ अभिमानियाद दुर्योधननु तन्न तम्मन्दिराद दुःशासनरे मॊदलादवरॊन्दिगॆ अल्लिगॆ बन्दनु. अवन तलॆयल्लि किरीट, कत्तिनल्लि हारगळु, कैयल्लि खड्गविद्दु, अवनु क्रोधगॊण्डु द्वारपालकरन्नु तिरस्करिसुत्ता प्रवेशिसिदनु. ॥36॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-(Sri Suka said:---) There with his brothers the proud Duryodhana adorned with crowns and garlands, sword in hand, entered in rage, threatening the guards and others. 37. Taking a certain part of the floor for a sheet of water he drew up his clothes and stumbled on it. (When he mistook the bare ground for a pond of water, all people laughed at him; similarly the king going forward to a pond of water, took it for a floor of crystals and tumbled into it) and, deluded by the skill of Maya, he mistook water for bare ground.
 </details>
 </details>
 
@@ -3500,6 +3500,15 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Bheema saw and laughed at him: so also did the ladies and other princes, though they were asked to refrain from it by the king: Krishna was pleased with them.
+
+[1. Ajatasatru, informed of it, sent him clothes, wreaths, ornaments etc. and conciliatingly sent for him and that through Krishna, the great master of Yoga.
+
+2. Despising that kind attention, cast down with shame and with a burning heart, he did not go into the presence of Dharmaraja].
+</details>
+
 <details><summary>मूलम्</summary>
 
 जहास भीमस्तं दृष्ट्वा [^m41]स्त्रियो नृपतयोऽपरे[^m41]।  
@@ -3582,15 +3591,6 @@ _________________
 अवनु बिद्दुदन्नु नोडि भीमसेन, राणियरु हागू नॆरॆदिद्द राजरॆल्लरू नगतॊडगिदरु. युधिष्ठिरनु नगबारदॆन्दु तडॆयत्तिद्दरू, अवरिगॆ श्रीकृष्णन सङ्केत-अनुमोदनॆयू दॊरकित्तु. ॥38॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Bheema saw and laughed at him: so also did the ladies and other princes, though they were asked to refrain from it by the king: Krishna was pleased with them.
-
-[1. Ajatasatru, informed of it, sent him clothes, wreaths, ornaments etc. and conciliatingly sent for him and that through Krishna, the great master of Yoga.
-
-2. Despising that kind attention, cast down with shame and with a burning heart, he did not go into the presence of Dharmaraja].
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3604,6 +3604,11 @@ Bheema saw and laughed at him: so also did the ladies and other princes, though 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Abashed, with face cast down, burning with rage, he went away silently and journeyed on to Hastina: great was the uproar of the good people and Dharmaraja was greatly concerned: the Almighty Lord, intent upon reducing the burden of the earth, kept quiet, and by His glance indeed Duryodhana was led into this mistake.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3755,11 +3760,6 @@ _________________
 इदरिन्द दुर्योधननु नाचिकॊण्डु अवन रोम रोमगळॆल्ल क्रोधदिन्द उरियतॊडगितु. अवनु तलॆतग्गिसिकॊण्डु, एनन्नू मातनाडदॆ हस्तिनापुरक्कॆ हॊरटु होदनु. ई घटनॆयन्नु नोडि सत्पुरुषरल्लि हाहाकारवॆद्दितु. धर्मराज युधिष्ठिरन मनस्सु खिन्नवायितु. परीक्षितने! इदॆल्लवू नडॆदरू श्रीकृष्णनु सुम्मनिद्दनु. यावुदे प्रकारदिन्द भूभारवु तग्ग बेकॆम्बुदे अवन इच्छॆयित्तु. निजहेळबेकादरॆ अवन मायॆयिन्दले दुर्यो धननिगॆ अन्तह भ्रमॆ उण्टागित्तु. ॥39॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Abashed, with face cast down, burning with rage, he went away silently and journeyed on to Hastina: great was the uproar of the good people and Dharmaraja was greatly concerned: the Almighty Lord, intent upon reducing the burden of the earth, kept quiet, and by His glance indeed Duryodhana was led into this mistake.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3769,6 +3769,11 @@ Abashed, with face cast down, burning with rage, he went away silently and journ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus I have told thee what you asked me about on this point, how the ill-will of Duryodhana sprang during the great sacrifice of Rajasuya.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3897,10 +3902,5 @@ Abashed, with face cast down, burning with rage, he went away silently and journ
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे  
 दुर्योधनमानभङ्गो नाम पञ्चसप्ततितमोऽध्यायः ॥75॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Thus I have told thee what you asked me about on this point, how the ill-will of Duryodhana sprang during the great sacrifice of Rajasuya.
 </details>
 </details>

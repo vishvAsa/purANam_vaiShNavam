@@ -50,6 +50,11 @@ Krishna slays Dantavaktra and Viduratha. Balarama goes on a pilgrimage to holy w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+[1 & 2. Sri Suka said:- Hearing that Krishna went to the Yamuna for Avabhrita ablutions, accompanied by his brother and a mighty army of elephants, Dantavaktra, ruler of Kalinga, went to waylay Him on His way to Dwaraka.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^m1]शिशुपालस्य शाल्वस्य पौण्ड्रकस्यापि दुर्मतिः[^m1]।  
@@ -77,11 +82,6 @@ Krishna slays Dantavaktra and Viduratha. Balarama goes on a pilgrimage to holy w
 
 दन्तवक्रः परलोकगतानां पारोक्ष्यसौहृदं पारोक्ष्यमप्रत्यक्षं च तत्सौहृदं सुहृत्कार्यं च कुर्वन् । परलोकगतानामित्युक्तं विवृणोति– रुग्मिण इति ॥ दुर्मते रुग्मिणः शिशुपालस्य च पौंड्रकस्य च पारोक्ष्यसौहृदं कुर्वन्निति । एतेन परलोकगतानामित्यस्य बहुवचनान्तत्वाद् रुग्मिण इत्याद्येकवचनान्तेनानन्वय इति चोद्यं परिहृतम् । परलोकगताः के इत्याशङ्कापरिहारार्थं पारोक्ष्यसौहृदमित्यादेरावृत्त्या परलोकगतानामित्यस्य विवरणं रुग्मिण इत्यनेन क्रियत इत्यभ्युपगमात् ॥ ५ ॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-[1 & 2. Sri Suka said:- Hearing that Krishna went to the Yamuna for Avabhrita ablutions, accompanied by his brother and a mighty army of elephants, Dantavaktra, ruler of Kalinga, went to waylay Him on His way to Dwaraka.
 </details>
 </details>
 
@@ -235,6 +235,11 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau (vv. 3–5)</summary>
+
+On the way he met Krishna who was accompanied by Yadava princes, sixteen thousand palanquins of His consorts, by many other princes, and by crowds of great Rishis and also by priests, Purohits, Acharyas and brahmins. The foolish Danta-vaktra resisted him as a jackal may the king of beasts.] 1 & 2. Sri Suka said:- Longing to prove his friendship to his dead friends, to wit, Sisupala, Salva and Paundraka and others, the wicked Kalinga, Dantavaktra of great strength, came forward singly on foot, in rage, with Gada in hand, shaking the earth under his feet and appeared before Krishna. 3. Krishna saw him advance, took up his gada, quickly jumped down from the chariot and resisted him even as the shore stops the sea. 4. Raising his gada, the madly insolent Karusha, (Kalinga) said to Krishna, "Fortunately to-day thou hast come before my eyes.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तं तथाऽऽयान्तमालोक्य गदामादाय सत्वरः।  
@@ -322,11 +327,6 @@ _________________
 
 हीगॆ तन्नॆडॆगॆ बरुत्तिरुव दन्तवक्त्रनन्नु नोडि भगवान् श्रीकृष्णनु शीघ्रवागि गदॆयन्नॆत्तिकॊण्डु रथदिन्द धुमुकि-समुद्रद अलॆगळन्नु तीरवु तडॆदु निल्लिसुवन्तॆ अवनन्नु तडॆदु निल्लिसिदनु. ॥3॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 3–5)</summary>
-
-On the way he met Krishna who was accompanied by Yadava princes, sixteen thousand palanquins of His consorts, by many other princes, and by crowds of great Rishis and also by priests, Purohits, Acharyas and brahmins. The foolish Danta-vaktra resisted him as a jackal may the king of beasts.] 1 & 2. Sri Suka said:- Longing to prove his friendship to his dead friends, to wit, Sisupala, Salva and Paundraka and others, the wicked Kalinga, Dantavaktra of great strength, came forward singly on foot, in rage, with Gada in hand, shaking the earth under his feet and appeared before Krishna. 3. Krishna saw him advance, took up his gada, quickly jumped down from the chariot and resisted him even as the shore stops the sea. 4. Raising his gada, the madly insolent Karusha, (Kalinga) said to Krishna, "Fortunately to-day thou hast come before my eyes.
 </details>
 </details>
 
@@ -443,6 +443,11 @@ In the next verse, Dantavakra will refer to Kṛṣṇa as *mātuleya,* a matern
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+"Thou art our uncle's son, O Krishna, treacherous to friends and wantest to kill me; therefore, O dull-witted one, I shall end thee with my gada as strong as Vajra.
+</details>
+
 <details><summary>मूलम्</summary>
 
 त्वं मातुलेयो नः कृष्ण [^m7]मित्रध्रुङ्मां जिघांससि[^m7]।  
@@ -553,11 +558,6 @@ The *ācāryas* have given the following alternate grammatical division of the t
 कृष्ण! नीनु नन्न मावन मगने आगिरुवॆ. आद्दरिन्द निन्नन्नु कॊल्लबारदु. आदरॆ अन्दु नीनु नन्न मित्रनन्नु कॊन्दुहाकिदॆ. मत्तॆ इन्दु नन्नन्नु कॊल्ललॆळॆसुवॆ. अदक्कागि ऎलै मूर्खने! ईग नानु निन्नन्नु नन्न वज्रकर्कशवाद गदॆयिन्द संहरिसिबिडुत्तेनॆ. ॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"Thou art our uncle's son, O Krishna, treacherous to friends and wantest to kill me; therefore, O dull-witted one, I shall end thee with my gada as strong as Vajra.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -567,6 +567,11 @@ The *ācāryas* have given the following alternate grammatical division of the t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Only when I put an end to the enemy in the form of a relation like a disease in one's own body, I, affectionate to my friends, shall have cleared my debt to them." 7. With such harsh words touching Krishna to the quick, like an elephant pierced with a goad, he struck Him on His head and roared like a lion.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -663,11 +668,6 @@ According to the *ācāryas,* the word *ajña* indicates that in comparison to L
 
 मन्दमतिये! हागॆ नोडिदरॆ नीनु ननगॆ सम्बन्धिये आगिरुवॆ. आदरॆ शरीरदल्लि इरुव यावुदादरू रोगदन्तॆ नीनु शत्रुवे आगिरुवॆ. नानु नन्न मित्ररन्नु तुम्बा प्रीतिसुत्तेनॆ. अवर ऋण नन्न मेलिदॆ. ईग निन्नन्नु कॊन्दु अदन्नु तीरिसिकॊळ्ळुवॆ. ॥6॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-"Only when I put an end to the enemy in the form of a relation like a disease in one's own body, I, affectionate to my friends, shall have cleared my debt to them." 7. With such harsh words touching Krishna to the quick, like an elephant pierced with a goad, he struck Him on His head and roared like a lion.
 </details>
 </details>
 
@@ -780,6 +780,11 @@ According to the *ācāryas,* the word *ajña* indicates that in comparison to L
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Though on the field He was struck with the gada, the foremost of Yadus did not shake and in his turn struck Dantavaktra on the chest with His heavy Kaumodaki.
+</details>
+
 <details><summary>मूलम्</summary>
 
 गदयाभिहतोऽप्याजौ न चचाल यदूद्वहः।  
@@ -853,11 +858,6 @@ According to the *ācāryas,* the word *ajña* indicates that in comparison to L
 रणरङ्गदल्लि गदॆय एटन्नु तिन्दरू भगवान् श्रीकृष्णनु हिन्दक्कॆ सरियदॆ स्थिरवागि निन्तु तन्न अत्यन्त भारवागिद्द कौमोदकी गदॆयिन्द दन्तवकन वक्षःस्थळदल्लि रभसदिन्द प्रहरिसिदनु. ॥8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Though on the field He was struck with the gada, the foremost of Yadus did not shake and in his turn struck Dantavaktra on the chest with His heavy Kaumodaki.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -867,6 +867,11 @@ Though on the field He was struck with the gada, the foremost of Yadus did not s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+His heart broken with the gada (badly broken. V.) he vomitted blood through the mouth; he fell on the ground and expired, hair, arms and legs stretched out.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -936,11 +941,6 @@ Though on the field He was struck with the gada, the foremost of Yadus did not s
 गदाघातदिन्द दन्तवक्त्रन ऎदॆयॊडॆदु रक्तवन्नु कारतॊडगिदनु. कूदलुगळु कॆदरिहोयितु. बाहुगळन्नु चाचि गतप्राणनागि अवनु भूमिगॊरगिदनु. ॥9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-His heart broken with the gada (badly broken. V.) he vomitted blood through the mouth; he fell on the ground and expired, hair, arms and legs stretched out.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -950,6 +950,11 @@ His heart broken with the gada (badly broken. V.) he vomitted blood through the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O king, then a subtle ray of light entered Krishna: a wonderful sight it was; all witnessing, just as it happened when Chaidya fell.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -991,11 +996,6 @@ His heart broken with the gada (badly broken. V.) he vomitted blood through the 
 परीक्षित्! जैसा कि शिशुपालकी मृत्युके समय हुआ था, सब प्राणियोंके सामने ही दन्तवक्त्रके मृत शरीरसे एक अत्यन्त सूक्ष्म ज्योति निकली और वह बड़ी विचित्र रीतिसे भगवान् श्रीकृष्णमें समा गयी॥ १०॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O king, then a subtle ray of light entered Krishna: a wonderful sight it was; all witnessing, just as it happened when Chaidya fell.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1005,6 +1005,13 @@ O king, then a subtle ray of light entered Krishna: a wonderful sight it was; al
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Also Viduratha, his brother, overwhelmed with grief for In the place of the 9 verses from the 5th to the 13th D. reads differently as follows. I shall lose no time in killing thee in a single combat. Thou art our nephew, O Krishna, treacherous to friends and given to laying your hand on others' women. Thou art capable of breach of trust killing thy own kith and kin and fond of quarrels. 2. Thou slewest in battle my nephew Paundraka, Rukmin and Sisupala; my brothers were killed by thee. 3. So, O dull one, I shall knock thee down with my gada like unto Vajra, thereby I, devoted to my friends, shall pay their debt. 4. "Having killed the enemy in the form of a relation like a disease in the body" — so goes the proverb and so no sin attaches to me. 5. With similar cutting words and with his gada he attacked Krishna like an elephant hurt with goads and then roared like a lion. 6. The Lord of Yadus did not shake though struck with a gada on the field and in His turn Krishna dealt a severe blow on his chest with His very heavy kaumodaki. 7. His chest badly broken, he vomitted blood, fell on the earth with his hair dishevelled, stretching his hands and legs and expired. 8. Then a subtle light entered Krishna to the astonishment of beings that witnessed it as in the battle with Sisupala. 9. On seeing his brother Dantavaktra struck down Viduratha fell swooning, on account of fraternal grief. Then he rose drawing his sword and bearing his shield. 10. Quickly jumping down from his chariot, shaking his excellent sword and the earth under his feet he rushed towards Govinda.
+
+Krishna cut off his sword with a shaft whereupon Viduratha took up a terrible and sharp-edged Sakti.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1172,13 +1179,6 @@ _________________
 दन्तवक्त्रके भाईका नाम था विदूरथ। वह अपने भाईकी मृत्युसे अत्यन्त शोकाकुल हो गया। अब वह क्रोधके मारे लम्बी-लम्बी साँस लेता हुआ हाथमें ढाल-तलवार लेकर भगवान् श्रीकृष्णको मार डालनेकी इच्छासे आया॥ ११॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Also Viduratha, his brother, overwhelmed with grief for In the place of the 9 verses from the 5th to the 13th D. reads differently as follows. I shall lose no time in killing thee in a single combat. Thou art our nephew, O Krishna, treacherous to friends and given to laying your hand on others' women. Thou art capable of breach of trust killing thy own kith and kin and fond of quarrels. 2. Thou slewest in battle my nephew Paundraka, Rukmin and Sisupala; my brothers were killed by thee. 3. So, O dull one, I shall knock thee down with my gada like unto Vajra, thereby I, devoted to my friends, shall pay their debt. 4. "Having killed the enemy in the form of a relation like a disease in the body" — so goes the proverb and so no sin attaches to me. 5. With similar cutting words and with his gada he attacked Krishna like an elephant hurt with goads and then roared like a lion. 6. The Lord of Yadus did not shake though struck with a gada on the field and in His turn Krishna dealt a severe blow on his chest with His very heavy kaumodaki. 7. His chest badly broken, he vomitted blood, fell on the earth with his hair dishevelled, stretching his hands and legs and expired. 8. Then a subtle light entered Krishna to the astonishment of beings that witnessed it as in the battle with Sisupala. 9. On seeing his brother Dantavaktra struck down Viduratha fell swooning, on account of fraternal grief. Then he rose drawing his sword and bearing his shield. 10. Quickly jumping down from his chariot, shaking his excellent sword and the earth under his feet he rushed towards Govinda.
-
-Krishna cut off his sword with a shaft whereupon Viduratha took up a terrible and sharp-edged Sakti.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1188,6 +1188,11 @@ Krishna cut off his sword with a shaft whereupon Viduratha took up a terrible an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having resolved to knock down Govinda in battle the fool instantly rushed towards Him like an arrow discharged from the bow.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1249,11 +1254,6 @@ Krishna cut off his sword with a shaft whereupon Viduratha took up a terrible an
 राजेन्द्र! जब भगवान् श्रीकृष्णने देखा कि अब वह प्रहार करना ही चाहता है, तब उन्होंने अपने छुरेके समान तीखी धारवाले चक्रसे किरीट और कुण्डलके साथ उसका सिर धड़से अलग कर दिया॥ १२॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having resolved to knock down Govinda in battle the fool instantly rushed towards Him like an arrow discharged from the bow.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1263,6 +1263,11 @@ Having resolved to knock down Govinda in battle the fool instantly rushed toward
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O great king, Krishna with His Chakra of keen edge cut off the rushing enemy's head adorned with a crown and ear-rings.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1291,11 +1296,6 @@ Having resolved to knock down Govinda in battle the fool instantly rushed toward
 पुष्परथं सुरवृष्टपुष्पयुक्तं स्वरथम् । अश्वमेधादिविधानानन्तरमधिष्ठातुं योग्यो रथविशेषः पुष्परथस्तमिति वेति केचित् ॥ २३ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O great king, Krishna with His Chakra of keen edge cut off the rushing enemy's head adorned with a crown and ear-rings.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1305,6 +1305,11 @@ O great king, Krishna with His Chakra of keen edge cut off the rushing enemy's h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having thus slain in battle both Dantavaktra and Viduratha the Lord put to flight their army consisting of elephants, horses etc.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1497,11 +1502,6 @@ O great king, Krishna with His Chakra of keen edge cut off the rushing enemy's h
 यथाऽप्सरोभिस्तथा किन्नरचारणैरित्यन्वयः ॥ २४ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having thus slain in battle both Dantavaktra and Viduratha the Lord put to flight their army consisting of elephants, horses etc.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1511,6 +1511,11 @@ Having thus slain in battle both Dantavaktra and Viduratha the Lord put to fligh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then Sri Krishna remounted the divine Pushparatha gloriously adorned, accompained by Satvata crowds and sung by the gods and men, etc. his brother, came, sighing, with swords and shield, intent on killing Him. 12. As he was advancing, O king, Sri Krishna cut off, with his Chakra of sharp edge, his head adorned with a crown and ear-rings. 13 to 15. Having thus put an end to Saubha, Salva, Dantavaktra and his brother (and others) who were all unmanageable for others and praised by gods and men, by sages, Siddhas, Gandharvas and Vidyadharas and the great Nagas, Apsaras women, the groups of Pitris, Yakshas, Charanas and Kinnaras, singing His victory and showered over with flowers, and accompanied by great Vrishnis, Krishna entered the decorated city.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1565,11 +1570,6 @@ Having thus slain in battle both Dantavaktra and Viduratha the Lord put to fligh
 राजेन्द्रने! अवनु तन्न मेलॆ प्रहार माडलु बयसुत्तिरुवुदन्नु नोडिद भगवान् श्रीकृष्णनु कत्तियन्तॆ हरितवाद अञ्चुगळुळ्ळ चक्रायुधदिन्द किरीट-कुण्डलगळ सहितवागि अवन तलॆयन्नु कत्तरिसि हाकिदनु. ॥12॥ ई प्रकारवागि श्रीकृष्णनु इतररिन्द ऎदुरिसलु असाध्यराद शाल्वनन्नू अवन सौभ विमानवन्नू, दन्तवक्त्रनन्नू, विदूरथनन्नु संहरिसि द्वारका पट्टणवन्नु प्रवेशिसिदनु. आ समयदल्लि देवतॆगळु, मनुष्यरु अवनन्नु स्तुतिसुत्तिद्दरु. दॊड्ड-दॊड्ड ऋषि-मुनिगळु, सिद्धरु-गन्धर्वरु, विद्याधररु मत्तु वासुकिये मॊदलाद नागरु, अप्सरॆयरु, पितृगळू, यक्षरु, किन्नररु, चारणरू अवन मेलॆ हूविन मळॆगरॆयुत्ता, अवन विजय कीर्तनॆगळन्नु हाडुत्तिद्दरु. भगवन्तनु प्रवेशिसुवाग द्वारकॆयु बहळ अलङ्कृतवागित्तु. महा-महा वृष्णिवंशी यादव वीररू अवनन्ने अनुसरिसुत्तिद्दरु. ॥13-15॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then Sri Krishna remounted the divine Pushparatha gloriously adorned, accompained by Satvata crowds and sung by the gods and men, etc. his brother, came, sighing, with swords and shield, intent on killing Him. 12. As he was advancing, O king, Sri Krishna cut off, with his Chakra of sharp edge, his head adorned with a crown and ear-rings. 13 to 15. Having thus put an end to Saubha, Salva, Dantavaktra and his brother (and others) who were all unmanageable for others and praised by gods and men, by sages, Siddhas, Gandharvas and Vidyadharas and the great Nagas, Apsaras women, the groups of Pitris, Yakshas, Charanas and Kinnaras, singing His victory and showered over with flowers, and accompanied by great Vrishnis, Krishna entered the decorated city.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1579,6 +1579,35 @@ Then Sri Krishna remounted the divine Pushparatha gloriously adorned, accompaine
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus the great Lord of Yoga and the Almighty Ruler Krishna, controlling the whole world, appears to be conquered or conquering, to those who have but the vision of brutes.
+
+[ 1. The king said:— When the Lord of Sri honoured Srutadeva in various ways and returned again to Dwaraka, please tell us what was His next exploit?
+
+2. Sri Suka said:— Krishna heard that Kunti’s sons vanquished the Kauravas in their attempt to capture the cattle and had passed the stipulated period and encamped at Upaplavya, with a large army.
+
+3 to 5. Delighted at heart and with a large army of one Akshauhini, with Satyaki, Kritavarma, Uddhava, Sata, Sarana, Abhimanyu, son of Subhadra, with Sankhas and Dundubhis being played upon, Krishna journeyed to see Yudhishtira desiring to make peace with Kauravas. But Duryodhana, doomed to perish and being foolish, tried to take captive Achyuta who came as an ambassador.
+
+6. There the long-armed Krishna displayed His unlimited nature,
+
+7. And having struck great terror into him, returned to Pandavas.
+
+8. With growing jealousy and envy all the kings cherished anger, prepared themselves only for war and did not wish for peace.
+
+9. Even Yudhishtira, the embodiment of righteousness, guided by Krishna, went to Kurukshetra with his brothers for war.
+
+10. Even Virata, king of Matsyas and of noble mind, followed Yudhishtira with his son and an army of Akshauhinis, O best of Kurus.
+
+11. The invincible Drupada, Sikhandi, Dhrishtadyumna with three Akshauhinis followed Yudhishtira.
+
+12. Under the direction of Vasudeva (Krishna) the warlike Satyaki followed Yudhishtira. Being maternal uncles the five kings of Kekayas accompanied with one Akshauhini, went after Dharmaputra, the king.
+
+13 & 14. Then Dhrishtaketu, and king Chaibya, bull among men, both great kings went to help Yudhishtira with an Akshauhini. All those of Pandavas with Narayana at their head encamped fearlessly at Kurukshetra, expecting Duryodhana.
+
+15 to 18. The proud prince Duryodhana also, with his hundred brothers, with Drona, with Bhishma, Kripa, Aswathaman, Karna, Bahlika, Saubala, Hardeeka, Salva, Madresa, Bhagadatta, Jayadratha, and many other great kings of many countries, filling the directions with the sounds of Sankha, Dundubhi, Bheri and Pataha and shaking the earth, proceeded to the same field and they kings of Kuru and Pandava sections, came up to the same Kurukshetra.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1778,35 +1807,6 @@ In *Śrī Vaiṣṇava-toṣaṇī,* Sanātana Gosvāmī’s commentary on the T
 परीक्षितने! योगेश्वरनू, जगदीश्वरनू आद भगवान् श्रीकृष्णनु हीगॆ अनेक प्रकारवाद लीलॆगळन्नु आडुत्तिद्दनु. इवन निजस्वरूपवन्नु तिळियदिद्द पामरराद अविवेकिगळु कॆलवु सल श्रीकृष्णनु सोतनॆन्दू, कॆलवुसल जयगळिसिदनॆन्दू भाविसुत्तिद्दरु. आदरॆ वास्तववागि अवनु सदाकाल विजयिये आगिद्दानॆ. अवनिगॆ सोलॆम्बुदे इल्ल. इदॆल्लवू लीलामात्र आगिदॆ. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus the great Lord of Yoga and the Almighty Ruler Krishna, controlling the whole world, appears to be conquered or conquering, to those who have but the vision of brutes.
-
-[ 1. The king said:— When the Lord of Sri honoured Srutadeva in various ways and returned again to Dwaraka, please tell us what was His next exploit?
-
-2. Sri Suka said:— Krishna heard that Kunti’s sons vanquished the Kauravas in their attempt to capture the cattle and had passed the stipulated period and encamped at Upaplavya, with a large army.
-
-3 to 5. Delighted at heart and with a large army of one Akshauhini, with Satyaki, Kritavarma, Uddhava, Sata, Sarana, Abhimanyu, son of Subhadra, with Sankhas and Dundubhis being played upon, Krishna journeyed to see Yudhishtira desiring to make peace with Kauravas. But Duryodhana, doomed to perish and being foolish, tried to take captive Achyuta who came as an ambassador.
-
-6. There the long-armed Krishna displayed His unlimited nature,
-
-7. And having struck great terror into him, returned to Pandavas.
-
-8. With growing jealousy and envy all the kings cherished anger, prepared themselves only for war and did not wish for peace.
-
-9. Even Yudhishtira, the embodiment of righteousness, guided by Krishna, went to Kurukshetra with his brothers for war.
-
-10. Even Virata, king of Matsyas and of noble mind, followed Yudhishtira with his son and an army of Akshauhinis, O best of Kurus.
-
-11. The invincible Drupada, Sikhandi, Dhrishtadyumna with three Akshauhinis followed Yudhishtira.
-
-12. Under the direction of Vasudeva (Krishna) the warlike Satyaki followed Yudhishtira. Being maternal uncles the five kings of Kekayas accompanied with one Akshauhini, went after Dharmaputra, the king.
-
-13 & 14. Then Dhrishtaketu, and king Chaibya, bull among men, both great kings went to help Yudhishtira with an Akshauhini. All those of Pandavas with Narayana at their head encamped fearlessly at Kurukshetra, expecting Duryodhana.
-
-15 to 18. The proud prince Duryodhana also, with his hundred brothers, with Drona, with Bhishma, Kripa, Aswathaman, Karna, Bahlika, Saubala, Hardeeka, Salva, Madresa, Bhagadatta, Jayadratha, and many other great kings of many countries, filling the directions with the sounds of Sankha, Dundubhi, Bheri and Pataha and shaking the earth, proceeded to the same field and they kings of Kuru and Pandava sections, came up to the same Kurukshetra.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1996,6 +1996,11 @@ Both Duryodhana and Yudhiṣṭhira were dear to Lord Balarāma, and so to avoid
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+At sunrise they arranged the phalanx of their armies at Syamantapanchaka and the Akshauhinis of the wicked Kauravas numbered eleven.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^m18]पृथूदकं[^m18] बिन्दुसरस्त्रितकूपं सुदर्शनम्।  
@@ -2102,11 +2107,6 @@ Both Duryodhana and Yudhiṣṭhira were dear to Lord Balarāma, and so to avoid
 अल्लि स्नानादिगळन्नु मुगिसिकॊण्डु क्रमवागि पृथूदक, बिन्दुसर, त्रितकूप, सुदर्शनतीर्थ, विशालतीर्थ, ब्रह्मतीर्थ चक्रतीर्थ मत्तु पूर्ववाहिनियाद सरस्वती मुन्ताद तीर्थगळिगॆ होदनु. ॥19॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-At sunrise they arranged the phalanx of their armies at Syamantapanchaka and the Akshauhinis of the wicked Kauravas numbered eleven.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2116,6 +2116,11 @@ At sunrise they arranged the phalanx of their armies at Syamantapanchaka and the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Of Pandus afflicted in forest there were only seven, when the arrangements of the army were made both in their own as well as enemies' lines.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2151,11 +2156,6 @@ At sunrise they arranged the phalanx of their armies at Syamantapanchaka and the
 परीक्षितने! अनन्तर यमुनातीरद मत्तु मुख्य-मुख्य तीर्थगळन्नु सन्दर्शिसुत्ता दॊड्ड-दॊड्ड ऋषिगळु सत्सङ्ग सत्रवन्नु नडॆसुत्तिद्द नैमिषारण्यक्कॆ बन्दनु. ॥20॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Of Pandus afflicted in forest there were only seven, when the arrangements of the army were made both in their own as well as enemies' lines.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2165,6 +2165,11 @@ Of Pandus afflicted in forest there were only seven, when the arrangements of th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna with Gandiva in his hand, his armour, his quivers and swords and gloves on, mounted his chariot and went to survey the enemy's army.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2244,11 +2249,6 @@ Of Pandus afflicted in forest there were only seven, when the arrangements of th
 दीर्घकाल नडॆयुव सत्रयागद व्रतवन्नु कैगॊण्डु कुळितिद्द महर्षिगळु बलरामनु बन्दुदन्नु नोडि तम्म आसनगळिन्दॆद्दु मुन्दॆ होगि आतनन्नु स्वागतिसि यथायोग्यवागि अभिनन्दिसि अवनन्नु पूजिसिदरु. ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Arjuna with Gandiva in his hand, his armour, his quivers and swords and gloves on, mounted his chariot and went to survey the enemy's army.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2258,6 +2258,11 @@ Arjuna with Gandiva in his hand, his armour, his quivers and swords and gloves o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Finding them all to be teachers, fathers, brothers, uncles, nephews and sons, disciples, grandsons by sons and by daughters, brothers-in-law and many other kith and kin, he became despondent and could not make up his mind to kill them.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2325,11 +2330,6 @@ Arjuna with Gandiva in his hand, his armour, his quivers and swords and gloves o
 तन्न जॊतॆयवरॊडनॆ आसनवन्नु स्वीकरिसि कुळितु अवरिन्द सत्कृतनाद बलरामनु-व्यास-पीठदल्लि कुळितिद्द भगवान् व्यासर शिष्यनाद रोमहर्षणनन्नु नोडिदनु. ॥22॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Finding them all to be teachers, fathers, brothers, uncles, nephews and sons, disciples, grandsons by sons and by daughters, brothers-in-law and many other kith and kin, he became despondent and could not make up his mind to kill them.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2339,6 +2339,11 @@ Finding them all to be teachers, fathers, brothers, uncles, nephews and sons, di
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Kesava, by His powers of Yoga, roused and directed to action Arjuna whose mind and heart began to droop and who would be merciful and refrain from killing.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2451,11 +2456,6 @@ Romaharṣaṇa had failed to greet Lord Balarāma in any of the standard ways f
 रोमहर्षणनु सूत जातियल्लि हुट्टिदवनागिद्दरू ब्राह्मणरु कुळितिद्दुदक्किन्त ऎत्तरवाद आसनदल्लि कुळितिद्दुदन्नु, तानु आगमिसिदरू मेलॆद्दु अभिनन्दिसदे इद्दुदन्नु नोडि बलरामनु कुपितनागि गुडुगिदनु - ॥23॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Kesava, by His powers of Yoga, roused and directed to action Arjuna whose mind and heart began to droop and who would be merciful and refrain from killing.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2465,6 +2465,11 @@ Kesava, by His powers of Yoga, roused and directed to action Arjuna whose mind a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+To Arjuna that laid down the weapons, and betrayed a soft heart towards his relations, Sri Krishna exhibited His Visvarupa, (His all-encompassing grand form).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2529,11 +2534,6 @@ Kesava, by His powers of Yoga, roused and directed to action Arjuna whose mind a
 ‘‘ई रोमहर्षणनु प्रतिलोम जातियल्लि हुट्टिदवनागिद्दरू ई श्रेष्ठराद ब्राह्मणरु मत्तु धर्मरक्षकराद नावु कुळितिरुवुदक्किन्त उन्नतवाद पीठदल्लि कुळितिरुवनु. आदुदरिन्द ई दुर्बुद्धियु मरणदण्डनॆगॆ पात्रनागिद्दानॆ. ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-To Arjuna that laid down the weapons, and betrayed a soft heart towards his relations, Sri Krishna exhibited His Visvarupa, (His all-encompassing grand form).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2543,6 +2543,11 @@ To Arjuna that laid down the weapons, and betrayed a soft heart towards his rela
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Advised and brought back to his senses by the Destroyer of Kamsa, Indra's son again took up his bow, determined to fight, having Krishna for his charioteer.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2608,11 +2613,6 @@ One might argue that Romaharṣaṇa committed an innocent mistake when he faile
 भगवत ऋषेस्तद्रूपिणो व्यासस्य शिष्यो भूत्वा । यद्यपि शिष्यश्चेदपि नानधीतशास्त्रस्तत्रापि नाधीतिः कस्म्•िश्चिदेकस्मिन्स इति वक्ति । ‘अधीत्य बहूनि च सेतिहासपुराणानि धर्मशास्त्राणि सर्वश’ इति ॥ १४ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Advised and brought back to his senses by the Destroyer of Kamsa, Indra's son again took up his bow, determined to fight, having Krishna for his charioteer.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2622,6 +2622,11 @@ Advised and brought back to his senses by the Destroyer of Kamsa, Indra's son ag
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Hearing of the war begun between the sections of the Bharata race, Balarama who was unable to prevent it considered what he should do.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2730,11 +2735,6 @@ _________________
 ई मूर्खनु भगवान् व्यासमहर्षिगळ शिष्यनागि अवरिन्द इतिहास-पुराणगळन्नु, धर्मशास्त्रवे मॊदलाद हलवारु शास्त्रगळन्नू अध्ययन माडिरुवनु. आदरॆ इवनिगॆ मनस्सिन मेलॆ संयमवे इल्ल. इवनल्लि विनयवु इरदॆ, उद्दण्डनागिद्दानॆ. ताने महापण्डितनॆन्दु भाविसिकॊण्डु बिट्टिद्दानॆ. नटनादवन ऎल्ल चेष्टॆगळू अभिनयमात्रवागिरुवन्तॆ इवन अध्ययनवॆल्लवू केवल तोरिकॆगॆ मात्रवागिदॆ. इदरिन्द इवनिगागली, इतररिगागली याव प्रयोजनवू इल्ल. ॥25-26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Hearing of the war begun between the sections of the Bharata race, Balarama who was unable to prevent it considered what he should do.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2744,6 +2744,11 @@ Hearing of the war begun between the sections of the Bharata race, Balarama who 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Knowing that the Bharata war was begun, in perplexing anxiety, Balarama left the land of familiar faces, as if bound on a pilgrimage to holy waters.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2848,11 +2853,6 @@ Lord Balarāma was not prepared to overlook Romaharṣaṇa’s offense. The Lor
 धर्मद लाञ्छनगळन्नु धरिसिकॊण्डु धर्मवन्नु पालिसदिरुववरु हॆच्चु पापिगळागिद्दारॆ. इवरु वधिसलु योग्यरागिद्दारॆ. ई जगत्तिनल्लि इन्तह धर्मध्वजिगळन्नु शिक्षिसुव सलुवागिये नानु अवतारवॆत्तिद्देनॆ.’’ ॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Knowing that the Bharata war was begun, in perplexing anxiety, Balarama left the land of familiar faces, as if bound on a pilgrimage to holy waters.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2862,6 +2862,11 @@ Knowing that the Bharata war was begun, in perplexing anxiety, Balarama left the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The great warrior Dhrishtadyumna was the commander-in-chief of the Pandava armies and that of Dhartarashtra's was Gangeya (Bhishmacharya), the aged grandfather of the Kauravas. He fought terribly and fell on the tenth day.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2958,11 +2963,6 @@ Knowing that the Bharata war was begun, in perplexing anxiety, Balarama left the
 भगवान् बलरामनु तीर्थयात्रॆय कारणदिन्द दुष्टर संहारवन्नु निल्लिसिबिट्टिद्दरू हीगॆ हेळि अवनु कैयल्लिद्द दर्भॆय अग्रभागदिन्द रोमहर्षणनन्नु प्रहरिसिदनु. कूडले अवनु असुनीगिदनु. आगबेकागिद्दुदु आगिये तीरुवुदु. ॥28॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The great warrior Dhrishtadyumna was the commander-in-chief of the Pandava armies and that of Dhartarashtra's was Gangeya (Bhishmacharya), the aged grandfather of the Kauravas. He fought terribly and fell on the tenth day.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2972,6 +2972,11 @@ The great warrior Dhrishtadyumna was the commander-in-chief of the Pandava armie
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then Duryodhana appointed Drona, the son of Bharadwaja, the commander-in-chief of the army and he fought for five days, O king.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3056,11 +3061,6 @@ The great warrior Dhrishtadyumna was the commander-in-chief of the Pandava armie
 सूतनु हतनादुदन्नु कण्डु ऎल्ल ऋषि-मुनिगळु ‘अय्यो! ऎन्तह अनाहुतवायितु!’ ऎन्दु कूगिकॊळ्ळुत्ता खिन्नमनस्करादरु. अवरु देवाधिदेवनाद भगवान् बलरामनल्लि - ‘प्रभो! नीनु भारी दॊड्ड अधर्मवन्नु माडिबिट्टॆ’ ऎन्दु हेळिदरु. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then Duryodhana appointed Drona, the son of Bharadwaja, the commander-in-chief of the army and he fought for five days, O king.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3070,6 +3070,11 @@ Then Duryodhana appointed Drona, the son of Bharadwaja, the commander-in-chief o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When he was irresistibly fighting, Abhimanyu, thy father, fell in the thick of the battle at the hands of Saindhava, the wicked.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3130,11 +3135,6 @@ Although Romaharṣaṇa was not a *brāhmaṇa,* having been born of a mixed ma
 यदुवंश शिरोमणिये! रोमहर्षण सूतनन्नु यज्ञदल्लि पुराणवन्नु हेळलु ब्रह्मन आसनदल्लि नावे कुळ्ळिरिसिद्दॆवु. नावु प्रारम्भिसिद सत्रयागवु मुगियुववरॆगॆ ईतनिगॆ शारीरिक कष्टगळिन्द रहितवाद आयुस्सन्नू कॊट्टिद्दॆवु. ॥30॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When he was irresistibly fighting, Abhimanyu, thy father, fell in the thick of the battle at the hands of Saindhava, the wicked.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3144,6 +3144,11 @@ When he was irresistibly fighting, Abhimanyu, thy father, fell in the thick of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Burning with grief for his son, Arjuna vowed that he would kill Jayadratha by the next dawn of day, O Bharata.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3179,11 +3184,6 @@ When he was irresistibly fighting, Abhimanyu, thy father, fell in the thick of t
 **“You have unknowingly killed a brāhmaṇa. Of course, even the injunctions of revealed scripture cannot dictate to You, the Lord of all mystic power. But if by Your own free will You nonetheless carry out the prescribed purification for this slaying of a brāhmaṇa, O purifier of the whole world, people in general will greatly benefit by Your example.”**
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Burning with grief for his son, Arjuna vowed that he would kill Jayadratha by the next dawn of day, O Bharata.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3193,6 +3193,11 @@ Burning with grief for his son, Arjuna vowed that he would kill Jayadratha by th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The same night Govinda on his Garuda took the sleeping Arjuna to Kilasa.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3307,11 +3312,6 @@ _________________
 ई विषयवन्नु तिळियद नीनु ब्रह्महत्यॆगॆ समानवाद कार्यवन्नु माडिबिट्टिरुवॆ. योगेश्वरनाद निन्न मेलॆ वेदगळू कूड विधि-निषेधगळन्नु हेरलारवु ऎम्बुदन्नू नावु अरितिद्देवॆ. लोकवन्नु पवित्रगॊळिसुव सलुवागिये निन्न अवतारवागिदॆ. आदरू नम्मदॊन्दु प्रार्थनॆयिदॆ. यार प्रेरणॆयू इल्लदॆ स्वेच्छॆयिन्दले नीनु ब्रह्महत्या दोषक्कॆ प्रायश्चित्तवन्नु माडिकॊण्डरॆ इदरिन्द जनरिगॆ दॊड्ड पाठसिगबहुदु. ॥31-32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The same night Govinda on his Garuda took the sleeping Arjuna to Kilasa.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -3326,6 +3326,11 @@ The same night Govinda on his Garuda took the sleeping Arjuna to Kilasa.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+There He spoke to Virupaksha (Siva) and gained for Arjuna in a moment what was desired, namely, victory in battle and came back to the field of battle.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3423,11 +3428,6 @@ The same night Govinda on his Garuda took the sleeping Arjuna to Kilasa.
 भगवान् बलरामनु हेळुत्तानॆ — नानु लोक शिक्षणक्कागि मत्तु लॊकानुग्रहक्कागि ब्रह्महत्यापापक्कॆ प्रायश्चित्तवन्नु माडिकॊळ्ळुत्तेनॆ. आदुदरिन्द प्रथम श्रेणिय प्रायश्चित्तद विधि-विधानगळन्नु नीवु ननगॆ हेळिरि. ॥33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-There He spoke to Virupaksha (Siva) and gained for Arjuna in a moment what was desired, namely, victory in battle and came back to the field of battle.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3437,6 +3437,11 @@ There He spoke to Virupaksha (Siva) and gained for Arjuna in a moment what was d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On the next day the battle raged most terribly, great was the loss of lives; many kings known for their strength fell in battle.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3501,11 +3506,6 @@ There He spoke to Virupaksha (Siva) and gained for Arjuna in a moment what was d
 ई रोमहर्षनिगॆ नीवु कॊडलु बयसिद दीर्घायुष्यवन्नु, शरीर बलवन्नू, इन्द्रिय शक्तियन्नू ननगॆ हेळिरि. नन्न योगमायॆयिन्द अवॆल्लवन्नु साधिसिकॊडुत्तेनॆ. ॥34॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On the next day the battle raged most terribly, great was the loss of lives; many kings known for their strength fell in battle.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -3520,6 +3520,11 @@ On the next day the battle raged most terribly, great was the loss of lives; man
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When numerous princes capable of heroic action on the field, were down, Jayadratha also fell by the hands of Arjuna at the close of day.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3613,11 +3618,6 @@ On the next day the battle raged most terribly, great was the loss of lives; man
 ऋषिगळु हेळिदरु — बलरामने! निन्न अस्त्र, पराक्रम मत्तु इवन मृत्युवु व्यर्थवागबारदु. नावु इवनिगॆ कॊट्ट वरदानवू सत्यवागबेकु. निन्न योगमायॆयिन्द इदन्नु साधिसिकॊडु प्रभुवे! ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When numerous princes capable of heroic action on the field, were down, Jayadratha also fell by the hands of Arjuna at the close of day.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -3632,6 +3632,11 @@ When numerous princes capable of heroic action on the field, were down, Jayadrat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Drona, too, with the utmost vigour fought for five days and on the fifth evening Dhrishtadyumna laid him low.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3745,11 +3750,6 @@ sañjīva śaradaḥ śatam*
 भगवान् बलरामनु हेळिदनु — ऋषिगळिरा! ताने (आत्मनु) पुत्रन रूपदल्लि हुट्टुवनॆन्दु वेदवु हेळुत्तदॆ. अदक्कागि रोमहर्षणन स्थानदल्लि अवन मगनु निमगॆ पुराणकथॆगळन्नु हेळुवनु. अवनिगॆ नानु नन्नशक्तियिन्द दीर्घायुस्सु, इन्द्रियपटुत्व मत्तु बलवन्नु करुणिसुत्तेनॆ. ॥36॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Drona, too, with the utmost vigour fought for five days and on the fifth evening Dhrishtadyumna laid him low.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3759,6 +3759,11 @@ Drona, too, with the utmost vigour fought for five days and on the fifth evening
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Next Karna became the commander-in-chief and fought most valiantly; at the end of the second day he was brought down in the field by Arjuna.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3862,11 +3867,6 @@ Lord Balarāma here sets a perfect example for people in general by humbly submi
 महर्षिगळे! इदल्लदॆ इन्नेनु नीवुगळु बयसुविरो अदन्नु हेळिरि. नानु निम्मगळ इच्छॆयन्नु पूर्णगॊळिसुवॆनु. तिळियदॆ नन्निन्दाद अपराधक्कॆ प्रायश्चित्तवन्नू हेळिरि. एकॆन्दरॆ, तावु ई विषयदल्लि विद्वांसरागिद्दीरि.॥37॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Next Karna became the commander-in-chief and fought most valiantly; at the end of the second day he was brought down in the field by Arjuna.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -3881,6 +3881,11 @@ Next Karna became the commander-in-chief and fought most valiantly; at the end o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Salya also was commander-in-chief for half a day and when the sun was at the meridian, he was killed by Dharmaraja.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3974,11 +3979,6 @@ First the sages tell Lord Balarāma the favor they would like Him to do for them
 ऋषिगळु हेळिदरु — इल्वलन मग बल्वल ऎम्ब भयङ्करनाद दानवनिरुवनु. अवनु प्रतियॊन्दु पर्वगळल्लियू (अमावास्यॆ मत्तु पौर्णिमॆ) इल्लिगॆ बन्दु नम्म सत्रवन्नु कॆडिसुत्तानॆ. ॥38॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Salya also was commander-in-chief for half a day and when the sun was at the meridian, he was killed by Dharmaraja.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3988,6 +3988,11 @@ Salya also was commander-in-chief for half a day and when the sun was at the mer
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then the two warriors, life-long enemies, Bhima and Duryodhana, fought, in great rage, with their maces, each bent on killing the other.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4059,11 +4064,6 @@ Salya also was commander-in-chief for half a day and when the sun was at the mer
 यदुनन्दनने! अवनु इल्लिगॆ बन्दु कीवु, रक्त, अमेध्य, मूत्र, मद्य, मांस इवुगळन्नु यज्ञवेदिकॆयल्लि सुरियुत्तानॆ. नीनु आ पापियन्नु संहरिसिदरॆ नम्मगळ दॊड्ड सेवॆ माडिदन्तागुवुदु. ॥39॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then the two warriors, life-long enemies, Bhima and Duryodhana, fought, in great rage, with their maces, each bent on killing the other.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4073,6 +4073,23 @@ Then the two warriors, life-long enemies, Bhima and Duryodhana, fought, in great
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Of the eighteen Akshauhinis and the kings that led them, great was the destruction in the eighteen days, only half Akshauhini being left to survive. [Here ends Vijayadhwaja's Adhyaya 95.]
+
+[1. The king said:—Salutation to that Lord of the Universe who, by His Maya, (incomprehensible power), caused the destruction of the eighteen Akshauhinis in as many days.
+
+2. As I listen to the account of the numerous deeds of Krishna, my weakness, my wonderment, my fear, grows from moment to moment.
+
+3. I believe that mostly my inscrutable sin is cured, my senses have attained more light and my mind is quite serene.
+
+4. Hunger and thirst are gone and my self is immersed in bliss through Thy grace, O knower of righteousness, truly I have here reaped the full benefit of life.
+
+5 & 6. Still I wish to hear of something, O sage, rich in Tapas. When not finding it possible to prevent his friends from going to war Balarama went to bathe in sacred waters, (may I know) what he did?] 17. When he heard of the preparations of the Kurus for war with Pandavas, Balarama, inclined to be neutral—it has been said—went away on the pretext of a pilgrimage to holy waters. 18. He bathed and poured oblations of water to the gods, Rishis, Pitris and ancestors at Prabhasa, and with many brahmins travelled alongside the river Sarasvati from its mouth towards the source. 19. Then he visited various spots of holy waters, namely, Prithudaka, Bindusaras, Tritakupa (Trikupa), Sudarsana, Visala, Brahmatirtha, Chakra, the eastern Sarasvati; 20. And also those in the course of the Yamuna and Ganga and then went to Naimisha where the sages were engaged in a prolonged sacrifice. 21. Knowing the personage who had arrived, the sages, engaged in a prolonged sacrifice, welcomed him in due manner, rose from their seats, bowed and worshipped him. 22. Worshipped along with his followers, he took his seat, and saw Romaharshana, the disciple of the great sage Vyasa, seated there. 23. And noticing Suta who did not rise from his seat or bend his body or join his hands in reverence and but only occupied a higher seat than everybody else, Balarama got angry with those brahmins. 24. Why dost this one of irregular extraction occupy a seat higher than these brahmins, the protectors of Dharma, as well as ourselves? The wicked one deserves to be done away with; 25. —Having been the disciple of the glorious sage, having studied very many Dharma Sastras with Ithihasas and Puranas, one and all; 26. —All these do not contribute to excellence in one who has no control over his senses, has no humility, as in the case of an actor who has no control over himself. 27. It is for this purpose Avatara is made by Me in this world: those that put on the appearance of righteous men should be done away with, for they indeed are more sinful than the unrighteous. 28. Having said this, the glorious Balarama, who would not ordinarily kill even an unrighteous one struck him with the end of a Kusa in his hand—It was as it should be. 29. All the sages screamed in distress and said to Sankarshana, O Lord, Thou hast committed an unrighteous act. 30. He has been given the seat of Brahma by us, O Yadus' delight, long life, and absence of fatigue to the body have also been given to him till the sacrifice should last. 31. Without knowing the fact, Thou hast committed the sin of killing a brahmin: being the master of yoga, even the vedic rule is not binding on Thee. 32. If however of Thine own accord Thou makest expiation for this Brahmahatya, O purifier of the world, it will be an exemplary act to the world. 33. The Lord said:- I shall make expiation for (the sin of) killing in order to teach the world: do you explain to Me the best and fullest course of expiation? 34. Tell me, (if you want), O sages, and I shall, by my power of yoga, give him long life, (success in his conduct) strength and soundness of the senses and whatever you want. 35. Sages said:- Thou mayest be pleased, O Rama, to so act that the virtue of Thy missile, Thy power, the power of Mrityu and our words may (all) prove true. 36. The Lord said:- It is the self that is born as the son, so runs the Vedic Rule: therefore his son will be the expounder of puranas, enjoying long life and possessed of strength and soundness of the senses. 37. O great sages, tell Me what else you desire and I shall grant it, and also, O wise men, think over the expiation for the sin thoughtlessly committed. 38. Sages said:- A Danava called Balvala, son of Ilvala, a terrible one, goes here every full-moon and new-moon and profanes our sacrifice. (us all. D.) 39. Be pleased to put an end to that sinful monster, O Dasarha, who showers puss, blood, dung, urine, liquors and flesh: and that would be the most valuable service done to us.
+
+Then, for twelve months going round the continent of Bharata, with a serene mind and by bathing in holy waters, thou wilt be purified.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4237,22 +4254,5 @@ Then the two warriors, life-long enemies, Bhima and Duryodhana, fought, in great
 ऎप्पत्तॆण्टनॆय अध्यायवु मुगियितु. ॥78॥  
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे बलदेवचरित्रे बल्वल वधोपक्रमोनामाष्टसप्ततितमोध्यायः ॥78॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Of the eighteen Akshauhinis and the kings that led them, great was the destruction in the eighteen days, only half Akshauhini being left to survive. [Here ends Vijayadhwaja's Adhyaya 95.]
-
-[1. The king said:—Salutation to that Lord of the Universe who, by His Maya, (incomprehensible power), caused the destruction of the eighteen Akshauhinis in as many days.
-
-2. As I listen to the account of the numerous deeds of Krishna, my weakness, my wonderment, my fear, grows from moment to moment.
-
-3. I believe that mostly my inscrutable sin is cured, my senses have attained more light and my mind is quite serene.
-
-4. Hunger and thirst are gone and my self is immersed in bliss through Thy grace, O knower of righteousness, truly I have here reaped the full benefit of life.
-
-5 & 6. Still I wish to hear of something, O sage, rich in Tapas. When not finding it possible to prevent his friends from going to war Balarama went to bathe in sacred waters, (may I know) what he did?] 17. When he heard of the preparations of the Kurus for war with Pandavas, Balarama, inclined to be neutral—it has been said—went away on the pretext of a pilgrimage to holy waters. 18. He bathed and poured oblations of water to the gods, Rishis, Pitris and ancestors at Prabhasa, and with many brahmins travelled alongside the river Sarasvati from its mouth towards the source. 19. Then he visited various spots of holy waters, namely, Prithudaka, Bindusaras, Tritakupa (Trikupa), Sudarsana, Visala, Brahmatirtha, Chakra, the eastern Sarasvati; 20. And also those in the course of the Yamuna and Ganga and then went to Naimisha where the sages were engaged in a prolonged sacrifice. 21. Knowing the personage who had arrived, the sages, engaged in a prolonged sacrifice, welcomed him in due manner, rose from their seats, bowed and worshipped him. 22. Worshipped along with his followers, he took his seat, and saw Romaharshana, the disciple of the great sage Vyasa, seated there. 23. And noticing Suta who did not rise from his seat or bend his body or join his hands in reverence and but only occupied a higher seat than everybody else, Balarama got angry with those brahmins. 24. Why dost this one of irregular extraction occupy a seat higher than these brahmins, the protectors of Dharma, as well as ourselves? The wicked one deserves to be done away with; 25. —Having been the disciple of the glorious sage, having studied very many Dharma Sastras with Ithihasas and Puranas, one and all; 26. —All these do not contribute to excellence in one who has no control over his senses, has no humility, as in the case of an actor who has no control over himself. 27. It is for this purpose Avatara is made by Me in this world: those that put on the appearance of righteous men should be done away with, for they indeed are more sinful than the unrighteous. 28. Having said this, the glorious Balarama, who would not ordinarily kill even an unrighteous one struck him with the end of a Kusa in his hand—It was as it should be. 29. All the sages screamed in distress and said to Sankarshana, O Lord, Thou hast committed an unrighteous act. 30. He has been given the seat of Brahma by us, O Yadus' delight, long life, and absence of fatigue to the body have also been given to him till the sacrifice should last. 31. Without knowing the fact, Thou hast committed the sin of killing a brahmin: being the master of yoga, even the vedic rule is not binding on Thee. 32. If however of Thine own accord Thou makest expiation for this Brahmahatya, O purifier of the world, it will be an exemplary act to the world. 33. The Lord said:- I shall make expiation for (the sin of) killing in order to teach the world: do you explain to Me the best and fullest course of expiation? 34. Tell me, (if you want), O sages, and I shall, by my power of yoga, give him long life, (success in his conduct) strength and soundness of the senses and whatever you want. 35. Sages said:- Thou mayest be pleased, O Rama, to so act that the virtue of Thy missile, Thy power, the power of Mrityu and our words may (all) prove true. 36. The Lord said:- It is the self that is born as the son, so runs the Vedic Rule: therefore his son will be the expounder of puranas, enjoying long life and possessed of strength and soundness of the senses. 37. O great sages, tell Me what else you desire and I shall grant it, and also, O wise men, think over the expiation for the sin thoughtlessly committed. 38. Sages said:- A Danava called Balvala, son of Ilvala, a terrible one, goes here every full-moon and new-moon and profanes our sacrifice. (us all. D.) 39. Be pleased to put an end to that sinful monster, O Dasarha, who showers puss, blood, dung, urine, liquors and flesh: and that would be the most valuable service done to us.
-
-Then, for twelve months going round the continent of Bharata, with a serene mind and by bathing in holy waters, thou wilt be purified.
 </details>
 </details>

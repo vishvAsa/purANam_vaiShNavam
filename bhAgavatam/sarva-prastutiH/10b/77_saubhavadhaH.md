@@ -50,6 +50,11 @@ Sri Krishna returns from Indraprastha—puts an end to Salva.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Pradyumna made Achamana, donned his armour, took up his bow (having heard what the charioteer said Pradyumna, the delight of Yadus again took up his weapons) and said to the charioteer on the field, 'Look here, Dyumat has put on his armour and raised his bow; take me to the side of the warrior Dyumat''.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^m1]स तूपस्पृश्य[^m1] सलिलं दंशितो धृतकार्मुकः।  
@@ -163,11 +168,6 @@ Pradyumna was eager to rectify the discrepancy of His having left the battlefiel
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— Pradyumna made Achamana, donned his armour, took up his bow (having heard what the charioteer said Pradyumna, the delight of Yadus again took up his weapons) and said to the charioteer on the field, 'Look here, Dyumat has put on his armour and raised his bow; take me to the side of the warrior Dyumat''.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१९]: स उपस्पृश्य
@@ -181,6 +181,11 @@ Sri Suka said:— Pradyumna made Achamana, donned his armour, took up his bow (h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When Dyumat was scattering his troops, Rukmani's son smiled and struck him with eight Naracha shafts.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -267,11 +272,6 @@ Sri Suka said:— Pradyumna made Achamana, donned his armour, took up his bow (h
 प्रद्युम्नन आज्ञॆयन्तॆ सारथियु रथवन्नु द्युमन्तन बळिगॆ ऒय्दनु. आग अवनु यादवर सैन्यवन्नु ध्वंसमाडुत्तिद्दनु. प्रद्युम्ननु अवनन्नु तडॆदु ऎण्टु बाणगळिन्द नसुनगुत्तले प्रहरिसिदनु. ॥2॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When Dyumat was scattering his troops, Rukmani's son smiled and struck him with eight Naracha shafts.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -281,6 +281,11 @@ When Dyumat was scattering his troops, Rukmani's son smiled and struck him with 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He struck the four horses with four shafts and the charioteer with one and with two shafts he cut off his bow and flag and with another struck his head.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -368,11 +373,6 @@ When Dyumat was scattering his troops, Rukmani's son smiled and struck him with 
 नाल्कु बाणगळिन्द अवन नाल्कु, कुदुरॆगळन्नु कॊन्दु, ऒन्दु बाणदिन्द सारथियन्नु, ऎरडु बाणगळिन्द धनुस्सन्नु, ध्वजवन्नु कत्तरिसि, मत्तॊन्दु बाणदिन्द द्युमन्तन तलॆयन्नु तरिदनु. ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He struck the four horses with four shafts and the charioteer with one and with two shafts he cut off his bow and flag and with another struck his head.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -382,6 +382,11 @@ He struck the four horses with four shafts and the charioteer with one and with 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Gada, Satyaki, Samba and others dealt severe blows to the army of Salva and those that were in the Saubha fell all into the sea, their necks cut off.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -458,11 +463,6 @@ He struck the four horses with four shafts and the charioteer with one and with 
 मत्तॊन्दु कडॆ गद, सात्यकि, साम्ब मॊदलाद यादववीररू शाल्वन सेनॆयन्नु संहरिसलु तॊडगिदरु, सौभविमानदल्लिद्द सैनिकर तलॆगळु तुण्डागि समुद्रक्कॆ बीळुत्तिद्दवु. ॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Gada, Satyaki, Samba and others dealt severe blows to the army of Salva and those that were in the Saubha fell all into the sea, their necks cut off.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -472,6 +472,11 @@ Gada, Satyaki, Samba and others dealt severe blows to the army of Salva and thos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus a fearful and tumultuous battle between the Yadus and Salva who struck down one another, was continued to be fought for twenty-seven nights.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -555,11 +560,6 @@ Gada, Satyaki, Samba and others dealt severe blows to the army of Salva and thos
 हीगॆ यदुवंशीय वीररल्लि मत्तु शाल्वन सैनिकरल्लि परस्परवागि प्रहरिसुत्ता इप्पत्तेळु दिनगळवरॆगॆ अत्यन्त घोरवाद मत्तु भयङ्करवाद युद्धवु नडॆयितु. ॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus a fearful and tumultuous battle between the Yadus and Salva who struck down one another, was continued to be fought for twenty-seven nights.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -569,6 +569,11 @@ Thus a fearful and tumultuous battle between the Yadus and Salva who struck down
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Krishna, who had been invited by Yudhishtira was staying in Indraprastha, even after the completion of the Rajasuya and the fall of Sisupala.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -650,11 +655,6 @@ Thus a fearful and tumultuous battle between the Yadus and Salva who struck down
 आ समयदल्लि भगवान् श्रीकृष्णनु धर्मनन्दनन करॆयन्तॆ इन्द्रप्रस्थक्कॆ होगिद्दनु. राजसूय यज्ञवू मुगिदित्तु. शिशुपालन वधॆयू आगिहोगित्तु. ॥6॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Krishna, who had been invited by Yudhishtira was staying in Indraprastha, even after the completion of the Rajasuya and the fall of Sisupala.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -664,6 +664,11 @@ Krishna, who had been invited by Yudhishtira was staying in Indraprastha, even a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Now, noticing fearful portents He took leave of the aged Kurus, Rishis, Kunti and her sons and set out to Dwaraka.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -710,11 +715,6 @@ Krishna, who had been invited by Yudhishtira was staying in Indraprastha, even a
 अल्लि भयङ्करवाद अपशकुनगळु आगुत्तिरुवुदन्नु कण्डु भगवान् श्रीकृष्णनु कुरुवंशद हिरियरु, ऋषि-मुनिगळिन्द, कुन्ती मत्तु पाण्डवरिन्द अनुमति पडॆदु द्वारकॆगॆ प्रयाणमाडिदनु. ॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Now, noticing fearful portents He took leave of the aged Kurus, Rishis, Kunti and her sons and set out to Dwaraka.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -724,6 +724,13 @@ Now, noticing fearful portents He took leave of the aged Kurus, Rishis, Kunti an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+(Before starting) He also told them at the request of the In the place of verses 7 to 18, the following 26 verses are read in Vijayadhwajeeya text. 1. Having taken leave of the aged Kurus, rishis and brahmins, followed by Pandavas and their ministers, He issued from the city (Indraprastha). 2. After a short distance He asked the citizens to stop as well as Kunti's sons, who stood bowing with tears in their eyes. 3. With His queens in golden palanquins and with the regiments of elephants, horses, chariots and footmen, numbering thousands, and also with the considerable force of princes, He journeyed towards the west. 4. At the same time Salva too withdrew himself and His aerial city from the scene of battle and being beaten in the rear, returned to his own kingdom. 5. Samba pursuing him on the rear sent Kshemadhoorti, Salva's minister, to Yama's home by means of his shafts. 6. Pradyumna waylaid Vivinda, Salva's most beloved general, and struck him severely with his shafts. 7. Severely beaten by Pradyumna that warrior took up his sword and shield and engaged Rukmini's son in an astounding combat.
+
+As he moved about in skilful manoeuvres, the excellent Yadava with his sword felled the enemy's head from his body.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -787,13 +794,6 @@ Now, noticing fearful portents He took leave of the aged Kurus, Rishis, Kunti an
 ‘नानु पूज्यनाद अण्ण बलरामनॊन्दिगॆ इन्द्रप्रस्थक्कॆ बन्दुबिट्टॆ. ईग शिशुपालन पक्षपातिगळाद क्षत्रियरु अवश्यवागि द्वारकॆय मेलॆ आक्रमण माडिरबहुदु’ ऎन्दु मनस्सिनल्ले अन्दुकॊण्डनु. ॥8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-(Before starting) He also told them at the request of the In the place of verses 7 to 18, the following 26 verses are read in Vijayadhwajeeya text. 1. Having taken leave of the aged Kurus, rishis and brahmins, followed by Pandavas and their ministers, He issued from the city (Indraprastha). 2. After a short distance He asked the citizens to stop as well as Kunti's sons, who stood bowing with tears in their eyes. 3. With His queens in golden palanquins and with the regiments of elephants, horses, chariots and footmen, numbering thousands, and also with the considerable force of princes, He journeyed towards the west. 4. At the same time Salva too withdrew himself and His aerial city from the scene of battle and being beaten in the rear, returned to his own kingdom. 5. Samba pursuing him on the rear sent Kshemadhoorti, Salva's minister, to Yama's home by means of his shafts. 6. Pradyumna waylaid Vivinda, Salva's most beloved general, and struck him severely with his shafts. 7. Severely beaten by Pradyumna that warrior took up his sword and shield and engaged Rukmini's son in an astounding combat.
-
-As he moved about in skilful manoeuvres, the excellent Yadava with his sword felled the enemy's head from his body.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -803,6 +803,11 @@ As he moved about in skilful manoeuvres, the excellent Yadava with his sword fel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+That army having lost the commanders strayed away for the sake of life.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -888,11 +893,6 @@ Lord Kṛṣṇa placed Śrī Balarāma in a strategic position to guard the cit
 भगवान् श्रीकृष्णनु द्वारकॆगॆ बन्दु नोडुत्तानॆ - निजवागियू यादवर मेलॆ दॊड्ड आपत्तु बन्दॊदगिदॆ. आग बलरामनन्नु द्वारकॆय रक्षणॆगागि नियोजिसि, सौभपति शाल्वनन्नु नोडि तन्न सारथियाद दारुकनल्लि हेळिदनु - ॥9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-That army having lost the commanders strayed away for the sake of life.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -902,6 +902,11 @@ That army having lost the commanders strayed away for the sake of life.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 10–12)</summary>
+
+Lord Garudadhvaja too reached Dwaraka and saw how the ramparts, towers and balconeys of the city were breached, the entrances shattered, quadrangles effaced, the paths and gardens devastated, pools and wells filled with stones, how the city was silent without Vedic recitation and the voice of the priests throwing in offerings in the fire. Sri Krishna felt highly troubled and enquired of Kritavarman the cause of it.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -984,11 +989,6 @@ That army having lost the commanders strayed away for the sake of life.
 
 दारुकने! नीनु अति शीघ्रवागि नन्न रथवन्नु शाल्वन बळिगॆ करॆदुकॊण्डु होगु. नोडु, ई शाल्वनु महा मायावियागिद्दानॆ. आदरू नीनु स्वल्पवू भयपडबेड. ॥10॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 10–12)</summary>
-
-Lord Garudadhvaja too reached Dwaraka and saw how the ramparts, towers and balconeys of the city were breached, the entrances shattered, quadrangles effaced, the paths and gardens devastated, pools and wells filled with stones, how the city was silent without Vedic recitation and the voice of the priests throwing in offerings in the fire. Sri Krishna felt highly troubled and enquired of Kritavarman the cause of it.
 </details>
 </details>
 
@@ -1175,6 +1175,11 @@ Lord Garudadhvaja too reached Dwaraka and saw how the ramparts, towers and balco
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Having heard all that he had to say, of the mischief done by Salva, the Lord of Yadus expressed His resolve in the hearing of all the Satvatas.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तामापतन्तीं नभसि महोल्कामिव रंहसा।  
@@ -1289,11 +1294,6 @@ _________________
 परीक्षितनॆ! अष्टरॊळगॆ शाल्वन सैन्यवॆल्ल प्रायशः नाशवागि होगित्तु. भगवान् श्रीकृष्णनन्नु नोडुत्तले शाल्वनु अत्यन्त भयङ्करवाद शक्त्यायुधवॊन्दन्नु दारुकन मेलॆ प्रयोगिसिदनु. आ शक्तियु भारी शब्द माडुत्ता, हत्तु दिक्कुगळन्नु बॆळगिसुत्ता दॊड्ड उल्कॆयन्तॆ वेगवागि सारथिय कडॆगॆ बरुत्तिरुवुदन्नु नोडिद श्रीकृष्णनु तन्न बाणगळिन्द अदन्नु नूरारु तुण्डुगळागि कत्तरिसिदनु. ॥12-13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having heard all that he had to say, of the mischief done by Salva, the Lord of Yadus expressed His resolve in the hearing of all the Satvatas.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1303,6 +1303,13 @@ Having heard all that he had to say, of the mischief done by Salva, the Lord of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+This very moment I pursue him; and having killed the wicked one and drowned his Saubha in the sea, shall go back to Dwaraka. respectable Dharmaraja, "The princes on the side of Chaidya might certainly attack my city". 9. When he saw how his own people were struggling and how the city was (Rama) defended and also saw the Saubha and the king of Salvas observed to Daruka. 10. O charioteer, take my car (at once) near Salvas, do not get frightened. Here is the chief of Saubha and he is versed in magical ways. 11. Thus instructed, Daruka mounted the chariot and drove it: all people on his side and those on the opposite saw Aruna's brother entering. 12. Leading the remnant of his army that was mostly beaten down Salva saw Krishna on the battle-field and darted at His charioteer his Sakti of terrible noise. 13. Krishna with His shafts cut into hundred pieces that Sakti which was rushing through the air like a great fire-brand illuminating the cardinal points.
+
+He (Krishna) hit him with sixteen shafts and with volleys of arrows covered the saubha that was wheeling in the sky, just as the sun does the space with his rays.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1377,13 +1384,6 @@ Having heard all that he had to say, of the mischief done by Salva, the Lord of 
 मत्तॆ श्रीकृष्णनु हदिनारु बाणगळिन्द शाल्वनन्नु प्रहरिसि, आकाशदल्लि सञ्चरिसुत्तिद्द सौभविमानवन्नू सूर्यनु तन्न किरणगळिन्द आकाशवन्नु मुच्चिबिडुवन्तॆ-असङ्ख्यातवाद बाणगळिन्द मुच्चिबिट्टनु. ॥14॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-This very moment I pursue him; and having killed the wicked one and drowned his Saubha in the sea, shall go back to Dwaraka. respectable Dharmaraja, "The princes on the side of Chaidya might certainly attack my city". 9. When he saw how his own people were struggling and how the city was (Rama) defended and also saw the Saubha and the king of Salvas observed to Daruka. 10. O charioteer, take my car (at once) near Salvas, do not get frightened. Here is the chief of Saubha and he is versed in magical ways. 11. Thus instructed, Daruka mounted the chariot and drove it: all people on his side and those on the opposite saw Aruna's brother entering. 12. Leading the remnant of his army that was mostly beaten down Salva saw Krishna on the battle-field and darted at His charioteer his Sakti of terrible noise. 13. Krishna with His shafts cut into hundred pieces that Sakti which was rushing through the air like a great fire-brand illuminating the cardinal points.
-
-He (Krishna) hit him with sixteen shafts and with volleys of arrows covered the saubha that was wheeling in the sky, just as the sun does the space with his rays.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1393,6 +1393,13 @@ He (Krishna) hit him with sixteen shafts and with volleys of arrows covered the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 15–16)</summary>
+
+Salva hit Krishna's left arm by which the Sarnga was held and Sarnga fell from His hand and it was really wonderful.
+
+The glorious Vishnu, Garuda-dhvaja, mounted His matchless car drawn by Saibya and other horses, furnished with very many weapons, Daruka conducting it: and pursued him (Salva) his car, going as quick as the wind and mind.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1455,13 +1462,6 @@ He (Krishna) hit him with sixteen shafts and with volleys of arrows covered the 
 
 इदक्कॆ प्रतियागि शाल्वनु शार्ङ्गधनुस्सिनिन्द कूडिद श्रीकृष्णन ऎडतोळन्नु तीक्ष्णवाद बाणदिन्द प्रहरिसिदनु. इदरिन्द भगवन्तनु धरिसिद्द शार्ङ्गधनुस्सु कॆळगॆ बिद्दुहोयितु. इन्तह अद्भुतवादॊन्दु घटनॆ नडॆदुहोयितु. ॥15॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 15–16)</summary>
-
-Salva hit Krishna's left arm by which the Sarnga was held and Sarnga fell from His hand and it was really wonderful.
-
-The glorious Vishnu, Garuda-dhvaja, mounted His matchless car drawn by Saibya and other horses, furnished with very many weapons, Daruka conducting it: and pursued him (Salva) his car, going as quick as the wind and mind.
 </details>
 </details>
 
@@ -1560,6 +1560,11 @@ The glorious Vishnu, Garuda-dhvaja, mounted His matchless car drawn by Saibya an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+After traversing a long distance He found him hiding himself in the bowels of the sea, adorned and seated in his aerial car
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^m22]यत्त्वया मूढ नः सख्युर्भ्रातुर्भार्या हृतेक्षताम्[^m22]।  
@@ -1645,11 +1650,6 @@ The glorious Vishnu, Garuda-dhvaja, mounted His matchless car drawn by Saibya an
 ऎलै मूढने! नावॆल्लरू नोडु-नोडुत्तिरुवन्तॆये नम्म तम्मनू, मित्रनू आद शिशुपालन पत्नियन्नु नीनु कद्दुकॊण्डु होदॆ मत्तु तुम्बिद सभॆयल्लि नम्म मित्रनाद शिशुपालनु अजागरूकनागिद्दाग नीनु अवनन्नु कॊन्दुहाकिदॆ. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-After traversing a long distance He found him hiding himself in the bowels of the sea, adorned and seated in his aerial car
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1659,6 +1659,11 @@ After traversing a long distance He found him hiding himself in the bowels of th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On seeing Krishna Salva felt himself sapped of all strength and energy, having been already deprived of his army, and threw his strong and fearful Sakti at Krishna.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1722,11 +1727,6 @@ After traversing a long distance He found him hiding himself in the bowels of th
 आदरू निन्नन्नु अजेयनॆन्दु भाविसिरुवॆ. ऒन्दु वेळॆ नन्नॆदुरिगॆ युद्धक्कॆ निन्तरॆ इन्दु तीक्ष्णवाद बाणगळिन्द मरळि बारदिरुव जागक्कॆ तलुपिसुत्तेनॆ. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On seeing Krishna Salva felt himself sapped of all strength and energy, having been already deprived of his army, and threw his strong and fearful Sakti at Krishna.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -1741,6 +1741,11 @@ On seeing Krishna Salva felt himself sapped of all strength and energy, having b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+As it rushed in great speed through the sky like a huge firebrand and illumined the directions Krishna cut it into a hundred pieces wsth His arrows.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1831,11 +1836,6 @@ On seeing Krishna Salva felt himself sapped of all strength and energy, having b
 भगवान् श्रीकृष्णनु हेळिदनु — ऎलै मूर्खने! नीनु व्यर्थवागि गळहुत्तिरुवॆ. निन्न तलॆय मेलॆ मृत्युवु कुणियुत्तिरुवुदन्नु नीनरियॆ. निजवाद शूररु हॆच्चु मातनाडुवुदिल्ल. तन्न पौरुषवन्नु तोरिसिकॊडुत्तारॆ. ॥19॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-As it rushed in great speed through the sky like a huge firebrand and illumined the directions Krishna cut it into a hundred pieces wsth His arrows.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1845,6 +1845,11 @@ As it rushed in great speed through the sky like a huge firebrand and illumined 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Krishna struck the enemy with sixteen shafts and covered his aerial car with showers of arrows, even as the sun bathes anything in his rays.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1919,11 +1924,6 @@ As it rushed in great speed through the sky like a huge firebrand and illumined 
 हीगॆ हेळि भगवान् श्रीकृष्णनु क्रुद्धनागि, अत्यन्त वेगशालियाद, भयङ्करवाद तन्न गदॆयिन्द शाल्वन हॆगल मेलॆ प्रहरिसिदनु. इदरिन्द अवनु रक्तवन्नु कक्कुत्ता थर-थरनॆ नडुगिहोदनु. ॥20॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Krishna struck the enemy with sixteen shafts and covered his aerial car with showers of arrows, even as the sun bathes anything in his rays.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1934,6 +1934,11 @@ Krishna struck the enemy with sixteen shafts and covered his aerial car with sho
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then Salva struck at the left hand of Krishna and the Sarnga bow fell from His hand to the astonishment of all.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2006,11 +2011,6 @@ Krishna struck the enemy with sixteen shafts and covered his aerial car with sho
 इत्त गदॆयु भगवन्तन बळिगॆ मरळि बन्दाग शाल्वनु अन्तर्धाननादनु. अनन्तर मुहूर्तकाल कळॆयुत्तिरुवन्तॆ ऒब्ब मनुष्यनु भगवन्तन समीपक्कॆ बन्दु तलॆबागि नमस्करिसि, अळुत्ता हेळिदनु- नन्नन्नु निम्म तायि देवकियु कळिसिरुवळु - ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then Salva struck at the left hand of Krishna and the Sarnga bow fell from His hand to the astonishment of all.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2020,6 +2020,11 @@ Then Salva struck at the left hand of Krishna and the Sarnga bow fell from His h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Great was the uproar on the side of Yadu's that stood witnessing: Salva roared like a lion and said to Krishna thus.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2073,11 +2078,6 @@ Then Salva struck at the left hand of Krishna and the Sarnga bow fell from His h
 आकॆयु हेळिरुवळु - कृष्ण! कृष्णा! महाबाहुवे! पितृवत्सलने! शाल्वनु निन्न तन्दॆयन्नु बन्धिसि, कटुकनु पशुवन्नु कट्टिकॊण्डु ऎळॆदुकॊण्डुहोगिरुवनु. ॥22॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Great was the uproar on the side of Yadu's that stood witnessing: Salva roared like a lion and said to Krishna thus.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2087,6 +2087,11 @@ Great was the uproar on the side of Yadu's that stood witnessing: Salva roared l
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+'O wicked-hearted one, since thou slewest in battle my powerful brothers, Hamsa and Dibhika on the banks of the Yamuna and now again thou hast carried away my friend's wife, O dull-witted One-;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2172,11 +2177,6 @@ Great was the uproar on the side of Yadu's that stood witnessing: Salva roared l
 ई अप्रियवाद समाचारवन्नु केळिद भगवान् श्रीकृष्णन मुखदल्लि मनुष्यस्वभावदन्तॆ खिन्नतॆ आवरिसितु. अवनु सामान्य मनुष्यरन्तॆ अत्यन्त दयापरनागि पितृस्नेहदिन्द हीगॆ हेळतॊडगिदनु. ॥23॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-'O wicked-hearted one, since thou slewest in battle my powerful brothers, Hamsa and Dibhika on the banks of the Yamuna and now again thou hast carried away my friend's wife, O dull-witted One-;
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2186,6 +2186,11 @@ Great was the uproar on the side of Yadu's that stood witnessing: Salva roared l
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Since thou, before the eyes of Kshatriyas killedest my friend, Sisupala, in the sacrificial assembly,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2270,11 +2275,6 @@ Great was the uproar on the side of Yadu's that stood witnessing: Salva roared l
 अरे! नन्न अण्ण बलरामनन्नु देवतॆगळु अथवा असुररु यारू गॆल्ललाररु. अवनु सदाकाल सावधानवागिरुववनु. शाल्वन बल-पौरुषवादरो अल्पवादुदु. हीगिद्दरू इवनु नन्नण्णनन्नु हेगॆ गॆद्दुकॊण्डनु? नम्म तन्दॆयन्नु हेगॆ बन्धिसिकॊण्डु होदनु? निजवागि प्रारब्धवु बलवत्तरवादुदु. ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Since thou, before the eyes of Kshatriyas killedest my friend, Sisupala, in the sacrificial assembly,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2284,6 +2284,11 @@ Since thou, before the eyes of Kshatriyas killedest my friend, Sisupala, in the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thee of such a nature I shall to-day, with sharp arrows, send the proud One to a place whence there is no returning, if thou only stand against me.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2345,11 +2350,6 @@ Since thou, before the eyes of Kshatriyas killedest my friend, Sisupala, in the 
 भगवान् श्रीकृष्णनु हीगॆ हेळुत्तिरुवन्तॆये शाल्वनु वसुदेवनन्तह ऒब्ब मायारचित मनुष्यनन्नु हिडिदुकॊण्डु बन्दु, श्रीकृष्णनल्लि हेळतॊडगिदनु. ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thee of such a nature I shall to-day, with sharp arrows, send the proud One to a place whence there is no returning, if thou only stand against me.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2359,6 +2359,13 @@ Thee of such a nature I shall to-day, with sharp arrows, send the proud One to a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus spoken to, Sri Krishna, beaten with arrows, again took up His bow. 16. Then arose a loud outcry of wonder and fear on the part of the creatures that were witnessing it, and Salva loudly roared and said this to Krishna. 17. 'O dull-witted one, as we were all looking on, our friend's wife was carried away and in the midst of the assembly and when not prepared, my friend was killed by thee. 18. 'Thee of such pride and possessed with the false notion of being invincible, I shall send to the state from which there is no returning, only if Thou standest before me. 19. The Lord said:- In vain prattlest thou, O dull-witted one, but doest not see Yama beside thee: (thou hast no great heroism); warriors display their strength and skill, but do not talk much. (D. For us warriors talk is of no value). 20. Saying this the Lord in rage struck Salva at his ankle-knot with His gada of formidable force: and he shook and vomited blood. 21. Salva disappeared; then after an hour a certain person came in, bowed his head to Achyuta and, shedding tears, said, "I am sent by Devaki". 22. "O Krishna, Krishna of powerful arms affectionate to parents; Thy father is bound and carried away by Salva just as an animal is dragged away by the butcher." 23. Hearing the unpleasant news Krishna, following human nature, troubled at heart and full of mercy, spoke out of affection like an ordinary mortal. 24. "How is it that Rama never to be perturbed and not possible to be subdued by the gods and asuras, is overcome and my father is carried away by the worthless Salva-Providence is powerful!" 25. When Govinda was saying this, Salva presented himself and, showing something like Vasudeva (His father) said to Krishna as follows:
+
+"Here is Thy own father for whose sake Thou livest, before Thy eyes I kill him: see if Thou couldst save him, O childish one."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2442,13 +2449,6 @@ Thee of such a nature I shall to-day, with sharp arrows, send the proud One to a
 मूर्खने! नीनु यारिगागि बदुकिरुवॆयो अन्तह निनगॆ जन्मदातनाद तन्दॆये इवनागिद्दानॆ; नोडु. नीनु नोडुत्तिरुवन्तॆ इवनन्नु नानीग कत्तरिसि बिडुत्तेनॆ. निनगेनादरू शक्तियिद्दरॆ इवनन्नु बदुकिसिको. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus spoken to, Sri Krishna, beaten with arrows, again took up His bow. 16. Then arose a loud outcry of wonder and fear on the part of the creatures that were witnessing it, and Salva loudly roared and said this to Krishna. 17. 'O dull-witted one, as we were all looking on, our friend's wife was carried away and in the midst of the assembly and when not prepared, my friend was killed by thee. 18. 'Thee of such pride and possessed with the false notion of being invincible, I shall send to the state from which there is no returning, only if Thou standest before me. 19. The Lord said:- In vain prattlest thou, O dull-witted one, but doest not see Yama beside thee: (thou hast no great heroism); warriors display their strength and skill, but do not talk much. (D. For us warriors talk is of no value). 20. Saying this the Lord in rage struck Salva at his ankle-knot with His gada of formidable force: and he shook and vomited blood. 21. Salva disappeared; then after an hour a certain person came in, bowed his head to Achyuta and, shedding tears, said, "I am sent by Devaki". 22. "O Krishna, Krishna of powerful arms affectionate to parents; Thy father is bound and carried away by Salva just as an animal is dragged away by the butcher." 23. Hearing the unpleasant news Krishna, following human nature, troubled at heart and full of mercy, spoke out of affection like an ordinary mortal. 24. "How is it that Rama never to be perturbed and not possible to be subdued by the gods and asuras, is overcome and my father is carried away by the worthless Salva-Providence is powerful!" 25. When Govinda was saying this, Salva presented himself and, showing something like Vasudeva (His father) said to Krishna as follows:
-
-"Here is Thy own father for whose sake Thou livest, before Thy eyes I kill him: see if Thou couldst save him, O childish one."
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2458,6 +2458,11 @@ Thus spoken to, Sri Krishna, beaten with arrows, again took up His bow. 16. Then
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having thus threatened, the deceitful Salva (D. Then Salva sprang at and) cut off the head of that Vasudeva and with the head he returned to the Saubha that was up in the sky. 28. Thereupon He was for a while overwhelmed (as it were) with the human nature for the sake of His relations, though He is by nature one of perfect light. Then Krishna of immense power understood all that to be the asura-illusion tried by Salva under the instruction of Maya.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2545,11 +2550,6 @@ Thus spoken to, Sri Krishna, beaten with arrows, again took up His bow. 16. Then
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Having thus threatened, the deceitful Salva (D. Then Salva sprang at and) cut off the head of that Vasudeva and with the head he returned to the Saubha that was up in the sky. 28. Thereupon He was for a while overwhelmed (as it were) with the human nature for the sake of His relations, though He is by nature one of perfect light. Then Krishna of immense power understood all that to be the asura-illusion tried by Salva under the instruction of Maya.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^२१]: उत्पाट्य
@@ -2565,6 +2565,11 @@ Having thus threatened, the deceitful Salva (D. Then Salva sprang at and) cut of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+D. Then for a while Sri Krishna continued to stop in the battle-field, though in His unlimited and unobstructed omniscience, seeming to be one of human nature. Then the omnipotent Lord as if roused by the words of His devout people behaved as if He then perceived the whole thing to be the Asura-illusion instituted by Salva as taught by Maya.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2697,11 +2702,6 @@ Having thus threatened, the deceitful Salva (D. Then Salva sprang at and) cut of
 परीक्षितने! भगवान् श्रीकृष्णनु स्वयंसिद्ध ज्ञानस्वरूपनू, महानुभावनू आगिद्दनु. आ घटनॆयन्नु नोडि ऎरडुगळिगॆ तन्दॆयाद वसुदेवन विषयदल्लि अत्यन्त प्रीतियिद्द कारण साधारण मनुष्यरन्तॆ शोकसागरदल्लि मुळुगि होदनु. स्वल्प हॊत्तादनन्तर तानु कण्डद्दु शाल्वनिगॆ मयनु उपदेशिसिद्द मायाविद्यॆय प्रदर्शनवॆम्बुदु श्रीकृष्णनिगॆ तिळिदुहोयितु. ॥28॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-D. Then for a while Sri Krishna continued to stop in the battle-field, though in His unlimited and unobstructed omniscience, seeming to be one of human nature. Then the omnipotent Lord as if roused by the words of His devout people behaved as if He then perceived the whole thing to be the Asura-illusion instituted by Salva as taught by Maya.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2713,6 +2713,11 @@ D. Then for a while Sri Krishna continued to stop in the battle-field, though in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+There the wakeful Paramatman Krishna now found no messenger, no father's body: it was a dream: and seeing the enemy passing through the air seated in the Saubha, the Lord proceeded to kill him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2813,11 +2818,6 @@ D. Then for a while Sri Krishna continued to stop in the battle-field, though in
 कनसिनल्लि कण्डद्दॆल्ला ऎच्चरवादॊडनॆ काणदे होगुवन्तॆये श्रीकृष्णनिगॆ निजस्थितियुण्टागुत्तले अल्लि आ दूतनागली, तन्दॆय शरीरवागली एनू इरलिल्ल. विमानवन्नु हत्ति अट्टहासदिन्द आकाशदल्लि सञ्चरिसुत्तिद्द शाल्वनन्नु नोडि अवनन्नु वधिसलु मुन्दादनु. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-There the wakeful Paramatman Krishna now found no messenger, no father's body: it was a dream: and seeing the enemy passing through the air seated in the Saubha, the Lord proceeded to kill him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2827,6 +2827,15 @@ There the wakeful Paramatman Krishna now found no messenger, no father's body: i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus, O saintly king, certain rishis are not very consistent in their talk, for they do not indeed remember what is contradictory to their words.
+
+D. O saintly king, certain Rishis along with the celestials traversing the sky were expressing themselves thus: The wise do not think that the Lord's words, i.e., Vedic words, do not really contain any contradiction or imply defects of understanding in Him.
+
+V. Certain Rishis who do not perceive the relation of ideas before and after are incapable of realising how their own words might become contradictory. (N.B. Verses 23 to 28 contain the view of such inconsistent thinkers).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2943,15 +2952,6 @@ If someone thinks that Lord Kṛṣṇa was actually bewildered by Śālva’s m
 प्रिय परीक्षितने! श्रीकृष्णनिगॆ विमोह उण्टाद मातुगळन्नु पूर्वापर विचार माडद कॆलवु - कॆलवु ऋषिगळु हेळुत्तिरुत्तारॆ. श्रीकृष्णन विषयदल्लि हीगॆ हेळुवुदु - ‘अवनु मायातीतनू, सर्वज्ञनू’ ऎन्दु अवरे हिन्दॆ हेळिद मातुगळिगॆ विरोधवागिदॆ. ॥30॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus, O saintly king, certain rishis are not very consistent in their talk, for they do not indeed remember what is contradictory to their words.
-
-D. O saintly king, certain Rishis along with the celestials traversing the sky were expressing themselves thus: The wise do not think that the Lord's words, i.e., Vedic words, do not really contain any contradiction or imply defects of understanding in Him.
-
-V. Certain Rishis who do not perceive the relation of ideas before and after are incapable of realising how their own words might become contradictory. (N.B. Verses 23 to 28 contain the view of such inconsistent thinkers).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2961,6 +2961,11 @@ V. Certain Rishis who do not perceive the relation of ideas before and after are
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Where are the grief and folly and confusion, attachment and fear which find place only in the ignorant? (and) Where is the Absolute one possessed of infinite Vignana and Gnana and lordly power?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3071,11 +3076,6 @@ All the great *Bhāgavatam* commentators conclude that grief, illusion, attachme
 अज्ञानदिन्दुटागुव शोक-मोह-स्नेह-भयगळॆल्लि? परिपूर्णवाद ज्ञान-विज्ञानैश्वर्यगळिगॆ नॆलॆयाद, देववन्द्यनाद, परिपूर्णनाद श्रीकृष्णनॆल्लि? (अवनल्लि इन्तह भावगळिरुवुदु सम्भववे इल्ल.) ॥31॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Where are the grief and folly and confusion, attachment and fear which find place only in the ignorant? (and) Where is the Absolute one possessed of infinite Vignana and Gnana and lordly power?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3087,6 +3087,11 @@ Where are the grief and folly and confusion, attachment and fear which find plac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+How could there be really any confusion or delusion in that Supreme Lord, the goal of the righteous, from whom devotees obtain their essential and unlimited lordly state through Atmavidya gained and strengthened by service to His feet and get rid of the wrong notions rooted through ignorance from eternity?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3206,11 +3211,6 @@ As a result of fasting the body becomes weak, and one thinks, “I am emaciated.
 दॊड्ड दॊड्ड ऋषिमुनिगळु भगवान् श्रीकृष्णन चरणकमलगळ सेवॆमाडि आत्मविद्यॆयन्नु सम्पादिसिकॊळ्ळुत्तारॆ मत्तु अनादिकालदिन्दलू बन्दिरुव अज्ञानरूपवाद देहात्म बुद्धियन्नु तॊरॆयुत्तारॆ. आत्मसम्बन्धियाद अनन्त ऐश्वर्यवन्नु पडॆदुकॊळ्ळुत्तारॆ. अन्तह सन्तर परमगति स्वरूपनाद भगवान् श्रीकृष्णनल्लि इन्तह मोहवु हेगॆ ताने उण्टागबल्लदु? ॥32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-How could there be really any confusion or delusion in that Supreme Lord, the goal of the righteous, from whom devotees obtain their essential and unlimited lordly state through Atmavidya gained and strengthened by service to His feet and get rid of the wrong notions rooted through ignorance from eternity?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3222,6 +3222,11 @@ How could there be really any confusion or delusion in that Supreme Lord, the go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Krishna of ever unfailing prowess deeply pierced Salva with shafts and cut off his armour, his bow and the jewel on his head and with His Gada thoroughly knocked down the Saubha of the enemy.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3320,11 +3325,6 @@ The fact that Śālva’s insignificant mystic power could not bewilder Lord K�
 ईग शाल्वनु उत्साहभरितनागि श्रीकृष्णन मेलॆ पुङ्खानुपुङ्खवागि शस्त्रगळ मळॆगरॆयतॊडगिदनु. अमोघशक्तियुळ्ळ भगवान् श्रीकृष्णनू कूड तन्न बाणगळिन्द शाल्वनन्नु गायगॊळिसि, कवच, धनुस्सु मत्तु किरीटवन्नु पुडि-पुडि माडिदनु. जॊतॆगॆ गदाघातदिन्द अवन विमानवन्नु घासिगॊळिसिदनु. ॥33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Krishna of ever unfailing prowess deeply pierced Salva with shafts and cut off his armour, his bow and the jewel on his head and with His Gada thoroughly knocked down the Saubha of the enemy.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3336,6 +3336,11 @@ Sri Krishna of ever unfailing prowess deeply pierced Salva with shafts and cut o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Struck by the gada from the hand of Krishna, that Saubha broke into a thousand pieces and fell into water as powder. Leaving it, he stood on the earth and raising his gada he quickly ran towards Achyuta.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3450,11 +3455,6 @@ Sri Krishna of ever unfailing prowess deeply pierced Salva with shafts and cut o
 परीक्षितने! भगवान् श्रीकृष्णनु वेगवागि ऎसॆदिरुव गदॆयिन्द आ विमानवु नुच्चु-नूरागि समुद्रक्कॆ बिद्दु होयितु. अदु बीळुव मॊदले शाल्वनु विमानदिन्द नॆलक्कॆ हारि गदापाणियागि वेगवागि श्रीकृष्णन कडॆगॆ मुन्नुग्गिदनु. ॥34॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Struck by the gada from the hand of Krishna, that Saubha broke into a thousand pieces and fell into water as powder. Leaving it, he stood on the earth and raising his gada he quickly ran towards Achyuta.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3466,6 +3466,11 @@ Struck by the gada from the hand of Krishna, that Saubha broke into a thousand p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Now Sri Krishna cut off with a Bhalla the arm with the gada of Salva that was rushing towards Him and next for the destruction of Salva He raised His Chakra burning like the sun of deluge, and shone like the Orient Hill with the sun on its summits.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3557,11 +3562,6 @@ Struck by the gada from the hand of Krishna, that Saubha broke into a thousand p
 शाल्वन आक्रमणवन्नु नोडिद श्रीकृष्णनु भल्लॆयिन्द गदॆय सहित अवन तोळन्नु कत्तरिसि हाकिदनु. मत्तॆ अवनन्नु कॊल्ललिक्कागि प्रळयकालद सूर्यनन्तॆ तेजस्सिनिन्द कूडिद्द परमाद्भुतवाद सुदर्शन चक्रवन्नु धरिसि सूर्यनिन्द कूडिद उदयाचलदन्तॆ प्रकाशिसिदनु. ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Now Sri Krishna cut off with a Bhalla the arm with the gada of Salva that was rushing towards Him and next for the destruction of Salva He raised His Chakra burning like the sun of deluge, and shone like the Orient Hill with the sun on its summits.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3573,6 +3573,11 @@ Now Sri Krishna cut off with a Bhalla the arm with the gada of Salva that was ru
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With the same Chakra Hari cut off the head adorned with ear-rings and Kireeta of Salva of extensive illusions, just D. Reads the following after the 32nd verse. 1. On hearing what they were thus saying, the lotus-eyed Krishna proceeded to knock down Salva with His Saubha, O best son of Kuru race. 2. Now Krishna took up His sharp Chakra and pronounced on it the spell of Agni and sent it on for the destruction of the Saubha. 3. That Chakra issuing from the hand of Narayana charged with Agni’s spell, went forth burning as far as Brahma-Loka, most terrible with its flames. 4. Then being scorched by the heat of the divine weapon, the celestials journeying in their aerial cars fled from the skies in every direction. 5. The weapon glowing like millions of suns split up Saubha into two, and came back to the hands of Narayana. 6. Thereupon the city of Saubha fell shattered into the sea; then the irresistible Salva made his appearance with a gada in his hand and the wicked man darted it at Krishna. 7. Next he mounted the chariot brought up by his Daitya forces and showered innumerable weapons on the head of Krishna and roared like a lion. 8. Krishna with His shafts cut into three the gada so darted at Him, blew His Panchajanya conch and shouted out in triumph. 9. Krishna of unfailing prowess struck Salva that was pouring shafts and weapons and cut off his armour, bow and crown and broke down his chariot with His gada. 10. Reduced to powder and broken into a thousand pieces by the gada thrown by the hand of Krishna, the chariot fell into the water and Salva leaving it, quickly came forward on foot, raising his gada. 11. The arm of the enemy rushing forward with the terrible gada, Krishna cut off with a bhalla and immediately raised His Chakra burning like the sun of Pralaya to put an end to Salva and now Krishna shone like the Eastern Hill with the sun on its summit. 12. Sri Hari cut down with that Chakra, the head adorned with ear-rings, and a crown of the enemy of vast magical powers, just as Vritra’s head was cut with Vajra by Indra. Then great was the uproar among men. 13. When the sinful Salva fell and his Saubha into the sea, celestial drums were beaten and flowers were showered. 14. Praised and sung by sages, Sutas Magadhas and Vandins, and followed by His army Hari returned to Dwaravati. 15 & 16. Entering the beautiful city decorated with numerous flags and other ornamental work, clean and moistened quadrangles, Devaki’s son was honoured by the elderly Yadus as well as by the people both of the city and the country, rendered happy the sixteen thousand queens immersed in love and lived blissfully, O joy of Kurus! as Purandara cut off the head of Vritra, and great was the outcry then among men.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3661,11 +3666,6 @@ Now Sri Krishna cut off with a Bhalla the arm with the gada of Salva that was ru
 भगवान् श्रीकृष्णनु मायावि शाल्वन किरीट कुण्डल सहित शिरस्सन्नु-इन्द्रनु वज्रायुधदिन्द वृत्रासुरन शिरवन्नु कत्तरिसिदन्तॆ चक्रायुधदिन्द कत्तरिसिबिट्टनु. आ समयदल्लि शाल्वन सैनिकरॆल्लरू दुःखतप्तरागि अय्यो! अय्यो! ऎन्दु किरुचिकॊण्डरु. ॥36॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With the same Chakra Hari cut off the head adorned with ear-rings and Kireeta of Salva of extensive illusions, just D. Reads the following after the 32nd verse. 1. On hearing what they were thus saying, the lotus-eyed Krishna proceeded to knock down Salva with His Saubha, O best son of Kuru race. 2. Now Krishna took up His sharp Chakra and pronounced on it the spell of Agni and sent it on for the destruction of the Saubha. 3. That Chakra issuing from the hand of Narayana charged with Agni’s spell, went forth burning as far as Brahma-Loka, most terrible with its flames. 4. Then being scorched by the heat of the divine weapon, the celestials journeying in their aerial cars fled from the skies in every direction. 5. The weapon glowing like millions of suns split up Saubha into two, and came back to the hands of Narayana. 6. Thereupon the city of Saubha fell shattered into the sea; then the irresistible Salva made his appearance with a gada in his hand and the wicked man darted it at Krishna. 7. Next he mounted the chariot brought up by his Daitya forces and showered innumerable weapons on the head of Krishna and roared like a lion. 8. Krishna with His shafts cut into three the gada so darted at Him, blew His Panchajanya conch and shouted out in triumph. 9. Krishna of unfailing prowess struck Salva that was pouring shafts and weapons and cut off his armour, bow and crown and broke down his chariot with His gada. 10. Reduced to powder and broken into a thousand pieces by the gada thrown by the hand of Krishna, the chariot fell into the water and Salva leaving it, quickly came forward on foot, raising his gada. 11. The arm of the enemy rushing forward with the terrible gada, Krishna cut off with a bhalla and immediately raised His Chakra burning like the sun of Pralaya to put an end to Salva and now Krishna shone like the Eastern Hill with the sun on its summit. 12. Sri Hari cut down with that Chakra, the head adorned with ear-rings, and a crown of the enemy of vast magical powers, just as Vritra’s head was cut with Vajra by Indra. Then great was the uproar among men. 13. When the sinful Salva fell and his Saubha into the sea, celestial drums were beaten and flowers were showered. 14. Praised and sung by sages, Sutas Magadhas and Vandins, and followed by His army Hari returned to Dwaravati. 15 & 16. Entering the beautiful city decorated with numerous flags and other ornamental work, clean and moistened quadrangles, Devaki’s son was honoured by the elderly Yadus as well as by the people both of the city and the country, rendered happy the sixteen thousand queens immersed in love and lived blissfully, O joy of Kurus! as Purandara cut off the head of Vritra, and great was the outcry then among men.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3676,6 +3676,11 @@ With the same Chakra Hari cut off the head adorned with ear-rings and Kireeta of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When that Salva, the wicked, was struck down, there were heard Dundubhis, beaten by the gods; then Dantavaktra proceeded against Sri Krishna in order to please his friends.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3815,10 +3820,5 @@ With the same Chakra Hari cut off the head adorned with ear-rings and Kireeta of
 ऎप्पत्तेळनॆय अध्यायवु मुगियितु. ॥77॥  
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे सौभवधोनाम सप्तसप्ततितमोऽध्यायः ॥77॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-When that Salva, the wicked, was struck down, there were heard Dundubhis, beaten by the gods; then Dantavaktra proceeded against Sri Krishna in order to please his friends.
 </details>
 </details>

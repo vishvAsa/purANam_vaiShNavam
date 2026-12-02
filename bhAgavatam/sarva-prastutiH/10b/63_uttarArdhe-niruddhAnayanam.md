@@ -52,6 +52,11 @@ Informed by Narada Krishna goes to Sonitapura, defeats Maheswara Jwara: cuts off
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:- The four months of the rainy season passed away, O Bharata, when his relations at Dwaraka missed Anirudha and were sorrowing for his disappearance.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपश्यतां चानिरुद्धं तद‍्बन्धूनां च भारत।  
@@ -134,11 +139,6 @@ Informed by Narada Krishna goes to Sonitapura, defeats Maheswara Jwara: cuts off
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षित महाराज! मळॆगालद नाल्कु तिङ्गळुगळु कळॆदु होदुवु. अनिरुद्धनु ऎल्लिगॆ होदनु? ऎल्लि इरुवनॆम्बुदे यारिगू तिळियलिल्ल. अवन बन्धुगळु ई घटनॆयिन्द शोकाकुलरादरु. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:- The four months of the rainy season passed away, O Bharata, when his relations at Dwaraka missed Anirudha and were sorrowing for his disappearance.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -148,6 +148,11 @@ Sri Suka said:- The four months of the rainy season passed away, O Bharata, when
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When they heard from Narada of the news of his deed and his imprisonment, Vrishnis with Krishna went to Sonitapura.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -237,11 +242,6 @@ Sri Suka said:- The four months of the rainy season passed away, O Bharata, when
 ऒन्दु दिन नारद महर्षिगळु द्वारकॆगॆ बन्दु, योगिनियु अनिरुद्धनन्नु शोणितपुरक्कॆकॊण्डु होदुदु, बाणासुरन सैनिकरन्नु ध्वंसमाडिदुदु, नागपाशदिन्द बन्धितनादुदु ऎल्ल वृत्तान्तवन्नु श्रीकृष्णनल्लि तिळिसिदरु. श्रीकृष्णनन्ने तम्म आराध्यदेवनॆन्दु भाविसिद्द यदुवंशीवीररु शोणिपुरक्कॆ प्रयाण माडिदरु. ॥2॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When they heard from Narada of the news of his deed and his imprisonment, Vrishnis with Krishna went to Sonitapura.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -251,6 +251,11 @@ When they heard from Narada of the news of his deed and his imprisonment, Vrishn
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Pradyumna, Yuyudhana, Gada, Samba, Sarana, Nanda, Upananda, Bhadra and others all attached to Rama and Krishna.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -315,11 +320,6 @@ When they heard from Narada of the news of his deed and his imprisonment, Vrishn
 रामं कृष्णमनुवर्तितंु शीलं येषां ते तथा । अनेन पुरतो द्वयोस्तदन्वेव तेषां गमनं ध्वन्यते ॥ ३ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Pradyumna, Yuyudhana, Gada, Samba, Sarana, Nanda, Upananda, Bhadra and others all attached to Rama and Krishna.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -329,6 +329,11 @@ Pradyumna, Yuyudhana, Gada, Samba, Sarana, Nanda, Upananda, Bhadra and others al
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+These powerful Satvatas assembled together with twelve Akshauhinis and beseiged the city of Bana on all sides.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -385,11 +390,6 @@ Pradyumna, Yuyudhana, Gada, Samba, Sarana, Nanda, Upananda, Bhadra and others al
 बलराम-श्रीकृष्णर जॊतॆगॆ अवर अनुयायिगळाद प्रद्युम्न, सात्यकि, गद, साम्ब, सारण, नन्द, उपनन्द मत्तु भद्र मॊदलाद यादवर हन्नॆरडु अक्षौहिणि सैन्य समेतरागि शोणितपुरक्कॆ होगि, आ पट्टणक्कॆ नाल्कु कडॆगळिन्दलू मुत्तिगॆ हाकिदरु. ॥3-4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-These powerful Satvatas assembled together with twelve Akshauhinis and beseiged the city of Bana on all sides.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -399,6 +399,11 @@ These powerful Satvatas assembled together with twelve Akshauhinis and beseiged 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Seeing that his gardens, ramparts, balconies and towers were shattered, and, highly enraged, Bana came out with an equally strong army.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -485,11 +490,6 @@ These powerful Satvatas assembled together with twelve Akshauhinis and beseiged 
 पट्टणद उद्यानवनगळन्नू, कोटॆ-कॊत्तलुगळन्नु, महाद्वारगळन्नु यादव सैनिकरु ध्वंसमाडुत्तिरुवुदन्नु नोडि कुपितनाद बाणासुरनु अष्टे सङ्ख्यॆय हन्नॆरडु अक्षौहिणि सैन्यदॊन्दिगॆ पट्टणदिन्द हॊरबन्दनु.॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Seeing that his gardens, ramparts, balconies and towers were shattered, and, highly enraged, Bana came out with an equally strong army.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -499,6 +499,11 @@ Seeing that his gardens, ramparts, balconies and towers were shattered, and, hig
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+For the sake of Bana the worshipful Rudra with his sons and his Pramathas, came riding on his bull and fought with Rama and Krishna.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -582,11 +587,6 @@ Seeing that his gardens, ramparts, balconies and towers were shattered, and, hig
 बाणासुरन सहायार्थवागि साक्षात् रुद्रदेवने वृषभारूढनागि तन्न मगनाद कार्तिकेयनिन्दलू, प्रमथगणगळिन्दलू कूडिकॊण्डु रणभूमिगॆ बन्दु बलराम-श्रीकृष्णरॊडनॆ युद्धदल्लि तॊडगिदनु. ॥6॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-For the sake of Bana the worshipful Rudra with his sons and his Pramathas, came riding on his bull and fought with Rama and Krishna.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -596,6 +596,11 @@ For the sake of Bana the worshipful Rudra with his sons and his Pramathas, came 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Between Krishna and Sankara a tumultuous and astounding battle raged, causing hair to stand on end; as also between Pradyumna and Guha. 8. Kumbhanda, Kupakarna, struggling with Balarama, Samba with Bana's son, Satyaki with Bana:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -661,11 +666,6 @@ For the sake of Bana the worshipful Rudra with his sons and his Pramathas, came 
 
 परीक्षितने! शङ्करनिगू मत्तु श्रीकृष्णनिगू, कार्तिकेय मत्तु प्रद्युम्नरिगू, अत्यन्त भयङ्करवू, अत्यद्भुतवू, रोमाञ्चकारियू आद युद्धवु नडॆयितु. ॥7॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Between Krishna and Sankara a tumultuous and astounding battle raged, causing hair to stand on end; as also between Pradyumna and Guha. 8. Kumbhanda, Kupakarna, struggling with Balarama, Samba with Bana's son, Satyaki with Bana:
 </details>
 </details>
 
@@ -757,6 +757,11 @@ Between Krishna and Sankara a tumultuous and astounding battle raged, causing ha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Brahma and the other great gods, the sages, Siddhas, Charanas, Gandharvas, Apsaras women and Yakshas came up in their aerial cars to witness the sight.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ब्रह्मादयः सुराधीशा मुनयः सिद्धचारणाः।  
@@ -847,11 +852,6 @@ _________________
 ब्रह्मने मॊदलाद सुराधीशरू, ऋषि-मुनिगळू, सिद्ध-चारणरू, गन्धर्वाप्सरॆयरू, यक्षरू आ युद्धवन्नु नोडुवुदक्कागि विमानगळल्लि कुळितु आगमिसिदरु. ॥9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Brahma and the other great gods, the sages, Siddhas, Charanas, Gandharvas, Apsaras women and Yakshas came up in their aerial cars to witness the sight.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -861,6 +861,11 @@ Brahma and the other great gods, the sages, Siddhas, Charanas, Gandharvas, Apsar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 10–11)</summary>
+
+With His arrows of pointed ends, discharged from the Sarnga bow, Krishna put to flight the followers of Sankara, Bhutas, Pramathas, Guhyakas, Dakinis, Matris, Pisachas, Kushmandas, Pretas (Ghosts), Yathudhanas, Vetalas, Vinayakas, and Brahmarakshasas.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -911,11 +916,6 @@ Brahma and the other great gods, the sages, Siddhas, Charanas, Gandharvas, Apsar
 
 शौरिः कृष्णः ॥ १० ॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 10–11)</summary>
-
-With His arrows of pointed ends, discharged from the Sarnga bow, Krishna put to flight the followers of Sankara, Bhutas, Pramathas, Guhyakas, Dakinis, Matris, Pisachas, Kushmandas, Pretas (Ghosts), Yathudhanas, Vetalas, Vinayakas, and Brahmarakshasas.
 </details>
 </details>
 
@@ -994,6 +994,11 @@ With His arrows of pointed ends, discharged from the Sarnga bow, Krishna put to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Siva, the weilder of Pinaka, discharged various kinds of missiles at Krishna, who quenched them all with counter missiles without any effort or surprise,
+</details>
+
 <details><summary>मूलम्</summary>
 
 पृथग्विधानि प्रायुङ्क्त पिनाक्यस्त्राणि शार्ङ्गिणे।  
@@ -1064,11 +1069,6 @@ _________________
 पिनाकपाणियाद शङ्करनु भगवान् श्रीकृष्णन मेलॆ नाना प्रकारद अस्त्र-शस्त्रगळन्नु प्रयोगिसिदनु. आदरॆ श्रीकृष्णनु यावुदे विस्मयविल्लदॆ अवुगळन्नु विरोधि, शस्त्रास्त्रगळिन्द उपशमन माडिदनु. ॥12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Siva, the weilder of Pinaka, discharged various kinds of missiles at Krishna, who quenched them all with counter missiles without any effort or surprise,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1078,6 +1078,11 @@ Siva, the weilder of Pinaka, discharged various kinds of missiles at Krishna, wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+—Brahmastra with Brahmastra, Vayavya with Parvata, Agneya with Parjanya, Pasupata with His own (Narayanastra).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1163,11 +1168,6 @@ _________________
 भगवान् श्रीकृष्णनु ब्रह्मास्त्रद उपशमनक्कॆ ब्रह्मास्त्रवन्नू, वायुव्यास्त्रक्कॆ पर्वतास्त्रवन्नु, आग्नेयास्त्रक्कॆ पर्जन्यास्त्रवन्नु, पाशुपतास्त्रक्कागि, नारायणस्त्रवन्नू प्रयोग माडिदनु. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-—Brahmastra with Brahmastra, Vayavya with Parvata, Agneya with Parjanya, Pasupata with His own (Narayanastra).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1177,6 +1177,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having thrown Siva into a lethargy (having stupified) and made him yawn with His Jrimbhana, Krishna struck down Bana's army with his sword, gada and shafts.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1246,11 +1251,6 @@ _________________
 इदाद नन्तर भगवान् श्रीकृष्णनु जृम्भणासदिन्द महादेवनन्नु मोहितगॊळिसिदनु. अवनु युद्धदिन्द निवृत्तनागि आकळिसुत्तले इर बेकायितु. आग श्रीकृष्णनु कत्ति-गदॆ-बाण इवे मुन्ताद आयुधगळिन्द बाणासुरन सैन्यवन्नु ध्वंसमाडि बिट्टनु. ॥14॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having thrown Siva into a lethargy (having stupified) and made him yawn with His Jrimbhana, Krishna struck down Bana's army with his sword, gada and shafts.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1260,6 +1260,11 @@ Having thrown Siva into a lethargy (having stupified) and made him yawn with His
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Severely beaten with the arrows showered by Pradyumna and bleeding in every limb, Skanda retreated from the battle-field on the back of his peacock.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1336,11 +1341,6 @@ Having thrown Siva into a lethargy (having stupified) and made him yawn with His
 इत्त प्रद्युम्ननु बाणगळ मळॆयन्नु सुरिसि कार्तिकेय स्वामियन्नु घासिगॊळिसिदनु. अवनु रणरङ्गवन्नु बिट्टु नविलिन मेलॆ कुळितु ओडि होदनु. ॥15॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Severely beaten with the arrows showered by Pradyumna and bleeding in every limb, Skanda retreated from the battle-field on the back of his peacock.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1350,6 +1350,11 @@ Severely beaten with the arrows showered by Pradyumna and bleeding in every limb
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Kumbhanda and Kupakarna fell down beaten by Balarama; and their troops ran away in different directions on the fall of their leaders.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1423,11 +1428,6 @@ Severely beaten with the arrows showered by Pradyumna and bleeding in every limb
 बलरामनु तन्न हलायुधदिन्द कुम्भाण्डनन्नु मत्तु कूपकर्णनन्नु गायगॊळिसि रणरङ्गदल्लि कॊन्दु कॆडहि हाकिदनु. हीगॆ तन्न सेनापतिगळु हतरागुवुदन्नु कण्ड बाणसुरन समस्त सेनॆयू चल्ला-पिल्लियागि होयितु. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Kumbhanda and Kupakarna fell down beaten by Balarama; and their troops ran away in different directions on the fall of their leaders.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1437,6 +1437,11 @@ Kumbhanda and Kupakarna fell down beaten by Balarama; and their troops ran away 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On seeing his army so shattered, Bana was enraged, abandoned Satyaki, and in a chariot made haste to fight with Krishna.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1515,11 +1520,6 @@ Kumbhanda and Kupakarna fell down beaten by Balarama; and their troops ran away 
 रथारूढनाद बाणसुरनु श्रीकृष्णादिगळ प्रहारदिन्द तन्न सेनॆयु चॆल्लापिल्लियागि नाशहॊन्दिरुवुदन्नु नोडि अत्यन्त क्रोधगॊण्डनु. अवनु कॆरळि सात्यकियन्नु बिट्टु भगवान् श्रीकृष्णनन्नु आक्रमिसलु अवनॆडॆगॆ धाविसिदनु. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On seeing his army so shattered, Bana was enraged, abandoned Satyaki, and in a chariot made haste to fight with Krishna.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1529,6 +1529,11 @@ On seeing his army so shattered, Bana was enraged, abandoned Satyaki, and in a c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Bana simultaneously strung five hundred bows and madly proud of his skill in fighting, discharged two shafts.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1592,11 +1597,6 @@ _________________
 परीक्षितने! रणोन्मत्तनाद बाणासुरनु तन्न ऒन्दु साविर कैगळिन्द ऒन्दे बारिगॆ ऐदुनूरु धनस्सुगळिन्द प्रतियॊब्ब सैनिकर मेलू ऎरडॆरडु बाणगळन्नु प्रयोगिसिदनु. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Bana simultaneously strung five hundred bows and madly proud of his skill in fighting, discharged two shafts.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1606,6 +1606,11 @@ Bana simultaneously strung five hundred bows and madly proud of his skill in fig
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The glorious Hari instantly cut off all those bows, slew his charioteer, struck down his chariot and horses and blew His conch.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1679,11 +1684,6 @@ Bana simultaneously strung five hundred bows and madly proud of his skill in fig
 आदरॆ भगवान् श्रीकृष्णनु ऒन्दे बारिगॆ बाणासुरन ऐदुनूरु धनस्सुगळन्नु कत्तरिसि, सारथि, रथ, कुदुरॆगळन्नु नॆल समाडिदनु हागू पाञ्चजन्य शङ्खवन्नूदिदनु. ॥19॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The glorious Hari instantly cut off all those bows, slew his charioteer, struck down his chariot and horses and blew His conch.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1693,6 +1693,11 @@ The glorious Hari instantly cut off all those bows, slew his charioteer, struck 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+His mother called Kotara (came out) in nakedness with dishevelled hair and stood before Krishna for the sake of protecting her son's life.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1792,11 +1797,6 @@ The glorious Hari instantly cut off all those bows, slew his charioteer, struck 
 कोटरा ऎम्ब हॆसरिन देवता स्त्रीयु बाणसुरनिगॆ धर्ममातॆयागिद्दळु. अवळु तन्न उपासक पुत्रन प्राणगळ रक्षणॆगागि कूदलु कॆदरिकॊण्डु बॆत्तलॆयागि श्रीकृष्णन मुन्दॆ बन्दु निन्तळु. ॥20॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-His mother called Kotara (came out) in nakedness with dishevelled hair and stood before Krishna for the sake of protecting her son's life.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1806,6 +1806,11 @@ His mother called Kotara (came out) in nakedness with dishevelled hair and stood
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then Krishna turned His face without looking on her: meanwhile Bana, deprived of his chariot and bows, retreated into the city. 22. When the host of Bhutas was put to flight, the three-headed and three-footed Jwara rushed at Krishna as if to burn all the ten cardinal points.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1892,11 +1897,6 @@ His mother called Kotara (came out) in nakedness with dishevelled hair and stood
 
 आग गदाग्रजनाद श्रीकृष्ण बॆत्तलॆयाद आकॆयन्नु नोडबारदॆन्दु मुखतिरुगिसि निन्तनु. अष्टरल्लि धनस्सुगळन्नू, रथवन्नू, कळॆदुकॊण्डु बाणासुरनु पट्टणक्कॆ हिन्दिरुगिदनु. ॥21॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Then Krishna turned His face without looking on her: meanwhile Bana, deprived of his chariot and bows, retreated into the city. 22. When the host of Bhutas was put to flight, the three-headed and three-footed Jwara rushed at Krishna as if to burn all the ten cardinal points.
 </details>
 </details>
 
@@ -2041,6 +2041,13 @@ kālāntaka-yamopamaḥ*
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+[And made his appearance in battle in front of Krishna the weilder of Sarnga.]
+
+At once the Almighty Lord Narayana noticed it and sent forth His own Jwara; and the two Jwaras of Siva and Vishnu fought with each other.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथ नारायणो देवस्तं दृष्ट्वा व्यसृजज्ज्वरम्।  
@@ -2118,13 +2125,6 @@ kālāntaka-yamopamaḥ*
 भगवान् श्रीकृष्णनु तन्न कडॆगॆ धाविसि बरुत्तिरुव माहेश्वर ज्वरवन्नु नोडि अदन्नु ऎदुरिसलिक्कागि तन्न वैष्णवज्वरवन्नु बिट्टनु. ईग वैष्णवज्वर मत्तु माहेश्वर ज्वरगळु परस्पर कादाड तॊडगिदवु. ॥23॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-[And made his appearance in battle in front of Krishna the weilder of Sarnga.]
-
-At once the Almighty Lord Narayana noticed it and sent forth His own Jwara; and the two Jwaras of Siva and Vishnu fought with each other.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2135,6 +2135,11 @@ At once the Almighty Lord Narayana noticed it and sent forth His own Jwara; and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Severely beaten by Vishnujwara, the terrified Maheswara Jwara loudly screamed and without finding protection anywhere else, sought shelter with Hrishikesa and with joined hands offered praises to Him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2217,11 +2222,6 @@ As pointed out by Śrīla Viśvanātha Cakravartī, it is significant that the �
 कॊनॆगॆ वैष्णव ज्वरद तेजस्सिनिन्द माहेश्वर ज्वरवु पीडिसल्पट्टु कूगिकॊळ्ळलु प्रारम्भिसितु. भयगॊण्डिद्द अदक्कॆ ऎल्लियू अभय दॊरॆयलिल्ल. आग अदु कै जोडिसिकॊण्डु श्रीकृष्णनन्ने शरणु हॊन्दि प्रार्थिसितु. ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Severely beaten by Vishnujwara, the terrified Maheswara Jwara loudly screamed and without finding protection anywhere else, sought shelter with Hrishikesa and with joined hands offered praises to Him.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -2238,6 +2238,11 @@ Severely beaten by Vishnujwara, the terrified Maheswara Jwara loudly screamed an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Jwara said:— I bow to Thee of infinite power, the highest Ruler, the Atman of all and only absolute consciousness, the cause of the origin, subsistance and destruction of the Universe, that very Perfect Being known as Brahman and declared by the Vedas and subject to no change.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2360,11 +2365,6 @@ The words *kevalaṁ jñapti-mātram* indicate that Lord Kṛṣṇa possesses p
 माहेश्वर ज्वरवु हेळितु — प्रभुवे! निन्न शक्तियु अनन्तवागिदॆ. नीनु ब्रह्मेश्वररिगिन्तलू श्रेष्ठनाद ईश्वरनागिरुवॆ. समस्तर आत्मनू नीने. अद्वितीयनू केवल ज्ञानस्वरूपनू नीने आगिरुवॆ. प्रपञ्चद सृष्टि-स्थिति-लयगळिगॆ कारणनु नीने. श्रुतिगळ मूलक निन्नन्नु स्तुतिसि, अनुमानिसलागुत्तदॆ. समस्त विकारगळिन्दलू रहितवाद शुद्धब्रह्मवू नीने आगिरुवॆ. अन्तह निनगॆ नानु नमस्करिसुत्तेनॆ. ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Jwara said:— I bow to Thee of infinite power, the highest Ruler, the Atman of all and only absolute consciousness, the cause of the origin, subsistance and destruction of the Universe, that very Perfect Being known as Brahman and declared by the Vedas and subject to no change.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2376,6 +2376,11 @@ The Jwara said:— I bow to Thee of infinite power, the highest Ruler, the Atman
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Time, Providence (the unseen cause), Karma, Jiva, Swabhava (Nature), substance (matter), body, breath (Prana called Sutra), Ahankara—a collection of these (called Lingadeha) which starts a current like that of the seed and the tree, all is Thy Maya and I resort to Thee that art negation of these.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2498,11 +2503,6 @@ In the previous text, the Śiva-jvara described the Supreme Lord as *sarvātmān
 काल, अदृष्ट, कर्म, जीव, स्वभाव, सूक्ष्मभूत, शरीर, सूत्रात्मा प्राण, अहङ्कार, एकादश इन्द्रियगळु मत्तु पञ्चभूतगळु इवुगळ सङ्घातदिन्द उण्टाद लिङ्गशरीर, बीजाङ्कुर न्यायदन्तॆ अदर कर्म मत्तु कर्मदिन्द पुनः लिङ्गशरीरद उत्पत्ति - इवॆल्लवू निन्न मायॆये आगिदॆ. ई मायॆगॆ दूरनागि अदन्नु निवारणॆ माडुव निनगॆ शरणागिद्देनॆ. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Time, Providence (the unseen cause), Karma, Jiva, Swabhava (Nature), substance (matter), body, breath (Prana called Sutra), Ahankara—a collection of these (called Lingadeha) which starts a current like that of the seed and the tree, all is Thy Maya and I resort to Thee that art negation of these.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2514,6 +2514,11 @@ Time, Providence (the unseen cause), Karma, Jiva, Swabhava (Nature), substance (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sportfully in very many forms (as Matsya, Rama, Krishna) Thou protectest the gods, the righteous that defend Dharma and for their sake Thou destroyest those that go astray and cause harm to others. And this Avatara of Thine is for lessening the earth’s burden.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2635,11 +2640,6 @@ The demigods and sages (*devān sādhūn*) are dedicated to executing the will o
 प्रभो! नीनु लीलॆयिन्दले अनेक रूपगळन्नु धरिसि, देवतॆगळ, साधुगळ मत्तु लोक मर्यादॆय पालनॆ-पोषणॆ माडुत्तिरुवॆ. लोककण्टकराद दुर्मार्गिगळन्नु संहरिसुवॆ. आदुदरिन्द निन्न अवतारगळॆल्लवू भूभारहरणक्कागि आगिवॆ. ॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sportfully in very many forms (as Matsya, Rama, Krishna) Thou protectest the gods, the righteous that defend Dharma and for their sake Thou destroyest those that go astray and cause harm to others. And this Avatara of Thine is for lessening the earth’s burden.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2651,6 +2651,11 @@ Sportfully in very many forms (as Matsya, Rama, Krishna) Thou protectest the god
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+I am burnt by Thy unbearable Jwara, Thy own power, mild yet fierce and deadly. Embodied creatures suffer troubles only so long as they, enslaved by passions, would not worship Thy feet.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2752,11 +2757,6 @@ In the previous verse, the Śiva-jvara stated that those who live by violence wi
 प्रभुवे! शान्तवादन्तॆ कण्डरू उग्रवागिरुव निन्न अत्यन्त भयानकवाद मत्तु दुस्सहवाद ज्वरदिन्द नानु परितपिसुत्तिद्देनॆ. देहधारिगळाद जीवरु आसॆयिन्द बन्धितरागि निन्न पादकमलवन्नु सेविसुववरॆगू ताप-सन्तापदल्लि बेयुत्तिरुत्तारॆ. ॥28॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-I am burnt by Thy unbearable Jwara, Thy own power, mild yet fierce and deadly. Embodied creatures suffer troubles only so long as they, enslaved by passions, would not worship Thy feet.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -2771,6 +2771,11 @@ I am burnt by Thy unbearable Jwara, Thy own power, mild yet fierce and deadly. E
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord said:— O Trisiras, I am pleased with thee: let thy fear of My fever be at an end. May he who remembers our conversation be free from thy fear!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2866,11 +2871,6 @@ Here the Lord accepts the Śiva-jvara as His devotee and gives him his first ord
 भगवान् श्रीकृष्णनु हेळिदनु — त्रिशिरसने! नानु निन्न मेलॆ प्रसन्ननागिरुवॆनु. ईग नीनु नन्न ज्वरदिन्द निर्भयनागु. जगत्तिनल्लि नम्मिब्बर ई संवादवन्नु स्मरिसुववरिगॆ निन्निन्द यावुदे भय इरलारदु. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord said:— O Trisiras, I am pleased with thee: let thy fear of My fever be at an end. May he who remembers our conversation be free from thy fear!
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2880,6 +2880,11 @@ The Lord said:— O Trisiras, I am pleased with thee: let thy fear of My fever b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus commanded the Siva fever (jwara) bowed to Achyuta and departed: but Bana mounted a chariot and advanced to fight with Krishna. 31. Now with various weapons in every one of his thousand hands and in his extreme rage Bana showered arrows and missiles on Krishna, the weilder of Chakra, O king.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2973,11 +2978,6 @@ The Lord said:— O Trisiras, I am pleased with thee: let thy fear of My fever b
 
 भगवान् श्रीकृष्णनु हीगॆ हेळिदाग माहेश्वरज्वरवु अवनिगॆ नमस्करिसि हॊरटु होयितु. अष्टरल्लि बाणासुरनु रथारूढनागि श्रीकृष्णनॊडनॆ युद्धमाडलु आगमिसिदनु. ॥30॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Thus commanded the Siva fever (jwara) bowed to Achyuta and departed: but Bana mounted a chariot and advanced to fight with Krishna. 31. Now with various weapons in every one of his thousand hands and in his extreme rage Bana showered arrows and missiles on Krishna, the weilder of Chakra, O king.
 </details>
 </details>
 
@@ -3074,6 +3074,11 @@ Thus commanded the Siva fever (jwara) bowed to Achyuta and departed: but Bana mo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+With his Chakra, keen-edged like a knife, the Almighty Lord cut off the missiles discharged many a time by Bana and also his arms like the branches of a tree.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्यास्यतोऽस्त्राण्यसकृच्चक्रेण क्षुरनेमिना।  
@@ -3158,11 +3163,6 @@ _________________
 जब भगवान् श्रीकृष्णने देखा कि बाणासुरने तो बाणोंकी झड़ी लगा दी है, तब वे छुरेके समान तीखी धारवाले चक्रसे उसकी भुजाएँ काटने लगे, मानो कोई किसी वृक्षकी छोटी-छोटी डालियाँ काट रहा हो॥ ३२॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With his Chakra, keen-edged like a knife, the Almighty Lord cut off the missiles discharged many a time by Bana and also his arms like the branches of a tree.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3172,6 +3172,11 @@ With his Chakra, keen-edged like a knife, the Almighty Lord cut off the missiles
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+As Bana's arms were being cut off, the worshipful Siva, out of compassion to His devotee, approached and said to Krishna, the weilder of Chakra.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3248,11 +3253,6 @@ With his Chakra, keen-edged like a knife, the Almighty Lord cut off the missiles
 बाणासुरन बाणगळ मळॆयन्नु नोडिदाग भगवान् श्रीकृष्णनु वृक्षगळ कॊम्बॆगळन्नु कत्तरिसुवन्तॆ अत्यन्त तीक्ष्णवाद अलगिनिन्द कूडिद सुदर्शन चक्रदिन्द बाणासुरन बाहुगळु कत्तरिसल्पडुवुदन्नु कण्डु भक्तवत्सलनाद भगवान् शङ्करनु चक्रधारि श्रीकृष्णन बळिगॆ बन्दु अवनन्नु स्तुतिसतॊडगिदनु. ॥32-33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-As Bana's arms were being cut off, the worshipful Siva, out of compassion to His devotee, approached and said to Krishna, the weilder of Chakra.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -3267,6 +3267,11 @@ As Bana's arms were being cut off, the worshipful Siva, out of compassion to His
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Rudra said:— Thou art indeed the Perfect Being and Supreme Light lying hidden in Sabda Brahma (Vedas) whom those of pure heart realise to be pure and absolute like Akasa.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3387,11 +3392,6 @@ Thus, to save his devotee, Śiva now glorifies the Supreme Lord, Kṛṣṇa, hi
 भगवान् शङ्करनु हेळिदनु — प्रभो! नीनु वेदमन्त्रगळल्लि तात्पर्यरूपदिन्द अडगिरुव परम ज्योतिःस्वरूप परब्रह्मनागिरुवॆ. शुद्ध हृदयगळ महात्मरु निन्न आकाशदन्तॆ सर्वव्यापक मत्तु निर्विकार स्वरूपवन्नु साक्षात्करिसिकॊळ्ळुत्तारॆ. ॥34॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Rudra said:— Thou art indeed the Perfect Being and Supreme Light lying hidden in Sabda Brahma (Vedas) whom those of pure heart realise to be pure and absolute like Akasa.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3403,6 +3403,11 @@ Rudra said:— Thou art indeed the Perfect Being and Supreme Light lying hidden 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 35–36)</summary>
+
+The sky is Thy navel, Agni Thy face: water Thy energy, the celestial region Thy heads, cardinal points Thy ears, the earth Thy feet, the moon Thy mind, the sun Thy eyes, Aham (Siva) Thy Ahankara, the sea Thy bowels, Indra Thy shoulders, herbs and plants Thy hair, clouds Thy locks, the four-faced Brahma Thy intellect, the Progenitor the organ of generation (phallus), and Dharma Thy heart. Indeed thou art the person that makest the world.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3506,11 +3511,6 @@ Rudra said:— Thou art indeed the Perfect Being and Supreme Light lying hidden 
 आकाशवु निन्न नाभियागिदॆ. अग्नियु मुख मत्तु जलवु वीर्यवागिदॆ. स्वर्गवु तलॆयु, दिक्कुगळे किविगळु, पृथिविये चरणगळागिवॆ. चन्द्रने मनस्सु, सूर्यने कण्णुगळु, शिवनाद नानु निन्न अहङ्कारनागिरुवॆनु. समुद्रवे निन्न हॊट्टॆयु मत्तु इन्द्रनु निन्न भुजवागिद्दानॆ. ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau (vv. 35–36)</summary>
-
-The sky is Thy navel, Agni Thy face: water Thy energy, the celestial region Thy heads, cardinal points Thy ears, the earth Thy feet, the moon Thy mind, the sun Thy eyes, Aham (Siva) Thy Ahankara, the sea Thy bowels, Indra Thy shoulders, herbs and plants Thy hair, clouds Thy locks, the four-faced Brahma Thy intellect, the Progenitor the organ of generation (phallus), and Dharma Thy heart. Indeed thou art the person that makest the world.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3603,6 +3603,11 @@ The sky is Thy navel, Agni Thy face: water Thy energy, the celestial region Thy 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O Lord of undiminished energy and splendour, this Avatara of Thine is for the protection of Dharma and prosperity of the world: we all endowed with power by Thyself, rule the seven worlds.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3709,11 +3714,6 @@ As Lord Śiva glorifies Lord Kṛṣṇa doubt may arise, since, apparently, Lor
 अखण्ड ज्योतिः स्वरूपनाद परमात्मने! निन्न ई अवतारवु धर्मरक्षणॆगागि मत्तु प्रपञ्चद अभ्युदय अभिवृद्धिगागिये आगिरुवुदु. नावॆल्लरू निन्न प्रभावदिन्दले प्रभावितरागि एळु भुवनगळन्नु पालिसुत्तिद्देवॆ. ॥37॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O Lord of undiminished energy and splendour, this Avatara of Thine is for the protection of Dharma and prosperity of the world: we all endowed with power by Thyself, rule the seven worlds.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3725,6 +3725,11 @@ O Lord of undiminished energy and splendour, this Avatara of Thine is for the pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thou art the one, the First Person without a second and the purest self-luminous one, the cause of all and destitute of cause and the unqualified Ruler; still by Thy own Maya and for throwing light on everything Thou appearest like unto various phenomena.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3847,11 +3852,6 @@ The last two lines of this verse are of special philosophical significance. Why 
 प्रभो! नीनु सजातीय, विजातीय मत्तु स्वगतभेद रहितनाद अद्वितीय-आदिपुरुषनागिरुवॆ. माया कृतवाद जागृत्, स्वप्न, सुषुप्ति ऎम्ब मूरु अवस्थॆगळल्लि अनुगतवाद मत्तु अवुगळिन्द अतीत तुरीय तत्त्ववू नीने आगिरुवॆ. नीनु बेरॆ यावुदे वस्तुविनिन्द प्रकाशितनागदॆ स्वयं प्रकाशनागिरुवॆ. नीनु ऎल्लदर कारणनागिद्दरू निनगॆ याव कारणवू इल्ल भगवन्तने! हीगिद्दरू कूड त्रिगुणगळ विभिन्न विषमतॆगळन्नु प्रकाशितगॊळिसलु निन्न मायॆयिन्दले देवतॆ, पशु-पक्षि, मनुष्य मुन्ताद शरीरगळिगॆ अनुसारवागि बेरॆ-बेरॆ रूपगळन्नु हॊन्दि विश्वरूपनागि कण्डु बरुवॆ. ॥38॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thou art the one, the First Person without a second and the purest self-luminous one, the cause of all and destitute of cause and the unqualified Ruler; still by Thy own Maya and for throwing light on everything Thou appearest like unto various phenomena.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3863,6 +3863,11 @@ Thou art the one, the First Person without a second and the purest self-luminous
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Just as the sun, concealed under his own shadow (clouds) makes it as well as the forms (things having forms) visible, so also O perfect One, Thou, light of Thyself, hidden under the gunas, (Ahankara) makest the gunas and their products shine (in Thylight).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3966,11 +3971,6 @@ Here Lord Śiva further clarifies the idea expressed in the final two lines of t
 प्रभुवे! सूर्यनु तन्न नॆरळाद मेघगळिन्द मुच्चिहोगुत्तानॆ मत्तु आ मोडगळन्नु हागू बेरॆ-बेरॆ रूपगळन्नु प्रकाशिसुवन्तॆये नीनादरो स्वयम्प्रकाशनागिद्दरू गुणगळ मूलक मुच्चिहोगुवॆ मत्तु समस्त गुणगळन्नु गुणाभिमानिगळाद जीवरन्नु प्रकाशिसुत्तिरुवॆ. वास्तवदल्लि नीनु अनन्तनागिरुवॆ. ॥39॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Just as the sun, concealed under his own shadow (clouds) makes it as well as the forms (things having forms) visible, so also O perfect One, Thou, light of Thyself, hidden under the gunas, (Ahankara) makest the gunas and their products shine (in Thylight).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3980,6 +3980,11 @@ Just as the sun, concealed under his own shadow (clouds) makes it as well as the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thou art that Supreme Being by whose Maya creatures having their mind deluded in respect of children, wives and house and the like, and deeply attached to the sea of misery, do sink and emerge from it.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4071,11 +4076,6 @@ Just as the sun, concealed under his own shadow (clouds) makes it as well as the
 भगवन्ता! निन्न मायॆयिन्द मोहितराद जनरु पत्नि-पुत्र, देह-गेह मुन्तादवुगळल्लि आसक्तरागि, मत्तॆ दुःखद अपार समुद्रदल्लि मुळुगिरुत्तारॆ. ॥40॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thou art that Supreme Being by whose Maya creatures having their mind deluded in respect of children, wives and house and the like, and deeply attached to the sea of misery, do sink and emerge from it.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4085,6 +4085,11 @@ Thou art that Supreme Being by whose Maya creatures having their mind deluded in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He, who, having obtained this human body, graciously granted by thee, may not care to worship Thy feet, is most pitiable indeed as one deceiving himself.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4186,11 +4191,6 @@ Lord Śiva here condemns those who refuse to engage in the devotional service of
 जगत्तिन मानवरिगॆ ई मनुष्य शरीरवन्नु नीनु महत्तर कृपॆमाडि कॊट्टिरुवॆ. इदन्नु पडॆदरू कूड तन्न इन्द्रियगळन्नु यावनु वशपडिसिकॊळ्ळुवुदिल्लवो, निन्न चरण कमलगळन्नु आश्रयिसुवुदिल्लवो, अवन्नु सेविसुवुदिल्लवो अन्तह मनुष्यन जीवनवु अत्यन्त शोचनीयवागिदॆ. अवनु स्वतः तन्नन्नु वञ्चिसिकॊळ्ळुत्तिद्दानॆ. ॥41॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He, who, having obtained this human body, graciously granted by thee, may not care to worship Thy feet, is most pitiable indeed as one deceiving himself.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4200,6 +4200,11 @@ He, who, having obtained this human body, graciously granted by thee, may not ca
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The mortal man who neglects Thee, the most beloved Atman and Supreme Ruler, for the sake of sense-objects which are of no real value, is one who swallows poison setting aside nectar.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4289,11 +4294,6 @@ The person described above is pitiable because he rejects that which is actually
 प्रभुवे! नीनु समस्त प्राणिगळ आत्मनू, प्रियतमनू, ईश्वरनू आगिरुवॆ. मृत्युधर्मवुळ्ळ मनुष्यनु निन्नन्नु बिट्टु, अनात्मवू, दुःखरूपवू, तुच्छवू आद विषयगळल्लि बुद्धियुळ्ळ मूर्खनु अमृतवन्नु बिट्टु विषवन्नु कुडिदन्तॆये आगिदॆ. ॥42॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The mortal man who neglects Thee, the most beloved Atman and Supreme Ruler, for the sake of sense-objects which are of no real value, is one who swallows poison setting aside nectar.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4303,6 +4303,11 @@ The mortal man who neglects Thee, the most beloved Atman and Supreme Ruler, for 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Brahma, the gods and the sages of pure heart and myself have wholly devoted ourselves to Thee, the most beloved Atman and Supreme Ruler.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4444,11 +4449,6 @@ _________________
 सर्वेश्वरने! नानु, ब्रह्मा, समस्त देवतॆगळु मत्तु शुद्धात्मराद ऋषि-मुनिगळु सर्वात्मभावदिन्द निनगॆ शरणागिद्देवॆ. एकॆन्दरॆ, नीने नम्मॆल्लर आत्मनू, प्रियतमनू, ईश्वरनू आगिरुवॆ.॥43॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Brahma, the gods and the sages of pure heart and myself have wholly devoted ourselves to Thee, the most beloved Atman and Supreme Ruler.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4460,6 +4460,11 @@ Brahma, the gods and the sages of pure heart and myself have wholly devoted ours
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+For release from Samsara we resort to, and worship, Thee, the most gracious Lord, the cause of destruction and creation of the Universe, equal everywhere, untouched by anything worldly, blessed friend and deity, the most important one, (without another worshipful like Thyself), the one goal, the one abode of the world and all Atmans,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4545,11 +4550,6 @@ Brahma, the gods and the sages of pure heart and myself have wholly devoted ours
 नीनु जगत्तिन उत्पत्ति-स्थिति प्रळयगळिगॆ कारणनागिरुवॆ. नीनु ऎल्लदरल्लि समनू, परमशान्तनू, ऎल्लर सुहृदनू, आत्मनू, इष्टदेवनू आगिरुवॆ. नीनु अनन्यनू, अद्वीतियनू, जगदाधारनू, अधिष्ठाननू आगिरुवॆ. प्रभो! नावॆल्लरू प्रपञ्चदिन्द मुक्तरागलिक्कागि निन्नन्नु भजिसुत्तेवॆ. ॥44॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-For release from Samsara we resort to, and worship, Thee, the most gracious Lord, the cause of destruction and creation of the Universe, equal everywhere, untouched by anything worldly, blessed friend and deity, the most important one, (without another worshipful like Thyself), the one goal, the one abode of the world and all Atmans,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4561,6 +4561,11 @@ For release from Samsara we resort to, and worship, Thee, the most gracious Lord
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+This is my beloved follower attached to me: I have promised him protection, O Lord: may therefore Thy grace be extended unto him, even as it was done unto the great Daitya (Prahlada)!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4656,11 +4661,6 @@ Lord Śiva feels inclined to help Bāṇāsura because the demon showed great de
 देवा! ई बाणासुरनु ननगॆ परमप्रियनू, कृपा पात्रनू, सेवकनू आगिरुवनु. नानु इवनिगॆ अभय दानवन्नु कॊट्टिरुवॆनु. प्रभो! इवन मुत्तातनाद प्रह्लादन मेलॆ हेगॆ नीनु कृपॆयन्नु तोरिदॆयो हागॆये इवन मेलॆयू नीनु कृपॆयन्नु तोरु. ॥45॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-This is my beloved follower attached to me: I have promised him protection, O Lord: may therefore Thy grace be extended unto him, even as it was done unto the great Daitya (Prahlada)!
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -4675,6 +4675,11 @@ This is my beloved follower attached to me: I have promised him protection, O Lo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord said:— O worshipful one, we could do what is pleasing to thee as thou sayest: what thou hast decided upon that I have well approved?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4754,11 +4759,6 @@ We should not think it strange that the Supreme Lord, Kṛṣṇa, here addresse
 भगवान् श्रीकृष्णनु हेळिदनु — भगवन्तनाद रुद्रने! निन्न मातिनन्तॆ नानु इवनन्नु निर्भयनन्नागिसुत्तेनॆ. नीनु हिन्दॆ इवन विषयदल्लि निश्चयिसिरुवुदन्ने नानु इवन भुजगळन्नु कत्तरिसि अनुमोदिसिद्देनॆ. ॥46॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord said:— O worshipful one, we could do what is pleasing to thee as thou sayest: what thou hast decided upon that I have well approved?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4768,6 +4768,11 @@ The Lord said:— O worshipful one, we could do what is pleasing to thee as thou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+I myself do not want to kill this being, the son of Prahlada: a boon has been given by thee to Prahlada: any born of thy race will not be killed by Me.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4849,11 +4854,6 @@ _________________
 बाणासुरनु दैत्य राज बलिय मगनागिरुवुदन्नु नानु बल्लॆनु. अदक्कागि नानु इवनन्नु वधिसलारॆ; एकॆन्दरॆ, नानु प्रह्लादनिगॆ - ‘निन्न वंशदल्लि हुट्टिद याव दैत्यनन्नू नानु वधिसुवुदिल्ल’ ऎम्ब वरवन्नु कॊट्टिरुवॆनु. ॥47॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-I myself do not want to kill this being, the son of Prahlada: a boon has been given by thee to Prahlada: any born of thy race will not be killed by Me.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4863,6 +4863,11 @@ I myself do not want to kill this being, the son of Prahlada: a boon has been gi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+To put down his pride, his arms are cut off and also his numerous army has been destroyed as it was a burden to the earth.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4942,11 +4947,6 @@ I myself do not want to kill this being, the son of Prahlada: a boon has been gi
 इवन दर्पवन्नु मुरियुव सलुवागि नानु इवन तोळुगळन्नु कत्तरिसि हाकिदॆनु. इवन बहळ दॊड्ड सैन्यवु भूमिगॆ भारवागित्तु. अदक्कागि नानु अदन्नु संहरिसि बिट्टिरुवॆनु. ॥48॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-To put down his pride, his arms are cut off and also his numerous army has been destroyed as it was a burden to the earth.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4956,6 +4956,11 @@ To put down his pride, his arms are cut off and also his numerous army has been 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Four arms are left him, unaffected by age or decay. He will be the first among thy attendants, free from all fear, though an Asura.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5032,11 +5037,6 @@ To put down his pride, his arms are cut off and also his numerous army has been 
 ईग इवनिगॆ नाल्कु भुजगळु उळिदिवॆ. अवु अजरामरवागिरुववु. ई बाणासुरनु निन्न पार्षदरल्लि मुख्यनागिरुवनु. इन्नु इवनिगॆ यारिन्दलू, यावुदे रीतिय भयवु इरुवुदिल्ल. ॥49॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Four arms are left him, unaffected by age or decay. He will be the first among thy attendants, free from all fear, though an Asura.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5046,6 +5046,11 @@ Four arms are left him, unaffected by age or decay. He will be the first among t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having thus obtained a fearless life the Asura bowed down his head to Krishna and brought Anirudha and the bride in a chariot to Him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5136,11 +5141,6 @@ Four arms are left him, unaffected by age or decay. He will be the first among t
 श्रीकृष्णनिन्द हीगॆ अभयदानवन्नु पडॆदु बाणासुरनु अवन बळिगॆ बन्दु शिरसाष्टाङ्ग नमस्कारमाडि, अनिरुद्धनन्नु, तन्न पुत्रियाद उषॆयन्नु रथदल्लि कुळ्ळिरिसिकॊण्डु भगवन्तन बळिगॆ करॆदुकॊण्डु बन्दनु. ॥50॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having thus obtained a fearless life the Asura bowed down his head to Krishna and brought Anirudha and the bride in a chariot to Him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5150,6 +5150,11 @@ Having thus obtained a fearless life the Asura bowed down his head to Krishna an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With Anirudha and his wife dressed and adorned with fine clothes and followed by an Akshauhini, Sri Krishna set out with Rudra’s congratulations.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5221,11 +5226,6 @@ Having thus obtained a fearless life the Asura bowed down his head to Krishna an
 अनन्तर भगवान् श्रीकृष्णनु महादेवनिन्द अनुमतियन्नु पडॆदु ऒन्दु अक्षौहिणि सैन्यदॊन्दिगॆ वस्त्रालङ्कार भूषितराद उषॆ - अनिरुद्धरन्नु मुन्दिट्टुकॊण्डु द्वारकॆगॆ प्रयाण माडिदनु. ॥51॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With Anirudha and his wife dressed and adorned with fine clothes and followed by an Akshauhini, Sri Krishna set out with Rudra’s congratulations.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5237,6 +5237,11 @@ With Anirudha and his wife dressed and adorned with fine clothes and followed by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+And Krishna entered His own capital decorated with flags and festoons, with the streets and quadrangles moistened with water and was met by the citizens, friends and brahmins who came forth to receive Him with the sounding conches, Anakas and Dundubhis.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5322,11 +5327,6 @@ _________________
 इत्त द्वारकॆयल्लि भगवान् श्रीकृष्णरे मॊदलादवर शुभागमनद समाचारवन्नु केळि नगरवासिगळु तळिरु-तोरणगळिन्द नगरद मूलॆ-मूलॆगळन्नु सिङ्गरिसिदरु. राजबीदिगळन्नु चौकगळन्नू गुडिसि-सारिसि सुगन्धित नीरन्नु सिम्पडिसिदरु. नगरद नागरीकरू, बन्धु-बान्धवरू, ब्राह्मणरू मुन्दॆ बन्दु वैभवदिन्द स्वागतिसिदरु. आग शङ्ख, मृदङ्ग, नगारि, कहळॆ मॊदलाद वाद्यगळु मॊळगुत्तिरलु श्रीकृष्णनु नगरवन्नु प्रवेशिसिदनु. ॥52॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-And Krishna entered His own capital decorated with flags and festoons, with the streets and quadrangles moistened with water and was met by the citizens, friends and brahmins who came forth to receive Him with the sounding conches, Anakas and Dundubhis.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5336,6 +5336,11 @@ And Krishna entered His own capital decorated with flags and festoons, with the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He who, rising betimes, remembers and contemplates Krishna's trimuph and His combat with Sankara would meet with no defeat.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5443,10 +5448,5 @@ And Krishna entered His own capital decorated with flags and festoons, with the 
 अरवत्तमूरनॆय अध्यायवु मुगियितु. ॥63॥  
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे अनिरुद्धानयनं नाम त्रिषष्टितमोऽध्यायः ॥63॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-He who, rising betimes, remembers and contemplates Krishna's trimuph and His combat with Sankara would meet with no defeat.
 </details>
 </details>

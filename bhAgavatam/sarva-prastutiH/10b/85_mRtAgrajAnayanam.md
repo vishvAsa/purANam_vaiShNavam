@@ -51,6 +51,11 @@ Vasudeva's praise of Krishna and Rama, who, at the request of Devaki, show her f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— On another occasion Sankarshana and Achyuta went and bowed to the feet of Vasudeva who affectionately received them and said (as follows).
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथैकदाऽऽत्मजौ प्राप्तौ कृतपादाभिवन्दनौ।  
@@ -137,11 +142,6 @@ Vasudeva's praise of Krishna and Rama, who, at the request of Devaki, show her f
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! दैनन्दिन पद्धतियन्तॆ श्रीकृष्ण-बलरामरु ऒन्दुदिन प्रातःकालदल्लि नमस्करिसलु तन्दॆ-तायिगळ बळिगॆ बन्दरु. अभिवन्दिसिद बळिक वसुदेव-देवकियरु पुत्ररिब्बरन्नु अत्यन्त प्रेमदिन्द प्रशंसिसुत्ता हेळतॊडगिदरु. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— On another occasion Sankarshana and Achyuta went and bowed to the feet of Vasudeva who affectionately received them and said (as follows).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -151,6 +151,11 @@ Sri Suka said:— On another occasion Sankarshana and Achyuta went and bowed to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having heard sages' conversation that indicated the greatness of his sons, and having thereby got faith in their power, and addressing himself to (embracing) them, Vasudeva said.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -234,11 +239,6 @@ Sri Suka said:— On another occasion Sankarshana and Achyuta went and bowed to 
 वसुदेवनु महा-महाऋषिगळ मुखदिन्द भगवन्तन महिमॆयन्नु केळिद्दनु मत्तु ऐश्वर्य पूर्णवाद अवन चरित्रॆगळन्नु कण्णारॆकण्डिद्दनु. इवनु साधारणवल्लवॆन्दू साक्षात् भगवन्तने आगिरुवनॆम्ब मातिनल्लि दृढविश्वासवित्तु. इदरिन्द अवनु तन्न पुत्ररन्नु प्रेमपूर्वकवागि सम्बोधिसि हीगॆ हेळिदनु. ॥2॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having heard sages' conversation that indicated the greatness of his sons, and having thereby got faith in their power, and addressing himself to (embracing) them, Vasudeva said.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -248,6 +248,11 @@ Having heard sages' conversation that indicated the greatness of his sons, and h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O Krishna, Krishna, great yogin, O eternal Sankarshana, I understand you to be verily the first causes and Perfect Persons ruling the world.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -356,11 +361,6 @@ As taught in the Sāṅkhya doctrine of Lord Kapiladeva, *pradhāna* is the crea
 सच्चिदानन्द स्वरूपनाद श्रीकृष्णने! महायोगीश्वर सङ्कर्षणने! नीविब्बरू सनातनरागिरुविरि. नीविब्बरू प्रकृति-पुरुष स्वरूपरॆन्दू साक्षात् ईश्वररॆन्दू नानु तिळिदिरुत्तेनॆ. ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O Krishna, Krishna, great yogin, O eternal Sankarshana, I understand you to be verily the first causes and Perfect Persons ruling the world.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -370,6 +370,11 @@ O Krishna, Krishna, great yogin, O eternal Sankarshana, I understand you to be v
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The place, the agent, the instrument, the source, the destination, the active principle, the objective thing, the Universe constituted of all these, together with Time and manner,—all is directly the all-powerful Lord who rules both the things enjoyed and the person who enjoys them.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -501,11 +506,6 @@ To casual observers the known world appears to be produced by many different age
 ई जगत्तिन आधाररू, निर्मातृगळू, निर्माण सामग्रियू नीवे आगिद्दीरि. ई समस्त जगत्तिन स्वामियू नीविब्बरु आगिरुविरि. मत्तु निम्म क्रीडॆगागिये इदर निर्माणवागिदॆ. इदु यावाग, याव रूपदिन्द, एनॆल्ल इरुत्तदो, आगुत्तिदॆयो अदॆल्लवू नीवे आगिद्दीरि. ई जगत्तिनल्लि प्रकृतिरूपदिन्द भोग्यनू मत्तु पुरुषरूपदिन्द भोक्तानु हागू ऎरडरिन्दलू अतीतनू, ऎरडर नियामकरू आद साक्षात् भगवन्तने नीवागिरुविरि. ॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The place, the agent, the instrument, the source, the destination, the active principle, the objective thing, the Universe constituted of all these, together with Time and manner,—all is directly the all-powerful Lord who rules both the things enjoyed and the person who enjoys them.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -515,6 +515,11 @@ The place, the agent, the instrument, the source, the destination, the active pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O Lord, having thyself entered into this Universe of various things, created by Thyself, O Adhokshaja, Thou, being unborn, being (principles of) Prana and jiva and understanding maintainest everything.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -623,11 +628,6 @@ When creating the material universe, the Lord expands Himself as the Paramātmā
 इन्द्रियातीतने! जन्म-स्थितिये मॊदलाद भावविकारदिन्द रहितराद परमात्मने! ई चित्र-विचित्रवाद जगत्तन्नु नीवे निर्मिसिरुविरि. इदरल्लि नीवे आत्मरूपदिन्द प्रवेशिसियू इद्दिरि. नीवु प्राण(क्रियाशक्ति) मत्तु जीव (ज्ञानशक्ति) रूपदिन्द इदन्नु पालिसुत्ता-पोषिसुत्ता इरुविरि. ॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O Lord, having thyself entered into this Universe of various things, created by Thyself, O Adhokshaja, Thou, being unborn, being (principles of) Prana and jiva and understanding maintainest everything.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -637,6 +637,11 @@ O Lord, having thyself entered into this Universe of various things, created by 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The powers of Prana, the Sutra and other makers of the world are the powers of the Supreme Being: for they are dependent on Him and by nature differ from Him. (For no two are alike and necessarily every one of the numerous creatures is distinct in character from every other. Hence, the necessity for a Supreme and sole Maker). And in fact Prana and others that appear to act exhibit only physical activity (but no intelligent power).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -765,11 +770,6 @@ cobhayaṁ sasṛjur hy adaḥ*
 क्रियाशक्ति प्रधानवाद प्राणवे मॊदलादुवुगळिगॆ जगत्तिन वस्तुगळन्नु सृष्टिसुव सामर्थ्यविदॆयो अदु अवुगळ सामर्थ्यवागिरदॆ निन्नदे आगिदॆ. एकॆन्दरॆ, अवु निन्नन्तॆ चेतनरल्ल अचेतनरागिरुवरु. स्वतन्त्ररल्ल परतन्त्ररागिद्दारॆ. आद्दरिन्द आ चेष्टाशील प्राणवे मॊदलादुवुगळल्लि केवल चेष्टामात्रविरुत्तदॆ, शक्तियल्ल. शक्तियादरो निन्नदे आगिदॆ. ॥6॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The powers of Prana, the Sutra and other makers of the world are the powers of the Supreme Being: for they are dependent on Him and by nature differ from Him. (For no two are alike and necessarily every one of the numerous creatures is distinct in character from every other. Hence, the necessity for a Supreme and sole Maker). And in fact Prana and others that appear to act exhibit only physical activity (but no intelligent power).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -779,6 +779,11 @@ The powers of Prana, the Sutra and other makers of the world are the powers of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The beauty, the energy, the lustre, the substantial existence, that characterise the moon, fire, the sun, stars and streaks of lightning, the firmness of mountains, the characteristic smell of the earth are all in fact Thyself.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -923,11 +928,6 @@ tat tejo viddhi māmakam*
 प्रभो! चन्द्रनकान्ति, अग्नियतेज, सूर्यनप्रभॆ, नक्षत्र मत्तु विद्युत्तिन स्फुरणरूपद सत्तॆ, पर्वतगळ स्थिरतॆ, पृथिविय आधार शक्तिरूपवाद वृत्ति मत्तु गन्धरूप गुण-इवॆल्लवू वास्तववागि नीने आगिरुवॆ. ॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The beauty, the energy, the lustre, the substantial existence, that characterise the moon, fire, the sun, stars and streaks of lightning, the firmness of mountains, the characteristic smell of the earth are all in fact Thyself.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -937,6 +937,11 @@ The beauty, the energy, the lustre, the substantial existence, that characterise
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The qualities of water, viz., giving satisfaction and supporting life are Thyself: water is Thyself, its essential nature (Rasa) is Thyself: the energy, the enduring quality, the strength, the activity, motion of Vayu are Thine own qualities.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1027,11 +1032,6 @@ The beauty, the energy, the lustre, the substantial existence, that characterise
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-The qualities of water, viz., giving satisfaction and supporting life are Thyself: water is Thyself, its essential nature (Rasa) is Thyself: the energy, the enduring quality, the strength, the activity, motion of Vayu are Thine own qualities.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१४८]: ओज इन्द्रिय-सामर्थ्यम्, सहोऽन्तःकरण-सामर्थ्यम्, बलं
@@ -1049,6 +1049,11 @@ The qualities of water, viz., giving satisfaction and supporting life are Thysel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thou art the space that constitutes the cardinal points: Thou art the support, the principle of sound and the sky and speech, Thou art the sound, the letter. Thou art the sacred syllable, that which separates the different forms, i. e., the source of different names.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1158,11 +1163,6 @@ turīyaṁ vāco manuṣyā vadanti*
 दिक्कुगळल्लिरुव अवकाशवु नीने आगिरुवॆ. आकाश मत्तु अदर आश्रयभूतवागिरुव स्फोट, शब्द तन्मात्रॆ अथवा परावाणि, नाद-पश्यन्ति, ॐकार-मध्यमा मत्तु वर्ण(अक्षर) हागू पदार्थगळन्नु बेरॆ-बेरॆयागि निर्देशिसुव पद, रूप वैखरि वाणियू नीने आगिरुवॆ. ॥9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thou art the space that constitutes the cardinal points: Thou art the support, the principle of sound and the sky and speech, Thou art the sound, the letter. Thou art the sacred syllable, that which separates the different forms, i. e., the source of different names.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1172,6 +1172,11 @@ Thou art the space that constitutes the cardinal points: Thou art the support, t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thou art the Indriya, the giver of light and power to the senses and their presiding deities and also their power, Thou art in the intellect the faculty of understanding and in Jiva the enduring power or faculty of self-identification (in all the different states).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1270,11 +1275,6 @@ Thou art the space that constitutes the cardinal points: Thou art the support, t
 इन्द्रियगळु, अवुगळ विषय प्रकाशिनि शक्ति मत्तु अधिष्ठातृदेवतॆगळु नीनॆ आगिरुवॆ. बुद्धिय निश्चयात्मिकाशक्ति मत्तु जीविय विशुद्ध स्मरणशक्तियू नीने आगिरुवॆ. ॥10॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thou art the Indriya, the giver of light and power to the senses and their presiding deities and also their power, Thou art in the intellect the faculty of understanding and in Jiva the enduring power or faculty of self-identification (in all the different states).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1284,6 +1284,11 @@ Thou art the Indriya, the giver of light and power to the senses and their presi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Of all the things produced Thou art Ahankara the First, Rajasa Ahankara giving power to the senses and Satvika Ahankara giving rise to many ramifications of thought, the giver of fruit to those that are bound to Karma.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1378,11 +1383,6 @@ Thou art the Indriya, the giver of light and power to the senses and their presi
 भूतमात्ररल्लि अवुगळ कारणवाद तामसाहङ्कार मत्तु इन्द्रियगळिगॆ कारणवाद तैजसाहङ्कार हागू इन्द्रियगळ अधिष्ठातृ-देवतॆगळल्लि अवर कारणवाद सात्विक अहङ्कार जीवन हुट्टु-साविगॆ कारणवाद मायॆयु नीने आगिरुवॆ. ॥11॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Of all the things produced Thou art Ahankara the First, Rajasa Ahankara giving power to the senses and Satvika Ahankara giving rise to many ramifications of thought, the giver of fruit to those that are bound to Karma.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1392,6 +1392,11 @@ Of all the things produced Thou art Ahankara the First, Rajasa Ahankara giving p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In all the things subject to decay in this world Thou art that One constant and subject to no decay just as the substance is seen to be constant in all its modifications (as atoms are constant in all their products).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1486,11 +1491,6 @@ Of all the things produced Thou art Ahankara the First, Rajasa Ahankara giving p
 भगवन्ता! मण्णिन वस्तुगळ विकारवाद गडिगॆ, मर मुन्तादवुगळल्लि मण्णे निरन्तरवागिरुत्तदॆ मत्तु वास्तववागि अवु कारण (मण्णु) रूपवे आगिवॆ. हागॆये नाशहॊन्दुव ऎल्ल पदार्थगळल्लियू नीने कारणरूपदिन्द अविनाशी तत्त्वनागिरुवॆ. वास्तववागि अवॆल्लवू निन्न स्वरूपवे आगिवॆ. ॥12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-In all the things subject to decay in this world Thou art that One constant and subject to no decay just as the substance is seen to be constant in all its modifications (as atoms are constant in all their products).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1500,6 +1500,11 @@ In all the things subject to decay in this world Thou art that One constant and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The qualities of Satva, Rajas and Tamas, and their several functions are certainly made to appear as having an existence on Thee, the Perfect Brahman, by virtue of Thy Yoga Maya.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1600,11 +1605,6 @@ Vasudeva’s description of how the Supreme Lord expands Himself into the produc
 प्रभो! सत्त्व, रज, तम - ई त्रिगुणगळु मत्तु अवुगळ वृत्तिगळु (परिणाम) - महत्तत्त्वादिगळु परब्रह्म परमात्मनाद निन्नल्ले योगमायॆयिन्द कल्पितवागिवॆ. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The qualities of Satva, Rajas and Tamas, and their several functions are certainly made to appear as having an existence on Thee, the Perfect Brahman, by virtue of Thy Yoga Maya.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1614,6 +1614,11 @@ The qualities of Satva, Rajas and Tamas, and their several functions are certain
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Therefore these created things cease to exist (at the time of Pralaya) when they are not perceived as things projected on Thee. Then Thou art not connected with these modifications: but only at other times, i. e., in the course of creative activity, and of maintaining the creation, Thou art in them.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1736,11 +1741,6 @@ mamātmā bhūta-bhāvanaḥ*
 अदक्कागि जन्म-स्थिति मॊदलाद ई भावविकारगळु निन्नल्लि खण्डितवागियू इल्ल. निन्नल्लि इवुगळन्नु कल्पिसिकॊण्डाग नीनु ई विकारगळल्लि अनुगतनादवनन्तॆ कण्डुबरुवॆ. कल्पनॆय निवृत्ति उण्टादाग निर्विकल्प परमार्थ स्वरूपनाद नीने उळिदुबिडुवॆ. ॥14॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Therefore these created things cease to exist (at the time of Pralaya) when they are not perceived as things projected on Thee. Then Thou art not connected with these modifications: but only at other times, i. e., in the course of creative activity, and of maintaining the creation, Thou art in them.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1750,6 +1750,11 @@ Therefore these created things cease to exist (at the time of Pralaya) when they
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Fallen in this stream of gunas men, wanting in wisdom, not knowing the subtle course of the Atman of all, continue to be in Samsara through ignorance and (the consequent) Karma.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1854,11 +1859,6 @@ A soul who forgets his true identity as a servant of God is sent to this world t
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Fallen in this stream of gunas men, wanting in wisdom, not knowing the subtle course of the Atman of all, continue to be in Samsara through ignorance and (the consequent) Karma.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१५४]: अबुध्य इति पाठे।
@@ -1872,6 +1872,11 @@ Fallen in this stream of gunas men, wanting in wisdom, not knowing the subtle co
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having providentially attained to human life which is fitted for working towards great ends (wisdom), not easily attained, O Lord, and yet under the power of Thy Maya I have lost my life-time in utter neglect of my purpose.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1963,11 +1968,6 @@ _________________
 परमेश्वर! मुझे शुभ प्रारब्धके अनुसार इन्द्रियादिकी सामर्थ्यसे युक्त अत्यन्त दुर्लभ मनुष्य-शरीर प्राप्त हुआ। किन्तु तुम्हारी मायाके वश होकर मैं अपने सच्चे स्वार्थ-परमार्थसे ही असावधान हो गया और मेरी सारी आयु यों ही बीत गयी॥ १६॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having providentially attained to human life which is fitted for working towards great ends (wisdom), not easily attained, O Lord, and yet under the power of Thy Maya I have lost my life-time in utter neglect of my purpose.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1977,6 +1977,11 @@ Having providentially attained to human life which is fitted for working towards
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thou bindest all this Universe with cords of attachment to the body and its belongings thus "This is myself and these are mine own."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2078,11 +2083,6 @@ Having providentially attained to human life which is fitted for working towards
 परमेश्वरने! ननगॆ शुभ प्रारब्धक्कनुसारवागि सशक्त इन्द्रियगळिन्द कूडिद अत्यन्त दुर्लभवाद मनुष्य शरीरवु दॊरॆतिदॆ. आदरॆ निन्न मायॆगॆ वशनागि प्रमत्तनागिरुव नन्न आयुष्यवू निजवाद परमार्थ साधनॆयल्लि व्यर्थवागि कळॆदु होयितु. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thou bindest all this Universe with cords of attachment to the body and its belongings thus "This is myself and these are mine own."
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2092,6 +2092,11 @@ Thou bindest all this Universe with cords of attachment to the body and its belo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+You are not our children, but you are verily the Lords that rule Pradhana and Purusha, (Prakriti and Jiva); still you are here in this form for the purpose of destroying the kshatriyas who became a burden to the earth! So didst Thou say.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2201,11 +2206,6 @@ According to Śrīla Viśvanātha Cakravartī, in this verse Vasudeva offers him
 नीविब्बरू नन्न पुत्ररागिरदे सम्पूर्ण प्रकृति मत्तु जीवर स्वामियागिरुविरि ऎम्बुदु नानु तिळिदिरुत्तेनॆ. भूमिगॆ भारवागिद्द राजरन्नु विनाशगॊळिसलॆन्दे नीवु अवतरिसिरुविरि. ई मातन्नु नीवु हिन्दॆ ननगॆ हेळियू इद्दीरि. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-You are not our children, but you are verily the Lords that rule Pradhana and Purusha, (Prakriti and Jiva); still you are here in this form for the purpose of destroying the kshatriyas who became a burden to the earth! So didst Thou say.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2217,6 +2217,11 @@ You are not our children, but you are verily the Lords that rule Pradhana and Pu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Therefore I have sought shelter under Thy lotus feet that remove the fear of Samsara of those that fall at them. O Friend of the afflicted, let there be no more of this longing for sense-objects, under the force of which the mortal body was regarded as myself, and Thou, the Supreme Being, as a child.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2335,11 +2340,6 @@ You are not our children, but you are verily the Lords that rule Pradhana and Pu
 अदक्कागि दीन जनर हितैषिये! शरणागत वत्सलने! शरणागतर संसारभयवन्नु दूरमाडुवन्तह निन्न चरणकमलगळल्लि शरणागतनागिद्देनॆ. ननगिन्नु ई प्रापञ्चिक विषयगळल्लि भोगलालसॆयु उण्टागदन्तॆ कृपॆमाडु. नश्वरवाद ई शरीरदल्लि आत्मबुद्धियन्नु हॊन्दि, सर्वेश्वरनाद निन्नल्लि पुत्रनॆम्ब बुद्धियन्नु हॊन्दिदॆनु. ॥19॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Therefore I have sought shelter under Thy lotus feet that remove the fear of Samsara of those that fall at them. O Friend of the afflicted, let there be no more of this longing for sense-objects, under the force of which the mortal body was regarded as myself, and Thou, the Supreme Being, as a child.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2351,6 +2351,11 @@ Therefore I have sought shelter under Thy lotus feet that remove the fear of Sam
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In the room of confinement Thou didst, O Unborn Lord, tell us, "Every Yuga I reveal Myself in this manner for the protection of My Dharma": like the sky Thou art in various forms and leavest them, O Lord widely sung in the Vedas. Who could comprehend Thy Maya of glorious and unlimited power?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2477,11 +2482,6 @@ Lord Kṛṣṇa was first born to Vasudeva and Devakī in their previous lives 
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-In the room of confinement Thou didst, O Unborn Lord, tell us, "Every Yuga I reveal Myself in this manner for the protection of My Dharma": like the sky Thou art in various forms and leavest them, O Lord widely sung in the Vedas. Who could comprehend Thy Maya of glorious and unlimited power?
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१५६]: निजानां भक्तानां धर्मो भक्ति-लक्षणस् तत्-पालनाय, यद् वा,
@@ -2502,6 +2502,11 @@ In the room of confinement Thou didst, O Unborn Lord, tell us, "Every Yuga I rev
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— On hearing such words of the father the Almighty Lord of Satvatas smiled and bowing in obedience replied in sweet words.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2596,11 +2601,6 @@ In the room of confinement Thou didst, O Unborn Lord, tell us, "Every Yuga I rev
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! वसुदेवन ई वचनगळन्नु केळि यदुवंश कुलतिलक भक्तवत्सल भगवान् श्रीकृष्णनु मुगुळ्नक्कनु. अवनु विनयदिन्द तलॆतग्गिसिकॊण्डु मधुरवागि इन्तॆन्दनु. ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— On hearing such words of the father the Almighty Lord of Satvatas smiled and bowing in obedience replied in sweet words.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -2615,6 +2615,11 @@ Sri Suka said:— On hearing such words of the father the Almighty Lord of Satva
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord said:— Your words full of cogent meaning, O father, we accept, because to us your sons, (we believe) the whole philosophy has been thereby explained for our benefit.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2714,11 +2719,6 @@ Posing as Vasudeva’s dependent son, Lord Kṛṣṇa expresses gratitude for H
 भगवान् श्रीकृष्णनु हेळिदनु - अप्पा! नावु निन्न मक्कळे आगिद्देवॆ. नम्मन्नु कुरिते नीनु ई तत्त्वज्ञानद उपदेशवन्नु माडिरुवॆ. निन्न ऒन्दॊन्दु मातू कूड युक्तियुक्तवॆन्दु नावु भाविसुत्तेवॆ. ॥22॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord said:— Your words full of cogent meaning, O father, we accept, because to us your sons, (we believe) the whole philosophy has been thereby explained for our benefit.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2728,6 +2728,11 @@ The Lord said:— Your words full of cogent meaning, O father, we accept, becaus
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+You, our venerable brother and (here) these citizens of Dwaraka, O best of Yadavas, and Myself, all should be thus regarded, as also the mobile and immobile creation.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2844,11 +2849,6 @@ We should not misunderstand the “oneness” Lord Kṛṣṇa speaks of here. T
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-You, our venerable brother and (here) these citizens of Dwaraka, O best of Yadavas, and Myself, all should be thus regarded, as also the mobile and immobile creation.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१५७]: विमृग्याः इति पाठः।
@@ -2862,6 +2862,11 @@ You, our venerable brother and (here) these citizens of Dwaraka, O best of Yadav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Indeed Atman is but one, who is pure light, eternal, distinct and destitute of gunas; in association with the gunas created by Himself and in the creatures produced out of them, Atman is perceived in various ways.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2933,11 +2938,6 @@ You, our venerable brother and (here) these citizens of Dwaraka, O best of Yadav
 तन्दॆये! आत्मनादरो ऒन्दे आगिदॆ. आदरॆ अवनु तन्नल्ले गुणगळन्नु सृष्टिसिकॊळ्ळुत्तानॆ. गुणगळ मूलक उण्टाद पञ्चभूतगळल्लि ऒन्दे आगिद्दरू अनेक, स्वयम्प्रकाशनागिद्दरू दृश्य, तन्न स्वरूपवे आगिद्दरू तन्निन्द भिन्न, नित्यनागिद्दरू अनित्य, निर्गुणनागिद्दरू सगुणरूपदिन्द कण्डुबरुत्तानॆ. ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Indeed Atman is but one, who is pure light, eternal, distinct and destitute of gunas; in association with the gunas created by Himself and in the creatures produced out of them, Atman is perceived in various ways.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2947,6 +2947,11 @@ Indeed Atman is but one, who is pure light, eternal, distinct and destitute of g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Just as the sky, air, light (fire), water or earth, is present in its own products according to their constitution, so does Atman take different forms, though absolutely one and appears distinct or remains concealed and seems to be small or great (in the individuals of His creation).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3073,11 +3078,6 @@ Indeed Atman is but one, who is pure light, eternal, distinct and destitute of g
 आकाश, वायु, अग्नि, जल, पृथिवि, - ई पञ्चभूतगळु तम्म कार्यवाद घट-पटादिगळल्लि प्रकट-अप्रकट, दॊड्डदु-सण्णदु, हॆच्चु-कडिमॆ, एक अनेक हीगॆ कण्डुबरुत्तवॆ. आदरॆ वास्तववागि सत्तारूपदिन्द अवु ऒन्दे आगिरुवन्तॆये आत्मनल्लियू उपाधिगळ भेददिन्दले नानात्वद प्रतीति आगुत्तदॆ. अदक्कागि ‘नाने ऎल्लवू आगिद्देनॆ’ ऎम्ब निन्न मातु समुचितवे आगिदॆ. ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Just as the sky, air, light (fire), water or earth, is present in its own products according to their constitution, so does Atman take different forms, though absolutely one and appears distinct or remains concealed and seems to be small or great (in the individuals of His creation).
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -3092,6 +3092,11 @@ Just as the sky, air, light (fire), water or earth, is present in its own produc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Thus spoken to by the Lord, Vasudeva heard and got clear of the notion of difference and in silence was rejoiced at heart.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3183,11 +3188,6 @@ Just as the sky, air, light (fire), water or earth, is present in its own produc
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षिद्राजने! भगवान् श्रीकृष्णन ई मातुगळन्नु केळि वसुदेवन नानात्व बुद्धियु हॊरटुहोयितु. आनन्द मग्ननागि अवन मातु निन्तुहोयितु. मनस्सु निर्विषयवायितु. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— Thus spoken to by the Lord, Vasudeva heard and got clear of the notion of difference and in silence was rejoiced at heart.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3197,6 +3197,11 @@ Sri Suka said:— Thus spoken to by the Lord, Vasudeva heard and got clear of th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Next there, O best of Kurus, Devaki, the embodiment of all the deities, was wondering to hear that her sons had brought to life the dead son of their guru.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3293,11 +3298,6 @@ Vasudeva’s love for Kṛṣṇa had been disturbed because his awareness of K�
 कुरुश्रेष्ठने! आ समयदल्लि अल्लि समस्त देवता स्वरूपळाद देवकियू कुळितिद्दळु. बहळ हिन्दॆ सत्तुहोद गुरुपुत्रनन्नु श्रीकृष्ण-बलरामरु यमलोकदिन्द मरळितन्दिद्दरॆन्दु केळिद्द आकॆयु अत्यन्त विस्मितळागिद्दळु. ॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Next there, O best of Kurus, Devaki, the embodiment of all the deities, was wondering to hear that her sons had brought to life the dead son of their guru.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3307,6 +3307,11 @@ Next there, O best of Kurus, Devaki, the embodiment of all the deities, was wond
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+She called Krishna and Rama and, remembering her sons killed by Kamsa, with a drooping heart and tears rising to her eyes, she piteously said.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3385,11 +3390,6 @@ _________________
 आग अवळिगॆ कंसनु कॊन्दुहाकिद तन्न आरु हसुळॆगळ नॆनपायितु. ऒडनॆये मनस्सु कळवळगॊण्डितु. कण्णुगळल्लि नीरु तुम्बिकॊण्डितु. करुणाजनक मातुगळिन्द आकॆयु बलराम-श्रीकृष्णरन्नु सम्बोधिसि इन्तॆन्दळु - ॥28॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-She called Krishna and Rama and, remembering her sons killed by Kamsa, with a drooping heart and tears rising to her eyes, she piteously said.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -3404,6 +3404,11 @@ She called Krishna and Rama and, remembering her sons killed by Kamsa, with a dr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Devaki said:— O Rama, Rama of immeasurable power, O Krishna, the Supreme Master of great yogins, I know you two are the Rulers of the world's creatures and the First Persons of the world.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3480,11 +3485,6 @@ _________________
 देवकियु हेळिदळु — अप्रमेयात्मनाद लोकाभिरामनाद बलरामने! योगेश्वररिगू ईश्वरनाद श्रीकृष्णने! नीविब्बरू प्रजापतिगळू ईश्वरराद आदि पुरुषरॆम्बुदन्नु नानु तिळिदिरुत्तेनॆ. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Devaki said:— O Rama, Rama of immeasurable power, O Krishna, the Supreme Master of great yogins, I know you two are the Rulers of the world's creatures and the First Persons of the world.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3494,6 +3494,11 @@ Devaki said:— O Rama, Rama of immeasurable power, O Krishna, the Supreme Maste
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 30–31)</summary>
+
+You have appeared now before me for the destruction of the kings who, having lost the satva quality through time, violate the path of the sastra and have proved a burden to the earth. By the minutest ray of Thy power the creation, protection and destruction of the Universe are brought about, O Atman of the Universe; I to-day resort to Thee for shelter.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3584,11 +3589,6 @@ _________________
 
 कालद महिमॆयिन्द सत्त्वगुणवन्नु कळॆदुकॊण्डु (तामसिगळु), ई कारणदिन्दले शास्त्रनिर्देशगळन्नु उल्लङ्घिसुत्तिरुव स्वेच्छाचारिगळाद, भूमिगॆ भारवाद राजरन्नु संहरिसुव सलुवागिये नीविब्बरू नन्न गर्भदल्लि अवतरिसिरुविरॆम्बुदन्नू नानु तिळिदिरुवॆनु. ॥30॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 30–31)</summary>
-
-You have appeared now before me for the destruction of the kings who, having lost the satva quality through time, violate the path of the sastra and have proved a burden to the earth. By the minutest ray of Thy power the creation, protection and destruction of the Universe are brought about, O Atman of the Universe; I to-day resort to Thee for shelter.
 </details>
 </details>
 
@@ -3707,6 +3707,11 @@ You have appeared now before me for the destruction of the kings who, having los
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Desired by the preceptor to bring back the son who had died long before, You both brought him from the world of Pitris to the preceptor as his dakshina (homage)!
+</details>
+
 <details><summary>मूलम्</summary>
 
 चिरान्मृतसुतादाने गुरुणा कालचोदितौ।  
@@ -3792,11 +3797,6 @@ You have appeared now before me for the destruction of the kings who, having los
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Desired by the preceptor to bring back the son who had died long before, You both brought him from the world of Pitris to the preceptor as his dakshina (homage)!
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१५८]: गुरु-दक्षिणा-रूपं तत्-सुतम्।
@@ -3810,6 +3810,11 @@ Desired by the preceptor to bring back the son who had died long before, You bot
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Similarly do You grant my desire, being great masters of Yoga: I wish to see my sons killed by Kamsa.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3856,11 +3861,6 @@ Desired by the preceptor to bring back the son who had died long before, You bot
 नीविब्बरू योगेश्वररिगू ईश्वररागिरुविरि. अदरिन्दागि इन्दु नन्न अभिलाषॆयन्नु पूर्णगॊळिसिरि. नीविब्बरू कंसनु अन्दुकॊन्दु हाकिद नन्न पुत्ररन्नु तन्दुकॊडिरि. अवरन्नु कण्तुम्बा नोडबेकॆन्दु नानु बयसुत्तेनॆ. ॥33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Similarly do You grant my desire, being great masters of Yoga: I wish to see my sons killed by Kamsa.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -3875,6 +3875,11 @@ Similarly do You grant my desire, being great masters of Yoga: I wish to see my 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Rishis said:— Thus requested by the mother, Rama and Krishna entered, O Bharata, into the Sutala region, by virtue of Their yoga power.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3947,11 +3952,6 @@ Similarly do You grant my desire, being great masters of Yoga: I wish to see my 
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Rishis said:— Thus requested by the mother, Rama and Krishna entered, O Bharata, into the Sutala region, by virtue of Their yoga power.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१५९]: सञ्चोदितः इति पाठः।
@@ -3967,6 +3967,11 @@ Rishis said:— Thus requested by the mother, Rama and Krishna entered, O Bharat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Bali, the king of Daityas, recognised them as They entered to be his own God as well as the Lord of the Universe and with a heart overflowing with joy at Their appearance rose at once from his seat and prostrated himself along with his sons and family.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4065,11 +4070,6 @@ Rishis said:— Thus requested by the mother, Rama and Krishna entered, O Bharat
 जगदात्मनू, इष्टदेवनू, तन्न परमस्वामियू आद भगवान् श्रीकृष्णनु बलरामनॊन्दिगॆ तन्न सुतललोकक्कॆ आगमिसिरुवरु ऎन्दु नोडिद बलिचक्रवर्तिय मनस्सु आनन्द सागरदल्लि मुळुगि होयितु. अवनु ऒडनॆये आसनदिन्दॆद्दु परिवार सहितनागि भगवन्तन चरणगळल्लि साष्टाङ्ग नमस्कार माडिदनु. ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Bali, the king of Daityas, recognised them as They entered to be his own God as well as the Lord of the Universe and with a heart overflowing with joy at Their appearance rose at once from his seat and prostrated himself along with his sons and family.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4081,6 +4081,11 @@ Bali, the king of Daityas, recognised them as They entered to be his own God as 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He offered them both excellent seats and when they gladly accepted them he washed the feet of those two glorious Rulers and sprinkled his head, as also all the members of the family, with that water which purifies the whole world from Brahma downwards.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4175,11 +4180,6 @@ Bali, the king of Daityas, recognised them as They entered to be his own God as 
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-He offered them both excellent seats and when they gladly accepted them he washed the feet of those two glorious Rulers and sprinkled his head, as also all the members of the family, with that water which purifies the whole world from Brahma downwards.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१६०]: अत्र तयोः पदावृत्तिर् भक्ति-भरेण।
@@ -4195,6 +4195,11 @@ He offered them both excellent seats and when they gladly accepted them he washe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In a style worthy of all his wealth he worshipped Them both, presenting very valuable clothes, ornaments, pigments, betel, lights, nectarine dishes and so forth and resigned unto Them his whole race, wealth and self.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4316,11 +4321,6 @@ There are nine standard processes of devotional service, and the last, *ātma-sa
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-In a style worthy of all his wealth he worshipped Them both, presenting very valuable clothes, ornaments, pigments, betel, lights, nectarine dishes and so forth and resigned unto Them his whole race, wealth and self.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१६१]: महा-विभूतिभिः इति पाठः।
@@ -4336,6 +4336,11 @@ In a style worthy of all his wealth he worshipped Them both, presenting very val
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+That Bali known as Indrasena again and again placed the Lord's lotus feet on his head and, his mind dissolved with affection, tears of joy filling his eyes, his hair standing on end, in ecstasy he spoke in faltering accents.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4428,11 +4433,6 @@ In a style worthy of all his wealth he worshipped Them both, presenting very val
 परीक्षितने! बलिचक्रवर्तियु पदे-पदे भगवन्तन चरणकमलगळन्नु तन्न वक्षःस्थळदल्लि शिरदल्लिरिसिकॊण्डु प्रेमानन्ददिन्द विह्वलनादनु. कण्णुगळिन्द आनन्दाश्रुगळु हरियतॊडगिदवु. रोमकोटिगळु निमिरिनिन्तवु. गद्गदकण्ठदिन्द भगवन्तनन्नु स्तुतिसतॊडगिदनु. ॥38॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-That Bali known as Indrasena again and again placed the Lord's lotus feet on his head and, his mind dissolved with affection, tears of joy filling his eyes, his hair standing on end, in ecstasy he spoke in faltering accents.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -4447,6 +4447,11 @@ That Bali known as Indrasena again and again placed the Lord's lotus feet on his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 39–40)</summary>
+
+Bali said:— I bow to the Infinite and the Perfect One, I bow to Krishna, the Maker who is pointed to by the whole extent of Sankhya and Yoga knowledge, Parabrahman and Paramatman; and a sight of You is hard to gain for beings, and also easy to gain. However, You have of your own accord granted that to us who are full of Rajas and Tamas.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4566,11 +4571,6 @@ _________________
 द्यॆत्यराज बलियु हेळिदनु — बलरामने! नीनु अनन्तनागिरुवॆ. महामहिमनाद निन्नॊळगॆ शेषने मॊदलाद समस्त विग्रहगळु अन्तर्भूतवागिवॆ. सच्चिदानन्द स्वरूपनाद श्रीकृष्णने! समस्त जगत्तन्नु नीने सृष्टिसिरुवॆ. ज्ञानयोग-भक्तियोगगळ प्रवर्तकनू नीने आगिद्दीयॆ. नीनॆ साक्षात् परब्रह्म परमात्मनु. नानु निम्मिब्बरिगू नमस्करिसुत्तेनॆ. ॥39॥
 </details>
 </details>
-
-<details><summary>Subba Rau (vv. 39–40)</summary>
-
-Bali said:— I bow to the Infinite and the Perfect One, I bow to Krishna, the Maker who is pointed to by the whole extent of Sankhya and Yoga knowledge, Parabrahman and Paramatman; and a sight of You is hard to gain for beings, and also easy to gain. However, You have of your own accord granted that to us who are full of Rajas and Tamas.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4681,6 +4681,13 @@ By ascribing to himself the degraded status of a demoniac birth, Bali Mahārāja
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau (vv. 41–42)</summary>
+
+Daityas, Danavas, Gandharvas, Siddhas, Vidyadharas, Charanas, Yakshas, Rakshasas, Pisachas, Bhutas, and the leaders of Pramathas, these and we and such others have always cherished hatred towards Thee that art truly the abode of pure Satva and makest sastra Thy body.
+
+[1. All those people, O Pundarikaksha, have attained Moksha in various forms known as Salokya, Sameepya, etc., for it is the disposition of the mind that determines the future state],
+</details>
+
 <details><summary>मूलम्</summary>
 
 दैत्यदानवगन्धर्वाः [^m33]सिद्धविद्याध्रचारणाः[^m33]।  
@@ -4755,13 +4762,6 @@ By ascribing to himself the degraded status of a demoniac birth, Bali Mahārāja
 दैत्येति ॥ दैत्यदानवा अस्मदादयः । पिशाचाश्चेति पाठः ॥ ४१ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau (vv. 41–42)</summary>
-
-Daityas, Danavas, Gandharvas, Siddhas, Vidyadharas, Charanas, Yakshas, Rakshasas, Pisachas, Bhutas, and the leaders of Pramathas, these and we and such others have always cherished hatred towards Thee that art truly the abode of pure Satva and makest sastra Thy body.
-
-[1. All those people, O Pundarikaksha, have attained Moksha in various forms known as Salokya, Sameepya, etc., for it is the disposition of the mind that determines the future state],
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4822,6 +4822,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+By intense hatred or devotion or love several individuals attain what the gods and others deeply imbued with Satva and placed very near Him, do not attain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4900,11 +4905,6 @@ _________________
 प्रभुवे! साक्षात् वेदमयवू, विशुद्धसत्त्वमयवू आद निन्न श्रीविग्रहवन्नु नावु मत्तु नम्मन्तॆये इरुव इतर दैत्यरु द्वेषिसुत्तेवॆ. हागॆये दानवरू, गन्धर्वरू, सिद्धरू, विद्याधररू चारणरू, यक्षरू, राक्षसरू, पिशाचिगळू भूत-प्रमथादिगळु निन्नन्नु भजिसुवुदिरलि निन्नल्लि सदाकाल दृढवाद वैरवन्ने इरिसुत्तारॆ. अदरिन्दले नम्मल्लि अनेकरु दृढवाद वैरभावदिन्द, कॆलवरु भक्तियिन्द, कॆलवरु कामनॆयिन्द निन्नन्नु स्मरिसि-निन्न सनिहदल्ले इरुव सत्त्व प्रधानराद देवतॆगळिगू प्राप्तवागदिरुव आ परमपदवन्नु पडॆदुकॊण्डिरुवरु. ॥41-43॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-By intense hatred or devotion or love several individuals attain what the gods and others deeply imbued with Satva and placed very near Him, do not attain.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4914,6 +4914,11 @@ By intense hatred or devotion or love several individuals attain what the gods a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Mostly great Yogins do not comprehend the extent and nature of Thy Yoga—Maya, O grand Master of Yogins: how then could we do?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4993,11 +4998,6 @@ Systematic understanding of something should include knowledge of both its *svar
 योगेश्वरर अधीश्वरने! निन्न योगमायॆयु हीगॆये इदॆ ऎम्बुदन्नु दॊड्ड-दॊड्ड योगेश्वररू प्रायशः तिळियलाररु. अन्तिरुवाग नम्मन्तहवर मातेनु? ॥44॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Mostly great Yogins do not comprehend the extent and nature of Thy Yoga—Maya, O grand Master of Yogins: how then could we do?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5009,6 +5009,11 @@ Mostly great Yogins do not comprehend the extent and nature of Thy Yoga—Maya, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+May Thou be propitious unto us that I may get out of the blinding well of any shelter other than that of Thy lotus feet sought after by the wise destitute of desires, and that I may live on what is got at the foot of trees which are the common shelter of all and go about with a serene mind singly or be with Thy devotees who are the friends of all.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5117,11 +5122,6 @@ Mostly great Yogins do not comprehend the extent and nature of Thy Yoga—Maya, 
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-May Thou be propitious unto us that I may get out of the blinding well of any shelter other than that of Thy lotus feet sought after by the wise destitute of desires, and that I may live on what is got at the foot of trees which are the common shelter of all and go about with a serene mind singly or be with Thy devotees who are the friends of all.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१६५]: धिषणं धिष्ण्यम्।
@@ -5135,6 +5135,11 @@ May Thou be propitious unto us that I may get out of the blinding well of any sh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Lay Thy command on us, O Ruler of all Jivas. Make us sinless, O Lord: He who obeys Thy command in firm faith, is released from the sphere of compulsory duties.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5246,11 +5251,6 @@ The *ācāryas* explain Bali’s thoughts as follows. Reflecting on the possibil
 प्रभो! नीनु समस्त चराचर जगत्तिन नियामकनू, ऒडॆयनू आगिरुवॆ. नीनु नमगॆ आज्ञापिसि निष्पापरन्नागि माडु. नम्म पापगळन्नु नाश माडिबिडु. एकॆन्दरॆ, श्रद्धॆयिन्द निन्न आज्ञॆयन्नु पालिसुववनु विधि-निषेधगळ बन्धनगळिन्द बिडुगडॆ हॊन्दुवनु. ॥46॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Lay Thy command on us, O Ruler of all Jivas. Make us sinless, O Lord: He who obeys Thy command in firm faith, is released from the sphere of compulsory duties.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -5265,6 +5265,11 @@ Lay Thy command on us, O Ruler of all Jivas. Make us sinless, O Lord: He who obe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord said:—Marichi had six sons by Urna in the first Manvantara and the gods laughed at Brahma when they saw him proceeding to wed his own daughter.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5354,11 +5359,6 @@ Lay Thy command on us, O Ruler of all Jivas. Make us sinless, O Lord: He who obe
 भगवान् श्रीकृष्णनु हेळिदनु — राजने! स्वायम्भुव मन्वन्तरगळल्लि प्रजापतियाद मरीचिय पत्नी ऊर्णाळ गर्भदिन्द आरुमन्दि पुत्ररु हुट्टिद्दरु. अवरॆल्लरू देवतॆगळे आगिद्दरु. ऒम्मॆ ब्रह्मनु तन्न पुत्रियरॊन्दिगॆ समागम माडलिद्दुदन्नु कण्डु अवरु नक्कुबिट्टरु. ॥47॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord said:—Marichi had six sons by Urna in the first Manvantara and the gods laughed at Brahma when they saw him proceeding to wed his own daughter.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5368,6 +5368,11 @@ The Lord said:—Marichi had six sons by Urna in the first Manvantara and the go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On account of that sinful conduct they were born as asuras and they had been born of Hiranya-Kasipu and had been removed by Yoga Maya.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5447,11 +5452,6 @@ The Lord said:—Marichi had six sons by Urna in the first Manvantara and the go
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-On account of that sinful conduct they were born as asuras and they had been born of Hiranya-Kasipu and had been removed by Yoga Maya.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१६७]: अस्योत्तर-श्लोकेनान्वयः, सार्धकं वैतत्-पद्यं कल्पनीयम्।
@@ -5465,6 +5465,11 @@ On account of that sinful conduct they were born as asuras and they had been bor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+They were again born of Devaki and killed by Kamsa and she laments those children now and these are they who are now by their side.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5541,11 +5546,6 @@ _________________
 इन्तह उपहासरूपवाद अपराधदिन्द अवरिगॆ ब्रह्मदेवरु शापवन्नित्तरु हागू अवरु असुर योनियल्लि हिरण्यकशिपुविन पुत्ररागि हुट्टिदरु. आग योगमायॆयु अवरन्नु अल्लिन्द तन्दु देवकिय गर्भदल्लिरिसिदळु. अवरु हुट्टुत्तले कंसनु कॊन्दुहाकिदनु. दैत्यराजने! नन्न तायियाद देवकियु आ पुत्ररिगागि अत्यन्त शोकातुरळागिरुवळु. आ मक्कळु निन्न बळियल्ले इद्दारॆ. ॥48-49॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-They were again born of Devaki and killed by Kamsa and she laments those children now and these are they who are now by their side.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5555,6 +5555,11 @@ They were again born of Devaki and killed by Kamsa and she laments those childre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+From here we would take them for soothing the sorrow of the mother: then freed from their curse, they will happily go to their celestial region.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5651,11 +5656,6 @@ As pointed out by Śrīla Prabhupāda in his purports to Chapter Two, texts 5 an
 आद्दरिन्द नावु नम्म तायिय शोकवन्नु दूरगॊळिसलिक्कागि इवरन्नु इल्लिन्द कॊण्डुहोगुवॆवु. अनन्तर इवरु शापदिन्द मुक्तरागि आनन्दभरितरागि तम्म लोकगळिगॆ हॊरटु होगुवरु. ॥50॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-From here we would take them for soothing the sorrow of the mother: then freed from their curse, they will happily go to their celestial region.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5665,6 +5665,11 @@ From here we would take them for soothing the sorrow of the mother: then freed f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Smara, Udgita, Parishvanga, Patanga, Kshatra Brit, Ghrini—all these six will, through My grace, attain to their happy state.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5766,11 +5771,6 @@ so ’nṛtad ati-vihvalaḥ*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Smara, Udgita, Parishvanga, Patanga, Kshatra Brit, Ghrini—all these six will, through My grace, attain to their happy state.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१६८]: स्मरस्यैव पूर्वं किर्तिमद् इति नामेति तोष । स्मरादीनि नामानि
@@ -5785,6 +5785,11 @@ Smara, Udgita, Parishvanga, Patanga, Kshatra Brit, Ghrini—all these six will, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having thus explained the fact to Indrasena and worshipped by him, Rama and Krishna brought the children to Dvaravati and presented them to the mother.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5868,11 +5873,6 @@ Smara, Udgita, Parishvanga, Patanga, Kshatra Brit, Ghrini—all these six will, 
 परीक्षितने! इष्टु हेळि भगवान् श्रीकृष्णनु सुम्मनादनु. दैत्यराज बलिचक्रवर्तियु पुनः अवरन्नु पूजिसिदनु. अनन्तर श्रीकृष्ण बलरामरु आ मक्कळन्नु करॆदुकॊण्डु द्वारकॆगॆ बन्दु तायि देवकिगॆ ऒप्पिसिदरु. ॥52॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having thus explained the fact to Indrasena and worshipped by him, Rama and Krishna brought the children to Dvaravati and presented them to the mother.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5882,6 +5882,11 @@ Having thus explained the fact to Indrasena and worshipped by him, Rama and Kris
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On seeing those children, Devaki, milk flowing out through love to her children, embraced them and placed them on her lap and many times smelled their crown.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5956,11 +5961,6 @@ Having thus explained the fact to Indrasena and worshipped by him, Rama and Kris
 आ बालकरन्नु नोडि देवकीदेविय हृदय वात्सल्यदिन्द तुम्बिहोगि स्तनगळिन्द हालु ऒसरतॊडगितु. आकॆयु मत्तॆ-मत्तॆ अवरन्नु आलिङ्गिसि तॊडॆयल्लि कुळ्ळिरिसिकॊण्डु नॆत्तियन्नु आघ्राणिसिदळु. ॥53॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On seeing those children, Devaki, milk flowing out through love to her children, embraced them and placed them on her lap and many times smelled their crown.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5970,6 +5970,11 @@ On seeing those children, Devaki, milk flowing out through love to her children,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Overcome with the touch of children, in great joy, she suckled them, deluded by Vishnu's maya by which the whole creation proceeds.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6069,11 +6074,6 @@ In the opinion of Śrīla Jīva Gosvāmī, the word *sṛṣṭi* can here also 
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Overcome with the touch of children, in great joy, she suckled them, deluded by Vishnu's maya by which the whole creation proceeds.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१६९]: परिस्रुतं इति पाठान्तरम्, तत्र स्तन-विशेषणम्। "परिप्लुतम्"
@@ -6088,6 +6088,11 @@ Overcome with the touch of children, in great joy, she suckled them, deluded by 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having suckled the nectar of milk that was left of what Sri Krishna had tasted and by the touch of Narayana's person, they recovered their self-knowledge.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6183,11 +6188,6 @@ Lord Kṛṣṇa remained as an infant with Devakī and Vasudeva for only a very
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Having suckled the nectar of milk that was left of what Sri Krishna had tasted and by the touch of Narayana's person, they recovered their self-knowledge.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१७०]: \॥। *अमृत-पय* इति पाठान्तरं वंशीधरेण धृतम्।
@@ -6201,6 +6201,11 @@ Having suckled the nectar of milk that was left of what Sri Krishna had tasted a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+They bowed to Govinda, Devaki, the father and Balarama: all beings witnessing, they soared away to their celestial region through the sky.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6278,11 +6283,6 @@ Having suckled the nectar of milk that was left of what Sri Krishna had tasted a
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-They bowed to Govinda, Devaki, the father and Balarama: all beings witnessing, they soared away to their celestial region through the sky.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१७२]: "धाम विहायसा" इति पाठे धाम देव-लोकम्।
@@ -6300,6 +6300,11 @@ They bowed to Govinda, Devaki, the father and Balarama: all beings witnessing, t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The godly Devaki was astonished to see the return of the dead as well as their departure and thought it was the maya (illusion) produced by Krishna.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6386,11 +6391,6 @@ They bowed to Govinda, Devaki, the father and Balarama: all beings witnessing, t
 परीक्षितने! देवकीदेवियु तन्न सत्तु होगिरुव मक्कळु मरळि बन्दरु मत्तु पुनः हॊरटुहोदरु इदन्नु कण्डु अत्यन्त विस्मितळादळु. इदु श्रीकृष्णन यावुदो लीला कौशल्यवे आगिरबेकॆन्दु आकॆयु निश्चयिसिकॊण्डळु. ॥57॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The godly Devaki was astonished to see the return of the dead as well as their departure and thought it was the maya (illusion) produced by Krishna.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6400,6 +6400,11 @@ The godly Devaki was astonished to see the return of the dead as well as their d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Endless are these and similar wonderful deeds of Krishna of unlimited powers, the Paramatman, O Bharata.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6545,11 +6550,6 @@ _________________
 परीक्षितने! भगवान् श्रीकृष्णनु साक्षात् परमात्मनागिद्दु, अवन शक्ति अनन्तवागिदॆ. अवन इन्तह अद्भुत चरित्रॆगळु अपारवागिवॆ. ऎष्टु हेळिदरू मुगियदष्टु अवन लीलाप्रसङ्गगळिवॆ. ॥58॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Endless are these and similar wonderful deeds of Krishna of unlimited powers, the Paramatman, O Bharata.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -6566,6 +6566,11 @@ Endless are these and similar wonderful deeds of Krishna of unlimited powers, th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Suta said:— He who devoutly listens to, or reads to others, this history of Murari of eternal fame and glory described by Vyasa's son, which completely rids the world of sin and which is an excellent ornament to the ears of his votaries, gains concentration towards the Almighty Lord and attains to His abode of eternal happiness.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6685,10 +6690,5 @@ According to Śrīla Śrīdhara Svāmī, hearing the wonderful events of Lord K�
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे  
 मृताग्रजानयनं नाम पञ्चाशीतितमोऽध्यायः ॥85॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Suta said:— He who devoutly listens to, or reads to others, this history of Murari of eternal fame and glory described by Vyasa's son, which completely rids the world of sin and which is an excellent ornament to the ears of his votaries, gains concentration towards the Almighty Lord and attains to His abode of eternal happiness.
 </details>
 </details>

@@ -48,6 +48,11 @@ One devoted to Vishnu goes to Moksha and one devoted to other gods etc., attains
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+The king said:— Those who, the gods, asuras or men, worship god Siva who leads a life of renunciation are generally seen to be wealthy, enjoying pleasures (O Sage! D.) but not those who are devoted to Hari, the Lord of Lakshmi.
+</details>
+
 <details><summary>मूलम्</summary>
 
 देवासुरमनुष्येषु ये भजन्त्यशिवं शिवम्।  
@@ -161,11 +166,6 @@ One devoted to Vishnu goes to Moksha and one devoted to other gods etc., attains
 परीक्षिद्राजनु केळुत्तानॆ — पूज्यरे! भगवान् शङ्करनु सकलभोगपरित्यागियु. आदरॆ अवनन्नु उपासिसुव देवासुर-मनुष्यरु प्रायशः श्रीमन्तरू, भोगसम्पन्नरू आगुत्तारॆ. इदक्कॆ प्रतियागि भगवान् विष्णुवु लक्ष्मीपतियु. अवनन्नु उपासिसुववरु प्रायशः धनहीनरू, विरागिगळू आगिरुत्तारॆ. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The king said:— Those who, the gods, asuras or men, worship god Siva who leads a life of renunciation are generally seen to be wealthy, enjoying pleasures (O Sage! D.) but not those who are devoted to Hari, the Lord of Lakshmi.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -175,6 +175,11 @@ The king said:— Those who, the gods, asuras or men, worship god Siva who leads
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+We want to know the truth of this; for great is our doubt on this point: the goal of those that worship these two Lords of contrary dispositions is quite the opposite (of what might be expected).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -233,11 +238,6 @@ The preceding chapter ended with the recommendation that one should always medit
 इब्बरू प्रभुगळु त्याग मत्तु भोगगळ दृष्टियिन्द विरुद्ध स्वभावदवरागिद्दारॆ. आदरॆ अवर उपासकरिगॆ अवर स्वरूपद विरुद्ध फलवे सिगुत्तदॆ. त्यागिय उपासनॆयिन्द भोग मत्तु लक्ष्मीपतिय उपासनॆयिन्द त्याग हेगॆ दॊरॆयुत्तदॆ? ई विषयदल्लि ननगॆ सन्देह उण्टागिदॆ दयविट्टु इदन्नु तिळिसिरि. ॥2॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-We want to know the truth of this; for great is our doubt on this point: the goal of those that worship these two Lords of contrary dispositions is quite the opposite (of what might be expected).
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -252,6 +252,11 @@ We want to know the truth of this; for great is our doubt on this point: the goa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Invested with the gunas, god Siva who, working with Sakti, always exhibits three characteristics; for Ahankara is threefold, viz., Vaikarika, Taijasa and Tamasa.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -381,11 +386,6 @@ _________________
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षतने! शिवनु सदा तन्न शक्तियिन्द युक्तनागिरुवनु. अवनु सत्त्वादिगुणगळिन्द कूडि अहङ्कारक्कॆ अधिष्ठाननू आगिरुवनु. वैकारिक, तैजस मत्तु तामस - इवु अहङ्कारद मूरु भेदगळु. ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— Invested with the gunas, god Siva who, working with Sakti, always exhibits three characteristics; for Ahankara is threefold, viz., Vaikarika, Taijasa and Tamasa.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -395,6 +395,11 @@ Sri Suka said:— Invested with the gunas, god Siva who, working with Sakti, alw
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Out of that Ahankara are evolved these sixteen modifications (along with their deities) and of these he who devotes himself to any one attains to one and all of them (gets the attainments pertaining to them all). [D. of these five Bhutas he who worships Siva in any one etc.]
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -497,11 +502,6 @@ False ego transforms into the mind, ten senses (the eyes, ears, nose, tongue, sk
 ई त्रिविध अहङ्कारदिन्द हत्तु इन्द्रियगळु, ऐदु महाभूतगळु, ऒन्दु मनस्सु - हीगॆ हदिनारु विकारगळादुवु. आद्दरिन्द इवॆल्लदर अधिष्ठातृ देवतॆगळल्लि यारन्ने उपासनॆ माडिदरू समस्त ऐश्वर्यगळु दॊरॆयुत्तवॆ. ॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Out of that Ahankara are evolved these sixteen modifications (along with their deities) and of these he who devotes himself to any one attains to one and all of them (gets the attainments pertaining to them all). [D. of these five Bhutas he who worships Siva in any one etc.]
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -511,6 +511,11 @@ Out of that Ahankara are evolved these sixteen modifications (along with their d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On the other hand Hari is indeed not affected by the gunas and He is the Person far beyond Prakriti. He is the one omniscient witness: he who worships Him gets free from the gunas.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -698,11 +703,6 @@ This same idea is echoed in the following statement of *Śrīmad-Bhāgavatam* (1
 परीक्षितने! आदरॆ श्रीहरियादरो प्रकृतिगिन्त आचॆगिरुव पुरुषोत्तमनु. प्राकृतगुणरहितनु. अवनु सर्वज्ञनू, ऎल्लर अन्तःकरणगळ साक्षियू आगिद्दानॆ. अवनन्नु भजिसुववनू गुणातीतनागि होगुत्तानॆ. ॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On the other hand Hari is indeed not affected by the gunas and He is the Person far beyond Prakriti. He is the one omniscient witness: he who worships Him gets free from the gunas.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -712,6 +712,11 @@ On the other hand Hari is indeed not affected by the gunas and He is the Person 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When all the Aswamedha sacrifices were finished, the king, thy grand-father, while listening to the exposition of the righteous duties delightful to the Lord, put this question to Achyuta.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -820,11 +825,6 @@ On the other hand Hari is indeed not affected by the gunas and He is the Person 
 परीक्षित! हिन्दॆ निन्न तातनाद युधिष्ठिरनु अश्वमेध यज्ञवन्नु माडिदाग भगवन्तनिन्द भागवतधर्मद वर्णनॆयन्नु केळुत्तिद्दागलू अवनु इदे प्रश्नॆयन्नु केळिद्दनु. ॥6॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When all the Aswamedha sacrifices were finished, the king, thy grand-father, while listening to the exposition of the righteous duties delightful to the Lord, put this question to Achyuta.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -834,6 +834,11 @@ When all the Aswamedha sacrifices were finished, the king, thy grand-father, whi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord who appeared in Yadu's race for the purpose of showing men the way to Moksha, was very much pleased with the question and answered the king who was so eager to learn.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -913,11 +918,6 @@ When all the Aswamedha sacrifices were finished, the king, thy grand-father, whi
 महाराज! मनुष्यर कल्याणक्कागिये यदुवंशदल्लि अवरिसिद भगवान् श्रीकृष्णनु सर्वशक्तनाद परमेश्वरने आगिद्दानॆ. धर्मरायन प्रश्नॆयन्नु आलिसि, अदन्नु केळबेकॆन्दु तवकिसुत्तिरुव अवनल्लि परमप्रीतियिन्द हीगॆ उत्तरिसतॊडगिदनु. ॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord who appeared in Yadu's race for the purpose of showing men the way to Moksha, was very much pleased with the question and answered the king who was so eager to learn.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -932,6 +932,11 @@ The Lord who appeared in Yadu's race for the purpose of showing men the way to M
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord said:— I gradually deprive that man of his wealth to whom I choose to extend My grace: thereupon his relations abandon him finding him penniless and deep in misery.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1076,11 +1081,6 @@ sambhavāmi yuge yuge*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-The Lord said:— I gradually deprive that man of his wealth to whom I choose to extend My grace: thereupon his relations abandon him finding him penniless and deep in misery.
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः (क्वाचित्कम्)</summary>
 
 तेन दुःखेन संतप्तो  
@@ -1097,6 +1097,11 @@ The Lord said:— I gradually deprive that man of his wealth to whom I choose to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When he finds himself thwarted in his attempts to acquire wealth and means and grows despondent and makes friends with My devotees, then would I bestow My grace on him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1226,11 +1231,6 @@ _________________
 मत्तॆ अवनु धनसङ्ग्रहणॆगॆ उद्योगशीलनादाग नानु अवन आ प्रयत्नवन्नु निष्फल माडिबिडुत्तेनॆ. हीगॆ पदे-पदे असलनागि अवन मनस्सु धनवन्नु गळिसुवुदरिन्द विरक्तवागुत्तदॆ. धनद मेलिन आसॆयु दुःखक्कॆ कारणवॆन्दरितु नन्न भक्तरॊन्दिगॆ मैत्रियन्नु बॆळॆसुत्तानॆ. आग नानु अवन मेलॆ अहैतुकवाद कृपावर्षवन्नु गरॆयुत्तेनॆ. ॥9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When he finds himself thwarted in his attempts to acquire wealth and means and grows despondent and makes friends with My devotees, then would I bestow My grace on him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1240,6 +1240,11 @@ When he finds himself thwarted in his attempts to acquire wealth and means and g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+That Brahman is very subtle: it is pure Intelligence and infinite existence: therefore the world leaves Me as one difficult to please and worships others. [V. To that man I shall reveal what that Brahman is. It is very subtle etc].
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1343,11 +1348,6 @@ When he finds himself thwarted in his attempts to acquire wealth and means and g
 नन्न कृपॆयिन्द अवनिगॆ परमसूक्ष्म अनन्त सच्चिदानन्द स्वरूप परब्रह्मन प्राप्तियागुत्तदॆ. हीगॆ नन्न अनुग्रहवू, आराधनॆयू बहळ कठिणवागिदॆ. अदरिन्द सामान्य जनरु नन्नन्नु बिट्टु नन्नदे रूपवाद बेरॆ-बेरॆ देवतॆगळन्नु आराधिसुत्तारॆ. ॥10॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-That Brahman is very subtle: it is pure Intelligence and infinite existence: therefore the world leaves Me as one difficult to please and worships others. [V. To that man I shall reveal what that Brahman is. It is very subtle etc].
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1357,6 +1357,11 @@ That Brahman is very subtle: it is pure Intelligence and infinite existence: the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Therefore they obtain sovereignty and wealth from the gods that are easily propitiated, become haughty, forgetful and insolent and (then) they do not remember even those gods that conferred boons on them, nay, they neglect them.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1451,11 +1456,6 @@ That Brahman is very subtle: it is pure Intelligence and infinite existence: the
 इतर देवतॆगळु बेगने प्रसन्न रागुत्तारॆ. इन्तह आशु-तोषदेवतॆगळ भक्तरिगॆ साम्राज्य लक्ष्मियन्नु कॊट्टुबिडुत्तारॆ. अदन्नु पडॆद अवरु उच्छङ्खलरू, प्रमादिगळू, मदोन्मत्तरू आगि, तम्म आराध्य देवतॆगळन्ने मरॆतु बिडुत्तारॆ हागू अवरन्नु तिरस्करिसुत्तारॆ. ॥11॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Therefore they obtain sovereignty and wealth from the gods that are easily propitiated, become haughty, forgetful and insolent and (then) they do not remember even those gods that conferred boons on them, nay, they neglect them.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -1470,6 +1470,11 @@ Therefore they obtain sovereignty and wealth from the gods that are easily propi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Brahma, Vishnu, Siva and others have powers to curse or to bless (to be angry or gracious V.): but, O son, Siva curses or blesses rather soon: so also does Brahma, but not Achyuta.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1557,11 +1562,6 @@ Therefore they obtain sovereignty and wealth from the gods that are easily propi
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षिद्राजने! ब्रह्मा-विष्णु-महेश्वर इवरु मुवरू शापानुग्रह सामर्थ्यवुळ्ळवरे. आदरॆ इवरल्लि महादेव मत्तु ब्रह्मदेवरु बेगने प्रसन्नरागि वरवन्नु कॊडुत्तारॆ. हागॆये बहळ बेग कोपगॊण्डु शापवन्नू कॊट्टु बिडुत्तारॆ. आदरॆ भगवान् विष्णुवु हागल्ल. ॥12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— Brahma, Vishnu, Siva and others have powers to curse or to bless (to be angry or gracious V.): but, O son, Siva curses or blesses rather soon: so also does Brahma, but not Achyuta.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1571,6 +1571,11 @@ Sri Suka said:— Brahma, Vishnu, Siva and others have powers to curse or to ble
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+To illustrate this very point the following ancient story is told: Siva conferred a boon on Vrikasura and came to grief.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1652,11 +1657,6 @@ Sri Suka said:— Brahma, Vishnu, Siva and others have powers to curse or to ble
 ई विषयदल्लि महात्मरु ऒन्दु प्राचीन इतिहासवन्नु हेळुत्ता इरुत्तारॆ. भगवान् शङ्करनु ऒम्मॆ वृकासुरनॆम्बुवनिगॆ वरवन्नु कॊट्टु सङ्कटक्कॊळगागिद्दनु. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-To illustrate this very point the following ancient story is told: Siva conferred a boon on Vrikasura and came to grief.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1666,6 +1666,11 @@ To illustrate this very point the following ancient story is told: Siva conferre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The wicked-hearted Vrika, an asura, son of Sakuni, met Narada on the way and asked him who of the three gods was sooner propitiated.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1747,11 +1752,6 @@ To illustrate this very point the following ancient story is told: Siva conferre
 परीक्षितने! शकुनिय पुत्रनाद वृकासुरन बुद्धियु बहळवागि कॆट्टु होगित्तु. ऒन्दु दिन अवनु ऎल्लो होगुवाग देवर्षिनारदरन्नु नोडिदनु. अवरिगॆ वन्दिसि स्वामि! मूरु देवतॆगळल्लि शीघ्रवागि प्रसन्नरागुववरु यारु? ऎन्दु केळिदनु. ॥14॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The wicked-hearted Vrika, an asura, son of Sakuni, met Narada on the way and asked him who of the three gods was sooner propitiated.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1761,6 +1761,11 @@ The wicked-hearted Vrika, an asura, son of Sakuni, met Narada on the way and ask
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He said to him, "Soon betake thyself to god Siva and soon thou wilt be accomplished of thy purpose: (to gain thy object. D.) or, a small measure of merit or defect is enough to please him or displease him".
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1835,11 +1840,6 @@ The wicked-hearted Vrika, an asura, son of Sakuni, met Narada on the way and ask
 देवर्षि नारदरु हेळिदरु — नीनु भगवान् शङ्करनन्नु आराधिसु. इदरिन्द निन्न मनोरथवु बहुबेगने ईडेरुवुदु. अवनु अत्यल्पगुणगळिन्द (प्रार्थनॆयिन्द) शीघ्रातिशीघ्रवागि प्रसन्ननागुत्तानॆ मत्तु सण्ण अपराधदिन्दलू कूडले क्रोधगॊळ्ळुवनु. ॥15॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He said to him, "Soon betake thyself to god Siva and soon thou wilt be accomplished of thy purpose: (to gain thy object. D.) or, a small measure of merit or defect is enough to please him or displease him".
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1849,6 +1849,11 @@ He said to him, "Soon betake thyself to god Siva and soon thou wilt be accomplis
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He was very much pleased with the ten-headed Ravana and Bana who praised him like bards. Having bestowed matchless royal prosperity on them, he found himself in difficulty.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1954,11 +1959,6 @@ Rāvaṇa worshiped Lord Śiva to gain power and then misused that power to upro
 रावण मत्तु बाणासुररु केवल वन्दिमागधरन्तॆ शङ्करनन्नु स्तोत्र माडिद्दरु. इदरिन्दलॆ शिवनु अवरिगॆ अतुळवाद ऐश्वर्यवन्नु कॊट्टिद्दनु. बळिक रावणनु कैलासवन्ने ऎत्तिदुदरिन्द मत्तु बाणासुरननगर रक्षणॆय हॊणॆयन्नु हॊत्तिद्दरिन्द शङ्करनु सङ्कटक्कीडादनु. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He was very much pleased with the ten-headed Ravana and Bana who praised him like bards. Having bestowed matchless royal prosperity on them, he found himself in difficulty.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1968,6 +1968,11 @@ He was very much pleased with the ten-headed Ravana and Bana who praised him lik
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus directed: (and urged by strong faith) that asura worshipped Siva at the holy place of Kedara by offering to Siva oblations of flesh cut out from his body through the mouth of Agni (fire).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2048,11 +2053,6 @@ _________________
 नारदरिन्द उपदेशवन्नु पडॆदु वृकासुरनु केदार क्षेत्रक्कॆ होगि, अग्नियन्नु शङ्करन मुखवॆन्दु भाविसि तन्न शरीरद मांसखण्डगळन्ने कडिदु कडिदु होम माडुत्ता आराधिसतॊडगिदनु. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus directed: (and urged by strong faith) that asura worshipped Siva at the holy place of Kedara by offering to Siva oblations of flesh cut out from his body through the mouth of Agni (fire).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2062,6 +2062,11 @@ Thus directed: (and urged by strong faith) that asura worshipped Siva at the hol
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Not having gained the sight of the god and, out of disgust, on the seventh day, he (was about to) cut with the knife his own head that was wet with bathing in the holy waters consecrated to Siva.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2146,11 +2151,6 @@ Thus directed: (and urged by strong faith) that asura worshipped Siva at the hol
 ई प्रकार आरु दिनगळवरॆगॆ उपासनॆ माडिदरू भगवान् शङ्करनु प्रसन्ननागदिद्दाग अवनिगॆ तुम्बा दुःखवायितु. एळनॆय दिन केदार तीर्थदल्लि स्नानमाडि अवनु ऒद्दॆयाद तन्न तलॆयन्ने कत्तियिन्द कडिदु होम माडलु बयसिदनु. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Not having gained the sight of the god and, out of disgust, on the seventh day, he (was about to) cut with the knife his own head that was wet with bathing in the holy waters consecrated to Siva.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2162,6 +2162,11 @@ Not having gained the sight of the god and, out of disgust, on the seventh day, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+At that moment, hastening as we do to relieve the sufferer the highly merciful Siva, rose, out of the fire brilliant like the god of fire (fire out of Arani), held him by the two arms: and prevented him from the act: and by the virtue of that blessed touch his body again became completely hale and healthy. [like the god of fire in a personal form. D.] 20. The god Siva said to him, “O good one, stop, stop, ask of me freely what thou likest. I will confer on thee any boon. I should be pleased with men dovoted to me, for offering mere water. (Do thou secure thy life at the hands of Siva, myself. D.) and in vain thou cruelly afflictest thy body.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2235,11 +2240,6 @@ Not having gained the sight of the god and, out of disgust, on the seventh day, 
 
 परीक्षितने! जगत्तिनल्लि यारादरू दुःखदिन्द आत्महत्यॆ माडिकॊळ्ळलु तॊडगिदरॆ नावु करुणॆयिन्द अवनन्नु तडॆयुवन्तॆये परम दयाळुवाद भगवान् शङ्करनु वृकासुरन आत्मघातद मॊदले अग्निकुण्डदिन्द यज्ञेश्वरनन्तॆ प्रकाशिसुत्ता प्रकटनागि तन्नॆरडू कैगळिन्द अवन ऎरडू कैगळन्नु हिडिदुकॊण्डु कत्तन्नु तुण्डरिसुवुदन्नु तडॆदनु. शिवन स्पर्शवागुत्तले वृकासुरन अङ्गाङ्गगळु मॊदलिद्दन्तॆ हृष्ट-पुष्टगळादवु. ॥19॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-At that moment, hastening as we do to relieve the sufferer the highly merciful Siva, rose, out of the fire brilliant like the god of fire (fire out of Arani), held him by the two arms: and prevented him from the act: and by the virtue of that blessed touch his body again became completely hale and healthy. [like the god of fire in a personal form. D.] 20. The god Siva said to him, “O good one, stop, stop, ask of me freely what thou likest. I will confer on thee any boon. I should be pleased with men dovoted to me, for offering mere water. (Do thou secure thy life at the hands of Siva, myself. D.) and in vain thou cruelly afflictest thy body.
 </details>
 </details>
 
@@ -2352,6 +2352,11 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+The most sinful asura asked for a boon that was most terrifying to all beings, “On whosesoever head I shall place my hand,, let him die.”
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^m20]देवं स वव्रे[^m20] पापीयान् वरं भूतभयावहम्।  
@@ -2415,11 +2420,6 @@ _________________
 परीक्षितने! अत्यन्त पापियाद वृकासुरनु समस्त प्राणिगळन्नु भयभीतगॊळिसुवन्तह वरवन्नु केळिदनु - स्वामि! नानु यार तलॆय मेलॆ कैयन्निडुवॆनो अवनु मरणहॊन्दबेकु. ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The most sinful asura asked for a boon that was most terrifying to all beings, “On whosesoever head I shall place my hand,, let him die.”
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2429,6 +2429,11 @@ The most sinful asura asked for a boon that was most terrifying to all beings, �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On hearing that (request) the worshipful Rudra was very much vexed; still he laughingly said to him, ‘Yes’, and he gave him the boon like milk to a serpent (the boon which was to prove true D.)
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2508,11 +2513,6 @@ The most sinful asura asked for a boon that was most terrifying to all beings, �
 राजेन्द्र! अवन ई बेडिकॆयन्नु केळिद भगवान् रुद्रनु मनगुन्दिदवनन्तागि कॊडलु मनस्सिल्लदिद्दरू नसुनगुत्ता वरवन्नु कॊट्टु सर्पक्कॆ अमृतवन्नुणिसिदन्तॆ - ‘सरि! हागॆये आगलि’ ऎन्दु हेळिदनु. ॥22॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On hearing that (request) the worshipful Rudra was very much vexed; still he laughingly said to him, ‘Yes’, and he gave him the boon like milk to a serpent (the boon which was to prove true D.)
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2523,6 +2523,11 @@ On hearing that (request) the worshipful Rudra was very much vexed; still he lau
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+So favoured, the asura was certainly impatient to lay hands on Gowri and being an asura, proceeded to place his hand on the head of Siva in order to test the virtue of the boon. And so the god Siva had to fear from what he himself had done (from his own boon).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2602,11 +2607,6 @@ On hearing that (request) the worshipful Rudra was very much vexed; still he lau
 भगवान् शङ्करनिन्द इन्तह सर्वनाशकवाद वरवन्नु पडॆद वृकासुरन मनस्सिनल्लि मॊदलिगॆ पार्वतियन्नु अपहरिसबेकॆम्ब लालसॆ उण्टायितु. अदक्कागि आ असुरनु शङ्करन वरवन्नु परीक्षिसलिक्कागि अवन तलॆय मेलॆये कैयन्निडलु हॊरटनु. इदरिन्द शिवनु तानु कॊट्टवरदिन्दले भयगॊण्डनु. ॥23॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-So favoured, the asura was certainly impatient to lay hands on Gowri and being an asura, proceeded to place his hand on the head of Siva in order to test the virtue of the boon. And so the god Siva had to fear from what he himself had done (from his own boon).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2616,6 +2616,11 @@ So favoured, the asura was certainly impatient to lay hands on Gowri and being a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Pursued by him and trembling in great fear, Siva ran towards the North to the point where earth and heaven meet. [ran as far as the firmament on high, the earth’s end and the bottom of the earth (Patala].
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2694,11 +2699,6 @@ So favoured, the asura was certainly impatient to lay hands on Gowri and being a
 दैत्यनु बॆन्नट्टिकॊण्डु बरुवुदन्नु कण्डु शङ्करनु भयदिन्द नडुगुत्त ओडतॊडगिदनु. अवनु पृथिवि, स्वर्ग, दिगन्तवरॆगू ओडिदनु. आदरू बॆन्नबिद्द असुरनन्नु नोडि उत्तरद कडॆगॆ ओडिदनु. ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Pursued by him and trembling in great fear, Siva ran towards the North to the point where earth and heaven meet. [ran as far as the firmament on high, the earth’s end and the bottom of the earth (Patala].
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2708,6 +2708,11 @@ Pursued by him and trembling in great fear, Siva ran towards the North to the po
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Not knowing the remedy the great gods kept quiet; then Siva went to the brilliant Vaikuntha situate beyond the sphere of darkness.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2824,11 +2829,6 @@ According to Śrīla Śrīdhara Svāmī, Lord Śiva entered the planet of Śveta
 शिवन ई सङ्कटदिन्द पारागिसलु कैलागदॆ दॊड्ड-दॊड्ड देवतॆगळु सुम्मनादरु. कॊनॆगॆ अवनु प्राकृतिक अन्धकारदिन्द आचॆगॆ इरुव प्रकाशमय वैकुण्ठक्कॆ होदनु. ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Not knowing the remedy the great gods kept quiet; then Siva went to the brilliant Vaikuntha situate beyond the sphere of darkness.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2838,6 +2838,11 @@ Not knowing the remedy the great gods kept quiet; then Siva went to the brillian
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Vaikuntha where shines enthroned Narayana the highest resort of the ascetics who are of tranquilb mind and refrained from all harmful activity and having attained to which no one returns to Samsara.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2905,11 +2910,6 @@ Not knowing the remedy the great gods kept quiet; then Siva went to the brillian
 साक्षात् भगवान् श्रीमन्नारायणनु आ वैकुण्ठदल्लि वासवागिद्दनु. सन्न्यासिगळिगॆ एकमात्र परमगतिस्वरूपनाद अवनु समस्त जगत्तिगॆ अभयवन्नित्तु शान्तभावदिन्द विराजिसुत्तिद्दनु. वैकुण्ठदल्लि अवनन्नु नोडिद बळिक मर्त्यलोकक्कॆ मरळबेकागुवुदिल्ल. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Vaikuntha where shines enthroned Narayana the highest resort of the ascetics who are of tranquilb mind and refrained from all harmful activity and having attained to which no one returns to Samsara.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2919,6 +2919,11 @@ Vaikuntha where shines enthroned Narayana the highest resort of the ascetics who
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Seeing Siva in that difficult plight, the Almighty Lord that destroys all affliction, appeared at a distance assuming by virtue of His yoga the form of a little Brahmacharin.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2969,11 +2974,6 @@ Vaikuntha where shines enthroned Narayana the highest resort of the ascetics who
 शङ्करनु बहुदॊड्ड सङ्कटक्कॆ सिक्किकॊण्डिद्दन्नु कण्डु भक्तभयहारियाद भगवन्तनु तन्न योगमायॆयिन्द ब्रह्मचारिय रूपवन्नान्तु निधानवागि बरुत्तिद्द वृकासुरन कडॆगॆ नडॆय तॊडगिदनु. ॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Seeing Siva in that difficult plight, the Almighty Lord that destroys all affliction, appeared at a distance assuming by virtue of His yoga the form of a little Brahmacharin.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2983,6 +2983,11 @@ Seeing Siva in that difficult plight, the Almighty Lord that destroys all afflic
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+And glowing like fire by His lustre, adorned with a zone, deer skin, a staff (and a rosary of beads etc.,) with darbha in His hand and in great modesty the brahmacharin saluted him (the asura).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3052,11 +3057,6 @@ Seeing Siva in that difficult plight, the Almighty Lord that destroys all afflic
 आग भगवन्तनु मौञ्जिय मेखलॆयन्नू, कृष्णमृग चर्मवन्नु, दण्डवन्नू, रुद्राक्षमालॆयन्नु धरिसिद्दनु. अवनु प्रतियॊन्दु अङ्गदिन्दलू धगधगिसुत्तिरुव दिव्यज्योतियिन्द प्रकाशिसुत्तिद्दनु. कैयल्लि दर्भॆगळन्नु हिडिदिद्दनु. वृकासुरनन्नु नोडुत्तले अवनु बहळ नम्रतॆयिन्द बागि वन्दिसिदनु. ॥28॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-And glowing like fire by His lustre, adorned with a zone, deer skin, a staff (and a rosary of beads etc.,) with darbha in His hand and in great modesty the brahmacharin saluted him (the asura).
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -3071,6 +3071,11 @@ And glowing like fire by His lustre, adorned with a zone, deer skin, a staff (an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord said:— ‘O Sakuni’s son, evidently thou art much fatigued, Hast thou travelled a long distance? Take rest for a moment. This human body (if well cared for) yields all desires. 30. If it is a matter fit for our ears, please, O powerful one, tell me on what you have set thy mind. For generally (O good one!), every one endeavours after his desired objects through persons chosen for his help.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3159,11 +3164,6 @@ In *Kṛṣṇa, the Supreme Personality of Godhead,* Śrīla Prabhupāda commen
 
 ब्रह्मचारि वेषधारियाद भगवन्तनु हेळिदनु — शकुनिनन्दन वृकासुरने! नीनु बहळ बळलिदवनन्तॆ कण्डु बरुत्तीयॆ. इन्दु नीनु बहळ दूरदिन्द बन्दिरुवॆयो? स्वल्प विश्रान्तियन्नु पडॆदुकॊ. नोडु, ई शरीरवु ऎल्ल सुखगळ मूलवागिदॆ. इदरिन्दले समस्त कामनॆगळू कैगूडुववु. इदक्कॆ हॆच्चु कष्टकॊडबारदु. ॥29॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord said:— ‘O Sakuni’s son, evidently thou art much fatigued, Hast thou travelled a long distance? Take rest for a moment. This human body (if well cared for) yields all desires. 30. If it is a matter fit for our ears, please, O powerful one, tell me on what you have set thy mind. For generally (O good one!), every one endeavours after his desired objects through persons chosen for his help.
 </details>
 </details>
 
@@ -3280,6 +3280,11 @@ Even an envious demon will not refuse the help of a *brāhmaṇa’s* potency to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— "Thus in words flowing with nectar (in winning accents) enquired by the Almighty Lord, he felt refreshed and told Him all that he had done from the beginning.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवं भगवता पृष्टो वचसाऽमृतवर्षिणा।  
@@ -3343,11 +3348,6 @@ Even an envious demon will not refuse the help of a *brāhmaṇa’s* potency to
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! भगवन्तन प्रतियॊन्दु शब्दवु अमृतदल्लि अद्दि तॆगॆदन्तित्तु. अवन्नु केळिदाग अवनु कॊञ्च सुधारिसिकॊण्डु क्रमवागि तानु माडिद तपस्सु, पडॆदवर, शङ्करनन्नु बॆन्नट्टि होदुदॆल्लवन्नु मॊदलिनिन्द हेळिदनु. ॥31॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— "Thus in words flowing with nectar (in winning accents) enquired by the Almighty Lord, he felt refreshed and told Him all that he had done from the beginning.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -3362,6 +3362,11 @@ Sri Suka said:— "Thus in words flowing with nectar (in winning accents) enquir
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord said:— "If it were so, we do not believe in his words: for, under the curse of Daksha he attained to the state of a Pisacha and is now the king of Pretas and Pisachas. 1. (His whole body steeped in anger, Hara speaks nothing true: for, how could truthfulness be expected of one in wrath? O great Asura, thy understanding is clouded).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3435,11 +3440,6 @@ Sri Suka said:— "Thus in words flowing with nectar (in winning accents) enquir
 श्रीभगवन्तनु हेळिदनु — सरि, हीगो मातु! अय्या! नावु आ शिवन मातिनल्लि विश्वासविडुवुदिल्ल. निनगॆ इदु गॊत्तिल्लवे? अवनादरो दक्ष प्रजापतिय शापदिन्द पिशाचभाववन्नु तळॆदिरुवनु. इन्दु अवने प्रेतगळ, पिशाचगळ साम्राटनागिद्दानॆ. ॥32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord said:— "If it were so, we do not believe in his words: for, under the curse of Daksha he attained to the state of a Pisacha and is now the king of Pretas and Pisachas. 1. (His whole body steeped in anger, Hara speaks nothing true: for, how could truthfulness be expected of one in wrath? O great Asura, thy understanding is clouded).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3449,6 +3449,11 @@ The Lord said:— "If it were so, we do not believe in his words: for, under the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O great asura, if thou still have faith in him who is called Father of the world, O great asura, then, O dear one, first of all, place thy hand on thy own head and be assured of it.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3530,11 +3535,6 @@ The Lord said:— "If it were so, we do not believe in his words: for, under the
 दानवेन्द्रा! नीनु इष्टु दॊड्डवनादरू इन्तह सण्ण-पुट्ट मातुगळल्लि विश्वास विडुत्तीयल्ल? नीनु ईगलू अवनन्नु जगद्गुरु ऎन्दु भाविसुवुदादरॆ, अवन मातिनल्लि विश्वासविडुवॆयादरॆ कूडले निन्न कैयन्नु निन्न तलॆय मेलॆ इट्टुकॊण्डु परीक्षिसबारदे! ॥33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O great asura, if thou still have faith in him who is called Father of the world, O great asura, then, O dear one, first of all, place thy hand on thy own head and be assured of it.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3544,6 +3544,11 @@ O great asura, if thou still have faith in him who is called Father of the world
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+If Sambhu's words should after all prove false, O great Danava, then thou mayest do away with him for uttering a falsehood, so that he may not live to utter falsehood again.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3632,11 +3637,6 @@ Lord Śiva may have the power to revive himself even after being killed, but at 
 दानव शिरोमणि! यावुदे रीतियिन्द शङ्करन मातु सुळ्ळादरॆ आ असत्यवादियन्नु कॊन्दुबिडु. इदरिन्द मत्तॆ अवनु सुळ्ळुहेळलारनु. ॥34॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-If Sambhu's words should after all prove false, O great Danava, then thou mayest do away with him for uttering a falsehood, so that he may not live to utter falsehood again.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3646,6 +3646,11 @@ If Sambhu's words should after all prove false, O great Danava, then thou mayest
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With these admirable and (smiling) winning words of the Lord, his mind changed: and the wicked one forgetfully placed his hand on his own head.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3727,11 +3732,6 @@ If Sambhu's words should after all prove false, O great Danava, then thou mayest
 परीक्षितने! भगवन्तनु इन्तह मोहगॊळिसुवन्तह अद्भुतवाद सिहियाद मातुगळन्नु केळुत्तले अवन बुद्धियु मङ्कायितु. आ दुर्बुद्धियु वरदानवन्नु मरॆतु तन्न कैयन्ने तन्न तलॆय मेलिरिसिकॊण्डनु. ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With these admirable and (smiling) winning words of the Lord, his mind changed: and the wicked one forgetfully placed his hand on his own head.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3741,6 +3741,11 @@ With these admirable and (smiling) winning words of the Lord, his mind changed: 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Instantly the asura fell, his head split open as if struck with the Vajra (thunderbolt) and in the heavens were heard shouts of 'Victory, salutation, well done'.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3807,11 +3812,6 @@ With these admirable and (smiling) winning words of the Lord, his mind changed: 
 सरि, आ क्षणवे अवन तलॆ ऒडॆदु, सिडिलु बडिदवनन्तॆ नॆलक्कुरुळि सत्तु होदनु. आ समयदल्लि देवतॆगळु आकाशदल्लि साधु! साधु! ऎन्दु हेळुत्ता नमो नमः ऎन्दु वन्दिसुत्ता जय-जयकार माडिदरु. ॥36॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Instantly the asura fell, his head split open as if struck with the Vajra (thunderbolt) and in the heavens were heard shouts of 'Victory, salutation, well done'.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3821,6 +3821,11 @@ Instantly the asura fell, his head split open as if struck with the Vajra (thund
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The sinful Vrikasura having fallen, showers of flowers fell from the hands of the gods, Rishis, Pitris and Gandharvas and the god Siva was rescued from the difficulty.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3893,11 +3898,6 @@ Instantly the asura fell, his head split open as if struck with the Vajra (thund
 पापियाद वृकासुरन मृत्युविनिन्द देवतॆगळु, पितृगळु, गन्धर्वरु अत्यन्त सन्तोषगॊण्डु पुष्पवृष्टिगरॆदरु. भगवान् शङ्करनु अन्तह विकट सङ्कटदिन्द मुक्तनादनु. ॥37॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The sinful Vrikasura having fallen, showers of flowers fell from the hands of the gods, Rishis, Pitris and Gandharvas and the god Siva was rescued from the difficulty.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3907,6 +3907,11 @@ The sinful Vrikasura having fallen, showers of flowers fell from the hands of th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Almighty Lord Purushottama said to Siva thus rescued, "O god Mahadeva, this sinful one is struck down by his own sin".
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3962,11 +3967,6 @@ According to Śrīla Viśvanātha Cakravartī, this statement of Lord Viṣṇu�
 हे महादेव स्वेन पाप्मनाऽयं हतः । अहो इति हेपर्यायः । को नु पुमान्कृतकिल्बिषो यादृशतादृशजनागस्कृत्कुतः क्षेमी स्यात् । जगद्गुरौ विश्वेशे कृतागस्कः क्षेमी स्यात्किमु नेत्यन्वयः । ‘अहो बतानुकम्पायां खेदे सम्बोधनेऽपि च’ इति विश्वः । एतेन कृतकिल्बिष इत्यादिना हेतूपन्यसनादाश्चर्यार्थकस्य तस्य न सरसावन्वयार्थाविति परास्तम् । न त्वच्छस्त्रहतो मच्छस्त्रहत इत्यहो इति वा । न ममाप्यायासो जात इत्यप्याह– महादेवोत्सवादेवेति ॥ ३९,४० ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Almighty Lord Purushottama said to Siva thus rescued, "O god Mahadeva, this sinful one is struck down by his own sin".
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3976,6 +3976,11 @@ The Almighty Lord Purushottama said to Siva thus rescued, "O god Mahadeva, this 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Who having done wrong to the great, O Isa, could be safe and prosperous? (None). Much less could he who does wrong to the Lord of the world and father of the Universe.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4027,11 +4032,6 @@ The Almighty Lord Purushottama said to Siva thus rescued, "O god Mahadeva, this 
 आग भयगॊण्डिरुव शङ्करन बळि भगवान् पुरुषोत्तमनु हेळिदनु - देवाधिदेवा! ई दुष्टनन्नु अवन पापगळे कॊन्दुहाकिदुदु सन्तोषद माते सरि. परमेश्वरने! महापुरषरिगॆ अपराधवन्नु माडिदवरु यारु ताने क्षेमदिन्द इरबल्लनु? मत्तॆ साक्षात् जगद्गुरु विश्वेश्वरनाद निनगॆ अपराधवन्नु माडिद यारादरू कुशलियागि हेगॆ इरबल्लरु? ॥38-39॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Who having done wrong to the great, O Isa, could be safe and prosperous? (None). Much less could he who does wrong to the Lord of the world and father of the Universe.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4043,6 +4043,11 @@ Who having done wrong to the great, O Isa, could be safe and prosperous? (None).
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He who tells others or listens to the account of Siva's rescue by Hari, the Supreme Atman, the sea of incomprehensible powers, obtains release from samsara as well as from his enemies.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4182,10 +4187,5 @@ mokṣayām āsa keśavaḥ*
 ऎम्भत्तॆण्टनॆय अध्यायवु मुगियितु. ॥88॥  
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे रुद्रमोक्षणं नाम अष्टाशीतितमोऽध्यायः ॥88॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-He who tells others or listens to the account of Siva's rescue by Hari, the Supreme Atman, the sea of incomprehensible powers, obtains release from samsara as well as from his enemies.
 </details>
 </details>

@@ -52,6 +52,11 @@ The story of Pradyumna, Krishna's son.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:- It is well known that Kama, the god of love, an Amsa of Vasudeva, was once burnt through Siva's anger and he sought the favour of the same god again for his restoration to a corporeal existence.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कामस्तु वासुदेवांशो दग्धः प्राग् रुद्रमन्युना।  
@@ -201,11 +206,6 @@ According to Śrīla Śrīdhara Svāmī, Pradyumna took birth from the womb of R
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! रुद्रनक्रोधाग्नियिन्द दग्धनागि होगिद्द कामदेवनु पुनः शरीरवन्नु हॊन्दुवुदक्कागि, वासुदेवन अंशनाद अवनु तन्न अंशी वासुदेवनन्ने आश्रयिसिदनु. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:- It is well known that Kama, the god of love, an Amsa of Vasudeva, was once burnt through Siva's anger and he sought the favour of the same god again for his restoration to a corporeal existence.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -215,6 +215,11 @@ Sri Suka said:- It is well known that Kama, the god of love, an Amsa of Vasudeva
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+It is that Manmatha who is now born of Rukmini and Sri Krishna; he is known as Pradyumna and in no respect inferior to his father.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -323,11 +328,6 @@ Sri Suka said:- It is well known that Kama, the god of love, an Amsa of Vasudeva
 अदे कामदेवनु ई बारि श्रीकृष्णनिन्द रुक्मिणीदेवियल्लि हुट्टि प्रद्युम्ननॆम्ब हॆसरिनिन्द प्रसिद्धनादनु. सौन्दर्यदिन्दागली, वीर्य-पराक्रमदिन्दागली, सौशील्यादि गुणगळिन्दागली अवनु श्रीकृष्णनिन्द याव विधदिन्दलू कडिमॆयागिरलिल्ल. ॥2॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-It is that Manmatha who is now born of Rukmini and Sri Krishna; he is known as Pradyumna and in no respect inferior to his father.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -337,6 +337,11 @@ It is that Manmatha who is now born of Rukmini and Sri Krishna; he is known as P
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sambara, an asura capable of assuming any form at will, carried away the babe that had not passed the first ten days: but, knowing that it would grow into his enemy, he threw it into the sea and went home.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -457,11 +462,6 @@ It is that Manmatha who is now born of Rukmini and Sri Krishna; he is known as P
 बालक प्रद्युम्ननिगॆ इन्नू हत्तु दिनगळादागले इवने तन्न भावी शत्रुवॆन्दु तिळिदिद्द कामरूपियाद शम्बरासुरनु वेषवन्नु मरॆसि सूतिकागृहदिन्द अवनन्नु कद्दुकॊण्डु होगि समुद्रक्कॆसॆदु तन्न मनॆगॆ हॊरटु होदनु. ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sambara, an asura capable of assuming any form at will, carried away the babe that had not passed the first ten days: but, knowing that it would grow into his enemy, he threw it into the sea and went home.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -471,6 +471,11 @@ Sambara, an asura capable of assuming any form at will, carried away the babe th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+A certain mighty fish swallowed the babe; and that fish along with others was caught in a big net by fishermen.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -552,11 +557,6 @@ Sambara, an asura capable of assuming any form at will, carried away the babe th
 बालक प्रद्युम्ननन्नु समुद्रदल्लि ऒन्दु दॊड्ड मीनु नुङ्गिबिट्टितु. मीनु हिडियुव बॆस्तरु दॊड्डदॊन्दु बलॆयन्नु बीसि इतर मीनुगळ जॊतॆगॆ ई मीनन्नु हिडिदरु. ॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-A certain mighty fish swallowed the babe; and that fish along with others was caught in a big net by fishermen.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -566,6 +566,11 @@ A certain mighty fish swallowed the babe; and that fish along with others was ca
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The fishermen sent the fish as a present to Sambara; his cooks took it to the kitchen and cut the wonderful fish with their knife.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -665,11 +670,6 @@ A certain mighty fish swallowed the babe; and that fish along with others was ca
 प्रद्युम्ननन्नु नुङ्गिद आ दॊड्ड मीनन्नु बॆस्तरु शम्बरासुरनिगॆ काणिकॆयागि ऒप्पिसिदरु. शम्बरासुरन पाचकरु आ अद्भुतवाद मीनन्नु अडिगॆ मनॆगॆ कॊण्डुहोगि कत्तियिन्द कत्तरिस तॊडगिदरु. ॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The fishermen sent the fish as a present to Sambara; his cooks took it to the kitchen and cut the wonderful fish with their knife.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -680,6 +680,11 @@ The fishermen sent the fish as a present to Sambara; his cooks took it to the ki
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Finding a child in its bowels they presented it to Mayavati: seeing that her heart was full of doubt and fear, Narada gave her a full and true account who the child was, how it was born and found in the fish.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -801,11 +806,6 @@ The fishermen sent the fish as a present to Sambara; his cooks took it to the ki
 अडिगॆयवरु आ मीनिन हॊट्टॆयल्लि सुन्दरवाद बालकनन्नु नोडि आश्चर्यदिन्द मायावति ऎम्ब दासिगॆ अदन्नु ऒप्पिसिदरु. आकॆगॆ ई मगुवु यारद्दागिरबहुदु? ऎम्ब जिज्ञासॆ उण्टायितु. आग नारद महर्षिगळु बन्दु आ मायावतिगॆ ई बालकनु साक्षात् कामदेवने आगिरुवनु. श्रीकृष्णन पत्नी रुक्मिणिय गर्भदिन्द जनिसिदवनु. बळिक मीनिन हॊट्टॆगॆ सेरिदुदन्नु हीगॆ ऎल्लवन्नु तिळिसिदरु. ॥6॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Finding a child in its bowels they presented it to Mayavati: seeing that her heart was full of doubt and fear, Narada gave her a full and true account who the child was, how it was born and found in the fish.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -815,6 +815,11 @@ Finding a child in its bowels they presented it to Mayavati: seeing that her hea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+She was indeed the consort of Kama, well-known as Rati. she was expecting the regeneration of her lord whose body had been burnt.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -952,11 +957,6 @@ Finding a child in its bowels they presented it to Mayavati: seeing that her hea
 परीक्षितने! आ मायावतियु कामदेवन पत्नियाद यशस्विनी रतिदेविये आगिद्दळु. रुद्रन क्रोधाग्नियिन्द कामदेवनु भस्मवादागिनिन्द आकॆयु अनङ्गनाद अवनु सशरीरनागि पुनः हुट्टुवुदन्ने निरीक्षिसुत्तिद्दळु. ॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-She was indeed the consort of Kama, well-known as Rati. she was expecting the regeneration of her lord whose body had been burnt.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -966,6 +966,11 @@ She was indeed the consort of Kama, well-known as Rati. she was expecting the re
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+She had been appointed by Sambara to supervise in his kitchen the preparation of dholl and food. Knowing the babe to be Kamadeva she (constantly) cherished affection towards it. 9. In a short time Krishna's son attained to the prime of youth and confounded the heart of women that looked on him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1021,11 +1026,6 @@ She was indeed the consort of Kama, well-known as Rati. she was expecting the re
 
 शम्बासुरनु आकॆयन्नु अन्न-तॊव्वॆ माडुव अडिगॆयवळागि नियमिसिकॊण्डिद्दनु. शिशुरूपदिन्द इरुव ई मगुवु तन्न पतिये ऎन्दु भाविसि अवनन्नु बहुवागि प्रीतिसतॊडगिदळु. ॥8॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-She had been appointed by Sambara to supervise in his kitchen the preparation of dholl and food. Knowing the babe to be Kamadeva she (constantly) cherished affection towards it. 9. In a short time Krishna's son attained to the prime of youth and confounded the heart of women that looked on him.
 </details>
 </details>
 
@@ -1184,6 +1184,11 @@ She had been appointed by Sambara to supervise in his kitchen the preparation of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Now looking at him in delight with bashful smiles and lifted brows and with all the preparations for the joys of life, that Mayavati waited on him who with his broad lotus eyes and long arms shone the one beautiful person of the mortal world and who was no other than her own consort in the previous life.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सा तं पतिं पद्मदलायतेक्षणं प्रलम्बबाहुं नर[^m5]लोकसुन्दरम्।  
@@ -1275,11 +1280,6 @@ Māyāvatī exhibited her conjugal attraction for Pradyumna even before revealin
 कमलदळदन्तॆ कोमलवाद मत्तु विशालवाद कण्णुगळु उळ्ळवनागियू, आजानुबाहुवागियू, मनुष्य लोकदल्ले अत्यन्त सुन्दरनू आगिद्द प्रद्युम्ननन्नु रतिदेवियु तन्न पतियागि भाविसि, कटाक्षवीक्षण, नाचिकॆयिन्द कूडिद मन्दहास, हुब्बु हारिसुवुदु मुन्ताद सुरतक्रीडा लक्षणगळिन्द प्रेमदिन्द अवनन्नु मोहिसिदळु. ॥10॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Now looking at him in delight with bashful smiles and lifted brows and with all the preparations for the joys of life, that Mayavati waited on him who with his broad lotus eyes and long arms shone the one beautiful person of the mortal world and who was no other than her own consort in the previous life.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1289,6 +1289,11 @@ Now looking at him in delight with bashful smiles and lifted brows and with all 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The glorious son of Krishna said to her, "O mother, thy heart seems to be in the wrong way: how is it that thou, abandoning thy motherly relation, behavest like a love?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1381,11 +1386,6 @@ Now looking at him in delight with bashful smiles and lifted brows and with all 
 श्रीकृष्णनन्दन भगवान् प्रद्युम्ननु आकॆय भावगळल्लि आद परिवर्तनॆगळन्नु गमनिसि - देवि! नीनादरो ननगॆ तायियन्तॆये इरुवॆ. निन्न बुद्धियु हीगॆ विपरीतवेकॆ आयितु? मातृभाववन्नु बिट्टु कामिनियन्तह हाव भावगळन्नु नीनु तोरिसुत्तिरुवॆ. हीगेकॆ? ॥11॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The glorious son of Krishna said to her, "O mother, thy heart seems to be in the wrong way: how is it that thou, abandoning thy motherly relation, behavest like a love?
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -1400,6 +1400,11 @@ The glorious son of Krishna said to her, "O mother, thy heart seems to be in the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Rati said:— Thou art Sri Narayana's son stolen away by Sambara from His house: I am Rati thy appointed consort and thou art Manmatha, O Lord.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1489,11 +1494,6 @@ The glorious son of Krishna said to her, "O mother, thy heart seems to be in the
 रतियु हेळिदळु — स्वामिये! नीवु साक्षात् नारायणन पुत्ररागिरुविरि. शम्बरासुरनु निम्मन्नु सूतिकागृहदिन्द कद्दु तन्दिद्दनु. नीवु नन्न पति साक्षात् कामदेवरे आगिरुविरि. नानु निम्म अधिकृत पत्नियाद रतियागिरुवॆनु. ॥12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Rati said:— Thou art Sri Narayana's son stolen away by Sambara from His house: I am Rati thy appointed consort and thou art Manmatha, O Lord.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1503,6 +1503,11 @@ Rati said:— Thou art Sri Narayana's son stolen away by Sambara from His house:
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+This asura Sambara threw thee when a babe into the sea not even ten days old: (there) a fish swallowed thee and from its bowels thou camest to be here, my lord.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1579,11 +1584,6 @@ Rati said:— Thou art Sri Narayana's son stolen away by Sambara from His house:
 नन्न स्वामिये! निमगिन्नु हत्तु दिवसगळु तुम्बुवुदरॊळगॆ ई शम्बरासुरनु निम्मन्नु अपहरिसि समुद्रक्कॆ ऎसॆदु बिट्टिद्दनु. अल्लि ऒन्दु मीनु निम्मन्नु नुङ्गिबिट्टितु. अदर हॊट्टॆयिन्द तावु इल्लि ननगॆ दॊरॆतिरुविरि. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-This asura Sambara threw thee when a babe into the sea not even ten days old: (there) a fish swallowed thee and from its bowels thou camest to be here, my lord.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1593,6 +1593,11 @@ This asura Sambara threw thee when a babe into the sea not even ten days old: (t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He is irresistible, and thy enemy is versed in hundreds of magical processes; do thou (also) slay him by means of Mayas, viz, Mohana and the like powers.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1682,11 +1687,6 @@ This asura Sambara threw thee when a babe into the sea not even ten days old: (t
 ई शम्बरासुरनु नूरारु प्रकारद मायाविद्यॆगळन्नु बल्लवनु. इवनन्नु वशपडिसिकॊळ्ळुवुदु अथवा गॆल्लुवुदु बहळ कठिणवागिदॆ. तावु ई निम्म शत्रुवन्नु मोहनवे मॊदलाद मायॆगळ मूलकवागि नाशमाडिबिडिरि. ॥14॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He is irresistible, and thy enemy is versed in hundreds of magical processes; do thou (also) slay him by means of Mayas, viz, Mohana and the like powers.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1696,6 +1696,11 @@ He is irresistible, and thy enemy is versed in hundreds of magical processes; do
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On the loss of her child thy mother has been lamenting like the bird Kurari [she-deer] deprived of her young ones; and in the fullness of her motherly love, she is anxious like a helpless cow that hast lost her calf.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1786,11 +1791,6 @@ He is irresistible, and thy enemy is versed in hundreds of magical processes; do
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-On the loss of her child thy mother has been lamenting like the bird Kurari [she-deer] deprived of her young ones; and in the fullness of her motherly love, she is anxious like a helpless cow that hast lost her calf.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^२२]: गत-त्रपा
@@ -1804,6 +1804,11 @@ On the loss of her child thy mother has been lamenting like the bird Kurari [she
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having thus explained the fact to the great Pradyumna, she (Mayavati) imparted to him the knowledge of Maya, by which all Mayas can be destroyed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1880,11 +1885,6 @@ On the loss of her child thy mother has been lamenting like the bird Kurari [she
 हीगॆ हेळि मायावतियागिद्द रतियु परमशक्तिशालियाद प्रद्युम्ननिगॆ ‘महामाया’ ऎम्ब विद्यॆयन्नु कलिसिकॊट्टळु. इदु ऎल्ल प्रकारद मायॆगळन्नु नाश माडुवन्तह विद्यॆयागिदॆ. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having thus explained the fact to the great Pradyumna, she (Mayavati) imparted to him the knowledge of Maya, by which all Mayas can be destroyed.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1894,6 +1894,11 @@ Having thus explained the fact to the great Pradyumna, she (Mayavati) imparted t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Calling on Sambara he challenged him to a fight, showering unbearable reproaches to pick up a quarrel.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1970,11 +1975,6 @@ Having thus explained the fact to the great Pradyumna, she (Mayavati) imparted t
 आग प्रद्युम्ननु शम्बरासुरन बळिगॆ होगि अवनॊडनॆ जगळवाडुव उद्देशदिन्द सहिसलागद कटु मातुगळिन्द अवनन्नु आक्षेपिसिदनु. इष्टॆ अल्ल कॊनॆगॆ अवनन्नु युद्धक्कागि आह्वानिसिये बिट्टनु. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Calling on Sambara he challenged him to a fight, showering unbearable reproaches to pick up a quarrel.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1984,6 +1984,11 @@ Calling on Sambara he challenged him to a fight, showering unbearable reproaches
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Scorned at in bitter language, he, like a serpent trodden under foot, issued out in a rage with fiery eyes and with Gada in hand.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2061,11 +2066,6 @@ Calling on Sambara he challenged him to a fight, showering unbearable reproaches
 प्रद्युम्नन कटुवचनगळिन्द शम्बरासुरनु कालिनिन्द मॆट्टिद सर्पदन्तॆ कोपदिन्द किडि-किडियादनु. अवन कण्णुगळु क्रोधाग्नियिन्द कॆम्पागि, कैयल्लि गदॆयन्नु हिडिदु कॊण्डु युद्धक्कागि हॊरटे बिट्टनु. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Scorned at in bitter language, he, like a serpent trodden under foot, issued out in a rage with fiery eyes and with Gada in hand.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2075,6 +2075,11 @@ Scorned at in bitter language, he, like a serpent trodden under foot, issued out
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With tremendous force he aimed his gada at Pradyumna of noble powers and having let go the weapon, he uttered a roar which was as terrible as the stroke of Vajra.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2166,11 +2171,6 @@ Scorned at in bitter language, he, like a serpent trodden under foot, issued out
 अवनु तन्न गदॆयन्नु गिर-गिरनॆ तिरुगिसुत्ता वज्राघातदन्तॆ कर्कशवागि सिंहनादवन्नु माडुत्ता प्रद्युम्नन मेलॆ आ गदॆयन्नु प्रयोगिसिदनु. ॥19॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With tremendous force he aimed his gada at Pradyumna of noble powers and having let go the weapon, he uttered a roar which was as terrible as the stroke of Vajra.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2180,6 +2180,11 @@ With tremendous force he aimed his gada at Pradyumna of noble powers and having 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The powerful Pradyumna beat back as it came Sambara's gada with his own and in a rage dashed it at the enemy, O king.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2266,11 +2271,6 @@ With tremendous force he aimed his gada at Pradyumna of noble powers and having 
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-The powerful Pradyumna beat back as it came Sambara's gada with his own and in a rage dashed it at the enemy, O king.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^२३]: नदन्
@@ -2284,6 +2284,11 @@ The powerful Pradyumna beat back as it came Sambara's gada with his own and in a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+And that asura resorting to the magical courses of daityas taught by Maya, disappeared in the sky and let fall on Pradyumna a shower of missiles (stones).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2378,11 +2383,6 @@ _________________
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-And that asura resorting to the magical courses of daityas taught by Maya, disappeared in the sky and let fall on Pradyumna a shower of missiles (stones).
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^२४]: मुमुचे\ऽस्त्र-मयं
@@ -2396,6 +2396,11 @@ And that asura resorting to the magical courses of daityas taught by Maya, disap
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Being molested with a shower of missiles (stones), the great warrior, powerful son of Rukmini, made use of his great Vidya of Satvic nature that destroys all Mayas.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2510,11 +2515,6 @@ _________________
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Being molested with a shower of missiles (stones), the great warrior, powerful son of Rukmini, made use of his great Vidya of Satvic nature that destroys all Mayas.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^२५]: \ऽश्म-
@@ -2528,6 +2528,11 @@ Being molested with a shower of missiles (stones), the great warrior, powerful s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then the asura tried to use hundreds of Mayas relating to Guhyakas, Gandharvas, Pisachas, Uragas and Rakshasas; and Krishna's son destroyed every one of them with ease.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2588,11 +2593,6 @@ _________________
 अनन्तर शम्बरासुरनु यक्ष, गन्धर्व, पिशाच, नाग मत्तु राक्षसर नूरारु मायॆगळन्नु प्रयोगिसिदनु. आदरॆ श्रीकृष्णकुमार प्रद्युम्ननु तन्न महाविद्यॆयिन्द अदॆल्लवन्नू नाशमाडिबिट्टनु. ॥23॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then the asura tried to use hundreds of Mayas relating to Guhyakas, Gandharvas, Pisachas, Uragas and Rakshasas; and Krishna's son destroyed every one of them with ease.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2602,6 +2602,11 @@ Then the asura tried to use hundreds of Mayas relating to Guhyakas, Gandharvas, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then he raised his keen-edged sword and cut off from his body Sambara's head adorned with the copper-coloured moustaches (beard).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2681,11 +2686,6 @@ Then the asura tried to use hundreds of Mayas relating to Guhyakas, Gandharvas, 
 बळिक अवनु ऒन्दु हरितवाद खड्गवन्नॆत्तिकॊण्डु किरीट कुण्डलगळिन्द सुशोभितवाद, कॆम्पाद गड्ड-मीसॆगळिन्द भयङ्करवागिद्द शम्बरासुरन तलॆयन्नु कत्तरिसि हाकिदनु. ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then he raised his keen-edged sword and cut off from his body Sambara's head adorned with the copper-coloured moustaches (beard).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2695,6 +2695,11 @@ Then he raised his keen-edged sword and cut off from his body Sambara's head ado
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Profusely showered over with flowers by the gods who sang his praises, he was taken to the city of Dvaraka through the sky by his wife capable of journeying through the air.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2766,11 +2771,6 @@ Then he raised his keen-edged sword and cut off from his body Sambara's head ado
 देवतॆगळु प्रद्युम्नन मेलॆ पुष्पवृष्टि माडुत्ता स्तोत्र माडतॊडगिदरु. बळिक आकाशसञ्चारवन्नु तिळिदिद्द रतिदेवियु प्रद्युम्ननन्नु आकाशमार्गदिन्द द्वारकॆगॆ कॊण्डुहोदळु. ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Profusely showered over with flowers by the gods who sang his praises, he was taken to the city of Dvaraka through the sky by his wife capable of journeying through the air.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2780,6 +2780,11 @@ Profusely showered over with flowers by the gods who sang his praises, he was ta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O king, like a cloud attended by lightning he with his wife alighted from the sky into the harem crowded with hundreds of damsels.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2866,11 +2871,6 @@ _________________
 परीक्षितने! मेघदॊडनिरुव मिञ्चिनन्तॆ प्रद्युम्ननु पत्नी समेतनागि आकाशदिन्द कॆळगिळिदु नूरारु ललनॆयरिन्द समाकुलवागिद्द, श्रेष्ठवाद अन्तःपुरवन्नु प्रवेशिसिदनु. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O king, like a cloud attended by lightning he with his wife alighted from the sky into the harem crowded with hundreds of damsels.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2880,6 +2880,11 @@ O king, like a cloud attended by lightning he with his wife alighted from the sk
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On seeing him, blue like the cloud, clad in yellow silks, of long arms, of reddish eyes and sweet smiles and winning lips.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2944,11 +2949,6 @@ O king, like a cloud attended by lightning he with his wife alighted from the sk
 स्त्रियोऽन्तःपुरस्थाः । जलदश्याममित्यादीनि विशेषणानि कृष्णसारूप्यं साधयन्ति भ्रमसाधनानीति ज्ञेयम् । नीलानां वक्त्राणमलकानामालयः पङ्क्तयस्ताभिरलङ्कृतं मुखाम्भोजं यस्य तं कृष्णं मत्वा लज्जया तत्र तत्र निलिन्युर्निलीना अभवन् ॥३०,३१॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On seeing him, blue like the cloud, clad in yellow silks, of long arms, of reddish eyes and sweet smiles and winning lips.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2958,6 +2958,11 @@ On seeing him, blue like the cloud, clad in yellow silks, of long arms, of reddi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With a well-adorned (well trimmed) lotus-like face, with dark curly locks and other characteristics, the women took him for Krishna and in modesty (fear) hid themselves hither and thither.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3036,11 +3041,6 @@ _________________
 नीलमेघ श्यामनागियू, रेष्मॆय पीताम्बरवन्नुट्टिद्द, आजानुबाहुवाद, ऎण्णॆगॆम्पाद कण्णुगळिन्द कूडिद्द, मन्दहासवन्नु बीरुत्तिद्द सुन्दर मुखारविन्दनागिद्द, कप्पाद गुङ्गुरु कूदलुगळिन्द समलङ्कृतवाद मुखकमलदिन्द बॆळगुत्तिद्द प्रद्युम्ननन्नु कण्डु अन्तःपुरद नारियरु कृष्णने बन्दनॆम्ब भ्रान्तियिन्द नाचिकॆगॊण्डु अल्लल्लिये अडगि कॊण्डरु. ॥27-28॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With a well-adorned (well trimmed) lotus-like face, with dark curly locks and other characteristics, the women took him for Krishna and in modesty (fear) hid themselves hither and thither.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3050,6 +3050,11 @@ With a well-adorned (well trimmed) lotus-like face, with dark curly locks and ot
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then from some distinguishing marks gradually concluding him to be some other, the women gladly approached him, wondering (smiling) as he came with an excellent damsel.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3163,11 +3168,6 @@ _________________
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Then from some distinguishing marks gradually concluding him to be some other, the women gladly approached him, wondering (smiling) as he came with an excellent damsel.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^२६]: शुचि-स्मिताः
@@ -3181,6 +3181,11 @@ Then from some distinguishing marks gradually concluding him to be some other, t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Now in their midst, the blue-eyed Rukmini of sweet speech remembered her lost son; through affection her milk flowed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3264,11 +3269,6 @@ Then from some distinguishing marks gradually concluding him to be some other, t
 अदे समयक्कॆ सरियागि, कप्पाद कण्णुगळुळ्ळ, मधुर भाषिणियाद रुक्मिणीदेवियु अल्लिगॆ बन्दळु. नूतन दम्पतिगळन्नु नोडिदॊडनॆये आकॆगॆ कळॆदु होगिद्द पुत्रन स्मरणॆयागि, वात्सल्याधिक्यदिन्द अवळ स्तनगळल्लि हालु स्रविसतॊडगितु. ॥30॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Now in their midst, the blue-eyed Rukmini of sweet speech remembered her lost son; through affection her milk flowed.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3278,6 +3278,11 @@ Now in their midst, the blue-eyed Rukmini of sweet speech remembered her lost so
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Who is this jewel of a man? Whose son, having lotus-like eyes? By whom (what mother) was he borne? And who (whence) is this damsel obtained by him?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3373,11 +3378,6 @@ Now in their midst, the blue-eyed Rukmini of sweet speech remembered her lost so
 रुक्मिणियु हागॆये योचिसतॊडगिदळु. ई रत्नप्रायनाद तरुणनु यारु? कमलनयननाद इवनु यार पुत्रनागिरबहुदु? याव महा सौभाग्यवतियु इवनन्नु गर्भदल्लि धरिसिद्दिरबहुदु? याव सौभाग्यवतियु इवनन्नु पतियन्नागि वरिसिरबहुदु? ॥31॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"Who is this jewel of a man? Whose son, having lotus-like eyes? By whom (what mother) was he borne? And who (whence) is this damsel obtained by him?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3387,6 +3387,11 @@ Now in their midst, the blue-eyed Rukmini of sweet speech remembered her lost so
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"And my son too who was carried away from the room of confinement, would be of this age and beauty, if he should be living anywhere.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3485,11 +3490,6 @@ Now in their midst, the blue-eyed Rukmini of sweet speech remembered her lost so
 नन्नदॊन्दु ऎळॆगण्डु मगु कळॆदुहोगित्तु. सूतिकागृहदिन्द यारु अपहरिसिकॊण्डु होदरो तिळियदु. अवनेनादरू बदुकिद्दरॆ इवनन्तॆये नवयुवकनू, रूपवन्तनू आगिरुत्तिद्दनु. ॥32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"And my son too who was carried away from the room of confinement, would be of this age and beauty, if he should be living anywhere.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3499,6 +3499,11 @@ Now in their midst, the blue-eyed Rukmini of sweet speech remembered her lost so
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+How is it that he takes so closely after the Weilder of Sarnga (in form) in limbs, in the tone of his voice, smiles and looks?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3588,11 +3593,6 @@ _________________
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-How is it that he takes so closely after the Weilder of Sarnga (in form) in limbs, in the tone of his voice, smiles and looks?
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^२७]: न्व् अनेन
@@ -3606,6 +3606,11 @@ How is it that he takes so closely after the Weilder of Sarnga (in form) in limb
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Or it might be he (the same blessed one) whom I bore in my womb. Great is my affection for him and my left arm throbs."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3687,11 +3692,6 @@ How is it that he takes so closely after the Weilder of Sarnga (in form) in limb
 एने इरलि, नानु गर्भदल्लि धरिसिद्द शिशुवु निश्चयवागियू इवने आगिरबेकु! इवनन्नु नोडुत्तिद्दन्तॆ ननगॆ इवन मेलॆ वात्सल्यवु हॆच्चुत्तिद्दु, शुभसूचकवागि नन्न ऎड भुजवू अदुरुत्तिदॆ. ॥34॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"Or it might be he (the same blessed one) whom I bore in my womb. Great is my affection for him and my left arm throbs."
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3701,6 +3701,11 @@ How is it that he takes so closely after the Weilder of Sarnga (in form) in limb
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When Vaidarbhi was thus weighing, Sri Krishna of glorious name came in with Devaki and Vasudeva.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3777,11 +3782,6 @@ How is it that he takes so closely after the Weilder of Sarnga (in form) in limb
 परीक्षितने! हीगॆ रुक्मिणियु तन्न मनस्सिनल्लिये तर्किसुत्तिरलागि देवकिय मगनाद, पवित्रकीर्तियाद श्रीकृष्णनु वसुदेव-देवकियरॊडनॆ अल्लिगॆ आगमिसिदनु. ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When Vaidarbhi was thus weighing, Sri Krishna of glorious name came in with Devaki and Vasudeva.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3791,6 +3791,11 @@ When Vaidarbhi was thus weighing, Sri Krishna of glorious name came in with Deva
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Though well aware of the fact, the Almighty Janardana kept perfect silence: and Narada told the whole story beginning with Sambara's stealing away the infant.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3891,11 +3896,6 @@ _________________
 भगवान् श्रीकृष्णनु ऎल्लवन्नू बल्लवनागिद्दरू सुम्मनॆ निन्तुकॊण्डिद्दनु. अष्टरल्लि देवर्षिगळाद नारदरु अल्लिगॆ बन्दु - प्रद्युम्ननन्नु शम्बरासुरनु अपहरिसिदुदु, समुद्रक्कॆ ऎसॆदुदु, मुन्ताद नडॆद ऎल्ल घटनॆगळन्नु विस्तारवागि तिळियपडिसिदनु. ॥36॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Though well aware of the fact, the Almighty Janardana kept perfect silence: and Narada told the whole story beginning with Sambara's stealing away the infant.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3905,6 +3905,11 @@ Though well aware of the fact, the Almighty Janardana kept perfect silence: and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On hearing that astonishing and happy account, the ladies of Krishna's harem were rejoiced to welcome him who had been lost for many years, like one that returns to life after death.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3981,11 +3986,6 @@ Though well aware of the fact, the Almighty Janardana kept perfect silence: and 
 नारदरिन्द ई आश्चर्यकर घटनॆयन्नु केळिद श्रीकृष्णन अन्तःपुरद नारियरु आश्चर्य चकितरागि अनेक वर्षगळिन्द कळॆदुहोगि मरळि बन्दिरुव प्रद्युम्ननन्नु नोडि सत्तुहोदवनु मरळि बदुकिदन्तॆ अभिनन्दिसतॊडगिदरु. ॥37॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On hearing that astonishing and happy account, the ladies of Krishna's harem were rejoiced to welcome him who had been lost for many years, like one that returns to life after death.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3995,6 +3995,11 @@ On hearing that astonishing and happy account, the ladies of Krishna's harem wer
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Devaki and Vasudeva, Krishna and Rama, Rukmini and also other women were overjoyed to embrace that young couple.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4069,11 +4074,6 @@ _________________
 वसुदेव-देवकियरु, श्रीकृष्ण - बलरामरु, रुक्मिणीदेवियु हागू इतर स्त्रीयरॆल्लरू नवदम्पतिगळन्नु आलिङ्गिसिकॊण्डु आनन्दितरादरु. ॥38॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Devaki and Vasudeva, Krishna and Rama, Rukmini and also other women were overjoyed to embrace that young couple.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4083,6 +4083,11 @@ Devaki and Vasudeva, Krishna and Rama, Rukmini and also other women were overjoy
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On hearing of Pradyumna's return, the citizens of Dwaraka said to one another, "What wonder! It is like the return of one from the jaws of death! Fortunately the boy has come back."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4161,11 +4166,6 @@ Devaki and Vasudeva, Krishna and Rama, Rukmini and also other women were overjoy
 कळॆदुहोद प्रद्युम्ननु मरळि बन्दिरुवनॆन्दु तिळिदाग द्वारकॆय नर-नारियरु परस्परवागि मातनाडिकॊण्डरु ; आहा! ई बालकनु सत्तु मरळि बन्दन्तॆये ऎन्तह सौभाग्यद मातागिदॆ. ॥39॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On hearing of Pradyumna's return, the citizens of Dwaraka said to one another, "What wonder! It is like the return of one from the jaws of death! Fortunately the boy has come back."
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4177,6 +4177,11 @@ On hearing of Pradyumna's return, the citizens of Dwaraka said to one another, "
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+It is no wonder that his mothers often mistook Pradyumna for Krishna Himself on account of his close resemblance: for, even a passing memory of Kama kindles passion: and it is then but natural that other women did so, when (he) the exact likeness of the original (Sri Lakshmi's Lord), is directly within the range of their eyes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4381,10 +4386,5 @@ As Śrīla Viśvanātha Cakravartī explains, whenever the palace women saw Śr�
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे  
 प्रद्युम्नोत्पत्तिनिरूपणं नाम पञ्चपञ्चाशत्तमोऽध्यायः ॥55॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-It is no wonder that his mothers often mistook Pradyumna for Krishna Himself on account of his close resemblance: for, even a passing memory of Kama kindles passion: and it is then but natural that other women did so, when (he) the exact likeness of the original (Sri Lakshmi's Lord), is directly within the range of their eyes.
 </details>
 </details>

@@ -54,6 +54,11 @@ Krishna goes to Indraprastha on a visit to Pandavas.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Having heard the news thus delivered by the divine sage, Uddhava of great judgment considered the opinions of the courtiers and of Krishna and said:
+</details>
+
 <details><summary>मूलम्</summary>
 
 इत्युदीरितमाकर्ण्य देवर्षेरुद्धवोऽब्रवीत्।  
@@ -147,11 +152,6 @@ Krishna goes to Indraprastha on a visit to Pandavas.
 श्रीशुकमुनिगळु हेळुत्तारॆ — परीक्षित महाराज! महामतियाद उद्धवनु श्रीकृष्णन मातन्नु केळि, देवर्षिगळाद नारदर, सभासदर, बन्दिराजरुगळ दूतन निवेदनॆय बगॆगॆ मत्तु श्रीकृष्णन अभिप्रायवेनॆम्बुदन्नु विचारमाडि हेळतॊडगिदनु. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— Having heard the news thus delivered by the divine sage, Uddhava of great judgment considered the opinions of the courtiers and of Krishna and said:
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -166,6 +166,11 @@ Sri Suka said:— Having heard the news thus delivered by the divine sage, Uddha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Uddhava said:— As the sage says, O Lord, Thou shouldst help Thy aunt’s son who desires to perform the great sacrifice and protect those that seek Thy shelter.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -255,11 +260,6 @@ Devarṣi Nārada wanted Lord Kṛṣṇa to go to Indraprastha and help His cou
 उद्धवनु हेळिदनु — भगवन्त! निन्न सोदरळियराद पाण्डवरु राजसूययज्ञदल्लि भागवहिसि अवरिगॆ सहाय माडबेकॆन्दु नारदरु हेळिद मातु सरियागिदॆ. जॊतॆगॆ शरणागतर रक्षणॆयू आवश्यकवाद कर्तव्यवे आगिदॆ. ॥2॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Uddhava said:— As the sage says, O Lord, Thou shouldst help Thy aunt’s son who desires to perform the great sacrifice and protect those that seek Thy shelter.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -269,6 +269,11 @@ Uddhava said:— As the sage says, O Lord, Thou shouldst help Thy aunt’s son w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+(For) O Lord, only the king who is victorious in all the cardinal points may perform Rajasuya (1. First we should leave this for Indraprastha and there with his permission and for his purpose Thou mayest put down Magadha); therefore the vanquishing of Jarasandha is in my opinion of double advantage.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -380,11 +385,6 @@ According to Śrīla Rūpa Gosvāmī in his *Bhakti-rasāmṛta-sindhu,* one of 
 प्रभो! हत्तु दिक्कुगळन्नु जयिसिदवने राजसूय यज्ञवन्नु माडबल्लनु ऎम्ब दृष्टियिन्द विचार माडिदाग पाण्डवर यज्ञ मत्तु शरणागतर रक्षणॆ ऎरडू कार्यगळिगागि जरासन्धनन्नु जयिसुवुदु आवश्यकवागिदॆ ऎम्बुदु निर्विवादवागिदॆ. ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-(For) O Lord, only the king who is victorious in all the cardinal points may perform Rajasuya (1. First we should leave this for Indraprastha and there with his permission and for his purpose Thou mayest put down Magadha); therefore the vanquishing of Jarasandha is in my opinion of double advantage.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -394,6 +394,11 @@ According to Śrīla Rūpa Gosvāmī in his *Bhakti-rasāmṛta-sindhu,* one of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Great will be the advantage to us by taking this step; it will be for Thy glory, O Govinda, to set the imprisoned princes at liberty.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -477,11 +482,6 @@ According to Śrīla Rūpa Gosvāmī in his *Bhakti-rasāmṛta-sindhu,* one of 
 स्वामि! केवल जरासन्धनन्नु जयिसुवुदरिन्द नम्म उद्देशवु सफलवागुवुदु; जॊतॆगॆ अदरिन्द बन्धितराजर मुक्ति मत्तु अवर कारणदिन्द निनगॆ निर्मलवाद कीर्तियू प्राप्तवागुत्तदॆ. ॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Great will be the advantage to us by taking this step; it will be for Thy glory, O Govinda, to set the imprisoned princes at liberty.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -491,6 +491,11 @@ Great will be the advantage to us by taking this step; it will be for Thy glory,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Indeed that king of Magadhas equal in strength to ten thousand elephants is irresistible for all others famous for their strength, except Bhimasena who is his equal in strength (V. of formidable strength).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -590,11 +595,6 @@ Great will be the advantage to us by taking this step; it will be for Thy glory,
 बलदल्लि हत्तु साविर आनॆगळ बलविरुव जरासन्धनन्नु इतर बलिष्ठराजरु गॆल्ललाररु. अवनिगॆ समानबलविरुव भीमसेननॊब्बनु मात्र अवनन्नु जयिसबल्लनु. ॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Indeed that king of Magadhas equal in strength to ten thousand elephants is irresistible for all others famous for their strength, except Bhimasena who is his equal in strength (V. of formidable strength).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -604,6 +604,11 @@ Indeed that king of Magadhas equal in strength to ten thousand elephants is irre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He is to be vanquished only in a single combat but not when he goes with his hundred Akshauhinis; he is devoted to Brahmins and when they make a request he would never refuse it.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -700,11 +705,6 @@ It might be argued that since only Bhīma could equal Jarāsandha in personal st
 अवनॊडनॆ द्वन्द्वयुद्धवन्ने माडि अवनन्न गॆल्लबेकु. नूरु अक्षौहिणि सैन्यदॊन्दिगॆ अवनन्नु युद्धक्कॆ निन्तरॆ अवनन्नु गॆल्लुवुदु अष्टु सुलभवल्ल. जरासन्धनु बहळ दॊड्ड ब्राह्मणभक्तनागिद्दानॆ. ब्राह्मणरु अवनल्लि एने बेडिदरू ऎन्दिगू अवनु इल्लवॆन्नुवुदिल्ल. ॥6॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He is to be vanquished only in a single combat but not when he goes with his hundred Akshauhinis; he is devoted to Brahmins and when they make a request he would never refuse it.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -714,6 +714,11 @@ He is to be vanquished only in a single combat but not when he goes with his hun
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Therefore let Bhima go in the guise of a brahmin and make his request; and he will no doubt in Thy presence surely kill him (Jarasandha) in the combat.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -832,11 +837,6 @@ The idea is that Bhīma should beg as charity a one-to-one fight with Jarāsandh
 आदुदरिन्द भीमसेननु ब्राह्मणवेषवन्नु धरिसि अवन बळिगॆ होगि युद्ध भिक्षॆयन्नु बेडबेकु. भगवन्ता! निन्न उपस्थितियल्लि भीमसेन मत्तु जरासन्धर द्वन्द्व युद्ध नडॆदरॆ भीमसेननु अवनन्नु कॊल्लुवुदरल्लि सन्देहवे इल्ल. ॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Therefore let Bhima go in the guise of a brahmin and make his request; and he will no doubt in Thy presence surely kill him (Jarasandha) in the combat.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -846,6 +846,11 @@ Therefore let Bhima go in the guise of a brahmin and make his request; and he wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Bhima is only an instrument of Thy Almighty self, the formless, all-destroying Time, just as the four-faced Brahma and Rudra are in creating and destroying the world.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -960,11 +965,6 @@ Uddhava here explains that in fact Lord Kṛṣṇa Himself will cause the death
 प्रभो! नीनु सर्वशक्तिवन्तनू, रूप रहित कालस्वरूपनागिरुवॆ. विश्वद सृष्टि मत्तु प्रळय निन्न शक्तियिन्दले नडॆयुत्तदॆ. ब्रह्म-रुद्ररु अदरल्लि केवल निमित्तरागिद्दारॆ. हीगॆये निन्न शक्तियिन्दले जरासन्धन वधॆयागुवुदु; भीमसेननु नॆपमात्रक्किरुत्तानॆ. ॥8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Bhima is only an instrument of Thy Almighty self, the formless, all-destroying Time, just as the four-faced Brahma and Rudra are in creating and destroying the world.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -976,6 +976,11 @@ Bhima is only an instrument of Thy Almighty self, the formless, all-destroying T
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The queens of those kings would in their houses sing of Thy glorious act in the destruction of their enemy and of their release, just as gopis sing of Thy acts now and as the sages and ourselves under Thy protection sing of the rescue of Gajendra and Sita and Thine own parents, Vasudeva and Devaki.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1102,11 +1107,6 @@ Great sages and devotees had informed the grief-stricken wives of the imprisoned
 शङ्खचूडनिन्द मुक्तराद गोपियरु निन्न कीर्तियन्नु गानमाडुवन्तॆ, मॊसळॆयिन्द मुक्तनाद गजेन्द्रनु, निनगॆ शरणागतराद मुनिगळु, सीतॆयन्नु उद्धरिसिद लीलॆयन्नु निन्न तन्दॆ-तायियरन्नु कारागृहदिन्द बन्धमुक्तगॊळिसिद निन्न लीलॆयन्नु नावु हाडुवन्तॆये नीनु जरासन्धन वधॆ माडिसिदाग बन्धनदिन्द मुक्तराद आ राजर पट्टमहिषियरु तम्म अरमनॆगळल्लि - नीनु अवर शत्रुवन्नु नाशगॊळिसि तम्म प्राणपतिगळन्नु बिडिसिद निन्न अलौकिक लीलॆयन्नु हाडुवरु. ॥9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The queens of those kings would in their houses sing of Thy glorious act in the destruction of their enemy and of their release, just as gopis sing of Thy acts now and as the sages and ourselves under Thy protection sing of the rescue of Gajendra and Sita and Thine own parents, Vasudeva and Devaki.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1116,6 +1116,11 @@ The queens of those kings would in their houses sing of Thy glorious act in the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus the destruction of Jarasandha tends to many a great purpose and may mostly meet with Thy approval on the fructification of the Karma of Jarasandha and those kings, and further the sacrifice is liked by Thee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1215,11 +1220,6 @@ The queens of those kings would in their houses sing of Thy glorious act in the 
 अदक्कागि प्रभो! जरासन्धन वधॆयु अनेक प्रयोजनगळन्नु सिद्धगॊळिसुवुदु. सॆरॆयाद राजर पुण्यद परिणामदिन्दलो, जरासन्धन पापद परिणामदिन्दलो राजसूययाग माडलु निन्न ऒप्पिगॆयू लभिसिदॆ. आदुदरिन्द नीनु मॊदलिगॆ इन्द्रप्रस्थक्कॆ होगुवुदे सूक्तवागिदॆ ऎन्दु ननगॆ अनिसुत्तदॆ. ॥10॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus the destruction of Jarasandha tends to many a great purpose and may mostly meet with Thy approval on the fructification of the Karma of Jarasandha and those kings, and further the sacrifice is liked by Thee.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -1234,6 +1234,11 @@ Thus the destruction of Jarasandha tends to many a great purpose and may mostly 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— O king, the counsel thus offered, by Uddhava was faultless and good in every respect; Narada, aged Yadavas, Krishna and all commended it.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1332,11 +1337,6 @@ Thus the destruction of Jarasandha tends to many a great purpose and may mostly 
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! उद्धवन ई सलहॆयु ऎल्ल रीतियिन्द हितकरवू, निर्दोषवू आगित्तु. देवर्षि नारदरु, यदुवंशद हिरियरु मत्तु स्वयं भगवान् श्रीकृष्णनू अवन मातन्नु समर्थिसिदरु. ॥11॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— O king, the counsel thus offered, by Uddhava was faultless and good in every respect; Narada, aged Yadavas, Krishna and all commended it.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1346,6 +1346,11 @@ Sri Suka said:— O king, the counsel thus offered, by Uddhava was faultless and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With the approval of the elders and preceptors the Almighty and all pervading Lord, now Devaki's son, ordered His servants, Daruka, Jaitra and others to prepare for the journey.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1434,11 +1439,6 @@ The superiors mentioned here are personalities such as Vasudeva, Lord Kṛṣṇ
 आग अन्तर्यामियाद भगवान् श्रीकृष्णनु वसुदेवने मॊदलाद हिरियरिन्द अनुमतियन्नु पडॆदु सारथियाद दारुकनिगॆ मत्तु जैत्र मुन्ताद सेवकरिगॆ इन्द्रप्रस्थक्कॆ होगलु सिद्धतॆमाडलु अप्पणॆ माडिदनु. ॥12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With the approval of the elders and preceptors the Almighty and all pervading Lord, now Devaki's son, ordered His servants, Daruka, Jaitra and others to prepare for the journey.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1449,6 +1449,11 @@ With the approval of the elders and preceptors the Almighty and all pervading Lo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having sent in advance the ladies of His harem and children and luggage and taken leave of Balarama and Ugrasena, O destroyer of enemies, He (Krishna) mounted His chariot brought in by His charioteer and distinguished with the flag bearing the emblem of Garuda. (—Krishna, the destroyer of enemies etc. D.)
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1571,11 +1576,6 @@ Viśvanātha Cakravartī Ṭhākura explains that Lord Kṛṣṇa’s wives had
 अनन्तर श्रीकृष्णनु यदुराज उग्रसेन मत्तु बलरामनिन्द अप्पणॆयन्नु पडॆदु मक्कळॊन्दिगॆ राणियरन्नु मत्तु अवर सामग्रिगळन्नु मुन्दागि कळिसिकॊट्टु मत्तॆ दारुकनु सिद्धपडिसि तन्दिरुव गरुडध्वज रथदल्लि तानु कुळितनु. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having sent in advance the ladies of His harem and children and luggage and taken leave of Balarama and Ugrasena, O destroyer of enemies, He (Krishna) mounted His chariot brought in by His charioteer and distinguished with the flag bearing the emblem of Garuda. (—Krishna, the destroyer of enemies etc. D.)
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1587,6 +1587,11 @@ Having sent in advance the ladies of His harem and children and luggage and take
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then with His formidable army comprised of chariots, elephants, footmen and horsemen, Mridaṅga, Bheri, Sankha and Gomukha, He set out for Indraprastha filling the directions with their tremendous music.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1690,11 +1695,6 @@ Having sent in advance the ladies of His harem and children and luggage and take
 बळिक श्रीकृष्णनु गजाश्व-रथ- पदातिगळिन्द कूडिद चतुरङ्ग सेनासमेतनागि इन्द्रप्रस्थक्कॆ प्रस्थानमाडिदनु. आग मृदङ्ग, भेरि, डॊळ्ळु, शङ्ख, गोमुख मुन्ताद वाद्यगळ ध्वनियु दशदिक्कुगळल्लियू प्रतिध्वनिसितु. ॥14॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then with His formidable army comprised of chariots, elephants, footmen and horsemen, Mridaṅga, Bheri, Sankha and Gomukha, He set out for Indraprastha filling the directions with their tremendous music.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1706,6 +1706,11 @@ Then with His formidable army comprised of chariots, elephants, footmen and hors
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Well adorned with excellent clothes, ornaments, pigments and garlands and well guarded by men armed with sword, and shields, the chaste queens with their children followed their Lord Achyuta in golden palanquins, on horseback and in vehicles borne by men.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1809,11 +1814,6 @@ According to Śrīdhara Svāmī, the word *vāji* indicates that some of Lord K�
 सतिशिरोमणि रुक्मिणिये मॊदलाद साविरारु श्रीकृष्णन पत्नियरु तम्म-तम्म सन्तानगळॊन्दिगॆ सुन्दरवाद वस्त्राभूषणगळिन्दलू, चन्दन, अङ्गराग, पुष्पहारगळिन्द अलङ्करिसिकॊण्डु, स्वर्ण पल्लक्किगळल्लि, डोलिगळल्लि, रथगळल्लि कुळितुकॊण्डु पतिदेवनाद श्रीकृष्णन हिन्दॆये होगुत्तिद्दरु. कालाळुगळु कैगळल्लि कत्ति-गुराणिगळन्नु हिडिदुकॊण्डु अवरन्नु रक्षिसुत्ता नडॆयुत्तिद्दरु. ॥15॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Well adorned with excellent clothes, ornaments, pigments and garlands and well guarded by men armed with sword, and shields, the chaste queens with their children followed their Lord Achyuta in golden palanquins, on horseback and in vehicles borne by men.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1825,6 +1825,11 @@ Well adorned with excellent clothes, ornaments, pigments and garlands and well g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having supplied themselves with the tents of grass (cloth), woollen blankets, cloths and other necessary luggage loaded on animals well-adorned, the attendants and courtesans journeyed in vehicles drawn by men, camels, oxen, buffaloes, donkeys, mules, carts and elephants.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1918,11 +1923,6 @@ Well adorned with excellent clothes, ornaments, pigments and garlands and well g
 हागॆये दास-दासियरू, वेश्यॆयरू, वस्त्राभरणगळिन्द अलङ्कृतरागि चापॆगळू, गुडारगळू, कम्बळिगळू, वसगळू मॊदलाद सामग्रिगळन्नु आळुगळ मेलॆयू ऒण्टॆ, ऎत्तु, कोण, हेसरगत्तॆ, आनॆ-बण्डिगळु, इवुगळ मेलॆ हेरिकॊण्डु, तावु पल्लक्कि, ऒण्टॆ, ऎत्तिनगाडि, आनॆगळु इवुगळ मॆलॆ कुळितु प्रयाण माडिदरु. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having supplied themselves with the tents of grass (cloth), woollen blankets, cloths and other necessary luggage loaded on animals well-adorned, the attendants and courtesans journeyed in vehicles drawn by men, camels, oxen, buffaloes, donkeys, mules, carts and elephants.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1934,6 +1934,11 @@ Having supplied themselves with the tents of grass (cloth), woollen blankets, cl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+That army with lofty flags and long pennons, umbrellas, chamaras, excellent weapons, ornaments, crowns, armours, in tumultuous noise looked brilliant under the Sun's rays like the sea tumultuous with high running waves and agitated whales.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2017,11 +2022,6 @@ Having supplied themselves with the tents of grass (cloth), woollen blankets, cl
 मॊसळॆगळिन्दलू, दॊड्ड-दॊड्ड अलॆगळिन्दलू भोर्गरॆयुव समुद्रवु शोभिसुवन्तॆये, भयङ्कर शब्दगळिन्दलू हाराडुत्तिद्द दॊड्ड-दॊड्ड ध्वज-पताकॆगळिन्दलू, छत्र-चामरगळिन्दलू, श्रेष्ठवाद अस्त्र-शस्त्रगळिन्दलू, वस्त्राभूषणगळिन्दलू, किरीटगळिन्दलू, कवचगळिन्दलू कूडिद श्रीकृष्णन सैन्यद मेलॆ बिद्द सूर्यकिरणगळिन्द अदु अत्यन्त शोभायमानवागि काणुत्तित्तु. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-That army with lofty flags and long pennons, umbrellas, chamaras, excellent weapons, ornaments, crowns, armours, in tumultuous noise looked brilliant under the Sun's rays like the sea tumultuous with high running waves and agitated whales.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2033,6 +2033,11 @@ That army with lofty flags and long pennons, umbrellas, chamaras, excellent weap
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Now worshipped by Krishna, the Lord of Yadus, the sage Narada bowed to Him, treasured Him up in his heart and went away soaring in the skies, after listening to their resolution and receiving the presents offered to him and with felicitous feelings for having seen Mukunda.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2121,11 +2126,6 @@ That army with lofty flags and long pennons, umbrellas, chamaras, excellent weap
 श्रीकृष्णनिन्द सम्मानितराद नारद महर्षिगळु अवन निश्चयवन्नु केळि अत्यन्त प्रसन्नरादरु. भगवन्तन दर्शनदिन्द अवर हृन्मनगळू, इन्द्रियगळू परमानन्द भरितवादुवु. बीळ्कॊडुवाग श्रीकृष्णनु अवरन्नु नाना विधवाद सामग्रिगळिन्द पूजिसिदनु. देवऋषि नारदरु श्रीकृष्णनन्नु वन्दिसुत्ता, अवन दिव्यमूर्तियन्नु हृदयदल्लि धरिसिकॊण्डु आकाशमार्गदिन्द हॊरटुहोदरु. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Now worshipped by Krishna, the Lord of Yadus, the sage Narada bowed to Him, treasured Him up in his heart and went away soaring in the skies, after listening to their resolution and receiving the presents offered to him and with felicitous feelings for having seen Mukunda.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2135,6 +2135,11 @@ Now worshipped by Krishna, the Lord of Yadus, the sage Narada bowed to Him, trea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord delighted the emissary with His (kind) words and said, "Let them not fear, O messenger, good betide you" Magadha will be killed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2229,11 +2234,6 @@ The statement *ma bhaiṣṭa,* “do not fear,” is in the plural, being inten
 बळिक भगवान् श्रीकृष्णनु जरासन्धन बन्दियाद राजर दूतनिगॆ सुमधुर मातिनिन्द आश्वासनॆयन्नीयुत्ता - दूतने! नीनु राजर बळिगॆ होगि - ‘हॆदरबेडिरि. निम्मॆल्लरिगॆ मङ्गळवागलि. नानु जरासन्धनन्नु कॊल्लिसुवॆनु.’ ऎन्दु हेळु. ॥19॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord delighted the emissary with His (kind) words and said, "Let them not fear, O messenger, good betide you" Magadha will be killed.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2243,6 +2243,11 @@ The Lord delighted the emissary with His (kind) words and said, "Let them not fe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus replied, the messenger went away and acquainted the kings truly with what took place: they also yearning to get released, looked forward to Krishna's appearance on the spot.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2339,11 +2344,6 @@ The great Vaiṣṇava scholar Śrīla Jīva Gosvāmī comments here that by for
 हीगॆ भगवन्तन आज्ञॆयन्नु पडॆदु आ दूतनु गिरिव्रजक्कॆ हॊरटु होदनु. अल्लि राजरिगॆ भगवान् श्रीकृष्णन सन्देशवन्नु यथावत्तागि मुट्टिसिदनु. आ राजरू कूड कारागृहदिन्द बिडुगडॆ हॊन्दलू, शीघ्रवे भगवन्तन शुभ दर्शनवन्नु पडॆयलु कातरदिन्द प्रतीक्षिसुत्तिद्दरु. ॥20॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus replied, the messenger went away and acquainted the kings truly with what took place: they also yearning to get released, looked forward to Krishna's appearance on the spot.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2353,6 +2353,11 @@ Thus replied, the messenger went away and acquainted the kings truly with what t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Hari passed through the countries of Anartas, Sauveera, Maru and also Kurukshetra and crossed over mountains and rivers, and went past many cities, villages, Vrajas and quarries.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2439,11 +2444,6 @@ Thus replied, the messenger went away and acquainted the kings truly with what t
 परीक्षितने! भगवान् श्रीकृष्णनु द्वारकॆयिन्द हॊरटु आनर्त, सौवीर, मरु, कुरुक्षेत्र इवुगळ नडुवॆ सिक्कुव पर्वत नदि, नगर, ग्राम, हळ्ळि, गणिगळिद्द प्रदेशगळन्नु दाटि मुन्दरियुत्तिद्दनु. ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Hari passed through the countries of Anartas, Sauveera, Maru and also Kurukshetra and crossed over mountains and rivers, and went past many cities, villages, Vrajas and quarries.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2453,6 +2453,11 @@ Hari passed through the countries of Anartas, Sauveera, Maru and also Kurukshetr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then he crossed Drishadvati and Sarasvati, Panchalas, Matsyas; then Mukunda reached Indraprastha.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2544,11 +2549,6 @@ Hari passed through the countries of Anartas, Sauveera, Maru and also Kurukshetr
 भगवान् मुकुन्दनु दारियल्लि दृषद्वती हागू सरस्वती नदिगळन्नु दाटि पाञ्चाल, मत्स्य देशगळ मूलकवागि इन्द्रप्रस्थवन्नु तलुपिदनु. ॥22॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then he crossed Drishadvati and Sarasvati, Panchalas, Matsyas; then Mukunda reached Indraprastha.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2558,6 +2558,11 @@ Then he crossed Drishadvati and Sarasvati, Panchalas, Matsyas; then Mukunda reac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Hearing of His arrival Ajatastru, transported with joy, marched in company with his priests and friends out of the city, to receive Him, to see whom is not given to men (ordinary mortals).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2633,11 +2638,6 @@ Then he crossed Drishadvati and Sarasvati, Panchalas, Matsyas; then Mukunda reac
 परीक्षितने! मानवरिन्द सन्दर्शिसलु सुदुर्लभनाद श्रीकृष्णनु परिवार सहितवागि तन्न राजधानिगॆ बरुत्तिद्दानॆम्ब वार्तॆयन्नु केळि अजातशत्रुवाद युधिष्ठिरनु हिरि-हिरि हिग्गिदनु. अवनु आचार्यरॊडनॆयू, स्वजनबन्धुगळॊन्दिगू भगवन्तनन्नु इदिर्गॊळ्ळलु ऊर हॊरबागिलिगॆ बन्दनु. ॥23॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Hearing of His arrival Ajatastru, transported with joy, marched in company with his priests and friends out of the city, to receive Him, to see whom is not given to men (ordinary mortals).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2647,6 +2647,11 @@ Hearing of His arrival Ajatastru, transported with joy, marched in company with 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With the overwhelming sounds of songs and instruments of music and of extensive recitation of the Vedas he eagerly went forth to meet Hrishikesa, even as the senses go to meet Mukhya-prana.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2751,11 +2756,6 @@ Lord Kṛṣṇa is here described as Hṛṣīkeśa, the Lord of the senses, an
 मङ्गळ गीतॆगळु, वाद्यगळु मॊळगिदवु. अनेक ब्राह्मणरु मन्त्रोच्छारणॆ माडतॊडगिदरु. इन्द्रियगळु मुख्य प्राणदॊडनॆ सेरुवन्तॆ युधिष्ठिरनु भगवान् हृषिकेशनन्नु स्वागतिसलु मुन्दादनु. ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With the overwhelming sounds of songs and instruments of music and of extensive recitation of the Vedas he eagerly went forth to meet Hrishikesa, even as the senses go to meet Mukhya-prana.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2765,6 +2765,11 @@ With the overwhelming sounds of songs and instruments of music and of extensive 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On seeing Krishna, Pandu's son, with his heart melting with affection, repeatedly embraced his most beloved friend whom he had not seen for a long time.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2839,11 +2844,6 @@ With the overwhelming sounds of songs and instruments of music and of extensive 
 भगवान् श्रीकृष्णनन्नु नोडिद युधिष्ठिरन हृदयवु स्नेहातिरेकदिन्द गद्गदवायितु. बहळ दिवसगळ बळिद तन्न प्रियनाद भगवान् श्रीकृष्णनन्नु नोडुव सौभाग्यवु ऒदगित्तु. आद्दरिन्द अवनु कृष्णनन्नु बारि-बारिगू आलिङ्गिसिकॊण्डनु. ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On seeing Krishna, Pandu's son, with his heart melting with affection, repeatedly embraced his most beloved friend whom he had not seen for a long time.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2855,6 +2855,11 @@ On seeing Krishna, Pandu's son, with his heart melting with affection, repeatedl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Embracing with both his arms Mukunda's person, the pure (and eternal) home of Rama (Lakshmi), the king was rid of all evil and felt highly blessed, and, tears in his eyes and his hair standing on end, he forgot all worldly activities.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2958,11 +2963,6 @@ The above translation is taken from Śrīla Prabhupāda’s *Kṛṣṇa.*
 भगवान् श्रीकृष्णन श्रीविग्रहवु लक्ष्मीदेविगॆ पवित्रवू, वासस्थानवू आगिदॆ. युधिष्ठिरनु तन्नॆरडू भुजगळिन्द अदन्नु आलिङ्गिसिकॊण्डु समस्त पाप-तापगळिन्द बिडुगडॆ हॊन्दिदनु. अवनु परमानन्दद सागरदल्लि मुळुगि होदनु. कण्णुगळिन्द आनन्दाश्रुगळु सुरियुत्तिद्दु, शरीर पुळकगॊण्डितु. अवनु लोकव्यवहारवन्ने सम्पूर्णवागि मरॆतुबिट्टनु. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Embracing with both his arms Mukunda's person, the pure (and eternal) home of Rama (Lakshmi), the king was rid of all evil and felt highly blessed, and, tears in his eyes and his hair standing on end, he forgot all worldly activities.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2974,6 +2974,11 @@ Embracing with both his arms Mukunda's person, the pure (and eternal) home of Ra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Bhima smiled and with his senses beside with the force (flood) of affection, embraced the son of his uncle and felt happy: then Arjuna, Nakula and Sahadeva with profuse tears of joy, embraced Achyuta, their best friend.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3062,11 +3067,6 @@ Embracing with both his arms Mukunda's person, the pure (and eternal) home of Ra
 अनन्तर भीमसेननु नसुनगुत्ता सोदर मावन मगनाद श्रीकृष्णनन्नु गाढवागि आलिङ्गिसिकॊण्डु आनन्दिसिदनु. प्रेमातिशयदिन्द परवशनागि बाह्यस्मृतिये स्तब्धवायितु. अर्जुन-नकुल-सहदेवरू कूड तमगॆ अत्यन्त प्रियनाद श्रीकृष्णनन्नु आनन्ददिन्द आलिङ्गिसिकॊण्डरु. आग अवर कण्णुगळिन्द आनन्दबाष्टगळु सुरियुत्तिद्दवु. ॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Bhima smiled and with his senses beside with the force (flood) of affection, embraced the son of his uncle and felt happy: then Arjuna, Nakula and Sahadeva with profuse tears of joy, embraced Achyuta, their best friend.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3076,6 +3076,11 @@ Bhima smiled and with his senses beside with the force (flood) of affection, emb
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+(Having bowed to Yudhishtira and Bhima), embraced by Arjuna and bowed to by the twins and having saluted brahmins and the elderly people as they ought to be,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3160,11 +3165,6 @@ Bhima smiled and with his senses beside with the force (flood) of affection, emb
 अर्जुननु पुनः भगवन्तनन्नु आलिङ्गिसिकॊण्डनु. नकुल-सहदेवरु अभिवादन माडिदरु मत्तु भगवान् श्रीकृष्णनु ब्राह्मणरन्नू, कुरुवंशी वृद्धरन्नू यथायोग्यवागि नमस्कार माडिदनु. ॥28॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-(Having bowed to Yudhishtira and Bhima), embraced by Arjuna and bowed to by the twins and having saluted brahmins and the elderly people as they ought to be,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3174,6 +3174,11 @@ Bhima smiled and with his senses beside with the force (flood) of affection, emb
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 29–30)</summary>
+
+Honoured by them, Krishna in His turn honoured the proud Kurus, Srinjayas and Kekayas; Sutas, Magadhas, Gandharvas, bards and buffoons played upon Mridanga, Sankha, Pataha, Veena, Panava and Gomukha (pipes)— (various musical instruments) and brahmins praised Krishna, danced and sang.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3236,11 +3241,6 @@ Bhima smiled and with his senses beside with the force (flood) of affection, emb
 
 मानिनः स्वप्राप्यमानवतः । मानित इति पाठे स्वयं मानितः प्रागित्यर्थः । उपमन्त्रिणो हासकाः ॥ २९ ॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 29–30)</summary>
-
-Honoured by them, Krishna in His turn honoured the proud Kurus, Srinjayas and Kekayas; Sutas, Magadhas, Gandharvas, bards and buffoons played upon Mridanga, Sankha, Pataha, Veena, Panava and Gomukha (pipes)— (various musical instruments) and brahmins praised Krishna, danced and sang.
 </details>
 </details>
 
@@ -3348,6 +3348,11 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Thus surrounded by friends and well-wishers the Lord foremost jewel among those of hallowed glory, entered the decorated city in the midst of praises.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवं सुहृद‍्भिः पर्यस्तः पुण्यश्लोकशिखामणिः।  
@@ -3428,11 +3433,6 @@ _________________
 हीगॆ पुण्यश्लोक शिरोमणियाद श्रीकृष्णनु सुहृद्-स्वजनरॊन्दिगॆ सर्वालङ्कार शोभितवाद इन्द्रप्रस्थ नगरियन्नु प्रवेशिसिदनु. आ समयदल्लि जनरु परस्परवागि भगवान् श्रीकृष्णनन्नु प्रशंसिसुत्ता नडॆयुत्तिद्दरु. ॥31॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus surrounded by friends and well-wishers the Lord foremost jewel among those of hallowed glory, entered the decorated city in the midst of praises.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3444,6 +3444,11 @@ Thus surrounded by friends and well-wishers the Lord foremost jewel among those 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+— The city of which the roads were sprinkled with the the rut juice flowing from the temples of elephants and which shone with wonderful flags, golden festoons and pots of water with citizens who put on clean habits, new (rich) cloths and ornaments, wore garlands and scents and also with young women equally well-adorned.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3540,11 +3545,6 @@ Thus surrounded by friends and well-wishers the Lord foremost jewel among those 
 इन्द्रप्रस्थ नगरद मार्गगळु मदिसिद आनॆगळ सुगन्धयुक्तवाद मदोदकदिन्द तोयिसल्पट्टिद्दवु. अल्लल्लि बण्ण-बण्णद ध्वज-पताकॆगळु हाराडुत्तिद्दवु. चिन्नद तोरणगळन्नु कट्टिद्दरु. नीरु तुम्बिद चिन्नद कलशगळन्नु श्रीकृष्णन स्वागतक्कागि ऎल्लॆडॆगळल्लि इडल्पट्टिद्दवु. नगरद नर-नारियरु नूतनवस्त्रगळन्नु, आभरणगळन्नु तॊट्टु, पुष्पमालिकॆगळन्नु धरिसिकॊण्डु, सुगन्ध द्रव्यगळन्नु पूसिकॊण्डु सर्वालङ्कार भूषितरागि ओडाडुत्तिद्दरु. ॥32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-— The city of which the roads were sprinkled with the the rut juice flowing from the temples of elephants and which shone with wonderful flags, golden festoons and pots of water with citizens who put on clean habits, new (rich) cloths and ornaments, wore garlands and scents and also with young women equally well-adorned.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3556,6 +3556,11 @@ Thus surrounded by friends and well-wishers the Lord foremost jewel among those 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Krishna saw the capital of Kaurava kings, full of houses that were illuminated with .big lights, every door of which was charming with the scented fumes escaping through windows, decorated with glittering pendents, with domes of gold on their tops surrounded with big crests of silver.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3624,11 +3629,6 @@ Thus surrounded by friends and well-wishers the Lord foremost jewel among those 
 मनॆ-मनॆ हॊस्तिलुगळल्लि दीपगळन्नु बॆळगिसिद्दरु, अदन्नु नोडिदाग दीपावळिये नॆनपागुत्तित्तु. प्रतियॊन्दु मनॆगळ गवाक्षिगळिन्द अगरु रूपद हॊगॆ हॊर सूसुत्तित्तु. ऎल्ल मनॆगळ मेलॆयू ध्वजगळु हाराडुत्तिद्दु, बॆळ्ळिय शिखरगळिद्दु, चिन्नद कलशगळु हॊळॆयुत्तिद्दुवु. इन्तह सौधगळिन्द कूडिद्द पाण्डवर राजधानि इन्द्रप्रस्थवन्नु नोडुत्ता भगवान् श्रीकृष्णनु मुन्दरियुत्तिद्दनु. ॥33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Krishna saw the capital of Kaurava kings, full of houses that were illuminated with .big lights, every door of which was charming with the scented fumes escaping through windows, decorated with glittering pendents, with domes of gold on their tops surrounded with big crests of silver.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3640,6 +3640,11 @@ Sri Krishna saw the capital of Kaurava kings, full of houses that were illuminat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On hearing of His arrival, the damsels of the city hastened through the royal street to see the one object of the eyes of all men, their locks of hair and dress getting disarranged in their enthusiasm, their house-hold duties and their companions on the beds suddenly abandoned.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3726,11 +3731,6 @@ Sri Krishna saw the capital of Kaurava kings, full of houses that were illuminat
 मनुष्यर कण्णुगळ पानपात्रॆ अर्थात् अत्यन्त दर्शनीयनाद भगवान् श्रीकृष्णनु राजमार्गदल्लि बरुत्तिरुवनॆन्दु केळिद नगरद युवतियरु अवन दर्शनद औत्सुक्यदिन्द मनॆय कॆलसवन्नु अष्टक्कॆ निल्लिसि, तम्म गण्डन्दिरन्नू बिट्टु अवरिगू हेळदॆ ओडि होगुत्तिरुवाग मुडियु बिच्चिहोगिरुवुदन्नु, उट्टसीरॆयु सडलिसिरुवुदन्नु गमनिसदॆ धाविसि राजबीदिगॆ बन्दरु. ॥34॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On hearing of His arrival, the damsels of the city hastened through the royal street to see the one object of the eyes of all men, their locks of hair and dress getting disarranged in their enthusiasm, their house-hold duties and their companions on the beds suddenly abandoned.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3742,6 +3742,11 @@ On hearing of His arrival, the damsels of the city hastened through the royal st
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On that road crowded with elephants, horses, chariots and footmen the women saw Krishna with His queens, from the tops of houses, covered Him with flowers, embraced Him (as it were) with their heart and bid Him welcome with their profuse and smiling looks.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3835,11 +3840,6 @@ On hearing of His arrival, the damsels of the city hastened through the royal st
 रथाश्व-गज-पदाति सैनिकरिन्द समाकुलवागिद्द राज पथदल्लि पत्नियर समेतनागि बरुत्तिद्द भगवान् श्रीकृष्णनन्नु मनॆगळ उप्परिगॆगळ मेलॆ निन्त सीयरु दर्शनमाडि अवन मेलॆ हूविन मळॆयन्नु सुरिसिदरु. मनस्सिनिन्दले जगदानन्द कन्दनन्नु आलिङ्गिसिकॊण्डु, प्रेम पूर्णवाद मन्दहासदिन्दलू, कडॆगण्ण नोटगळिन्दलू श्रीकृष्णनन्नु स्वागतिसिदरु. ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On that road crowded with elephants, horses, chariots and footmen the women saw Krishna with His queens, from the tops of houses, covered Him with flowers, embraced Him (as it were) with their heart and bid Him welcome with their profuse and smiling looks.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3851,6 +3851,11 @@ On that road crowded with elephants, horses, chariots and footmen the women saw 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The women who .saw with eyes wide-open Mukunda's queens on the road like unto stars that attend the moon said to themselves, "What meritorious work must have been done by these women to whose eyes this excellent personage affords feast by ever so little of His noble smiles and sportful looks.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3947,11 +3952,6 @@ On that road crowded with elephants, horses, chariots and footmen the women saw 
 नगरद नारियरु राजपथदल्लि चन्द्रनॊडनॆ इरुव नक्षत्र देवतॆगळन्तिद्द श्रीकृष्णन पत्नियरन्नु नोडि हीगॆ माताडिकॊण्डरु - सखियरे! पुरुषश्रेष्ठनाद श्रीकृष्णनु उदारवाद हास्यदिन्दलू, विलासपूर्ण कटाक्ष वीक्षणदिन्दलू तन्न पत्नियर कडॆगॆ नोडुत्ता अवर कण्णुगळिगॆ परमानन्दप्रदनागिद्दानॆ. इन्तह सौभाग्यवन्नु पडॆयलु इवरु ऎन्तह पुण्य कार्यगळन्नु माडिद्दरु? ॥36॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The women who .saw with eyes wide-open Mukunda's queens on the road like unto stars that attend the moon said to themselves, "What meritorious work must have been done by these women to whose eyes this excellent personage affords feast by ever so little of His noble smiles and sportful looks.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3961,6 +3961,11 @@ The women who .saw with eyes wide-open Mukunda's queens on the road like unto st
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+At every stage and step the citizens saluted Him with auspicious things in their hands; the leaders of trade-guilds offered their worship to Krishna and rid themselves of their sin.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4055,11 +4060,6 @@ The women who .saw with eyes wide-open Mukunda's queens on the road like unto st
 हीगॆ भगवान् श्रीकृष्णनु राजबीदियल्लि होगुत्तिद्दाग अल्लल्लि पुण्यात्मराद श्रीमन्तरू, व्यापारिगळू, परजनरू अनेक माङ्गलिक द्रव्यगळन्नु तन्दु-तन्दु श्रीकृष्णनन्नु पूजिसि, स्वागतिसि, सत्करिसुत्तिद्दरु. ॥37॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-At every stage and step the citizens saluted Him with auspicious things in their hands; the leaders of trade-guilds offered their worship to Krishna and rid themselves of their sin.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4069,6 +4069,11 @@ At every stage and step the citizens saluted Him with auspicious things in their
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Received by the women of the harem, their eyes blooming with joy and impatient to meet their friends, He entered into the king's mansion.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4140,11 +4145,6 @@ At every stage and step the citizens saluted Him with auspicious things in their
 अन्तःपुरद स्त्रीयरु भगवान् श्रीकृष्णनन्नु नोडि प्रेमानन्ददल्लि मुळुगिहोदरु. अवरु प्रेमविह्वल मत्तु आनन्ददिन्द अरळिद्द तम्म कण्णुगळिन्द भगवन्तनन्नु स्वागतिसि सत्करिसिदरु. अवर स्वागत-सत्कारवन्नु स्वीकरिसुत्ता श्रीकृष्णनु अरमनॆयन्नु प्रवेशिसिदनु. ॥38॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Received by the women of the harem, their eyes blooming with joy and impatient to meet their friends, He entered into the king's mansion.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4154,6 +4154,11 @@ Received by the women of the harem, their eyes blooming with joy and impatient t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Kunti saw her brother's son Krishna, the Lord of the three worlds; with a rejoiced heart: she rose from her seat along with her daughter-in-law and embraced Him. 40. Having with devotion brought into the palace Govinda, the Supreme ruler of the gods, and beside himself in his overwhelming joy, the king did not see what he should do by way of worship.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4256,11 +4261,6 @@ Queen Kuntī’s daughter-in-law is the famous Draupadī.
 
 कुन्तियु त्रिभुव नेश्वरनाद तन्न अण्णन मगनाद श्रीकृष्णनन्नु नोडिदाग आकॆय हृदयप्रेमदिन्द तुम्बि बन्तु. अवळु मञ्चदिन्दिळिदु सॊसॆयाद द्रौपदियॊडनॆ मुन्दॆ बन्दु श्रीकृष्णनन्नु गाढवागि आलिङ्गिसिकॊण्डळु. ॥39॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Kunti saw her brother's son Krishna, the Lord of the three worlds; with a rejoiced heart: she rose from her seat along with her daughter-in-law and embraced Him. 40. Having with devotion brought into the palace Govinda, the Supreme ruler of the gods, and beside himself in his overwhelming joy, the king did not see what he should do by way of worship.
 </details>
 </details>
 
@@ -4372,6 +4372,11 @@ Kunti saw her brother's son Krishna, the Lord of the three worlds; with a rejoic
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Krishna bowed to His aunt and other elderly women and He was Himself bowed to by Draupadi and His own sister.
+</details>
+
 <details><summary>मूलम्</summary>
 
 पितृष्वसुर्गुरुस्त्रीणां कृष्णश्चक्रेऽभिवादनम्।  
@@ -4476,11 +4481,6 @@ Kunti saw her brother's son Krishna, the Lord of the three worlds; with a rejoic
 भगवान् श्रीकृष्णनु तन्न अत्तॆ कुन्तियन्नु हागू गुरुपत्नियरिगू नमस्करिसिदनु. अवन तङ्गियाद सुभद्रॆ मत्तु द्रौपदियु भगवन्तनिगॆ नमस्करिसिदरु.॥41॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Krishna bowed to His aunt and other elderly women and He was Himself bowed to by Draupadi and His own sister.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4490,6 +4490,11 @@ Krishna bowed to His aunt and other elderly women and He was Himself bowed to by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 42–43)</summary>
+
+Directed by her mother-in-law, Draupadi duly honoured all the (beautiful) wives of Krishna, Rukmini, Satya, Jambavati, Kalindi, Mitravinda, Saibya, Nagnajiti the chaste and all other guests with cloths, wreaths and other articles of adornment.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4547,11 +4552,6 @@ Krishna bowed to His aunt and other elderly women and He was Himself bowed to by
 
 श्वश्व्रा कुन्त्या । कृष्णपत्नीरानर्च । लिट् । अपूजयत् । पत्नीरिति विशदयति– रुग्मिणीमित्यादिना ॥ ४२ ॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 42–43)</summary>
-
-Directed by her mother-in-law, Draupadi duly honoured all the (beautiful) wives of Krishna, Rukmini, Satya, Jambavati, Kalindi, Mitravinda, Saibya, Nagnajiti the chaste and all other guests with cloths, wreaths and other articles of adornment.
 </details>
 </details>
 
@@ -4656,6 +4656,11 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Dharmaraja comfortably lodged Krishna as well as His army, attendants, ministers, and wives with separate and fresh arrangments for every one.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सुखं निवासयामास धर्मराजो जनार्दनम्।  
@@ -4736,11 +4741,6 @@ This translation is taken from Śrīla Prabhupāda’s *Kṛṣṇa.*
 धर्मराज युधिष्ठिरनु श्रीकृष्णनिगॆ अवन सैन्यक्कॆ, सेवक-मन्त्रिगळिगॆ हागू पत्नियरिगॆ यथायोग्यवाद सुखकर वसतिगळन्नु एर्पडिसिकॊट्टु अनुदिनवु हॊस-हॊस बगॆय सत्कारगळिन्द अवरॆल्लरन्नु उपचरिसुत्तिद्दनु. ॥44॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Dharmaraja comfortably lodged Krishna as well as His army, attendants, ministers, and wives with separate and fresh arrangments for every one.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4750,6 +4750,11 @@ Dharmaraja comfortably lodged Krishna as well as His army, attendants, ministers
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 45–47)</summary>
+
+The king comfortably lodged Sri Krishna who along with Arjuna propitiated the god Agni with the Khandava and rescued Maya, by whom a wonderful sabha (hall) was constructed (got) for the king. (There) Sri Krishna spent a few months to grant the king his wishes; with Arjuna and His followers (chariots) He rode in His chariot and sported about.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4846,11 +4851,6 @@ Dharmaraja comfortably lodged Krishna as well as His army, attendants, ministers
 
 भगवान् श्रीकृष्णनु अर्जुननॊन्दिगॆ इद्दु खाण्डववनवन्नु दहिसलु अग्निगॆ अनुवुमाडिकॊट्टु अवनन्नु तृप्त पडिसिदनु. आ अग्नियिन्द बदुकिसिद्द मायासुरनु भगवन्तन आज्ञॆयन्तॆ युधिष्ठिरनिगॆ दिव्यवादॊन्दु सभाभवनवन्नु निर्मिसिकॊट्टनु. ॥45॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 45–47)</summary>
-
-The king comfortably lodged Sri Krishna who along with Arjuna propitiated the god Agni with the Khandava and rescued Maya, by whom a wonderful sabha (hall) was constructed (got) for the king. (There) Sri Krishna spent a few months to grant the king his wishes; with Arjuna and His followers (chariots) He rode in His chariot and sported about.
 </details>
 </details>
 

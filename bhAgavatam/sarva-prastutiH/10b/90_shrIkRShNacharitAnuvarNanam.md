@@ -50,6 +50,11 @@ Summary of Sri Krishna's glorious life.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— In perfect blissfulness, the Lord of Sri dwelt in His city of Dwaraka abounding in wealth of every description and peopled with the great Vrishnis.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सुखं स्वपुर्यां निवसन् द्वारकायां [^m1]श्रियः पतिः[^m1]।  
@@ -217,11 +222,6 @@ One rule of poetic composition practiced by Vaiṣṇava authors is *madhureṇa
 अध्यायद्वय्यां गृहस्थधर्मानुवर्तनमितरशिक्षार्थं भगवता कृतमिति द्वार-वत्यास्तीर्थोत्तमत्वं च कथ्यते । तत्रादौ पुरं वर्णयति– सुखमिति । सुखं यथा तथेति ॥ १ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— In perfect blissfulness, the Lord of Sri dwelt in His city of Dwaraka abounding in wealth of every description and peopled with the great Vrishnis.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -231,6 +231,11 @@ Sri Suka said:— In perfect blissfulness, the Lord of Sri dwelt in His city of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+There the ladies always wore gorgeous robes, and precious jewels, shone in their unfading and brilliant youth, played at ball and enjoyed other diversions and all shone like streaks of lightning.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -265,11 +270,6 @@ _________________
 नवेन यौवनेन कान्तिर्यासां ताभिः । हर्म्येषु धनिकयोग्यप्रासादेषु । सौधेषु सुधाधवलेषु त्रिभूमादिप्रासादेषु । कन्दुकैः क्रीडन्तीभिः ॥ २ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-There the ladies always wore gorgeous robes, and precious jewels, shone in their unfading and brilliant youth, played at ball and enjoyed other diversions and all shone like streaks of lightning.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -279,6 +279,11 @@ There the ladies always wore gorgeous robes, and precious jewels, shone in their
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The roads and streets of the city were day and night thronged with elephants in rut, well equipped soldiers, richly caprisoned horses, and chariots fitted with ornaments of burnished gold.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -331,11 +336,6 @@ There the ladies always wore gorgeous robes, and precious jewels, shone in their
 मदं दानोदकं च्योतयन्तीति तथा । च्युति क्षरण इति स्मरणात् । मतङ्गजैर्गजैः ॥ ३ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The roads and streets of the city were day and night thronged with elephants in rut, well equipped soldiers, richly caprisoned horses, and chariots fitted with ornaments of burnished gold.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -345,6 +345,11 @@ The roads and streets of the city were day and night thronged with elephants in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On every side of the city were numerous groves and parks filled with the music of birds and bees housed in the avenues of trees ever in blossom.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -372,11 +377,6 @@ The roads and streets of the city were day and night thronged with elephants in 
 पुष्पिता द्रुमा वृक्षाः । तारकादिः पुष्पशब्दः । निर्विशन्तो भृङ्गाश्च विहगाश्च तैर्नादितायां शब्दितायाम् ॥ ४ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On every side of the city were numerous groves and parks filled with the music of birds and bees housed in the avenues of trees ever in blossom.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -386,6 +386,11 @@ On every side of the city were numerous groves and parks filled with the music o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 5–6)</summary>
+
+The one beloved consort of all the sixteen thousand wives, Sri Krishna sported with them in as many forms severally in their mansions of surpassing wealth and splendour where the crystal waters were fragrant with the pollen of full-blown Utpala, Kalharas, Kumuda and lotus and where birds of every species warbled out their voice.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -444,11 +449,6 @@ On every side of the city were numerous groves and parks filled with the music o
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षिद्राजने! श्रियःपतियाद श्रीकृष्णनु सकल विधवाद सम्पत्तुगळिन्दलू समृद्धवागिद्द तन्न द्वारकॆयल्लि यादव श्रेष्ठरिन्द परिवृतनागि सुखदिन्द वासमाडि कॊण्डिद्दनु. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau (vv. 5–6)</summary>
-
-The one beloved consort of all the sixteen thousand wives, Sri Krishna sported with them in as many forms severally in their mansions of surpassing wealth and splendour where the crystal waters were fragrant with the pollen of full-blown Utpala, Kalharas, Kumuda and lotus and where birds of every species warbled out their voice.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -497,6 +497,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord of prosperity freely sported in the water of rivers and, embraced by women, had His bosom painted with the saffron on their bosom.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -631,11 +636,6 @@ _________________
 ऎल्ल पत्नियर अरमनॆगळल्लियू सुन्दरवाद सरोवरगळिद्दवु. अवुगळल्लिद्द निर्मलवाद नीरु नैदिलॆ, कॆन्दावरॆ, बिळिनैदिलॆ, शतपत्र मुन्ताद बगॆ-बगॆय कमल पुष्पगळ परागदिन्द सुगन्धितवागित्तु. आ सरोवरगळल्लि हंस, सारस मुन्ताद जलचर पक्षिगळु नलिदाडुत्तिद्दवु. भगवान् श्रीकृष्णनु अन्तह सुन्दरवाद सरोवरगळल्लियू, कॆलवॊम्मॆ नदिगळल्लियू तन्न पत्नियरॊडनॆ जलक्रीडॆयाडुवनु. महानुभावनाद श्रीकृष्णनु हागॆ जलक्रीडॆयाडुत्तिद्दाग पत्नियरिन्द आलिङ्गिसल्पट्टु अवर कुचकुङ्कुमगन्धगळिन्द लिप्तवाद वक्षःस्थळदिन्द कूडि बहळवागि शोभिसुत्तिद्दनु. ॥6-7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord of prosperity freely sported in the water of rivers and, embraced by women, had His bosom painted with the saffron on their bosom.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -645,6 +645,11 @@ The Lord of prosperity freely sported in the water of rivers and, embraced by wo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He was praised by Gandharvas who joyously played upon Mridanga, Panava and Anaka and by bards and songsters who played upon the Veena.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -736,11 +741,6 @@ The Lord of prosperity freely sported in the water of rivers and, embraced by wo
 आ समयदल्लि गन्धर्वरु श्रीकृष्णन धर्म-कीर्तिगळन्नु गानमाडुत्तिद्दरु. सूत-मागध-वन्दिगळु आनन्दतुन्दिलरागि वीणा, मृदङ्ग, मद्दळॆगळन्नु नुडिसुत्तिद्दरु. ॥8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He was praised by Gandharvas who joyously played upon Mridanga, Panava and Anaka and by bards and songsters who played upon the Veena.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -750,6 +750,11 @@ He was praised by Gandharvas who joyously played upon Mridanga, Panava and Anaka
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sprinkled on with syringes by the laughing damsels and He also sprinkling them in return, sported He like the king of Yakshas with Yaksha women. [Waited upon by the laughing etc.,.... sported in loud laughter in the midst of His own queens.] (Ten to twenty-four are not translated as describing very delicate scenes.)
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -795,11 +800,6 @@ _________________
 
 श्रीकृष्णन पत्नियरु किल-किलनॆ नगुत्ता अवन सुत्तलू निन्तु नीर्कोवियिन्द श्रीकृष्णन मेलॆ नीरु सुरिसुवरु. इदक्कॆ प्रतियागि श्रीकृष्णनु अवर मेलॆ रभसदिन्द नीरुग्गुत्ता यक्षस्त्रीयरॊडनॆ यक्षरु जलक्रीडॆयाडुवन्तॆ नीराटवाडुत्तिद्दनु. ॥9॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Sprinkled on with syringes by the laughing damsels and He also sprinkling them in return, sported He like the king of Yakshas with Yaksha women. [Waited upon by the laughing etc.,.... sported in loud laughter in the midst of His own queens.] (Ten to twenty-four are not translated as describing very delicate scenes.)
 </details>
 </details>
 
@@ -2623,6 +2623,11 @@ The swan replies, “How can Lord Kṛṣṇa be doing well without you, His bel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+By virtue of such constant devotion to Krishna, the Supreme Master of great yogins, His queens attained to the highest goal.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इतीदृशेन भावेन कृष्णे योगेश्वरेश्वरे।  
@@ -2729,11 +2734,6 @@ According to Ācārya Śrī Jīva Gosvāmī, here Śukadeva Gosvāmī uses the p
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-By virtue of such constant devotion to Krishna, the Supreme Master of great yogins, His queens attained to the highest goal.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१३]: परमां
@@ -2747,6 +2747,11 @@ By virtue of such constant devotion to Krishna, the Supreme Master of great yogi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Even when heard of or celebrated in exquisite poetry He irresistibly draws the mind and heart of women! How great should be the attraction the Lord exerts on those that directly see Him!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2847,11 +2852,6 @@ _________________
 भगवान् श्रीकृष्णन अनन्त लीलॆगळु विविध प्रकारदिन्द, अनेक गीतगळिन्द हाडल्पट्टिवॆ. अवन्नु केळिद मात्रदिन्दले स्त्रीयर मनस्सु बलवन्तवागि अवनॆडॆगॆ आकर्षिसल्पडुवष्टु मधुरवू, मनोहरवु आगिवॆ. हागिरुवाग अवनन्नु कण्णारॆकण्ड स्त्रीयर विषयदल्लि हेळुवुदेनिदॆ? ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Even when heard of or celebrated in exquisite poetry He irresistibly draws the mind and heart of women! How great should be the attraction the Lord exerts on those that directly see Him!
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2861,6 +2861,15 @@ Even when heard of or celebrated in exquisite poetry He irresistibly draws the m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Is it possible to estimate the tapas (meritorious devotion) of those women who regarded the Father of the Universe as their husband, and did loving service to Him by shampooing His feet and other attentions.
+
+[1. In their mansions the Absolute Lord without an equal or a superior, was seen to lead a blissful life with those queens (who were all different forms of Lakshmi) and though in His own infinite and essential bliss, observed like an ordinary mortal the sacred duties laid down for a house-holder.
+
+2. Having obtained the very Lord of Lakshmi for their consort, whose path Brahma and the great gods do not realise, those women joyfully worshipped Him, their affection growing every moment, their smiles, looks and the coyness of first meeting unabated all through.]
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2942,15 +2951,6 @@ Even when heard of or celebrated in exquisite poetry He irresistibly draws the m
 जगद्गुरु भगवान् श्रीकृष्णनन्ने पतियॆन्दु भाविसिद सौभाग्यवतियरु अवनिगॆ परम प्रेमदिन्द स्नानमाडिसुवुदु, चरणगळन्नु ऒत्तुवुदु, ऊटमाडिसुवुदु, मुन्ताद अनेक विधदिन्द सेवॆ माडिदरु. अवर तपस्सन्नु यारु ताने वर्णिसबल्लरु? ॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Is it possible to estimate the tapas (meritorious devotion) of those women who regarded the Father of the Universe as their husband, and did loving service to Him by shampooing His feet and other attentions.
-
-[1. In their mansions the Absolute Lord without an equal or a superior, was seen to lead a blissful life with those queens (who were all different forms of Lakshmi) and though in His own infinite and essential bliss, observed like an ordinary mortal the sacred duties laid down for a house-holder.
-
-2. Having obtained the very Lord of Lakshmi for their consort, whose path Brahma and the great gods do not realise, those women joyfully worshipped Him, their affection growing every moment, their smiles, looks and the coyness of first meeting unabated all through.]
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2960,6 +2960,11 @@ Is it possible to estimate the tapas (meritorious devotion) of those women who r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord, who is the shelter of the righteous, thus practised the righteous rules laid down in the Vedas, clearly illustrating how domestic life may become the way to the acquisition of Dharma, Artha and Kama. [1 & 2. When the Lord that puts down the wicked and wields the chakra was thus ruling the world, Dwaraka, Vrishnis' abode, twelve yojanas in extent, was, O best of Kurus, crowded with sages, brahmins, kshatriyas and bards and was always in a state of decoration (festivity). 3 to 6. From Pindaraka and other holy places sages possessed of serene mind and daily devoted to austere vows went to Dwaraka to have a sight of the Lord. (*vide* Text for names). 7. They were of various description: some living on water, some on mere air, some without any food; some firm in vows; some clad in barks and skin with matted locks or denuded heads; 8. Some bathing thrice a day, and observing perfect silence: some devoted to the study of Vedas and some repeating and singing hymns and praises; 9. Some inclined to be contemplative, made up their mind to sit in meditation with only skin and bone in their body, a bundle of veins and tendons. 10. The sages ever in quest of truth and possessed of serenity of mind came in from all sides, and waited on Him, O great king, 11. By kshatriyas of great prowess and brahmins rich in tapas, by Sutas and Magadhas expert in singing panegyrics. 12. O delight of the Kurus, Dwaraka resounded with Vedic recitations and the auspicious sounds of musical instruments. 13. Of all the holy places and the holy waters that remove sin, this Dwaraka became the first and foremost since the God of gods dwelt there.]
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3044,11 +3049,6 @@ Is it possible to estimate the tapas (meritorious devotion) of those women who r
 परीक्षितने! भगवान् श्रीकृष्णनु सत्पुरुषरिगॆ एकमात्र आश्रयनागिरुवनु. अवनु वेदोक्त धर्मवन्नु पदे-पदे आचरिसि - मनॆये, धर्म, अर्थ, काम इवुगळन्नु साधिसुव स्थळवागिदॆ ऎन्दु जनरिगॆ तोरिसि कॊट्टिरुवनु. ॥28॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord, who is the shelter of the righteous, thus practised the righteous rules laid down in the Vedas, clearly illustrating how domestic life may become the way to the acquisition of Dharma, Artha and Kama. [1 & 2. When the Lord that puts down the wicked and wields the chakra was thus ruling the world, Dwaraka, Vrishnis' abode, twelve yojanas in extent, was, O best of Kurus, crowded with sages, brahmins, kshatriyas and bards and was always in a state of decoration (festivity). 3 to 6. From Pindaraka and other holy places sages possessed of serene mind and daily devoted to austere vows went to Dwaraka to have a sight of the Lord. (*vide* Text for names). 7. They were of various description: some living on water, some on mere air, some without any food; some firm in vows; some clad in barks and skin with matted locks or denuded heads; 8. Some bathing thrice a day, and observing perfect silence: some devoted to the study of Vedas and some repeating and singing hymns and praises; 9. Some inclined to be contemplative, made up their mind to sit in meditation with only skin and bone in their body, a bundle of veins and tendons. 10. The sages ever in quest of truth and possessed of serenity of mind came in from all sides, and waited on Him, O great king, 11. By kshatriyas of great prowess and brahmins rich in tapas, by Sutas and Magadhas expert in singing panegyrics. 12. O delight of the Kurus, Dwaraka resounded with Vedic recitations and the auspicious sounds of musical instruments. 13. Of all the holy places and the holy waters that remove sin, this Dwaraka became the first and foremost since the God of gods dwelt there.]
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3058,6 +3058,11 @@ The Lord, who is the shelter of the righteous, thus practised the righteous rule
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Krishna who in the highest measure observed the householder's course of righteous duties, had sixteen thousand and one hundred queens
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3221,11 +3226,6 @@ The Lord, who is the shelter of the righteous, thus practised the righteous rule
 इदक्कागिये अवनु गृहस्थोचितवाद श्रेष्ठधर्मवन्नु आश्रयिसि व्यवहरिसुत्तिद्दनु. परीक्षितने! अवन राणियर सङ्ख्यॆ हदिनारुसाविरद ऒन्दुनूर ऎण्टु इत्तु ऎन्दु नानु मॊदले निनगॆ हेळिरुवॆनु. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Krishna who in the highest measure observed the householder's course of righteous duties, had sixteen thousand and one hundred queens
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3235,6 +3235,11 @@ Krishna who in the highest measure observed the householder's course of righteou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The eight already mentioned of those jewels of women are Rukmini and others in the due order and their sons also were already (all) named in due order.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3321,11 +3326,6 @@ _________________
 अन्तह श्रेष्ठ स्त्रीयरल्लि रुक्मिणिये मॊदलाद ऎण्टु जन पट्टदरसियरु मत्तु अवर पुत्रर कुरितु नानु मॊदले क्रमवागि वर्णिसिरुवॆनु. ॥30॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The eight already mentioned of those jewels of women are Rukmini and others in the due order and their sons also were already (all) named in due order.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3335,6 +3335,11 @@ The eight already mentioned of those jewels of women are Rukmini and others in t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+By every one Krishna had ten sons, that is, he had as many ten sons as there were wives. The course of the Supreme Lord is never devoid of purpose!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3432,11 +3437,6 @@ The total number of Lord Kṛṣṇa’s sons was thus 161,080, and He also had 
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-By every one Krishna had ten sons, that is, he had as many ten sons as there were wives. The course of the Supreme Lord is never devoid of purpose!
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१४]: अमोघ-गतिर्
@@ -3450,6 +3450,11 @@ By every one Krishna had ten sons, that is, he had as many ten sons as there wer
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Of these sons of boundless strength and prowess eighteen were warriors and achieved high glory and their names may be listened to.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3524,11 +3529,6 @@ By every one Krishna had ten sons, that is, he had as many ten sons as there wer
 भगवन्तन परम पराक्रमि पुत्ररल्लि हदिनॆण्टु मन्दि महारथरे आगिद्दरु. अवर कीर्तियू इडी जगत्तिनल्लि हरडित्तु. अवर हॆसरु इन्तिदॆ. ॥32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Of these sons of boundless strength and prowess eighteen were warriors and achieved high glory and their names may be listened to.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3538,6 +3538,11 @@ Of these sons of boundless strength and prowess eighteen were warriors and achie
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 33–34)</summary>
+
+Pradyumna, Aniruddha (Charudeshna) the lustrous, Bhanu, Samba, Madhu, Bhrihadbhanu, Chitrabhanu, Vrika, Aruna, Pushpaka, Vedabahu, Srutadeva, (Chakradeva) Sunandana, Chitra bahu, Virupa, (Chitrabhanu and Varutha) Kavi and Nyagrodha. [1 & 2. Trivakra's son Visoka (V. Upakrosa) was devoted to Krishna: he was Narada's disciple and maintained uninterrupted vow of celibacy, the Satvata Tantra is written by him: by studying it one may obtain Mukti: in that work the Vaishnava method of purification is laid down for women, Sudras and slaves.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3577,11 +3582,6 @@ Of these sons of boundless strength and prowess eighteen were warriors and achie
 
 **अनिरुद्ध** -नामापि कश्चित् पुत्र एव ज्ञेयः, पुत्र-प्रकरणात् ॥३३॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 33–34)</summary>
-
-Pradyumna, Aniruddha (Charudeshna) the lustrous, Bhanu, Samba, Madhu, Bhrihadbhanu, Chitrabhanu, Vrika, Aruna, Pushpaka, Vedabahu, Srutadeva, (Chakradeva) Sunandana, Chitra bahu, Virupa, (Chitrabhanu and Varutha) Kavi and Nyagrodha. [1 & 2. Trivakra's son Visoka (V. Upakrosa) was devoted to Krishna: he was Narada's disciple and maintained uninterrupted vow of celibacy, the Satvata Tantra is written by him: by studying it one may obtain Mukti: in that work the Vaishnava method of purification is laid down for women, Sudras and slaves.
 </details>
 </details>
 
@@ -3651,6 +3651,11 @@ In the opinion of Śrīla Viśvanātha Cakravartī, the Aniruddha mentioned here
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Again of these eighteen sons of Krishna the first and the foremost one was Pradyumna, a son of Rukmini's, equal to the father.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3742,11 +3747,6 @@ In the opinion of Śrīla Viśvanātha Cakravartī, the Aniruddha mentioned here
 राजेन्द्रने! भगवान् श्रीकृष्णन ई पुत्ररल्लि रुक्मिणिनन्दन प्रद्युम्नने सर्वश्रेष्ठनागिद्दनु. अवनु सर्वगुणगळल्लि तन्दॆयन्तॆये इद्दनु. ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Again of these eighteen sons of Krishna the first and the foremost one was Pradyumna, a son of Rukmini's, equal to the father.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3756,6 +3756,11 @@ Again of these eighteen sons of Krishna the first and the foremost one was Prady
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The warrior (Pradyumna) married the daughter of Rukmin and of them was born Aniruddha as strong as ten thousand elephants.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3827,11 +3832,6 @@ Again of these eighteen sons of Krishna the first and the foremost one was Prady
 महारथि प्रद्युम्ननु रुक्मिय मगळॊन्दिगॆ विवाहवागिद्दनु. आकॆय गर्भदल्लि हत्तु साविर आनॆगळ बलवुळ्ळ अनिरुद्धनु हुट्टिदनु. ॥36॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The warrior (Pradyumna) married the daughter of Rukmin and of them was born Aniruddha as strong as ten thousand elephants.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3841,6 +3841,11 @@ The warrior (Pradyumna) married the daughter of Rukmin and of them was born Anir
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He also married the grand daughter of Rukmin, being himself a grand son through his daughter: and his son was Vajra who was the only survivor after the Mausala war.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3924,11 +3929,6 @@ _________________
 अनिरुद्धनु रुक्मिय मॊम्मगळन्नु विवाहवागि अवळल्लि वज्रनाभनॆम्ब मगनन्नु पडॆदनु. ब्राह्मणर शापदिन्द यदुवंशवु नाशवागि होद बळिक एकमात्र वज्रनाभनु उळिदिद्दनु. ॥37॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He also married the grand daughter of Rukmin, being himself a grand son through his daughter: and his son was Vajra who was the only survivor after the Mausala war.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3938,6 +3938,11 @@ He also married the grand daughter of Rukmin, being himself a grand son through 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+His son was Pratibahu and his son Subahu; of Subahu was born Santasena and his son was Satasena.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4012,11 +4017,6 @@ He also married the grand daughter of Rukmin, being himself a grand son through 
 वज्रनाभन पुत्रनु प्रतिबाहु, प्रतिबाहुविगॆ सुबाहु, सुबाहुविगॆ शान्तसेन मत्तु शान्तसेननिगॆ शतसेन हुट्टिदनु.॥38॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-His son was Pratibahu and his son Subahu; of Subahu was born Santasena and his son was Satasena.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4026,6 +4026,11 @@ His son was Pratibahu and his son Subahu; of Subahu was born Santasena and his s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Those born of this race were neither poor nor poor of descendants (children) nor short-lived nor weak, nor hateful to brahmins.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4107,11 +4112,6 @@ His son was Pratibahu and his son Subahu; of Subahu was born Santasena and his s
 परीक्षितने! ई वंशदल्लि सन्तानविल्लदवनू, निर्धननू, अल्पायुवू अल्पवीर्यनू यारू इरलिल्ल. अवरॆल्लरू ब्राह्मण भक्तरागिद्दरु. ॥39॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Those born of this race were neither poor nor poor of descendants (children) nor short-lived nor weak, nor hateful to brahmins.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4121,6 +4121,11 @@ Those born of this race were neither poor nor poor of descendants (children) nor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Even in ten thousand years, O king, it is not possible to enumerate all those who, born of Yadu's race, were celebrated for their deeds.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4184,11 +4189,6 @@ Those born of this race were neither poor nor poor of descendants (children) nor
 परीक्षितने! यदुवंशदल्लि आगिहोद इन्तिन्तह यशस्विगळ, पराक्रमिगळ गणनॆयु साविरारु वर्षगळल्लियू मुगियलारदु. ॥40॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Even in ten thousand years, O king, it is not possible to enumerate all those who, born of Yadu's race, were celebrated for their deeds.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4198,6 +4198,11 @@ Even in ten thousand years, O king, it is not possible to enumerate all those wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+It is said that there were three crores eighty-eight hundred teachers for the (numberless) children of Yadu's race.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4294,11 +4299,6 @@ Even in ten thousand years, O king, it is not possible to enumerate all those wh
 यदुवंशदल्लि बालकरिगॆ कलिसलु मूरु कोटि ऎम्भत्तॆण्टु लक्ष आचार्यरिद्दरॆन्दु नानु केळिद्दॆ. ॥41॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-It is said that there were three crores eighty-eight hundred teachers for the (numberless) children of Yadu's race.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4308,6 +4308,11 @@ It is said that there were three crores eighty-eight hundred teachers for the (n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Where Ahuka alone has (protects) ten thousand times ten thousand lakhs of sons, who could possibly count the definite number of all the great Yadavas?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4394,11 +4399,6 @@ It is said that there were three crores eighty-eight hundred teachers for the (n
 इन्तह स्थितियल्लि महात्मराद यदु वंशियर सङ्ख्यॆयन्नादरो हेगॆ हेळबहुदागिदॆ. महाराजनाद उग्रसेननॊडनॆ अन्दाजु ऒन्दु नील (ऒन्दु अङ्कॆ बरॆदु हदिमूरु सॊन्नॆ बरॆयबेकु.) सैनिकरिद्दरु. ॥42॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Where Ahuka alone has (protects) ten thousand times ten thousand lakhs of sons, who could possibly count the definite number of all the great Yadavas?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4408,6 +4408,11 @@ Where Ahuka alone has (protects) ten thousand times ten thousand lakhs of sons, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Those very wicked Daityas who had been slain in the wars between the gods and the asuras were born among men and, being proud and arrogant, harassed the people.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4494,11 +4499,6 @@ Where Ahuka alone has (protects) ten thousand times ten thousand lakhs of sons, 
 परीक्षितने! हिन्दॆ नडॆद देवासुरर सङ्ग्रामदल्लि असङ्ख्यात भयङ्कर असुररु असुनीगिदरु. अवरे ईग मनुष्यरागि हुट्टि महागर्विष्ठरागि जनरन्नु पीडिसतॊडगिदरु. ॥43॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Those very wicked Daityas who had been slain in the wars between the gods and the asuras were born among men and, being proud and arrogant, harassed the people.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4508,6 +4508,11 @@ Those very wicked Daityas who had been slain in the wars between the gods and th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+To punish them the gods were under the direction of Hari born in Yadu's race and they were divided into one hundred and one families.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4589,11 +4594,6 @@ Those very wicked Daityas who had been slain in the wars between the gods and th
 अवरन्नु निग्रहिसुव सलुवागि भगवन्तन आज्ञॆयन्तॆ देवतॆगळे यदुवंशदल्लि अवतरिसिद्दरु. परीक्षितने! यदुवंशदल्लि ऒळभेदगळागि ऒन्दुनूर ऒन्दु कुलगळिद्दवु. ॥44॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-To punish them the gods were under the direction of Hari born in Yadu's race and they were divided into one hundred and one families.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4603,6 +4603,11 @@ To punish them the gods were under the direction of Hari born in Yadu's race and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+As their guide and Lord the Almighty Hari also appeared in that family and all those Yadavas who faithfully walked in His footsteps and worked for Him, were prosperous.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4686,11 +4691,6 @@ To punish them the gods were under the direction of Hari born in Yadu's race and
 अवरॆल्लरू भगवान् श्रीकृष्णनन्ने तम्म स्वामियॆन्दू, आदर्शनॆन्दू भाविसिद्दरु. अवन अनुयायिगळाद यादवरिगॆ ऎल्ल विधदिन्द उन्नतियायितु. ॥45॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-As their guide and Lord the Almighty Hari also appeared in that family and all those Yadavas who faithfully walked in His footsteps and worked for Him, were prosperous.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4700,6 +4700,15 @@ As their guide and Lord the Almighty Hari also appeared in that family and all t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Vrishnis though always thinking of Krishna did not realise Him to be the absolute Lord, Narayana, as He seemed to be one of them, was familiarly seen in bed, on the seats, in wanderings in converstion and sports, in bathing and in ever so many relations.
+
+[1. For twelve years at Kurukshtra and with materials created by His own Yoga He performed sacrifices dedicated to Paramatman, the one main purport of all the Vedas, who is no other than Himself.
+
+2. With Krishnadwaipayana, Visvamitra, Asita, Sandeepana, Parasurama for His preceptors, the most glorious Lord, worshipped by Uddhava, along with His brother and the chief queens, consecrated Himself for the sacrifice.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4774,15 +4783,6 @@ As their guide and Lord the Almighty Hari also appeared in that family and all t
 यदुवंशीयर चित्तवु मलगुवाग, कुळितिरुवाग, अड्डाडुवाग, आटवाडुवाग, मातनाडुवाग, स्नानमाडुवाग मॊदलाद ऎल्ल कर्मगळल्लि भगवान् श्रीकृष्णनल्ले नॆलॆसिद्दु, तम्म शरीरद प्रज्ञॆयु इरुत्तिरलिल्ल. तम्म शरीरवु एनुमाडुत्तिदॆ ऎम्बुदू अवरिगॆ अरिविरलिल्ल. शरीरद ऎल्ल क्रियॆगळु यन्त्रदन्तॆ ताने-तानागि नडॆयुत्तिद्दवु. ॥46॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Vrishnis though always thinking of Krishna did not realise Him to be the absolute Lord, Narayana, as He seemed to be one of them, was familiarly seen in bed, on the seats, in wanderings in converstion and sports, in bathing and in ever so many relations.
-
-[1. For twelve years at Kurukshtra and with materials created by His own Yoga He performed sacrifices dedicated to Paramatman, the one main purport of all the Vedas, who is no other than Himself.
-
-2. With Krishnadwaipayana, Visvamitra, Asita, Sandeepana, Parasurama for His preceptors, the most glorious Lord, worshipped by Uddhava, along with His brother and the chief queens, consecrated Himself for the sacrifice.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4798,6 +4798,13 @@ Vrishnis though always thinking of Krishna did not realise Him to be the absolut
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O king, It is no wonder that Krishna who wields Kalachakra as His weapon completely reduced the burden of the earth, who arose among the Yadus and surpasses in holiness the waters of the heavenly river that flows from His own feet, those that hated whom as well as those that loved whom attained self-realisation: to whom the goddess Lakshmi whose grace all others endeavour after, in perfect devotion eternally dedicates Herself, whose name heard or uttered destroys all evil (sin) and by whom are taught the duties of every family of Rishis:
+
+D. It is no wonder......earth, who has given to mortal men the holy stream of His glories, who appeared as a son of Yadu's race, the waters washing whose feet form the heavenly River, whose essential nature is the embodiment of the six excellent attributes in perfection, on whose chest Sri Lakshmi dwells for ever, whose word of command (i. e., Vedas and Sastras) forms the infallible authority for the world, on whom depend for their existence all that are known and seen as cause and effect, and to whom all righteous duties are directed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5088,13 +5095,6 @@ These are just a few of the wonderful features of Lord Kṛṣṇa’s unique pe
 परीक्षितने! विष्णुपादोद्भवॆयाद गङ्गादेवियु विश्वदल्ले पवित्रतमळॆन्दु प्रसिद्धियन्नु हॊन्दिद्दरू यादवकुलदल्लि श्रीकृष्णन कीर्तिरूपवाद तीर्थवु उदयिसिदाग देवगङ्गॆय महिमॆयु कडिमॆयायितु. शत्रु-मित्ररॆम्ब भेदवे इल्लदॆ परमपुरुषनाद श्रीकृष्णनन्नु भजिसिदवरॆल्लरू परमपदवन्नु पडॆदरु. यावळ कृपाकटाक्षवन्नु सम्पादिसलु ब्रह्मने मॊदलाद देवतॆगळु यज्ञमाडुवरो, आकॆये भगवन्तन सेवॆयल्लि नित्य-निरन्तरवागि तॊडगिरुवळु. भगवन्तन नामवन्नु ऒन्दु बारि केळुवुदरिन्द, उच्छरिसुवुदरिन्दले समस्त अमङ्गळगळु नाशवागि होगुत्तवॆ. ऋषिगळ वंशजरल्लि प्रचलितवागिरुव धर्मगळॆल्लवुगळ संस्थापकनु भगवान् श्रीकृष्णने आगिरुवनु. अवनु तन्न कैयल्लि कालस्वरूपवाद चक्रवन्नु धरिसिरुवनु. परीक्षितने! इन्तह स्थितियल्लि अवनु भूभार हरण माडिदुदु एनु ताने दॊड्ड मातु? ॥47॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O king, It is no wonder that Krishna who wields Kalachakra as His weapon completely reduced the burden of the earth, who arose among the Yadus and surpasses in holiness the waters of the heavenly river that flows from His own feet, those that hated whom as well as those that loved whom attained self-realisation: to whom the goddess Lakshmi whose grace all others endeavour after, in perfect devotion eternally dedicates Herself, whose name heard or uttered destroys all evil (sin) and by whom are taught the duties of every family of Rishis:
-
-D. It is no wonder......earth, who has given to mortal men the holy stream of His glories, who appeared as a son of Yadu's race, the waters washing whose feet form the heavenly River, whose essential nature is the embodiment of the six excellent attributes in perfection, on whose chest Sri Lakshmi dwells for ever, whose word of command (i. e., Vedas and Sastras) forms the infallible authority for the world, on whom depend for their existence all that are known and seen as cause and effect, and to whom all righteous duties are directed.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5106,6 +5106,13 @@ D. It is no wonder......earth, who has given to mortal men the holy stream of Hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Most exalted shines Sri Krishna, the one abode of all the Jivas and their Antaryamin, whose birth thro' Devaki is a matter of mere talk, of whom the great Yadavas were attandants at His court, who with His own arms has put down unrighteousness, who absolves from sin all the mobile and immobile beings and who with His charming face and winning smiles promoted the contemplation in the women of Vraja and the city, of Himself as the one Lord of all blessings and the one conqueror (of samsara). 48. D. Most exalted shines Sri Krishna who is celebrated as the son of Devaki, in whom all creation abides, who punished the thieves (evil-doers) with His own arms as well as His lotus-like feet which He was pleased to set on the earth for the very purpose of removing the burden on her, who filled with joy those that were endowed with a vision of Him both within and without and who by His personality is the abode of Lakshmi and by His fascinating and smiling glances proved to be personally Manmatha to women.
+
+[1. One should incessantly contemplate that Paramatman Hari who, having no equal or superior, is destitute of a cause for His existence, who is the cause of the beginning, middle and end of the Universe, the one Ruler of Prakriti and the intelligent beings (Jivas) and who in the form of a Rishi is the author of Puranas and having attained to whom the Jiva casts off the bonds of Prakriti and, like a bird in sleep, is rid of attachment to the body and its belongings.]
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5635,13 +5642,6 @@ In this way Śrīla Prabhupāda wonderfully illuminates the meaning of this vers
 भगवान् श्रीकृष्णने समस्त जीवर आश्रयस्थाननागिद्दानॆ. अवनु सदा-सर्वदा सर्वत्र-व्याप्तनागिद्दरू हॆसरिगष्टे देवकियगर्भदल्लि जनिसिदनु. यदुवंशद वीररु पार्षदरन्तॆ अवन सेवॆ माडुत्ता इरुत्तारॆ. अवनु तन्न भुजबलदिन्द अधर्मवन्नु नाशगॊळिसिदनु. परीक्षितने! भगवन्तनु स्वभावतः चराचर जगत्तिन दुःखवन्नु कळॆयुत्तिरुवनु. अवन मन्द मधुरवाद मुग्नुळगॆयिन्द कूडिद सुन्दर मुखारविन्ददिन्द व्रजस्त्रीयर मत्तु पुरसीयर हृदयदल्लि प्रेमसञ्चारवागुत्तित्तु. वास्तववागि समस्त जगत्तिनल्लि अवने विजयियागिद्दानॆ. अवनिगॆ जयवागलि! जयवागलि! ॥48॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Most exalted shines Sri Krishna, the one abode of all the Jivas and their Antaryamin, whose birth thro' Devaki is a matter of mere talk, of whom the great Yadavas were attandants at His court, who with His own arms has put down unrighteousness, who absolves from sin all the mobile and immobile beings and who with His charming face and winning smiles promoted the contemplation in the women of Vraja and the city, of Himself as the one Lord of all blessings and the one conqueror (of samsara). 48. D. Most exalted shines Sri Krishna who is celebrated as the son of Devaki, in whom all creation abides, who punished the thieves (evil-doers) with His own arms as well as His lotus-like feet which He was pleased to set on the earth for the very purpose of removing the burden on her, who filled with joy those that were endowed with a vision of Him both within and without and who by His personality is the abode of Lakshmi and by His fascinating and smiling glances proved to be personally Manmatha to women.
-
-[1. One should incessantly contemplate that Paramatman Hari who, having no equal or superior, is destitute of a cause for His existence, who is the cause of the beginning, middle and end of the Universe, the one Ruler of Prakriti and the intelligent beings (Jivas) and who in the form of a Rishi is the author of Puranas and having attained to whom the Jiva casts off the bonds of Prakriti and, like a bird in sleep, is rid of attachment to the body and its belongings.]
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5653,6 +5653,11 @@ Most exalted shines Sri Krishna, the one abode of all the Jivas and their Antary
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He who seeks to develop devotion to His feet should listen to the accounts of the deeds that wear away all enthralling Karma, of the foremost One among Yadus— the deeds which accord with the sportful forms which the Supreme Being thus assumes for the purpose of defending the righteous course taught by Himself. (D. Listen to — sing.)
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5796,11 +5801,6 @@ Most exalted shines Sri Krishna, the one abode of all the Jivas and their Antary
 परीक्षितने! प्रकृतिगॆ अतीतनाद परमात्मनु ताने स्थापिसिद धर्ममर्यादॆय रक्षणॆगागि दिव्यलीला शरीरवन्नु ग्रहणमाडि, अदक्कनुरूपवागि अनेक अद्भुत चरित्रगळन्नु अभिनयिसिदनु. अवन ऒन्दॊन्दु कर्मवन्नु स्मरिसुववर कर्मबन्धनगळु कडिदुहोगुत्तवॆ. यदुवंश शिरोमणि भगवान् श्रीकृष्णन चरणकमलगळ सेवॆय अधिकार पडॆयबेकिद्दरॆ अवन लीलॆगळन्ने श्रवणिसबेकु. ॥49॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He who seeks to develop devotion to His feet should listen to the accounts of the deeds that wear away all enthralling Karma, of the foremost One among Yadus— the deeds which accord with the sportful forms which the Supreme Being thus assumes for the purpose of defending the righteous course taught by Himself. (D. Listen to — sing.)
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5812,6 +5812,11 @@ He who seeks to develop devotion to His feet should listen to the accounts of th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+By virtue of the devotion which grows at every hour and minute, by listening to, and singing of, and by constantly contemplating, Mukunda's glorious stories, the mortal man attains to His abode which is beyond the range of Yama's inevitable force and for whose sake even kings left inhabited places and retired to the forest. (Suta said:— He who with faith listens to, or relates to others, the history, sung by the venerable son of Sri Vyasa, of Murari of immortal and blissful glory that annihilates the sin of the world and forms the graceful ornament of His votaries, is able to steadily devote his mind to the glorious Lord and attain to His fearless and blessed abode.) Thus ends the Tenth Skandha. CONTENTS.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6088,11 +6093,6 @@ END OF THE TENTH CANTO
 दशम स्कन्धवु मुगियितु  
 हरिः ॐ तत्सत् हरिः ॐ तत्सत्
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-By virtue of the devotion which grows at every hour and minute, by listening to, and singing of, and by constantly contemplating, Mukunda's glorious stories, the mortal man attains to His abode which is beyond the range of Yama's inevitable force and for whose sake even kings left inhabited places and retired to the forest. (Suta said:— He who with faith listens to, or relates to others, the history, sung by the venerable son of Sri Vyasa, of Murari of immortal and blissful glory that annihilates the sin of the world and forms the graceful ornament of His votaries, is able to steadily devote his mind to the glorious Lord and attain to His fearless and blessed abode.) Thus ends the Tenth Skandha. CONTENTS.
 </details>
 
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>

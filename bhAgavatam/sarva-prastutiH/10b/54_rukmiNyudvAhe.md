@@ -59,6 +59,11 @@ Krishna vanquishes the resisting princes and deforms Rukmi. Celebration of Rukmi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:—With these feelings all the enraged kings put on their armour and, riding in their vehicles, accompanied by their several armies, pursued Krishna with bow in their hands.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^m2]इति सर्वे सुसंरब्धा वाहानारुह्य दंशिताः।  
@@ -150,11 +155,6 @@ Krishna vanquishes the resisting princes and deforms Rukmi. Celebration of Rukmi
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — ऎलै परीक्षितने! हीगॆ हेळि-केळि ऎल्ल राजरू कोपदिन्द किडि-किडियादरु. कवचगळन्नु धरिसि वाहनगळन्नेरिदरु. तम्म तम्म सैन्यदॊन्दिगॆ धनस्सन्नॆत्तिकॊण्डु श्रीकृष्णनन्नु हिम्बालिसिदरु. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:—With these feelings all the enraged kings put on their armour and, riding in their vehicles, accompanied by their several armies, pursued Krishna with bow in their hands.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -164,6 +164,11 @@ Sri Suka said:—With these feelings all the enraged kings put on their armour a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When they saw them pursuing, the generals of the Yadava army stopped to face them, O king, twanging their bows.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -258,11 +263,6 @@ Sri Suka said:—With these feelings all the enraged kings put on their armour a
 राजेन्द्रने! शत्रुगळु तम्म मेलॆ आक्रमिसि बरुत्तिरुवुदन्नु नोडिद यदुवंशीयराद सेनापतिगळु हिन्दक्कॆ तिरुगि धनस्सुगळन्नु ठॆङ्करिसुत्ता शत्रुसैन्यद इदिरागि सिद्धरागि निन्तरु. ॥2॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When they saw them pursuing, the generals of the Yadava army stopped to face them, O king, twanging their bows.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -272,6 +272,11 @@ When they saw them pursuing, the generals of the Yadava army stopped to face the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Like clouds pouring waters on the tops of hills, those veterans showered arrows on the backs of horses, on the shoulders of elephants and on the seats in chariots.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -361,11 +366,6 @@ When they saw them pursuing, the generals of the Yadava army stopped to face the
 जरासन्धन सेनॆयल्लि कॆलवरु कुदुरॆगळ मेलॆ, कॆलवरु आनॆगळ मेलॆ, कॆलवरु रथदल्लि हत्ति कुळितिद्दरु. अवरॆल्लरू धनुर्वेदद मर्मज्ञरागिद्दरु. अवरु यदुवंशीयर मेलॆ - मेघगळु पर्वतगळ मेलॆ मळॆगरॆयुवन्तॆ बाणगळ वृष्टियन्ने सुरिसिबिट्टरु.॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Like clouds pouring waters on the tops of hills, those veterans showered arrows on the backs of horses, on the shoulders of elephants and on the seats in chariots.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -375,6 +375,11 @@ Like clouds pouring waters on the tops of hills, those veterans showered arrows 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The bride saw her Lord’s army covered with showers of arrows, and timidly looked at His face, with her eyes confounded in fear. [in anxiety. D.]
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -474,11 +479,6 @@ _________________
 परम सुन्दरियाद रुक्मिणियु तन्न पतियाद श्रीकृष्णन सेनॆयु शत्रुपक्षदवर बाणगळ वर्षदिन्द मुच्चि होदुदन्नु कण्डु लज्जॆयॊन्दिगॆ भयगॊण्ड कण्णुगळिन्द भगवान् श्रीकृष्णन मुखवन्नु नोडिदळु. ॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The bride saw her Lord’s army covered with showers of arrows, and timidly looked at His face, with her eyes confounded in fear. [in anxiety. D.]
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -488,6 +488,11 @@ The bride saw her Lord’s army covered with showers of arrows, and timidly look
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Almighty Lord laughed and said, “O maiden of beautiful eyes, fear not, presently the enemies’ strength will disappear along with thy relations”.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -587,11 +592,6 @@ To express His great affection for Rukmiṇī, Lord Kṛṣṇa gallantly referr
 भगवन्तनु नगुत्ता हेळिदनु- सुन्दरी! भयपडबेड. नम्म कडॆय सैन्यवु शत्रुसैन्यवन्नु ईगिन्दीगले ध्वंस माडिबिडुत्तदॆ. ॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Almighty Lord laughed and said, “O maiden of beautiful eyes, fear not, presently the enemies’ strength will disappear along with thy relations”.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -601,6 +601,11 @@ The Almighty Lord laughed and said, “O maiden of beautiful eyes, fear not, pre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 6–7)</summary>
+
+Gada, Sankarshana and other heroes impatiently enraged at the display of the enemies’ prowess, struck with Narachas, them, their horses, elephants and chariots; and then fell to the ground crores of heads adorned with ear-rings, crowns and turbans of those that rode in cars, on horses and elephants.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -690,11 +695,6 @@ The Almighty Lord laughed and said, “O maiden of beautiful eyes, fear not, pre
 इत्त गद-सङ्कर्षणरे मॊदलाद यदुवंशीय वीररु शत्रुगळ पराक्रमवन्नु नोडि सहिसदॆ तम्म बाणगळिन्द शत्रुगळ गजाश्वरथगळन्नु तुण्डरिसतॊडगिदरु. ॥6॥
 </details>
 </details>
-
-<details><summary>Subba Rau (vv. 6–7)</summary>
-
-Gada, Sankarshana and other heroes impatiently enraged at the display of the enemies’ prowess, struck with Narachas, them, their horses, elephants and chariots; and then fell to the ground crores of heads adorned with ear-rings, crowns and turbans of those that rode in cars, on horses and elephants.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -768,6 +768,11 @@ Gada, Sankarshana and other heroes impatiently enraged at the display of the ene
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Also fell hands with swords, gadas and bows, elbows, thighs, and feet as well as the heads of horses, mules, elephants, camels, asses and men.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -871,11 +876,6 @@ Gada, Sankarshana and other heroes impatiently enraged at the display of the ene
 इवर बाणगळिन्द रथ, कुदुरॆगळ मत्तु आनॆगळ मेलॆ कुळित प्रतिपक्षद वीरर कुण्डल, किरीट, रुमालुगळिन्द समलङ्कृतवाद कोटि कोटि तलॆगळू, खड्ग, गदॆ, धनुष्यगळिन्द कूडिद कैगळू, तॊडॆगळू, कालुगळू कत्तरिसल्पट्टु भूमिगॆ बीळतॊडगिदवु. हीगॆये कुदुरॆगळू, हॆसरकत्तॆगळू, ऒण्टॆगळू, आनॆगळू, कत्तॆगळू मत्तु मनुष्यर तलॆगळू लक्ष-लक्ष सङ्ख्यॆयल्लि नॆलक्कुरुळिदवु. ॥7-8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Also fell hands with swords, gadas and bows, elbows, thighs, and feet as well as the heads of horses, mules, elephants, camels, asses and men.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -885,6 +885,11 @@ Also fell hands with swords, gadas and bows, elbows, thighs, and feet as well as
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Their armies being thus beaten and routed by Vrishnis bent on victory, the kings led by Jarasandha turned their back and ran away.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -980,11 +985,6 @@ _________________
 विजयाकाङ्क्षिगळाद यादवरु शत्रुसैन्यवॆल्लवन्नू ध्वंसमाडिबिट्टरु. जरासन्धने मॊदलाद राजरॆल्लरू युद्धदिन्द पराङ्मुखरागि पलायन माडिदरु. ॥9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Their armies being thus beaten and routed by Vrishnis bent on victory, the kings led by Jarasandha turned their back and ran away.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -994,6 +994,11 @@ Their armies being thus beaten and routed by Vrishnis bent on victory, the kings
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+They all came up to the cheerless and despondent Sisupala who was with a parched-up mouth sorrowing like one that had lost one’s wife, and said to him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1068,11 +1073,6 @@ Although Śiśupāla had not married Rukmiṇī, he passionately considered her 
 अत्त शिशुपालनु तन्नन्नु विवाहवागबेकागिद्द भावीपत्नियु कैतप्पिहोद कारण अतीव दुःखितनागिद्दनु. अवन शरीरदल्लि कान्तियू, उत्साहवू उडुगिहोगित्तु. मुखबाडित्तु. जरासन्धनु अवन बळिगॆ होगि समाधान पडिसुत्ता हेळिदनु. ॥10॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-They all came up to the cheerless and despondent Sisupala who was with a parched-up mouth sorrowing like one that had lost one’s wife, and said to him.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -1090,6 +1090,11 @@ They all came up to the cheerless and despondent Sisupala who was with a parched
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘O tiger among men, shake off this despondency; for, in the case of men, woe or joy is not observed to be constant.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1190,11 +1195,6 @@ They all came up to the cheerless and despondent Sisupala who was with a parched
 शिशुपालने! नीनादरो श्रेष्ठ पुरुषनागिरुवॆ. ई दुःखद मनोभाववन्नु त्यजिसु. तन्न मनस्सिगॆ अनुकूलवागिरली, प्रतिकूलवागिरली यावुदे मातु स्थिरवागि इरुवुदन्नु प्राणिगळ जीवनदल्लि कण्डुबरुवुदिल्ल. ॥11॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘O tiger among men, shake off this despondency; for, in the case of men, woe or joy is not observed to be constant.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1204,6 +1204,11 @@ They all came up to the cheerless and despondent Sisupala who was with a parched
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘Just as a doll dances to the will of a person that controls it, so also has this creature under the control of the Supreme Being to get on through pleasure and pain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1308,11 +1313,6 @@ By the will of the Supreme Lord, living beings are awarded the proper results of
 सूत्रद बॊम्बॆयु आडिसुववन इच्छॆगनुसारवागिये कुणियुवन्तॆ, ई जीवनू कूड भगवदिच्छॆगॆ अधीननागि सुख-दुःखगळ नडुवॆ सिक्किकॊण्डु परमात्मनु कुणिसिदन्तॆ कुणियुत्ता इरुत्तानॆ. ॥12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘Just as a doll dances to the will of a person that controls it, so also has this creature under the control of the Supreme Being to get on through pleasure and pain.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -1330,6 +1330,11 @@ By the will of the Supreme Lord, living beings are awarded the proper results of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘I experienced defeats at the hands of Krishna in seventeen battles, though I had at my back an army of twenty-three Akshauhinis and I came off successful but in one, the last (eighteenth).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1424,11 +1429,6 @@ Jarāsandha offers his own life as an example of the inevitable happiness and di
 इप्पत्तमूरु अक्षौहिणी सैन्य समेतनाद नन्नन्नु श्रीकृष्णनु हदिनेळु बारि पराजयगॊळिसिदनु. आदरॆ नानु धैर्यगॆडलिल्ल. हदिनॆण्टनॆय बारि नानु अवनन्नु सोलिसलिल्लवे! ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘I experienced defeats at the hands of Krishna in seventeen battles, though I had at my back an army of twenty-three Akshauhinis and I came off successful but in one, the last (eighteenth).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1438,6 +1438,11 @@ Jarāsandha offers his own life as an example of the inevitable happiness and di
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘Still at no time I regret or feel glad, being under the direction of Providence.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1537,11 +1542,6 @@ Having stated that the Supreme Lord controls this world, Jarāsandha explains th
 हीगिद्दरू इदक्कागि नानु ऎन्दू शोकिसुवुदिल्ल, हर्षितनागुवुदिल्ल. एकॆन्दरॆ, दैवक्कॆ वशवाद कालनिन्द ई जगत्तु नडॆसल्पडुत्तदॆ ऎम्बुदन्नु नानु अरितिद्देनॆ. ॥14॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘Still at no time I regret or feel glad, being under the direction of Providence.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1551,6 +1551,11 @@ Having stated that the Supreme Lord controls this world, Jarāsandha explains th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘On this occasion also we, the foremost amongst warriors, are defeated by the petty tricks of Yadus under the protection of Krishna.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1645,11 +1650,6 @@ _________________
 नावुगळु महा-महा वीर सेनापतिगळिगू ऒडॆयरागिद्देवॆ. इदरल्लि सन्देहवे इल्ल. हीगिद्दरू ईग श्रीकृष्णनिन्द सुरक्षितवाद यादवर अल्प सेनॆयू नम्मन्नु सोलिसि बिट्टिदॆ. ॥15॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘On this occasion also we, the foremost amongst warriors, are defeated by the petty tricks of Yadus under the protection of Krishna.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1659,6 +1659,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘Enemies are now victorious, as time is favourable to them and we shall be victorious when the time turns in our favour’.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1750,11 +1755,6 @@ _________________
 ई सल नम्म शत्रुगळ विजयवागिदॆ. एकॆन्दरॆ, कालवु अवरिगॆ अनुकूलवागित्तु. कालवु नमगॆ अनुकूलवादाग नावुगळू कूड अवरन्नु गॆल्लबल्लॆवु. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘Enemies are now victorious, as time is favourable to them and we shall be victorious when the time turns in our favour’.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -1772,6 +1772,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus comforted by his friends Chaidya went back to his own city, with his followers; and with all that survived the other kings, also returned to their several capitals.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1910,11 +1915,6 @@ _________________
 परीक्षितने! जरासन्धनॆ मॊदलाद मित्ररु हीगॆ समाधान हेळिदाग चेदिराज शिशुपालनु तन्न अनुयायिगळॊन्दिगॆ तन्न राजधानिगॆ मरळिदनु. सायदे उळिदिरुव इतर अवर मित्रराजरू तम्म-तम्म नगरगळिगॆ हिन्दिरुगिदरु.॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus comforted by his friends Chaidya went back to his own city, with his followers; and with all that survived the other kings, also returned to their several capitals.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1924,6 +1924,11 @@ Thus comforted by his friends Chaidya went back to his own city, with his follow
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+But the powerful Rukmi who hated Krishna and did not like his sister’s marriage in the Rakshasa form, pursued Krishna with an army of Akshauhini.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1994,11 +1999,6 @@ Thus comforted by his friends Chaidya went back to his own city, with his follow
 रुक्मिणिय हिरियण्णनाद रुक्मियु श्रीकृष्णनन्नु बहळवागि द्वेषिसुत्तिद्दनु. तन्न तङ्गियन्नु श्रीकृष्णनु कद्दुकॊण्डु होगि राक्षसविधियिन्द विवाहवागुवुदन्नु अवनिन्द सहिसलागलिल्ल. पराक्रमियाद रुक्मियु ऒन्दु अक्षौहिणि सैन्यदॊन्दिगॆ श्रीकृष्णनन्नु हिम्बालिसिदनु. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-But the powerful Rukmi who hated Krishna and did not like his sister’s marriage in the Rakshasa form, pursued Krishna with an army of Akshauhini.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2008,6 +2008,11 @@ But the powerful Rukmi who hated Krishna and did not like his sister’s marriag
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In his rage, the revengeful Rukmi of mighty arms put on his armour, lifted up his bow and took a vow in the hearing of all princes:—
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2089,11 +2094,6 @@ Rukmī spoke these angry words and then set off to pursue Lord Kṛṣṇa, as d
 महाबाहुवाद रुक्मियु क्रोधदिन्द उरियुत्ता, कवचवन्नु धरिसि, धनुस्सन्नॆत्तिकॊण्डु समस्त राजर मुन्दॆ हीगॆ प्रतिज्ञॆ माडिदनु. ॥19॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-In his rage, the revengeful Rukmi of mighty arms put on his armour, lifted up his bow and took a vow in the hearing of all princes:—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2103,6 +2103,11 @@ In his rage, the revengeful Rukmi of mighty arms put on his armour, lifted up hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“Without killing Krishna in battle and without bringing back Rukmini, I will not enter Kundina: I tell you that I would keep my word”. 21 Having said this, he mounted the chariot and in haste said to the charioteer, “Drive the horses to the spot where Krishna is, that I may give Him battle.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2191,11 +2196,6 @@ In his rage, the revengeful Rukmi of mighty arms put on his armour, lifted up hi
 ‘कृष्णनन्नु युद्धदल्लि कॊल्लदॆ, नन्न तङ्गियाद रुक्मिणियन्नु हिन्दक्कॆ करॆतरदॆ नानु कुण्डिनपुरवन्नु प्रवेशिसुवुदिल्ल’. सत्यवाद ई मातन्नु प्रतिज्ञापूर्वक निमगॆ हेळुत्तिद्देनॆ. ॥20॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“Without killing Krishna in battle and without bringing back Rukmini, I will not enter Kundina: I tell you that I would keep my word”. 21 Having said this, he mounted the chariot and in haste said to the charioteer, “Drive the horses to the spot where Krishna is, that I may give Him battle.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2280,6 +2280,11 @@ In his rage, the revengeful Rukmi of mighty arms put on his armour, lifted up hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“To day with sharp arrows I shall put down the pride of strength of that wicked Gopala by whom my sister is carried away by force”.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2405,11 +2410,6 @@ In his rage, the revengeful Rukmi of mighty arms put on his armour, lifted up hi
 नन्न तङ्गियन्नु बलात्कारवागि सॆळॆदुकॊण्डु होद आ दुर्बुद्धियाद गोपालन पराक्रम मदवन्नु तीक्ष्णवाद बाणगळिन्द तॊडॆदुहाकुत्तेनॆ.’ ॥22॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“To day with sharp arrows I shall put down the pride of strength of that wicked Gopala by whom my sister is carried away by force”.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2419,6 +2419,15 @@ In his rage, the revengeful Rukmi of mighty arms put on his armour, lifted up hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Not knowing the measure of the Lord’s power, the wicked Rukmi shouted out, ‘Stop’, ‘Stop’, to Govinda who was driving alone in His chariot.
+
+[1. He went up to Krishna who was just crossing the divine Narmada, and himself prepared for a fight, shouted out,
+
+‘stop’, ‘stop’;]
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2522,15 +2531,6 @@ It appears from these verses that though Rukmī set out with an entire military 
 परीक्षित महाराज! कुबुद्धियवनागिद्द रुक्मियु सर्वेश्वरनाद श्रीकृष्णन प्रभाववॆष्टॆम्बुदन्नु तिळिदवनागिरलिल्ल. अवनु मनबन्दन्तॆ बडबडिसुत्ता रथैक सहायकनागि श्रीकृष्णन रथद इदिरिगॆ होगि निल्लु! निल्लु! ऎन्दु हेळुत्ता अवनन्नु युद्धक्कॆ आह्वानिसिदनु. ॥23॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Not knowing the measure of the Lord’s power, the wicked Rukmi shouted out, ‘Stop’, ‘Stop’, to Govinda who was driving alone in His chariot.
-
-[1. He went up to Krishna who was just crossing the divine Narmada, and himself prepared for a fight, shouted out,
-
-‘stop’, ‘stop’;]
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2540,6 +2540,11 @@ Not knowing the measure of the Lord’s power, the wicked Rukmi shouted out, ‘
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He drew his bow string to the utmost of his strength and hit Krishna with three shafts and also said, ‘Wait a moment here, O evil genius of Yadu’s race’.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2625,11 +2630,6 @@ Not knowing the measure of the Lord’s power, the wicked Rukmi shouted out, ‘
 ओ इति नीचसम्बोधनम् । अरिशब्दस्य सम्बुद्धिर्वा । कुलपांसन कुलदूषक ॥ २६ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He drew his bow string to the utmost of his strength and hit Krishna with three shafts and also said, ‘Wait a moment here, O evil genius of Yadu’s race’.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2639,6 +2639,11 @@ He drew his bow string to the utmost of his strength and hit Krishna with three 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“Where dost thou go stealing my sister like the crow that steals a morsel of sacrificial offering, O dull-witted one? I shall to-day put down that pride of Thee that art deceitful and fightest through stratagems.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2730,11 +2735,6 @@ In his hysterical attack, Rukmī displays the very qualities he attributes to Ś
 अवनु सुदृढवाद धनुस्सन्नु बलवागि सॆळॆदु श्रीकृष्णन मेलॆ मूरु बाणगळन्नु प्रयोगिसि, हेळिदनु - युदकुल कलङ्कने! क्षणकाल निल्लु. कागॆयु मन्त्रपूतवाद हविस्सन्नु ऎत्तिकॊण्डु होगुवन्तॆ, नन्न तङ्गियन्नु कद्दुकॊण्डु ऎल्लिगॆ होगुत्तिरुवॆ? कूट युद्ध माडुवुदरल्लि निष्णातनाद, मायावियाद, मन्द बुद्धियवनाद निन्न मदवन्नु क्षणमात्रदल्लि अडगिसिबिडुत्तेनॆ. ॥24-25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“Where dost thou go stealing my sister like the crow that steals a morsel of sacrificial offering, O dull-witted one? I shall to-day put down that pride of Thee that art deceitful and fightest through stratagems.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2744,6 +2744,11 @@ In his hysterical attack, Rukmī displays the very qualities he attributes to Ś
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“Before Thou art down struck with my arrows, give up our child; [He drew his bow with all his strength and discharged three arrows at Krishna.] Smilingly Krishna cut his bow and with six arrows He struck at Rukmi.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2838,11 +2843,6 @@ In his hysterical attack, Rukmī displays the very qualities he attributes to Ś
 नोडु, नन्न बाणगळिन्द हतनागि भूमिय मेलॆ मलगुव मॊदले नन्न तङ्गियन्नु बिट्टु होगु. रुक्मिय मातन्नु केळि भगवान् श्रीकृष्णनु नगुनगुत्तले अवन धनस्सन्नु तुण्डरिसि, अवन मेलॆ आरु बाणगळन्नु ऎसॆदनु. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“Before Thou art down struck with my arrows, give up our child; [He drew his bow with all his strength and discharged three arrows at Krishna.] Smilingly Krishna cut his bow and with six arrows He struck at Rukmi.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2852,6 +2852,11 @@ In his hysterical attack, Rukmī displays the very qualities he attributes to Ś
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With eight arrows He hit his four horses, with two his charioteers and with three cut off his flag: Rukmi took another bow and struck Krishna with five.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2945,11 +2950,6 @@ In his hysterical attack, Rukmī displays the very qualities he attributes to Ś
 हागॆये श्रीकृष्णनु ऎण्टु बाणगळन्नु कुदुरॆगळ मेलॆ, ऎरडु बाणगळन्नु सारथिगॆ हॊडॆदु, मूरु बाणगळिन्द अवन रथद ध्वजवन्नु कॆडहिदनु. आग रुक्मियु मत्तॊन्दु धनुस्सन्नॆत्तिकॊण्डु श्रीकृष्णनिगॆ ऐदु बाणगळन्नु प्रयोगिसिदनु. ॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With eight arrows He hit his four horses, with two his charioteers and with three cut off his flag: Rukmi took another bow and struck Krishna with five.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2959,6 +2959,11 @@ With eight arrows He hit his four horses, with two his charioteers and with thre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Beaten by those torrents of arrows, Achyuta cut off his second bow; then he took up a third which, too, the Lord sundered.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3019,11 +3024,6 @@ With eight arrows He hit his four horses, with two his charioteers and with thre
 आ बाणगळु बरुत्तिरुवन्तॆ श्रीकृष्णनु अवन्नु तुण्डरिसि, रुक्मिय धनुष्यवन्नू कत्तरिसिबिट्टनु. अवनु मत्तॊन्दु धनुस्सन्नु ऎत्तिकॊण्डु हॆदॆयेरिसुव मॊदले अदन्नू, तुण्डरिसिबिट्टनु. ॥28॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Beaten by those torrents of arrows, Achyuta cut off his second bow; then he took up a third which, too, the Lord sundered.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3033,6 +3033,11 @@ Beaten by those torrents of arrows, Achyuta cut off his second bow; then he took
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Parigha, Pattisa, Sula, Shield, Sword, Sakti or Tomara, whatever weapon he took up was cut to pieces by Hari.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3112,11 +3117,6 @@ Beaten by those torrents of arrows, Achyuta cut off his second bow; then he took
 हीगॆ रुक्मियु परिघ, पट्टिश, शूल, कत्ति-गुराणि, शक्ति तोमर मॊदलाद शस्त्रगळन्नु ऎत्तिकॊळ्ळुत्तिद्दन्तॆये अवॆल्लवन्नू प्रहरिसुव मॊदले भगवन्तनु कत्तरिसि हाकिदनु. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Parigha, Pattisa, Sula, Shield, Sword, Sakti or Tomara, whatever weapon he took up was cut to pieces by Hari.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3126,6 +3126,11 @@ Parigha, Pattisa, Sula, Shield, Sword, Sakti or Tomara, whatever weapon he took 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then he sprang down from his chariot with drawn sword, and bent on putting an end to Krishna, in rage ran up to Him, even like a moth that runs against fire.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3196,11 +3201,6 @@ Parigha, Pattisa, Sula, Shield, Sword, Sakti or Tomara, whatever weapon he took 
 आग रुक्मियु अत्यन्त क्रुद्धनागि कैयल्लि, खड्गवन्नु हिडिदुकॊण्डु रथदिन्द धुमुकि कृष्णनन्नु कॊन्दुबिडबेकॆम्ब छलदिन्द पतङ्गद हुळुवु बॆङ्किय कडॆगॆ रभसदिन्द धाविसुवन्तॆ श्रीकृष्णन कडॆगॆ नुग्गिदनु. ॥30॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then he sprang down from his chariot with drawn sword, and bent on putting an end to Krishna, in rage ran up to Him, even like a moth that runs against fire.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3210,6 +3210,11 @@ Then he sprang down from his chariot with drawn sword, and bent on putting an en
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+As he came on to attack, Krishna with His arrows cut to small pieces his sword and shield, snatched up His own keen-edged sword and proceeded to strike at Rukmi.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3261,11 +3266,6 @@ Then he sprang down from his chariot with drawn sword, and bent on putting an en
 रुक्मियु तन्न मेलॆ बीळलु रभसदिन्द मुन्नुग्गुत्तिरुवुदन्नु नोडिद भगवन्तनु तन्न बाणगळिन्द कत्ति-गुराणिगळन्नु नुच्चुनूरागिसिदनु हागू अवनन्नु कॊन्दे बिडलु कैयल्लि खड्गवन्नॆत्तिकॊण्डनु. ॥31॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-As he came on to attack, Krishna with His arrows cut to small pieces his sword and shield, snatched up His own keen-edged sword and proceeded to strike at Rukmi.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3275,6 +3275,11 @@ As he came on to attack, Krishna with His arrows cut to small pieces his sword a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Seeing His preparation to strike her brother, the good-natured Rukmini confused with fear fell pitifully on the feet of the Lord and said:—
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3364,11 +3369,6 @@ As he came on to attack, Krishna with His arrows cut to small pieces his sword a
 भगवन्तनु तन्न अण्णनाद रुक्मियन्नु कॊन्देबिडुवनॆन्दु नोडिद रुक्मिणियु भयदिन्द कळवळगॊण्डु प्रियतमनाद भगवान् श्रीकृष्णन चरणगळल्लि बिद्दु करुणास्वरदिन्द इन्तॆन्दळु. ॥32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Seeing His preparation to strike her brother, the good-natured Rukmini confused with fear fell pitifully on the feet of the Lord and said:—
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -3386,6 +3386,11 @@ Seeing His preparation to strike her brother, the good-natured Rukmini confused 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“O Lord of Yogas, of unlimited nature, O God of gods, protector of the Universe, be pleased not to kill, O good one, my brother, O Lord of long arms”. Sri Suka said:— (1. Pleading thus in pitiful tones, helpless as she felt, she took hold of the feet of Krishna, the Lord of the world, in order to save her brother.)
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3494,11 +3499,6 @@ Seeing His preparation to strike her brother, the good-natured Rukmini confused 
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-“O Lord of Yogas, of unlimited nature, O God of gods, protector of the Universe, be pleased not to kill, O good one, my brother, O Lord of long arms”. Sri Suka said:— (1. Pleading thus in pitiful tones, helpless as she felt, she took hold of the feet of Krishna, the Lord of the world, in order to save her brother.)
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^२०]: धर्मज्ञ
@@ -3519,6 +3519,11 @@ Seeing His preparation to strike her brother, the good-natured Rukmini confused 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+His feet being embraced by her who was trembling with fear, whose mouth was parched up with grief and throat choked, her gold necklace falling down in her anxious fear, the merciful Lord desisted from the act.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3618,11 +3623,6 @@ Seeing His preparation to strike her brother, the good-natured Rukmini confused 
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! आ समयदल्लि रुक्मिणिय ऒन्दॊन्दु अवयवगळू भयदिन्द नडुगुत्तिद्दवु. शोक हॆच्चळदिन्द मुखवु बाडि, गण्टलु ऒणगिहोगित्तु. कातुरळाद आकॆय कॊरळिन स्वर्णहारवु कॆळगॆ बिद्दुबिट्टितु. इदे स्थितियल्लि भगवन्तन चरणगळन्नु हिडिदुकॊण्डिद्दळु. परम दयाळुवाद भगवन्तनु भयगॊण्डिरुव आकॆयन्नु नोडि रुक्मियन्नु कॊल्लुव विचारवन्नु बिट्टुबिट्टनु. ॥34॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-His feet being embraced by her who was trembling with fear, whose mouth was parched up with grief and throat choked, her gold necklace falling down in her anxious fear, the merciful Lord desisted from the act.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3634,6 +3634,11 @@ His feet being embraced by her who was trembling with fear, whose mouth was parc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He tied him with a piece of cloth (to His chariot) and deformed the ill-behaved Rukmi, by cutting off his locks and moustache: meanwhile the Yadava warriors pressed with wonderful skill and routed the enemy's army, just as elephants may trample down a lotus-bed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3747,11 +3752,6 @@ Lord Kṛṣṇa used His same sharp sword to give the wicked Rukmī a peculiar 
 हीगिद्दरू रुक्मियु कृष्णन कुरितु प्रतीकार माडुवुदन्नु बिडलिल्ल. आग भगवान् श्रीकृष्णनु अवन वल्लियिन्दले अवनन्नु कट्टि गड्ड-मीसॆ-तलॆगूदलु अल्लल्लि बोळिसि कुरूपगॊळिसिदनु. अष्टरल्लि यादववीररु शत्रु सैन्यवॆल्लवन्नू आनॆयु कमलवनवन्नु ध्वंसमाडुवन्तॆ निर्नाममाडिदरु. ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He tied him with a piece of cloth (to His chariot) and deformed the ill-behaved Rukmi, by cutting off his locks and moustache: meanwhile the Yadava warriors pressed with wonderful skill and routed the enemy's army, just as elephants may trample down a lotus-bed.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3762,6 +3762,11 @@ He tied him with a piece of cloth (to His chariot) and deformed the ill-behaved 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Getting to the presence of Krishna, there they saw Rukmi in that plight, almost killed, and the Lord Sankarshana, full of compasion, untied him and said to Krishna.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3869,11 +3874,6 @@ _________________
 मत्तॆ अवरु मरळि श्रीकृष्णन बळिगॆ बन्दु नोडुत्तारॆ रुक्मियु बट्टॆयिन्द कट्टल्पट्टु, हत प्रायनागिबिद्दिद्दनु. अवनन्नु नोडिद भगवान् बलरामनिगॆ दयॆ उण्टागि, अवन बन्धवन्नु बिडिसि श्रीकृष्णनल्लि हेळिदनु - ॥36॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Getting to the presence of Krishna, there they saw Rukmi in that plight, almost killed, and the Lord Sankarshana, full of compasion, untied him and said to Krishna.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3883,6 +3883,11 @@ Getting to the presence of Krishna, there they saw Rukmi in that plight, almost 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Krishna, Thou hast done a bad thing of which we should be ashamed (it is horrifying to us) to cut off the moustache and the hair: and to deform a friend is really killing him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3982,11 +3987,6 @@ Omniscient Balarāma knew that Rukmī was the guilty party, but to encourage the
 कृष्ण! नीनु माडिदुदु सरियल्ल. इन्तह निन्दित कार्यवू नम्मन्तहवरिगॆ योग्यवल्ल. तम्म सम्बन्धिकर गड्ड-मीसॆ बोळिसि विरूपगॊळिसुवुदु ऒन्दु रीतियिन्द वधॆयॆ आगिदॆ. ॥37॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Krishna, Thou hast done a bad thing of which we should be ashamed (it is horrifying to us) to cut off the moustache and the hair: and to deform a friend is really killing him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3996,6 +3996,11 @@ Krishna, Thou hast done a bad thing of which we should be ashamed (it is horrify
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O good lady, grieved to see thy brother thus deformed, thou shouldst not think ill of us: no other person is the author of one's misery or happiness: for every man eats the fruit of his own action.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4105,11 +4110,6 @@ Krishna, Thou hast done a bad thing of which we should be ashamed (it is horrify
 बळिक बल रामनु रुक्मिणियन्नु सम्बोधिसि हेळिदनु - साध्विये! श्रीकृष्णनु निन्नण्णनन्नु विरूपगॊळिसिदनॆन्दु नम्म कुरितु नीनु दोषवॆणिसबेड. एकॆन्दरॆ, जीवनिगॆ सुख-दुःखगळन्नु कॊडुववनु बेरॆयारू आगिरदॆ तन्न कर्मगळन्ने भोगिसबेकागुत्तदॆ. ॥38॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O good lady, grieved to see thy brother thus deformed, thou shouldst not think ill of us: no other person is the author of one's misery or happiness: for every man eats the fruit of his own action.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4119,6 +4119,11 @@ O good lady, grieved to see thy brother thus deformed, thou shouldst not think i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Even though he deserves it for his offence, a kinsman is not fit to be killed by his kinsman: he should be abandoned. Why kill him again when he is already killed by his own fault?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4237,11 +4242,6 @@ To further encourage Lady Rukmiṇī, Balarāma again emphasizes that Kṛṣṇ
 ईग श्रीकृष्णनन्नु सम्बोधिसि हेळुत्तानॆ - कृष्णा! नम्म सम्बन्धियु वधार्हवाद अपराधवन्ने माडिद्दरू नावु अवनन्नु वधिसबारदु. अवनन्नु बिट्टिबिडबेकु. अवनादरो तन्न दोषदिन्दले सत्तुहोगिरुवनु. अन्तहवनन्नु पुनः सायिसलु होगुवुदे? ॥39॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Even though he deserves it for his offence, a kinsman is not fit to be killed by his kinsman: he should be abandoned. Why kill him again when he is already killed by his own fault?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4251,6 +4251,11 @@ Even though he deserves it for his offence, a kinsman is not fit to be killed by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+It is a righteous duty ordained for Kshatriyas by Prajapati that even a brother may kill his own brother: then what else could be more frightful?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4361,11 +4366,6 @@ Lord Balarāma, in the interest of fairness, is giving a complete analysis of th
 मत्तॆ रुक्मिणिगॆ हेळुत्तानॆ साध्विमणिये! धर्मरक्षणॆगागि क्षत्रियनादवनु तन्न सोदरनन्ने कॊल्लबेकागुत्तदॆ. ब्रह्मने क्षत्रियरिगॆ ई धर्मवन्नु विधिसिद्दानॆ. अदक्कागि ई क्षत्रियधर्मवु अत्यन्त घोरवागिदॆ. ॥40॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-It is a righteous duty ordained for Kshatriyas by Prajapati that even a brother may kill his own brother: then what else could be more frightful?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4375,6 +4375,11 @@ It is a righteous duty ordained for Kshatriyas by Prajapati that even a brother 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+For the sake of a kingdom, land, wealth, women, honour, reputation and power, or for some other cause, the proud Kshatriyas, blinded by their fortune, do violence to their own relations.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4494,11 +4499,6 @@ Lord Kṛṣṇa was originally meant to marry Rukmiṇī. All along this was th
 पुनः श्रीकृष्णनल्लि हेळिदनु तम्म! धनमददिन्द अन्धराद दुरहङ्कारिगळु राज्य, भूमि, धन, स्त्री, मान, तेजस्सु इवुगळिन्दलो अथवा बेरॆ यावुदे कारणदिन्द तन्न बन्धुगळन्ने तिरस्करिसुत्तारॆ. ॥41॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-For the sake of a kingdom, land, wealth, women, honour, reputation and power, or for some other cause, the proud Kshatriyas, blinded by their fortune, do violence to their own relations.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4508,6 +4508,11 @@ For the sake of a kingdom, land, wealth, women, honour, reputation and power, or
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+(Turning to Rukmini) This is a crooked view on thy part that thou like an ignorant man carest for the welfare of those that think evil and for the ruin of those that are well-wishers.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4589,11 +4594,6 @@ For the sake of a kingdom, land, wealth, women, honour, reputation and power, or
 रुक्मिणिय बळि हेळुत्तानॆ - साध्वि! निन्न बन्धुगळु समस्त प्राणिगळ विषयदल्लि दुर्भावनॆयन्निट्टुकॊण्डिरुवरु. नावु अवरिगॆ ऒळ्ळॆयदागलॆन्दे ई शिक्षॆयन्नु विधिसिद्देवॆ. इदन्नु नीनु अज्ञानिगळन्तॆ अमङ्गळवॆन्दु भाविसबेड. ॥42॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-(Turning to Rukmini) This is a crooked view on thy part that thou like an ignorant man carest for the welfare of those that think evil and for the ruin of those that are well-wishers.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4603,6 +4603,11 @@ For the sake of a kingdom, land, wealth, women, honour, reputation and power, or
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+For men who indentify Atman with the body, the Lord's *maya* institutes this self-delusion as "Some are friends, some enemies and some indifferent persons".
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4702,11 +4707,6 @@ For the sake of a kingdom, land, wealth, women, honour, reputation and power, or
 देवि! भगवन्तन मायॆयिन्द मोहितरागि देहवन्ने आत्मनॆन्दु तिळिदवरिगॆ इवनु मित्रनु, इवनु शत्रुवु, इवनु उदासीन इन्तह आत्ममोह उण्टागुत्तदॆ. ॥43॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-For men who indentify Atman with the body, the Lord's *maya* institutes this self-delusion as "Some are friends, some enemies and some indifferent persons".
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4716,6 +4716,11 @@ For men who indentify Atman with the body, the Lord's *maya* institutes this sel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The pure Atman in all creatures is but one though perceived by the ignorant as many and different like lights or the sky.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4836,11 +4841,6 @@ bhūteṣu ca tathā pumān*
 समस्त देहधारिगळ आत्मवु ऒन्दे आगिदॆ. अदक्कॆ मायॆय याव सम्बन्धवू इल्ल. नीरु, घट मुन्तादवुगळ भेददिन्द ऒन्दे आगिरुव सूर्य, चन्द्ररे मॊदलाद प्रकाशमान पदार्थगळु मत्तु आकाशवु भिन्न-भिन्नवागि कण्डुबरुवन्तॆ मूर्खजनरु शरीर भेददिन्द आत्मनल्लि भेदवन्नु भाविसुत्तारॆ. ॥44॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The pure Atman in all creatures is but one though perceived by the ignorant as many and different like lights or the sky.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4850,6 +4850,11 @@ The pure Atman in all creatures is but one though perceived by the ignorant as m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+This body has a beginning and an end, being made of substance or matter, i. e., Panchabhutas, the senses, the controlling deities, all projected on Atman through Avidya (ignorance), and it throws the Jiva (whom it invests) into the cycle of births and deaths.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4967,11 +4972,6 @@ The material body, composed of various material qualities, elements and so on, a
 ई शरीरवु आदि-अन्त्यवुळ्ळद्दु. पञ्चभूतगळु, पञ्च प्राणगळु, पञ्चतन्मात्रॆगळु, मत्तु त्रिगुणगळे इदर स्वरूपवागिदॆ. आत्मनल्लिरुव अज्ञानदिन्दले ई शरीर कल्पितवागिदॆ. अदन्ने ‘नानु-नन्नदु’ ऎन्दु तिळिदु हुट्टु-साविन संसार चक्रदल्लि बीळुत्तानॆ. ॥45॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-This body has a beginning and an end, being made of substance or matter, i. e., Panchabhutas, the senses, the controlling deities, all projected on Atman through Avidya (ignorance), and it throws the Jiva (whom it invests) into the cycle of births and deaths.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4981,6 +4981,11 @@ This body has a beginning and an end, being made of substance or matter, i. e., 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O virtuous child, Atman is not joined to, or separated from, another thing, for a second thing does not at all exist. And Atman is the cause of the idea referring to that (substance, senses, etc.,) just as the perception of the sun is by means of the eye and the colour, of which (both) the one sun is the cause, (just as there is no joining to, or separation from, the sun of the eye and the colour which are nothing but the sun).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5090,11 +5095,6 @@ Besides its given meaning, the word *ātmanaḥ* in this verse may indicate the 
 साध्वि! नेत्र मत्तु रूप ऎरडू सूर्यनिन्द प्रकाशिसुत्तवॆ. सूर्यने अवुगळ कारणनागिद्दानॆ. अदरिन्द सूर्यनॊन्दिगॆ नेत्र मत्तु रूप इवुगळ संयोग-वियोग ऎन्दू आगुवुदिल्ल. हीगॆये समस्त प्रपञ्चद अस्तित्ववु आत्मन अस्तित्वद कारणदिन्दले कण्डुबरुत्तदॆ. समस्त प्रपञ्चद प्रकाशवु आत्मवे आगिदॆ. हागिरुवाग आत्मनॊन्दिगॆ बेरॆ असत् पदार्थगळ संयोग-वियोग हेगागबल्लदु? ॥46॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O virtuous child, Atman is not joined to, or separated from, another thing, for a second thing does not at all exist. And Atman is the cause of the idea referring to that (substance, senses, etc.,) just as the perception of the sun is by means of the eye and the colour, of which (both) the one sun is the cause, (just as there is no joining to, or separation from, the sun of the eye and the colour which are nothing but the sun).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5104,6 +5104,11 @@ O virtuous child, Atman is not joined to, or separated from, another thing, for 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Birth and other changes pertain to the body and not at all to Atman, just as only the digits, not the Moon, may be said to be born and only the digit called Kuhu, not the Moon, may be said to vanish.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5201,11 +5206,6 @@ Lord Balarāma here explains how the conditioned souls identify with the body an
 
 हुट्टुवुदु, इरुवुदु, बॆळॆयुवुदु, बदलागुवुदु, कुग्गुवुदु, सायुवुदु - ई विकारगळॆल्लवू शरीरद्दागिरुत्तवॆ, आत्मनदल्ल. कृष्णपक्षदल्लि चन्द्रन कलॆगळद्दे क्षयवागुत्तदॆ, चन्द्रनद्दल्ल. आदरॆ अमावास्यॆय दिन जनरु व्यवहारदल्लि चन्द्रनदे क्षयवायितॆन्दु हेळुत्ता-केळुत्ता इरुत्तारॆ. हागॆये हुट्टु-सावु मुन्ताद विकारगळॆल्लवू शरीरद्दे आगिरुत्तवॆ. आदरॆ जनरु भ्रमॆयिन्द आत्मनदे ऎन्दु भाविसुत्तारॆ. ॥47॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Birth and other changes pertain to the body and not at all to Atman, just as only the digits, not the Moon, may be said to be born and only the digit called Kuhu, not the Moon, may be said to vanish.
 </details>
 </details>
 
@@ -5356,6 +5356,13 @@ svapne ’narthāgamo yathā*
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau (vv. 48–49)</summary>
+
+Just as a sleeping man seems in a dream to have an experience of his own self, of certain objects and of the effect thereof, though nothing really exists, so does an ignorant man experience objects in) Samsara.
+
+O young lady of sweet smiles, therefore do thou by dint of true knowledge shake off thy sorrow engendered by ignorance that deludes and dries thee up, and get over thy anxiety (set thy heart at rest).
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्मादज्ञानजं शोकमात्म[^m58]शोषविमोहनम्।  
@@ -5457,13 +5464,6 @@ Lord Balarāma reminds Śrīmatī Rukmiṇī that she is the eternal goddess of 
 अदक्कागि साध्विये! अज्ञानदिन्द उण्टाद ई शोकवन्नु त्यजिसु. अदु अन्तःकरणवन्नु शोषिसिबिडुत्तदॆ; मोहितगॊळिसुत्तदॆ. आदुदरिन्द ई शोकवन्नु बिट्टु नीनु निन्न स्वरूपदल्लि स्थितनागु. ॥49॥
 </details>
 </details>
-
-<details><summary>Subba Rau (vv. 48–49)</summary>
-
-Just as a sleeping man seems in a dream to have an experience of his own self, of certain objects and of the effect thereof, though nothing really exists, so does an ignorant man experience objects in) Samsara.
-
-O young lady of sweet smiles, therefore do thou by dint of true knowledge shake off thy sorrow engendered by ignorance that deludes and dries thee up, and get over thy anxiety (set thy heart at rest).
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -5481,6 +5481,11 @@ O young lady of sweet smiles, therefore do thou by dint of true knowledge shake 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:—Thus enlightened by the Almighty Rama, young Rukmini got over her anxiety and made her own heart peaceful through reason.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5574,11 +5579,6 @@ O young lady of sweet smiles, therefore do thou by dint of true knowledge shake 
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! बलरामनु ई प्रकारवागि समजायिसिदाग परम सुन्दरियाद रुक्मिणियु तन्न मनस्सन्नु सान्त्वन गॊळिसि विवेक बुद्धियिन्द अदन्नु समाधान गॊळिसिदळु. ॥50॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:—Thus enlightened by the Almighty Rama, young Rukmini got over her anxiety and made her own heart peaceful through reason.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5588,6 +5588,11 @@ Sri Suka said:—Thus enlightened by the Almighty Rama, young Rukmini got over h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Left to escape with life, yet deprived of his glory and strength by the enemies, brooding over how he was deformed and humiliated and all his plans and fancies rendered futile, [he built a new and large city called Bhojakata for his residence]!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5679,11 +5684,6 @@ Sri Suka said:—Thus enlightened by the Almighty Rama, young Rukmini got over h
 रुक्मिय सैन्य मत्तु तेजवु नाशवागि होगित्तु. केवल प्राणगळु उळिदिद्दवु. अवन मनस्सिन ऎल्ल आसॆ आकाङ्क्षॆगळु व्यर्थवागि होगिद्दवु. शत्रुगळु अवनन्नु अवमानितगॊळिसि बिट्टुबिट्टिद्दरु. तन्नन्नु विरूपगॊळिसिद कष्टदायक स्मृतियन्नु अवनिन्द मरॆयलागलिल्ल. ॥51॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Left to escape with life, yet deprived of his glory and strength by the enemies, brooding over how he was deformed and humiliated and all his plans and fancies rendered futile, [he built a new and large city called Bhojakata for his residence]!
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5694,6 +5694,11 @@ Left to escape with life, yet deprived of his glory and strength by the enemies,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having previously taken the vow that without killing the wicked Krishna and recovering his younger sister, he would not enter Kundina, he dwelt, in that revengeful state of mind, there (in the newly built city).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5827,11 +5832,6 @@ _________________
 ‘दुर्बुद्धियाद कृष्णनन्नु कॊल्लदॆ, तङ्गियन्नु मरळि तरदॆ कुण्डिनपुरवन्नु प्रवेशिसुवुदिल्ल’ ऎन्दु अवनु हिन्दॆये प्रतिज्ञॆ माडिद्दनु. आद्दरिन्द अवनु भोजकट ऎम्ब नगरवन्नु निर्मिसिकॊण्डु, अल्लिये क्रुद्धनागि इरतॊडगिदनु. ॥52॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having previously taken the vow that without killing the wicked Krishna and recovering his younger sister, he would not enter Kundina, he dwelt, in that revengeful state of mind, there (in the newly built city).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5841,6 +5841,11 @@ Having previously taken the vow that without killing the wicked Krishna and reco
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O best of Kurus, having thus vanquished the resisting kings and brought the daughter of Bhishmaka to His own city, the glorious Krishna married her according to sastras.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5907,11 +5912,6 @@ Having previously taken the vow that without killing the wicked Krishna and reco
 परीक्षितने! भगवान् श्रीकृष्णनु हीगॆ ऎल्ल राजरन्नु गॆद्दुकॊण्डु रुक्मिणियन्नु द्वारकॆगॆ करॆतन्दु आकॆयन्नु विधिपूर्वकवागि विवाहवादनु. ॥53॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O best of Kurus, having thus vanquished the resisting kings and brought the daughter of Bhishmaka to His own city, the glorious Krishna married her according to sastras.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5921,6 +5921,11 @@ O best of Kurus, having thus vanquished the resisting kings and brought the daug
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Great was the festivity then in the city of Yadus, in every house, of the citizens whose devotion to Krishna, the Lord of Yadus, was absolute and unmixed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6013,11 +6018,6 @@ _________________
 राजेन्द्रने! यदुपतियाद श्रीकृष्णनल्लि अनन्यवाद प्रेमवन्नु इरिसिकॊण्डिद्द द्वारकानगरद निवासिगळ मनॆ-मनॆगळल्लि श्रीकृष्णन विवाहोत्सववन्नु आचरिसिदरु. ॥54॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Great was the festivity then in the city of Yadus, in every house, of the citizens whose devotion to Krishna, the Lord of Yadus, was absolute and unmixed.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6027,6 +6027,11 @@ Great was the festivity then in the city of Yadus, in every house, of the citize
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Men and women were highly rejoiced; and, adorned with ear-rings of highly wrought jewels, they brought their presents to the bride and the bridegroom attired in fine bridal dress.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6121,11 +6126,6 @@ Great was the festivity then in the city of Yadus, in every house, of the citize
 जग जगिसुव रत्नद कुण्डलगळन्नु धरिसिद्द अल्लिय नर-नारियरु श्रीकृष्ण-रुक्मिणियर विवाह महोत्सवदिन्द आनन्द भरितरागि चित्र-विचित्रवाद वस्त्रगळन्नु धरिसिद्द वधू-वररिगॆ नानाविधवाद काणिकॆ - उडुगॊरॆगळन्नु तन्दॊप्पिसिदरु. ॥55॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Men and women were highly rejoiced; and, adorned with ear-rings of highly wrought jewels, they brought their presents to the bride and the bridegroom attired in fine bridal dress.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6137,6 +6137,11 @@ Men and women were highly rejoiced; and, adorned with ear-rings of highly wrough
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+That city of Vrishnis shone in great splendour with the flags raised in honour of Indra, picturesque wreaths, cloths and festoons of jewels, with auspicious arrangements at every door, such as Purnakumbhas, with lights and burning Aguru.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6269,11 +6274,6 @@ Men and women were highly rejoiced; and, adorned with ear-rings of highly wrough
 आ समयदल्लि द्वारकापट्टणवु अपूर्ववाद शोभॆयिन्द बॆळगुत्तिद्दितु. ऎत्तरवाद इन्द्रध्वजगळु ऎल्लॆडॆयल्लियू हाराडुत्तिद्दवु. हलवु बण्णद पुष्पहारगळ, वस्त्रगळ मत्तु मणिगळ तोरणगळिन्द पट्टणवु समलङ्कृतवागित्तु. प्रति मनॆय बागिलुगळल्लियू अरळु, गरिकॆ, हूवु मॊदलाद मङ्गळ द्रव्यगळन्नु पूर्ण कुम्भगळन्नु इरिसिद्दरु. अगरु-धूपगळिन्दलू, सालुदीपगळिन्दलू अल्लिय शोभॆयु विलक्षणवागित्तु. ॥56॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-That city of Vrishnis shone in great splendour with the flags raised in honour of Indra, picturesque wreaths, cloths and festoons of jewels, with auspicious arrangements at every door, such as Purnakumbhas, with lights and burning Aguru.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6283,6 +6283,11 @@ That city of Vrishnis shone in great splendour with the flags raised in honour o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With proud and youthful elephants that meddled with the plantain and areca palm trees set up in decoration at the entrances and with the roads and streets sprinkled with water and kept without dust, the city was most charming to see.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6386,11 +6391,6 @@ That city of Vrishnis shone in great splendour with the flags raised in honour o
 विवाहक्कॆ आह्वानिसल्पट्ट मित्रराजर मत्तगजगळ मदोदकदिन्द अल्लिय बीदिगळु तॊय्दु होगिद्दवु. बागिलुगळु सारिसल्पट्टु बाळॆय कम्बगळिन्दलू, हॊम्बाळॆगळिन्दलू, अलङ्करिसल्पट्टु अत्यन्त शोभायमानवागि काणुत्तिद्दवु. ॥57॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With proud and youthful elephants that meddled with the plantain and areca palm trees set up in decoration at the entrances and with the roads and streets sprinkled with water and kept without dust, the city was most charming to see.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6400,6 +6400,11 @@ With proud and youthful elephants that meddled with the plantain and areca palm 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Kurus, Srinjayas, Kekayas, Vidarbhas, Yadus and Kuntis were rejoiced as they met one another, while busily going about the festive arrangements.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6515,11 +6520,6 @@ With proud and youthful elephants that meddled with the plantain and areca palm 
 आ विवाहमहोत्सव सन्दर्भदल्लि सम्भ्रमदिन्द ओडाडुत्तिद्दवरल्लि कुरु-सृञ्जय-केकय-विदर्भ-यदु मत्तु कुन्तीदेशद अरसरू प्रजॆगळू परस्परवागि मातनाडिकॊळ्ळुत्ता आनन्द तुन्दिलरागिद्दरु. ॥58॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Kurus, Srinjayas, Kekayas, Vidarbhas, Yadus and Kuntis were rejoiced as they met one another, while busily going about the festive arrangements.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6529,6 +6529,11 @@ Kurus, Srinjayas, Kekayas, Vidarbhas, Yadus and Kuntis were rejoiced as they met
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Princes and princesses were filled with great astonishment to hear people sing how Krishna skilfully brought away Rukmini.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6603,11 +6608,6 @@ Kurus, Srinjayas, Kekayas, Vidarbhas, Yadus and Kuntis were rejoiced as they met
 अल्लल्लि गायकरु रुक्मिणीहरण प्रसङ्गवन्नु मधुरवागि गायन माडुत्तिद्दरु. इदन्नु केळिद राजरू मत्तु राजकन्यॆयरू अत्यन्त विस्मितरादरु. ॥59॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Princes and princesses were filled with great astonishment to hear people sing how Krishna skilfully brought away Rukmini.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6617,6 +6617,11 @@ Princes and princesses were filled with great astonishment to hear people sing h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O king, in Dwaraka, great was the rejoicing among the citizens to see Krishna, the Lord of Lakshmi, (now) joined to Rukmini who was Lakshmi herself.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6725,10 +6730,5 @@ Princes and princesses were filled with great astonishment to hear people sing h
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे  
 रुक्मिण्युद्वाहोत्सवो नाम चतुःपञ्चाशत्तमोऽध्यायः ॥54॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-O king, in Dwaraka, great was the rejoicing among the citizens to see Krishna, the Lord of Lakshmi, (now) joined to Rukmini who was Lakshmi herself.
 </details>
 </details>

@@ -48,6 +48,11 @@ Through Krishna's grace prosperity attends Kuchela.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Thus conversing with the great brahmins Hari, who knows the mind of all beings, smilingly, said to him.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स इत्थं [^m1]द्विजमुख्येन सह सङ्कथयन् हरिः।  
@@ -124,11 +129,6 @@ Kṛṣṇa glanced toward the bundle hidden inside His friend’s garment, tell
 Although Lord Kṛṣṇa is Bhagavān, the supreme, independent Lord, He is always pleased to reciprocate with those who are *priya,* His cherished servants. As the indulgent patron of the *brāhmaṇa* class, He especially enjoys favoring *brāhmaṇas* who are additionally qualified by unconditional devotion to Him.
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— Thus conversing with the great brahmins Hari, who knows the mind of all beings, smilingly, said to him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -138,6 +138,11 @@ Sri Suka said:— Thus conversing with the great brahmins Hari, who knows the mi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Krishna, the Almighty Lord, kind to brahmins, laughed at, joked with, his beloved brahmin and looked with eyes brimming with affection;—the Lord (who is the one goal for the righteous) said:-
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -215,11 +220,6 @@ _________________
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Krishna, the Almighty Lord, kind to brahmins, laughed at, joked with, his beloved brahmin and looked with eyes brimming with affection;—the Lord (who is the one goal for the righteous) said:-
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^३७]: पृथुक-ग्रन्थि-निरीक्षणेनोपलक्षितः प्रहसन् मम प्रजावत्या
@@ -240,6 +240,11 @@ Krishna, the Almighty Lord, kind to brahmins, laughed at, joked with, his belove
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord said:— "What present hast thou, O brahmin, brought from thy house? Even the little offered by the devoted with real love is indeed a great deal to Me; even the great deal offered by one destitute of devotion, does not gain My pleasure.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -336,11 +341,6 @@ Krishna, the Almighty Lord, kind to brahmins, laughed at, joked with, his belove
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-The Lord said:— "What present hast thou, O brahmin, brought from thy house? Even the little offered by the devoted with real love is indeed a great deal to Me; even the great deal offered by one destitute of devotion, does not gain My pleasure.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^३८]: किं तत्-कथय देहीति वा शेषः।
@@ -354,6 +354,11 @@ The Lord said:— "What present hast thou, O brahmin, brought from thy house? Ev
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"I accept whatever is devoutly offered, whether leaves, flowers, fruit or water, by that man of pure mind who cherishes devotion to Me."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -440,11 +445,6 @@ Someone might then question the Lord, “So, will You refuse an offering made to
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-"I accept whatever is devoutly offered, whether leaves, flowers, fruit or water, by that man of pure mind who cherishes devotion to Me."
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^३९]: अत्र तोयस्य पेयत्वेऽप्य् अशनोक्तिस् तद् एकाहारत्व-विवक्षया
@@ -459,6 +459,11 @@ Someone might then question the Lord, “So, will You refuse an offering made to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Though he was told, the brahmin was ashamed to give the Lord of Sri the handful of Prithuka (fried rice) and only looked down-faced.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -529,11 +534,6 @@ According to Ācārya Viśvanātha Cakravartī, the description here of Kṛṣ�
 ॥ ५ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Though he was told, the brahmin was ashamed to give the Lord of Sri the handful of Prithuka (fried rice) and only looked down-faced.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -543,6 +543,11 @@ Though he was told, the brahmin was ashamed to give the Lord of Sri the handful 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord, who directly sees the mind of all beings, knew the cause of his visit and thought thus, "never before he resorted to Me, desirous of fortune.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -664,11 +669,6 @@ In response to this point, a distinction must be made between two kinds of renou
 ॥ ७ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord, who directly sees the mind of all beings, knew the cause of his visit and thought thus, "never before he resorted to Me, desirous of fortune.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -678,6 +678,11 @@ The Lord, who directly sees the mind of all beings, knew the cause of his visit 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"My friend has come to Me for the sake of pleasing his chaste and devoted wife, so I shall bestow on him a fortune which celestials may hardly command."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -748,11 +753,6 @@ The Lord, who directly sees the mind of all beings, knew the cause of his visit 
 परीक्षित्! भगवान् श्रीकृष्णके ऐसा कहनेपर भी उन ब्राह्मणदेवताने लज्जावश उन लक्ष्मीपतिको वे चार मुट्ठी चिउड़े नहीं दिये। उन्होंने संकोचसे अपना मुँह नीचे कर लिया था। परीक्षित्! भगवान् श्रीकृष्ण समस्त प्राणियोंके हृदयका एक-एक संकल्प और उनका अभाव भी जानते हैं। उन्होंने ब्राह्मणके आनेका कारण, उनके हृदयकी बात जान ली। अब वे विचार करने लगे कि ‘एक तो यह मेरा प्यारा सखा है, दूसरे इसने पहले कभी लक्ष्मीकी कामनासे मेरा भजन नहीं किया है। इस समय यह अपनी पतिव्रता पत्नीको प्रसन्न करनेके लिये उसीके आग्रहसे यहाँ आया है। अब मैं इसे ऐसी सम्पत्ति दूँगा, जो देवताओंके लिये भी अत्यन्त दुर्लभ है’॥ ५—७॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"My friend has come to Me for the sake of pleasing his chaste and devoted wife, so I shall bestow on him a fortune which celestials may hardly command."
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -762,6 +762,11 @@ The Lord, who directly sees the mind of all beings, knew the cause of his visit 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having thus considered, Krishna Himself took from under the clothes of the brahmin the Prithuka tied up in a rag, saying, "what is this.?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -848,11 +853,6 @@ The Lord, who directly sees the mind of all beings, knew the cause of his visit 
 भगवान् श्रीकृष्णनु हीगॆ विचारमाडि अवन कङ्कुळल्लिद्द अवलक्किय बट्टॆगण्टन्नु ‘इदेनिदु?’ ऎन्दु हेळुत्ता कसिदुकॊण्डनु. ॥8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having thus considered, Krishna Himself took from under the clothes of the brahmin the Prithuka tied up in a rag, saying, "what is this.?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -862,6 +862,11 @@ Having thus considered, Krishna Himself took from under the clothes of the brahm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Here thou hast brought what is most liked by Me, O friend; these grains of Prithuka, O dear one, please Me wholly"
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -941,11 +946,6 @@ Having thus considered, Krishna Himself took from under the clothes of the brahm
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-"Here thou hast brought what is most liked by Me, O friend; these grains of Prithuka, O dear one, please Me wholly"
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^४०]: अस्य अस्मै । यद् वा, तत्-पत्नी-प्रप्रीत्य् अर्थम् एव दानेन
@@ -961,6 +961,11 @@ Having thus considered, Krishna Himself took from under the clothes of the brahm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Speaking thus, He ate one handful and took another to eat; meanwhile Lakshmi (Rukmini) (quickly) took hold of the Lord's hand, claiming it for herself.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1071,11 +1076,6 @@ Queen Rukmiṇī took hold of Kṛṣṇa’s hand to prevent Him from eating an
 हीगॆ हेळि श्रीकृष्णनु अदरल्लि ऒन्दु मुष्टि अवलक्कियन्नु तॆगॆदु तिन्दुबिट्टनु मत्तु इन्नॊन्दु मुष्टियन्नु ऎत्तिकॊण्डाग साक्षात् लक्ष्मीदेवियाद रुक्मिणीयु भगवान् श्रीकृष्णन कैयन्नु हिडिदुकॊण्डळु. एकॆन्दरॆ, आकॆयु एकमात्र भगवन्तनल्ले परायणळागिद्दळु. अवनन्नु बिट्टु बेरॆल्लिगू होगलारळु. ॥10॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Speaking thus, He ate one handful and took another to eat; meanwhile Lakshmi (Rukmini) (quickly) took hold of the Lord's hand, claiming it for herself.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1085,6 +1085,11 @@ Speaking thus, He ate one handful and took another to eat; meanwhile Lakshmi (Ru
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+This is enough, O Lord of all, for a man to attain all prosperity, either in this or in the other world, and this is sufficient to please Thee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1167,11 +1172,6 @@ Speaking thus, He ate one handful and took another to eat; meanwhile Lakshmi (Ru
 रुक्मिणियु हेळिदळु — विश्वात्मने! साकु, साकु! मनुष्यनिगॆ ई लोकदल्लि हागू परलोकदल्लि समस्त सम्पत्स मृद्धियन्नु हॊन्दलु नीनु तिन्दिरुव ई ऒन्दु मुष्टि अवलक्किये हॆच्चागिदॆ. एकॆन्दरॆ, इष्टरिन्दले नीनु सन्तुष्टनागिरुवॆ. ॥11॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-This is enough, O Lord of all, for a man to attain all prosperity, either in this or in the other world, and this is sufficient to please Thee.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1181,6 +1181,11 @@ This is enough, O Lord of all, for a man to attain all prosperity, either in thi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+And that brahmin spent that night in Achyuta's palace, ate and drank (happily slept) and felt himself as happy as if he were (Indra) in the celestial region.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1270,11 +1275,6 @@ This is enough, O Lord of all, for a man to attain all prosperity, either in thi
 परीक्षितने! सुदामनु अन्दिन इरुळन्नु भगवान् श्रीकृष्णन अरमनॆयल्ले कळॆदनु. आदर पूर्वकवागि श्रीकृष्णनित्त मृष्टान्नवन्नु तिन्दु, पानीयगळन्नु कुडिदु, नानु वैकुण्ठवन्ने सेरिरुवॆनो ऎम्बन्तॆ अनुभविसिदनु. ॥12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-And that brahmin spent that night in Achyuta's palace, ate and drank (happily slept) and felt himself as happy as if he were (Indra) in the celestial region.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1284,6 +1284,11 @@ And that brahmin spent that night in Achyuta's palace, ate and drank (happily sl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On the next morning, saluted by the Creator, (his friend) perfect in his essential blissfulness, the brahmin returned home, O child, extremely pleased, Krishna following him to some distance.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1368,11 +1373,6 @@ According to Śrīla Bhaktisiddhānta Sarasvatī Ṭhākura, the word *abhivandi
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-On the next morning, saluted by the Creator, (his friend) perfect in his essential blissfulness, the brahmin returned home, O child, extremely pleased, Krishna following him to some distance.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^४१]: स्व-सुखेन स्वेषां भक्तानां सुखं यस्मात्-तेन।
@@ -1388,6 +1388,11 @@ On the next morning, saluted by the Creator, (his friend) perfect in his essenti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He did not get any help from Krishna, but he did not make a request, he went back abashed to his house: however he felt himself happy for having seen the glorious Lord.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1481,11 +1486,6 @@ _________________
 परीक्षितने! श्रीकृष्णनिन्द सुदामनिगॆ प्रत्यक्षवागि एनू सिगदिद्दरू अवनु मित्रनल्लि एनन्नू बेडलिल्ल. अवनु तन्न चित्तद कार्यद बग्गॆ स्वल्प लज्जितनागि भगवन्तन दर्शनदिन्द उण्टाद आनन्दाम्बुधियल्लि मुळुगि, तेलुत्ता तन्न मनॆय कडॆगॆ हॊरटनु. ॥13-14॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He did not get any help from Krishna, but he did not make a request, he went back abashed to his house: however he felt himself happy for having seen the glorious Lord.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1495,6 +1495,11 @@ He did not get any help from Krishna, but he did not make a request, he went bac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“How blessed is the Lord! His kindness to brahmins I have seen today of the Lord known for it, for the most poverty-stricken soul, my humble self, is embraced by the Lord who bears Lakshmi on His chest.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1571,11 +1576,6 @@ He did not get any help from Krishna, but he did not make a request, he went bac
 अवनु मनस्सिनल्ले योचिसतॊडगिदनु - आहा! ऎन्तह आनन्दद मत्तु आश्चर्यद मातागिदॆ! ब्राह्मणरन्नु तन्न इष्टदेवरॆन्दु तिळियुव भगवान् श्रीकृष्णन ब्राह्मण भक्तियन्नु इन्दु नानु कण्णारॆ कण्डॆनु. धन्य, धन्यनिवनु! वक्षःस्थळदल्लि साक्षात् लक्ष्मीदेवियन्नु धरिसिद्द श्रीकृष्णनु नन्नन्तह कडुबडवनन्नु आलिङ्गिसिकॊण्डुबिट्टनल्ल! ॥15॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“How blessed is the Lord! His kindness to brahmins I have seen today of the Lord known for it, for the most poverty-stricken soul, my humble self, is embraced by the Lord who bears Lakshmi on His chest.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1585,6 +1585,11 @@ He did not get any help from Krishna, but he did not make a request, he went bac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“What am I, a poor and sinful creature and what is Krishna, the abode of Lakshmi. Only for the reason that I am born of a brahmin, I am embraced with both His arms.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1685,11 +1690,6 @@ Sudāmā was so humble that he considered his poverty to be his own fault, a res
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-“What am I, a poor and sinful creature and what is Krishna, the abode of Lakshmi. Only for the reason that I am born of a brahmin, I am embraced with both His arms.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^४३]: विप्र-कुले जात इत्य् एव हेतोः।
@@ -1703,6 +1703,11 @@ Sudāmā was so humble that he considered his poverty to be his own fault, a res
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“I was, like His brothers, made to sit on His bed shared by His queen and I was fanned, as one fatigued, by the queen herself with a chamari in her hand.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1783,11 +1788,6 @@ Sudāmā was so humble that he considered his poverty to be his own fault, a res
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-“I was, like His brothers, made to sit on His bed shared by His queen and I was fanned, as one fatigued, by the queen herself with a chamari in her hand.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^४४]: प्रिया जुष्टे इति पाठः।
@@ -1801,6 +1801,11 @@ Sudāmā was so humble that he considered his poverty to be his own fault, a res
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“With great attentions such as shampooing the feet I was treated with respect like a celestial, by the Lord who is the god of gods and especially of wise brahmins.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1878,11 +1883,6 @@ Sudāmā was so humble that he considered his poverty to be his own fault, a res
 आहा! देवतॆगळिगॆ आराध्यनागिद्दरू ब्राह्मणरन्नु तन्न इष्ट देवरॆन्दु भाविसिरुव प्रभुवु नन्न कालन्नॊत्ति, तन्न कैयिन्द ऊटोपचार माडिसि अत्यन्त आदरदिन्द देवतॆयन्तॆ पूजिसि सेवॆ माडिदनु. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“With great attentions such as shampooing the feet I was treated with respect like a celestial, by the Lord who is the god of gods and especially of wise brahmins.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1892,6 +1892,11 @@ Sudāmā was so humble that he considered his poverty to be his own fault, a res
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“For men who would attain Swarga or Moksha, whether in the Rasatala or on the earth and all kinds of fortune and all powers, the prime resort is the worship of His feet.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1978,11 +1983,6 @@ Sudāmā was so humble that he considered his poverty to be his own fault, a res
 स्वर्ग, मोक्ष, पृथिवि मत्तु रसातलद समस्त सम्पत्तु हागू समस्त योगसिद्धिगळ प्राप्तिय मूलसाधनॆ श्रीकृष्णन चरण कमलगळ पूजॆये आगिदॆ. ॥19॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“For men who would attain Swarga or Moksha, whether in the Rasatala or on the earth and all kinds of fortune and all powers, the prime resort is the worship of His feet.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1992,6 +1992,11 @@ Sudāmā was so humble that he considered his poverty to be his own fault, a res
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“This poor man, if he should get wealth, may go wrong and may not properly remember Me”—, so thinking, I am sure, the merciful Lord did not bestow on me any wealth.”
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2081,11 +2086,6 @@ Sudāmā’s statement that Lord Kṛṣṇa bestowed on him “not even a littl
 हीगिद्दरू परम दयाळुवाद श्रीकृष्णनु - ऎल्लादरू ई दरिद्रनु धनवन्नु पडॆदु धनमददिन्द तन्नन्नु मरॆयदिरलि ऎन्दु भाविसिये ननगॆ स्वल्पवू धनवन्नु कॊडलिल्ल. ॥20॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“This poor man, if he should get wealth, may go wrong and may not properly remember Me”—, so thinking, I am sure, the merciful Lord did not bestow on me any wealth.”
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2095,6 +2095,11 @@ Sudāmā’s statement that Lord Kṛṣṇa bestowed on him “not even a littl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+So musing (on his way), he neared his house; it was now on all sides a palace of storeys bright unto the sun, fire and the moon.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2155,11 +2160,6 @@ Sudāmā’s statement that Lord Kṛṣṇa bestowed on him “not even a littl
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-So musing (on his way), he neared his house; it was now on all sides a palace of storeys bright unto the sun, fire and the moon.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^४६]: विमानैस् तत्-सदृश-गृह-विशेषैः।
@@ -2173,6 +2173,11 @@ So musing (on his way), he neared his house; it was now on all sides a palace of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+It was surrounded with beautiful gardens and parks abounding in humming birds of all descriptions, with pools and wells in which lilies, lotuses, Kalharas and Utpalas were in blossom.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2247,11 +2252,6 @@ _________________
 निवृत्तकदनोद्यमा आसन् । कुतः ? आसन्नं समीपस्थं निधनं मरणं यस्य तथाविधं मागधेश्वरं मन्वाना इति ॥ ५९ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-It was surrounded with beautiful gardens and parks abounding in humming birds of all descriptions, with pools and wells in which lilies, lotuses, Kalharas and Utpalas were in blossom.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2261,6 +2261,11 @@ It was surrounded with beautiful gardens and parks abounding in humming birds of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+It was attended by well-adorned men and women of eyes like those of the deer: he could not make out what it was, whose it was and how it came out to be.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2340,11 +2345,6 @@ It was surrounded with beautiful gardens and parks abounding in humming birds of
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-It was attended by well-adorned men and women of eyes like those of the deer: he could not make out what it was, whose it was and how it came out to be.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^४७]: हरिणाक्षिभिर् इत्य् उभय-विशेषणत्वान् न समासान्तः । अत्रैवं
@@ -2362,6 +2362,11 @@ It was attended by well-adorned men and women of eyes like those of the deer: he
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The blessed brahmin who was thus puzzled, men and women, like unto celestials, advanced to receive with grand arrangements of music, oral and instrumental.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2452,11 +2457,6 @@ As explained by Ācārya Viśvanātha Cakravartī, the word *pratyagṛhṇan* (
 हीगॆ चिन्तिसुत्तिरुवागले अल्लिद्द देवतॆगळन्तॆये प्रकाशमानरागिद्द नर-नारियरु मङ्गळ गीत-वाद्यगळॊन्दिगॆ बन्दु महाभाग्य शालियाद सुदामनन्नु स्वागतिसिदरु. ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The blessed brahmin who was thus puzzled, men and women, like unto celestials, advanced to receive with grand arrangements of music, oral and instrumental.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2466,6 +2466,11 @@ The blessed brahmin who was thus puzzled, men and women, like unto celestials, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On hearing of the return of her lord, the (affectionate) wife was rejoicing and in joyous impatience, at once issued out of the house, like the visible Lakshmi from her temple.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2555,11 +2560,6 @@ The blessed brahmin who was thus puzzled, men and women, like unto celestials, a
 पतिदेवन आगमनदिन्द सुदामन पत्निगॆ परमानन्दवायितु. आकॆयु पतियन्नु स्वागतिसलु सम्भ्रमदिन्दलू, लगु-बगॆयिन्दलू मेलॆद्दु हॊरगॆ बन्दळु. अवळाग कमलवनदिन्द आगमिसिद्द साक्षात् लक्ष्मीदेवियन्तॆ काणुत्तिद्दळु. ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On hearing of the return of her lord, the (affectionate) wife was rejoicing and in joyous impatience, at once issued out of the house, like the visible Lakshmi from her temple.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2569,6 +2569,11 @@ On hearing of the return of her lord, the (affectionate) wife was rejoicing and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The chaste wife saw her lord with her eyes full of affectionate tears and eagerness, bowed to him with closed eyes and mentally embraced him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2653,11 +2658,6 @@ On hearing of the return of her lord, the (affectionate) wife was rejoicing and 
 पतिदेवनन्नु नोडुत्तले प्रेमद औत्सुक्यदिन्द आकॆय कण्णुगळल्लि आनन्दबाष्पगळु चिम्मिदुवु. कण्णुगळन्नु मुच्चिकॊण्डु आकॆयु पतिदेवनिगॆ नमस्करिसि, मनस्सिनिन्दले अवनन्नु आलिङ्गिसिकॊण्डळु. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The chaste wife saw her lord with her eyes full of affectionate tears and eagerness, bowed to him with closed eyes and mentally embraced him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2667,6 +2667,11 @@ The chaste wife saw her lord with her eyes full of affectionate tears and eagern
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He was astonished to see his wife brilliant like a celestial damsel and shining in the midst of servants-maid adorned with gold.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2753,11 +2758,6 @@ The chaste wife saw her lord with her eyes full of affectionate tears and eagern
 प्रिय परीक्षितने! ब्राह्मणन पत्नियु चिन्नद हारगळन्नु धरिसिद्द, सेवकियर मध्यदल्लि विमानस्थळाद देवाङ्गनॆयन्तॆयॆ अत्यन्त शोभायमानळागि काणुत्तिद्दळु. आकॆयन्नु ई रूपदल्लि नोडिद सुदामनु विस्मितनादनु. ॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He was astonished to see his wife brilliant like a celestial damsel and shining in the midst of servants-maid adorned with gold.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2767,6 +2767,11 @@ He was astonished to see his wife brilliant like a celestial damsel and shining 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Followed by her, he entered in delight his house that was now built with hundred columns of precious stones like the mansion of Indra.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2859,11 +2864,6 @@ The famous “Thousand Names of Viṣṇu” hymn of the *Mahābhārata* immorta
 अवनु तन्न पत्नियॊन्दिगॆ देवेन्द्रन निवासस्थानदन्तिरुव साविरारु मणिमय कम्बगळिन्द कूडिद आ सर्वाङ्ग सुन्दरवाद अरमनॆयन्नु परम प्रीतनागि प्रवेशिसिदनु. ॥28॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Followed by her, he entered in delight his house that was now built with hundred columns of precious stones like the mansion of Indra.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2873,6 +2873,11 @@ Followed by her, he entered in delight his house that was now built with hundred
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Where the beds were like the foam of milk and made of ivory, with golden bedsheets; many were the cots furnished with golden stands and fans of Chamara.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2944,11 +2949,6 @@ Followed by her, he entered in delight his house that was now built with hundred
 अल्लि हस्तिदन्तगळिन्द निर्मितवागिद्द स्वर्णखचितवाद मञ्चगळल्लि हालिन नॊरॆयन्तिद्द बिळिय हंसतूलिका तल्पगळु हासिद्दवु. चिन्नद हिडिगळिद्द छत्र-चामरगळु अल्लि इडल्पट्टिद्दवु. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Where the beds were like the foam of milk and made of ivory, with golden bedsheets; many were the cots furnished with golden stands and fans of Chamara.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2958,6 +2958,11 @@ Where the beds were like the foam of milk and made of ivory, with golden bedshee
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+All the seats were of gold, provided with soft cushons; (flowers, bedsheets and decorations D.) wreaths of pearls hung from brilliant canopies.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3011,11 +3016,6 @@ Where the beds were like the foam of milk and made of ivory, with golden bedshee
 स्वर्ण सिंहासनदल्लि मृदुवाद मॆत्तॆगळु, मेल्भागदल्लि तूगुहाकिद्द मुत्तिन गॊञ्चलुगळिन्द अलङ्कृतवाद मेल्कट्टुगळू इद्दवु. ॥30॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-All the seats were of gold, provided with soft cushons; (flowers, bedsheets and decorations D.) wreaths of pearls hung from brilliant canopies.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3025,6 +3025,11 @@ All the seats were of gold, provided with soft cushons; (flowers, bedsheets and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In the walls of clear crystals and of great emeralds he saw reflected dazzling lights of jewels, and excellent women.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3072,11 +3077,6 @@ All the seats were of gold, provided with soft cushons; (flowers, bedsheets and 
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-In the walls of clear crystals and of great emeralds he saw reflected dazzling lights of jewels, and excellent women.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^४८]: रत्न-दीपैः इति पाठे तैर् सह भ्राजमाना रत्न-हार-युता
@@ -3091,6 +3091,11 @@ In the walls of clear crystals and of great emeralds he saw reflected dazzling l
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+There the brahmin saw all kinds of wealth and prosperity collected together and thought with a calm mind that his prosperity was without a cause.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3162,11 +3167,6 @@ In the walls of clear crystals and of great emeralds he saw reflected dazzling l
 हीगॆ समस्त सम्पत्तुगळ समृद्धियन्नु नोडि, अदर प्रत्यक्षवाद याव कारणवन्नु काणदॆ ब्राह्मण सुदामनु - नन्न बळि इष्टॊन्दु सम्पत्तु हेगॆ बन्तु? ऎन्दु गहनवागि योचिसतॊडगिदनु. ॥32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-There the brahmin saw all kinds of wealth and prosperity collected together and thought with a calm mind that his prosperity was without a cause.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3178,6 +3178,11 @@ There the brahmin saw all kinds of wealth and prosperity collected together and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Certainly the cause of this wonderful fortune for one so unlucky and so confirmed in poverty as I am, cannot possibly be any other than the visit paid to the foremost Lord of Yadus of infinite fortune.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3272,11 +3277,6 @@ There the brahmin saw all kinds of wealth and prosperity collected together and 
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Certainly the cause of this wonderful fortune for one so unlucky and so confirmed in poverty as I am, cannot possibly be any other than the visit paid to the foremost Lord of Yadus of infinite fortune.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^४९]: अवलोकतोऽन्यत् इति पाठः।
@@ -3292,6 +3292,11 @@ Certainly the cause of this wonderful fortune for one so unlucky and so confirme
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Certainly the Lord, perfect in every blessing, bestows in abundance, (infinite happiness) like the god of rain on the suppliant (us) what He does not directly promise. The one direct witness of everything and the foremost one among the Dasarhas is really my friend.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3402,11 +3407,6 @@ The chiefs of the Dāśārha clan, with whom Lord Kṛṣṇa is identified in t
 इदॆल्लवू अवन करुणा प्रसादवे आगिदॆ. साक्षात् भगवान् श्रीकृष्णनु पूर्णकामनू, लक्ष्मीपतियू आगिरुवुदरिन्दले अनन्त भोग सामग्रिगळिन्द कूडिरुवनु. अदक्कागि अवनु बेडुव भक्तनिगॆ अवन मनस्सिन भाववन्नरितु बहळष्टु कॊडुत्तानॆ; आदरॆ कॊट्टिद्दु स्वल्पवे ऎन्दु भाविसि मुन्दुगडॆ एनन्नू आडुवुदिल्ल. नन्न मित्रनाद यदुवंश भूषण श्यामसुन्दरनु निजवागि - समुद्रवन्ने तुम्बुव सामर्थ्यविद्दरू मेघगळु रैतनिगॆ काणिसदॆ अवनु मलगिदाग रात्रियल्ल मळॆसुरिसिदरू नानु स्वल्पवे कॊट्टिरुवॆनु ऎन्दुतिळियुवन्तॆ, आ मेघगळिन्दलू मिगिलाद उदारनागिद्दानॆ. ॥34॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Certainly the Lord, perfect in every blessing, bestows in abundance, (infinite happiness) like the god of rain on the suppliant (us) what He does not directly promise. The one direct witness of everything and the foremost one among the Dasarhas is really my friend.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3418,6 +3418,11 @@ Certainly the Lord, perfect in every blessing, bestows in abundance, (infinite h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He thinks that He has given a little though He has given abundantly and He makes much of even the little that His friend offers Him: with great delight the noble-minded Lord accepted the handful of the Prithuka intended for Him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3512,11 +3517,6 @@ Certainly the Lord, perfect in every blessing, bestows in abundance, (infinite h
 नन्न प्रियसखनाद श्रीकृष्णनु अनन्तवागि करुणिसिदरू अल्पवॆन्दे भाविसुवनु. अवन प्रेमिभक्तरु अवनिगागि एनादरू किञ्चित् कॊट्टरू अवनु अपारवॆन्दु भाविसिकॊळ्ळुत्तानॆ. नानु अवनिगॆ केवल ऒन्दु हिडि अवलक्कियन्नु कॊट्टिद्दु; आदरॆ उदारशिरोमणियाद श्रीकृष्णनु अदन्नु अतिदॊड्ड काणिकॆ ऎन्दु भाविसि अत्यन्त आदर प्रीतियिन्द तिन्दुबिट्टनल्ल! ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He thinks that He has given a little though He has given abundantly and He makes much of even the little that His friend offers Him: with great delight the noble-minded Lord accepted the handful of the Prithuka intended for Him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3528,6 +3528,11 @@ He thinks that He has given a little though He has given abundantly and He makes
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+May I be blessed from birth to birth, again and again, only with His good will, companionship and friendship and service and also association with His devotees, and may I cherish devotion to that Lord of glorious powers and the one abode of excellent qualities!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3626,11 +3631,6 @@ As explained by Śrīla Viśvanātha Cakravartī, *sauhṛdam* here signifies af
 जन्म-जन्मगळल्लियू ननगॆ नन्न प्रियसखनाद, महानुभावनाद, समस्त गुणगळिगू एकमात्र निवासस्थाननाद श्रीकृष्णनॊब्बन सौहृद, सख्य, मैत्रि, दास्यगळु लभिसलि. भगवान् श्रीकृष्णन पादारविन्दगळल्लिये नन्न अनुरागवु बॆळॆयुत्ता इरलि. अवन प्रेमिभक्तर सत्सङ्ग दॊरॆयुत्ता इरलि. ॥36॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-May I be blessed from birth to birth, again and again, only with His good will, companionship and friendship and service and also association with His devotees, and may I cherish devotion to that Lord of glorious powers and the one abode of excellent qualities!
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3642,6 +3642,11 @@ May I be blessed from birth to birth, again and again, only with His good will, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Seeing that the rich fall through pride the Unborn Omniscient Lord of Almighty power does not like to bestow on His true devotee of limited vision, various successes, royal fortune and other worldly glories.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3744,11 +3749,6 @@ We may understand that this humble attitude assured Sudāmā Vipra final success
 अजन्मनाद भगवान् श्रीकृष्णनु सम्पत्तु मुन्तादवुगळ दोषवन्नु तिळिदिरुवनु. दॊड्ड दॊड्ड श्रीमन्तरिगॆ धनमददिन्द उण्टागुव अधःपतनवन्नु नोडुत्तानॆ. अदक्कागि अवनु दूरदृष्टियिल्लद तन्न भक्तनु बयसिदरू नानारीतिय राज्य, सम्पत्तु, ऐश्वर्य मुन्तादवुगळन्नु अवनिगॆ कॊडुवुदिल्ल. इदु अवन परम करुणॆये आगिदॆ. ॥37॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Seeing that the rich fall through pride the Unborn Omniscient Lord of Almighty power does not like to bestow on His true devotee of limited vision, various successes, royal fortune and other worldly glories.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3758,6 +3758,11 @@ Seeing that the rich fall through pride the Unborn Omniscient Lord of Almighty p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having by force of reason thus conclusively understood the truth, Kuchela, intensively devoted to Krishna and inclined to renounce them, enjoyed the objects along with his wife with no deep longing for them.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3850,11 +3855,6 @@ Seeing that the rich fall through pride the Unborn Omniscient Lord of Almighty p
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Having by force of reason thus conclusively understood the truth, Kuchela, intensively devoted to Krishna and inclined to renounce them, enjoyed the objects along with his wife with no deep longing for them.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^५१]: जने भक्ते स्वस्मिन्न् अर्दनं उपायन-याचनं यस्य तस्मिन्
@@ -3871,6 +3871,11 @@ Having by force of reason thus conclusively understood the truth, Kuchela, inten
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In the view of that God of gods, Hari, the Lord of sacrifice and the Omnipotent one, brahmins are indeed the lords, and they are the deity and nothing is higher than they.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3965,11 +3970,6 @@ Having by force of reason thus conclusively understood the truth, Kuchela, inten
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-In the view of that God of gods, Hari, the Lord of sacrifice and the Omnipotent one, brahmins are indeed the lords, and they are the deity and nothing is higher than they.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^५३]: दैवं देवता।
@@ -3985,6 +3985,11 @@ In the view of that God of gods, Hari, the Lord of sacrifice and the Omnipotent 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then, that brahmin, (a foremost) friend of the Lord, thus clearly saw how the Lord, unconquered by any, is influenced by His own devotees and he had all his mortal ties cut off by the force of his contemplation and long before he attained to His region, the goal of the righteous.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4087,11 +4092,6 @@ Sudāmā’s earthly fortune has been described, and now Śukadeva Gosvāmī des
 प्रिय परीक्षितने! देवदेवनू, भक्तभय हारियू, यज्ञपतियू आद प्रभुवु ब्राह्मणरन्नु साक्षात् तन्न इष्टदेवरॆन्दु भाविसुत्तानॆ. अदक्कागि ब्राह्मणरिगिन्त मिगिलाद यावुदे प्राणियु जगत्तिनल्लि इल्ल. ॥39॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then, that brahmin, (a foremost) friend of the Lord, thus clearly saw how the Lord, unconquered by any, is influenced by His own devotees and he had all his mortal ties cut off by the force of his contemplation and long before he attained to His region, the goal of the righteous.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4101,6 +4101,11 @@ Then, that brahmin, (a foremost) friend of the Lord, thus clearly saw how the Lo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The man who (thus) listens to this account that illustrates the kindness to brahmins of Hari, their favourite God, attains devotion to Him and release from the mundane bondage.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4206,11 +4211,6 @@ In the introduction to the chapter of *Kṛṣṇa, the Supreme Personality of G
 ऎम्भत्तॊन्दनॆय अध्यायवु मुगियितु. ॥81॥  
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे पृथुकोपाख्यानं नाम एकाशीतितमोऽध्यायः ॥81॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-The man who (thus) listens to this account that illustrates the kindness to brahmins of Hari, their favourite God, attains devotion to Him and release from the mundane bondage.
 </details>
 
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>

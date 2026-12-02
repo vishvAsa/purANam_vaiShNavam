@@ -51,6 +51,11 @@ Banasura imprisons Anirudha who secretly married his daughter. (This and the nex
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+The king said:— It is said that Anirudha, a foremost son of Yadavas, married Usha, Bana's daughter and that in that connection a great and terrible fighting took place between Hari and Sankara, O great yogin. May thou be pleased to give a full account thereof!
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^m1]बाणस्य तनयामूषामुपयेमे यदूत्तमः।  
@@ -130,11 +135,6 @@ Banasura imprisons Anirudha who secretly married his daughter. (This and the nex
 राजा परीक्षित् ने पूछा—महायोगसम्पन्न मुनीश्वर! मैंने सुना है कि यदुवंशशिरोमणि अनिरुद्धजीने बाणासुरकी पुत्री ऊषासे विवाह किया था और इस प्रसंगमें भगवान् श्रीकृष्ण और शंकरजीका बहुत बड़ा घमासान युद्ध हुआ था। आप कृपा करके यह वृत्तान्त विस्तारसे सुनाइये॥ १॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The king said:— It is said that Anirudha, a foremost son of Yadavas, married Usha, Bana's daughter and that in that connection a great and terrible fighting took place between Hari and Sankara, O great yogin. May thou be pleased to give a full account thereof!
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -149,6 +149,11 @@ The king said:— It is said that Anirudha, a foremost son of Yadavas, married U
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said: — Bana is the eldest of the hundred sons of the great Bali by whom the earth was given to Hari who came in the form of Vamana.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -215,11 +220,6 @@ The king said:— It is said that Anirudha, a foremost son of Yadavas, married U
 परीक्षिद्राजनु केळिदनु — महायोगिगळाद शुकमहर्षिगळे! यदुवंश शिरोमणि अनिरुद्धनु बाणासुरन मगळाद उषॆयॊन्दिगॆ विवाहवादनु मत्तु ई सन्दर्भदल्लि भगवान् श्रीकृष्णनिगू हागू शङ्करनिगू घोरवाद युद्धवु नडॆयितॆन्दु नानु केळिद्देनॆ. तावु दयमाडि ई वृत्तान्तवन्नु विस्तारवागि हेळिरि. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said: — Bana is the eldest of the hundred sons of the great Bali by whom the earth was given to Hari who came in the form of Vamana.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -229,6 +229,11 @@ Sri Suka said: — Bana is the eldest of the hundred sons of the great Bali by w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+His (Bali's) own son, Bana, was always delighted in devoting himself to Siva: he was respectable, liberal, intelligent, truthful and firm in vows.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -307,11 +312,6 @@ Sri Suka said: — Bana is the eldest of the hundred sons of the great Bali by w
 दैत्यराजनाद बलिय औरस पुत्रनाद बाणासुरनु शिवनभक्तियल्ले सदा काल निरतनागिरुत्तिद्दनु. अवनु समस्तरिगू मान्यनागिद्दनु; उदारियागिद्दनु. अवनु महाबुद्धिशालियू, सत्यसन्धनू, दृढवाद व्रतानुष्ठान उळ्ळवनू आगिद्दनु. ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-His (Bali's) own son, Bana, was always delighted in devoting himself to Siva: he was respectable, liberal, intelligent, truthful and firm in vows.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -322,6 +322,11 @@ His (Bali's) own son, Bana, was always delighted in devoting himself to Siva: he
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In former times he was reigning over a kingdom with his capital at the beautiful city of Sonita: through the grace of Sambhu the gods behaved towards him, like servants: endowed with thousand arms he delighted the god Siva by his dance and by playing upon instruments of music.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -392,11 +397,6 @@ His (Bali's) own son, Bana, was always delighted in devoting himself to Siva: he
 आ दिनगळल्लि बाणासुरनु परमरमणीयवाद शोणितपुरदल्लि राज्यवाळुत्तिद्दनु. भगवान् शङ्करन वरप्रसाददिन्द इन्द्रादि देवतॆगळु सेवकरन्तॆ अवन सेवॆ माडुत्तिद्दरु. अवनिगॆ साविर तोळुगळिद्दवु. ऒन्दुदिन भगवान् शङ्करनु ताण्डवनृत्यवन्नाडुत्तिद्दाग अवनु तन्न साविर कैगळिन्द अनेक विधवाद वाद्यगळन्नु नुडिसि मृडनन्नु प्रसन्नगॊळिसिदनु. ॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-In former times he was reigning over a kingdom with his capital at the beautiful city of Sonita: through the grace of Sambhu the gods behaved towards him, like servants: endowed with thousand arms he delighted the god Siva by his dance and by playing upon instruments of music.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -406,6 +406,11 @@ In former times he was reigning over a kingdom with his capital at the beautiful
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The worshipful Ruler of all the Bhutas, fit to be sought after for shelter, kind to his votaries, asked Bana to choose some boon of kingship of the city.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -485,11 +490,6 @@ In former times he was reigning over a kingdom with his capital at the beautiful
 भगवन्तनाद शङ्करनु निजवागियू भक्तवत्सलनू, शरणागत रक्षकनू आगिद्दानॆ. समस्त प्राणिगळ एकमात्र ईशनाद प्रभुवु बाणासुरनल्लि हेळिदनु - ‘निनगॆ इच्छितवाद वरवन्नु बेडु’. आग बाणासुरनु - ‘भगवन्ता! नीनु नन्न नगरवन्नु रक्षिसुत्ता इल्लॆ इरबेकॆम्बुदु नन्न आसॆ’ ऎन्दु प्रार्थिसिकॊण्डनु. ॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The worshipful Ruler of all the Bhutas, fit to be sought after for shelter, kind to his votaries, asked Bana to choose some boon of kingship of the city.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -499,6 +499,11 @@ The worshipful Ruler of all the Bhutas, fit to be sought after for shelter, kind
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Once when Siva stood by him, Bana, mad in his strength, touched the god's lotus feet with his crown brilliant like the sun and said.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -573,11 +578,6 @@ The worshipful Ruler of all the Bhutas, fit to be sought after for shelter, kind
 ऒन्दुदिन बल-पराक्रमदिन्द कॊब्बिहोद बाणासुरनु पक्कदल्लिये इद्द परमेश्वरन पाद कमलगळन्नु सूर्यनन्तॆ हॊळॆयुत्तिरुव किरीटदिन्द स्पर्शिसि नमस्कारगैदु हीगॆ हेळिदनु. ॥6॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Once when Siva stood by him, Bana, mad in his strength, touched the god's lotus feet with his crown brilliant like the sun and said.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -587,6 +587,11 @@ Once when Siva stood by him, Bana, mad in his strength, touched the god's lotus 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+I worship thee, O Madhava, the preceptor and ruler of worlds, the celestial tree that fulfils all the desires of those who have not had the fill of their desires.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -677,11 +682,6 @@ Once when Siva stood by him, Bana, mad in his strength, touched the god's lotus 
 देवाधिदेवा! नीनु समस्त चराचर जगत्तिगॆ गुरुवू, स्वामियू आगिरुवॆ. नानु निनगॆ नमस्करिसुत्तेनॆ. यार मनोरथगळु इदुवरॆगॆ पूर्णगॊण्डिल्लवो अन्तहवर मनोरथगळन्नु ईडेरिसिकॊडुवुदरल्लि नीनु कल्पवृक्षदन्तॆ इरुवॆ. ॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-I worship thee, O Madhava, the preceptor and ruler of worlds, the celestial tree that fulfils all the desires of those who have not had the fill of their desires.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -691,6 +691,11 @@ I worship thee, O Madhava, the preceptor and ruler of worlds, the celestial tree
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The thousand arms given by thee have only became a burden to me: for except thee, I do not find any one who could, in all the three worlds, fight with me.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -770,11 +775,6 @@ According to the *ācāryas,* Bāṇāsura’s subtle implication here is this: 
 भगवन्ता! नीनु ननगॆ साविर बाहुगळन्नु करुणिसिरुवॆ. आदरॆ अवु ननगॆ भारवे आगुत्तिवॆ. एकॆन्दरॆ, मूरु लोकगळल्लि निन्नन्नु बिट्टु ननगॆ सरिसमानवागि नन्नॊडनॆ युद्धमाडुवन्तह याव योधनू ननगॆ सिक्किल्ल. ॥8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The thousand arms given by thee have only became a burden to me: for except thee, I do not find any one who could, in all the three worlds, fight with me.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -784,6 +784,11 @@ The thousand arms given by thee have only became a burden to me: for except thee
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O the First One, prompted by the impatient arms and eager to fight I proceeded against the elephants of the cardinal points, powdering the hills on my way and they in terror ran away. 10. On hearing that, the worshipful Siva grew angry and said, "O foolish one, when thy flag is broken, thou wilt have a fight with one equal to me and it will cure thee of thy haughtiness".
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -877,11 +882,6 @@ The thousand arms given by thee have only became a burden to me: for except thee
 
 आदिदेवा! ऒम्मॆ नन्न बाहुगळल्लि युद्ध माडुव तीटॆयुण्टागि अदन्नु तडॆयलारदॆ दिग्गजरॊन्दिगॆ युद्ध माडलु हॊरटॆ. आदरॆ अवुगळु भयदिन्द ओडिहोदवु. आ समयदल्लि नानु बाहुगळ आघातदिन्द अनेक पर्वतगळन्नु पुडि-पुडिमाडिदॆनु. ॥9॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-O the First One, prompted by the impatient arms and eager to fight I proceeded against the elephants of the cardinal points, powdering the hills on my way and they in terror ran away. 10. On hearing that, the worshipful Siva grew angry and said, "O foolish one, when thy flag is broken, thou wilt have a fight with one equal to me and it will cure thee of thy haughtiness".
 </details>
 </details>
 
@@ -996,6 +996,11 @@ Lord Śiva could have immediately chastised Bāṇāsura and personally destroye
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Thus told, the asura of crooked sense, gladly returned home and was excepting the fulfilment of Siva's prediction, which only indicated the loss of his prowess.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इत्युक्तः कुमतिर्हृष्टः स्वगृहं प्राविशन्नृप।  
@@ -1095,11 +1100,6 @@ At the present moment materialistic people are delighted by the many unprecedent
 परीक्षितने! भगवान् शङ्करन मातुकेळि बुद्धिकॆट्टु होगिद्द अवनिगॆ हर्षवुण्टागि मनॆगॆ मरळिदनु. ईग आ मूर्खनु परशिवन आदेशदन्तॆ अवन बल-पराक्रमगळ नाशवागुवन्तह युद्धवन्नु इदिरुनोडुत्तिद्दनु.॥11॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus told, the asura of crooked sense, gladly returned home and was excepting the fulfilment of Siva's prediction, which only indicated the loss of his prowess.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1109,6 +1109,11 @@ Thus told, the asura of crooked sense, gladly returned home and was excepting th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+His daughter called Usha dreamt as if she enjoyed her life with the son of Pradyumna, as her consort, whom she had not seen or heard of.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1238,11 +1243,6 @@ rāja-putri bhaviṣyati*
 परीक्षित महाराज! बाणसुरनिगॆ उषा ऎम्ब कन्यॆयोर्वळिद्दळु. अवळु इन्नू कुमारिये आगिद्दाग ऒन्दुदिन स्वप्नदल्लि परम सुन्दर अनिरुद्धनॊडनॆ अवळ समागमवादन्तॆ कण्डळु. अच्चरिय विषयवॆन्दरॆ, अवळु अदुवरॆगू अनिरुद्धनन्नु नोडिरलिल्ल; अवन हॆसरू केळिरलिल्ल. ॥12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-His daughter called Usha dreamt as if she enjoyed her life with the son of Pradyumna, as her consort, whom she had not seen or heard of.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1252,6 +1252,11 @@ His daughter called Usha dreamt as if she enjoyed her life with the son of Prady
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On opening her eyes she did not find him, rose with the words, "Where art thou, my lord" in the midst of the maids of honour and she was bewildered and felt very much abashed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1379,11 +1384,6 @@ Coming to her senses and remembering that she was surrounded by her girlfriends,
 स्वप्नदल्लि अनिरुद्धनन्नु कण्डु बळिक काणदिरुवाग ‘प्राणप्रियने! नीनु ऎल्लिरुवे?’ ऎन्दॆन्नुत्ता थट्टनॆ ऎद्दु कुळितळु. तानु सखियर मध्यदल्लिरुवुदन्नु तिळिदु आकॆयु बहळवागि नाचिकॊण्डळु. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On opening her eyes she did not find him, rose with the words, "Where art thou, my lord" in the midst of the maids of honour and she was bewildered and felt very much abashed.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1393,6 +1393,11 @@ On opening her eyes she did not find him, rose with the words, "Where art thou, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Bana had a minister called Kumbhanda and his daughter was Chitralekha, a companion of Usha; in her great curiosity she enquired of her friend Usha.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1472,11 +1477,6 @@ On opening her eyes she did not find him, rose with the words, "Where art thou, 
 परीक्षितने! बाणासुरनिगॆ कुम्भाण्डनॆम्ब मन्त्रियिद्दनु. अवनिगॆ चित्रलेखा ऎम्ब कन्यॆयॊब्बळिद्दळु. उषा मत्तु चित्रलेखॆयु परस्पर सखियरागिद्दरु. चित्रलेखॆयु कुतूहलदिन्द उषॆय बळि केळिदळु. ॥14॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Bana had a minister called Kumbhanda and his daughter was Chitralekha, a companion of Usha; in her great curiosity she enquired of her friend Usha.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1486,6 +1486,11 @@ Bana had a minister called Kumbhanda and his daughter was Chitralekha, a compani
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O beautiful one, Whom art thou in search of? What is thy fancy? O princess, I don't think that as yet thou hast had any suitor for thy hand.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1560,11 +1565,6 @@ Bana had a minister called Kumbhanda and his daughter was Chitralekha, a compani
 सुन्दरिये! राजकुमारिये! इदुवरॆगू यारू निन्न पाणिग्रहणवन्ने माडलिल्ल. नीनु यारन्नु हुडुकुत्तिरुवॆ? निन्न मनोरथवेनु? ऎल्लवन्नू मरॆमाचदॆ ननगॆ हेळु. ॥15॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O beautiful one, Whom art thou in search of? What is thy fancy? O princess, I don't think that as yet thou hast had any suitor for thy hand.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -1579,6 +1579,11 @@ O beautiful one, Whom art thou in search of? What is thy fancy? O princess, I do
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Usha said:—In my dream was seen a certain person of blue complexion, with lotus eyes, dressed in golden raiment, of very long arms, most charming to the heart of women.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1657,11 +1662,6 @@ O beautiful one, Whom art thou in search of? What is thy fancy? O princess, I do
 उषॆयु हेळिदळु — चित्रलेखॆ! नानु स्वप्नदल्लि ऒब्ब अतीव सुन्दरनाद पुरुषनन्नु कण्डॆनु. अवनु श्यामलवर्णदवनागिद्दु, कमलाक्षनागिद्दनु. पीताम्बरवन्नु उट्टिद्दनु. आजानुबाहुवागिद्दनु. स्त्रीयर मनस्सन्नु अपहरिसुवष्टु चॆलुवनागिद्दनु. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Usha said:—In my dream was seen a certain person of blue complexion, with lotus eyes, dressed in golden raiment, of very long arms, most charming to the heart of women.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1671,6 +1671,11 @@ Usha said:—In my dream was seen a certain person of blue complexion, with lotu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+That lovely object I am in search of, who, having allowed me to kiss his honeyed lips, has gone somewhere, leaving me in the sea of anxiety (grief).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1740,11 +1745,6 @@ Usha said:—In my dream was seen a certain person of blue complexion, with lotu
 अवनु मॊदलिगॆ अधरगळ मधुवन्नु ननगॆ कुडिसिदनु. नानू अवन अधरगळ मधुवन्नु कुडियबेकॆन्नुवष्टरल्लि नन्नन्नु दुःखसागरदल्लि मुळुगिसि मायवागिबिट्टनु. आ नन्न प्राणवल्लभनन्नु आगिनिन्दलू हुडुकुत्तिद्देनॆ. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-That lovely object I am in search of, who, having allowed me to kiss his honeyed lips, has gone somewhere, leaving me in the sea of anxiety (grief).
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -1759,6 +1759,11 @@ That lovely object I am in search of, who, having allowed me to kiss his honeyed
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Chitralekha said:—I shall remove thy anxiety if possible, searching through all the three worlds; I shall bring him who has possessed thy heart: tell me who it is.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1838,11 +1843,6 @@ Interestingly, the name Citralekhā indicates a person skilled in the art of dra
 चित्रलेखॆयु हेळिदळु — सखिये! निन्न चित्तवन्नु अपहरिसिदवनु मूरुलोकगळल्लि ऎल्ले इद्दरू, नीनु गुरुतिसुवॆयादरॆ नानु निन्न विरहव्यथॆयन्नु कळॆय बल्लॆनु. नानु चित्रगळन्नु बरॆयुत्ता होगुत्तेनॆ. नीनु निन्न इनियनन्नु गुरुतिसबेकु. मत्तॆ अवनु ऎल्ले इद्दरू नानु अवनन्नु निन्न बळिगॆ करॆतरुवॆनु. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Chitralekha said:—I shall remove thy anxiety if possible, searching through all the three worlds; I shall bring him who has possessed thy heart: tell me who it is.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1852,6 +1852,11 @@ Chitralekha said:—I shall remove thy anxiety if possible, searching through al
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having said this, she drew life-like portraits of the gods, Gandharvas, siddhas, charanas, pannagas, daityas, vidhyadharas, yakshas and also of men.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1928,11 +1933,6 @@ Chitralekha said:—I shall remove thy anxiety if possible, searching through al
 हीगॆ हेळि चित्रलेखॆयु मातु-मातिनल्ले बहळष्टु देवतॆगळ, गन्धर्वर, सिद्धर, चारणर, पन्नगर, दैत्यर, विद्याधरर, यक्षर मत्तु मनुष्यर चित्रगळन्नु बरॆदु तोरिसिदळु. ॥19॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having said this, she drew life-like portraits of the gods, Gandharvas, siddhas, charanas, pannagas, daityas, vidhyadharas, yakshas and also of men.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1942,6 +1942,11 @@ Having said this, she drew life-like portraits of the gods, Gandharvas, siddhas,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 20–21)</summary>
+
+O great king, among men she drew the portraits of Vrishnis, Sura, Vasudeva, Rama and Krishna and Pradyumna to see whom she felt shy and seeing Anirudha's portraits she stood looking down in shyness and smiling, she said, "it is he."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2033,11 +2038,6 @@ Having said this, she drew life-like portraits of the gods, Gandharvas, siddhas,
 मनुष्यरल्लि आकॆयु वृष्णिवंशद शूरसेन, वसुदेव, बलराम मत्तु भगवान् श्रीकृष्ण इवर चित्रगळन्नु रचिसिदळु. प्रद्युम्नन चित्रवन्नु नोडुत्तले उषॆयु नाचिकॊण्डळु. ॥20॥
 </details>
 </details>
-
-<details><summary>Subba Rau (vv. 20–21)</summary>
-
-O great king, among men she drew the portraits of Vrishnis, Sura, Vasudeva, Rama and Krishna and Pradyumna to see whom she felt shy and seeing Anirudha's portraits she stood looking down in shyness and smiling, she said, "it is he."
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2114,6 +2114,11 @@ O great king, among men she drew the portraits of Vrishnis, Sura, Vasudeva, Rama
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Chitralekha possessed of yoga powers, knowing him to be Krishna's grandson, journeyed through the air to Dwaraka protected by Krishna. 23. Thence she bore away the son of Pradyumna who was sleeping on a fine bed and by making use of her yogic powers, brought him to Shonitapura and showed her friend the object of her love.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2221,11 +2226,6 @@ O great king, among men she drew the portraits of Vrishnis, Sura, Vasudeva, Rama
 
 परीक्षिद्राजने! योगिनियाद चित्रलेखॆगॆ ई चित्रदल्लिरुववनु श्रीकृष्णन मॊम्मगनॆन्दु तिळिदु होयितु. आकॆयु रात्रियल्ले आकाशमार्गदिन्द भगवान् श्रीकृष्णनिन्द रक्षितवाद द्वारकॆगॆ बन्दळु.॥22॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Chitralekha possessed of yoga powers, knowing him to be Krishna's grandson, journeyed through the air to Dwaraka protected by Krishna. 23. Thence she bore away the son of Pradyumna who was sleeping on a fine bed and by making use of her yogic powers, brought him to Shonitapura and showed her friend the object of her love.
 </details>
 </details>
 
@@ -2335,6 +2335,11 @@ Chitralekha possessed of yoga powers, knowing him to be Krishna's grandson, jour
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+She was rejoiced to see that most beautiful person and in her apartment inaccessible to the eyes of males, she found joy in Pradyumni's company.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सा च तं सुन्दरवरं विलोक्य मुदितानना।  
@@ -2413,11 +2418,6 @@ Chitralekha possessed of yoga powers, knowing him to be Krishna's grandson, jour
 तन्न परम सुन्दर प्राणवल्लभनन्नु पडॆदु आनन्ददिन्द उषॆय मुखवरळितु. आकॆयु अनिरुद्धनॊन्दिगॆ तन्न अन्तःपुरदल्लि विहरिस तॊडगिदळु. परीक्षितने! आकॆय अन्तःपुरवु यावने पुरुषनु इणिकिनोडलू कूड साध्यविल्लदष्टु सुरक्षितवागित्तु. ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-She was rejoiced to see that most beautiful person and in her apartment inaccessible to the eyes of males, she found joy in Pradyumni's company.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2427,6 +2427,11 @@ She was rejoiced to see that most beautiful person and in her apartment inaccess
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He was honoured with very valuable clothes, wreaths, spices, incense, lights, seats and the like, drinks, eatables, and sweets, with fine conversation and other attentions.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2493,11 +2498,6 @@ _________________
 वाक्यैः समयसमुचितैः ॥ २५ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He was honoured with very valuable clothes, wreaths, spices, incense, lights, seats and the like, drinks, eatables, and sweets, with fine conversation and other attentions.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2507,6 +2507,11 @@ He was honoured with very valuable clothes, wreaths, spices, incense, lights, se
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Living concealed in the apartment of maidens, with his senses captivated by Usha whose love to him grew every moment, he was not mindful of the many, many days that rolled away.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2581,11 +2586,6 @@ He was honoured with very valuable clothes, wreaths, spices, incense, lights, se
 उषा-अनिरुद्धर परस्पर प्रीतियु दिन-दिनक्कू वृद्धिहॊन्दुतित्तु. उषॆयु बहुमूल्य वस्त्रगळिन्दलू, पुष्पहारगळिन्दलू, गन्ध-धूप-दीप, आसनादिगळिन्दलू, सुमधुर पानीयगळिन्दलू, भक्ष्य-भोज्य गळिन्दलू, मृदु-मधुर मातिनिन्दलू, सेवाशुश्रूषॆगळिन्दलू अनिरुद्ध नन्नु बहळवागि सत्करिसिदळु. आकॆयु तन्न प्रेमदिन्द अनिरुद्धन मनस्सन्नु वशपडिसिकॊण्डिद्दळु. आकॆय अन्तःपुरदल्लि निगूढनागिद्द अनिरुद्धनु तन्नन्ने तानु मरॆतु बिट्टिद्दनु. नानु इल्लिगॆ बन्दु ऎष्टु दिनगळादवु ऎम्बुदन्नु तिळियदॆ होदनु. ॥25-26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Living concealed in the apartment of maidens, with his senses captivated by Usha whose love to him grew every moment, he was not mindful of the many, many days that rolled away.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2595,6 +2595,11 @@ Living concealed in the apartment of maidens, with his senses captivated by Usha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+(When she was thus living with the Yadava warrior and lost her maiden-hood,) people drew inferences from the marks that cannot be concealed that she was in a specially delightful course of life. (that she was profiled. V.)
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2668,11 +2673,6 @@ The guards feared that if Bāṇāsura found out about Ūṣā’s activities fr
 हतं व्रतं कन्यावस्थावश्यकं कर्म यया सा ताम् । दुरवच्छदैर्दुःसाध्योऽवच्छद आच्छादनं येषां ते तैर्हेतुभिश्चिन्हैराप्रीतां बहुतुष्टां लक्षयाञ्चक्रुः ॥ २७ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-(When she was thus living with the Yadava warrior and lost her maiden-hood,) people drew inferences from the marks that cannot be concealed that she was in a specially delightful course of life. (that she was profiled. V.)
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2682,6 +2682,11 @@ The guards feared that if Bāṇāsura found out about Ūṣā’s activities fr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The servants informed Bana thus, "O king, we notice that thy daughter's conduct, maiden as she is, is such as to cast a stain on thy family.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2756,11 +2761,6 @@ The guards feared that if Bāṇāsura found out about Ūṣā’s activities fr
 परीक्षितने! यदुकुमार अनिरुद्धन सहवासदिन्द उषॆय कन्यत्ववु नष्टवागि होगित्तु. आकॆय शरीरदल्लि काणुत्तिद्द चिह्नॆगळु याव रीतियिन्दलू अडगिसलारदष्टु स्पष्टवागि ऎद्दु काणुत्तिद्दवु. उषॆयु बहळवागि प्रसन्नवागि इरुत्तिद्दळु. इवळिगॆ यारो पुरुषनॊन्दिगॆ सम्बन्धवु खण्डितवागि उण्टागिदॆ ऎन्दु कावलुगाररु तिळिदुकॊण्डरु. अवरु बाणासुरन बळिगॆ होगि निवेदिसिकॊण्डरु - महाराजरे! कुलक्कॆ कळङ्क तरुवन्तह निम्म अविवाहितळाद राजकुमारिय चेष्टॆगळन्नु नावु नोडिदॆवु. ॥27-28॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The servants informed Bana thus, "O king, we notice that thy daughter's conduct, maiden as she is, is such as to cast a stain on thy family.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2770,6 +2770,11 @@ The servants informed Bana thus, "O king, we notice that thy daughter's conduct,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"In her house guarded by us constant at our posts, we are not aware, O lord, of any interference with the maiden as it is not possible for males to see her there."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2858,11 +2863,6 @@ The *ācāryas* explain that the word *anapāyibhiḥ* can mean either “never 
 प्रभुगळे! नावु क्रम तप्पदॆ हगलू-रात्रि कावलु कायुत्तिद्देवॆ. इदरल्लि सन्देहवे इल्ल. निम्म मगळन्नु हॊरगिन मनुष्यरु नोडलू कूड साध्यविल्ल. हीगिद्दरू अवळु कळङ्कितॆ हेगादळु? इदर कारण नमगॆ तिळियदागिदॆ. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"In her house guarded by us constant at our posts, we are not aware, O lord, of any interference with the maiden as it is not possible for males to see her there."
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2872,6 +2872,11 @@ The *ācāryas* explain that the word *anapāyibhiḥ* can mean either “never 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thereupon much distressed to hear of his daughter's pollution, Bana made haste and went to the apartment of maidens and noticed there the eminent son of Yadu race.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2938,11 +2943,6 @@ The *ācāryas* explain that the word *anapāyibhiḥ* can mean either “never 
 परीक्षिद्राजने! तन्न कन्यॆय चरित्रवु दूषितवागिदॆ ऎम्ब समाचारवन्नु कावलुगाररिन्द तिळिद बाणासुरन हृदयदल्लि अत्यन्त पीडॆ उण्टायितु. अवनु लगुबगॆयिन्द आकॆय अन्तःपुरक्कॆ होगि नोडिदरॆ अल्लि अनिरुद्धनु कुळितिद्दनु.॥30॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thereupon much distressed to hear of his daughter's pollution, Bana made haste and went to the apartment of maidens and noticed there the eminent son of Yadu race.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2954,6 +2954,11 @@ Thereupon much distressed to hear of his daughter's pollution, Bana made haste a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He saw him who was the son of Pradyumna (Kama), the one most beautiful person in the world, clad in pitambara, of lotus-like eyes, of long arms, his face glowing with the effulgence of his ear-rings and curly locks and smiling looks.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3035,11 +3040,6 @@ Bāṇāsura was amazed at Aniruddha’s boldness: the prince was calmly sitting
 प्रिय परीक्षितने! अनिरुद्धनु साक्षात् कामदेवर अवतारनागिद्द प्रद्युम्नन पुत्रनागिद्दनु. मूरु लोकगळल्लियू अवनन्तह सुन्दरनु यारू इरलिल्ल. श्यामल शरीरद मेलॆ पीताम्बरवु हॊळॆयुत्तित्तु. कमलद ऎसळिनन्तह विशाल कोमल कण्णुगळु. आजानुबाहुगळु. कपोलगळ मेलॆ मुङ्गुरुळु मत्तु कुण्डलगळु झग-झगिसुव ज्योति. तुटिगळल्लि मन्दवाद मन्दहास. कडॆगण्ण नोटदिन्द अवन मुखद शोभॆयु विलक्षणवागित्तु. ॥31॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He saw him who was the son of Pradyumna (Kama), the one most beautiful person in the world, clad in pitambara, of lotus-like eyes, of long arms, his face glowing with the effulgence of his ear-rings and curly locks and smiling looks.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3051,6 +3051,11 @@ He saw him who was the son of Pradyumna (Kama), the one most beautiful person in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Bana was astounded to see him playing at dice with his beloved one in festive delight and wearing between his arms a garland of jasmine flowers of the spring season, tinged with the saffron on her breast in his embraces and seated in front of her.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3132,11 +3137,6 @@ He saw him who was the son of Pradyumna (Kama), the one most beautiful person in
 आग अनिरुद्धनु सर्वालङ्कारगळिन्द भूषितळागि कुळितिरुव प्रियतमॆ उषॆयॊन्दिगॆ पगडॆयाडुत्तिद्दनु. आकॆय कॊरळल्लि सुशोभितवाद मल्लिगॆय हूविन हारवु स्तन मण्डलद कुङ्कुमदिन्द कॆम्पागि होगित्तु. हीगॆ उषॆय ऎदुरिनल्ले कुळितु आटवाडुत्तिद्द अनिरुद्ध नन्नु कण्डु बाणासुरनु चकितनादनु. ॥32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Bana was astounded to see him playing at dice with his beloved one in festive delight and wearing between his arms a garland of jasmine flowers of the spring season, tinged with the saffron on her breast in his embraces and seated in front of her.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3148,6 +3148,11 @@ Bana was astounded to see him playing at dice with his beloved one in festive de
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Seeing him enter, surrounded with ruffian soldiers, the son of Madhu's race took up an iron bolt and stationed himself like Yama, the weilder of the rod, determined to strike down (any that might approach him).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3240,11 +3245,6 @@ The club was not made of ordinary iron but of a special kind called *muru.*
 तन्नन्नु कॊल्लुवुदक्कागि आयुधपाणिगळाद साविरारु राजभटरॊडनॆ बाणासुरनु बन्दुदन्नु नोडिद अनिरुद्धनु. ऒडनॆये अवरॆल्लरन्नु संहरिसुव इच्छॆयिन्द लोहमयवाद, अति भयङ्करवागिद्द परिघायुधवन्नु हिडिदु काल दण्डवन्नॆत्तिकॊण्डु कालयमने निन्तिरुवनो ऎम्बन्तॆ युद्धसन्नद्धवागि निन्तनु. ॥33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Seeing him enter, surrounded with ruffian soldiers, the son of Madhu's race took up an iron bolt and stationed himself like Yama, the weilder of the rod, determined to strike down (any that might approach him).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3256,6 +3256,11 @@ Seeing him enter, surrounded with ruffian soldiers, the son of Madhu's race took
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He struck them like a great boar that kicks away the dogs, those who on all sides made towards him, intent on catching hold of him: and beaten by him they had their heads and arms broken and ran out of the apartment.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3327,11 +3332,6 @@ Seeing him enter, surrounded with ruffian soldiers, the son of Madhu's race took
 बळिक नायिगळ गुम्पन्नु ध्वंसमाडुव काडुहन्दियन्तॆ अनिरुद्धनु तन्नन्नु हिडियलु मुन्नुग्गि बरुत्तिद्द सैनिकरॆल्लरन्नु परिघायुधदिन्द ध्वंसमाडि बिट्टनु. अनिरुद्धन प्रहारदिन्द हलवारु सैनिकर तलॆगळु, भुजगळु, तॊडॆगळु मुरिदु, कळचि बीळुत्तिद्दवु. कॆलवरु प्राणद आसॆयिन्द अल्लिन्द ओडि होदरु. ॥34॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He struck them like a great boar that kicks away the dogs, those who on all sides made towards him, intent on catching hold of him: and beaten by him they had their heads and arms broken and ran out of the apartment.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3343,6 +3343,11 @@ He struck them like a great boar that kicks away the dogs, those who on all side
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The powerful Bana, son of Bali, was enraged to see him, striking down his forces and bound with the chords of Naga: Usha was perplexed with grief and anxiety to see him bound and wept aloud with tears running down her eyes. (This Adhyaya is not found in D. reading).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3559,10 +3564,5 @@ The *ācāryas* explain that Bāṇāsura could not actually capture the powerfu
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे  
 अनिरुद्धबन्धो नाम द्विषष्टितमोऽध्यायः ॥62॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-The powerful Bana, son of Bali, was enraged to see him, striking down his forces and bound with the chords of Naga: Usha was perplexed with grief and anxiety to see him bound and wept aloud with tears running down her eyes. (This Adhyaya is not found in D. reading).
 </details>
 </details>

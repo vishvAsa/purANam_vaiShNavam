@@ -46,6 +46,11 @@ During Krishna's absence Salva blockades Dwaraka and defeats Pradyumna in battle
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Now listen to an account also of another wonderful deed of Krishna, O king, who sportfully assumed a human form,— how the chief of Saubha (Salva) was put an end to.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथान्यदपि कृष्णस्य शृणु कर्माद‍्भुतं नृप।  
@@ -123,11 +128,6 @@ During Krishna's absence Salva blockades Dwaraka and defeats Pradyumna in battle
 श्रीशुकमहामुनिगळु हेळिदरु — ऎलै परीक्षितने! लीलामानुष विग्रहनाद भगवान् श्रीकृष्णन मत्तॊन्दु अद्भुतवाद चरित्रॆयन्नु हेळुवॆनु ; केळु. इदरल्लि सौभवॆम्ब विमानक्कॆ ऒडॆयनाद शाल्वनु श्रीकृष्णनिन्द हेगॆ हतनादनॆम्बुदन्नु हेळलागुवुदु. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— Now listen to an account also of another wonderful deed of Krishna, O king, who sportfully assumed a human form,— how the chief of Saubha (Salva) was put an end to.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -137,6 +137,13 @@ Sri Suka said:— Now listen to an account also of another wonderful deed of Kri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sisupala's friend Salva was present at the time of Rukmini's swayamvara and he like Jarasandha and others was completely routed in battle by Yadus. [1. On a certain day there appeared in the presence of the Supreme Lord the sage whose lotus feet are worshipped by the celestials.
+
+Narada was received and honoured by all in the court and with high regards welcomed and honoured by Sri Krishna he took his seat beside Him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -208,13 +215,6 @@ Sri Suka said:— Now listen to an account also of another wonderful deed of Kri
 शाल्वनु शिशुपालन स्नेहितनागिद्दु, रुक्मिणिय विवाहद सन्दर्भदल्लि शिशुपालन दिब्बणदॊन्दिगॆ इवनू बन्दिद्दनु. आ समयदल्लि यादववीररु युद्धदल्लि जरासन्धरे मॊदलादवरॊन्दिगॆ शाल्वनन्नु गॆद्दुकॊण्डिद्दरु. ॥2॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sisupala's friend Salva was present at the time of Rukmini's swayamvara and he like Jarasandha and others was completely routed in battle by Yadus. [1. On a certain day there appeared in the presence of the Supreme Lord the sage whose lotus feet are worshipped by the celestials.
-
-Narada was received and honoured by all in the court and with high regards welcomed and honoured by Sri Krishna he took his seat beside Him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -224,6 +224,11 @@ Narada was received and honoured by all in the court and with high regards welco
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Dharmaraja duly bowed to him and said, "Thou visitest all places, O sage, and at all times, and free from attachment to any.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -311,11 +316,6 @@ Narada was received and honoured by all in the court and with high regards welco
 आ दिन ऎल्ल राजर मुन्दॆ शाल्वनु ‘नानु ई भूमण्डलवन्नु यादवरिन्द रहितवन्नागिसिबिडुत्तेनॆ. अन्तह नन्न पौरुषवन्नु नीवु नोडविरन्तॆ’ ऎम्ब प्रतिज्ञॆमाडिद्दनु ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Dharmaraja duly bowed to him and said, "Thou visitest all places, O sage, and at all times, and free from attachment to any.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -325,6 +325,11 @@ Dharmaraja duly bowed to him and said, "Thou visitest all places, O sage, and at
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 4–5)</summary>
+
+"Who of heroic princes that reign over the several kingdoms is now the hero, that is constantly preparing for war"? On hearing the question put by him the sage said:—
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -422,11 +427,6 @@ Dharmaraja duly bowed to him and said, "Thou visitest all places, O sage, and at
 
 परीक्षितने! मूर्खनाद शाल्वनु हीगॆ प्रतिज्ञॆमाडि देवाधिदेवनाद भगवान् पशुपतिय आराधनॆयन्नु प्रारम्भिसिदनु. अवनु दिनक्कॆ ऒन्दु मुष्टियष्टु बूदियन्नु मात्र सेविसुत्तिद्दनु. ॥4॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 4–5)</summary>
-
-"Who of heroic princes that reign over the several kingdoms is now the hero, that is constantly preparing for war"? On hearing the question put by him the sage said:—
 </details>
 </details>
 
@@ -551,6 +551,11 @@ Dharmaraja duly bowed to him and said, "Thou visitest all places, O sage, and at
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Narada said:— With their haughty spirit broken by the matchless power of Sri Krishna, all the kings keep quietly to their respective kingdoms, having lost all activity, splendour and wealth.
+</details>
+
 <details><summary>मूलम्</summary>
 
 देवासुरमनुष्याणां गन्धर्वोरगरक्षसाम्।  
@@ -628,11 +633,6 @@ Dharmaraja duly bowed to him and said, "Thou visitest all places, O sage, and at
 आग शाल्वनु - देवासुर-मनुष्यरिन्दलू, गन्धर्वोरग राक्षसरिन्दलू भेदिसलागद, इच्छॆबन्दडॆगॆ होगुव, वृष्णिवंशदवरिगॆ भयवन्नुण्टु माडुव विमानवॊन्दन्नु दयपालिसु वन्तॆ परशिवनल्लि केळिकॊण्डनु. ॥6॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Narada said:— With their haughty spirit broken by the matchless power of Sri Krishna, all the kings keep quietly to their respective kingdoms, having lost all activity, splendour and wealth.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -642,6 +642,11 @@ Narada said:— With their haughty spirit broken by the matchless power of Sri K
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+But only one of the kshatriyas is full of enterprise and wicked thoughts. It is the king of Salvas who has a large following of men and animals.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -716,11 +721,6 @@ Narada said:— With their haughty spirit broken by the matchless power of Sri K
 हागॆये आगलॆन्दु हेळि भगवान् शङ्करनु अन्तह अपूर्ववाद विमानवॊन्दन्नु निर्मिसिकॊडुवन्तॆ दानव शिल्पियाद मयासुरनिगॆ आज्ञापिसिदनु. शत्रुपट्टणवन्नु जयिसुव सामर्थ्यवुळ्ळ मयासुरनु शिवन आज्ञॆयन्तॆ लोहमयवाद सौभवॆम्ब विमानवन्नु निर्मिसि शाल्वनिगॆ कॊट्टनु. ॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-But only one of the kshatriyas is full of enterprise and wicked thoughts. It is the king of Salvas who has a large following of men and animals.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -730,6 +730,11 @@ But only one of the kshatriyas is full of enterprise and wicked thoughts. It is 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+His brother Hamsa, son of Brahma Datta, met his end in battle on the Yamuna with Vishnu, victorious in all the Universe and of supreme nature.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -815,11 +820,6 @@ But only one of the kshatriyas is full of enterprise and wicked thoughts. It is 
 अद्भुतवाद नगरदन्तॆ इद्द आ विमानवु अन्धकारमयवागित्तु. यार कण्णिगू काणिसुत्तिरलिल्ल. आदुदरिन्द अदन्नु यारिन्दलू हिडियलागुत्तिरलिल्ल. अदु नडॆसुववन इच्छॆबन्दल्लिगॆ होगुव सामर्थ्यवन्नु हॊन्दित्तु. शाल्वनु वृष्णिगळॊडनॆ अथवा श्रीकृष्णनॊडनॆ तनगिद्द वैरवन्नु पदे-पदे स्मरिसिकॊळ्ळुत्ता सौभविमानारूढनागि सैन्यसमेतनागि द्वारकॆयन्नु मुत्तिदनु. ॥8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-His brother Hamsa, son of Brahma Datta, met his end in battle on the Yamuna with Vishnu, victorious in all the Universe and of supreme nature.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -829,6 +829,11 @@ His brother Hamsa, son of Brahma Datta, met his end in battle on the Yamuna with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+This hater of Krishna met in the city of Kundina Rukmin and other kings and held a conference with the purpose of discharging his debt to his brother,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -866,11 +871,6 @@ His brother Hamsa, son of Brahma Datta, met his end in battle on the Yamuna with
 **Śālva besieged the city with a large army, O best of the Bharatas, decimating the outlying parks and gardens, the mansions along with their observatories, towering gateways and surrounding walls, and also the public recreational areas. From his excellent airship he threw down a torrent of weapons, including stones, tree trunks, thunderbolts, snakes and hailstones. A fierce whirlwind arose and blanketed all directions with dust.**
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-This hater of Krishna met in the city of Kundina Rukmin and other kings and held a conference with the purpose of discharging his debt to his brother,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -880,6 +880,25 @@ This hater of Krishna met in the city of Kundina Rukmin and other kings and held
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+—With Sisupala, Druma and others and also with many led by Dantavaktra, when Jarasandha and others were defeated in battle.] 3. Before all the princes, Salva took a vow, "I shall rid the earth of Yadavas: note my heroic spirit". 4. Thus resolved the fool (he went into the forest for tapas, for many years after he left for the forest, his return was being expected, (but) as he did not return, his next brother was installed on the throne by the ministers who wanted a king); by his tapas he propitiated the powerful god Pasupati by swallowing (as food) a handful of dust but once (a day). 5. At the end of a year, the worshipful god, Lord of Uma, who is soon and easily pleased, offered to confer boons on Salva who sought his protection. 6. He prayed to him for a aerial car which would go at his will and cannot be broken by the gods, asuras or men, by Gandharvas or Rakshasas and which would be a terror to Vrishnis. 7. Accordingly commanded by the god Siva, Maya able to conquer enemies, constructed a city like a car, all iron, called Saubha and gave it to Salva. 8. Having obtained that self-travelling car, the abode of darkness, inaccessible to others,
+
+[1. He returned to his country where the army and animals were in complete equipment; at this moment among all kshatriyas, he is the one that is actively making preparations.
+
+2. On hearing what Narada said the blessed Yudhishtira gently looked at the Almighty Lord Krishna seated by his side.
+
+3. Vasudeva, the essence of courage, was not disturbed to hear it; but laughed a little and said, “Let it be”. That is verily the greatness of the great.
+
+4. Achyuta properly honoured the sage with kind words and thought, “Well, he has also come who was long expected”.
+
+5. He despatched for the defence of Dwaraka, Ugrasena the king of Yadus, Yuyudhana, Akrura, Kritavarman and other great warriors with His forces.
+
+[84th Adhyaya ends in D. Reading.] 6. Sri Suka said:—When the great Krishna was thus staying at Indraprastha and when Yudhishtira with his brothers was accomplished of his purpose, 7. Salva was enraged to hear that Chaidya and Jarasandha were slain and Rajasuya was performed. 8. Mindful of the enmity borne by (he bore to) Vrishnis, Salva marched against Dwaravati.] 9. With a large army Salva blockaded the city, O bull among Bharatas, and levelled to the ground all the gardens and parks. 9. [D. He encamped in the air over the city and fought, etc.]
+
+On towers, entrances, mansions, balconeys, portals, pleasure-gardens fell showers of weapons from his floating city (from the sky).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -958,25 +977,6 @@ _________________
 परीक्षितने! सेनासमेतनागिद्द शाल्वनु द्वारका नगरियन्नु नाल्कु दिक्कुगळिन्दलू मुत्तिगॆ हाकि, फल-पुष्टगळिन्द तुम्बिद्द उपवनगळन्नु, उद्यानगळन्नु, ध्वंसमाडिदनु. हागॆये नगरद्वारगळन्नु, प्रकारगळन्नु, उप्परिगॆय सौधगळन्नु, राजभवनगळन्नु, क्रीडास्थळगळन्नु नाशमाडतॊडगिदनु. शाल्वनु सौभविमानद अग्रभागदिन्द शस्त्रास्त्रगळ मळॆयन्ने सुरिसिदनु. ॥9-10॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-—With Sisupala, Druma and others and also with many led by Dantavaktra, when Jarasandha and others were defeated in battle.] 3. Before all the princes, Salva took a vow, "I shall rid the earth of Yadavas: note my heroic spirit". 4. Thus resolved the fool (he went into the forest for tapas, for many years after he left for the forest, his return was being expected, (but) as he did not return, his next brother was installed on the throne by the ministers who wanted a king); by his tapas he propitiated the powerful god Pasupati by swallowing (as food) a handful of dust but once (a day). 5. At the end of a year, the worshipful god, Lord of Uma, who is soon and easily pleased, offered to confer boons on Salva who sought his protection. 6. He prayed to him for a aerial car which would go at his will and cannot be broken by the gods, asuras or men, by Gandharvas or Rakshasas and which would be a terror to Vrishnis. 7. Accordingly commanded by the god Siva, Maya able to conquer enemies, constructed a city like a car, all iron, called Saubha and gave it to Salva. 8. Having obtained that self-travelling car, the abode of darkness, inaccessible to others,
-
-[1. He returned to his country where the army and animals were in complete equipment; at this moment among all kshatriyas, he is the one that is actively making preparations.
-
-2. On hearing what Narada said the blessed Yudhishtira gently looked at the Almighty Lord Krishna seated by his side.
-
-3. Vasudeva, the essence of courage, was not disturbed to hear it; but laughed a little and said, “Let it be”. That is verily the greatness of the great.
-
-4. Achyuta properly honoured the sage with kind words and thought, “Well, he has also come who was long expected”.
-
-5. He despatched for the defence of Dwaraka, Ugrasena the king of Yadus, Yuyudhana, Akrura, Kritavarman and other great warriors with His forces.
-
-[84th Adhyaya ends in D. Reading.] 6. Sri Suka said:—When the great Krishna was thus staying at Indraprastha and when Yudhishtira with his brothers was accomplished of his purpose, 7. Salva was enraged to hear that Chaidya and Jarasandha were slain and Rajasuya was performed. 8. Mindful of the enmity borne by (he bore to) Vrishnis, Salva marched against Dwaravati.] 9. With a large army Salva blockaded the city, O bull among Bharatas, and levelled to the ground all the gardens and parks. 9. [D. He encamped in the air over the city and fought, etc.]
-
-On towers, entrances, mansions, balconeys, portals, pleasure-gardens fell showers of weapons from his floating city (from the sky).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -986,6 +986,11 @@ On towers, entrances, mansions, balconeys, portals, pleasure-gardens fell shower
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+There fell rocks, (Hills), trees, thunder-bolts, serpents, showers of sand: fearful whirl-winds swept: the cardinal points were darkened with dust. 12. Thus harassed by Saubha, Krishna’s city could not at all find any ease, like the earth under the scourge of Tripura.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1065,11 +1070,6 @@ On towers, entrances, mansions, balconeys, portals, pleasure-gardens fell shower
 
 अष्टे अल्लदॆ आ विमानदिन्द दॊड्ड-दॊड्ड बण्डॆगळु, मरगळु सर्पगळ वृष्टिये आगुत्तित्तु. सिडिलु बडिदु, आलिकल्लिन मळॆगरॆयुत्तित्तु. प्रचण्डवाद सुण्टरगाळि ऎद्दु द्वारकॆय नगरदल्लॆडॆ धूळन्नु तुम्बिबिट्टित्तु. ॥11॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-There fell rocks, (Hills), trees, thunder-bolts, serpents, showers of sand: fearful whirl-winds swept: the cardinal points were darkened with dust. 12. Thus harassed by Saubha, Krishna’s city could not at all find any ease, like the earth under the scourge of Tripura.
 </details>
 </details>
 
@@ -1179,6 +1179,11 @@ There fell rocks, (Hills), trees, thunder-bolts, serpents, showers of sand: fear
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Pradyumna, the blessed one, saw his people thus put to distress, bid them be fearless and the warrior of renown mounted his chariot (D. remembered the word of his parents).
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रद्युम्नो भगवान् वीक्ष्य [^m10]बाध्यमाना निजाः प्रजाः[^m10]।  
@@ -1259,11 +1264,6 @@ There fell rocks, (Hills), trees, thunder-bolts, serpents, showers of sand: fear
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Pradyumna, the blessed one, saw his people thus put to distress, bid them be fearless and the warrior of renown mounted his chariot (D. remembered the word of his parents).
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^११]: अभ्ययाद्
@@ -1280,6 +1280,11 @@ Pradyumna, the blessed one, saw his people thus put to distress, bid them be fea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau (vv. 14–15)</summary>
+
+Satyaki, Charudeshna, Samba, Akrura with his brother Hardikya, Bhanuvinda, Gada, Suka and Sarana and many other warriors armed with bows, leading many warriors in the chariots, well-armed and protected with armours, and with chariots, elephants, horses and foot-soldiers, issued from the city.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सात्यकिश्चारुदेष्णश्च साम्बोऽक्रूरः [^m13]सहानुजः[^m13]।  
@@ -1295,11 +1300,6 @@ Pradyumna, the blessed one, saw his people thus put to distress, bid them be fea
 
 हार्दिक्यः कृतवर्मा ॥ ८ ॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 14–15)</summary>
-
-Satyaki, Charudeshna, Samba, Akrura with his brother Hardikya, Bhanuvinda, Gada, Suka and Sarana and many other warriors armed with bows, leading many warriors in the chariots, well-armed and protected with armours, and with chariots, elephants, horses and foot-soldiers, issued from the city.
 </details>
 </details>
 
@@ -1389,6 +1389,11 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Then between Salvas and Yadus raged a fearful and multous battle like that between the asuras and the gods.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततः प्रववृते युद्धं शाल्वानां यदुभिः सह।  
@@ -1461,11 +1466,6 @@ _________________
 हिन्दिन कालदल्लि देवतॆगळॊन्दिगॆ असुरर तुमुल युद्धवादन्तॆये शाल्वन सैनिकरॊडनॆ यादव वीरर युद्धवु प्रारम्भगॊण्डितु. आ अद्भुतयुद्धवन्नु नोडिदवर रोमगळु निमिरि निन्तिरुत्तिद्दुवु. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then between Salvas and Yadus raged a fearful and multous battle like that between the asuras and the gods.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1475,6 +1475,11 @@ Then between Salvas and Yadus raged a fearful and multous battle like that betwe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+As the sun of hot rays dispels the darkness of the night, Rukmini’s son in a moment with his divine missiles destroyed those magical weapons of Salva, the chief of Saubha.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1570,11 +1575,6 @@ Then between Salvas and Yadus raged a fearful and multous battle like that betwe
 सूर्यनु तन्न प्रखरवाद किरणगळिन्द कत्तलॆयन्नु अळिसिहाकुवन्तॆ वीरवरनाद प्रद्युम्ननु तन्न दिव्यअस्त्रगळिन्द क्षणदल्लि सौभपति शाल्वन मायॆयॆल्लवन्नू निवारिसिदनु. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-As the sun of hot rays dispels the darkness of the night, Rukmini’s son in a moment with his divine missiles destroyed those magical weapons of Salva, the chief of Saubha.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1584,6 +1584,11 @@ As the sun of hot rays dispels the darkness of the night, Rukmini’s son in a m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With twenty-five shafts of golden hilts, provided with iron tips and well-wrought knots he struck the commander of Salva’s army.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1635,11 +1640,6 @@ As the sun of hot rays dispels the darkness of the night, Rukmini’s son in a m
 सुवर्णमयवाद रॆक्कॆगळन्नु हॊन्दिद लोहद अग्रभागवुळ्ळ इप्पत्तैदु बाणगळिन्द प्रद्युम्ननु शाल्वन सेनापतियन्नु घासिगॊळिसिदनु. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With twenty-five shafts of golden hilts, provided with iron tips and well-wrought knots he struck the commander of Salva’s army.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1649,6 +1649,11 @@ With twenty-five shafts of golden hilts, provided with iron tips and well-wrough
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With a hundred shafts he struck Salva and every one of his soldiers with one, each charioteer (the leader of each detachment) with ten and the animals with three.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1726,11 +1731,6 @@ With twenty-five shafts of golden hilts, provided with iron tips and well-wrough
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-With a hundred shafts he struck Salva and every one of his soldiers with one, each charioteer (the leader of each detachment) with ten and the animals with three.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१४]: शरेण ?
@@ -1744,6 +1744,11 @@ With a hundred shafts he struck Salva and every one of his soldiers with one, ea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Seeing that wonderful and great skill (heroic action) of the noble Pradyumna, the soldiers of his own (all the citizens) and the enemies’ army applauded him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1850,11 +1855,6 @@ With a hundred shafts he struck Salva and every one of his soldiers with one, ea
 महात्मनाद प्रद्युम्नन ई महत्कार्यवन्नु कण्डु अवन कडॆय सैनिकरु मत्तु शत्रु पक्षद सैनिकरू कूड अवनन्नु बहळवागि प्रशंसिसिदरु. ॥20॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Seeing that wonderful and great skill (heroic action) of the noble Pradyumna, the soldiers of his own (all the citizens) and the enemies’ army applauded him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1864,6 +1864,11 @@ Seeing that wonderful and great skill (heroic action) of the noble Pradyumna, th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+But the Saubha constructed by Maya, full of magical arrangements, appears to be many, or but one, and does not at all appear now again; thus it became difficult for others to conceive what it was (or where it was).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1950,11 +1955,6 @@ Seeing that wonderful and great skill (heroic action) of the noble Pradyumna, th
 परीक्षितने! मायासुरनिन्द निर्मिसल्पट्ट सौभविमानवु अत्यन्त मायामयवागित्तु. कॆलवॊम्मॆ अनेक रूपदिन्द कण्डुबन्दरॆ, कॆलवॊम्मॆ ऒन्देयागि तोरुत्तित्तु. कॆलवॊम्मॆ कण्मरॆयागुत्तित्तु. यदुवीररिगॆ आ विमानवु ऎल्लिदॆ? यावाग बरुत्तिदॆ? ऎम्बुदे तिळियुत्तिरलिल्ल. ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-But the Saubha constructed by Maya, full of magical arrangements, appears to be many, or but one, and does not at all appear now again; thus it became difficult for others to conceive what it was (or where it was).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1964,6 +1964,11 @@ But the Saubha constructed by Maya, full of magical arrangements, appears to be 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Now on the ground, now in the sky, now on the summit of the hill, now on water, the Saubha was going round and round like a fire-brand hardly to be found stopping at any point.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2028,11 +2033,6 @@ But the Saubha constructed by Maya, full of magical arrangements, appears to be 
 अदु कॆलवॊम्मॆ भूमियल्लि सञ्चरिसिदरॆ, कॆलवॊम्मॆ आकाशदल्लि हारुत्तित्तु. कॆलवॊम्मॆ पर्वताग्रदल्लि कण्डुबन्दरॆ, कॆलवॊम्मॆ नीरिन मेलॆ तेलुत्तित्तु. आ सौभविमानवु कॊळ्ळिय चक्रदन्तॆ ऎल्लॆन्दरल्लि सञ्चरिसुत्ता निन्तल्लि निल्लदॆ यदुवीररिगॆ भ्रान्तियन्नु उण्टुमाडुत्तित्तु. ॥22॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Now on the ground, now in the sky, now on the summit of the hill, now on water, the Saubha was going round and round like a fire-brand hardly to be found stopping at any point.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2042,6 +2042,11 @@ Now on the ground, now in the sky, now on the summit of the hill, now on water, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Wherever Salva may seem to be with his Saubha and army, towards every such point, the leaders of the Satvata army sent their shafts.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2121,11 +2126,6 @@ Now on the ground, now in the sky, now on the summit of the hill, now on water, 
 शाल्वनु सैनिकरॊडनॆ मत्तु तन्न विमानदॊडनॆ कण्डबन्दल्लॆल्ल यादव सेनापतिगळु बाणगळ मळॆयन्ने सुरिसुत्तिद्दरु. ॥23॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Wherever Salva may seem to be with his Saubha and army, towards every such point, the leaders of the Satvata army sent their shafts.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2135,6 +2135,11 @@ Wherever Salva may seem to be with his Saubha and army, towards every such point
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+His floating city and his army being severely beaten by the enemies’ (Yadavas’) shafts which burned, like fire and the sun, everything they touched and were unapproachable like monstrous serpents, Salva got confounded. 25. Vrishni warriors also were severely beaten by the weapons thrown by Salva, but did not abandon the field and their respective posts: (for they wanted to win both the worlds).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2233,11 +2238,6 @@ Wherever Salva may seem to be with his Saubha and army, towards every such point
 
 अवर बाणगळु सूर्य, अग्निगळन्तॆ उरियुत्ता प्रखरवागिद्दु, विषसर्पगळन्तॆ तडॆदुकॊळ्ळलु असाध्यवागिद्दवु. अवुगळिन्द शाल्वन नगराकारवाद विमान मत्तु सैन्यवु अत्यन्त पीडितवायितु. कॊनॆगॆ यादवर बाणगळिन्द शाल्वनू मूर्छॆगॊण्डनु. ॥24॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-His floating city and his army being severely beaten by the enemies’ (Yadavas’) shafts which burned, like fire and the sun, everything they touched and were unapproachable like monstrous serpents, Salva got confounded. 25. Vrishni warriors also were severely beaten by the weapons thrown by Salva, but did not abandon the field and their respective posts: (for they wanted to win both the worlds).
 </details>
 </details>
 
@@ -2342,6 +2342,11 @@ His floating city and his army being severely beaten by the enemies’ (Yadavas�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+A minister of Salva, Dyumat by name, previously very badly beaten, approached Pradyumna and struck him with the mace of Mura (a heavy mace) and proud of it he roared aloud.
+</details>
+
 <details><summary>मूलम्</summary>
 
 शाल्वामात्यो द्युमान्नाम प्रद्युम्नं [^m25]प्राक्प्रपीडितः[^m25]।  
@@ -2427,11 +2432,6 @@ His floating city and his army being severely beaten by the enemies’ (Yadavas�
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-A minister of Salva, Dyumat by name, previously very badly beaten, approached Pradyumna and struck him with the mace of Mura (a heavy mace) and proud of it he roared aloud.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१५]: प्रद्युम्नात्
@@ -2445,6 +2445,11 @@ A minister of Salva, Dyumat by name, previously very badly beaten, approached Pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The son of Daruka, the charioteer, knowing his duty, carried away Pradyumna, vanquisher of enemies, whose chest was by the Gada.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2542,11 +2547,6 @@ A minister of Salva, Dyumat by name, previously very badly beaten, approached Pr
 परीक्षितने! द्युमन्तन गदाप्रहारदिन्द प्रद्युम्नन ऎदॆ ऒडॆदन्तागि मूर्छितनादनु. अवन रथवन्नु नडॆसुत्तिद्द दारुकन पुत्रनु सारथिय धर्मक्कनुसार अवनन्नु रणभूमियिन्द हॊरक्कॆ कॊण्डॊय्दनु. ॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The son of Daruka, the charioteer, knowing his duty, carried away Pradyumna, vanquisher of enemies, whose chest was by the Gada.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2556,6 +2556,11 @@ The son of Daruka, the charioteer, knowing his duty, carried away Pradyumna, van
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Krishna's son recovered his senses in an hour and said to the charioteer, "Ah! It is bad, O charioteer, that I was removed from the field.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2637,11 +2642,6 @@ The son of Daruka, the charioteer, knowing his duty, carried away Pradyumna, van
 मुहूर्तकालवु कळॆदनन्तर प्रद्युम्ननिगॆ मूर्छॆय तिळियितु. आग अवनु सारथिगॆ हेळिदनु सारथिये! नन्नन्नु रणरङ्गदिन्द हिन्दक्कॆ करॆतन्दु बहळ तप्पु कॆलसवन्नु माडिबिट्टिरुवॆ. नीनु हीगॆ माडबारदागित्तु. ॥28॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Krishna's son recovered his senses in an hour and said to the charioteer, "Ah! It is bad, O charioteer, that I was removed from the field.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2651,6 +2651,11 @@ Krishna's son recovered his senses in an hour and said to the charioteer, "Ah! I
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"No one born of Yadu's race is known to have turned his back on the battle-field excepting my poor self in the hands of a weak-hearted charioteer, in a moment of difficulty.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2745,11 +2750,6 @@ Krishna's son recovered his senses in an hour and said to the charioteer, "Ah! I
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-"No one born of Yadu's race is known to have turned his back on the battle-field excepting my poor self in the hands of a weak-hearted charioteer, in a moment of difficulty.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१६]: कल्मषात्
@@ -2763,6 +2763,11 @@ Krishna's son recovered his senses in an hour and said to the charioteer, "Ah! I
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"What should I having evidently retreated from (righteous) battle have to say to my parents, Rama and Krishna, when I meet them, and am asked about my ability?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2860,11 +2865,6 @@ Krishna's son recovered his senses in an hour and said to the charioteer, "Ah! I
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-"What should I having evidently retreated from (righteous) battle have to say to my parents, Rama and Krishna, when I meet them, and am asked about my ability?
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१७]: युद्धात् सम्यग् इति श्रीधरः ।
@@ -2878,6 +2878,11 @@ Krishna's son recovered his senses in an hour and said to the charioteer, "Ah! I
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+My brothers and sisters would certainly laugh at my weakness, "How, How, O warrior, did you fare with the enemies in the battle? Please tell us".
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2975,11 +2980,6 @@ Krishna's son recovered his senses in an hour and said to the charioteer, "Ah! I
 नन्न अत्तिगॆ-नादिनियरु नन्न हेडितनवन्नु हङ्गिसुत्ता, गह-गहिसि नगुत्ता ‘वीराधि वीर शूरने! नीनु नपुंसक हेगादॆ? नीनु शत्रुगळॊडनॆ रणरङ्गदल्लि हेगॆ युद्ध माडिदॆ? विवरिसि हेळु’ ऎन्दु केळिदरॆ नानेनु उत्तरिसलि? ॥31॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-My brothers and sisters would certainly laugh at my weakness, "How, How, O warrior, did you fare with the enemies in the battle? Please tell us".
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -2994,6 +2994,11 @@ My brothers and sisters would certainly laugh at my weakness, "How, How, O warri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The charioteer said:— That was done by me sensible of my duty, O Lord, O long-lived one: the rule is the charioteer should protect the warrior in peril and the warrior should protect the charioteer in peril.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3068,11 +3073,6 @@ My brothers and sisters would certainly laugh at my weakness, "How, How, O warri
 सारथियु हेळिदनु — आयुष्मन्तने! नानु सारथिय धर्मवन्नु चॆन्नागि अरितुकॊण्डे माडिरुवॆनु. ऒडॆया! प्राणापत्तिनल्लि सिक्किबिद्दिरुवाग सारथियु रथिकनन्नु रक्षिसबेकु. हागॆये सारथियन्नु कापाडबेकु ऎम्बुदु युद्धद धर्मवागिदॆयल्ल! ॥32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The charioteer said:— That was done by me sensible of my duty, O Lord, O long-lived one: the rule is the charioteer should protect the warrior in peril and the warrior should protect the charioteer in peril.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3082,6 +3082,11 @@ The charioteer said:— That was done by me sensible of my duty, O Lord, O long-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Conscious of this duty I took thee away from the field when thou, attacked by the enemy and beaten with a mace, fellest into a swoon.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3233,10 +3238,5 @@ The charioteer said:— That was done by me sensible of my duty, O Lord, O long-
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे  
 शाल्वयुद्धे षट्सप्ततितमोऽध्यायः ॥76॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Conscious of this duty I took thee away from the field when thou, attacked by the enemy and beaten with a mace, fellest into a swoon.
 </details>
 </details>

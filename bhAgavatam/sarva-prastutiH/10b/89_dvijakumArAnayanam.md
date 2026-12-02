@@ -54,6 +54,11 @@ Bhrigu and other sages prove the supremacy of Vishnu.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:—On the banks of the Saraswati, Rishis were engaged in performing a great sacrifice (Satra): then there arose a question among them as to who is the Supreme of the three Rulers of the world.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सरस्वत्यास्तटे राजन्नृषयः सत्रमासत।  
@@ -153,11 +158,6 @@ The three chief deities mentioned here are Lord Viṣṇu, Lord Brahmā and Lord
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — ऎलै परीक्षितने! ऒम्मॆ पवित्रवाद सरस्वती नदिय तीरदल्लि महायज्ञवन्नु प्रारम्भिसुव सलुवागि महा-महा ऋषिमुनिगळु सेरिदरु. अवरल्लि ब्रह्म-विष्णु-शिवरल्लि ऎल्लक्किन्त दॊड्डवरु यारु? ऎम्ब विषयदल्लि विवाद नडॆयुत्तित्तु. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:—On the banks of the Saraswati, Rishis were engaged in performing a great sacrifice (Satra): then there arose a question among them as to who is the Supreme of the three Rulers of the world.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -167,6 +167,11 @@ Sri Suka said:—On the banks of the Saraswati, Rishis were engaged in performin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Engaged in that inquiry they sent Bhrigu, the son of Brahma, O king, to ascertain the truth. He proceeded to the court of Chaturmukha Brahma.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -266,11 +271,6 @@ As Śrīla Prabhupāda explains in *Kṛṣṇa, the Supreme Personality of Godh
 परीक्षितने! अवरॆल्लरू ई विषयवन्नु तिळियलिक्कागि हागू ब्रह्म, विष्णु, महेश्वररन्नु परीक्षिसुव उद्देशदिन्द ब्रह्ममानस पुत्रराद भृगुमहर्षिगळन्नु अवर बळिगॆ कळिसिदरु. भृगुमहर्षिगळु मॊट्ट मॊदलिगॆ ब्रह्मदेवर सभॆगॆ होदरु. ॥2॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Engaged in that inquiry they sent Bhrigu, the son of Brahma, O king, to ascertain the truth. He proceeded to the court of Chaturmukha Brahma.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -280,6 +280,11 @@ Engaged in that inquiry they sent Bhrigu, the son of Brahma, O king, to ascertai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+But in order to test the state of his mind he did not make a bow, or, offer praises to him (Brahma); the worshipful and glorious Brahma grew angry with him and seemed to be aglow with it.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -348,11 +353,6 @@ Engaged in that inquiry they sent Bhrigu, the son of Brahma, O king, to ascertai
 अवरु ब्रह्मन सत्ववन्नु परीक्षिसुवुदक्कागि अवनन्नु स्तुतिसलू इल्ल. नमस्करिसलू इल्ल. इदरिन्द ब्रह्मनु तन्न तेजदिन्द उरियुत्तिद्दनु. अवनु क्रोधगॊण्डिरुवनॆन्दु तिळियितु.॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-But in order to test the state of his mind he did not make a bow, or, offer praises to him (Brahma); the worshipful and glorious Brahma grew angry with him and seemed to be aglow with it.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -362,6 +362,11 @@ But in order to test the state of his mind he did not make a bow, or, offer prai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+However the powerful (lord) Brahma himself quieted the anger which arose in his heart towards his son, just as fire subsides with the water born of itself.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -465,11 +470,6 @@ Lord Brahmā is sometimes affected by his contact with the mode of passion. But 
 आदरॆ समर्थनाद ब्रह्मदेवरु इवनादरो नन्न पुत्रनागिद्दानॆन्दु नोडिदाग तन्न मनस्सिनल्लि ऎद्द क्रोधाग्नियन्नु अरणिमन्थनदिन्द उत्पन्नवाद अग्नियन्नु नीरन्नु हाकि नन्दिसुवन्तॆ विवेक बुद्धिय मूलक मनस्सिनल्ले अडगिसिकॊण्डनु. ॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-However the powerful (lord) Brahma himself quieted the anger which arose in his heart towards his son, just as fire subsides with the water born of itself.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -479,6 +479,11 @@ However the powerful (lord) Brahma himself quieted the anger which arose in his 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then he went to Kailasa and the god Maheswara rose in joy and proceeded to embrace his brother.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -564,11 +569,6 @@ In the Vedic civilization it is considered very important to properly greet one�
 अल्लिन्द भृगुगळु कैलासक्कॆ होदरु. देवाधिदेवनाद भगवान् शङ्करनु तन्न तम्मनाद भृगुवु बन्दिरुवनॆन्दु नोडिदाग आनन्ददिन्द ऎद्दु निन्तु आलिङ्गिसिकॊळ्ळलु बाहुगळन्नु चाचिदनु. ॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then he went to Kailasa and the god Maheswara rose in joy and proceeded to embrace his brother.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -578,6 +578,11 @@ Then he went to Kailasa and the god Maheswara rose in joy and proceeded to embra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+But Bhrigu did not like it and said to him, "Thou goest astray;" (Thou art wanting in piety. D.); thereupon Siva of fiery eyes, became angry and snatched up his trident and went forth to strike him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -626,11 +631,6 @@ Then he went to Kailasa and the god Maheswara rose in joy and proceeded to embra
 आदरॆ भृगु महर्षिगळु अवन आलिङ्गनवन्नु तिरस्करिसुत्ता हेळुत्तारॆ ‘नीनु लोक मत्तु वेदद मर्यादॆयन्नु उल्लङ्घिसिरुवॆ. इदरिन्द नानु निन्नन्नु आलिङ्गिसिकॊळ्ळुवुदिल्ल.’ भृगुगळ मातन्नु केळिद भगवान् शङ्करनु क्रोधदिन्द उरिदॆद्दु, हुब्बन्नु मेलेरिसिकॊण्डु त्रिशूलवन्नॆत्तिकॊण्डु भृगुवन्नु कॊल्ललु बयसिदनु. ॥6॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-But Bhrigu did not like it and said to him, "Thou goest astray;" (Thou art wanting in piety. D.); thereupon Siva of fiery eyes, became angry and snatched up his trident and went forth to strike him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -640,6 +640,11 @@ But Bhrigu did not like it and said to him, "Thou goest astray;" (Thou art wanti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The goddess Parvati fell on his feet and, with her words appeased him. (Thus Siva escaped from that difficulty). Next from mount Kailasa) Bhrigu went to Vaikuntha where the Almighty Narayana abides.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -731,11 +736,6 @@ In *Kṛṣṇa,* Śrīla Prabhupāda writes: “It is said that an offense can 
 आदरॆ अदे समयदल्लि सतीदेवियु अवन चरणगळन्नु हिडिदुकॊण्डु बहळ अनुनयगळिन्द अवन क्रोधवन्नु शान्तगॊळिसिदळु. मत्तॆ भृगु महर्षिगळु भगवान् विष्णुविन निवासस्थानवाद वैकुण्ठक्कॆ होदरु. ॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The goddess Parvati fell on his feet and, with her words appeased him. (Thus Siva escaped from that difficulty). Next from mount Kailasa) Bhrigu went to Vaikuntha where the Almighty Narayana abides.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -745,6 +745,11 @@ The goddess Parvati fell on his feet and, with her words appeased him. (Thus Siv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+And Bhrigu kicked with his foot the chest of Vishnu who was lying on the lap of Sri Lakshmi: thereupon the Almighty Lord, the shelter of the righteous, rose along with Lakshmi.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -837,11 +842,6 @@ According to Śrīla Jīva Gosvāmī, at the time of this pastime Bhṛgu Muni h
 कृतपुण्याहमङ्गल इत्यस्य कृतं पुण्याहवाचनलक्षणमङ्गलं येन स तथोक्त इत्यर्थः । एतेन कृतपुण्याहवाचनमङ्गल इति वक्तव्यम् । कृतपुण्याहमङ्गल इति कथन-मयुक्तमिति दूषणं प्रत्युक्तम् । पुण्याहशब्देन पुण्याहवाचनस्य ग्रहणात् ॥ ७ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-And Bhrigu kicked with his foot the chest of Vishnu who was lying on the lap of Sri Lakshmi: thereupon the Almighty Lord, the shelter of the righteous, rose along with Lakshmi.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -852,6 +852,11 @@ And Bhrigu kicked with his foot the chest of Vishnu who was lying on the lap of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Alighting from His bed He bent His head in reverence to the sage, bid him welcome and said, "O sage, just rest thyself in this seat, O great one, may thou be pleased to forbear with us who were not aware of thy arrival!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -932,11 +937,6 @@ And Bhrigu kicked with his foot the chest of Vishnu who was lying on the lap of 
 आ समयदल्लि भगवान् विष्णुवु लक्ष्मीदेविय तॊडॆय मेलॆ तलॆयन्निट्टु ऒरगिद्दनु. भृगुगळु होगि अवन वक्षःस्थळक्कॆ, कालिनिन्द ऒद्दुबिट्टनु. भक्तवत्सलनाद भगवान् महाविष्णुवु लक्ष्मीदेवियॊन्दिगॆ ऎद्दु, लगुबगॆयिन्द हासिगॆयिन्द कॆळगिळिदु मुनिगळिगॆ तलॆबागि वन्दिसिदनु. भगवन्तनॆन्दनु - ब्राह्मणश्रेष्ठरे! तावु बन्दुदु बहळ चॆन्नाय्तु, तमगॆ स्वागत कोरुत्तेवॆ. ई सुखासनदल्लि कुळितु विश्रमिसिकॊळ्ळि. स्वामि! तम्म शुभागमनद विचारतिळिदिरलिल्ल. इल्लदिद्दरॆ निम्मन्नु स्वागतिसलु नाने मुन्दॆ बरुत्तिद्दॆ. नन्न अपराधवन्नु क्षमिसिबिडि. ॥8-9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Alighting from His bed He bent His head in reverence to the sage, bid him welcome and said, "O sage, just rest thyself in this seat, O great one, may thou be pleased to forbear with us who were not aware of thy arrival!
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -946,6 +946,11 @@ Alighting from His bed He bent His head in reverence to the sage, bid him welcom
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 10–11)</summary>
+
+"O father, thy feet are very delicate, O great sage", so saying the Lord with His own hand soothingly pressed the feet of the brahmin and said, 'purify Me, O worshipful one, all the world and its protectors depending on Me, with the water washing thy feet, which hallows all the waters.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1012,11 +1017,6 @@ _________________
 
 महामुनिगळे! तम्म चरणगळु अत्यन्त कोमलवागिदॆ ऎन्दु हेळि भृगुगळ चरणगळन्नु भगवन्तनु तन्न कैगळिन्द ऒत्ततॊडगिदनु. ॥10॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 10–11)</summary>
-
-"O father, thy feet are very delicate, O great sage", so saying the Lord with His own hand soothingly pressed the feet of the brahmin and said, 'purify Me, O worshipful one, all the world and its protectors depending on Me, with the water washing thy feet, which hallows all the waters.
 </details>
 </details>
 
@@ -1122,6 +1122,11 @@ mardayan svena pāṇinā*
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+"It is to-day I have become the absolute abode of Lakshmi, O powerful sage, for, she will hereafter dwell constantly on My (our) bosom as My sin is washed off by thy feet. (as by thy feet sin is washed off thence. D.) (And from this day let that mark be known as Sri Vatsa distinguished by the foot-print).
+</details>
+
 <details><summary>मूलम्</summary>
 
 अद्याहं भगवन् लक्ष्म्या आसमेकान्तभाजनम्।  
@@ -1206,11 +1211,6 @@ _________________
 पूज्यरे! तम्म चरणकमलगळ स्पर्शदिन्द नन्न ऎल्ल पापगळु तॊळॆदुहोदुवु. इन्दु नानु लक्ष्मीदेविय एकमात्र आश्रयनादॆ. ईग निम्म चरणगळिन्द अङ्कितगॊण्ड नन्न वक्षःस्थळदल्लि लक्ष्मियु सदा-सर्वदा निवास माडुवळु. ॥12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"It is to-day I have become the absolute abode of Lakshmi, O powerful sage, for, she will hereafter dwell constantly on My (our) bosom as My sin is washed off by thy feet. (as by thy feet sin is washed off thence. D.) (And from this day let that mark be known as Sri Vatsa distinguished by the foot-print).
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -1225,6 +1225,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— When Sri Narayana was speaking thus, Bhrigu was highly blissful to listen to His soft words and, highly satisfied, remained silent with overflowing devotion and tears in his eyes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1325,11 +1330,6 @@ Bhṛgu could not offer the Lord any words of praise because his throat was chok
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! भगवन्तनु अत्यन्त गम्भीर वाणियिन्द हीगॆ हेळिदाग भृगुमुनि परमसुखिगळू, तृप्तरू आदरु. भक्तिय उद्रेकदिन्द अवर कण्ठवु बिगिदुकॊण्डितु. कण्णुगळल्लि नीरु तुम्बिबन्दु, मौनवागि बिट्टरु. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— When Sri Narayana was speaking thus, Bhrigu was highly blissful to listen to His soft words and, highly satisfied, remained silent with overflowing devotion and tears in his eyes.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1339,6 +1339,11 @@ Sri Suka said:— When Sri Narayana was speaking thus, Bhrigu was highly blissfu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+And Bhrigu returned to the place of the sacrifice and fully described to the sages versed in Vedas all that he had experienced.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1415,11 +1420,6 @@ Sri Suka said:— When Sri Narayana was speaking thus, Bhrigu was highly blissfu
 परीक्षितने! भृगमुनिगळु अल्लिन्द मरळि यज्ञकार्य नडॆवल्लि ब्रह्मवादिगळाद मुनिगळ सत्सङ्गदल्लि बन्दु सेरि ब्रह्मा, शिव मत्तु विष्णु भगवन्तरल्लि नडॆदुदॆल्लवन्नु हेळिदरु. ॥14॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-And Bhrigu returned to the place of the sacrifice and fully described to the sages versed in Vedas all that he had experienced.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1429,6 +1429,11 @@ And Bhrigu returned to the place of the sacrifice and fully described to the sag
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On hearing that, the sages were full of astonishment and rid of all doubt and believed Vishnu to be the Supreme in whom abide perfect tranquility and promise of fearlessness.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1545,11 +1550,6 @@ parasya me te ’śnuvate hi loke*
 भृगुमुनिगळ अनुभववन्नु केळिद ऎल्ल ऋषि-मुनिगळिगॆ अत्यन्त विस्मयवायितु. अवरल्लिद्द सन्देह दूरवायितु. अन्दिनिन्द अवरु शान्ति मत्तु अनुभवगळ उद्गमस्थानवाद भगवान् विष्णुवन्ने सर्वोत्तमनॆन्दु भाविसितॊडगिदरु. ॥15॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On hearing that, the sages were full of astonishment and rid of all doubt and believed Vishnu to be the Supreme in whom abide perfect tranquility and promise of fearlessness.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1559,6 +1559,11 @@ On hearing that, the sages were full of astonishment and rid of all doubt and be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+For, it is from that Vishnu directly are derived righteousness, wisdom, and (with it) renunciation (of four aspects) and the Yogic powers of eight descriptions and the glory which would remove the dirt attaching to Atman.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1686,11 +1691,6 @@ On hearing that, the sages were full of astonishment and rid of all doubt and be
 भगवान् विष्णुविनिन्दले साक्षात् धर्म, ज्ञान, वैराग्य, ऎण्टु बगॆय ऐश्वर्य मत्तु चित्त वन्नु शुद्धगॊळिसुव यशस्सु प्राप्तवागुत्तदॆ. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-For, it is from that Vishnu directly are derived righteousness, wisdom, and (with it) renunciation (of four aspects) and the Yogic powers of eight descriptions and the glory which would remove the dirt attaching to Atman.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1700,6 +1700,11 @@ For, it is from that Vishnu directly are derived righteousness, wisdom, and (wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+It is said that He is the final resort of the righteous who, rid of all sin, have a serene mind and regard all beings equally.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1766,11 +1771,6 @@ For, it is from that Vishnu directly are derived righteousness, wisdom, and (wit
 शान्तरू, समचित्तरू, अकिञ्चनरू, ऎल्लरिगॆ अभयवन्नु कॊडुववरू आद साधु-सन्तरिगॆ अवने एकमात्र परमगतियागिद्दानॆ ऎन्दु समस्त शास्त्रगळु हेळुत्तवॆ. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-It is said that He is the final resort of the righteous who, rid of all sin, have a serene mind and regard all beings equally.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1780,6 +1780,11 @@ It is said that He is the final resort of the righteous who, rid of all sin, hav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Satva guna is His most beloved body and the brahmins are their beloved deities, and to Him resort men of subtle understanding who are of serene mind with no wish for blessings.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1850,11 +1855,6 @@ It is said that He is the final resort of the righteous who, rid of all sin, hav
 शुद्धसत्त्ववे अवनिगॆ प्रियवाद शरीर. ब्राह्मणरे अवन इष्टदेवरु. निष्कामरू, शान्तस्वभावदवरू, विवेक सम्पन्नरू अन्तह श्रीहरियन्ने भजिसुत्तारॆ. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Satva guna is His most beloved body and the brahmins are their beloved deities, and to Him resort men of subtle understanding who are of serene mind with no wish for blessings.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1864,6 +1864,11 @@ Satva guna is His most beloved body and the brahmins are their beloved deities, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He has three different forms as Rakshasa, Asura and Sura who are invested with the Maya of three gunas, and Satva is the means of getting free from it. (Maya) [But Satva is commendable as affording light to see Hari D.] .
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1953,11 +1958,6 @@ In *Kṛṣṇa* Śrīla Prabhupāda writes: “There are different kinds of peo
 भगवन्तन गुणमयिमायॆयु राक्षस असुर-देवतॆगळॆम्ब मूरु रूपगळन्नु अवनल्लि कल्पिसिदॆ. इवुगळल्लि सत्वगुणवे अवन प्राप्तिय साधनॆयागिदॆ. अवनु साक्षात् समस्त पुरुषार्थ स्वरूपनागिद्दानॆ. ॥19॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He has three different forms as Rakshasa, Asura and Sura who are invested with the Maya of three gunas, and Satva is the means of getting free from it. (Maya) [But Satva is commendable as affording light to see Hari D.] .
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -1972,6 +1972,11 @@ He has three different forms as Rakshasa, Asura and Sura who are invested with t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— The sage Brahmins who dwelt on the banks of the Saraswati made this investigation for dispelling the doubts of men and they attained to His state by worshipping the lotus feet of the Perfect Person.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2051,11 +2056,6 @@ He has three different forms as Rakshasa, Asura and Sura who are invested with t
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! सरस्वती तिरदल्लिद्द ऋषिगळु तमगागि अल्ल; मनुष्यर संशयवन्नु दूरगॊळिसलॆन्दे ई युक्तियन्नु रचिसिद्दरु. पुरुषोत्तम भगवन्तन चरण कमलगळ सेवॆ माडि अवरॆल्लरू अवन परम पदवन्नु पडॆदुकॊण्डरु. ॥20॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— The sage Brahmins who dwelt on the banks of the Saraswati made this investigation for dispelling the doubts of men and they attained to His state by worshipping the lotus feet of the Perfect Person.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -2072,6 +2072,11 @@ Sri Suka said:— The sage Brahmins who dwelt on the banks of the Saraswati made
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+This episode as related above, a cup of nectar rendered fragrant in the lotus of Suka's mouth, that dissolves the fear of samsara, celebrating the glory of the Supreme Person (Purushottama), the sojourner who constantly drinks of it with his ears gets rid of the fatigue of wandering through diverse paths (of samsara).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2324,11 +2329,6 @@ This narration by Śrīla Śukadeva Gosvāmī is precious in two ways: For those
 सूतपुराणिकरु हेळुत्तारॆ — शौनकादि ऋषिगळे! हीगॆ व्यासमुनिगळ पुत्रराद श्रीशुकमहा मुनिगळ मुखारविन्ददिन्द हॊरट सुगन्ध युक्तवाद, संसार भयवन्नु होगलाडिसुव, परमपुरुषन श्लाघ्यवाद हरिकथामृतवन्नु किविगळिन्द अडिगडिगॆ पानमाडुववरु संसारदल्लि अलॆदाडुव आयासदिन्द मुक्तरागुत्तारॆ. ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-This episode as related above, a cup of nectar rendered fragrant in the lotus of Suka's mouth, that dissolves the fear of samsara, celebrating the glory of the Supreme Person (Purushottama), the sojourner who constantly drinks of it with his ears gets rid of the fatigue of wandering through diverse paths (of samsara).
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -2343,6 +2343,11 @@ This episode as related above, a cup of nectar rendered fragrant in the lotus of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Once in the city of Dwaraka the child of a brahmin died the moment it was born and touched the earth.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2436,11 +2441,6 @@ In this chapter Lord Viṣṇu has been glorified as the Supreme Godhead. Now Ś
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! ऒम्मॆ द्वारकापट्टणदल्लि ब्राह्मणियॊब्बळ गर्भदिन्द ऒन्दु मगु हुट्टितु. आदरॆ अदु भूस्पर्शवागुत्तले तीरिहोयितु. ॥22॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— Once in the city of Dwaraka the child of a brahmin died the moment it was born and touched the earth.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2450,6 +2450,35 @@ Sri Suka said:— Once in the city of Dwaraka the child of a brahmin died the mo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The brahmin took the child and placed it at the gates of the palace.
+
+[1. Sri Suka said:— On a certain occasion Kesava made all preparations for the Aswamedha sacrifice and sent out the consecrated horse to go round the earth.
+
+2 & 3. Krishna, the joy of Yadus, ordered for the protection of the horse, Hardikya, Kritavarman, Yuyudhana, Satyaki, Charudeshna, Sudeshna, Pradyumna, Samba, Amsumat, Subhanu and Yadavas with many divisions of the army.
+
+4. They went round the earth and in a short time brought back the consecrated horse.
+
+5. Hearing that Hari was about to perform Aswamedha sacrifice, the sages long engaged in tapas and of very rigid vows, went to attend it.
+
+6. Kesava properly appointed Hotri, Adwaryu, Udgatru, and other priests as well.
+
+7. With the help of the Rishis and great brahmins well versed in the sacrificial lore the Almighty Lord went through auspicious rites and then the rite of consecration as the sacrificer.
+
+8. In order to wait upon Him came in kings of various countries brilliant like unto the gods with their crowns and head-dress.
+
+9. Invited by Vasudeva and eager to attend that sacrifice, Pandavas also, O king, went to Dwaraka.
+
+10. When the grand celebration of the Aswamedha sacrifice was thus proceeding, the brahmins were thoroughly pleased with the food, clothing, cows, lands and gold distributed among them.
+
+11. Consecrated as sacrificer Govinda propitiated the brahmins with all the desired things and ate whatever they chose.
+
+12. When the kings were seated all round occupying their respective places and kept order, crying out, 'silence', with canes rattling in their hands.
+
+13. A certain brahmin holding a blade of grass by the root came in haste and at the entrance of the sacrificial buildings holding up his hand and screamed out in affliction with his throat par ched up with hunger and cheerless face, tears flowing from his bewildered eyes, weeping in distress with a drooping heart, said this.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2518,35 +2547,6 @@ Sri Suka said:— Once in the city of Dwaraka the child of a brahmin died the mo
 ब्राह्मणनु तन्न मृत बालकनन्नु ऎत्तिकॊण्डु द्वारकॆय महाद्वारक्कॆ होदनु, अल्लि अदन्निट्टु अत्यन्त दीन मनस्सिनिन्द तवकगॊण्डिद्द अवनु ई रीति हेळ तॊडगिदनु. ॥23॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The brahmin took the child and placed it at the gates of the palace.
-
-[1. Sri Suka said:— On a certain occasion Kesava made all preparations for the Aswamedha sacrifice and sent out the consecrated horse to go round the earth.
-
-2 & 3. Krishna, the joy of Yadus, ordered for the protection of the horse, Hardikya, Kritavarman, Yuyudhana, Satyaki, Charudeshna, Sudeshna, Pradyumna, Samba, Amsumat, Subhanu and Yadavas with many divisions of the army.
-
-4. They went round the earth and in a short time brought back the consecrated horse.
-
-5. Hearing that Hari was about to perform Aswamedha sacrifice, the sages long engaged in tapas and of very rigid vows, went to attend it.
-
-6. Kesava properly appointed Hotri, Adwaryu, Udgatru, and other priests as well.
-
-7. With the help of the Rishis and great brahmins well versed in the sacrificial lore the Almighty Lord went through auspicious rites and then the rite of consecration as the sacrificer.
-
-8. In order to wait upon Him came in kings of various countries brilliant like unto the gods with their crowns and head-dress.
-
-9. Invited by Vasudeva and eager to attend that sacrifice, Pandavas also, O king, went to Dwaraka.
-
-10. When the grand celebration of the Aswamedha sacrifice was thus proceeding, the brahmins were thoroughly pleased with the food, clothing, cows, lands and gold distributed among them.
-
-11. Consecrated as sacrificer Govinda propitiated the brahmins with all the desired things and ate whatever they chose.
-
-12. When the kings were seated all round occupying their respective places and kept order, crying out, 'silence', with canes rattling in their hands.
-
-13. A certain brahmin holding a blade of grass by the root came in haste and at the entrance of the sacrificial buildings holding up his hand and screamed out in affliction with his throat par ched up with hunger and cheerless face, tears flowing from his bewildered eyes, weeping in distress with a drooping heart, said this.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2556,6 +2556,11 @@ The brahmin took the child and placed it at the gates of the palace.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+My child is dead (my children are lost) on account of the wrong action of a worthless kshatriya, a brahmin-hater, addicted to the objects of sense (having no control over his mind), miserly and fraudulent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2635,11 +2640,6 @@ Presuming that he himself had done nothing to cause his son’s death, the *brā
 ब्राह्मणद्रोहियाद, धूर्तनाद, कृपणनाद, विषयलण्टपनाद राजन कर्मदोषदिन्दले नन्न मगुवु सत्तुहोयितु. इदरल्लि सन्देहवे इल्ल. ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-My child is dead (my children are lost) on account of the wrong action of a worthless kshatriya, a brahmin-hater, addicted to the objects of sense (having no control over his mind), miserly and fraudulent.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2649,6 +2649,11 @@ My child is dead (my children are lost) on account of the wrong action of a wort
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Subjects that serve the king who takes delight in harassing them, who is of bad character and has no control over his senses, suffer poverty and perpetual grief.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2736,11 +2741,6 @@ My child is dead (my children are lost) on account of the wrong action of a wort
 हिंसापरायणनाद, दुःशीलनाद, विषयलण्टपनाद मनुष्यनन्नु राजनॆन्दु भाविसि अवन सेवॆ माडुव प्रजॆगळु दरिद्ररागि दुःखद मेलॆ दुःखवन्नु अनु भविसुत्ता विनाशहॊन्दुवरु. ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Subjects that serve the king who takes delight in harassing them, who is of bad character and has no control over his senses, suffer poverty and perpetual grief.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2750,6 +2750,11 @@ Subjects that serve the king who takes delight in harassing them, who is of bad 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus that saintly brahmin cried out the same story at the king's gate a second time and a third time in loud tones and so on.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2879,11 +2884,6 @@ Subjects that serve the king who takes delight in harassing them, who is of bad 
 परीक्षितने! हीगॆये ऎरडने मूरने मक्कळु हुट्टुत्तले सत्तु होदाग आ ब्राह्मणनु मगुविन शववन्नु अरमनॆय महाद्वारदल्लिट्टु हिन्दिनन्तॆये मातुगळन्नाडिदनु. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus that saintly brahmin cried out the same story at the king's gate a second time and a third time in loud tones and so on.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2893,6 +2893,11 @@ Thus that saintly brahmin cried out the same story at the king's gate a second t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Standing beside Kesava, one day, Arjuna heard the cry and spoke to the brahmin who was complaining of the loss of his ninth child.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2959,11 +2964,6 @@ Thus that saintly brahmin cried out the same story at the king's gate a second t
 ऒम्भत्तने मगुवू सत्तु अवनु राजद्वारक्कॆ बन्दाग आ समयदल्लि भगवान् श्रीकृष्णन बळियल्लि अर्जुननू कुळितिद्दनु. अवनु ब्राह्मणन मातन्नु केळि अवनल्लि केळिदनु. ॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Standing beside Kesava, one day, Arjuna heard the cry and spoke to the brahmin who was complaining of the loss of his ninth child.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2973,6 +2973,11 @@ Standing beside Kesava, one day, Arjuna heard the cry and spoke to the brahmin w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+What! O brahmin,. is there no one in thy house who wields a bow, a kshatriya by birth? These are only brahmins that are engaged in a sacrifice. [These brahmins are indeed engaged in sacrifices for the sake of the wretched kshatriya. D.]
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3054,11 +3059,6 @@ Standing beside Kesava, one day, Arjuna heard the cry and spoke to the brahmin w
 ऎलै ब्राह्मणने! नीनु वासिसुव द्वारकॆयल्लि यारू धनुर्धारियाद क्षत्रियनिल्लवे? ई यदुवंशीयरु ब्राह्मणरन्तॆ प्रजापालनॆयन्नु बिट्टु यावुदो यज्ञदल्लि कुळितन्तिदॆ. ॥28॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-What! O brahmin,. is there no one in thy house who wields a bow, a kshatriya by birth? These are only brahmins that are engaged in a sacrifice. [These brahmins are indeed engaged in sacrifices for the sake of the wretched kshatriya. D.]
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3068,6 +3068,11 @@ What! O brahmin,. is there no one in thy house who wields a bow, a kshatriya by 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Those (kshatriyas) are only mere actors on a stage to maintain their life in the guise of kshatriyas, who may be found in a place where brahmins are sorrowing, having lost their wealth, wife and children. [Where brahmins and servants with their wealth etc., are sorrowing. D.]
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3147,11 +3152,6 @@ What! O brahmin,. is there no one in thy house who wields a bow, a kshatriya by 
 यार राज्यदल्लि ब्राह्मणरु पत्नी-पुत्ररु-धन इवुगळन्नु कळॆदुकॊण्डु दुःखिसुवरो अवरु निजवाद क्षत्रियरागिरदॆ राजर वेषदल्लिरुव नटरे सरि. अवर जीवनवु व्यर्थवादुदु. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Those (kshatriyas) are only mere actors on a stage to maintain their life in the guise of kshatriyas, who may be found in a place where brahmins are sorrowing, having lost their wealth, wife and children. [Where brahmins and servants with their wealth etc., are sorrowing. D.]
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3161,6 +3161,11 @@ Those (kshatriyas) are only mere actors on a stage to maintain their life in the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+I shall protect the child of you both so helpless here: if I fail to fulfil this word, I shall fall into fire and be rid of my sin.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3249,11 +3254,6 @@ Chivalrous Arjuna could not tolerate the shame of being unable to fulfill his pr
 ब्राह्मणोत्तमने! दम्पतिगळाद नीवु पुत्रर मृत्युविनिन्दागि अत्यन्त दीनरागिरुविरि ऎन्दु नानु तिळियुत्तेनॆ. नानु निन्न सन्तानवन्नु रक्षिसि कॊडुत्तेनॆ. नानु नन्न प्रतिज्ञॆयन्नु ईडेरिसदिद्दरॆ अग्निप्रवेश माडि प्रतिज्ञाभङ्गद पापवन्नु कळॆदुकॊळ्ळुवॆनु. ॥30॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-I shall protect the child of you both so helpless here: if I fail to fulfil this word, I shall fall into fire and be rid of my sin.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -3268,6 +3268,11 @@ I shall protect the child of you both so helpless here: if I fail to fulfil this
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Brahmana said:— Sankarshana, Vasudeva, Pradyumna, Aniruddha, foremost among bow-men and matchless warriors have been unable to afford protection in this case.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3325,11 +3330,6 @@ I shall protect the child of you both so helpless here: if I fail to fulfil this
 यद्यस्मात्कारणात्सङ्कर्षणादयो बालं त्रातुं न शक्नुवन्ति तस्मा-द्बालत्राणं तवाशक्यमिति । एतेन सङ्कर्षण इति श्लोकोऽनन्वित इति दूषणं परास्तम् । बालत्राणं तवाशक्यमिति शेषेणान्वयस्योक्तत्वात् ॥ २५ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Brahmana said:— Sankarshana, Vasudeva, Pradyumna, Aniruddha, foremost among bow-men and matchless warriors have been unable to afford protection in this case.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3339,6 +3339,11 @@ Brahmana said:— Sankarshana, Vasudeva, Pradyumna, Aniruddha, foremost among bo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+How is it that thou through childishness hopest to do what has been found impossible to do by the Lords of the world. We do not place faith in thee. 26. & 27. D. Saying this he again and again cried out in sore affliction; the proud Arjuna heard him, rose from his high seat and going from Kesava's presence to the brahmin, inquired, 'O brahmin, hadst thou any children.' What afflicts thee? Tell me the whole truth. I now make thee happy. Thus inquired the brahmin said, 'every one of my children, as it is born, is at once carried away by some one from the room of confinement.' On hearing it, Arjuna smilingly said to the brahmin:— 33. Arjuna said:— I am not Sankarshana, O brahmin, nor Krishna, nor Krishna’s son: I am that Arjuna whose bow is the Gandiva. [Arjuna and note my bow. D.]
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3396,11 +3401,6 @@ Brahmana said:— Sankarshana, Vasudeva, Pradyumna, Aniruddha, foremost among bo
 
 ब्राह्मणनॆन्दनु — अर्जुना! इल्लि बलराम, भगवान् श्रीकृष्ण, धनुष्मन्तरल्लि श्रेष्ठनाद प्रद्युम्न, अप्रतिरथनाद अनिरुद्ध-इन्तह महा-महावीररू नन्न बालकरन्नु रक्षिसलु असमर्थरागिरुवाग ई जगदीश्वररिगॆ कठिणवॆनिसिद कार्यवन्नु एकाकियाद नीनु हेगॆ ताने माड बल्ले! निजवागियू इदु निन्न मूर्खतॆये आगिदॆ. नानन्तू निन्न मातिनल्लि खण्डितवागि विश्वासविडुवुदिल्ल. ॥31-32॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-How is it that thou through childishness hopest to do what has been found impossible to do by the Lords of the world. We do not place faith in thee. 26. & 27. D. Saying this he again and again cried out in sore affliction; the proud Arjuna heard him, rose from his high seat and going from Kesava's presence to the brahmin, inquired, 'O brahmin, hadst thou any children.' What afflicts thee? Tell me the whole truth. I now make thee happy. Thus inquired the brahmin said, 'every one of my children, as it is born, is at once carried away by some one from the room of confinement.' On hearing it, Arjuna smilingly said to the brahmin:— 33. Arjuna said:— I am not Sankarshana, O brahmin, nor Krishna, nor Krishna’s son: I am that Arjuna whose bow is the Gandiva. [Arjuna and note my bow. D.]
 </details>
 </details>
 
@@ -3493,6 +3493,11 @@ How is it that thou through childishness hopest to do what has been found imposs
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Do not despise me, O brahmin, or my prowess that delighted the three-eyed Deity; I shall conquer Death in battle and bring back thy child. 1 & 2. Having thus tried to infuse confidence into the brahmin Arjuna said to Krishna, “O Lord, give me permission to go for the sake of the brahmin and thou mayest go on with the horse sacrifice with these great man”. And to Arjuna who thus spoke seeking permission and who got ready his quivers and Gandiva, Achyuta smilingly said thus. 3. The Lord said:— I shall Myself go: it is not possible for thee, Arjuna: I think it is an uncommon spirit by which the child is killed. 4. Arjuna said:— At the Khandava forest Indra with other Rulers of the world was defeated by me and the god of three eyes in the guise of a hunter was pleased in battle. 5. And even Nivata Kavachas living at Hiranyapura whom Indra found difficult to vanquish were destroyed in battle by myself. 6. What Bhuta could it be, greater than all those, O slayer of Danavas? Why dost thou frighten me? Be pleased to give me permission now. 7. Sri Suka said:— Thus spoken to, Krishna gave permission to Arjuna and from the sacrificial apartment he went forth with the bow in hand. 8. —Mounting his spacious chariot with the monkey-banner hoisted up, placing the brahmin in front of him, he went round that village. 9. On reaching the brahmin’s village, Arjuna set him down from the chariot and learning that his wife retired into the room of confinement, Arjuna said him, O king. 10. O brahmin, go home: no fear from anything to thee: I have promised protection today: go and comfort thy affrighted wife].
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3604,11 +3609,6 @@ How is it that thou through childishness hopest to do what has been found imposs
 विप्रोत्तमने! नीनु नन्न बल पौरुषगळन्नु तिरस्करिसबेड. नानु नन्न पराक्रमदिन्द भगवान् शङ्करनन्नु सन्तोषगॊळिसिद्दुदन्नु नीनु तिळियॆ. स्वामि! हॆच्चेनु हेळलि. नानु युद्धदल्लि साक्षात् मृत्युवन्नु गॆद्दु निन्न सन्तानवन्नु तन्दु कॊडुवॆ. ॥34॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Do not despise me, O brahmin, or my prowess that delighted the three-eyed Deity; I shall conquer Death in battle and bring back thy child. 1 & 2. Having thus tried to infuse confidence into the brahmin Arjuna said to Krishna, “O Lord, give me permission to go for the sake of the brahmin and thou mayest go on with the horse sacrifice with these great man”. And to Arjuna who thus spoke seeking permission and who got ready his quivers and Gandiva, Achyuta smilingly said thus. 3. The Lord said:— I shall Myself go: it is not possible for thee, Arjuna: I think it is an uncommon spirit by which the child is killed. 4. Arjuna said:— At the Khandava forest Indra with other Rulers of the world was defeated by me and the god of three eyes in the guise of a hunter was pleased in battle. 5. And even Nivata Kavachas living at Hiranyapura whom Indra found difficult to vanquish were destroyed in battle by myself. 6. What Bhuta could it be, greater than all those, O slayer of Danavas? Why dost thou frighten me? Be pleased to give me permission now. 7. Sri Suka said:— Thus spoken to, Krishna gave permission to Arjuna and from the sacrificial apartment he went forth with the bow in hand. 8. —Mounting his spacious chariot with the monkey-banner hoisted up, placing the brahmin in front of him, he went round that village. 9. On reaching the brahmin’s village, Arjuna set him down from the chariot and learning that his wife retired into the room of confinement, Arjuna said him, O king. 10. O brahmin, go home: no fear from anything to thee: I have promised protection today: go and comfort thy affrighted wife].
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3618,6 +3618,11 @@ Do not despise me, O brahmin, or my prowess that delighted the three-eyed Deity;
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus comforted and assured the brahmin went home in delight as he had heard of Arjuna's prowess.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3696,11 +3701,6 @@ _________________
 परीक्षितने! अर्जुननु ब्राह्मणनिगॆ ई प्रकारवागि विश्वासवन्नुण्टुमाडिदाग अवनु अर्जुनन बल-पौरुषवन्नु जनरल्लि कॊण्डाडुत्ता सन्तोषगॊण्डु मनॆगॆ मरळिदनु. ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus comforted and assured the brahmin went home in delight as he had heard of Arjuna's prowess.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3710,6 +3710,15 @@ Thus comforted and assured the brahmin went home in delight as he had heard of A
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When the hour of delivery of his wife came, the great brahmin in anxiety entreated Arjuna to protect the child from Mrityu.
+
+[1. Sri Suka said:— Thus entreated, Arjuna mounted the chariot, stringing his bow Ganḍiva, made haste to the vicinity of the room of confinement.
+
+2. The brahmin also entering anxiously cried out to Arjuna, 'Protect, protect from Mrityu]''.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3810,15 +3819,6 @@ _________________
 मत्तॊन्दु हॆरिगॆयु समीपिसिदाग ब्राह्मणनु कातुरनागि अर्जुनन बळिगॆ बन्दु हेळिदनु - ‘ई बारियादरू नन्न मगुवन्नु मृत्युविनिन्द बदुकिसिकॊडु.’ ॥36॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When the hour of delivery of his wife came, the great brahmin in anxiety entreated Arjuna to protect the child from Mrityu.
-
-[1. Sri Suka said:— Thus entreated, Arjuna mounted the chariot, stringing his bow Ganḍiva, made haste to the vicinity of the room of confinement.
-
-2. The brahmin also entering anxiously cried out to Arjuna, 'Protect, protect from Mrityu]''.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3828,6 +3828,11 @@ When the hour of delivery of his wife came, the great brahmin in anxiety entreat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having sipped consecrated water and bowed to Maheswara, contemplating the divine missiles, he lifted up his bow Gandiva ready strung;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3916,11 +3921,6 @@ The *ācāryas* point out that since the *brāhmaṇa* had disrespected Lord K�
 इदन्नु केळिद अर्जुननु शुद्ध जलदिन्द आचमनमाडि महेश्वरनिगॆ नमस्करिसि, दिव्यासगळन्नु स्मरिसिकॊण्डु गाण्डीव धनुस्सिगॆ हॆदॆयेरिसि कैगॆत्तिकॊण्डनु. ॥37॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having sipped consecrated water and bowed to Maheswara, contemplating the divine missiles, he lifted up his bow Gandiva ready strung;
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3930,6 +3930,11 @@ Having sipped consecrated water and bowed to Maheswara, contemplating the divine
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+And blockaded the house of confinement with shafts charmed with very many divine missiles on its sides, above and below,— in fact Arjuna made a cage of shafts.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4004,11 +4009,6 @@ _________________
 अर्जुननु बाणगळन्नु अनेक-विधदिन्द अस्त्र-मन्त्रगळिन्द अभिमन्त्रिसि प्रसवगृहक्कॆ सुत्तलू बाणगळ पञ्जरवन्ने निर्मिसिदनु. ॥38॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-And blockaded the house of confinement with shafts charmed with very many divine missiles on its sides, above and below,— in fact Arjuna made a cage of shafts.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4018,6 +4018,11 @@ And blockaded the house of confinement with shafts charmed with very many divine
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then the brahmin's wife was delivered of a son and the child cried well: but instantly vanished bodily out of sight through the sky.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4105,11 +4110,6 @@ And blockaded the house of confinement with shafts charmed with very many divine
 बळिक ब्राह्मणिय गर्भदिन्द ऒन्दु मगु हुट्टितु. अदु पदे-पदे जोरागि अळुत्तित्तु. आदरॆ नोडु नोडुत्ता अदु सशरीरवागि आकाशदल्लि अन्तर्धानवायितु. ॥39॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then the brahmin's wife was delivered of a son and the child cried well: but instantly vanished bodily out of sight through the sky.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4119,6 +4119,11 @@ Then the brahmin's wife was delivered of a son and the child cried well: but ins
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then the brahmin said censuring Arjuna in the presence of Krishna, "Look at my folly who put confidence in futile boast.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4215,11 +4220,6 @@ _________________
 ब्राह्मणनु श्रीकृष्णन मुन्दॆये अर्जुननन्नु निन्दिस तॊडगिदनु. अवनॆन्द - अय्यो! नन्न मूर्खतॆयन्नु नोडिरि. नानु ई नपुंसकन जम्बद मातुगळन्नु नम्बिदॆनल्ल! ॥40॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then the brahmin said censuring Arjuna in the presence of Krishna, "Look at my folly who put confidence in futile boast.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4229,6 +4229,11 @@ Then the brahmin said censuring Arjuna in the presence of Krishna, "Look at my f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Who is the (greater) deity powerful enough to protect it when Pradyumna, Aniruddha, Balarama, Krishna could not.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4295,11 +4300,6 @@ Then the brahmin said censuring Arjuna in the presence of Krishna, "Look at my f
 प्रद्युम्न, अनिरुद्ध, बलराम, श्रीकृष्णनिन्दलू रक्षिसलू साध्यवागदिद्दाग यारु ताने समर्थनागुवनु? ॥41॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"Who is the (greater) deity powerful enough to protect it when Pradyumna, Aniruddha, Balarama, Krishna could not.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4309,6 +4309,11 @@ Then the brahmin said censuring Arjuna in the presence of Krishna, "Look at my f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Fie upon Arjuna of empty boast! Fie upon the bow of him who flatters himself,; full of wrong notions, foolish and wicked enough to hope to recover what is in the grip of fate. [recover for us who are harassed by Fate D.]
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4376,11 +4381,6 @@ _________________
 मिथ्यावादियाद अर्जुननिगॆ धिक्कारविरलि! गाण्डीव धनस्सु तन्नल्लिदॆ ऎन्दु जम्बकॊच्चिकॊळ्ळुव आतनिगू, आतन धनुस्सिगू धिक्कारविलि! इवन दुर्बुद्धियन्नादरू नोडिरल्ल. ई दुर्मतियादवनु प्रारब्धवशदिन्द नम्मिन्द अगलि होद आ बालकनन्नु मरळि तरलु बयसुत्तानॆ. ॥42॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"Fie upon Arjuna of empty boast! Fie upon the bow of him who flatters himself,; full of wrong notions, foolish and wicked enough to hope to recover what is in the grip of fate. [recover for us who are harassed by Fate D.]
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4390,6 +4390,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When the brahmin was thus complaining, Arjuna, having recourse to his vidya went to the city of Yama.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4464,11 +4469,6 @@ _________________
 आ ब्राह्मणनु हीगॆ अर्जुननन्नु हीनायवागि निन्दिसिदाग अवनु योगबलदिन्द ऒडनॆये यमधर्मन निवासवाद संयमिनीपुरिगॆ होदनु. ॥43॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When the brahmin was thus complaining, Arjuna, having recourse to his vidya went to the city of Yama.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4479,6 +4479,11 @@ When the brahmin was thus complaining, Arjuna, having recourse to his vidya went
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+There he did not find the brahmin's son: then he went to the cities of Indra, Agni, Nirrithi, Soma and Varuna, to Rasatala, Swarga and many other places with his weapon ready to fight.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4561,11 +4566,6 @@ When the brahmin was thus complaining, Arjuna, having recourse to his vidya went
 अल्लि ब्राह्मणकुमारनन्नु काणदिद्दाग शसधारियाद अवनु क्रमवागि इन्द्र, अग्नि, निर्ऋति, सोम, वायु, वरुण मॊदलादवर लोकगळिगॆ होदनु. अतलवे मॊदलाद कॆळगिन लोकगळिगॆ, स्वर्गदिन्द मेलक्किरुव महर्लोकगळिगू हागु इतर स्थानगळिगू होदनु. ॥44॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-There he did not find the brahmin's son: then he went to the cities of Indra, Agni, Nirrithi, Soma and Varuna, to Rasatala, Swarga and many other places with his weapon ready to fight.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4575,6 +4575,11 @@ There he did not find the brahmin's son: then he went to the cities of Indra, Ag
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having missed the brahmin's child everywhere and not being able to keep his promise, Arjuna prepared himself to fall into fire, but he was asked by Krishna not to do so.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4647,11 +4652,6 @@ There he did not find the brahmin's son: then he went to the cities of Indra, Ag
 आदरॆ अवनिगॆ ऎल्लियू ब्राह्मण बालकनु सिगलिल्ल. अवन प्रतिज्ञॆ ईडेरलिल्ल. आग अवनु अग्निप्रवेश माडलु निश्चयिसिदनु. आदरॆ भगवान् श्रीकृष्णनु हीगॆ माडलु तडॆदु हेळिदनु - ॥45॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having missed the brahmin's child everywhere and not being able to keep his promise, Arjuna prepared himself to fall into fire, but he was asked by Krishna not to do so.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4661,6 +4661,11 @@ Having missed the brahmin's child everywhere and not being able to keep his prom
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+I shall show thee the sons of the brahmin; do thou not scorn thyself according to thy own fancy and these men (hereby they) will perpetuate our pure glory.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4735,11 +4740,6 @@ Having missed the brahmin's child everywhere and not being able to keep his prom
 अय्या अर्जुन! निन्नन्ने नीनु हळिदुकॊळ्ळबेड. नानु निनगॆ ब्राह्मणन ऎल्ल बालकरन्नु तोरिसिकॊडुत्तेनॆ. इन्दु निन्नन्नु निन्दिसुववरे नाळॆ निन्न कीर्तियन्नु लोकदल्लि कॊण्डाडुवरु. ॥46॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-I shall show thee the sons of the brahmin; do thou not scorn thyself according to thy own fancy and these men (hereby they) will perpetuate our pure glory.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4749,6 +4749,11 @@ I shall show thee the sons of the brahmin; do thou not scorn thyself according t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having so advised him the Supreme Lord with Arjuna mounted His divine chariot and went towards the west.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4823,11 +4828,6 @@ I shall show thee the sons of the brahmin; do thou not scorn thyself according t
 सर्वेश्वरनाद भगवान् श्रीकृष्णनु अर्जुननिगॆ हीगॆ हेळि अवनॊडनॆ दिव्यवाद रथदल्लि कुळितु पश्चिम दिक्किन कडॆगॆ प्रयाण हॊटनु. ॥47॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having so advised him the Supreme Lord with Arjuna mounted His divine chariot and went towards the west.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4837,6 +4837,11 @@ Having so advised him the Supreme Lord with Arjuna mounted His divine chariot an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He passed beyond the seven dwipas, the :seven oceans and the seven mountain ranges and Lokaloka mountains, and entered the region of darkness.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4915,11 +4920,6 @@ In *Kṛṣṇa, the Supreme Personality of Godhead,* Śrīla Prabhupāda notes:
 अवरु एळेळु पर्वतगळिद्द एळु द्वीपगळन्नु, एळु समुद्रगळन्नू, लोका लोकवॆम्ब पर्वतवन्नु दाटि गाढान्धकारवन्नु प्रवेशिसिदरु. ॥48॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He passed beyond the seven dwipas, the :seven oceans and the seven mountain ranges and Lokaloka mountains, and entered the region of darkness.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4929,6 +4929,11 @@ He passed beyond the seven dwipas, the :seven oceans and the seven mountain rang
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+There his horses Saibya, Sugriva, Meghapushpa and Balahaka could not see their way in the darkness, O bull among Bharatas, and they could not go forward.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5021,11 +5026,6 @@ _________________
 परीक्षितने! श्रीकृष्णन रथक्कॆ हूडिद्द शैब्य, सुग्रीव, मेघपुष्प, बलाहकगळॆम्ब नाल्कु कुदुरॆगळु आ गाण्ढान्धकारदल्लि दारितप्पि एनू तोचदॆ यद्वा तद्वा होगतॊडगिदवु. ॥49॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-There his horses Saibya, Sugriva, Meghapushpa and Balahaka could not see their way in the darkness, O bull among Bharatas, and they could not go forward.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5035,6 +5035,11 @@ There his horses Saibya, Sugriva, Meghapushpa and Balahaka could not see their w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Noticing that, the Almighty Krishna, the grand master of great yogins, sent in advance His chakra which shone like a thousand suns.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5098,11 +5103,6 @@ There his horses Saibya, Sugriva, Meghapushpa and Balahaka could not see their w
 योगेश्वररिगू ईश्वरनाद भगवान् श्रीकृष्णनु कुदुरॆगळ ई स्थितियन्नु कण्डु साविरारु सूर्यरिगॆ समानवाद प्रकाशवुळ्ळ तन्न सुदर्शनक्कॆ मुन्दॆ होगुवन्तॆ आज्ञापिसिदनु. ॥50॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Noticing that, the Almighty Krishna, the grand master of great yogins, sent in advance His chakra which shone like a thousand suns.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5114,6 +5114,11 @@ Noticing that, the Almighty Krishna, the grand master of great yogins, sent in a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+That Sudarsana or Chakra, quick as thought, passed through, breaking up by its enormous light, the thick and terrible and pervading darkness, just as Rama's shafts discharged from His bow string penetrated (enemies') armies.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5187,11 +5192,6 @@ Noticing that, the Almighty Krishna, the grand master of great yogins, sent in a
 सुदर्शन चक्रवु तन्न ज्योतिर्मय तेजदिन्द साक्षात् भगवन्तनिन्दले उत्पन्नवाद गाढान्धकारवन्नु सीळुत्ता भगवान् रामन बाणवु राक्षस सैन्यवन्नु हॊक्कु ध्वंस माडुवन्तॆ मनस्सिन वेगक्किन्तलू तीव्रवाद वेगदिन्द मुन्दरियितु. ॥51॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-That Sudarsana or Chakra, quick as thought, passed through, breaking up by its enormous light, the thick and terrible and pervading darkness, just as Rama's shafts discharged from His bow string penetrated (enemies') armies.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5203,6 +5203,11 @@ That Sudarsana or Chakra, quick as thought, passed through, breaking up by its e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Through the path which the chakra made, Arjuna just saw that Supreme and Infinite all-pervading light (Krishna the Supreme Lord) beyond the region of darkness and, his eyes being dazed, he shut them.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5366,11 +5371,6 @@ jñātum arhasi bhārata*
 ई प्रकारवागि सुदर्शन चक्रवु तोरिद दारियिन्द मुन्दॆ होगुत्ता रथवु अन्धकारद कॊनॆय तुदिगॆ तलुपितु. आ अन्धकारद आचॆ सर्व श्रेष्ठ परमजोतियु ऎल्लॆडॆ बॆळगुत्तित्तु. अदन्नु नोडि अर्जुनन कण्णुगळु कोरैसिदन्तागि अवनु तन्न कण्णुगळन्नु मुच्चिकॊण्डनु. ॥52॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Through the path which the chakra made, Arjuna just saw that Supreme and Infinite all-pervading light (Krishna the Supreme Lord) beyond the region of darkness and, his eyes being dazed, he shut them.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5382,6 +5382,11 @@ Through the path which the chakra made, Arjuna just saw that Supreme and Infinit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Next having passed through a region of powerful Vayu, He entered the region of water adorned with ever swelling waves and on it He saw a wonderful and luminous palace shining with thousands of columns of brilliant jewels.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5498,11 +5503,6 @@ Through the path which the chakra made, Arjuna just saw that Supreme and Infinit
 अनन्तर भगवन्तन रथवु दिव्य जलराशियल्लि प्रवेशिसितु. अत्यन्त बलिष्ठवाद बिरुगाळियु बीसुत्तिद्दरिन्द आ नीरिनल्लि दॊड्ड-दॊड्ड अलॆगळु एळुत्तिद्दवु. अवु जलराशिगॆ भूषणप्रायवागि काणुत्तिद्दवु. अल्लि अत्यन्त सुन्दरवाद ऒन्दु भवनवित्तु. अदरल्लि मणिगळ साविरारु कम्बगळु हॊळॆयुत्ता अदर शोभॆयन्नु हॆच्चिसिद्दवु. हागू अदर सुत्तलू उज्वल ज्योतियु हरडित्तु. ॥53॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Next having passed through a region of powerful Vayu, He entered the region of water adorned with ever swelling waves and on it He saw a wonderful and luminous palace shining with thousands of columns of brilliant jewels.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5514,6 +5514,11 @@ Next having passed through a region of powerful Vayu, He entered the region of w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+And therein He saw the most formidable and wonderful Ananta shining with radiant jewels in his thousand hoods, with two thousand fearful eyes, like unto a white hill, black at the neck and in the tongue (like unto a piece of white cloth, black at the neck and moving in a zigzag course. D.)
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5594,11 +5599,6 @@ _________________
 अदे भवनदल्लि भगवान् आदिशेषनु विराजमाननागिद्दनु. अवन शरीरवु अत्यन्त भयानकवू, अद्भुतवू आगित्तु. अवनिगॆ साविर हॆडॆगळिद्दु प्रतियॊन्दरल्लियू सुन्दर मणिगळु हॊळॆयुत्तिद्दवु. प्रतियॊन्दु हॆडॆगू भयङ्करवाद ऎरडॆरडु कण्णुगळिद्दवु. अवन शरीरवॆल्लवू कैलासदन्तॆ बॆळ्ळगिद्दु, कण्ठ मत्तु नालगॆगळु नीलवागिद्दवु. ॥54॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-And therein He saw the most formidable and wonderful Ananta shining with radiant jewels in his thousand hoods, with two thousand fearful eyes, like unto a white hill, black at the neck and in the tongue (like unto a piece of white cloth, black at the neck and moving in a zigzag course. D.)
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5610,6 +5610,11 @@ And therein He saw the most formidable and wonderful Ananta shining with radiant
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+And there He saw on the confortable seat of Ananta's body the most exalted Purushottama, the Lord of infinite powers, like unto a rainy cloud, clad in golden cloths, with gracious face and charming (smiling) broad eyes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5695,11 +5700,6 @@ _________________
 आ आदिशेषनन्ने सुखमयवाद हासिगॆयन्नागिसिकॊण्डु सर्वव्यापकनू, अत्यन्त प्रभाव शालियू आद पुरुषोत्तमनु पवडिसिरुवुदन्नु अर्जुननु नोडिदनु. आ पुरुषोत्तमनु नीलमेघ श्यामनागिद्दनु. सुन्दरवाद पीताम्बरवन्नु उट्टिद्दनु. प्रसन्नवदवनागिद्दनु. सुन्दरवू विशालवू आद कण्णुगळन्नु हॊन्दिद्दनु. ॥55॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-And there He saw on the confortable seat of Ananta's body the most exalted Purushottama, the Lord of infinite powers, like unto a rainy cloud, clad in golden cloths, with gracious face and charming (smiling) broad eyes.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5711,6 +5711,11 @@ And there He saw on the confortable seat of Ananta's body the most exalted Purus
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With his profuse and curly locks encircled by the lustre of the ear-rings and a crown of numerous and wonderful jewels, with eight long arms, with the (excellent) jewel of Kaustubha and the splendour of Srivatsa and encompassed as it were with His Vanamala.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5774,11 +5779,6 @@ And there He saw on the confortable seat of Ananta's body the most exalted Purus
 भगवन्तन साविरारु मुङ्गुरुळुगळु महामणिगळ राशियिन्द सिद्धगॊळिसिद किरीट-कुण्डलगळ कान्तियिन्द राराजिसुत्तिद्दवु. नीळवाद अष्टभुजगळिद्दवु. कॊरळल्लि कौस्तुभ मणियिद्दु, वक्षःस्थळदल्लि श्रीवत्सलाञ्छनवु शोभिसुत्तित्तु. अवनु वनमालॆयिन्द समलङ्कृतनागिद्दनु. ॥56॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With his profuse and curly locks encircled by the lustre of the ear-rings and a crown of numerous and wonderful jewels, with eight long arms, with the (excellent) jewel of Kaustubha and the splendour of Srivatsa and encompassed as it were with His Vanamala.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5790,6 +5790,11 @@ With his profuse and curly locks encircled by the lustre of the ear-rings and a 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Worshipped by Sunanda, Nanda and other gaurds of His own, Chakra and other weapons in concrete personality, by Pushti, Sri, Kirti, Aja and all Muses of Fortune, the Lord of Parameshtis.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5873,11 +5878,6 @@ _________________
 नन्द, सुनन्द मुन्ताद पार्षदरू, चक्र-सुदर्शन मुन्ताद आयुधगळु मूर्तिमन्तरागि, पुष्टि-श्री कीर्ति-अजा ऎम्ब नाल्कु शक्तिगळू, समस्त ऋद्धिगळू, ब्रह्मादि लोकपालरु जगदीश्वरनाद भगवन्तनन्नु सेविसुत्तिरुवुदन्नु अर्जुननु नोडिदनु. ॥57॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Worshipped by Sunanda, Nanda and other gaurds of His own, Chakra and other weapons in concrete personality, by Pushti, Sri, Kirti, Aja and all Muses of Fortune, the Lord of Parameshtis.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5889,6 +5889,11 @@ Worshipped by Sunanda, Nanda and other gaurds of His own, Chakra and other weapo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Krishna bowed to His own infinite self: as also Arjuna filled with fear at His sight. The one perfect Lord of the great gods, spoke to the two who stood with folded hands, in a smile and in emphatic accents.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6017,11 +6022,6 @@ Lord Mahā-Viṣṇu appeared before Kṛṣṇa and Arjuna as *bhūmā,* the su
 परीक्षितने! भगवान्श्रीकृष्णनु तन्नदे स्वरूपवाद अनन्त भगवन्तनिगॆ वन्दिसिदनु. अर्जुननु अवन दर्शनदिन्द स्वल्प भयगॊण्डिद्दनु. श्रीकृष्णनु वन्दिसिद बळिक अवनू भगवन्तनिगॆ नमस्करिसिदनु. कैगळन्नु जोडिसि कॊण्डुनिन्तिद्द श्रीकृष्णार्जुनरन्नु कुरितु परब्रह्म स्वरूपनू, लोकपालरॆल्लर प्रभुवू आद पुरुषोत्तमनु मेघगम्भीर वाणियिन्द ई मातन्नु हेळिदनु - ॥58॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Krishna bowed to His own infinite self: as also Arjuna filled with fear at His sight. The one perfect Lord of the great gods, spoke to the two who stood with folded hands, in a smile and in emphatic accents.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6033,6 +6033,11 @@ Sri Krishna bowed to His own infinite self: as also Arjuna filled with fear at H
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+By Me desirous of seeing you both, these sons of the brahmin were brought away: you (both that) have appeared on earth for the protection of righteousness, have killed the asuras forming the burden of the earth: do you (both) soon come back to My presence!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6174,11 +6179,6 @@ As explained by Śrīla Viśvanātha Cakravartī, the secret import of these wor
 कृष्णार्जुनरे! निम्मिब्बरन्नु नोडुव सलुवागिये ब्राह्मण बालकरन्नु नन्न बळिगॆ करॆतन्दिरुवॆनु. नीविब्बरू धर्मद रक्षणॆगागिये नन्न कलांशगळिन्द भूमियल्लि अवतरिसिरुविरि. पृथिविगॆ भाररूपवाद दैत्यरॆल्लरन्नु संहरिसि नीविब्बरू शीघ्रातिशीघ्रवागि नन्न बळिगॆ मरळि बन्निरि. ॥59॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-By Me desirous of seeing you both, these sons of the brahmin were brought away: you (both that) have appeared on earth for the protection of righteousness, have killed the asuras forming the burden of the earth: do you (both) soon come back to My presence!
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6188,6 +6188,11 @@ By Me desirous of seeing you both, these sons of the brahmin were brought away: 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Though Perfect in all blessings you two sages, Nara and Narayana, are foremost among those that follow the path of righteousness to maintain order in the world by setting an example.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6277,11 +6282,6 @@ By Me desirous of seeing you both, these sons of the brahmin were brought away: 
 नीविब्बरू ऋषिश्रेष्ठराद नर-नारायणरे आगिरुविरि. नीवु पूर्ण कामरू, सर्वश्रेष्ठरू, आगिद्दरू जगत्तिन स्थिति मत्तु लोकसङ्ग्रहक्कागि धर्मवन्नु आचरिसुत्ता इरि. ॥60॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Though Perfect in all blessings you two sages, Nara and Narayana, are foremost among those that follow the path of righteousness to maintain order in the world by setting an example.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6291,6 +6291,11 @@ Though Perfect in all blessings you two sages, Nara and Narayana, are foremost a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus directed by the supreme Lord the two Krishnas accepted the mandate, bowed to the Perfect One (to the One of Perfect bliss) and with the sons of the brahmin they gladly returned to their home, by the same route and gave the brahmin his sons in their suitable form and age.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6354,11 +6359,6 @@ Though Perfect in all blessings you two sages, Nara and Narayana, are foremost a
 
 ॥ ६८,६९ ॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Thus directed by the supreme Lord the two Krishnas accepted the mandate, bowed to the Perfect One (to the One of Perfect bliss) and with the sons of the brahmin they gladly returned to their home, by the same route and gave the brahmin his sons in their suitable form and age.
 </details>
 </details>
 
@@ -6438,6 +6438,17 @@ Thus directed by the supreme Lord the two Krishnas accepted the mandate, bowed t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having seen the glorious state of Vishnu Arjuna was too much astonished and realised that any prowess on the part of men is simply due to the grace of Sri Krishna.
+
+[1. & 2. Govinda again went into the sacrificial apartment filled with priests, brahmins, and Ritviks and with noble princes, being told of the expiation ceremony for leaving the place and with the approbation of brahmins, Krishna resumed it.
+
+3. Having completed the sacrifice according to Sastra: and propitiated the brahmins with granting all their requests and got the Rithviks to honour the Rishis and others, O best of Kurus.
+
+4. And having performed the Avabhrita in the river Yamuna, the foremost one of Yadu's race spent His time in joy, as it best pleased Him to do, in the company of Rishis.] 64. Exhibiting these and many similar great powers, He enjoyed the objects and worshipped the Supreme Being with sacrifices on the highest scale.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6530,17 +6541,6 @@ According to Śrīla Śrīdhara Svāmī, although this pastime occurred before t
 भगवान् विष्णुविन आ परम धामवन्नु नोडिद अर्जुनन आश्चर्यक्कॆ पारवे इरलिल्ल. जीवरल्लिरुव बल-पौरुषगळॆल्लवू भगवान् श्रीकृष्णन कृपॆय फलवे आगिदॆ ऎन्दु अवनु अरितुकॊण्डनु. ॥63॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having seen the glorious state of Vishnu Arjuna was too much astonished and realised that any prowess on the part of men is simply due to the grace of Sri Krishna.
-
-[1. & 2. Govinda again went into the sacrificial apartment filled with priests, brahmins, and Ritviks and with noble princes, being told of the expiation ceremony for leaving the place and with the approbation of brahmins, Krishna resumed it.
-
-3. Having completed the sacrifice according to Sastra: and propitiated the brahmins with granting all their requests and got the Rithviks to honour the Rishis and others, O best of Kurus.
-
-4. And having performed the Avabhrita in the river Yamuna, the foremost one of Yadu's race spent His time in joy, as it best pleased Him to do, in the company of Rishis.] 64. Exhibiting these and many similar great powers, He enjoyed the objects and worshipped the Supreme Being with sacrifices on the highest scale.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6621,6 +6621,11 @@ Having seen the glorious state of Vishnu Arjuna was too much astonished and real
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+And on His subjects, brahmins and others He showered in due time all the desired things, just as Indra does, as one occupying the highest position.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रववर्षाखिलान् कामान् प्रजासु ब्राह्मणो नृप।  
@@ -6688,11 +6693,6 @@ _________________
 भगवान् श्रीकृष्णनु आदर्श महापुरुषरन्तॆये आचरणॆ माडुत्ता ब्राह्मणरे मॊदलाद ऎल्ल प्रजाजनर समस्त मनोरथगळन्नु इन्द्रनु प्रजॆगळिगॆ समयक्कॆ सरियागि मळॆसुरिसुवन्तॆ पूर्णगॊळिसिदनु. ॥65॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-And on His subjects, brahmins and others He showered in due time all the desired things, just as Indra does, as one occupying the highest position.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6702,6 +6702,11 @@ And on His subjects, brahmins and others He showered in due time all the desired
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He himself put down some and got Arjuna and others to put down other unrighteous kings. Thus He maintained the observance of righteous duties in the best style through Yudhishtira and other agents.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6813,10 +6818,5 @@ And on His subjects, brahmins and others He showered in due time all the desired
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे  
 द्विजकुमारानयनं नाम एकोननवतितमोऽध्यायः ॥89॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-He himself put down some and got Arjuna and others to put down other unrighteous kings. Thus He maintained the observance of righteous duties in the best style through Yudhishtira and other agents.
 </details>
 </details>

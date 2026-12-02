@@ -41,6 +41,15 @@ Sruti Gita.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Parikshit said:— O sage, how could the Srutis that speak of the gunas and their products be said to do their function directly in respect of Brahman (the Supreme Being) who is destitute of all qualities, who cannot be defined and who is therefore far beyond the range of things perceptible, to be the cause or effect— (O sage, be pleased to remove this doubt in my mind, for thou hast indicated that the Vedas wholly declare Parabrahman.)
+
+**Viśiṣṭādvaita:** In respect of the Supreme Brahman who cannot be defined as Chetana or Achetana, i.e., conscious or unconscious Being, who keeps the three gunas at a distance from Himself and who is absolutely distinct from other intelligent and unintelligent existences, how could Srutis be said to have the power of denotation (or, how could they, being words, convey Him directly)?
+
+**Dvaita (Vijayadhvaja):** How could, O perfect sage, (O sage perfect in all blessings), Srutis proceed to speak of the Supreme Brahman? Is it by directly describing Him or by indicating Him through His qualities or properties? For He is said to be beyond any definition, and destitute of qualities, being far distinct from Sat and Asat., (the causal matter or its products); whereas words connote qualities and may therefore denote the things that have qualities.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ब्रह्मन् ब्रह्मण्यनिर्देश्ये निर्गुणे गुणवृत्तयः।  
@@ -666,15 +675,6 @@ Thus King Parīkṣit is puzzled as to how the words of the *Vedas* can directly
 परीक्षिद्राजनु केळिदनु — ब्राह्मणोत्तमरे! परब्रह्म तत्त्ववु कार्य-कारणगळिन्द सर्वथा अतीतवागिदॆ. मनस्सु-वाणिय मूलक सङ्केतरूपदिन्दलू अदन्नु निर्देशिसलागुवुदिल्ल. आदरॆ श्रुतिगळु गुणगळ विषयदल्ले हेळबल्लवु. निर्गुण तत्त्वद स्वरूपवादरो अवुगळिगॆ निलुकलारदु. हीगिरुवाग श्रुतिगळु निर्गुण ब्रह्मवन्नु हेगॆ प्रतिपादिसुत्तवॆ? ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Parikshit said:— O sage, how could the Srutis that speak of the gunas and their products be said to do their function directly in respect of Brahman (the Supreme Being) who is destitute of all qualities, who cannot be defined and who is therefore far beyond the range of things perceptible, to be the cause or effect— (O sage, be pleased to remove this doubt in my mind, for thou hast indicated that the Vedas wholly declare Parabrahman.)
-
-**Viśiṣṭādvaita:** In respect of the Supreme Brahman who cannot be defined as Chetana or Achetana, i.e., conscious or unconscious Being, who keeps the three gunas at a distance from Himself and who is absolutely distinct from other intelligent and unintelligent existences, how could Srutis be said to have the power of denotation (or, how could they, being words, convey Him directly)?
-
-**Dvaita (Vijayadhvaja):** How could, O perfect sage, (O sage perfect in all blessings), Srutis proceed to speak of the Supreme Brahman? Is it by directly describing Him or by indicating Him through His qualities or properties? For He is said to be beyond any definition, and destitute of qualities, being far distinct from Sat and Asat., (the causal matter or its products); whereas words connote qualities and may therefore denote the things that have qualities.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -689,6 +689,15 @@ Parikshit said:— O sage, how could the Srutis that speak of the gunas and thei
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:—The Lord created the intellect, the senses, the mind and the vital breaths for providing the Jivas with objects, for bringing about their birth and life of activites, for their enjoyments in various regions and for obtaining salvation.
+
+**Viśiṣṭādvaita:** The Lord ......... the Jivas with a body for their prosperity (the attainment of the purposes of Dharma, Artha and Kama), for their gaining the knowledge of Atman (both of their self and Paramatman) or for securing their distinct existence during Pralaya, for their eschewing the notion of difference in respect of their essential nature, i. e., for their salvation (or for His sportful activities of creation, protection, etc).
+
+**Dvaita (Vijayadhvaja):** The Lord ........ breaths for Jivas so that words may directly denote Him (to them) and righteous merit may be acquired by them, and that words may directly convey Him as distinct from Sat and Asat (i. e., from subtle and gross Prakriti) and produce the correct knowledge of Paramatman.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1298,15 +1307,6 @@ vana-mālinam īśvaram*
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! भगवन्तनु मनुष्यरिगागि मन, बुद्धि, इन्द्रियगळन्नु मत्तु प्राणगळन्नू, जॊतॆगॆ विषयगळन्नु सृष्टिसिदनु. अदरिन्द अवरु आ विषयगळन्नु अनुभविसुत्ता जीवन धारणमाडबल्लरु. इदरिन्द सृष्टिय परम्परॆयू नडॆयुत्तिरुवुदु मत्तु अवरु धर्मवन्नु आचरिसबल्लरु, कर्मफलवन्नु भोगिसबल्लरु. जॊतॆगॆ अवरु तम्म आत्मस्वरूपवन्नु अरितुकॊण्डु संसारबन्धनदिन्द मुक्तरू आगुवरु. ॥2॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:—The Lord created the intellect, the senses, the mind and the vital breaths for providing the Jivas with objects, for bringing about their birth and life of activites, for their enjoyments in various regions and for obtaining salvation.
-
-**Viśiṣṭādvaita:** The Lord ......... the Jivas with a body for their prosperity (the attainment of the purposes of Dharma, Artha and Kama), for their gaining the knowledge of Atman (both of their self and Paramatman) or for securing their distinct existence during Pralaya, for their eschewing the notion of difference in respect of their essential nature, i. e., for their salvation (or for His sportful activities of creation, protection, etc).
-
-**Dvaita (Vijayadhvaja):** The Lord ........ breaths for Jivas so that words may directly denote Him (to them) and righteous merit may be acquired by them, and that words may directly convey Him as distinct from Sat and Asat (i. e., from subtle and gross Prakriti) and produce the correct knowledge of Paramatman.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1316,6 +1316,13 @@ Sri Suka said:—The Lord created the intellect, the senses, the mind and the vi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+This is indeed the secret essence of the Vedas referring to Brahman, treasured up in their minds by our most ancient seers; He who with faith keeps it alive in his mind will be rid of all (sin) and attain to final beatitude.
+
+**Dvaita (Vijayadhvaja):** This Upanishad— eternal as ever present to the view of the Lord— which directly describes Parabrahman, was indeed treasured up in their memory by the ancestors of ancestors (i. e., by Brahma and others). He who, full of renunciation and faith, studies and bears it in mind, attains to eternal bliss.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1459,13 +1466,6 @@ In the opinion of Śrīla Viśvanātha Cakravartī, the first two verses of this
 ब्रह्मनन्नु प्रतिपादिसुव ई उपनिषत्तन्नु पूर्वजरिगू पूर्वजराद सनकादि ऋषिगळु धरिसिद्दरु. यारिगॆ यावुदे कामनॆ इल्लवो अवरे इदन्नु श्रद्धॆयिन्द धरिसबल्लरु. अवरे कल्याण स्वरूपवाद परब्रह्म परमात्मनन्नु पडॆदुकॊळ्ळुत्तारॆ. ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-This is indeed the secret essence of the Vedas referring to Brahman, treasured up in their minds by our most ancient seers; He who with faith keeps it alive in his mind will be rid of all (sin) and attain to final beatitude.
-
-**Dvaita (Vijayadhvaja):** This Upanishad— eternal as ever present to the view of the Lord— which directly describes Parabrahman, was indeed treasured up in their memory by the ancestors of ancestors (i. e., by Brahma and others). He who, full of renunciation and faith, studies and bears it in mind, attains to eternal bliss.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1475,6 +1475,11 @@ This is indeed the secret essence of the Vedas referring to Brahman, treasured u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On this subject, I shall fully give thee an ancient traditional account which refers to Narayana, and it is the conversation between Narada and Narayana in the form of a sage.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1579,11 +1584,6 @@ Lord Nārāyaṇa is connected in two ways with the following narration: as its 
 ई विषयदल्लि भगवान् नारायणनिगॆ सम्बन्धिसिद ऒन्दु कथॆयन्नु हेळुवॆनु. अदरल्लि देवऋषि नारदरु मत्तु ऋषिश्रेष्ठ नारायणन संवादविदॆ.॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On this subject, I shall fully give thee an ancient traditional account which refers to Narayana, and it is the conversation between Narada and Narayana in the form of a sage.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1593,6 +1593,11 @@ On this subject, I shall fully give thee an ancient traditional account which re
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Once, as he was going about the worlds, Narada, beloved of the Almighty Lord, was eager to see Narayana and paid a visit to His Asrama.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1685,11 +1690,6 @@ On this subject, I shall fully give thee an ancient traditional account which re
 ऒम्मॆ भगवन्तन प्रियभक्तराद देवऋषि नारदरु बेरॆ-बेरॆ लोकगळल्लि सञ्चरिसुत्ता सनातन ऋषिगळाद भगवान् नारायणनन्नु दर्शिसलु बदरिकाश्रमक्कॆ तॆरळिदनु. ॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Once, as he was going about the worlds, Narada, beloved of the Almighty Lord, was eager to see Narayana and paid a visit to His Asrama.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1699,6 +1699,11 @@ Once, as he was going about the worlds, Narada, beloved of the Almighty Lord, wa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In this Bharatavarsha, for the well-being and prosperity (and moksha) of men Narayana, in the form of a sage, performs tapas throughout this Kalpa, exemplifying (perfect in) righteousness, wisdom and tranquility of mind.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1790,11 +1795,6 @@ Once, as he was going about the worlds, Narada, beloved of the Almighty Lord, wa
 भगवान् नारायणनु मनष्यर अभ्युदय (लौकिक कल्याण)क्कागि मत्तु निःश्रेयस्सिगागि (मोक्ष प्राप्तिगागि) ई भारत वर्षदल्लि कल्पद प्रारम्भदिन्दले धर्म, ज्ञान, संयमदॊन्दिगॆ महातपस्सन्नु माडुत्तिद्दनु. ॥6॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-In this Bharatavarsha, for the well-being and prosperity (and moksha) of men Narayana, in the form of a sage, performs tapas throughout this Kalpa, exemplifying (perfect in) righteousness, wisdom and tranquility of mind.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1804,6 +1804,11 @@ In this Bharatavarsha, for the well-being and prosperity (and moksha) of men Nar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O best of Kurus, Narada bowed to Narayana who was seated there (in the Asrama) in the midst of the Rishis, the residents of the village of Kalapa, and urged this very question (for solution).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1893,11 +1898,6 @@ In this Bharatavarsha, for the well-being and prosperity (and moksha) of men Nar
 परीक्षित्! एक दिन वे कलापग्रामवासी सिद्ध ऋषियोंके बीचमें बैठे हुए थे। उस समय नारदजीने उन्हें प्रणाम करके बड़ी नम्रतासे यही प्रश्न पूछा, जो तुम मुझसे पूछ रहे हो॥ ७॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O best of Kurus, Narada bowed to Narayana who was seated there (in the Asrama) in the midst of the Rishis, the residents of the village of Kalapa, and urged this very question (for solution).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1907,6 +1907,11 @@ O best of Kurus, Narada bowed to Narayana who was seated there (in the Asrama) i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In reply to him the Almighty Narayana related, Rishis listening, this account which was a Vedic discussion, (in relation to Para-Brahman) held by the ancient sages (Sanandana and others) who abode in Jana loka.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2013,11 +2018,6 @@ _________________
 नारदरु बदरिकाश्रमक्कॆ होगि भगवान् नारायणनिगॆ नमस्कार माडि विनम्रभावदिन्द कुळितु तत्त्वद बगॆगॆ इदे प्रश्नॆमाडिदरु. भगवन्तनु आ कलापग्राम वासिगळाद ऋषिगळ समक्षमदल्ले ई विषयवागि तिळिसिद्दनु. प्रियपरीक्षितने! नीनू कूड ईग नन्नल्लि आ ब्रह्मन विषयदल्ले केळुत्तिरुवॆ. ब्रह्मन स्वरूपद विषयदल्लि नानु निनगॆ हेळुवुदन्नु नीनु भगवान् नारायणन शब्दगळल्ले केळु, इदन्नु बहळ हिन्दॆ स्वतः भगवान् नारायणनु जनोलोक निवासिगळाद सनकादि ऋषिगळिगॆ हेळिद्दनु. अल्लियू ब्रह्मविषयकवाद चर्चॆये नडॆयुत्तित्तु. ॥7-8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-In reply to him the Almighty Narayana related, Rishis listening, this account which was a Vedic discussion, (in relation to Para-Brahman) held by the ancient sages (Sanandana and others) who abode in Jana loka.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -2032,6 +2032,11 @@ In reply to him the Almighty Narayana related, Rishis listening, this account wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord said:— O son of Brahma, formerly a Brahma-satra was held in the Janaloka among the sages that dwell there in eternal celibacy (Brahmasatra is an assembly of wise and learned men all of equal capacity that amuse themselves with debate in relation to the Veda).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2190,11 +2195,6 @@ In reply to him the Almighty Narayana related, Rishis listening, this account wh
 भगवान् नारायणनु हेळिदनु — प्रियनारदने! ऒम्मॆ जनोलोकदल्लि इन्तहुदे ऒन्दु ब्रह्मसत्र नडॆदित्तु. आ सत्रवु अल्लि वासिसुव ब्रह्ममानस पुत्रराद सनक, सनन्दन, सनातन, सनत्कुमार इवर नडुवॆ नडॆदित्तु. इवरु नाल्वरू नैष्ठिक ब्रह्मचारिगळागिद्दारॆ. ॥9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord said:— O son of Brahma, formerly a Brahma-satra was held in the Janaloka among the sages that dwell there in eternal celibacy (Brahmasatra is an assembly of wise and learned men all of equal capacity that amuse themselves with debate in relation to the Veda).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2205,6 +2205,11 @@ The Lord said:— O son of Brahma, formerly a Brahma-satra was held in the Janal
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When thou wast at Svetadvipa to see the Lord there, a Vedic discussion took place, in which all the Srutis were passed in review and co-ordinated and in that discussion was started this very question which thou hast put Me. [Of the solutions given there I shall tell thee; listen to Me, O sinless one].
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2307,11 +2312,6 @@ _________________
 उस समय तुम मेरी श्वेतद्वीपाधिपति अनिरुद्ध-मूर्तिका दर्शन करनेके लिये श्वेतद्वीप चले गये थे। उस समय वहाँ उस ब्रह्मके सम्बन्धमें बड़ी ही सुन्दर चर्चा हुई थी, जिसके विषयमें श्रुतियाँ भी मौन धारण कर लेती हैं, स्पष्ट वर्णन न करके तात्पर्यरूपसे लक्षित कराती हुई उसीमें सो जाती हैं। उस ब्रह्मसत्रमें यही प्रश्न उपस्थित किया गया था, जो तुम मुझसे पूछ रहे हो॥ १०॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When thou wast at Svetadvipa to see the Lord there, a Vedic discussion took place, in which all the Srutis were passed in review and co-ordinated and in that discussion was started this very question which thou hast put Me. [Of the solutions given there I shall tell thee; listen to Me, O sinless one].
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2321,6 +2321,11 @@ When thou wast at Svetadvipa to see the Lord there, a Vedic discussion took plac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+All those sages were equally learned, firm in tapas and good-natured and were such as regarded equally their own friends, enemies and the indifferent; still they made one of them lecture while others eagerly listened to him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2417,11 +2422,6 @@ When thou wast at Svetadvipa to see the Lord there, a Vedic discussion took plac
 आ समयदल्लि नीनु श्वेत द्वीपाधिपतियाद नन्न अनिरुद्ध मूर्तियन्नु दर्शन माडलु होगिद्दॆ. आ समयदल्लि जनोलोकदल्लि ब्रह्मन विषयदल्लि बहळ सुन्दरवाद चर्चॆनडॆयितु. ई विषयदल्लि, श्रुतिगळू कूड वर्णिसलारवु. अल्लि ‘श्रुतिगळु हेगॆ निर्गुण ब्रह्मनन्नु वर्णिसबल्लवु?’ ऎन्दु नीनु नन्नल्लि केळिरुव प्रश्नॆये प्रस्तुतवागित्तु. ॥10॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-All those sages were equally learned, firm in tapas and good-natured and were such as regarded equally their own friends, enemies and the indifferent; still they made one of them lecture while others eagerly listened to him.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -2436,6 +2436,11 @@ All those sages were equally learned, firm in tapas and good-natured and were su
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sanandana said:— When the Supreme Lord had swallowed up all this creation of His and along with His powers lay quiet, as it were in sleep, Śrutis, the deities presiding over them at the end of that period, awakened Him with hymns that properly describe Him,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2573,11 +2578,6 @@ At the time of creation, the *Vedas* are the first emanation from the breathing 
 ॥ १३ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sanandana said:— When the Supreme Lord had swallowed up all this creation of His and along with His powers lay quiet, as it were in sleep, Śrutis, the deities presiding over them at the end of that period, awakened Him with hymns that properly describe Him,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2587,6 +2587,11 @@ Sanandana said:— When the Supreme Lord had swallowed up all this creation of H
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Just as bards and servants wait on the sleeping emperor early in the morning, sing in sweet verses his heroic deeds and awaken him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2693,11 +2698,6 @@ Sanandana said:— When the Supreme Lord had swallowed up all this creation of H
 सनन्दनरु हेळुत्तारॆ — परमात्मनु ताने सृष्टिसिद्द जगत्तन्नु तन्नॊळगॆ लीनवागिसिकॊण्डु तन्न शक्तिगळॊन्दिगॆ योगनिद्रावशनागि मलगिद्दु, प्रळय कालवु मुगिदु पुनः सृष्टिय समयवु बन्दाग- मलगिरुव साम्राटनन्नु ऎच्चरिसलु प्रातःकालदल्लि राजोपजीविगळाद वन्दिजनरु बन्दु अवन पराक्रमगळन्नु मत्तु सत्कीर्तियन्नु वर्णिसि ऎब्बिसुवन्तॆये-शुत्रिगळु परमात्मनन्नु प्रतिपादिसुव सूक्तगळिन्द ऎच्चरगॊळिसिदवु. ॥12-13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Just as bards and servants wait on the sleeping emperor early in the morning, sing in sweet verses his heroic deeds and awaken him.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -2714,6 +2714,15 @@ Just as bards and servants wait on the sleeping emperor early in the morning, si
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Śrutis said:—O unconquered Lord, may Thou be gracious to reveal Thy exalted nature, put an end to the Avidya of all beings of mobile or immobile body,—Avidya that displays the three qualities for the production of evil (to obscure the nature of self); but Thou art by virtue of Thine own nature possessed of all powers and blessings, (and so Thou keepest that Maya also under Thy control), O Lord that kindlest all powers, in all. The Veda may in some measure follow Thee (indicate Thee) when sometimes Thou workest in conjunction with that Avidya or Maya.
+
+**Viśiṣṭādvaita:** O unconquered Lord! O Lord that takest into consideration only the good quality in the midst of defects or faults (in Jivas), may Thou be pleased to destroy Avidya (that commands the three Gunas which invest Jivas with evil)! For Thou art by nature omnipotent; Thou kindlest (infusest) all powers in Jivas of immobile or mobile bodies; only sometimes to some extent the Vedas may follow (describe) Thee when Thou workest with Prakriti and Purusha (in the gross state of the Universe).
+
+**Dvaita (Vijayadhvaja):** May Thou pleased to manifest Thy glory? O Ajita, pray, destroy the vesture of Prakriti that obscures the Jiva’s qualities under miseries of birth, death, etc., (and withdraw the screen of Thy will); Thou art the Lord of uninterrupted omnipotence; O Vishnu, Thou givest all powers to all beings in this Universe: i.e. to Sri, Brahma, and all, and the Veda, the means of true knowledge), follows Thee (as Thy commandments ‘to do’ or ‘not to do’), when Thou art with Prakriti and Jivas maintaining the gross world, (whereas during Pralaya the Veda remains only a hymn of praise to Thee).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3226,15 +3235,6 @@ nigama-gīta-guṇārṇavatā tava*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Śrutis said:—O unconquered Lord, may Thou be gracious to reveal Thy exalted nature, put an end to the Avidya of all beings of mobile or immobile body,—Avidya that displays the three qualities for the production of evil (to obscure the nature of self); but Thou art by virtue of Thine own nature possessed of all powers and blessings, (and so Thou keepest that Maya also under Thy control), O Lord that kindlest all powers, in all. The Veda may in some measure follow Thee (indicate Thee) when sometimes Thou workest in conjunction with that Avidya or Maya.
-
-**Viśiṣṭādvaita:** O unconquered Lord! O Lord that takest into consideration only the good quality in the midst of defects or faults (in Jivas), may Thou be pleased to destroy Avidya (that commands the three Gunas which invest Jivas with evil)! For Thou art by nature omnipotent; Thou kindlest (infusest) all powers in Jivas of immobile or mobile bodies; only sometimes to some extent the Vedas may follow (describe) Thee when Thou workest with Prakriti and Purusha (in the gross state of the Universe).
-
-**Dvaita (Vijayadhvaja):** May Thou pleased to manifest Thy glory? O Ajita, pray, destroy the vesture of Prakriti that obscures the Jiva’s qualities under miseries of birth, death, etc., (and withdraw the screen of Thy will); Thou art the Lord of uninterrupted omnipotence; O Vishnu, Thou givest all powers to all beings in this Universe: i.e. to Sri, Brahma, and all, and the Veda, the means of true knowledge), follows Thee (as Thy commandments ‘to do’ or ‘not to do’), when Thou art with Prakriti and Jivas maintaining the gross world, (whereas during Pralaya the Veda remains only a hymn of praise to Thee).
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * इन श्लोकोंपर श्रीश्रीधरस्वामीने बहुत सुन्दर श्लोक लिखे हैं, वे अर्थसहित यहाँ दिये जाते हैं—  
@@ -3255,6 +3255,13 @@ nigama-gīta-guṇārṇavatā tava*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Rishis realise all the perceptible Universe to be the perfect Brahman (Thyself) the only real thing left in the end, for, from the Perfect Brahman subject to no modification as from clay, appearance and disappearance of the Universe of modification proceed; therefore the Vedas as well as Rishis direct the activity of their mind and speech to Thee (they regard Thee to be the one conveyed by all Thought and pointed to by all names); how could the feet of men resting on any other support be not considered as ultimately resting on the earth?
+
+**Viśiṣṭādvaita:** As Brahman alone, the prime cause, remains when all things are withdrawn during Pralaya, this great (gross) Universe in the range of perception during the period of creation is said (shown) to be Brahman, from which rises every phenomenon and into which it is withdrawn, of which it is constituted, just as the unmodified clay is with reference to the wares evolved out of it. Therefore the wise (the Vedas) place in (resign unto) Thee all the activity of the mind and the tongue (so that it may not fail of its purpose). How could the feet set on firm ground fail to support the person from fall?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3589,13 +3596,6 @@ tvam uru-mūrtir ato vinigadyase*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Rishis realise all the perceptible Universe to be the perfect Brahman (Thyself) the only real thing left in the end, for, from the Perfect Brahman subject to no modification as from clay, appearance and disappearance of the Universe of modification proceed; therefore the Vedas as well as Rishis direct the activity of their mind and speech to Thee (they regard Thee to be the one conveyed by all Thought and pointed to by all names); how could the feet of men resting on any other support be not considered as ultimately resting on the earth?
-
-**Viśiṣṭādvaita:** As Brahman alone, the prime cause, remains when all things are withdrawn during Pralaya, this great (gross) Universe in the range of perception during the period of creation is said (shown) to be Brahman, from which rises every phenomenon and into which it is withdrawn, of which it is constituted, just as the unmodified clay is with reference to the wares evolved out of it. Therefore the wise (the Vedas) place in (resign unto) Thee all the activity of the mind and the tongue (so that it may not fail of its purpose). How could the feet set on firm ground fail to support the person from fall?
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * द्रुहिणवह्निरवीन्द्रमुखामरा  
@@ -3615,6 +3615,11 @@ Rishis realise all the perceptible Universe to be the perfect Brahman (Thyself) 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus convinced, O Lord of the Three (Maya constituted of the three gunas) the learned plunge into the sea of nectar of Thy stories, which washes off all the evil that besets the world, and thereby get free from all their sin and miseries. Does it need then dilating upon, O most perfect Lord, that those get free who by force of self-realisation cast off the evil tendencies (passions of the mind) and the effect of Time such as old age and contemplate Thyself of eternal and infinite blissfulness and wisdom?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3895,11 +3900,6 @@ tava pada-smaraṇena gata-klamāḥ*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Thus convinced, O Lord of the Three (Maya constituted of the three gunas) the learned plunge into the sea of nectar of Thy stories, which washes off all the evil that besets the world, and thereby get free from all their sin and miseries. Does it need then dilating upon, O most perfect Lord, that those get free who by force of self-realisation cast off the evil tendencies (passions of the mind) and the effect of Time such as old age and contemplate Thyself of eternal and infinite blissfulness and wisdom?
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * सकलवेदगणेरितसद‍्गुण-  
@@ -3919,6 +3919,11 @@ Thus convinced, O Lord of the Three (Maya constituted of the three gunas) the le
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Those men live who are devoutly after Thee; but those merely breathe, like bellows, who are not after Thee: for it is through Thy grace (by Thy Presence) the principles of Mahat, Ahankara, etc., created the Egg of the Universe and Thou art that Supreme Being who present in the five sheaths and assuming their form, knows them all: Thou art not any one of them but only the last of the Annamaya and other sheaths, i.e., Anandamaya distinct from the subtle and gross modifications, their witness, and the unchangeable and eternal Truth.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4631,11 +4636,6 @@ dṛti-vad ucchvasitaṁ viphalaṁ tataḥ*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Those men live who are devoutly after Thee; but those merely breathe, like bellows, who are not after Thee: for it is through Thy grace (by Thy Presence) the principles of Mahat, Ahankara, etc., created the Egg of the Universe and Thou art that Supreme Being who present in the five sheaths and assuming their form, knows them all: Thou art not any one of them but only the last of the Annamaya and other sheaths, i.e., Anandamaya distinct from the subtle and gross modifications, their witness, and the unchangeable and eternal Truth.
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * नरवपुः प्रतिपद्य यदि त्वयि  
@@ -4655,6 +4655,11 @@ Those men live who are devoutly after Thee; but those merely breathe, like bello
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In treading the path of Rishis some of gross vision contemplate Brahman as Udara, i. e., contemplate Brahman present at Manipooraka that depends on Udara (Navel): [some possessed of subtle vision contemplate at an intermediate stage Brahman at Udara for the purpose of realising Brahman in the heart]: some called Arunis contemplate directly the subtle Brahman at the heart which opens into the way leading to the course through the spinal system. O Ananta, thence (from the heart) the contemplatist goes up to the head (brain-centre) called Sushumna, the exalted position of light, having reached which Jivas do not again fall into the jaws of Death, i. e. Samsara).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5111,11 +5116,6 @@ hṛd-gataṁ tam upāsmahe*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-In treading the path of Rishis some of gross vision contemplate Brahman as Udara, i. e., contemplate Brahman present at Manipooraka that depends on Udara (Navel): [some possessed of subtle vision contemplate at an intermediate stage Brahman at Udara for the purpose of realising Brahman in the heart]: some called Arunis contemplate directly the subtle Brahman at the heart which opens into the way leading to the course through the spinal system. O Ananta, thence (from the heart) the contemplatist goes up to the head (brain-centre) called Sushumna, the exalted position of light, having reached which Jivas do not again fall into the jaws of Death, i. e. Samsara).
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 *  उदरादिषु यः पुंसां चिन्तितो मुनिवर्त्मभिः।  
@@ -5133,6 +5133,11 @@ In treading the path of Rishis some of gross vision contemplate Brahman as Udara
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having as the prime cause entered as it were into various forms of Thine own make and assuming those forms of Thine own accord, Thou like fire appearest to be the higher and the lower. Therefore those possessed of unclouded light and purged of other thoughts, realise Thy true nature to be the same one unmixed Reality in all these unreal forms.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5415,11 +5420,6 @@ bhagavantaṁ bhajāmahe*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Having as the prime cause entered as it were into various forms of Thine own make and assuming those forms of Thine own accord, Thou like fire appearest to be the higher and the lower. Therefore those possessed of unclouded light and purged of other thoughts, realise Thy true nature to be the same one unmixed Reality in all these unreal forms.
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * स्वनिर्मितेषु कार्येषु तारतम्यविवर्जितम्।  
@@ -5437,6 +5437,11 @@ Having as the prime cause entered as it were into various forms of Thine own mak
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Men of vast knowledge say that the being invested with bodies created by Thyself is a product of an Amsa (portion or ray) of Thy Omnipotent Self, not limited by anything that may be called cause or effect. Having thus examined and conclusively understood the nature of the individual being (Jiva) they with perfect faith contemplate while on earth Thy feet to which all the righteous acts sanctioned by the Vedas are to be offered and which release them from Samsara.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5842,11 +5847,6 @@ parānanda nivartaya*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Men of vast knowledge say that the being invested with bodies created by Thyself is a product of an Amsa (portion or ray) of Thy Omnipotent Self, not limited by anything that may be called cause or effect. Having thus examined and conclusively understood the nature of the individual being (Jiva) they with perfect faith contemplate while on earth Thy feet to which all the righteous acts sanctioned by the Vedas are to be offered and which release them from Samsara.
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * त्वदंशस्य ममेशान त्वन्मायाकृतबन्धनम्।  
@@ -5864,6 +5864,11 @@ Men of vast knowledge say that the being invested with bodies created by Thyself
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Those that have risen above misery, being immersed in the great sea of nectar of Thy glorious work, which Thou hast wrought having assumed personal forms for the purpose of throwing light on the Truth of Atman which is difficult to grasp—O Supreme Lord, those some do not long for Moksha, too, and at the same time they renounce all attachment to the domestic life and pleasures for the sake of (by) association with Thy devotees that do like swans dwell only on the lotus of Thy feet.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6115,11 +6120,6 @@ catur-vargaṁ tṛṇopamam*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Those that have risen above misery, being immersed in the great sea of nectar of Thy glorious work, which Thou hast wrought having assumed personal forms for the purpose of throwing light on the Truth of Atman which is difficult to grasp—O Supreme Lord, those some do not long for Moksha, too, and at the same time they renounce all attachment to the domestic life and pleasures for the sake of (by) association with Thy devotees that do like swans dwell only on the lotus of Thy feet.
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * त्वत्कथामृतपाथोघौ विहरन्तो महामुदः।  
@@ -6137,6 +6137,11 @@ Those that have risen above misery, being immersed in the great sea of nectar of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+This nest (of corporeal body) is like one's own self, well-wisher and beloved one, is useful to walk the way towards Thee: prepared as Thou art to be the well-wisher, the beloved one, and the self, Atman, they do not, it is a pity, find delight in Thee that art so glorious; they err by devoting themselves to worthless things such as the body, and, charged with that tendency and housed in a miserable body, they wander through the most fearful Samsara.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6416,11 +6421,6 @@ mānuṣaṁ sambhaviṣyati*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-This nest (of corporeal body) is like one's own self, well-wisher and beloved one, is useful to walk the way towards Thee: prepared as Thou art to be the well-wisher, the beloved one, and the self, Atman, they do not, it is a pity, find delight in Thee that art so glorious; they err by devoting themselves to worthless things such as the body, and, charged with that tendency and housed in a miserable body, they wander through the most fearful Samsara.
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * त्वय्यात्मनि जगन्नाथे मन्मनो रमतामिह।  
@@ -6443,6 +6443,11 @@ This nest (of corporeal body) is like one's own self, well-wisher and beloved on
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+What sages, perfect in Yoga, with complete control over the vital breaths, the mind and the senses, contemplate at heart even Thy haters have attained to, for constantly thinking of Thee: and so also the women that set their heart on Thy excellent arms like unto the body of Sesha: equally the object of Thy grace are we who realise Thee to be equal everywhere and cling to the lotus of Thy feet.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6848,11 +6853,6 @@ mama bhūyād ahar-niśam*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-What sages, perfect in Yoga, with complete control over the vital breaths, the mind and the senses, contemplate at heart even Thy haters have attained to, for constantly thinking of Thee: and so also the women that set their heart on Thy excellent arms like unto the body of Sesha: equally the object of Thy grace are we who realise Thee to be equal everywhere and cling to the lotus of Thy feet.
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 *  चरणस्मरणं प्रेम्णा तव देव सुदुर्लभम्।  
@@ -6870,6 +6870,11 @@ What sages, perfect in Yoga, with complete control over the vital breaths, the m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Who born here at a later stage and short-lived could possibly know that which was in the beginning, from which the wise Brahmā first came forth and next to him both classes of the gods (presiding over Adhyātma and Adhidaiva)? Still less, when Thou restest withdrawing everything. For then exists neither sat (gross phenomenon), nor its subtle cause (Mahat, Ahaṃ etc.,), nor their product (the body), nor the force of Time, nor the instructive Sastra, nor anything else (with which Thou couldst be known).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7259,11 +7264,6 @@ bhaktiṁ me nṛ-hare diśa*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Who born here at a later stage and short-lived could possibly know that which was in the beginning, from which the wise Brahmā first came forth and next to him both classes of the gods (presiding over Adhyātma and Adhidaiva)? Still less, when Thou restest withdrawing everything. For then exists neither sat (gross phenomenon), nor its subtle cause (Mahat, Ahaṃ etc.,), nor their product (the body), nor the force of Time, nor the instructive Sastra, nor anything else (with which Thou couldst be known).
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * क्वाहं बुद‍्ध्यादिसंरुद्धः क्व च भूमन्महस्तव।  
@@ -7281,6 +7281,13 @@ Who born here at a later stage and short-lived could possibly know that which wa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Those that think that Being is born of Non-Being, or Being is born of Being, or that erasure of misery is Moksha, or, that intelligent beings are many and different or that the talk about fruits of Karma is real, are such as impart to others their own misapprehensions. The notion of difference that Purusha is constituted of the three guṇas is due to ignorance of Thyself; hence that difference finds no place in Thee. Nor does that ignorance exist in Thee that art untouched by it, and art absolute consciousness.
+
+**Viśiṣṭādvaita:** Those that hold (1) that Being is born of non-Being, and it has an end, (2) that difference or divisibility may be predicated of Atman, and (3) that the fruit of Karma either here or in Swarga is real, pure and natural are all theorists that teach philosophy by specious reasoning; so also are those that think under the force of nescience that the Prakriti of three Gunas and the intelligent being are distinct entities, not under the control of a Supreme Brahman; but this difference cannot (does not) arise in Thee that art far distinct from both Prakriti and the intelligent being and that art perfect and infinite Consciousness.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7639,13 +7646,6 @@ govindeti mudā vadan madhu-pate muktaḥ kadā syām aham*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Those that think that Being is born of Non-Being, or Being is born of Being, or that erasure of misery is Moksha, or, that intelligent beings are many and different or that the talk about fruits of Karma is real, are such as impart to others their own misapprehensions. The notion of difference that Purusha is constituted of the three guṇas is due to ignorance of Thyself; hence that difference finds no place in Thee. Nor does that ignorance exist in Thee that art untouched by it, and art absolute consciousness.
-
-**Viśiṣṭādvaita:** Those that hold (1) that Being is born of non-Being, and it has an end, (2) that difference or divisibility may be predicated of Atman, and (3) that the fruit of Karma either here or in Swarga is real, pure and natural are all theorists that teach philosophy by specious reasoning; so also are those that think under the force of nescience that the Prakriti of three Gunas and the intelligent being are distinct entities, not under the control of a Supreme Brahman; but this difference cannot (does not) arise in Thee that art far distinct from both Prakriti and the intelligent being and that art perfect and infinite Consciousness.
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * मिथ्यातर्कसुकर्कशेरितमहा-  
@@ -7669,6 +7669,11 @@ Those that think that Being is born of Non-Being, or Being is born of Being, or 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+It is the mind that makes the Universe of three guṇas, both objective and subjective, seem an existence, because the non-existent so appears, being superimposed on Thee: But those that realise Ātman consider all this to be sat or real existence as being Ātman Himself: for those that are in quest of gold do not reject its modification, an ornament, because the modification also is gold. The wise conclude that this Universe is Ātman, because He makes it and He is in it.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -8007,11 +8012,6 @@ bhagavantaṁ bhajāma tam*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-It is the mind that makes the Universe of three guṇas, both objective and subjective, seem an existence, because the non-existent so appears, being superimposed on Thee: But those that realise Ātman consider all this to be sat or real existence as being Ātman Himself: for those that are in quest of gold do not reject its modification, an ornament, because the modification also is gold. The wise conclude that this Universe is Ātman, because He makes it and He is in it.
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * यत्सत्त्वतः सदाभाति जगदेतदसत् स्वतः।  
@@ -8029,6 +8029,13 @@ It is the mind that makes the Universe of three guṇas, both objective and subj
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Only those who devoutly worship Thee as the one abode of all beings overcome and set their foot on the head of Death (Saṃsāra). But those who turn away from Thee, learned as they may be, Thou keepest bound in Saṃsāra like cattle by a word of command: for only those who are devoted to Thee purify themselves as well as others.
+
+**Viśiṣṭādvaita:** *The latter half* Thou teachest even the ignorant and bringest them back to the path of the righteous, just as one may control wild cattle. Those who do not turn away from Thee and who love Thee are Thy devotees, get themselves purified by worshipping the deputies of Vishnu and finally become released from Samsara.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -8540,13 +8547,6 @@ hariṁ vina naiva mṛtiṁ taranti*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Only those who devoutly worship Thee as the one abode of all beings overcome and set their foot on the head of Death (Saṃsāra). But those who turn away from Thee, learned as they may be, Thou keepest bound in Saṃsāra like cattle by a word of command: for only those who are devoted to Thee purify themselves as well as others.
-
-**Viśiṣṭādvaita:** *The latter half* Thou teachest even the ignorant and bringest them back to the path of the righteous, just as one may control wild cattle. Those who do not turn away from Thee and who love Thee are Thy devotees, get themselves purified by worshipping the deputies of Vishnu and finally become released from Samsara.
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * तपन्तु तापैः प्रपतन्तु पर्वतादटन्तु तीर्थानि पठन्तु चागमान्।  
@@ -8564,6 +8564,13 @@ Only those who devoutly worship Thee as the one abode of all beings overcome and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thou hast no organs or senses: still Thou hast the powers of all the organs, for Thou shinest as the embodiment of all knowledge. Therefore the progenitors of the world and the gods invested by Avidya bear homage to Thee while they accept the offerings from those under their control: and afraid of Thee, they do their duties in the places to which they are appointed just as the rulers of provinces do unto an Emperor on earth.
+
+**Viśiṣṭādvaita:** Thy understanding is not the product of any sense organs. [Thou dost everything at once by a mere act of Thy will] Thou art the absolute Being; in Thy hands rest all the powers of all the agents and instruments (organs). Therefore etc.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -8884,13 +8891,6 @@ sarva-sevyaṁ namāmi tam*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Thou hast no organs or senses: still Thou hast the powers of all the organs, for Thou shinest as the embodiment of all knowledge. Therefore the progenitors of the world and the gods invested by Avidya bear homage to Thee while they accept the offerings from those under their control: and afraid of Thee, they do their duties in the places to which they are appointed just as the rulers of provinces do unto an Emperor on earth.
-
-**Viśiṣṭādvaita:** Thy understanding is not the product of any sense organs. [Thou dost everything at once by a mere act of Thy will] Thou art the absolute Being; in Thy hands rest all the powers of all the agents and instruments (organs). Therefore etc.
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * अनिन्द्रियोऽपि यो देवः सर्वकारकशक्तिधृक्।  
@@ -8908,6 +8908,13 @@ Thou hast no organs or senses: still Thou hast the powers of all the organs, for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When Thou, O eternally blessed Lord, choosest to sport with Avidya, though untouched by her, all the mobile and the immobile classes of creatures do come into existence invested with the subtle body, depending upon the causal Karma which has in its turn its origin in the glance (will) of Thyself: for to Thy supreme Self like unto the sky there is none to be called foreign—to Thee that art beyond the range of words and thought and seemest to be void.
+
+**Viśiṣṭādvaita:** All creatures of mobile and immobile classes have a body with which they have to suffer the misery wrought for them by Prakriti. If at any time release from that Prakriti becomes a fact, it is so by virtue of the glance of the Supreme Being, Thyself; for, no one exists separately from Thee (all intelligent beings form a body to the Lord) and so Thou art the one Protector. Being the most supreme Thou hast no equal or second thing that might be said to have existed before Thee or that might have subsequently come into existence and therefore a second thing like Thee is no reality.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -9222,13 +9229,6 @@ nṛ-hare pāhi naḥ pitaḥ*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-When Thou, O eternally blessed Lord, choosest to sport with Avidya, though untouched by her, all the mobile and the immobile classes of creatures do come into existence invested with the subtle body, depending upon the causal Karma which has in its turn its origin in the glance (will) of Thyself: for to Thy supreme Self like unto the sky there is none to be called foreign—to Thee that art beyond the range of words and thought and seemest to be void.
-
-**Viśiṣṭādvaita:** All creatures of mobile and immobile classes have a body with which they have to suffer the misery wrought for them by Prakriti. If at any time release from that Prakriti becomes a fact, it is so by virtue of the glance of the Supreme Being, Thyself; for, no one exists separately from Thee (all intelligent beings form a body to the Lord) and so Thou art the one Protector. Being the most supreme Thou hast no equal or second thing that might be said to have existed before Thee or that might have subsequently come into existence and therefore a second thing like Thee is no reality.
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 *  त्वदीक्षणवशक्षोभमायाबोधितकर्मभिः।  
@@ -9246,6 +9246,13 @@ When Thou, O eternally blessed Lord, choosest to sport with Avidya, though untou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+If all the jivas be numerically infinite and eternally real existences and all-pervading, O eternal Lord, that they are ruled by Thee or that Thou rulest them cannot be true, because they, being like Thee eternal and equal, may not be subject to control: on the other hand, control is possible only when they are limited (conditioned) beings. That which originates anything is necessarily a controller of the latter of which it forms a part as the cause and that controlling power is known to those who think that it is not known, for everything created is said to be a defective existence.
+
+**Viśiṣṭādvaita:** If all the Jivas infinite in number be said to be omnipresent and motionless, they cannot be said to be subject to control: and the Vedic rule that the Jivas come and go cannot be true; the possibility of their being ruled arises only if they are limited by Time, place, etc. The view that the thing by which the Universe is pervaded is both the ruler and the ruled is held by those who do not see the Truth and it is inadmissible, being the wrong view. 31. V. Though Prakriti and Purusha are both unborn and cannot be said to have a birth, the Jivas are like bubbles on water born with bodies produced by the combination of Prakriti and Purusha. Like rivers in the sea and like all tastes in honey all these Jivas do exist on Thy support, bearing different names and attributes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -9604,13 +9611,6 @@ yaḥ sarva-jñaḥ sarva-śaktir nṛṣiṁhaḥ
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-If all the jivas be numerically infinite and eternally real existences and all-pervading, O eternal Lord, that they are ruled by Thee or that Thou rulest them cannot be true, because they, being like Thee eternal and equal, may not be subject to control: on the other hand, control is possible only when they are limited (conditioned) beings. That which originates anything is necessarily a controller of the latter of which it forms a part as the cause and that controlling power is known to those who think that it is not known, for everything created is said to be a defective existence.
-
-**Viśiṣṭādvaita:** If all the Jivas infinite in number be said to be omnipresent and motionless, they cannot be said to be subject to control: and the Vedic rule that the Jivas come and go cannot be true; the possibility of their being ruled arises only if they are limited by Time, place, etc. The view that the thing by which the Universe is pervaded is both the ruler and the ruled is held by those who do not see the Truth and it is inadmissible, being the wrong view. 31. V. Though Prakriti and Purusha are both unborn and cannot be said to have a birth, the Jivas are like bubbles on water born with bodies produced by the combination of Prakriti and Purusha. Like rivers in the sea and like all tastes in honey all these Jivas do exist on Thy support, bearing different names and attributes.
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * अन्तर्यन्ता सर्वलोकस्य गीतः  
@@ -9630,6 +9630,11 @@ If all the jivas be numerically infinite and eternally real existences and all-p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Neither Prakriti nor Purusha nor both could be said to become the Jiva: but jivas come into existence when they both combine to produce illusion like bubbles on water. Thus the production of Jivas not being real, they with all their several names and attributes (i. e., their conditions) vanish into Thee, just as rivers do into the sea and into honey all tastes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -10080,11 +10085,6 @@ madhye cittaṁ tri-bhuvana-guruṁ bhāvaye taṁ nṛ-siṁham*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Neither Prakriti nor Purusha nor both could be said to become the Jiva: but jivas come into existence when they both combine to produce illusion like bubbles on water. Thus the production of Jivas not being real, they with all their several names and attributes (i. e., their conditions) vanish into Thee, just as rivers do into the sea and into honey all tastes.
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * यस्मिन्नुद्यद् विलयमपि यद्  
@@ -10108,6 +10108,13 @@ Neither Prakriti nor Purusha nor both could be said to become the Jiva: but jiva
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having thoroughly understood that in these Jivas Thy maya institutes misapprehension into which they repeatedly fall, the wise concentrate their mind on Thee that releasest them from Samsara. How could the fear of Samsara assail those that resort to Thee as their asylum, for Thy brows of three tyres (the time of a year of three seasons) repeatedly cause fear to those that do not resort to Thee as their asylum. 33. Those who try to control the unmanageable horse of the mind of very fickle disposition merely by means of curbing the senses and breaths without seeking the help of a Guru's feet, painfully labour for the means (of controlling the mind) and continue to be in countless miseries in this samsara and they are like unto merchants, O unborn Lord, who have not secured a pilot for their vessel in the sea.
+
+**Viśiṣṭādvaita:** Having ........ Jivas. Thy Prakriti institutes the wrong notions of attachments and independence, the cause of Samsara, the wise cherish intense devotion to Thee that releasest........
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -10538,13 +10545,6 @@ tvam uddhara śrī-nṛhare nṛ-lokam*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Having thoroughly understood that in these Jivas Thy maya institutes misapprehension into which they repeatedly fall, the wise concentrate their mind on Thee that releasest them from Samsara. How could the fear of Samsara assail those that resort to Thee as their asylum, for Thy brows of three tyres (the time of a year of three seasons) repeatedly cause fear to those that do not resort to Thee as their asylum. 33. Those who try to control the unmanageable horse of the mind of very fickle disposition merely by means of curbing the senses and breaths without seeking the help of a Guru's feet, painfully labour for the means (of controlling the mind) and continue to be in countless miseries in this samsara and they are like unto merchants, O unborn Lord, who have not secured a pilot for their vessel in the sea.
-
-**Viśiṣṭādvaita:** Having ........ Jivas. Thy Prakriti institutes the wrong notions of attachments and independence, the cause of Samsara, the wise cherish intense devotion to Thee that releasest........
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * संसारचक्रक्रकचैर्विदीर्ण-  
@@ -10920,6 +10920,11 @@ tadā nirastākhila-sādhana-śramaḥ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+"What good is there for men to be derived from kith and kin, children, their own body, wives, wealth, houses, lands, vital breath, or vehicles, while Thou, the embodiment of all blessings, art ready to bless him who resorts to Thee," those who, in this naturally transient (obscured by Prakriti) and worthless samsara, do not understand this truth, and only seek after the pleasures of sexual life, who could (would) comfort and make happy?
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वजनसुतात्मदारधनधाम[^m20]धरासुरथैः[^m20]  
@@ -11118,11 +11123,6 @@ tuccha-dāra-sutādibhiḥ*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-"What good is there for men to be derived from kith and kin, children, their own body, wives, wealth, houses, lands, vital breath, or vehicles, while Thou, the embodiment of all blessings, art ready to bless him who resorts to Thee," those who, in this naturally transient (obscured by Prakriti) and worthless samsara, do not understand this truth, and only seek after the pleasures of sexual life, who could (would) comfort and make happy?
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * भजतो हि भवान् साक्षात्परमानन्दचिद्घनः।  
@@ -11140,6 +11140,11 @@ tuccha-dāra-sutādibhiḥ*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Destitute of Ahankara, are those rishis on earth who always contemplate Thy lotus feet in their heart and are themselves the holy waters in contact with Thy feet that destroy all sin and yet make pilgrimages to many holy waters and sacred shrines (who resort to the houses of great preceptors whose merit of worshipping and contemplating the Lord is abundant) and they do not devote themselves to (renounce) the houses (the domestic life) that saps man of all excellent virtues: for even those that but once set their mind on Thee, Atman, of eternal blissfulness, renounce the house.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -11448,11 +11453,6 @@ srotaḥ-samplava-sampluto nara-hare na syām ahaṁ deha-bhṛt*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Destitute of Ahankara, are those rishis on earth who always contemplate Thy lotus feet in their heart and are themselves the holy waters in contact with Thy feet that destroy all sin and yet make pilgrimages to many holy waters and sacred shrines (who resort to the houses of great preceptors whose merit of worshipping and contemplating the Lord is abundant) and they do not devote themselves to (renounce) the houses (the domestic life) that saps man of all excellent virtues: for even those that but once set their mind on Thee, Atman, of eternal blissfulness, renounce the house.
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * मुंचन्नंगतदंगसंगमनिशं  
@@ -11476,6 +11476,13 @@ Destitute of Ahankara, are those rishis on earth who always contemplate Thy lotu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+If it be argued that this Universe is real, being evolved out of the Real, the argument is fallacious, being contradicted by an examination of facts and it proves too much in certain cases, and in some cases it is altogether false, nor is it true to say that the Universe is a composite of both. For such a combination does not form a real existence. Therefore illusion is admitted for the purpose of explaining the transactions of the phenomenal world. Then it must be said that the Vedic Text does in a beginningless blind tradition fills with misapprehension through its various powers, those dull-witted men who are devoted to the course of Vedic performances.
+
+**Viśiṣṭādvaita:** If it be held fallacious to say that whatever is born of sat (real existence) is also real, the opponent should say where this view fails and where it is altogether disproved; he could do neither; nor could he prove a combination of both (failure in some and utter baselessness). The difference in the states of a thing is intended and desired for the purpose of various practical uses. The very statement you depend upon deludes, through a blind tradition and by its various powers, those dull-headed persons who are given to ritualistic Karma or actions.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -12034,13 +12041,6 @@ vande sundaram indirānuta hare mā muñca mām ānatam*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-If it be argued that this Universe is real, being evolved out of the Real, the argument is fallacious, being contradicted by an examination of facts and it proves too much in certain cases, and in some cases it is altogether false, nor is it true to say that the Universe is a composite of both. For such a combination does not form a real existence. Therefore illusion is admitted for the purpose of explaining the transactions of the phenomenal world. Then it must be said that the Vedic Text does in a beginningless blind tradition fills with misapprehension through its various powers, those dull-witted men who are devoted to the course of Vedic performances.
-
-**Viśiṣṭādvaita:** If it be held fallacious to say that whatever is born of sat (real existence) is also real, the opponent should say where this view fails and where it is altogether disproved; he could do neither; nor could he prove a combination of both (failure in some and utter baselessness). The difference in the states of a thing is intended and desired for the purpose of various practical uses. The very statement you depend upon deludes, through a blind tradition and by its various powers, those dull-headed persons who are given to ritualistic Karma or actions.
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * उद‍्भूतं भवतः सतोऽपि भुवनं  
@@ -12064,6 +12064,13 @@ If it be argued that this Universe is real, being evolved out of the Real, the a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Since this Universe did not exist in the beginning (i. e., before creation) and it has no future existence after its destruction, it is concluded that only the unreal Universe seems to exist superimposed on Thee, the one absolute Existence. Therefore it is compared to various phenomena of matter in its various forms. And those that take the baseless fancies for Reality are surely the ignorant.
+
+**Viśiṣṭādvaita:** It is only those that are confirmed in ignorance believe that this Universe did not exist before creation, will have no existence in the future and therefore it ought to be considered as not existing in the present also and that seems to have an existence in the absolute Self and it is unreal and it is comparable to mere baseless fancy depending upon the phenomena of matter in its various forms.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -12482,13 +12489,6 @@ nara-harer na paraṁ paramārthataḥ*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Since this Universe did not exist in the beginning (i. e., before creation) and it has no future existence after its destruction, it is concluded that only the unreal Universe seems to exist superimposed on Thee, the one absolute Existence. Therefore it is compared to various phenomena of matter in its various forms. And those that take the baseless fancies for Reality are surely the ignorant.
-
-**Viśiṣṭādvaita:** It is only those that are confirmed in ignorance believe that this Universe did not exist before creation, will have no existence in the future and therefore it ought to be considered as not existing in the present also and that seems to have an existence in the absolute Self and it is unreal and it is comparable to mere baseless fancy depending upon the phenomena of matter in its various forms.
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * मुकुटकुण्डलकंकणकिंकिणी-  
@@ -12514,6 +12514,13 @@ Since this Universe did not exist in the beginning (i. e., before creation) and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Jiva under the influence of Maya embraces Avidya: consequently he becomes attached to a body, the senses and other belongings thereof and mistakes them for his own self: then he becomes like them, and, having lost sight of his blissful nature, goes to death (gets into samsara). But Thou castest off Maya even as the serpent casts off the slough, and in Thy eternal and uninterrupted supremacy and in Thy eight-fold glorious power Thou shinest as the almighty Lord of infinite bliss.
+
+**Viśiṣṭādvaita:** Being deluded by Thy Maya the Jiva bears or is invested with a body, a modification of Prakriti and through that body enjoys the objects of senses and thinks himself to be one with the body whether it is small or big and he is thereby subject to death and deprived of knowledge and other qualities. On the other hand Thou dost cast her off as the serpent does its slough and in Thy eternal and infinite wisdom and blissfulness and in Thy unlimited glorious nature, eight-fold powers Thou art worshipped by all.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -12841,13 +12848,6 @@ māyā te śaraṇaṁ gato ’smi nṛ-hare tvām eva tāṁ vāraya*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-The Jiva under the influence of Maya embraces Avidya: consequently he becomes attached to a body, the senses and other belongings thereof and mistakes them for his own self: then he becomes like them, and, having lost sight of his blissful nature, goes to death (gets into samsara). But Thou castest off Maya even as the serpent casts off the slough, and in Thy eternal and uninterrupted supremacy and in Thy eight-fold glorious power Thou shinest as the almighty Lord of infinite bliss.
-
-**Viśiṣṭādvaita:** Being deluded by Thy Maya the Jiva bears or is invested with a body, a modification of Prakriti and through that body enjoys the objects of senses and thinks himself to be one with the body whether it is small or big and he is thereby subject to death and deprived of knowledge and other qualities. On the other hand Thou dost cast her off as the serpent does its slough and in Thy eternal and infinite wisdom and blissfulness and in Thy unlimited glorious nature, eight-fold powers Thou art worshipped by all.
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * नृत्यन्ती तव वीक्षणांगणगता  
@@ -12871,6 +12871,11 @@ The Jiva under the influence of Maya embraces Avidya: consequently he becomes at
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O Almighty Lord, to those worthless men who control only their external senses and organs but do not eradicate the roots of passion in the heart, Thou art not accessible, though present in their heart, like the necklace of the person that is forgotten by the wearer. To those who practise every Yoga for the purpose of gratifying their own senses, there is misery from both sides, from death (samsara) that has not been averted and from Thee that hast not been realised.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -13171,11 +13176,6 @@ dīnānātha dayā-nidhāna paramānanda prabho pāhi mām*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-O Almighty Lord, to those worthless men who control only their external senses and organs but do not eradicate the roots of passion in the heart, Thou art not accessible, though present in their heart, like the necklace of the person that is forgotten by the wearer. To those who practise every Yoga for the purpose of gratifying their own senses, there is misery from both sides, from death (samsara) that has not been averted and from Thee that hast not been realised.
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * दम्भन्यासमिषेण वंचिंतजनं  
@@ -13199,6 +13199,11 @@ O Almighty Lord, to those worthless men who control only their external senses a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O Lord of six-fold excellent attributes, he who realises Thee is not alive to the affections called happiness and misery which are the fruits of the merit, or, the demerit determined by Thyself that doles out the fruits of Karma and therefore he ceases to be conscious of the Vedic rules that are binding upon creatures invested with a body. For Thou art every day enthroned in the mind of the wise who receive Thee through the ear and the good precepts handed down from age to age and Thou art the goal called Moksha.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -13471,11 +13476,6 @@ na hi bhavāmi yathā vidhi-kiṅkaraḥ*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-O Lord of six-fold excellent attributes, he who realises Thee is not alive to the affections called happiness and misery which are the fruits of the merit, or, the demerit determined by Thyself that doles out the fruits of Karma and therefore he ceases to be conscious of the Vedic rules that are binding upon creatures invested with a body. For Thou art every day enthroned in the mind of the wise who receive Thee through the ear and the good precepts handed down from age to age and Thou art the goal called Moksha.
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * अवगमं तव मे दिशि माधव  
@@ -13495,6 +13495,11 @@ O Lord of six-fold excellent attributes, he who realises Thee is not alive to th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Even the great gods ruling over the celestial regions see no limit of Thee, for Thou art unlimited. Thou Thyself dost not see Thyself limited: for in Thee do abide infinite Eggs of Universes with all their several sheaths, moving about like particles of dust in the sky, driven by the wheel of Time. Therefore the Vedas convey Thee only by way of purport: for they end in Thee (i. e., they purport Thee, but do not directly describe Thee), because they speak of Thee as the negation of everything else.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -13916,11 +13921,6 @@ jaya jayeti bhaje tava tat-padam*
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Even the great gods ruling over the celestial regions see no limit of Thee, for Thou art unlimited. Thou Thyself dost not see Thyself limited: for in Thee do abide infinite Eggs of Universes with all their several sheaths, moving about like particles of dust in the sky, driven by the wheel of Time. Therefore the Vedas convey Thee only by way of purport: for they end in Thee (i. e., they purport Thee, but do not directly describe Thee), because they speak of Thee as the negation of everything else.
-</details>
-
 <details><summary>पादटिप्पनी</summary>
 
 * द्युपतयो विदुरन्तमनन्त ते  
@@ -13943,6 +13943,11 @@ Even the great gods ruling over the celestial regions see no limit of Thee, for 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord said:— Sanaka and other sons of Brahman heard the exposition regarding Atman, gained wisdom, understood their goal and honoured Sanandana.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -14088,11 +14093,6 @@ Even the great gods ruling over the celestial regions see no limit of Thee, for 
 भगवान् नारायणनु हेळिदनु — देवर्षिगळे! ई प्रकार सनकादि ऋषिगळु जीव (आत्मा) मत्तु ब्रह्मन एकतॆयन्नु हेळुव उपदेशवन्नु केळि आत्मस्वरूपवन्नु साक्षात्करिसिकॊण्डरु. नित्यसिद्धरागिद्दरू अवर उपदेशवन्नु श्रवणिसि अवरु कृतकृत्यरागि सनन्दनरन्नु पूजिसिदरु. ॥42॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord said:— Sanaka and other sons of Brahman heard the exposition regarding Atman, gained wisdom, understood their goal and honoured Sanandana.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -14102,6 +14102,11 @@ The Lord said:— Sanaka and other sons of Brahman heard the exposition regardin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In this manner the hidden essence of all the Vedas and Puranas has been churned out by the ancient Mahatmas that course through the heavens.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -14173,11 +14178,6 @@ _________________
 नारद! सनकादि ऋषि सृष्टिके आरम्भमें उत्पन्न हुए थे, अतएव वे सबके पूर्वज हैं। उन आकाशगामी महात्माओंने इस प्रकार समस्त वेद, पुराण और उपनिषदोंका रस निचोड़ लिया है, यह सबका सार-सर्वस्व है॥ ४३॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-In this manner the hidden essence of all the Vedas and Puranas has been churned out by the ancient Mahatmas that course through the heavens.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -14187,6 +14187,11 @@ In this manner the hidden essence of all the Vedas and Puranas has been churned 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Do Thou also, O son of Brahma, treasure up with faith this exposition relating to Atman and freely go about the world — since it is an exposition which burns up all the desires of men.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -14320,11 +14325,6 @@ Nārada, the son of Brahmā, heard this account from Śrī Nārāyaṇa Ṛṣi.
 नारदने! सनकादि ऋषिगळु सृष्टिय मॊदलिगॆ उत्पन्नरागिद्दरु. आद्दरिन्द अवरु ऎल्लर पूर्व जरागिद्दारॆ. आकाशगामिगळाद आ महात्मरु ई प्रकार समस्त वेद, पुराण मत्तु उपनिषत्तुगळु सारवन्नु तॆगॆदु हेळिदुदु समस्त शास्त्रगळ सारवागिदॆ. ॥43॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Do Thou also, O son of Brahma, treasure up with faith this exposition relating to Atman and freely go about the world — since it is an exposition which burns up all the desires of men.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -14339,6 +14339,11 @@ Do Thou also, O son of Brahma, treasure up with faith this exposition relating t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Having with faith received what was imparted by the sage Narayana, the sage Narada of austere life, with control over self and able to remember what he hears but once, felt himself accomplished and said:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -14435,11 +14440,6 @@ Do Thou also, O son of Brahma, treasure up with faith this exposition relating t
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — प्रिय परीक्षितने! देवऋषिनारदरु दॊड्ड संयमियू, ज्ञानिगळू, पूर्णकामरू, नैष्ठिक ब्रह्मचारिगळू आगिद्दारॆ. भगवान् नारायणनिन्द कॊडल्पट्ट उपदेशवन्नु अवरु बहळ श्रद्धॆयिन्द श्रवणिसि इन्तॆन्दरु - ॥45॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— Having with faith received what was imparted by the sage Narayana, the sage Narada of austere life, with control over self and able to remember what he hears but once, felt himself accomplished and said:
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -14454,6 +14454,11 @@ Sri Suka said:— Having with faith received what was imparted by the sage Naray
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Narada said:— I bow to that glorious Lord Krishna of purifying glory, who for the salvation of all beings assumes various charming amsas.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -14606,11 +14611,6 @@ This prayer of Nārada’s is the essential nectar he has extracted from the per
 देवर्षिनारदरु हेळिदरु — भगवन्तने! नीनु सच्चिदानन्द स्वरूपनाद श्रीकृष्णने आगिरुवॆ. निन्न कीर्तियु परम पवित्रवागिदॆ. नीनु समस्त प्राणिगळ परम कल्याणक्कागि अवर मेलॆ अनुग्रहवन्नु तोरलु मनोहरवाद अवतारवन्नु ताळुव लीलॆयन्नु माडुत्तिरुवॆ. अन्तह निनगॆ नानु नमस्करिसुत्तेनॆ. ॥46॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Narada said:— I bow to that glorious Lord Krishna of purifying glory, who for the salvation of all beings assumes various charming amsas.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -14620,6 +14620,11 @@ Narada said:— I bow to that glorious Lord Krishna of purifying glory, who for 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having thus worshipped the First Sage and the Mahatmas who are his disciples, Narada directly went to the hermitage of Dwaipayana, my father.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -14718,11 +14723,6 @@ Narada said:— I bow to that glorious Lord Krishna of purifying glory, who for 
 प्रियपरीक्षितने! हीगॆ आदिऋषि भगवान् नारायणनिगॆ मत्तु अवन शिष्यरिगॆ नमस्कार माडि देवर्षिनारदरु नन्न तन्दॆयवराद श्रीकृष्ण द्वैपायनर आश्रमक्कॆ होदरु. ॥47॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having thus worshipped the First Sage and the Mahatmas who are his disciples, Narada directly went to the hermitage of Dwaipayana, my father.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -14732,6 +14732,11 @@ Having thus worshipped the First Sage and the Mahatmas who are his disciples, Na
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Welcomed by the glorious Vyasa and having taken his seat, Narada reproduced to him what he heard from the lips of Narayana.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -14837,11 +14842,6 @@ Having thus worshipped the First Sage and the Mahatmas who are his disciples, Na
 अल्लि नन्न तन्दॆयवराद श्रीवेदव्यासरु अवरन्नु यथोचितवागि सत्करिसिदरु. अवरु सुखासीनरागि कुळितु भगवान् नारायणन श्रीमुखदिन्द केळिद ब्रह्मविषयक चर्चॆयन्नु आद्यन्तवागि तिळिसिदरु. ॥48॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Welcomed by the glorious Vyasa and having taken his seat, Narada reproduced to him what he heard from the lips of Narayana.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -14851,6 +14851,11 @@ Welcomed by the glorious Vyasa and having taken his seat, Narada reproduced to h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus, O king, the point has been dealt with on which questions was put to us by thee, so as to bring out how the mind could go to Brahman who cannot be particularised, being destitute of qualities (gunas).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -14958,11 +14963,6 @@ Welcomed by the glorious Vyasa and having taken his seat, Narada reproduced to h
 राजेन्द्रने! ‘‘श्रुतिगळु ब्रह्म वस्तुवन्नु हेगॆ प्रतिपादिस बल्लवु? एकॆन्दरॆ, निर्गुण तत्त्ववादरो मनस्सु, मातिगिन्त अतीतवागिदॆ मत्तु प्रकृति गुणगळिन्द रहितवागिदॆ’’ ऎन्दु नीनु केळिद प्रश्नॆगॆ नानु उत्तर कॊट्टन्तातयितल्ल! ॥49॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus, O king, the point has been dealt with on which questions was put to us by thee, so as to bring out how the mind could go to Brahman who cannot be particularised, being destitute of qualities (gunas).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -14978,6 +14978,11 @@ Thus, O king, the point has been dealt with on which questions was put to us by 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+One should incessantly contemplate that Hari, who, by His absolute nature, distances Maya from Himself and who is the one abode of fearlessness, who lays out the plan of this Universe with reference to its beginning, middle and end, who is the subtle Jiva and Isvara who having created this, enters into it along with the Jiva and creates bodies for him and controls them and having resorted to whom the Jiva by his devotion rescues himself from Avidya, leaving her, just as a bird in sleep leaves the nest.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -15248,10 +15253,5 @@ viśiṣṭaḥ śveva nāthati*
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे  
 नारदनारायणसंवादे वेदस्तुतिर्नाम सप्ताशीतितमोध्यायः ॥87॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-One should incessantly contemplate that Hari, who, by His absolute nature, distances Maya from Himself and who is the one abode of fearlessness, who lays out the plan of this Universe with reference to its beginning, middle and end, who is the subtle Jiva and Isvara who having created this, enters into it along with the Jiva and creates bodies for him and controls them and having resorted to whom the Jiva by his devotion rescues himself from Avidya, leaving her, just as a bird in sleep leaves the nest.
 </details>
 </details>

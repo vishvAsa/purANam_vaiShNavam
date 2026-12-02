@@ -48,6 +48,11 @@ Rama puts Dwivida to death.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+The king said:— Still more I wish to hear of Rama of infinite and incomprehensible power and wonderful deeds,—of whatever else the powerful Lord performed.
+</details>
+
 <details><summary>मूलम्</summary>
 
 भूयोऽहं श्रोतुमिच्छामि रामस्याद‍्भुतकर्मणः।  
@@ -147,11 +152,6 @@ Rama puts Dwivida to death.
 परीक्षितराजनु केळिदनु — पूज्यरे! भगवान् बलरामनु अद्भुत कार्यगळन्नु माडुववनू, अनन्तनू, अप्रमेयनू आगिरुवनु. अन्तह बलभद्रनु माडिद इतर साहस कार्यगळन्नु केळलु बयसुत्तेनॆ. दयमाडि हेळिरि. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The king said:— Still more I wish to hear of Rama of infinite and incomprehensible power and wonderful deeds,—of whatever else the powerful Lord performed.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -166,6 +166,11 @@ The king said:— Still more I wish to hear of Rama of infinite and incomprehens
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— A certain monkey called Dwivida was a friend of Naraka: he was a courtier of Sugriva and the powerful brother of Mainda.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -269,11 +274,6 @@ The king said:— Still more I wish to hear of Rama of infinite and incomprehens
 श्रीशुकमुनिगळु हेळुत्तारॆ — परीक्षित महाराज! द्विविदनॆम्ब ऒब्ब वानरनिद्दनु. अवनु भौमासुरन मित्रनू, सुग्रीवन मन्त्रियू, शक्तिशालियू, मैन्दनिगॆ सहोदरनू आगिद्दनु. ॥2॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— A certain monkey called Dwivida was a friend of Naraka: he was a courtier of Sugriva and the powerful brother of Mainda.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -283,6 +283,11 @@ Sri Suka said:— A certain monkey called Dwivida was a friend of Naraka: he was
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The monkey. desirous of clearing his debt to his friend, caused a great havoc in the country by setting fire to cities, villages, hamlets and so on.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -377,11 +382,6 @@ Kṛṣṇa had killed Dvivida’s friend Naraka, and to retaliate the ape inten
 तन्न मित्रनाद भौमासुरनन्नु श्रीकृष्णनु संहरिसिदनॆम्ब वार्तॆयन्नु केळुत्तले द्विविदनु तन्न मित्रन मित्रऋणवन्नु तीरिसबेकॆन्दु राष्ट्रदल्लि विप्लववन्नुण्टुमाडलु तॊडगिदनु. आ वानरनु नगरगळन्नु, पट्टणगळन्नू, हळ्ळिगळन्नू, गोपालकर हट्टिगळन्नु सुडलु प्रारम्भिसिदनु. ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The monkey. desirous of clearing his debt to his friend, caused a great havoc in the country by setting fire to cities, villages, hamlets and so on.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -391,6 +391,11 @@ The monkey. desirous of clearing his debt to his friend, caused a great havoc in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Here he pulled out hills and with them powdered the territories, especially the dominions of Anarthas, where Hari the slayer of his friend, dwelt.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -465,11 +470,6 @@ The monkey. desirous of clearing his debt to his friend, caused a great havoc in
 कॆलवॊम्मॆ अवनु दॊड्ड-दॊड्ड पर्वतगळन्नु कित्तु ऊरुगळ मेलॆ, ग्रामगळ मेलॆ ऎसॆदु पुडि-पुडि माडिबिडुत्तिद्दनु. विशेषवागि अवनु आनर्त देशदल्लिये इन्तह उत्पातगळन्नु माडुत्तिद्दनु. एकॆन्दरॆ, तन्न मित्रहन्तकनाद श्रीकृष्णनु अल्लेवासिसुत्तिद्दनु. ॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Here he pulled out hills and with them powdered the territories, especially the dominions of Anarthas, where Hari the slayer of his friend, dwelt.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -479,6 +479,11 @@ Here he pulled out hills and with them powdered the territories, especially the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Possessed of the strength of ten thousand elephants, he there got into the sea and dashed up such a volume of water as drowned portions of the country adjoining the shore.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -560,11 +565,6 @@ Here he pulled out hills and with them powdered the territories, especially the 
 द्विविदनल्लि हत्तु साविर आनॆगळ बलवित्तु. कॆलवॊम्मॆ आ दुष्टनु समुद्रदल्लि निन्तु कैगळिन्द नीरन्नु मॊगॆदु समुद्रतटदल्लिद्द ऊरुगळन्ने मुळुगिसि बिडुत्तिद्दनु. ॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Possessed of the strength of ten thousand elephants, he there got into the sea and dashed up such a volume of water as drowned portions of the country adjoining the shore.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -574,6 +574,11 @@ Possessed of the strength of ten thousand elephants, he there got into the sea a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The wicked monkey broke down (V. reduced to ashes) the trees in the hermitages of great sages and profaned their sacrificial fires with his dung and urine. 7. The haughty monkey put men and women into mountain caves and blocked their entrances with huge rocks, even as the wasp imprisons the worm.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -644,11 +649,6 @@ Possessed of the strength of ten thousand elephants, he there got into the sea a
 
 आ दुष्टनु दॊड्ड दॊड्ड ऋषि मुनिगळ आश्रमद सुन्दरवाद लता-वनस्पतिगळन्नु कित्तु हाकुत्तिद्दनु. अवर यज्ञकुण्डगळल्लि मूत्र पुरीषगळन्नु विसर्जिसि अग्निगळन्नु कॆडिसुत्तिद्दनु. ॥6॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-The wicked monkey broke down (V. reduced to ashes) the trees in the hermitages of great sages and profaned their sacrificial fires with his dung and urine. 7. The haughty monkey put men and women into mountain caves and blocked their entrances with huge rocks, even as the wasp imprisons the worm.
 </details>
 </details>
 
@@ -760,6 +760,11 @@ The wicked monkey broke down (V. reduced to ashes) the trees in the hermitages o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Thus he made a great havoc of the countries (D. that country) and defiled noble-born women: (once) hearing very fine music, he went to the mount Raivataka.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवं [^m6]देशान्[^m6] विप्रकुर्वन् [^m7]दूषयंश्च[^m7] कुलस्त्रियः।  
@@ -848,11 +853,6 @@ The wicked monkey broke down (V. reduced to ashes) the trees in the hermitages o
 हीगॆ अवनु देशवासिगळन्नु तिरस्करिसुत्ता कुलीन स्त्रीयरन्नु कॆडिसुत्तिद्दनु. ऒन्दु दिन आ दुष्टनु कर्णानन्द करवाद सङ्गीतवन्नु केळि रैवतक पर्वतक्कॆ होदनु. ॥8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus he made a great havoc of the countries (D. that country) and defiled noble-born women: (once) hearing very fine music, he went to the mount Raivataka.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -862,6 +862,11 @@ Thus he made a great havoc of the countries (D. that country) and defiled noble-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+There he saw Balarama, the Lord of Yadus, adorned with wreaths of flowers, charming in every limb and standing in the midst of beautiful damsels,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -930,11 +935,6 @@ Thus he made a great havoc of the countries (D. that country) and defiled noble-
 अल्लि यदुवंश शिरोमणि बलरामनु सुन्दरवाद युवतियरॊन्दिगॆ विराजिसुत्तिरुवुदन्नु अवनु नोडिदनु. बलरामन प्रतियॊन्दु अङ्गाङ्गगळु सुन्दरवू, दर्शनीयवू आगिद्दु कॊरळल्लि कमल पुष्पगळ मालॆयु शोभिसुत्तित्तु. ॥9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-There he saw Balarama, the Lord of Yadus, adorned with wreaths of flowers, charming in every limb and standing in the midst of beautiful damsels,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -944,6 +944,11 @@ There he saw Balarama, the Lord of Yadus, adorned with wreaths of flowers, charm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+—Singing, drunk with Varuni, with eyes swimming in intoxication and with a glowing person like an elephant in rut.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1016,11 +1021,6 @@ There he saw Balarama, the Lord of Yadus, adorned with wreaths of flowers, charm
 अवनु मधुपान माडि मधुरवागि सङ्गीतवन्नु हाडुत्तिद्दनु. अवन कण्णुगळु आनन्दोन्माददिन्द विह्वलवागिद्दवु. अवन शरीरवु मत्तगजदन्तॆ शोभायमानवागित्तु. ॥10॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-—Singing, drunk with Varuni, with eyes swimming in intoxication and with a glowing person like an elephant in rut.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1030,6 +1030,11 @@ There he saw Balarama, the Lord of Yadus, adorned with wreaths of flowers, charm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The wicked monkey climbed up the branches, shook the trees and loudly chattered with the object of advertising himself.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1106,11 +1111,6 @@ The word *śākhā-mṛga* indicates that the ape Dvivida, like ordinary apes, w
 आ दुष्ट वानरनु बलरामनिद्दल्लिगॆ बन्दु मरद मेलॆ हत्ति कॊम्बॆगळन्नु रभसदिन्द अल्लाडिसुत्तिद्दनु. कॆलवॊम्मॆ स्त्रीयर मुन्दॆ निन्तु कल-कलशब्द माडुत्ता तानिरुवुदन्नु तोरिसिकॊळ्ळुवनु. ॥11॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The wicked monkey climbed up the branches, shook the trees and loudly chattered with the object of advertising himself.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1120,6 +1120,11 @@ The wicked monkey climbed up the branches, shook the trees and loudly chattered 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Observing the officiousness (whimsical nature) of the monkey, the companions of Bala, (being women and of divided attention by nature and) fond of fun, now filled the place with their roaring laughter.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1213,11 +1218,6 @@ The wicked monkey climbed up the branches, shook the trees and loudly chattered 
 युवतियरु स्वाभाविकवागि चञ्चलॆयरू हास्यप्रियरू आगिरुत्तारॆ. द्विविदन कपिचेष्टॆगळन्नु कण्डु बलरामन प्रेयसियरु पक-पकनॆ नगतॊडगिदरु. ॥12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Observing the officiousness (whimsical nature) of the monkey, the companions of Bala, (being women and of divided attention by nature and) fond of fun, now filled the place with their roaring laughter.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1227,6 +1227,11 @@ Observing the officiousness (whimsical nature) of the monkey, the companions of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Under the very eyes of Rama the monkey ridiculed them by twisting his brows, making wry faces and showing them his hind part.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1321,11 +1326,6 @@ Observing the officiousness (whimsical nature) of the monkey, the companions of 
 ईग आ वानरनु बलरामनु नोडुत्तिरुवन्तॆये स्त्रीयरन्नु हल्लुकिरियुत्ता, गर्जिसुत्ता, हुब्बुगळन्नु हारिसुत्ता, अणकिसुत्तिद्दनु. कॆलवॊम्मॆ अवरिगॆ गुदवन्नु तोरिसि अवहेळन माडुत्तिद्दनु. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Under the very eyes of Rama the monkey ridiculed them by twisting his brows, making wry faces and showing them his hind part.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1335,6 +1335,11 @@ Under the very eyes of Rama the monkey ridiculed them by twisting his brows, mak
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The enraged Balarama, the foremost warrior, hit the monkey with a stone: but the rogue of a monkey evaded it and took hold of the pot of wine and, ridiculed Rama, grinning at him and kindling his anger.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1382,11 +1387,6 @@ Under the very eyes of Rama the monkey ridiculed them by twisting his brows, mak
 ग्राव्णा पाषाणेन । मदिराकलशं मद्यभाण्डम् ॥ १४ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The enraged Balarama, the foremost warrior, hit the monkey with a stone: but the rogue of a monkey evaded it and took hold of the pot of wine and, ridiculed Rama, grinning at him and kindling his anger.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1396,6 +1396,11 @@ The enraged Balarama, the foremost warrior, hit the monkey with a stone: but the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 15–17)</summary>
+
+The wicked and powerful monkey broke the jar, tore the clothes of women, and caused infinite annoyance to Balarama; and elated with pride treated Balarama with great contempt. Considering its wicked and mischievous conduct and how it harrassed the country Balarama in a rage took up his bolt (mortar) and plough to kill the enemy: Dwivida too, being very powerful, pulled out a Sala tree (a hill) with his hand, suddenly sprang at him and dealt a blow on his head. 18—20. The powerful Sankarshana seeing that tree coming down like a hill (D. eying at the falling hill, in a rage) struck it down with his musala called Sunanda: the monkey (also) had its head split with the musala and, covered with torrents of blood, shone like a mountain covered with a solution of coloured earths: the monkey did not mind the stroke, pulled out another tree removing all its leaves by dint of his strength and with it in great rage struck Balarama.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1475,11 +1480,6 @@ _________________
 
 वीर शिरोमणि बलरामनु अवन इन्तह चेष्टॆगळन्नु नोडि क्रोधितनागि अवन मेलॆ ऒन्दु कल्लन्नु ऎसॆदनु. आदरॆ द्विविदनु अदन्नु तप्पिसिकॊण्डु, बलरामन बळियिद्द मधु कलशवन्नॆत्तिकॊण्डु होगि बलरामनन्नु अणकिसिदनु. आ धूर्तनु मधुकलशवन्नु ऒडॆदु हाकिदनु मत्तु स्त्रीयर वस्त्रगळन्नु हरिदु हाकिदनु. ईग अवनु गह-गहिसि नगुत्ता बलरामनन्नु क्रोधितगॊळिसतॊडगिदनु. ॥14-15॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 15–17)</summary>
-
-The wicked and powerful monkey broke the jar, tore the clothes of women, and caused infinite annoyance to Balarama; and elated with pride treated Balarama with great contempt. Considering its wicked and mischievous conduct and how it harrassed the country Balarama in a rage took up his bolt (mortar) and plough to kill the enemy: Dwivida too, being very powerful, pulled out a Sala tree (a hill) with his hand, suddenly sprang at him and dealt a blow on his head. 18—20. The powerful Sankarshana seeing that tree coming down like a hill (D. eying at the falling hill, in a rage) struck it down with his musala called Sunanda: the monkey (also) had its head split with the musala and, covered with torrents of blood, shone like a mountain covered with a solution of coloured earths: the monkey did not mind the stroke, pulled out another tree removing all its leaves by dint of his strength and with it in great rage struck Balarama.
 </details>
 </details>
 
@@ -1856,6 +1856,11 @@ The word *avinayam* means “without humility.” Dvivida, completely lacking in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Balarama cut it into a hundred pieces; again in rage, with another the monkey hit him, but Bala cut it also into a hundred pieces.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तेनाहनत् सुसंक्रुद्धस्तं बलः शतधाच्छिनत्।  
@@ -1915,11 +1920,6 @@ The word *avinayam* means “without humility.” Dvivida, completely lacking in
 परीक्षितने! ई प्रकारवागि बलिष्ठनू, मदोन्मत्तनू आद द्विविदनु बलरामनन्नु अणकिसुत्ता, तिरस्करिसतॊडगिदाग, बलरामनु अवन उद्धटतनवन्नु नोडि, अवनिन्द पीडिसल्पट्ट देशगळ दुर्दशॆय कुरितु विचार माडि आ शत्रुवन्नु कॊन्दुहाकुवुदॆन्दु क्रोधगॊण्डु हलायुधवन्नु ऎत्तिदनु. महावीर्यनाद द्विविदनु सालवृक्षवॊन्दन्नु कित्तुकॊण्डु रभसदिन्द बलरामन तलॆयमेलॆ प्रहरिसिदनु. पर्वतदन्तॆ अचलनागि निन्तुकॊण्डिद्द बलरामनु तन्न तलॆय मेलॆ बीळलिद्द मरवन्नु हिडिदनु. बळिक सुनन्दवॆम्ब मुसलायुधदिन्द द्विविदनन्नु प्रहरिसिदनु. मुसलायुधद एटिनिन्द द्विविदन तलॆयु ऒडॆदु रक्तद धारॆये हरियितु. आग अवनु गैरिकादि धातुगळिन्द कूडिद पर्वतदन्तॆ काणुत्तिद्दनु. तलॆयॊडॆदु रक्तवु हरियुत्तिद्दरू अदन्नु लॆक्किसदॆ कोपगॊण्डु इन्नॊन्दु मरवन्नु कित्तु तन्न भुजबलदिन्द अदन्नु पत्ररहितवन्नागि माडि अदरिन्द बलरामनन्नु जोरागि प्रहरिसिदनु. बलरामनु आ वृक्षवन्नु मुसलायुधदिन्द नूरु चूरुगळन्नागि माडिदनु. मत्तॆ द्विविदनु मत्तॊन्दु वृक्षवन्नॆत्तिकॊण्डु सिट्टिनिन्द प्रयोगिसिदनु. अदन्नु बलरामनु चूरु-चूरु माडिदनु. ॥16-21॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Balarama cut it into a hundred pieces; again in rage, with another the monkey hit him, but Bala cut it also into a hundred pieces.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1929,6 +1929,11 @@ Balarama cut it into a hundred pieces; again in rage, with another the monkey hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus he fought on with the glorious Balarama and, when each tree was cut to pieces, he pulled out one by one all the trees on every side and denuded the forest.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1995,11 +2000,6 @@ Balarama cut it into a hundred pieces; again in rage, with another the monkey hi
 हीगॆ युद्धमाडुत्तिद्दाग ऒन्दु मर पुडि-पुडियागि होदरॆ मत्तॊन्दु, इन्नॊन्दु हीगॆ मरगळ मेलॆ मरगळन्नु कित्तु प्रहरिसुवनु. बलरामनु पुडि माडुवनु आग आ पर्वतवु वृक्षरहितवायितु. ॥22॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus he fought on with the glorious Balarama and, when each tree was cut to pieces, he pulled out one by one all the trees on every side and denuded the forest.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2009,6 +2009,11 @@ Thus he fought on with the glorious Balarama and, when each tree was cut to piec
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then the enraged monkey rained rocks on Balarama, who with his weapon (musala) sportfully reduced them all to powder.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2085,11 +2090,6 @@ Thus he fought on with the glorious Balarama and, when each tree was cut to piec
 मरगळे सिगदिद्दाग द्विविदन क्रोधवु इन्नू हॆच्चितु. आग कॆरळि आतनु बलरामन मेलॆ दॊड्ड-दॊड्ड बण्डॆगळ मळॆयन्ने सुरिसिदनु. बलभद्रनु लीलाजालवागि तन्न मुसलायुधदिन्द अवॆल्लवन्नू नुच्चु-नूरागिसि बिट्टनु. ॥23॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then the enraged monkey rained rocks on Balarama, who with his weapon (musala) sportfully reduced them all to powder.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2099,6 +2099,11 @@ Then the enraged monkey rained rocks on Balarama, who with his weapon (musala) s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The great monkey twisted his hands long like unto palm tree into fists and with them violently hit Rohini's son on the chest.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2195,11 +2200,6 @@ Then the enraged monkey rained rocks on Balarama, who with his weapon (musala) s
 बण्डॆगळू मुगिदु होदाग कपीश्वरनु ताळॆय मरक्किन्त उद्दवागिद्द तन्न कैगळ मुष्टि बिगिदुकॊण्डु बलरामन बळिगॆ होगि अवन ऎदॆगॆ प्रहरिसिदनु. ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The great monkey twisted his hands long like unto palm tree into fists and with them violently hit Rohini's son on the chest.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2209,6 +2209,11 @@ The great monkey twisted his hands long like unto palm tree into fists and with 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The great warrior of Yadavas threw down his musala and plough and in rage with both his hands hit him on the ankle-knots, so that the monkey fell vomiting blood.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2302,11 +2307,6 @@ In *Kṛṣṇa,* Śrīla Prabhupāda writes: “This time Lord Balarāma became
 इदरिन्द परम क्रुद्धनाद यदुवंश शिरोमणि बलरामनु मुसलायुध मत्तु हलायुधगळिन्द द्विविदन हॆगलिगॆ बलवागि प्रहरिसिदनु. ऒडनॆये कपीश्वरनु रक्तवन्नु कारुत्ता कॆळगॆबिद्दनु. ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The great warrior of Yadavas threw down his musala and plough and in rage with both his hands hit him on the ankle-knots, so that the monkey fell vomiting blood.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2316,6 +2316,11 @@ The great warrior of Yadavas threw down his musala and plough and in rage with b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+By his fall the mountain with its rocks and trees shook, O tiger of Kurus, like a ship on the sea blown in a tempest.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2418,11 +2423,6 @@ The word *ṭaṅka* here indicates not only the mountain cliffs but also the fi
 परीक्षितने! बिरुगाळि बन्दाग समुद्रदल्लिरुव नावॆयु अळ्ळाडुवन्तॆ अवनु नॆलक्कॆ बीळुत्तले वृक्षगळ सहितवागि रैवतक पर्वतवु नडुगिहोयितु. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-By his fall the mountain with its rocks and trees shook, O tiger of Kurus, like a ship on the sea blown in a tempest.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2432,6 +2432,11 @@ By his fall the mountain with its rocks and trees shook, O tiger of Kurus, like 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then was heard in the skies the shouting "Jaya, Jaya (victory) Namaha (salutation), Sadhu, Sadhu, (well done)", of the gods, Siddhas, great sages, who also showered flowers.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2497,11 +2502,6 @@ By his fall the mountain with its rocks and trees shook, O tiger of Kurus, like 
 आकाशदल्लि देवतॆगळु बलरामनिगॆ जयवागली, जयवागली ऎन्दु जयघोष माडिदरु. सिद्धरु नमो नमः ऎन्दु नमस्करिसिदरु. ऋषि-मुनिगळु भले! बलराम! भले!! ऎन्दु प्रशंसिसुत्ता अवन मेलॆ हूमळॆगरॆदरु. ॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then was heard in the skies the shouting "Jaya, Jaya (victory) Namaha (salutation), Sadhu, Sadhu, (well done)", of the gods, Siddhas, great sages, who also showered flowers.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2511,6 +2511,11 @@ Then was heard in the skies the shouting "Jaya, Jaya (victory) Namaha (salutatio
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having thus slain Dwivida that was desolating the land the glorious Balarama returned to the city, the people singing his praise.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2614,10 +2619,5 @@ Then was heard in the skies the shouting "Jaya, Jaya (victory) Namaha (salutatio
 अरवत्तेळनॆय अध्यायवु मुगियितु. ॥67॥  
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे द्विविदवधोनाम सप्तषष्टितमोऽध्यायः ॥67॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Having thus slain Dwivida that was desolating the land the glorious Balarama returned to the city, the people singing his praise.
 </details>
 </details>

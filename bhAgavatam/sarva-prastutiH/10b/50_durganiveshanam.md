@@ -56,6 +56,11 @@ Informed by his daughters of Kamsa's fall by the hand of Krishna, Jarasandha inv
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— O bull of Bharata's race, Asti and Prapthi (Prasti), the two Queens of Kamsa, grieved at the loss of their husband, went to their father's house.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^m1]अस्तिः प्राप्तिश्च[^m1] कंसस्य महिष्यौ भरतर्षभ।  
@@ -212,11 +217,6 @@ _________________
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— O bull of Bharata's race, Asti and Prapthi (Prasti), the two Queens of Kamsa, grieved at the loss of their husband, went to their father's house.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^१]: स्म
@@ -230,6 +230,11 @@ Sri Suka said:— O bull of Bharata's race, Asti and Prapthi (Prasti), the two Q
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+To their father Jarasandha, king of Magadhas, the aggrieved daughters related fully the cause of their widowhood.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -314,11 +319,6 @@ Sri Suka said:— O bull of Bharata's race, Asti and Prapthi (Prasti), the two Q
 दुःखतप्तॆयरागिद्द अवरिब्बरू तम्म तन्दॆयाद मगधराजनाद जरासन्धनल्लि तमगॆ वैध्यव्यवु बन्द कारणवन्नु विवरिसि हेळिदरु. ॥2॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-To their father Jarasandha, king of Magadhas, the aggrieved daughters related fully the cause of their widowhood.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -328,6 +328,11 @@ To their father Jarasandha, king of Magadhas, the aggrieved daughters related fu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O King, when he heard that unpleasant account, Jarasandha in sorrow and anger made the greatest efforts to rid the earth of Yadavas.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -427,11 +432,6 @@ _________________
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-O King, when he heard that unpleasant account, Jarasandha in sorrow and anger made the greatest efforts to rid the earth of Yadavas.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^२]: नृप
@@ -447,6 +447,11 @@ O King, when he heard that unpleasant account, Jarasandha in sorrow and anger ma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With twenty-three Akshauhinis of army Jarasandha beseiged Mathura, the capital of Yadavas, on all sides.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -673,11 +678,6 @@ The numbers involved in an *akṣauhiṇī* division are given in the word meani
 इप्पत्तमूरु अक्षौहिणि सैन्य समेतनागि यादवर राजधानियाद मथुरॆगॆ बन्दु नाल्कु कडॆगळिन्दलू मुत्तिगॆ हाकिदनु. ॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With twenty-three Akshauhinis of army Jarasandha beseiged Mathura, the capital of Yadavas, on all sides.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -687,6 +687,11 @@ With twenty-three Akshauhinis of army Jarasandha beseiged Mathura, the capital o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Krishna saw the army to be like an overflowing sea, His city beseiged by it and His own people perplexed with fear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -805,11 +810,6 @@ The *ācāryas* point out that the Supreme Godhead did not have to worry about a
 भगवान् श्रीकष्णनु नोडिदनु. जरासन्धन आ महासैन्यवु उक्किबरुव समुद्रदन्तॆ इत्तु. अवनु नाल्कु कडॆगळिन्दलू तन्न राजधानियन्नु प्रतिबन्धिसिद्दु, तन्न स्वजनरू, पुरवासिगळू भयगॊण्डिरुवुदन्नु गमनिसिदनु. ॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Krishna saw the army to be like an overflowing sea, His city beseiged by it and His own people perplexed with fear.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -819,6 +819,11 @@ Krishna saw the army to be like an overflowing sea, His city beseiged by it and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Almighty Lord appearing to be a man for some reason thought over the matter suitably to the time, place and other conditions and to the purpose of His Avatara.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -879,11 +884,6 @@ Krishna saw the army to be like an overflowing sea, His city beseiged by it and 
 
 भगवान् श्रीकृष्णनु भूभारहरणक्कागिये मनुष्यनागि अवतरिसि बन्दिद्दनु. तन्न अवतारद प्रयोजनवन्नू, ई समयदल्लि देशकालक्कॆ तक्कन्तॆ एनु माडबेकॆम्बुदन्नु योचिसि निर्धारक्कॆ बन्दनु. ॥6॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-The Almighty Lord appearing to be a man for some reason thought over the matter suitably to the time, place and other conditions and to the purpose of His Avatara.
 </details>
 </details>
 
@@ -1023,6 +1023,13 @@ After due consideration, Lord Kṛṣṇa decided that since He had descended to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau (vv. 7–8)</summary>
+
+I shall certainly destroy this army, a collected burden on the earth of all the kings who are under the influence of Jarasandha and led by him.
+
+I shall destroy the army of Akshauhinis consisting of infantry, cavalry, chariots and elephants, but not Jarasandha and he shall live to make further efforts and recruit armies.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अक्षौहिणीभिः संख्यातं भटाश्वरथ[^m14]कुञ्जरैः।  
@@ -1100,13 +1107,6 @@ This extra matter is found in B. edn अन्योऽपि वाराहा
 उन्होंने सोचा यह बड़ा अच्छा हुआ कि मगधराज जरासन्धने अपने अधीनस्थ नरपतियोंकी पैदल, घुड़सवार, रथी और हाथियोंसे युक्त कई अक्षौहिणी सेना इकट्ठी कर ली है। यह सब तो पृथ्वीका भार ही जुटकर मेरे पास आ पहुँचा है। मैं इसका नाश करूँगा। परन्तु अभी मगधराज जरासन्धको नहीं मारना चाहिये। क्योंकि वह जीवित रहेगा तो फिरसे असुरोंकी बहुत-सी सेना इकट्ठी कर लायेगा॥ ७-८॥
 </details>
 </details>
-
-<details><summary>Subba Rau (vv. 7–8)</summary>
-
-I shall certainly destroy this army, a collected burden on the earth of all the kings who are under the influence of Jarasandha and led by him.
-
-I shall destroy the army of Akshauhinis consisting of infantry, cavalry, chariots and elephants, but not Jarasandha and he shall live to make further efforts and recruit armies.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1116,6 +1116,11 @@ I shall destroy the army of Akshauhinis consisting of infantry, cavalry, chariot
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+This avatara of Mine is for this purpose, viz., for reducing the burden of the earth, for the protection of the righteous and for the destruction of the wicked.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1222,11 +1227,6 @@ I shall destroy the army of Akshauhinis consisting of infantry, cavalry, chariot
 भूभारवन्नु हरणमाडि, साधुगळ रक्षणॆ - दुष्ट जनर संहार इवे नन्न अवतारद प्रयोजनवल्लवे! ॥9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-This avatara of Mine is for this purpose, viz., for reducing the burden of the earth, for the protection of the righteous and for the destruction of the wicked.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1236,6 +1236,11 @@ This avatara of Mine is for this purpose, viz., for reducing the burden of the e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Even some other personality is manifested by Me for defending righteousness and putting down unrighteousness which sometimes grows to be dominant.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1347,11 +1352,6 @@ This avatara of Mine is for this purpose, viz., for reducing the burden of the e
 धर्मद रक्षणॆगागियू, बॆळॆयुत्तिरुव अधर्मवन्नु तडॆगट्टलु कॆलवु समयदल्लि नानु अनेक देहगळल्लियू अवतरिसुत्तेनॆ. ॥10॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Even some other personality is manifested by Me for defending righteousness and putting down unrighteousness which sometimes grows to be dominant.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1361,6 +1361,25 @@ Even some other personality is manifested by Me for defending righteousness and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When Govinda was revolving plans in His mind, there presently alighted from the heavens two chariots brilliant like the sun, with charioteers and other appurtenances. Also celestial weapons presented themselves of their own accord. (D.) Vijayadhwaja's reading.
+
+[1. to 4. When Govinda was thus considering the matter, the powerful king of Magadas with his numerous army beleagured the city of Mathura with its groves and parks.
+
+Kalinga, Chekitana, Dantavaktra, Viduratha, Ulmuka, Venudari, Salva, Chaidya the wicked, began their onslaught on its eastern gate under the direction of Maghada. Vinda, Anuvinda of Avanti, Virata, Darada, Ekalavya, Bahlika, the lord of the Punjab, laid seige at the southern gate.
+
+5. & 6. Yudhamanyu, Brihatkshatra, Salva, Bhurisvaras, Uttamaujas, Rukmi, Druma, Sudakshina, these kings directed by him, went to the western gate and laid seige to the city of Mathura.
+
+7. & 8. Drupada and Sisupala, Trigarta, Jayadratha, Sakuni, Somadatta, Kuninda of great strength, all led by Jarasandha, puffed up with pride and strength, went to the northern gate and closely beseiged the city, O Bull among the Bharatas.
+
+9. Like unto the overflowing sea, they then blockading it at all the four gates, roared like lions, blew many conches, uttered their war-cries and, prepared for battle, beat thousands of war-drums.
+
+10. When He heard that boisterous roar of that vast army of heroic princes, like unto the sea agitated at the time of deluge, Krishna was not shaken at heart, even as the lion does not, hearing jackals howl.
+
+11. Just at this hour, there descended from the heavens two chariots of gold, brilliant like the sun, with charioteers and other appurtenances.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1557,25 +1576,6 @@ _________________
 परीक्षित्! भगवान् श्रीकृष्ण इस प्रकार विचार कर ही रहे थे कि आकाशसे सूर्यके समान चमकते हुए दो रथ आ पहुँचे। उनमें युद्धकी सारी सामग्रियाँ सुसज्जित थीं और दो सारथि उन्हें हाँक रहे थे॥ ११॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When Govinda was revolving plans in His mind, there presently alighted from the heavens two chariots brilliant like the sun, with charioteers and other appurtenances. Also celestial weapons presented themselves of their own accord. (D.) Vijayadhwaja's reading.
-
-[1. to 4. When Govinda was thus considering the matter, the powerful king of Magadas with his numerous army beleagured the city of Mathura with its groves and parks.
-
-Kalinga, Chekitana, Dantavaktra, Viduratha, Ulmuka, Venudari, Salva, Chaidya the wicked, began their onslaught on its eastern gate under the direction of Maghada. Vinda, Anuvinda of Avanti, Virata, Darada, Ekalavya, Bahlika, the lord of the Punjab, laid seige at the southern gate.
-
-5. & 6. Yudhamanyu, Brihatkshatra, Salva, Bhurisvaras, Uttamaujas, Rukmi, Druma, Sudakshina, these kings directed by him, went to the western gate and laid seige to the city of Mathura.
-
-7. & 8. Drupada and Sisupala, Trigarta, Jayadratha, Sakuni, Somadatta, Kuninda of great strength, all led by Jarasandha, puffed up with pride and strength, went to the northern gate and closely beseiged the city, O Bull among the Bharatas.
-
-9. Like unto the overflowing sea, they then blockading it at all the four gates, roared like lions, blew many conches, uttered their war-cries and, prepared for battle, beat thousands of war-drums.
-
-10. When He heard that boisterous roar of that vast army of heroic princes, like unto the sea agitated at the time of deluge, Krishna was not shaken at heart, even as the lion does not, hearing jackals howl.
-
-11. Just at this hour, there descended from the heavens two chariots of gold, brilliant like the sun, with charioteers and other appurtenances.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1585,6 +1585,11 @@ Kalinga, Chekitana, Dantavaktra, Viduratha, Ulmuka, Venudari, Salva, Chaidya the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Through the Lord's will, the ancient celestial weapons dropped down and also the formidable and wonderful Vishnu's chakra called Sudarsana of thousand spokes;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1678,11 +1683,6 @@ Kalinga, Chekitana, Dantavaktra, Viduratha, Ulmuka, Venudari, Salva, Chaidya the
 इदे समयदल्लि भगवन्तन सनातनवाद दिव्य आयुधगळू अल्लिगॆ बन्दु उपस्थितवादुवु. अवॆल्लवन्नु नोडि भगवान् श्रीकृष्णनु बलरामनल्लि इन्तॆन्दनु.॥12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Through the Lord's will, the ancient celestial weapons dropped down and also the formidable and wonderful Vishnu's chakra called Sudarsana of thousand spokes;
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -1700,6 +1700,11 @@ Through the Lord's will, the ancient celestial weapons dropped down and also the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Gada and heavy Kaumodaki, the splendid sword, giving delight to the world and the bow called Sarnga bent at three points and furnished with its string;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1797,11 +1802,6 @@ _________________
 महाशक्ति शालियाद अण्णने! निन्निन्द रक्षितवाद यादवरिगॆ इन्दु महासङ्कटवु प्राप्तवागिदॆ. ई समयदल्लि अवर सङ्कटवन्नु निवारिसुवुदु नम्म कर्तव्यवागिदॆ. नम्म कार्यक्कॆ बॆम्बलवागि आकाशदिन्द रथगळू बन्दिवॆ. नमगॆ प्रियवाद आयुधगळू तावागिये बन्दिवॆ. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Gada and heavy Kaumodaki, the splendid sword, giving delight to the world and the bow called Sarnga bent at three points and furnished with its string;
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1811,6 +1811,11 @@ Gada and heavy Kaumodaki, the splendid sword, giving delight to the world and th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+A sword called Nandaka of keen edge and pointed at the end and two beautiful and light quivers of inexhaustible store of arrows;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1889,11 +1894,6 @@ Gada and heavy Kaumodaki, the splendid sword, giving delight to the world and th
 अण्ण! नीनु रथवन्नु हत्ति कुळितु शत्रु सैन्यवन्नु संहारमाडि नम्म स्वजनरन्नु ई विपत्तिनिन्द पारुमाडु. साधुगळिगॆ सुखवन्नुण्टु माडलॆन्दे नाविब्बरू अवतरिसिद्दॆवल्ल! ॥14॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-A sword called Nandaka of keen edge and pointed at the end and two beautiful and light quivers of inexhaustible store of arrows;
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1903,6 +1903,11 @@ A sword called Nandaka of keen edge and pointed at the end and two beautiful and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Horses named Saibya, Sugriva, Meghapushpa, Valahaka; (also) a plough and a pestle, heavy and strong, for the use of Balarama;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1992,11 +1997,6 @@ A sword called Nandaka of keen edge and pointed at the end and two beautiful and
 शङ्खचक्रागदाभृतः हरेः । उप समीपे । आसीनः वैरोचनः विरोचनस्यापत्यं बलिः । हरेः किरीटं जहारेत्यन्वयः ॥ ८ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Horses named Saibya, Sugriva, Meghapushpa, Valahaka; (also) a plough and a pestle, heavy and strong, for the use of Balarama;
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2006,6 +2006,13 @@ Horses named Saibya, Sugriva, Meghapushpa, Valahaka; (also) a plough and a pestl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+For use in battle these weapons came down from the heavens.] 12. & 13. Hrishikesa saw them and said to Sankarshana, "O Venerable brother, note the great peril that awaits the Yadus (Satvatas) with thee at their head. O powerful One, here is a chariot for thee and here are thy beloved weapons. 14. & 15. "Be pleased to mount the vehicle, destroy this army and rescue thine own subjects from the danger, O Powerful One; Our birth is for this purpose, to ensure safety and happiness to the righteous, to remove the burden of the earth, which is now under the name of an army of twenty-three Akshauhinis.'' Having thus conferred together the two Dasarhas (Rama and Krishna) put on their armour, mounted their chariots and issued from the city (followed by many important Yadus, all equipped with armour.)
+
+Weilding their own weapons, with a small detachment, both came out of the city: Daruka conducting His chariot, Hari issued forth and blew His conch.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2113,13 +2120,6 @@ Horses named Saibya, Sugriva, Meghapushpa, Valahaka; (also) a plough and a pestl
 आद्दरिन्द ईग ई इप्पत्तमूरु अक्षौहिणि सेनॆय रूपदल्लिरुव विपुलवाद भूभारवन्नु कडिमॆमाडु, भगवान् श्रीकृष्ण मत्तु बलरामनु हीगॆ समालोचिसि कवचगळन्नु धरिसि, रथारूढरागि मथुरॆयिन्द हॊरटरु. आग अवरु दिव्यायुधगळिन्द सम्पन्नरागिद्दरु मत्तु अत्यल्पवाद सेनॆयू अवरॊन्दिगॆ हिम्बालिसितु. श्रीकृष्णन रथवन्नु दारुकनु नडॆसुत्तिद्दनु. पुरदिन्द हॊरगॆ बन्दु अवनु तन्न पाञ्चजन्य शङ्खवन्नु ऊदिदनु. ॥15-16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-For use in battle these weapons came down from the heavens.] 12. & 13. Hrishikesa saw them and said to Sankarshana, "O Venerable brother, note the great peril that awaits the Yadus (Satvatas) with thee at their head. O powerful One, here is a chariot for thee and here are thy beloved weapons. 14. & 15. "Be pleased to mount the vehicle, destroy this army and rescue thine own subjects from the danger, O Powerful One; Our birth is for this purpose, to ensure safety and happiness to the righteous, to remove the burden of the earth, which is now under the name of an army of twenty-three Akshauhinis.'' Having thus conferred together the two Dasarhas (Rama and Krishna) put on their armour, mounted their chariots and issued from the city (followed by many important Yadus, all equipped with armour.)
-
-Weilding their own weapons, with a small detachment, both came out of the city: Daruka conducting His chariot, Hari issued forth and blew His conch.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2129,6 +2129,11 @@ Weilding their own weapons, with a small detachment, both came out of the city: 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thereupon arose a powerful shudder in the heart of the enemies' army. Magadha saw them both and said, 'O Krishna, worst of men, I do not like to fight with thee but a boy—I think it shameful—that remainest, concealed; O dull one, I would not fight with thee, get away, O slayer of relations.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2211,11 +2216,6 @@ Weilding their own weapons, with a small detachment, both came out of the city: 
 
 ततः सिंहनादात् । परसैन्यानां शत्रुसैन्यानाम् । सवेपथुः कम्प-सहिता चिन्ता अभूत् ॥ ४० ॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Thereupon arose a powerful shudder in the heart of the enemies' army. Magadha saw them both and said, 'O Krishna, worst of men, I do not like to fight with thee but a boy—I think it shameful—that remainest, concealed; O dull one, I would not fight with thee, get away, O slayer of relations.
 </details>
 </details>
 
@@ -2356,6 +2356,11 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+'O Rama, if there is any earnestness or faith on thy part, take courage and fight, or leaving thy body shattered with my arrows, go to Swarga, or kill me'.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^m32]त्वन्तु राम यदि श्रद्धा युध्यस्व [^m33]धैर्यमुद्वह[^m33]।  
@@ -2464,11 +2469,6 @@ According to *ācārya* Śrīdhara Svāmī, Jarāsandha suspected that Lord Bala
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-'O Rama, if there is any earnestness or faith on thy part, take courage and fight, or leaving thy body shattered with my arrows, go to Swarga, or kill me'.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^४]: त्वं च
@@ -2491,6 +2491,37 @@ According to *ācārya* Śrīdhara Svāmī, Jarāsandha suspected that Lord Bala
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord said:— Certainly warriors are not given to prattling, they only display their prowess, we do not heed the words, O king, of the diseased and the dying.
+
+[1. & 2. Issuing from the palace, Krishna called all the Vrishnis, commanded them to be quick in defending the four entrances; and to the eastern gate, O Bharata, He sent out Vasudeva, Nisada, Kirtivarman and Uddhava.
+
+3. Hari sent out to the northern gate Ugrasena, Sudaman, Prithu and Viprithu.
+
+4. Hari ordered to the western gate Satyaki, Gada, Prasena and Akrura, all of irresistible force.
+
+5. The most glorious Govinda, the Lord of the Universe, Himself with Daruka His charioteer, armed with His favourite weapons, accompanied by Sankarshana, issued out through the northern entrance.
+
+6. And He blew His great conch that fills the Daityas and Danavas with fear and smilingly said to Daruka seated in front of the chariot;
+
+7. The Lord said:— O one versed in Dharma, take the chariot where those two are, Chaidya and Magadha, that I may with my shafts serve all the haughty princes in battle to their heart's content.
+
+8. Sri Suka said:— Thus instructed by the Lord, Daruka soon directed the horses to the spot and Govinda, the vanquisher of the opposing warriors, sent forth a loud roar like the lion.
+
+9. Rama also blew his conch and sent forth his lion's roar. Then was kindled an anxiety with a shudder in the heart of the enemies' soldiers and troops.
+
+10. At the eastern gate the fight between the Yadus and the opponent princes became tumultuous, eight men struggling with four; and it was a wonderful sight.
+
+11. At the southern entrance also between the Yadus whose heart was emboldened by Govinda and the opposing army of princes, a close fight went on.
+
+12. Similarly, at the western gate, between the Yadus of strong bows and the large army of the princes, the fight was such as to make anybody bristle with fear.
+
+13. Those Yadavas, when beaten by the princes that were equal unto Indra in prowess, did not leave the battle-field, O king, for they were bent on conquering both the worlds.
+
+14. In that battle-field, Vishnu, foremost among Yadavas, beloved of the three worlds, made towards the spot where the formidable Chaidya and Magadha stood.]
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2581,37 +2612,6 @@ According to *ācārya* Śrīdhara Svāmī, Jarāsandha suspected that Lord Bala
 भगवान् श्रीकृष्णनु हेळिदनु — जरासन्धने! शूररादवरु निन्नन्तॆ यारू जम्ब कॊच्चिकॊळ्ळुवुदिल्ल. पराक्रमवन्ने तोरुत्तारॆ. सायलु हॊरटिरुव सन्निपातद रोगियु गळहुत्तिरुवन्तॆ निन्न मातुगळन्नु नानु गणनॆगॆ तॆगॆदुकॊळ्ळुवुदिल्ल. ॥20॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord said:— Certainly warriors are not given to prattling, they only display their prowess, we do not heed the words, O king, of the diseased and the dying.
-
-[1. & 2. Issuing from the palace, Krishna called all the Vrishnis, commanded them to be quick in defending the four entrances; and to the eastern gate, O Bharata, He sent out Vasudeva, Nisada, Kirtivarman and Uddhava.
-
-3. Hari sent out to the northern gate Ugrasena, Sudaman, Prithu and Viprithu.
-
-4. Hari ordered to the western gate Satyaki, Gada, Prasena and Akrura, all of irresistible force.
-
-5. The most glorious Govinda, the Lord of the Universe, Himself with Daruka His charioteer, armed with His favourite weapons, accompanied by Sankarshana, issued out through the northern entrance.
-
-6. And He blew His great conch that fills the Daityas and Danavas with fear and smilingly said to Daruka seated in front of the chariot;
-
-7. The Lord said:— O one versed in Dharma, take the chariot where those two are, Chaidya and Magadha, that I may with my shafts serve all the haughty princes in battle to their heart's content.
-
-8. Sri Suka said:— Thus instructed by the Lord, Daruka soon directed the horses to the spot and Govinda, the vanquisher of the opposing warriors, sent forth a loud roar like the lion.
-
-9. Rama also blew his conch and sent forth his lion's roar. Then was kindled an anxiety with a shudder in the heart of the enemies' soldiers and troops.
-
-10. At the eastern gate the fight between the Yadus and the opponent princes became tumultuous, eight men struggling with four; and it was a wonderful sight.
-
-11. At the southern entrance also between the Yadus whose heart was emboldened by Govinda and the opposing army of princes, a close fight went on.
-
-12. Similarly, at the western gate, between the Yadus of strong bows and the large army of the princes, the fight was such as to make anybody bristle with fear.
-
-13. Those Yadavas, when beaten by the princes that were equal unto Indra in prowess, did not leave the battle-field, O king, for they were bent on conquering both the worlds.
-
-14. In that battle-field, Vishnu, foremost among Yadavas, beloved of the three worlds, made towards the spot where the formidable Chaidya and Magadha stood.]
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -2631,6 +2631,11 @@ The Lord said:— Certainly warriors are not given to prattling, they only displ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Jarasandha marched towards the two Amsas of Madhava, and with a powerful and numerous army surrounded them both and their troops, vehicles, flags, horses and charioteers just as the wind may invest the Sun and the Fire with clouds or dust.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2747,11 +2752,6 @@ The Lord said:— Certainly warriors are not given to prattling, they only displ
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! वायुवु मोडगळिन्द सूर्यनन्नु, अग्नियन्नु धूळिनिन्दलू मुच्चिबिडुवन्तॆ जरॆय मगनाद जरासन्धनु बलराम-श्रीकृष्णरन्नु बलिष्ठवाद महासैन्यदिन्द सुत्तुवरिदु मुत्तिगॆ हाकिदनु. इदरिन्द अवर सैन्य, रथ, ध्वज, सारथि, कुदुरॆगळु काणदादरु. ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— Jarasandha marched towards the two Amsas of Madhava, and with a powerful and numerous army surrounded them both and their troops, vehicles, flags, horses and charioteers just as the wind may invest the Sun and the Fire with clouds or dust.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2763,6 +2763,11 @@ Sri Suka said:— Jarasandha marched towards the two Amsas of Madhava, and with 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Not perceiving on the battle-field the two chariots bearing the ensigns of Garuda and Palmyra of Krishna and Rama, the women who had climbed up to the top of ramparts, mansions and towers, were much bewildered in anxiety.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2880,11 +2885,6 @@ The women are especially mentioned here because of their extraordinary attachmen
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Not perceiving on the battle-field the two chariots bearing the ensigns of Garuda and Palmyra of Krishna and Rama, the women who had climbed up to the top of ramparts, mansions and towers, were much bewildered in anxiety.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^७]: शुचा[प्]{दिर्="र्त्ल्"}इताः
@@ -2900,6 +2900,11 @@ Not perceiving on the battle-field the two chariots bearing the ensigns of Garud
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Seeing His army sorely beaten by the formidable shower of arrows from the clouds of enemies' army, Hari twanged His excellent bow called Sarṅga praised by Suras and Asuras.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3005,11 +3010,6 @@ _________________
 शत्रुसैन्यगळॆम्ब मेघगळ मूलक बाणगळॆम्ब अतिवृष्टियिन्द पीडितवाद तन्न कडॆय सैन्यवन्नु नोडि श्रीहरियु देवासुररिन्द अर्चिसल्पडुत्तिद्द शार्ङ्गधनुस्सन्नु टङ्कार माडिदनु. ॥23॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Seeing His army sorely beaten by the formidable shower of arrows from the clouds of enemies' army, Hari twanged His excellent bow called Sarṅga praised by Suras and Asuras.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3021,6 +3021,31 @@ Seeing His army sorely beaten by the formidable shower of arrows from the clouds
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+From the quiver He pulls out and in the bow sets and discharges series of sharp arrows, shatters down chariots, elephants, horses, and foot-soldiers without break like a circle described by a firebrand.
+
+[1. Then, in order to inspire courage into the drooping heart of the Yadavas severally beaten by the swarms of Kshatriyas, Sri Krishna applied to His lips, and blew, His conch Panchajanya, which like the moon in form, emitted terrible sounds which proved death to the Daityas.
+
+2. Hearing that sound most terrible to the ear the kings soon (at every step) lost heart, and the Yadava heroes raised their weapons and helped on by their army, beat down the kings in battle.
+
+3. Then refreshed and encouraged by Hari through the twang of Sarṅga, the Yadava heroes quickly rushed in one sweep, showered arrows and routed all the kings at the four gates.
+
+4. Thereupon, the king of Chaidyas bent his bow almost into a circle, and, threatening Krishna, cried out, "O Krishna, stop, stop, O Krishna."
+
+5. Govinda dashed at him, pouring, from His bow almost bent into a circle, numerous arrows washed and sharpened with oil.
+
+6. Then king Chaidya sent five fearful shafts and struck Krishna's horses with four and His charioteer with one.
+
+7. Again he quickly took up another ten, and aimed them at Krishna and shouted his war-cry, and all that seemed astonishing.
+
+8 to 12. Then Govinda said to him in approbation, "Well done, well done! O Chaidya, O great bowman, thou art a hero and thou art very strong; so do thou know by experience My skill in archery, O wicked one, on this field". When Govinda was saying this all those kings simultaneously hit Him with sharp arrows; and Krishna hit them each with five swift shafts, sending the charioteer and the four horses of each to Yama's abode; He again hit every one of the kings in battle with a set of three arrows in the chest, in the mouth and in the forehead; then thirty bows of thirty princes in battle, the Lord soon cut off with thirty shafts; with three arrows He laughingly cut off Chaidya's bow, his flagstaff, crown and umbrella; then Madhava, Sri Hari, set ten bhallas in Sarnga and drew the string to His ear and struck Chaidya in battle, whereupon the whole detachment of princes struck with the arrows of Krishna, fell into confusion.
+
+16. Having lost the horses, chariots and charioteers, that opponents' army, like a field where the hills, trees, creepers and gravel are blown over by the blasts of deluge, did not find any one to save it.
+
+17. Keeping an eye on Magadha's army on the battle-field, Sri Krishna of formidable prowess showered arrows blew His conch and twanged and strung His bow in uninterrupted succession like a circle formed by a firebrand.]
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3222,31 +3247,6 @@ _________________
 बळिक श्रीकृष्णनु बत्तळिकॆयिन्द तीक्ष्णवाद बाणगळन्नु तॆगॆदु, धनुस्सिगॆ हूडि, नाणन्नु आकर्णान्तवागि सॆळॆदु पुङ्खानु-पुङ्खवागि प्रयोगिसि, जरासन्धन चतुरङ्ग सैन्यवन्नु संहरिसुत्तिद्दनु. आ समयदल्लि अवन धनस्सु निरन्तरवागि तिरुगुव कॊळ्ळिय चक्रदन्तॆ काणुत्तित्तु. ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-From the quiver He pulls out and in the bow sets and discharges series of sharp arrows, shatters down chariots, elephants, horses, and foot-soldiers without break like a circle described by a firebrand.
-
-[1. Then, in order to inspire courage into the drooping heart of the Yadavas severally beaten by the swarms of Kshatriyas, Sri Krishna applied to His lips, and blew, His conch Panchajanya, which like the moon in form, emitted terrible sounds which proved death to the Daityas.
-
-2. Hearing that sound most terrible to the ear the kings soon (at every step) lost heart, and the Yadava heroes raised their weapons and helped on by their army, beat down the kings in battle.
-
-3. Then refreshed and encouraged by Hari through the twang of Sarṅga, the Yadava heroes quickly rushed in one sweep, showered arrows and routed all the kings at the four gates.
-
-4. Thereupon, the king of Chaidyas bent his bow almost into a circle, and, threatening Krishna, cried out, "O Krishna, stop, stop, O Krishna."
-
-5. Govinda dashed at him, pouring, from His bow almost bent into a circle, numerous arrows washed and sharpened with oil.
-
-6. Then king Chaidya sent five fearful shafts and struck Krishna's horses with four and His charioteer with one.
-
-7. Again he quickly took up another ten, and aimed them at Krishna and shouted his war-cry, and all that seemed astonishing.
-
-8 to 12. Then Govinda said to him in approbation, "Well done, well done! O Chaidya, O great bowman, thou art a hero and thou art very strong; so do thou know by experience My skill in archery, O wicked one, on this field". When Govinda was saying this all those kings simultaneously hit Him with sharp arrows; and Krishna hit them each with five swift shafts, sending the charioteer and the four horses of each to Yama's abode; He again hit every one of the kings in battle with a set of three arrows in the chest, in the mouth and in the forehead; then thirty bows of thirty princes in battle, the Lord soon cut off with thirty shafts; with three arrows He laughingly cut off Chaidya's bow, his flagstaff, crown and umbrella; then Madhava, Sri Hari, set ten bhallas in Sarnga and drew the string to His ear and struck Chaidya in battle, whereupon the whole detachment of princes struck with the arrows of Krishna, fell into confusion.
-
-16. Having lost the horses, chariots and charioteers, that opponents' army, like a field where the hills, trees, creepers and gravel are blown over by the blasts of deluge, did not find any one to save it.
-
-17. Keeping an eye on Magadha's army on the battle-field, Sri Krishna of formidable prowess showered arrows blew His conch and twanged and strung His bow in uninterrupted succession like a circle formed by a firebrand.]
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3258,6 +3258,11 @@ From the quiver He pulls out and in the bow sets and discharges series of sharp 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Elephants fell with their heads split up, horses fell in hundreds with their necks cut with shafts, chariots stood with their horses killed, flags broken, charioteers and their chiefs struck down and footmen with their arms and necks broken.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3362,11 +3367,6 @@ _________________
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Elephants fell with their heads split up, horses fell in hundreds with their necks cut with shafts, chariots stood with their horses killed, flags broken, charioteers and their chiefs struck down and footmen with their arms and necks broken.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^८]: अनीकशः
@@ -3382,6 +3382,11 @@ Elephants fell with their heads split up, horses fell in hundreds with their nec
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Hundreds of streams of blood flowed from the broken bodies of elephants, infantry and horses, in which floated their arms like serpents, the heads of men like tortoises, elephants like islets and horses like alligators (aquatic monsters);
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3493,11 +3498,6 @@ Elephants fell with their heads split up, horses fell in hundreds with their nec
 सञ्छिद्यमाना द्विपदा मनुष्या इभा वाजिनश्च तेषामङ्गेभ्यः प्रसूता असृगापगा रुधिरनद्यः सङ्कर्षणेन प्रवर्तिता इति वक्ष्यमाणेनान्वयः । प्रसिद्धनदीसाम्यमाह ॥ भुज इति । भुजा एवाहयः सर्पा यासु ताः । पुरुषाणां शीर्षाण्येव कच्छपाः कूर्मा यासु ताः । हता द्विपा एव द्वीपा अन्तर्वर्तिस्थलानि । हया एव ग्रहा ग्राहा नक्रास् तैराकुला व्याप्ताः ॥ ६८ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Hundreds of streams of blood flowed from the broken bodies of elephants, infantry and horses, in which floated their arms like serpents, the heads of men like tortoises, elephants like islets and horses like alligators (aquatic monsters);
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3509,6 +3509,11 @@ Hundreds of streams of blood flowed from the broken bodies of elephants, infantr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The hands of men like fish, the locks of hair like moss, bows like waves, weapons like bushes, swords like fearful whirlpools, great and precious jewels and ornaments like stones and sand.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3578,11 +3583,6 @@ Hundreds of streams of blood flowed from the broken bodies of elephants, infantr
 कङ्कानां बर्हिणानां च वासांसि पक्षाः खचिता येषु ते ॥ ३६ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The hands of men like fish, the locks of hair like moss, bows like waves, weapons like bushes, swords like fearful whirlpools, great and precious jewels and ornaments like stones and sand.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3594,6 +3594,11 @@ The hands of men like fish, the locks of hair like moss, bows like waves, weapon
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When Sankarshana of unlimited prowess was knocking down the obdurate enemies, the streams started in the battle-field were such as filled cowards with fear and dauntless heroes with extreme rapture.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3656,11 +3661,6 @@ The hands of men like fish, the locks of hair like moss, bows like waves, weapon
 श्रीकृष्णनु प्रयोगिसुत्तिद्द बाणगळिन्द कत्तरिसल्पट्ट पदातिगळ, कुदुरॆ-आनॆगळ शरीरदिन्द रक्तवु धाराकारवागि हरिदु अदरिन्द नूरारु रुधिरनदिगळु हुट्टिकॊण्डु हरिय तॊडगिदवु. भयङ्करवागि काणुत्तिद्द आ रणनदिगळल्लि सैनिकर तोळुगळु नीरुहावुगळन्तॆ काणुत्तिद्दवु. सैनिकर तलॆगळु आमॆगळन्तिद्दवु. सत्तु बिद्दिद्द महागजगळ शरीरगळे आ रक्तनदिय द्वीपगळु. कुदुरॆगळु मॊसळॆयन्तिद्दरॆ, सैनिकर कत्तरिसि बिद्दिद्द कै-कालुगळु अदरल्लिन मीनुगळन्तॆ काणुत्तिद्दवु. सैनिकर तलॆकूदलुगळु आ नदिय पाचियन्तिद्दरॆ, तुण्डु तुण्डागि बिद्दिद्द धनस्सुगळे नदिय अलॆगळन्तॆ काणुत्तिद्दवु. राशि-राशियागि बिद्दिद्द आयुधगळु नदिय दडदल्लिरुव पॊदॆगळन्तिद्दरॆ, गुराणिगळु रक्तनदिय सुळिगळन्तॆ काणुत्तिद्दवु. बहुमूल्य मणिगळू, आभूषगळू नदियल्लिद्द बण्डॆगळन्तॆयू, मरळिनन्तॆयू इद्दवु. ॥26-27॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When Sankarshana of unlimited prowess was knocking down the obdurate enemies, the streams started in the battle-field were such as filled cowards with fear and dauntless heroes with extreme rapture.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3672,6 +3672,11 @@ When Sankarshana of unlimited prowess was knocking down the obdurate enemies, th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O dear prince, that army, fearful like the impassable sea of vast extent, defended by the great king of Magadhas, was brought to destruction; and that was indeed the wonderful sport of Vasudeva's sons, really the Lords of the Universe.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3755,11 +3760,6 @@ When Sankarshana of unlimited prowess was knocking down the obdurate enemies, th
 परीक्षितने! जरासन्धन आ सैन्यवु समुद्रदन्तॆ अतिदुर्गमवागित्तु. भयङ्करवागित्तु. सामान्यरिन्द जयिसलु असाध्यवागित्तु. आदरॆ जगदीश्वरराद भगवान् श्रीकृष्णनु मत्तु बलरामनु अत्यन्त प्रबलवाद आ सैन्यवन्नु नाशमाडिबिट्टरु. अवरिगॆ इदॊन्दु आटवे आगित्तु. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O dear prince, that army, fearful like the impassable sea of vast extent, defended by the great king of Magadhas, was brought to destruction; and that was indeed the wonderful sport of Vasudeva's sons, really the Lords of the Universe.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3771,6 +3771,13 @@ O dear prince, that army, fearful like the impassable sea of vast extent, defend
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+This routing of the enemies' side is no wonder on the part of the Lord, who of unlimited power sportfully proceeds to bring about the creation, subsistence and destruction of the three-fold Universe; still it is a mere attempt to describe the work of the Lord who imitates man.
+
+[1. When all his forces were routed and the survivors took to flight, the mighty Jarasandha met Balarama riding singly in a chariot. 2. Both, gigantic each like a mountain, mad like elephants, full of indignation and great strength, they fought with each other. 3. Then wild with rage Jarasandha took up his heavy gada and turned it rapidly a hundred times and dashed it against the chest of Balarama; (and) 4. Bala, the weilder of the plough, smilingly cut into pieces the gada, like unto a mountain crest, while it was rushing towards Him and rendered his attempt useless. 5. Having with his pestle rendered the gada useless, the enraged Balarama dashed it at his opponent's chariot and struck it down with its charioteer.]
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3893,13 +3900,6 @@ In this regard, Śrīla Viśvanātha Cakravartī quotes an important verse from 
 
 राजेन्द्र! भगवन्तनु अनन्तवाद गुणगळुळ्ळवनु. महा-महिमनाद अवनु आडुत्ताडुत्तले मूरु लोकगळ सृष्टि, स्थिति, संहारगळन्नु माडुत्तानॆ. अन्तहवनिगॆ ई शत्रुपक्षद विजयवु हॆच्चिनदेनल्ल. आदरू मनुष्यनागि अवतरिसिदाग, मनुष्यरन्तॆ लीलॆयन्नु तोरिदाग अवुगळू यथावत्तागि वर्णिसल्पडुत्तवॆ. ॥30॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-This routing of the enemies' side is no wonder on the part of the Lord, who of unlimited power sportfully proceeds to bring about the creation, subsistence and destruction of the three-fold Universe; still it is a mere attempt to describe the work of the Lord who imitates man.
-
-[1. When all his forces were routed and the survivors took to flight, the mighty Jarasandha met Balarama riding singly in a chariot. 2. Both, gigantic each like a mountain, mad like elephants, full of indignation and great strength, they fought with each other. 3. Then wild with rage Jarasandha took up his heavy gada and turned it rapidly a hundred times and dashed it against the chest of Balarama; (and) 4. Bala, the weilder of the plough, smilingly cut into pieces the gada, like unto a mountain crest, while it was rushing towards Him and rendered his attempt useless. 5. Having with his pestle rendered the gada useless, the enraged Balarama dashed it at his opponent's chariot and struck it down with its charioteer.]
 </details>
 </details>
 
@@ -4028,6 +4028,13 @@ This routing of the enemies' side is no wonder on the part of the Lord, who of u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau (vv. 31–32)</summary>
+
+Even as one lion may seize another with force, Rama caught hold of Jarasandha who had lost his chariot and who alone was left alive after the destruction of his forces.
+
+When the beaten enemy was being bound with the cords of Varuna and ropes of men, Govinda prevented it with a view to future action.
+</details>
+
 <details><summary>मूलम्</summary>
 
 बध्यमानं हता[^m52]रातिं पाशैर्वारुणमानुषैः।  
@@ -4106,13 +4113,6 @@ The word *hatārātim* means “who has killed his enemies,” or “through who
 हलवारु शत्रुगळन्नु संहरिसिद्द जरासन्धनन्नु मानुष पाशदिन्दलू, वरुणपाशगळिन्दलू बन्धिसुत्तिद्दनु. इवनन्नु बिट्टुबिट्टरॆ इन्नू अनेक सैन्यवन्नु जॊतॆ सेरिसिकॊण्डु बरुवनु. आग भूभार हरणद कार्यवु सुलभवादीतॆन्दु भगवान् श्रीकृष्णनु योचिसि बलरामनिगॆ जरासन्धनन्नु बन्धिसदन्तॆ तडॆदनु.॥32॥
 </details>
 </details>
-
-<details><summary>Subba Rau (vv. 31–32)</summary>
-
-Even as one lion may seize another with force, Rama caught hold of Jarasandha who had lost his chariot and who alone was left alive after the destruction of his forces.
-
-When the beaten enemy was being bound with the cords of Varuna and ropes of men, Govinda prevented it with a view to future action.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4122,6 +4122,11 @@ When the beaten enemy was being bound with the cords of Varuna and ropes of men,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 33–34)</summary>
+
+Let go by the Lords of the world, the renowned warrior full of shame made up his mind (to retire to the forest) for tapas; but on the way he was dissuaded by the princes with words conveying sacred ideas and couched in sacred language and based on principles and worldly counsel; they also told him, ‘Thou hast suffered this defeat at the hands of Yadus through the force of karma’.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4171,11 +4176,6 @@ When the beaten enemy was being bound with the cords of Varuna and ropes of men,
 
 **Jarāsandha, whom fighters had highly honored, was ashamed after being released by the two Lords of the universe, and thus he decided to undergo penances. On the road, however, several kings convinced him with both spiritual wisdom and mundane arguments that he should give up his idea of self-abnegation. They told him, “Your defeat by the Yadus was simply the unavoidable reaction of your past karma.”**
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 33–34)</summary>
-
-Let go by the Lords of the world, the renowned warrior full of shame made up his mind (to retire to the forest) for tapas; but on the way he was dissuaded by the princes with words conveying sacred ideas and couched in sacred language and based on principles and worldly counsel; they also told him, ‘Thou hast suffered this defeat at the hands of Yadus through the force of karma’.
 </details>
 </details>
 
@@ -4274,6 +4274,11 @@ Let go by the Lords of the world, the renowned warrior full of shame made up his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Now all his armies routed, the king, Brihadratha’s son, neglected by the Lord, returned to Magadhas with a heavy heart.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4378,11 +4383,6 @@ Let go by the Lords of the world, the renowned warrior full of shame made up his
 परीक्षितने! आग जरासन्धन ऎल्ल सैन्यवू सत्तुहोगित्तु. भगवान् बलरामनु अवनन्नु उपेक्षॆयिन्दलॆ बिट्टु बिट्टनु. इदरिन्द अवनु बहळ दुःखितनागिये मगध देशक्कॆ मरळिदनु. ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Now all his armies routed, the king, Brihadratha’s son, neglected by the Lord, returned to Magadhas with a heavy heart.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4392,6 +4392,11 @@ Now all his armies routed, the king, Brihadratha’s son, neglected by the Lord,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 36–37)</summary>
+
+Mukunda, too, with his army unhurt and having crossed the sea of enemies’ army (taking all the spoils comprised of wealth, women, treasures and vehicles), showered over with flowers and loudly sang in approbation by the gods,—Mukunda, too, met the citizens of Mathura who were freed from fear and rejoiced: Sutas, Magadhas and Bandins celebrating His victory in songs, conches, Dundubhis drums and trumpets being loudly sounded, guitars, flutes and mridangas being played upon, Krishna entered the city.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4474,11 +4479,6 @@ _________________
 
 परीक्षिद्राजने! भगवान् श्रीकृष्णन अल्पवाद सैन्यदल्लि यार कूदलू कॊङ्कलिल्ल. जरासन्धन समुद्रदन्तॆ इद्द इप्पत्तमूरु अक्षौहिणी सेनॆय मेलॆ सहजवागि विजयवन्नु पडॆदरु. आग देवतॆगळू विजयियाद श्रीकृष्णन मेलॆ पुष्पवृष्टियन्नु सुरिसि अवन कार्यवन्नु अनुमोदिसिदरु. ॥36॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 36–37)</summary>
-
-Mukunda, too, with his army unhurt and having crossed the sea of enemies’ army (taking all the spoils comprised of wealth, women, treasures and vehicles), showered over with flowers and loudly sang in approbation by the gods,—Mukunda, too, met the citizens of Mathura who were freed from fear and rejoiced: Sutas, Magadhas and Bandins celebrating His victory in songs, conches, Dundubhis drums and trumpets being loudly sounded, guitars, flutes and mridangas being played upon, Krishna entered the city.
 </details>
 </details>
 
@@ -4683,6 +4683,11 @@ Mukunda, too, with his army unhurt and having crossed the sea of enemies’ army
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau (vv. 39–40)</summary>
+
+—The city had all the roads moistened with water, was full of joyous people, decorated with flags, and resonant with recitations, hung with festoons for festive celebrations and showered over by women with flowers, curd, Akshatas, and tender shoots; and Krishna was looked on with affection by people with joyous eyes.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सिक्तमार्गां हृष्टजनां पताकाभिरलङ्कृताम्।  
@@ -4764,11 +4769,6 @@ Mukunda, too, with his army unhurt and having crossed the sea of enemies’ army
 
 मथुरॆय प्रतियॊन्दु बीदियन्नू गुडिसि-सारिसिद्दरु. ऎल्लॆल्लू अत्युत्साहदिन्द प्रजाजनरु ओडाडुत्तिद्दरु. इडी नगरवु सण्ण-सण्ण बावुटगळिन्दलू, दॊड्ड-दॊड्ड विजय पताकॆगळिन्दलू अलङ्करिसल्पट्टित्तु. ब्राह्मणर वेद ध्वनिगळु निनादितवागुत्तिद्दवु. आनन्दोत्सवद सूचकवागि ऎल्लॆडॆ तोरणगळन्नु कट्टिद्दरु. ॥39॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 39–40)</summary>
-
-—The city had all the roads moistened with water, was full of joyous people, decorated with flags, and resonant with recitations, hung with festoons for festive celebrations and showered over by women with flowers, curd, Akshatas, and tender shoots; and Krishna was looked on with affection by people with joyous eyes.
 </details>
 </details>
 
@@ -4925,6 +4925,11 @@ All this is taking place as Lord Kṛṣṇa enters the city of Mathurā.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+All the spoils of untold treasure and warriors’ ornaments brought from the field, the Lord presented to Ugrasena, the king of Yadus. 50 ADHYAYA.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5105,11 +5110,6 @@ All this is taking place as Lord Kṛṣṇa enters the city of Mathurā.
 
 भगवान् श्रीकृष्णनु रणभूमियिन्द अपार धनवन्नु मत्तु वीरर आभूषणगळन्नु तन्दिद्दनु. अदॆल्लवन्नू यदुवंशीय राजनाद उग्रसेननिगॆ ऒप्पिसिदनु. ॥41॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-All the spoils of untold treasure and warriors’ ornaments brought from the field, the Lord presented to Ugrasena, the king of Yadus. 50 ADHYAYA.
 </details>
 </details>
 

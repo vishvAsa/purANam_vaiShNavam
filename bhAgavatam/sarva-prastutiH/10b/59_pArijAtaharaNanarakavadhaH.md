@@ -50,6 +50,11 @@ Krishna destroys Narakasura. Marries sixteen thousand damsels; restores Ear-ring
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+The king said:— How Bhauma (Naraka) was subdued by the Almighty Lord and how those women came to be imprisoned by him (were carried away) - kindly tell me of this prowess of Krishna, weilder of Sarnga. D. how those women had been carried away. [Sri Suka said:— [When the blessed Lord Sri Krishna was at Dwaraka, Indra came down from Swarga with a despondent and anxious heart.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथा हतो भगवता भौमो [^m1]येन च ताः[^m1] स्त्रियः।  
@@ -165,11 +170,6 @@ _________________
 परीक्षिद्राजनु प्रश्निसुत्तानॆ — पूज्यरे! साविरारु स्त्रीयरन्नु बन्धनदल्लिरिसिद भौमासुर (नरकासुरनन्नु श्रीकृष्णनु हेगॆ संहरिसिदनु? शार्ङ्गधनुस्सन्नु धरिसिद्द श्रीकृष्णन ई विचित्र चरित्रवन्नु विस्तारवागि हेळिरि. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The king said:— How Bhauma (Naraka) was subdued by the Almighty Lord and how those women came to be imprisoned by him (were carried away) - kindly tell me of this prowess of Krishna, weilder of Sarnga. D. how those women had been carried away. [Sri Suka said:— [When the blessed Lord Sri Krishna was at Dwaraka, Indra came down from Swarga with a despondent and anxious heart.]
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -188,6 +188,11 @@ The king said:— How Bhauma (Naraka) was subdued by the Almighty Lord and how t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+His mother deprived of her ear-rings, himself of his umbrella and turned out from his place, i. e., Amaradri, Indra complained to Krishna of the troublesome activity of Narakasura: [Govinda comforted Indra and sent him away with due respect:] and with His wife Govinda mounted Garuda and proceeded to city of Pragjyotisha.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -344,11 +349,6 @@ Even nowadays devoted husbands take their wives shopping, and thus Lord Kṛṣ�
 श्रीशुकमहामुनिगळु हेळिदरु — ऎलै परीक्षितने! भौमासुरनु वरुणन छत्रवन्नू, अदितिय कुण्डलगळन्नु, मेरु पर्वतदल्लिरुव देवतॆगळ मणिपर्वतवॆम्ब स्थानवन्नु अपहरिसिद्दनु. इदरिन्द देवॆन्द्रनु द्वारकॆगॆ बन्दु भगवान् श्रीकृष्णनल्लि भौमासुरन उपटळवॆल्लवन्नु निवेदिसिकॊण्डनु. आग श्रीकृष्णनु सत्यभामॆयॊडनॆ गरुडनन्नेरि भौमन राजधानियाद प्राग्ज्योतिषपुरक्कॆ होदनु. ॥2॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-His mother deprived of her ear-rings, himself of his umbrella and turned out from his place, i. e., Amaradri, Indra complained to Krishna of the troublesome activity of Narakasura: [Govinda comforted Indra and sent him away with due respect:] and with His wife Govinda mounted Garuda and proceeded to city of Pragjyotisha.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -358,6 +358,11 @@ His mother deprived of her ear-rings, himself of his umbrella and turned out fro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The city was impregnable with hill fortifications, fortifications of weapons, water, fire, air and strong and fearful wires of Mura on all sides.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -485,11 +490,6 @@ _________________
 आ पुरवन्नु प्रवेशिसुवुदु अत्यन्त कठिणवागित्तु. मॊदलनॆयदागि आ पट्टणद सुत्तलू पर्वतगळद्दे कोटॆयित्तु. क्रमवागि शस्त्रदुर्गदिन्दलू, जलदुर्गदिन्दलू, अग्निदुर्गदिन्दलू, वायुदुर्गदिन्दलू समावृतवागित्तु. इदॆल्ल कळॆद बळिक मुरनॆम्ब राक्षसनु हत्तुसाविर कब्बिणद सरपळिगळ दृढवाद जालवन्नु हरडिट्टिद्दनु. ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The city was impregnable with hill fortifications, fortifications of weapons, water, fire, air and strong and fearful wires of Mura on all sides.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -499,6 +499,11 @@ The city was impregnable with hill fortifications, fortifications of weapons, wa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Krishna shattered down the hills with His Gada, the fortifications of weapons with His shafts, those of fire, water and air with His Chakra and those of Mura's wires with His sword.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -578,11 +583,6 @@ _________________
 भगवान् श्रीकृष्णनु तन्न कौमोदकीगदॆयिन्द पर्वत प्राकारगळन्नु भेदिसिदनु. बाणगळिन्द शस्त्रदुर्गवन्नु ध्वंसमाडिदनु. सुदर्शन चक्रदिन्द अग्नि, जल, वायु दुर्गगळन्नु नाशमाडिदनु. नन्दकवॆम्ब खड्गदिन्द मुरासुरन पाशगळन्नु कत्तरिसि हाकिदनु. ॥4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Krishna shattered down the hills with His Gada, the fortifications of weapons with His shafts, those of fire, water and air with His Chakra and those of Mura's wires with His sword.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -592,6 +592,11 @@ Sri Krishna shattered down the hills with His Gada, the fortifications of weapon
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With the blasts of His conch, Krishna blew down the engines as well as the heart of the brave and with His heavy gada (mace) the ramparts of the inmost keep.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -656,11 +661,6 @@ Sri Krishna shattered down the hills with His Gada, the fortifications of weapon
 पाञ्चजन्य शङ्खद ध्वनियिन्द यन्त्र-तन्त्र-मन्त्रगळन्नु, धैर्यशालिगळाद राक्षसर मनस्सन्नु भेदिसिदनु मत्तु नगरद कोटॆयन्नु गदाधरनाद भगवन्तनु तन्न गदॆयिन्द ध्वंसगॊळिसिदनु. ॥5॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With the blasts of His conch, Krishna blew down the engines as well as the heart of the brave and with His heavy gada (mace) the ramparts of the inmost keep.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -670,6 +670,11 @@ With the blasts of His conch, Krishna blew down the engines as well as the heart
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Hearing the blowing conch, terrific like the thunders of deluge, Mura, the asura of five heads, who lay in sleep, rose from the waters.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -770,11 +775,6 @@ With the blasts of His conch, Krishna blew down the engines as well as the heart
 भगवन्तन पाञ्चजन्यद ध्वनियु प्रळयकालद सिडिलिनन्तॆ महाभयङ्करवागित्तु. अदन्नु केळुत्तले नीरिनल्लि निद्रिसुत्तिद्द ऐदु तलॆगळिन्द कूडिद मुरनॆम्ब दैत्यनु ऎच्चरगॊण्डु ऎद्दु बन्दनु. ॥6॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Hearing the blowing conch, terrific like the thunders of deluge, Mura, the asura of five heads, who lay in sleep, rose from the waters.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -786,6 +786,11 @@ Hearing the blowing conch, terrific like the thunders of deluge, Mura, the asura
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Most terrible to be eyed and by his dazzling light fierce like the sun and fire of deluge, Mura raised his trident and rushed at Krishna with his five mouths wide open, as if to devour the three worlds, and looked like a serpent rushing at Garuda.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -883,11 +888,6 @@ _________________
 आ महादैत्यनु प्रळयकालद सूर्याग्निगळन्तॆ प्रचण्ड तेजस्वियागिद्दनु. अवनन्नु कण्णॆत्ति दिट्टिसि नोडलू यारिगू साध्यवागुत्तिरलिल्ल. प्राणबिडलु इच्छिसिद सर्पवु गरुडन बळिगॆ धाविसुवन्तॆ मुरासुरनु त्रिशूलवन्नॆत्तिकॊण्डु श्रीकृष्णन बळिगॆ धाविसिदनु. आ समयदल्लि तन्न ऐदु मुखगळिन्द मूरु लोकगळन्नू नुङ्गिबिडुवनो ऎम्बन्तॆ काणुत्तिद्दनु. ॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Most terrible to be eyed and by his dazzling light fierce like the sun and fire of deluge, Mura raised his trident and rushed at Krishna with his five mouths wide open, as if to devour the three worlds, and looked like a serpent rushing at Garuda.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -899,6 +899,11 @@ Most terrible to be eyed and by his dazzling light fierce like the sun and fire 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He swiftly brandished his trident and threw it on at Garuda and roared with all his five mouths: filled the earth and the heavens, all the directions and the sky and also the whole cavity of the globe.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -994,11 +999,6 @@ _________________
 आ महासुरनु तन्न त्रिशूलवन्नु रभसदिन्द तिरुगिसि श्रीकृष्णन वाहनवाद गरुडन मेलॆ प्रयोगिसि तन्न ऐदु मुखगळिन्दलू सिंहनादवन्नु माडिदनु. आ सिंहनादद महाशब्दवु पृथिवि, आकाश, पाताळ मत्तु हत्तुदिक्कुगळल्लियू तुम्बि ब्रह्माण्डवन्ने व्यापिसितु. ॥8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He swiftly brandished his trident and threw it on at Garuda and roared with all his five mouths: filled the earth and the heavens, all the directions and the sky and also the whole cavity of the globe.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1010,6 +1010,11 @@ He swiftly brandished his trident and threw it on at Garuda and roared with all 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then, with great force Hari cut into three with His two shafts, the trident that was rushing towards Garuda, and also stuffed his mouths with shafts; the enraged asura too, dashed (another) Gada at Krishna.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1116,11 +1121,6 @@ _________________
 मुरासुरनु प्रयोगिसिद त्रिशूलवु वेगवागि गरुडन कडॆगॆ बरुत्तिरुवुदन्नु कण्डु श्रीकृष्णनु तन्न हस्तकौशल्यवन्नु तोरुत्ता, ऎरडु बाणगळिन्द आ त्रिशूलवन्नु मूरु तुण्डागि कत्तरिसिहाकिदनु. मरुक्षणदल्ले मुरासुरन ऐदु मुखगळल्लियू भगवन्तनु बाणगळन्नु प्रयोगिसिदनु. इदरिन्द अति क्रुद्धनाद मुरासुरनु श्रीकृष्णन मेलॆ तन्न गदॆयन्नु प्रयोगिसिदनु. ॥9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then, with great force Hari cut into three with His two shafts, the trident that was rushing towards Garuda, and also stuffed his mouths with shafts; the enraged asura too, dashed (another) Gada at Krishna.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1132,6 +1132,11 @@ Then, with great force Hari cut into three with His two shafts, the trident that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On the field Krishna, Gada's brother, broke with His *gada* into a thousand pieces that asura's *gada* rushing towards Him. Now the asura lifting up his arms, rushed at Him and Ajita cut off his heads with His Chakra.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1208,11 +1213,6 @@ Then, with great force Hari cut into three with His two shafts, the trident that
 आदरॆ श्रीकृष्णनु तन्न गदाप्रहारदिन्द मुरासुरन गदॆयन्नु तन्न बळिगॆ बरुव मॊदले नुच्चुनूरागिसिनु. ईग अवनु निश्शस्त्रनाद्दरिन्द तन्न भुजगळन्नु चाचि श्रीकृष्णन कडॆगॆ नुग्गिदनु. तत्क्षण अजितनाद भगवन्तनु चक्रायुधदिन्द राक्षसन ऐदु तलॆगळन्नु लीला जालवागि कत्तरिसि हाकिदनु. ॥10॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On the field Krishna, Gada's brother, broke with His *gada* into a thousand pieces that asura's *gada* rushing towards Him. Now the asura lifting up his arms, rushed at Him and Ajita cut off his heads with His Chakra.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1224,6 +1224,11 @@ On the field Krishna, Gada's brother, broke with His *gada* into a thousand piec
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+His heads cut off, the asura fell lifeless into the water, like a mountain with its crest (wings) cut off by the powerful Indra. [A joyful shower of flowers fell on the head of Krishna when Mura the asura fell]. The asura's seven sons, enraged and impatient at the slaughter of their father and determined to take revenge, sallied forth in full preparation.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1305,11 +1310,6 @@ On the field Krishna, Gada's brother, broke with His *gada* into a thousand piec
 ॥ इति श्रीसत्याभिनवतीर्थविरचितायां दुर्घटभावदीपिके उत्तरार्धे त्रिषष्ठितमोऽध्यायः ॥ १०–६३ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-His heads cut off, the asura fell lifeless into the water, like a mountain with its crest (wings) cut off by the powerful Indra. [A joyful shower of flowers fell on the head of Krishna when Mura the asura fell]. The asura's seven sons, enraged and impatient at the slaughter of their father and determined to take revenge, sallied forth in full preparation.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1321,6 +1321,11 @@ His heads cut off, the asura fell lifeless into the water, like a mountain with 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+They were Tamra, Antariksha, Sravana, Vibhavasu, Vasu, Nabhasvan and Aruna the seventh: directed by Naraka and armed with weapons, with the commander of the forces named Peeta at their head, they issued forth (into the battle-field).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1411,11 +1416,6 @@ His heads cut off, the asura fell lifeless into the water, like a mountain with 
 इन्द्रन वज्रायुधदिन्द कत्तरिसल्पट्ट पर्वतवु समुद्रदल्लि बीळुवन्तॆ श्रीकृष्णन चक्रदिन्द कत्तरिसल्पट्टु शिरस्सु रहितवागिद्द मुरासुरन शरीरवु प्राणरहितवागि नीरिनल्लि बिद्दु होयितु. मुरासुरनिगॆ - ताम्र, अन्तरिक्ष, श्रवण, विभावसु, वसु, नभस्वान् मत्तु अरुणनॆम्ब एळु मक्कळिद्दरु. अवरु तम्म तन्दॆय मृत्युविनिन्दागि अत्यन्त शोकाकुलरागि, सेडु तीरिसिकॊळ्ळलु अत्यन्त क्रुद्धरागि भौमासुरन आदेशदिन्द शस्त्रास्त्रगळिन्द सुसज्जितरागि पीठनॆम्ब दैतनन्नु तम्म सेनापतियन्नागिसिकॊण्डु श्रीकृष्णन मेलॆ आक्रमण माडिदरु. ॥11-12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-They were Tamra, Antariksha, Sravana, Vibhavasu, Vasu, Nabhasvan and Aruna the seventh: directed by Naraka and armed with weapons, with the commander of the forces named Peeta at their head, they issued forth (into the battle-field).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1427,6 +1427,11 @@ They were Tamra, Antariksha, Sravana, Vibhavasu, Vasu, Nabhasvan and Aruna the s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Terrific in their rage, they came up and showered on Krishna, their shafts, swords, maces, Saktis, Rishtis and tridents: but the Almighty Lord of unfailing energy - wonderful it is! cut down with His shafts the whole body of weapons into as tiny pieces as sesamum seeds.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1531,11 +1536,6 @@ _________________
 अवरु अल्लिगॆ बन्दु भयङ्कर सिट्टिनिन्द श्रीकृष्णन मेलॆ बाण, खड्ग, गदॆ, शक्ति, ऋष्टि, त्रिशूल मॊदलाद प्रचण्ड शस्त्रगळन्नु मळॆगरॆदरु. परीक्षितने! भगवन्तन शक्तियु अमोघवू, अनन्तवू आदुदु. श्रीकृष्णनु तन्न हलवारु बाणगळिन्द अवर कोटि-कोटि शस्त्रास्त्रगळन्नु नुच्चुनूरागिसिदनु. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Terrific in their rage, they came up and showered on Krishna, their shafts, swords, maces, Saktis, Rishtis and tridents: but the Almighty Lord of unfailing energy - wonderful it is! cut down with His shafts the whole body of weapons into as tiny pieces as sesamum seeds.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1547,6 +1547,11 @@ Terrific in their rage, they came up and showered on Krishna, their shafts, swor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 14–15)</summary>
+
+Krishna sent to the city of Yama all those that came headed by Peetha, their heads, thighs, arms, feet and armours (bows) having been cut and split open. Seeing all his commanders so destroyed by the shafts of Achyuta, Naraka, the son of Bhumi, could not contain his rage and issued forth with his rutting elephants born of the sea of milk, [with many thousands of elephants and chariots and a vast army the powerful Naraka entered the field] and there he espied the Lord seated on Garuda with His consort like a cloud just above the sun and bright with streaks of lightning, and at Him he discharged his Sataghni and all his soldiers simultaneously struck.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1625,11 +1630,6 @@ Terrific in their rage, they came up and showered on Krishna, their shafts, swor
 
 दुर्मर्षणः सहनहीन आस्रवन्तो मदा येभ्यस्तैः । पयोब्धिः क्षीरसमुद्र-स्तस्मात् प्रभवन्तीति ते तथा तैः सह निराक्रमत् ॥ २० ॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 14–15)</summary>
-
-Krishna sent to the city of Yama all those that came headed by Peetha, their heads, thighs, arms, feet and armours (bows) having been cut and split open. Seeing all his commanders so destroyed by the shafts of Achyuta, Naraka, the son of Bhumi, could not contain his rage and issued forth with his rutting elephants born of the sea of milk, [with many thousands of elephants and chariots and a vast army the powerful Naraka entered the field] and there he espied the Lord seated on Garuda with His consort like a cloud just above the sun and bright with streaks of lightning, and at Him he discharged his Sataghni and all his soldiers simultaneously struck.
 </details>
 </details>
 
@@ -1804,6 +1804,11 @@ Krishna sent to the city of Yama all those that came headed by Peetha, their hea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+With His sharp arrows swift with wonderful wings, the Almighty brother of Gada deprived that army of Naraka of arms, heads, thighs and necks and at the same time struck down all his horses and elephants.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^m43]तद् भौमसैन्यं भगवान् गदाग्रजो विचित्र[^m44]वाजैर्निशितैः [^m45]शिलीमुखैः।  
@@ -1913,11 +1918,6 @@ Krishna sent to the city of Yama all those that came headed by Peetha, their hea
 इदक्कॆ प्रतियागि श्रीकृष्णनू कूड चित्र-विचित्रवाद गरिकट्टिद तीक्ष्णवाद बाणगळन्नु प्रयोगिसिदनु. इवुगळिन्द आगले भौमासुर सैनिकर भुजगळु, तॊडॆगळु, तलॆगळु कत्तरिसल्पट्टु तॊप-तॊपनॆ नॆलक्कुरुळिदवु मत्तु असङ्ख्यातवाद आनॆ, कुदुरॆगळू असुनीगिदवु. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With His sharp arrows swift with wonderful wings, the Almighty brother of Gada deprived that army of Naraka of arms, heads, thighs and necks and at the same time struck down all his horses and elephants.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1927,6 +1927,11 @@ With His sharp arrows swift with wonderful wings, the Almighty brother of Gada d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Hari with His sharp arrows cut off each into three pieces all those weapons and missiles which the soldiers of the enemy severally discharged.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1975,11 +1980,6 @@ _________________
 परीक्षितने! नरकासुरन सैनिकरु भगवन्तन मेलॆ प्रयोगिसिद अस्त्र-शस्त्रगळॆल्लवन्नू श्रीकृष्णनु मूरु-मूरु बाणगळिन्द कत्तरिसि हाकिदनु. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Hari with His sharp arrows cut off each into three pieces all those weapons and missiles which the soldiers of the enemy severally discharged.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1989,6 +1989,11 @@ Hari with His sharp arrows cut off each into three pieces all those weapons and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Krishna was borne on by Garuda who with his wings struck down elephants, inflicting wounds with his bill and claws.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2072,11 +2077,6 @@ Hari with His sharp arrows cut off each into three pieces all those weapons and 
 गजान्पक्षाभ्यां निघ्नता सुपर्णेनोह्यमानः गरुत्मता गतम् ॥ २ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Krishna was borne on by Garuda who with his wings struck down elephants, inflicting wounds with his bill and claws.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2086,6 +2086,11 @@ Sri Krishna was borne on by Garuda who with his wings struck down elephants, inf
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+They in their distress retreated into the city and when he saw his army beaten and put to flight by Garuda, Naraka single-handed fought on in the field.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2116,11 +2121,6 @@ Sri Krishna was borne on by Garuda who with his wings struck down elephants, inf
 तुरङ्गमास्तुरगाः । तुरगोऽपि तुरङ्गश्च तुरङ्गम इतीष्यत इति त्रिरूपकोशः । गतासवा निष्प्राणाः ॥ ३ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-They in their distress retreated into the city and when he saw his army beaten and put to flight by Garuda, Naraka single-handed fought on in the field.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2130,6 +2130,23 @@ They in their distress retreated into the city and when he saw his army beaten a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With his Sakti Bhauma struck him (Garuda) from whose body even Vajrayudha was thrown back [like Indra striking a hill with his vajra] and struck with it Garuda who remained unshaken like an elephant struck with a garland of flowers.
+
+[1. As Naraka fought on, O great king, nothing was ever so little shaken. So he took up his bow and showered volleys of arrows on Krishna, who, with His own, cut down all of them.
+
+2. Then perceiving that Naraka was trying to set up and discharge Ardhachandra from his bow, Kesava cut it off when he was about to pull the string.
+
+3. Then Dhara's son (Naraka) took up his heavy mace of hard iron, which Madhusudhana cut to pieces with a shaft sharp like knife.
+
+4. Then again, Bhauma, capable of crushing his enemies' strength, lifted his keen-edged axe and dashed it against Vishnu, which Sridhara (Krishna) cut with His sword.
+
+5. Then Naraka, the vanquisher of enemies discharged at Krishna seventy-five Tomaras and roared like a lion.
+
+6. With a single arrow and simultaneously Kesava cut off all the Tomaras and it was a most wonderful feet].
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2217,23 +2234,6 @@ They in their distress retreated into the city and when he saw his army beaten a
 आ समयदल्लि भगवान् श्रीकृष्णनु गरुडारूढनागिद्दनु हागू गरुडनू तन्न बलिष्ठवाद रॆक्कॆगळिन्द गजसैन्यवन्नु बडिदु कॊल्लुत्तिद्दनु. कॊक्किनिन्द कुक्कि, पञ्जगळिन्द, रॆक्कॆगळिन्द प्रहरिसुत्तिद्द एटुगळन्नु ताळलारदॆ आनॆगळॆल्लवू सङ्कटपडुत्ता, किरिचिकॊळ्ळुत्ता युद्धभूमियिन्द ओडि होगि नगरवन्नु हॊक्कवु. आग भौमासुरनु ऒब्बण्टिगनागि कादाडुत्तिद्दनु. गरुडन एटुगळिन्द पीडितवागि तन्न सेनॆयु ओडुत्तिरुवुदन्नु कण्डु नरकनु व्रजायुधवन्नू विलगॊळिसिद भारी शक्तियॊन्दन्नु गरुडन मेलॆ प्रयोगिसिदनु. आदरॆ आ शक्तियिन्द गरुडनु स्वल्पवू विचलितनागदॆ यारादरू आनॆयन्नु हूविन हारदिन्द हॊडॆदन्तॆ निश्चलनागिद्दनु. ॥18-20॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With his Sakti Bhauma struck him (Garuda) from whose body even Vajrayudha was thrown back [like Indra striking a hill with his vajra] and struck with it Garuda who remained unshaken like an elephant struck with a garland of flowers.
-
-[1. As Naraka fought on, O great king, nothing was ever so little shaken. So he took up his bow and showered volleys of arrows on Krishna, who, with His own, cut down all of them.
-
-2. Then perceiving that Naraka was trying to set up and discharge Ardhachandra from his bow, Kesava cut it off when he was about to pull the string.
-
-3. Then Dhara's son (Naraka) took up his heavy mace of hard iron, which Madhusudhana cut to pieces with a shaft sharp like knife.
-
-4. Then again, Bhauma, capable of crushing his enemies' strength, lifted his keen-edged axe and dashed it against Vishnu, which Sridhara (Krishna) cut with His sword.
-
-5. Then Naraka, the vanquisher of enemies discharged at Krishna seventy-five Tomaras and roared like a lion.
-
-6. With a single arrow and simultaneously Kesava cut off all the Tomaras and it was a most wonderful feet].
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2244,6 +2244,11 @@ With his Sakti Bhauma struck him (Garuda) from whose body even Vajrayudha was th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+His previous attempt having failed, Bhauma snatched up Sula to strike at Achyuta: but before he discharged it, Hari cut off with His keen-edged Chakra the head of Naraka who was seated on the elephant.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2356,11 +2361,6 @@ According to Śrīla Viśvanātha Cakravartī, as Bhauma raised his invincible t
 तानु प्रयोगिसिद आयुधगळॆल्लवू व्यर्थवागि होगुत्तिरलु अतिक्रुद्धवाद नरकासुरनु श्रीकृष्णनन्नु कॊन्दुहाकलु ऒन्दु त्रिशूलवन्नु ऎत्तिकॊण्डनु. आदरॆ अदन्नु प्रयोगिस बेकॆन्नुष्टरल्लि भगवान् श्रीकृष्णनु खड्गदन्तॆ हरितवागिद्द अञ्चुळ्ळ चक्रायुधदिन्द गजारूढनाद भौमासुरन तलॆयन्नु कत्तरिसिहाकिदनु. ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-His previous attempt having failed, Bhauma snatched up Sula to strike at Achyuta: but before he discharged it, Hari cut off with His keen-edged Chakra the head of Naraka who was seated on the elephant.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2372,6 +2372,11 @@ His previous attempt having failed, Bhauma snatched up Sula to strike at Achyuta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Falling on the ground his head shone brilliant with the ear-rings and the beautiful crown. "Ha, Ha," "well done" shouted out sages: and the great celestials showered flowers on Mukunda and praised Him. 1. On the fall of Naraka, the great Daitya, invited by the great citizens and accompanied by celestial ranks and rulers of the cardinal points, Krishna with His queen entered the city of Pragjyotisha to have a look at it. 2. The foremost one among Yadus saw there the wonder of a hill of precious jewels, and the most charming Umbrella of Varuna, dripping with water, O Bharata. 3. To Indra Krishna sent the hill of jewels and the umbrella to Varuna, through the Daitya servants. 4. Having given them leave to depart, the Lord of the Universe went alone into Naraka's palace which was like unto that of Indra.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2471,11 +2476,6 @@ His previous attempt having failed, Bhauma snatched up Sula to strike at Achyuta
 सुन्दरवाद किरीट कुण्डलगळिन्द हॊळॆयुत्तिद्द अवन शिरस्सु नॆलक्कॆ उरुळितु. अदन्नु नोडिद नरकासुरन सम्बन्धिगळु अय्यो! नम्म गति एनु? ऎन्दु किरुचिकॊण्डरु. ऋषि-मुनिगळु साधु! साधु! ऎन्दु श्रीकृष्णनन्नु प्रशंसिसिदरु. देवतॆगळु अवन मेलॆ पुष्पवृष्टियन्नु गरॆयुत्ता स्तुतिसतॊडगिदरु. ॥22॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Falling on the ground his head shone brilliant with the ear-rings and the beautiful crown. "Ha, Ha," "well done" shouted out sages: and the great celestials showered flowers on Mukunda and praised Him. 1. On the fall of Naraka, the great Daitya, invited by the great citizens and accompanied by celestial ranks and rulers of the cardinal points, Krishna with His queen entered the city of Pragjyotisha to have a look at it. 2. The foremost one among Yadus saw there the wonder of a hill of precious jewels, and the most charming Umbrella of Varuna, dripping with water, O Bharata. 3. To Indra Krishna sent the hill of jewels and the umbrella to Varuna, through the Daitya servants. 4. Having given them leave to depart, the Lord of the Universe went alone into Naraka's palace which was like unto that of Indra.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2487,6 +2487,11 @@ Falling on the ground his head shone brilliant with the ear-rings and the beauti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then Naraka's mother Bhu (Dhara) waited upon Krishna, delivered the two ear-rings of brilliant jewels, chased in Jambunada gold of purest carat and also a Vaijayanti, a Vanamala, the umbrella of Varuna and a great jewel. (D. and introduced to Him her gradson, the warrior Bhagadatta).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2599,11 +2604,6 @@ Falling on the ground his head shone brilliant with the ear-rings and the beauti
 बळिक नरकासुरन तायियाद भूदेवियु श्रीकृष्णन बळिगॆ बन्दु अवन कॊरळिगॆ वैजयन्तियॊन्दिगॆ वनमालॆयन्नु तॊडिसिदळु मत्तु पुटक्कॆ हाकिद बङ्गारदिन्दलू श्रेष्ठवाद रत्नगळिन्दलू बॆळगुत्तिद्द अदितिय कुण्डलगळन्नु भगवन्तनिगॆ नीडिदळु. जॊतॆगॆ वरुणन छत्रवन्नू ऒन्दु महामणियन्नु अर्पिसिदळु. ॥23॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then Naraka's mother Bhu (Dhara) waited upon Krishna, delivered the two ear-rings of brilliant jewels, chased in Jambunada gold of purest carat and also a Vaijayanti, a Vanamala, the umbrella of Varuna and a great jewel. (D. and introduced to Him her gradson, the warrior Bhagadatta).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2613,6 +2613,11 @@ Then Naraka's mother Bhu (Dhara) waited upon Krishna, delivered the two ear-ring
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O king, with an intensely devout heart and joined hands the goddess Bhu bowed and offered her prayers to the Lord of the Universe worshipped by the highest gods.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2687,11 +2692,6 @@ Then Naraka's mother Bhu (Dhara) waited upon Krishna, delivered the two ear-ring
 राजेन्द्रने! बळिक भूदेवियु देवश्रेष्ठरिन्द अर्चिसल्पडुत्तिद्द विश्वेशनाद भगवान् श्रीकृष्णनिगॆ प्रणामगैदु, कैजोडिसिकॊण्डु भक्तिभावदिन्द तुम्बिद हृदयदिन्द स्तुतिसतॊडगिदळु. ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O king, with an intensely devout heart and joined hands the goddess Bhu bowed and offered her prayers to the Lord of the Universe worshipped by the highest gods.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -2709,6 +2709,11 @@ O king, with an intensely devout heart and joined hands the goddess Bhu bowed an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The deity Bhudevi said:— I bow to Thee, O Supreme Ruler, God of gods, O weilder of Sankha, Chakra and Gada. Salutation to Thee, O Paramatman that assumest at Thy will many forms to grant the prayers of Thy devotees.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2811,11 +2816,6 @@ _________________
 पृथिविदेवियु हेळिदळु — शङ्खचक्रगदाधरने! देवदेवेश्वरने! नानु निनगॆ नमस्करिसुत्तेनॆ. परमात्मने! नीनु निन्न भक्तर इच्छॆयन्नु पूर्णगॊळिसलु अदक्कनुसारवागि रूपगळन्नु हॊन्दुवन्तह निनगॆ नमस्करिसुत्तेनॆ. ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The deity Bhudevi said:— I bow to Thee, O Supreme Ruler, God of gods, O weilder of Sankha, Chakra and Gada. Salutation to Thee, O Paramatman that assumest at Thy will many forms to grant the prayers of Thy devotees.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2825,6 +2825,11 @@ The deity Bhudevi said:— I bow to Thee, O Supreme Ruler, God of gods, O weilde
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 26–27)</summary>
+
+Salutation to One that has a lotus in His navel! salutation to the One whose feet are like unto lotus, salutation to Thee that art the almighty Lord Vasudeva, Vishnu of lotus—eyes and lotus feet, the Perfect Person, the First Cause and salutation to Thee, perfect in wisdom.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2917,11 +2922,6 @@ We may also note that although Kuntī’s prayer occurs early in the *Bhāgavata
 
 प्रभुवे! निन्न नाभियिन्द कमलवु प्रकटवागिदॆ. नीनु कमलद मालॆयन्नु धरिसिरुवॆ. निन्न नेत्रगळु कमलदन्तॆ अरळि शान्तिदायकगळागिवॆ. निन्न चरणगळु कमलदन्तॆ सुकोमल मत्तु भक्तर हृदयगळन्नु शीतलगॊळिसुवन्तहुवुगळु. अन्तह निनगॆ पदे-पदे नमस्करिसुत्तेनॆ. ॥26॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 26–27)</summary>
-
-Salutation to One that has a lotus in His navel! salutation to the One whose feet are like unto lotus, salutation to Thee that art the almighty Lord Vasudeva, Vishnu of lotus—eyes and lotus feet, the Perfect Person, the First Cause and salutation to Thee, perfect in wisdom.
 </details>
 </details>
 
@@ -3045,6 +3045,11 @@ Salutation to One that has a lotus in His navel! salutation to the One whose fee
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Salutation to Thee that art the Unborn, creator of this world, that art perfect, One of infinite powers, O Antaryamin of the great and small, the Master of all creatures, O Paramatman, salutation to Thee.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अजाय जनयित्रेऽस्य ब्रह्मणेऽनन्तशक्तये।  
@@ -3102,11 +3107,6 @@ Salutation to One that has a lotus in His navel! salutation to the One whose fee
 नीनु जन्मरहित नादरू ई जगत्तिगॆ जन्मदातनागिरुवॆ. नीने अनन्त शक्तिगळिगॆ आश्रयनाद परब्रह्मनागिरुवॆ. जगत्तिनल्लिरुव कार्य कारणरूपगळू, चराचरगळॆल्लवू निन्न स्वरूपवे आगिदॆ. परमात्मने! निनगॆ पुनः पुनः नमस्कारगळु. ॥28॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Salutation to Thee that art the Unborn, creator of this world, that art perfect, One of infinite powers, O Antaryamin of the great and small, the Master of all creatures, O Paramatman, salutation to Thee.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3118,6 +3118,11 @@ Salutation to Thee that art the Unborn, creator of this world, that art perfect,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 29–30)</summary>
+
+When Thou choosest to create, Thou supportest the vehement Rajoguna and Tamoguna for destruction. But Thou art not affected by either of them; and for the maintenance of the world Thou supportest the quality of Satva, O Lord of the Universe. Though different, Thou art Time, the Principle of matter and the Perfect Person, Water, Earth, air, the Sky, the objects of sense, Ahankara, Mahat, the whole world of mobile and immobile creatures, but with regard to Thee that art without a second, O Almighty One, this is mere illusion. [When I was, O Lord, lifted by Thee assuming the form of a boar, this son was born of me at Thy touch; so he was given to me by Thyself and by Thyself he has been now struck down].
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3222,11 +3227,6 @@ The word *utkaṭam* indicates that when a particular function is being carried 
 
 प्रभुवे! नीनु जगत्तन्नु सृष्टिमाडलु इच्छिसिदाग उत्कटवाद रजोगुणवन्नु, अदन्नु प्रळय माडलु बयसिदाग तमोगुणवन्नु हागू अदन्नु पालिसलु बयसिदाग सत्वगुणवन्नु स्वीकरिसुवॆ. आदरॆ इदॆल्लवन्नू माडियू नीनु गुणगळिन्द लिप्तनागुवुदिल्ल. जगत्पतिये! नीनु साक्षात् प्रकृति, पुरुष मत्तु ऎरडर संयोग-वियोगगळिगॆ कारणवाद कालस्वरूपनू आगिरुवॆ; अवुगळिन्द बेरॆयू आगिरुवॆ. ॥29॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 29–30)</summary>
-
-When Thou choosest to create, Thou supportest the vehement Rajoguna and Tamoguna for destruction. But Thou art not affected by either of them; and for the maintenance of the world Thou supportest the quality of Satva, O Lord of the Universe. Though different, Thou art Time, the Principle of matter and the Perfect Person, Water, Earth, air, the Sky, the objects of sense, Ahankara, Mahat, the whole world of mobile and immobile creatures, but with regard to Thee that art without a second, O Almighty One, this is mere illusion. [When I was, O Lord, lifted by Thee assuming the form of a boar, this son was born of me at Thy touch; so he was given to me by Thyself and by Thyself he has been now struck down].
 </details>
 </details>
 
@@ -3370,6 +3370,11 @@ This entire transcendental science is clearly and rationally explained in the *�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Here is his son and he has in fear sought Thy lotus-like feet, O Lord that removest the affliction of Thy refugees; therefore may Thou protect him and place on his head Thy lotus-like hand that removes all impurity!
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्यात्मजोऽयं तव पादपङ्कजं भीतः प्रपन्नार्तिह[^m68]रोपसादितः[^m68]।  
@@ -3478,11 +3483,6 @@ Here the earth-goddess seeks protection for her grandson, who has been frightene
 शरणागत भयभञ्जननाद प्रभुवे! नन्न पुत्रनाद भौमासुरन मग भगदत्तनु अत्यन्त भयगॊण्डिरुवनु. नानु इवनन्नु निन्न चरणारविन्दगळ आश्रयवन्नु बेडलु करॆतन्दिरुवॆनु. प्रभो! नीनु इवनन्नु रक्षिसु मत्तु समस्त जगत्तिन पाप-तापगळन्नु नाशगॊळिसुवन्तह निन्न करकमलवन्नु इवन तलॆय मेलॆ इरिसु. ॥31॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Here is his son and he has in fear sought Thy lotus-like feet, O Lord that removest the affliction of Thy refugees; therefore may Thou protect him and place on his head Thy lotus-like hand that removes all impurity!
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -3497,6 +3497,13 @@ Here is his son and he has in fear sought Thy lotus-like feet, O Lord that remov
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Thus (worshipped) prayed to in prayerful words, by the goddess Bhu, humble in devotion, the Almighty Lord promised protection and entered into Bhauma's mansion rich in every respect.
+
+[1. Having appointed him ruler of his heriditary kingdom and restored its ministers to their places, Hari visited the series of apartments in the harem of Narakasura].
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3610,13 +3617,6 @@ Here is his son and he has in fear sought Thy lotus-like feet, O Lord that remov
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! भूदेवियु भक्तिभावदिन्द, विनम्रळागि हीगॆ भगवान् श्रीकृष्णनन्नु प्रार्थिसिदाग अवनु भगदत्तनिगॆ अभय दानवन्नु इत्तु भौमासुरन समस्त सम्पत्समृद्धवाद अरमनॆयन्नु प्रवेशिदनु. ॥32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— Thus (worshipped) prayed to in prayerful words, by the goddess Bhu, humble in devotion, the Almighty Lord promised protection and entered into Bhauma's mansion rich in every respect.
-
-[1. Having appointed him ruler of his heriditary kingdom and restored its ministers to their places, Hari visited the series of apartments in the harem of Narakasura].
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3626,6 +3626,11 @@ Sri Suka said:— Thus (worshipped) prayed to in prayerful words, by the goddess
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+There he found sixteen thousand noble princesses captured by Narakasura in his successful expeditions against other kings.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3749,11 +3754,6 @@ rurodha nija-mandire*
 भगवन्तनु अल्लिगॆ होगि नोडिदनु - भौमासुरनु बलात्कारवागि राजरिन्द हदिनारु साविर राजकुमारियरन्नु अपहरिसि तन्नल्लि इट्टुकॊण्डिद्दनु. ॥33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-There he found sixteen thousand noble princesses captured by Narakasura in his successful expeditions against other kings.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3763,6 +3763,11 @@ There he found sixteen thousand noble princesses captured by Narakasura in his s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+(Seeing Krishna that entered), all the women in the prime of youth, well adorned aud of charming build) were, O king, fascinated at the sight of the great hero and mentally chose for their beloved consort the personage whom Providence brought to them.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3862,11 +3867,6 @@ _________________
 अन्तःपुरवन्नु प्रवेशिसिद नरश्रेष्ठनाद भगवान् श्रीकृष्णनन्नु नोडिदाग आ राजकुमारियरु मोहितरागि भगवन्तन अहैतुकवाद दयॆ मत्तु तम्म सौभाग्यवॆन्दे भाविसि मनस्सिनल्लिये अवनन्नु परमप्रियतम पतिय रूपदल्लि वरिसिदरु. ॥34॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-(Seeing Krishna that entered), all the women in the prime of youth, well adorned aud of charming build) were, O king, fascinated at the sight of the great hero and mentally chose for their beloved consort the personage whom Providence brought to them.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3876,6 +3876,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+They all severally found one support to their heart in their devout passion for Krishna. “May He be only my consort, let the Maker approve of my choice”.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3919,11 +3924,6 @@ _________________
 आ राजकुमारियरल्लि प्रतियॊब्बळू बेरॆ-बेरॆयागि - ‘ई श्रीकृष्णने ननगॆ पतियागलि हागू विधातनु नन्न ई अभिलाषॆयन्नु पूर्णगॊळिसलि’ ऎन्दु मनस्सिनल्लॆ निश्चयिसि, अवरु प्रेमभावदिन्द तम्म हृदयगळन्नु भगवन्तनिगॆ अर्पिसिबिट्टरु. ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-They all severally found one support to their heart in their devout passion for Krishna. “May He be only my consort, let the Maker approve of my choice”.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3933,6 +3933,11 @@ They all severally found one support to their heart in their devout passion for 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Krishna sent to Dwaraka all those women, provided with clean (fine) dress after bath, in palanquins, as also the great treasures, chariots and horses and immense cash, gold and silver [loaded on donkeys and camels].
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3996,11 +4001,6 @@ They all severally found one support to their heart in their devout passion for 
 श्रीकृष्णनु अवरॆल्लरिगॆ अभयवन्नित्तनु. सुन्दरवाद वस्त्राभरणगळिन्द समलङ्कृतॆयरागिद्द आ राजकुमारियरन्नु पल्लक्किगळल्लि कुळ्ळिरिसि द्वारकॆगॆ कळिसिकॊट्टनु. जॊतॆगॆ नराकुसरनल्लिद्द अतुलवाद भण्डारवन्नु, रथाश्वगळन्नू, ऐश्वर्यवन्नू द्वारकॆगॆ कळिसिदनु. ॥36॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Krishna sent to Dwaraka all those women, provided with clean (fine) dress after bath, in palanquins, as also the great treasures, chariots and horses and immense cash, gold and silver [loaded on donkeys and camels].
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4010,6 +4010,11 @@ Krishna sent to Dwaraka all those women, provided with clean (fine) dress after 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Also sixty-four white elephants of great strength, having four tusks and born of Iravata species, [having given but one called Suprateeka to Bhagadatta, the rest he sent to Dwaraka].
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4320,11 +4325,6 @@ Krishna sent to Dwaraka all those women, provided with clean (fine) dress after 
 ऐरावतद वंशदल्लि हुट्टिद, अत्यन्त वेगवुळ्ळ, नाल्कु नाल्कु दन्तगळुळ्ळ बिळिय बण्णद अरवत्तनाल्कु आनॆगळन्नु भगवन्तनु अल्लिन्द द्वारकॆगॆ कळिसिदनु. ॥37॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Also sixty-four white elephants of great strength, having four tusks and born of Iravata species, [having given but one called Suprateeka to Bhagadatta, the rest he sent to Dwaraka].
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4334,6 +4334,11 @@ Also sixty-four white elephants of great strength, having four tusks and born of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 38–39)</summary>
+
+The Lord repaired to the court of the great Indra in Swarga and gave the two ear-rings to Aditi and was worshipped by the Ruler of the gods and his queen. Desired by His Consort, (Satyabhama) that beloved Lord pulled out the Parijata tree, placed it on Garuda, routed out Indra and other celestials and brought it down to His city (on earth).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4365,11 +4370,6 @@ _________________
 
 अनन्तर भगवान् श्रीकृष्णनु सत्यभामॆयॊन्दिगॆ अमरावतियल्लिद्द देवेन्द्रन अरमनॆगॆ होदनु. अल्लि इन्द्रनु तन्न पत्नियाद शचिदेवियॊडनॆ सत्यभामॆयन्नू, भगवान् श्रीकृष्णनन्नु यथोचितवागि पूजिसिदनु. बळिक भगवन्तनु अदितिय कुण्डलगळन्नु अवनिगॆ कॊट्टनु. ॥38॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 38–39)</summary>
-
-The Lord repaired to the court of the great Indra in Swarga and gave the two ear-rings to Aditi and was worshipped by the Ruler of the gods and his queen. Desired by His Consort, (Satyabhama) that beloved Lord pulled out the Parijata tree, placed it on Garuda, routed out Indra and other celestials and brought it down to His city (on earth).
 </details>
 </details>
 
@@ -4523,6 +4523,11 @@ The Lord repaired to the court of the great Indra in Swarga and gave the two ear
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+It was brought and planted to adorn the garden attached to Satyabhama’s mansion; from Swarga bees followed the tree, thirsting after its fragrant honey.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4687,11 +4692,6 @@ The Lord repaired to the court of the great Indra in Swarga and gave the two ear
 भगवन्तनु अदन्नु सत्यभामॆय अरमनॆय हूदोटदल्लि नॆट्टनु. इदरिन्द आ उद्यानद शोभॆयु इन्नू हॆच्चायितु. कल्पवृक्षदॊन्दिगॆ अदर हूगळ मत्तु मकरन्दद लोभिगळाद दुम्बिगळु स्वर्गदिन्द द्वारकॆगॆ बन्दुबिट्टवु. ॥40॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-It was brought and planted to adorn the garden attached to Satyabhama’s mansion; from Swarga bees followed the tree, thirsting after its fragrant honey.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4703,6 +4703,11 @@ It was brought and planted to adorn the garden attached to Satyabhama’s mansio
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Indra who had once repeatedly bowed to the feet of Krishna touching them with his crown and begged of Him for the accomplishment of his purpose, now accomplished of his purpose he quarrelled with Him! Pity! Even in the gods overpowering is the passion of anger; fie upon the lordly fortune.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4794,11 +4799,6 @@ It is well known that material wealth and power tend to produce arrogance, and t
 परीक्षितने! इन्द्रनु श्रीकृष्णनिन्द यावुदादरू कॆलसवागबेकादाग अवनु तलॆयन्नु तग्गिसि किरीटद तुदियिन्द श्रीकृष्णन चरणगळन्नु स्पर्शिसि अवनल्लि भिक्षॆ बेडिद्दनु. आदरॆ कॆलसवाद मेलॆ अवनु अदे श्रीकृष्णनल्लि युद्धवन्नु माडलु हिन्दु मुन्दु नोडलिल्ल. निजवागि नोडिदरॆ ई देवतॆगळू कूड भारी तमोगुणिगळु स्वार्थिगळु मत्तु अवरल्लिरुव दॊड्ड दोषवॆन्दरॆ धनाढ्यतॆ. इन्तह धनाढ्यतॆगॆ धिक्कारविरलि. ॥41॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Indra who had once repeatedly bowed to the feet of Krishna touching them with his crown and begged of Him for the accomplishment of his purpose, now accomplished of his purpose he quarrelled with Him! Pity! Even in the gods overpowering is the passion of anger; fie upon the lordly fortune.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4808,6 +4808,11 @@ Indra who had once repeatedly bowed to the feet of Krishna touching them with hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then, at one and the same auspicious hour the eternal and undecaying Lord married all those damsels in the due form in their several houses, assuming as many forms as they were.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4935,11 +4940,6 @@ When Lord Kṛṣṇa does things, He does them in style. So it is not astonishi
 अनन्तर भगवान् श्रीकृष्णनु ऒन्दे मुहूर्तदल्लि प्रत्येक-प्रत्येक भवनगळल्लि बेरॆ-बेरॆय राजकन्यॆयरिगॆ अभीष्टवाद अष्टू रूपगळन्नु धरिसिकॊण्डु ऒन्दे बारिगॆ हदिनारुसाविर कन्यॆयर पाणिग्रहण माडिदनु. सर्वशक्तनाद अविनाशि भगवन्तन विषयदल्लि आश्चर्यद मातेनिदॆ? ॥42॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then, at one and the same auspicious hour the eternal and undecaying Lord married all those damsels in the due form in their several houses, assuming as many forms as they were.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4951,6 +4951,15 @@ Then, at one and the same auspicious hour the eternal and undecaying Lord marrie
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In their houses, each of which appeared to excel every other, the Lord of incomprehensible activity was constantly present. He the Lord, ever perfect in His own blissfulness (glory), sported with the amsas of Lakshmi, behaving like an ordinary mortal, and doing the duties of a house-holder.
+
+[1. How could it be a matter for wonder that Hari was at the same time severally present with every one of the queens—Hari who grants the wishes of His devotees, who is of unlimited nature and One without a second?
+
+2. Krishna, the Supreme Ruler of Yogins, is seen even to-day by His devotees in and out and everywhere, in hundreds and thousands of forms.]
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5163,15 +5172,6 @@ sahasreṇa pṛthak pṛthak*
 परीक्षित्! भगवान‍्की पत्नियोंके अलग-अलग महलोंमें ऐसी दिव्य सामग्रियाँ भरी हुई थीं, जिनके बराबर जगत‍्में कहीं भी और कोई भी सामग्री नहीं है; फिर अधिककी तो बात ही क्या है। उन महलोंमें रहकर मति-गतिके परेकी लीला करनेवाले अविनाशी भगवान् श्रीकृष्ण अपने आत्मानन्दमें मग्न रहते हुए लक्ष्मीजीकी अंशस्वरूपा उन पत्नियोंके साथ ठीक वैसे ही विहार करते थे, जैसे कोई साधारण मनुष्य घर-गृहस्थीमें रहकर गृहस्थ-धर्मके अनुसार आचरण करता हो॥ ४३॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-In their houses, each of which appeared to excel every other, the Lord of incomprehensible activity was constantly present. He the Lord, ever perfect in His own blissfulness (glory), sported with the amsas of Lakshmi, behaving like an ordinary mortal, and doing the duties of a house-holder.
-
-[1. How could it be a matter for wonder that Hari was at the same time severally present with every one of the queens—Hari who grants the wishes of His devotees, who is of unlimited nature and One without a second?
-
-2. Krishna, the Supreme Ruler of Yogins, is seen even to-day by His devotees in and out and everywhere, in hundreds and thousands of forms.]
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5183,6 +5183,11 @@ In their houses, each of which appeared to excel every other, the Lord of incomp
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having thus attained the Lord of Lakshmi as their partner whose ways even Brahma and others do not make out, those women worshipped Him with joy that waxed every moment, with their affectionate and lovely smiles and looks, in their new relation and in their indistinct and hesitating expressions and deportment.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5276,11 +5281,6 @@ _________________
 भगवन्तन पत्नीयर बेरॆ-बेरॆ भवनगळल्लि जगत्तिनल्लि अदक्कॆ सरिसमानवाद यावुदे सामग्रिगळू ऎल्लियू, इल्लदिरुवन्तह दिव्य सामग्रिगळु तुम्बिद्दवु. आ अरमनॆगळल्लि इद्दुकॊण्डु मतिगॆ निलुकद लीलॆयन्नु तोरुव अविनाशि भगवान् श्रीकृष्णनु आत्मानन्ददल्लि मग्ननागिरुत्ता लक्ष्मीदेविय अंशरूपराद आ पत्नियरॊन्दिगॆ - साधारण गृहस्थनन्तॆ गृहस्थ धर्मक्कनुसार आचरणॆगळन्नु माडुत्ता विहरिसुत्तिद्दनु. ॥43॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having thus attained the Lord of Lakshmi as their partner whose ways even Brahma and others do not make out, those women worshipped Him with joy that waxed every moment, with their affectionate and lovely smiles and looks, in their new relation and in their indistinct and hesitating expressions and deportment.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5292,6 +5292,15 @@ Having thus attained the Lord of Lakshmi as their partner whose ways even Brahma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 45–46)</summary>
+
+By readily going forth to meet, offering seat and articles of worship, washing His feet, presenting betel-leaf, refreshing Him with fans, pigments of sandal and wreaths of flowers, combing His hair, arranging beds and for His baths and bringing presents, hundreds of servants-maid attentively rendered Him their services. Vijayadhwaja's 65. The episode of bringing of Parijata. 1. Sri Suka said:— Having slain the fierce Danava, Naraka, Krishna, the destroyer of Danavas, departed on the back of Garuda, from the city of Pragjyotisha, O king. 2. Passing through the sky to worship the mother of the gods He came to the city of the celestials, Satyabhama accompanying Him. 3. Nearing the gates of Swarga, Krishna blew His noble conch of sublime sound; on hearing it, the celestials came forth with the articles of worship (Arghya, Padya, etc.,) 4. Worshipped by the gods bent with devotion and relieved of fear, He entered the beautiful palace of Indra, the Ruler of the gods. 5. There Indra with Sachi worshipped Kesava offering jewels, ornaments excellent celestial pigments and flowers. 6. Then with His queen He repaired to the city of His mother Aditi; seeing her son coming up, she offered welcome to Achyuta. 7. Hari bowed to her; and in great affection she pronounced her benedictions and honoured Him, the foremost of Yadus, who had not been seen for a long time. 8. O son of Kuru race, Satyabhama also instructed by Krishna placed the ear-rings at the feet of her mother-in-law and bowed to her. 9. She embraced the daughter-in-law and was highly placed at the recovery of the lost ear-rings; with her eyes filled with tears of joy, Kasyapa's wife spoke thus: 10. "O auspicious one, by the virtue of my grace, believe it, never shall variance with thy beloved Lord, or deformity or old age be thy part. 11. Then having taken leave of her and also of the gods, Kesava mounted on Tarkshya (Garuda) with Satyabhama and journeyed on. 12. Borne on by Garuda of great strength and power, the Lord and His consort espied a wonderful garden called Nandana, sending forth charming fragrance, well watched and beloved of Indra. 13. Noticing that garden of divine smell and blossoms Satya took Krishna by the hand and said, "I long to go into this fine garden and sport about for a while, O Kesava." 14. Out of regard for her words, Krishna alighted from Garuda, and entered the garden guarded by Indra's servants. 15. & 16. There she saw the celestial trees resounding with the voice of blithesome bees, bent with the weight of fruits, and thickly covered over with flower-dust, with tender leaves gently waving before the breeze and attractive with the warbling of birds; there strolling about she noticed the great tree of Parijata. 17. On seeing it, she asked Krishna, her eyes bewildered with wonder, ‘What tree is this, O Lord? The most wonderful it is in all the worlds. 18. & 19. ‘Truly accomplished of all purposes are they who enjoy the fruits of this tree, its spacious bottom in all coral; its huge trunk is all silver, it is covered with foliage of Indraneela jewels, the dais round it is built of radiant Vaidurya; its flowers are rubies and its fruits are pearls of various sizes. 20. ‘Gomedhas are its ripe fruits—Diamonds adorn it as Kinjalka (filaments): hundreds of its branches are brilliant with emeralds. 21. ‘O Lord of the Universe, this tree has completely possessed my heart and this tree should be taken home, if I am beloved of Thee, O Lord. 22. ‘When they see me sitting in the shade of this tree, Thy other consorts, O faultless one, may think me the most beloved of Thee, O Achyuta.’ 23. Thus requested by Satya, His beloved consort, Krishna said, “O good one, this is a tree that should not be removed from Nandana garden.” 24. “Formerly, this came out of the sea of milk when churned by the gods and asuras: and it was then given to Indra by all the celestials who always subsist on its fruits. 25. “Disregarding my friend Indra, I should not take it away, this jewel among trees, O beautiful one, as I keep only to the path of righteousness. 26. “If the tree Parijata is taken, O beautiful one, terrible fighting is certain to ensue with the celestials who would have it only for themselves.” 27. & 28. Thus told by the Supreme Lord, Satyabhama again said,—“Why threaten me with hollow words, O Slayer of Kamsa, Sachi was not well-behaved and did not welcome and honour me when I visited; this tree is indeed the cause of it and she is also proud of the prowess of her husband.” 29. At any cost this tree Parijata must be taken away, O Achyuta, if I am Thy beloved one: if I am not, give it up then. 30. Thus importuned by Satya, Krishna, despising the guards there, pulled out the tree with the roots and placed it on Garuda. 31. Thereupon some of the guards resisted Govinda and some quickly ran to inform Indra of the occurrence. 32. “O Krishna, Krishna, this tree, held sacred by the immortals, should not be carried away: if Thou takest, Thou wilt at once reap the fruit thereof. 33. “With this tree, O Krishna, Thou wilt not reach Thy city:— presently Thou wilt see Indra at Thy back (heels), up with his weapons.” 34. Some guards quickly went up to Indra who was sitting in the company of Sachi, and said, O King:— 35. The guards said:— Neglecting all the guards (the gods), thy Queen Indrani as well as thyself, Krishna’s wife has taken away the great tree of Parijata. 36. She was distinctly told by us while offering resistance, but Hari’s beloved wife reproached us and took away the tree, elated with her Lord’s prowess. 37. Sri Suka said:—Thus hearing the very unpleasant intelligence Indra was enraged like a serpent beaten with a stick and, looking at Sachi beside him, he could not put up with that insult. 38. Indra issued public notice for the preparation of (rallying) his army, collected his soldiers, sent for the protectors of the world and set out at once:— 39. Mounted on Iravata of four tusks, the king of elephants, with Vajra in his hand, Indra proceeded, the celestials following him. 40. The god Vaisvanara [Agni] put on his strong armour, mounted his horse and with a terrible Sataghni, and a ladle like unto a tail, proceeded to the battle. 41. The powerful Yama, too, mounted on his buffaloe, took up his rod and, accompanied by Mrityukala and others, followed Indra, eager to fight. 42. Nirriti of great energy mounted his terrible vehicle borne by men, and endowed with long arms, with a sword in his hand, proceeded to the fight. 43. Varuna made haste, mounted his formidable crocodile, and with ropes and noose in his hand, followed Indra to the fight. 44. Putting on his armour, armed with Tomara, Vayu rode on the back of the antelope and followed Indra to fight with the weilder of Chakra.
+
+In his palanquin borne by four men, Kubera quickly proceeded with Mudgara for his weapon, eager to fight with Vishnu.
+
+Rudra mounted his huge Vrishabha (bull), with his keen-edged trident, uplifted, accompanied Indra with the large crowds of his Bhutas.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5423,14 +5432,5 @@ Having thus attained the Lord of Lakshmi as their partner whose ways even Brahma
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे  
 पारिजातहरणनरकवधो नामैकोनषष्टितमोऽध्यायः ॥59॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 45–46)</summary>
-
-By readily going forth to meet, offering seat and articles of worship, washing His feet, presenting betel-leaf, refreshing Him with fans, pigments of sandal and wreaths of flowers, combing His hair, arranging beds and for His baths and bringing presents, hundreds of servants-maid attentively rendered Him their services. Vijayadhwaja's 65. The episode of bringing of Parijata. 1. Sri Suka said:— Having slain the fierce Danava, Naraka, Krishna, the destroyer of Danavas, departed on the back of Garuda, from the city of Pragjyotisha, O king. 2. Passing through the sky to worship the mother of the gods He came to the city of the celestials, Satyabhama accompanying Him. 3. Nearing the gates of Swarga, Krishna blew His noble conch of sublime sound; on hearing it, the celestials came forth with the articles of worship (Arghya, Padya, etc.,) 4. Worshipped by the gods bent with devotion and relieved of fear, He entered the beautiful palace of Indra, the Ruler of the gods. 5. There Indra with Sachi worshipped Kesava offering jewels, ornaments excellent celestial pigments and flowers. 6. Then with His queen He repaired to the city of His mother Aditi; seeing her son coming up, she offered welcome to Achyuta. 7. Hari bowed to her; and in great affection she pronounced her benedictions and honoured Him, the foremost of Yadus, who had not been seen for a long time. 8. O son of Kuru race, Satyabhama also instructed by Krishna placed the ear-rings at the feet of her mother-in-law and bowed to her. 9. She embraced the daughter-in-law and was highly placed at the recovery of the lost ear-rings; with her eyes filled with tears of joy, Kasyapa's wife spoke thus: 10. "O auspicious one, by the virtue of my grace, believe it, never shall variance with thy beloved Lord, or deformity or old age be thy part. 11. Then having taken leave of her and also of the gods, Kesava mounted on Tarkshya (Garuda) with Satyabhama and journeyed on. 12. Borne on by Garuda of great strength and power, the Lord and His consort espied a wonderful garden called Nandana, sending forth charming fragrance, well watched and beloved of Indra. 13. Noticing that garden of divine smell and blossoms Satya took Krishna by the hand and said, "I long to go into this fine garden and sport about for a while, O Kesava." 14. Out of regard for her words, Krishna alighted from Garuda, and entered the garden guarded by Indra's servants. 15. & 16. There she saw the celestial trees resounding with the voice of blithesome bees, bent with the weight of fruits, and thickly covered over with flower-dust, with tender leaves gently waving before the breeze and attractive with the warbling of birds; there strolling about she noticed the great tree of Parijata. 17. On seeing it, she asked Krishna, her eyes bewildered with wonder, ‘What tree is this, O Lord? The most wonderful it is in all the worlds. 18. & 19. ‘Truly accomplished of all purposes are they who enjoy the fruits of this tree, its spacious bottom in all coral; its huge trunk is all silver, it is covered with foliage of Indraneela jewels, the dais round it is built of radiant Vaidurya; its flowers are rubies and its fruits are pearls of various sizes. 20. ‘Gomedhas are its ripe fruits—Diamonds adorn it as Kinjalka (filaments): hundreds of its branches are brilliant with emeralds. 21. ‘O Lord of the Universe, this tree has completely possessed my heart and this tree should be taken home, if I am beloved of Thee, O Lord. 22. ‘When they see me sitting in the shade of this tree, Thy other consorts, O faultless one, may think me the most beloved of Thee, O Achyuta.’ 23. Thus requested by Satya, His beloved consort, Krishna said, “O good one, this is a tree that should not be removed from Nandana garden.” 24. “Formerly, this came out of the sea of milk when churned by the gods and asuras: and it was then given to Indra by all the celestials who always subsist on its fruits. 25. “Disregarding my friend Indra, I should not take it away, this jewel among trees, O beautiful one, as I keep only to the path of righteousness. 26. “If the tree Parijata is taken, O beautiful one, terrible fighting is certain to ensue with the celestials who would have it only for themselves.” 27. & 28. Thus told by the Supreme Lord, Satyabhama again said,—“Why threaten me with hollow words, O Slayer of Kamsa, Sachi was not well-behaved and did not welcome and honour me when I visited; this tree is indeed the cause of it and she is also proud of the prowess of her husband.” 29. At any cost this tree Parijata must be taken away, O Achyuta, if I am Thy beloved one: if I am not, give it up then. 30. Thus importuned by Satya, Krishna, despising the guards there, pulled out the tree with the roots and placed it on Garuda. 31. Thereupon some of the guards resisted Govinda and some quickly ran to inform Indra of the occurrence. 32. “O Krishna, Krishna, this tree, held sacred by the immortals, should not be carried away: if Thou takest, Thou wilt at once reap the fruit thereof. 33. “With this tree, O Krishna, Thou wilt not reach Thy city:— presently Thou wilt see Indra at Thy back (heels), up with his weapons.” 34. Some guards quickly went up to Indra who was sitting in the company of Sachi, and said, O King:— 35. The guards said:— Neglecting all the guards (the gods), thy Queen Indrani as well as thyself, Krishna’s wife has taken away the great tree of Parijata. 36. She was distinctly told by us while offering resistance, but Hari’s beloved wife reproached us and took away the tree, elated with her Lord’s prowess. 37. Sri Suka said:—Thus hearing the very unpleasant intelligence Indra was enraged like a serpent beaten with a stick and, looking at Sachi beside him, he could not put up with that insult. 38. Indra issued public notice for the preparation of (rallying) his army, collected his soldiers, sent for the protectors of the world and set out at once:— 39. Mounted on Iravata of four tusks, the king of elephants, with Vajra in his hand, Indra proceeded, the celestials following him. 40. The god Vaisvanara [Agni] put on his strong armour, mounted his horse and with a terrible Sataghni, and a ladle like unto a tail, proceeded to the battle. 41. The powerful Yama, too, mounted on his buffaloe, took up his rod and, accompanied by Mrityukala and others, followed Indra, eager to fight. 42. Nirriti of great energy mounted his terrible vehicle borne by men, and endowed with long arms, with a sword in his hand, proceeded to the fight. 43. Varuna made haste, mounted his formidable crocodile, and with ropes and noose in his hand, followed Indra to the fight. 44. Putting on his armour, armed with Tomara, Vayu rode on the back of the antelope and followed Indra to fight with the weilder of Chakra.
-
-In his palanquin borne by four men, Kubera quickly proceeded with Mudgara for his weapon, eager to fight with Vishnu.
-
-Rudra mounted his huge Vrishabha (bull), with his keen-edged trident, uplifted, accompanied Indra with the large crowds of his Bhutas.
 </details>
 </details>

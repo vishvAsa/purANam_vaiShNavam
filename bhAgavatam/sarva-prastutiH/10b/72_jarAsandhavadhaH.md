@@ -51,6 +51,11 @@ Jarasandha's fall.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— On a certain day Yudhishtira was holding court in the hall (sabha), surrounded by sages, Brahmins, Kshtriyas, Vaisyas and his own brothers;
+</details>
+
 <details><summary>मूलम्</summary>
 
 एकदा तु सभामध्ये आस्थितो [^m1]मुनिभिर्वृतः[^m1]।  
@@ -120,11 +125,6 @@ Jarasandha's fall.
 **Śukadeva Gosvāmī said: One day, as King Yudhiṣṭhira sat in the royal assembly surrounded by eminent sages, brāhmaṇas, kṣatriyas and vaiśyas, and also by his brothers, spiritual masters, family elders, blood relations, in-laws and friends, he addressed Lord Kṛṣṇa as everyone listened.**
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— On a certain day Yudhishtira was holding court in the hall (sabha), surrounded by sages, Brahmins, Kshtriyas, Vaisyas and his own brothers;
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -134,6 +134,11 @@ Sri Suka said:— On a certain day Yudhishtira was holding court in the hall (sa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Also by preceptors, elders of the family, relations by birth and affinity: and all these attentively listening, addressing Krishna he said:—
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -196,11 +201,6 @@ _________________
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! ऒन्दुदिन युधिष्ठिर महाराजनु हलवारु मुनिगळिन्दलू ब्राह्मणरिन्दलू, क्षत्रियरिन्दलू, वैश्यरिन्दलू, भीमसेनने मॊदलाद सहोदररिन्दलू, आचार्यरिन्दलू, कुरुकुलद हिरियरिन्दलू, बन्धु बान्धवरिन्दलू कूडिकॊण्डु राजसभॆयल्लि कुळितिद्दनु. आग भगवान् श्रीकृष्णनन्नु सम्बोधिसुत्ता ऎल्लरॆदुरिगॆ इन्तॆन्दनु - ॥1-2॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Also by preceptors, elders of the family, relations by birth and affinity: and all these attentively listening, addressing Krishna he said:—
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -215,6 +215,11 @@ Also by preceptors, elders of the family, relations by birth and affinity: and a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Yudhishtira said:— O Govinda, O Lord, I wish to worship Thine own forms by means of Rajasuya, the noblest of all sacrifices: mayest Thou be pleased to enable us to perform it!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -332,11 +337,6 @@ Also by preceptors, elders of the family, relations by birth and affinity: and a
 धर्मराज युधिष्ठिरनु हेळिदनु — गोविन्द! सर्वश्रेष्ठ राजसूययागद मूलक निन्नन्नु मत्तु निन्न परमपावन विभूतिस्वरूपराद देवतॆगळन्नु पूजिसलु नानु बयसिद्देनॆ. प्रभो! कृपॆमाडि नन्न ई सङ्कल्पवन्नु नडॆसिकॊडबेकु. ॥3॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Yudhishtira said:— O Govinda, O Lord, I wish to worship Thine own forms by means of Rajasuya, the noblest of all sacrifices: mayest Thou be pleased to enable us to perform it!
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -348,6 +348,11 @@ Yudhishtira said:— O Govinda, O Lord, I wish to worship Thine own forms by mea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Only those attain release from Samsara who, being pious, (men of good spirit), O Kamalanabha, constantly worship and contemplate Thy feet (lit. sandals) that destroy all evil; they also obtain all other blessings if they wish for them, O supreme Ruler, but not others. 5. 'Therefore, O God of gods, let this world directly realise here the supreme virtue of worshipping Thy lotus-like feet: be pleased also, O Lord, to make evident to both Kurus and Srinjayas the result, which is reaped severally by those that worship Thee and by those that do not.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -481,11 +486,6 @@ Yudhishtira said:— O Govinda, O Lord, I wish to worship Thine own forms by mea
 
 पद्मनाभने! निन्न चरणकमलगळ पादुकॆगळु समस्त अमङ्गळगळन्नु नाशमाडुवन्तहुगळु. निरन्तरवागि अवन्नु सेविसुववरु, ध्यानिसुत्ता स्तुतिसुववरे निजवाद पवित्रात्मरु. अवरु जन्म-मृत्युविन चक्रदिन्द बिडुगडॆ हॊन्दुवरु. अवरु ऒन्दु वेळॆ सांसारिक विषयगळन्नु आशिसिदरू अवरिगॆ अवु दॊरॆयुत्तवॆ. आदरॆ निन्न चरणकमलगळल्लि शरणागदवरिगॆ मुक्तियु सिगुवुदिल्ल, सांसारिक भोगगळू सिगुवुदिल्ल. ॥4॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Only those attain release from Samsara who, being pious, (men of good spirit), O Kamalanabha, constantly worship and contemplate Thy feet (lit. sandals) that destroy all evil; they also obtain all other blessings if they wish for them, O supreme Ruler, but not others. 5. 'Therefore, O God of gods, let this world directly realise here the supreme virtue of worshipping Thy lotus-like feet: be pleased also, O Lord, to make evident to both Kurus and Srinjayas the result, which is reaped severally by those that worship Thee and by those that do not.
 </details>
 </details>
 
@@ -627,6 +627,11 @@ Here we clearly see the heart of a preacher. The great devotee Yudhiṣṭhira M
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+'The thought of difference as "Mine" and "not mine," cannot be predicated of Thee, the Perfect and Supreme Being, the Antaryamin of all, to whom everything is equal, and enjoyest eternally Thine own essential blissfulness. But Thy grace is or is not gained by those who worship Thee and their success is commensurate with their worship as is the case with the celestial tree, Kalpa, and there is no failure of this law.
+</details>
+
 <details><summary>मूलम्</summary>
 
 न ब्रह्मणः स्वपरभेदमतिस्तव स्यात्  
@@ -754,11 +759,6 @@ Here we clearly see the heart of a preacher. The great devotee Yudhiṣṭhira M
 प्रभुवे! नीनु ऎल्लर आत्मनू, समदर्शियू, आत्मानन्दद साक्षात्कारनू, परब्रह्मनू आगिरुवॆ. ‘इदु नन्नदु, इदु पररद्दु; इवनु नन्नवनु इवनु परकीयनु’ ऎम्ब भेद भाववु निन्नल्लिल्ल. हीगिद्दरू कल्पवृक्षवन्नु सेविसुववरिगॆ तम्म भावनॆगॆ अनुसारवागि सकल वस्तुगळु, फलगळु सिगवन्तॆ दॊरॆयुत्तवॆ. आ फलदल्लि इरुव न्यूनाधिक्यवु अवरवर सेवॆगॆ अनुरूपवागिये इरुवुदु. इदरिन्द निन्नल्लि विषमतॆ, निर्दयतॆ मुन्ताद दोषगळु उण्टागुवुदिल्ल. ॥6॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-'The thought of difference as "Mine" and "not mine," cannot be predicated of Thee, the Perfect and Supreme Being, the Antaryamin of all, to whom everything is equal, and enjoyest eternally Thine own essential blissfulness. But Thy grace is or is not gained by those who worship Thee and their success is commensurate with their worship as is the case with the celestial tree, Kalpa, and there is no failure of this law.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -773,6 +773,11 @@ Here we clearly see the heart of a preacher. The great devotee Yudhiṣṭhira M
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord said:— 'O king, destroyer of enemies, excellent is thy conviction and by this thy happy reputation will be known in all the worlds.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -876,11 +881,6 @@ Lord Kṛṣṇa here concurs with King Yudhiṣṭhira’s decision that the R�
 भगवान् श्रीकृष्णनु हेळिदनु — शत्रुविजयियाद युधिष्ठिरने! राजसूयज्ञमाडुव निन्न निर्धारवु श्लाघ्यवागिदॆ. इदरिन्द निन्न मङ्गळमय कीर्तियु ऎल्ल लोकगळल्लियू हरडुवुदु. ॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord said:— 'O king, destroyer of enemies, excellent is thy conviction and by this thy happy reputation will be known in all the worlds.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -890,6 +890,11 @@ The Lord said:— 'O king, destroyer of enemies, excellent is thy conviction and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+'And (the performance of) this kingly sacrifice is worth attempting not only in our behalf, but also in behalf of Rishis, Pitris, the gods, friends and all creatures, O king.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -956,11 +961,6 @@ The Lord said:— 'O king, destroyer of enemies, excellent is thy conviction and
 राजने! निन्न ई महायज्ञवु ऋषिगळिगू, पितृगळिगू, देवतॆगळिगू, सुहृदरिगू नमगू मत्तु समस्त प्राणिगळिगू अभीष्टवे आगिदॆ. ॥8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-'And (the performance of) this kingly sacrifice is worth attempting not only in our behalf, but also in behalf of Rishis, Pitris, the gods, friends and all creatures, O king.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -970,6 +970,11 @@ The Lord said:— 'O king, destroyer of enemies, excellent is thy conviction and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+'Do thou conquer all the kings and bring the world under thy control, collect all the supplies and perform the great sacrifice.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1069,11 +1074,6 @@ The Lord said:— 'O king, destroyer of enemies, excellent is thy conviction and
 महाराज! भूमिय समस्त राजरन्नु गॆद्दुकॊण्डु, इडी पृथिवियन्नु वशपडिसिकॊण्डु, यज्ञोचितवाद समस्त सामग्रिगळन्नु ऒट्टुगूडिसिकॊण्डु मत्तॆ ई महा यज्ञानुष्ठानवन्नु माडु. ॥9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-'Do thou conquer all the kings and bring the world under thy control, collect all the supplies and perform the great sacrifice.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1083,6 +1083,11 @@ The Lord said:— 'O king, destroyer of enemies, excellent is thy conviction and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+'These are Thy worthy brothers, O king, born with the amsas of the deities that rule the world: I am at thy disposal being won over by thee that hast controlled thy senses; but I am not won by those that have not controlled them.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1196,11 +1201,6 @@ The Lord said:— 'O king, destroyer of enemies, excellent is thy conviction and
 धर्मरायने! निन्न नाल्कु तम्मन्दिरु वायु, इन्द्ररे मॊदलाद लोकपालर अंशदिन्द हुट्टिदवरु. अवरॆल्लरू महावीररागिद्दारॆ. नीनादरो महामनस्वियू, संयमियू आगिरुवॆ. नीवॆल्लरू निम्म सद्गुणगळिन्द नन्नन्नु वशपडिसिकॊण्डिरुविरि. इन्द्रियगळन्नू मनवन्नु संयमिसिकॊळ्ळदवरु नन्नन्नु वशपडिसिकॊळ्ळलाररु. ॥10॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-'These are Thy worthy brothers, O king, born with the amsas of the deities that rule the world: I am at thy disposal being won over by thee that hast controlled thy senses; but I am not won by those that have not controlled them.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1210,6 +1210,11 @@ The Lord said:— 'O king, destroyer of enemies, excellent is thy conviction and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Either by prowess, glory, wealth or other powers no one in the world, even a god he be, could discomfit that person who is devoted to Me: much less could an earthly creature do.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1316,11 +1321,6 @@ Here Lord Kṛṣṇa assures King Yudhiṣṭhira that he will have no problem 
 प्रपञ्चदल्लि दॊड्ड-दॊड्ड देवतॆगळू कूड तेज, यशस्सु, लक्ष्मी, सौन्दर्य, ऐश्वर्य मुन्तादवुगळ मूलक नन्न भक्तरन्नु तिरस्करिसलाररु. हागिरुवाग यारे राजनु अवन तिरस्कारवन्नु माडलु सम्भववे इल्ल. ॥11॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Either by prowess, glory, wealth or other powers no one in the world, even a god he be, could discomfit that person who is devoted to Me: much less could an earthly creature do.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -1335,6 +1335,11 @@ Either by prowess, glory, wealth or other powers no one in the world, even a god
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Yudhisḥtira was delighted to hear what the Almighty Lord kindly spoke, and with a face cheerful like the fresh-blown lotus, appointed his brothers highly imbued with Vishnu's energy for the conquest of the cardinal points.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1429,11 +1434,6 @@ Either by prowess, glory, wealth or other powers no one in the world, even a god
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! भगवन्तन मातन्नु केळि महाराज युधिष्ठिरन हृदय आनन्दतुन्दिलवायितु. अवन मुखवु प्रुल्लितवायितु. आग अवनु तन्न तम्मन्दिरन्नु दिग्विजयक्कागि कळिसिदनु. भगवान् श्रीकृष्णनु पाण्डवरल्लि तन्न शक्तियन्नु तुम्बि अत्यन्त प्रभावियन्नागिसिदनु. ॥12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— Yudhisḥtira was delighted to hear what the Almighty Lord kindly spoke, and with a face cheerful like the fresh-blown lotus, appointed his brothers highly imbued with Vishnu's energy for the conquest of the cardinal points.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1444,6 +1444,11 @@ Sri Suka said:— Yudhisḥtira was delighted to hear what the Almighty Lord kin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He ordered Sahadeva to go to the south with Srinjayas: Nakula to the west, Arjuna to the north, and Bhimasena with Matsyas, Kekayas, and Madrakas to the east.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1529,11 +1534,6 @@ Sri Suka said:— Yudhisḥtira was delighted to hear what the Almighty Lord kin
 धर्मराज युधिष्ठिरनु सृञ्जयवंशद वीररॊन्दिगॆ सहदेवनन्नु दक्षिण दिक्किगॆ दिग्विजयक्कागि कळिसिदनु. मत्स्यदेशदवीररॊन्दिगॆ नकुलनन्नु पश्चिमक्कू, केकय देशद वीररॊन्दिगॆ अर्जुनन्नु उत्तरक्कू, मद्रदेशद वीररॊन्दिगॆ भीमसेननन्नु दिग्विजयक्कागि पूर्व दिक्किगू कळिसिकॊट्टनु. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He ordered Sahadeva to go to the south with Srinjayas: Nakula to the west, Arjuna to the north, and Bhimasena with Matsyas, Kekayas, and Madrakas to the east.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1545,6 +1545,11 @@ He ordered Sahadeva to go to the south with Srinjayas: Nakula to the west, Arjun
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Those warriors, by dint of their prowess and strength, subdued the kings and brought from those directions extensive wealth to Ajatasatru preparing for the sacrifice, O king. 15. To king Yudhishtira who was concerned to hear of Jarasandha's being still unsubdued, Sri Hari, the First Cause, intimated the same expedient as Uddhava had pointed out.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1639,11 +1644,6 @@ He ordered Sahadeva to go to the south with Srinjayas: Nakula to the west, Arjun
 
 परीक्षितने! भीमसेनने मॊदलाद आ वीररु तम्म बल-पौरुषदिन्द ऎल्ल दिक्किन राजरन्नु गॆद्दुकॊण्डु, यज्ञ माडलु उद्युक्तनाद युधिष्ठिरनिगॆ अतुलवाद धनवन्नु तन्दु ऒप्पिसिदरु. ॥14॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Those warriors, by dint of their prowess and strength, subdued the kings and brought from those directions extensive wealth to Ajatasatru preparing for the sacrifice, O king. 15. To king Yudhishtira who was concerned to hear of Jarasandha's being still unsubdued, Sri Hari, the First Cause, intimated the same expedient as Uddhava had pointed out.
 </details>
 </details>
 
@@ -1800,6 +1800,11 @@ Those warriors, by dint of their prowess and strength, subdued the kings and bro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Bhimasena, Arjuna and Krishna, — these three put on the guise of brahmins, and proceeded to Girivraja where Brihadratha's son dwelt.
+</details>
+
 <details><summary>मूलम्</summary>
 
 भीमसेनोऽर्जुनः कृष्णो ब्रह्मलिङ्गधरास्त्रयः।  
@@ -1908,11 +1913,6 @@ Those warriors, by dint of their prowess and strength, subdued the kings and bro
 परीक्षितने! अनन्तर भीमसेन, अर्जुन मत्तु भगवान् श्रीकृष्ण हीगॆ मूवरू ब्राह्मणर वेषवन्नु धरिसि जरासन्धन राजधानियाद गिरिव्रजक्कॆ होदरु. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Bhimasena, Arjuna and Krishna, — these three put on the guise of brahmins, and proceeded to Girivraja where Brihadratha's son dwelt.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1922,6 +1922,11 @@ Bhimasena, Arjuna and Krishna, — these three put on the guise of brahmins, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+In his own palace, the three kshatriyas disguised as brahmins, met Jarasandha devoted to brahmins when engaged in the sacred duties of a house-holder and it was the hour for him to receive unexpected guests, and they made their request.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2024,11 +2029,6 @@ Bhimasena, Arjuna and Krishna, — these three put on the guise of brahmins, and
 जरासन्धनु ब्राह्मणर भक्तनागिद्दु, गृहस्थोचितवाद धर्मगळन्नु पालिसुववनागिद्दनु. श्रीकृष्णने मॊदलाद क्षत्रियवीररु ब्राह्मणर वेषगळन्नु धरिसि अतिथि-अभ्यागतर सत्कार समयदल्लि जरासन्धन बळिगॆ होगि अवनल्लि हीगॆ याचिसिदरु. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-In his own palace, the three kshatriyas disguised as brahmins, met Jarasandha devoted to brahmins when engaged in the sacred duties of a house-holder and it was the hour for him to receive unexpected guests, and they made their request.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2038,6 +2038,11 @@ In his own palace, the three kshatriyas disguised as brahmins, met Jarasandha de
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+They said, "O king, do thou know that we are unexpected guests come to thee (thy house) with a request and that, from a very great distance. Therefore give us that, may thou be blessed! which we desire.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2122,11 +2127,6 @@ In his own palace, the three kshatriyas disguised as brahmins, met Jarasandha de
 महाराज! निनगॆ मङ्गळवागलि. नावु मूवरू निम्म अतिथिगळागिद्दु, बहळ दूरदिन्द बन्दिद्देवॆ. निश्चयवागियू नावु निन्निन्द ऒन्दु विशेष प्रयोजनवन्नु पडॆयलु इल्लिगॆ बन्दिरुवॆवु. आदुदरिन्द नावु निन्निन्द अपेक्षिसुवुदन्नु नीनु अवश्यकवागि कॊडबेकु. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-They said, "O king, do thou know that we are unexpected guests come to thee (thy house) with a request and that, from a very great distance. Therefore give us that, may thou be blessed! which we desire.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2136,6 +2136,11 @@ They said, "O king, do thou know that we are unexpected guests come to thee (thy
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Is there anything unbearable to the patient and forgiving? Is there anything which the unrighteous would hesitate to do? What is it that the really liberal-minded persons would not part with? Who is a stranger or enemy to those that look upon all as equal?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2249,11 +2254,6 @@ Thus Śrī Kṛṣṇa and the Pāṇḍavas encouraged Jarāsandha to simply ag
 लोकदल्लि तितिक्षुगळिगॆ सैरिसलागदिरुवुदु यावुदिदॆ? दुष्टरु माडदिरुव अकार्य यावुदिदॆ? उदारिगळिगॆ कॊडदिरुव वस्तुवु यावुदिदॆ? समदर्शिगळिगॆ पररॆम्बुवरु यारिद्दारॆ? ॥19॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Is there anything unbearable to the patient and forgiving? Is there anything which the unrighteous would hesitate to do? What is it that the really liberal-minded persons would not part with? Who is a stranger or enemy to those that look upon all as equal?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2263,6 +2263,11 @@ Is there anything unbearable to the patient and forgiving? Is there anything whi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Whoever, being himself capable, does not by means of his mortal body gain a wide-spread and enduring name, praiseworthy in the eyes of the righteous, (he) is certainly fit to be censured and pitied.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2354,11 +2359,6 @@ Is there anything unbearable to the patient and forgiving? Is there anything whi
 याव मनुष्यनु तानु समर्थनागिद्दरू अनित्यवाद ई शरीरदिन्द सत्पुरुषरु हॊगळुवन्तह अविनाशियाद, शाश्वतवाद यशस्सन्नु सम्पादिसुवुदिल्लवो अवनन्नु ऎष्टु निन्दिसिदरू कडिमॆये. अवन जीवनवु अत्यन्त शोचनीयवागिदॆ. ॥20॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Whoever, being himself capable, does not by means of his mortal body gain a wide-spread and enduring name, praiseworthy in the eyes of the righteous, (he) is certainly fit to be censured and pitied.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2368,6 +2368,11 @@ Whoever, being himself capable, does not by means of his mortal body gain a wide
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Harischandra and Rantideva, Unchavritti, Sibi, Bali, the hunter, the pigeon, and many more have thus attained to permanent fame making the transient a means to it.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2457,11 +2462,6 @@ Here Lord Kṛṣṇa and the two Pāṇḍavas are pointing out to Jarāsandha 
 जरासन्धने! निनगॆ तिळिदिरुवन्तॆ हरिश्चन्द्र, रन्तिदेव, उञ्छवृत्तियिन्द जीविसुत्तिद्द मुद्गल, शिबि, बलि, व्याध मत्तु कोत मुन्ताद बहळष्टु जनरु अतिथिगळिगॆ तम्म सर्वस्ववन्नु कॊट्टु ई नाशयुक्तवाद शरीरद मूलक अविनाशी पदवन्नु पडॆदुकॊण्डिरुवरु. अदक्कागि नीनू नम्मन्नु निराशॆगॊळिसबेड. ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Harischandra and Rantideva, Unchavritti, Sibi, Bali, the hunter, the pigeon, and many more have thus attained to permanent fame making the transient a means to it.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -2476,6 +2476,11 @@ Harischandra and Rantideva, Unchavritti, Sibi, Bali, the hunter, the pigeon, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— From their tone, countenance and elbows bearing the scars of wounds caused by bowstrings, Jarasandha saw that they were really kshatriyas previously known to him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2562,11 +2567,6 @@ The *ācāryas* point out that Jarāsandha had seen Lord Kṛṣṇa, Bhīmasena
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! जरासन्धनु अवर मातिन ध्वनियन्नू, देहद आकृतियन्नू, बिल्लिन हॆदॆयन्नु बारि-बारिगू सॆळॆदु जड्डु कट्टिरुव अङ्गैयन्नु नोडि इवरु ब्राह्मणरागिरदॆ क्षत्रियरे आगिद्दारॆन्दू निश्चयिसिकॊण्डनु. अवनु इवरन्नु ऎल्लियो नोडिरुवुदागि अन्दुकॊण्डनु.॥22॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— From their tone, countenance and elbows bearing the scars of wounds caused by bowstrings, Jarasandha saw that they were really kshatriyas previously known to him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2576,6 +2576,11 @@ Sri Suka said:— From their tone, countenance and elbows bearing the scars of w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+(Then he made up his mind thus), "These indeed are kshatriyas; only they put on the brahmin guise, I (will) give them what they beg of me even if it be my own self, though hard to part with.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2651,11 +2656,6 @@ Here Jarāsandha reveals his strong commitment to charity, especially when begge
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-(Then he made up his mind thus), "These indeed are kshatriyas; only they put on the brahmin guise, I (will) give them what they beg of me even if it be my own self, though hard to part with.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^२]: -बन्धवो\ऽप्य्
@@ -2671,6 +2671,11 @@ Here Jarāsandha reveals his strong commitment to charity, especially when begge
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Indeed the unsullied fame of Bali is sung extensively in all directions, though he was pulled down from his lordly position by Vishnu in the guise of a brahmin.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2735,11 +2740,6 @@ Here Jarāsandha reveals his strong commitment to charity, especially when begge
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Indeed the unsullied fame of Bali is sung extensively in all directions, though he was pulled down from his lordly position by Vishnu in the guise of a brahmin.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^४]: न
@@ -2753,6 +2753,11 @@ Indeed the unsullied fame of Bali is sung extensively in all directions, though 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+That great Daitya, though prevented, gave the earth though aware of, to Vishnu in the form of a brahmin, who for the sake of Indra intended to deprive Bali of his power (splendour).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2801,11 +2806,6 @@ Indeed the unsullied fame of Bali is sung extensively in all directions, though 
 भगवान् विष्णुवु देवेन्द्रन राज्यलक्ष्मियन्नु बलियिन्द कसिदुकॊण्डु अवनिगॆ कॊडलॆन्दे ब्राह्मण वेषवन्नु धरिसिद्द नॆम्बुदरल्लि सन्देहविल्ल. दैत्यराज बलिगू इदु तिळिदित्तु. गुरुगळाद शुक्राचार्यरू अवनन्नु तडॆदिद्दरू अवनु भूदानवन्नु माडिये बिट्टनु. ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-That great Daitya, though prevented, gave the earth though aware of, to Vishnu in the form of a brahmin, who for the sake of Indra intended to deprive Bali of his power (splendour).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2815,6 +2815,11 @@ That great Daitya, though prevented, gave the earth though aware of, to Vishnu i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+What great purpose could be said to have been acheived by that worthless kshatriya who does not live for the good of brahmins and therein endeavour after extensive (pure) fame by means of this perishable body;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2914,11 +2919,6 @@ That great Daitya, though prevented, gave the earth though aware of, to Vishnu i
 ई शरीरवु नाशवुळ्ळद्दु. ई शरीरदिन्द यारु विपुलवाद यशस्सन्नुगळिसुवुदिल्लवो मत्तु याव क्षत्रियनु ब्राह्मणरिगागिये जीविसुवुदिल्लवो अवनु बदुकिरुवुदु व्यर्थवादुदॆन्दे नन्न निश्चयवु. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-What great purpose could be said to have been acheived by that worthless kshatriya who does not live for the good of brahmins and therein endeavour after extensive (pure) fame by means of this perishable body;
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2928,6 +2928,11 @@ What great purpose could be said to have been acheived by that worthless kshatri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus the liberal-minded Jarasandha said to Krishna, Arjuna and Bhima, “O brahmins, do you ask for what you choose, I give it to you, even if it be my own head.”
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3014,11 +3019,6 @@ What great purpose could be said to have been acheived by that worthless kshatri
 परीक्षितने! निजवागियू जरासन्धन बुद्धियु उदारवागित्तु. मेलिनन्तॆ विचारमाडि अवनु ब्राह्मण वेषधारि श्रीकृष्ण, अर्जुन मत्तु भीमसेनरल्लि हेळिदनु - ऎलै ब्राह्मणरे! निमगॆ बेकाद्दन्नु केळिरि. नन्न तलॆयन्ने बयसिदरू निमगॆ कॊट्टु बिडुत्तेनॆ. ॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus the liberal-minded Jarasandha said to Krishna, Arjuna and Bhima, “O brahmins, do you ask for what you choose, I give it to you, even if it be my own head.”
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -3033,6 +3033,11 @@ Thus the liberal-minded Jarasandha said to Krishna, Arjuna and Bhima, “O brahm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord said:— Let us have, O great king, battle in the form of single combat, if thou likest. We have come with the purpose of fighting; we are kshatriyas and do not beg for food.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3115,11 +3120,6 @@ Thus the liberal-minded Jarasandha said to Krishna, Arjuna and Bhima, “O brahm
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-The Lord said:— Let us have, O great king, battle in the form of single combat, if thou likest. We have come with the purpose of fighting; we are kshatriyas and do not beg for food.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^५]: नान्न-
@@ -3133,6 +3133,11 @@ The Lord said:— Let us have, O great king, battle in the form of single combat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He is Bhimasena, Kunti’s son, this is his brother Arjuna, and know me to be their uncle’s son, Krishna, thy enemy.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3214,11 +3219,6 @@ The Lord said:— Let us have, O great king, battle in the form of single combat
 नोडु, इवनु पाण्डुपुत्रनाद भीमसेननु मत्तु इवनु अवन तम्म अर्जुननु मत्तु नानु इवरिब्बर सोदर मावन मगनाद निन्न हळॆय शत्रुवाद कृष्णनॆन्दे तिळि. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He is Bhimasena, Kunti’s son, this is his brother Arjuna, and know me to be their uncle’s son, Krishna, thy enemy.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3228,6 +3228,11 @@ He is Bhimasena, Kunti’s son, this is his brother Arjuna, and know me to be th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus informed king Magadha laughed outright and in a rage said, “If so, O dull-witted fellows, I give you battle.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3315,11 +3320,6 @@ The *ācārya* finally points out that the goddess of learning intends the phras
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-Thus informed king Magadha laughed outright and in a rage said, “If so, O dull-witted fellows, I give you battle.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^६]: चामर्षितो\ऽमन्दा
@@ -3333,6 +3333,11 @@ Thus informed king Magadha laughed outright and in a rage said, “If so, O dull
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“I would not fight with thee, a coward that gets confounded in battle; Thou hast abandoned thy city Mathura and sought shelter in the sea.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3428,11 +3433,6 @@ Thus informed king Magadha laughed outright and in a rage said, “If so, O dull
 </details>
 </details>
 
-<details><summary>Subba Rau</summary>
-
-“I would not fight with thee, a coward that gets confounded in battle; Thou hast abandoned thy city Mathura and sought shelter in the sea.
-</details>
-
 <details><summary>पादटिप्पनी (गौडीय-प्रस्तुतिः)</summary>
 
 [^७]: चेतसा
@@ -3446,6 +3446,11 @@ Thus informed king Magadha laughed outright and in a rage said, “If so, O dull
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+“And this (Arjuna) being neither my equal by age nor one of surpassing strength, cannot be the combatant with me; Bhima is my equal in strength.”
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3522,11 +3527,6 @@ Thus informed king Magadha laughed outright and in a rage said, “If so, O dull
 ई अर्जुननु ऒब्ब योधने? ऒन्दो वयस्सिनल्लि नन्निन्द बहळ चिक्कवनु, इन्नॊन्दु विशेष बलवन्तनू अल्ल. आद्दरिन्द इवनु ननगॆ सरिसमाननागलारनु. इवनॊडनॆ युद्धमाडुवुदिल्ल. आदरॆ ई भीम सेननु नन्नन्तॆये बलिष्ठनागिद्दु, ननगॆ सरिसमाननागिद्दानॆ. ॥32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-“And this (Arjuna) being neither my equal by age nor one of surpassing strength, cannot be the combatant with me; Bhima is my equal in strength.”
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3536,6 +3536,11 @@ Thus informed king Magadha laughed outright and in a rage said, “If so, O dull
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having replied thus, he gave a huge Gada (mace) to Bhimasena and himself took up another and went out of the city;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3619,11 +3624,6 @@ Thus informed king Magadha laughed outright and in a rage said, “If so, O dull
 जरासन्धनु हीगॆ हेळि भीमसेननिगॆ दॊड्डदाद गदॆयॊन्दन्नु कॊट्टनु. तानु इन्नॊन्दु गदॆयन्नु ऎत्तिकॊण्डु द्वन्द्वयुद्धक्कागि नगरदिन्द हॊरगॆ बन्दनु. ॥33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having replied thus, he gave a huge Gada (mace) to Bhimasena and himself took up another and went out of the city;
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3633,6 +3633,11 @@ Having replied thus, he gave a huge Gada (mace) to Bhimasena and himself took up
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+There on level ground the two warriors engaged each other and, both of irresistible strength and pride, struck each other, O king, with the maces which were like unto (Vajrayudha).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3709,11 +3714,6 @@ Having replied thus, he gave a huge Gada (mace) to Bhimasena and himself took up
 बळिक रणोन्मत्तराद भीम-जरासन्धरु रणरङ्गक्कॆ बन्दु वज्रक्कॆ समानवागिद्द गदॆगळिन्द परस्पर युद्ध माडलु तॊडगिदरु. ॥34॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-There on level ground the two warriors engaged each other and, both of irresistible strength and pride, struck each other, O king, with the maces which were like unto (Vajrayudha).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3723,6 +3723,11 @@ There on level ground the two warriors engaged each other and, both of irresisti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When they were making their astonishing manœvure to the right and to the left; the combat was glorious like the part played by two actors (elephants) on a stage.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3809,11 +3814,6 @@ Jarāsandha and Bhīma here demonstrate their expertise in the use of clubs. Thu
 रङ्गमण्टपदल्लि इब्बरु नटरु युद्धद अभिनयवन्नु तोरिसुवन्तॆ अवरिब्बरू ऎडक्कू, बलक्कू विचित्र रीतियल्लि मण्डलाकारवागि सुत्तुत्ता गदायुद्धद वरसॆगळन्नु तोरिसुत्ता राराजिसिदरु. ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When they were making their astonishing manœvure to the right and to the left; the combat was glorious like the part played by two actors (elephants) on a stage.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3823,6 +3823,11 @@ When they were making their astonishing manœvure to the right and to the left; 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When the two maces were thrown up and struck each other, (O king, there arose “chata chata” noise, a rattling noise) like the breaking of Vajra or like that produced when the tusks of two elephants strike against each other.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3904,11 +3909,6 @@ This translation is based on Śrīla Prabhupāda’s *Kṛṣṇa.*
 परीक्षितने! परस्परवागि प्रहरिसिद गदाघातदिन्द उण्टागुत्तिद्द शब्दवु सिडिलु बडिदन्तॆयू, ऎरडु आनॆगळु परस्परवागि दन्तगळिन्द तिवियुत्ता कादाडुवाग उण्टागुव चट-चटा शब्ददन्तॆयू केळिबरुत्तित्तु. ॥36॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When the two maces were thrown up and struck each other, (O king, there arose “chata chata” noise, a rattling noise) like the breaking of Vajra or like that produced when the tusks of two elephants strike against each other.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3920,6 +3920,11 @@ When the two maces were thrown up and struck each other, (O king, there arose �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Those two maces dashed at each other with all the strength and force of their arms, fell to powder, on (coming in contact with) each other’s shoulder, hip, feet, hands, thighs and ankle joints, like two twigs of the Arka plant when two elephants burning with rage (of glowing joints) fight with each other.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4020,11 +4025,6 @@ When the two maces were thrown up and struck each other, (O king, there arose �
 भीम जरासन्धरु भुजगळिन्द गदॆगळन्नु वेगवागि अप्पळिसिदाग आ गदॆगळु-परस्परवागि अवर हॆगलु, सॊण्ट, कै-कालुगळु, तॊडॆ, कङ्कुळगळल्लि बिद्दु कोपदिन्द होराडुव आनॆगॆ हॊडॆद ऎक्कद कॊम्बॆयन्तॆ नुच्चु नूरादवु. ॥37॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Those two maces dashed at each other with all the strength and force of their arms, fell to powder, on (coming in contact with) each other’s shoulder, hip, feet, hands, thighs and ankle joints, like two twigs of the Arka plant when two elephants burning with rage (of glowing joints) fight with each other.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4036,6 +4036,11 @@ Those two maces dashed at each other with all the strength and force of their ar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When thus both their gadas fell broken, the two warriors among men, full of rage, boxed each other with their fists hard to the touch like pieces of iron, the noise of their hands striking at each other resembling that of the two elephants fighting together and as violent as if produced by the striking of Vajra.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4131,11 +4136,6 @@ Those two maces dashed at each other with all the strength and force of their ar
 परीक्षितने! हीगॆ अवर गदॆगळु परस्पर प्रहारगळिन्द पुडि-पुडियागलु, क्रुद्धरागिद्द अवरु उक्किगॆ समानवाद तम्म मुष्टिगळिन्दले बडिदाड तॊडगिदरु. मदिसिद ऎरडु आनॆगळु कादाडुवन्तॆ मुष्टि युद्धवन्नु माडुत्तिद्द भीम-जरासन्धर अङ्गैगळ, मुष्टिगळ हॊडॆतदिन्द उण्टाद शब्दवु सिडिलिन अब्बरदन्तॆ केळिबरुत्तित्तु. ॥38॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When thus both their gadas fell broken, the two warriors among men, full of rage, boxed each other with their fists hard to the touch like pieces of iron, the noise of their hands striking at each other resembling that of the two elephants fighting together and as violent as if produced by the striking of Vajra.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4145,6 +4145,11 @@ When thus both their gadas fell broken, the two warriors among men, full of rage
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The two of equal training, strength and energy striking each other with undiminished force, the struggle was equally virulent on either side, O king.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4225,11 +4230,6 @@ nirjetuṁ yudhi mādhava*
 परीक्षितने! जरासन्ध भीमसेनरिब्बर द्वन्द्वयुद्धदल्लि कौशल्य, बल मत्तु उत्साहगळु समानवागिद्दवु. अष्टुकाल युद्ध माडिदरू अवर बलवु स्वल्पवादरू कुन्दलिल्ल. हीगॆ अव्याहतवागि प्रहरिसुत्तिद्दरू यारिगू सोलु-गॆलुवु उण्टागलिल्ल. ॥39॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The two of equal training, strength and energy striking each other with undiminished force, the struggle was equally virulent on either side, O king.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4239,6 +4239,11 @@ The two of equal training, strength and energy striking each other with undimini
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+O great king, when they were thus striving but remained like friends during the nights there, seven and twenty days passed away.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4273,11 +4278,6 @@ The two of equal training, strength and energy striking each other with undimini
 आ वीररिब्बरू रात्रियल्लि सुहृदरन्तॆ इरुत्तिद्दरु. बॆळगागुत्तले युद्धदल्लि तॊडुगुत्तिद्दरु. महाराजने! ई प्रकारवागि अवर द्वन्द्व युद्धवु इप्पत्तेळु दिनगळवरॆगू नडॆयितु. ॥40॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-O great king, when they were thus striving but remained like friends during the nights there, seven and twenty days passed away.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4287,6 +4287,11 @@ O great king, when they were thus striving but remained like friends during the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+One day Bhimasena said to Krishna, his uncle's son, "I am not, O Madhava, able to overthrow Jarasandha in the combat."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4337,11 +4342,6 @@ O great king, when they were thus striving but remained like friends during the 
 प्रिय परीक्षितने! इप्पत्तॆण्टनॆय दिन भीमसेननु सोदरमावन मगनाद श्रीकृष्णनल्लि हेळिदनु - माधव! युद्धदल्लि जरासन्धनन्नु नानु जयिसलारॆनु. ॥41॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-One day Bhimasena said to Krishna, his uncle's son, "I am not, O Madhava, able to overthrow Jarasandha in the combat."
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4351,6 +4351,11 @@ One day Bhimasena said to Krishna, his uncle's son, "I am not, O Madhava, able t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Aware of the birth and death of the enemy and the secret of his life conferred on him by Jara, Hari comforted Kunti's son by infusing into him His own spirit and considered the matter.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4448,11 +4453,6 @@ One day Bhimasena said to Krishna, his uncle's son, "I am not, O Madhava, able t
 भगवान् श्रीकृष्णनु जरासन्धन जन्म मत्तु मृत्युविन रहस्यवन्नु तिळिदिद्दनु. जरा ऎम्ब राक्षसियु ऎरडु होळुगळागि बिद्दिद्द शरीरद भागगळन्नु जोडिसि जरासन्धनिगॆ जीवदान माडिद्दळॆम्बुदू अवनिगॆ तिळिदित्तु. अदक्कागि भीमसेनन शरीरदल्लि तन्न शक्तियन्नु तुम्बि जरासन्धन वधॆय उपायवन्नु योचिसिदनु. ॥42॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Aware of the birth and death of the enemy and the secret of his life conferred on him by Jara, Hari comforted Kunti's son by infusing into him His own spirit and considered the matter.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4462,6 +4462,11 @@ Aware of the birth and death of the enemy and the secret of his life conferred o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having considered how to bring down the enemy, Sri Krishna of infallible insight indicated to Bhima by a sign, by way of splitting up a twig.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4554,11 +4559,6 @@ Aware of the birth and death of the enemy and the secret of his life conferred o
 परीक्षितने! बळिक अमोघ ज्ञानशक्तियन्नु हॊन्दिद्द श्रीकृष्णनु जरासन्धन मृत्युविन उपायवन्नु अरितु ऒन्दु मरद रॆम्बॆयन्नु उद्दवागि सीळिहाकि ई सञ्ज्ञॆय मूलक भीमसेननिगॆ तोरिसिदनु. ॥43॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having considered how to bring down the enemy, Sri Krishna of infallible insight indicated to Bhima by a sign, by way of splitting up a twig.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4568,6 +4568,11 @@ Having considered how to bring down the enemy, Sri Krishna of infallible insight
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having understood it, Bhima of enormous strength, the foremost warrior, took hold of his enemy by his feet and threw him on the ground.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4631,11 +4636,6 @@ Having considered how to bring down the enemy, Sri Krishna of infallible insight
 वीरशिरो मणियू, शक्तिशालियू आद भीमसेननु भगवान् श्रीकृष्णन अभिप्रायवन्नु ग्रहिसि, जरासन्धन कालन्नु हिडिदु नॆलक्कॆ कॆडविदनु. ॥44॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having understood it, Bhima of enormous strength, the foremost warrior, took hold of his enemy by his feet and threw him on the ground.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4645,6 +4645,11 @@ Having understood it, Bhima of enormous strength, the foremost warrior, took hol
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Pressing down with his foot one foot of the enemy he with both his hands took hold of his other foot and split him into two from the bottom, as an elephant may do a branch.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4719,11 +4724,6 @@ Having understood it, Bhima of enormous strength, the foremost warrior, took hol
 बळिक जरासन्धन ऒन्दु कालन्नु तन्न कालिनिन्द मॆट्टिकॊण्डु मत्तॊन्दु कालन्नु ऎरडू कैगळिन्द हिडिदु, सलगवु मरद रॆम्बॆयन्नु सीळुवन्तॆ गुद द्वारद कडॆयिन्द अवनन्नु सीळिबिट्टनु. ॥45॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Pressing down with his foot one foot of the enemy he with both his hands took hold of his other foot and split him into two from the bottom, as an elephant may do a branch.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4733,6 +4733,11 @@ Pressing down with his foot one foot of the enemy he with both his hands took ho
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Now the people saw separately the two pieces each with one foot, one thigh, one testicle, one part of the hip and half the back and breast and one shoulder.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4814,11 +4819,6 @@ Pressing down with his foot one foot of the enemy he with both his hands took ho
 नॆरॆदिद्द जनरु ऎरडु सीळुगळल्लियू ऒन्दॊन्दु कालु, तॊडॆ, अण्डकोश, कटिभाग, पृष्ठ, स्तन, हॆगलु, तोळु, कण्णु, हुब्बु मत्तु किविगळिरुवुदन्नु नोडिदरु. ॥46॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Now the people saw separately the two pieces each with one foot, one thigh, one testicle, one part of the hip and half the back and breast and one shoulder.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4828,6 +4828,11 @@ Now the people saw separately the two pieces each with one foot, one thigh, one 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Great was the outcry when the ruler of Magadhas was down, Arjuna and Achyuta enbraced Bhima and applauded him. (When embraced by Krishna Vrikodara became hale and healthy, free from all wounds and pain).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4897,11 +4902,6 @@ Now the people saw separately the two pieces each with one foot, one thigh, one 
 मगधराजनाद जरासन्धनु सत्तु होदाग अवन प्रजॆगळु गट्टियागि अय्यो! अय्यो! नमगॆ इन्नारुगति! ऎन्दु गोळाडिदरु. भगवान् श्रीकृष्णार्जुनरु भीमसेननन्नु आलिङ्गिसिकॊण्डु प्रशंसिसिदरु. ॥47॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Great was the outcry when the ruler of Magadhas was down, Arjuna and Achyuta enbraced Bhima and applauded him. (When embraced by Krishna Vrikodara became hale and healthy, free from all wounds and pain).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4912,6 +4912,11 @@ Great was the outcry when the ruler of Magadhas was down, Arjuna and Achyuta enb
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The glorious Lord, creator and protector of all creatures, the most powerful and immeasurable Atman, installed on the throne his (Jarasandha's) son Sahadeva as the king of Magadhas and set at liberty all those princes whom Magadha had kept in captivity.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5068,10 +5073,5 @@ Great was the outcry when the ruler of Magadhas was down, Arjuna and Achyuta enb
 ऎप्पत्तॆरडनॆय अध्यायवु मुगियितु. ॥72॥  
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे जरासन्धवधो नाम द्विसप्ततितमोऽध्यायः ॥72॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-The glorious Lord, creator and protector of all creatures, the most powerful and immeasurable Atman, installed on the throne his (Jarasandha's) son Sahadeva as the king of Magadhas and set at liberty all those princes whom Magadha had kept in captivity.
 </details>
 </details>

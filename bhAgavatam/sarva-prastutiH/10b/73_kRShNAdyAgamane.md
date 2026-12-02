@@ -50,6 +50,11 @@ The captive princes released.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:—Twenty-thousand eight hundred princes who had been without any effort subdued in battle and shut up in a mountain valley came out with drooping faces and dirty clothes.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अयुते द्वे शतान्यष्टौ लीलया युधि निर्जिताः।  
@@ -164,11 +169,6 @@ The captive princes released.
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — ऎलै परीक्षितने! जरासन्धनु अनायासवागि इप्पत्तु साविरद ऎण्टु नूरु राजरन्नु जयिसि पर्वतगळ मध्यदल्लिद्द सॆरॆमनॆयल्लिट्टिद्दनु. भगवान् श्रीकृष्णनु अवरन्नु मुक्तगॊळिसिदाग सॆरॆमनॆयिन्द हॊरबन्दरु. आग अवर शरीरगळु मत्तु वसगळु अत्यन्त मलिनवागिद्दवु. ॥1॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:—Twenty-thousand eight hundred princes who had been without any effort subdued in battle and shut up in a mountain valley came out with drooping faces and dirty clothes.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -178,6 +178,11 @@ Sri Suka said:—Twenty-thousand eight hundred princes who had been without any 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 2–3)</summary>
+
+Thin with starvaion, with parched up mouths, greatly disfigured by being confined, they saw the Lord, blue like the cloud, clad in Pitambara; bearing the mark of Srivatsa and having four-arms, with eyes reddish like the interior of a lotus (flower), winning and gracious face and adorned with radiant ear-rings shaped like Makara.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -248,11 +253,6 @@ Sri Suka said:—Twenty-thousand eight hundred princes who had been without any 
 हसिविनिन्द कङ्गॆट्टु मुखगळु बाडिहोगिद्दवु. सॆरॆमनॆय वासदिन्द अवर अङ्गाङ्गगळु शिथिलगॊण्डिद्दवु. अल्लिन्द हॊरबरुत्तले राजरॆल्लरू तम्म मुन्दॆ निन्तिद्द भगवान् श्रीकृष्णनन्नु नोडिदरु. अवन शरीरवु मेघ श्यामलवागिद्दु रेष्मॆय पीताम्बरवन्नु धरिसिद्दनु. ॥2॥
 </details>
 </details>
-
-<details><summary>Subba Rau (vv. 2–3)</summary>
-
-Thin with starvaion, with parched up mouths, greatly disfigured by being confined, they saw the Lord, blue like the cloud, clad in Pitambara; bearing the mark of Srivatsa and having four-arms, with eyes reddish like the interior of a lotus (flower), winning and gracious face and adorned with radiant ear-rings shaped like Makara.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -288,6 +288,11 @@ Thin with starvaion, with parched up mouths, greatly disfigured by being confine
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+With a lotus in hand, weilding Gada, Sankha and Chakra, adorned with a crown, wreaths of pearls, bracelets, zones and Angada (gada).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -371,11 +376,6 @@ _________________
 अवनिगॆ नाल्कु भुजगळिद्दु शङ्ख, चक्र, गदा, पद्मगळिन्द सुशोभितवागिद्दवु. वक्षःस्थळदल्लि श्रीवत्सचिह्नॆयु विराजिसुत्तित्तु. कमलद ऒळभागदन्तॆ कोमलवाद नसुगॆम्पु कण्णुगळु, सुन्दरवाद वदनवु प्रसन्नतॆय सदनदन्तिदॆ. किविगळल्लि, मकराकृतिय कुण्डलगळु, सुन्दरवाद किरीट, मुत्तिन हारगळु, कडग-कङ्कण मत्तु तॊळ्बन्दिगळु आयाय स्थानगळल्लि शोभिसुत्तिद्दवु. ॥3-4॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-With a lotus in hand, weilding Gada, Sankha and Chakra, adorned with a crown, wreaths of pearls, bracelets, zones and Angada (gada).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -385,6 +385,11 @@ With a lotus in hand, weilding Gada, Sankha and Chakra, adorned with a crown, wr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 5–6)</summary>
+
+With the neck shining with the excellent jewel of Kaustubha, Vanamala between the arms, the kings seemed to drink with their eyes, lick with their tongues, smell with their nose, and embrace with their arms, (to be busy with their mind), fell prostrate at the feet of Hari touching them with their heads and became rid of all fatigue of imprisonment.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -457,11 +462,6 @@ With a lotus in hand, weilding Gada, Sankha and Chakra, adorned with a crown, wr
 
 निवीतं व्याप्तं कण्ठमारभ्य आपादम् । आपादलम्बिनीं कण्ठाद्वन-मालेति तां विदुरित्यादेः ॥ ४,५ ॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 5–6)</summary>
-
-With the neck shining with the excellent jewel of Kaustubha, Vanamala between the arms, the kings seemed to drink with their eyes, lick with their tongues, smell with their nose, and embrace with their arms, (to be busy with their mind), fell prostrate at the feet of Hari touching them with their heads and became rid of all fatigue of imprisonment.
 </details>
 </details>
 
@@ -540,6 +540,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+All their drooping spirits refreshed with joy on seeing Krishna they folded their hands and offered their praises to Hrishikesa (the Lord of all the senses).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -624,11 +629,6 @@ _________________
 भगवान् श्रीकृष्णन दर्शनदिन्दाद आनन्ददल्लि सॆरॆमनॆय कष्टगळॆल्ल मरॆतुहोदुवु. अवरॆल्लरू कैजोडिसिकॊण्डु विनम्र वाणियिन्द श्रीकृष्णनन्नु स्तुतिसतॊडगिदरु. ॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-All their drooping spirits refreshed with joy on seeing Krishna they folded their hands and offered their praises to Hrishikesa (the Lord of all the senses).
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -643,6 +643,11 @@ All their drooping spirits refreshed with joy on seeing Krishna they folded thei
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The king said:—"We bow to Thee, O Supreme Ruler of the great gods, undecaying Lord, that removest the affliction of those that resort to Thee. Pray, protect us, fallen at thy feet, O Krishna, we are disgusted with the fearful Samsara.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -722,11 +727,6 @@ All their drooping spirits refreshed with joy on seeing Krishna they folded thei
 राजरुगळॆन्दरु — शरणागतर समस्त दुःखगळन्नू, भयवन्नु होगलाडिसुववने! देव देवेश्वरने! सच्चिदानन्द स्वरूपने! अविनाशिये! श्रीकृष्णने! नावॆल्लरू निनगॆ नमस्करिसुत्तेवॆ. जरासन्धन कारागृहदिन्दॆनो नम्मन्नु बिडुगडॆ माडिदॆ. ईग ई जन्म-मरण रूपवाद घोर वादसंसार चक्रदिन्दलू बिडुगडॆमाडु. संसारद कटुवाद दुःखवन्नु अनुभविसि बेसत्तिद्देवॆ. शरणागतरागिरुव नम्मन्नु संरक्षिसु. ॥8॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The king said:—"We bow to Thee, O Supreme Ruler of the great gods, undecaying Lord, that removest the affliction of those that resort to Thee. Pray, protect us, fallen at thy feet, O Krishna, we are disgusted with the fearful Samsara.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -736,6 +736,11 @@ The king said:—"We bow to Thee, O Supreme Ruler of the great gods, undecaying 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"We do not, O Lord, blame this Magadha, O Slayer of Madhu; for, O Lord, it is really Thy grace to us that we, kings, were deprived of our kingdom.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -829,11 +834,6 @@ It is significant that upon seeing Lord Kṛṣṇa and thus becoming purified o
 नम्म स्वामियाद मधुसूदनने! राज्यच्युतराद बग्गॆ जरासन्धनल्लि नावु दोषवॆणिसुवुदिल्ल. भगवन्ता! इदादरो निन्न अनुग्रहवन्नु पडॆयलु कारणवायितु. ॥9॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"We do not, O Lord, blame this Magadha, O Slayer of Madhu; for, O Lord, it is really Thy grace to us that we, kings, were deprived of our kingdom.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -843,6 +843,11 @@ It is significant that upon seeing Lord Kṛṣṇa and thus becoming purified o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"For (when) of arrogance engendered by the royal fortune and power, a king does not attain to any good, but deluded by Thy Maya, he thinks that his fortune is permanent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -943,11 +948,6 @@ The word *unnaddha* indicates that one who is intoxicated by false pride goes be
 राज्य ऐश्वर्यद मददिन्द उन्मत्तराद राजरिगॆ निजसुखद - श्रेयस्सिन प्राप्तियु ऎन्दिगू आगुवुदिल्ल. अवरु निन्न मायॆयिन्द मोहितरागि अनित्यवाद सम्पत्तुगळन्नु अचलवॆन्दु तिळिदिरुत्तारॆ. ॥10॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"For (when) of arrogance engendered by the royal fortune and power, a king does not attain to any good, but deluded by Thy Maya, he thinks that his fortune is permanent.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -957,6 +957,11 @@ The word *unnaddha* indicates that one who is intoxicated by false pride goes be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Just as children take mirage for a sheet of water, so the thoughtless do the Maya (of Vikara) of Vaikarika for reality.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1065,11 +1070,6 @@ The word *unnaddha* indicates that one who is intoxicated by false pride goes be
 मूर्खरादवरु बिसिल्गुदुरॆयन्नु जलाशयवॆन्दु भाविसुवन्तॆये इन्द्रिय लोलुपराद अज्ञानिगळु ई परिवर्तन शीलवाद मायॆयन्नु सत्यवादद्दॆन्दु तिळियुत्तारॆ. ॥11॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"Just as children take mirage for a sheet of water, so the thoughtless do the Maya (of Vikara) of Vaikarika for reality.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1081,6 +1081,11 @@ The word *unnaddha* indicates that one who is intoxicated by false pride goes be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"At first we lost our vision, through the pride of fortune and in our desire to conquer this earth we vied with one another mercilessly killing our own subjects and madly proud we did not think of death or Thyself.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1179,11 +1184,6 @@ The word *unnaddha* indicates that one who is intoxicated by false pride goes be
 भगवन्ता! मॊदलु नावुगळु धन-सम्पत्तिन अमलिनिन्द कुरुडरागिद्दॆवु. ई पृथिवियन्नु गॆल्ललु परस्पर स्पर्धिसुत्तिद्दॆवु हागू नम्म प्रजॆगळन्ने पीडिसुत्तिद्दॆवु. निजवागियू नम्म जीवनवु अत्यन्त क्रूरतॆयिन्द कूडित्तु. नीने मृत्युरूपदिन्द नम्म मुन्दॆ निन्तिरुवॆ ऎम्बुदन्नु लॆक्किसदष्टु नावु गर्विष्ठरागिद्दॆवु. ॥12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"At first we lost our vision, through the pride of fortune and in our desire to conquer this earth we vied with one another mercilessly killing our own subjects and madly proud we did not think of death or Thyself.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1195,6 +1195,11 @@ The word *unnaddha* indicates that one who is intoxicated by false pride goes be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"O Krishna, we, the same foolish kings, were pulled down from our prosperity by Time of immeasurable force and inviolable strength, which is Thine own form, and now cured of our pride through Thy mercy we think of (bow to) Thy feet.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1272,11 +1277,6 @@ The word *unnaddha* indicates that one who is intoxicated by false pride goes be
 सच्चिदानन्द स्वरूपनाद श्रीकृष्णने! कालद गतियु अत्यन्त गहनवागिदॆ. यारिन्दलू निवारिसलारदष्टु बलवत्तरवागिदॆ. ऎष्टादरू अदु निन्न स्वरूपवे अल्लवे! ईग अदु नम्मन्नु श्रीहीनरन्नागियू, राज्यहीनरन्नागियू माडिबिट्टिदॆ. निन्न अहैतुकवाद अनुकम्पदिन्दागि नम्म मदवु नुच्चु-नूरायितु. ईग नावु निन्न चरणगळन्नु स्मरिसुत्तेवॆ. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"O Krishna, we, the same foolish kings, were pulled down from our prosperity by Time of immeasurable force and inviolable strength, which is Thine own form, and now cured of our pride through Thy mercy we think of (bow to) Thy feet.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1288,6 +1288,11 @@ The word *unnaddha* indicates that one who is intoxicated by false pride goes be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Therefore with this ever decaying body, the nursery of diseases, we do not want to seek after the sovereignty which is like a mirage and to reap after death the fruit of our actions which only pleases the ear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1400,11 +1405,6 @@ The Vedic scriptures and other religious scriptures contain many promises of pro
 प्रभो! ई शरीरवु दिन-दिनक्कॆ क्षीणिसुत्ता होगुत्तदॆ. रोगगळ जन्मभूमिये आगिदॆ. आदुदरिन्द मरीचिकॆयन्तॆ सुखमयवागि काणुव ई राज्यभोगवू मरणानन्तरदल्लि कर्मगळ फलवागि नमगॆ सिगुव स्वर्गादिगळू बेड. एकॆन्दरॆ, अवु निस्सारवादवुगळु ऎन्दू, केवल केळलु मात्र आकर्षकवागिवॆ ऎम्बुदन्नू नावु तिळिदिद्देवॆ.॥14॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"Therefore with this ever decaying body, the nursery of diseases, we do not want to seek after the sovereignty which is like a mirage and to reap after death the fruit of our actions which only pleases the ear.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1414,6 +1414,11 @@ The Vedic scriptures and other religious scriptures contain many promises of pro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Therefore pray indicate the way by which we, even in this samsara, may never lose the memory of Thy feet.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1522,11 +1527,6 @@ The words *api saṁsaratām iha* indicate that the kings were approaching Lord 
 निन्न चरणारविन्दगळ स्मृतियु ऎन्दू मरॆयदॆ अदु सदास्मृतिपथदल्लि निरन्तरवागुवन्तह यावुदादरू उपायवन्नु हेळु. नावु प्रपञ्चद यावुदे योनियल्लियू पुनः हुट्टिदरू निन्न स्मृतियु सदाकाल इरुवन्तॆ माडु. ॥15॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"Therefore pray indicate the way by which we, even in this samsara, may never lose the memory of Thy feet.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1536,6 +1536,11 @@ The words *api saṁsaratām iha* indicate that the kings were approaching Lord 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"We repeatedly bow to Thee that art Krishna, Vasudeva, Hari, Paramatman and Govinda, the redresser of all the afflictions of those that bow to Thee."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1607,11 +1612,6 @@ The words *api saṁsaratām iha* indicate that the kings were approaching Lord 
 नमिसिदवर क्लेशगळन्नु होगलाडिसुव श्रीकृष्णनिगॆ, वासुदेवनिगॆ, श्रीहरिये! परमात्मने! गोविन्दने! निनगॆ पुनः पुनः नमस्करिसुत्तेवॆ. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"We repeatedly bow to Thee that art Krishna, Vasudeva, Hari, Paramatman and Govinda, the redresser of all the afflictions of those that bow to Thee."
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -1626,6 +1626,11 @@ The words *api saṁsaratām iha* indicate that the kings were approaching Lord 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Praised and adored by the kings set at liberty, the merciful Lord, kind to fugitives, briefly and softly said to them, dear Parikshit.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1697,11 +1702,6 @@ The words *api saṁsaratām iha* indicate that the kings were approaching Lord 
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! कारागृहदिन्द मुक्तराद राजरु करुणासमुद्रनाद भगवान् श्रीकृष्णनन्नु हीगॆ स्तोत्रमाडलु, शरणागत रक्षकनाद प्रभुवु मधुरवाद मातिनिन्द अवरल्लि इन्तॆन्दनु. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— Praised and adored by the kings set at liberty, the merciful Lord, kind to fugitives, briefly and softly said to them, dear Parikshit.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -1716,6 +1716,11 @@ Sri Suka said:— Praised and adored by the kings set at liberty, the merciful L
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord said:— "From now, O kings, your devotion to Me, the Paramatman, the Supreme Ruler of all, becomes deep-rooted, for most worthy is the wish you entertain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1810,11 +1815,6 @@ Sri Suka said:— Praised and adored by the kings set at liberty, the merciful L
 भगवान् श्रीकृष्णनु हेळिदनु — नरपतिगळे! निम्म अपेक्षॆयन्तॆ इन्दिनिन्द निमगॆ आत्मस्वरूपनाद मत्तु अखिलेश्वरनाद नन्नल्लि भक्तियु उण्टागुत्तदॆ. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord said:— "From now, O kings, your devotion to Me, the Paramatman, the Supreme Ruler of all, becomes deep-rooted, for most worthy is the wish you entertain.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1824,6 +1824,11 @@ The Lord said:— "From now, O kings, your devotion to Me, the Paramatman, the S
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"By God's grace, O kings, you have clearly understood the truth and you speak the truth. I do not see anything more maddening to men than the growing pride of wealth and power.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1906,11 +1911,6 @@ The Lord said:— "From now, O kings, your devotion to Me, the Paramatman, the S
 राजरुगळे! नन्नन्नु यावागलू स्मरिसुत्तिरबेकॆन्दु नीवु निश्चयवन्नु माडिरुविरि. नीवॆल्लरू सत्यभाषिगळे आगिरुविरि. ऐश्वर्यमद मत्तु प्रभुत्वमददिन्द उण्टागुव गर्वातिरेकवु जनरिगॆ हुच्चु हिडिसुवुदॆम्बुदन्नु नानु नोडिद्देनॆ. ॥19॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"By God's grace, O kings, you have clearly understood the truth and you speak the truth. I do not see anything more maddening to men than the growing pride of wealth and power.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1920,6 +1920,11 @@ The Lord said:— "From now, O kings, your devotion to Me, the Paramatman, the S
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Haihaya, Nahusha, Naraka, and many among the gods, Daityas and kings fell from their position on account of their pride due to wealth and power.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2014,11 +2019,6 @@ As described by Śrīdhara Svāmī, because Haihaya stole the desire cow of Lord
 हैहय, नहुष, वेन, रावण, नरकासुर मॊदलाद अनेक देव दैत्य-नरपतिगळु सम्पत्तिन मत्तु अधिकार मददिन्द तम्म स्थानदिन्द च्युतरादरु. ॥20॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"Haihaya, Nahusha, Naraka, and many among the gods, Daityas and kings fell from their position on account of their pride due to wealth and power.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2028,6 +2028,11 @@ As described by Śrīdhara Svāmī, because Haihaya stole the desire cow of Lord
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Do you all understand this that everything produced like the body and its belongings has an end; therefore do you perform sacrifices and worship Me and protect the subjects in the righteous way.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2112,11 +2117,6 @@ As described by Śrīdhara Svāmī, because Haihaya stole the desire cow of Lord
 शरीर मत्तु अदर सम्बन्धिगळु हुट्टुत्तारॆ अदक्कागि अवर नाशवू अवश्यवागि आगुत्तदॆ इदन्नु नॆनपिनल्लिट्टुकॊळ्ळि. आद्दरिन्द अदरल्लि आसक्तरागबेडिरि. मनस्सन्नु, इन्द्रियगळन्नु वशदल्लिट्टुकॊण्डु यज्ञगळ मूलक नन्नन्नु आराधिसि, धर्मदिन्द प्रजॆगळन्नु रक्षिसिरि. ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"Do you all understand this that everything produced like the body and its belongings has an end; therefore do you perform sacrifices and worship Me and protect the subjects in the righteous way.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2126,6 +2126,11 @@ As described by Śrīdhara Svāmī, because Haihaya stole the desire cow of Lord
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Continue the thread of your lines experiencing misery or happiness, good or evil, as it befalls you, and work on, devoting your heart to Me.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2218,11 +2223,6 @@ As described by Śrīdhara Svāmī, because Haihaya stole the desire cow of Lord
 नीवु पुत्ररन्नु पडॆदु वंशपरम्परॆयन्नु रक्षिसिरि. प्रारब्धद अनुसारवागि प्राप्तवागुव सुख-दुःखगळन्नु, हुट्टु-सावुगळन्नु, लाभ-नष्टगळन्नु समभावदिन्द काणुत्ता नन्न प्रसादवॆन्दु भाविसि अनुभविसिरि. यावागलू निम्म मनस्सन्नु नन्नल्लिये नॆलॆगॊळिसि जीवनवन्नु सागिसिरि. ॥22॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"Continue the thread of your lines experiencing misery or happiness, good or evil, as it befalls you, and work on, devoting your heart to Me.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2232,6 +2232,11 @@ As described by Śrīdhara Svāmī, because Haihaya stole the desire cow of Lord
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Be indifferent to the body and the like, find delight in Atman, be firm in self-discipline, thoroughly set your mind on Me; you will at the end attain unto Me, the perfect Brahman."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2323,11 +2328,6 @@ As described by Śrīdhara Svāmī, because Haihaya stole the desire cow of Lord
 देह मत्तु देहसम्बन्धिगळल्लि यावुदे आसक्तियन्निडदे उदासीनरागिरि. दृढव्रतरागि, निम्म-निम्म आत्मगळल्ले रमिसुत्त इरि. निम्म मनस्सन्नु नन्नल्लिये चॆन्नागि नॆलॆगॊळिसि, नीवु कडॆयल्लि ब्रह्मस्वरूपनाद नन्नन्ने हॊन्दुविरि. ॥23॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"Be indifferent to the body and the like, find delight in Atman, be firm in self-discipline, thoroughly set your mind on Me; you will at the end attain unto Me, the perfect Brahman."
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -2342,6 +2342,11 @@ As described by Śrīdhara Svāmī, because Haihaya stole the desire cow of Lord
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Having thus precepted the kings Krishna, the Almighty Lord of the Universe, directed men and women to arrange for giving them a bath.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2441,11 +2446,6 @@ As described by Śrīdhara Svāmī, because Haihaya stole the desire cow of Lord
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! भुवनेश्वरनाद भगवान् श्रीकृष्णनु राजरुगळिगॆ हीगॆ उपदेशमाडि अवरिगॆ स्नानादिगळन्नु माडिसलु अनेक स्त्री-पुरुषरन्नु नेमिसिदनु. ॥24॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— Having thus precepted the kings Krishna, the Almighty Lord of the Universe, directed men and women to arrange for giving them a bath.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2455,6 +2455,11 @@ Sri Suka said:— Having thus precepted the kings Krishna, the Almighty Lord of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+He advised Sahadeva to honour them with cloths, ornaments, flowers and pigments worthy of kings.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2521,11 +2526,6 @@ Sri Suka said:— Having thus precepted the kings Krishna, the Almighty Lord of 
 परीक्षिद्राजने! जरासन्धन पुत्रनाद सहदेवनिन्द अवरॆल्लरिगू राजोचितवाद वस्त्राभूषणगळन्नु, मालॆ- चन्दनादिगळन्नु कॊडिसि बहळवागि सन्मानिसिदनु. ॥25॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-He advised Sahadeva to honour them with cloths, ornaments, flowers and pigments worthy of kings.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2535,6 +2535,11 @@ He advised Sahadeva to honour them with cloths, ornaments, flowers and pigments 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+After they had their bath and put on their dress and ornaments they were entertained with excellent dishes and many other comforts, with tambula and other things worthy of kings.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2613,11 +2618,6 @@ He advised Sahadeva to honour them with cloths, ornaments, flowers and pigments 
 श्रीकृष्णनु, राजरॆल्लरू स्नान माडि वस्त्राभरणगळिन्द अलङ्कृतरादाग अवरिगॆ नाना विधवाद मृष्टान्नद भोजनवन्नु माडिसि, राजोचितवाद फल-पुष्प-ताम्बूलगळन्नु सहदेवनिन्द कॊडिसिदनु. ॥26॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-After they had their bath and put on their dress and ornaments they were entertained with excellent dishes and many other comforts, with tambula and other things worthy of kings.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2627,6 +2627,11 @@ After they had their bath and put on their dress and ornaments they were enterta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The kings thus treated with respect by Mukunda and released from their distress, with their burnished ear-rings shone like planets at the close of the rainy reason.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2708,11 +2713,6 @@ After they had their bath and put on their dress and ornaments they were enterta
 भगवान् श्रीकृष्णनु हीगॆ सॆरॆयिन्द मुक्तराद राजरन्नु सम्मानिसिदनु. ईग अवरु समस्तक्लेशगळिन्द बिडुगडॆ हॊन्दि, दिव्यवाद कुण्डलगळिन्द समलङ्कृतरागि वर्षाकालवु कळॆदनन्तर मोडगळिल्लद आकाशदल्लि तारॆगळु बॆळगुवन्तॆ राराजिसिदरु. ॥27॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The kings thus treated with respect by Mukunda and released from their distress, with their burnished ear-rings shone like planets at the close of the rainy reason.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2722,6 +2722,11 @@ The kings thus treated with respect by Mukunda and released from their distress,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Furnished with chariots drawn by good horses, adorned with jewels and gold and gladdened with words of sincere kindness they were allowed to return to their own territories.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2794,11 +2799,6 @@ The kings thus treated with respect by Mukunda and released from their distress,
 मत्तॆ भगवान् श्रीकृष्णनु मणिकाञ्चनगळिन्द भूषितवाद, श्रेष्ठवाद कुदुरॆगळिन्द कूडिद रथगळल्लि आ राजरन्नु कुळ्ळिरिसि, सुमधुरवाद मातुगळिन्द अवरन्नु तृप्तिपडिसि अवरवर देशगळिगॆ कळिसिकॊट्टनु. ॥28॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Furnished with chariots drawn by good horses, adorned with jewels and gold and gladdened with words of sincere kindness they were allowed to return to their own territories.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2808,6 +2808,11 @@ Furnished with chariots drawn by good horses, adorned with jewels and gold and g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus lifted from affliction by the glorious Krishna they journeyed on solely contemplating Him, the Lord of the Universe and His deeds
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2874,11 +2879,6 @@ Furnished with chariots drawn by good horses, adorned with jewels and gold and g
 हीगॆ उदारशिरोमणियाद भगवान् श्रीकृष्णनु ऎल्ल राजरन्नु कष्टदिन्द पारुमाडिदनु. आ राजरॆल्लरू जगत्पतियाद श्रीकृष्णन रूप, गुण मत्तु लीलॆगळन्नु चिन्तिसुत्ता तम्म-तम्म राजधानिगळिगॆ प्रयाण माडिदरु. ॥29॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus lifted from affliction by the glorious Krishna they journeyed on solely contemplating Him, the Lord of the Universe and His deeds
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2888,6 +2888,11 @@ Thus lifted from affliction by the glorious Krishna they journeyed on solely con
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+To their ministers they related the work of the Supreme Person and without the least touch of inattention they did as the glorious Lord bid them do.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2964,11 +2969,6 @@ Thus lifted from affliction by the glorious Krishna they journeyed on solely con
 तम्म राजधानिगॆ तॆरळिद बळिक आ राजरॆल्लरू भगवान श्रीकृष्णनु तमगॆ माडिद उपकारवन्नू, अवन इतर अद्भुतवाद लीलाप्रसङ्गगळन्नु प्रजॆगळल्लि प्रचुरपडिसिदरु. मत्तॆ ऎच्चरिकॆयिन्द भगवन्तन आज्ञानुसारवागि तम्म जीवनवन्नु निर्वहिसुत्तिद्दरु. ॥30॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-To their ministers they related the work of the Supreme Person and without the least touch of inattention they did as the glorious Lord bid them do.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2978,6 +2978,11 @@ To their ministers they related the work of the Supreme Person and without the l
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having thus got Jarasandha killed by Bhimasena, worshipped by Sahadeva and accompanied by both the sons of Kunti,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3053,11 +3058,6 @@ To their ministers they related the work of the Supreme Person and without the l
 रथेन तेन वै कृष्ण उपारुह्य ययौ तदा ॥’ इत्यादि ॥ ३१ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Having thus got Jarasandha killed by Bhimasena, worshipped by Sahadeva and accompanied by both the sons of Kunti,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3067,6 +3067,11 @@ Having thus got Jarasandha killed by Bhimasena, worshipped by Sahadeva and accom
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Krishna returned to Yudhishtira to the Khandava tract, triumphant over the enemies; they blew their conches, gladdened their friends and caused sorrow to those that hated them.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3162,11 +3167,6 @@ _________________
 परीक्षितने! ई प्रकारवागि भगवान् श्रीकृष्णनु भीमसेननिन्द जरासन्धन वधॆयन्नु माडिसि, भीमसेन मत्तु अर्जुनरॊन्दिगॆ जरासन्धन मगनाद सहदेवनिन्द सत्कृतरागि इन्द्रप्रस्थक्कॆ प्रयाणमाडिदरु. विजयिगळागि बन्दिरुव कृष्णार्जुन भीमसेनरु इन्द्रप्रस्थद समीपक्कॆ बन्दु तम्म-तम्म शङ्खगळन्नु ऊदिदरु. इदरिन्द अवर इष्टमित्ररिगॆ बहळ सुखवादरॆ शत्रुगळिगॆ तुम्बा दुःखवायितु. ॥31-32॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Krishna returned to Yudhishtira to the Khandava tract, triumphant over the enemies; they blew their conches, gladdened their friends and caused sorrow to those that hated them.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3176,6 +3176,11 @@ Sri Krishna returned to Yudhishtira to the Khandava tract, triumphant over the e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+On hearing it the residents of Indraprastha were very much delighted at heart and they perceived the fall of Magadha; and king Dharmaraja also felt accomplished of his purpose.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3256,11 +3261,6 @@ Sri Krishna returned to Yudhishtira to the Khandava tract, triumphant over the e
 आ शङ्खध्वनियन्नु केळि इन्द्रप्रस्थद निवासिगळ मनस्सु प्रुल्लितवायितु. जरासन्धनु मृतनादनॆन्दे अवरु तिळिदुकॊण्डरु. इन्नु युधिष्ठिर महाराजर राजसूययज्ञद सङ्कल्पवु ईडेरिदन्तॆये सरि ऎन्दु आनन्दिसिदरु. ॥33॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-On hearing it the residents of Indraprastha were very much delighted at heart and they perceived the fall of Magadha; and king Dharmaraja also felt accomplished of his purpose.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3270,6 +3270,11 @@ On hearing it the residents of Indraprastha were very much delighted at heart an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Then Bhima, Arjuna, and Krishna bowed to the king (Yudhishtira) and acquainted him with everything they severally did.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3346,11 +3351,6 @@ On hearing it the residents of Indraprastha were very much delighted at heart an
 भीमार्जुन समेत श्रीकृष्णरु अरमनॆगॆ बन्दु युधिष्ठिरनन्नु वन्दिसि, जरासन्धन वधॆगागि तावु माडिद ऎल्ल कार्यगळन्नु विवरिसि हेळिदरु. ॥34॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Then Bhima, Arjuna, and Krishna bowed to the king (Yudhishtira) and acquainted him with everything they severally did.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3360,6 +3360,11 @@ Then Bhima, Arjuna, and Krishna bowed to the king (Yudhishtira) and acquainted h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Having heard how compassion was shown by Sri Krishna, Dharmaraja shed tears of joy in his love and delight and could say nothing.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3499,10 +3504,5 @@ Then Bhima, Arjuna, and Krishna bowed to the king (Yudhishtira) and acquainted h
 ऎप्पत्तमूरनॆय अध्यायवु मुगियितु. ॥73॥  
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे कृष्णाद्यागमनं नाम त्रिसप्ततितमोऽध्यायः ॥73॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-Having heard how compassion was shown by Sri Krishna, Dharmaraja shed tears of joy in his love and delight and could say nothing.
 </details>
 </details>

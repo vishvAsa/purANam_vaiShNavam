@@ -52,6 +52,11 @@ Sri Krishna causes Muchukunda to destroy Kalayavana. Muchukunda praises Lord Kri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau (vv. 1–6)</summary>
+
+Sri Suka said:—Seeing Him issue like the rising moon, most captivating to the eye, of dark blue complexion, clad in yellow silks, with Srivatsa mark on His chest, wearing about His neck the brilliant Kaustubha, with four stout and long arms, with eyes reddish like fresh-blown lotus, eternally joyous, of splendid cheeks and bright smiles, with a face like unto lotus-blossom, with ear-rings of dazzling sheen, Yavana understood that He was Vasudeva, the great Person, distinguished by the mark of Srivatsa, by His four arms, lotus-like eyes, exquisitely beautiful with Vanamala, and thought that, by these marks described by Narada, He could be none else. He is walking on foot unarmed, and I shall also fight with Him unarmed, and so making up his mind in the hope of seizing Him who is not within the reach even of Yogins, he ran after Krishna who began to run, turning His back to him.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तं विलोक्य विनिष्क्रान्तमुज्जिहानमिवोडुपम्।  
@@ -172,11 +177,6 @@ Although Kālayavana was seeing Lord Kṛṣṇa with his own eyes, he could not
 
 पुराद् विनिष्क्रान्तम् । उज्जिहानम् उद्यन्तम् । उडुपमिव चन्द्रमिव । दर्शनीयतमम् अवश्यं दर्शनीयं तं विलोक्य ॥ १ ॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 1–6)</summary>
-
-Sri Suka said:—Seeing Him issue like the rising moon, most captivating to the eye, of dark blue complexion, clad in yellow silks, with Srivatsa mark on His chest, wearing about His neck the brilliant Kaustubha, with four stout and long arms, with eyes reddish like fresh-blown lotus, eternally joyous, of splendid cheeks and bright smiles, with a face like unto lotus-blossom, with ear-rings of dazzling sheen, Yavana understood that He was Vasudeva, the great Person, distinguished by the mark of Srivatsa, by His four arms, lotus-like eyes, exquisitely beautiful with Vanamala, and thought that, by these marks described by Narada, He could be none else. He is walking on foot unarmed, and I shall also fight with Him unarmed, and so making up his mind in the hope of seizing Him who is not within the reach even of Yogins, he ran after Krishna who began to run, turning His back to him.
 </details>
 </details>
 
@@ -474,6 +474,11 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+At every step he was drawn away by Hari who showed Himself as if within his grasp and was thus taken far off to a mountain cave.
+</details>
+
 <details><summary>मूलम्</summary>
 
 हस्तप्राप्तमिवात्मानं हरिणा स पदे पदे।  
@@ -562,11 +567,6 @@ _________________
 श्रीकृष्णनु प्रतियॊन्दु हॆज्जॆयल्लू सिक्किबिद्दनॆन्दे कालयवनिगॆ भासवागुत्तित्तु. आदरॆ लीलामानुष विग्रहनाद श्रीकृष्णनु मात्र अवन कैगॆ सिगुत्तिरलिल्ल. हीगॆ कालयवनन्नु दूरद पर्वत गुहॆय बळिगॆ करॆदॊय्दनु. ॥7॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-At every step he was drawn away by Hari who showed Himself as if within his grasp and was thus taken far off to a mountain cave.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -576,6 +576,11 @@ At every step he was drawn away by Hari who showed Himself as if within his gras
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Yavana-chief, whose sin suffered no diminution, followed Him, uttering the reproachful words, "It is not fit for Thee, born of Yadu's race, to take to heels." 9. Though thus reproached, the Almighty entered into the mountain cave, and Yavana, too, entering into it, saw there another person lying in sleep.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -664,11 +669,6 @@ At every step he was drawn away by Hari who showed Himself as if within his gras
 
 श्रीकृष्णनन्नु हिडिदु बिडबेकॆन्दु अवन हिन्दॆये ओडुत्तिद्द कालयवननु गट्टियागि कूगि श्रीकृष्णनिगॆ हेळिदनु - श्रेष्ठवाद यदुवंशदल्लि हुट्टिरुव निनगॆ युद्धदिन्द पलायन माडुवुदु उचितवल्ल. हीगॆ आक्षेपिसुत्ता मुन्दॆ-मुन्दॆ होगुत्तिद्दरू कालयवननिगॆ पापशेषवु इन्नू इद्दुदरिन्द भगवन्तनु अवन कैगॆ सिगलिल्ल. ॥8॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-The Yavana-chief, whose sin suffered no diminution, followed Him, uttering the reproachful words, "It is not fit for Thee, born of Yadu's race, to take to heels." 9. Though thus reproached, the Almighty entered into the mountain cave, and Yavana, too, entering into it, saw there another person lying in sleep.
 </details>
 </details>
 
@@ -795,6 +795,11 @@ The Lord exhibits here His opulence of renunciation. Determined to execute His p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+(And he thought), "Indeed, having brought me here over a long distance, he sleeps like an innocent fellow,": so thinking and taking him for Achyuta, the fool kicked him with his foot.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नन्वसौ दूरमानीय शेते मामिह साधुवत्।  
@@ -883,11 +888,6 @@ The Lord exhibits here His opulence of renunciation. Determined to execute His p
 नन्नन्नु इष्टु दूरक्कॆ करॆतन्दु साधुविनन्तॆ मायावियाद कृष्णनु मलगिरुवनल्ल? हीगॆ हेळुत्ता मूढनाद कालयवननु मलगिरुववनु अच्युतनॆन्दे भाविसि कालिनिन्द अवनन्नु ऒदॆदनु. ॥10॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-(And he thought), "Indeed, having brought me here over a long distance, he sleeps like an innocent fellow,": so thinking and taking him for Achyuta, the fool kicked him with his foot.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -897,6 +897,11 @@ The Lord exhibits here His opulence of renunciation. Determined to execute His p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The man who had been very long in sleep, awoke and slowly opened his eyes and, looking round in all the directions, he saw Yavana standing by the side.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -980,11 +985,6 @@ The Lord exhibits here His opulence of renunciation. Determined to execute His p
 आ पुरुषनु बहळ दिनगळिन्द अल्लॆ मलगिद्दनु. कालिन ऒदॆतवु ताकिदाक्षण अवनु ऎच्चरगॊण्डु निधानवागि कण्णुगळन्नु बिडुत्ता ऎल्ल दिक्कुगळन्नु नोडुत्ता, कडॆगॆ तन्न पक्कदल्लिये निन्तिद्द कालयवनन्नु नोडिदनु. ॥11॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The man who had been very long in sleep, awoke and slowly opened his eyes and, looking round in all the directions, he saw Yavana standing by the side.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -994,6 +994,11 @@ The man who had been very long in sleep, awoke and slowly opened his eyes and, l
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When the looks of the angry personage fell on him, the Yavana was at once burnt down to ashes by the fire produced in his own body.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1142,11 +1147,6 @@ sa tu bhasmī-kariṣyati*
 परीक्षितने! कोपिष्ठनाद आ पुरुषन दृष्टियु बिद्दॊडनॆये कालयवनु तन्न देहदिन्दले हुट्टिद अग्नियिन्द सुट्टु क्षणार्धदल्लि बूदियादनु. ॥12॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When the looks of the angry personage fell on him, the Yavana was at once burnt down to ashes by the fire produced in his own body.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -1161,6 +1161,11 @@ When the looks of the angry personage fell on him, the Yavana was at once burnt 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The king said:—Who is that gentleman, O sage? Whose son is he? What is his strength? What brought him to sleep in the cave? What force is that which reduced Yavana (to ashes)?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1262,11 +1267,6 @@ When the looks of the angry personage fell on him, the Yavana was at once burnt 
 परीक्षिद्राजनु केळिदनु — पूज्यरे! केवल दृष्टिपातदिन्दले कालयवननु भस्मवागि होदनल्ल आ महापुरुषनु यारु? याव वंशदवनु? यार मगनु? अवनल्लि अन्तह शक्तियु हेगित्तु? अवनु पर्वतद गुहॆयल्लि होगि एकॆ मलगिद्दनु? दयमाडि इवॆल्लवन्नू हेळिरि. ॥13॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The king said:—Who is that gentleman, O sage? Whose son is he? What is his strength? What brought him to sleep in the cave? What force is that which reduced Yavana (to ashes)?
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -1281,6 +1281,11 @@ The king said:—Who is that gentleman, O sage? Whose son is he? What is his str
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:—He was born of Ikshvaku's race and a highly praiseworthy son of Mandhatri; he is well known as Muchukunda devoted to brahmins and as a prince (of true words).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1370,11 +1375,6 @@ The king said:—Who is that gentleman, O sage? Whose son is he? What is his str
 श्रीशुकमहामुनिगळु हेळिदरु — ऎलै परीक्षितने! अवनु इक्ष्वाकुवंशद मान्धात महाराजन पुत्रनाद मुचुकुन्द राजनागिद्दनु. आतनु ब्राह्मणप्रियनू, सत्यनिष्ठनू, सङ्ग्राम विजयियू आगिद्दनु. ॥14॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:—He was born of Ikshvaku's race and a highly praiseworthy son of Mandhatri; he is well known as Muchukunda devoted to brahmins and as a prince (of true words).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1384,6 +1384,11 @@ Sri Suka said:—He was born of Ikshvaku's race and a highly praiseworthy son of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Requested by Indra and other celestials to protect them from asuras who gave them cause for fear, he had been for a long time affording them that protection.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1471,11 +1476,6 @@ Sri Suka said:—He was born of Ikshvaku's race and a highly praiseworthy son of
 इन्द्रादि देवतॆगळु ऒम्मॆ असुररिन्द भयगॊण्डिद्दाग अवरु तम्म रक्षणॆगागि मुचुकुन्द राजनन्नु प्रार्थिसिकॊण्डरु. अवनु बहळ दिनगळवरॆगॆ देवतॆगळन्नु राक्षसरिन्द रक्षिसिदनु. ॥15॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Requested by Indra and other celestials to protect them from asuras who gave them cause for fear, he had been for a long time affording them that protection.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1485,6 +1485,11 @@ Requested by Indra and other celestials to protect them from asuras who gave the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When they got god Skanda to defend Swarga, the celestials said to Muchukunda, 'O king, Thou mayst now rest from the difficult task of defending us.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1578,11 +1583,6 @@ Requested by Indra and other celestials to protect them from asuras who gave the
 बहळ दिवसगळ तरुवाय देवतॆगळ सेनापतियागि कार्तिकॆयनु दॊरकिदाग देवतॆगळु मुचुकुन्दनिगॆ हेळिदरु - महाराजा! नम्मन्नु रक्षिसलिक्कागि नीवु बहळ श्रमपट्टिरुविरि. आद्दरिन्द ईग नीवु विश्रान्ति पडॆयिरि. ॥16॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When they got god Skanda to defend Swarga, the celestials said to Muchukunda, 'O king, Thou mayst now rest from the difficult task of defending us.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1592,6 +1592,11 @@ When they got god Skanda to defend Swarga, the celestials said to Muchukunda, 'O
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+'On earth thou hast a thornless kingdom: thou didst leave it, and, denying thyself all pleasures, O warrior, protect us.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1678,11 +1683,6 @@ When they got god Skanda to defend Swarga, the celestials said to Muchukunda, 'O
 वीरशिरोमणिये! नीनु नम्म रक्षणॆगागि मर्त्यलोकद निष्कण्टकवाद राज्यवन्नु जीवनद अभिलाषॆगळन्नु, भोगगळन्नु परित्याग माडिरुवि. ॥17॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-'On earth thou hast a thornless kingdom: thou didst leave it, and, denying thyself all pleasures, O warrior, protect us.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1692,6 +1692,11 @@ When they got god Skanda to defend Swarga, the celestials said to Muchukunda, 'O
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Thy sons, queens, relations, ministers and courtiers and subjects of thy own times, all swallowed up by time, are not to be found now.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1785,11 +1790,6 @@ When they got god Skanda to defend Swarga, the celestials said to Muchukunda, 'O
 ईग निन्न पुत्ररागली, पत्नीयागली, बन्धु-बान्धवरागली, अमात्य-मन्त्रिगळागली, नीनिद्दाग इद्द प्रजावर्गवागली यारू उळियलिल्ल. ऎल्लरू कालवशरागि होगिद्दारॆ. ॥18॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"Thy sons, queens, relations, ministers and courtiers and subjects of thy own times, all swallowed up by time, are not to be found now.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1799,6 +1799,11 @@ When they got god Skanda to defend Swarga, the celestials said to Muchukunda, 'O
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Time is stronger than the strong: it is the Almighty Ruler subject to no change: in a sporting way He drives creatures even as a cowherd does his cattle.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1903,11 +1908,6 @@ The universe is created to gradually rectify the contaminated souls trying to ex
 कालनॆम्बुवनु समस्त बलिष्ठरिगिन्तलू अत्यन्त बलिष्ठनागि इरुवनु. अवनु साक्षात् अविनाशियाद भगवत्स्वरूपनागिरुवनु. दनगायिगळु हसुगळन्नु तन्न अधीनदल्लि इट्टुकॊळ्ळुवन्तॆ कालनु आडुत्ताडुत्तले समस्त प्रजॆगळन्नु तन्न अधीनदल्लिट्टुकॊळ्ळुत्तानॆ. ॥19॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"Time is stronger than the strong: it is the Almighty Ruler subject to no change: in a sporting way He drives creatures even as a cowherd does his cattle.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1917,6 +1917,11 @@ The universe is created to gradually rectify the contaminated souls trying to ex
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+"Now ask of us a boon, may thou be happy! any boon other than Moksha: the Almighty Vishnu of unchanging nature is the one Lord who grants it."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2016,11 +2021,6 @@ The universe is created to gradually rectify the contaminated souls trying to ex
 मुचुकुन्द महाराज! निनगॆ मङ्गळवागलि. मोक्षपदवियॊन्दन्नु इट्टु बेरॆ यावुदे वरवन्नादरू नीनु नम्मिन्द केळि पडॆदुको. एकॆन्दरॆ, कैवल्य पदवियन्नु दयपालिसुव सामर्थ्यवु केवल अविनाशियाद भगवान् विष्णविनल्ले इरुवुदु. ॥20॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-"Now ask of us a boon, may thou be happy! any boon other than Moksha: the Almighty Vishnu of unchanging nature is the one Lord who grants it."
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2030,6 +2030,11 @@ The universe is created to gradually rectify the contaminated souls trying to ex
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 21–22)</summary>
+
+When he was thus desired, the noble-minded king Muchukunda of great renown bowed to the gods [and asked for a boon of sleep over a long period inside a cave: the gods granted it.] and asked only for the boon of long sleep and said: 'O great gods, any one that may disturb my sleep may soon be reduced to ashes', and the gods also said, "Have it so:" thereupon he entered into a cave and lay down to enjoy the god-given sleep. [He who thoughtlessly interrupts thee in sleep shall, as soon as he meets thy eyes, be reduced to ashes.]
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2149,11 +2154,6 @@ bhasmī-bhavatu tat-kṣaṇāt*
 देवतॆगळु हीगॆ हेळिदाग परमयशस्वियाद मुचुकुन्दनु अवरिगॆ वन्दिसि, बहळ दणिदिद्दरिन्द निद्दॆयन्नु वरवागि बेडिकॊण्डनु. हीगॆ देवतॆगळिन्द वरवन्नु पडॆदुकॊण्डु निद्दॆयिन्द तुम्बिदवनागि ई पर्वतद गुहॆयल्लि बन्दु मलगिदनु. ॥21॥
 </details>
 </details>
-
-<details><summary>Subba Rau (vv. 21–22)</summary>
-
-When he was thus desired, the noble-minded king Muchukunda of great renown bowed to the gods [and asked for a boon of sleep over a long period inside a cave: the gods granted it.] and asked only for the boon of long sleep and said: 'O great gods, any one that may disturb my sleep may soon be reduced to ashes', and the gods also said, "Have it so:" thereupon he entered into a cave and lay down to enjoy the god-given sleep. [He who thoughtlessly interrupts thee in sleep shall, as soon as he meets thy eyes, be reduced to ashes.]
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2228,6 +2228,11 @@ When he was thus desired, the noble-minded king Muchukunda of great renown bowed
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+When the Yavana was reduced to ashes, the Almighty Lord of Satvatas revealed Himself unto the wise Muchukunda.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2341,11 +2346,6 @@ When he was thus desired, the noble-minded king Muchukunda of great renown bowed
 अशयिष्ट शेते स्म ॥ २३ ॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-When the Yavana was reduced to ashes, the Almighty Lord of Satvatas revealed Himself unto the wise Muchukunda.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2355,6 +2355,11 @@ When the Yavana was reduced to ashes, the Almighty Lord of Satvatas revealed Him
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau (vv. 24–27)</summary>
+
+Muchukunda saw the Lord, of blue complexion like the cloud, clad in yellow silks, with Srivatsa mark on His chest, shining with the brilliant Kaustubha, having four arms, splendid with Vaijayanti garland, with a winning and gracious countenance, with brilliant ear-rings captivating to the eyes of mortals, with looks full of love accompanied by smiles, of enchanting youthfulness, of the noble gait of a proud lion. Bewildered with His splendour and filled with awe the king of vast intelligence gently enquired the Lord who by His glory was unapproachable.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2413,11 +2418,6 @@ It is significant that text 24 states, *catur-bhujaṁ rocamānam:* “The Lord 
 
 ॥ २४ ॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 24–27)</summary>
-
-Muchukunda saw the Lord, of blue complexion like the cloud, clad in yellow silks, with Srivatsa mark on His chest, shining with the brilliant Kaustubha, having four arms, splendid with Vaijayanti garland, with a winning and gracious countenance, with brilliant ear-rings captivating to the eyes of mortals, with looks full of love accompanied by smiles, of enchanting youthfulness, of the noble gait of a proud lion. Bewildered with His splendour and filled with awe the king of vast intelligence gently enquired the Lord who by His glory was unapproachable.
 </details>
 </details>
 
@@ -2652,6 +2652,11 @@ Muchukunda saw the Lord, of blue complexion like the cloud, clad in yellow silks
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau (vv. 28–30)</summary>
+
+Muchukunda said:—"Who art Thou come here into this deep forest on the hill? Thou walkest in this place full of thorns: Thy feet are tender like lotuses. Art Thou the essential splendour of all those that are brilliant and luminous, or art Thou the glorious Fire (Agni) or the Sun, or the Moon, or the great Indra the protector of the world, or any other of that rank? I think Thou art the great Person ruling the three great gods, for Thou dispellest the darkness in the cave just as a torch does with its light.
+</details>
+
 <details><summary>मूलम्</summary>
 
 को भवानिह सम्प्राप्तो विपिने गिरिगह्वरे।  
@@ -2736,11 +2741,6 @@ Muchukunda saw the Lord, of blue complexion like the cloud, clad in yellow silks
 
 मुचुकुन्द राजनु केळिदनु — स्वामि! नीनु यारु? कल्लु-मुळ्ळुगळिन्द कूडिद ई घोर अरण्यदल्लि तावरॆयन्तिरुव कोमल चरणगळिन्द एकॆ विचरिसुत्तिरुवॆ? ई पर्वतद गुहॆयॊळगॆ बरुव प्रयोजनवादरू एनित्तु? ॥28॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 28–30)</summary>
-
-Muchukunda said:—"Who art Thou come here into this deep forest on the hill? Thou walkest in this place full of thorns: Thy feet are tender like lotuses. Art Thou the essential splendour of all those that are brilliant and luminous, or art Thou the glorious Fire (Agni) or the Sun, or the Moon, or the great Indra the protector of the world, or any other of that rank? I think Thou art the great Person ruling the three great gods, for Thou dispellest the darkness in the cave just as a torch does with its light.
 </details>
 </details>
 
@@ -2960,6 +2960,11 @@ Muchukunda said:—"Who art Thou come here into this deep forest on the hill? Th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+"O Foremost Person, if Thou choosest, be pleased to tell us who would sincerely do Thy service, of Thy birth or office or race and name.
+</details>
+
 <details><summary>मूलम्</summary>
 
 शुश्रूषतामव्यलीकमस्माकं नरपुङ्गव।  
@@ -3060,11 +3065,6 @@ When the Supreme Lord descends to this world, He certainly becomes *nara-puṅga
 
 पुरुष श्रेष्ठने! निनगॆ उचितवॆनिसिदरॆ निन्न जन्म कर्म मत्तु गोत्रगळन्नु ननगॆ हेळु. एकॆन्दरॆ, नानु शुद्धवाद हृदयदिन्द अदन्नु केळलु बयसुत्तेनॆ. ॥31॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-"O Foremost Person, if Thou choosest, be pleased to tell us who would sincerely do Thy service, of Thy birth or office or race and name.
 </details>
 </details>
 
@@ -3194,6 +3194,13 @@ It is common in Vedic culture that a *kṣatriya* will humbly introduce himself 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau (vv. 32–34)</summary>
+
+"And, O Tiger among men, we are of the Ikshvaku's race and poor kshatriyas, O Lord, and I am the son of Yavanasva and known as Muchukunda.
+
+"Wearied with vigil over a long period, with my senses dimmed with sleep, I freely lay in this lonely cave and now I am waked by some one; and he is reduced to ashes certainly by his own sin: next Thy glorious self, the destroyer of enemies, has come into my view.
+</details>
+
 <details><summary>मूलम्</summary>
 
 चिर[^m22]प्रजागरश्रान्तो निद्र[^m23]याऽपहतेन्द्रियः।  
@@ -3277,13 +3284,6 @@ It is common in Vedic culture that a *kṣatriya* will humbly introduce himself 
 
 प्रभुवे! नानु हलवारु वर्षगळु निद्रॆये इल्लदॆ बहळ आयासगॊण्डिद्दॆ. निद्रॆयिन्द नन्न इन्द्रियगळॆल्लवू शक्तिहीनवागिद्दवु. अदरिन्दागि नानु निर्जनवागिद्द ई गुहॆयल्लि मलगिद्दॆ. ईग ताने नन्नन्नु यारो ऎच्चरिसि बिट्टरु. ॥33॥
 </details>
-</details>
-
-<details><summary>Subba Rau (vv. 32–34)</summary>
-
-"And, O Tiger among men, we are of the Ikshvaku's race and poor kshatriyas, O Lord, and I am the son of Yavanasva and known as Muchukunda.
-
-"Wearied with vigil over a long period, with my senses dimmed with sleep, I freely lay in this lonely cave and now I am waked by some one; and he is reduced to ashes certainly by his own sin: next Thy glorious self, the destroyer of enemies, has come into my view.
 </details>
 </details>
 
@@ -3387,6 +3387,11 @@ Kālayavana had declared himself the enemy of Śrī Kṛṣṇa and the Yadu dyn
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Subba Rau</summary>
+
+Dazed by Thy glory we are not able to look at Thee freely, and our power is taken away, O blessed one: Thou art fit to be worshipped by all embodied creatures.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तेजसा तेऽविषह्येण भूरि [^m26]द्रष्टुं न शक्नुमः[^m26]।  
@@ -3487,11 +3492,6 @@ Kālayavana had declared himself the enemy of Śrī Kṛṣṇa and the Yadu dyn
 महानुभावा! नीनु समस्त प्राणिगळिगू पूज्यनागिरुवॆ. निन्न सहिसलशक्यवाद दिव्य तेजस्सिनिन्दागि निन्नन्नु दिट्टिसि नोडलू ननगॆ साध्यवागुत्तिल्ल. निन्न तेजस्सिन मुन्दॆ नन्न तेजस्सु उडुगिहोगि बिट्टिदॆ. ॥35॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Dazed by Thy glory we are not able to look at Thee freely, and our power is taken away, O blessed one: Thou art fit to be worshipped by all embodied creatures.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3501,6 +3501,11 @@ Dazed by Thy glory we are not able to look at Thee freely, and our power is take
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Thus addressed by the king, the Almighty Creator of beings laughed and replied in a voice sublime like thunder.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3585,11 +3590,6 @@ Dazed by Thy glory we are not able to look at Thee freely, and our power is take
 मुचुकुन्द महाराजनु हीगॆ हेळलु समस्त प्राणिगळ नियामकनाद भगवान् श्रीकृष्णनु नगुत्ता मेघगम्भीरवाद ध्वनियिन्द हीगॆन्दनु. ॥36॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Thus addressed by the king, the Almighty Creator of beings laughed and replied in a voice sublime like thunder.
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -3607,6 +3607,11 @@ Thus addressed by the king, the Almighty Creator of beings laughed and replied i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord said:— ‘O beloved prince, I have thousands of names describing My births and deeds: and they cannot be indeed counted, being infinite, even by Myself.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3708,11 +3713,6 @@ Thus addressed by the king, the Almighty Creator of beings laughed and replied i
 भगवान् श्रीकृष्णनु हेळिदनु — प्रिय मुचुकुन्दने! नन्न जन्म, कर्म मत्तु नामधेयगळु साविरारु सङ्ख्यॆयल्लिवॆ. अवु अनन्तवागिवॆ; आद्दरिन्द अवुगळन्नु विवरिसि हेळलु ननगू शक्यविल्ल. ॥37॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord said:— ‘O beloved prince, I have thousands of names describing My births and deeds: and they cannot be indeed counted, being infinite, even by Myself.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3722,6 +3722,11 @@ The Lord said:— ‘O beloved prince, I have thousands of names describing My b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘Even he who might through many lives reckon the particles of dust on earth, could never reckon My births or describe My qualities, deeds and names.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3827,11 +3832,6 @@ The Lord said:— ‘O beloved prince, I have thousands of names describing My b
 यावनादरू मनुष्यनु हलवारु जन्मगळल्लि भूमियल्लिरुव धूळिन कणगळन्नु ऎणिसबल्लनु. आदरॆ नन्न जन्म, गुण, कर्म, नामगळन्नु यारे आदरू ऎन्दिगू ऎणिकॆ माडुव अथवा तिळियुव साध्यतॆये इल्ल. ॥38॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘Even he who might through many lives reckon the particles of dust on earth, could never reckon My births or describe My qualities, deeds and names.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3841,6 +3841,11 @@ The Lord said:— ‘O beloved prince, I have thousands of names describing My b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘The great Rishis trying to reckon My births and works, in the past, present and future, do not see the end.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3927,11 +3932,6 @@ The Lord said:— ‘O beloved prince, I have thousands of names describing My b
 महाराज! सनक, सनन्दनरे मॊदलाद महर्षिगळु नन्न त्रिकाल सिद्धवाद जन्म-कर्मगळन्नु वर्णिसुत्तले इरुत्तारॆ. आदरॆ अदर कॊनॆयन्नु अवरॆन्दिगू मुट्टुवुदिल्ल. नन्न जन्म कर्मगळिगॆ अन्त्यवॆम्बुदे इल्ल. ॥39॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘The great Rishis trying to reckon My births and works, in the past, present and future, do not see the end.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3942,6 +3942,11 @@ The Lord said:— ‘O beloved prince, I have thousands of names describing My b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘O dear one: however listen to those of the present time, as I tell thee: formerly I was petitioned to by Brahma for the protection of righteousness and the destruction of asuras who became a burden to the earth.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4006,11 +4011,6 @@ The Lord said:— ‘O beloved prince, I have thousands of names describing My b
 प्रिय मुचुकुन्दने! हीगिद्दरू नानु नन्न वर्तमान जन्म, कर्म मत्तु नामगळन्नु वर्णिसुवॆनु केळु. हिन्दॆ ब्रह्मनु असुररन्नु संहरिसि भूभारवन्नु इळिसबेकॆन्दु नन्नन्नु प्रार्थिसिद्दनु. ॥40॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘O dear one: however listen to those of the present time, as I tell thee: formerly I was petitioned to by Brahma for the protection of righteousness and the destruction of asuras who became a burden to the earth.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4020,6 +4020,11 @@ The Lord said:— ‘O beloved prince, I have thousands of names describing My b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘I have appeared in Yadu’s race in the house of Anakadundubhi: and they call Me Vasudeva as the son of Vasudeva.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4103,11 +4108,6 @@ The Lord said:— ‘O beloved prince, I have thousands of names describing My b
 चतुर्मुखन प्रार्थनॆयन्तॆ नानु यदुवंशदल्लि वसुदेवन मनॆयल्लि अवतरिसिरुवॆनु. ईग नानु वसुदेवन पुत्रनाद्दरिन्द जनरु नन्नन्नु वासुदेवनॆन्दु करॆयुत्तारॆ. ॥41॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘I have appeared in Yadu’s race in the house of Anakadundubhi: and they call Me Vasudeva as the son of Vasudeva.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4117,6 +4117,11 @@ The Lord said:— ‘O beloved prince, I have thousands of names describing My b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘Kalanemi in the form of Kamsa was put to death, as also Pralamba and others who hated the righteous: and this Yavana has been, O king, burnt through thy vehement looks.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4211,11 +4216,6 @@ _________________
 इदुवरॆगॆ सत्पुरुषरन्नु द्वेषिसुत्तिद्द कंसनागि हुट्टिद्द कालनेमि ऎम्ब असुरनन्नू, प्रलम्बने मॊदलाद कंसन अनुयायिगळाद हलवारु राक्षसरन्नु संहार माडिद्देनॆ. राजने! ई कालयवननू कूड नन्न प्रेरणॆयिन्दले निन्न तीक्ष्णदृष्टि बिद्दाक्षण भस्मनागि होदनु. ॥42॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘Kalanemi in the form of Kamsa was put to death, as also Pralamba and others who hated the righteous: and this Yavana has been, O king, burnt through thy vehement looks.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4225,6 +4225,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘I, that Vasudeva, have come to this cave to show My grace unto thee, as I am fond of My devotees: I was formerly prayed to, by thee in intense devotion.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4317,11 +4322,6 @@ It is apparent from this verse that Mucukunda was a devotee of the Supreme Lord.
 अदे नानु निन्न मेलॆ कृपॆदोरलु ई गुहॆगॆ बन्दिरुवॆनु. भक्तवत्सलनाद नन्नन्नु हिन्दॆ नीनु बहळवागि आराधिसिद्दॆ. ॥43॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘I, that Vasudeva, have come to this cave to show My grace unto thee, as I am fond of My devotees: I was formerly prayed to, by thee in intense devotion.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4331,6 +4331,11 @@ It is apparent from this verse that Mucukunda was a devotee of the Supreme Lord.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘O royal sage, ask for boons, I shall bestow on thee all that thou desirest: for nobody that has sought Me should again suffer misery.’
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4409,11 +4414,6 @@ The *ācāryas* explain that we lament when we feel incomplete, when we have los
 अदक्कागि राजर्षिये! निनगॆ अभीष्टवाद वरवन्नु बेडु. नानु निन्न यावुदे कामनॆयन्नादरू पूर्णगॊळिसुवॆनु. ननगॆ शरणागतनाद यारे आगलि पुनः शोकपडबारदु; इदु नन्न आशयवागिदॆ. ॥44॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘O royal sage, ask for boons, I shall bestow on thee all that thou desirest: for nobody that has sought Me should again suffer misery.’
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -4428,6 +4428,11 @@ The *ācāryas* explain that we lament when we feel incomplete, when we have los
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Sri Suka said:— Thus told, Muchukunda, immersed in joy, bowed to Him, recollecting Garga’s words and realising Him to be the Lord Narayana and said:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4528,11 +4533,6 @@ Although the Lord here appears as four-handed Nārāyaṇa, we may say that Mucu
 श्रीशुकमहामुनिगळु हेळुत्तारॆ — परीक्षितने! भगवान् श्रीकृष्णनु हीगॆ हेळिदाग मुचुकुन्दनिगॆ- ‘यदुवंशदल्लि भगवन्तनु अवतरिसलिद्दानॆ’ ऎम्ब वृद्धराद गर्गर मातु नॆनपिगॆ बन्तु. इवनु साक्षात् भगवान्नारायणने आगिरुवनॆन्दु अवनु तिळिदु आनन्दतुन्दिलनागि भगवन्तन चरणगळल्लि वन्दिसिकॊण्डु इन्तॆन्दनु. ॥45॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Sri Suka said:— Thus told, Muchukunda, immersed in joy, bowed to Him, recollecting Garga’s words and realising Him to be the Lord Narayana and said:
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -4549,6 +4549,11 @@ Sri Suka said:— Thus told, Muchukunda, immersed in joy, bowed to Him, recollec
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+Muchukunda said:— ‘Deluded has been this creature (myself), O Lord, by Thy Maya and it does not resort to Thee: having set its eye on unworthy things; it is attached to the house, the source of misery, mistaking that to be the source of happiness: both men and women are deceived.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4663,11 +4668,6 @@ Mucukunda immediately makes it clear that he is not going to ask the Lord for ma
 मुचुकुन्दनु हेळिदनु — प्रभो! ई जनरु निन्न मायॆयिन्द अत्यन्त विमोहितरागिद्दारॆ. निन्निन्द विमुखराद इवरु अनर्थकारि संसारदल्ले सिक्कि हाकिकॊण्डु निन्नन्नु भजिसुत्तिल्ल. निन्न मायॆयिन्द वञ्चितराद स्त्री-पुरुषरु सुखवन्नु बयसि दुःखक्कॆ मूल कारणवाद मनॆ-मठगळॆम्ब ममकारदिन्द संसारदल्लि आसक्तरागिरुत्तारॆ. ॥46॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-Muchukunda said:— ‘Deluded has been this creature (myself), O Lord, by Thy Maya and it does not resort to Thee: having set its eye on unworthy things; it is attached to the house, the source of misery, mistaking that to be the source of happiness: both men and women are deceived.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4679,6 +4679,11 @@ Muchukunda said:— ‘Deluded has been this creature (myself), O Lord, by Thy M
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘Having without much labour obtained the rare (blessing of) human life (body) in the properest condition, he who does not, O Perfect one, worship Thy lotus-like feet, is really a creature of wicked sense who, like an animal in search of grass, has-fallen into the dark well of domestic life.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4789,11 +4794,6 @@ The word *ayatnataḥ* indicates that human life has been automatically awarded 
 पापरूपवाद संसारदिन्द सर्वथा रहितवाद प्रभुवे! ई भूमियु अत्यन्त पवित्रवाद कर्मभूमियागिदॆ. इल्लि मनुष्य जन्मवु लभिसुवुदु अत्यन्त दुर्लभवे सरि. सर्वाङ्ग परिपूर्णवाद मनुष्य शरीरवन्नु प्रयत्नविल्लदॆ हेगो हॊन्दियू सद्बुद्धियिल्लद जनरु निन्न पादारविन्दवन्नु भजिसुवुदिल्ल. हुल्लिन आसॆयिन्द पशुवु पाळुबावियल्लि बीळुवन्तॆ मनुष्यनु सुखमयवागि काणुव संसारवॆम्ब कग्गत्तलॆय बावियल्लि बीळुत्तानॆ. ॥47॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘Having without much labour obtained the rare (blessing of) human life (body) in the properest condition, he who does not, O Perfect one, worship Thy lotus-like feet, is really a creature of wicked sense who, like an animal in search of grass, has-fallen into the dark well of domestic life.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4805,6 +4805,11 @@ The word *ayatnataḥ* indicates that human life has been automatically awarded 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘O absolute Lord, all this time of my life is spent fruitlessly, as I remained a king proud of a matchless royal fortune, believing the mortal body to be Atman, attached in endless anxiety to children, wives, treasures and land.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4909,11 +4914,6 @@ Having in the previous verse condemned those who misuse the valuable human form 
 ओ अजित प्रभुवे? नानॊब्ब राजनागिद्दु, सम्पत्समृद्धवाद राज्यलक्ष्मियन्नु पडॆदु उन्मत्तनागिद्दॆनु. देहात्म बुद्धियुळ्ळ नानु पत्नी-पुत्ररु-भण्डार-राज्य-ऐश्वर्य-इत्यादिगळल्लिये सदाकाल आसक्तनागिद्दॆ. हगलु-रात्रिगळल्लियू ननगॆ अवुगळद्दे चिन्तॆयागित्तु. हीगागि इदुवरॆगिन नन्न जीवनवु व्यर्थवागि होयितु. ॥48॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘O absolute Lord, all this time of my life is spent fruitlessly, as I remained a king proud of a matchless royal fortune, believing the mortal body to be Atman, attached in endless anxiety to children, wives, treasures and land.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4925,6 +4925,11 @@ Having in the previous verse condemned those who misuse the valuable human form 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘Attached to this body which is but like unto a piece of earthenware or a wall of clay, I was full of deep-rooted pride with the notion of being a king surrounded by many warriors leading regiments of chariots, elephants, horses and foot-soldiers, and in irrepressible intoxication wandered about without thinking of Thee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5034,11 +5039,6 @@ Having in the previous verse condemned those who misuse the valuable human form 
 देवदेवने! मडकॆगू, गोडॆगू समानवाद, नन्निन्द बेरॆयाद ई देहवन्ने नन्न स्वरूपवॆन्दु तिळिदुकॊण्डिद्दॆ. मानवरॆल्लरू नानु राजनागिरुवॆनॆन्दु भाविसिकॊण्डु रथ-गजाश्व-पदातिगळॆम्ब चतुरङ्ग बलदिन्द समावृतनागि दुरभिमानदिन्द भूमियल्लि अलॆदाडुत्तिद्दॆ. हीगॆ मदान्धनागि नानु निन्न विषयदल्लि योचिसले इल्ल. ॥49॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘Attached to this body which is but like unto a piece of earthenware or a wall of clay, I was full of deep-rooted pride with the notion of being a king surrounded by many warriors leading regiments of chariots, elephants, horses and foot-soldiers, and in irrepressible intoxication wandered about without thinking of Thee.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5050,6 +5050,11 @@ Having in the previous verse condemned those who misuse the valuable human form 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘Thou the destroyer, ever on the alert, suddenly overtakest the person who is intensely mad with the thoughts of what to do and how to do, whose longing for sense-objects is ever on the increase and who thirsts after them like the serpent that, with its forked tongue, licks its jaws and seizes upon the rat.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5158,11 +5163,6 @@ We may note here the contrast between the words *pramattam* and *apramattaḥ.* 
 ‘आ राज्यवन्नु गॆल्लबेकु, अवन बॊक्कसवन्नु अपहरिसबेकु’ मुन्ताद आलोचनॆगळिन्द हॆच्चिद आशॆयुळ्ळवनागि, विषयसुखदल्ले आसक्तनाद, अतियाद प्रमादक्कॆ वशनागिरुव मनुष्यनन्नु नीनु, अप्रमत्तनाद अन्तकनागि-हसिविनिन्द कटवायिगळन्नु सवरिकॊळ्ळुत्ता इलियन्नु हिडियुव हाविनन्तॆ-बेगने हिडिदुबिडुवॆ. ॥50॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘Thou the destroyer, ever on the alert, suddenly overtakest the person who is intensely mad with the thoughts of what to do and how to do, whose longing for sense-objects is ever on the increase and who thirsts after them like the serpent that, with its forked tongue, licks its jaws and seizes upon the rat.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5174,6 +5174,11 @@ We may note here the contrast between the words *pramattam* and *apramattaḥ.* 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘The same body that at first goes about under the name of a king in chariots chased with gold and elephants, becomes in the course of inevitable Time to be what may be called a beast or a worm or mere ashes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5307,11 +5312,6 @@ te vai manuṣyātmani śatru-bhūtāḥ*
 हीगॆ सुवर्णाभरणगळिन्द समलङ्कृतवाद रथगळल्लि अथवा चिन्नद अम्बारियिन्द मदिसिद आनॆय मेलॆ कुळितु नरदेवनॆम्ब अभिधानवन्नु पडॆदु प्रपञ्चवॆल्ला पर्यटनॆ माडुत्तिद्द शरीरवु नाशवागि होगलु, अशक्यवाद निन्न कालक्कॆ परवशवागि, पक्षिगळ, विष्ठॆयो, हुळुवो अथवा भस्मवो आगिबिडुत्तदॆ. ॥51॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘The same body that at first goes about under the name of a king in chariots chased with gold and elephants, becomes in the course of inevitable Time to be what may be called a beast or a worm or mere ashes.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5323,6 +5323,11 @@ te vai manuṣyātmani śatru-bhūtāḥ*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘Having been victorious in every direction, free from the anxiety of war, placed on an exalted throne and honoured by kings of equal rank, he is cast into the domestic life characterised by sexual pleasure, and becomes a beast of sport for women.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5442,11 +5447,6 @@ te vai manuṣyātmani śatru-bhūtāḥ*
 प्रभुवे! ऒब्ब चक्रवर्तियु ऎल्ल दिक्कुगळल्लियू विजयवन्नु सम्पादिसि, तन्नॆदुरिगॆ युद्धमाडुववरे प्रपञ्चदल्लि यारू इल्लवॆन्दु ऎणिसि सिंहासनद मेलॆ कुळिताग अवनिगॆ समानराद मत्तु सामन्तराजरु नतमस्तकरागुत्तारो, अन्तह राजाधिराजनु ग्रामसुखगळिगॆ नॆलॆयागिरुव मनॆयल्लि हॆङ्गसर आटद पशुवागि बिडुत्तानॆ. ॥52॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘Having been victorious in every direction, free from the anxiety of war, placed on an exalted throne and honoured by kings of equal rank, he is cast into the domestic life characterised by sexual pleasure, and becomes a beast of sport for women.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5458,6 +5458,11 @@ te vai manuṣyātmani śatru-bhūtāḥ*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘He regularly attends to practising tapas and does good deeds; denies himself all pleasures of life and for their sake makes gifts with the one wish, “May I be born again the same imperial ruler.” With this waxing thirst he does not work towards real happiness.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5590,11 +5595,6 @@ te vai manuṣyātmani śatru-bhūtāḥ*
 बहळष्टु जनरु विषयभोगगळन्नु त्यजिसि तपोनिष्ठरागि हलवारु दानकर्मगळन्नु, यज्ञकर्मगळन्नू माडुत्तारॆ. आदरॆ अवर आ तपस्सु नानु पुनः चक्रवर्तियागबेकॆम्बुदे आगिरुत्तदॆ. हीगॆ वृद्धिहॊन्दिद तृष्णॆयुळ्ळवरु ऎन्दिगू सुखिगळागलाररु. ॥53॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘He regularly attends to practising tapas and does good deeds; denies himself all pleasures of life and for their sake makes gifts with the one wish, “May I be born again the same imperial ruler.” With this waxing thirst he does not work towards real happiness.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5606,6 +5606,11 @@ te vai manuṣyātmani śatru-bhūtāḥ*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+‘Only when release from Samsara is intended, O Achyuta, it becomes possible, for the creature wandering in it, to associate with the righteous; and it is only then, his mind turns to the righteous path and to Thee, the one Lord of the great and the small.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5803,11 +5808,6 @@ In this connection Śrīla Viśvanātha Cakravartī points out that the merciful
 अच्युतने! जीवनु अनादिकालदिन्दलू हुट्टु-सावुगळॆम्ब संसार चक्रदल्लि सिक्कि सुत्तुत्तले इरुवनु. संसार चक्रदिन्द पारागुव समयवु बन्दाग अवनिगॆ सत्सङ्गवु दॊरॆयुत्तदॆ. सत्सङ्गवादॊडनॆये कार्य-कारणरूपनाद, जगत्तिगॆ एकमात्रस्वामियाद, सत्पुरुषरिगॆ परमाश्रयनाद निन्नल्लि जीविय बुद्धियु अत्यन्त दृढतॆयिन्द तॊडगुत्तदॆ; इदु निश्चयवादुदु. ॥54॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-‘Only when release from Samsara is intended, O Achyuta, it becomes possible, for the creature wandering in it, to associate with the righteous; and it is only then, his mind turns to the righteous path and to Thee, the one Lord of the great and the small.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5819,6 +5819,11 @@ In this connection Śrīla Viśvanātha Cakravartī points out that the merciful
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+'O Lord, I think it is Thy grace shown unto me in that my attachment to a kingdom is providentially cut off, —the grace which is solicited by Sadhus of strict ascetic life and for which great kings would retire to the forest.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5949,11 +5954,6 @@ In this connection Śrīla Viśvanātha Cakravartī points out that the merciful
 स्वामिये! नीनु नन्न मेलॆ परमानुग्रहवन्नु माडिरुवॆयॆन्दे नानु भाविसुत्तेनॆ. निन्न अनुग्रहदिन्द याव परिश्रमवू इल्लदॆ ननगॆ राज्यद सम्बन्ध कडिदुहोयितु. साधु स्वभावद चक्र वर्तिगळू कूड राज्यवन्नु बिट्टु एकान्तदल्लि भजनॆ-साधनॆ माडबेकॆन्दु काडिगॆ होगलु अपेक्षिसिदाग अहङ्कार-ममकारगळिन्द मुक्तरागलु निन्नन्नु बहळवागि प्रार्थिसुत्तारॆ. ॥55॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-'O Lord, I think it is Thy grace shown unto me in that my attachment to a kingdom is providentially cut off, —the grace which is solicited by Sadhus of strict ascetic life and for which great kings would retire to the forest.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5965,6 +5965,11 @@ In this connection Śrīla Viśvanātha Cakravartī points out that the merciful
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+'O Lord, I do not long for any blessing higher than the worship of Thy feet most earnestly sought after by sinless pious men. Having worshipped and propitiated Thee, the giver of Moksha, O Hari, who would ask for a boon of mundane bondage?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6070,11 +6075,6 @@ The Lord offered Mucukunda anything he desired, but Mucukunda desired only the L
 अन्तर्यामिये! यार बळियल्लि यावुदे सङ्ग्रह-परिग्रहविल्लवो अथवा अदर अभिमानदिन्द रहितराद अकिञ्चनरू कूड निन्न चरण सेवॆयल्लदॆ बेरॆ एनन्नू बेडुवुदिल्ल. हागिरुवाग मोक्षवन्नु करुणिसुव निन्न आराधनॆ माडि - तन्नन्नु बन्धिसुवन्तह सांसारिक विषयगळन्नु याव श्रेष्ठ पुरुषनु ताने बेडिकॊळ्ळुवनु? ॥56॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-'O Lord, I do not long for any blessing higher than the worship of Thy feet most earnestly sought after by sinless pious men. Having worshipped and propitiated Thee, the giver of Moksha, O Hari, who would ask for a boon of mundane bondage?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6086,6 +6086,11 @@ The Lord offered Mucukunda anything he desired, but Mucukunda desired only the L
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+'Therefore, O Lord, rejecting blessings of every kind, which are products of Rajas, Tamas and Satva qualities, I betake myself to Thee, the Supreme Person who is nothing but consciousness untouched by defects, destitute of Gunas and of the two (equal or superior).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6243,11 +6248,6 @@ The word *nirguṇam* here indicates that the Lord’s existence is beyond the q
 आद्दरिन्द प्रभुवे! नानु सत्त्व-रज-तमोगुणगळिगॆ सम्बन्धिसिद समस्त कामनॆगळन्नु बिट्टु मायॆय लेशमात्र सम्बन्धवू इल्लद, गुणातीतनाद, अद्वीतियनाद, चित्स्वरूपनाद, परमपुरुषनाद निनगॆ शरणागुत्तेनॆ. ॥57॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-'Therefore, O Lord, rejecting blessings of every kind, which are products of Rajas, Tamas and Satva qualities, I betake myself to Thee, the Supreme Person who is nothing but consciousness untouched by defects, destitute of Gunas and of the two (equal or superior).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6259,6 +6259,11 @@ The word *nirguṇam* here indicates that the Lord’s existence is beyond the q
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+'I have been here long distressed with sin, anxiety and calamities, and by the six insatiable enemies and, finding no tranquility at all, O Protector, I have sought Thy feet, O Paramatman, that art the asylum of fearlessness, of Perfect truth and that art untouched by sorrows; O Lord, protect me that have sought Thee.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6380,11 +6385,6 @@ The word *nirguṇam* here indicates that the Lord’s existence is beyond the q
 परमेश्वरने! अनादिकालदिन्दलू नन्न कर्म फलगळन्नु अनुभविसुत्ता नानु आर्तनागिद्दॆ. आ दुःखद ज्वालॆयु नन्नन्नु हगलु रात्रियॆन्नदॆ दहिसुत्तले इत्तु. नन्न आन्तरिक आरु शत्रुगळु (ऐदु इन्द्रिगळु ऒन्दु मनस्सु) ऎन्दू शान्तरागुवुदे इल्ल. अवर विषय तृष्णॆयु दिन-दिनक्कॆ वृद्धिसुत्तले इदॆ. ईग नानु भय, शोक, मृत्यु इवुगळिन्द रहितवाद निन्न पादकमलगळल्लि शरणागतनागिद्देनॆ. परमात्मने! शरणागतनाद नन्नन्नु रक्षिसु. ॥58॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-'I have been here long distressed with sin, anxiety and calamities, and by the six insatiable enemies and, finding no tranquility at all, O Protector, I have sought Thy feet, O Paramatman, that art the asylum of fearlessness, of Perfect truth and that art untouched by sorrows; O Lord, protect me that have sought Thee.'
-</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -6402,6 +6402,11 @@ The word *nirguṇam* here indicates that the Lord’s existence is beyond the q
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+The Lord said:— 'O Emperor, O great ruler, thy mind is clear and judgment strong; though tempted with boons, thy mind remains undisturbed by desires.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6519,11 +6524,6 @@ The word *nirguṇam* here indicates that the Lord’s existence is beyond the q
 भगवान् श्रीकृष्णनु हेळिदनु - सार्वभौम महाराज! निन्न बुद्धियु परिशुद्धवागियू, उन्नतमट्टदल्लियू इदॆ. नानु पुनः पुनः निनगॆ वरद लोभवन्नु तोरुत्तिद्दरू निन्न बुद्धियु कामनॆगळिगॆ वशवागलिल्ल. ॥59॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-The Lord said:— 'O Emperor, O great ruler, thy mind is clear and judgment strong; though tempted with boons, thy mind remains undisturbed by desires.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6533,6 +6533,11 @@ The Lord said:— 'O Emperor, O great ruler, thy mind is clear and judgment stro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+'That thou hast not erred though allured with boons—do thou know that the mind of those who are My absolute devotees is never changed by the inducement of blessings.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6595,11 +6600,6 @@ The Lord said:— 'O Emperor, O great ruler, thy mind is clear and judgment stro
 नानु वरवन्नु कॊडलु निन्नन्नु प्रलोभिसिदुदु निन्न बुद्धियु प्रमत्तवागिदॆयो, अप्रमत्तवागिदॆयो ऎम्बुदन्नु परीक्षिसलिक्कागि. नन्न अनन्यभक्तरादवर बुद्धियु ऎन्दिगू कामनॆगळिगागि अत्त-इत्त अलॆयुवुदिल्ल. ॥60॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-'That thou hast not erred though allured with boons—do thou know that the mind of those who are My absolute devotees is never changed by the inducement of blessings.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6609,6 +6609,11 @@ The Lord said:— 'O Emperor, O great ruler, thy mind is clear and judgment stro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+'The mind of those that, without devotion to Me, control it by Pranayama and other means is not rid of subtle and deep-rooted desires and it is observed to go forth again to the sense-objects.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6732,11 +6737,6 @@ The Lord said:— 'O Emperor, O great ruler, thy mind is clear and judgment stro
 नन्न भक्तरल्लदवरु प्राणायामादिगळिन्द तम्म मनस्सन्नु वशपडिसिकॊळ्ळलु ऎष्टे प्रयत्न माडिदरू अवर वासनॆगळु क्षीणिसुवुदिल्ल. राजने! अवर मनस्सु पुनः विषयगळिगागि तवकिसुत्तदॆ. ॥61॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-'The mind of those that, without devotion to Me, control it by Pranayama and other means is not rid of subtle and deep-rooted desires and it is observed to go forth again to the sense-objects.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6746,6 +6746,11 @@ The Lord said:— 'O Emperor, O great ruler, thy mind is clear and judgment stro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+'Do thou go about the earth freely, having set thy mind on Me, and mayest thou have eternal and unswerving devotion to Me!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6800,11 +6805,6 @@ The Lord said:— 'O Emperor, O great ruler, thy mind is clear and judgment stro
 राजा! नीनु निन्न मनस्सन्नु मत्तु मनोभावगळन्नु नन्नल्लि अर्पिसिबिडु. नन्नल्लि तॊडगिसु मत्तॆ स्वेच्छॆयिन्द भूमण्डलदल्लि सञ्चरिसुत्तिरु. नन्नल्लि निनगॆ स्थिरवाद भक्तियु नित्य-निरन्तरवागि इद्दे इरुवुदु. ॥62॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-'Do thou go about the earth freely, having set thy mind on Me, and mayest thou have eternal and unswerving devotion to Me!
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6814,6 +6814,11 @@ The Lord said:— 'O Emperor, O great ruler, thy mind is clear and judgment stro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+'Doing thy duties as a kshatriya thou hast killed living beings in hunting and in other pursuits; therefore having sought My protection and by means of concentration and tapas do thou get rid of the sin acquired thereby.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6926,11 +6931,6 @@ The Lord said:— 'O Emperor, O great ruler, thy mind is clear and judgment stro
 नीनु क्षत्रिय धर्मवन्नु आचरिसुत्तिरुवाग बेटॆये मॊदलाद सन्दर्भगळल्लि बहळष्टु पशुगळन्नु कॊन्दिरुवॆ. ईग एकाग्रचित्तदिन्द नन्नन्नु उपासिसुत्ता, तपस्सिन मूलक आ पापगळन्नु कळॆदुको. ॥63॥
 </details>
 </details>
-
-<details><summary>Subba Rau</summary>
-
-'Doing thy duties as a kshatriya thou hast killed living beings in hunting and in other pursuits; therefore having sought My protection and by means of concentration and tapas do thou get rid of the sin acquired thereby.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6940,6 +6940,11 @@ The Lord said:— 'O Emperor, O great ruler, thy mind is clear and judgment stro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Subba Rau</summary>
+
+'O king, in the next life thou wilt be a friend of all creatures, being born as a great brahmin and wilt directly attain unto Me.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7053,10 +7058,5 @@ The Lord said:— 'O Emperor, O great ruler, thy mind is clear and judgment stro
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशम स्कन्धे उत्तरार्धे  
 मुचुकुन्दस्तुतिर्नामैकपञ्चाशत्तमोऽध्यायः ॥51॥
 </details>
-</details>
-
-<details><summary>Subba Rau</summary>
-
-'O king, in the next life thou wilt be a friend of all creatures, being born as a great brahmin and wilt directly attain unto Me.'
 </details>
 </details>
