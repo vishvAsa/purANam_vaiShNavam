@@ -33,9 +33,20 @@ The Lord reminded Vasudeva and Devakī of two other incarnations in which He had
 </details>
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details open><summary>मूलम् (वचनम्)</summary>
 
 श्रीशुक उवाच
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+--- PAGE 1 --- Śrīmad Bhāgavatam Skandha 10 • Adhyāya 3 The Birth of Śrī Kṛṣṇa English Translation with Śrī Vīrarāghavācārya’s Bhāgavata-candracandrikā Editorial basis. The Sanskrit chapter and Vīrarāghavācārya’s commentary were checked against the Vasuki/Vishvasa transcription of the Tirumala Tirupati Devasthanams critical edition of Skandha X, which prints the text with the commentaries of Śrīdhara, Vīrarāghava, and Vijayadhvaja. Only Vīrarāghava’s commentary is translated here. Obvious OCR spacing and typographical noise have been normalized. Where the Vasuki/TTD reading materially differs from a common vulgate reading, the TTD/Vasuki reading has been followed and the significant point is noted in the commentary. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+
+Text and Translation Method. Each unit gives the Sanskrit mūlam, an IAST transliteration, a close English translation of the verse, and a full-sense translation of Vīrarāghavācārya’s gloss, retaining his grammatical alternatives, scriptural citations, and characteristic Viśiṣṭādvaita arguments rather than reducing them to a doctrinal summary. Verse 1 Verse 2 Verse 3 Verse 4 Verse 5 Verse 6 Verse 7 Verse 8 Verse 9 Verse 10 Verse 11 Verse 12 Verse 13 Verse 14 Verse 15 Verse 16 Verse 17 Verse 18 Verse 19 Verse 20 Verse 21 Verse 22 Verse 23 Verse 24 Verse 25 Verse 26 Verse 27 Verse 28 Verse 29 Verse 30 Verse 31 Verse 32 Verse 33 Verse 34 Verse 35 Verse 36 Verse 37 Verse 38 Verse 39 Verse 40 Verse 41 Verse 42 Verse 43 Verse 44 Verse 45 Verse 46 Verse 47 Verse 48 Verse 49 Verse 50 Verse 51 Verse 52 Verse 53
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -270,6 +281,13 @@ On the occasion of Lord Kṛṣṇa’s birth, seasonal changes took place throu
 ६. संतोंमें, स्वर्गमें और उपवनमें सुमन (शुद्ध मन, देवता और पुष्प) आनन्दित हो गये। क्यों न हो, माधव (विष्णु और वसन्त) का आगमन जो हो रहा है।  
 भाद्रमास—  
 भद्र अर्थात् कल्याण देनेवाला है। कृष्णपक्ष स्वयं कृष्णसे सम्बद्ध है। अष्टमी तिथि पक्षके बीचोबीच सन्धि-स्थलपर पड़ती है। रात्रि योगीजनोंको प्रिय है। निशीथ यतियोंका सन्ध्याकाल और रात्रिके दो भागोंकी सन्धि है। उस समय श्रीकृष्णके आविर्भावका अर्थ है—अज्ञानके घोर अन्धकारमें दिव्य प्रकाश। निशानाथ चन्द्रके वंशमें जन्म लेना है, तो निशाके मध्यभागमें अवतीर्ण होना उचित भी है। अष्टमीके चन्द्रोदयका समय भी वही है। यदि वसुदेवजी मेरा जातकर्म नहीं कर सकते तो हमारे वंशके आदिपुरुष चन्द्रमा समुद्रस्नान करके अपने कर-किरणोंसे अमृतका वितरण करें।
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 1 श्रीशुक उवाच अथ सवर्वगुणोपेतः कालः परमशोभनः । यȏर्ह्येवाजनजन्मZर्क्षं शान्तZर्वग्रहतारकम् ॥ १ ॥ śrīśuka uvāca atha sarvaguṇopetaḥ kālaḥ paramaśobhanaḥ । yarhyevājanajanmarkṣaṃ śāntarkṣagrahatārakam ॥ 1 ॥ Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+
+Translation Śrī Śuka said: Then there came a time endowed with every auspicious quality, supremely beautiful— the very time of the birth of the Unborn Lord. The birth-constellation was favorable, and the other constellations, planets, and stars were tranquil. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Vīrarāghava begins the account of the Lord’s descent here. He connects the sentence with verse 8: precisely when the birth of the Unborn Lord—one whose arising is not dependent upon karma—was taking place, Time itself became endowed with every auspicious quality and therefore supremely beautiful. He explains the compound concerning the stars in two ways. First, Rohiṇī is the Lord’s birth-star; while it was ascendant, the other stars and planets such as the Sun were peaceful and favorable. Alternatively, the phrase may refer to the constellation of Prajāpati, whose birth is from the Unborn Lord; in either case the point is the complete auspiciousness of the celestial configuration. [The Vasuki transcription numbers the close of this note as “9”; context and the printed page clearly show that it belongs to verse 1.]
 </details>
 </details>
 
@@ -597,6 +615,11 @@ When all the directions were peaceful, when the sky was covered with countless c
 दिक्कुगळु स्वच्छवागिद्दु प्रसन्नवागिद्दवु. निर्मलाकाशदल्लि तारॆगळु जग-जगिसुत्तिद्दवु. भूमण्डलद दॊड्ड-दॊड्ड पट्टणगळल्लि, ग्रामगळल्लि, गोपालकर दॊड्डिगळल्लियू मङ्गळकरवाद वातावरणवित्तु. ॥2॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 2 ɘदिशः प्रसेदुगर्वगनं əनमर्वलोडुगणोदियम् । मही मङ्गलभूɚयष्ठपुरग्रामव्रजाकरा ॥ २ ॥ diśaḥ prasedurgaganaṃ nirmaloḍugaṇodayam । mahī maṅgalabhūyiṣṭhapuragrāmavrajākarā ॥ 2 ॥ Translation The directions became serene, and the sky shone with a spotless host of stars. The earth, bearing cities, villages, cowherd settlements, and mines, became exceedingly auspicious. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The quarters became clear. The sky was characterized by the appearance of spotless stars. The earth, as the support of fortified cities, villages without fortifications, cowherd settlements, and mines, became exceedingly full of auspiciousness.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -686,6 +709,13 @@ When the rivers flowed with crystal waters and pools shone lustrous with beautif
 नदिगळु तिळियाद नीरिनिन्द तुम्बि हरियुत्तिद्दवु. रात्रियल्लियू कूड सरोवरगळल्लि कमल-कन्नैदिलॆगळु अरळिद्दवु. वनगळल्लि वृक्षगळ सालुगळु फल-पुष्पगळ गॊञ्चलुगळिन्द राराजिसुत्तिद्दवु. पक्षिगळु अवुगळ मेलॆ कुळितु चिलिपिलिगुट्टुत्तिद्दवु. दुम्बिगळु झेङ्करिसुत्तिद्दवु. ॥3॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 3 नद्यः प्रसन्नसɛलला ह्रदिा जलरुहɛश्रयः । ɘद्विजाɛलकुलसन्नादिस्तबका वनराजयः ॥ ३ ॥ nadyaḥ prasannasalilā hradā jalaruhaśriyaḥ । dvijālikulasannādastabakā vanarājayaḥ ॥ 3 ॥ Translation The rivers ran with clear water; the lakes were splendid with lotuses. The rows of forests were clustered with the resonant calls of birds and swarms of bees. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+
+Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The rivers had clear waters; the lakes possessed the beauty of lotuses. The rows of forests bore clusters resonant with the sounds of communities of birds and swarms of bees.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -770,6 +800,11 @@ _________________
 आ समयदल्लि परम पवित्र हागू शीतल-मन्द-सुगन्धित वायुवु तन्न स्पर्शदिन्द जनरिगॆ सुखदायकवागि बीसुत्तित्तु. ऎन्दू आरदिरुव ब्राह्मणर अग्निहोत्रद अग्निगळु कंसन अत्याचारदिन्द नन्दिहोगिद्दवु. अवु पुनः तन्निन्द ताने उरियतॊडगिदवु. ॥4॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 4 ववौ वायुः सुखस्पशर्वः पुण्यगन्धवहः शुɚचः । अग्नयश्च ɘद्विजातीनां शान्तास्तत्र सɚमन्धत ॥ ४ ॥ vavau vāyuḥ sukhasparśaḥ puṇyagandhavahaḥ śuciḥ । agnayaśca dvijātīnāṃ śāntāstatra samindhata ॥ 4 ॥ Translation A pure breeze blew, pleasant to the touch and carrying sacred fragrance. The sacrificial fires of the twice-born, peaceful and unobstructed, blazed brightly. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The wind was pure—free from dust—fragrant with auspicious scents and pleasant to the touch. The fires of the twice-born, meaning the three twice-born varṇas, which had previously been subdued, now blazed brightly. On the variant reading samedhitāḥ, the sense is likewise that they were well kindled. Or śāntāḥ may mean ‘free from impurity or disturbance.’
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -828,6 +863,11 @@ When the minds of the good bent on the fall of Asuras as well as the gods grew s
 
 भगवन्तनु आविर्भविसुव समयवु सन्निहितवादाग सत्पुरुषर मत्तु दैत्यद्रोहिगळाद देवतॆगळ मनस्सु प्रसन्नतॆयिन्द तुम्बिहोयितु. स्वर्गदल्लि देवदुन्दुभिगळु मॊळगतॊडगिदवु. ॥5॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 5 मनांस्यासन् प्रसन्नाəन साधूनामसुरद्रुहाम् । जायमानेऽजने तɠस्मिन्नेदुदुर्वन्दुभयो ɘदिəव ॥ ५ ॥ manāṃsyāsan prasannāni sādhūnāmasuradruhām । jāyamāne’jane tasminnedurdundubhayo divi ॥ 5 ॥ Translation The hearts of the holy—those hostile to the demonic—became serene. As the Unborn Lord was about to appear, celestial kettledrums sounded in heaven. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The minds of the gods—the foes of the Asuras—and of the holy became serene. As that Lord was being born, celestial kettledrums resounded in heaven.
 </details>
 </details>
 
@@ -910,6 +950,13 @@ _________________
 
 गन्धर्व-किन्नररु मधुरवागिघिहाडतॊडगिदरु. सिद्ध-चारणरु भगवन्तन मङ्गलमय गुणगळन्नु स्तुतिसतॊडगिदरु. विद्याधर स्त्रीयरु अप्सरॆयरॊन्दिगॆ नाट्यवाड तॊडगिदरु.॥6॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 6 जगुः əकन्नरगन्धवार्वस्तुष्टुवुः ɛसद्धचारणाः । əवद्याधयर्वश्च ननृतुरप्सरोɛभः समं मुदिा ॥ ६ ॥ jaguḥ kinnaragandharvāstuṣṭuvuḥ siddhacāraṇāḥ । vidyādharyaśca nanṛturapsarobhiḥ samaṃ mudā ॥ 6 ॥ Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+
+Translation Kinnaras and Gandharvas sang; Siddhas and Cāraṇas offered praise. Vidyādhara women danced joyfully together with the Apsarases. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Vīrarāghava takes the singing, praise, and dancing of the celestial classes as further signs of the universal joy surrounding the divine manifestation.
 </details>
 </details>
 
@@ -1021,6 +1068,11 @@ One of the twelve great personalities is Bhīṣmadeva (*svayambhūr nāradaḥ 
 १. ऋषि, मुनि और देवता जब अपने सुमनकी वर्षा करनेके लिये मथुराकी ओर दौड़े, तब उनका आनन्द भी पीछे छूट गया और उनके पीछे-पीछे दौड़ने लगा। उन्होंने अपने निरोध और बाधसम्बन्धी सारे विचार त्यागकर मनको श्रीकृष्णकी ओर जानेके लिये मुक्त कर दिया, उनपर न्योछावर कर दिया।  
 २. १. मेघ समुद्रके पास जाकर मन्द-मन्द गर्जना करते हुए कहते—जलनिधे! यह तुम्हारे उपदेश (पास आने) का फल है कि हमारे पास जल-ही-जल हो गया। अब ऐसा कुछ उपदेश करो कि जैसे तुम्हारे भीतर भगवान् रहते हैं, वैसे हमारे भीतर भी रहें।  
 २. बादल समुद्रके पास जाते और कहते कि समुद्र! तुम्हारे हृदयमें भगवान् रहते हैं, हमें भी उनका दर्शन-प्यार प्राप्त करवा दो। समुद्र उन्हें थोड़ा-सा जल देकर कह देता—अपनी उत्ताल तरंगोंसे ढकेल देता—जाओ अभी विश्वकी सेवा करके अन्तःकरण शुद्ध करो, तब भगवान‍्के दर्शन होंगे। स्वयं भगवान् मेघश्याम बनकर समुद्रसे बाहर व्रजमें आ रहे हैं। हम धूपमें उनपर छाया करेंगे, अपनी फुइयाँ बरसाकर जीवन न्योछावर करेंगे और उनकी बाँसुरीके स्वरपर ताल देंगे। अपने इस सौभाग्यका अनुसन्धान करके बादल समुद्रके पास पहुँचे और मन्द-मन्द गर्जना करने लगे। मन्द-मन्द इसलिये कि यह ध्वनि प्यारे श्रीकृष्णके कानोंतक न पहुँच जाय।
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 7 मुमुचुमुर्वनयो दिेवाः सुमनांɛस मुदिाɞन्वताः । मन्दिं मन्दिं जलधरा जगजुर्वरनुसागरम् ॥ ७ ॥ mumucurmunayo devāḥ sumanāṃsi mudānvitāḥ । mandaṃ mandaṃ jaladharā jagarjuranusāgaram ॥ 7 ॥ Translation Sages and gods, filled with joy, showered flowers. The clouds rumbled softly, echoing the sound of the ocean. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The flowers were showered on every side. As Janārdana was being born at midnight, when darkness had spread everywhere, the clouds rumbled softly in imitation of the ocean’s sound. A variant, sādaram, would mean that they rumbled reverentially or with loving regard.
 </details>
 </details>
 
@@ -1434,6 +1486,11 @@ _________________
 हुट्टु-सावुगळॆम्ब चक्रदिन्द बिडुगडॆगॊळिसुवन्तह जनार्दनन अवतारद समय मध्यरात्रियागित्तु. ऎल्लॆडॆ अन्धकारवे तुम्बित्तु. अदे समयदल्लि ऎल्लर हृदयदल्लियू विराजिसुव भगवान् महाविष्णुवु देवरूपिणियाद देवकिय गर्भदिन्द मूडुदिक्किनल्लि शोडश कलॆगळिन्द कूडिद उडुपतियु उदयिसुवन्तॆ यदुपतियु प्रकटनादनु. ॥8॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 8 əनशीथे तमसोद्भूते जायमाने जनादिर्वने । दिेवक्यां दिेवरूəपण्यां əवष्णुः सवर्वगुहाशयः । आəवरासीद्यथा प्राच्यां ɘदिशीन्दुɗरव पुष्कलः ॥ ८ ॥ niśīthe tamasodbhūte jāyamāne janārdane । devakyāṃ devarūpiṇyāṃ viṣṇuḥ sarvaguhāśayaḥ । āvirāsīdyathā prācyāṃ diśīnduriva puṣkalaḥ ॥ 8 ॥ Translation At midnight, when darkness had arisen, as Janārdana was manifesting, Viṣṇu—the indwelling Lord of every heart—appeared in divine Devakī, just as the full moon rises in the eastern quarter. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Devakī is called deva-rūpiṇī/deva-bhūtā because, being of divine portion, she was comparable to the gods. Viṣṇu, the repository of all qualities beginning with knowledge, power, strength, lordship, heroic potency, and splendor, manifested in her. He appeared as the full moon with all sixteen digits in the eastern direction. The word iva (‘like’) is an ornamental comparison and does not diminish the reality of the manifestation. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1519,6 +1576,11 @@ To support the word *adbhutam,* meaning “wonderful,” the decorations and opu
 एव भगवतः प्रादुर्भाव निरूप्य प्रादुर्भूत त वर्णयति — तमिति द्वाभ्याम्। तं पुरुषोत्तमत्वेन शास्त्रे प्रसिद्धं, अद्भुतं सर्वाश्चर्यरूप, बालक वसुदेव ऐक्षत अपश्यदित्यन्वयः। अम्बुजे इव ईक्षणे नेत्रे यस्य तम्। चत्वारो भुजा यस्य तम्। शङ्खगदादीन्युद्यतानि उद्धृतानि आयुधानि येन तम्। आदिशब्देन चक्रपद्मयोः सङ्ग्रहः। 'विष्णोर्मुखोत्थानिलपूरितस्य यस्य ध्वनिर्दानवदर्प्पहन्ता' इति वाक्यात् शङ्खस्याप्यायुधत्वम्। कमलं तु क्रीडनकम्। श्रीवत्स लक्ष्म चिह्न वक्षसि रोमावर्तविशेषो यस्य तम्। गलेन शोभतेऽसौ गलशोभी स कौस्तुभो यस्य तम्। पीते अम्बरे यस्य तम्। सान्द्रो हि स्निग्धो यो नीलपयोदो मेघस्तद्वत् सौभगं सौन्दर्यं वर्णो यस्य॥९॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 9 तमद्भुतं बालकमम्बुजेZणं चतुभुर्वजं शङ्खगदिाद्युदिायुधम् । श्रीवत्सलक्ष्मं गलशोɛभकौस्तुभं पीताम्बरं सान्द्रपयोदिसौभगम् ॥ ९ ॥ tamadbhutaṃ bālakamambujekṣaṇaṃ caturbhujaṃ śaṅkhagadādyudāyudham । śrīvatsalakṣmaṃ galaśobhikaustubhaṃ pītāmbaraṃ sāndrapayodasaubhagam ॥ 9 ॥ Translation Vasudeva beheld that wondrous child: lotus-eyed, four-armed, bearing the conch, mace, and the other uplifted weapons; marked with Śrīvatsa, adorned at the neck by the Kaustubha, clad in yellow silk, and beautiful like a dense rain cloud. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Vasudeva saw the descended Lord as a form never seen before and therefore an object of wonder: lotus-eyed, four-armed, with conch, mace, and—by the word ‘and so forth’—discus and lotus. Śrīvatsa is His identifying mark. Vīrarāghava also records a grammatical derivation in which śrīvatsalakṣma means ‘one whose mark is Śrīvatsa,’ and notes an alternate traditional explanation connecting Śrī and the Earth with the Lord’s favor. The Kaustubha shone on His throat; He wore yellow garments; and His beauty and complexion resembled a dense blue rain-cloud.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1599,6 +1661,13 @@ With profuse locks of hair bathed in the bright rays of His crown and ear-rings 
 
 तन्न मुन्दॆ अद्भुत बालकरूपनाद भगवन्तनन्नु वसुदेवनु नोडिदनु. अवन कण्णुगळु कमलदन्तॆ विशालवू, सुकोमलवू आगिद्दवु. सुन्दरवाद नाल्कु कैगळल्लि शङ्ख, चक्र, गदॆ, पद्मगळन्नु धरिसिद्दनु. अवन वक्षःस्थळदल्लि अत्यन्त सुन्दरवू, सुवर्णमयवू आद श्रीवत्सद चिह्नॆयु इद्दितु. कॊरळल्लि कौस्तुभमणियु झग-झगिसुत्तित्तु. वर्षाकालद मेघदन्तिरुव परम सुन्दर श्यामलशरीरद मेलॆ मनोहर पीताम्बरवु शोभिसुत्तित्तु. बहुमूल्य वैडूर्य मणिय किरीट कुण्डलगळ कान्तियिन्द अन्दवाद गुङ्गुराद कूदलुगळु सूर्यन किरणगळन्तॆ हॊळॆयुत्तिद्दवु. नडुविनल्लि ऒड्याणवू, बाहुगळल्लि केयूरगळू करगळल्लि कङ्कणगळू शोभिसुत्तिद्दवु. इवॆल्ल आभूषणगळिन्द सुशोभितनाद बालकन सर्वाङ्गदिन्द अलौकिकवाद सौन्दर्यवु सूसुत्तित्तु. ॥9-10॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 10 महाहर्वैदूयर्वəकरीटकुण्डल- ɟत्वषा पɗरष्वक्तसहस्रकुन्तलम् । उद्दामकाञ्च्यङ्गदिकङ्कणाɘदिɛभ- ɽवर्विरोचमानं वसुदिेव ऐZत ॥ १० ॥ mahārhavaidūryakirīṭakuṇḍalatviṣā pariṣvaktasahasrakuntalam । uddāmakāñcyaṅgadakaṅkaṇādibhirvirocamānaṃ vasudeva aikṣata ॥ 10 ॥ Translation His countless locks were bathed in the radiance of a priceless vaidūrya-studded crown and earrings; He shone with a magnificent girdle, armlets, bracelets, and other ornaments. Such was the child Vasudeva saw. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+
+Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The light of the priceless vaidūrya-jewelled crown and earrings seemed to embrace His innumerable locks. He shone with an exalted girdle, armlets, bracelets, and the other ornaments.
 </details>
 </details>
 
@@ -1705,6 +1774,11 @@ With eyes dilated from amazement Vasudeva looked at Hari appearing as his son an
 तन्न पुत्ररूपदल्लि भगवन्तने बन्दिरुवनॆन्दु नोडिदाग वसुदेवनिगॆ मॊदलिगॆ असीम आश्चर्यवायितु. आनन्ददिन्द कण्णुगळु अरळिदवु. अवन रोम-रोमगळु आनन्ददल्लि मुळुगिहोदवु. श्रीकृष्णन जन्मोत्सवद सम्भ्रमदल्लिद्द अवनु आगले ब्राह्मणरिगॆ हत्तुसाविर गोवुगळन्नु दान माडलु मनस्सिनल्ले सङ्कल्पिसिदनु.॥11॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 11 स əवस्मियोत्फुल्लəवलोचनो हɣरर्वि सुतं əवलोक्यानकदुन्दुɛभस्तदिा । कृष्णावतारोत्सवसम्भ्रमोऽस्पृशन् मुदिा ɘद्विजेभ्योऽयुतमाप्लुतो गवाम् ॥ ११ ॥ sa vismayotphullavilocano hariṃ sutaṃ vilokyānakadundubhistadā । kṛṣṇāvatārotsavasambhramo’spṛśan mudā dvijebhyo’yutamāpluto gavām ॥ 11 ॥ Translation Ānakadundubhi Vasudeva, his eyes wide with wonder, saw Hari as his son. Flooded with joy at the festival of Kṛṣṇa’s descent, he mentally dedicated ten thousand cows to the brāhmaṇas. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Seeing Hari as his own son, Vasudeva’s eyes opened wide in astonishment. Overwhelmed by the festival-like joy of Kṛṣṇa’s descent, he resolved to give ten thousand cows to the brāhmaṇas. Because Kaṁsa had imprisoned him and an actual gift could not then be made, Vīrarāghava explains aspṛśat as a mental dedication or resolve to give; āplutaḥ means ‘flooded’ with joy, though it may also suggest ritual bathing.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1809,6 +1883,13 @@ Struck with such great wonder, Vasudeva now concentrated his attention on the Su
 
 परीक्षितने! भगवान् श्रीकृष्णनु तन्न अङ्गकान्तियिन्द सूतिकागृहवन्नु बॆळगुत्तिद्दनु. परमपुरुष परमात्मने तनगॆ मगनागि बन्दिरुवनॆन्दु निश्चयवादाग भगवन्तन प्रभाववन्नु पूर्णवागि अरितिद्द वसुदेवन भयवॆल्लवू हॊरटु होयितु. तन्न बुद्धियन्नु स्थिरगॊळिसि अवनु भगवन्तन चरणगळल्लि तलॆयन्निट्टु कैगळन्नु जोडिसिकॊण्डु अवनन्नु स्तुतिसतॊडगिदनु. ॥12॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 12 अथैनमस्तौदिवधायर्व पूरुषं परं नताङ्गः कृतधीः कृताञ्जɛलः । स्वरोɚचषा भारत सूɚतकागृहं əवरोचयन्तं गतभीः प्रभावəवत् ॥ १२ ॥ athainamastaudavadhārya pūruṣaṃ paraṃ natāṅgaḥ kṛtadhīḥ kṛtāñjaliḥ । svarociṣā bhārata sūtikāgṛhaṃ virocayantaṃ gatabhīḥ prabhāvavit ॥ 12 ॥ Translation Then, recognizing Him as the Supreme Person, Vasudeva bowed low, composed his mind, joined his palms, and praised Him. Knowing His greatness, he became free from fear as the Lord illumined the birth-chamber with His own radiance. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+
+Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Vasudeva recognized this child as the Supreme Person. Bowing, joining his palms, and concentrating his intelligence, he became free of the fear born of Kaṁsa because he knew the Lord’s power. He then praised the Lord who illumined the birthing chamber by His own radiance.
 </details>
 </details>
 
@@ -1938,6 +2019,11 @@ Within Vasudeva’s heart, affection for his son and knowledge of the Supreme Lo
 
 वसुदेवनु हेळिदनु — नीनु प्रकृतिगॆ अतीतनाद साक्षात् पुरुषोत्तमनागिरुवॆ ऎम्बुदन्नु नानु तिळिदिद्देनॆ. निन्न स्वरूपवु केवल अनुभवैक वेद्यवादुदु हागू आनन्दमयवादुदु. समस्त बुद्धिगळिगॆ नीने साक्षियागिरुवॆ. ॥13॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 13 श्रीवसुदिेव उवाच əवɘदितोऽɛस भवान् साZात्पुरुषः प्रकृतेः परः । केवलानुभवानन्दिस्वरूपः सवर्वबुɛद्धदृक् ॥ १३ ॥ śrīvasudeva uvāca vidito’si bhavān sākṣātpuruṣaḥ prakṛteḥ paraḥ । kevalānubhavānandasvarūpaḥ sarvabuddhidṛk ॥ 13 ॥ Translation Vasudeva said: I know You directly as the Supreme Person beyond prakṛti. Your very nature is pure consciousness and bliss, and You are the witness of every intellect. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Vīrarāghava says Vasudeva’s praise extends through ten verses and begins by identifying the visible child with the Brahman known through Vedānta statements such as ‘Brahman is reality, knowledge, infinite,’ ‘Brahman is consciousness and bliss,’ and ‘from which these beings are born.’ The expression prakṛteḥ paraḥ marks Brahman as distinct in essential nature from prakṛti and puruṣa. He first reads prakṛti broadly, under the principle of a single term carrying both senses, as the twofold prakṛti taught in Bhagavad Gītā 7.4–5: insentient nature and the sentient principle. The phrase ‘witness of all intellects’ excludes the bound individual self from being the referent; the subsequent account of cosmic creation excludes the liberated self as well, since the Brahma-sūtra denies cosmic creative lordship to the liberated jīva. On an alternate construal, ‘beyond prakṛti’ alone excludes insentient matter, and ‘witness of all intellects’ and the following expressions exclude bound and liberated selves. ‘Whose essence is pure experience and bliss’ means that knowledge and bliss are His very nature. Because even suffering is cognitively experienced, ‘bliss’ is added to exclude any painful consciousness; ‘pure/alone’ excludes consciousness mixed with sorrow. ‘Witness of all intellects’ means that He simultaneously sees all minds and all their modes, thereby distinguishing Him from the bound jīva.
 </details>
 </details>
 
@@ -2103,6 +2189,13 @@ jñāninas tattva-darśinaḥ*
 नीने सृष्टिय मॊदलल्लि निन्न प्रकृतियिन्द ई त्रिगुणमयवाद जगत्तन्नु सृष्टिसुवॆ. मत्तॆ अदरल्लि प्रविष्टनागदिद्दरू नीनु सेरिकॊण्डिरुवन्तॆ कण्डु बरुत्तीयॆ. ॥14॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 14 स एव स्वप्रकृत्येदिं सृष्ट्वाग्रे ɛत्रगुणात्मकम् । तदिनु त्वं ȏप्रəवष्टः प्रəवष्ट इव भाव्यसे ॥ १४ ॥ sa eva svaprakṛtyedaṃ sṛṣṭvāgre triguṇātmakam । tadanu tvaṃ hyapraviṣṭaḥ praviṣṭa iva bhāvyase ॥ 14 ॥ Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+
+Translation You are that very same Lord who, through Your own prakṛti, first creates this universe constituted by the three guṇas. Thereafter, although You do not enter it in the ordinary sense, You are spoken of as though You had entered it. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The ‘same’ Lord who is beyond prakṛti and witnesses every mind existed before creation as the cause. His ‘own prakṛti’ is prakṛti as His body; it becomes transformed through stages beginning with mahat and ending in earth. Through that tri-guṇic prakṛti He creates the gross universe composed of sentient and insentient entities and filled with selves subject to the three guṇas. After creation He ‘enters’ it for its maintenance through knowledge in the form of sovereign resolve. Since He was already its inner Self even during creation, this is not a local entry like that of one limited body into another. Scripture says, ‘Having created it, He entered that very thing.’ Yet the word ‘as if’ shows that, despite being the indwelling Self, He is not touched by the defects and transformations of the world He indwells. Vīrarāghava links this with the Taittirīya teaching that Brahman became the sentient and insentient manifold while remaining true—free from every defect, infinite in knowledge and bliss, and one in essential nature.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2137,6 +2230,11 @@ jñāninas tattva-darśinaḥ*
 
 अत्र दृष्टान्तमाह— यथेति। यथेमेऽविकृता भावा महदादयस्तथेत्यर्थः। एतदेव विवृणोति — ते इति। ते महदहङ्कारशब्दादिपञ्च, तन्मात्राः सप्त, विकृतैः पृथिव्यादिपञ्चमहाभूतानि एकादशेन्द्रियाणि चेत्येवं षोडशभि सह सन्निपत्य मिलित्वा विराज ब्रह्माण्ड जनयन्ति। सन्निपतने हेतुमाह — नानेति। यतः पृथग्भूता सन्तो नानावीर्याः विरुद्धनानास्वभावा विशिष्टकार्यजनने समर्थाः न भवनीत्यर्थः। हिशब्दोऽस्यार्थस्य शास्त्रप्रसिद्धिं सूचयति, तृतीयस्कन्धे तथोक्तत्वात्॥१५॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 15 यथेमेऽəवकृता भावास्तथा ते əवकृतैः सह । नानावीयार्वः पृथग्भूता əवराजं जनयɞन्त əह ॥ १५ ॥ yatheme’vikṛtā bhāvāstathā te vikṛtaiḥ saha । nānāvīryāḥ pṛthagbhūtā virājaṃ janayanti hi ॥ 15 ॥ Translation Just as these primary evolutes, together with their further transformations, possess diverse powers and, when previously separate, combine to produce the cosmic Virāj— Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā To answer how the Lord can pre-exist the effect as its cause and yet remain untouched by the effect’s transformations, Vīrarāghava first develops the example of the material principles. The seven principles—mahat, ahaṅkāra, and the five subtle elements—together with their further evolutes, such as the gross elements, senses, and their presiding deities, possess diverse powers but while separate do not have the coordinated capacity to produce the single cosmic egg. Under the Lord’s entry and direction they undergo the scripturally described processes of combination—Vīrarāghava invokes the Chāndogya account of the threefolding of elements and takes it as inclusive of the later fivefolding doctrine.
 </details>
 </details>
 
@@ -2569,6 +2667,13 @@ We hear from the Vedic version that the Supreme Brahman exhibits His effulgence 
 महत्तत्त्वादि कारण-तत्त्वगळु बेरॆ बेरॆयागिरुववरॆगू अवुगळ शक्तियू बेरॆ-बेरॆयागिये इरुत्तदॆ. अवु इन्द्रियादि हदिनारु तत्त्वगळॊन्दिगॆ सेरिदाग ई ब्रह्माण्डवन्नु रचिसुवुवु मत्तु इदन्नु सृष्टिसि इदरल्लि नीनु अनुप्रविष्टनन्तॆ कण्डुबरुत्तिरुवॆ. आदरॆ निजवागि नीनु यावुदे पदार्थदल्लि प्रवेशिसुवुदिल्ल. अवुगळिन्द रचिसल्पट्ट वस्तुगळल्लि नीनु मॊदलिनिन्दलू इद्दुदे हीगॆ कण्डुबरलु कारणवागिदॆ. ॥15-16॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 16 सɞन्नपत्य समुत्पाद्य दृश्यन्तेऽनुगता इव । प्रागेव əवद्यमानत्वान्न तेषाɚमह सम्भवः ॥ १६ ॥ Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+
+sannipatya samutpādya dṛśyante’nugatā iva । prāgeva vidyamānatvānna teṣāmiha sambhavaḥ ॥ 16 ॥ Translation —and after combining and producing it appear as though they had entered their effect, although they existed already beforehand and therefore are not newly produced within it— Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā These principles first attain a state of conjunction and then a more intimate mutual interpenetration, as described in the Viṣṇu Purāṇa: they mutually combine and depend upon one another. Thereby they produce Virāj, the cosmic egg, the Lord’s cosmic resting-place. Once the egg is produced, the principles seem to be ‘inside’ it, as though newly produced there; but this is only appearance, because they already existed as causes before the egg arose. Their presence in the effect is therefore not a new origination or a fresh spatial entrance.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2676,6 +2781,13 @@ We hear from the Vedic version that the Supreme Brahman exhibits His effulgence 
 
 हागॆये बुद्धियमूलक केवल गुणगळ लक्षणगळे अनुमानिसल्पडुत्तवॆ. मत्तु इन्द्रियगळ मूलक केवल गुणमय विषयगळन्ने ग्रहिसलागुत्तदॆ. नीनु अदरल्लि इद्दरू आ गुणगळ ग्रहणदिन्द निन्नन्नु ग्रहिसिदन्तागुवुदिल्ल. नीनु ऎल्लवू आगिद्दु, ऎल्लर अन्तर्यामियागिरुवॆ हागू परमार्थ सत्यवाद आत्मस्वरूपनागिरुवुदे इदर कारणवागिदॆ. गुणगळ आवरणवु निन्नन्नु मुच्चिडलारदु. आद्दरिन्द निन्नल्लि ऒळगॆ-हॊरगॆ ऎम्बुदिल्ल अनावृतनागिरुवॆ. हागिरुवाग नीनु यावुदरल्लि प्रवेशिसुवुदु? (आद्दरिन्द प्रवेशिसदॆये नीनु प्रवेशिसिदन्तॆ कण्डु बरुत्तियॆ.) ॥17॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 17 एवं भवान् बुद्ध्यनुमेयलZणै- ग्रार्वȏैगुर्वणैः सन्नəप तद्गुणाग्रहः । अनावृतत्वादि् बəहरन्तरं न ते सवर्वस्य सवार्वत्मन आत्मवस्तुनः ॥ १७ ॥ evaṃ bhavān buddhyanumeyalakṣaṇairgrāhyairguṇaiḥ sannapi tadguṇāgrahaḥ । anāvṛtatvād bahirantaraṃ na te sarvasya sarvātmana ātmavastunaḥ ॥ 17 ॥ Translation So too, although You are present together with qualities and objects apprehended by the senses and inferred by the intellect, You are not seized by their qualities or changes. Because You are unobstructed and all-pervading, there is no ‘outside’ or ‘inside’ for You, the Self of all and the true Self-reality of everything. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The same principle is now applied to the Lord. Just as the causal principles pre-exist the cosmic egg and continue throughout its internal effects, so the Lord exists before the entire universe as its cause and thereafter pervades it as inner Self. Though present in gods, humans, and other entities, and thus associated with objects grasped by the senses and characterized through cognition, He is not grasped, appropriated, or affected by the transformations that belong to those bodies. Vīrarāghava records a variant reading, tad-guṇa-grahaḥ, which can mean that He directly knows the guṇa-made effects while remaining Himself one, immutable, free from all faults, and of limitless knowledge and bliss. In either reading, His presence with the qualities of embodied things does not make their changes His changes. The reason is anāvṛtatva: His knowledge is never covered or contracted. Unlike the jīva, He undergoes no karmically caused contraction and expansion of knowledge. Because He is allpervading, there is no real division for Him into an ‘inside’ and ‘outside.’ ‘Self of all’ means that all things are His body. Their non-separateness from Him is grounded in the body–Self relation, not in an Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+
+identity of substance. Accordingly the defects of bodies do not pass to their indwelling Self, just as childhood and similar bodily states do not truly become attributes of the individual self. Embodied beings mistakenly superimpose bodily states on themselves through body-identification; the Supreme Person, whose knowledge is never covered, is completely free from such confusion. This is why His indwelling the universe does not compromise His changeless nature.
 </details>
 </details>
 
@@ -2844,6 +2956,11 @@ Not knowing the conclusions of the *Vedas,* some people accept the material natu
 निन्न ई दृश्य गुणगळु निन्निन्द बेरॆ ऎन्दु अरितु सत्यवादुवु ऎन्दु तिळियुववरु अज्ञानिगळु. एकॆन्दरॆ, विचार माडिदाग ई देह, गेह मुन्ताद पदार्थगळु वाग्विलासवल्लदॆ बेरॆ एनू इल्ल ऎम्बुदु सिद्धवागुत्तदॆ. विचारद मूलक याव वस्तुविन अस्तित्ववु सिद्धियागदॆ निराकरणवागुव अदन्नु सत्यवॆन्दु ऒप्पिरुव मनुष्यनु बुद्धिवन्तनु हेगागबल्लनु? ॥18॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 18 य आत्मनो दृश्यगुणेषु सɞन्नɚत व्यवस्यते स्वव्यɚतरेकतोऽबुधः । əवनानुवादिं न च तन्मनीəषतं सम्यग् यतस्त्यक्तमुपादिदित् पुमान् ॥ १८ ॥ ya ātmano dṛśyaguṇeṣu sanniti vyavasyate svavyatirekato’budhaḥ । vinānuvādaṃ na ca tanmanīṣitaṃ samyag yatastyaktamupādadat pumān ॥ 18 ॥ Translation An ignorant man determines that the self is identical with visible qualities and bodies, failing to distinguish it from them. Such a notion is not sound except insofar as it is repeated only to be denied; the discerning reject it, though the embodied person takes it up as beneficial truth. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Vīrarāghava uses this verse to make the contrast explicit. The omniscient Lord eternally knows His own true nature and, even while dwelling as the inner Self in perceptible, sense-governed bodies such as gods and humans, determines Himself to be distinct from them—free from all defects, limitless in knowledge and bliss, one in nature, and immutable. By contrast, the jīva forms judgments such as ‘I am a child,’ ‘I am young,’ ‘I am a god,’ or ‘I am a human.’ Such body-self identification is not accepted as an undefeated cognition by discriminating knowers of the three realities; it is repeated only as something to be denied. The deluded person nevertheless takes the rejected notion as though it were beneficial truth. Thus the Lord, whose own nature is ever manifest to Himself and who has no bodyself delusion, can be the cause of the universe while remaining untouched by the changes of the sentient and insentient realities that constitute His body.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2985,6 +3102,13 @@ svābhāvikī jñāna-bala-kriyā ca*
 
 प्रभो! नीनु स्वयं समस्त क्रियॆगळिन्द, गुणगळिन्द, विकारगळिन्द रहितनागिरुवॆ ऎन्दु हेळुत्तारॆ. हीगिद्दरू ई जगत्तिन सृष्टि, स्थिति, लय इवुगळु निन्निन्दले आगुत्तवॆ. इन्तह मातु परमैश्वर्यशालियाद, परब्रह्म परमात्मनाद निनगॆ असङ्गतवल्ल. एकॆन्दरॆ, त्रिगुणगळ आश्रय नीने आगिरुवॆ. इदरिन्द आ गुणगळ कार्यवे मुन्तादवुगळन्नु निन्नल्ले आरोपिसलागुत्तदॆ. ॥19॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 19 त्वत्तोऽस्य जन्मɠस्थɚतसंयमान् əवभो वदिन्त्यनीहादिगुणादिəवəक्रियात् । त्वयीश्वरे ब्रह्मɜण नो əवरुध्यते त्वदिाश्रयत्वादुपचयर्वते गुणैः ॥ १९ ॥ Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+
+tvatto’sya janmasthitisaṃyamān vibho vadantyanīhādaguṇādavikriyāt । tvayīśvare brahmaṇi no virudhyate tvadāśrayatvādupacaryate guṇaiḥ ॥ 19 ॥ Translation O all-pervading Lord, the birth, maintenance, and dissolution of this universe are declared to arise from You, though You are free from laborious activity, free from the material guṇas, and immutable. This is no contradiction in You, the Supreme Brahman and Lord, because the guṇas and their effects depend upon You, and their operations are predicated of You through that dependence. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā How can an immutable Lord be the locus of cosmic causality? Vīrarāghava answers that scripture declares birth, maintenance, and dissolution of the universe to arise from Him although He is anīha— free from activity other than effortless sovereign resolve—aguṇa, free from the three material guṇas, and avikriya, unchanging in essential nature. He cites the Upaniṣadic declarations ‘partless, actionless, peaceful, stainless,’ ‘reality, knowledge, infinite,’ ‘Being alone existed in the beginning,’ ‘one without a second,’ and ‘It willed: may I become many.’ There is no contradiction because Brahman is the Lord who controls prakṛti and puruṣa and has them as His body. Possessed of omniscience, omnipotence, and infinite auspicious qualities, He is both the efficient and material cause. In the causal state He is qualified by subtle sentient and insentient reality. His essential nature does not transform; rather, His body—cit and acit—passes through transformations, and because He is their indwelling support those transformations can be predicated of Him through the body. Thus terms such as ‘creation’ and ‘change’ apply to Him through what has Him as its Self, not because His svarūpa itself undergoes modification.
 </details>
 </details>
 
@@ -3245,6 +3369,13 @@ kṣipāmy ajasram aśubhān
 
 [^२०]: सत्त्वम् इति बृहद्-वैष्णव-तोषणी।
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 20 स त्वं ɛत्रलोकɠस्थतये स्वमायया əबभɽषर्वि शुक्लं खलु वणर्वमात्मनः । सगार्वय रक्तं रजसोपबृंəहतं कृष्णं च वणर्क्षं तमसा जनात्यये ॥ २० ॥ sa tvaṃ trilokasthitaye svamāyayā bibharṣi śuklaṃ khalu varṇamātmanaḥ । sargāya raktaṃ rajasopabṛṃhitaṃ kṛṣṇaṃ ca varṇaṃ tamasā janātyaye ॥ 20 ॥ Translation For the preservation of the three worlds You assume, by Your own will, the pure white form; for creation, the red form associated with rajas; and at the dissolution of created beings, the dark form associated with tamas. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+
+Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Vīrarāghava rejects the idea that Brahmā and Rudra are independent causes of creation and dissolution. The Lord described above directly takes up, for the preservation of the three worlds, His own pure form—‘white,’ meaning a non-material, pure-sattva body untouched by rajas and tamas. For creation He bears the ‘red’ form through the jīva called the four-faced Brahmā, who is characterized by rajas; for dissolution He bears the ‘dark’ form through the jīva called Rudra, characterized by tamas. By entering Brahmā and Rudra as their inner Self He performs creation and dissolution through them, whereas preservation is performed directly by the Lord Himself. The words white, red, and dark allude to sattva, rajas, and tamas, as in the śruti’s description of the red-whiteblack unborn principle; ‘color/form’ denotes the embodied manifestation. Vīrarāghava also allows the reading in which śuklam sattvam itself means the pure-sattva body free from admixture with rajas and tamas.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3432,6 +3563,11 @@ Kṛṣṇa appears in this world for two purposes, *paritrāṇāya sādhūnā�
 प्रभुवे! नीनु सर्वशक्तनू, सर्वरिगू स्वामियागिरुवॆ. ई जगत्तन्नु रक्षिसलॆन्दे नीनु नन्न मनॆयल्लि अवतरिसिरुवॆ. इन्दिन दिनगळल्लि कोटि-कोटि असुर सेनापतिगळु तावे राजरॆन्दु हेळिकॊण्डु तम्म अधीनदल्लि दॊड्ड-दॊड्ड सैन्यवन्नु शेखरिसिरुवरु. नीनु अवरॆल्लरन्नू संहरिसुवॆ. ॥21॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 21 त्वमस्य लोकस्य əवभो ɗररɜZषु- गृर्वहेऽवतीणार्ह्येऽɛस ममाɝखलेश्वर । राजन्यसंज्ञासुरकोəटयूथपै- ɽनर्विव्यूर्वȏमाना əनहəनष्यसे चमूः ॥ २१ ॥ tvamasya lokasya vibho rirakṣiṣurgṛhe’vatīrṇo’si mamākhileśvara । rājanyasaṃjñāsurakoṭiyūthapairnirvyūhyamānā nihaniṣyase camūḥ ॥ 21 ॥ Translation O all-pervading Lord of all, desiring to protect this world You have descended in my house. You will destroy the armies marshaled and driven forward by hosts of demonic leaders bearing the names of kings. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Although the Lord has descended in His own extraordinary form in order to protect the three worlds by destroying the wicked, Vasudeva asks Him to conceal that form and take on an appearance comparable to an ordinary human infant. The reason follows: as the Lord of all, He has descended in Vasudeva’s household to protect the world, and He will destroy the armies driven forward by multitudes of demon-chiefs who merely bear royal titles. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3585,6 +3721,11 @@ Such uncivilized men are not in favor of the Kṛṣṇa consciousness movement.
 
 देवतॆगळिगू आराध्यदेवनाद प्रभुवे! असभ्यनाद ई दुष्ट कंसनादरो नन्न पत्नियल्लि अवनिगॆ मृत्युप्रायनाद नीनु अवतरिसुवॆनॆम्ब विषयवु तिळिदाग निन्न भयदिन्द निन्नण्णन्दिरॆल्लरन्नु कॊन्दु हाकिदनु. ईगलू नीनु नन्न मनॆयल्लि अवतरिसिदॆ ऎम्ब समाचार तिळिदॊडनॆ खड्गवन्नॆत्तिकॊण्डु ओडि इल्लिगॆ बरुवनु.॥22॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 22 अयं त्वसभ्यस्तव जन्म नौ गृहे श्रुत्वाग्रजांस्ते न्यवधीत् सुरेश्वर । स तेऽवतारं पुरुषैः समɽपर्वितं श्रुत्वाधुनैवाɛभसरत्युदिायुधः ॥ २२ ॥ ayaṃ tvasabhyastava janma nau gṛhe śrutvāgrajāṃste nyavadhīt sureśvara । sa te’vatāraṃ puruṣaiḥ samarpitaṃ śrutvādhunaivābhisaratyudāyudhaḥ ॥ 22 ॥ Translation Yet this uncivilized Kaṁsa, O Lord of the gods, having heard that You would be born in our house, killed Your elder brothers. Now, hearing from his men that You have appeared, he is coming here this very moment with weapon raised. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Kaṁsa is called asabhya, unfit to enter an assembly of the good; a variant calls him khaleśvara, chief of the wicked. Having heard the prophecy that the Lord would be born in Vasudeva’s house, envy drove him to kill the elder children. Now his own men have reported the present descent, and he approaches with sword drawn. Vasudeva’s implied request is therefore: conceal this divine form. He knows perfectly well that the Lord could kill Kaṁsa even now, but paternal affection makes him afraid on the child’s behalf.
 </details>
 </details>
 
@@ -3749,6 +3890,11 @@ The word *suvismitā,* meaning “astonished,” is significant in this verse. D
 
 [^२१]: भीतेति महा-पुरुषत्व-दर्शनेऽपि भय-स्थितिः पुत्र-स्नेहस्य
 प्राबल्य-व्यञ्जनाय इति पद-टीकायां पाण्डेयः।
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 23 श्रीशुक उवाच अथैनमात्मजं वीक्ष्य महापुरुषलZणम् । दिेवकी तमुपाधावत् कंसाद्भीता शुɚचɠस्मिता ॥ २३ ॥ śrīśuka uvāca athainamātmajaṃ vīkṣya mahāpuruṣalakṣaṇam । devakī tamupādhāvat kaṃsādbhītā śucismitā ॥ 23 ॥ Translation Śrī Śuka said: Then Devakī, seeing in her own son the distinguishing marks of the Supreme Person, praised Him. Though afraid of Kaṁsa, she now wore a pure and radiant smile. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā After Vasudeva’s praise and request, Devakī too offers praise and prayer. Seeing the uncommon marks of the Supreme Person—especially the four arms—she recognized her son as the Supreme Lord. Though she had previously been terrified of Kaṁsa, the vision of the Lord as her own child removed that fear enough for her face to become radiant with a pure smile, and she praised Him. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
 </details>
 </details>
 
@@ -4036,6 +4182,11 @@ Because Devakī was an unalloyed devotee, she could understand that the same Lor
 देवकीदेवियु हेळुत्ताळॆ — प्रभुवे! निन्न दिव्यरूपवन्नु वेदगळू, योगिगळू अव्यक्तवॆन्दू, आदिकारणवॆन्दू, ब्रह्मवस्तुवॆन्दू, ज्योतिः स्वरूपवॆन्दू, निर्गुण-निर्विकारवॆन्दू, सत्तामात्रवॆन्दू, निर्विशेषवॆन्दू, निष्क्रिय हागू केवलनॆन्दू हॊगळुत्तिरुवरो अन्तह नीनु मन-बुद्धि-इन्द्रियगळ दीपप्रायनाद साक्षात् विष्णुवे आगिरुवॆ. ॥24॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 24 श्रीदिेवक्युवाच रूपं यत्तत्प्राहुरव्यक्तमाद्यं ब्रह्म ज्योɚतɽनर्विगुर्वणं əनɽवर्विकारम् । सत्तामात्रं əनɽवर्विशेषं əनरीहं स त्वं साZाɘद्विष्णुरध्यात्मदिीपः ॥ २४ ॥ śrīdevakyuvāca rūpaṃ yattatprāhuravyaktamādyaṃ brahma jyotirnirguṇaṃ nirvikāram । sattāmātraṃ nirviśeṣaṃ nirīhaṃ sa tvaṃ sākṣādviṣṇuradhyātmadīpaḥ ॥ 24 ॥ Translation Devakī said: That reality which the Vedānta declares to be unmanifest, primordial, Brahman, selfluminous, beyond the material guṇas, immutable, pure being, without material differentiations, and free from selfish striving—that, directly, are You: Viṣṇu, the lamp that illumines the inner self. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Vīrarāghava says Devakī identifies the visible child with the Supreme Self known only through Vedānta. The word rūpa here means the true nature that is determined as distinct from both prakṛti and the finite puruṣa. He carefully distributes the epithets. ‘Unmanifest,’ ‘beyond the guṇas,’ ‘pure being,’ and ‘without material differentiations’ exclude insentient prakṛti. ‘Unmanifest’ means not made an object by the outward senses; unlike primordial matter, which becomes manifest as earth and the other elements, the Supreme is supersensible. ‘Primordial’ means existing as the cause prior to the manifest insentient world. ‘Beyond the guṇas’ excludes even subtle material nature. ‘Pure being’ means an ever-identical reality free from growth and decay. ‘Without material differentiations’ means free from the sound, touch, form, taste, and smell that differentiate the five elements. The remaining epithets distinguish Him from individual selves: He is ‘light,’ self-luminous consciousness; ‘immutable,’ free from grief, delusion, and other limiting modifications; and ‘free from selfish striving,’ without action impelled by merit, demerit, or ego—not devoid of sovereign action, for scripture says that He created the worlds. ‘The lamp of the inner self’ means that He possesses eternally uncontracted, self-manifesting knowledge that illumines the inner self and its body-mind complex. This excludes the liberated jīva as the ultimate referent because the jīva’s knowledge was contracted during saṁsāra. Finally ‘Brahman’—unsurpassably great in nature and qualities— excludes even eternally free finite selves, whose essential size remains atomic. ‘Directly Viṣṇu’ excludes other deities and also indicates that His identity with the Supreme is direct, not merely the indirect non-separateness by which prakṛti and jīvas, as His body, are called His. Vīrarāghava notes several grammatical possibilities for yat tat and the variant tattvam, but all converge on the same sense: the reality proclaimed by Vedānta as distinct from prakṛti and finite selves is directly this Viṣṇu before Devakī. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4251,6 +4402,11 @@ Devakī therefore prayed, “After many millions of years, when Lord Brahmā com
 ब्रह्मन आयुष्यद ऎरडु परार्धगळु मुगिदु होदाग कालशक्तिय प्रभावदिन्द ऎल्ल लोकगळु विनाशवागि होगुत्तवॆ. पञ्च-महाभूतगळु अहङ्कारदल्लि, अहङ्कारवु महत्तत्त्वदल्लि, महत्तत्त्ववु प्रकृतियल्लि, प्रकृतियु निन्नल्लि लीनवागि होदनन्तर शेषवागि नीनु मात्र उळियुवॆ. आदुदरिन्दले निन्नन्नु ‘शेष’ ऎन्दू करॆयुत्तारॆ. ॥25॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 25 नष्टे लोके ɘद्विपराधार्वसाने महाभूतेष्वाɘदिभूतं गतेषु । व्यक्तेऽव्यक्तं कालवेगेन याते भवानेकः ɛशष्यतेऽशेषसंज्ञः ॥ २५ ॥ naṣṭe loke dviparārdhāvasāne mahābhūteṣvādibhūtaṃ gateṣu । vyakte’vyaktaṃ kālavegena yāte bhavānekaḥ śiṣyate’śeṣasaṃjñaḥ ॥ 25 ॥ Translation When the universe is dissolved at the end of Brahmā’s two parārdhas; when the great elements return into their prior causes and the manifest enters the unmanifest under the force of time—You alone remain, bearing the designation ‘the remainder of all.’ Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The verse now establishes that the Lord is the reality remaining at the great dissolution. ‘At the end of two parārdhas’ means at the end of Brahmā’s full hundred-year life, since each half of that life is a parārdha. The gross elements resolve, through their causal sequence, into ahaṅkāra and the prior principles; the manifest mahat enters the unmanifest subtle state of insentient nature. Vīrarāghava connects the verse with the Subāla Upaniṣad’s sequence: the unmanifest resolves into the imperishable, the imperishable into darkness, and darkness becomes one with the Supreme Deity. When all name-and-form distinction is incapable of manifestation, the Lord alone remains, qualified by subtle sentient and insentient reality; therefore He is ‘the one’ and ‘the remainder of all.’ The ‘oneness’ here does not annihilate prakṛti and the selves. Vīrarāghava explains two kinds of dissolution. One is the loss of a present state and return to a previous causal state, as earth loses gross earthhood and returns into a subtler cause. The other is not destruction of the entity’s own nature but acquisition of a relation so intimate that separate designation is impossible. Prakṛti and the selves attain this second kind of undivided conjunction with the Lord; they do not cease to exist. Thus the Upaniṣad deliberately says that ‘darkness becomes one with’ the Supreme rather than simply saying that it is destroyed. He cites Bhagavad Gītā 13.19 (‘know prakṛti and puruṣa both as beginningless’), the Parama-saṁhitā’s description of insentient nature as eternal and ever-changing for another’s sake, and Viṣṇu Purāṇa statements on the imperishable universe. The conclusion is characteristically Viśiṣṭādvaita: at dissolution prakṛti and the individual selves remain real, in a maximally subtle condition and inseparably related to Brahman as His modes or body; their distinct names and forms are unmanifest, but their existence is not abolished. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4418,6 +4574,11 @@ The Lord is addressed here as *avyakta-bandhu,* or the inaugurator of the moveme
 अव्यक्तवाद प्रकृतिगॆ बन्धुवागिरतक्कवने! प्रभुवे! निमेषदिन्द हिडिदु संवत्सर पर्यन्तवागि अथवा परार्धपर्यन्तवागि हलवारु विभागगळिन्द कूडिरुव कालद चेष्टॆयिन्दले ई समस्त विश्ववु चेष्टितवागुत्तदॆ. अदक्कॆ यावुदे ऎल्लॆयु इल्लदॆ अदु निन्न अधीनवागिद्दु निन्न लीलामात्रवागिदॆ. नीनु सर्वशक्तनू परमकल्याणद आश्रयनागिरुवॆ. अन्तह निनगॆ नानु शरणागतळागिद्देनॆ. ॥26॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 26 योऽयं कालस्तस्य तेऽव्यक्तबन्धो चेष्टामाहुश्चेष्टते येन əवश्वम् । əनमेषाɘदिवर्वत्सरान्तो महीयां- स्तं त्वेशानं Zेमधाम प्रपद्ये ॥ २६ ॥ yo’yaṃ kālastasya te’vyaktabandho ceṣṭāmāhuśceṣṭate yena viśvam । nimeṣādirvatsarānto mahīyāṃ- staṃ tveśānaṃ kṣemadhāma prapadye ॥ 26 ॥ Translation This mighty Time, beginning with the instant and extending through the year, by which the universe moves and acts, is said to be Your activity, O kinsman and ruler of the unmanifest. I take refuge in You, the Lord even of Time, the abode of security. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The mention of the ‘force of time’ might suggest that Time too remains as something independent and thus compromises the Lord’s sole remainder. Vīrarāghava denies this. The Lord is called the intimate ruler of the unmanifest because subtle primordial nature depends upon Him inseparably. In the same way, Time is an inseparable mode or attribute of Him and therefore does not oppose His oneness. Time runs from the tiniest moment, nimeṣa, to the year and beyond; through it the Lord makes the world move through creation, preservation, and dissolution. Thus scripture says that Time is ‘His activity’—an inseparably dependent specification comparable to an action of the Lord, not an independent ruler. Devakī therefore surrenders to Him as Īśāna, the controller even of Time, and as kṣema-dhāma, the very abode and source of security.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4569,6 +4730,13 @@ In this connection, it may be noted that the moon is one of the heavenly planets
 
 प्रभुवे! ई जीवनु मृत्युग्रस्तनागिद्दानॆ. मृत्युवॆम्ब कराळ सर्पक्कॆ हॆदरि अवनु लोक-लोकान्तरदल्लि अलॆयुत्तिद्दानॆ. आदरॆ निर्भयवागि इरलु अवनिगॆ याव स्थानवू दॊरॆयलिल्ल. आदरॆ अवनिगॆ इन्दु सौभाग्यवशदिन्द निन्न चरणारविन्दगळ शरणागतियु सिक्किदॆ. आद्दरिन्द इन्नु अवनु स्वस्थवागि मलगिद्दानॆ. मृत्युवु अवनिगॆ हॆदरि दूरसरिदु होयितु. ॥27॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 27 मत्यार्ह्ये मृत्युव्यालभीतः पलायन् लोकान् सवार्वɞन्नभर्वयं नाध्यगच्छत् । त्वत्पादिाब्जं प्राप्य यदृच्छयाद्य सुस्थः शेते मृत्युरस्मिादिपैɚत ॥ २७ ॥ martyo mṛtyuvyālabhītaḥ palāyan lokān sarvānnirbhayaṃ nādhyagacchat । tvatpādābjaṃ prāpya yadṛcchayādya susthaḥ śete mṛtyurasmādapaiti ॥ 27 ॥ Translation A mortal, terrified by the serpent of death, may flee through every world and yet find nowhere a state free from fear. But one who, by blessed good fortune, reaches Your lotus feet rests secure; death itself withdraws from him. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+
+Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Vīrarāghava makes the verse an explicit statement about refuge as the means to liberation. The mortal is one subject to birth and death; ‘death’ is the whole cycle of saṁsāra itself, imagined as a terrifying serpent. Frightened by it and seeking release, he ‘runs through all worlds’—that is, he examines and undertakes all the various means imagined as saving methods—but does not attain fearlessness. By the ripening of a special good fortune, however, he reaches the Lord’s lotus feet as the chosen means and takes refuge there. Having done so, he becomes svastha: he has no further saving means that remains for him to perform for the removal of the serpent of death. He lives at peace for the remainder of embodied life, and then death departs from him—he is released from saṁsāra. Vīrarāghava’s concluding thrust is emphatic: for the Lord who grants the highest good merely through choosing refuge in His lotus feet, how small a matter is protection from an ordinary worldly danger such as Kaṁsa?
 </details>
 </details>
 
@@ -4722,6 +4890,11 @@ Devakī was so afraid of Kaṁsa that she could not believe that Kaṁsa would b
 प्रभुवे! नीनु भक्त भयापहारियु. नावादरो दुष्टनाद ई कंसनिन्द भयगॊण्डिरुवॆवु. अवनिन्द नम्मन्नु नीनु रक्षिसु. नाल्कु कैगळिन्द कूडिद निन्न ई दिव्यरूपवु ध्यान माडलु योग्यवागिदॆ. इन्तह दिव्यस्वरूपवन्नु मांस-मज्जॆगळिन्द कूडिरुव शरीरधारिगळाद मनुष्यर मुन्दॆ प्रकटिसबेड. ॥28॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 28 स त्वं घोरादुग्रसेनात्मजान्न- स्त्राəह त्रस्तान् भृत्यəवत्रासहाɛस । रूपं चेदिं पौरुषं ध्यानɚधष्ण्यं मा प्रत्यZं मांसदृशां कृषीष्ठाः ॥ २८ ॥ sa tvaṃ ghorādugrasenātmajānnastrāhi trastān bhṛtyavitrāsahāsi । rūpaṃ cedaṃ pauruṣaṃ dhyānadhiṣṇyaṃ mā pratyakṣaṃ māṃsadṛśāṃ kṛṣīṣṭhāḥ ॥ 28 ॥ Translation You, then, protect us who are terrified of the dreadful son of Ugrasena, for You remove the fears of Your servants. And please do not keep this majestic form—the very support of meditation—visible to ordinary eyes of flesh. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Having praised Him, Devakī now states the fear in her heart. The same Lord who is the giver of security should protect them from Kaṁsa, the dreadful son of Ugrasena, because He removes the terror of His servants. This four-armed form is pauruṣa, an extraordinary form proper to and indicative of the Supreme Person, and it is dhyāna-dhiṣṇya, the unique auspicious support of yogic meditation. Precisely because of its divine unmistakability, she asks Him not to make it visible to ordinary fleshly eyes like hers and those of the people around them.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4855,6 +5028,13 @@ Devakī addressed the Supreme Personality of Godhead as Madhusūdana. She was aw
 
 मधुसूदनने! नीनु नन्न गर्भदल्लि हुट्टिरुवॆयॆम्बुदु ई कंसनिगॆ तिळियदन्तॆ माडु. नन्न धैर्यवु कळॆदुहोगिदॆ. निन्न सलुवागि कंसनिगॆ नानु बहळ हॆदरुत्तिरुवॆनु. ॥29॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 29 जन्म ते मय्यसौ पापो मा əवद्यान्मधुसूदिन । समुɘद्विजे भवद्धेतोः कंसादिहमधीरधीः ॥ २९ ॥ Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+
+janma te mayyasau pāpo mā vidyānmadhusūdana । samudvije bhavaddhetoḥ kaṃsādahamadhīradhīḥ ॥ 29 ॥ Translation O Madhusūdana, may that sinful Kaṁsa not learn that You have been born from me. Because of Your appearance I tremble before Kaṁsa, my mind unable to remain steady. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā ‘O Madhusūdana, let Kaṁsa not know that You have been born from me.’ Devakī supplies the reason: it is because of the very fact of His appearance and visible divine form that she fears Kaṁsa. Her mind has lost firmness under the force of maternal anxiety.
 </details>
 </details>
 
@@ -5210,6 +5390,11 @@ Devakī was thinking of hiding the Supreme Personality of Godhead and not handin
 विश्वात्मने! निन्न ई दिव्य रूपवु अलौकिकवादुदु. शङ्ख-चक्र, गदा, पद्मगळ शोभॆयिन्द बॆळगुत्तिरुव ई चतुर्भुजरूपवन्नु उपसंहरिसु. ॥30॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 30 उपसंहर əवश्वात्मन्नदिो रूपमलौəककम् । शङ्खचक्रिगदिापद्मɛश्रया जुष्टं चतुभुर्वजम् ॥ ३० ॥ upasaṃhara viśvātmannado rūpamalaukikam । śaṅkhacakragadāpadmaśriyā juṣṭaṃ caturbhujam ॥ 30 ॥ Translation O Self of the universe, withdraw this extraordinary form—four-armed and adorned with the splendor of conch, discus, mace, and lotus. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Therefore, O Self of the universe, she asks Him to withdraw or conceal this unearthly form, fourarmed and graced by the conch, discus, mace, and lotus. Vīrarāghava glosses upasaṁhara specifically as ‘make it disappear from sight.’
+</details>
 </details> 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5353,6 +5538,13 @@ Not wanting to be ridiculed for having given birth to Viṣṇu, Devakī wanted 
 प्रळयद समयदल्लि अखण्ड ब्रह्माण्डवन्नु मनुष्यनु तन्न शरीरदल्लि इरुव छिद्ररहित आकाशवन्नु स्वाभाविकवागि धरिसुवन्तॆये नीनु निन्न शरीरदल्लि धरिसिकॊळ्ळुवॆ. अन्तह परमपुरुष परमात्मनाद नीनु नन्न गर्भदल्लि हुट्टिदॆयॆन्दरॆ इदु निन्न अद्भुतवाद लीलॆयल्लदॆ मत्तेनु? ॥31॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 31 əवश्वं यदिेतत् स्वतनौ əनशान्ते यथावकाशं पुरुषः परो भवान् । əबभɾतर्वि सोऽयं मम गभर्वगोऽभू- दिहो नृलोकस्य əवडम्बनं əह तत् ॥ ३१ ॥ viśvaṃ yadetat svatanau niśānte yathāvakāśaṃ puruṣaḥ paro bhavān । bibharti so’yaṃ mama garbhago’bhū- daho nṛlokasya viḍambanaṃ hi tat ॥ 31 ॥ Translation You are the Supreme Person who at the end of the cosmic night bears this whole universe within Your own body, each thing in its proper place. Yet that very Lord has entered my womb—what an astonishing imitation of human birth! Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+
+Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Devakī marvels at the seeming contradiction. At the end of a cosmic night and again at creation, the Supreme Person bears within His own body the entire sentient-and-insentient universe in its proper order—Vīrarāghava evokes especially the lotus from His navel as the locus from which all worlds arise. Yet that unlimited Lord, whose universe itself is a small part of His glory, has now become ‘one who has gone into my womb.’ This is not a real confinement but a deliberate imitation of ordinary human birth, an astonishing līlā meant to resemble the way human children are born.
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -5467,6 +5659,11 @@ The Lord appears as the son of His devotee by His *paraṁ bhāvam.* The word *b
 श्रीभगवन्तनु हेळिदनु — देवी! स्वायम्भुव मन्वन्तरदल्लि नीनु मॊदलु हुट्टिदाग निन्न हॆसरु प्रश्नि ऎन्दित्तु. ई वसुदेवनु सुतपा ऎम्ब हॆसरिनिन्द प्रजापतियागिद्दनु. निम्मिब्बर हृदयगळू बहळ शुद्धवागिद्दवु.॥32॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 32 श्रीभगवानुवाच त्वमेव पूवर्वसगर्ह्येऽभूः पृɠश्नः स्वायम्भुवे सɚत । तदिायं सुतपा नाम प्रजापɚतरकल्मषः ॥ ३२ ॥ śrībhagavānuvāca tvameva pūrvasarge’bhūḥ pṛśniḥ svāyambhuve sati । tadāyaṃ sutapā nāma prajāpatirakalmaṣaḥ ॥ 32 ॥ Translation The Blessed Lord said: In the former creation, during the Svāyambhuva Manvantara, you were Pṛśni; and this Vasudeva was then the stainless Prajāpati named Sutapā. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The Lord now explains why He displayed His own distinctive divine and auspicious form to His parents. He recounts their earlier history. In the first of the three births relevant here, during the Svāyambhuva Manvantara, Devakī was the woman named Pṛśni and Vasudeva was the sinless Prajāpati Sutapā.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5563,6 +5760,11 @@ If one is determined to make spiritual advancement, he will not beget a child un
 ब्रह्मदेवरु सन्तानवन्नु पडॆदुकॊळ्ळलु निमगॆ आज्ञॆयन्नु कॊट्टाग नीविब्बरू इन्द्रियगळन्नु नियमन माडिकॊण्डु श्रेष्ठवाद तपस्सन्नु माडिदिरि. ॥33॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 33 युवां वै ब्रह्मणाɘदिष्टौ प्रजासगर्ह्ये यदिा ततः । सɞन्नयम्येɝन्द्रयग्रामं तेपाथे परमं तपः ॥ ३३ ॥ yuvāṃ vai brahmaṇādiṣṭau prajāsarge yadā tataḥ । sanniyamyendriyagrāmaṃ tepāthe paramaṃ tapaḥ ॥ 33 ॥ Translation When Brahmā instructed you both to generate progeny, you first completely restrained the whole group of senses and performed supreme austerity. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā When the four-faced Brahmā ordered the two of them to create progeny, they first fully restrained the internal and external senses and performed the highest austerity. Vīrarāghava notes the idiom tepāthe as an archaic/irregular verbal usage meaning ‘the two of you performed austerity.’ Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5643,6 +5845,11 @@ Human life is meant not for becoming a hog or dog, but for *tapo divyam,* transc
 
 नीविब्बरू मळॆ, गाळि, बिसिलु, चळि-सॆकॆ मुन्ताद कालद विभिन्न गुणगळन्नु सहिसिकॊण्डु, प्राणायामद मूलकवागि मनस्सिन कल्मषगळन्नु कळॆदुकॊण्डिरि.॥34॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 34 वषर्वातातपəहमघमर्वकालगुणाननु । सहमानौ श्वासरोधəवəनधूर्वतमनोमलौ ॥ ३४ ॥ varṣavātātapahimagharmakālaguṇānanu । sahamānau śvāsarodhavinirdhūtamanomalau ॥ 34 ॥ Translation You endured, one after another, rain, wind, scorching sun, cold, and seasonal heat; by restraining the breath you cleansed the mind of its impurities. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The excellence of their austerity is shown by their patiently enduring the seasonal qualities—rain, wind, burning sun, cold, and heat—in due succession. Through restraint of the vital breath, prāṇāyāma, the impurity of their minds, especially domination by rajas and tamas, was shaken off.
 </details>
 </details>
 
@@ -5736,6 +5943,11 @@ _________________
 
 नीवुगळु कॆलवॊम्मॆ ऒणगिद तरगॆलॆगळन्नु तिन्नुत्ता, कॆलवॊम्मॆ गाळियन्नु मात्र सेविसुत्ता तपस्सु माडुत्तिद्दिरि. निम्म मनस्सु शान्तवागित्तु. हीगॆ नीवुगळु नन्निन्द अभीष्ट वस्तुवन्नु पडॆयुव बयकॆयिन्द नन्नन्नु आराधिसिदिरि.॥35॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 35 शीणर्वपणार्वəनलाहारावुपशान्तेन चेतसा । मत्तः कामानभीप्सन्तौ मदिाराधनमीहतुः ॥ ३५ ॥ śīrṇaparṇānilāhārāvupaśāntena cetasā । mattaḥ kāmānabhīpsantau madārādhanamīhatuḥ ॥ 35 ॥ Translation Living on fallen leaves and air, with tranquil minds and desiring boons from Me, you undertook My worship. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā They lived on old leaves fallen from trees and on air, their minds pacified and free from passion and other disturbances. Desiring from the Lord the fulfillment of their cherished wish, they undertook His worship. Vīrarāghava also pauses over the verbal form īhatuḥ, explaining it as an archaic form meaning that the two actively performed the worship.
 </details>
 </details>
 
@@ -5839,6 +6051,13 @@ _________________
 
 नन्नल्लिये चित्तवन्नु नॆट्टु परम दुष्करवाद घोर तपस्सन्नु माडुत्ता-माडुत्ता देवतॆगळ हन्नॆरडु साविर वर्षगळु कळॆदुहोदुवु.॥36॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 36 एवं वां तप्यतोस्तीव्रं तपः परमदुष्करम् । ɘदिव्यवषर्वसहस्राɜण द्विादिशेयुमर्वदिात्मनोः ॥ ३६ ॥ evaṃ vāṃ tapyatostīvraṃ tapaḥ paramaduṣkaram । divyavarṣasahasrāṇi dvādaśeyurmadātmanoḥ ॥ 36 ॥ Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+
+Translation As you thus practiced that most difficult and intense austerity, your minds fixed wholly on Me, twelve thousand celestial years passed. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā O auspicious Devakī, while the two of you practiced that supremely difficult austerity with your very selves—your minds—fixed entirely on Me, twelve thousand years measured by the gods passed away.
 </details>
 </details>
 
@@ -6070,6 +6289,11 @@ Therefore, one need not undergo severe penances for many thousands of years; one
 तदा 'वरो व्रियताम्' इति मयोक्ते सति वा युवाभ्यां कर्तरि षष्ठी। मादृशः मत्सदृशः सुतो वृतः याचितः। वरदराडित्यनेन सकृदङ्गीकारेऽपि वारवारमाविर्भावे कारणमुक्तम्॥॥३८॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 37 तदिा वां पɗरतुष्टोऽहममुना वपुषानघे । तपसा श्रद्धया əनत्यं भक्त्या च हृɘदि भाəवतः ॥ ३७ ॥ tadā vāṃ parituṣṭo’hamamunā vapuṣānaghe । tapasā śraddhayā nityaṃ bhaktyā ca hṛdi bhāvitaḥ ॥ 37 ॥ Translation Then, O sinless one, pleased with your austerity, faith, and constant devotion, and continually contemplated within your hearts, I appeared before you in this very form. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Pleased by their austerity, faith, and constant devotion, the Lord—whom they continually held in their hearts through meditation—appeared before them in this very four-armed form. Vīrarāghava treats amunā vapuṣā (‘with this very body/form’) as important: the displayed form links the present manifestation with the earlier one.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6128,6 +6352,11 @@ Therefore, one need not undergo severe penances for many thousands of years; one
 
 पुण्यमयियाद देविये! आ समयदल्लि नानु निम्मिब्बर विषयदल्लियू प्रसन्ननादॆनु. नीविब्बरू तपस्सिनिन्दलू, श्रद्धॆयिन्दलू, भक्तियिन्दलू नन्नन्ने यावागलू हृदयदल्लि भाविसिकॊण्डिरुविरि. आ समयदल्लि निम्म अभिलाषॆगळन्नु पूर्णगॊळिसलु वरदराजनाद नानु इदे रूपदिन्द निमगॆ प्रत्यक्षनादॆनु. बेकाद वरवन्नु केळिकॊळ्ळिरॆन्दु नानु हेळिदाग नीविब्बरू नन्नन्तह पुत्रनु बेकॆन्दु हेळिदिरि. ॥37-38॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 38 प्रादुरासं वरदिराड् युवयोः कामɘदित्सया । əव्रयतां वर इत्युक्ते मादृशो वां वृतः सुतः ॥ ३८ ॥ prādurāsaṃ varadarāḍ yuvayoḥ kāmaditsayā । vriyatāṃ vara ityukte mādṛśo vāṃ vṛtaḥ sutaḥ ॥ 38 ॥ Translation As the supreme giver of boons I manifested, wishing to grant your desire. When I said, ‘Choose a boon,’ you chose a son like Me. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā He appeared as varada-rāṭ, the foremost among bestowers of boons, wishing to grant their desire. When He said, ‘Choose the boon you wish,’ they asked that a son like Him be born to them. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
 </details>
 </details> 
 
@@ -6258,6 +6487,11 @@ bhavatād bhaktir ahaitukī tvayi*
 आ समयदल्लि निमगॆ विषयभोगगळ सम्बन्धवे इरलिल्ल. सन्तानवू इरलिल्ल. आदरू नन्न मायॆयिन्द मोहितरागि नीविब्बरू मोक्षवन्नु बेडलिल्ल. ॥39॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 39 अजुष्टग्राम्यəवषयावनपत्यौ च दिम्पती । न वव्राथेऽपवगर्क्षं मे मोəहतौ मम मायया ॥ ३९ ॥ ajuṣṭagrāmyaviṣayāvanapatyau ca dampatī । na vavrāthe’pavargaṃ me mohitau mama māyayā ॥ 39 ॥ Translation You two were a childless couple who had not yet tasted ordinary household sense-objects; bewildered by My māyā, you did not ask Me for liberation. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Why did they not ask for liberation from the very Lord who bestows liberation? Vīrarāghava answers: they had not yet experienced ordinary household objects such as sense pleasures, and they were childless. For those reasons, and because they were bewildered by the Lord’s own māyā, they did not choose apavarga, liberation. Their request was therefore not a denial of the Lord’s liberating power; it arose from their then-unfulfilled parental desire.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6350,6 +6584,11 @@ According to the Sanskrit dictionary *Amara-kośa,* sex life is also called *gr�
 
 नन्नन्तह पुत्रनु निमगॆ दॊरॆयलि ऎम्ब अमोघवाद वरवन्नित्तु नानु अदृश्यनादॆनु. सफल मनोरथराद नीविब्बरू पुत्रप्राप्तिगागि विषयोपभोगगळन्नु अनुभविसलु तॊडगिदिरि. ॥40॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 40 गते मɚय युवां लब्ध्वा वरं मत्सदृशं सुतम् । ग्राम्यान् भोगानभुञ्जाथां युवां प्राप्तमनोरथौ ॥ ४० ॥ gate mayi yuvāṃ labdhvā varaṃ matsadṛśaṃ sutam । grāmyān bhogānabhuñjāthāṃ yuvāṃ prāptamanorathau ॥ 40 ॥ Translation After I departed, having received the boon of a son like Me and having obtained your cherished wish, you experienced the ordinary enjoyments of household life. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā After the Lord disappeared, they possessed the boon of a son like Him; their cherished wish had been secured. They then experienced the ordinary pleasures of household life.
 </details>
 </details>
 
@@ -6657,6 +6896,13 @@ In the Tretā-yuga the Lord appeared as Pṛśnigarbha. Śrīla Viśvanātha Cak
 प्रपञ्चदल्लि शील स्वभाव, उदारतॆ हागू इतर गुणगळिन्द कूडिदवनु नानल्लदॆ बेरॆ यारू इल्लवॆन्दु तिळिदु नाने निमगॆ पुत्रनादॆनु. आ समयदल्लि नानु ‘प्रश्निगर्भ’ ऎम्ब हॆसरिनिन्द विख्यातनादॆनु. ॥41॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 41 अदृष्ट्वान्यतमं लोके शीलौदिायर्वगुणैः समम् । अहं सुतो वामभवं पृɠश्नगभर्व इɚत श्रुतः ॥ ४१ ॥ adṛṣṭvānyatamaṃ loke śīlaudāryaguṇaiḥ samam । ahaṃ suto vāmabhavaṃ pṛśnigarbha iti śrutaḥ ॥ 41 ॥ Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+
+Translation Finding no other being in the world equal to Me in character, magnanimity, and qualities, I Myself became your son and was known as Pṛśnigarbha. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The Lord looked for another being equal to Himself in conduct, magnanimity, and qualities and found none. Vīrarāghava supports this with the Śvetāśvatara statement ‘there is none equal to or greater than Him’ and Bhagavad Gītā 11.43, ‘there is none equal to You; how then could there be one greater?’ Therefore He Himself became their son. Because He entered the womb of Pṛśni, He became celebrated as Pṛśnigarbha.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6749,6 +6995,11 @@ And again of you both, as Aditi and Kasyapa, I was born as son, well-known as Up
 
 मत्तॆ ऎरडने जन्मदल्लि नीनु अदितियादॆ मत्तु वसुदेवनु कश्यपनादनु. आ समयदल्लू नानु निमगॆ पुत्रनादॆनु. आग नन्न हॆसरु ‘उपेन्द्र’ ऎन्दित्तु. गिड्डनाद्दरिन्द नन्नन्नु वामननॆन्दू जनरु हेळुत्तिद्दरु. ॥42॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 42 तयोवार्क्षं पुनरेवाहमɘदित्यामास कश्यपात् । उपेन्द्र इɚत əवख्यातो वामनत्वाच्च वामनः ॥ ४२ ॥ tayorvāṃ punarevāhamadityāmāsa kaśyapāt । upendra iti vikhyāto vāmanatvācca vāmanaḥ ॥ 42 ॥ Translation Later, when you two appeared as Aditi and Kaśyapa, I was again born from Kaśyapa through Aditi. I became famous as Upendra and, because of My dwarf form, as Vāmana. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā In their immediately following birth the same pair appeared as Kaśyapa and Aditi. The Lord again became their son, born from Aditi through Kaśyapa. He was renowned as Upendra because He was the younger brother of Indra, and as Vāmana because of His short or dwarf form.
 </details>
 </details>
 
@@ -6847,6 +7098,11 @@ The Supreme Personality of Godhead chooses a mother and father from whom to take
 
 * भगवान् श्रीकृष्णने विचार किया कि मैंने इनको वर तो यह दे दिया कि मेरे सदृश पुत्र होगा, परन्तु इसको मैं पूरा नहीं कर सकता। क्योंकि वैसा कोई है ही नहीं। किसीको कोई वस्तु देनेकी प्रतिज्ञा करके पूरी न कर सके तो उसके समान तिगुनी वस्तु देनी चाहिये। मेरे सदृश पदार्थके समान मैं ही हूँ। अतएव मैं अपनेको तीन बार इनका पुत्र बनाऊँगा।
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 43 तृतीयेऽɠस्मिन् भवेऽहं वै तेनैव वपुषाथ वाम् । जातो भूयस्तयोरेव सत्यं मे व्याहृतं सɚत ॥ ४३ ॥ tṛtīye’smin bhave’haṃ vai tenaiva vapuṣātha vām । jāto bhūyastayoreva satyaṃ me vyāhṛtaṃ sati ॥ 43 ॥ Translation Now, in this third birth, I have again been born to you two, O virtuous one, in that very form. My word has indeed proved true. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Now comes the third birth: the same two have appeared as Vasudeva and Devakī, and the Lord has again been born to them ‘with that very form,’ the form marked by four arms and the other divine characteristics. Thus the promise previously spoken by Him has truly been fulfilled. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6941,6 +7197,11 @@ Devakī did not need to be reminded that the Supreme Personality of Godhead, Lor
 
 निनगॆ नन्न हिन्दिन अवतारगळ स्मरणॆ उण्टागलॆन्दे नन्न रूपवन्नु तोरिसिद्देनॆ. नानु हीगॆ माडदिद्दरॆ केवल मनुष्य शरीरदिन्दले नन्न अवतारद परिचयवागुत्तिरलिल्ल. ॥44॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 44 एतद्विां दिɿशर्वितं रूपं प्राग्जन्मस्मिरणाय मे । नान्यथा मद्भवं ज्ञानं मत्यर्वɛलङ्गेन जायते ॥ ४४ ॥ etadvāṃ darśitaṃ rūpaṃ prāgjanmasmaraṇāya me । nānyathā madbhavaṃ jñānaṃ martyaliṅgena jāyate ॥ 44 ॥ Translation I have shown you this form so that you may remember My earlier births as your son; otherwise, when I bear the appearance of a mortal, knowledge of My divine descent would not arise in you. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Why did He show that form before becoming an ordinary-looking infant? It was to cause His parents to remember the previous births: ‘This same Lord was born to us before.’ Without the display of that distinctive form, knowledge that this apparently mortal child was the Lord’s divine descent would not naturally arise. Vīrarāghava explains mad-bhavam/mad-bhava-jñānam as ‘knowledge concerning My manifestation or avatāra.’
 </details>
 </details>
 
@@ -7047,6 +7308,11 @@ It is to be noted that because Vasudeva and Devakī would be separated from Kṛ
 
 नीविब्बरू नन्न कुरितु पुत्रभाव हागू निरन्तर ब्रह्मभाववन्नु ताळिरि. हीगॆ वात्सल्य-स्नेह मत्तु चिन्तनदिन्द नीवु नन्न परमपदवियन्नु सेरुविरि. ॥45॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 45 युवां मां पुत्रभावेन ब्रह्मभावेन चासकृत् । ɚचन्तयन्तौ कृतस्नेहौ यास्येथे मद्गɦतर्वि पराम् ॥ ४५ ॥ yuvāṃ māṃ putrabhāvena brahmabhāvena cāsakṛt । cintayantau kṛtasnehau yāsyethe madgatiṃ parām ॥ 45 ॥ Translation Thinking of Me again and again both as your son and as Supreme Brahman, your love fixed upon Me, you two will attain My supreme state. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The Lord removes the remaining doubt: if He has been pleased with them, why have they undergone repeated births? There will be no further such return. By repeatedly contemplating Him in the relation of son and also in the understanding that He is Supreme Brahman—and with love bound to Him—they will attain His supreme state. Vīrarāghava allows the syntactic nuance that ‘son-relation’ may be repeated many times while ‘Brahman-relation’ need only be realized once; either way, both affection and true knowledge culminate in the supreme attainment of the Lord.
 </details>
 </details>
 
@@ -7214,6 +7480,13 @@ Actually, the Lord does not give up His body, which is eternal, but as He can ch
 (ऎलै वसुदेवने! नीनु कंसनिन्द भयगॊण्डिरुवॆयादरॆ नन्नन्नु गोकुलक्कॆ कॊण्डुहोगि अल्लिट्टु, अल्लि यशोदॆय गर्भदल्लि उत्पन्नळाद नन्न योगमायॆयन्नु इल्लिगॆ तॆगॆदुकॊण्डु बा.)
 </details>
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 46 श्रीशुक उवाच इत्युक्त्वासीद्धɗरस्तूष्णीं भगवानात्ममायया । əपत्रोः सम्पश्यतोः सद्यो बभूव प्राकृतः ɛशशुः ॥ ४६ ॥ Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+
+śrīśuka uvāca ityuktvāsīddharistūṣṇīṃ bhagavānātmamāyayā । pitroḥ sampaśyatoḥ sadyo babhūva prākṛtaḥ śiśuḥ ॥ 46 ॥ Translation Śrī Śuka said: Having spoken thus, Hari became silent. Before the very eyes of His parents, the Blessed Lord, by His own māyā, immediately became an ordinary human infant in appearance. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Having spoken thus, Hari became silent. While Devakī and Vasudeva were still looking at Him, the Lord, full of the six divine excellences, by His own controlled māyā immediately became a prākṛta mānuṣa śiśu—an infant having the ordinary human appearance. Vīrarāghava’s explanation is about appearance, not about the Lord’s nature becoming materially conditioned.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7376,6 +7649,11 @@ Thereupon as commanded by the Lord, Vasudeva took his son from the house of deli
 आग वसुदेवनु भगवन्तन प्रेरणॆयिन्द तन्न पुत्रनन्नु सूतिकागृहदिन्द हॊरगॆ कॊण्डुहोगलु इच्छिसिदनु. इदे समयदल्लि भगवन्तन शक्तियाद्दरिन्द अवनन्तॆये जन्मरहितळाद योगमायॆयु नन्द महाराजन पत्नियाद यशोदॆय गर्भदिन्द हुट्टिद्दळु. ॥47॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 47 ततश्च शौɗरभर्वगवत्प्रचोɘदितः सुतं समादिाय स सूɚतकागृहात् । यदिा बəहगर्वन्तुɚमयेष तȏर्वजा या योगमायाजəन नन्दिजायया ॥ ४७ ॥ tataśca śaurirbhagavatpracoditaḥ sutaṃ samādāya sa sūtikāgṛhāt । yadā bahirgantumiyeṣa tarhyajā yā yogamāyājani nandajāyayā ॥ 47 ॥ Translation Then Śauri Vasudeva, prompted by the Lord, took up his son and wished to leave the birth-room. At that very time the unborn Yogamāyā was born from Nanda’s wife. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Once the Lord had taken infant form, Śauri Vasudeva, directly prompted and commanded by Him, took up the child and wished to leave the birth-room. At that exact time, in Nanda’s cowherd settlement, the unborn Yogamāyā—the divine power presiding over yogic māyā—was born through Yaśodā, Nanda’s wife.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7513,6 +7791,13 @@ _________________
 
 अथानन्तरमेव तया योगमायया हृताः प्रत्ययार्थाः ज्ञानहेतुभूताः सर्वा वृत्तयश्चक्षुरादिवृत्तयो येषा जाग्रतामपि तथाभूतेषु द्वारपालेषु सत्सु, तथा पौरेषु पुरवासिजनेष्वपि शायितेषु सत्सु या बृहद्भिः कपाटैः आयसैर्लोहमयैः कीलशृङ्खलैश्च पिहिता आच्छादिताः, अतएव दुरतिक्रमाः द्वारस्तु सर्वा वसुदेवे आगते स्वयं व्यवर्यन्त व्यशीर्यन्त विवृत्ता जाता इत्यन्वयः। 'व्यव्रियन्त' इति वक्तव्ये गुणश्छान्दसः। ‘व्यशीर्यन्त' इति पाठान्तरम्। अनेनैव वसुदेवपादनिगडोऽपि स्वयमेव पतित इति ज्ञेयम्। तत्र हेतुं सूचयन् वसुदेव विशिनष्टि — कृष्णवाह इति। संसारबन्धमपि कर्षति निवर्तयति स कृष्णः, तस्य वाहे आगते द्वारविवृतौ किमाश्चर्यमित्याशयः। तत्र दृष्टान्तमाह —यथा तमो रवेरिति। रवेः सूर्यस्यागमने तमोऽन्धकारो यथा विशीर्यते तद्वदित्यर्थः। उपाशु मन्दं मन्दं गर्जितं यस्य, तथाभूतः पर्जन्यो मेघो ववर्ष। पूर्वं वर्षातो निवृत्तोऽपि तदा मार्गे जनसञ्चाराभावाय ववर्षेत्याशयः। तदा च फणैर्वारि निवारयन् शेषः अनन्तः अन्वगात् वसुदेवस्य पृष्ठतो जगाम॥४८॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 48 तया हृतप्रत्ययसवर्वृɛत्तषु द्विाःस्थेषु पौरेष्वəप शाɚयतेष्वथ । द्विारश्च सवार्वः əपəहता दुरत्यया बृहत्कपाटायसकीलशृङ्खलैः ॥ ४८ ॥ Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+
+tayā hṛtapratyayasarvavṛttiṣu dvāḥstheṣu paureṣvapi śāyiteṣvatha । dvāraśca sarvāḥ pihitā duratyayā bṛhatkapāṭāyasakīlaśṛṅkhalaiḥ ॥ 48 ॥ Translation Through her power, cognition and every mental function were withdrawn from the gatekeepers and the townspeople, who all lay asleep. Yet every gate remained shut and difficult to cross, fastened by huge doors, iron bolts, and chains. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā By Yogamāyā the guards’ pratyayas—cognitions—and every associated mental and sensory operation were taken away. Thus all the gatekeepers and townspeople slept. Yet the gates themselves remained massive and apparently impossible to cross: shut with great doors, iron bolts, and chains. Vīrarāghava notes an instrumental-case variant in which the doors are described as ‘closed by’ the doors, bolts, and chains, but the sense is the same.
 </details>
 </details>
 
@@ -7653,6 +7938,11 @@ _________________
 
 १. जिनके नाम-श्रवणमात्रसे असंख्य जन्मार्जित प्रारब्ध-बन्धन ध्वस्त हो जाते हैं, वे ही प्रभु जिसकी गोदमें आ गये, उसकी हथकड़ी-बेड़ी खुल जाय, इसमें क्या आश्चर्य है?  
 २. बलरामजीने विचार किया कि मैं बड़ा भाई बना तो क्या, सेवा ही मेरा मुख्य धर्म है। इसलिये वे अपने शेषरूपसे श्रीकृष्णके छत्र बनकर जलका निवारण करते हुए चले। उन्होंने सोचा कि यदि मेरे रहते मेरे स्वामीको वर्षासे कष्ट पहुँचा तो मुझे धिक्‍कार है। इसलिये उन्होंने अपना सिर आगे कर दिया। अथवा उन्होंने यह सोचा कि ये विष्णुपद (आकाश) वासी मेघ परोपकारके लिये अधःपतित होना स्वीकार कर लेते हैं, इसलिये बलिके समान सिरसे वन्दनीय हैं।
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 49 ताः कृष्णवाहे वसुदिेव आगते स्वयं व्यवयर्वन्त यथा तमो रवेः । ववषर्व पजर्वन्य उपांशुगʀजर्वितः शेषोऽन्वगादि् वाɗर əनवारयन् फणैः ॥ ४९ ॥ tāḥ kṛṣṇavāhe vasudeva āgate svayaṃ vyavaryanta yathā tamo raveḥ । vavarṣa parjanya upāṃśugarjitaḥ śeṣo’nvagād vāri nivārayan phaṇaiḥ ॥ 49 ॥ Translation When Vasudeva, carrying Kṛṣṇa, approached, those doors opened of themselves as darkness parts before the sun. The rain-cloud poured while rumbling softly, and Śeṣa followed behind, warding off the rain with his hoods. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā When Vasudeva, bearing Kṛṣṇa, reached them, all those gates opened of themselves, just as darkness dissolves when the sun appears. To avoid waking the people, the rain-cloud rumbled only softly while pouring. Ananta Śeṣa followed Vasudeva, shielding the infant from the rain with his hoods. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
 </details>
 </details>
 
@@ -7797,6 +8087,11 @@ _________________
 ४. जब इन्होंने सूर्यवंशमें रामावतार ग्रहण किया, तब मार्ग न देनेपर चन्द्रमाके पिता समुद्रको बाँध दिया था। अब ये चन्द्रवंशमें प्रकट हुए हैं और मैं सूर्यकी पुत्री हूँ। यदि मैं इन्हें मार्ग न दूँगी तो ये मुझे भी बाँध देंगे। इस डरसे मानो यमुनाजी दो भागोंमें बँट गयीं।  
 ५. सत्पुरुष कहते हैं कि हृदयमें भगवान‍्के आ जानेपर अलौकिक सुख होता है। मानो उसीका उपभोग करनेके लिये यमुनाजीने भगवान‍्को अपने भीतर ले लिया।  
 ६. मेरा नाम कृष्णा, मेरा जल कृष्ण, मेरे बाहर श्रीकृष्ण हैं। फिर मेरे हृदयमें ही उनकी स्फूर्ति क्यों न हो? ऐसा सोचकर मार्ग देनेके बहाने यमुनाजीने श्रीकृष्णको अपने हृदयमें ले लिया।
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 50 मघोəन वषर्वत्यसकृद्य मानुजा गम्भीरतोयौघजवोɾमर्विफेəनला । भयानकावतर्वशताकुला नदिी मागर्क्षं दिदिौ ɛसन्धुɗरव ɛश्रयः पतेः ॥ ५० ॥ maghoni varṣatyasakṛdya mānujā gambhīratoyaughajavormiphenilā । bhayānakāvartaśatākulā nadī mārgaṃ dadau sindhuriva śriyaḥ pateḥ ॥ 50 ॥ Translation Though Indra poured rain again and again, the Yamunā—deep, swollen with rushing waters, waves, and foam, and crowded with hundreds of fearsome whirlpools—gave Vasudeva a path, as the ocean had once given a path to the Lord of Śrī. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Although the rain fell repeatedly, the Yamunā—swollen with deep water, rushing waves, foam, and hundreds of terrifying whirlpools—gave Vasudeva a path. Vīrarāghava compares this with the ocean giving a path to the Lord of Śrī, and explicitly glosses the comparison as to Sītāpati, the Lord Rāma.
 </details>
 </details>
 
@@ -7974,6 +8269,11 @@ Vasudeva knew very well that as soon as the daughter was in the prison house of 
 वसुदेवनु नन्दराजन गोकुलक्कॆ होदाग ऎल्ला गोपरु गाढवागि मलगिरुवुदन्नु नोडिदनु. अवनु तन्न पुत्रनन्नु यशोदॆय पक्कदल्लि मलगिसि, अवळ नवजात हॆण्णुमगुवन्नु तॆगॆदुकॊण्डु कारागृहक्कॆ मरळिदनु. ॥51॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 51 नन्दिव्रजं शौɗररुपेत्य तत्र तान् गोपान् प्रसुप्तानुपलभ्य əनद्रया । सुतं यशोदिाशयने əनधाय तत्- सुतामुपादिाय पुनगृर्वहानगात् ॥ ५१ ॥ nandavrajaṃ śaurirupetya tatra tān gopān prasuptānupalabhya nidrayā । sutaṃ yaśodāśayane nidhāya tatsutāmupādāya punargṛhānagāt ॥ 51 ॥ Translation Śauri reached Nanda’s cowherd settlement and found all the cowherds deeply asleep. He placed his own son on Yaśodā’s bed, took her daughter, and returned to the prison. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Vasudeva reached Nanda’s settlement. Finding Nanda and the other cowherds deeply asleep under the influence of Yogamāyā, he placed his own son on Yaśodā’s bed, took up Yaśodā’s daughter, whose nature was māyā, and returned again to the prison-house. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8108,6 +8408,11 @@ _________________
 
 कारागृहक्कॆ बन्द वसुदेवनु आ हॆण्णु मगुवन्नु देवकिय बळियल्लि मलगिसिदनु. आग अवन कैकालुगळिगॆ सङ्कोलॆगळु बन्धिसल्पट्टु मॊदलिद्दन्तॆ बन्धितनादनु. ॥52॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
+
+Verse 52 दिेवक्याः शयने न्यस्य वसुदिेवोऽथ दिाɗरकाम् । प्रɚतमुच्य पदिोलार्ह्येहमास्ते पूवर्वदिावृतः ॥ ५२ ॥ devakyāḥ śayane nyasya vasudevo’tha dārikām । pratimucya padorlohamāste pūrvavadāvṛtaḥ ॥ 52 ॥ Translation Vasudeva placed the baby girl on Devakī’s bed, fastened the iron fetters again around his feet, and remained confined as before. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā He placed the baby girl on Devakī’s bed, re-fastened the iron fetter around his feet, and, with the prison doors again closed, remained exactly as he had before. Vīrarāghava also records a variant reading padore loha-nigalam, ‘the iron shackle on the two feet,’ with the same sense.
 </details>
 </details>
 
@@ -8309,62 +8614,6 @@ Nanda Mahārāja and Vasudeva were intimate friends, and so were their wives, Ya
 
 <details><summary>वीरराघवः (GPT 5.5 Th?)</summary>
 
---- PAGE 1 --- Śrīmad Bhāgavatam Skandha 10 • Adhyāya 3 The Birth of Śrī Kṛṣṇa English Translation with Śrī Vīrarāghavācārya’s Bhāgavata-candracandrikā Editorial basis. The Sanskrit chapter and Vīrarāghavācārya’s commentary were checked against the Vasuki/Vishvasa transcription of the Tirumala Tirupati Devasthanams critical edition of Skandha X, which prints the text with the commentaries of Śrīdhara, Vīrarāghava, and Vijayadhvaja. Only Vīrarāghava’s commentary is translated here. Obvious OCR spacing and typographical noise have been normalized. Where the Vasuki/TTD reading materially differs from a common vulgate reading, the TTD/Vasuki reading has been followed and the significant point is noted in the commentary. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-Text and Translation Method. Each unit gives the Sanskrit mūlam, an IAST transliteration, a close English translation of the verse, and a full-sense translation of Vīrarāghavācārya’s gloss, retaining his grammatical alternatives, scriptural citations, and characteristic Viśiṣṭādvaita arguments rather than reducing them to a doctrinal summary. Verse 1 Verse 2 Verse 3 Verse 4 Verse 5 Verse 6 Verse 7 Verse 8 Verse 9 Verse 10 Verse 11 Verse 12 Verse 13 Verse 14 Verse 15 Verse 16 Verse 17 Verse 18 Verse 19 Verse 20 Verse 21 Verse 22 Verse 23 Verse 24 Verse 25 Verse 26 Verse 27 Verse 28 Verse 29 Verse 30 Verse 31 Verse 32 Verse 33 Verse 34 Verse 35 Verse 36 Verse 37 Verse 38 Verse 39 Verse 40 Verse 41 Verse 42 Verse 43 Verse 44 Verse 45 Verse 46 Verse 47 Verse 48 Verse 49 Verse 50 Verse 51 Verse 52 Verse 53 Verse 1 श्रीशुक उवाच अथ सवर्वगुणोपेतः कालः परमशोभनः । यȏर्ह्येवाजनजन्मZर्क्षं शान्तZर्वग्रहतारकम् ॥ १ ॥ śrīśuka uvāca atha sarvaguṇopetaḥ kālaḥ paramaśobhanaḥ । yarhyevājanajanmarkṣaṃ śāntarkṣagrahatārakam ॥ 1 ॥ Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-Translation Śrī Śuka said: Then there came a time endowed with every auspicious quality, supremely beautiful— the very time of the birth of the Unborn Lord. The birth-constellation was favorable, and the other constellations, planets, and stars were tranquil. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Vīrarāghava begins the account of the Lord’s descent here. He connects the sentence with verse 8: precisely when the birth of the Unborn Lord—one whose arising is not dependent upon karma—was taking place, Time itself became endowed with every auspicious quality and therefore supremely beautiful. He explains the compound concerning the stars in two ways. First, Rohiṇī is the Lord’s birth-star; while it was ascendant, the other stars and planets such as the Sun were peaceful and favorable. Alternatively, the phrase may refer to the constellation of Prajāpati, whose birth is from the Unborn Lord; in either case the point is the complete auspiciousness of the celestial configuration. [The Vasuki transcription numbers the close of this note as “9”; context and the printed page clearly show that it belongs to verse 1.] Verse 2 ɘदिशः प्रसेदुगर्वगनं əनमर्वलोडुगणोदियम् । मही मङ्गलभूɚयष्ठपुरग्रामव्रजाकरा ॥ २ ॥ diśaḥ prasedurgaganaṃ nirmaloḍugaṇodayam । mahī maṅgalabhūyiṣṭhapuragrāmavrajākarā ॥ 2 ॥ Translation The directions became serene, and the sky shone with a spotless host of stars. The earth, bearing cities, villages, cowherd settlements, and mines, became exceedingly auspicious. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The quarters became clear. The sky was characterized by the appearance of spotless stars. The earth, as the support of fortified cities, villages without fortifications, cowherd settlements, and mines, became exceedingly full of auspiciousness. Verse 3 नद्यः प्रसन्नसɛलला ह्रदिा जलरुहɛश्रयः । ɘद्विजाɛलकुलसन्नादिस्तबका वनराजयः ॥ ३ ॥ nadyaḥ prasannasalilā hradā jalaruhaśriyaḥ । dvijālikulasannādastabakā vanarājayaḥ ॥ 3 ॥ Translation The rivers ran with clear water; the lakes were splendid with lotuses. The rows of forests were clustered with the resonant calls of birds and swarms of bees. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The rivers had clear waters; the lakes possessed the beauty of lotuses. The rows of forests bore clusters resonant with the sounds of communities of birds and swarms of bees. Verse 4 ववौ वायुः सुखस्पशर्वः पुण्यगन्धवहः शुɚचः । अग्नयश्च ɘद्विजातीनां शान्तास्तत्र सɚमन्धत ॥ ४ ॥ vavau vāyuḥ sukhasparśaḥ puṇyagandhavahaḥ śuciḥ । agnayaśca dvijātīnāṃ śāntāstatra samindhata ॥ 4 ॥ Translation A pure breeze blew, pleasant to the touch and carrying sacred fragrance. The sacrificial fires of the twice-born, peaceful and unobstructed, blazed brightly. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The wind was pure—free from dust—fragrant with auspicious scents and pleasant to the touch. The fires of the twice-born, meaning the three twice-born varṇas, which had previously been subdued, now blazed brightly. On the variant reading samedhitāḥ, the sense is likewise that they were well kindled. Or śāntāḥ may mean ‘free from impurity or disturbance.’ Verse 5 मनांस्यासन् प्रसन्नाəन साधूनामसुरद्रुहाम् । जायमानेऽजने तɠस्मिन्नेदुदुर्वन्दुभयो ɘदिəव ॥ ५ ॥ manāṃsyāsan prasannāni sādhūnāmasuradruhām । jāyamāne’jane tasminnedurdundubhayo divi ॥ 5 ॥ Translation The hearts of the holy—those hostile to the demonic—became serene. As the Unborn Lord was about to appear, celestial kettledrums sounded in heaven. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The minds of the gods—the foes of the Asuras—and of the holy became serene. As that Lord was being born, celestial kettledrums resounded in heaven. Verse 6 जगुः əकन्नरगन्धवार्वस्तुष्टुवुः ɛसद्धचारणाः । əवद्याधयर्वश्च ननृतुरप्सरोɛभः समं मुदिा ॥ ६ ॥ jaguḥ kinnaragandharvāstuṣṭuvuḥ siddhacāraṇāḥ । vidyādharyaśca nanṛturapsarobhiḥ samaṃ mudā ॥ 6 ॥ Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-Translation Kinnaras and Gandharvas sang; Siddhas and Cāraṇas offered praise. Vidyādhara women danced joyfully together with the Apsarases. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Vīrarāghava takes the singing, praise, and dancing of the celestial classes as further signs of the universal joy surrounding the divine manifestation. Verse 7 मुमुचुमुर्वनयो दिेवाः सुमनांɛस मुदिाɞन्वताः । मन्दिं मन्दिं जलधरा जगजुर्वरनुसागरम् ॥ ७ ॥ mumucurmunayo devāḥ sumanāṃsi mudānvitāḥ । mandaṃ mandaṃ jaladharā jagarjuranusāgaram ॥ 7 ॥ Translation Sages and gods, filled with joy, showered flowers. The clouds rumbled softly, echoing the sound of the ocean. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The flowers were showered on every side. As Janārdana was being born at midnight, when darkness had spread everywhere, the clouds rumbled softly in imitation of the ocean’s sound. A variant, sādaram, would mean that they rumbled reverentially or with loving regard. Verse 8 əनशीथे तमसोद्भूते जायमाने जनादिर्वने । दिेवक्यां दिेवरूəपण्यां əवष्णुः सवर्वगुहाशयः । आəवरासीद्यथा प्राच्यां ɘदिशीन्दुɗरव पुष्कलः ॥ ८ ॥ niśīthe tamasodbhūte jāyamāne janārdane । devakyāṃ devarūpiṇyāṃ viṣṇuḥ sarvaguhāśayaḥ । āvirāsīdyathā prācyāṃ diśīnduriva puṣkalaḥ ॥ 8 ॥ Translation At midnight, when darkness had arisen, as Janārdana was manifesting, Viṣṇu—the indwelling Lord of every heart—appeared in divine Devakī, just as the full moon rises in the eastern quarter. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Devakī is called deva-rūpiṇī/deva-bhūtā because, being of divine portion, she was comparable to the gods. Viṣṇu, the repository of all qualities beginning with knowledge, power, strength, lordship, heroic potency, and splendor, manifested in her. He appeared as the full moon with all sixteen digits in the eastern direction. The word iva (‘like’) is an ornamental comparison and does not diminish the reality of the manifestation. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-Verse 9 तमद्भुतं बालकमम्बुजेZणं चतुभुर्वजं शङ्खगदिाद्युदिायुधम् । श्रीवत्सलक्ष्मं गलशोɛभकौस्तुभं पीताम्बरं सान्द्रपयोदिसौभगम् ॥ ९ ॥ tamadbhutaṃ bālakamambujekṣaṇaṃ caturbhujaṃ śaṅkhagadādyudāyudham । śrīvatsalakṣmaṃ galaśobhikaustubhaṃ pītāmbaraṃ sāndrapayodasaubhagam ॥ 9 ॥ Translation Vasudeva beheld that wondrous child: lotus-eyed, four-armed, bearing the conch, mace, and the other uplifted weapons; marked with Śrīvatsa, adorned at the neck by the Kaustubha, clad in yellow silk, and beautiful like a dense rain cloud. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Vasudeva saw the descended Lord as a form never seen before and therefore an object of wonder: lotus-eyed, four-armed, with conch, mace, and—by the word ‘and so forth’—discus and lotus. Śrīvatsa is His identifying mark. Vīrarāghava also records a grammatical derivation in which śrīvatsalakṣma means ‘one whose mark is Śrīvatsa,’ and notes an alternate traditional explanation connecting Śrī and the Earth with the Lord’s favor. The Kaustubha shone on His throat; He wore yellow garments; and His beauty and complexion resembled a dense blue rain-cloud. Verse 10 महाहर्वैदूयर्वəकरीटकुण्डल- ɟत्वषा पɗरष्वक्तसहस्रकुन्तलम् । उद्दामकाञ्च्यङ्गदिकङ्कणाɘदिɛभ- ɽवर्विरोचमानं वसुदिेव ऐZत ॥ १० ॥ mahārhavaidūryakirīṭakuṇḍalatviṣā pariṣvaktasahasrakuntalam । uddāmakāñcyaṅgadakaṅkaṇādibhirvirocamānaṃ vasudeva aikṣata ॥ 10 ॥ Translation His countless locks were bathed in the radiance of a priceless vaidūrya-studded crown and earrings; He shone with a magnificent girdle, armlets, bracelets, and other ornaments. Such was the child Vasudeva saw. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The light of the priceless vaidūrya-jewelled crown and earrings seemed to embrace His innumerable locks. He shone with an exalted girdle, armlets, bracelets, and the other ornaments. Verse 11 स əवस्मियोत्फुल्लəवलोचनो हɣरर्वि सुतं əवलोक्यानकदुन्दुɛभस्तदिा । कृष्णावतारोत्सवसम्भ्रमोऽस्पृशन् मुदिा ɘद्विजेभ्योऽयुतमाप्लुतो गवाम् ॥ ११ ॥ sa vismayotphullavilocano hariṃ sutaṃ vilokyānakadundubhistadā । kṛṣṇāvatārotsavasambhramo’spṛśan mudā dvijebhyo’yutamāpluto gavām ॥ 11 ॥ Translation Ānakadundubhi Vasudeva, his eyes wide with wonder, saw Hari as his son. Flooded with joy at the festival of Kṛṣṇa’s descent, he mentally dedicated ten thousand cows to the brāhmaṇas. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Seeing Hari as his own son, Vasudeva’s eyes opened wide in astonishment. Overwhelmed by the festival-like joy of Kṛṣṇa’s descent, he resolved to give ten thousand cows to the brāhmaṇas. Because Kaṁsa had imprisoned him and an actual gift could not then be made, Vīrarāghava explains aspṛśat as a mental dedication or resolve to give; āplutaḥ means ‘flooded’ with joy, though it may also suggest ritual bathing. Verse 12 अथैनमस्तौदिवधायर्व पूरुषं परं नताङ्गः कृतधीः कृताञ्जɛलः । स्वरोɚचषा भारत सूɚतकागृहं əवरोचयन्तं गतभीः प्रभावəवत् ॥ १२ ॥ athainamastaudavadhārya pūruṣaṃ paraṃ natāṅgaḥ kṛtadhīḥ kṛtāñjaliḥ । svarociṣā bhārata sūtikāgṛhaṃ virocayantaṃ gatabhīḥ prabhāvavit ॥ 12 ॥ Translation Then, recognizing Him as the Supreme Person, Vasudeva bowed low, composed his mind, joined his palms, and praised Him. Knowing His greatness, he became free from fear as the Lord illumined the birth-chamber with His own radiance. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Vasudeva recognized this child as the Supreme Person. Bowing, joining his palms, and concentrating his intelligence, he became free of the fear born of Kaṁsa because he knew the Lord’s power. He then praised the Lord who illumined the birthing chamber by His own radiance. Verse 13 श्रीवसुदिेव उवाच əवɘदितोऽɛस भवान् साZात्पुरुषः प्रकृतेः परः । केवलानुभवानन्दिस्वरूपः सवर्वबुɛद्धदृक् ॥ १३ ॥ śrīvasudeva uvāca vidito’si bhavān sākṣātpuruṣaḥ prakṛteḥ paraḥ । kevalānubhavānandasvarūpaḥ sarvabuddhidṛk ॥ 13 ॥ Translation Vasudeva said: I know You directly as the Supreme Person beyond prakṛti. Your very nature is pure consciousness and bliss, and You are the witness of every intellect. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Vīrarāghava says Vasudeva’s praise extends through ten verses and begins by identifying the visible child with the Brahman known through Vedānta statements such as ‘Brahman is reality, knowledge, infinite,’ ‘Brahman is consciousness and bliss,’ and ‘from which these beings are born.’ The expression prakṛteḥ paraḥ marks Brahman as distinct in essential nature from prakṛti and puruṣa. He first reads prakṛti broadly, under the principle of a single term carrying both senses, as the twofold prakṛti taught in Bhagavad Gītā 7.4–5: insentient nature and the sentient principle. The phrase ‘witness of all intellects’ excludes the bound individual self from being the referent; the subsequent account of cosmic creation excludes the liberated self as well, since the Brahma-sūtra denies cosmic creative lordship to the liberated jīva. On an alternate construal, ‘beyond prakṛti’ alone excludes insentient matter, and ‘witness of all intellects’ and the following expressions exclude bound and liberated selves. ‘Whose essence is pure experience and bliss’ means that knowledge and bliss are His very nature. Because even suffering is cognitively experienced, ‘bliss’ is added to exclude any painful consciousness; ‘pure/alone’ excludes consciousness mixed with sorrow. ‘Witness of all intellects’ means that He simultaneously sees all minds and all their modes, thereby distinguishing Him from the bound jīva. Verse 14 स एव स्वप्रकृत्येदिं सृष्ट्वाग्रे ɛत्रगुणात्मकम् । तदिनु त्वं ȏप्रəवष्टः प्रəवष्ट इव भाव्यसे ॥ १४ ॥ sa eva svaprakṛtyedaṃ sṛṣṭvāgre triguṇātmakam । tadanu tvaṃ hyapraviṣṭaḥ praviṣṭa iva bhāvyase ॥ 14 ॥ Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-Translation You are that very same Lord who, through Your own prakṛti, first creates this universe constituted by the three guṇas. Thereafter, although You do not enter it in the ordinary sense, You are spoken of as though You had entered it. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The ‘same’ Lord who is beyond prakṛti and witnesses every mind existed before creation as the cause. His ‘own prakṛti’ is prakṛti as His body; it becomes transformed through stages beginning with mahat and ending in earth. Through that tri-guṇic prakṛti He creates the gross universe composed of sentient and insentient entities and filled with selves subject to the three guṇas. After creation He ‘enters’ it for its maintenance through knowledge in the form of sovereign resolve. Since He was already its inner Self even during creation, this is not a local entry like that of one limited body into another. Scripture says, ‘Having created it, He entered that very thing.’ Yet the word ‘as if’ shows that, despite being the indwelling Self, He is not touched by the defects and transformations of the world He indwells. Vīrarāghava links this with the Taittirīya teaching that Brahman became the sentient and insentient manifold while remaining true—free from every defect, infinite in knowledge and bliss, and one in essential nature. Verse 15 यथेमेऽəवकृता भावास्तथा ते əवकृतैः सह । नानावीयार्वः पृथग्भूता əवराजं जनयɞन्त əह ॥ १५ ॥ yatheme’vikṛtā bhāvāstathā te vikṛtaiḥ saha । nānāvīryāḥ pṛthagbhūtā virājaṃ janayanti hi ॥ 15 ॥ Translation Just as these primary evolutes, together with their further transformations, possess diverse powers and, when previously separate, combine to produce the cosmic Virāj— Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā To answer how the Lord can pre-exist the effect as its cause and yet remain untouched by the effect’s transformations, Vīrarāghava first develops the example of the material principles. The seven principles—mahat, ahaṅkāra, and the five subtle elements—together with their further evolutes, such as the gross elements, senses, and their presiding deities, possess diverse powers but while separate do not have the coordinated capacity to produce the single cosmic egg. Under the Lord’s entry and direction they undergo the scripturally described processes of combination—Vīrarāghava invokes the Chāndogya account of the threefolding of elements and takes it as inclusive of the later fivefolding doctrine. Verse 16 सɞन्नपत्य समुत्पाद्य दृश्यन्तेऽनुगता इव । प्रागेव əवद्यमानत्वान्न तेषाɚमह सम्भवः ॥ १६ ॥ Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-sannipatya samutpādya dṛśyante’nugatā iva । prāgeva vidyamānatvānna teṣāmiha sambhavaḥ ॥ 16 ॥ Translation —and after combining and producing it appear as though they had entered their effect, although they existed already beforehand and therefore are not newly produced within it— Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā These principles first attain a state of conjunction and then a more intimate mutual interpenetration, as described in the Viṣṇu Purāṇa: they mutually combine and depend upon one another. Thereby they produce Virāj, the cosmic egg, the Lord’s cosmic resting-place. Once the egg is produced, the principles seem to be ‘inside’ it, as though newly produced there; but this is only appearance, because they already existed as causes before the egg arose. Their presence in the effect is therefore not a new origination or a fresh spatial entrance. Verse 17 एवं भवान् बुद्ध्यनुमेयलZणै- ग्रार्वȏैगुर्वणैः सन्नəप तद्गुणाग्रहः । अनावृतत्वादि् बəहरन्तरं न ते सवर्वस्य सवार्वत्मन आत्मवस्तुनः ॥ १७ ॥ evaṃ bhavān buddhyanumeyalakṣaṇairgrāhyairguṇaiḥ sannapi tadguṇāgrahaḥ । anāvṛtatvād bahirantaraṃ na te sarvasya sarvātmana ātmavastunaḥ ॥ 17 ॥ Translation So too, although You are present together with qualities and objects apprehended by the senses and inferred by the intellect, You are not seized by their qualities or changes. Because You are unobstructed and all-pervading, there is no ‘outside’ or ‘inside’ for You, the Self of all and the true Self-reality of everything. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The same principle is now applied to the Lord. Just as the causal principles pre-exist the cosmic egg and continue throughout its internal effects, so the Lord exists before the entire universe as its cause and thereafter pervades it as inner Self. Though present in gods, humans, and other entities, and thus associated with objects grasped by the senses and characterized through cognition, He is not grasped, appropriated, or affected by the transformations that belong to those bodies. Vīrarāghava records a variant reading, tad-guṇa-grahaḥ, which can mean that He directly knows the guṇa-made effects while remaining Himself one, immutable, free from all faults, and of limitless knowledge and bliss. In either reading, His presence with the qualities of embodied things does not make their changes His changes. The reason is anāvṛtatva: His knowledge is never covered or contracted. Unlike the jīva, He undergoes no karmically caused contraction and expansion of knowledge. Because He is allpervading, there is no real division for Him into an ‘inside’ and ‘outside.’ ‘Self of all’ means that all things are His body. Their non-separateness from Him is grounded in the body–Self relation, not in an Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-identity of substance. Accordingly the defects of bodies do not pass to their indwelling Self, just as childhood and similar bodily states do not truly become attributes of the individual self. Embodied beings mistakenly superimpose bodily states on themselves through body-identification; the Supreme Person, whose knowledge is never covered, is completely free from such confusion. This is why His indwelling the universe does not compromise His changeless nature. Verse 18 य आत्मनो दृश्यगुणेषु सɞन्नɚत व्यवस्यते स्वव्यɚतरेकतोऽबुधः । əवनानुवादिं न च तन्मनीəषतं सम्यग् यतस्त्यक्तमुपादिदित् पुमान् ॥ १८ ॥ ya ātmano dṛśyaguṇeṣu sanniti vyavasyate svavyatirekato’budhaḥ । vinānuvādaṃ na ca tanmanīṣitaṃ samyag yatastyaktamupādadat pumān ॥ 18 ॥ Translation An ignorant man determines that the self is identical with visible qualities and bodies, failing to distinguish it from them. Such a notion is not sound except insofar as it is repeated only to be denied; the discerning reject it, though the embodied person takes it up as beneficial truth. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Vīrarāghava uses this verse to make the contrast explicit. The omniscient Lord eternally knows His own true nature and, even while dwelling as the inner Self in perceptible, sense-governed bodies such as gods and humans, determines Himself to be distinct from them—free from all defects, limitless in knowledge and bliss, one in nature, and immutable. By contrast, the jīva forms judgments such as ‘I am a child,’ ‘I am young,’ ‘I am a god,’ or ‘I am a human.’ Such body-self identification is not accepted as an undefeated cognition by discriminating knowers of the three realities; it is repeated only as something to be denied. The deluded person nevertheless takes the rejected notion as though it were beneficial truth. Thus the Lord, whose own nature is ever manifest to Himself and who has no bodyself delusion, can be the cause of the universe while remaining untouched by the changes of the sentient and insentient realities that constitute His body. Verse 19 त्वत्तोऽस्य जन्मɠस्थɚतसंयमान् əवभो वदिन्त्यनीहादिगुणादिəवəक्रियात् । त्वयीश्वरे ब्रह्मɜण नो əवरुध्यते त्वदिाश्रयत्वादुपचयर्वते गुणैः ॥ १९ ॥ Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-tvatto’sya janmasthitisaṃyamān vibho vadantyanīhādaguṇādavikriyāt । tvayīśvare brahmaṇi no virudhyate tvadāśrayatvādupacaryate guṇaiḥ ॥ 19 ॥ Translation O all-pervading Lord, the birth, maintenance, and dissolution of this universe are declared to arise from You, though You are free from laborious activity, free from the material guṇas, and immutable. This is no contradiction in You, the Supreme Brahman and Lord, because the guṇas and their effects depend upon You, and their operations are predicated of You through that dependence. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā How can an immutable Lord be the locus of cosmic causality? Vīrarāghava answers that scripture declares birth, maintenance, and dissolution of the universe to arise from Him although He is anīha— free from activity other than effortless sovereign resolve—aguṇa, free from the three material guṇas, and avikriya, unchanging in essential nature. He cites the Upaniṣadic declarations ‘partless, actionless, peaceful, stainless,’ ‘reality, knowledge, infinite,’ ‘Being alone existed in the beginning,’ ‘one without a second,’ and ‘It willed: may I become many.’ There is no contradiction because Brahman is the Lord who controls prakṛti and puruṣa and has them as His body. Possessed of omniscience, omnipotence, and infinite auspicious qualities, He is both the efficient and material cause. In the causal state He is qualified by subtle sentient and insentient reality. His essential nature does not transform; rather, His body—cit and acit—passes through transformations, and because He is their indwelling support those transformations can be predicated of Him through the body. Thus terms such as ‘creation’ and ‘change’ apply to Him through what has Him as its Self, not because His svarūpa itself undergoes modification. Verse 20 स त्वं ɛत्रलोकɠस्थतये स्वमायया əबभɽषर्वि शुक्लं खलु वणर्वमात्मनः । सगार्वय रक्तं रजसोपबृंəहतं कृष्णं च वणर्क्षं तमसा जनात्यये ॥ २० ॥ sa tvaṃ trilokasthitaye svamāyayā bibharṣi śuklaṃ khalu varṇamātmanaḥ । sargāya raktaṃ rajasopabṛṃhitaṃ kṛṣṇaṃ ca varṇaṃ tamasā janātyaye ॥ 20 ॥ Translation For the preservation of the three worlds You assume, by Your own will, the pure white form; for creation, the red form associated with rajas; and at the dissolution of created beings, the dark form associated with tamas. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Vīrarāghava rejects the idea that Brahmā and Rudra are independent causes of creation and dissolution. The Lord described above directly takes up, for the preservation of the three worlds, His own pure form—‘white,’ meaning a non-material, pure-sattva body untouched by rajas and tamas. For creation He bears the ‘red’ form through the jīva called the four-faced Brahmā, who is characterized by rajas; for dissolution He bears the ‘dark’ form through the jīva called Rudra, characterized by tamas. By entering Brahmā and Rudra as their inner Self He performs creation and dissolution through them, whereas preservation is performed directly by the Lord Himself. The words white, red, and dark allude to sattva, rajas, and tamas, as in the śruti’s description of the red-whiteblack unborn principle; ‘color/form’ denotes the embodied manifestation. Vīrarāghava also allows the reading in which śuklam sattvam itself means the pure-sattva body free from admixture with rajas and tamas. Verse 21 त्वमस्य लोकस्य əवभो ɗररɜZषु- गृर्वहेऽवतीणार्ह्येऽɛस ममाɝखलेश्वर । राजन्यसंज्ञासुरकोəटयूथपै- ɽनर्विव्यूर्वȏमाना əनहəनष्यसे चमूः ॥ २१ ॥ tvamasya lokasya vibho rirakṣiṣurgṛhe’vatīrṇo’si mamākhileśvara । rājanyasaṃjñāsurakoṭiyūthapairnirvyūhyamānā nihaniṣyase camūḥ ॥ 21 ॥ Translation O all-pervading Lord of all, desiring to protect this world You have descended in my house. You will destroy the armies marshaled and driven forward by hosts of demonic leaders bearing the names of kings. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Although the Lord has descended in His own extraordinary form in order to protect the three worlds by destroying the wicked, Vasudeva asks Him to conceal that form and take on an appearance comparable to an ordinary human infant. The reason follows: as the Lord of all, He has descended in Vasudeva’s household to protect the world, and He will destroy the armies driven forward by multitudes of demon-chiefs who merely bear royal titles. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-Verse 22 अयं त्वसभ्यस्तव जन्म नौ गृहे श्रुत्वाग्रजांस्ते न्यवधीत् सुरेश्वर । स तेऽवतारं पुरुषैः समɽपर्वितं श्रुत्वाधुनैवाɛभसरत्युदिायुधः ॥ २२ ॥ ayaṃ tvasabhyastava janma nau gṛhe śrutvāgrajāṃste nyavadhīt sureśvara । sa te’vatāraṃ puruṣaiḥ samarpitaṃ śrutvādhunaivābhisaratyudāyudhaḥ ॥ 22 ॥ Translation Yet this uncivilized Kaṁsa, O Lord of the gods, having heard that You would be born in our house, killed Your elder brothers. Now, hearing from his men that You have appeared, he is coming here this very moment with weapon raised. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Kaṁsa is called asabhya, unfit to enter an assembly of the good; a variant calls him khaleśvara, chief of the wicked. Having heard the prophecy that the Lord would be born in Vasudeva’s house, envy drove him to kill the elder children. Now his own men have reported the present descent, and he approaches with sword drawn. Vasudeva’s implied request is therefore: conceal this divine form. He knows perfectly well that the Lord could kill Kaṁsa even now, but paternal affection makes him afraid on the child’s behalf. Verse 23 श्रीशुक उवाच अथैनमात्मजं वीक्ष्य महापुरुषलZणम् । दिेवकी तमुपाधावत् कंसाद्भीता शुɚचɠस्मिता ॥ २३ ॥ śrīśuka uvāca athainamātmajaṃ vīkṣya mahāpuruṣalakṣaṇam । devakī tamupādhāvat kaṃsādbhītā śucismitā ॥ 23 ॥ Translation Śrī Śuka said: Then Devakī, seeing in her own son the distinguishing marks of the Supreme Person, praised Him. Though afraid of Kaṁsa, she now wore a pure and radiant smile. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā After Vasudeva’s praise and request, Devakī too offers praise and prayer. Seeing the uncommon marks of the Supreme Person—especially the four arms—she recognized her son as the Supreme Lord. Though she had previously been terrified of Kaṁsa, the vision of the Lord as her own child removed that fear enough for her face to become radiant with a pure smile, and she praised Him. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-Verse 24 श्रीदिेवक्युवाच रूपं यत्तत्प्राहुरव्यक्तमाद्यं ब्रह्म ज्योɚतɽनर्विगुर्वणं əनɽवर्विकारम् । सत्तामात्रं əनɽवर्विशेषं əनरीहं स त्वं साZाɘद्विष्णुरध्यात्मदिीपः ॥ २४ ॥ śrīdevakyuvāca rūpaṃ yattatprāhuravyaktamādyaṃ brahma jyotirnirguṇaṃ nirvikāram । sattāmātraṃ nirviśeṣaṃ nirīhaṃ sa tvaṃ sākṣādviṣṇuradhyātmadīpaḥ ॥ 24 ॥ Translation Devakī said: That reality which the Vedānta declares to be unmanifest, primordial, Brahman, selfluminous, beyond the material guṇas, immutable, pure being, without material differentiations, and free from selfish striving—that, directly, are You: Viṣṇu, the lamp that illumines the inner self. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Vīrarāghava says Devakī identifies the visible child with the Supreme Self known only through Vedānta. The word rūpa here means the true nature that is determined as distinct from both prakṛti and the finite puruṣa. He carefully distributes the epithets. ‘Unmanifest,’ ‘beyond the guṇas,’ ‘pure being,’ and ‘without material differentiations’ exclude insentient prakṛti. ‘Unmanifest’ means not made an object by the outward senses; unlike primordial matter, which becomes manifest as earth and the other elements, the Supreme is supersensible. ‘Primordial’ means existing as the cause prior to the manifest insentient world. ‘Beyond the guṇas’ excludes even subtle material nature. ‘Pure being’ means an ever-identical reality free from growth and decay. ‘Without material differentiations’ means free from the sound, touch, form, taste, and smell that differentiate the five elements. The remaining epithets distinguish Him from individual selves: He is ‘light,’ self-luminous consciousness; ‘immutable,’ free from grief, delusion, and other limiting modifications; and ‘free from selfish striving,’ without action impelled by merit, demerit, or ego—not devoid of sovereign action, for scripture says that He created the worlds. ‘The lamp of the inner self’ means that He possesses eternally uncontracted, self-manifesting knowledge that illumines the inner self and its body-mind complex. This excludes the liberated jīva as the ultimate referent because the jīva’s knowledge was contracted during saṁsāra. Finally ‘Brahman’—unsurpassably great in nature and qualities— excludes even eternally free finite selves, whose essential size remains atomic. ‘Directly Viṣṇu’ excludes other deities and also indicates that His identity with the Supreme is direct, not merely the indirect non-separateness by which prakṛti and jīvas, as His body, are called His. Vīrarāghava notes several grammatical possibilities for yat tat and the variant tattvam, but all converge on the same sense: the reality proclaimed by Vedānta as distinct from prakṛti and finite selves is directly this Viṣṇu before Devakī. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-Verse 25 नष्टे लोके ɘद्विपराधार्वसाने महाभूतेष्वाɘदिभूतं गतेषु । व्यक्तेऽव्यक्तं कालवेगेन याते भवानेकः ɛशष्यतेऽशेषसंज्ञः ॥ २५ ॥ naṣṭe loke dviparārdhāvasāne mahābhūteṣvādibhūtaṃ gateṣu । vyakte’vyaktaṃ kālavegena yāte bhavānekaḥ śiṣyate’śeṣasaṃjñaḥ ॥ 25 ॥ Translation When the universe is dissolved at the end of Brahmā’s two parārdhas; when the great elements return into their prior causes and the manifest enters the unmanifest under the force of time—You alone remain, bearing the designation ‘the remainder of all.’ Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The verse now establishes that the Lord is the reality remaining at the great dissolution. ‘At the end of two parārdhas’ means at the end of Brahmā’s full hundred-year life, since each half of that life is a parārdha. The gross elements resolve, through their causal sequence, into ahaṅkāra and the prior principles; the manifest mahat enters the unmanifest subtle state of insentient nature. Vīrarāghava connects the verse with the Subāla Upaniṣad’s sequence: the unmanifest resolves into the imperishable, the imperishable into darkness, and darkness becomes one with the Supreme Deity. When all name-and-form distinction is incapable of manifestation, the Lord alone remains, qualified by subtle sentient and insentient reality; therefore He is ‘the one’ and ‘the remainder of all.’ The ‘oneness’ here does not annihilate prakṛti and the selves. Vīrarāghava explains two kinds of dissolution. One is the loss of a present state and return to a previous causal state, as earth loses gross earthhood and returns into a subtler cause. The other is not destruction of the entity’s own nature but acquisition of a relation so intimate that separate designation is impossible. Prakṛti and the selves attain this second kind of undivided conjunction with the Lord; they do not cease to exist. Thus the Upaniṣad deliberately says that ‘darkness becomes one with’ the Supreme rather than simply saying that it is destroyed. He cites Bhagavad Gītā 13.19 (‘know prakṛti and puruṣa both as beginningless’), the Parama-saṁhitā’s description of insentient nature as eternal and ever-changing for another’s sake, and Viṣṇu Purāṇa statements on the imperishable universe. The conclusion is characteristically Viśiṣṭādvaita: at dissolution prakṛti and the individual selves remain real, in a maximally subtle condition and inseparably related to Brahman as His modes or body; their distinct names and forms are unmanifest, but their existence is not abolished. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-Verse 26 योऽयं कालस्तस्य तेऽव्यक्तबन्धो चेष्टामाहुश्चेष्टते येन əवश्वम् । əनमेषाɘदिवर्वत्सरान्तो महीयां- स्तं त्वेशानं Zेमधाम प्रपद्ये ॥ २६ ॥ yo’yaṃ kālastasya te’vyaktabandho ceṣṭāmāhuśceṣṭate yena viśvam । nimeṣādirvatsarānto mahīyāṃ- staṃ tveśānaṃ kṣemadhāma prapadye ॥ 26 ॥ Translation This mighty Time, beginning with the instant and extending through the year, by which the universe moves and acts, is said to be Your activity, O kinsman and ruler of the unmanifest. I take refuge in You, the Lord even of Time, the abode of security. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The mention of the ‘force of time’ might suggest that Time too remains as something independent and thus compromises the Lord’s sole remainder. Vīrarāghava denies this. The Lord is called the intimate ruler of the unmanifest because subtle primordial nature depends upon Him inseparably. In the same way, Time is an inseparable mode or attribute of Him and therefore does not oppose His oneness. Time runs from the tiniest moment, nimeṣa, to the year and beyond; through it the Lord makes the world move through creation, preservation, and dissolution. Thus scripture says that Time is ‘His activity’—an inseparably dependent specification comparable to an action of the Lord, not an independent ruler. Devakī therefore surrenders to Him as Īśāna, the controller even of Time, and as kṣema-dhāma, the very abode and source of security. Verse 27 मत्यार्ह्ये मृत्युव्यालभीतः पलायन् लोकान् सवार्वɞन्नभर्वयं नाध्यगच्छत् । त्वत्पादिाब्जं प्राप्य यदृच्छयाद्य सुस्थः शेते मृत्युरस्मिादिपैɚत ॥ २७ ॥ martyo mṛtyuvyālabhītaḥ palāyan lokān sarvānnirbhayaṃ nādhyagacchat । tvatpādābjaṃ prāpya yadṛcchayādya susthaḥ śete mṛtyurasmādapaiti ॥ 27 ॥ Translation A mortal, terrified by the serpent of death, may flee through every world and yet find nowhere a state free from fear. But one who, by blessed good fortune, reaches Your lotus feet rests secure; death itself withdraws from him. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Vīrarāghava makes the verse an explicit statement about refuge as the means to liberation. The mortal is one subject to birth and death; ‘death’ is the whole cycle of saṁsāra itself, imagined as a terrifying serpent. Frightened by it and seeking release, he ‘runs through all worlds’—that is, he examines and undertakes all the various means imagined as saving methods—but does not attain fearlessness. By the ripening of a special good fortune, however, he reaches the Lord’s lotus feet as the chosen means and takes refuge there. Having done so, he becomes svastha: he has no further saving means that remains for him to perform for the removal of the serpent of death. He lives at peace for the remainder of embodied life, and then death departs from him—he is released from saṁsāra. Vīrarāghava’s concluding thrust is emphatic: for the Lord who grants the highest good merely through choosing refuge in His lotus feet, how small a matter is protection from an ordinary worldly danger such as Kaṁsa? Verse 28 स त्वं घोरादुग्रसेनात्मजान्न- स्त्राəह त्रस्तान् भृत्यəवत्रासहाɛस । रूपं चेदिं पौरुषं ध्यानɚधष्ण्यं मा प्रत्यZं मांसदृशां कृषीष्ठाः ॥ २८ ॥ sa tvaṃ ghorādugrasenātmajānnastrāhi trastān bhṛtyavitrāsahāsi । rūpaṃ cedaṃ pauruṣaṃ dhyānadhiṣṇyaṃ mā pratyakṣaṃ māṃsadṛśāṃ kṛṣīṣṭhāḥ ॥ 28 ॥ Translation You, then, protect us who are terrified of the dreadful son of Ugrasena, for You remove the fears of Your servants. And please do not keep this majestic form—the very support of meditation—visible to ordinary eyes of flesh. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Having praised Him, Devakī now states the fear in her heart. The same Lord who is the giver of security should protect them from Kaṁsa, the dreadful son of Ugrasena, because He removes the terror of His servants. This four-armed form is pauruṣa, an extraordinary form proper to and indicative of the Supreme Person, and it is dhyāna-dhiṣṇya, the unique auspicious support of yogic meditation. Precisely because of its divine unmistakability, she asks Him not to make it visible to ordinary fleshly eyes like hers and those of the people around them. Verse 29 जन्म ते मय्यसौ पापो मा əवद्यान्मधुसूदिन । समुɘद्विजे भवद्धेतोः कंसादिहमधीरधीः ॥ २९ ॥ Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-janma te mayyasau pāpo mā vidyānmadhusūdana । samudvije bhavaddhetoḥ kaṃsādahamadhīradhīḥ ॥ 29 ॥ Translation O Madhusūdana, may that sinful Kaṁsa not learn that You have been born from me. Because of Your appearance I tremble before Kaṁsa, my mind unable to remain steady. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā ‘O Madhusūdana, let Kaṁsa not know that You have been born from me.’ Devakī supplies the reason: it is because of the very fact of His appearance and visible divine form that she fears Kaṁsa. Her mind has lost firmness under the force of maternal anxiety. Verse 30 उपसंहर əवश्वात्मन्नदिो रूपमलौəककम् । शङ्खचक्रिगदिापद्मɛश्रया जुष्टं चतुभुर्वजम् ॥ ३० ॥ upasaṃhara viśvātmannado rūpamalaukikam । śaṅkhacakragadāpadmaśriyā juṣṭaṃ caturbhujam ॥ 30 ॥ Translation O Self of the universe, withdraw this extraordinary form—four-armed and adorned with the splendor of conch, discus, mace, and lotus. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Therefore, O Self of the universe, she asks Him to withdraw or conceal this unearthly form, fourarmed and graced by the conch, discus, mace, and lotus. Vīrarāghava glosses upasaṁhara specifically as ‘make it disappear from sight.’ Verse 31 əवश्वं यदिेतत् स्वतनौ əनशान्ते यथावकाशं पुरुषः परो भवान् । əबभɾतर्वि सोऽयं मम गभर्वगोऽभू- दिहो नृलोकस्य əवडम्बनं əह तत् ॥ ३१ ॥ viśvaṃ yadetat svatanau niśānte yathāvakāśaṃ puruṣaḥ paro bhavān । bibharti so’yaṃ mama garbhago’bhū- daho nṛlokasya viḍambanaṃ hi tat ॥ 31 ॥ Translation You are the Supreme Person who at the end of the cosmic night bears this whole universe within Your own body, each thing in its proper place. Yet that very Lord has entered my womb—what an astonishing imitation of human birth! Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Devakī marvels at the seeming contradiction. At the end of a cosmic night and again at creation, the Supreme Person bears within His own body the entire sentient-and-insentient universe in its proper order—Vīrarāghava evokes especially the lotus from His navel as the locus from which all worlds arise. Yet that unlimited Lord, whose universe itself is a small part of His glory, has now become ‘one who has gone into my womb.’ This is not a real confinement but a deliberate imitation of ordinary human birth, an astonishing līlā meant to resemble the way human children are born. Verse 32 श्रीभगवानुवाच त्वमेव पूवर्वसगर्ह्येऽभूः पृɠश्नः स्वायम्भुवे सɚत । तदिायं सुतपा नाम प्रजापɚतरकल्मषः ॥ ३२ ॥ śrībhagavānuvāca tvameva pūrvasarge’bhūḥ pṛśniḥ svāyambhuve sati । tadāyaṃ sutapā nāma prajāpatirakalmaṣaḥ ॥ 32 ॥ Translation The Blessed Lord said: In the former creation, during the Svāyambhuva Manvantara, you were Pṛśni; and this Vasudeva was then the stainless Prajāpati named Sutapā. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The Lord now explains why He displayed His own distinctive divine and auspicious form to His parents. He recounts their earlier history. In the first of the three births relevant here, during the Svāyambhuva Manvantara, Devakī was the woman named Pṛśni and Vasudeva was the sinless Prajāpati Sutapā. Verse 33 युवां वै ब्रह्मणाɘदिष्टौ प्रजासगर्ह्ये यदिा ततः । सɞन्नयम्येɝन्द्रयग्रामं तेपाथे परमं तपः ॥ ३३ ॥ yuvāṃ vai brahmaṇādiṣṭau prajāsarge yadā tataḥ । sanniyamyendriyagrāmaṃ tepāthe paramaṃ tapaḥ ॥ 33 ॥ Translation When Brahmā instructed you both to generate progeny, you first completely restrained the whole group of senses and performed supreme austerity. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā When the four-faced Brahmā ordered the two of them to create progeny, they first fully restrained the internal and external senses and performed the highest austerity. Vīrarāghava notes the idiom tepāthe as an archaic/irregular verbal usage meaning ‘the two of you performed austerity.’ Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-Verse 34 वषर्वातातपəहमघमर्वकालगुणाननु । सहमानौ श्वासरोधəवəनधूर्वतमनोमलौ ॥ ३४ ॥ varṣavātātapahimagharmakālaguṇānanu । sahamānau śvāsarodhavinirdhūtamanomalau ॥ 34 ॥ Translation You endured, one after another, rain, wind, scorching sun, cold, and seasonal heat; by restraining the breath you cleansed the mind of its impurities. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The excellence of their austerity is shown by their patiently enduring the seasonal qualities—rain, wind, burning sun, cold, and heat—in due succession. Through restraint of the vital breath, prāṇāyāma, the impurity of their minds, especially domination by rajas and tamas, was shaken off. Verse 35 शीणर्वपणार्वəनलाहारावुपशान्तेन चेतसा । मत्तः कामानभीप्सन्तौ मदिाराधनमीहतुः ॥ ३५ ॥ śīrṇaparṇānilāhārāvupaśāntena cetasā । mattaḥ kāmānabhīpsantau madārādhanamīhatuḥ ॥ 35 ॥ Translation Living on fallen leaves and air, with tranquil minds and desiring boons from Me, you undertook My worship. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā They lived on old leaves fallen from trees and on air, their minds pacified and free from passion and other disturbances. Desiring from the Lord the fulfillment of their cherished wish, they undertook His worship. Vīrarāghava also pauses over the verbal form īhatuḥ, explaining it as an archaic form meaning that the two actively performed the worship. Verse 36 एवं वां तप्यतोस्तीव्रं तपः परमदुष्करम् । ɘदिव्यवषर्वसहस्राɜण द्विादिशेयुमर्वदिात्मनोः ॥ ३६ ॥ evaṃ vāṃ tapyatostīvraṃ tapaḥ paramaduṣkaram । divyavarṣasahasrāṇi dvādaśeyurmadātmanoḥ ॥ 36 ॥ Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-Translation As you thus practiced that most difficult and intense austerity, your minds fixed wholly on Me, twelve thousand celestial years passed. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā O auspicious Devakī, while the two of you practiced that supremely difficult austerity with your very selves—your minds—fixed entirely on Me, twelve thousand years measured by the gods passed away. Verse 37 तदिा वां पɗरतुष्टोऽहममुना वपुषानघे । तपसा श्रद्धया əनत्यं भक्त्या च हृɘदि भाəवतः ॥ ३७ ॥ tadā vāṃ parituṣṭo’hamamunā vapuṣānaghe । tapasā śraddhayā nityaṃ bhaktyā ca hṛdi bhāvitaḥ ॥ 37 ॥ Translation Then, O sinless one, pleased with your austerity, faith, and constant devotion, and continually contemplated within your hearts, I appeared before you in this very form. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Pleased by their austerity, faith, and constant devotion, the Lord—whom they continually held in their hearts through meditation—appeared before them in this very four-armed form. Vīrarāghava treats amunā vapuṣā (‘with this very body/form’) as important: the displayed form links the present manifestation with the earlier one. Verse 38 प्रादुरासं वरदिराड् युवयोः कामɘदित्सया । əव्रयतां वर इत्युक्ते मादृशो वां वृतः सुतः ॥ ३८ ॥ prādurāsaṃ varadarāḍ yuvayoḥ kāmaditsayā । vriyatāṃ vara ityukte mādṛśo vāṃ vṛtaḥ sutaḥ ॥ 38 ॥ Translation As the supreme giver of boons I manifested, wishing to grant your desire. When I said, ‘Choose a boon,’ you chose a son like Me. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā He appeared as varada-rāṭ, the foremost among bestowers of boons, wishing to grant their desire. When He said, ‘Choose the boon you wish,’ they asked that a son like Him be born to them. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-Verse 39 अजुष्टग्राम्यəवषयावनपत्यौ च दिम्पती । न वव्राथेऽपवगर्क्षं मे मोəहतौ मम मायया ॥ ३९ ॥ ajuṣṭagrāmyaviṣayāvanapatyau ca dampatī । na vavrāthe’pavargaṃ me mohitau mama māyayā ॥ 39 ॥ Translation You two were a childless couple who had not yet tasted ordinary household sense-objects; bewildered by My māyā, you did not ask Me for liberation. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Why did they not ask for liberation from the very Lord who bestows liberation? Vīrarāghava answers: they had not yet experienced ordinary household objects such as sense pleasures, and they were childless. For those reasons, and because they were bewildered by the Lord’s own māyā, they did not choose apavarga, liberation. Their request was therefore not a denial of the Lord’s liberating power; it arose from their then-unfulfilled parental desire. Verse 40 गते मɚय युवां लब्ध्वा वरं मत्सदृशं सुतम् । ग्राम्यान् भोगानभुञ्जाथां युवां प्राप्तमनोरथौ ॥ ४० ॥ gate mayi yuvāṃ labdhvā varaṃ matsadṛśaṃ sutam । grāmyān bhogānabhuñjāthāṃ yuvāṃ prāptamanorathau ॥ 40 ॥ Translation After I departed, having received the boon of a son like Me and having obtained your cherished wish, you experienced the ordinary enjoyments of household life. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā After the Lord disappeared, they possessed the boon of a son like Him; their cherished wish had been secured. They then experienced the ordinary pleasures of household life. Verse 41 अदृष्ट्वान्यतमं लोके शीलौदिायर्वगुणैः समम् । अहं सुतो वामभवं पृɠश्नगभर्व इɚत श्रुतः ॥ ४१ ॥ adṛṣṭvānyatamaṃ loke śīlaudāryaguṇaiḥ samam । ahaṃ suto vāmabhavaṃ pṛśnigarbha iti śrutaḥ ॥ 41 ॥ Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-Translation Finding no other being in the world equal to Me in character, magnanimity, and qualities, I Myself became your son and was known as Pṛśnigarbha. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The Lord looked for another being equal to Himself in conduct, magnanimity, and qualities and found none. Vīrarāghava supports this with the Śvetāśvatara statement ‘there is none equal to or greater than Him’ and Bhagavad Gītā 11.43, ‘there is none equal to You; how then could there be one greater?’ Therefore He Himself became their son. Because He entered the womb of Pṛśni, He became celebrated as Pṛśnigarbha. Verse 42 तयोवार्क्षं पुनरेवाहमɘदित्यामास कश्यपात् । उपेन्द्र इɚत əवख्यातो वामनत्वाच्च वामनः ॥ ४२ ॥ tayorvāṃ punarevāhamadityāmāsa kaśyapāt । upendra iti vikhyāto vāmanatvācca vāmanaḥ ॥ 42 ॥ Translation Later, when you two appeared as Aditi and Kaśyapa, I was again born from Kaśyapa through Aditi. I became famous as Upendra and, because of My dwarf form, as Vāmana. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā In their immediately following birth the same pair appeared as Kaśyapa and Aditi. The Lord again became their son, born from Aditi through Kaśyapa. He was renowned as Upendra because He was the younger brother of Indra, and as Vāmana because of His short or dwarf form. Verse 43 तृतीयेऽɠस्मिन् भवेऽहं वै तेनैव वपुषाथ वाम् । जातो भूयस्तयोरेव सत्यं मे व्याहृतं सɚत ॥ ४३ ॥ tṛtīye’smin bhave’haṃ vai tenaiva vapuṣātha vām । jāto bhūyastayoreva satyaṃ me vyāhṛtaṃ sati ॥ 43 ॥ Translation Now, in this third birth, I have again been born to you two, O virtuous one, in that very form. My word has indeed proved true. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Now comes the third birth: the same two have appeared as Vasudeva and Devakī, and the Lord has again been born to them ‘with that very form,’ the form marked by four arms and the other divine characteristics. Thus the promise previously spoken by Him has truly been fulfilled. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-Verse 44 एतद्विां दिɿशर्वितं रूपं प्राग्जन्मस्मिरणाय मे । नान्यथा मद्भवं ज्ञानं मत्यर्वɛलङ्गेन जायते ॥ ४४ ॥ etadvāṃ darśitaṃ rūpaṃ prāgjanmasmaraṇāya me । nānyathā madbhavaṃ jñānaṃ martyaliṅgena jāyate ॥ 44 ॥ Translation I have shown you this form so that you may remember My earlier births as your son; otherwise, when I bear the appearance of a mortal, knowledge of My divine descent would not arise in you. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Why did He show that form before becoming an ordinary-looking infant? It was to cause His parents to remember the previous births: ‘This same Lord was born to us before.’ Without the display of that distinctive form, knowledge that this apparently mortal child was the Lord’s divine descent would not naturally arise. Vīrarāghava explains mad-bhavam/mad-bhava-jñānam as ‘knowledge concerning My manifestation or avatāra.’ Verse 45 युवां मां पुत्रभावेन ब्रह्मभावेन चासकृत् । ɚचन्तयन्तौ कृतस्नेहौ यास्येथे मद्गɦतर्वि पराम् ॥ ४५ ॥ yuvāṃ māṃ putrabhāvena brahmabhāvena cāsakṛt । cintayantau kṛtasnehau yāsyethe madgatiṃ parām ॥ 45 ॥ Translation Thinking of Me again and again both as your son and as Supreme Brahman, your love fixed upon Me, you two will attain My supreme state. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā The Lord removes the remaining doubt: if He has been pleased with them, why have they undergone repeated births? There will be no further such return. By repeatedly contemplating Him in the relation of son and also in the understanding that He is Supreme Brahman—and with love bound to Him—they will attain His supreme state. Vīrarāghava allows the syntactic nuance that ‘son-relation’ may be repeated many times while ‘Brahman-relation’ need only be realized once; either way, both affection and true knowledge culminate in the supreme attainment of the Lord. Verse 46 श्रीशुक उवाच इत्युक्त्वासीद्धɗरस्तूष्णीं भगवानात्ममायया । əपत्रोः सम्पश्यतोः सद्यो बभूव प्राकृतः ɛशशुः ॥ ४६ ॥ Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-śrīśuka uvāca ityuktvāsīddharistūṣṇīṃ bhagavānātmamāyayā । pitroḥ sampaśyatoḥ sadyo babhūva prākṛtaḥ śiśuḥ ॥ 46 ॥ Translation Śrī Śuka said: Having spoken thus, Hari became silent. Before the very eyes of His parents, the Blessed Lord, by His own māyā, immediately became an ordinary human infant in appearance. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Having spoken thus, Hari became silent. While Devakī and Vasudeva were still looking at Him, the Lord, full of the six divine excellences, by His own controlled māyā immediately became a prākṛta mānuṣa śiśu—an infant having the ordinary human appearance. Vīrarāghava’s explanation is about appearance, not about the Lord’s nature becoming materially conditioned. Verse 47 ततश्च शौɗरभर्वगवत्प्रचोɘदितः सुतं समादिाय स सूɚतकागृहात् । यदिा बəहगर्वन्तुɚमयेष तȏर्वजा या योगमायाजəन नन्दिजायया ॥ ४७ ॥ tataśca śaurirbhagavatpracoditaḥ sutaṃ samādāya sa sūtikāgṛhāt । yadā bahirgantumiyeṣa tarhyajā yā yogamāyājani nandajāyayā ॥ 47 ॥ Translation Then Śauri Vasudeva, prompted by the Lord, took up his son and wished to leave the birth-room. At that very time the unborn Yogamāyā was born from Nanda’s wife. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Once the Lord had taken infant form, Śauri Vasudeva, directly prompted and commanded by Him, took up the child and wished to leave the birth-room. At that exact time, in Nanda’s cowherd settlement, the unborn Yogamāyā—the divine power presiding over yogic māyā—was born through Yaśodā, Nanda’s wife. Verse 48 तया हृतप्रत्ययसवर्वृɛत्तषु द्विाःस्थेषु पौरेष्वəप शाɚयतेष्वथ । द्विारश्च सवार्वः əपəहता दुरत्यया बृहत्कपाटायसकीलशृङ्खलैः ॥ ४८ ॥ Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-tayā hṛtapratyayasarvavṛttiṣu dvāḥstheṣu paureṣvapi śāyiteṣvatha । dvāraśca sarvāḥ pihitā duratyayā bṛhatkapāṭāyasakīlaśṛṅkhalaiḥ ॥ 48 ॥ Translation Through her power, cognition and every mental function were withdrawn from the gatekeepers and the townspeople, who all lay asleep. Yet every gate remained shut and difficult to cross, fastened by huge doors, iron bolts, and chains. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā By Yogamāyā the guards’ pratyayas—cognitions—and every associated mental and sensory operation were taken away. Thus all the gatekeepers and townspeople slept. Yet the gates themselves remained massive and apparently impossible to cross: shut with great doors, iron bolts, and chains. Vīrarāghava notes an instrumental-case variant in which the doors are described as ‘closed by’ the doors, bolts, and chains, but the sense is the same. Verse 49 ताः कृष्णवाहे वसुदिेव आगते स्वयं व्यवयर्वन्त यथा तमो रवेः । ववषर्व पजर्वन्य उपांशुगʀजर्वितः शेषोऽन्वगादि् वाɗर əनवारयन् फणैः ॥ ४९ ॥ tāḥ kṛṣṇavāhe vasudeva āgate svayaṃ vyavaryanta yathā tamo raveḥ । vavarṣa parjanya upāṃśugarjitaḥ śeṣo’nvagād vāri nivārayan phaṇaiḥ ॥ 49 ॥ Translation When Vasudeva, carrying Kṛṣṇa, approached, those doors opened of themselves as darkness parts before the sun. The rain-cloud poured while rumbling softly, and Śeṣa followed behind, warding off the rain with his hoods. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā When Vasudeva, bearing Kṛṣṇa, reached them, all those gates opened of themselves, just as darkness dissolves when the sun appears. To avoid waking the people, the rain-cloud rumbled only softly while pouring. Ananta Śeṣa followed Vasudeva, shielding the infant from the rain with his hoods. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-Verse 50 मघोəन वषर्वत्यसकृद्य मानुजा गम्भीरतोयौघजवोɾमर्विफेəनला । भयानकावतर्वशताकुला नदिी मागर्क्षं दिदिौ ɛसन्धुɗरव ɛश्रयः पतेः ॥ ५० ॥ maghoni varṣatyasakṛdya mānujā gambhīratoyaughajavormiphenilā । bhayānakāvartaśatākulā nadī mārgaṃ dadau sindhuriva śriyaḥ pateḥ ॥ 50 ॥ Translation Though Indra poured rain again and again, the Yamunā—deep, swollen with rushing waters, waves, and foam, and crowded with hundreds of fearsome whirlpools—gave Vasudeva a path, as the ocean had once given a path to the Lord of Śrī. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Although the rain fell repeatedly, the Yamunā—swollen with deep water, rushing waves, foam, and hundreds of terrifying whirlpools—gave Vasudeva a path. Vīrarāghava compares this with the ocean giving a path to the Lord of Śrī, and explicitly glosses the comparison as to Sītāpati, the Lord Rāma. Verse 51 नन्दिव्रजं शौɗररुपेत्य तत्र तान् गोपान् प्रसुप्तानुपलभ्य əनद्रया । सुतं यशोदिाशयने əनधाय तत्- सुतामुपादिाय पुनगृर्वहानगात् ॥ ५१ ॥ nandavrajaṃ śaurirupetya tatra tān gopān prasuptānupalabhya nidrayā । sutaṃ yaśodāśayane nidhāya tatsutāmupādāya punargṛhānagāt ॥ 51 ॥ Translation Śauri reached Nanda’s cowherd settlement and found all the cowherds deeply asleep. He placed his own son on Yaśodā’s bed, took her daughter, and returned to the prison. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Vasudeva reached Nanda’s settlement. Finding Nanda and the other cowherds deeply asleep under the influence of Yogamāyā, he placed his own son on Yaśodā’s bed, took up Yaśodā’s daughter, whose nature was māyā, and returned again to the prison-house. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
-
-Verse 52 दिेवक्याः शयने न्यस्य वसुदिेवोऽथ दिाɗरकाम् । प्रɚतमुच्य पदिोलार्ह्येहमास्ते पूवर्वदिावृतः ॥ ५२ ॥ devakyāḥ śayane nyasya vasudevo’tha dārikām । pratimucya padorlohamāste pūrvavadāvṛtaḥ ॥ 52 ॥ Translation Vasudeva placed the baby girl on Devakī’s bed, fastened the iron fetters again around his feet, and remained confined as before. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā He placed the baby girl on Devakī’s bed, re-fastened the iron fetter around his feet, and, with the prison doors again closed, remained exactly as he had before. Vīrarāghava also records a variant reading padore loha-nigalam, ‘the iron shackle on the two feet,’ with the same sense. Verse 53 यशोदिा नन्दिपत्नी च जातं परमबुध्यत । न तɢल्लङ्गं पɗरश्रान्ता əनद्रयापगतस्मिृɚतः ॥ ५३ ॥ yaśodā nandapatnī ca jātaṃ paramabudhyata । na talliṅgaṃ pariśrāntā nidrayāpagatasmṛtiḥ ॥ 53 ॥ Translation Yaśodā, Nanda’s wife, understood only that a child had been born. Exhausted, with memory overcome by sleep, she did not discern its sex or distinguishing marks. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Yaśodā, Nanda’s wife, knew only that an offspring had been born. She did not know the child’s distinguishing signs. Vīrarāghava explains this first as meaning that, because she was exhausted and her memory had been taken away by sleep, she did not know whether it was a son or a daughter. He then gives an alternate parsing: she did not even determine ‘son’ or ‘daughter’; she knew only the bare fact that a birth had taken place, being too exhausted to examine the sexual characteristics. Thus the chapter ends. Source reference: Śrīmad Bhāgavata Mahāpurāṇam, Skandha X (Pūrvārdha), with Bhāvārthadīpikā, Bhāgavatacandra-candrikā, and Padaratnāvalī, Tirumala Tirupati Devasthanams critical edition; Vasuki/Vishvasa digital transcription, section 10_01-28. The printed edition identifies Śrī Vīrarāghavācārya as a representative of the Viśiṣṭādvaita school and his commentary as the Bhāgavata-candra-candrikā. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
+Verse 53 यशोदिा नन्दिपत्नी च जातं परमबुध्यत । न तɢल्लङ्गं पɗरश्रान्ता əनद्रयापगतस्मिृɚतः ॥ ५३ ॥ yaśodā nandapatnī ca jātaṃ paramabudhyata । na talliṅgaṃ pariśrāntā nidrayāpagatasmṛtiḥ ॥ 53 ॥ Translation Yaśodā, Nanda’s wife, understood only that a child had been born. Exhausted, with memory overcome by sleep, she did not discern its sex or distinguishing marks. Śrī Vīrarāghavācārya — Bhāgavata-candra-candrikā Yaśodā, Nanda’s wife, knew only that an offspring had been born. She did not know the child’s distinguishing signs. Vīrarāghava explains this first as meaning that, because she was exhausted and her memory had been taken away by sleep, she did not know whether it was a son or a daughter. He then gives an alternate parsing: she did not even determine ‘son’ or ‘daughter’; she knew only the bare fact that a birth had taken place, being too exhausted to examine the sexual characteristics. Thus the chapter ends. Source reference: Śrīmad Bhāgavata Mahāpurāṇam, Skandha X (Pūrvārdha), with Bhāvārthadīpikā, Bhāgavatacandra-candrikā, and Padaratnāvalī, Tirumala Tirupati Devasthanams critical edition; Vasuki/Vishvasa digital transcription, section 10_01-28. The printed edition identifies Śrī Vīrarāghavācārya as a representative of the Viśiṣṭādvaita school and his commentary as the Bhāgavata-candra-candrikā. Śrīmad Bhāgavatam 10.3 • Vīrarāghava
 </details>
 </details>

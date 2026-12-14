@@ -61,7 +61,6 @@ SrI ISvara uvAca
 
 श्री ईश्वर उवाच -  
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वृत्तोत्फुल्लविशालाक्षं  
@@ -97,7 +96,6 @@ ugram vishNum aham namAmi - To that ugra Narasimhan jumping out of the ugra stam
 निनादत्रस्तविश्वाण्डं विष्णुमुग्रं नमाम्यहम् ॥ १॥ 
 </details>
 
-
 <details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः (GPT 6 Sol.)</summary>
 
 **Verse 1 — Ugra**
@@ -107,676 +105,8 @@ ugram vishNum aham namAmi - To that ugra Narasimhan jumping out of the ugra stam
 
 I bow to Viṣṇu, the Fierce One (Ugra), whose large, wide eyes are fully opened; who has undertaken the destruction of those hostile to His devotees; and at whose roar the whole universe trembles.
 </details>
-</details>
- 
-<details><summary>English</summary>
 
-I do namaskara (नमाम्यहम्) to the Vishnu, the ferocious one (उग्रं), with round (वृत्त) dilated (उत्फुल्ल) broad big eyes (विशालाक्षं), who vows for (दीक्षितम्) the eradication of (क्षय) the enemies (विपक्ष), who terrifies (त्रस्त) the whole universe (विश्वाण्डं) by his shout-sound (निनाद). 1  
-</details>
-
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सर्वैरवध्यतां प्राप्तं  
-सफलौघं दितेः सुतम् ।  
-नखाग्रैः शकलीचक्रे  
-यस्तं **वीरं** नमाम्यहम् ॥ २॥  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शठकोपः (En)</summary>
-
-[[P11]] सर्वैरवध्यतां प्राप्तं सबलौघं दितेः सुतम्।  
-नखाग्रैः शकलीचक्रे यस्तं वीरं नमाम्यहम्॥  
-sarvairavadhyatAm prAptam sabalaugham ditE: sutam ।  
-nakhAgrai: SakalIcakrE yastam vIram namAmyaham ॥  
-
-Meaning and Commentary: adiyEn bows before that great warrior (MahA Veeran), Lord Narasimhan, who tore into shreds HiraNyakasipu, the son of Diti dEvi and KaSyapar. He tore the limbs of the offending HriraNyan by tearing his flesh with the tip of His powerful nails alone. HiranyaN's boons from the itara dEvatAs that assured him of all kinds of powers and immunity against being killed by any one failed totally. Before the great Veera Narasimhan, the power of all those boons melted away like dew at Sunrise; Lord Narasimhan did not need any weapons to destroy HiraNyan; He just used His sharp nails to tear HiraNyan apart. Additional Comments: HiraNyan's boons gave him a status of indestructibility against all kinds of dangers from humans or animals; He could not be killed during the day or night. He could not be killed inside or outside a house. He could not be killed by the living or the dead. Rudran sums this extraordinary protection gained by HiraNyan through his mighty penance to please the devAs as: "sarvai: (by all) avadhyatAm praptam (attained indestructibility)". This son of Diti DEvi (Diti sutan) thought that these boons protected him against all (sarvai:) dangers that could lead to his death. He felt therefore indestructible (avadhyan). These boons (sabalaugham) gave him a sense of security and made him fear nothing or nobody.
-
-[[P12]] The great warrior - VeeraNrusimhaPerumal-Mangaimadam - thanks SrI Senthil [[P13]] Our Lord Narasimhan took a form, which was neither human nor animal; Above His neck, He had the face of a Lion (Simham) and below the body of a man (Naran). He killed HiraNyan neither during the day time nor night time but destroyed him during sandyA kAlam, which is neither day nor night. Our Lord Killed HiraNyan on the steps of the palace, which is neither inside nor outside the house of HiraNyan. Our Lord killed HiraNyan neither with lifeless weapons nor any living thing but He used His nails that has no life of its own and yet it was alive in the sense that it grows. All these boons and their protections offered by the itara dEvatAs were bypassed by the MahA Veeran Lord Narasimhan this way and His avatAra Kaaryam was fulfilled. [[P14]] viswarupa nrusimhan -kattavakkam
-</details>
-
-<details><summary>मूलम्</summary>
-
-सर्वैरवध्यतां प्राप्तं सफलौघं दितेः सुतम् ।  
-नखाग्रैः शकलीचक्रे यस्तं वीरं नमाम्यहम् ॥ २॥  
-</details>
-
-
-<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः (GPT 6 Sol.)</summary>
-
-**Verse 2 — Vīra**
-
-> सर्वैरवध्यतां प्राप्तं सबलौघं दितेः सुतम् ।
-> नखाग्रैः शकलीचक्रे यस्तं वीरं नमाम्यहम् ॥ २ ॥
-
-I bow to that Hero (Vīra) who, with the tips of His nails, tore into pieces the son of Diti, together with his mighty forces, though he had acquired the condition of being invulnerable to everyone.
-</details>
-</details>
-
-<details><summary>English</summary>
-
-I do namaskara (नमाम्यहम्) to the courageous one (वीरं), who made into pieces (शकलीचक्रे) with his nail-ends (नखाग्रैः), the son of Diti (दितेः सुतम्), who had attained (प्राप्तं) the unkillability boon (अवध्यतां) from everyone (सर्वैः), and was successful in everything (सफलौघं). 2  
-</details>
-
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-पादावष्टब्धपातालं  
-मूर्धाऽऽविष्टत्रिविष्टपम् ।  
-भुजप्रविष्टाष्टदिशं  
-**महाविष्णुं** नमाम्यहम् ॥ ३॥  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शठकोपः (En)</summary>
-
-[[P15]] पदावष्टब्धपाताळं मूर्धाविष्ट त्रिविष्टपम्।  
-भुजप्रविष्टाष्टदिशं महाविष्णुं नमाम्यहम्॥  
-padAvashTabdha pAtALam mUrdhA vishTa trivishTapam ।  
-bhuja pravishTashTa diSam mahA vishNum namAmyaham ॥  
-Meaning:  
-
-MahA VishNu incarnated as the dwarf Vaamanan and grew to a gigantic size as Trivikraman with His sacred feet reaching down to the nether world (PaatALam) to bring it under His power and afterwards pervaded the eight directions with His hands as well as He entered with His siras the Indra lOkam and beyond. adiyEn bows before that VishNu svarUpa Narasimhan.
-
-Commentary:  
-
-The connection between Vaamanan and Narasimhan is indicated in the LakshmI nrsimhAshTakam:
-
-माधव मुकुन्द मधुसूदन मुरारे  
-वामन नृसिम्ह शरणं भव नतानाम्।  
-कामद घृणिन् निखिलकारण नयेयं  
-कालममरेश नरसिंह नरसिंह॥  
-
-[[P16]] mAdhava mukunda madhusUdana murArE vAmana nrusimha SaraNam bhava natAnAm kaamadha gruNin nikhila-kAraNa nayEyam kAlam-amarESa narasimha! narasimha!
-
-[[P17]] SrI lakshmI nrusimhar - thanks: sau Chitralekha [[P18]] "jyotishAm jyoti:"
-
-18
-</details>
-
-<details><summary>मूलम्</summary>
-
-पादावष्टब्धपातालं मूर्धाऽऽविष्टत्रिविष्टपम् ।  
-भुजप्रविष्टाष्टदिशं महाविष्णुं नमाम्यहम् ॥ ३॥  
-</details>
-
-
-<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः (GPT 6 Sol.)</summary>
-
-**Verse 3 — Mahāviṣṇu**
-
-> पदावष्टब्धपातालं मूर्धाविष्टत्रिविष्टपम् ।
-> भुजप्रविष्टाष्टदिशं महाविष्णुं नमाम्यहम् ॥ ३ ॥
-
-I bow to Mahāviṣṇu, whose feet extend down to the netherworld, whose head reaches the celestial realm, and whose arms pervade all eight directions.
-</details>
-</details>
-
-<details><summary>English</summary>
-
-I do namaskara (नमाम्यहम्) to the Great Vishnu (महाविष्णुं), who seized (अष्टब्ध) the netherworld (पातालं) by his feet (पाद), who occupied (आविष्ट) the heaven (त्रिविष्टपम्) by his head (मूर्धा), who made the eight (अष्ट) directions (दिशं) enter (प्रविष्ट) his shoulders (भुज) covered them all through his shoulders. 3  
-
-</details>
-
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-ज्योतींष्यर्केन्दुनक्षत्र-  
-ज्वलनादीन्य् अनुक्रमात् ।  
-ज्वलन्ति तेजसा यस्य  
-तं **ज्वलन्तं** नमाम्यहम् ॥ ४॥  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शठकोपः (En)</summary>
-
-[[P19]] ज्योतींष्यर्केन्दु नक्षत्र ज्वलनादीन्यनुक्रमात्।  
-ज्वलन्ति तेजसा यस्य तं ज्वलन्तं नमाम्यहम्॥  
-jyOtImshi arkEndu nakshatra jvalanAdIn anukramAt ।  
-jvalanti tEjasA yasya tam jvalantam namAmyaham ॥  
-Meaning:  
-
-adiyEn salutes that svayam-jyOti, VishNu Narasimhan, whose jyOti empowers the Sun, Chandran, Agni and the stars to have lustre.
-
-Commentary:  
-
-The MundakOpanishad Vaakyam (2.2.11) is an echo of the thought contained in
-
-this slOkam: "तमेव भान्तमनुभाति सर्वं तस्य भासा सर्वमिदं विभाति - tamEva bhAntam  
-
-anubhAti sarvam tasya bhAsA sarvamidam vibhAti" (Every thing following Him alone as He shines. Sooryan, Chandran, the stars, the lightning shine by His light/JyOthi. They have no jyOthi of their own).
-
-The previous mantram of this Upanishad (2.2.10) states that the Brahman is the light of lights (jyOtishAm jyOti:). It is that which the knowers of the ParamAtman (Lord Narasimhan) realize.
-
-Among the dvAdaSa (Twelve) nAmAs, the first nAmA is saluting His JyOtirmaya tattvam: "pratamastu mahAa-jvAlO". The twelfth nAmA is: "dvAdaSa: karuNA nidhi".
-
-[[P20]] VaikunTha kaNThIrava SrI Lakshminrusimhan - Srirangam
-</details>
-
-<details><summary>मूलम्</summary>
-
-ज्योतींष्यर्केन्दुनक्षत्रज्वलनादीन्यनुक्रमात् ।  
-ज्वलन्ति तेजसा यस्य तं ज्वलन्तं नमाम्यहम् ॥ ४॥  
-</details>
-
-
-<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः (GPT 6 Sol.)</summary>
-
-**Verse 4 — Jvalanta**
-
-> ज्योतींष्यर्केन्दुनक्षत्रज्वलनादीन्यनुक्रमात् ।
-> ज्वलन्ति तेजसा यस्य तं ज्वलन्तं नमाम्यहम् ॥ ४ ॥
-
-I bow to the Radiant One (Jvalanta), by whose brilliance the lights—the sun, moon, stars, fire, and the rest—shine in their respective ways.
-</details>
-</details>
-
-<details><summary>English</summary>
-
-I do namaskara to the blazing one (ज्वलन्तं), by whose (यस्य) lustre (तेजसा), the luminary planets (ज्योतींषि), the Sun (अर्क), the Moon (इन्दु), the stars (नक्षत्र) and other heavenly bodies (ज्वलनादीनि) one by one (अनुक्रमात्) shine (ज्वलन्ति). 4  
-
-</details>
-
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सर्वेन्द्रियैर् अपि विना  
-सर्वं सर्वत्र सर्वदा ।  
-जानाति यो नमाम्य् आद्यं  
-तम् अहं **सर्वतोमुखम्** ॥ ५॥  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शठकोपः (En)</summary>
-
-[[P21]] सर्वेन्द्रियैरपि विना सर्वं सर्वत्र सर्वदा।  
-यो जानाति नमाम्याद्यं तमहं सर्वतोमुखम्॥  
-sarvEndriyairapi vinA sarvam sarvatra sarvadA ।  
-yO jAnAti namAmyAdyam tamaham sarvatOmukham ॥  
-Meaning:  
-
-adiyEn bows before the powerful VishNu-Narasimhan, who comprehends every thing in the universe that exists at any time and all times, who can see in all directions although He does not have indriyams to do these "impossible tasks." This namaskAram and reference to cognize things without appropriate indriyams is a distillation of several upanishadic mantrams. about the Supreme Brahaman
-
-Commentary:  
-The Mundaka Upanishad (2.2.7) states for instance in this context: "यः सर्वज्ञः  
-सर्वविद्यस्यैष महिमा भुवि - ya: sarvajn~a: sarva-vidyasyaisha mahimA bhuvi" ("The  
-
-ParamAtman, who is Omniscient and who is aware of all aspects of all entities and who has glory on this earth is established in the supreme space" as VaikuNTha kanDIravan). He is able to see without eyes; He moves without legs. He tastes without tongue. He hears without ears.
-
-[[P22]] Nara singan with Hiranyan at His lap-Sri Ahobilesar
-</details>
-
-<details><summary>मूलम्</summary>
-
-सर्वेन्द्रियैरपि विना सर्वं सर्वत्र सर्वदा ।  
-जानाति यो नमाम्याद्यं तमहं सर्वतोमुखम् ॥ ५॥  
-</details>
-
-
-<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः (GPT 6 Sol.)</summary>
-
-**Verse 5 — Sarvatomukha**
-
-> सर्वेन्द्रियैरपि विना सर्वं सर्वत्र सर्वदा ।
-> यो जानाति नमाम्याद्यं तमहं सर्वतोमुखम् ॥ ५ ॥
-
-I bow to that primordial Lord, whose face is everywhere (Sarvatomukha), who knows everything, everywhere, at all times, even without the aid of the senses.
-</details>
-</details>
-
-<details><summary>English</summary>
-
-I do namaskara (नमामि) to the one who is ``faced-all-sides'' (सर्वतोमुखम्), who is the prime-most (आद्यं), and who knows (जानाति) everything (सर्वं), everywhere (सर्वत्र), always (सर्वदा), even without (विना) having any (अल्ल्) sense organs (सर्वेन्द्रियैरपि). 5  
-</details>
-
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-नरवत् सिंहवच्चैव  
-रूपं यस्य महात्मनः ।  
-महा-सटं महादंष्ट्रं  
-तं **नृसिंहं** नमाम्यहम् ॥ ६॥  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शठकोपः (En)</summary>
-
-[[P23]] नरवत् सिंहवच्चैव यस्य रूपं महात्मनः।  
-महासटं महादंष्ट्रं तं नृसिंहं नमाम्यहम्॥  
-naravat simhavaccaiva yasya rUpam mahAtmana: ।  
-mahA saTam mahAdamshTram tam nrsimham namAmyaham ॥  
-Meaning:  
-
-adiyEn bows before the extraordinary form (rUpam) of Lord Narasimhan, who had a trunk like a man and the face like a Lion with huge Pidari (manes) with jadai and big canine teeth.
-
-Commentary:  
-
-The nrsimha MangaLa navaratna mAlikA stOtram salutes this combined Nara- Simha rUpam this way: "nara-khaNThIravAkAra vyaktAtyugra vapUtayE mrgEndrAya narEndrAya daivatEndrAya mangaLam sarva bhIja satyAya sarvAdishThaana mUrtayE sarveSvarAya sarvasmai sattva-simhAya mangaLam"
-
-[[P24]] KaruNA Moorthy BhagavAn arose out of the pillar in HiraNyan's sabhA to make true the word of His devotee and that form with which he emanated as He jumped out of the pillar in the sabhA of HiraNyan and was neither totally human nor animal like:
-
-सत्यं विधातुं निजभृत्यभाषितं व्याप्तिं च भूतेष्वखिलेषु चात्मनः।  
-अदृश्यतात्यद्भुतरूपमुद्वहन्स्तम्भे सभायां न मृगं न मानुषम्॥  
-
-satyam vidhAtum nija bhrtya bhAshitam
-
-vyAptim ca bhUtEshvakhilEshu cAtmana: ।  
-
-adrSyatAtyadbhuta rUpamudvahan stambhE
-
-sabhAyAm na mrgam na mAnusham ॥  
-
----BhAgavatam: 7.8.18
-</details>
-
-<details><summary>मूलम्</summary>
-
-नरवत्सिंहवच्चैव रूपं यस्य महात्मनः ।  
-महासटं महादंष्ट्रं तं नृसिंहं नमाम्यहम् ॥ ६॥  
-</details>
-
-
-<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः (GPT 6 Sol.)</summary>
-
-**Verse 6 — Nṛsiṃha**
-
-> नरवत्सिंहवच्चैव यस्य रूपं महात्मनः ।
-> महासटं महादंष्ट्रं तं नृसिंहं नमाम्यहम् ॥ ६ ॥
-
-I bow to that great-souled Nṛsiṃha, whose form is both human and leonine, with a great mane and formidable fangs.
-</details>
-</details>
-
-<details><summary>English</summary>
-
-I do namaskara (नमाम्यहम्) to that man-lion (नृसिंहं), the great soul (महात्मनः) whose form (रूपं) is like a man (नरवत्) and also a lion (सिंहवच्चैव), who has large matted hair (महासटं) and very big teeth (महादंष्ट्रं). 6  
-</details>
-
-
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यन्-नाम-स्मरणाद् भीताः  
-भूतवेतालराक्षसाः ।  
-रोगाद्याश्च प्रणश्यन्ति  
-**भीषणं** तं नमाम्यहम् ॥ ७॥  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शठकोपः (En)</summary>
-
-[[P25]] यन्नामस्मरणाद् भीताः भूतवेताळराक्षसाः।  
-रोगाद्याश्च प्रणश्यन्ति भीषणं तं नमाम्यहम्॥  
-yannAma smaraNaaAd bhItA: bhUta-vEtALa-rAkshasA: ।  
-rOgAdyaaSca praNaSyanti bhIshaNam tam nmaAmyaham ॥  
-Meaning:  
-
-adiyEn prostrates before the fierce form of Lord Narasimhan , the recitation of whose name causes the inauspicious bhUtams, ghosts, goblins and rAkshasAs to die. All types of diseases are also destroyed by the mere dhyAnam of the Lord's name.
-
-Commentary:  
-
-One of the MaangaLya stava slOkam refers to the power of Nrusimhan to destroy RaakshasAs and to chase away the asurAs this way:
-
-द्रवन्ति दैत्याः प्रणमन्ति देवताः नश्यन्ति रक्षांस्यपयान्ति चारयः।  
-
-dravanti daityA: praNamanti dEvatA:
-
-naSyanti rakshAmsi apayAnti cAraya: ।  
-दंष्ट्रा कराळमं सुरभीतिनाशकं कृतं वपुर्दिव्यनृसिम्हरूपिणा।  
-
-damshTrA KarALam surabhIti-naaSakam
-
-krtam vapur-divya nrsimha-rUpiNA ।  
-
-[[P26]] The fierce form of the Lord -thanks sri sridhar [[P27]] The power of the sound of the roar emanating from the throat of Lord Narasimhan, which drove all inauspicious entities away is saluted by Sri NarayaNa Bhattatiri this way:
-
-दूरोल्बणं व्योमोल्लङ्घिघनाघनोपमघनप्रध्वाननिर्धावित-स्पर्धालुप्रकारं तन्नारसिंहं वपुः  
-
-dUrOlbaNam vyOmOllanghi ghanA-ghanOpama ghana-pradhvAna nirdhAvita spardhAluprakAram tat nArasimham vapu:
-
-Meaning:  
-
-The sound that arose out of the Lord's throat resembled the roar of the fear producing, sky-travelling dense rainy season clouds filled with thunder and lightning and drove away all the assemblies of the enemies of His devotees. [[P28]] Mercy-laden eyes-Shanthigraama Sri Varadha Yoga Bhoga Nrusimha thanks sri sridhar
-</details>
-
-<details><summary>मूलम्</summary>
-
-यन्नामस्मरणाद्भीताः भूतवेतालराक्षसाः ।  
-रोगाद्याश्च प्रणश्यन्ति भीषणं तं नमाम्यहम् ॥ ७॥  
-</details>
-
-
-<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः (GPT 6 Sol.)</summary>
-
-**Verse 7 — Bhīṣaṇa**
-
-> यस्य नामस्मरणाद्भीता भूतवेतालराक्षसाः ।
-> रोगाद्याश्च प्रणश्यन्ति भीषणं तं नमाम्यहम् ॥ ७ ॥
-
-I bow to that Terrible One (Bhīṣaṇa), at the remembrance of whose name spirits, vetālas, and rākṣasas are frightened, and diseases and other afflictions are dispelled.
-</details>
-</details>
-
-<details><summary>English</summary>
-
-I do namaskara (नमाम्यहम्) to the fiersome one (भीषणं), by remembering whose name (यन्-नाम-स्मरणाद्) the surviving undead souls (भूत), evil spirits (वेताल) and demons (राक्षसाः) are afraid (भीताः), and the diseases etc. (रोगाद्याश्च) get destroyed (प्रणश्यन्ति). 7  
-</details>
-
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सर्वोऽपि यं समाश्रित्य  
-सकलं भद्रम् अश्नुते ।  
-श्रिया च भद्रया जुष्टो  
-यस्तं **भद्रं** नमाम्यहम् ॥ ८॥  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शठकोपः (En)</summary>
-
-[[P29]] सर्वोऽपि यं समाश्रित्य सकलं भद्रमîुते।  
-श्रिया च भद्रया जुष्टो यस्तं भद्रं नमाम्यहम्॥  
-sarvOapi yam samASritya sakalam bhadramaSnutE ।  
-SriyA ca bhadrayA jushTo yastam bhadram namAmyaham ॥  
-Meaning:  
-
-adiyEn prostrates before the auspicious form of Lakshmi Nrusimhan from whom all those who surrender to Him are blessed with all MangaLams and wealth of every kind.
-
-Commentary:  
-
-The power of stotram of His nAmAs and the phalans from the performance of Prapatti to Lord Narasimhan is indicated by another Maangalya stava slOkam:
-
-यन्नामसङ्कीर्तनतो महाभयात् विमोक्षमाßोति न संशयं नरः  
-
-yannAma sankeetanatO mahAbhayAt vimOkshamApnOti na samSayam nara: Lord Narasimhan's KaaruNyam and Vaatsalyam towards His devotees is described by Sridharar, the commentator of Srimad BhAgavatam this way: ugrOapyanugra evAyam svabhaktAnam nrkESarI kEsarIva svapOtAnAm anyEshAmugra vigraha:
-
-[[P30]] Meaning:  
-
-However fierce looking He is, the Lord looks at His bhakthAs with mercy- laden eyes. The lioness terrorizes other animals and yet looks with kindness on to its cubs.
-
-This Lord Narasimhan saluted as Sri tApanIyan (tApanIyAbhidan) performs the abhinayam of terror (nATita raudra cEshTita vibhu) is worshipped with faith by PrahlAdhan as: "rUpam nrsimha vibhayAya janA: smaranti". Oh Lord! All people meditate on You to remove their fears of all kinds.
-</details>
-
-<details><summary>मूलम्</summary>
-
-सर्वोऽपि यं समाश्रित्य सकलं भद्रमश्नुते ।  
-श्रिया च भद्रया जुष्टो यस्तं भद्रं नमाम्यहम् ॥ ८॥  
-</details>
-
-
-<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः (GPT 6 Sol.)</summary>
-
-**Verse 8 — Bhadra**
-
-> सर्वोऽपि यं समाश्रित्य सकलं भद्रमश्नुते ।
-> श्रिया च भद्रया जुष्टो यस्तं भद्रं नमाम्यहम् ॥ ८ ॥
-
-I bow to the Auspicious One (Bhadra), who is united with Śrī, auspiciousness itself, and in whose refuge everyone may obtain every kind of good.
-</details>
-</details>
-
-<details><summary>English</summary>
-
-I do namaskara (नमाम्यहम्) to the protectful one (भद्रं), by seeking refuge of whom (यं समाश्रित्य) everyone (सर्वोऽपि) attains (अश्नुते) all kinds of (सकलं) the auspicious (भद्रम्), who is served (जुष्टो) by the goddess of wealth (श्रिया च  - Lakshmi) and goddess of protection (भद्रया). 8  
-
-</details>
-
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-साक्षात् स्वकाले सम्प्राप्तं  
-मृत्युं शत्रु-गणान् अपि ।  
-भक्तानां नाशयेद् यस्तु  
-**मृत्युमृत्युं** नमाम्यहम् ॥ ९॥  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शठकोपः (En)</summary>
-
-[[P31]] साक्षात् स्वकाले संप्राप्तं मृत्युं शत्रुगणान्वितम्।  
-भक्तानां नाश्येद् यस्तु मृत्युमृत्युं नमाम्यहम्॥  
-sAkshAt svakAlE samprAptam mrtyum Satru-gaNaanvitam ।  
-bhaktAnAm naaSayEd yastu mrtyu-mrtyum namAmyaham ॥  
-Meaning:  
-
-adiyEn prostrates before Lord Narasimhan, who rules over Yama dharma Raajan. Lord Narasimhan banishes the troubles caused by the enemies of His devotees and chases even the fears associated with death at the assigned time.
-
-Commentary:  
-
-Lord Narasimhan's power to cut into shreds the fear of the SamsAris is saluted by another Maangalya stava slOkam passage:
-
-चिच्छेद लोकस्य भयानि सोऽच्युतो ममास्तु मान्गळय विवृद्धये हरिः  
-
-cicchEda lOkasya bhayAni sOacyutO mamAstu mAngaLya vivrddhayE hari: The outstanding evidence for this kaaruNyam of BhagavAn to His devotees is PrahlAda caritram: "sa vai prahlAda: jAtyA daitya SiSurapi, tvayi ratim samEtya tvat bhaktAnAm paramOdAharaNatAm gata:").
-
-Meaning:  
-
-Even if that PrahlAdhan was the son of an asuran by birth, He displayed intense [[P32]] devotion to You and became the most outstanding example for the other bhakthAs of the Lord.
-
-Mrutyumrutyu Narasimhan in Hidathale- thanks SrI Sridhar
-</details>
-
-<details><summary>मूलम्</summary>
-
-साक्षात्स्वकाले सम्प्राप्तं मृत्युं शत्रुगणानपि ।  
-भक्तानां नाशयेद्यस्तु मृत्युमृत्युं नमाम्यहम् ॥ ९॥  
-</details>
-
-
-<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः (GPT 6 Sol.)</summary>
-
-**Verse 9 — Mṛtyumṛtyu**
-
-> साक्षात्स्वकाले संप्राप्तं मृत्युं शत्रुगणान्वितम् ।
-> भक्तानां नाशयेद्यस्तु मृत्युमृत्युं नमाम्यहम् ॥ ९ ॥
-
-I bow to the Death of Death (Mṛtyumṛtyu), who destroys the death that has actually approached His devotees at its appointed time, along with the hosts of their enemies.
-</details>
-</details>
-
-<details><summary>English</summary>
-
-I do namaskara (नमाम्यहम्) to the death of the death (मृत्युमृत्युं), one who (यस्तु) destroys (नाशयेद्) the death (मृत्युं) that is approaching (सम्प्राप्तं) directly (साक्षात्) at his own apt time (स्वकाले) and the teams of enemies (शत्रुगणानपि) of the devotees (भक्तानां). 9  
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-नमस्कारात्मकं यस्मै  
-विधायात्म-निवेदनम् ।  
-त्यक्त-दुःखोऽखिलान् कामान्  
-अश्नुते तं **नमाम्यहम्** ॥ १०॥  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शठकोपः (En)</summary>
-
-[[P33]] नमस्कारात्मकं यस्मै विधायाऽऽत्मनिवेदनम्।  
-त्यक्तदुःखोऽकिलान् कामान् अîन्तं तं नमाम्यहम्॥  
-namaskArAtmakam yasmai vidhAya Aatma nivEdanam ।  
-tyakta dukkhOakilAn kAmAn aSnantam tam namAmyaham ॥  
-Meaning:  
-
-adiyEn bows before that Lord Narasimhan, whose anugraha Sakti releases a Prapannan from all sorrows and fulfills completely that Prapannan's desired wishes.
-
-Commentary:  
-
-There are nine kinds of Bhakti: 1. SravaNam 2. Keertanam, 3. SmaraNam 4. Paada sEvanam, 5. arcanam 6. Vandanam, 7. dAsyam, 8. sakhyam and 9. Aatma nivEdanam [[P34]] He fulfills prapannan's wishes - mangalagiri nrusimhan-Srimatam thanks Sri Diwakar [[P35]] Among these nine kinds of Bhaktis, those who attained Liberation through each type of Bhakti are as follows: 1. Bhagavat KathA SravaNam--King Pareekshith 2. Bhagavath KathA Keertanam --Sri Sukha Brahmam.
-
-3. Bhagavat SmaraNam--PrahlAdan 4. Bhagavat Paada Sevanam--Maha Lakshmi 5. Bhagavat arcanam --King Prathu belonging to the vamsam of Druvan. 6. Bhagavat NamaskaraNam: AkrUrar 7. Bhagavat dAsyam--AnjanEyar 8. Bhagavat Sakhyam --worship of the Lord while staying as His friend: ArjunAa 9. Aatma nivEdanam--Bali Cakravarthy Bhakta PrahlAdan's Bhagavat smaraNam is considered as one of the best routes to be blessed with BhagavAn's anugraham.
-
-[[P36]] Master of dAsabhUtAs in satyagalam - thanks SrI Sridhar
-</details>
-
-<details><summary>मूलम्</summary>
-
-नमस्कारात्मकं यस्मै विधायात्मनिवेदनम् ।  
-त्यक्तदुःखोऽखिलान् कामानश्नुते तं नमाम्यहम् ॥ १०॥  
-
-</details>
-
-
-<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः (GPT 6 Sol.)</summary>
-
-**Verse 10 — [reading partly uncertain]**
-
-> नमस्कारात्मकं यस्मै विधायात्मनिवेदनम् ।
-> त्यक्तदुःखोऽखिलान्कामान् अश्नन्तं तं नमाम्यहम् ॥ १० ॥
-
-I bow to Him to whom one makes a surrender of oneself in the form of obeisance, thereby becoming free from sorrow and enjoying all that is desired. **[Editorial note: the latter half of this verse is indistinct in the supplied printing; the grammatical form and exact reading here are reconstructed provisionally.]**
-</details>
-</details>
-
-<details><summary>English</summary>
-
-I do namaskara (नमाम्यहम्) to the one, to whom (यस्मै) by completely submitting self (विधाय आत्मनिवेदनम्) through the form of doing the namaskara (नमस्कारात्मकं), (ओने) becomes free-of-misery (त्यक्त-दुःखो) and attains (अश्नुते) all (अखिलान्) desires (कामान्). 10  
-</details>
-
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-दासभूताः स्वतः सर्वे  
-ह्यात्मानः परमात्मनः ।  
-अतोऽहमपि ते दास  
-इति मत्वा नमाम्यहम् ॥ ११॥  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शठकोपः (En)</summary>
-
-[[P37]] दासभूताः स्वतस्सर्वे ह्यात्मानः परमात्मनः।  
-अतोऽहमपि ते दासः इति मत्वा नमाम्यहम्॥  
-dAsabhUtA: svata: sarvE hyAtmAna: paramAtmana: ।  
-atOahamapi tE dAsa: iti matvA namAmyaham ॥  
-Meaning:  
-
-All devotees of Parama-Purushan Narasimhan seek His sacred feet of their refuge for protection. adiyEn follows this group of blessed PrapannAs and perform SaraNaagati at Your feet with the bhAvam (mood) of Your Servant. Rudran states that He is conducting himself as the servant to Lord Narasimha and as One who has performed Prapatti to Him as His Master
-
-Commentary:  
-
-PrahlAdan had atyanta Bhakti to the Lord. That is why the food mixed with severe poison became medicine to PrahlAdan on consumption. The angry elephants could not hurt him through their trampling. He could not sink, when he was thrown into the ocean with a stone tied to him. The most poisonous serpents could not harm him with their bites. He could not be killed by the tridents aimed at him. He had his mind focused on You and hence nothing could harm him
-
-स शूलैराविद्ध स बऽमथितो दिग्गजगणैःु  
-महासर्पै-र्दष्टोप्यनशन गराहार विधुतः।  
-[[P38]] गिरोन्द्रावाक्षिप्तोऽप्यहह परमात्मन्नयि विभो  
-त्वयि न्यस्तात्मत्वात् किमपि न निपीडावभजत्॥  
-
-sa SUlairAviddha sa bahu mathitO diggaja-gaNai:
-
-mahA sarpair dashToapi-anaSana garAhAra vidhuta: ।  
-
-girOndrAvAkshiptOapyahaha! paramAtmannayi vibhO
-
-tvayi nyastAtmatvAt kimapi na nipIDaavabhajat ॥  
-
---Srimad nArayaNeeyam: 24.7
-</details>
-
-<details><summary>मूलम्</summary>
-
-दासभूताः स्वतः सर्वे ह्यात्मानः परमात्मनः ।  
-अतोऽहमपि ते दास इति मत्वा नमाम्यहम् ॥ ११॥  
-</details>
-
-
-<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः (GPT 6 Sol.)</summary>
-
-**Verse 11 — Servitude to the Supreme Self**
-
-> दासभूताः स्वतः सर्वे ह्यात्मानः परमात्मनः ।
-> अतोऽहमपि ते दास इति मत्वा नमाम्यहम् ॥ ११ ॥
-
-All individual selves are, by their very nature, servants of the Supreme Self. Therefore, recognizing that I too am Your servant, I bow to You.
-</details>
-</details>
-
-<details><summary>English</summary>
-
-All the souls (people, सर्वे ह्यात्मानः) are like servants (दासभूताः) of the Supreme soul (परमात्मनः). Hence I am also (अतोऽहमपि) your servant (ते दास ( thinking so (इति मत्वा) I do namaskara (नमाम्यहम्). 11  
-</details>
-
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-शङ्करेणादरात् प्रोक्तं  
-पदानां तत्त्वमुत्तमम् ।  
-त्रिसन्ध्यं यः पठेत्तस्य  
-श्रीर्विद्याऽऽयुश्च वर्धते ॥ १२॥  
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शठकोपः (En)</summary>
-
-[[P39]] शङ्करेणादरात् प्रोक्तं पदानां तत्त्वनिर्णयम्।  
-त्रिसन्ध्यं य पठेत् तस्य श्रीर्विद्याऽऽयुश्च वर्धते॥  
-SankarENa AadarAt prOktam padAnAm tatvanirNayam ।  
-trisandhyam ya: paThet tasya SrIrvidyAyuSca vardhatE ॥  
-Meaning:  
-
-This Mantra Raaja Pada stOtram is an eulogy of Lord Narasimhan done with ardour by ParamEswaran as His Prapannan. This stOtram contains noble tattvams about the vaibhavam of Lord Narasimhan. For the fortunate one, who recites this Mantra during the three sandhyA kaalams will be blessed with abundant wealth, true Jn~Anam and long life.
-
-[[P40]] 45th paTTam SrImad Azhagiya Singar of SrI Ahobila MaTham [[P41]] MangaLa slokam
-
-सर्व वेदान्त वेद्य कारणाय महात्मने।  
-सर्वलोकशरण्याय श्रीनृसिंहाय मङ्गळम्॥  
-sarva vEdanta vEdya kAraNaaya mahAtmanE ।  
-sarva lOka SaraNyAya SrI nrsimhAya mangaLam ॥  
-पवित्राणं पवित्राय प्रापकाय फलात्मने।  
-भद्राणमपि भद्राय श्रीनृसिंहाय मङ्गळम्॥  
-pavitraaNam pavitrAya prApakAya phalAtmanE ।  
-bhadraaNampi bhadrAya SrI nrsimhAya mangaLam ॥  
-ज्ञानानन्द स्वरूपाय ज्ञानशक्त्यादि सिन्धवे।  
-बन्धवे सर्वलोकानां श्रीनृसिंहाय मङ्गळम्॥  
-jn~AnandAya svarUpAya jn~anaSaktyAdi sindhavE ।  
-bandhavE sarvalOkAnAm SrI nrsimhAya mangaLam ॥  
-॥ namO SrI nrsimhAya ॥  
-
-Srimath Azhagiya Singar ThiruvadigaLE SaraNam dAsan, Oppiliappan Koil V.Sadagopan
-</details>
-
-<details><summary>मूलम्</summary>
-
-शङ्करेणादरात्प्रोक्तं पदानां तत्त्वमुत्तमम् ।  
-त्रिसन्ध्यं यः पठेत्तस्य श्रीर्विद्याऽऽयुश्च वर्धते ॥ १२॥  
-</details>
-
-
-<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः (GPT 6 Sol.)</summary>
-
-**Verse 12 — The fruit of recitation**
-
-> शङ्करेणादरात्प्रोक्तं पदानां तत्त्वनिर्णयम् ।
-> त्रिसन्ध्यं यः पठेत्तस्य श्रीर्विद्यायुश्च वर्धते ॥ १२ ॥
-
-Whoever recites at the three junctions of the day this determination of the true meaning of the words, reverently expounded by Śaṅkara, finds prosperity, knowledge, and longevity increased.
-
-The printed text adds: **“The detailed and special meanings of this hymn will be examined in the following installment. (To be continued.)”**
-
----
-</details>
-</details>
-
-
-<details><summary>English</summary>
-
-The supreme (उत्तमम्) essense (तत्त्वम्) of the words (पदानां) (इन् थे मन्त्र श्लोक) is told (प्रोक्तं) by Shiva (शण्करेन) with honour (आदरात्). One who reads (यः पठेत्) it all three sandhya times, (त्रिसन्ध्यं) his (तस्य) wealth (श्रीः), knowledge (विद्या) and life span (आयुश्च) get increased (वर्धते). 12  
-
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः - प्रवचनम् (GPT 6 Sol.)</summary>
+<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः - प्रवचनम् (भागः 1/11) (GPT 6 Sol.)</summary>
 
 **Opening exposition by Mukkur Lakṣmīnarasiṃhācārya**
 
@@ -1139,6 +469,9 @@ Of all the divine eyes manifested in the Lord's incarnations, the eyes of the N�
 The instant He beholds the devotees who bow at His feet, His eyes outshine a lotus freshly opened that very day. This is precisely what Śrī Īśvara expresses in the words **“vṛttotphulla-viśālākṣam.”** Bhagavān is an ocean of compassion. Within that ocean there is another little ocean: His eyes! Their vastness is likened to making an ocean into a pond. Even upon someone as insignificant as me, His gaze falls and drinks me in completely. Is this not the very excellence of His eyes expressed by **“लोचनाभ्यां पिबन्निव”**—“as though drinking with His eyes”?
 
 **Fourth**, those immense eyes described by **“vṛttotphulla-viśālākṣam”** extend nearly to the ears. The speaker marvels that when those expansive eyes glance, their compassion reaches even ordinary persons, and thus they have captivated even me, an ordinary person. He is called *Brahman* on account of greatness (*bṛhattva*); the Veda also speaks of His greatness. Yet the description “viśālākṣam” is to be savoured as teaching that His eyes themselves seem greater even than Brahman. Bhaṭṭar expresses his experience thus: “Through the flood of mercy from His eyes, they seem to desire to make the entire body into eyes.”
+</details>
+
+<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः - प्रवचनम् (भागः 2/11) (GPT 6 Sol.)</summary>
 
 **The composition of the Maṭṭapalli Maṅgalāṣṭakam**
 
@@ -1439,6 +772,9 @@ The present-tense word *āste*—“He abides”—teaches that He is present th
 The commentator's words are to this effect: “He revealed the form of His beautiful eyes and conquered me. Delighted to find that I had been defeated, He asked, ‘Who has lost?’ And, just as in the utterance ‘My foolish heart has been defeated by the Lord who sustains it,’ I replied, ‘Victory is Yours!’ When He asked, ‘By what power did I conquer you?’ I answered, ‘Possessing the Brahmāstra of Your lovely eyes, is there anything You cannot conquer? Both conscious and unconscious beings are drawn within Your power through the glance of those eyes. Thus, it was with Your eyes that You conquered me.’ One may recall a person who is independent by showing him the proper course; but when someone is drawn toward objects of desire, is there any means to recall him except beauty?”
 
 Thus the Lord's eyes draw everyone toward Him and conquer them. Though countless glories belong to those eyes, they reveal especially well five auspicious divine attributes. They are **(1) upāyatva**, His being the means; **(2) upeyatva**, His being the goal; **(3) śeṣitva**, His being the Lord to whom all belong; **(4) rakṣakatva**, His being the protector; and **(5) bādhakatva**, the distress caused to devotees through separation from Him. Let us consider how these five rare and lofty qualities are disclosed by the hymns of Śrī Parāṅkuśa, Nammāḻvār.
+</details>
+
+<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः - प्रवचनम् (भागः 3/11) (GPT 6 Sol.)</summary>
 
 **1. *Upāyatva* — the Lord Himself as the means**
 
@@ -1676,6 +1012,9 @@ Here is the concluding pāsuram of the tenth *Tirumoḻi* in Periyāḻvār's se
 **Translation:** “These are the words of Bhaṭṭan, the lord of Puduvai, about what the good young women came and complained to Yaśodā concerning that lotus-eyed One. Those who know these verses here shall have no affliction.”
 
 The eyes display the Lord's heart. Even when the women complained of His mischief, His heart remained undisturbed: this is what **“aṅkamalakkaṇṇan”**, “the lotus-eyed One,” reveals. Just as He possesses a heart of surpassing breadth, He possesses eyes of surpassing breadth. How true, then, is Śrī Īśvara's praise: **“vṛttotphulla-viśālākṣam”!**
+</details>
+
+<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः - प्रवचनम् (भागः 4/11) (GPT 6 Sol.)</summary>
 
 **The Lord's eyes throughout His incarnations**
 
@@ -1753,7 +1092,6 @@ The Śrī Bilahari who shines at this great sacred site of Maṭṭapalli likewi
 **The printed installment again concludes: “To be continued.”**
 
 ---
-
 
 ---
 
@@ -1923,7 +1261,6 @@ He meditates on the Lord who dwells perpetually at the place where the Kṛṣ�
 
 *The printed article marks the close of this installment with “To be continued.”*
 
-
 **Photograph in the source:** A caption accompanying a photograph describes Śrīmad Aḻagiya Siṅgar performing *tirumañjanam* (ceremonial bathing) in the presence of the principal and festival forms of Śrī Mālola, on Sunday, 8 October 1995. The caption also mentions a fifth observance; its opening words are not completely legible. The photograph itself has not been reproduced in this text-only translation.
 
 **The month of Mārgaḻi and further reflections upon Puṣkarākṣa**
@@ -2046,6 +1383,9 @@ Only the great souls who, like our Śrīmad Aḻagiya Siṅgar, draw very close 
 **Translation:** “The way to bring Him under one's sway is nothing other than surrender at His feet.”
 
 And how can He bring **us** under His sway? Through His two eyes, and through them alone. This is clear. Therefore, because His sacred eyes attracted even Śrī Īśvara, he begins the hymn at once with the words **“vṛttotphulla-viśālākṣam.”**
+</details>
+
+<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः - प्रवचनम् (भागः 5/11) (GPT 6 Sol.)</summary>
 
 **The rain of grace from His eyes**
 
@@ -2110,7 +1450,6 @@ His rain of grace consists precisely in making Himself available for us to enjoy
 Śrīmad Aḻagiya Siṅgar has erected a new silver pavilion, installed therein Śrī Mālola and the other sacred images, and stands in front of them bearing his threefold staff. By constantly beholding Śrī Mālola, who is Puṣkarākṣa, has he not himself become Puṣkarākṣa? How wonderful! He is the benefactor who joins us to the Lord's blessed lotus feet, and like a wish-fulfilling tree he enables us to behold Him. May Śrīmad Aḻagiya Siṅgar flourish for countless years, always as he does today! I worship the holy feet of Śrī Mālola, the Puṣkarākṣa, the Lord of great, fully blossomed eyes.
 
 *The printed installment ends with “To be continued.”*
-
 
 **The month of Tai and the revered Aḻagiya Siṅgar of Iñjimēḍu**
 
@@ -2346,6 +1685,9 @@ In the *Kamba Rāmāyaṇam*, in the account of Vāli's death, Vāli puts a numb
 **Translation:** “You, of a form that cannot be represented in a picture, born in a lineage of righteous kings—does this conduct befit You? Having been separated from the life-like goddess, the daughter of Janaka, who is as though born of nectar, You seem to have become bewildered!”
 
 The poet says that nobody could paint the beauty of Rāma's form. Svāmi Deśika, however, in his *Yādavābhyudaya*, says that it can be drawn. How can that be? **We** cannot paint Him by our own effort. But if **He Himself** comes and paints the image, who can erase it? The verse speaks of the Lord writing with the brush of His play dipped in the colouring of compassion (*krīḍā-tūlikayā ... kṛpā-*). With the pen of divine sport, dipped in compassion as in ink, He Himself paints His form upon the screen of our mind. The principle here is exactly the same.
+</details>
+
+<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः - प्रवचनम् (भागः 6/11) (GPT 6 Sol.)</summary>
 
 **The lotus-eyed Lord: Padmanibhekṣaṇa and Aravindākṣa **
 
@@ -2591,6 +1933,9 @@ The author adds a Sanskrit salutation, here normalized cautiously:
 > अहोबिलमठास्थानमहादेशिकमाश्रये ॥
 
 Its intended praise is that Mālōla is Mahāviṣṇu, the Great-eyed, Great-souled Lord whose banner bears Garuḍa, and that the venerable teacher of the Ahobila Maṭha who worships Mālōla is himself a truly great ācārya. “Mahāviṣṇu—who is He? Mālōla. The Great-eyed One—who is He? Mālōla. The Great-souled One—who is He? Mālōla. And our great teacher—who is he? Śrīmad Aḻagiya Siṅgar!” In this spirit we daily pronounce the homage to Śrī Lakṣmīnṛsiṃha Divya Pādukāsevaka Śrīvaṇ Śaṭhakopa Śrī Nārāyaṇa Yatīndra Mahādeśika. Here the printed installment says “To be continued.”
+</details>
+
+<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः - प्रवचनम् (भागः 7/11) (GPT 6 Sol.)</summary>
 
 **The month of Paṅkuni and the eyes of Matsya: the complete quoted verses**
 
@@ -2637,7 +1982,6 @@ The experience of Matsya may be viewed in two ways. First, we behold the Lord's 
 
 How beautiful He appears swinging and gliding up and down through the waves! Such is the enchanting miracle of the *mīna-locana*, the fish-like eyes. It is the month of Mīna, the month of Paṅkuni: now Mālōla is revealed as the One who loves the Matsya incarnation and shines with the eyes of the divine Fish. The *Mantrarājapada Stotra*, which celebrates His greatness, itself shines forth with affection for Śrī Nṛsiṃhapriyā. All these experiences belong to Paṅkuni of the Yuva year. Accordingly, in this Paṅkuni month let us worship the blossoming lotus feet of Mālōla through the sacred Mantrarājapada Stotra.
 
-
 **(8) Subhekṣaṇa: He whose look is beautiful and auspicious**
 
 The new installment introduces **Subhekṣaṇa**, the Lord whose eyes are delightful and whose glance is lovely. The *Sahasranāma Bhāṣya* explains His eyes as long, red and graceful, displaying sovereignty and divine conduct; it compares Rāma to Viṣṇu Himself, with fine eyebrows and long reddish eyes. Another explanation concerns the Lord's conduct toward those He Himself regards with favour and those who behold Him. One verse says, in substance, that anyone who fails to behold Rāma, or whom Rāma fails to behold, incurs the reproach of his own self.
@@ -2668,7 +2012,6 @@ I remember as well the distinguished **Śrī U. Ve. Saundarāja Aiyaṅgār Svā
 Thus Mālōla is *Subhekṣaṇa*, the One of beautiful and benevolent eyes. The revered Aḻagiya Siṅgars who continually worship Him also have eyes filled with blessing. Like a flawless mirror reflecting an image perfectly, the Lord's broad eyes reveal the fullness of His auspicious qualities.
 
 *Editorial correction from direct examination of the scan: the ordinal is forty-third, the number of arranged discourses twelve. The preceding English working edition incorrectly gave forty-eighth and omitted the exact number of discourses.*
-
 
 **The eyes as a mirror of the Lord's qualities: full explanation from the Īḍu**
 
@@ -2827,6 +2170,9 @@ The light of the sun gives appearance and colour to lightning, water and the moo
 He has made the sun, moon and fire His eyes to dispel our threefold sufferings. The sun is His right eye, the moon His left, and fire His forehead eye between the brows. He is the essential secret of the Nṛsiṃhatāpanīya Upaniṣad—the Lion Lord of Vēḷukkai.
 
 The sun bestows knowledge: witness its appearance in horse-form to Yājñavalkya and its teaching to him of the Śukla Yajurveda. The sun bestows food: in the Mahābhārata, during their forest exile, the Pāṇḍavas worshipped the sun and received the inexhaustible vessel (*Akṣayapātra*) through Vyāsa's grace, so that they could eat and feed guests. The sun bestows wealth: Satrājit, Satyabhāmā's father, received the Syamantaka jewel, which supplied a prodigious quantity of gold each day. The sun bestows health: the Vedic section called *Aruṇa* extols this benefit. Thus the sun produces many forms of good.
+</details>
+
+<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः - प्रवचनम् (भागः 8/11) (GPT 6 Sol.)</summary>
 
 **The benefits bestowed by the moon**
 
@@ -3075,6 +2421,9 @@ The author cites **six passages** from the Rāmāyaṇa. His argument is cumulat
 **Translation:** “All of them have nails and fangs for weapons and the prowess of lions and tigers.” The monkeys' nails are weapons; Nṛsiṃha's nails too are His weapons. The commentator sees in this a distinctive harmony between Rāma's army and the Lord's Nṛsiṃha form.
 
 If we continue contemplating these epic passages, the author says, we cannot avoid recognizing the unity of the Lord: **Rāma is Nṛsiṃha, and Nṛsiṃha is Rāma**. The Vedic expressions *Viṣṇur vai yajñaḥ*—“Viṣṇu indeed is the sacrifice”—and *yajño vai Viṣṇuḥ*—“the sacrifice indeed is Viṣṇu”—suggest for him this very identity of the one deity through different manifestations. But even this, he continues, is not all. Beyond establishing that Rāma is Nṛsiṃha, the narrative tradition says that **Rāma Himself worshipped Nṛsiṃha**. That brings us to the *Nṛsiṃha Pañcāmṛta Stotra*.
+</details>
+
+<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः - प्रवचनम् (भागः 9/11) (GPT 6 Sol.)</summary>
 
 **Rāma's worship of Nṛsiṃha: the Pañcāmṛta Stotra**
 
@@ -3408,6 +2757,9 @@ To explain this the author invokes the emperor of poets, Kamban, and his account
 “The Sarayū wandered through every fragrant orchard, champak grove, flower-filled pool, fresh sandy stretch, jasmine-enclosed field and woodland, like the life-principle that pervades every body.” Though the places through which it flows are different, the river enters and enlivens each of them. So the three verses establish the same great truth: the river runs through many places and gives life to all.
 
 The cold flood of merciful glances pouring forth from the Lord's eyes is like that. It runs to the place where each devotee dwells. It removes the threefold sufferings of beings, drives away the afflictions of those who have taken refuge, and fills their lives with happiness. These waves of grace spring from a pair of broad, expansive eyes, full of tenderness, and rush to rescue the surrendered. No one can describe their whole greatness. That is precisely what Śrī Īśvara experiences in praising Him as *vṛttotphulla-viśālākṣam*. Earlier we considered His eyes as an ocean; now we see that they are at the same time an assemblage of many holy rivers.
+</details>
+
+<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः - प्रवचनम् (भागः 10/11) (GPT 6 Sol.)</summary>
 
 **Āṇḍāḷ and the sacred rivers**
 
@@ -3502,13 +2854,13 @@ It has been established that compassion is revealed through the eyes. The author
 
 “Bharadvāja! See this water, clear and undefiled; how delightful it is! It looks like the good heart of a person free from blemish.” The transparency of the river is the feature admired by Vālmīki. Mukkur Swami says that we perceive a corresponding purity in the glances of the Lord, and in the divine glance of Sītā Pirāṭṭi. The river thus provides another analogy for the Lord's *kaṭākṣa*, after the rivers and ocean of compassion already discussed.
 
-Why is Vālmīki's testimony particularly worthy of attention? He is *Ādikavi*, the first poet, and his *Rāmāyaṇa* is the first great poem, the model for later literature. Kālidāsa described it as *kavi-prathama-paddhati*, the first path trodden by poets. Because of that beginning, this epic is the mother or foundation of the works that follow it. Bhavabhūti reverently offers salutations to the elder masters: 
+Why is Vālmīki's testimony particularly worthy of attention? He is *Ādikavi*, the first poet, and his *Rāmāyaṇa* is the first great poem, the model for later literature. Kālidāsa described it as *kavi-prathama-paddhati*, the first path trodden by poets. Because of that beginning, this epic is the mother or foundation of the works that follow it. Bhavabhūti reverently offers salutations to the elder masters:
 
 > इदं गुरुभ्यः पूर्वेभ्यो नमोवाकं प्रशास्महे ।
 
 **Translation:** “We offer this word of reverent homage to the teachers who came before us.”
 
-Svāmi Deśika, in the *Pādukāsahasram*, similarly honours the sage born from the anthill and his wondrous poetry. The passage cited in the Tamil original opens with a description of a poet whose verses vie with the music of the anklets of the spouse of the lotus-born Brahmā: 
+Svāmi Deśika, in the *Pādukāsahasram*, similarly honours the sage born from the anthill and his wondrous poetry. The passage cited in the Tamil original opens with a description of a poet whose verses vie with the music of the anklets of the spouse of the lotus-born Brahmā:
 
 > यस्यासीत् अरविन्दसम्भववधू-मञ्जीरशिञ्जारव- ...
 >
@@ -3628,6 +2980,9 @@ This decade explicitly celebrates Śrī Lakṣmīnṛsiṃha. In its sixth verse
 The second verse describes Nārāyaṇa filling everything and having beautiful eyes; the sixth makes the truth plain in the manifestation of Narahari; the concluding eleventh verse calls Him **kamalat-taḍam-peruṅkaṇṇan**, “He of the great, wide lotus eyes.” Does this not recall the Sanskrit **vṛttotphulla-viśālākṣam**? One might almost think Nammāḻvār had rendered Śrī Īśvara's expression into Tamil. He is, after all, Māraṉ, who turned the Veda into Tamil, and his speech is supremely powerful.
 
 Svāmi Deśika interprets the eleven verses of this decade in verse 28 of his *Dramiḍopaniṣad-tātparya-ratnāvalī*. One significant expression refers to the Lord's fixed satisfaction with the souls who depend on Him; it illuminates *eṅgum pakkam nōkkaṟiyān*, “He knows not how to look elsewhere.” He will not divert His gaze from those who have grasped His feet.
+</details>
+
+<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः - प्रवचनम् (भागः 11/11) (GPT 6 Sol.)</summary>
 
 **Āḷavandār and Kuraṅgaikkāvalappan**
 
@@ -3710,7 +3065,6 @@ On Akṣaya Tṛtīyā the magnificent festival of **Candanayātrā** is observe
 
 Thousands upon thousands of excellent Bhāgavatas assemble for this incomparable festival. The author concludes that the Lord Himself has willed the conduct of this grand sacrifice, and that He Himself will make it happen, **for His own pleasure** (*svasmai svaprītaye svayam eva kārayati*). The printed article closes with “To be continued.” Its final leaves show photographs of Śrīmad Aḻagiya Siṅgar with Śrī Rukmiṇī and at the sacred feet of Śrī Viṭṭhala at Paṇḍharpur; there is no further continuous prose commentary in those photographs.
 
-
 ---
 
 **Further source-page corrections in this edition**
@@ -3718,7 +3072,6 @@ Thousands upon thousands of excellent Bhāgavatas assemble for this incomparable
 The changes above were collated directly against the original scanned pages 286–296: the long sequence of Āḻvār epithets was expanded, the omitted Vibhīṣaṇa half-verse was restored, the *Mummaṇikkōvai* citation and both *Devanāyakapañcāśat* verses were reinstated, and the long cited *Gītābhāṣya* characterization of devotees was rendered clause by clause. The correct *Tiruvāymoḻi* location is **8.6**; this edition corrects the earlier erroneous **2.6** reference. The Simhācala narrative on scanned page 302 was rechecked: the source actually prints the fifth mahāyajña in the 107-series, the date 20 April 1996, and forty-eight days; these numbers should not be changed to the OCR's erroneous two and twenty-eight.
 
 **Verification warning:** The corrections recorded in this note are direct, source-based emendations. They do not constitute a certification that every sentence on all 306 scanned pages has been compared with the English line by line. The existing sections outside the confirmed ranges continue to be a working translation, and source quotations flagged as doubtful remain doubtful.
-
 
 **Captions and non-prose leaves of the scanned collection**
 
@@ -3733,5 +3086,646 @@ Besides its running commentary, the volume contains photographic plates, which w
 
 The other photographed leaves have either no legible extended prose or artwork of the deity and ācāryas. Captions are rendered as captions here, not expanded into imagined narrative paragraphs. The source scans retain the photographs themselves.
 </details>
+</details>
+ 
+<details><summary>English</summary>
+
+I do namaskara (नमाम्यहम्) to the Vishnu, the ferocious one (उग्रं), with round (वृत्त) dilated (उत्फुल्ल) broad big eyes (विशालाक्षं), who vows for (दीक्षितम्) the eradication of (क्षय) the enemies (विपक्ष), who terrifies (त्रस्त) the whole universe (विश्वाण्डं) by his shout-sound (निनाद). 1  
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सर्वैरवध्यतां प्राप्तं  
+सफलौघं दितेः सुतम् ।  
+नखाग्रैः शकलीचक्रे  
+यस्तं **वीरं** नमाम्यहम् ॥ २॥  
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P11]] सर्वैरवध्यतां प्राप्तं सबलौघं दितेः सुतम्।  
+नखाग्रैः शकलीचक्रे यस्तं वीरं नमाम्यहम्॥  
+sarvairavadhyatAm prAptam sabalaugham ditE: sutam ।  
+nakhAgrai: SakalIcakrE yastam vIram namAmyaham ॥  
+
+Meaning and Commentary: adiyEn bows before that great warrior (MahA Veeran), Lord Narasimhan, who tore into shreds HiraNyakasipu, the son of Diti dEvi and KaSyapar. He tore the limbs of the offending HriraNyan by tearing his flesh with the tip of His powerful nails alone. HiranyaN's boons from the itara dEvatAs that assured him of all kinds of powers and immunity against being killed by any one failed totally. Before the great Veera Narasimhan, the power of all those boons melted away like dew at Sunrise; Lord Narasimhan did not need any weapons to destroy HiraNyan; He just used His sharp nails to tear HiraNyan apart. Additional Comments: HiraNyan's boons gave him a status of indestructibility against all kinds of dangers from humans or animals; He could not be killed during the day or night. He could not be killed inside or outside a house. He could not be killed by the living or the dead. Rudran sums this extraordinary protection gained by HiraNyan through his mighty penance to please the devAs as: "sarvai: (by all) avadhyatAm praptam (attained indestructibility)". This son of Diti DEvi (Diti sutan) thought that these boons protected him against all (sarvai:) dangers that could lead to his death. He felt therefore indestructible (avadhyan). These boons (sabalaugham) gave him a sense of security and made him fear nothing or nobody.
+
+[[P12]] The great warrior - VeeraNrusimhaPerumal-Mangaimadam - thanks SrI Senthil [[P13]] Our Lord Narasimhan took a form, which was neither human nor animal; Above His neck, He had the face of a Lion (Simham) and below the body of a man (Naran). He killed HiraNyan neither during the day time nor night time but destroyed him during sandyA kAlam, which is neither day nor night. Our Lord Killed HiraNyan on the steps of the palace, which is neither inside nor outside the house of HiraNyan. Our Lord killed HiraNyan neither with lifeless weapons nor any living thing but He used His nails that has no life of its own and yet it was alive in the sense that it grows. All these boons and their protections offered by the itara dEvatAs were bypassed by the MahA Veeran Lord Narasimhan this way and His avatAra Kaaryam was fulfilled. [[P14]] viswarupa nrusimhan -kattavakkam
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्वैरवध्यतां प्राप्तं सफलौघं दितेः सुतम् ।  
+नखाग्रैः शकलीचक्रे यस्तं वीरं नमाम्यहम् ॥ २॥  
+</details>
+
+<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः (GPT 6 Sol.)</summary>
+
+**Verse 2 — Vīra**
+
+> सर्वैरवध्यतां प्राप्तं सबलौघं दितेः सुतम् ।
+> नखाग्रैः शकलीचक्रे यस्तं वीरं नमाम्यहम् ॥ २ ॥
+
+I bow to that Hero (Vīra) who, with the tips of His nails, tore into pieces the son of Diti, together with his mighty forces, though he had acquired the condition of being invulnerable to everyone.
+</details>
+</details>
+
+<details><summary>English</summary>
+
+I do namaskara (नमाम्यहम्) to the courageous one (वीरं), who made into pieces (शकलीचक्रे) with his nail-ends (नखाग्रैः), the son of Diti (दितेः सुतम्), who had attained (प्राप्तं) the unkillability boon (अवध्यतां) from everyone (सर्वैः), and was successful in everything (सफलौघं). 2  
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पादावष्टब्धपातालं  
+मूर्धाऽऽविष्टत्रिविष्टपम् ।  
+भुजप्रविष्टाष्टदिशं  
+**महाविष्णुं** नमाम्यहम् ॥ ३॥  
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P15]] पदावष्टब्धपाताळं मूर्धाविष्ट त्रिविष्टपम्।  
+भुजप्रविष्टाष्टदिशं महाविष्णुं नमाम्यहम्॥  
+padAvashTabdha pAtALam mUrdhA vishTa trivishTapam ।  
+bhuja pravishTashTa diSam mahA vishNum namAmyaham ॥  
+Meaning:  
+
+MahA VishNu incarnated as the dwarf Vaamanan and grew to a gigantic size as Trivikraman with His sacred feet reaching down to the nether world (PaatALam) to bring it under His power and afterwards pervaded the eight directions with His hands as well as He entered with His siras the Indra lOkam and beyond. adiyEn bows before that VishNu svarUpa Narasimhan.
+
+Commentary:  
+
+The connection between Vaamanan and Narasimhan is indicated in the LakshmI nrsimhAshTakam:
+
+माधव मुकुन्द मधुसूदन मुरारे  
+वामन नृसिम्ह शरणं भव नतानाम्।  
+कामद घृणिन् निखिलकारण नयेयं  
+कालममरेश नरसिंह नरसिंह॥  
+
+[[P16]] mAdhava mukunda madhusUdana murArE vAmana nrusimha SaraNam bhava natAnAm kaamadha gruNin nikhila-kAraNa nayEyam kAlam-amarESa narasimha! narasimha!
+
+[[P17]] SrI lakshmI nrusimhar - thanks: sau Chitralekha [[P18]] "jyotishAm jyoti:"
+
+18
+</details>
+
+<details><summary>मूलम्</summary>
+
+पादावष्टब्धपातालं मूर्धाऽऽविष्टत्रिविष्टपम् ।  
+भुजप्रविष्टाष्टदिशं महाविष्णुं नमाम्यहम् ॥ ३॥  
+</details>
+
+<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः (GPT 6 Sol.)</summary>
+
+**Verse 3 — Mahāviṣṇu**
+
+> पदावष्टब्धपातालं मूर्धाविष्टत्रिविष्टपम् ।
+> भुजप्रविष्टाष्टदिशं महाविष्णुं नमाम्यहम् ॥ ३ ॥
+
+I bow to Mahāviṣṇu, whose feet extend down to the netherworld, whose head reaches the celestial realm, and whose arms pervade all eight directions.
+</details>
+</details>
+
+<details><summary>English</summary>
+
+I do namaskara (नमाम्यहम्) to the Great Vishnu (महाविष्णुं), who seized (अष्टब्ध) the netherworld (पातालं) by his feet (पाद), who occupied (आविष्ट) the heaven (त्रिविष्टपम्) by his head (मूर्धा), who made the eight (अष्ट) directions (दिशं) enter (प्रविष्ट) his shoulders (भुज) covered them all through his shoulders. 3  
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ज्योतींष्यर्केन्दुनक्षत्र-  
+ज्वलनादीन्य् अनुक्रमात् ।  
+ज्वलन्ति तेजसा यस्य  
+तं **ज्वलन्तं** नमाम्यहम् ॥ ४॥  
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P19]] ज्योतींष्यर्केन्दु नक्षत्र ज्वलनादीन्यनुक्रमात्।  
+ज्वलन्ति तेजसा यस्य तं ज्वलन्तं नमाम्यहम्॥  
+jyOtImshi arkEndu nakshatra jvalanAdIn anukramAt ।  
+jvalanti tEjasA yasya tam jvalantam namAmyaham ॥  
+Meaning:  
+
+adiyEn salutes that svayam-jyOti, VishNu Narasimhan, whose jyOti empowers the Sun, Chandran, Agni and the stars to have lustre.
+
+Commentary:  
+
+The MundakOpanishad Vaakyam (2.2.11) is an echo of the thought contained in
+
+this slOkam: "तमेव भान्तमनुभाति सर्वं तस्य भासा सर्वमिदं विभाति - tamEva bhAntam  
+
+anubhAti sarvam tasya bhAsA sarvamidam vibhAti" (Every thing following Him alone as He shines. Sooryan, Chandran, the stars, the lightning shine by His light/JyOthi. They have no jyOthi of their own).
+
+The previous mantram of this Upanishad (2.2.10) states that the Brahman is the light of lights (jyOtishAm jyOti:). It is that which the knowers of the ParamAtman (Lord Narasimhan) realize.
+
+Among the dvAdaSa (Twelve) nAmAs, the first nAmA is saluting His JyOtirmaya tattvam: "pratamastu mahAa-jvAlO". The twelfth nAmA is: "dvAdaSa: karuNA nidhi".
+
+[[P20]] VaikunTha kaNThIrava SrI Lakshminrusimhan - Srirangam
+</details>
+
+<details><summary>मूलम्</summary>
+
+ज्योतींष्यर्केन्दुनक्षत्रज्वलनादीन्यनुक्रमात् ।  
+ज्वलन्ति तेजसा यस्य तं ज्वलन्तं नमाम्यहम् ॥ ४॥  
+</details>
+
+<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः (GPT 6 Sol.)</summary>
+
+**Verse 4 — Jvalanta**
+
+> ज्योतींष्यर्केन्दुनक्षत्रज्वलनादीन्यनुक्रमात् ।
+> ज्वलन्ति तेजसा यस्य तं ज्वलन्तं नमाम्यहम् ॥ ४ ॥
+
+I bow to the Radiant One (Jvalanta), by whose brilliance the lights—the sun, moon, stars, fire, and the rest—shine in their respective ways.
+</details>
+</details>
+
+<details><summary>English</summary>
+
+I do namaskara to the blazing one (ज्वलन्तं), by whose (यस्य) lustre (तेजसा), the luminary planets (ज्योतींषि), the Sun (अर्क), the Moon (इन्दु), the stars (नक्षत्र) and other heavenly bodies (ज्वलनादीनि) one by one (अनुक्रमात्) shine (ज्वलन्ति). 4  
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सर्वेन्द्रियैर् अपि विना  
+सर्वं सर्वत्र सर्वदा ।  
+जानाति यो नमाम्य् आद्यं  
+तम् अहं **सर्वतोमुखम्** ॥ ५॥  
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P21]] सर्वेन्द्रियैरपि विना सर्वं सर्वत्र सर्वदा।  
+यो जानाति नमाम्याद्यं तमहं सर्वतोमुखम्॥  
+sarvEndriyairapi vinA sarvam sarvatra sarvadA ।  
+yO jAnAti namAmyAdyam tamaham sarvatOmukham ॥  
+Meaning:  
+
+adiyEn bows before the powerful VishNu-Narasimhan, who comprehends every thing in the universe that exists at any time and all times, who can see in all directions although He does not have indriyams to do these "impossible tasks." This namaskAram and reference to cognize things without appropriate indriyams is a distillation of several upanishadic mantrams. about the Supreme Brahaman
+
+Commentary:  
+The Mundaka Upanishad (2.2.7) states for instance in this context: "यः सर्वज्ञः  
+सर्वविद्यस्यैष महिमा भुवि - ya: sarvajn~a: sarva-vidyasyaisha mahimA bhuvi" ("The  
+
+ParamAtman, who is Omniscient and who is aware of all aspects of all entities and who has glory on this earth is established in the supreme space" as VaikuNTha kanDIravan). He is able to see without eyes; He moves without legs. He tastes without tongue. He hears without ears.
+
+[[P22]] Nara singan with Hiranyan at His lap-Sri Ahobilesar
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्वेन्द्रियैरपि विना सर्वं सर्वत्र सर्वदा ।  
+जानाति यो नमाम्याद्यं तमहं सर्वतोमुखम् ॥ ५॥  
+</details>
+
+<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः (GPT 6 Sol.)</summary>
+
+**Verse 5 — Sarvatomukha**
+
+> सर्वेन्द्रियैरपि विना सर्वं सर्वत्र सर्वदा ।
+> यो जानाति नमाम्याद्यं तमहं सर्वतोमुखम् ॥ ५ ॥
+
+I bow to that primordial Lord, whose face is everywhere (Sarvatomukha), who knows everything, everywhere, at all times, even without the aid of the senses.
+</details>
+</details>
+
+<details><summary>English</summary>
+
+I do namaskara (नमामि) to the one who is ``faced-all-sides'' (सर्वतोमुखम्), who is the prime-most (आद्यं), and who knows (जानाति) everything (सर्वं), everywhere (सर्वत्र), always (सर्वदा), even without (विना) having any (अल्ल्) sense organs (सर्वेन्द्रियैरपि). 5  
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नरवत् सिंहवच्चैव  
+रूपं यस्य महात्मनः ।  
+महा-सटं महादंष्ट्रं  
+तं **नृसिंहं** नमाम्यहम् ॥ ६॥  
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P23]] नरवत् सिंहवच्चैव यस्य रूपं महात्मनः।  
+महासटं महादंष्ट्रं तं नृसिंहं नमाम्यहम्॥  
+naravat simhavaccaiva yasya rUpam mahAtmana: ।  
+mahA saTam mahAdamshTram tam nrsimham namAmyaham ॥  
+Meaning:  
+
+adiyEn bows before the extraordinary form (rUpam) of Lord Narasimhan, who had a trunk like a man and the face like a Lion with huge Pidari (manes) with jadai and big canine teeth.
+
+Commentary:  
+
+The nrsimha MangaLa navaratna mAlikA stOtram salutes this combined Nara- Simha rUpam this way: "nara-khaNThIravAkAra vyaktAtyugra vapUtayE mrgEndrAya narEndrAya daivatEndrAya mangaLam sarva bhIja satyAya sarvAdishThaana mUrtayE sarveSvarAya sarvasmai sattva-simhAya mangaLam"
+
+[[P24]] KaruNA Moorthy BhagavAn arose out of the pillar in HiraNyan's sabhA to make true the word of His devotee and that form with which he emanated as He jumped out of the pillar in the sabhA of HiraNyan and was neither totally human nor animal like:
+
+सत्यं विधातुं निजभृत्यभाषितं व्याप्तिं च भूतेष्वखिलेषु चात्मनः।  
+अदृश्यतात्यद्भुतरूपमुद्वहन्स्तम्भे सभायां न मृगं न मानुषम्॥  
+
+satyam vidhAtum nija bhrtya bhAshitam
+
+vyAptim ca bhUtEshvakhilEshu cAtmana: ।  
+
+adrSyatAtyadbhuta rUpamudvahan stambhE
+
+sabhAyAm na mrgam na mAnusham ॥  
+
+---BhAgavatam: 7.8.18
+</details>
+
+<details><summary>मूलम्</summary>
+
+नरवत्सिंहवच्चैव रूपं यस्य महात्मनः ।  
+महासटं महादंष्ट्रं तं नृसिंहं नमाम्यहम् ॥ ६॥  
+</details>
+
+<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः (GPT 6 Sol.)</summary>
+
+**Verse 6 — Nṛsiṃha**
+
+> नरवत्सिंहवच्चैव यस्य रूपं महात्मनः ।
+> महासटं महादंष्ट्रं तं नृसिंहं नमाम्यहम् ॥ ६ ॥
+
+I bow to that great-souled Nṛsiṃha, whose form is both human and leonine, with a great mane and formidable fangs.
+</details>
+</details>
+
+<details><summary>English</summary>
+
+I do namaskara (नमाम्यहम्) to that man-lion (नृसिंहं), the great soul (महात्मनः) whose form (रूपं) is like a man (नरवत्) and also a lion (सिंहवच्चैव), who has large matted hair (महासटं) and very big teeth (महादंष्ट्रं). 6  
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यन्-नाम-स्मरणाद् भीताः  
+भूतवेतालराक्षसाः ।  
+रोगाद्याश्च प्रणश्यन्ति  
+**भीषणं** तं नमाम्यहम् ॥ ७॥  
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P25]] यन्नामस्मरणाद् भीताः भूतवेताळराक्षसाः।  
+रोगाद्याश्च प्रणश्यन्ति भीषणं तं नमाम्यहम्॥  
+yannAma smaraNaaAd bhItA: bhUta-vEtALa-rAkshasA: ।  
+rOgAdyaaSca praNaSyanti bhIshaNam tam nmaAmyaham ॥  
+Meaning:  
+
+adiyEn prostrates before the fierce form of Lord Narasimhan , the recitation of whose name causes the inauspicious bhUtams, ghosts, goblins and rAkshasAs to die. All types of diseases are also destroyed by the mere dhyAnam of the Lord's name.
+
+Commentary:  
+
+One of the MaangaLya stava slOkam refers to the power of Nrusimhan to destroy RaakshasAs and to chase away the asurAs this way:
+
+द्रवन्ति दैत्याः प्रणमन्ति देवताः नश्यन्ति रक्षांस्यपयान्ति चारयः।  
+
+dravanti daityA: praNamanti dEvatA:
+
+naSyanti rakshAmsi apayAnti cAraya: ।  
+दंष्ट्रा कराळमं सुरभीतिनाशकं कृतं वपुर्दिव्यनृसिम्हरूपिणा।  
+
+damshTrA KarALam surabhIti-naaSakam
+
+krtam vapur-divya nrsimha-rUpiNA ।  
+
+[[P26]] The fierce form of the Lord -thanks sri sridhar [[P27]] The power of the sound of the roar emanating from the throat of Lord Narasimhan, which drove all inauspicious entities away is saluted by Sri NarayaNa Bhattatiri this way:
+
+दूरोल्बणं व्योमोल्लङ्घिघनाघनोपमघनप्रध्वाननिर्धावित-स्पर्धालुप्रकारं तन्नारसिंहं वपुः  
+
+dUrOlbaNam vyOmOllanghi ghanA-ghanOpama ghana-pradhvAna nirdhAvita spardhAluprakAram tat nArasimham vapu:
+
+Meaning:  
+
+The sound that arose out of the Lord's throat resembled the roar of the fear producing, sky-travelling dense rainy season clouds filled with thunder and lightning and drove away all the assemblies of the enemies of His devotees. [[P28]] Mercy-laden eyes-Shanthigraama Sri Varadha Yoga Bhoga Nrusimha thanks sri sridhar
+</details>
+
+<details><summary>मूलम्</summary>
+
+यन्नामस्मरणाद्भीताः भूतवेतालराक्षसाः ।  
+रोगाद्याश्च प्रणश्यन्ति भीषणं तं नमाम्यहम् ॥ ७॥  
+</details>
+
+<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः (GPT 6 Sol.)</summary>
+
+**Verse 7 — Bhīṣaṇa**
+
+> यस्य नामस्मरणाद्भीता भूतवेतालराक्षसाः ।
+> रोगाद्याश्च प्रणश्यन्ति भीषणं तं नमाम्यहम् ॥ ७ ॥
+
+I bow to that Terrible One (Bhīṣaṇa), at the remembrance of whose name spirits, vetālas, and rākṣasas are frightened, and diseases and other afflictions are dispelled.
+</details>
+</details>
+
+<details><summary>English</summary>
+
+I do namaskara (नमाम्यहम्) to the fiersome one (भीषणं), by remembering whose name (यन्-नाम-स्मरणाद्) the surviving undead souls (भूत), evil spirits (वेताल) and demons (राक्षसाः) are afraid (भीताः), and the diseases etc. (रोगाद्याश्च) get destroyed (प्रणश्यन्ति). 7  
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सर्वोऽपि यं समाश्रित्य  
+सकलं भद्रम् अश्नुते ।  
+श्रिया च भद्रया जुष्टो  
+यस्तं **भद्रं** नमाम्यहम् ॥ ८॥  
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P29]] सर्वोऽपि यं समाश्रित्य सकलं भद्रमîुते।  
+श्रिया च भद्रया जुष्टो यस्तं भद्रं नमाम्यहम्॥  
+sarvOapi yam samASritya sakalam bhadramaSnutE ।  
+SriyA ca bhadrayA jushTo yastam bhadram namAmyaham ॥  
+Meaning:  
+
+adiyEn prostrates before the auspicious form of Lakshmi Nrusimhan from whom all those who surrender to Him are blessed with all MangaLams and wealth of every kind.
+
+Commentary:  
+
+The power of stotram of His nAmAs and the phalans from the performance of Prapatti to Lord Narasimhan is indicated by another Maangalya stava slOkam:
+
+यन्नामसङ्कीर्तनतो महाभयात् विमोक्षमाßोति न संशयं नरः  
+
+yannAma sankeetanatO mahAbhayAt vimOkshamApnOti na samSayam nara: Lord Narasimhan's KaaruNyam and Vaatsalyam towards His devotees is described by Sridharar, the commentator of Srimad BhAgavatam this way: ugrOapyanugra evAyam svabhaktAnam nrkESarI kEsarIva svapOtAnAm anyEshAmugra vigraha:
+
+[[P30]] Meaning:  
+
+However fierce looking He is, the Lord looks at His bhakthAs with mercy- laden eyes. The lioness terrorizes other animals and yet looks with kindness on to its cubs.
+
+This Lord Narasimhan saluted as Sri tApanIyan (tApanIyAbhidan) performs the abhinayam of terror (nATita raudra cEshTita vibhu) is worshipped with faith by PrahlAdhan as: "rUpam nrsimha vibhayAya janA: smaranti". Oh Lord! All people meditate on You to remove their fears of all kinds.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्वोऽपि यं समाश्रित्य सकलं भद्रमश्नुते ।  
+श्रिया च भद्रया जुष्टो यस्तं भद्रं नमाम्यहम् ॥ ८॥  
+</details>
+
+<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः (GPT 6 Sol.)</summary>
+
+**Verse 8 — Bhadra**
+
+> सर्वोऽपि यं समाश्रित्य सकलं भद्रमश्नुते ।
+> श्रिया च भद्रया जुष्टो यस्तं भद्रं नमाम्यहम् ॥ ८ ॥
+
+I bow to the Auspicious One (Bhadra), who is united with Śrī, auspiciousness itself, and in whose refuge everyone may obtain every kind of good.
+</details>
+</details>
+
+<details><summary>English</summary>
+
+I do namaskara (नमाम्यहम्) to the protectful one (भद्रं), by seeking refuge of whom (यं समाश्रित्य) everyone (सर्वोऽपि) attains (अश्नुते) all kinds of (सकलं) the auspicious (भद्रम्), who is served (जुष्टो) by the goddess of wealth (श्रिया च  - Lakshmi) and goddess of protection (भद्रया). 8  
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+साक्षात् स्वकाले सम्प्राप्तं  
+मृत्युं शत्रु-गणान् अपि ।  
+भक्तानां नाशयेद् यस्तु  
+**मृत्युमृत्युं** नमाम्यहम् ॥ ९॥  
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P31]] साक्षात् स्वकाले संप्राप्तं मृत्युं शत्रुगणान्वितम्।  
+भक्तानां नाश्येद् यस्तु मृत्युमृत्युं नमाम्यहम्॥  
+sAkshAt svakAlE samprAptam mrtyum Satru-gaNaanvitam ।  
+bhaktAnAm naaSayEd yastu mrtyu-mrtyum namAmyaham ॥  
+Meaning:  
+
+adiyEn prostrates before Lord Narasimhan, who rules over Yama dharma Raajan. Lord Narasimhan banishes the troubles caused by the enemies of His devotees and chases even the fears associated with death at the assigned time.
+
+Commentary:  
+
+Lord Narasimhan's power to cut into shreds the fear of the SamsAris is saluted by another Maangalya stava slOkam passage:
+
+चिच्छेद लोकस्य भयानि सोऽच्युतो ममास्तु मान्गळय विवृद्धये हरिः  
+
+cicchEda lOkasya bhayAni sOacyutO mamAstu mAngaLya vivrddhayE hari: The outstanding evidence for this kaaruNyam of BhagavAn to His devotees is PrahlAda caritram: "sa vai prahlAda: jAtyA daitya SiSurapi, tvayi ratim samEtya tvat bhaktAnAm paramOdAharaNatAm gata:").
+
+Meaning:  
+
+Even if that PrahlAdhan was the son of an asuran by birth, He displayed intense [[P32]] devotion to You and became the most outstanding example for the other bhakthAs of the Lord.
+
+Mrutyumrutyu Narasimhan in Hidathale- thanks SrI Sridhar
+</details>
+
+<details><summary>मूलम्</summary>
+
+साक्षात्स्वकाले सम्प्राप्तं मृत्युं शत्रुगणानपि ।  
+भक्तानां नाशयेद्यस्तु मृत्युमृत्युं नमाम्यहम् ॥ ९॥  
+</details>
+
+<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः (GPT 6 Sol.)</summary>
+
+**Verse 9 — Mṛtyumṛtyu**
+
+> साक्षात्स्वकाले संप्राप्तं मृत्युं शत्रुगणान्वितम् ।
+> भक्तानां नाशयेद्यस्तु मृत्युमृत्युं नमाम्यहम् ॥ ९ ॥
+
+I bow to the Death of Death (Mṛtyumṛtyu), who destroys the death that has actually approached His devotees at its appointed time, along with the hosts of their enemies.
+</details>
+</details>
+
+<details><summary>English</summary>
+
+I do namaskara (नमाम्यहम्) to the death of the death (मृत्युमृत्युं), one who (यस्तु) destroys (नाशयेद्) the death (मृत्युं) that is approaching (सम्प्राप्तं) directly (साक्षात्) at his own apt time (स्वकाले) and the teams of enemies (शत्रुगणानपि) of the devotees (भक्तानां). 9  
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नमस्कारात्मकं यस्मै  
+विधायात्म-निवेदनम् ।  
+त्यक्त-दुःखोऽखिलान् कामान्  
+अश्नुते तं **नमाम्यहम्** ॥ १०॥  
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P33]] नमस्कारात्मकं यस्मै विधायाऽऽत्मनिवेदनम्।  
+त्यक्तदुःखोऽकिलान् कामान् अîन्तं तं नमाम्यहम्॥  
+namaskArAtmakam yasmai vidhAya Aatma nivEdanam ।  
+tyakta dukkhOakilAn kAmAn aSnantam tam namAmyaham ॥  
+Meaning:  
+
+adiyEn bows before that Lord Narasimhan, whose anugraha Sakti releases a Prapannan from all sorrows and fulfills completely that Prapannan's desired wishes.
+
+Commentary:  
+
+There are nine kinds of Bhakti: 1. SravaNam 2. Keertanam, 3. SmaraNam 4. Paada sEvanam, 5. arcanam 6. Vandanam, 7. dAsyam, 8. sakhyam and 9. Aatma nivEdanam [[P34]] He fulfills prapannan's wishes - mangalagiri nrusimhan-Srimatam thanks Sri Diwakar [[P35]] Among these nine kinds of Bhaktis, those who attained Liberation through each type of Bhakti are as follows: 1. Bhagavat KathA SravaNam--King Pareekshith 2. Bhagavath KathA Keertanam --Sri Sukha Brahmam.
+
+3. Bhagavat SmaraNam--PrahlAdan 4. Bhagavat Paada Sevanam--Maha Lakshmi 5. Bhagavat arcanam --King Prathu belonging to the vamsam of Druvan. 6. Bhagavat NamaskaraNam: AkrUrar 7. Bhagavat dAsyam--AnjanEyar 8. Bhagavat Sakhyam --worship of the Lord while staying as His friend: ArjunAa 9. Aatma nivEdanam--Bali Cakravarthy Bhakta PrahlAdan's Bhagavat smaraNam is considered as one of the best routes to be blessed with BhagavAn's anugraham.
+
+[[P36]] Master of dAsabhUtAs in satyagalam - thanks SrI Sridhar
+</details>
+
+<details><summary>मूलम्</summary>
+
+नमस्कारात्मकं यस्मै विधायात्मनिवेदनम् ।  
+त्यक्तदुःखोऽखिलान् कामानश्नुते तं नमाम्यहम् ॥ १०॥  
+
+</details>
+
+<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः (GPT 6 Sol.)</summary>
+
+**Verse 10 — [reading partly uncertain]**
+
+> नमस्कारात्मकं यस्मै विधायात्मनिवेदनम् ।
+> त्यक्तदुःखोऽखिलान्कामान् अश्नन्तं तं नमाम्यहम् ॥ १० ॥
+
+I bow to Him to whom one makes a surrender of oneself in the form of obeisance, thereby becoming free from sorrow and enjoying all that is desired. **[Editorial note: the latter half of this verse is indistinct in the supplied printing; the grammatical form and exact reading here are reconstructed provisionally.]**
+</details>
+</details>
+
+<details><summary>English</summary>
+
+I do namaskara (नमाम्यहम्) to the one, to whom (यस्मै) by completely submitting self (विधाय आत्मनिवेदनम्) through the form of doing the namaskara (नमस्कारात्मकं), (ओने) becomes free-of-misery (त्यक्त-दुःखो) and attains (अश्नुते) all (अखिलान्) desires (कामान्). 10  
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+दासभूताः स्वतः सर्वे  
+ह्यात्मानः परमात्मनः ।  
+अतोऽहमपि ते दास  
+इति मत्वा नमाम्यहम् ॥ ११॥  
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P37]] दासभूताः स्वतस्सर्वे ह्यात्मानः परमात्मनः।  
+अतोऽहमपि ते दासः इति मत्वा नमाम्यहम्॥  
+dAsabhUtA: svata: sarvE hyAtmAna: paramAtmana: ।  
+atOahamapi tE dAsa: iti matvA namAmyaham ॥  
+Meaning:  
+
+All devotees of Parama-Purushan Narasimhan seek His sacred feet of their refuge for protection. adiyEn follows this group of blessed PrapannAs and perform SaraNaagati at Your feet with the bhAvam (mood) of Your Servant. Rudran states that He is conducting himself as the servant to Lord Narasimha and as One who has performed Prapatti to Him as His Master
+
+Commentary:  
+
+PrahlAdan had atyanta Bhakti to the Lord. That is why the food mixed with severe poison became medicine to PrahlAdan on consumption. The angry elephants could not hurt him through their trampling. He could not sink, when he was thrown into the ocean with a stone tied to him. The most poisonous serpents could not harm him with their bites. He could not be killed by the tridents aimed at him. He had his mind focused on You and hence nothing could harm him
+
+स शूलैराविद्ध स बऽमथितो दिग्गजगणैःु  
+महासर्पै-र्दष्टोप्यनशन गराहार विधुतः।  
+[[P38]] गिरोन्द्रावाक्षिप्तोऽप्यहह परमात्मन्नयि विभो  
+त्वयि न्यस्तात्मत्वात् किमपि न निपीडावभजत्॥  
+
+sa SUlairAviddha sa bahu mathitO diggaja-gaNai:
+
+mahA sarpair dashToapi-anaSana garAhAra vidhuta: ।  
+
+girOndrAvAkshiptOapyahaha! paramAtmannayi vibhO
+
+tvayi nyastAtmatvAt kimapi na nipIDaavabhajat ॥  
+
+--Srimad nArayaNeeyam: 24.7
+</details>
+
+<details><summary>मूलम्</summary>
+
+दासभूताः स्वतः सर्वे ह्यात्मानः परमात्मनः ।  
+अतोऽहमपि ते दास इति मत्वा नमाम्यहम् ॥ ११॥  
+</details>
+
+<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः (GPT 6 Sol.)</summary>
+
+**Verse 11 — Servitude to the Supreme Self**
+
+> दासभूताः स्वतः सर्वे ह्यात्मानः परमात्मनः ।
+> अतोऽहमपि ते दास इति मत्वा नमाम्यहम् ॥ ११ ॥
+
+All individual selves are, by their very nature, servants of the Supreme Self. Therefore, recognizing that I too am Your servant, I bow to You.
+</details>
+</details>
+
+<details><summary>English</summary>
+
+All the souls (people, सर्वे ह्यात्मानः) are like servants (दासभूताः) of the Supreme soul (परमात्मनः). Hence I am also (अतोऽहमपि) your servant (ते दास ( thinking so (इति मत्वा) I do namaskara (नमाम्यहम्). 11  
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शङ्करेणादरात् प्रोक्तं  
+पदानां तत्त्वमुत्तमम् ।  
+त्रिसन्ध्यं यः पठेत्तस्य  
+श्रीर्विद्याऽऽयुश्च वर्धते ॥ १२॥  
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P39]] शङ्करेणादरात् प्रोक्तं पदानां तत्त्वनिर्णयम्।  
+त्रिसन्ध्यं य पठेत् तस्य श्रीर्विद्याऽऽयुश्च वर्धते॥  
+SankarENa AadarAt prOktam padAnAm tatvanirNayam ।  
+trisandhyam ya: paThet tasya SrIrvidyAyuSca vardhatE ॥  
+Meaning:  
+
+This Mantra Raaja Pada stOtram is an eulogy of Lord Narasimhan done with ardour by ParamEswaran as His Prapannan. This stOtram contains noble tattvams about the vaibhavam of Lord Narasimhan. For the fortunate one, who recites this Mantra during the three sandhyA kaalams will be blessed with abundant wealth, true Jn~Anam and long life.
+
+[[P40]] 45th paTTam SrImad Azhagiya Singar of SrI Ahobila MaTham [[P41]] MangaLa slokam
+
+सर्व वेदान्त वेद्य कारणाय महात्मने।  
+सर्वलोकशरण्याय श्रीनृसिंहाय मङ्गळम्॥  
+sarva vEdanta vEdya kAraNaaya mahAtmanE ।  
+sarva lOka SaraNyAya SrI nrsimhAya mangaLam ॥  
+पवित्राणं पवित्राय प्रापकाय फलात्मने।  
+भद्राणमपि भद्राय श्रीनृसिंहाय मङ्गळम्॥  
+pavitraaNam pavitrAya prApakAya phalAtmanE ।  
+bhadraaNampi bhadrAya SrI nrsimhAya mangaLam ॥  
+ज्ञानानन्द स्वरूपाय ज्ञानशक्त्यादि सिन्धवे।  
+बन्धवे सर्वलोकानां श्रीनृसिंहाय मङ्गळम्॥  
+jn~AnandAya svarUpAya jn~anaSaktyAdi sindhavE ।  
+bandhavE sarvalOkAnAm SrI nrsimhAya mangaLam ॥  
+॥ namO SrI nrsimhAya ॥  
+
+Srimath Azhagiya Singar ThiruvadigaLE SaraNam dAsan, Oppiliappan Koil V.Sadagopan
+</details>
+
+<details><summary>मूलम्</summary>
+
+शङ्करेणादरात्प्रोक्तं पदानां तत्त्वमुत्तमम् ।  
+त्रिसन्ध्यं यः पठेत्तस्य श्रीर्विद्याऽऽयुश्च वर्धते ॥ १२॥  
+</details>
+
+<details><summary>मुक्कुर् लक्ष्मीनृसिंहाचार्यः (GPT 6 Sol.)</summary>
+
+**Verse 12 — The fruit of recitation**
+
+> शङ्करेणादरात्प्रोक्तं पदानां तत्त्वनिर्णयम् ।
+> त्रिसन्ध्यं यः पठेत्तस्य श्रीर्विद्यायुश्च वर्धते ॥ १२ ॥
+
+Whoever recites at the three junctions of the day this determination of the true meaning of the words, reverently expounded by Śaṅkara, finds prosperity, knowledge, and longevity increased.
+
+The printed text adds: **“The detailed and special meanings of this hymn will be examined in the following installment. (To be continued.)”**
+
+---
+</details>
+</details>
+
+<details><summary>English</summary>
+
+The supreme (उत्तमम्) essense (तत्त्वम्) of the words (पदानां) (इन् थे मन्त्र श्लोक) is told (प्रोक्तं) by Shiva (शण्करेन) with honour (आदरात्). One who reads (यः पठेत्) it all three sandhya times, (त्रिसन्ध्यं) his (तस्य) wealth (श्रीः), knowledge (विद्या) and life span (आयुश्च) get increased (वर्धते). 12  
 
 </details>

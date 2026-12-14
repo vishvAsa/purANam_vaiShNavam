@@ -3276,6 +3276,28 @@ The words or songs of a person not fixed in Vaiṣṇava behavior, not strictly 
 स्वल्प हॊत्तिन बळिक अवनिगॆ माताडुव अल्प-स्वल्प शक्ति युण्टायितु. अवनु विवेकदिन्द बुद्धियन्नु स्तिमितक्कॆ तन्दुकॊण्डु, इन्द्रियगळ बाह्यवृत्तिगळन्नु तडॆगट्टिदनु. अनन्तर पाञ्चरात्रवे मुन्ताद भक्तिशास्त्रगळल्लि वर्णितवागिरुव दिव्यस्वरूपवुळ्ळ आ जगद्गुरुवन्नु हीगॆ स्तोत्र माडिदनु. ॥33॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (अनन्त-स्तोत्रम्) (GPT 6 Sol.)</summary>
+
+**Verse 33 — Citraketu begins the hymn**
+
+**Sanskrit mūla**
+
+> ततः समाधाय मनो मनीषया बभाष एतत्प्रतिलब्धवागसौ ।  
+> नियम्य सर्वेन्द्रियबाह्यवर्तनं जगद्गुरुं सात्वतशास्त्रविग्रहम् ॥ ३३ ॥
+
+**Translation of the verse**
+
+Thereafter, having steadied his mind by his understanding, and having regained his power of speech, he restrained the outward activity of all his senses and spoke these words to the teacher of the world, whose very form is expressed in the Sātvata scriptures.
+
+**Vīrarāghava's commentary — complete translation**
+
+“Then”: having composed, that is, brought under his control, his mind by *manīṣā*, intelligence, Citraketu was one whose speech had been recovered. There is a variant reading, *pratilabdha-vāg-rasa* [as transcribed]. In this connection, the expression transmitted as *pratilabdha-vāg-amṛta* [uncertain reading] is explained by “having restrained the outward movement of all the senses,” that is, having withdrawn or set aside their outward activities. The *Sātvata-śāstra* is the Pāñcarātra scripture. The one whose form is taught by it, the teacher of the universe, the instructor of the Sātvata Tantra, is Saṅkarṣaṇa. “He spoke this” to him means that he uttered the hymn of praise that is about to follow.
+
+**Textual note:** The transcript's two expressions beginning *pratilabdha-vāg-* appear confused. The verse text reads **प्रतिलब्धवागसौ** (*pratilabdha-vāg asau*), “he, having recovered his speech”; the purported variants are recorded here without claiming to establish them from a manuscript.
+
+---
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्)</summary>
@@ -3419,6 +3441,31 @@ All the activities of their senses are engaged in the service of the Lord. Becau
 चित्रकेतुवु हेळिदनु — ओ अजितने! नीनु अजितनागि यारिन्दलू गॆल्लल्पडदवनागिद्दरू समदर्शिगळू, जितेन्द्रियरू आद साधुगळु निन्नन्नु भक्तियिन्द गॆद्दु कॊण्डिरुवरु. नीनु निन्न सौन्दर्य, माधुर्य, कारुण्यगळे मुन्ताद गुणगळिन्द अवरन्नु गॆद्दु वशपडिसिकॊळ्ळुवॆ. आहा! नीनु धन्यनागिरुवॆ. एकॆन्दरॆ, निष्काम भावदिन्द निन्नन्नु भजिसुववरिगॆ नीनु करुणा वशनागि निन्नन्ने कॊट्टुकॊळ्ळुवॆ. ॥34॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (अनन्त-स्तोत्रम्) (GPT 6 Sol.)</summary>
+
+**Verse 34 — The Lord's accessibility, generosity, and affection**
+
+**Sanskrit mūla**
+
+> चित्रकेतुरुवाच ।  
+> अजित जितः सममतिभिः साधुभिर्भवान् जितात्मभिर्भवता ।  
+> विजितास्तेऽपि च भजतामकामात्मनां य आत्मदोऽतिकरुणः ॥ ३४ ॥
+
+**Translation of the verse**
+
+Citraketu said: O Unconquerable One, you are conquered by virtuous people who have mastered their minds and regard all equally. Yet they too are conquered by you, for you, exceedingly compassionate, give your very self to those who worship you without any desire for another end.
+
+**Vīrarāghava's commentary — complete translation**
+
+He now speaks that very hymn, beginning with “O Unconquerable One” and ending with “to the Thousand-headed One.” First he praises the Lord as endowed with the qualities that make it easy to take refuge in him: accessibility, tender affection toward those who seek him, and extraordinary generosity. Thus he begins, “O Unconquerable One!” *Ajita* means “one whom others cannot bring under their control,” that is, one difficult to attain. Nevertheless, “you are conquered by the good” means that you are accessible. By what kind of good people are you conquered? By those who have mastered the self, meaning the mind, who are equal-minded and who behold the entire universe as having Brahman for its inner self.
+
+How, then, is it that these virtuous persons conquer you? He answers: you are *ātma-da*, the giver of yourself, because you give yourself, your own essential nature, to those who worship you without desire, taking you alone as their object and having no separate purpose. [A short phrase following this explanation is corrupt in the transcription.] Thus the Lord's accessibility has been stated, and by the expression “giver of yourself” his extraordinary generosity is expressed. Next the commentator explains his affection: “Those good people are conquered by you.” Why? Because you are exceedingly compassionate, overcome by love for those who seek refuge in you. Through your immense affection even these good people have been brought under your sway. That is the meaning.
+
+**Textual note:** The transcript has **स्पर्धन्तदातेत्यर्थः** after the gloss on *ātma-da*, a phrase whose sense is not recoverable with confidence. The translation marks the gap rather than inventing a precise Sanskrit reading.
+
+---
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3520,6 +3567,30 @@ The so-called scientists of the modern materialistic world are proud because the
 ओ भगवन्ता! जगत्तिन उत्पत्ति, स्थिति मत्तु प्रळयगळु निन्न लीलाविलासवागिदॆ. जगत्तिन सृष्टिकर्तराद ब्रह्म देवरे मुन्तादवरु निन्न अंशद अंशभूतरादवरु. हीगिद्दरू अवरु बेरॆ-बेरॆयागि तम्मन्नु जगत्कर्तरु ऎन्दु तिळिदुकॊण्डु व्यर्थवाद अभिमानदिन्द स्पर्धिसुत्तारॆ. ॥35॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (अनन्त-स्तोत्रम्) (GPT 6 Sol.)</summary>
+
+**Verse 35 — The supremacy behind these qualities**
+
+**Sanskrit mūla**
+
+> तव विभवः खलु भगवन् जगदुदयस्थितिलयादीनि ।  
+> विश्वसृजस्तेऽंशांशास्तत्र मृषा स्पर्धन्ति पृथगभिमत्या ॥ ३५ ॥
+
+**Translation of the verse**
+
+O Lord, the creation, preservation, dissolution, and other processes of the universe are indeed manifestations of your power. The creators of the worlds are portions of your portions; supposing themselves separate and independent, they vainly contend over those powers.
+
+**Vīrarāghava's commentary — complete translation**
+
+An objection may be raised: the three qualities just mentioned facilitate surrender only when they belong to one who is supreme. Otherwise the accessibility of a blade of grass, the generosity of a pauper, or the compassion of a father and others would accomplish nothing of significance. Therefore he praises the Lord as possessing supremacy, beginning with “Your.” “O Lord, the origin, continuance, dissolution, and so forth of the universe are your *vibhava*, your sovereign power.” By “and so forth” are intended, among other things, liberation consisting in supreme bliss and inner governance. Consequently there is none higher than you. In this way both his supremacy and, because of that supremacy, his unconditional lordship have been stated.
+
+An objection follows: “The creation of the world and the like are the powers of Brahmā, Rudra, and the others, not mine.” He answers with “the creators of the worlds.” Creators such as Brahmā are “portions of your portions,” like sparks from fire. The creation of the world and similar undertakings are their powers only because they are portions of your portions. The intended meaning is that they perform creation and the other tasks by your command.
+
+Again it may be objected: “Yet they too compete, saying, ‘We are the creators of the world and so forth.’” To this he says “there.” Although they are portions of your portions, they fancy on that slender basis that “we too are independent lords.” Failing to recognize that their lordship depends on the Supreme Person, they strive falsely and to no purpose. What remains to them is nothing but contention; independent lordship is not established. Such is the meaning.
+
+---
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3620,6 +3691,34 @@ Everything is caused or manifested by the energy of the Supreme Lord, and when e
 
 पर माणुगळिन्द हिडिदु परम महत्तिनवरॆगिन समस्त वस्तुगळ आदि, मध्य मत्तु अन्त्यगळल्लियू नीने बॆळगुत्तिरुवॆ. आदरॆ निनगॆ आदि-मध्य-अन्त्यगळु इल्ल. एकॆन्दरॆ, यावुदे पदार्थद आदि मत्तु अन्त्यदल्लि याव वस्तु इरुत्तदो अदे मध्य दल्लियू इरुत्तदॆ. ॥36॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (अनन्त-स्तोत्रम्) (GPT 6 Sol.)</summary>
+
+**Verse 36 — Unbounded by time and things**
+
+**Sanskrit mūla**
+
+> परमाणुपरममहतोस्त्वमाद्यन्तान्तरवर्ती त्रयविधुरः ।  
+> आदावन्तेऽपि च सत्त्वानां यद्ध्रुवं तदेवान्तरालेऽपि ॥ ३६ ॥
+
+**Translation of the verse**
+
+You abide within the beginning, end, and intermediate states of the smallest atom and the greatest object, while being free from the threefold division. What remains constant at the beginning and end of beings remains the same also in the intervening period.
+
+**Vīrarāghava's commentary — complete translation**
+
+To clarify by an illustration that the world's production and other processes are the power of this Lord alone, he begins, “From the atom.” Between the smallest atom and the very greatest, most extensive thing are various beginnings, endings, and intermediate conditions, that is, the states of production, destruction, and continuance. The expression “abiding in them” means that he pervades them and remains as their inner self. “Free from the three” means that he is without beginning, middle, or end.
+
+You alone are what exists at the beginning of a produced thing as its cause and what remains at its end. It is observed that a produced thing is a manifestation of that which constitutes its cause, as with pots and ornaments made of clay and gold. That is the illustration intended. Thus the production and other conditions of all effects, whether considered collectively or individually, are manifestations of his power, since he exists as their cause at their beginning and remains at their end. They are not the powers of the four-faced Brahmā or another being who appears only in the intervening period. Such is the purport.
+
+Indeed, what need is there to say that a produced thing is not a manifestation of one who occupies merely the intermediate position? He explains with “at the beginning.” That which is *dhruva*, enduring, at the beginning and end of entities that exist as effects—present at the beginning as the underlying reality of an effect and remaining at the end—is also that very thing during the intervening period. The condition in the middle too is a manifestation of its power. How could what exists at the beginning and at the end be established as the power of something that appears only in between? The meaning is that you alone endure through all three times. By this, freedom from limitation by time has been taught.
+
+Further, by asserting that he always pervades everything as the inner self and Lord of all, freedom from limitation in respect of things is also taught, through his being the common referent of expressions denoting all things. For this *sāmānādhikaraṇya*, the fact that all things may be referred to along with him as their inner self, constitutes freedom from limitation in respect of things. Alternatively, such freedom means that there exists no other being possessing excellences greater than his. This is already intended by the statement of the entire multitude of qualities—being the cause of the universe, omniscience, unfailing resolve, and the other qualities appropriate to that causal status.
+
+**Textual note:** Near the end the supplied transcript repeatedly has **वस्तुपरिच्छेद** (“limitation by things”), where the argument clearly requires **वस्त्वपरिच्छेद** or “freedom from such limitation.” The translation makes that contextual correction explicit here.
+
+---
 </details>
 </details>
 
@@ -3732,6 +3831,30 @@ ekāṁśena sthito jagat*
 ई ब्रह्माण्डकोशवु पृथिविये मुन्तागि ऒन्दक्किन्तलू ऒन्दु हत्तरष्टिरुव एळु आवरणगळिन्द सुत्तुवरिदिदॆ. तन्नन्तॆये इरुव बेरॆ कोटि-कोटि ब्रह्माण्डगळॊन्दिगॆ निन्नल्लि ऒन्दु परमाणुविनन्तॆ सुत्तुत्ता इरुत्तदॆ. हीगिद्दरू अदक्कॆ निन्न ऎल्लॆयु तिळियदु. अदक्कागि नीनु अनन्तनागिरुवॆ. ॥37॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (अनन्त-स्तोत्रम्) (GPT 6 Sol.)</summary>
+
+**Verse 37 — The meaning of “Ananta”**
+
+**Sanskrit mūla**
+
+> क्षित्यादिभिरेष किलावृतः सप्तभिर्दशगुणोत्तरैरण्डकोशः ।  
+> यत्र पतत्यणुकल्पः सहाण्डकोटिकोटिभिस्तदनन्तः ॥ ३७ ॥
+
+**Translation of the verse**
+
+This cosmic egg is enveloped in seven successive coverings, beginning with earth, each ten times greater than the preceding. Together with countless millions upon millions of such cosmic eggs, it is like an atom moving within you; therefore you are called Ananta, the Infinite.
+
+**Vīrarāghava's commentary — complete translation**
+
+Thus freedom from two kinds of limitation has been established. He next explains the absence of limitation by place, and says that freedom from these three kinds of limitation is precisely the reason that the word *Ananta* applies to you. He begins, “By earth and the others.” This visible cosmic egg is enclosed in seven layers, each succeeding one ten times greater than the preceding, beginning with earth and including water, the other elements, space, *ahaṅkāra*, and *mahat*. Since you contain this cosmic egg together with countless other cosmic eggs of that sort, you are addressed as “Ananta.” [The next expression in the transcript is corrupt.] It is because of your being without an end that the word *Ananta* denotes you.
+
+He further qualifies this cosmic egg with “where.” One interpretation is: within this cosmic egg a living self, minute as an atom, falls, that is, wanders through saṃsāra. Alternatively, this cosmic egg, along with vast multitudes of similar cosmic eggs, falls or revolves like an atom *in you*. Therefore you are Ananta. Since you pervade the entirety of the spatial domain consisting of cosmic eggs, sentient and insentient, there is no possible spatial limitation of the form, “He does not exist here.” This expresses freedom from limitation by place. Freedom from all three kinds of limitation also establishes his supremacy. That is the meaning.
+
+**Textual note:** The transmitted sequence **विमूलान्यत्वादन्तत्वात्** is semantically damaged; the translation limits itself to the clearly supported assertion that the Lord is without limit. The list of seven layers is compressed in the transcript.
+
+---
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3832,6 +3955,43 @@ yajeta puruṣaṁ param*
 
 विषय भोगगळन्ने बयसुव नरपशुगळु निन्नन्नु भजिसदॆ निन्न विभूति स्वरूपराद इन्द्रादि देवतॆगळन्नु उपासिसुत्तारॆ. प्रभो! राजकुलवु नाशवाद बळिक अदर अनुयायिगळ बदुकू कूड नाशवागुवन्तॆये क्षुद्र उपास्य देवतॆगळु ह्रासवादाग अवरु दयपालिसिद भोगगळू नष्टवागि होगुत्तवॆ. ॥38॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (अनन्त-स्तोत्रम्) (GPT 6 Sol.)</summary>
+
+**Verse 38 — The perishability of lesser rewards**
+
+**Sanskrit mūla**
+
+> विषयतृषो नरपशवो य उपासते विभूतीर्न परं त्वाम् ।  
+> तेषामाशिष ईश तदनु विनश्यन्ति यथा राजकुलम् ॥ ३८ ॥
+
+**Translation of the verse**
+
+O Lord, people who thirst for objects of the senses, like human beings who behave as beasts, worship your subordinate manifestations instead of you, the Supreme. The blessings they obtain perish along with those powers, just as the fortunes of a royal household's dependents perish when the royal house falls.
+
+**Vīrarāghava's commentary — complete translation**
+
+Having thus described the qualities that make this Lord fit to be sought as refuge, he praises him further by explaining that other deities lack those qualities. He begins, “Those who thirst for sense objects.” People who are thirsty, desirous, or eager for sense objects such as sound—people who seek particular results—are human beings who are like beasts. They worship the *vibhūtis*, such as Rudra and the others who are manifestations or dependents of your power. They do not worship you, the supreme, most exalted Lord of those manifestations.
+
+“O Lord,” the blessings of these people who thirst for sense pleasures and worship your manifestations—the limited human aims, such as heaven, bestowed by those manifestations—perish following the destruction of those manifestations. This is like a royal household: when that royal house is destroyed, the benefits enjoyed by its retainers perish as well.
+
+You yourself have said:
+
+> यो यो यां यां तनुं भक्तः …
+
+“Whichever form a devotee [desires to worship] …” (Bhagavad-gītā 7.21; the transcript abbreviates the quotation).
+
+And, continuing to the statement:
+
+> लभते च ततः कामान्मयैव विहितान् हि तान् ।  
+> अन्तवत्तु फलं तेषां तद्भवत्यल्पमेधसाम् ॥
+
+“From that worship he obtains those desired objects, which have in fact been granted by me alone. But the fruit obtained by people of small understanding is finite.” (Bhagavad-gītā 7.22cd–7.23ab.) This is the intended sense. The underlying point is that the manifestations which depend on you do not possess the fullness of supremacy and the other qualities belonging to you.
+
+**Textual note:** The first abbreviated Gītā quotation is supplied here in its familiar form **यो यो यां यां तनुं भक्तः**, correcting the transcript's **यो यां यां तनुं भक्तः** on the authority of Bhagavad-gītā 7.21. The ellipsis represents the transcript's own *ityādi* (“and so on”), not omitted commentary.
+
+---
 </details>
 </details>
 
@@ -3938,6 +4098,34 @@ naiti mām eti so ’rjuna*
 
 ओ परमात्मने! नीनु ज्ञान स्वरूपियू, निर्गुणनू आगिरुवॆ. अदक्कागि निन्न कुरितागि माडिद सकाम भावनॆयू कूड बेरॆ-बेरॆ कर्मगळन्तॆ हुरिद बीजगळु मॊळॆयदन्तॆ जनन-मरणरूपी फलवन्नु कॊडलारदु. एकॆन्दरॆ, जीविगॆ उण्टागुव सुख-दुःख मुन्ताद द्वन्द्वगळु सत्त्वादि गुणगळिन्दले उण्टागुत्तवॆ. निर्गुणदिन्दल्ल. ॥39॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (अनन्त-स्तोत्रम्) (GPT 6 Sol.)</summary>
+
+**Verse 39 — Worship directed to the supreme Lord**
+
+**Sanskrit mūla**
+
+> कामधियस्त्वयि रचिता न परम रोहन्ति यथा करम्भबीजानि ।  
+> ज्ञानात्मन्यगुणमये गुणगणतोऽस्य द्वन्द्वजालानि ॥ ३९ ॥
+
+**Translation of the verse**
+
+O Supreme One, desires and intentions fixed upon you do not sprout again, just as roasted seeds do not germinate, for you are knowledge in essence and free from the material qualities. The entangling pairs of opposites experienced by the living being arise from the aggregate of those qualities.
+
+**Vīrarāghava's commentary — complete translation**
+
+But acts of service to you that are performed with you alone as their purpose do not perish, for they give rise to a fruit that is eternal and unsurpassed. He says this beginning with “Desire-directed thoughts.” “O Supreme One, the *kāma-dhiyaḥ* fashioned or established with you as their object” means acts of worship directed to you alone and having you alone as their purpose. They “do not rise again”: they do not produce bondage. Because their result is eternal and unsurpassed, they bring about the bliss that consists in the experience of Brahman; they do not produce bondage in the form of repeated births, deaths, and the like. This is the meaning.
+
+An illustration of not sprouting again follows: just as *karambha* seeds—understood as roasted seeds—do not grow again or send forth shoots, so too do those acts of worship fail to produce another round of bondage. Giving the reason why they do not grow again, he qualifies the Lord with “whose nature is knowledge.” One who does not possess the modifications of material nature, consisting of the qualities *sattva* and the others, is *aguṇamaya*, free from those qualities. You are such a one, having knowledge as your essential nature, eternally without contraction and without limitation.
+
+[The compound statement that follows in the transcript is densely compressed.] The living being has a store of karma rooted in the material qualities and, on account of this, knowledge that is contracted. You, by contrast, possess the qualities of lordship over liberation—which is not produced by karmic acts—and of removing what is undesirable for those who surrender to you and bringing them what they desire. Accordingly, wishes or acts of worship directed toward you do not become the harmful bondage of another birth. The intended sense is that wishes for heaven and similar rewards, when directed to other deities endowed with the opposite characteristics, pass away.
+
+He expresses this by “from the multitude of qualities.” For this class of living beings, extending from Brahmā (*Viriñci*) down to the most insignificant creature, the groups or combinations of the qualities of material nature, such as *sattva*, are associations constituted by their modifications. From these groups of qualities arise networks of opposites, such as pleasure and pain. Even the other deity who is worshipped, like the worshipper, is subject to conditions such as existence in the womb. Therefore service offered to such a deity cannot be capable of removing the worshipper's misfortunes and securing the desired good. This is the purport. In this way, by speaking of the plenitude of qualities such as knowledge and power, which accomplish the purposes of those who seek refuge, the commentator states both the Lord's distinction from other deities through his supremacy and other appropriate qualities, and that he alone is a fitting refuge.
+
+**Textual note:** The Sanskrit transcript is visibly corrupted around **गुणमूलकर्माशयत्वात्…** and **तत्सेवाञ्च्व्वलिलतस्य**. The English gives the sense sustained by its surrounding words without claiming certainty for every compound. Nothing has been substituted from another commentary.
+
+---
 </details>
 </details>
 
@@ -4075,6 +4263,32 @@ yayātmā suprasīdati*
 ओ अजितने! नीनु परिशुद्धवाद भागवतधर्मवन्नु उपदेशिसिदागले ऎल्लरन्नु गॆद्दुकॊण्डिरुवॆ. एकॆन्दरॆ, तम्मल्लि यावुदे सङ्ग्रह-परिग्रहवन्नु इट्टुकॊळ्ळदिरुव, यावुदे वस्तुविनल्लि अहन्तॆ- ममतॆगळिल्लदिरुव, आत्मारामराद सनकादि परम महर्षिगळू कूड मोक्षवन्नु पडॆयुवुदक्कागि इदे भागवतधर्मवन्नु आश्रयिसुत्तारॆ. ॥40॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (अनन्त-स्तोत्रम्) (GPT 6 Sol.)</summary>
+
+**Verse 40 — The flawless Bhāgavata dharma**
+
+**Sanskrit mūla**
+
+> जितमजित तदा भवता यदाह भागवतं धर्ममनवद्यम् ।  
+> निष्किञ्चना ये मुनय आत्मारामा यमुपासतेऽपवर्गाय ॥ ४० ॥
+
+**Translation of the verse**
+
+O Unconquerable One, you achieved a victory when you declared the faultless Bhāgavata dharma, which sages who possess nothing and rejoice in the Self follow for the sake of liberation.
+
+**Vīrarāghava's commentary — complete translation**
+
+Now, precisely because you are higher than the others, the dharma taught by you, consisting in worship of you, and those who practice it, are distinct from forms of dharma consisting in worship of other deities and from their practitioners. He states this beginning with “Conquered,” in three verses. “O Ajita”—you are the ground of the application of the word *Ajita*, “unconquerable.” Insofar as you have conquered everything, brought all under your sway, and stand above it all, this too indicates the reason for the name *Ajita*.
+
+[The transcription next contains a dislocated passage:] “By explaining that they contend to no purpose, he shows the greatness of Hari as well” [the text here gives a stray marker “35”]; “According to another meaning of the verse, even the reckoning of what is opposed to that intention as *adharma* is [called] ‘conquered’.” [The wording of this segment is uncertain.] “He too is the highest of all.”
+
+What is that dharma? He answers: the *Bhāgavata* dharma, consisting in worship of Bhagavān himself, which is *anavadya*, faultless, without defect, and which you proclaimed through the Pāñcarātra, the Gītā, and other teachings. It is that dharma which the sages who are *niṣkiñcana*, without any other aim, and *ātmārāma*, devoted to experiencing the qualities of Brahman, worship or practice for the sake of *apavarga*, liberation.
+
+**Textual note:** This paragraph contains an apparent insertion from the discussion of verse 35, signaled by the embedded **॥ ३५ ॥**, an abrupt return to *spardhante* (“they contend”), and broken syntax. Its recoverable content has been translated, bracketed, and not silently deleted or presented as unproblematic commentary on verse 40.
+
+---
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4177,6 +4391,30 @@ Bhāgavata-dharma is not a concocted sectarian belief, for it entails research t
 
 ई भागवतधर्मदल्लि सकामधर्मगळन्तॆ मनुष्य रल्लि ‘इदु नानु, इदु नन्नदु; इदु नीनु, इदु निन्नदु; ऎम्ब विषम बुद्धियु उण्टागुवुदिल्ल. हीगॆ निष्कामवागि अहङ्कार-ममकारादि रहितवागिरुव भागवतधर्मवे शुद्धवाद धर्मवु. इदक्कॆ विपरीतवागि याव धर्मद मूलदल्ले विषमतॆय बीजवु बित्तल्पट्टिदॆयो अदु अशुद्धवू, विनाशियू मत्तु अधर्मदिन्द तुम्बिरुवुदु. ॥41॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (अनन्त-स्तोत्रम्) (GPT 6 Sol.)</summary>
+
+**Verse 41 — Dharma free from possessive distinctions**
+
+**Sanskrit mūla**
+
+> विषममतिर्न यत्र नृणां त्वमहमिति मम तवेति च यदन्यत्र ।  
+> विषमधिया रचितो यः स ह्यविशुद्धः क्षयिष्णुरधर्मबहुलः ॥ ४१ ॥
+
+**Translation of the verse**
+
+In that dharma people do not entertain the divisive thought “you and I” or “mine and yours.” Whatever other dharma is contrived from such divided understanding is impure, perishable, and filled with unrighteousness.
+
+**Vīrarāghava's commentary — complete translation**
+
+In this dharma there is none of that *viṣama-mati*, unequal or divisive understanding of people, taking the form of “you and I” and “yours and mine,” which occurs in another kind of dharma and consists of egotism and possessiveness. This is the meaning. The dharma consisting in worship of you is the highest, because it has been enjoined by the omniscient, supremely compassionate Lord, who is free from defects such as error and the desire to deceive; because it does not contain violence and the like motivated by ego and possessiveness; because it includes meditation on the fact that everything has Brahman as its inner self; and because it causes unsurpassed bliss.
+
+Its practitioners likewise are superior because they are free from hypocrisy, jealousy, violence, and the like undertaken for pleasure in sound and other sense objects, and because they possess qualities such as friendliness to all beings. Other kinds of dharma, and those who practice them, are the reverse of what has been described. This is the point. He indicates it with “formed by a divided understanding.” The kind of dharma consisting in the worship of other deities, fashioned under the conceit of “I” and “mine,” is impure, since it contains attachment, aversion, and the like. It abounds in unrighteousness, since it involves desires such as the death of an enemy, and is perishable, with an unstable reward.
+
+**Textual note:** A short expression following “divided understanding” in the transcription, **अहं सृमेयाहंममाभिमानेन**, is garbled. The clearly expressed sense of “conceit of I and mine” is retained.
+
+---
 </details>
 </details>
 
@@ -4326,6 +4564,41 @@ notpādayed yadi ratiṁ
 सकामधर्मवु तन्नदू, इतररदू अहितवन्ने माडुवुदु. अदरिन्द तन्न अथवा परर यावुदे प्रयोजन हागू हितवु सिद्धिसुवुदिल्ल. आ धर्मवन्नु अनुष्ठान माडुववन चित्तवु दुःखितवादाग निनगॆ रोषवुण्टागुवुदु. इतर चित्तक्कॆ दुःखवुण्टादाग अदु धर्मवे आगिरदॆ अधर्मवे आगुवुदु. ॥42॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (अनन्त-स्तोत्रम्) (GPT 6 Sol.)</summary>
+
+**Verse 42 — Harm to oneself and others**
+
+**Sanskrit mūla**
+
+> कः क्षेमो निजपरयोः कियान्वार्थः स्वपरद्रुहा धर्मेण ।  
+> स्वद्रोहात्तव कोपः परसम्पीडया च तथाधर्मः ॥ ४२ ॥
+
+**Translation of the verse**
+
+What welfare can such a religion bring to oneself or to another, and what value has it, when it injures both self and other? By harming oneself one incurs your displeasure, and by tormenting another one incurs unrighteousness.
+
+**Vīrarāghava's commentary — complete translation**
+
+He condemns precisely the dharma produced by divided understanding, beginning with “What?” A *sva-para-druh* is one that harms both oneself, its performer, and others. It harms oneself because it causes extreme bodily exertion and ultimately leads to the misfortune of continued transmigration. It harms others because it contains desires for the injury of enemies and similar ends. What welfare, then, can that dharma, consisting in worship of other deities, provide to oneself or to others? None whatever. The mention of “another” also serves as an illustration: just as an action of malevolent magic and the like provides no welfare to the person whose death is sought, neither does it provide welfare to the person who performs it.
+
+Or, let there be some immediate benefit to the performer. Even then, how great an *artha*, a genuine human good, could it be? Its reward is perishable. This is the implication. Thus he has shown that such dharma is not a means to a human end; on the contrary, it is a cause of harm. He explains this with “from harm to oneself.” Because of *sva-droha*, doing injury to oneself, the anger of that Lord, taking the form of restraint or punishment, would arise: “This person performs what is harmful even to himself; how much more will he harm another? He must therefore be severely restrained.” In this way your anger would arise. For it is said:
+
+> आत्मसम्भाविताः स्तब्धा धनमानमदान्विताः ।  
+> यजन्ते नामयज्ञैस्ते दम्भेनाविधिपूर्वकम् ॥  
+> अहङ्कारं बलं दर्पं कामं क्रोधं च संश्रिताः ।  
+> मामात्मपरदेहेषु प्रद्विषन्तोऽभ्यसूयकाः ॥  
+> तानहं द्विषतः क्रूरान्संसारेषु नराधमान् ।  
+> क्षिपाम्यजस्रमशुभानासुरीष्वेव योनिषु ॥
+
+“Self-conceited, obstinate, intoxicated with wealth and rank, they perform sacrifices in name only, out of hypocrisy and without observing the prescribed rule. Resorting to egoism, strength, arrogance, desire, and anger, they hate me, who dwell in their own bodies and in the bodies of others, and are malicious. Those hateful, cruel, lowest of people I continually cast into inauspicious demonic wombs in the round of births.” (Bhagavad-gītā 16.17–19.) The purport is that the punishment promised in these and similar statements would take place.
+
+Whether or not your anger should arise, unrighteousness would certainly arise through inflicting pain upon another, because of injury to that other person. Just as much suffering as another undergoes because of a religious observance undertaken by oneself, so much unrighteousness, corresponding to the infliction of that suffering, accompanies the very dharma one has practiced. This is the meaning.
+
+**Textual note:** Where the transcript reads **किं दुःखं न किञ्चिदपि** (“what suffering? none at all”), the context of **कः क्षेमः** plainly requires “what welfare? none at all.” The verse's **कियान्वार्थः** supports that sense; the apparent slip is marked here.
+
+---
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4455,6 +4728,41 @@ mayy āveśita-cetasām*
 ओ भगवन्ता! नीनु याव दृष्टियिन्द भागवत धर्मवन्नु निरूपणॆ माडिरुवॆयो अदु ऎन्दिगू परमार्थदिन्द कदलुवुदिल्ल. अदक्कागि चराचर समस्त प्राणिगळल्लि समदृष्टि युळ्ळ साधु-सन्तरे अदन्नु सेविसुत्तारॆ. ॥43॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (अनन्त-स्तोत्रम्) (GPT 6 Sol.)</summary>
+
+**Verse 43 — The Lord's infallible resolve**
+
+**Sanskrit mūla**
+
+> न व्यभिचरति तवेक्षा यया ह्यभिहितो भागवतो धर्मः ।  
+> स्थिरचरसत्त्वकदम्बेष्वपृथग्धियो यमुपासते त्वार्याः ॥ ४३ ॥
+
+**Translation of the verse**
+
+Your intention, by which the Bhāgavata dharma was proclaimed, does not fail. Noble persons whose understanding does not divide the multitude of beings into separate interests, whether stationary or moving, observe that dharma in their worship.
+
+**Vīrarāghava's commentary — complete translation**
+
+Thus it has been stated not merely that other dharmas do not lead to the proper human end, but that they actually cause misfortune. By contrast, the dharma consisting in worship of you never fails to remove what is undesirable and bring about what is desired. He says this beginning with “It does not.” Your *īkṣā*, your intention, is that of one whose resolve is true, as the Vedic revelation says:
+
+> सत्यकामः सत्यसङ्कल्पः
+
+“Whose desires are true, whose resolves are true.” (Compare Chāndogya Upaniṣad 8.1.5.) Your intention is the resolve expressed in these words:
+
+> ये तु सर्वाणि कर्माणि मयि सन्न्यस्य मत्पराः ।  
+> अनन्येनैव योगेन मां ध्यायन्त उपासते ॥  
+> तेषामहं समुद्धर्ता मृत्युसंसारसागरात् ।  
+> भवामि न चिरात्पार्थ मय्यावेशितचेतसाम् ॥
+
+“But those who dedicate all their acts to me, regard me as supreme, meditate upon me and worship me with single-minded yoga—to those whose minds are absorbed in me, O Pārtha, I soon become the deliverer from the ocean of death and transmigration.” (Bhagavad-gītā 12.6–7.) This is the resolve he has made. It “does not fail,” meaning it does not turn out otherwise.
+
+It was through this intention, serving as the cause, that the Bhāgavata dharma belonging to you, consisting in worship of you, was declared—that is, proclaimed through the Pāñcarātra and other teachings. This must be supplied in the sentence. The very intention just described is the cause of his proclamation of Bhāgavata dharma. Otherwise, if all people remained absorbed solely in sense objects through ignorance of your dharma, there would be no one to deliver, and that intention would have no object. This is the purport.
+
+Since his intention is true, the ability of Bhāgavata dharma to bring about the removal of evil and the attainment of the desired good—the very purpose that intention seeks to secure—never fails. This is the sense. Precisely for this reason the *āryas*, noble people who understand your intention, follow that dharma for immortality or liberation, with an undivided understanding that the multitude of living and nonliving beings has you for its inner self. The word “dharma” must be carried forward with a change of case in construing “they worship”; the intended meaning is “they practice it.” Alternatively, the word “you” may be supplied as the object.
+
+---
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4574,6 +4882,26 @@ Herein it is said, *yan-nāma sakṛc chravaṇāt:* the holy name of the Suprem
 
 [^२१]: साक्षात् इति हरि-भक्ति-विलास-गीतप्रेस्सयोः पाठः ।
 </details>
+
+<details><summary>वीरराघवः (अनन्त-स्तोत्रम्) (GPT 6 Sol.)</summary>
+
+**Verse 44 — The purifying power of the Lord's name and sight**
+
+**Sanskrit mūla**
+
+> न हि भगवन्नघटितमिदं त्वद्दर्शनान्नृणामखिलपापक्षयः ।  
+> यन्नाम सकृच्छ्रवणात्पुक्कशोऽपि विमुच्यते संसारात् ॥ ४४ ॥
+
+**Translation of the verse**
+
+O Lord, it is no impossibility that the sight of you should destroy every sin of human beings. For merely hearing your name even once, even a person called a *pukkaśa* is released from transmigration.
+
+**Vīrarāghava's commentary — complete translation**
+
+By describing the fullness of the qualities appropriate to a refuge—qualities that bring about the purposes of those who seek refuge—he has established that worship of this Lord alone is a means of unsurpassed good. Now, in order to disclose that he has attained his purpose, he says that the Lord's sight brings about that fulfilment, by an argument *a fortiori*, beginning with “It is not.” “O Lord, the destruction of all the sins of people through seeing you is not something impossible; rather, it is altogether reasonable.” Why? Because merely through hearing your name once, even a *pulkasa*, even one considered low-born, is freed from the bondage of transmigration. If the mere hearing of his name has such greatness, how much more must the direct sight of him have! This is the purport.
+
+---
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4671,6 +4999,32 @@ This is the process of the perfect way. One must take lessons from authorities l
 ओ भगवन्ता! ईग निन्न दर्शन मात्रदिन्दले नन्न अन्तःकरणद ऎल्ल मलवू तॊळॆदुहोयितु. निन्न अनन्य भक्तराद देवर्षिनारदरु हेळिरुव मातु हेगॆ सुळ्ळादीतु? ॥45॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (अनन्त-स्तोत्रम्) (GPT 6 Sol.)</summary>
+
+**Verse 45 — Gratitude for Nārada's teaching**
+
+**Sanskrit mūla**
+
+> अथ भगवन् वयमधुना त्वदवलोकपरिमृष्टाशयमलाः ।  
+> सुरऋषिणा यत्कथितं तावकेन कथमन्यथा भवति ॥ ४५ ॥
+
+**Translation of the verse**
+
+Now, O Lord, the impurities in our hearts have been wiped away by seeing you. How could what was spoken by the divine sage who belongs to you come to pass otherwise?
+
+**Vīrarāghava's commentary — complete translation**
+
+Now, recalling the great kindness done by his teacher, he speaks of the fulfilment of his own purpose, beginning with “Now.” “O Lord, at this time we have become people whose impurities in the inner mind, or heart, have been wiped away and removed by beholding you.” The purport is that we have attained our purpose. For the words in the form of a mantra that were spoken by the divine sage Śrī Nārada, who is supremely dear to you according to your own saying,
+
+> प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः
+
+“For I am exceedingly dear to the wise person, and he is dear to me” (Bhagavad-gītā 7.17cd), were the means by which I came to the fulfilment of my purpose through seeing you. Consequently the promised result has now come about. Otherwise, without the great help and grace of a good teacher, how could such supreme good fortune occur? How could it befall me, in whose heart [the relevant qualification is unclear in the supplied text]? This is the meaning.
+
+**Textual note:** The phrase **तदन्तर्हृदस्य मम** near the close is obscure in the supplied transcription. The English does not silently supply a definite psychological description.
+
+---
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4762,6 +5116,30 @@ Thou art the Atma of the world. Thou knowest everything done by every being in t
 
 ओ अनन्ता! नीनु समस्त जगत्तिन आत्मनागिरुवॆ. आदुदरिन्द जगत्तिन प्राणिगळु माडुवुदॆल्लवन्नू नीनु तिळिदे इरुवॆ. हेगॆ मिणुकुहुळुवु सूर्यनन्नु प्रकाशित वागिसलारदो हागॆये परम गुरुवाद निन्नल्लि एनॆन्दु निवेदिसिकॊळ्ळलि? ॥46॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (अनन्त-स्तोत्रम्) (GPT 6 Sol.)</summary>
+
+**Verse 46 — What can be told to the omniscient Lord?**
+
+**Sanskrit mūla**
+
+> विदितमनन्त समस्तं तव जगदात्मनो जनैरिहाचरितम् ।  
+> विज्ञाप्यं परमगुरोः कियदिव सवितुरिव खद्योतैः ॥ ४६ ॥
+
+**Translation of the verse**
+
+O Ananta, inner self of the universe, everything that people do here is known to you. How much can be told to the supreme teacher by the likes of us? It is like fireflies trying to give light to the sun.
+
+**Vīrarāghava's commentary — complete translation**
+
+With the expression “How could it occur?” he has suggested that his own practice of the means to the desired end was also dependent on that grace. All of this is already known to you, who are omniscient. What in particular can I now report to you? This is stated beginning with “Known.” “O Ananta, all that is performed by people in this world is known to you, the self of the world.” As the inner ruler of the whole universe you directly apprehend, simultaneously, all the operations of everyone's intellect. How much, then, can people like me communicate to you, the supreme teacher? It is as though fireflies were to offer their light to the sun.
+
+Or there is another interpretation. You already know that I am unable to praise even a single part of your qualities, you who are the repository of infinite auspicious qualities. This too is expressed by “Known.” “O Ananta, you who are not limited by any object in the universe, all that people do in this world, both inwardly and outwardly, is known to you, the omniscient inner self of the world.” People like me are overwhelmed by birth and death, and their knowledge and power are continually obstructed. You also know to what extent my speech and mind, being of limited understanding, can extend in describing the qualities of one whose nature is limitless and who knows everything.
+
+Accordingly, what is there here for me to communicate to you, the supreme teacher, who even gives knowledge to Nārada and the others who are themselves teachers who impart knowledge? How much can the praise of your qualities that I ought to offer amount to? Very little indeed. Just as the illumination made by fireflies, a kind of insect, is very slight in comparison with the sun, which illumines all three worlds, so it is in this case. This is the meaning.
+
+---
 </details>
 </details>
 
@@ -4867,6 +5245,30 @@ Atheistic men think that the cosmic manifestation has come about by chance, by a
 सकल जगत्तिन उत्पत्ति, स्थिति, लयगळिगॆ अधिपतियागिरुव भगवन्तनाद निनगॆ नमस्कारवु. अत्यन्त शुद्धनाद परमहंसनु नीनु. कुयोगिगळिगॆ भेददृष्टियु इरुवुदरिन्द अवरु निन्न वास्तविक स्वरूपवन्नु तिळियलाररु. ॥47॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (अनन्त-स्तोत्रम्) (GPT 6 Sol.)</summary>
+
+**Verse 47 — Salutation to the Lord of all processes**
+
+**Sanskrit mūla**
+
+> नमस्तुभ्यं भगवते सकलजगत्स्थितिलयोदयेशाय ।  
+> दुरवसितात्मगतये कुयोगिनां भिदा परमहंसाय ॥ ४७ ॥
+
+**Translation of the verse**
+
+Obeisance to you, Bhagavān, the Lord of the preservation, dissolution, and creation of the entire universe, whose own nature and condition are difficult to determine for imperfect yogins who perceive distinctions; obeisance to the supremely pure one.
+
+**Vīrarāghava's commentary — complete translation**
+
+Having thus indicated his lack of capacity to praise the Lord adequately, he now merely bows before him while recalling some of his qualities, in the two verses beginning with “Salutation.” “To Bhagavān” means to the one complete in the six divine qualities and free from every defect. “To the Lord of the continuance and dissolution of the entire world”—the mention of these two also indicates creation—to the Lord who is the agent of creation, preservation, and dissolution.
+
+The genitive “of the poor yogins” (*kuyoginām*) is construed in the agentive sense. For those imperfect yogins, because of their perception of difference, in which they view the self as an entity independent of Brahman, the *gati* of his *ātman*—his nature and proper condition—is difficult to ascertain or know. Thus the salutation is directed to one whose essential nature and character they cannot comprehend. “To the *paramahaṃsa*” means “to the supremely pure one.” To you I offer salutation.
+
+**Textual note:** In the transcript the phrase that describes the imperfect yogins' view, **अभ्रज्ञात्मस्वतन्त्रवस्तुदृष्ट्या**, is damaged. “Seeing the self as independent of Brahman” is its probable intended sense, consistent with the transmitted phrase's remainder and the immediate argument.
+
+---
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4963,6 +5365,43 @@ When Thou actest the Makers of the world do act; when Thou realisest, all the in
 
 निन्निन्दले शक्तियन्नु पडॆदुकॊण्डे आ ब्रह्मादि लोकपालरु तम्म-तम्म व्यापारगळन्नु माडलु समर्थरागुत्तारॆ. निन्नदृष्टियिन्द चैतन्य वन्नु पडॆदे ज्ञानेन्द्रियगळु तम्म-तम्म विषय गळन्नु ग्रहिसलु समर्थवागुत्तवॆ. ई भूमण्डलवु निन्न तलॆयमेलॆ ऒन्दु सासिवॆ काळिनन्तॆ कण्डुबरुत्तदॆ. अन्तह साविर तलॆगळुळ्ळ परमपुरुषवाद भगवन्तनिगॆ मत्तॆ-मत्तॆ नमस्कारगळु. ॥48॥
 </details>
+</details>
+
+<details><summary>वीरराघवः (अनन्त-स्तोत्रम्) (GPT 6 Sol.)</summary>
+
+**Verse 48 — The thousand-headed Lord**
+
+**Sanskrit mūla**
+
+> यं वै श्वसन्तमनु विश्वसृजः श्वसन्ति  
+> यं चेकितानमनु चित्तय उच्चकन्ति ।  
+> भूमण्डलं सर्षपायति यस्य मूर्ध्नि  
+> तस्मै नमो भगवतेऽस्तु सहस्रमूर्ध्ने ॥ ४८ ॥
+
+**Translation of the verse**
+
+The creators of the worlds breathe because he breathes; thoughts and acts of cognition arise because he knows. Upon his head the earthly sphere is like a mustard seed. May my salutation be to that Bhagavān, the thousand-headed Lord.
+
+**Vīrarāghava's commentary — complete translation**
+
+Thus, speaking of the greatness of his infinite qualities, he makes a salutation, beginning with “Whom.” The creators of the worlds, Brahmā and the others, breathe or live in dependence on you, who become manifest through your own resolve, expressed [in the transcription] as:
+
+> श्वसन्तं बहु स्याम्
+
+“Breathing … may I become many.” [The wording of this purported citation is uncertain; the phrase **बहु स्याम्**, “may I become many,” recalls the familiar Vedic creation formula.] The meaning is that the creators acquire their very existence in dependence on you and are brought into manifestation accordingly.
+
+The word *cekitāna* means “one who sees or knows everything.” Depending on you, the *cittayaḥ*, the activities or modifications of thought, expand or proceed. Thus knowledge itself is also dependent on you. On your head the entire earth-circle becomes like a mustard seed, that is, behaves like a mustard seed. The meaning is that you regard even the weight of the entire terrestrial globe as no more than a mustard seed. To that Lord, the thousand-headed Bhagavān, to you let there be my salutation: may you accept my bow. This is the meaning.
+
+**Textual note:** The opening quotation **श्वसन्तं बहु स्याम्** is preserved exactly as found in the supplied transcription, but is not identified as a securely established verbatim Vedic quotation. It may conflate the verse's **श्वसन्तम्** with the creation expression **बहु स्याम्**.
+
+---
+
+**Source and textual apparatus**
+
+1. **Base commentary:** *Ananta Stotram Viraraghava Vyakhya.txt*, supplied by the reader, headed “श्रीमद्भागवते स्कन्धः ६, अध्यायः १६ (श्लोकाः ३३–४८) — वीरराघवव्याख्या”. All sixteen commentary passages in that transcript are translated above.
+2. **Sanskrit ślokas:** [Living Bliss Digital Library, Bhāgavata Purāṇa, Skandha 6, Chapter 16](https://library.livingbliss.org/puranas/bhagavata/6-16), derived from the GRETIL Sanskrit edition; cross-checked with [Eternal Raga](https://eternalraga.com/en/scriptures/puranas/bhagavata-purana/6/16) and [Sanskrit Documents, Citraketukṛtam Ananta Stotram](https://sanskritdocuments.org/doc_vishhnu/chitraketukRRitaManantastotram.pdf). The latter titles the actual hymn as verses 34–48.
+3. **Scriptural quotations in the supplied commentary:** Bhagavad-gītā 7.21–23 (partly abbreviated by the commentator), 16.17–19, 12.6–7, and 7.17; and the Upaniṣadic characterization **सत्यकामः सत्यसङ्कल्पः** (compare Chāndogya Upaniṣad 8.1.5).
+4. **Translational approach:** A continuous, complete rendering of each supplied passage without shortening its reasoning, objections, alternatives, and conclusions. Quoted Sanskrit is retained in Devanāgarī; uncertain readings are identified. Spelling, layout artifacts, the source's page-number headings, and obvious OCR noise are not presented as translated content unless they bear upon a textual difficulty.
 </details>
 </details>
 
@@ -6592,413 +7031,5 @@ Sri Suka said:— The father of the world, the glorious Lord thus comforted Chit
 हदिनारनॆय अध्यायवु मुगियितु. ॥16॥  
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां षष्ठ स्कन्धे चित्रकेतोः परमात्मदर्शनं नाम षोडशोऽध्यायः ॥16॥
 </details>
-</details>
-
-<details><summary>वीरराघवः (अनन्त-स्तोत्रम्) (GPT 6 Sol.)</summary>
-
-**Ananta Stotram: The Commentary of Vīrarāghavācārya**
-
-**Śrīmad-Bhāgavatam 6.16.33–48**
-
-**Complete English translation of the supplied Sanskrit transcription, with the corresponding Bhāgavata verses in Devanāgarī and new English translations**
-
-**Editorial note**
-
-The text supplied for translation is a transcription of Vīrarāghavācārya's commentary on Śrīmad-Bhāgavatam, Sixth Skandha, Chapter 16, verses 33–48. Verse 33 introduces the hymn; verses 34–48 form Citraketu's praise of Ananta (Saṅkarṣaṇa). The sixteen Sanskrit verses below have been checked against an online Sanskrit text; translations of the verses and the complete extant supplied commentary are newly rendered here. Devanāgarī quotations occurring within the commentary are preserved and translated in place. Apparent transcription errors or intrusive phrases are signaled in **Textual notes** rather than silently treated as certain. The supplied source itself is a selection of pages containing Vīrarāghava's commentary; this translation covers *all* the commentary it provides for these sixteen verses, without reconstructing other pages or commentators.
-
-**Primary Sanskrit verse source:** [Śrīmad Bhāgavata Purāṇa 6.16, Living Bliss Digital Library](https://library.livingbliss.org/puranas/bhagavata/6-16) (GRETIL-based text). **Cross-check:** [Eternal Raga, Bhāgavata 6.16](https://eternalraga.com/en/scriptures/puranas/bhagavata-purana/6/16). The main text is normalized into readable Devanāgarī, with sandhi retained where practical; verse 48 was checked against the second source to avoid a stray encoding artifact in the first source. Quotations from Bhagavad-gītā are identified by standard chapter and verse. All text in the PDF is black.
-
----
-
-**Verse 33 — Citraketu begins the hymn**
-
-**Sanskrit mūla**
-
-> ततः समाधाय मनो मनीषया बभाष एतत्प्रतिलब्धवागसौ ।  
-> नियम्य सर्वेन्द्रियबाह्यवर्तनं जगद्गुरुं सात्वतशास्त्रविग्रहम् ॥ ३३ ॥
-
-**Translation of the verse**
-
-Thereafter, having steadied his mind by his understanding, and having regained his power of speech, he restrained the outward activity of all his senses and spoke these words to the teacher of the world, whose very form is expressed in the Sātvata scriptures.
-
-**Vīrarāghava's commentary — complete translation**
-
-“Then”: having composed, that is, brought under his control, his mind by *manīṣā*, intelligence, Citraketu was one whose speech had been recovered. There is a variant reading, *pratilabdha-vāg-rasa* [as transcribed]. In this connection, the expression transmitted as *pratilabdha-vāg-amṛta* [uncertain reading] is explained by “having restrained the outward movement of all the senses,” that is, having withdrawn or set aside their outward activities. The *Sātvata-śāstra* is the Pāñcarātra scripture. The one whose form is taught by it, the teacher of the universe, the instructor of the Sātvata Tantra, is Saṅkarṣaṇa. “He spoke this” to him means that he uttered the hymn of praise that is about to follow.
-
-**Textual note:** The transcript's two expressions beginning *pratilabdha-vāg-* appear confused. The verse text reads **प्रतिलब्धवागसौ** (*pratilabdha-vāg asau*), “he, having recovered his speech”; the purported variants are recorded here without claiming to establish them from a manuscript.
-
----
-
-**Verse 34 — The Lord's accessibility, generosity, and affection**
-
-**Sanskrit mūla**
-
-> चित्रकेतुरुवाच ।  
-> अजित जितः सममतिभिः साधुभिर्भवान् जितात्मभिर्भवता ।  
-> विजितास्तेऽपि च भजतामकामात्मनां य आत्मदोऽतिकरुणः ॥ ३४ ॥
-
-**Translation of the verse**
-
-Citraketu said: O Unconquerable One, you are conquered by virtuous people who have mastered their minds and regard all equally. Yet they too are conquered by you, for you, exceedingly compassionate, give your very self to those who worship you without any desire for another end.
-
-**Vīrarāghava's commentary — complete translation**
-
-He now speaks that very hymn, beginning with “O Unconquerable One” and ending with “to the Thousand-headed One.” First he praises the Lord as endowed with the qualities that make it easy to take refuge in him: accessibility, tender affection toward those who seek him, and extraordinary generosity. Thus he begins, “O Unconquerable One!” *Ajita* means “one whom others cannot bring under their control,” that is, one difficult to attain. Nevertheless, “you are conquered by the good” means that you are accessible. By what kind of good people are you conquered? By those who have mastered the self, meaning the mind, who are equal-minded and who behold the entire universe as having Brahman for its inner self.
-
-How, then, is it that these virtuous persons conquer you? He answers: you are *ātma-da*, the giver of yourself, because you give yourself, your own essential nature, to those who worship you without desire, taking you alone as their object and having no separate purpose. [A short phrase following this explanation is corrupt in the transcription.] Thus the Lord's accessibility has been stated, and by the expression “giver of yourself” his extraordinary generosity is expressed. Next the commentator explains his affection: “Those good people are conquered by you.” Why? Because you are exceedingly compassionate, overcome by love for those who seek refuge in you. Through your immense affection even these good people have been brought under your sway. That is the meaning.
-
-**Textual note:** The transcript has **स्पर्धन्तदातेत्यर्थः** after the gloss on *ātma-da*, a phrase whose sense is not recoverable with confidence. The translation marks the gap rather than inventing a precise Sanskrit reading.
-
----
-
-**Verse 35 — The supremacy behind these qualities**
-
-**Sanskrit mūla**
-
-> तव विभवः खलु भगवन् जगदुदयस्थितिलयादीनि ।  
-> विश्वसृजस्तेऽंशांशास्तत्र मृषा स्पर्धन्ति पृथगभिमत्या ॥ ३५ ॥
-
-**Translation of the verse**
-
-O Lord, the creation, preservation, dissolution, and other processes of the universe are indeed manifestations of your power. The creators of the worlds are portions of your portions; supposing themselves separate and independent, they vainly contend over those powers.
-
-**Vīrarāghava's commentary — complete translation**
-
-An objection may be raised: the three qualities just mentioned facilitate surrender only when they belong to one who is supreme. Otherwise the accessibility of a blade of grass, the generosity of a pauper, or the compassion of a father and others would accomplish nothing of significance. Therefore he praises the Lord as possessing supremacy, beginning with “Your.” “O Lord, the origin, continuance, dissolution, and so forth of the universe are your *vibhava*, your sovereign power.” By “and so forth” are intended, among other things, liberation consisting in supreme bliss and inner governance. Consequently there is none higher than you. In this way both his supremacy and, because of that supremacy, his unconditional lordship have been stated.
-
-An objection follows: “The creation of the world and the like are the powers of Brahmā, Rudra, and the others, not mine.” He answers with “the creators of the worlds.” Creators such as Brahmā are “portions of your portions,” like sparks from fire. The creation of the world and similar undertakings are their powers only because they are portions of your portions. The intended meaning is that they perform creation and the other tasks by your command.
-
-Again it may be objected: “Yet they too compete, saying, ‘We are the creators of the world and so forth.’” To this he says “there.” Although they are portions of your portions, they fancy on that slender basis that “we too are independent lords.” Failing to recognize that their lordship depends on the Supreme Person, they strive falsely and to no purpose. What remains to them is nothing but contention; independent lordship is not established. Such is the meaning.
-
----
-
-**Verse 36 — Unbounded by time and things**
-
-**Sanskrit mūla**
-
-> परमाणुपरममहतोस्त्वमाद्यन्तान्तरवर्ती त्रयविधुरः ।  
-> आदावन्तेऽपि च सत्त्वानां यद्ध्रुवं तदेवान्तरालेऽपि ॥ ३६ ॥
-
-**Translation of the verse**
-
-You abide within the beginning, end, and intermediate states of the smallest atom and the greatest object, while being free from the threefold division. What remains constant at the beginning and end of beings remains the same also in the intervening period.
-
-**Vīrarāghava's commentary — complete translation**
-
-To clarify by an illustration that the world's production and other processes are the power of this Lord alone, he begins, “From the atom.” Between the smallest atom and the very greatest, most extensive thing are various beginnings, endings, and intermediate conditions, that is, the states of production, destruction, and continuance. The expression “abiding in them” means that he pervades them and remains as their inner self. “Free from the three” means that he is without beginning, middle, or end.
-
-You alone are what exists at the beginning of a produced thing as its cause and what remains at its end. It is observed that a produced thing is a manifestation of that which constitutes its cause, as with pots and ornaments made of clay and gold. That is the illustration intended. Thus the production and other conditions of all effects, whether considered collectively or individually, are manifestations of his power, since he exists as their cause at their beginning and remains at their end. They are not the powers of the four-faced Brahmā or another being who appears only in the intervening period. Such is the purport.
-
-Indeed, what need is there to say that a produced thing is not a manifestation of one who occupies merely the intermediate position? He explains with “at the beginning.” That which is *dhruva*, enduring, at the beginning and end of entities that exist as effects—present at the beginning as the underlying reality of an effect and remaining at the end—is also that very thing during the intervening period. The condition in the middle too is a manifestation of its power. How could what exists at the beginning and at the end be established as the power of something that appears only in between? The meaning is that you alone endure through all three times. By this, freedom from limitation by time has been taught.
-
-Further, by asserting that he always pervades everything as the inner self and Lord of all, freedom from limitation in respect of things is also taught, through his being the common referent of expressions denoting all things. For this *sāmānādhikaraṇya*, the fact that all things may be referred to along with him as their inner self, constitutes freedom from limitation in respect of things. Alternatively, such freedom means that there exists no other being possessing excellences greater than his. This is already intended by the statement of the entire multitude of qualities—being the cause of the universe, omniscience, unfailing resolve, and the other qualities appropriate to that causal status.
-
-**Textual note:** Near the end the supplied transcript repeatedly has **वस्तुपरिच्छेद** (“limitation by things”), where the argument clearly requires **वस्त्वपरिच्छेद** or “freedom from such limitation.” The translation makes that contextual correction explicit here.
-
----
-
-**Verse 37 — The meaning of “Ananta”**
-
-**Sanskrit mūla**
-
-> क्षित्यादिभिरेष किलावृतः सप्तभिर्दशगुणोत्तरैरण्डकोशः ।  
-> यत्र पतत्यणुकल्पः सहाण्डकोटिकोटिभिस्तदनन्तः ॥ ३७ ॥
-
-**Translation of the verse**
-
-This cosmic egg is enveloped in seven successive coverings, beginning with earth, each ten times greater than the preceding. Together with countless millions upon millions of such cosmic eggs, it is like an atom moving within you; therefore you are called Ananta, the Infinite.
-
-**Vīrarāghava's commentary — complete translation**
-
-Thus freedom from two kinds of limitation has been established. He next explains the absence of limitation by place, and says that freedom from these three kinds of limitation is precisely the reason that the word *Ananta* applies to you. He begins, “By earth and the others.” This visible cosmic egg is enclosed in seven layers, each succeeding one ten times greater than the preceding, beginning with earth and including water, the other elements, space, *ahaṅkāra*, and *mahat*. Since you contain this cosmic egg together with countless other cosmic eggs of that sort, you are addressed as “Ananta.” [The next expression in the transcript is corrupt.] It is because of your being without an end that the word *Ananta* denotes you.
-
-He further qualifies this cosmic egg with “where.” One interpretation is: within this cosmic egg a living self, minute as an atom, falls, that is, wanders through saṃsāra. Alternatively, this cosmic egg, along with vast multitudes of similar cosmic eggs, falls or revolves like an atom *in you*. Therefore you are Ananta. Since you pervade the entirety of the spatial domain consisting of cosmic eggs, sentient and insentient, there is no possible spatial limitation of the form, “He does not exist here.” This expresses freedom from limitation by place. Freedom from all three kinds of limitation also establishes his supremacy. That is the meaning.
-
-**Textual note:** The transmitted sequence **विमूलान्यत्वादन्तत्वात्** is semantically damaged; the translation limits itself to the clearly supported assertion that the Lord is without limit. The list of seven layers is compressed in the transcript.
-
----
-
-**Verse 38 — The perishability of lesser rewards**
-
-**Sanskrit mūla**
-
-> विषयतृषो नरपशवो य उपासते विभूतीर्न परं त्वाम् ।  
-> तेषामाशिष ईश तदनु विनश्यन्ति यथा राजकुलम् ॥ ३८ ॥
-
-**Translation of the verse**
-
-O Lord, people who thirst for objects of the senses, like human beings who behave as beasts, worship your subordinate manifestations instead of you, the Supreme. The blessings they obtain perish along with those powers, just as the fortunes of a royal household's dependents perish when the royal house falls.
-
-**Vīrarāghava's commentary — complete translation**
-
-Having thus described the qualities that make this Lord fit to be sought as refuge, he praises him further by explaining that other deities lack those qualities. He begins, “Those who thirst for sense objects.” People who are thirsty, desirous, or eager for sense objects such as sound—people who seek particular results—are human beings who are like beasts. They worship the *vibhūtis*, such as Rudra and the others who are manifestations or dependents of your power. They do not worship you, the supreme, most exalted Lord of those manifestations.
-
-“O Lord,” the blessings of these people who thirst for sense pleasures and worship your manifestations—the limited human aims, such as heaven, bestowed by those manifestations—perish following the destruction of those manifestations. This is like a royal household: when that royal house is destroyed, the benefits enjoyed by its retainers perish as well.
-
-You yourself have said:
-
-> यो यो यां यां तनुं भक्तः …
-
-“Whichever form a devotee [desires to worship] …” (Bhagavad-gītā 7.21; the transcript abbreviates the quotation).
-
-And, continuing to the statement:
-
-> लभते च ततः कामान्मयैव विहितान् हि तान् ।  
-> अन्तवत्तु फलं तेषां तद्भवत्यल्पमेधसाम् ॥
-
-“From that worship he obtains those desired objects, which have in fact been granted by me alone. But the fruit obtained by people of small understanding is finite.” (Bhagavad-gītā 7.22cd–7.23ab.) This is the intended sense. The underlying point is that the manifestations which depend on you do not possess the fullness of supremacy and the other qualities belonging to you.
-
-**Textual note:** The first abbreviated Gītā quotation is supplied here in its familiar form **यो यो यां यां तनुं भक्तः**, correcting the transcript's **यो यां यां तनुं भक्तः** on the authority of Bhagavad-gītā 7.21. The ellipsis represents the transcript's own *ityādi* (“and so on”), not omitted commentary.
-
----
-
-**Verse 39 — Worship directed to the supreme Lord**
-
-**Sanskrit mūla**
-
-> कामधियस्त्वयि रचिता न परम रोहन्ति यथा करम्भबीजानि ।  
-> ज्ञानात्मन्यगुणमये गुणगणतोऽस्य द्वन्द्वजालानि ॥ ३९ ॥
-
-**Translation of the verse**
-
-O Supreme One, desires and intentions fixed upon you do not sprout again, just as roasted seeds do not germinate, for you are knowledge in essence and free from the material qualities. The entangling pairs of opposites experienced by the living being arise from the aggregate of those qualities.
-
-**Vīrarāghava's commentary — complete translation**
-
-But acts of service to you that are performed with you alone as their purpose do not perish, for they give rise to a fruit that is eternal and unsurpassed. He says this beginning with “Desire-directed thoughts.” “O Supreme One, the *kāma-dhiyaḥ* fashioned or established with you as their object” means acts of worship directed to you alone and having you alone as their purpose. They “do not rise again”: they do not produce bondage. Because their result is eternal and unsurpassed, they bring about the bliss that consists in the experience of Brahman; they do not produce bondage in the form of repeated births, deaths, and the like. This is the meaning.
-
-An illustration of not sprouting again follows: just as *karambha* seeds—understood as roasted seeds—do not grow again or send forth shoots, so too do those acts of worship fail to produce another round of bondage. Giving the reason why they do not grow again, he qualifies the Lord with “whose nature is knowledge.” One who does not possess the modifications of material nature, consisting of the qualities *sattva* and the others, is *aguṇamaya*, free from those qualities. You are such a one, having knowledge as your essential nature, eternally without contraction and without limitation.
-
-[The compound statement that follows in the transcript is densely compressed.] The living being has a store of karma rooted in the material qualities and, on account of this, knowledge that is contracted. You, by contrast, possess the qualities of lordship over liberation—which is not produced by karmic acts—and of removing what is undesirable for those who surrender to you and bringing them what they desire. Accordingly, wishes or acts of worship directed toward you do not become the harmful bondage of another birth. The intended sense is that wishes for heaven and similar rewards, when directed to other deities endowed with the opposite characteristics, pass away.
-
-He expresses this by “from the multitude of qualities.” For this class of living beings, extending from Brahmā (*Viriñci*) down to the most insignificant creature, the groups or combinations of the qualities of material nature, such as *sattva*, are associations constituted by their modifications. From these groups of qualities arise networks of opposites, such as pleasure and pain. Even the other deity who is worshipped, like the worshipper, is subject to conditions such as existence in the womb. Therefore service offered to such a deity cannot be capable of removing the worshipper's misfortunes and securing the desired good. This is the purport. In this way, by speaking of the plenitude of qualities such as knowledge and power, which accomplish the purposes of those who seek refuge, the commentator states both the Lord's distinction from other deities through his supremacy and other appropriate qualities, and that he alone is a fitting refuge.
-
-**Textual note:** The Sanskrit transcript is visibly corrupted around **गुणमूलकर्माशयत्वात्…** and **तत्सेवाञ्च्व्वलिलतस्य**. The English gives the sense sustained by its surrounding words without claiming certainty for every compound. Nothing has been substituted from another commentary.
-
----
-
-**Verse 40 — The flawless Bhāgavata dharma**
-
-**Sanskrit mūla**
-
-> जितमजित तदा भवता यदाह भागवतं धर्ममनवद्यम् ।  
-> निष्किञ्चना ये मुनय आत्मारामा यमुपासतेऽपवर्गाय ॥ ४० ॥
-
-**Translation of the verse**
-
-O Unconquerable One, you achieved a victory when you declared the faultless Bhāgavata dharma, which sages who possess nothing and rejoice in the Self follow for the sake of liberation.
-
-**Vīrarāghava's commentary — complete translation**
-
-Now, precisely because you are higher than the others, the dharma taught by you, consisting in worship of you, and those who practice it, are distinct from forms of dharma consisting in worship of other deities and from their practitioners. He states this beginning with “Conquered,” in three verses. “O Ajita”—you are the ground of the application of the word *Ajita*, “unconquerable.” Insofar as you have conquered everything, brought all under your sway, and stand above it all, this too indicates the reason for the name *Ajita*.
-
-[The transcription next contains a dislocated passage:] “By explaining that they contend to no purpose, he shows the greatness of Hari as well” [the text here gives a stray marker “35”]; “According to another meaning of the verse, even the reckoning of what is opposed to that intention as *adharma* is [called] ‘conquered’.” [The wording of this segment is uncertain.] “He too is the highest of all.”
-
-What is that dharma? He answers: the *Bhāgavata* dharma, consisting in worship of Bhagavān himself, which is *anavadya*, faultless, without defect, and which you proclaimed through the Pāñcarātra, the Gītā, and other teachings. It is that dharma which the sages who are *niṣkiñcana*, without any other aim, and *ātmārāma*, devoted to experiencing the qualities of Brahman, worship or practice for the sake of *apavarga*, liberation.
-
-**Textual note:** This paragraph contains an apparent insertion from the discussion of verse 35, signaled by the embedded **॥ ३५ ॥**, an abrupt return to *spardhante* (“they contend”), and broken syntax. Its recoverable content has been translated, bracketed, and not silently deleted or presented as unproblematic commentary on verse 40.
-
----
-
-**Verse 41 — Dharma free from possessive distinctions**
-
-**Sanskrit mūla**
-
-> विषममतिर्न यत्र नृणां त्वमहमिति मम तवेति च यदन्यत्र ।  
-> विषमधिया रचितो यः स ह्यविशुद्धः क्षयिष्णुरधर्मबहुलः ॥ ४१ ॥
-
-**Translation of the verse**
-
-In that dharma people do not entertain the divisive thought “you and I” or “mine and yours.” Whatever other dharma is contrived from such divided understanding is impure, perishable, and filled with unrighteousness.
-
-**Vīrarāghava's commentary — complete translation**
-
-In this dharma there is none of that *viṣama-mati*, unequal or divisive understanding of people, taking the form of “you and I” and “yours and mine,” which occurs in another kind of dharma and consists of egotism and possessiveness. This is the meaning. The dharma consisting in worship of you is the highest, because it has been enjoined by the omniscient, supremely compassionate Lord, who is free from defects such as error and the desire to deceive; because it does not contain violence and the like motivated by ego and possessiveness; because it includes meditation on the fact that everything has Brahman as its inner self; and because it causes unsurpassed bliss.
-
-Its practitioners likewise are superior because they are free from hypocrisy, jealousy, violence, and the like undertaken for pleasure in sound and other sense objects, and because they possess qualities such as friendliness to all beings. Other kinds of dharma, and those who practice them, are the reverse of what has been described. This is the point. He indicates it with “formed by a divided understanding.” The kind of dharma consisting in the worship of other deities, fashioned under the conceit of “I” and “mine,” is impure, since it contains attachment, aversion, and the like. It abounds in unrighteousness, since it involves desires such as the death of an enemy, and is perishable, with an unstable reward.
-
-**Textual note:** A short expression following “divided understanding” in the transcription, **अहं सृमेयाहंममाभिमानेन**, is garbled. The clearly expressed sense of “conceit of I and mine” is retained.
-
----
-
-**Verse 42 — Harm to oneself and others**
-
-**Sanskrit mūla**
-
-> कः क्षेमो निजपरयोः कियान्वार्थः स्वपरद्रुहा धर्मेण ।  
-> स्वद्रोहात्तव कोपः परसम्पीडया च तथाधर्मः ॥ ४२ ॥
-
-**Translation of the verse**
-
-What welfare can such a religion bring to oneself or to another, and what value has it, when it injures both self and other? By harming oneself one incurs your displeasure, and by tormenting another one incurs unrighteousness.
-
-**Vīrarāghava's commentary — complete translation**
-
-He condemns precisely the dharma produced by divided understanding, beginning with “What?” A *sva-para-druh* is one that harms both oneself, its performer, and others. It harms oneself because it causes extreme bodily exertion and ultimately leads to the misfortune of continued transmigration. It harms others because it contains desires for the injury of enemies and similar ends. What welfare, then, can that dharma, consisting in worship of other deities, provide to oneself or to others? None whatever. The mention of “another” also serves as an illustration: just as an action of malevolent magic and the like provides no welfare to the person whose death is sought, neither does it provide welfare to the person who performs it.
-
-Or, let there be some immediate benefit to the performer. Even then, how great an *artha*, a genuine human good, could it be? Its reward is perishable. This is the implication. Thus he has shown that such dharma is not a means to a human end; on the contrary, it is a cause of harm. He explains this with “from harm to oneself.” Because of *sva-droha*, doing injury to oneself, the anger of that Lord, taking the form of restraint or punishment, would arise: “This person performs what is harmful even to himself; how much more will he harm another? He must therefore be severely restrained.” In this way your anger would arise. For it is said:
-
-> आत्मसम्भाविताः स्तब्धा धनमानमदान्विताः ।  
-> यजन्ते नामयज्ञैस्ते दम्भेनाविधिपूर्वकम् ॥  
-> अहङ्कारं बलं दर्पं कामं क्रोधं च संश्रिताः ।  
-> मामात्मपरदेहेषु प्रद्विषन्तोऽभ्यसूयकाः ॥  
-> तानहं द्विषतः क्रूरान्संसारेषु नराधमान् ।  
-> क्षिपाम्यजस्रमशुभानासुरीष्वेव योनिषु ॥
-
-“Self-conceited, obstinate, intoxicated with wealth and rank, they perform sacrifices in name only, out of hypocrisy and without observing the prescribed rule. Resorting to egoism, strength, arrogance, desire, and anger, they hate me, who dwell in their own bodies and in the bodies of others, and are malicious. Those hateful, cruel, lowest of people I continually cast into inauspicious demonic wombs in the round of births.” (Bhagavad-gītā 16.17–19.) The purport is that the punishment promised in these and similar statements would take place.
-
-Whether or not your anger should arise, unrighteousness would certainly arise through inflicting pain upon another, because of injury to that other person. Just as much suffering as another undergoes because of a religious observance undertaken by oneself, so much unrighteousness, corresponding to the infliction of that suffering, accompanies the very dharma one has practiced. This is the meaning.
-
-**Textual note:** Where the transcript reads **किं दुःखं न किञ्चिदपि** (“what suffering? none at all”), the context of **कः क्षेमः** plainly requires “what welfare? none at all.” The verse's **कियान्वार्थः** supports that sense; the apparent slip is marked here.
-
----
-
-**Verse 43 — The Lord's infallible resolve**
-
-**Sanskrit mūla**
-
-> न व्यभिचरति तवेक्षा यया ह्यभिहितो भागवतो धर्मः ।  
-> स्थिरचरसत्त्वकदम्बेष्वपृथग्धियो यमुपासते त्वार्याः ॥ ४३ ॥
-
-**Translation of the verse**
-
-Your intention, by which the Bhāgavata dharma was proclaimed, does not fail. Noble persons whose understanding does not divide the multitude of beings into separate interests, whether stationary or moving, observe that dharma in their worship.
-
-**Vīrarāghava's commentary — complete translation**
-
-Thus it has been stated not merely that other dharmas do not lead to the proper human end, but that they actually cause misfortune. By contrast, the dharma consisting in worship of you never fails to remove what is undesirable and bring about what is desired. He says this beginning with “It does not.” Your *īkṣā*, your intention, is that of one whose resolve is true, as the Vedic revelation says:
-
-> सत्यकामः सत्यसङ्कल्पः
-
-“Whose desires are true, whose resolves are true.” (Compare Chāndogya Upaniṣad 8.1.5.) Your intention is the resolve expressed in these words:
-
-> ये तु सर्वाणि कर्माणि मयि सन्न्यस्य मत्पराः ।  
-> अनन्येनैव योगेन मां ध्यायन्त उपासते ॥  
-> तेषामहं समुद्धर्ता मृत्युसंसारसागरात् ।  
-> भवामि न चिरात्पार्थ मय्यावेशितचेतसाम् ॥
-
-“But those who dedicate all their acts to me, regard me as supreme, meditate upon me and worship me with single-minded yoga—to those whose minds are absorbed in me, O Pārtha, I soon become the deliverer from the ocean of death and transmigration.” (Bhagavad-gītā 12.6–7.) This is the resolve he has made. It “does not fail,” meaning it does not turn out otherwise.
-
-It was through this intention, serving as the cause, that the Bhāgavata dharma belonging to you, consisting in worship of you, was declared—that is, proclaimed through the Pāñcarātra and other teachings. This must be supplied in the sentence. The very intention just described is the cause of his proclamation of Bhāgavata dharma. Otherwise, if all people remained absorbed solely in sense objects through ignorance of your dharma, there would be no one to deliver, and that intention would have no object. This is the purport.
-
-Since his intention is true, the ability of Bhāgavata dharma to bring about the removal of evil and the attainment of the desired good—the very purpose that intention seeks to secure—never fails. This is the sense. Precisely for this reason the *āryas*, noble people who understand your intention, follow that dharma for immortality or liberation, with an undivided understanding that the multitude of living and nonliving beings has you for its inner self. The word “dharma” must be carried forward with a change of case in construing “they worship”; the intended meaning is “they practice it.” Alternatively, the word “you” may be supplied as the object.
-
----
-
-**Verse 44 — The purifying power of the Lord's name and sight**
-
-**Sanskrit mūla**
-
-> न हि भगवन्नघटितमिदं त्वद्दर्शनान्नृणामखिलपापक्षयः ।  
-> यन्नाम सकृच्छ्रवणात्पुक्कशोऽपि विमुच्यते संसारात् ॥ ४४ ॥
-
-**Translation of the verse**
-
-O Lord, it is no impossibility that the sight of you should destroy every sin of human beings. For merely hearing your name even once, even a person called a *pukkaśa* is released from transmigration.
-
-**Vīrarāghava's commentary — complete translation**
-
-By describing the fullness of the qualities appropriate to a refuge—qualities that bring about the purposes of those who seek refuge—he has established that worship of this Lord alone is a means of unsurpassed good. Now, in order to disclose that he has attained his purpose, he says that the Lord's sight brings about that fulfilment, by an argument *a fortiori*, beginning with “It is not.” “O Lord, the destruction of all the sins of people through seeing you is not something impossible; rather, it is altogether reasonable.” Why? Because merely through hearing your name once, even a *pulkasa*, even one considered low-born, is freed from the bondage of transmigration. If the mere hearing of his name has such greatness, how much more must the direct sight of him have! This is the purport.
-
----
-
-**Verse 45 — Gratitude for Nārada's teaching**
-
-**Sanskrit mūla**
-
-> अथ भगवन् वयमधुना त्वदवलोकपरिमृष्टाशयमलाः ।  
-> सुरऋषिणा यत्कथितं तावकेन कथमन्यथा भवति ॥ ४५ ॥
-
-**Translation of the verse**
-
-Now, O Lord, the impurities in our hearts have been wiped away by seeing you. How could what was spoken by the divine sage who belongs to you come to pass otherwise?
-
-**Vīrarāghava's commentary — complete translation**
-
-Now, recalling the great kindness done by his teacher, he speaks of the fulfilment of his own purpose, beginning with “Now.” “O Lord, at this time we have become people whose impurities in the inner mind, or heart, have been wiped away and removed by beholding you.” The purport is that we have attained our purpose. For the words in the form of a mantra that were spoken by the divine sage Śrī Nārada, who is supremely dear to you according to your own saying,
-
-> प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः
-
-“For I am exceedingly dear to the wise person, and he is dear to me” (Bhagavad-gītā 7.17cd), were the means by which I came to the fulfilment of my purpose through seeing you. Consequently the promised result has now come about. Otherwise, without the great help and grace of a good teacher, how could such supreme good fortune occur? How could it befall me, in whose heart [the relevant qualification is unclear in the supplied text]? This is the meaning.
-
-**Textual note:** The phrase **तदन्तर्हृदस्य मम** near the close is obscure in the supplied transcription. The English does not silently supply a definite psychological description.
-
----
-
-**Verse 46 — What can be told to the omniscient Lord?**
-
-**Sanskrit mūla**
-
-> विदितमनन्त समस्तं तव जगदात्मनो जनैरिहाचरितम् ।  
-> विज्ञाप्यं परमगुरोः कियदिव सवितुरिव खद्योतैः ॥ ४६ ॥
-
-**Translation of the verse**
-
-O Ananta, inner self of the universe, everything that people do here is known to you. How much can be told to the supreme teacher by the likes of us? It is like fireflies trying to give light to the sun.
-
-**Vīrarāghava's commentary — complete translation**
-
-With the expression “How could it occur?” he has suggested that his own practice of the means to the desired end was also dependent on that grace. All of this is already known to you, who are omniscient. What in particular can I now report to you? This is stated beginning with “Known.” “O Ananta, all that is performed by people in this world is known to you, the self of the world.” As the inner ruler of the whole universe you directly apprehend, simultaneously, all the operations of everyone's intellect. How much, then, can people like me communicate to you, the supreme teacher? It is as though fireflies were to offer their light to the sun.
-
-Or there is another interpretation. You already know that I am unable to praise even a single part of your qualities, you who are the repository of infinite auspicious qualities. This too is expressed by “Known.” “O Ananta, you who are not limited by any object in the universe, all that people do in this world, both inwardly and outwardly, is known to you, the omniscient inner self of the world.” People like me are overwhelmed by birth and death, and their knowledge and power are continually obstructed. You also know to what extent my speech and mind, being of limited understanding, can extend in describing the qualities of one whose nature is limitless and who knows everything.
-
-Accordingly, what is there here for me to communicate to you, the supreme teacher, who even gives knowledge to Nārada and the others who are themselves teachers who impart knowledge? How much can the praise of your qualities that I ought to offer amount to? Very little indeed. Just as the illumination made by fireflies, a kind of insect, is very slight in comparison with the sun, which illumines all three worlds, so it is in this case. This is the meaning.
-
----
-
-**Verse 47 — Salutation to the Lord of all processes**
-
-**Sanskrit mūla**
-
-> नमस्तुभ्यं भगवते सकलजगत्स्थितिलयोदयेशाय ।  
-> दुरवसितात्मगतये कुयोगिनां भिदा परमहंसाय ॥ ४७ ॥
-
-**Translation of the verse**
-
-Obeisance to you, Bhagavān, the Lord of the preservation, dissolution, and creation of the entire universe, whose own nature and condition are difficult to determine for imperfect yogins who perceive distinctions; obeisance to the supremely pure one.
-
-**Vīrarāghava's commentary — complete translation**
-
-Having thus indicated his lack of capacity to praise the Lord adequately, he now merely bows before him while recalling some of his qualities, in the two verses beginning with “Salutation.” “To Bhagavān” means to the one complete in the six divine qualities and free from every defect. “To the Lord of the continuance and dissolution of the entire world”—the mention of these two also indicates creation—to the Lord who is the agent of creation, preservation, and dissolution.
-
-The genitive “of the poor yogins” (*kuyoginām*) is construed in the agentive sense. For those imperfect yogins, because of their perception of difference, in which they view the self as an entity independent of Brahman, the *gati* of his *ātman*—his nature and proper condition—is difficult to ascertain or know. Thus the salutation is directed to one whose essential nature and character they cannot comprehend. “To the *paramahaṃsa*” means “to the supremely pure one.” To you I offer salutation.
-
-**Textual note:** In the transcript the phrase that describes the imperfect yogins' view, **अभ्रज्ञात्मस्वतन्त्रवस्तुदृष्ट्या**, is damaged. “Seeing the self as independent of Brahman” is its probable intended sense, consistent with the transmitted phrase's remainder and the immediate argument.
-
----
-
-**Verse 48 — The thousand-headed Lord**
-
-**Sanskrit mūla**
-
-> यं वै श्वसन्तमनु विश्वसृजः श्वसन्ति  
-> यं चेकितानमनु चित्तय उच्चकन्ति ।  
-> भूमण्डलं सर्षपायति यस्य मूर्ध्नि  
-> तस्मै नमो भगवतेऽस्तु सहस्रमूर्ध्ने ॥ ४८ ॥
-
-**Translation of the verse**
-
-The creators of the worlds breathe because he breathes; thoughts and acts of cognition arise because he knows. Upon his head the earthly sphere is like a mustard seed. May my salutation be to that Bhagavān, the thousand-headed Lord.
-
-**Vīrarāghava's commentary — complete translation**
-
-Thus, speaking of the greatness of his infinite qualities, he makes a salutation, beginning with “Whom.” The creators of the worlds, Brahmā and the others, breathe or live in dependence on you, who become manifest through your own resolve, expressed [in the transcription] as:
-
-> श्वसन्तं बहु स्याम्
-
-“Breathing … may I become many.” [The wording of this purported citation is uncertain; the phrase **बहु स्याम्**, “may I become many,” recalls the familiar Vedic creation formula.] The meaning is that the creators acquire their very existence in dependence on you and are brought into manifestation accordingly.
-
-The word *cekitāna* means “one who sees or knows everything.” Depending on you, the *cittayaḥ*, the activities or modifications of thought, expand or proceed. Thus knowledge itself is also dependent on you. On your head the entire earth-circle becomes like a mustard seed, that is, behaves like a mustard seed. The meaning is that you regard even the weight of the entire terrestrial globe as no more than a mustard seed. To that Lord, the thousand-headed Bhagavān, to you let there be my salutation: may you accept my bow. This is the meaning.
-
-**Textual note:** The opening quotation **श्वसन्तं बहु स्याम्** is preserved exactly as found in the supplied transcription, but is not identified as a securely established verbatim Vedic quotation. It may conflate the verse's **श्वसन्तम्** with the creation expression **बहु स्याम्**.
-
----
-
-**Source and textual apparatus**
-
-1. **Base commentary:** *Ananta Stotram Viraraghava Vyakhya.txt*, supplied by the reader, headed “श्रीमद्भागवते स्कन्धः ६, अध्यायः १६ (श्लोकाः ३३–४८) — वीरराघवव्याख्या”. All sixteen commentary passages in that transcript are translated above.
-2. **Sanskrit ślokas:** [Living Bliss Digital Library, Bhāgavata Purāṇa, Skandha 6, Chapter 16](https://library.livingbliss.org/puranas/bhagavata/6-16), derived from the GRETIL Sanskrit edition; cross-checked with [Eternal Raga](https://eternalraga.com/en/scriptures/puranas/bhagavata-purana/6/16) and [Sanskrit Documents, Citraketukṛtam Ananta Stotram](https://sanskritdocuments.org/doc_vishhnu/chitraketukRRitaManantastotram.pdf). The latter titles the actual hymn as verses 34–48.
-3. **Scriptural quotations in the supplied commentary:** Bhagavad-gītā 7.21–23 (partly abbreviated by the commentator), 16.17–19, 12.6–7, and 7.17; and the Upaniṣadic characterization **सत्यकामः सत्यसङ्कल्पः** (compare Chāndogya Upaniṣad 8.1.5).
-4. **Translational approach:** A continuous, complete rendering of each supplied passage without shortening its reasoning, objections, alternatives, and conclusions. Quoted Sanskrit is retained in Devanāgarī; uncertain readings are identified. Spelling, layout artifacts, the source's page-number headings, and obvious OCR noise are not presented as translated content unless they bear upon a textual difficulty.
 </details>
 </details>
