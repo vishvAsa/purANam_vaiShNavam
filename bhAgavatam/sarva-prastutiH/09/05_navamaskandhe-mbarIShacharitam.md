@@ -2789,4 +2789,234 @@ _________________
 इति श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां नवम स्कन्धे अम्बरीषचरितं नाम पञ्चमोऽध्यायः ॥5॥
 </details>
 </details>
+
+<details><summary>वीरराघवः (महासुदर्शन-स्तोत्रम्) (GPT 6 Sol.)</summary>
+
+**Mahāsudarśana Stotram**
+
+**Śrīmad Bhāgavata Mahāpurāṇa 9.5.3–13**
+
+**The Sanskrit verses with a complete English translation of the accompanying commentary of Śrī Vīrarāghavācārya (Bhāgavata-candra-candrikā)**
+
+**Scope.** Only verses 9.5.3–13 and Vīrarāghavācārya's commentary on those verses are included. Other commentators, surrounding verses, printed page numbers, and intrusive transcription marks have been excluded. The Devanagari verses are supplied in lightly normalized form; significant source readings are identified in the textual notes at the end. The English of the commentary follows its sequence of argument, including its alternative explanations and scriptural quotations.
+
+---
+
+**Verse 3**
+
+**Sanskrit (mūla)**
+
+> अम्बरीष उवाच ।  
+> त्वमग्निर्भगवान् सूर्यस्त्वं सोमो ज्योतिषां पतिः ।  
+> त्वमापस्त्वं क्षितिर्व्योम वायुर्मात्रेन्द्रियाणि च ॥ ३ ॥
+
+**Translation of the verse**
+
+Ambarīṣa said: You are fire; you are the glorious sun; you are the moon, lord of the heavenly lights. You are water, earth, space, and air; you are the subtle sense-objects and the sense-organs as well.
+
+**Vīrarāghavācārya’s commentary — complete translation**
+
+He now states the actual praise, beginning with “You are fire” and continuing through the verses preceding “Therefore you [are the protector of the world].” In order to propitiate Sudarśana, and also to suggest that this brāhmaṇa is not a proper object of the destructive energy of one whose radiance is the source of all radiance and whose nature encompasses all, the king praises him as the cause of every brilliance and as the self of all.
+
+One may object: The declarations **“ऐतदात्म्यमिदं सर्वम्”** (“All this has That as its self”) and **“सर्वं खल्विदं ब्रह्म”** (“All this indeed is Brahman”), from the Chāndogya Upaniṣad (6.8.7 and related passages), together with **“न तत्र सूर्यो भाति न चन्द्रतारकम्”** (“There the sun does not shine, nor the moon and stars”), from the Kaṭha Upaniṣad (cited here as 3.5.15), teach that *Brahman alone* is the self of all, the one who eclipses all other lights, the source of all lights, and the one who enables all lights to shine. Nowhere are these attributes taught of Sudarśana, who is governed by Brahman.
+
+Nevertheless, these statements can fittingly be applied to Sudarśana through the principle of the *Śārīraka* teaching **“शास्त्रदृष्ट्या तूपदेशो वामदेववत्”** (“But the teaching is [made] from the standpoint of scriptural insight, as in the case of Vāmadeva”; Brahma-sūtra, cited here as 1.1.31). Consider the declarations **“अहमेवासम्, अहमेव वर्तामि भविष्यामि च”** (“I alone existed; I alone exist, and I shall exist”) and **“तद्धैतत्पश्यन्नृषिर्वामदेवः प्रतिपेदे—अहं मनुरभवं सूर्यश्चाहं कक्षीवानृषिरस्मि विप्र”** (“Seeing this, the seer Vāmadeva realized: ‘I became Manu and the sun; I am the seer Kakṣīvat, O brāhmaṇa’”; Bṛhadāraṇyaka Upaniṣad 1.4.10, as cited in this source).
+
+In passages of that kind, Brahman is the substantive reality (*viśeṣya*) because the beings spoken of have Brahman as their self. According to the established principle concerning a qualifier and what it qualifies (*ākṛti-nyāya*), cognition, words, and similar expressions directed toward a qualifier extend as far as the qualified substantive. Accordingly, language of identity is used because realization extends to that substantive. In precisely this way, cognition and speech whose immediate object is Sudarśana, who is a mode or qualifier of Brahman, can extend to Brahman as their ultimate object. Therefore expressions of identity are possible. Alternatively, the divine person associated with Sudarśana is not distinct from the Supreme Self. On either explanation, it is not erroneous to praise Sudarśana by these attributes of being the self of all and the like.
+
+The meaning, then, is: “You yourself support and enable the lights beginning with fire, and you are their cause.” The moon, called Soma, who is lord of the lights—that is, the stars—is also none other than you. You likewise have as your nature water, earth, space, air, the subtle elements beginning with smell, and both groups of sense-organs [organs of knowledge and organs of action]. Since the phrase “You are fire” has already expressed your fiery nature, fire is not again grouped with water and the other elements in the latter part of the verse.
+
+**Verse 4**
+
+**Sanskrit (mūla)**
+
+> सुदर्शन नमस्तुभ्यं सहस्राराच्युतप्रिय ।  
+> सर्वास्त्रघातिन् विप्राय स्वस्ति भूया इडस्पते ॥ ४ ॥
+
+**Translation of the verse**
+
+O Sudarśana, obeisance to you! O thousand-spoked one, beloved of Acyuta, destroyer of every weapon! O lord of the earth, may you bring well-being to this brāhmaṇa.
+
+**Vīrarāghavācārya’s commentary — complete translation**
+
+“O Sudarśana!” and “O thousand-spoked one!” are addresses made by using names peculiar to him. “O beloved of Acyuta!” What devotees desire is precisely what Acyuta desires, and what Acyuta desires is likewise dear to you. Therefore protecting the life of the brāhmaṇa, which is what I desire, must also be what you desire. “Be gracious!”—this is the purport of the address “O beloved of Acyuta.”
+
+“O destroyer of all weapons!” The implication is “not a destroyer of those who have sought refuge.” “O Iḍaspati!” means “O lord of the earth!” and “O protector of the world!” Since you protect the world, it is appropriate for you to protect a brāhmaṇa who has sought refuge. “May there be well-being for the brāhmaṇa” means “Become an embodiment of auspiciousness toward him; be gracious.”
+
+**Verse 5**
+
+**Sanskrit (mūla; source reading)**
+
+> त्वं धर्मस्त्वं धृतिः सत्यं त्वं यज्ञोऽखिलयज्ञभुक् ।  
+> त्वं लोकपालः सर्वात्मा त्वं तेजः पौरुषं परम् ॥ ५ ॥
+
+**Translation of the verse**
+
+You are dharma; you are steadfastness and truth. You are sacrifice, and you are the enjoyer of every sacrifice. You are the protector of the worlds, the self of all; you are the supreme power belonging to the Supreme Person.
+
+**Vīrarāghavācārya’s commentary — complete translation**
+
+Furthermore, in order to indicate that the protection of a brāhmaṇa who has sought refuge is appropriate for you, since you preserve all dharma, the king praises you as the very essence of dharma and the other things, saying, “You are dharma.” *Dhṛti* means courage or steadfastness; you are that enduring steadfastness itself. You are sacrifice: you are the one who makes sacrifices possible and also the one who is worshipped through sacrifice.
+
+“O self of all!” The *pauruṣa* brilliance is the energy belonging to the Supreme Person. The meaning is that you yourself are the power belonging to the Supreme Person—namely, the power consisting in his resolve to destroy his enemies, a resolve also designated by the word “seeing” (*īkṣaṇa*).
+
+Thus an authoritative poet has said in the *Sudarśana-śataka* (verse 76):
+
+> वाणी पौराणिकीयं प्रथयति महितं प्रेक्षणं कैटभारे ।  
+> शक्तिर्यस्येषुदंष्ट्रानखपरशुमुखव्यापिनी तद्विभूषाम् ॥
+
+“The ancient scriptural utterance makes known the exalted glance or resolve of the foe of Kaiṭabha; its power extends into his arrow, tusk, claw, axe, and other weapons—his adornment.” [The source cites only this portion of the verse.]
+
+**Verse 6**
+
+**Sanskrit (mūla)**
+
+> नमः सुनाभाखिलधर्मसेतवे  
+> ह्यधर्मशीलासुरधूमकेतवे ।  
+> त्रैलोक्यगोपाय विशुद्धवर्चसे  
+> मनोजवायाद्भुतकर्मणे गृणे ॥ ६ ॥
+
+**Translation of the verse**
+
+O Sunābha, whose nave is beautiful, I utter obeisance to you: you who are the safeguard of all dharma, a blazing comet of destruction to demons given to unrighteousness, protector of the three worlds, possessed of pure splendour, swift as thought, and performer of wondrous deeds.
+
+**Vīrarāghavācārya’s commentary — complete translation**
+
+“O Sunābha!” means “O you whose nave is beautiful!” To you, who are such, I offer only obeisance, for I am not capable of praising you. Thus the intention is: I can merely bow before you.
+
+What sort of being are you? You are the *setu*, the boundary or safeguard, of all dharmas: the one who preserves their proper limits. You are a *dhūmaketu* to the demons whose conduct is unrighteous—that is, the cause of their calamity, like a destructive comet or fire. You are the protector of the three worlds. Your splendour is pure. You possess a speed like that of the mind. Your deeds are wonderful.
+
+**Verse 7**
+
+**Sanskrit (mūla)**
+
+> त्वत्तेजसा धर्ममयेन संहृतं  
+> तमः प्रकाशश्च दृशो महात्मनाम् ।  
+> दुरत्ययस्ते महिमा गिरां पते  
+> त्वद्रूपमेतत्सदसत्परावरम् ॥ ७ ॥
+
+**Translation of the verse**
+
+By your dharma-filled radiance, the darkness obscuring the vision of great souls is dispersed, and light is made manifest. O lord of speech, your greatness cannot be surpassed. This entire universe—the existent and the non-existent, the higher and the lower—is your form.
+
+**Vīrarāghavācārya’s commentary — complete translation**
+
+Expounding the extraordinary nature of Sudarśana's splendour, the king praises him with “By your radiance.” Since it sustains dharma and abounds in dharma, your splendour is described as “consisting of dharma.” By that splendour, the darkness—that is, ignorance—which covers the sight or knowledge of great souls, meaning the virtuous, has been destroyed or driven away.
+
+The light, too—such as the radiance of the sun and the other luminaries—is your form, because it is formed or made visible through you alone. Likewise this world, consisting of the higher and lower and of conscious and non-conscious realities (*cit* and *acit*), is your form: it has you as its indwelling body-possessor, or is a body belonging to you. O lord of speech! The majesty of one such as you cannot be overcome.
+
+Alternatively, the statement means that the darkness covering the vision of the great souls has been removed by your brilliance, and that the light or widening of their vision has also been brought about; the words “has been brought about” are to be understood. The world consisting of what is called *sat* and *asat* is likewise a body belonging to you. Such is the meaning.
+
+**Verse 8**
+
+**Sanskrit (mūla; source reading lightly repaired)**
+
+> यदा विसृष्टस्त्वमनञ्जनेन वै  
+> बलं प्रविश्योर्जितदैत्यदानवम् ।  
+> बाहूदरोर्वङ्घ्रिशिरोधराणि  
+> वृक्णन्नजस्रं प्रधने विराजसे ॥ ८ ॥
+
+**Translation of the verse**
+
+Whenever you are dispatched by the One who is free from every taint, you enter an army of mighty Daityas and Dānavas. Continually cutting through their arms, bellies, thighs, feet, and necks in battle, you shine resplendently.
+
+**Vīrarāghavācārya’s commentary — complete translation**
+
+The king praises Sudarśana by showing how his greatness is insurmountable, with the verse beginning “Whenever.” Here “whenever” has the force of “when indeed.” When you are dispatched—that is, commanded—by the Supreme Person, who is *anañjana*, unstained, being free from the stain of ignorance, you enter that army in which the Daityas and Dānavas have become mighty and have acquired great strength. Continuously cutting or severing their arms and other limbs, you shine especially brilliantly in the battle.
+
+**Verse 9**
+
+**Sanskrit (mūla)**
+
+> स त्वं जगत्त्राण खलप्रहाणये  
+> निरूपितः सर्वसहो गदाभृता ।  
+> विप्रस्य चास्मत्कुलदैवहेतवे  
+> विधेहि भद्रं तदनुग्रहो हि नः ॥ ९ ॥
+
+**Translation of the verse**
+
+Therefore, O protector of the world, you have been appointed by the wielder of the mace to destroy the wicked; you bear all things patiently. For the sake of good fortune for our family, confer welfare upon this brāhmaṇa. That, indeed, will be your grace toward us.
+
+**Vīrarāghavācārya’s commentary — complete translation**
+
+You, whose greatness is thus insurmountable, have been appointed or commissioned by the Lord, the wielder of the mace, for the twin purposes of protecting the virtuous people of the world and destroying evildoers. “O you who bear all!” means “O you who patiently bear every sort of offence committed by those who have sought refuge!”
+
+“For the sake of the good fortune of our family” means “for the cause of our family's prosperity.” For otherwise, through injury to a brāhmaṇa, our family would be destroyed—such is the intention. “Do good to this brāhmaṇa” means “Grant him auspiciousness in the form of the preservation of his life.” That very granting of welfare to the brāhmaṇa will be a great favour done by you to us, that is, a great act of grace toward our family.
+
+**Verse 10**
+
+**Sanskrit (mūla)**
+
+> यद्यस्ति दत्तमिष्टं वा स्वधर्मो वा स्वनुष्ठितः ।  
+> कुलं नो विप्रदैवं चेद्द्विजो भवतु विज्वरः ॥ १० ॥
+
+**Translation of the verse**
+
+If we have given gifts, performed sacrifices, or properly fulfilled our own dharma, and if our family truly regards brāhmaṇas as its divinity, then let this twice-born man be free from suffering and fever.
+
+**Vīrarāghavācārya’s commentary — complete translation**
+
+With the two verses beginning “If there is,” the king asks for the brāhmaṇa's protection by offering all his meritorious acts. “Given” means gifts or charity. This stands also for acts prescribed by *smṛti*. “Sacrificed” means sacrificial worship and similar acts. This stands for acts prescribed by the *śruti*. “One's own dharma, properly performed” means the duties appropriate to one's own *varṇa* and *āśrama*.
+
+If any of these things exist for us, or if our family is one for which brāhmaṇas themselves are the divinity, then let the twice-born man be free from fever or distress. The purport is: May the blessed Lord Sudarśana, pleased by our gifts and other good deeds, make this brāhmaṇa free from suffering.
+
+**Verse 11**
+
+**Sanskrit (mūla)**
+
+> यदि नो भगवान्प्रीत एकः सर्वगुणाश्रयः ।  
+> सर्वभूतात्मभावेन द्विजो भवतु विज्वरः ॥ ११ ॥
+
+**Translation of the verse**
+
+If the blessed Lord, the One without equal or superior and the abode of all excellent qualities, has been pleased with us through our recognition of him as the self of every being, then let the twice-born man be freed from suffering and fever.
+
+**Vīrarāghavācārya’s commentary — complete translation**
+
+“The One” means the one who has neither equal nor superior. He is the abode of all auspicious qualities. If the blessed Lord has been pleased with us through *sarva-bhūtātma-bhāva*, that is, through meditation upon Brahman as the self of all beings, then let the twice-born man be released from fever or distress.
+
+**Verse 12**
+
+**Sanskrit (mūla)**
+
+> श्रीशुक उवाच ।  
+> इति संस्तुवतो राज्ञो विष्णुचक्रं सुदर्शनम् ।  
+> अशाम्यत्सर्वतो विप्रं प्रदहद्राजयाच्ञया ॥ १२ ॥
+
+**Translation of the verse**
+
+Śrī Śuka said: As the king praised him in this way, the disc of Viṣṇu called Sudarśana, which had been burning the brāhmaṇa on every side, became pacified at the king's request.
+
+**Vīrarāghavācārya’s commentary — complete translation**
+
+As King Ambarīṣa was thus offering fitting praise, that disc of Viṣṇu which bears the name Sudarśana became completely tranquil on every side. At the request of King Ambarīṣa, it let go of—released—the brāhmaṇa Durvāsā.
+
+**Verse 13**
+
+**Sanskrit (mūla)**
+
+> स मुक्तोऽस्त्राग्नितापेन दुर्वासाः स्वस्तिमांस्ततः ।  
+> प्रशशंस तमुर्वीशं युञ्जानः परमाशिषः ॥ १३ ॥
+
+**Translation of the verse**
+
+Then Durvāsā, freed from the burning heat of the weapon's fire, attained well-being. Bestowing the highest blessings upon the king, he praised that lord of the earth.
+
+**Vīrarāghavācārya’s commentary — complete translation**
+
+Freed from the heat of the weapon's fire—that is, the fire of Sudarśana—Durvāsā became well and free from distress. Bestowing, or uttering, the highest blessings, he praised King Ambarīṣa, that lord of the earth.
+
+---
+
+**Textual notes**
+
+1. **Verse 5:** The GitHub transcript and Vīrarāghavācārya's explanation read **धृतिः** (*dhṛti*, steadfastness), which is preserved here. Some widely circulated recensions instead read **ऋतं** (*ṛtam*, cosmic order or rightness). Substituting that familiar reading would obscure why Vīrarāghava explains *dhṛti* as courage or firmness.
+2. **Verse 8:** The source's line is transcribed as **बलं प्रविश्योर्जितदैत्यदानवम्**; its commentary specifically explains entering an army containing powerful Daityas and Dānavas, so that reading is retained. Other editions read **बलं प्रविष्टोऽजित दैत्यदानवम्**. The transcript's damaged compounds for the bodily parts and for “cutting” have been restored as **बाहूदरोर्वङ्घ्रिशिरोधराणि वृक्णन्** with reference to the context; editions also have **वृश्चन्**.
+3. **Verses 3–13:** Obvious character errors and missing word boundaries in the scan/transcript have been repaired where the verse and commentary make the reading clear—for example, **ज्योतिषां पतिः** (3), **अखिलयज्ञभुक्** (5), **खलप्रहाणये** (9), and **अस्त्राग्नितापेन** (13). The commentary has been translated without its distracting critical-apparatus footnote sigla, which concern witness variants rather than exposition.
+4. **Quotations in the commentary:** The Devanagari wording of its scriptural and poetic quotations is given with the English translation. Where the transcript prints only part of a quoted verse, no missing portion has been silently supplied. Reference numbering is reproduced as cited by this source, even where numbering differs among editions.
+
+**Primary source:** *Śrīmad Bhāgavata*, Ninth Skandha, chapter 5, verses 3–13, with the *Bhāgavata-candra-candrikā* of Śrī Vīrarāghavācārya, in the supplied GitHub transcription: https://github.com/vishvAsa/purANam_vaiShNavam/blob/content/bhAgavatam/vIrarAghava-vijayadhvaja-rAdhAkRShNAH/09.md
+
+**Translation note:** This is a fresh, close English rendering of Vīrarāghavācārya's Sanskrit, not a translation of Śrīdhara Svāmin, Vijayadhvaja Tīrtha, or another commentator.
+</details>
 </details>
