@@ -1208,3 +1208,1497 @@ SRI HAYAGRIVA SAHASRANAMA STHOTHRAM
 ॥ इति श्रीहयक्3रीवसहस्रनाम स्तोत्रम् सम्पूर्णम्॥  
 
 Turanga Vadhana ParabrahmaNE nama: Daasan, Oppiliappan Koil VaradAchAri SadagOpan “Poundarikapuram Sri Hayagrivan with Andal and Thirukkudanthai Desikan”
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Śrī Lakṣmī-Hayagrīva Sahasranāma Stotram**
+
+**Complete English translation with Devanagari mūla and nyāsa instructions**
+
+**Text:** The 24-page Sanskrit edition prepared by Sunder Kidāmbi, reproduced in the uploaded PDF. Sanskrit characters obscured by the PDF's embedded font have been checked against the independent Sanskrit Documents reading of the same work. The uploaded edition numbers the opening verses 1–25, meditation verses 26–27, and the subsequent stotra continuously from 28 through 231. The main stotra is also separately numbered 1–204 below for convenient reference. Differences or uncertain readings are not to be silently treated as definitive.
+
+**Translation policy:** Each original verse is followed immediately by a close English translation. Mantra syllables are retained rather than assigned invented meanings. The text's traditional accounts of benefits are translated as claims made by the hymn, not offered as independent guarantees. There is no commentary in the Sanskrit source, so none has been added.
+
+**Invocation**
+
+श्रीः। श्रीमते रामानुजाय नमः। श्रीमते निगमान्तमहादेशिकाय नमः।
+
+*Translation:* Śrī. Reverence to Śrī Rāmānuja. Reverence to the great teacher Nigamānta Mahādeśika.
+
+शुक्लाम्बरधरं विष्णुं शशिवर्णं चतुर्भुजं ।
+प्रसन्नवदनं ध्यायेत्सर्वविघ्नोपशान्तये ॥
+
+*Translation:* One should meditate on Viṣṇu, clothed in white, moon-bright, four-armed and gracious-faced, for the pacification of every obstacle.
+
+यस्य द्विरदवक्राद्याः पारिषद्याः परश्शतं ।
+विघ्नं निघ्नन्ति सततं विष्वक्सेनं तमाश्रये ॥
+
+*Translation:* I take refuge in Viṣvaksena, whose hundreds of attendants, headed by the elephant-faced one, continually destroy obstacles.
+
+**Opening dialogue: Kāśyapa and Brahmā (1–25)**
+
+**1**
+तात मे श्रीहयग्रीवनाम्नां साहस्रमुत्तमम् ।
+अध्येतुं जायते काङ्क्षा तत्प्रसीद मयि प्रभो ॥ १ ॥
+
+*Translation:* Kāśyapa said: “Father, I long to study the excellent thousand names of Śrī Hayagrīva. Be gracious to me, my lord.”
+
+**2**
+इतिपृष्टस्ततोवाच ब्रह्मा लोकपितामहः ।
+श्रेयसामपि च श्रेयः काश्यपेह विशांपते ॥ २ ॥
+
+*Translation:* Thus questioned, Brahmā, the grandsire of the worlds, said: “O Kāśyapa, this is the highest good even among all things that bring welfare.”
+
+**3**
+अमत्या विहितं पापं मूलतो हि विनश्यति ।
+रहस्यानां रहस्यं च पावनानां च पावनम् ॥ ३ ॥
+
+*Translation:* Wrongdoing committed unintentionally is destroyed from its root by it. It is the secret of secrets and the purifier of all purifying things.
+
+**4**
+प्रायश्चित्ते कृते तस्य कर्ता न निरयी भवेत् ।
+कामतस्तु कृते पापे प्रायश्चित्तशतेन च ॥ ४ ॥
+
+*Translation:* When expiation has been performed, the wrongdoer does not go to hell; but for a sin deliberately committed, even hundreds of expiations—
+
+**5**
+तन्न नश्यति तत्कर्ता व्यवहार्यस्तु जायते ।
+एवं दुरपनोदानां बुद्धिपूर्वमहांहसाम् ॥ ५ ॥
+
+*Translation:* —do not entirely destroy that sin, though its perpetrator may again become fit for social dealings. For great sins knowingly committed, which are so difficult to remove—
+
+**6**
+आवर्जनकराणामप्यन्ते निष्कृतिरीरिता ।
+प्रणम्य मानवतया मन्त्ररत्नानुकीर्तनम् ॥ ६ ॥
+
+*Translation:* —and which bring about repeated wrongdoing, a final means of expiation has nevertheless been proclaimed: humbly bowing and repeating the jewel-like mantra—
+
+**7**
+हंसनामसहस्रस्य पठनं शिरसान्वहम् ।
+प्रणम्य भगवद्भक्तपादोदकनिषेवणम् ॥ ७ ॥
+
+*Translation:* —daily and reverently reciting the thousand names of Haṃsa, and bowing to devotees of the Lord and respectfully receiving the water that has washed their feet.
+
+**8**
+तदेतत्त्रितयं सर्वपापसङ्घातनाशनम् ।
+इतीदं परमं गुह्यं हंसो हयशिरा हरिः ॥ ८ ॥
+
+*Translation:* These three practices are said to destroy the entire accumulation of sins. This supreme secret was revealed by Hari, the horse-headed Lord, who is Haṃsa.
+
+**9**
+वेदोपदेशसमये मां निबोध्योपदिष्टवान् ।
+अनेन मन्त्ररत्नेन महाश्वशिरसो हरेः ॥ ९ ॥
+
+*Translation:* When instructing me in the Vedas, he taught me this, making me understand it: through this jewel of a mantra of Hari, the great horse-headed Lord—
+
+**10**
+सहस्रनामभिस्तुल्या निष्कृतिर्नेतरांहसाम् ।
+अनन्यभगवद्भक्तपादोदकनिषेवणम् ॥ १० ॥
+
+*Translation:* —there is a remedy for sins which no other expiation equals: the thousand names and service involving the foot-water of devotees exclusively devoted to the Lord.
+
+**11**
+एतद्द्वयोपदेशाङ्गमादौ स्वीकार्यमिष्यते ।
+इत्युक्त्वाऽनन्तगरुडविष्वक्सेनपदोदकम् ॥ ११ ॥
+
+*Translation:* The reception of the latter is prescribed as a preliminary to teaching these two practices. Having said this, he gave me the foot-water of Ananta, Garuḍa and Viṣvaksena—
+
+**12**
+आदौ मां प्राशयन्नन्ते परिशोध्यैकृतांहसि ।
+आत्मनो नामसाहस्रं सर्षिच्छन्दोऽधिदैवतम् ॥ १२ ॥
+
+*Translation:* —first making me drink it and purifying the sin I had committed. He then taught me his own thousand names, together with its seer, metre and presiding deity—
+
+**13**
+सन्यासमुद्रिकाभेदं मह्यं साङ्गमुपादिशत् ।
+यथावत्तदिदं वत्स दद्यां ते शृणु तत्त्वतः ॥ १३ ॥
+
+*Translation:* —and the several prescribed gestures and ancillary elements. My child, I shall now impart it to you exactly as received; hear it in its true form.
+
+**14**
+यत्प्राप्यात्यन्तिकी वृत्त्या निवृत्त्या मोक्षमेष्यति ।
+हयास्यनामसाहस्रस्तोत्रराजस्य वैभवम् ॥ १४ ॥
+
+*Translation:* By obtaining this royal hymn of the thousand names of the horse-faced Lord and its excellence, one may attain liberation through final cessation of worldly bondage.
+
+**15**
+ऋषिः श्रीमान् हयग्रीवो विद्यामूर्तिः स्वयं हरिः ।
+देवता च स एवास्य छन्दोऽनुष्टुबिति श्रुतम् ॥ १५ ॥
+
+*Translation:* Its seer is glorious Hayagrīva, Hari himself, the embodiment of knowledge. He himself is also its deity; its metre is said to be Anuṣṭubh.
+
+**16**
+हंसो हंसोऽहमित्येते बीजं शक्तिस्तु कीलकम् ।
+हंसीं हंसोऽहमित्येते प्राग्जप्या मनवस्त्रयः ॥ १६ ॥
+
+*Translation:* The syllables and formulas “haṃsa,” “haṃsa,” and “haṃso'ham” are designated as seed, power and key. The three mantras, including “haṃsīm” and “haṃso'ham,” are to be recited first.
+
+**17**
+एकैकस्य दशावृत्तिरिति सङ्ख्या विधीयते ।
+प्रणवत्रयमस्त्रं स्यात्कवचं श्रीः श्रियो भवेत् ॥ १७ ॥
+
+*Translation:* Ten repetitions of each are prescribed. Three utterances of praṇava serve as the weapon formula; “Śrīḥ Śriyaḥ” is the protective formula.
+
+**18**
+श्रीविभूषण इत्येतद्धृदयं परिकीर्तितम् ।
+परोरजाः परं ब्रह्मेत्यपि योनिरुदाहृता ॥ १८ ॥
+
+*Translation:* “Śrīvibhūṣaṇa” is declared to be the heart formula, and “Parorajās Paraṃ Brahma” is said to be the source formula.
+
+**19**
+विद्यामूर्तिरिति ध्यानं विश्वात्मेति च गद्यते ।
+विश्वमङ्गलनाम्नोऽस्य विनियोगो यथारुचि ॥ १९ ॥
+
+*Translation:* “Vidyāmūrti,” the embodiment of knowledge, and “Viśvātmā,” the self of the universe, express the meditation; the application of these universally auspicious names is according to one's purpose.
+
+**20**
+भ्रूनेत्रश्रोत्रनासाहन्वोष्ठतालूरदे क्रमात् ।
+षोडशस्वरविन्यासो दक्षिणारम्भमिष्यते ॥ २० ॥
+
+*Translation:* The sixteen vowels are assigned successively to the brows, eyes, ears, nostrils, jaws, lips, palate and associated parts, beginning on the right.
+
+**21**
+जिह्वातलेऽपि तन्मूले स्वरावन्त्यौ च विन्यसेत् ।
+तदा तालुद्वयन्याससखायोस्तु परित्यजेत् ॥ २१ ॥
+
+*Translation:* The last two vowels are assigned to the surface and root of the tongue. In that method the additional paired palatal placements are omitted.
+
+**22**
+अयं हि विद्याकामानामाद्यस्त्वन्यफलैषिणाम् ।
+दोःपत्सक्थ्यङ्गुलीशीर्षे वर्गान्कचटतान्न्यसेत् ॥ २२ ॥
+
+*Translation:* This is the first method for those seeking knowledge; for those seeking other fruits, one should place the groups of letters beginning with ka, ca, ṭa and ta on the arms, legs and their successive parts.
+
+**23**
+पार्श्वयोस्तु पफौ पृष्ठोदरयोस्तु बभौ न्यसेत् ।
+मकारं हृदये न्यस्य जीवे वा पञ्चविंशके ॥ २३ ॥
+
+*Translation:* Place pa and pha on the two sides, ba and bha on the back and abdomen, and ma upon the heart or living self.
+
+**24**
+नाभिपायूदरे गुह्ये यरलवान्विनिक्षिपेत् ।
+शषौ कुण्डलयोः शीर्षं हारे च कटिसूत्रके ॥ २४ ॥
+
+*Translation:* Set ya, ra, la and va at the navel, anus, abdomen and private region; assign śa and ṣa to the ear ornaments or corresponding hands, and the subsequent letters to the head, necklace and girdle, as prescribed.
+
+**25**
+सहौ हृदब्जे हर्दे च लमापादशिखे न्यसेत् ।
+क्षं च शीर्षादिपादान्तं मातृकान्यास एष तु ॥ २५ ॥
+
+*Translation:* Place sa and ha at the heart-lotus and inward heart, and la and kṣa in the specified positions from head to foot. This is the mātṛkā-nyāsa, assignment of the letters of the alphabet. [The compact instruction differs slightly in placement wording across readings; the explicit operational sequence below follows the prose nyāsa in the uploaded edition.]
+
+**Mantra identification and nyāsa directions**
+
+**Ṛṣyādi-viniyoga (identification of the mantra)**
+
+अस्य श्रीहयग्रीवसहस्रनामस्तोत्रमहामन्त्रस्य श्रीहयग्रीव ऋषिः । अनुष्टुप् छन्दः । श्रीहयग्रीवः परमात्मा देवता । हंस इति बीजम् । हंसोऽहमिति शक्तिः । हंसां हंसीमिति कीलकम् । ॐ ॐ ओमित्यस्त्रम् । श्रीः श्रियः इति कवचम् । श्रीविभूषण इति हृदयम् । परोरजाः परं ब्रह्मेति योनिः । विद्यामूर्तिर्विश्वात्मा इति ध्यानम् ॥
+
+*Translation:* For the great mantra constituting the thousand-name hymn of Śrī Hayagrīva, the seer is Śrī Hayagrīva; the metre, Anuṣṭubh; the presiding deity, Supreme Self Śrī Hayagrīva; “haṃsa” the seed, “haṃso'ham” the power, “haṃsāṃ haṃsīm” the key, three oṃ's the weapon; “Śrīḥ Śriyaḥ” the armour; “Śrīvibhūṣaṇa” the heart, “Parorajās Paraṃ Brahma” the source; and “Vidyāmūrti Viśvātmā” the meditation.
+
+**Kara-nyāsa (placement on the hands)**
+
+Touch the named parts of **both hands** while reciting each full formula. The thumb, index, middle, ring and little fingers correspond respectively to *aṅguṣṭha, tarjanī, madhyamā, anāmikā,* and *kaniṣṭhikā*. For the final formula, touch the palms and then the backs of the hands. The wording specifies **which fingers are touched**, not a compulsory finger to use as the touching implement; in ordinary practice the tip of the right hand's fingers can be used. Specific lineage instruction takes precedence.
+
+1. **Thumbs:** हंसामङ्गुष्ठाभ्यां नमः — *haṃsām aṅguṣṭhābhyāṃ namaḥ*. Reverence to the two thumbs.
+2. **Index fingers:** हंसीं तर्जनीभ्यां नमः — *haṃsīṃ tarjanībhyāṃ namaḥ*. Reverence to the two index fingers.
+3. **Middle fingers:** हंसूं मध्यमाभ्यां नमः — *haṃsūṃ madhyamābhyāṃ namaḥ*. Reverence to the two middle fingers.
+4. **Ring fingers:** हंसों अनामिकाभ्यां नमः — *haṃsoṃ anāmikābhyāṃ namaḥ*. Reverence to the two ring fingers.
+5. **Little fingers:** हंसौं कनिष्ठिकाभ्यां नमः — *haṃsauṃ kaniṣṭhikābhyāṃ namaḥ*. Reverence to the two little fingers.
+6. **Palms and backs of hands:** हंसः करतलकरपृष्ठाभ्यां नमः — *haṃsaḥ karatala-karapṛṣṭhābhyāṃ namaḥ*. Reverence to the palms and backs of the hands.
+
+**Hṛdayādi / aṅga-nyāsa (placement on the body)**
+
+Recite the Sanskrit phrases as printed, touching the part indicated. As a **practical explanatory convention** (not an extra specification found in this PDF), the right hand may be used to touch the chest, crown, topknot region, shoulders, eyes and surrounding directions; there is no prescribed universal finger combination stated in this passage. For **kavaca**, place the palms on the opposite upper arms or shoulders as a protective gesture; for **astra**, one may gesture outward or snap the fingers if that is one's inherited tradition.
+
+1. **Heart / chest:** हंसां ज्ञानाय हृदयाय नमः — *haṃsāṃ jñānāya hṛdayāya namaḥ*. Reverence at the heart, for knowledge.
+2. **Head / crown:** हंसीं ऐश्वर्याय शिरसे स्वाहा — *haṃsīṃ aiśvaryāya śirase svāhā*. Oblation at the head, for lordship.
+3. **Śikhā / rear crown (topknot area):** हंसूं शक्त्यै शिखायै वषट् — *haṃsūṃ śaktyai śikhāyai vaṣaṭ*. For power.
+4. **Kavaca / protective enclosure:** हंसों बलाय कवचाय हुं — *haṃsoṃ balāya kavacāya huṃ*. For strength and protective armour.
+5. **Both eyes:** हंसौं तेजसे नेत्राभ्यां वौषट् — *haṃsauṃ tejase netrābhyāṃ vauṣaṭ*. For radiance.
+6. **Astra / outward gesture:** हंसः वीर्यायास्त्राय फट् — *haṃsaḥ vīryāyāstrāya phaṭ*. For vigour and the protective weapon. Conclude ॐ इति दिग्बन्धः — *oṃ iti digbandhaḥ*, sealing the directions.
+
+**Mātṛkā-nyāsa: Sanskrit text and placement guide**
+
+अथ मातृकान्यासः ।
+ॐ अम् आम् भ्रुवोः । इम् ईम् नेत्रयोः । उम् ऊम् श्रोत्रयोः । ऋम् ॠम् नासिकयोः । लृम् लॄम् कपोलयोः । एम् ऐम् ओष्ठयोः । ओम् औम् दन्तपङ्क्त्योः । अम् जिह्वातले । अः जिह्वामूले ।
+कवर्गं दक्षिणे बाहूमूले कूर्परे मणिबन्धे करतले हस्ताग्रे ।
+चवर्गं वामे बाहूमूले कूर्परे मणिबन्धे करतले हस्ताग्रे ।
+टवर्गं दक्षिणे पादमूले जानुनि पादपार्ष्णौ पादतले पादाग्रे ।
+तवर्गं वामे पादमूले जानुनि पादपार्ष्णौ पादतले पादाग्रे ।
+पफौ पार्श्वयोः । बभौ पृष्ठोदरयोः । मं हृदि ।
+यं रं लं वं नाभौ पायौ उदरे गुह्ये । शषौ हस्तयोः । सहौ शीर्षे कट्याम् । लक्षौ हृदब्जे हार्दे इति मातृकान्यासः ॥
+
+*Translation and directions:* Assign the Sanskrit alphabet to the body by recitation and touch. Use a comfortable hand, conventionally the right. For paired parts, begin with the right unless taught differently. The placement of letters on private parts is symbolic; touching clothing or gesturing toward the corresponding region is an unobtrusive alternative. This is an explanation of the Sanskrit sequence, not a claim that the PDF fixes an exact touching-finger technique.
+
+- **Brows:** अं आं (*aṃ, āṃ*); **eyes:** इं ईं (*iṃ, īṃ*); **ears:** उं ऊं (*uṃ, ūṃ*); **nostrils:** ऋं ॠं (*ṛṃ, ṝṃ*); **cheeks:** ऌं ॡं (*ḷṃ, ḹṃ*); **lips:** एं ऐं (*eṃ, aiṃ*); **upper and lower rows of teeth:** ओं औं (*oṃ, auṃ*); **upper tongue/surface:** अं (*aṃ*); **base of tongue:** अः (*aḥ*).
+- **Right arm:** कं खं गं घं ङं (*kaṃ–ṅaṃ*) at upper-arm root / shoulder, elbow, wrist, palm and fingertips respectively.
+- **Left arm:** चं छं जं झं ञं (*caṃ–ñaṃ*) at the same five sites respectively.
+- **Right leg:** टं ठं डं ढं णं (*ṭaṃ–ṇaṃ*) at leg root/hip, knee, heel, sole and toes respectively.
+- **Left leg:** तं थं दं धं नं (*taṃ–naṃ*) at leg root/hip, knee, heel, sole and toes respectively.
+- **Sides:** पं (*paṃ*) right side, फं (*phaṃ*) left side; **back:** बं (*baṃ*); **abdomen:** भं (*bhaṃ*); **heart:** मं (*maṃ*).
+- **Navel:** यं (*yaṃ*); **anal region:** रं (*raṃ*); **abdomen:** लं (*laṃ*); **private region:** वं (*vaṃ*).
+- **Hands:** शं षं (*śaṃ, ṣaṃ*), one for each hand; **head:** सं (*saṃ*); **waist:** हं (*haṃ*); **heart-lotus and inner heart:** ळं / लं and क्षं (*ḷaṃ / laṃ* and *kṣaṃ*), following the variant at this point in the recitation. The source prints लक्षौ (*lakṣau*), corresponding to two final letters. A school-specific procedure should resolve their exact separation.
+
+**Dhyāna (meditation), source verses 26–27**
+
+**26 — Meditation verse 1**
+विद्यामूर्तिमखण्डचन्द्रवलयश्वेतारविन्दस्थितं
+हृद्याभं स्फटिकाद्रिनिर्मलतनुं विद्योतमानं श्रिया ।
+वामाङ्कस्थितवल्लभां प्रति सदा व्याख्यान्तमाम्नायवा-
+गर्थानादिमपूरुषं हयमुखं ध्यायामि हंसात्मकम् ॥
+
+*Translation:* I meditate on the primordial, horse-faced Supreme Person, whose nature is Haṃsa: knowledge embodied, seated upon a white lotus within the disc of the full moon, pleasingly radiant, his body pure as a mountain of crystal and shining with splendour, ever explaining the meaning of the Vedic words to his beloved seated on his left thigh.
+
+**27 — Meditation verse 2**
+विश्वात्मा विशदप्रभाप्रतिलसद्वाग्देवतामण्डलो
+देवो दक्षिणपाणियुग्मविलसद्बोधाङ्कचक्रायुधः ।
+वामोदग्रकरे दरं तदितरेणाश्लिष्य दोष्णा रमां
+हस्ताग्रे धृतपुस्तकः स दयतां हंसो हिरण्यच्छदः ॥
+
+*Translation:* May Haṃsa, the golden-winged Lord, show compassion: he is the soul of the world, surrounded by a luminous company of goddesses of speech; his two right hands display the gesture of knowledge and the discus, while a raised left hand bears the conch and another left arm embraces Lakṣmī, with a book held at his fingertips.
+
+---
+
+**Śrī Lakṣmī-Hayagrīva Sahasranāma Stotram**
+
+*The following is the original hymn proper. The source PDF continues its numbering at 28, while the internal hymn counts from 1 to 204. Both numbers are recorded.*
+**28 — Stotra 1**
+ॐ श्रीं हंसो हमै मों क्लीं श्रीः श्रियः श्रीविभूषणः ।
+परोरजाः परं ब्रह्म भूर्भुवः सुवरादिमः ॥
+
+*Translation:* Oṃ, śrīṃ, haṃso, hamai, moṃ, klīṃ: he is Śrī, the Lord of Śrī, adorned by Śrī; beyond the realm of passion, the supreme Brahman, the primordial ground of earth, midspace and heaven.
+
+**29 — Stotra 2**
+भास्वान्भगश्च भगवान्स्वस्तिस्वाहा नमः स्वधा ।
+श्रौषड्वौषढलं हुं फट् हुं ह्रीं क्रों ह्लौं यथा तथा ॥
+
+*Translation:* He is the shining one, splendour, the Blessed Lord, auspiciousness, the sacrificial invocations svāhā, namaḥ and svadhā; he is also the ritual utterances śrauṣaṭ, vauṣaṭ, alam, huṃ, phaṭ, hrīṃ, kroṃ and hlauṃ, and all their applications.
+
+**30 — Stotra 3**
+कर्कग्रीवः कलानाथः कामदः करुणाकरः ।
+कमलाध्युषितोत्सङ्गः क्षये कालीवशानुगः ॥
+
+*Translation:* He whose neck is that of a horse, lord of the arts, granter of desires, mine of compassion, whose lap is occupied by Lakṣmī, and who at dissolution brings time under his sway.
+
+**31 — Stotra 4**
+निषच्छोपनिषच्चाथ नीचैरुच्चैः समं सह ।
+शश्वद्युगपदाह्वाय शनैरेको बहुध्रुवः ॥
+
+*Translation:* He is the sacred seated teaching and the Upaniṣad, the low and high tones, simultaneity and togetherness; eternally invoked, both gentle and immediate, one yet manifold and unchanging.
+
+**32 — Stotra 5**
+भूतभृद्भूरिदः साक्षी भूतादिः पुण्यकीर्तनः ।
+भूमा भूमिरधोन्नद्धः पुरुहूतः पुरुष्टुतः ॥
+
+*Translation:* He sustains beings and bestows abundantly; he is their witness and first cause, worthy of holy praise, infinite plenitude, the earth and its support, often invoked and praised by many.
+
+**33 — Stotra 6**
+प्रफुल्लपुण्डरीकाक्षः परमेष्ठी प्रभावनः ।
+प्रभुर्भगः सतां बन्धुर्भयध्वंसी भवापनः ॥
+
+*Translation:* Lotus-eyed, seated in the supreme station, maker of manifestation, lord and source of excellence, friend of the righteous, destroyer of fear and remover of worldly bondage.
+
+**34 — Stotra 7**
+उद्यन्नुरुशयाहुंकृदुरुगाय उरुक्रमः ।
+उदारस्त्रियुगस्त्र्यात्मा निदानं निलयो हरिः ॥
+
+*Translation:* Arising, reclining in the vast waters, uttering the mighty sound, widely praised and of mighty strides, generous, spanning the three ages and threefold manifestations, the first cause, dwelling place and Hari.
+
+**35 — Stotra 8**
+हिरण्यगर्भो हेमाङ्गो हिरण्यश्मश्रुरीशिता ।
+हिरण्यकेशो हिमहा हेमवासा हितैषणः ॥
+
+*Translation:* Golden-embryo, golden-limbed and golden-bearded, ruler, golden-haired, dispeller of cold, wearing golden garments and seeking the welfare of all.
+
+**36 — Stotra 9**
+आदित्यमण्डलान्तस्थो मोदमानः समूहनः ।
+सर्वात्मा जगदाधारः सन्निधिः सारवान्स्वभूः ॥
+
+*Translation:* Dwelling within the solar orb, full of joy, drawing all together, the self of all, support of the universe, ever present, essential and self-existent.
+
+**37 — Stotra 10**
+गोपतिर्गोहितो गोमी केशवः किन्नरेश्वरः ।
+मायी मायाविकृतिकृन्महेशानो महामहाः ॥
+
+*Translation:* Lord and benefactor of the cows and of the earth, possessor of riches, Keśava, lord of the Kinnaras, master of māyā and its transformations, supreme sovereign and the great object of worship.
+
+**38 — Stotra 11**
+ममा मिमी मुमू मृमॄं म्लुम्लूं मेमैं तथैव च ।
+मोमौं बिन्दुर्विसर्गश्च ह्रस्वो दीर्घः प्लुतः स्वरः ॥
+
+*Translation:* He is the seed-syllable combinations with ma and the vowels—ma, mā, mi, mī, mu, mū, mṛ, mṝ, mḷ, mḹ, me, mai, mo and mau—also bindu, visarga and the short, long and prolonged vocalic sounds. [Mantric sounds are retained rather than semantically translated.]
+
+**39 — Stotra 12**
+उदात्तश्चानुदात्तश्च स्वरितः प्रचयस्तथा ।
+कं खं गं घं ङं च चं छं जं झं ञं टं ठमेव च ॥
+
+*Translation:* He is the raised, unraised, circumflex and level Vedic accents; he is the consonantal syllables kaṃ through ṅaṃ, caṃ through ñaṃ, and ṭaṃ and ṭhaṃ.
+
+**40 — Stotra 13**
+डं ढं णं तं थं च दं च धं नं पं फं बमेव च ।
+भं मं यं रं लं च वं च शं षं सं हं ळमेव च ॥
+
+*Translation:* He is the successive syllables ḍaṃ through ṇaṃ, taṃ through naṃ, paṃ, phaṃ, baṃ, bhaṃ, maṃ, yaṃ, raṃ, laṃ, vaṃ, śaṃ, ṣaṃ, saṃ, haṃ and ḷaṃ: the sounds of language as his manifestations.
+
+**41 — Stotra 14**
+क्षं यमो व्यञ्जनो जिह्वामूलीयोऽर्धविसर्गवान् ।
+उपध्मानीय इति च संयुक्ताक्षरमेव च ॥
+
+*Translation:* He is kṣaṃ, consonantal pronunciation, the jihvāmūlīya and upadhmānīya breath-sounds, the half-visarga and conjunct letters.
+
+**42 — Stotra 15**
+पदं क्रिया कारकश्च निपातो गतिरव्ययः ।
+सन्निधिर्योग्यताकाङ्क्षा परस्परसमन्वयः ॥
+
+*Translation:* He is the word, verb, grammatical case-role, particle, motion and indeclinable; he is proximity, semantic compatibility, expectation and mutual syntactic connection.
+
+**43 — Stotra 16**
+वाक्यं पद्यं सम्प्रदायो भावः शब्दार्थलालितः ।
+व्यञ्जना लक्षणा शक्तिः पाको रीतिरलङ्कृतिः ॥
+
+*Translation:* He is sentences, poetry, tradition and meaning; the elegance of word and sense, suggestion, secondary signification, expressive power, literary maturity, style and ornamentation.
+
+**44 — Stotra 17**
+शय्या प्रौढध्वनिस्तद्वत्काव्यं सर्गः क्रिया रुचिः ।
+नानारूपप्रबन्धश्च यशः पुण्यं महद्धनम् ॥
+
+*Translation:* He is verbal composition, mature suggestion, poetry, its cantos and literary craft, aesthetic taste, works of many forms, fame, merit and great treasure.
+
+**45 — Stotra 18**
+व्यवहारपरिज्ञानं शिवेतरपरिक्षयः ।
+सदः परमं निर्वाणं प्रियपथ्योपदेशकः ॥
+
+*Translation:* He is discernment in practical affairs, destruction of inauspiciousness, the assembly, supreme liberation and the teacher of what is both agreeable and beneficial.
+
+**46 — Stotra 19**
+संस्कारः प्रतिभा शिक्षा ग्रहणं धारणं श्रमः ।
+आसुतास्वादिमा चित्रं विस्तारश्चित्रसंविधिः ॥
+
+*Translation:* He is refinement, inspiration, instruction, learning, retention and effort; excellence of taste, variety, expansion and manifold arrangement.
+
+**47 — Stotra 20**
+पुराणमितिहासश्च स्मृतिः सूत्रं च संहिता ।
+आचार आत्मनस्तुष्टिराचार्याज्ञानतिक्रमः ॥
+
+*Translation:* He is Purāṇa, history, traditional law, sūtra and Vedic collection; right conduct, inner contentment and the authoritative knowledge transmitted by teachers. [The final compound is textually uncertain; a literal reading may refer instead to transgressing a teacher's command.]
+
+**48 — Stotra 21**
+श्रीमान्श्रीगीः श्रियः कान्तः श्रीनिधिः श्रीनिकेतनः ।
+श्रेयान्हयाननः श्रीदः श्रीमयः श्रितवत्सलः ॥
+
+*Translation:* Possessing Śrī, speaking auspicious words, beloved of Lakṣmī, treasury and abode of Śrī, supreme in excellence, horse-faced, giver of wealth, full of splendour and tender toward those who seek refuge.
+
+**49 — Stotra 22**
+हंसः शुचिषदादित्यो वसुश्चन्द्रोऽन्तरिक्षसत् ।
+होता च वेदिषद्योनिरतिथिर्द्रोणसद्धविः ॥
+
+*Translation:* He is Haṃsa, dwelling in purity, the sun, the Vasus, the moon, the dweller in midspace, the sacrificial priest, the one present on the altar, the source, the guest and the oblation offered in the vessel.
+
+**50 — Stotra 23**
+नृषन्मृत्युश्च वरसदमृतं च ऋतसद्वृषः ।
+व्योमसद्विविधस्कोटशब्दार्थव्यङ्ग्यवैभवः ॥
+
+*Translation:* He dwells among human beings, governs death, abides in what is excellent, is immortality and truth's abode, the showerer of blessings and the one dwelling in space; his glory is conveyed by countless words and meanings.
+
+**51 — Stotra 24**
+अब्जा रसस्वादुतमो गोजा गेयो मनोहरः ।
+ऋतजाः सकलं भद्रमद्रिजास्थैर्यमुत्तमम् ॥
+
+*Translation:* Lotus-born and supremely sweet, born among the cows and worthy of song, captivating the mind, born of truth, the whole of auspiciousness and the highest mountain-like steadiness.
+
+**52 — Stotra 25**
+ऋतं समज्ञात्वनृतं बृहत्सूक्ष्मवशानुगः ।
+सत्यं ज्ञानमनन्तं यत्तत्सद्ब्रह्ममयोऽच्युतः ॥
+
+*Translation:* He is cosmic order and the discernment of truth and untruth; the great and the subtle are subject to him. He is the imperishable one, whose being is Brahman: reality, knowledge and infinity.
+
+**53 — Stotra 26**
+अग्रेभवन्नगो नित्यः परमः पुरुषोत्तमः ।
+योगनिद्रापरः स्वामी निध्यानपरनिर्वृतः ॥
+
+*Translation:* Existing before all, unmoving, eternal and supreme, the highest Person, the Lord absorbed in yogic sleep and fulfilled by profound meditation.
+
+**54 — Stotra 27**
+रसो रस्यो रसयिता रसवान्रसिकप्रियः ।
+आनन्दो नन्दयन्सर्वानानन्दी हयकन्धरः ॥
+
+*Translation:* He is flavour, the object enjoyed, the enjoyer, one rich in delight and beloved of connoisseurs; he is bliss, gives joy to all, rejoices himself and has the neck of a horse.
+
+**55 — Stotra 28**
+कालः काल्यश्च कालात्मा कालाभ्युत्थितजागरः ।
+कलासाचिव्यकृत्कान्ताकथितव्याधिकार्यकः ॥
+
+*Translation:* He is time, what is governed by time and time's inner self, the one awake beyond its unfolding; the director of the arts, accomplishing his work at the counsel of his beloved.
+
+**56 — Stotra 29**
+दृङ्न्यञ्चनोदञ्चनोद्यल्लयसर्गो लघुक्रियः ।
+विद्यासहायो वागीशो मातृकामण्डलीकृतः ॥
+
+*Translation:* Through the downward and upward movement of his gaze, dissolution and creation arise without effort; he is the companion of knowledge, lord of speech, encompassed by the group of alphabetic powers.
+
+**57 — Stotra 30**
+हिरण्यं हंसमिथुनमीशानः शक्तिमान् जयी ।
+गृहमेधी गुणी श्रीभूनीलालीलैकलालसः ॥
+
+*Translation:* Golden, the paired Haṃsa, ruler, powerful and victorious, the divine householder endowed with virtues, delighting in the play of Śrī, Bhū and Nīlā.
+
+**58 — Stotra 31**
+अङ्केनोदूह्य वाग्देवीमाचार्यकमुपाश्रयः ।
+वेदवेदान्तशास्त्रार्थतत्त्वव्याख्यानतत्परः ॥
+
+*Translation:* Holding the goddess of speech upon his lap, he assumes the office of teacher and is devoted to explaining the true meaning of the Vedas, Vedānta and the sciences.
+
+**59 — Stotra 32**
+ह्लौं ह्लं हं हं हयो हं सूं हंसां हंसीं हसूं हसौम् ।
+हसूं हं हरिणो हारी हरिकेशो हरेडितः ॥
+
+*Translation:* He is expressed in the series of sacred syllables *hlauṃ, hlaṃ, haṃ* and the other Haṃsa formulas; he is Hari, the remover of evil, golden-haired and praised by Hari. [The syllables are retained unchanged.]
+
+**60 — Stotra 33**
+सनातनो निर्बीजः सन्नव्यक्तो हृदयेशयः ।
+अक्षरः क्षरजीवेशः क्षमी क्षयकरोऽच्युतः ॥
+
+*Translation:* Beginningless, without any external causal seed, present yet unmanifest, dwelling in the heart, imperishable, lord of perishable individual beings, forgiving, bringer of dissolution and unfailing.
+
+**61 — Stotra 34**
+कर्ता कारयिताऽकार्यं कारणं प्रकृतिः कृतिः ।
+क्षयक्षयमनामार्थो विष्णुर्जिष्णुर्जगन्मयः ॥
+
+*Translation:* He is the doer and one who causes others to act, beyond action, cause, primordial nature and production; beyond decrease and increase, Viṣṇu, the victorious one permeating the universe.
+
+**62 — Stotra 35**
+सङ्कुचन्विकचन्स्थाणुर्निर्विकारो निरामयः ।
+शुद्धो बुद्धः प्रबुद्धश्च स्निग्धो मुग्धः समुद्धतः ॥
+
+*Translation:* Contracting and expanding, yet motionless, unchanging and free from affliction; pure, knowing and fully awakened, tender, charming and exalted.
+
+**63 — Stotra 36**
+सङ्कल्पदो बहुभवन्सर्वात्मा सर्वनामभृत् ।
+सहस्रशीर्षः सर्वज्ञः सहस्राक्षः सहस्रपात् ॥
+
+*Translation:* Granter of intentions, assuming many forms, the self of all and bearer of all names; a thousand-headed, all-knowing, thousand-eyed and thousand-footed Lord.
+
+**64 — Stotra 37**
+व्यक्तो विराट्स्वराट्सम्राड्विष्वग्रूपवपुर्विधुः ।
+मायावी परमानन्दो मान्यो मायातिगो महान् ॥
+
+*Translation:* Manifest as the Cosmic Person, independent sovereign and universal emperor, all forms as his body, the ordainer; wielder of māyā, supreme bliss, worthy of reverence, beyond māyā and great.
+
+**65 — Stotra 38**
+वटपत्रशयो बालो ललन्नाम्नायसूचकः ।
+मुखन्यस्तकरग्रस्तपादाग्रपटलः प्रभुः ॥
+
+*Translation:* He is the infant reclining upon a banyan leaf, playfully indicating the Vedic truth, placing his foot within his mouth and holding it with his hand, the sovereign Lord.
+
+**66 — Stotra 39**
+नैद्रीहासाश्वसम्भूतज्ञाज्ञसात्त्विकतामसः ।
+महार्णवाम्बुपर्यङ्कः पद्मनाभः परात्परः ॥
+
+*Translation:* Through his cosmic sleep, breath and play arise sentient and insentient beings, those of sattva and tamas; the great ocean is his couch; he is lotus-naveled and beyond the highest.
+
+**67 — Stotra 40**
+ब्रह्मभूर्ब्रह्मभयहृद्धरिरोमुपदेशकृत् ।
+मधुकैटभनिर्माता मत्तब्रह्ममदापहः ॥
+
+*Translation:* Source of Brahmā and remover of his fear, Hari who instructs him in Oṃ; creator of Madhu and Kaiṭabha and remover of proud Brahmā's arrogance.
+
+**68 — Stotra 41**
+वेधोविलासवागानिर्दयासारो मृषार्थदः ।
+नारायणास्त्रनिर्माता मधुकैटभमर्दनः ॥
+
+*Translation:* The source of Brahmā's inspired words and embodiment of compassion, granting requested ends, originator of the Nārāyaṇa weapon and destroyer of Madhu and Kaiṭabha.
+
+**69 — Stotra 42**
+वेदकर्ता वेदभर्ता वेदहर्ता विदां वरः ।
+पुङ्खानुपुङ्खहेषाढ्यः पूर्णषाड्गुण्यविग्रहः ॥
+
+*Translation:* Creator, upholder and retriever of the Vedas, foremost among the learned, resounding with repeated horse-cries, his very body embodying the six divine excellences in fullness.
+
+**70 — Stotra 43**
+लालामृतकणव्याजवान्तनिर्दोषवर्णकः ।
+उल्लोलस्वानधीरोद्यदुच्चैर्हलहलध्वनिः ॥
+
+*Translation:* Under the appearance of nectar droplets from his mouth he pours forth faultless sounds; his powerful, rising neigh reverberates in mighty waves.
+
+**71 — Stotra 44**
+कर्णादारभ्य कल्क्यात्मा कविः क्षीरार्णवोपमः ।
+शङ्खचक्रगदी खड्गी शार्ङ्गी निर्भयमुद्रकः ॥
+
+*Translation:* Manifest as the future Kalki, the seer, radiant like the ocean of milk, holding conch, discus, mace, sword and Śārṅga bow, and displaying the gesture of fearlessness.
+
+**72 — Stotra 45**
+चिन्मुद्राचिह्नितो हस्ततलविन्यस्तपुस्तकः ।
+विद्यानाम्नीं श्रियं शिष्यां वेदयन्निजवैभवम् ॥
+
+*Translation:* Displaying the gesture of knowledge, with a book placed in his hand, he instructs Śrī in her form as Vidyā, his disciple, revealing his own greatness.
+
+**73 — Stotra 46**
+अष्टार्ण्यम्योऽष्टभुजो व्यष्टिसृष्टिकरः पिता ।
+अष्टैश्वर्यप्रदो हृष्यदष्टमूर्तिपितृस्तुतः ॥
+
+*Translation:* Expressed through an eight-syllabled formula and eight arms, father and maker of individual creation, giver of eightfold sovereignty, praised by the rejoicing deities in their eight manifestations.
+
+**74 — Stotra 47**
+आनीतवेदपुरुषो विधिवेदोपदेशकृत् ।
+वेदवेदाङ्गवेदान्तपुराणस्मृतिमूर्तिमान् ॥
+
+*Translation:* He brings back the Vedic Person, teaches Brahmā the Vedas, and embodies the Vedas, their limbs, Vedānta, Purāṇas and Smṛtis.
+
+**75 — Stotra 48**
+सर्वकर्मसमाराध्यः सर्ववेदमयो विभुः ।
+सर्वार्थतत्त्वव्याख्याता चतुःषष्टिकलाधिपः ॥
+
+*Translation:* Worshipped through all prescribed actions, the all-pervading one who consists of all the Vedas, expounder of the truth of all subjects and master of the sixty-four arts.
+
+**76 — Stotra 49**
+शुभयुक्सुमुखः शुद्धः सुरूपः सुगतः सुधीः ।
+सुव्रती संहृतिः शूरः सुतपाः सुष्टुतिः सुहृत् ॥
+
+*Translation:* Auspicious, beautiful-faced, pure, handsome, going by the good path, wise, steadfast in vows, bringer of dissolution, brave, greatly ascetic, excellently praised and a true friend.
+
+**77 — Stotra 50**
+सुन्दरः सुभगः सौम्यः सुखदः सुहृदां प्रियः ।
+सुचरित्रः सुखतरः शुद्धसत्त्वप्रदायकः ॥
+
+*Translation:* Beautiful, fortunate, gentle, giver of happiness, dear to friends, noble in character, supremely blissful and giver of pure sattva.
+
+**78 — Stotra 51**
+रजस्तमोहरो वीरो विश्वरक्षाधुरन्धरः ।
+नरनारायणाकृत्या गुरुशिष्यत्वमास्थितः ॥
+
+*Translation:* Dispeller of passion and darkness, heroic guardian of the universe, who in the forms Nara and Nārāyaṇa assumes the relationship of teacher and pupil.
+
+**79 — Stotra 52**
+परावरात्मा प्रबलः पावनः पापनाशनः ।
+दयाघनः क्षमासारो वात्सल्यैकविभूषणः ॥
+
+*Translation:* The inner self of higher and lower things, mighty, purifying and destroyer of sin, a mass of compassion, essence of forgiveness, adorned above all by tender affection.
+
+**80 — Stotra 53**
+आदिकूर्मो जगद्भर्ता महापोत्री महीधरः ।
+तत्त्वित्स्वामी हरिर्यक्षो हिरण्यरिपुरैच्छिकः ॥
+
+*Translation:* The primeval Tortoise, sustainer of the world, great Boar who bears up the earth, knower and lord of reality, Hari, protective spirit and enemy of Hiraṇyakaśipu by his own will.
+
+**81 — Stotra 54**
+प्रह्लादपालकः सर्वभयहर्ता प्रियंवदः ।
+श्रीमुखालोकनस्रंसत्क्रौञ्चकः कुहकाञ्चनः ॥
+
+*Translation:* Protector of Prahlāda, remover of all fear, speaker of loving words; his gracious face dispels falsehood and deception. [The latter compound is uncertain in the source reading.]
+
+**82 — Stotra 55**
+छत्री कमण्डलुधरो वामनो वदतां वरः ।
+पिशुनात्माशनोदृष्टिलोपनो बलिमर्दनः ॥
+
+*Translation:* Bearing a parasol and water-pot, Vāmana, foremost of eloquent speakers, exposing malicious intent, checking hostile sight and subduing Bali.
+
+**83 — Stotra 56**
+उरुक्रमो बलिशिरोन्यस्ताङ्घ्रिर्बलिमर्दनः ।
+जामदग्न्यः परशुभृत्कृत्तक्षत्त्रकुलोत्तमः ॥
+
+*Translation:* Trivikrama of mighty strides, placing his foot on Bali's head and subduing his pride; as the son of Jamadagni he bears the axe and destroys arrogant warrior dynasties.
+
+**84 — Stotra 57**
+रामोऽभिरामः शान्तात्मा हरकोदण्डखण्डनः ।
+शरणागतसन्त्राता सर्वायोध्यकमुक्तिदः ॥
+
+*Translation:* Rāma, delightful and inwardly peaceful, breaker of Śiva's bow, protector of those who surrender and granter of liberation to all the people of Ayodhyā.
+
+**85 — Stotra 58**
+सङ्कर्षणो मदोदग्रो बलवान्मुसलायुधः ।
+कृष्णाक्लेशहरः कृष्णो महाव्यसनशान्तिदः ॥
+
+*Translation:* Saṅkarṣaṇa, powerfully exalted, strong and armed with the pestle; Kṛṣṇa, dispeller of distress and pacifier of overwhelming calamities.
+
+**86 — Stotra 59**
+अङ्गारितोत्तरागर्भप्राणदः पार्थसारथिः ।
+गीताचार्यो धराभारहारी षट्पुरमर्दनः ॥
+
+*Translation:* Giver of life to Uttarā's endangered unborn child, charioteer of Pārtha, teacher of the Gītā, reliever of the earth's burden and destroyer of the six strongholds or enemies.
+
+**87 — Stotra 60**
+कल्की विष्णुयशस्सूनुः कलिकालुष्यनाशनः ।
+साधुदुष्कृत्परित्राणविनाशविहितोदयः ॥
+
+*Translation:* Kalki, son of Viṣṇuyaśas, dispeller of the corruption of Kali, who appears to protect the good and to destroy evildoers.
+**88 — Stotra 61**
+वैकुण्ठे परमे तिष्ठन् सुकुमारयुवाकृतिः ।
+विश्वोदयस्थितिध्वंससङ्कल्पेन स्वयं प्रभुः ॥
+
+*Translation:* Dwelling in supreme Vaikuṇṭha in the beautiful form of a young man, he is the self-governing Lord who by mere resolve creates, maintains and dissolves the universe.
+
+**89 — Stotra 62**
+मदनानां च मदनो मणिकोटीरमण्डितः ।
+मन्दारमालिकापीडो मणिकुण्डलमण्डितः ॥
+
+*Translation:* More charming than all gods of love, adorned with a jeweled crown, wearing a garland of mandāra flowers and splendid jeweled earrings.
+
+**90 — Stotra 63**
+सुस्निग्धनीलकुटिलकुन्तलः कोमलाकृतिः ।
+सुललाटः सुतिलकः सुभ्रूकः सुकपोलकः ॥
+
+*Translation:* With soft dark curling locks and a delicate form, a beautiful brow, auspicious forehead-mark, well-shaped eyebrows and lovely cheeks.
+
+**91 — Stotra 64**
+सिद्धासदसदालोकसुधास्यन्दीरदच्छदः ।
+तारकाकोरकाकारविनिर्मितरदच्छदः ॥
+
+*Translation:* His teeth shine like nectar streaming forth for the blessed to behold, their rows formed like buds of stars.
+
+**92 — Stotra 65**
+सुधावर्तिपरिस्फूर्तिशोभमानरदच्छदः ।
+विष्टब्धो विपुलग्रीवो निभृतोच्चैःश्रवस्थितिः ॥
+
+*Translation:* His gleaming teeth are as beautiful as waves of nectar; his posture is steady, his neck broad, and he bears the noble composure of the celestial horse Uccaiḥśravas.
+
+**93 — Stotra 66**
+समावृत्तावदातोरुमुक्ताप्रालम्बभूषणः ।
+रत्नाङ्गदी वज्रनिष्की नीलरत्नाङ्ककङ्कणः ॥
+
+*Translation:* Adorned with long necklaces of round, gleaming pearls, jeweled armlets, a diamond pendant and bracelets set with blue gems.
+
+**94 — Stotra 67**
+हरिन्मणिगणाबद्धशृङ्खलाकङ्कणोर्मिकः ।
+सितोपवीतसंश्लिष्यत्पद्माक्षमणिमालिकः ॥
+
+*Translation:* His bracelets and rings are linked with emerald gems; a rosary of lotus-seed beads rests alongside his shining white sacred thread.
+
+**95 — Stotra 68**
+श्रीचूर्णवद्द्वादशोर्ध्वपुण्ड्ररेखापरिष्कृतः ।
+पट्टतन्तुग्रथनवत्पवित्रनरशोभितः ॥
+
+*Translation:* Adorned with the twelve upright Vaiṣṇava marks, enriched by śrīcūrṇa, and shining with sanctified silk-like threads and ornaments.
+
+**96 — Stotra 69**
+पीनवक्षा महास्कन्धो विपुलोरुकटीतटः ।
+कौस्तुभी वनमाली च कान्त्या चन्द्रायुतोपमः ॥
+
+*Translation:* Broad-chested, mighty-shouldered and strong in waist and thighs; he bears the Kaustubha jewel and forest garland and glows like ten thousand moons.
+
+**97 — Stotra 70**
+मन्दारमालिकामोदी मञ्जुवागमलच्छविः ।
+दिव्यगन्धो दिव्यरसो दिव्यतेजा दिवस्पतिः ॥
+
+*Translation:* Fragrant with a mandāra garland, with a pleasing voice and stainless lustre; of divine scent, divine sweetness and divine radiance, lord of heaven.
+
+**98 — Stotra 71**
+वाचालो वाक्पतिर्वक्ता व्याख्याता वादिनां प्रियः ।
+भक्तहृन्मधुरो वादिजिह्वाभद्रासनस्थितिः ॥
+
+*Translation:* Fluent in speech, lord of language, eloquent speaker and interpreter, beloved of disputants, sweet to devotees' hearts and enthroned upon the tongues of scholars.
+
+**99 — Stotra 72**
+स्मृतिसन्निहितः स्निग्धः सिद्धिदः सिद्धिसन्नुतः ।
+मूलकन्दो मुकुन्दो ग्लौः स्वयम्भूः शम्भुरैन्दवः ॥
+
+*Translation:* Near to those who remember him, affectionate, giver of accomplishment and praised by accomplished sages; root of all existence, Mukunda, the moon-like one, self-existent, auspicious and moon-radiant.
+
+**100 — Stotra 73**
+इष्टो मनुर्यमः कालकाल्यः कम्बुकलानिधिः ।
+कल्यः कामयिता भीमः कातर्यहरणः कृतिः ॥
+
+*Translation:* The beloved object of worship, the sacred formula, controller, time and what is timed, treasure of arts, capable and desirous, awe-inspiring, remover of timidity and source of all achievement.
+
+**101 — Stotra 74**
+सम्प्रियः पक्कणस्तर्कचर्चानिर्धारणादयः ।
+व्यतिरेको विवेकश्च प्रवेकः प्रक्रमः क्रमः ॥
+
+*Translation:* Dear to his devotees, present in deliberation, argument, discussion and determination; he is differentiation, discrimination, superior discernment, orderly undertaking and proper sequence.
+
+**102 — Stotra 75**
+प्रमाणं प्रतिभूः प्राज्ञः प्रज्ञापथ्याच धारणः ।
+विधिर्विधाता व्यवधिरुद्भवः प्रभवस्थितिः ॥
+
+*Translation:* He is valid knowledge, its support, wisdom and salutary understanding, retention, rule and lawgiver, proper distinctions, origination, manifestation and established being.
+
+**103 — Stotra 76**
+विषयः संशयः पूर्वः पक्षः कक्ष्योपपादकः ।
+राद्धान्तो विहितो न्यायफलनिष्पत्तिरुद्भवः ॥
+
+*Translation:* He is the subject of investigation, doubt, preliminary proposition and established side of a debate; the expounder of arguments, final conclusion, proper reasoning, and the arising of its results.
+
+**104 — Stotra 77**
+नानारूपाणि तन्त्राणि व्यवहार्यो व्यवस्थितिः ।
+सर्वसाधारणो देवः साध्वसाधुहिते रतः ॥
+
+*Translation:* He manifests as many systems and teachings, practical transactions and their right ordering; universally accessible, the deity concerned with the welfare even of good and erring people.
+
+**105 — Stotra 78**
+सन्धा सनातनो धर्मो धर्मैरर्च्यो महात्मभिः ।
+छन्दोमयस्त्रिधामात्मा स्वच्छन्दश्छान्दसेडितः ॥
+
+*Translation:* He joins and sustains; eternal dharma, worshipped through righteous practices by great souls, composed of Vedic metres, the self of the three realms, freely acting and praised by Vedic hymns.
+
+**106 — Stotra 79**
+यज्ञो यज्ञात्मको यष्टा यज्ञाङ्गोऽपघनो हविः ।
+समिदाज्यं पुरोडाशः शाला स्थाली स्रुवः स्रुचा ॥
+
+*Translation:* He is sacrifice, the self of sacrifice and its performer; its parts, expiation and oblation; the fuel sticks, ghee, sacrificial cake, hall, vessel and offering ladles.
+
+**107 — Stotra 80**
+प्राग्वंशो देवयजनः परिधिश्च परिस्तरः ।
+वेदिर्विहरणं त्रेता पशुः पाशश्च संस्कृतिः ॥
+
+*Translation:* He is the eastern sacrificial enclosure, ground of worship, enclosing sticks, strewn sacred grass, altar, movement of the sacred fires, three ritual fires, sacrificial animal, tether and rite of consecration.
+
+**108 — Stotra 81**
+विधिर्मन्त्रोऽर्थवादश्च द्रव्यमङ्गं च दैवतम् ।
+स्तोत्रं शस्त्रं साम गीतिरुद्गीथः सर्वसाधनम् ॥
+
+*Translation:* He is the injunction, mantra and explanatory praise; sacrificial substance, auxiliary rite and deity, chant, recitation, Sāman song, Udgītha and every means of worship.
+
+**109 — Stotra 82**
+याज्या पुरोनुवाक्या च सामिधेनी समूहनम् ।
+प्रयोक्तारः प्रयोगश्च प्रपञ्चः प्राशुभाश्रमः ॥
+
+*Translation:* He is the offering verse, introductory recitation, verses for kindling the fire, the gathering of ritual materials, officiants and their performance, the whole detailed ritual order and its discipline.
+
+**110 — Stotra 83**
+श्रद्धा प्रध्वंसना तुष्टिः पुष्टिः पुण्यं प्रतिर्भवः ।
+सदः सदस्यसम्पातः प्रश्नः प्रतिवचःस्थितिः ॥
+
+*Translation:* He is faith, the removal of faults, satisfaction, nourishment, merit and growth; the sacrificial assembly and participants, their meetings, questions, answers and settled positions.
+
+**111 — Stotra 84**
+प्रायश्चित्तं परिष्कारो धृतिर्निर्वहणं फलम् ।
+नियोगो भावना भाव्यं हिरण्यं दक्षिणा नुतिः ॥
+
+*Translation:* He is atonement, purification, steadfastness, execution and fruit; injunction, intention and its object, gold, ritual honorarium and praise.
+
+**112 — Stotra 85**
+आशीरभ्युपपत्तिश्च तृप्तिः स्वं शर्म केवलम् ।
+पुण्यक्षयः पुनःपातभयं शिक्षा शुगर्दनः ॥
+
+*Translation:* He is benediction, fitness, satisfaction, one's own bliss and undivided peace; the exhaustion of merit, fear of falling again, salutary discipline and the chastening of faults.
+
+**113 — Stotra 86**
+कार्पण्यं यातना चिन्ता निर्वेदश्च विहस्तता ।
+देहभृत्कर्मसम्पातः किञ्चित्कर्मानुकूलकः ॥
+
+*Translation:* He is the humility of helplessness, suffering, anxiety, dispassion and loss of agency; he governs the embodied being's encounter with its deeds and renders even small acts favourable.
+
+**114 — Stotra 87**
+अहेतुकतया प्रेम साम्मुख्यं चाप्यनुग्रहः ।
+शुचिः श्रीमत्कुलजनो नेता सत्त्वाभिमानवान् ॥
+
+*Translation:* He is causeless love, gracious turning toward the devotee and favour; pure, appearing in an auspicious lineage, guide, and one who values purity of being.
+
+**115 — Stotra 88**
+अन्तरायहरः पित्रोरदुष्टाहारदायकः ।
+शुद्धाहारानुरूपाङ्गपरिणामविधायकः ॥
+
+*Translation:* Remover of obstacles, provider of wholesome food to parents and child, and ordainer of the bodily formation that results from pure nourishment.
+
+**116 — Stotra 89**
+स्रावपातादिविपदां परिहर्ता परायणः ।
+शिरःपाण्यादिसन्धाता क्षेमकृत्प्राणदः प्रभुः ॥
+
+*Translation:* Protector against danger such as miscarriage or premature loss, supreme refuge, former of head, hands and other limbs, giver of well-being, life and protection.
+
+**117 — Stotra 90**
+अनिर्घृणश्चाविषमः शक्तित्रितयदायकः ।
+स्वेच्छाप्रसङ्गसम्पत्तिव्याजहर्षविशेषवान् ॥
+
+*Translation:* Never cruel or partial, giver of the three powers, taking special delight in granting blessings through occasions arising according to his will.
+
+**118 — Stotra 91**
+संवित्सन्धायकः सर्वजन्मक्लेशस्मृतिप्रदः ।
+विवेकशोकवैराग्यभवभीतिविधायकः ॥
+
+*Translation:* He awakens consciousness and recollection of suffering throughout previous births; he establishes discrimination, sorrow at bondage, detachment and fear of repeated existence.
+
+**119 — Stotra 92**
+गर्भस्याप्यनुकूलादिनासान्ताध्यवसायदः ।
+शुभवैजननोपेतसदनेहोजनिप्रदः ॥
+
+*Translation:* Even within the womb he grants favourable resolve and development; he bestows birth in a home blessed by good circumstances and conduct.
+
+**120 — Stotra 93**
+उत्तमायुःप्रदो ब्रह्मनिष्ठानुग्रहकारकः ।
+स्वदासजननिस्तीर्णतद्वंशजपरम्परः ॥
+
+*Translation:* He bestows a worthy lifespan, favours commitment to Brahman, and extends his care to the descendants and successive generations of his servants.
+
+**121 — Stotra 94**
+श्रीवैष्णवोत्पादकृतस्वस्तिकावनिमण्डलः ।
+आथर्वणोक्तैकशतमृत्युदूरक्रियापरः ॥
+
+*Translation:* He causes the birth of Śrī Vaiṣṇavas and secures auspicious surroundings; he undertakes the rites taught in Atharvanic tradition for warding off untimely death.
+
+**122 — Stotra 95**
+दयाद्यष्टगुणाधाता तत्तत्संस्कृतिसाधकः ।
+मेधाविधाता श्रद्धाकृत्सौस्थ्यदो जामिताहरः ॥
+
+*Translation:* He implants the eight qualities beginning with compassion, effects each sanctifying rite, confers intelligence, instils faith, gives sound health and removes stagnation.
+
+**123 — Stotra 96**
+विघ्ननुद्विजयी धाता देशकालानुकूल्यकृत् ।
+विनेता सत्पथानेता दोषहृच्छुभदः सखा ॥
+
+*Translation:* Remover of obstacles, victorious creator, one who makes place and time favourable, instructor and guide along the right way, remover of faults, giver of good and a true friend.
+
+**124 — Stotra 97**
+ह्रीदो भीदो रुचिकरो विश्वो विश्वहिते रतः ।
+प्रमादहृत्प्राप्तकारी प्रद्युम्नो बलवत्तरः ॥
+
+*Translation:* He gives modesty and proper fear, arouses wholesome interest, is the universe and its benefactor, removes negligence, brings goals to attainment, and is Pradyumna, exceedingly powerful.
+
+**125 — Stotra 98**
+साङ्गवेदसमायोक्ता सर्वशास्त्रार्थवित्तिदः ।
+ब्रह्मचर्यान्तरायघ्नः प्रियकृद्धितकृत्परः ॥
+
+*Translation:* He imparts the Vedas with all their limbs, gives comprehension of every śāstra, removes hindrances to celibate study and is intent on giving what is pleasant and beneficial.
+
+**126 — Stotra 99**
+चित्तशुद्धिप्रदश्छिन्नाक्षचापल्यः क्षमावहः ।
+इन्द्रियार्थारतिच्छेत्ता विद्यैकव्यसनावहः ॥
+
+*Translation:* He purifies the mind, ends restlessness of the senses, confers patience, cuts attachment to sensory objects and produces single-minded devotion to knowledge.
+
+**127 — Stotra 100**
+आत्मानुकूल्यरुचिकृदखिलार्तिविनाशकः ।
+तितीर्षुहृत्त्वरावेदी गुरुसद्भक्तितेजसः ॥
+
+*Translation:* He creates attraction to what suits the soul, ends all suffering and knows the heart's urgency to cross over worldly existence, strengthening sincere devotion to the teacher.
+
+**128 — Stotra 101**
+गुरुसम्बन्धघटको गुरुविश्वासवर्धनः ।
+गुरूपासनसन्धाता गुरुप्रेमप्रवर्धनः ॥
+
+*Translation:* He establishes connection with the teacher, increases trust in the teacher, secures attendance and service to the teacher, and makes affection for the teacher grow.
+
+**129 — Stotra 102**
+आचार्याभिमतैर्योक्ता पञ्चसंस्कृतिभावनः ।
+गुरूक्तवृत्तिनैश्चल्यसन्धाताऽवहितस्थितिः ॥
+
+*Translation:* He unites the aspirant with teachers approved by the ācārya, makes the five sanctifying initiations effective, stabilizes conduct as directed by the teacher and keeps one attentive.
+
+**130 — Stotra 103**
+आपन्नाखिलरक्षार्थमाचार्यकमुपाश्रितः ।
+शास्त्रपाणिप्रदानेन भवमग्नान्समुद्धरन् ॥
+
+*Translation:* For the protection of all who are in distress he assumes the teacher's role, lifting those sunk in worldly existence by giving them the hand of scriptural instruction.
+
+**131 — Stotra 104**
+पाञ्चकालिकधर्मेषु नैश्चल्यं प्रतिपादयन् ।
+स्वदासाराधनाद्यर्थशुद्धद्रव्यप्रदायकः ॥
+
+*Translation:* He establishes steadfastness in the five daily religious observances and supplies his servants with pure materials for worship and service.
+
+**132 — Stotra 105**
+न्यासविद्याविनिर्वोढा न्यस्तात्मभररक्षकः ।
+स्वकैङ्कर्यैकरुचिदः स्वदास्यप्रेमवर्धनः ॥
+
+*Translation:* He teaches the knowledge of surrender, protects those who have entrusted their own burden to him, gives a single-minded taste for his service and increases love for being his servant.
+
+**133 — Stotra 106**
+आचार्यार्थाखिलद्रव्यसम्भृत्यर्पणरोचकः ।
+आचार्यस्य स्वसच्छिष्योज्जीवनैकरुचिप्रदः ॥
+
+*Translation:* He kindles the wish to obtain and offer all necessary things for the teacher's purposes and brings joy in the teacher's work of uplifting worthy disciples.
+
+**134 — Stotra 107**
+आगत्ययोजयनासहितैककृतिजागरः ।
+ब्रह्मविद्यासमास्वादसुहितः कृतिसंस्कृतिः ॥
+
+*Translation:* He comes to unite his servants in proper action, keeps them vigilant, nourishes them by the savour of knowledge of Brahman and purifies their conduct.
+
+**135 — Stotra 108**
+सत्कारे विषधीदाता तरुण्यां शवबुद्धिदः ।
+सभां प्रत्याययन्व्यालीं सर्वत्र समबुद्धिदः ॥
+
+*Translation:* He teaches the danger even in honours, detachment from physical attraction and vigilance in assemblies and difficult circumstances; he grants an equal mind everywhere.
+
+**136 — Stotra 109**
+सम्भाविताशेषदोषहृत्पुनर्न्यासरोचकः ।
+महाविश्वाससन्धाता स्थैर्यदाता मदापहः ॥
+
+*Translation:* He removes every fault that may arise, inspires renewed surrender, establishes great confidence, gives steadfastness and removes pride.
+
+**137 — Stotra 110**
+नादव्याख्यास्वसिद्धान्तरक्षाहेतुस्वमन्त्रदः ।
+स्वमन्त्रजपसंसिद्धिजङ्घालकवितोदयः ॥
+
+*Translation:* To safeguard the true teaching against disputation he gives his own mantra; through its successful recitation he causes vigorous eloquence and poetry to arise.
+
+**138 — Stotra 111**
+अदुष्टगुणवत्काव्यबन्धव्यामुग्धचेतनः ।
+व्यङ्ग्यप्रधानरसवद्गद्यपद्यादिनिर्मितिः ॥
+
+*Translation:* He delights in compositions of poetry possessed of pure qualities, and brings forth rich prose and verse in which suggested meaning and aesthetic flavour predominate.
+
+**139 — Stotra 112**
+स्वभक्तस्तुतिसन्तुष्टो भूयोभक्तिप्रदायकः ।
+सात्त्विकत्यागसम्पन्नसत्कर्मकृदतिप्रियः ॥
+
+*Translation:* Pleased with the praises of his devotees, he bestows yet more devotion and especially loves righteous deeds performed in a spirit of sāttvika renunciation.
+
+**140 — Stotra 113**
+निरन्तरानुस्मरणनिजदासैवदास्यकृत् ।
+निष्कामवत्सलो नैच्यभावनेषु विनिर्विशन् ॥
+
+*Translation:* He is as a servant to those of his own servants who always remember him; he loves them without self-interest and enters into their humble contemplations.
+
+**141 — Stotra 114**
+सर्वभूतभवद्भावं सम्पश्यत्सु सदास्थितः ।
+करणत्रयसारूप्यकल्याणपतिसादरः ॥
+
+*Translation:* Always present in those who recognise him within all beings, he favours devotees whose thought, word and deed are conformed to his auspicious will.
+
+**142 — Stotra 115**
+कदा कदेति कैङ्कर्यकामिनां शेषितां भजन् ।
+परव्यूहादिनिर्दोषशुभाश्रयपरिग्रहः ॥
+
+*Translation:* He accepts the lordship desired by those crying “When, when may we serve?”, and assumes immaculate and auspicious forms as the transcendent Lord, the vyūhas and other manifestations.
+
+**143 — Stotra 116**
+चन्द्रमण्डलमध्यस्य श्वेताम्भोरुहविष्टरः ।
+ज्योत्स्नायमानाङ्गरुचिनिर्धूतान्तर्बहिस्तमाः ॥
+
+*Translation:* Dwelling in the lunar orb and seated on a white lotus, his moonlight-like bodily radiance disperses the darkness both within and without.
+
+**144 — Stotra 117**
+भाव्यो भावयिता भद्रं पारिजातवनालयः ।
+क्षीराब्धिमध्यमद्वीपपालकः प्रपितामहः ॥
+
+*Translation:* The object of contemplation and the one who inspires contemplation, auspicious, dwelling in the pārijāta grove, guardian of the island amid the Milk Ocean and forefather even of the grandsire.
+
+**145 — Stotra 118**
+निरन्तरनमोवाकशुद्धयाजिहदाश्रयः ।
+मुक्तिदः श्वेतमृद्रूपश्वेतद्वीपविभावनः ॥
+
+*Translation:* Dwelling upon tongues purified by constant words of reverence, giver of liberation and revealer of Śvetadvīpa, the White Island, with its pure white sacred earth.
+
+**146 — Stotra 119**
+गरुडाहारितश्वेतमृत्पूतयदुभूधरः ।
+भद्राश्ववर्षनिलयो भयहारी शुभाश्रयः ॥
+
+*Translation:* He sanctified the Yādava mountain with white clay brought by Garuḍa, dwells in Bhadrāśva-varṣa, dispels fear and offers auspicious refuge.
+
+**147 — Stotra 120**
+भद्रश्रीवत्सहाराढ्यः पञ्चरात्रप्रवर्तकः ।
+भक्तात्मभावभवनो हार्दोऽङ्गुष्ठप्रमाणवान् ॥
+
+*Translation:* Adorned with the auspicious Śrīvatsa and necklace, promulgator of the Pāñcarātra, manifest in the inner feeling of devotees and dwelling in the heart in a form the size of a thumb.
+**148 — Stotra 121**
+स्वदाससत्कृताकृत्ये तन्मित्रारिषु योजयन् ।
+प्राणानुत्क्रामयन्नूरीकृतप्रारब्धलोपनः ॥
+
+*Translation:* He places the right duties of his servants among those who befriend or oppose them, and when their allotted karma has been exhausted he brings forth their life-breath at death.
+
+**149 — Stotra 122**
+लध्व्यैव शिक्षया पापमशेषमपि निर्णुदन् ।
+त्रिस्थूणक्षोभतो भूतसूक्ष्म्यैः सूक्ष्मवपुः सृजन् ॥
+
+*Translation:* With only a light corrective discipline he dispels even the whole accumulation of sin, creating a subtle body of subtle elements through the loosening of the three gross supports.
+
+**150 — Stotra 123**
+निरङ्कुशकृपापूरो नित्यकल्याणकारकः ।
+मूर्धन्यनाड्या स्वान्दासान्ब्रह्मरन्ध्रादुदञ्चयन् ॥
+
+*Translation:* Overflowing with unrestricted mercy, ever doing good, he leads his servants upward through the channel in the head and out through the *brahmarandhra*.
+
+**151 — Stotra 124**
+उपासनपरान्सर्वान्प्रारब्धमनुभावयन् ।
+सर्वप्रारब्धदेहान्तेऽप्यन्तिमस्मरणं दिशन् ॥
+
+*Translation:* He allows contemplative devotees to experience the karma already begun and, when that karma ends with the body, grants them remembrance of him at the final moment.
+
+**152 — Stotra 125**
+प्रपेदुषां भेजुषां च यमदृष्टिमभावयन् ।
+दिव्यदेहप्रदः सूर्यं द्वारयन्मोक्षमेयुषाम् ॥
+
+*Translation:* For those who have surrendered to and worshipped him he prevents the sight of Yama, grants a divine body and opens the solar gateway for those bound for liberation.
+
+**153 — Stotra 126**
+आतिवाहिकसत्कारानध्वन्यापाद्य मानयन् ।
+सर्वान्क्रतुभुजः शश्वत्प्राभृतानि प्रदापयन् ॥
+
+*Translation:* Along the way he arranges honour from the divine guides who conduct the soul and causes the celestial recipients of offerings to present their gifts.
+
+**154 — Stotra 127**
+दुरन्तमायाकान्तारं द्रुतं योगेन लङ्घयन् ।
+स्फायत्सुदर्शनविविधवीथ्यन्तेनाध्वना नयन् ॥
+
+*Translation:* He swiftly carries the soul beyond the endless wilderness of material māyā, leading it along magnificent roads filled with delightful sights.
+
+**155 — Stotra 128**
+सीमान्तसिन्धुविरजां योगेनोत्तारयन्वशी ।
+अमानवस्य देवस्य करं शिरसि धारयन् ॥
+
+*Translation:* The sovereign Lord helps it cross the boundary river Virajā and receive upon its head the hand of the superhuman divine guide.
+
+**156 — Stotra 129**
+अनादिवासनां धून्वन् वैकुण्ठाप्त्या सलोकयन् ।
+अहेयमङ्गलोदारतनुदानात्सरूपयन् ॥
+
+*Translation:* He shakes away beginningless impressions, brings the soul into the world of Vaikuṇṭha and grants it a glorious, auspicious body that is never discarded, making it like himself in form.
+
+**157 — Stotra 130**
+सूरिजुष्टं सुखैकान्तं परमं पदमापयन् ।
+अरारण्यामृताम्भोधी दर्शयन् श्रमनाशनः ॥
+
+*Translation:* He conducts the soul to the highest abode, attended by the eternally free and filled with unalloyed joy, showing it the Arā region and the ocean of nectar and removing all weariness.
+
+**158 — Stotra 131**
+दिव्योद्यानसरोवापीसरिन्मणिनगान्नयन् ।
+ऐरम्मदामृतसरोगमयन्सूपबृंहणः ॥
+
+*Translation:* He leads it through divine gardens, lakes, tanks, rivers and jewel-mountains, brings it to the nectar-lake Airammada and wonderfully nourishes it.
+
+**159 — Stotra 132**
+अश्वत्थं सोमसवनं प्रापयन्विष्टरश्रवाः ।
+दिव्याप्सरस्समानीतब्रह्मालङ्कारदायकः ॥
+
+*Translation:* He conducts it to the sacred Aśvattha and Soma-producing place, and gives it divine ornaments brought by celestial maidens.
+
+**160 — Stotra 133**
+दिव्यवासोऽञ्जनक्षौममाल्यैः स्वान्बहुमानयन् ।
+स्वीयामयोध्यां नगरीं सादरं सम्प्रवेशयन् ॥
+
+*Translation:* He honours his own with divine garments, unguents, fine silk and garlands, and respectfully admits them into his own city of Ayodhyā.
+
+**161 — Stotra 134**
+दासान्दिव्यरसालोकगन्धांसलशरीरयन् ।
+स्वदासान्सूरिवर्गेण सस्नेहं बहुमानयन् ॥
+
+*Translation:* He gives his servants bodies fit to enjoy divine tastes, sights and fragrances and causes the company of eternal attendants to welcome them affectionately.
+
+**162 — Stotra 135**
+सूरिसेवोदितानन्दनैच्यान्स्वानतिशाययन् ।
+वाचयन्स्वां नमोवीप्सां कुर्वन्प्रह्वान्कृताञ्जलीन् ॥
+
+*Translation:* Their bliss arises through serving the divine attendants; in humility they excel, and he makes them repeat loving salutations and bow with folded hands.
+
+**163 — Stotra 136**
+प्राकारगोपुरारामप्रासादेभ्यः प्रणामयन् ।
+इन्द्रप्रजापतिद्वारपालसम्मानमापयन् ॥
+
+*Translation:* He leads them to bow before the walls, gateways, gardens and mansions, and to receive honour from the divine gatekeepers named Indra and Prajāpati.
+
+**164 — Stotra 137**
+मालिकाञ्चन्महाराजवीथीमध्यं निवासयन् ।
+श्रीवैकुण्ठपुरन्ध्रीभिर्नानासत्कारकारकः ॥
+
+*Translation:* He brings them along the splendid royal avenue and has the noble women of Śrī Vaikuṇṭha accord them many forms of welcome and respect.
+
+**165 — Stotra 138**
+दिव्यं विमानं गमयन्ब्रह्मकान्त्याभिपूरयन् ।
+महानन्दात्मकश्रीमन्मणिमण्डपमापयन् ॥
+
+*Translation:* He leads them to the divine pavilion, fills them with Brahman-like radiance and brings them into the glorious jeweled hall that is made of supreme bliss.
+
+**166 — Stotra 139**
+हृष्यत्कुमुदचण्डाद्यैर्विष्वक्सेनान्तिकं नयन् ।
+सेनेशचोदितास्थाननायको हेतिनायकः ॥
+
+*Translation:* With rejoicing attendants such as Kumuda and Caṇḍa, he leads them near Viṣvaksena; he directs the places assigned by the commander of the divine host and commands the divine weapons.
+
+**167 — Stotra 140**
+प्रापयन्दिव्यमास्थानं वैनतेयं प्रणामयन् ।
+श्रीमत्सुन्दरसूरीन्द्रदिव्यपङ्क्तिं प्रणामयन् ॥
+
+*Translation:* He brings them to the celestial assembly, causes them to bow to Garuḍa, son of Vinatā, and to the splendid rows of the blessed eternal attendants.
+
+**168 — Stotra 141**
+भास्वरासनपर्यङ्कप्रापणेन कृतार्थयन् ।
+पर्यङ्कविद्यासंसिद्धसर्ववैभवसङ्गतः ॥
+
+*Translation:* He fulfils their purpose by taking them to the shining divine throne or couch and joins them with the full glory associated with the knowledge of the supreme couch.
+
+**169 — Stotra 142**
+स्वात्मानमेव श्रीकान्तं सादरं भूरि दर्शयन् ।
+शेषतैकरतिं शेषं शय्यात्मानं प्रणामयन् ॥
+
+*Translation:* He repeatedly reveals himself, the beloved of Śrī, in all splendour, and makes them salute Śeṣa, wholly devoted to service and manifest as the Lord's couch.
+
+**170 — Stotra 143**
+अनन्ताक्षिद्विसाहस्रसादरालोकपात्रयन् ।
+अकुमारयुवाकारं श्रीकान्तं सम्प्रणामयन् ॥
+
+*Translation:* He renders them worthy of Ananta's reverent gaze from his two thousand eyes and brings them to bow before the beloved of Śrī, in a form eternally beyond childhood and youth's limitations.
+
+**171 — Stotra 144**
+अतटानन्दतो हेतोरञ्चयन्किलिकिञ्चितम् ।
+दासानत्युत्थितमुहुःकृतिसृष्टिप्रसन्नहृत् ॥
+
+*Translation:* He produces an immeasurable joy and the tender stirrings of delight; his heart is pleased as he repeatedly rises to receive his servants.
+
+**172 — Stotra 145**
+श्रीयां प्रापस्वयं तातं जीवं पुत्रं प्रहर्षयन् ।
+मज्जयन्स्वमुखाम्भोधौ स्वकां कीर्तिरुचिं दिशन् ॥
+
+*Translation:* He gladdens the individual soul as a father welcomes his son, brings it to Śrī and immerses it in the ocean of his beautiful face, sharing the splendour of his own glory.
+
+**173 — Stotra 146**
+दयार्द्रगङ्गावलनाकृताह्लादैः कृतार्थयन् ।
+पर्यङ्कारोहणप्रह्वं समं लक्ष्म्योपपादयन् ॥
+
+*Translation:* He fulfils the devotee with joyful, compassion-filled glances and, together with Lakṣmī, graciously welcomes the bowing soul near the divine couch.
+
+**174 — Stotra 147**
+कस्त्वमित्यनुयुञ्जानो दासोऽस्मीत्युक्तिविस्मितः ।
+अपृथक्त्वप्रकारोऽस्मि वाचा स्वाश्रितवद्भवन् ॥
+
+*Translation:* Asking “Who are you?”, he receives the answer “I am your servant”; he makes the soul acknowledge that it is inseparably dependent upon him, speaking as one devoted to those who have sought refuge.
+
+**175 — Stotra 148**
+विदुषां तत्क्रतुनयाद्धयास्यवपुषा भवन् ।
+वासुदेवात्मना भूयो भवन्वैकुण्ठनायकः ॥
+
+*Translation:* In accordance with the principle that the knower becomes aligned with the object of contemplation, he appears in his horse-faced form, and again as Vāsudeva, ruler of Vaikuṇṭha.
+
+**176 — Stotra 149**
+यथा तथैव स्वं रूपं जगन्मोहनमूर्तिमान् ।
+द्विमूर्ती बहुमूर्तीश्च आत्मनश्च प्रकाशयन् ॥
+
+*Translation:* Possessing a form that enchants the world, he manifests his own form in whatever way is appropriate, displaying two forms and countless forms of himself.
+
+**177 — Stotra 150**
+युगपत्सकलं साक्षात्स्वतः कर्तुं समर्थयन् ।
+कवीनामादिशन्नित्यं मुक्तानामादिमः कविः ॥
+
+*Translation:* He empowers them to accomplish everything immediately and directly by their own will and, as the first of seers among the liberated, continually directs and inspires them.
+
+**178 — Stotra 151**
+षडर्णमनुनिष्ठानां श्वेतद्वीपस्थितिं दिशन् ।
+द्वादशाक्षरनिष्ठानां लोकं सान्तानिकं दिशन् ॥
+
+*Translation:* He grants abiding in Śvetadvīpa to those devoted to the six-syllabled mantra and a celestial world to those established in the twelve-syllabled mantra.
+
+**179 — Stotra 152**
+अष्टाक्षरैकनिष्ठानां कार्यं वैकुण्ठमर्पयन् ।
+शरणागतिनिष्ठानां साक्षाद्वैकुण्ठमर्पयन् ॥
+
+*Translation:* To those devoted solely to the eight-syllabled mantra he grants Vaikuṇṭha as their proper goal, and to those established in surrender he grants Vaikuṇṭha itself directly.
+
+**180 — Stotra 153**
+स्वमन्त्रराजनिष्ठानां स्वस्मार्दातिशयं दिशन् ।
+श्रिया गाढोपगूढात्मा भूतधात्रीरुचिं दिशन् ॥
+
+*Translation:* He grants surpassing closeness to himself to those steadfast in his kingly mantra, is tightly embraced by Śrī, and shines with the favour of Bhūdevī.
+
+**181 — Stotra 154**
+नीलाविभूतिव्यामुग्धो महाश्वेताश्वमस्तकः ।
+त्र्यक्षस्त्रिपुरसंहारी रुद्रः स्कन्दो विनायकः ॥
+
+*Translation:* Delighted by Nīlā's splendour, horse-headed with an immense white form, he is also the indwelling basis of the three-eyed Rudra, destroyer of Tripura, and of Skanda and Vināyaka.
+
+**182 — Stotra 155**
+अजो विरिञ्चो द्रुहिणो व्याप्तमूर्तिरमूर्तिकः ।
+असङ्गोऽनन्यधीसङ्गविहङ्गो वैरिभङ्गदः ॥
+
+*Translation:* Unborn, indwelling Brahmā under the names Viriñci and Druhiṇa, all-pervading yet beyond material form, unattached, companion of single-minded contemplation and destroyer of enemies.
+
+**183 — Stotra 156**
+स्वामी स्वं स्वेन सन्तुप्यन् शक्रः सर्वाधिकस्यदः ।
+स्वयंज्योतिः स्वयंवैद्यः शूरः शूरकुलोद्भवः ॥
+
+*Translation:* The Master, delighting in his own self, endowed with sovereign power, giver of all excellences, self-luminous, self-knowing, brave and appearing among the heroic.
+
+**184 — Stotra 157**
+वासवो वसुरण्योऽग्निर्वासुदेवः सुहृद्वसुः ।
+भूतो भावी भवन्भव्यो विष्णुस्थानः सनातनः ॥
+
+*Translation:* He is Vāsava, Vasu, the sacred fire, Vāsudeva, friendly wealth, past, future and present; worthy of contemplation, the abode of Viṣṇu, eternal.
+
+**185 — Stotra 158**
+नित्यानुभावो नेदीयान्दवीयान्दुर्विभावनः ।
+सनत्कुमारः सन्धाता सुगन्धिः सुखदर्शनः ॥
+
+*Translation:* Eternally experienced, nearest and farthest, difficult to conceive, Sanatkumāra, the unifier, fragrant and delightful to behold.
+
+**186 — Stotra 159**
+तीर्थं तितिक्षुस्तीर्थाङ्घ्रिस्तीर्थस्वादुशुभः शुचिः ।
+तीर्थवद्दीधितिस्तिग्मतेजास्तीव्रमनामयः ॥
+
+*Translation:* Sacred ford, patient one, he whose feet are places of pilgrimage, sweet and auspicious like consecrated water, pure, radiating like holy waters, intensely brilliant and utterly free from disease.
+
+**187 — Stotra 160**
+ईशाद्युपनिषद्वेद्यः पञ्चोपनिषदात्मकः ।
+ईड्योऽन्तःस्थोऽपि दूरस्थः कल्याणतमरूपवान् ॥
+
+*Translation:* Knowable through the Īśā and other Upaniṣads, essence of the five Upaniṣadic teachings, worthy of praise, indwelling yet distant, possessing the most auspicious form.
+
+**188 — Stotra 161**
+प्राणानां प्राणनः पूर्णज्ञानैरपि सुदुर्ग्रहः ।
+नाचिकेतोपासनार्च्यस्त्रिमात्रप्रणवोदितः ॥
+
+*Translation:* The life of all vital breaths, difficult to comprehend even for those of complete learning, worshipped in the Nāciketa teaching and proclaimed through the three-mora praṇava Oṃ.
+
+**189 — Stotra 162**
+भूतयोनिश्च सर्वज्ञोऽक्षरोऽक्षरपरात्परः ।
+अकारादिपदज्ञेयव्यूहतारार्थपूरुषः ॥
+
+*Translation:* Source of all beings, omniscient and imperishable, higher than the imperishable principle, known through words beginning with *a*, the Person signified by the divine emanations and liberating praṇava.
+
+**190 — Stotra 163**
+मनोमयामृतो नन्दमयो दहररूपधृत् ।
+न्यासविद्यावेद्यरूपः आदित्यान्तर्हिरण्मयः ॥
+
+*Translation:* Appearing as the mind-formed, immortal and bliss-filled, bearing the form within the small space of the heart, known by the teaching of surrender, golden within the sun.
+
+**191 — Stotra 164**
+इदन्द्र आत्मोद्गीथादिप्रतीकोपासनान्वयी ।
+मधुविद्योपासनीयो गायत्रीध्यानगोचरः ॥
+
+*Translation:* Related to meditations using symbols such as the self and Udgītha, the object of contemplation in the Madhu-vidyā and the meditation on Gāyatrī.
+
+**192 — Stotra 165**
+दिव्यकौक्षेयसज्ज्योतिः शाण्डिल्योपास्तिवीक्षितः ।
+संवर्गविद्यावेद्यात्मा तत्षोडशकलं परम् ॥
+
+*Translation:* The divine light dwelling within, perceived in Śāṇḍilya's meditation, the self known through the Saṃvarga teaching, the supreme being spoken of as possessing sixteen parts.
+
+**193 — Stotra 166**
+उपकोसलविद्येक्ष्यः पञ्चाग्न्यात्मशरीरकः ।
+वैश्वानरः सदखे भूमा च जगत्कर्माऽऽदिपूरुषः ॥
+
+*Translation:* Contemplated through the teaching to Upakosala, with the five fires as his body, the cosmic Vaiśvānara, limitless plenitude, doer of the world's works and primordial Person.
+
+**194 — Stotra 167**
+मूर्तामूर्तब्रह्म सर्वप्रेष्ठोऽन्यप्रियताकरः ।
+सर्वान्तरश्चापरोक्षश्चान्तर्याम्यमृतोऽनघः ॥
+
+*Translation:* Brahman with and without manifest form, the most beloved of all and source of all other affections, innermost in everything, immediately present, the immortal inner ruler and faultless.
+
+**195 — Stotra 168**
+अहर्नामादित्यरूपश्चाहन्नामाक्षिसंश्रितः ।
+सतुर्यगायत्र्यर्थश्च यथोपास्त्याप्यसद्वपुः ॥
+
+*Translation:* Taking the form of the sun and the divine being associated with sight, he is also the meaning of the Gāyatrī with its fourth part; his form is realized according to the worship undertaken.
+
+**196 — Stotra 169**
+चन्द्रादिसायुज्यपूर्वमोक्षदन्यासगोचरः ।
+न्यासनाश्यानभ्युपेतप्रारब्धांशो महादयः ॥
+
+*Translation:* He is known through surrender and grants liberation beyond the heavenly worlds such as the moon; through surrender he destroys karmic burdens not yet taken up, being full of compassion.
+
+**197 — Stotra 170**
+अवताररहस्यादिज्ञानिप्रारब्धनाशनः ।
+स्वेन स्वार्थं परेणापि कृते न्यासे फलप्रदः ॥
+
+*Translation:* He dispels the karma of one who knows the secret of his incarnations and bestows the fruit when surrender is made either by oneself for oneself or on another's behalf.
+
+**198 — Stotra 171**
+असाहसोऽनपायश्रीः सहायः स श्रियै वसन् ।
+श्रीमान्नारायणो वासुदेवोऽव्याद्विष्णुरुत्तमः ॥
+
+*Translation:* Unhurried and unfailing, never separated from Śrī, always with her as his companion, he is glorious Nārāyaṇa, Vāsudeva, Viṣṇu, the highest Lord; may he protect us.
+
+**Phalaśruti: praise and fruits of recitation (source verses 199–231)**
+
+*The Sanskrit source separately restarts the concluding benediction at 1–33, but the uploaded PDF retains the continuous numbering 199–231. The following preserves that continuous numbering.*
+
+**199 — Phalaśruti 1**
+ॐ इतीदं परमं गुह्यं सर्वपापप्रणाशनम् ।
+वागीशनामसाहस्रं वत्स तेऽभिहितं मया ॥
+
+*Translation:* Oṃ. “My child, I have declared to you this supreme secret: the thousand names of the Lord of Speech, said to destroy every sin.”
+
+**200 — Phalaśruti 2**
+य इदं शृणुयाद्भक्त्या श्रावयेद्वा स्वयं पठेत् ।
+नासौ प्राप्नोति दुरितमिहामुत्र च किञ्चन ॥
+
+*Translation:* Whoever hears it with devotion, causes others to hear it or personally recites it is said to encounter no misfortune in this world or the next.
+
+**201 — Phalaśruti 3**
+तदिदं प्रजपन्स्वामी विद्याधीशो हयाननः ।
+क्षत्रियश्चेन्महारुद्रो विक्रमाक्रान्तसर्वभूः ॥
+
+*Translation:* Through recitation of these names of Hayānana, master of knowledge, a person of the warrior class becomes immensely powerful, his prowess reaching over the earth.
+
+**202 — Phalaśruti 4**
+महोदारो महाकीर्तिर्महितो विजयी भवेत् ।
+ऊरुजश्चेदुरुयशोधनधान्यसमृद्धिमान् ॥
+
+*Translation:* He becomes generous, famous, honoured and victorious. One born of the thighs—the merchant class—obtains great fame and abundance of wealth and grain.
+
+**203 — Phalaśruti 5**
+अशेषभोगसम्भूतो धनाधिपसमो भवेत् ।
+शृणुयादेव वृषलः स्वयं विप्रात्सुपूजितात् ॥
+
+*Translation:* He enjoys every prosperity and becomes like a lord of wealth. A person of the service class should listen to the hymn from a duly honoured Brahmin.
+
+**204 — Phalaśruti 6**
+महिमानमवाप्नोति महितैश्वर्यभाजनम् ।
+श्रीमतो हयशीर्षस्य नाम्नां साहस्रमुत्तमम् ॥
+
+*Translation:* Such a hearer attains distinction and becomes a recipient of great prosperity through the excellent thousand names of the glorious Horse-headed Lord.
+
+**205 — Phalaśruti 7**
+शृण्वन्पठन्नपि नरः सर्वान्कामानवाप्नुयात् ।
+धर्मार्थकामसन्तानभाग्यारोग्योत्तमायुषाम् ॥
+
+*Translation:* A person hearing or reciting it obtains desired objects, including righteousness, wealth, fulfilment of wishes, children, fortune, health and excellent longevity.
+
+**206 — Phalaśruti 8**
+प्रापणे परमो हेतुः स्तवराजोऽयमद्भुतः ।
+हयग्रीवे परां भक्तिमुद्वहन् य इमं पठेत् ॥
+
+*Translation:* This extraordinary royal hymn is proclaimed a supreme means to attain these ends. Whoever recites it with profound devotion to Hayagrīva—
+
+**207 — Phalaśruti 9**
+त्रिसन्ध्यं नियतः शुद्धः सोऽपवर्गाय कल्पते ।
+त्रिः पठन्नामसाहस्रं प्रत्यहं वागधीशितुः ॥
+
+*Translation:* —with discipline and purity at the three daily junctions becomes fit for liberation. Reciting the Lord of Speech's thousand names three times every day—
+
+**208 — Phalaśruti 10**
+महतीं कीर्तिमाप्नोति निःसीमां प्रेयसीं प्रियाम् ।
+वीर्यं बलं पतित्वं च मेधाश्रद्धावलोन्नतीः ॥
+
+*Translation:* —one attains great, boundless fame, beloved companions, vigour, strength, lordship, intelligence, faith and advancement in power.
+
+**209 — Phalaśruti 11**
+सारस्वतसमृद्धिं च भव्यान्भोग्यान्नतान्सुतान् ।
+अभिरूपां वधूं साध्वीं सुहृदश्च हितैषिणः ॥
+
+*Translation:* He receives an abundance of learning and eloquence, worthy and affectionate children, a beautiful and virtuous spouse, and friends who seek his welfare.
+
+**210 — Phalaśruti 12**
+ब्रह्मविद्याप्रवचनैः कालक्षेपं च सन्ततम् ।
+हयग्रीवपदाम्भोजसलिलस्यानुकूलतः ॥
+
+*Translation:* He is enabled to spend his time constantly teaching and discussing the knowledge of Brahman, favoured by the water of Hayagrīva's lotus feet—
+
+**211 — Phalaśruti 13**
+लभेत निर्मलं शान्तो हंसोपासनतत्परः ।
+श्रीमत्परमहंसस्य चित्तोल्लासनसद्विधौ ॥
+
+*Translation:* —becoming pure and peaceful, wholly devoted to worship of Haṃsa and to the blessed practice that delights the Supreme Haṃsa.
+
+**212 — Phalaśruti 14**
+इदं तु नाम्नां साहस्रमिष्टसाधनमुत्तमम् ।
+पापी पापाद्विमुक्तः स्याद्रोगी रोगाद्विमुच्यते ॥
+
+*Translation:* This thousand-name hymn is an excellent means to what is desired: it is declared that a sinner is freed from sin and a sick person from illness.
+
+**213 — Phalaśruti 15**
+बद्धो बन्धाद्विमुच्येत भीतो भीतेर्विमुच्यते ।
+मुक्तो दरिद्रो दारिद्र्याद्भवेत्पूर्णमनोरथः ॥
+
+*Translation:* One in bondage is released from bondage, the frightened is freed from fear, and the poor from poverty, attaining the fulfilment of desires.
+
+**214 — Phalaśruti 16**
+आपन्न आपदा मुक्तो भवत्येव न संशयः ।
+हंसार्चनपरो नित्यं हंसार्चनपरायणः ॥
+
+*Translation:* One beset by calamity is certainly released from it, the text says; a person always devoted to worshipping Haṃsa—
+
+**215 — Phalaśruti 17**
+निर्धूतकल्मषो नित्यं ब्रह्मसायुज्यमाप्नुयात् ।
+ये भक्ताः परमे हंसे श्रिया मिथुनिताङ्गिते ॥
+
+*Translation:* —with all impurity removed, obtains eternal union with Brahman. Those who are devoted to the Supreme Haṃsa, united with Śrī—
+
+**216 — Phalaśruti 18**
+जन्मव्याधिजरानाशभयभाजो न ते जनाः ।
+आचार्यात्तदिदं स्तोत्रमधिगत्य पठेन्नरः ॥
+
+*Translation:* —are no longer afflicted by fears of birth, disease, old age and death. One should learn this hymn from an ācārya and then recite it.
+
+**217 — Phalaśruti 19**
+तस्येदं कल्पते सिद्ध्यै नान्यथा वत्स काश्यप ।
+आचार्यं लक्षणैर्युक्तमन्यं वाऽऽत्मविदुत्तमम् ॥
+
+*Translation:* “Then this is effective for that person's attainment, not otherwise, dear Kāśyapa.” One should choose a teacher with the proper marks or some other excellent knower of the Self—
+
+**218 — Phalaśruti 20**
+वृत्वाचार्यं सदा भक्त्या सिद्ध्यै तदिदमश्नुयात् ।
+स याति परमां विद्यां शकुनिब्रह्महर्षणीम् ॥
+
+*Translation:* —accepting such a teacher with constant devotion and receiving the hymn properly for its accomplishment. One then reaches the supreme knowledge that delights the liberated and Brahmā.
+
+**219 — Phalaśruti 21**
+हयास्यनामसाहस्रस्तुतिरंहोविनाशिनी ।
+परमो हंस एवादौ प्रणवं ब्रह्मणेऽदिशत् ॥
+
+*Translation:* The praise containing a thousand names of Hayāsya is a destroyer of sins. The Supreme Haṃsa first imparted the praṇava to Brahmā.
+
+**220 — Phalaśruti 22**
+उपादिशत्ततो वेदान्श्रीमान्हयशिरा हरिः ।
+तेनासौ स्तवराजो हि हंसाख्यहयगोचरः ॥
+
+*Translation:* Then glorious Hari with the horse's head taught the Vedas. Thus this royal hymn concerns Hayagrīva, who is called Haṃsa.
+
+**221 — Phalaśruti 23**
+विद्यासाम्राज्यसम्पत्तिमोक्षैकफलसाधनम् ।
+सर्ववित्स्वात्मभावेन परमं पदमाप्नुयात् ॥
+
+*Translation:* It is the means to the wealth of sovereignty over learning and, ultimately, liberation; the knower of all attains the highest abode by recognizing his true dependence on the Supreme Self.
+
+**222 — Phalaśruti 24**
+न तत्र संशयः कश्चिन्निपुणं परिपश्यति ।
+तथापि स्वात्मनि प्रेमसिन्धुसन्धुक्षणक्षमः ॥
+
+*Translation:* Of this there is no doubt for one who rightly discerns. He is also able to stir up an ocean of love toward the inner Self.
+
+**223 — Phalaśruti 25**
+इतीदं नामसाहस्रं सङ्गृहीतं तथोत्तरम् ।
+एवं सङ्गृह्य देवेन हयग्रीवेण पावनम् ॥
+
+*Translation:* Thus the thousand names have been collected in this excellent manner; so this sanctifying collection was gathered by the divine Hayagrīva.
+
+**224 — Phalaśruti 26**
+स्तोत्ररत्नमिदं दत्तं मह्यं तत्कथितं तव ।
+हंसनामसहस्रस्य वैभवं परमाद्भुतम् ॥
+
+*Translation:* “This jewel of a hymn was given to me, and I have related it to you. The glory of Haṃsa's thousand names is supremely wonderful.”
+
+**225 — Phalaśruti 27**
+वक्तुं यथावत्कः शक्तो वर्षकोटिशतैरपि ।
+हयास्यः परमो हंसो हरिर्नारायणोऽव्ययः ॥
+
+*Translation:* Who can properly recount that glory even in hundreds of millions of years? The horse-faced Lord is the Supreme Haṃsa, Hari, Nārāyaṇa and the imperishable one.
+
+**226 — Phalaśruti 28**
+कारणं शरणं मृत्युरमृतं चाखिलात्मनाम् ।
+सत्यं सत्यं पुनः सत्यं ध्येयो नारायणो हरिः ॥
+
+*Translation:* He is the cause and refuge of all selves, the lord of death and immortality. Truly, truly, once again truly: Nārāyaṇa, Hari, is to be meditated upon.
+
+**227 — Phalaśruti 29**
+समानमधिकं वेदान्न दैवं केशवात्परम् ।
+तत्त्वं विज्ञातुकामानां प्रमाणैः सर्वतोमुखैः ॥
+
+*Translation:* The Vedas teach no deity equal or superior to Keśava. For those who wish to determine ultimate reality by every valid means of knowing—
+
+**228 — Phalaśruti 30**
+तत्त्वं स परमो हंस एक एव जनार्दनः ।
+इदं रहस्यं परमं महापातकनाशनम् ॥
+
+*Translation:* —that ultimate reality is the one Supreme Haṃsa, Janārdana alone. This is a supreme secret, proclaimed to destroy grievous sins.
+
+**229 — Phalaśruti 31**
+न चाशुश्रूषवे वाच्यं नाभक्ताय कदाचन ।
+नाप्यन्यदेवतायापि न वाच्यं नास्तिकाय च ॥
+
+*Translation:* It must not be taught to one unwilling to listen and serve, nor to anyone lacking devotion, nor to one solely devoted to another deity, nor to an unbeliever.
+
+**230 — Phalaśruti 32**
+अधीत्यैतद्गुरुमुखादन्वहं यः पठेन्नरः ।
+तद्वंश्या अपि सर्वे स्युः सम्पत्सारस्वतोन्नताः ॥
+
+*Translation:* Whoever learns it from the teacher's mouth and recites it every day—his descendants too are said to prosper with wealth, learning and eloquence.
+
+**231 — Phalaśruti 33**
+इति हयवदनाननारविन्दान्मधुलहरीव निरर्गला गलन्ती ।
+जगति दशशती तदीयनाम्नां जयति जडानपि गीर्षु योजयन्ती ॥
+
+*Translation:* Thus this stream of a thousand names pours forth freely like waves of honey from the lotus mouth of Hayavadana. Victorious in the world, it inspires even those who are dull to eloquent praise.
+
+॥ इति श्रीलक्ष्मीहयग्रीवसहस्रनामस्तोत्रं समाप्तम् ॥
+
+*Translation:* Thus concludes the Śrī Lakṣmī-Hayagrīva Sahasranāma Stotram.
+
+---
+
+**Textual note**
+
+The uploaded document (Sunder Kidāmbi, Prapatti.com) is the primary text for numbering and organisation. The Sanskrit Documents edition of the same Sahasranāma (based on *Stotraratnākara*, Madras, 1927) was consulted to restore letters that the PDF's built-in font fails to extract as Unicode. Consequently there are occasional differences in the phrasing of the restored Devanagari; these are editorial choices and should be checked against the source page when exact ritual recitation is required. The specific nyāsa touching motions are explanatory practice aids; the source itself states the locations and hand digits but generally does not specify the exact finger used for each touch.
+</details>
+
+</details>

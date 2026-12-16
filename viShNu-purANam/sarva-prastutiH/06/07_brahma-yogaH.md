@@ -72,8 +72,6 @@ title = "०७ ब्रह्म-योगः"
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * * * * * * - * * * * | * * * * * * * * * * * |
 *Keshidhvaja* - O *Khaandikya Janaka*. Why did you not ask for my kingdom? I don't think there is anything more dear for a *Kshatriya* than ruling over a kingdom. All the *Kshatriyaas* always want to rule over a kingdom. How come you did not ask me that?
 
@@ -140,8 +138,6 @@ Kesidhwaja said "But why have you not demanded of me my kingdom free from all tr
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * * * * * * * * * |
 *Khaandikya Janaka - O Keshidhvaja*, do know why I did not ask you for a kingdom, where all the people who do not have the *viveka* go and fight over kingdom and other things. I am not like that.
 
@@ -198,8 +194,6 @@ It is the duty of the warrior to protect his subjects in peace and to kill in fi
 </details>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * * * * * * * | *,* * * * * |
 What you said is right, the duty of a *Kshatriya* is looking after the *prajaas*. And killing over the enemies, through *dharma yuddha*, and those who are enemies of our kingdom, have to be killed by a *Kshatriya* in a *dharma yuddha*.
@@ -263,8 +257,6 @@ It is no fault that you should have taken my kingdom from one who was unable to 
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * | * * * * * * * * * * * * *,* * * * * * * * * | * * * * * * * * * | * * * |
 When I am weak and not capable of protecting my country, as I lost to you, and you have taken over my kingdom, and because of that, if I am not looking after my *prajaas*, that is not a *dosha* for me. I have lost the kingdom to you. I do not have the *adhikaara* to rule over now. So, there is no dosha there. When *adhikaara* is there for someone, even then, if they leave the kingdom and do not look after the *prajaas*, then it will be a defect on the part of the king. Whereas I do not have the *adhikaara*. That is why there is no dosha for me.
 </details>
@@ -322,8 +314,6 @@ My desire of dominion originated from my being born to possess it; the ambition 
 </details>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * * * * * | * * * *,* * * * | * * | * * * * * |
 *
@@ -385,8 +375,6 @@ It is for this reason I have not demanded of you the kingdom, a request which is
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * * * * * * * * * * * | * * | * * |
 What *Keshidhvaja* wanted to test was - in order to rule over the *prajaas*, you have to request for a kingdom, you have to do *yaachanaa*, you have to beg. I am not supposed to beg. Superior *Kshatriyaas* do not beg, even if they want to rule over a kingdom. I will not beg. A *shreshtha Kshatriya* thinks that one should not beg for a kingdom. Ruling over this kingdom, and all of that, I did not ask you.
 </details>
@@ -441,8 +429,6 @@ Those only, who are ignorant, whose minds are attached to selfishness and who ar
 </details>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * * * * * * |
 What was told earlier, that those who do not have the *viveka* go and run after a kingdom, they are always after possession, wanting more and more. This is not correct, they are all *avivekis*. They are not wise. They are as though intoxicated with the drink of *ahamkaara*, and I am not like that.
@@ -500,7 +486,6 @@ Parāçara said:—Being greatly delighted, the king Kesidhwaja praised Khāndik
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * *
 *Sri Paraasharar - Keshidhvaja* is extremely pleased with *Khaandikya* and said that "You have told the right thing, and I am extremely happy with you". With great love, he said that he will teach the *Adhyaatma vidyaa*, and to listen to him.
 </details>
 </details>
@@ -544,8 +529,6 @@ Parāçara said:—Being greatly delighted, the king Kesidhwaja praised Khāndik
 </details>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * * * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * * \* * * * * * * - * * * * | * * | * * *, \* * * * * \* * * |
 *Keshidhvaja* - In order to do my *varnaashrama dharma*, to get rid of this *praarabdha karma* which is obstructing the *upaasanaa*, I do various *yaagaas*, and rule over my kingdom. So, this is my *varna dharma*. With all this, I will get rid of my *praarabdha karma*, and my *paapa, punya*, and everything. Whatever punya I have accumulated, that has to be experienced also, all the *bhogaas*, enjoyments have to be done without any attachment; then that will also get exhausted. I am doing that.
@@ -607,8 +590,6 @@ Through the desire of escaping death by the ignorance of works I exercise the re
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * | * * * * * * * *,* * * * * | * * * * * * |
 *Viveka* itself is *aishwarya*. The wealth of a wise person should be the *viveka* *jnyaana* itself, they should be able to differentiate between what is right and wrong. You are fortunate that your mind is now getting this *viveka*, of what is right and wrong. You did not desire for the kingdom, but are asking me to teach this *adhyaatma vijnyaana*, so you are a *viveki*. You know how to differentiate between what is right and wrong. You are very fortunate to have such a mind. Listen to me about the *svaroopa* of *avidyaa*, I am going to teach you now. *Avidyaa* means the *varnaashrama dharma*, which I am going to teach you its nature.
 </details>
@@ -664,9 +645,7 @@ The mistaken notion that self consists in what is not self and that property con
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * *
-
-Sri Engal Aalwaan’s Commentary:* * * * | * * * * *,* * * * * *
+Sri Engal Aalwaan’s Commentary:* * * * | * * * * *,*
 |
 * * * * * * * * |
 This is a very important shloka which says what are the two main causes for *samsaara*. These are the two causes for the seeds for the tree of *samsaara*. In order for the tree of *samsaara* to grow, these two are like the seeds for that. \(1\) That which is not *aatma*, thinking that it is *aatma. Deha* is not *aatma*, it is *anaatma*, thinking that *deha* is *aatma*, this is *dehaatma bhramaa*. \(2\) That which is required to nurture and grow the body, that is what is required for me, if one thinks like that, they will only look after their body, and not their *aatma*. Thinking that it belongs to me. *Kaamya karmaas* which are having some fruits, for the enjoyment of the individual self, performing those, they get impermanent fruits, and benefits which will not last long. This will only make one to be more and more in *samsaara* only. This is the cause of the tree of *samsaara*.
@@ -713,9 +692,7 @@ This is a very important shloka which says what are the two main causes for *sam
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * *
-
-Sri Engal Aalwaan’s Commentary:* * *
+Sri Engal Aalwaan’s Commentary:*
 * * * * * * * | * * | * * * * * *,* * * * * * * * * | * * |
 *Ahamkaara* and *mamakaara*, thinking that what is not mine is mine, all the things needed to look after the body, thinking that they are all belonging to me, near to me. This body which is made of *pancha bhootaas*, this body belongs to me, it is mine, he thinks wrongly.
 
@@ -771,7 +748,6 @@ The ill judging embodied being, bewildered by the darkness of fascination situat
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * *
 Who can think that the body is *aatman*? This body is made of *pancha bhootaas*, five elements, so it is separate from the *aatman*. Who can even think that the *aatman* which is different from the *kalebara*, body; how can he think that the body itself is the *aatman? Aatman* is not the *deha*.
 </details>
 </details>
@@ -825,8 +801,6 @@ What man of understanding assigns to disembodied spirit corporeal fruition or wh
 </details>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * | * * * * * |
 House, land and other things, are enjoyed by the body only. Because he is endowed with this body, this *panchabhootaatmaka deha*, and it is not in *aatma* *svaroopa*. These kind of enjoyments are not there in *aatma svaroopa*. In this *aatma*, which is not the body, how can he even think that this is mine. House, land, are for the purpose of enjoyment of the body only, not the *aatman*. In *aatma svaroopa*, these are all not there. He thinks that these are all mine, which are all connected only because of this body. In this *samsaara*, he is born as a human or deva, and gets different enjoyments because of all these births. They are all because of the body with which he is associated. Thinking that the body itself is the *aatman*, and thinking that all these house and land which do not belong to him, which are not connected with the *aatman*, as *aatma svaroopa* is *parishuddha* and these are not connected, as belonging to him - no wise person will think like that.
@@ -882,8 +856,6 @@ What wise man entertains the idea of property in sons or grandsons begotten of t
 </details>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * * | * * * * |
 *Kalebara*, body is different from the *aatman*. The son, grandson, and others, who are all born of the body only, how can a knowledgeable, wise person think that these are all mine? All these are related only to the body, the *sambandha* is *shareera sambandha*, it is not *aatma sambandha*. The relationship of son, grandson, are not there in the *aatma svaroopa*; they are all because of the body, which is associated with *prakruti*. How can someone think that he is the owner of this, the master of this, that this thing belongs to him, etc., when the body is different from the *aatman*?
@@ -942,9 +914,7 @@ Man performs all acts for the purpose of bodily fruition and the consequence of 
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * * *
-
-Sri Engal Aalwaan’s Commentary:* * * * * * *,* * * * * * * * * *
+Sri Engal Aalwaan’s Commentary:* *,*
 |
 * * * * | * * |
 Because of the twofold ignorance, thinking of what is not belonging to him as belonging to him, that he is the master, owner of all that, when it is not really so, and thinking of the body as the *aatman*, when they are very different from each other, will only bind him more and more into *samsaara*. Because of this, if he does all acts only for the enjoyment of the body, he will be bound in the *samsaara* only. Because of these two kinds of misconceptions, wrong understandings, if he does all the *karmaas* only for the enjoyment of the body, that will only bind him more and more. All acts he does only for the enjoyment of the body. It will be again, for bandha, for giving birth to more bodies only. He will have more children, grandchildren, etc. which will put him more and more into *samsaara*.
@@ -1004,8 +974,6 @@ In the same manner as a mansion of clay is plastered with clay and water, so the
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * * * |
 Mixing water and mud, the house is smeared and made of mud only. Similarly, this body is also *paarthiva*, a modification of *pruthivi* only, and it is also made of mud and water. Here, out of five, only *pruthivi* is told here, there are different opinions like that. After *pancheekarana, pruthivi* itself has all the five elements in different proportions.
 </details>
@@ -1056,7 +1024,6 @@ The body consisting of five elements is nourished by substances equally composed
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * * * *
 All the enjoyments are also *panchabhootaatmaka* only, the food that we eat, and others are all *shabda sparsha roopa rasa gandha* - all our enjoyments through the senses are all *panchabhootaatmaka* only. And the body is also *panchabhootaatmaka*. The body which is made of five elements is pleased with the objects of the senses which are also *panchabhootaatmaka*. What is this enjoyment for the *aatman* who is there, who is very different and distinct from the *panchabhootaatmaka* body?
 
 The next two *shlokaas* tell how this kind of a wrong understanding or *ajnyaana* can be got rid of.
@@ -1105,7 +1072,6 @@ Travelling the path of the world for many thousands of births, man attains only 
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * *
 This is also an often quoted *shloka*. Thousands and thousands of births are coming in this path of *samsaara*, the cycle of births and deaths and births and deaths. He is extremely tired, and there is *moha*, because of the ignorance and wrong understanding, and all the delusion. He has the *vaasanaas*, the reminiscent impressions, from birth to birth to birth, where he is repeatedly doing some actions, and engaging in worldly enjoyments, related to body and senses, and because of that, he has developed these *vaasanaas*, impressions, continuing from birth to birth. He is suffering great grief because of his ignorance.
 
 An individual self has taken thousands of births, and he is treading the path of *samsaara*, and he has got tremendous amount of grief, because of the ignorance, which is *mohashrama*, and because of the *vaasanaas*, which is *ajnyaana* *karma* *ubhaya vaasanaa*, which is ignorance, and *karma*, the reminiscent impressions getting passed on from birth to birth. And this is causing him all the grief and suffering. He has been suffering for innumerable births like this.
@@ -1150,8 +1116,6 @@ We are studying Chapter 7 of *Amsha* 6. Where *Keshidhvaja* is teaching the *adh
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * * * * | * * * * * * * * * | * * | * * * * | * * * |
 </details>
@@ -1207,8 +1171,6 @@ When that dust is washed away by the bland water of real knowledge, then the wea
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * *
-
 * * | * * | * * | * * |
 When this ignorance is destroyed, when the grief is destroyed by proper knowledge, *tattva jnyaana*, the ignorance is dispelled, then he will be experiencing his real nature, he will get the *aatma svaroopa jnyaana*, which is incomparable, and there is nothing which can exceed this. This is the supreme bliss he will experience. There is no grief at all there. He will experience the joy of supreme bliss. When he gets the proper knowledge, his ignorance is dispelled.
 </details>
@@ -1261,8 +1223,6 @@ When this ignorance is destroyed, when the grief is destroyed by proper knowledg
 </details>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * * * * * * * * * * | * * * * * * * * * * | * * \* * * * * * | * * * * * * * * | \* * * * * * \* * * *, \* * * \* * | * * * * * | * * * * * | * * * * *,* * * * * | * * * * * * | \* * * * * \* * * |
 The nature of the self is told here. This is the nature of bliss. The nature of the individual self is pure consciousness. He is without any defect. Grief and ignorance, these are qualities of *prakruti*, are all belonging to matter, in association with matter; this is not in the real nature of the individual self; is because of the association with matter that he is getting this.
@@ -1331,12 +1291,9 @@ O Muni, there is no affinity between fire and water but when the latter is place
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * *
-
-Sri Engal Aalwaan’s Commentary:* * * * - * * * | * * * * *,* * * * * * *,* * * * * * * * | * * * | * * * * * * * | - * * * * |
+Sri Engal Aalwaan’s Commentary:* * * * - * * * | * * * * *,* *,* * * * * * * * | * * * | * * * * * * * | - * * * * |
 There is an example given here. When water is put in a pot and then heated, because of being there in the pot and getting heated, the association with the heat, it starts to boil and make noise. These are all not the natural qualities of water. This is all happening because of its association with heat, and coming in contact with heat, being inside the pot, which gets heated; because of this, the water gets heated, and because of this, it is having these qualities. The original quality of water is being cold, *sheeta*; it does not have bubbles, and does not make noise, having bubbles and making noise are not the natural qualities of water. In the same way, the *aatman*, in its essential nature is without any defect, and is *jnyaana aananda svaroopa*. By the association with matter, *aatma*, the individual self starts to think that this body itself is the self, and starts to experience grief. Just as water is coming in contact with fire, and it is inside the pot, in a similar way, *prakruti* is associated with *jeevaatman*, and the *jeevaatman* experiences *aadhyaatmika, aadhibhoutika, aadhidaivika taapaas*. Because of the association with matter, he gets all these *taapaas*, and he thinks that these are all in his original nature, whereas they are not in his real nature. His real nature is pure *jnyaana* and *aananda svaroopa*, and he does not have any defects like grief.
 
-* * * * * * * * * *
 *Prakruti dharmaas* means the association with *prakruti*. Because of this, he experiences grief which is not in his real nature. He is unchangeable, does not undergo any modification. In his real nature, he is pure. He is different from *prakruti*, as told here.
 </details>
 </details>
@@ -1394,8 +1351,6 @@ Such is the seed of ignorance as I have explained it to you: there is but one re
 </details>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * * * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * * | * * * * * * * * * | * * * |
 Like this, I have told you the nature of *avidyaa*. I have told you the root cause of *avidyaa*. The means to getting rid of *klesha, karma*, is *yoga*, and there is nothing else. *Khaandikya Janaka* had asked a question - what is the means to get rid of all these difficulties, grief, *karma*. The answer is that *yoga* only is the answer to this. *Yoga* means the meditation upon the *Paramaatman*.
@@ -1456,7 +1411,6 @@ Thereupon Khandikya said:—"Do you then the foremost of those versed in contemp
 <details><summary>AN Narasimhan</summary>
 
 *
-* * * * * *
 *Khaandikya* - O *Keshidhvaja*, in this *Nimi santati*, you are the one who has real knowledge of this *yoga shaastra*. Please do teach me the nature of that *yoga*. You are an expert in that *yoga shaastra*.
 
 Keshidhvaja now starts to teach the nature of yoga.
@@ -1509,8 +1463,6 @@ Whereto Kesidhwaja replied: "Hear the account of the nature of contemplative dev
 </details>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * * * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * | * * *,* * * * * | \* * * * * * \* * | * * \* * * * * |
 *Keshidhvaja* - O *Khaandikya*, do listen to me, I am going to explain to you the nature of *yoga*. One who is practicing *yoga*, will attain unity with *Paramaatman*, and he will never fall back from that, he will never come into this *samsaara* again.
@@ -1569,8 +1521,6 @@ The mind of man is the cause both of his bondage and his liberation its addictio
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * * * * * * - * * * * |
 For *manushyaas*, humans, mind only is the cause of getting bound in the *samsaara*, as well as getting liberated. With the same mind, one can get attached to everything here and stay in *samsaara*, or, one can practice *yoga* and get liberated. When one is attached to the sense objects, then he will always be bound in *samsaara*. When he takes away his mind from the sense objects, when he controls the sense objects and does not go under their sway, he can get liberated. From these *shlokaas, Keshidhvaja* is going to explain the nature of *yoga*, and the causes, *angaas* or accessories, the *vishaya* or object, and *phala* or fruit.
 </details>
@@ -1628,8 +1578,6 @@ The sage, who is capable of discriminative knowledge, must therefore restrain hi
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * | * * * * * | * * * * * | * * * |
 One has to withdraw the mind from the sense objects. And concentrate it on the individual self. And then, he has to meditate upon the *Parabrahman* for liberation. He has to attain the distinctive knowledge among *prakruti, purusha* and *Eeshvara*, the nature of individual self, matter and *Paramaatman*, about how they are different and distinct from each other. Then he has to meditate in his mind, and the object of meditation should be *Parameshvara*.
 </details>
@@ -1674,8 +1622,6 @@ One has to withdraw the mind from the sense objects. And concentrate it on the i
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * - * * * | * * | * * | * * * * * * * * * * * * * * * * * * * |
 Here, the *phala* is going to be told, the fruit of such a *yoga*. One who meditates upon *Parabrahman* like this, he can realize the self. *Vikaaryatva* is *aatyantika laya*, which is complete destruction, that he will totally get destroyed; he is currently in the state of *anaadi avidyaa* and *karma* which is coming from beginningless time, and the *vaasanaas* which are coming from birth to birth, and the various bodies that he is taking, being bound in all of avidyaa, karma, *vaasanaa, deha*, since beginningless time; such an individual self, with the knowledge of *Bhagavaan*, when he meditates upon *Bhagavaan*, that state will be destroyed; and he will not have any of *avidyaa, karma, vaasanaa, deha*; and all the experiences, feelings, emotions, which are due to association with matter will be destroyed; this is called *aatyantika laya*; where all the *karmaas* will get destroyed totally, and he will be freed; and this is *vikaaryatva*.
 Sri Engal Aalwaan’s Commentary:* * * * * * * * * | * * * * * *, \* * * * * * | \* * * \* * * * * * * * * |
@@ -1684,7 +1630,7 @@ The nature of this kind of *aatma*, one has to meditate upon, then he will attai
 * * * \* * * * * * | * * \* * * * * * * \* * |
 Here also it is told as *Nirvaanamaya eva aatma*. The states of liberation will be told later also.
 
-* * * | * * * * - * * * *,* * * *,* * * * | \* * * * \* * * \* * * * * * * \* * * * * |
+* * * | * * * * - * * * *,* *,* * * * | \* * * * \* * * \* * * * * * * \* * * * * |
 The example of magnet is given here. A magnet when it attracts the iron, the iron also gets magnetized there. It attracts, when it moves, the iron also will move, when it rotates, that also rotates. Similarly, he will get the nature of *Parabrahman*. He can take any form, and move around in any worlds, a liberated one. The *Shrutis* for that are told here, that he attains *Brahmabhaava*.
 
 *
@@ -1739,11 +1685,9 @@ When a huge bundle of cotton is thrown into a fire, it gets completely destroyed
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * * * * * * * * | * * * * * * * * *
 *
-* * * * * * * * * * * * * * * * * * * *,* * * * * * | * * * * * * * |
+*,* * * * * * | * * * * * * * |
 In these three-four *shlokaas*, the nature of *yoga*, the object of meditation, the fruit are all told. Now, is told in detail the nature of *yoga*, till the end of this chapter. From beginningless time, the self is always associated with matter, and always after experience of the sense objects. The impressions are continuing from birth to birth forever. And it is very difficult to attain *Paramaatman*. One has to put a lot of effort to attain him. That requires the *aatma prayatna*, the efforts of the individual self, because the individual self is always associated with *karma*, *vaasanaa*, etc. That meditation which is constant, continuous, and without any break, when it is done, leads to vivid perception of the Lord. It is of the nature of unparalleled bliss. Whatever are the stored defects of the mind, that mind has to be associated with *Brahman*, should be focussed on Brahman. This is called *yoga*. There is another thought, where the meaning of *yoga* is *laya*, where *aatma* and *Paramaatman* become one; there will be no two objects, only one will exist; this thought is refuted here, not accepted here. Because *yoga* is told as meditating upon the *divya mangala vigraha* of *Brahman*, which will be told later. One substance cannot become another substance. When the two are merged, the nature of both will remain as it is. One cannot lose its identity completely, there is no *svaroopa naasha*. So, *laya* is not accepted here.
 </details>
 </details>
@@ -1788,9 +1732,7 @@ In these three-four *shlokaas*, the nature of *yoga*, the object of meditation, 
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * *
-
-Sri Engal Aalwaan’s Commentary:* * * * | * * * * *,* * * * * * | * * *,* * * * * * * * *,* * * * * * * |
+Sri Engal Aalwaan’s Commentary:* * * * | * * * * *,* * * * * * | * * *,* *,* * * * * * * |
 Whatever was explained, with all the attributes, with associated accessories, etc., that kind of *yoga* which is the *dharma*, one who has all this kind of *yoga*, who is practicing this, is said to be a *mumukshu, moksham icchuh mumukshuh*, one who is desirous of attaining liberation. The means to attain *moksha* is *yoga*. And that is a form of *dharma*. It is a *dharma* means that it has to be practiced, to be put into practice. Its *anusthaana* has to be done. Mere *vaakyaartha jnyaana* does not lead to *moksha*. Just a knowledge of the *Upanishadic* sentences will not give *moksha*. One has to learn that, and has to meditate upon what is told in the *Upanishads*. The first step is understanding the Upanishadic statement, but after that, it has to be put to practice. One has to do *upaasanaa*, meditation. It is not an *avidheya* *jnyaana*, it has a *vidhi*, it is simply not *vaakyaartha jnyaana*. It is beyond *vaakyaartha jnyaana*. The other arguments are refuted here.
 
 It has got many special characteristics, and it is a *dharma*. It has to be practiced.
@@ -1831,8 +1773,6 @@ It has got many special characteristics, and it is a *dharma*. It has to be prac
 <details><summary>रामानुजीयाः</summary>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * * * * * | * * * * * | * * * | * * * * * * |
 When one practices *yoga*, in the initial stages, when still practicing *yoga*, he is said to be a *yogayuk*. And one who has attained *samaadhi*, having passed through all the stages of *yoga*, and attained the final stage of beatitude, he will attain *Parambrahma*, he is said to be *vinishpanna samaadhi*.
@@ -1884,7 +1824,6 @@ Based on the state in which a *yogi* is, the names are different. One who has st
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * *
 The various obstructions which can come for yoga are all told here. He has to practice for many many births. Then he can move forward and get liberated.
 </details>
 </details>
@@ -1924,9 +1863,8 @@ The various obstructions which can come for yoga are all told here. He has to pr
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * *
 One who is *vinishpanna samaadhi*, he gets liberated in the same birth itself. With the fire of *yoga*, all his *karma* will be destroyed.
-Sri Engal Aalwaan’s Commentary:* * * * * * *,* * * * * * * * | * * | * * * * * *,* * * * * * |
+Sri Engal Aalwaan’s Commentary:* *,* * * * * * * * | * * | * * * * * *,* * * * * * |
 One who is a *yogayuk*, one who has not yet attained *samaadhi*, one who is there up to the state of *dhyaana*, for him, many many births have to be taken and he has to keep on practicing yoga till all the obstructions are destroyed, and he is able to attain *dhyaana*, and can go to *samaadhi* state. Up to that, it may take many many births for him. Whereas one who has gone into the *samaadhi* state, will get liberated in one birth itself. *Antaraaya* are the various obstructions which come in the practice of yoga before attaining the perfection in yoga. Up to the state of *dhaaranaa - yama, niyama, aasana, praanaayaama, pratyaahaara,* *dhaaranaa* - there are ten *antaraayaas* like *aalasya*. In *Patanjali Sutraas*, these are told as those which distract the mind from concentrations - *vyaadhi,* *sthyaana, samshaya, pramaada, aalasya, avirati, bhraanti darshana, alabdha bhoomikatva, anavasthitatva* - these are the *chitta vikshepa* causes, *antaraayaas*. They cause the meditation to be not steady. In *Patanjali Sutraas*, nine such obstructions are told. *Sri Engal Aalwaan* quotes from *Vaayu Samhita* as ten obstructions.
 
 * * * \* * * * * | * * * * * * * * * * | * * * * *
@@ -1934,7 +1872,6 @@ One who is a *yogayuk*, one who has not yet attained *samaadhi*, one who is ther
 
 * * * * * |
 *
-* * * * *
 When all these are won over, or destroyed, or controlled, when none of these obstructions are there anymore, when one is able to attain steady meditation, they will see six signs of progress in the fruit.
 
 * * * * | * * * * * * * * * * * * | * * * * *
@@ -1946,7 +1883,7 @@ These six are *pratibhaa, shravana, vaartaa, darshana, aasvaada, vedanaa. Pratib
 * * * * * | * * * * * * * * * * * |
 *Svaada* means that they will have *divya rasaasvaada*, have divine taste. The divine experiences are told.
 
-* * \* * * * \* * * * * * * * *, \* * * * | * * * * * * * * * |
+*, \* * * * | * * * * * * * * * |
 For one who is a *nishkaama*, all the *ashtasiddhis* are all obstructions only. They do not want them, these special powers are obstructions for moksha. When one is interested only in *animaa, mahimaa, pratimaa,* etc., the *siddhis*, they will be here only, as they will have special powers here. Whereas one who is only after liberation, he will not be interested in all of these. So, these *siddhis* become obstructions to one, in this way.
 </details>
 </details>
@@ -2009,8 +1946,6 @@ Contemplative devotion is the union with Brahma effected by that condition of mi
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * * * * * | * * | * * * |
 The *aatma gunaas*, the discipline which a yogi has to practice are told here. *Yama* and *Niyama* are told like this. *Ahimsaa, satya, asteya, brahmacharya, aparigraha*, are *Yama. Brahmacharya* is not associating with women. *Aparigraha* is not possessing or accepting things which are not allowed as per *shaastra. Asteya* is not stealing. *Satya* is telling the truth. Without desiring any other fruit, one has to be devoted and performing *yoga*. And his mind will attain perfection in this way.
 </details>
@@ -2066,8 +2001,6 @@ The *aatma gunaas*, the discipline which a yogi has to practice are told here. *
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * | * * | * * * * |
 *Niyama* is told here. *Svaadhyaaya* is study of the *Vedaas. Shoucha* is *shaastreeya* *shuddhi, baahya* and *antara*. *Tapas* is *upavaasa* and others, and one who can tolerate thirst and hunger, and practice *mouna*, and *krucchra, chaandraayana*. Whatever one possesses, not desiring for anything more is called as santosha. Focussing the mind on *Parabrahman* is also a *guna*. The mind should be always focussed on attaining *Paramaatman*, with great devotion, meditating on His *divya* *mangala vigraha*.
 </details>
@@ -2118,8 +2051,6 @@ These virtues, respectively termed the five acts of restraint and five of obliga
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * | * * |
 Five *Yamas* and five *Niyamaas* are told for a *yogi*. They can give different fruits. For a *nishkaama*, he is not desirous of other fruits, but is only focussed on liberation. He gets liberated. Others desirous of *ashta siddhis*, will get special powers, siddhis. One who is interested in all that may get all of that. But, one who is not interested in all that, but totally focussed on liberation, attaining *Parabrahman*, will attain liberation.
 </details>
@@ -2166,8 +2097,6 @@ Endowed with these merits, the sage, self-restrained, should sit in one of the m
 </details>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * | * * * | * * * * |
 *Bhadraasana, Svastika*, the various *aasanaas* are all told by *Yaajnyavalkya*. Endowed with all the qualities, one should sit in a proper *aasana, sthiram sukham* *aasanam*. With *Yama* and *Niyama*, whatever was told, endowed with all of this, one should practice *yoga* and meditate upon *Brahman*.
@@ -2233,8 +2162,6 @@ Bringing his vital airs called Prāna under subjection, by frequent repetition i
 </details>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * | * *,* * * * | * * |
 There are two types of *Praanaayaama - Sabeeja* and *Abeeja*. With practice, one who controls the *praana*, through *Praanaayaama, Sabeeja* is with an *aalambana*, doing the *Praanaayaama* with the *dhyaana* of either *Bhagavaan's divya mangala* *vigraha*, or chanting a *mantra*, or *mantra japa* - this is *Sabeeja. Sagarbha Praanaayaama*. Without any of these is *Abeeja*, simply doing the *Praanaayaama*.
@@ -2330,9 +2257,7 @@ In this, the breath of expiration and that of inspiration are alternately obstru
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * *
-
-Sri Engal Aalwaan’s Commentary:* * * * * * * * | * *,* * * *,* * * * * * * | * * * | * * * * | * * * * * * | * * * * * * | * * * * * * | * * * * * * |
+Sri Engal Aalwaan’s Commentary:* * * * * * * * | * *,* *,* * * * * * * | * * * | * * * * | * * * * * * | * * * * * * | * * * * * * | * * * * * * |
 *Rechaka, Pooraka, Kumbhaka* are the three parts of *Praanaayaama. Rechaka* is *ucchvaasa, nishvaasa, abhibhava* - where *ucchvaasa* is taking in, *nishvaasa* is leaving out, and controlling and stopping it, this is *Rechaka*. The opposite of that is *Pooraka*, is said to be of two types. The *ucchvaasa* and *nishvaasa* are told together, and they join together in *Kumbhaka*, when the breath is controlled inside. These three are again of three types, by the difference in duration, *maatraa bheda*, the number of *maatraas* during which it is done.
 
 * * \* * * | * * * * *
@@ -2343,7 +2268,6 @@ When *Praanaayaama* is done for 12 *maatraas* and is practiced continuously for 
 
 * * * * * * |
 *
-* * * * * *
 The rotating of the knee joint, when one does with the sound of thumb and middle finger, and makes a round around that, at a normal speed, this duration is said to be a *maatraa*.
 
 * * * * * * * * |
@@ -2417,9 +2341,7 @@ The exercise, of yogi, whilst endeavouring to bring before his thoughts the gros
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * *
-
-Sri Engal Aalwaan’s Commentary:* * * * * * * * * * * * *
+Sri Engal Aalwaan’s Commentary:*
 |
 * * * * * * | * * * * * |
 One who needs an *aalambana*, a *dhyaana* of *Bhagavaan*, the form of *Ananta*, *Bhagavaan's divya mangala vigraha* which is meditated upon, the *yogis* practice by meditating on that.
@@ -2467,8 +2389,6 @@ The *moorta roopa* of *Bhagavaan*, the form of *Bhagavaan*, is *sabeeja*.
 </details>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * * * |
 This is *Pratyaahaara* told here. These two *shlokaas* are telling about *Pratyaahaara*. The *indriyaas* which are always going after *shabda, sparsha, roopa*, *rasa, gandha*, the sense objects, controlling them from that, and withdrawing them is called *Pratyaahaara*. One has to withdraw all the *indriyaas*, and make his mind steady and free from all these sense objects.
@@ -2532,7 +2452,6 @@ He is then to perform Pratyāhāra, which consists in restraining his organs of 
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * * *
 Their mind will be very steady, and they will be able to control their mind from going after the sense objects. Those who are not controlling the sense organs, they cannot practice *yoga*, they will not attain any *siddhi* in *yoga*. Those who do not have control on the senses cannot practice *yoga*.
 </details>
 </details>
@@ -2569,8 +2488,6 @@ Their mind will be very steady, and they will be able to control their mind from
 </details>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * | * * * * * * * * * * * * * * * * | * * * * |
 Controlling the *praana* with *Praanaayaama*, with *Pratyaahaara*, controlling the *indriyaas*, the sense organs - controlling both of these, he has to meditate upon the *Shubhaashraya* of *Paramaatman*, the *divya mangala vigraha* of *Paramaatman*.
@@ -2636,8 +2553,6 @@ Khāndikya then said to Kesidhwaja "Illustrious sage, inform me what is that per
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * | * * * * * | * * * *
 |
 *Khaandikya* asks a question - Please do tell me what is this *Shubhaashraya* which is to be placed in the mind, and one has to contemplate on that. And meditating upon which one destroys all the *doshaas*, defects. Mala is the *raaga, dvesha*. *Dosha* is any other impurities of the mind. They will all be destroyed by meditating upon the *Shubhaashraya* of *Bhagavaan*.
@@ -2699,10 +2614,8 @@ To this Keshidhwaja replied. "The asylum of mind is Brahma, which, of its own na
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * * * *
-
-Sri Engal Aalwaan’s Commentary:* * *
-* * * * * * * * * * * *,* * * * * * * * * | * * * * | * * * | * * * * * | * * * | * * * * * * * |
+Sri Engal Aalwaan’s Commentary:*
+*,* * * * * * * * * | * * * * | * * * | * * * * * | * * * | * * * * * * * |
 *Keshidhvaja* - The *aashraya* for the mind, the support for the mind, the mind has to have an object to think about, one has to meditate upon an object only. Without an object, one cannot do meditation. That *aashraya* for the mind, is of two types - the *moorta* and *amoorta roopaas*, and *para roopa* and *apara roopa*.
 
 Initially, the *ashubhaashraya* is told. *Shubhaashraya* is to be told, before that, first, the *ashubhaashraya* is told, those which are not *Shubhaashraya*. The *Baddha* *jeevaas, Mukta jeevaas* are all not *Shubhaashraya*, as they are either *ashubha*, or they do not have *aashraya*. Only *Bhagavaan's* form is *Shubhaashraya*. Before telling the *Bhagavaan's* form, which is *Shubhaashraya*, the *ashubhaashraya* which are not fit for meditation, are told now with *moorta* and *amoorta roopaas*. These are the *Kshara* and *Akshara* told in *Bhagavad Geeta - Ksharah sarvaani bhootaani kootastho akshara uchyate*. And *Para* and *Apara* are told. *Moorta roopa* is the *Chaturmukha Brahma* and all the bound selves, who are in the *prakruti mandala*, and are having a body; they are associated with matter, *prakruti*, and they have a *praakruta shareera*; starting from *Chaturmukha* down to all the beings in this *prakruti mandala*, the bound selves. *Amoorta* is without a *shareera*, the *mukta* *roopa*, the liberated selves. One is *Para*, and another is *Apara*.
@@ -2764,9 +2677,6 @@ Apprehension of Brahma or spirit is again three-fold.
 
 <details><summary>AN Narasimhan</summary>
 
-*
-* * * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * | * * * * * * * * | * * * | * * | * * |
 There are three *bhaavanaas* told. In this whole world, in this *prakruti mandala*, everyone is having these three *bhaavanaas* - they are *Brahmabhaavanaa*, *Karmabhaavanaa, Ubhayabhaavanaa*. It will be explained who have all these things.
 </details>
@@ -2825,8 +2735,6 @@ I will explain the different kinds to you, they are that which is called Brahma,
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * * * * | * * *,* * * * * | * * * |
 One is said to be *Karmabhaavanaa*. The next is *Brahmabhaavanaa*, and the third is *Ubhayabhaavanaa. Bhaava* is a function of the mind.
 </details>
@@ -2881,8 +2789,6 @@ Sanandana and other were endowed with the apprehension of the nature of Brahma. 
 </details>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * * * * * * * | * * | * * * * * * * | \* * * * * * * * * * * |
 *Sanaka, Sanandana*, and others who are the *maanasa putraas* of *Brahma*, are all having *Brahmabhaavanaa* only. From *Devaas* up to the *sthaavaraas*, including *manushyaas*, which are all *avara*, all of them are having *Karmabhaavanaa*. It is told that the *sthaavaraas* are the last in that category - it is told as *deva*, *manushya, tiryak, sthaavara*. Even for *Himavat parvata*, some *karma adhikaara* is told in the *Puraanaas. Bilva*, the trees are also said to be having some *karma* *adhikaara*, they also do some *karmaas*, there is a *chetana* in them also. That is why it is told as *avara* here.
@@ -2940,8 +2846,6 @@ The apprehension, that comprehends both works and spirit, exists in Hiranyagarbh
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * | * * * * * * * | * * * * * * * * * |
 *Adhikara* is thinking that whatever *karma* one does, is for my purpose only, and for me to gain whatever fruits I want. If one wants *svarga phala*, then this *karma* is for me to attain this *svarga phala*. Like that, if one thinks that it is for them, and for attaining whatever desires they have, and this is said to be *adhikaara*. Whoever in this *samsaara dashaa*, thinks that the *karmaas* are for fulfilling various desires for them, are meant for them, is told here. Hiranyagarbha and others have both *Brahmabhaavanaa* and *Karmabhaavanaa*. Anyone performing *karmaas* for their own purpose, they have all these *bhaavanaas*.
 </details>
@@ -2997,8 +2901,6 @@ Until all acts, which are the causes of notions of individuality, are discontinu
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * * * * * * | * * * * * * * | * * | * * * * * * * * * * | * * * * * | * * * * * * * * * |
 Whatever is there in this world, having *deva, manushyaadi aakaara*, etc., for them, till the *tattva jnyaana* is not yet arisen, and they are still engaged in *karmaas*, here the *vishesha jnyaana* is the differences existing in *deva, manushya*, and others, that only is the *aatma*, thinking that the body itself is the *aatman*, getting a liking for that, and thinking that "I am only this body", and then performing all the acts according to that. When he gets into the body of a *deva*, or *manushya*, or *krimi* or *keeta*, they get *abhimaana* in those *dehaas*, and do all the acts according to that - this is said to be *vishesha jnyaana*, and the *karma* is said to be *vishesha karma*.
 
@@ -3051,8 +2953,6 @@ Up to *vishvametat* is told the *baddha svaroopa*. After that, from the word par
 </details>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * * * | * * * * * *,* * * * * * | - * * | - * * | - * * | \* * * * * | * * * * * * * * * * * * * * * |
 *Para* and *apara* - two forms are told, which are *moorta* and *amoorta*. *Para roopa* is *amoorta roopa*, and *apara roopa* is *moorta roopa*. The *para roopa* is being told now.
@@ -3119,8 +3019,6 @@ That is the supreme unborn, imperishable form of Vishnu, who is without form and
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * * | * * * | * * * * | * * * * * * |
 *Aroopa* is that which is different from *vishvaroopa. Vishvaroopa* is all the *baddha* *jeevaas*. That which is different from them, is *amoorta*. This is also a form of *Bhagavaan* only, as they are all *Brahmaatmaka*. This is said to be *amoorta* and *aroopaakhya*. And it is different from *moorta roopa*. This is said to be the *para* *roopa* of *Paramaatman*.
 
@@ -3182,8 +3080,6 @@ The sages, in the early stage, cannot perceive this form so they must direct the
 </details>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * | * - * * *,* * * * * | * * * * * * * | * * * |
 *Yogayuk* is one who is in any of the stages of *yoga* still. He has started *yoga*, and has not yet reached the final stage. One who has reached the final stage is said to be a *nishpanna yogi*. For a *yogayuk*, it is not possible to meditate upon the form of the Lord.
@@ -3260,16 +3156,8 @@ They must meditate upon him as Hiranyagarbha, as the glorious Vāsava, as Prajā
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * *
-
-* * * * * * * *
-
-* * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * * * * * * * * * |
 What all is contained in the *sthoola roopa* is told here. The *devataas, devayonis*, whoever is born of *devaas, manushyaas, pashus*, the mountains, the oceans, the streams, trees, all these beings, and whoever is the cause of all these beings, from *pradhaana, mahat, ahamkaara*, etc., the whole world consisting of sentient and non sentients, the *sthoola roopa* is told here ...
-
-* * * * * *
 </details>
 </details>
 
@@ -3325,8 +3213,6 @@ All this universal world, this world of moving and stationary beings is pervaded
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * * * * | * * * * | * * * * * * | * * * * * | * * * * * * * * | * * * * * * * * | * * * * * | * * * * * | * * * * * *,* * * * | * * * * * * * * * * * * * * * * * * * * | * * * * * * * * * |
 ... all of these which have the *trividha bhaavanaas, brahma bhaavana, karma bhaavana, ubhaya bhaavana*, this gross form of *Paramaatman*, though it can be meditated upon as it has a gross form, it has this *bhaavanaa traya*. Because of that, it is *ashuddha*, it is impure and not fit for meditation, it is not said to be *Shubhaashraya*, it is *ashubhaashraya. Idam vishvam* is the conclusion of whatever is told in this world. From *Jagadetat charaacharam* is a separate sentence. This is all said to be the *shakti* of *Vishnu* only. *Shakti, amsha, tanu, vapu, shareera* - all of these are *paryaaya padaas*, synonyms. This is controlled by *Paramaatman*, supported by Him, and meant for His purpose. He is the master of that. It is all *shakti* because it is supported by His *sankalpa shakti*. Just like our *shareera*, as our *Jeevaatman* is pervading the whole body, and is controlling by his willing only. In the same way, *Paramaatman* controls the whole world of sentients and non-sentients. There is another way of commenting on this, as told by some people.
 </details>
@@ -3372,9 +3258,7 @@ Sri Engal Aalwaan’s Commentary:* * * * * * * | * * * * | * * * * * * | * * * *
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * *
-
-Sri Engal Aalwaan’s Commentary:* * * * * * * *,* * * * * * * * - * * | * * * * * * * * |
+Sri Engal Aalwaan’s Commentary:* *,* * * * * * * * - * * | * * * * * * * * |
 The third *shakti* of *Paramaatman* is also going to be told. The first two are *paraa* *shakti*, and *aparaa shakti*, and the third is *avidyaa*. This is also called *karma*. The *paraa shakti* is the *mukta svaroopa*. The *kshetrajnyaas* are told as *aparaa*, told as *Hiranyagarbha*, etc., the bound selves. *Avidyaa* is the *yaaga* and other *karmaas*, performing which one gains all the fruits, and they are bound here. *Prakruti* *sambandha* is continuing because of this *avidyaa* for the sentients. The cause of this *prakruti sambandha* is said to be the third *shakti* of *Paramaatman*.
 </details>
 </details>
@@ -3428,8 +3312,6 @@ This energy is supreme, or when it is that of conscious embodied spirit it is se
 </details>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * * * | * * |
 Everyone performs based on the *karmaas*. The *kshetrajnya shakti*, is covered by this third *shakti*, which is *avidyaa*. Because they are all doing karma all the time. And they experience all the grief and difficulties in this *samsaara*. The *aadhyaatmika, aadhibhoutika, aadhidaivika taapaas*. Coming from beginningless time, without any break, they are continuously experiencing the grief of this *samsaara*, all the *taapaas*.
@@ -3486,8 +3368,6 @@ Ignorance, or that which is denominated from works, is a third energy; by which 
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * | * * |
 
 This *aparaa shakti* which was told as *kshetrajnyaas*, the bound selves, their knowledge is covered by *avidyaa*, which is the third shakti, karma. Their *dharmabhoota jnyaana* is contracted, covered. And it is relative in all the beings. For some, the *jnyaana* is more, and for some, it is less. The order in which the *jnyaana* varies is going to be told.
@@ -3536,8 +3416,6 @@ is a *pramaana*. The *dharmabhoota jnyaana* gets contracted and expanded. There 
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * * * | * - * * * *,* * * * * | * * * * * * | * * * * * |
 The *taaratamya*, the relative differences are told here. In mountains, in wooden pieces, it is very very less. The *jeevaatmans* who are there in all these are of the same nature. and they are all very subtle, *sookshma*; and there is no *vikaara* in their *svaroopa* at any point of time, either in the bound state or any state. There is no *vikaara* in the essential nature of *jeevaatman*. It is only in the *dharmabhoota* *jnyaana* that the contraction and expansion happens, and differences exist among the *jeevaatmans*. Being less and more is not in the *svaroopa*, but in the *jnyaana* *aananda dharma* only; they experience less happiness, and their knowledge is limited. In serpents and other beings, it is a little more than stone, wood. In birds, it is still more.
 </details>
@@ -3578,9 +3456,7 @@ The *taaratamya*, the relative differences are told here. In mountains, in woode
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * *
-
-Sri Engal Aalwaan’s Commentary:* * *
+Sri Engal Aalwaan’s Commentary:*
 * | * * * * | * * * |
 Compared to the birds, deer and other animals have more. *Pashus* like cow and others have still more. Humans have more than the *pashus*, with the *jnyaana* shakti which they have. The *dharmabhoota jnyaana* of humans is much more expanded, compared to cow and others.
 </details>
@@ -3640,10 +3516,8 @@ Obscured by that energy, the energy that is denominated from embodied spirit, is
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * *
 Compared to humans, *naaga, gandharva, yaksha* have more *dharmabhoota* *jnyaana*.
 
-* * * * * * * * *
 *Indra's dharmabhoota jnyaana* is less contracted compared to the humans. Compared to all the *devaas*, the *dharmabhoota jnyaana* of *Indra* is much more. More or less means that it is covered by *avidyaa*. It is always in its original state, and in *moksha* also, it is not newly created. It is like a diamond or gem being covered by dust. When the dust is removed, it shines in its original state. The shine is not newly created. In the same way, the *dharmabhoota jnyaana* of all the sentient beings is covered with more or less dust, so that the *dharmabhoota* *jnyaana* is less or more expanded. The difference is only in this. *Indra* has the maximum *dharmabhoota jnyaana* compared to all the *devaas*. *Prajaapati* has more than *Indra. Hiranyagarbha* has much more. These are the relative differences in *dharmabhoota jnyaana*.
 </details>
 </details>
@@ -3687,8 +3561,6 @@ Compared to humans, *naaga, gandharva, yaksha* have more *dharmabhoota* *jnyaana
 </details>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * * * * * * * * * * | * * * * | * * * * *,* * * * * * * * * * * * | * * * | * * | * * * * | * * * * |
 *
@@ -3750,8 +3622,6 @@ Those who do not have *praana* in them, like mountain, which does not breathe, f
 </details>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * * * * * | * * * * * * * * | * * * * * * | * * * *,* * * * * * * * * * |
 *Bhagavaan's moorta roopa* is the *apara roopa, apara shakti*; and *amoorta roopa* is *para roopa*. The *moorta roopa* was told so far, how the *dharmabhoota* *jnyaanaas* are varying, and though it is *sthoola*, it is *ashubhaashraya*, and is not fit for meditation by a *bhagavat yogi*, this is the *bhaavanaa trayaatmaka roopa*; all the *baddhaas* have *bhaavanaa traya*. The second one, is called *Vishnu Samjnyaa*, *Vishnu*, and it is told to be fit for meditation by a *yogi*, and is said to be *amoorta* *roopa* of *Paramaatman. Muktaas* do not have the *bhaavanaa traya*.
@@ -3818,9 +3688,7 @@ O lord of men, from this state of Vishnu and which is formless, proceeds his uni
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * * *
-
-Sri Engal Aalwaan’s Commentary:* * * * * * * * * * * *,* * * * * - * * * | * * *,* * * *,* * * * | \* * * *, \* * * \* * * \* * * \* * \* *
+Sri Engal Aalwaan’s Commentary:* *,* * * * * - * * * | * * *,* *,* * * * | \* * * *,
 
 * \* * \* * * * | - * * | * * * * | * * * * * |
 It was told about three *shaktis* of *Paramaatman* - *para roopa, apara roopa* and *karma/avidyaa. Para shakti* is the *muktaas, aparaa shakti* is all the *baddhaas*, and *avidyaa/karma* is another *shakti* because of which *jeevaatmans* get associated with *prakruti*. All these three *shaktis* are established in *Bhagavaan's roopa*, which is very different from all these. This is told here.
@@ -3882,9 +3750,9 @@ Thence proceeds the form of the universal form, the other great form of Hari, wh
 
 <details><summary>AN Narasimhan</summary>
 
-* * \( *\) * * * * *
+\( *\)
 
-Sri Engal Aalwaan’s Commentary:* * * * * * * * * * * * * * * * * * * * - * * * * * * * | * * * * | * * * * | \* * * * * \* * | * *,* * * * *,* * * * *,* * * *,* * * * * * | * * * * * * * |
+Sri Engal Aalwaan’s Commentary:* * * * * * * * * * * * * * * * * * * * - * * * * * * * | * * * * | * * * * | \* * * * * \* * | * *,* *,* *,* *,* * * * * * | * * * * * * * |
 That which is abode for all the *shaktis*, that form of *Bhagavaan*, is for the good of the world, and is His own sport. Creation and others are all His *leelaa*. These two *shlokaas* tell about *deva, tiryak, manushya, sthaavara* - the four kinds of creation which He does. He also incarnates in all these forms. He acts as though He is also a deva, He is also a *manushya*, He is also a *tiryak*, when he incarnates in these forms. When He incarnates in these forms, He also acts like them, the *cheshtaas*, the acts He does will be similar to them. These are all His *avataara roopaas*. He does these, it is said in these two *shlokaas*. In every *kalpa*, He does fourteen deva *avataaraas*. In each *Manvantara*, He incarnates as a *deva, Vishnu* is one of His *avataaraas* only, among *Chaturmukha Brahma, Rudra, Vishnu*, He is His own *avataara* only. *Matsya, Koorma, Varaaha* are all *tiryak avataaraas. Raama,* *Krishna* are *manushya avataaraas*. He does out of His own sport, and not because of any other benefit for Him, for gaining something. There is another *paatha*.
 </details>
 </details>
@@ -3935,9 +3803,7 @@ For the behoof of the universe he assumes various forms, that of the celestial, 
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * *
-
-Sri Engal Aalwaan’s Commentary:* * * *,* * * * | * *,* * * * - * * * * | * * * | * * \* * * \* * | * * * | - * * * | * * * * * * * * * |
+Sri Engal Aalwaan’s Commentary:* *,* * * * | * *,* * * * - * * * * | * * * | * * \* * * \* * | * * * | - * * * | * * * * * * * * * |
 
 When He incarnates as a human, He acts like a human. We can see this in *Raama* *avataara, Krishna avataara*. It is only for the good of the world that He does that. It is not because He is experiencing the fruits of *karma* done earlier. Because He is *karmaadhyaksha*, and not *karma vashya*. He is *Sarveshvara*, and not like a bound self. This is there in all the *jaatis - deva, manushya*, etc. He is not born like the bound selves here, He incarnates out of His own will. Whatever wonderful acts He did, *leelaa cheshtitaas*, in *Brindaavana, Gokula*, in controlling the *Kaaliya sarpa*, they are unopposed. Nobody can stop Him or oppose Him, or go against Him. *Raavana, Shishupaala, Baana*, and others - nobody can stop or face Him. He overpowers everyone. The *avataaraas* are said to be not *karma nimitta*, not for experiencing the fruits of the *karma*, like the *baddha jeevaas*; the *leelaas* of the Lord do not come under *bhaavanaa traya*, like the bound selves, Because of this, the *avataara roopaas* are also *Shubhaashraya* only.
 </details>
@@ -3997,8 +3863,6 @@ This universal form of his is to be meditated upon by the sage for the purpose o
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * * * * * * | * * * * * * * * * * * * * * * | * * |
 The *baddha, mukta* forms are all His own form only. They are all His *shareera*, His *moorta* and *amoorta roopaas. Tat roopa* means all His forms, which are *para*, *vyooha, vibhava, antaryaami* and *archaa* - these are the forms to be meditated upon, by one who is engaged in *yoga*. This destroys all the *karmaas* of one. Cleansing of the self means getting rid of the *karmaas*. One who is engaged in *yoga* has to meditate upon that.
 </details>
@@ -4049,7 +3913,6 @@ As the fire, combined with wind, consumes twigs with its increased flame, so thi
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * *
 Just as the fire which is burning with huge flames, assisted by the air, burns everything, in the same way, *Vishnu* who is established in the mind of a *yogi*, destroys all the *karmaas* there.
 </details>
 </details>
@@ -4099,9 +3962,7 @@ Let us therefore fix our mind resolutely upon him who is the asylum of three fol
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * * *
-
-Sri Engal Aalwaan’s Commentary:* * * * * * * * * *,* * * * * * * * * * * | * * * |
+Sri Engal Aalwaan’s Commentary:* *,* * * * * * * * * * * | * * * |
 One who is performing *yoga*, can establish this kind of a form in his mind, and then can meditate upon it, and this is the form in which *dhaaranaa* is to be done. This is to be established firmly, steadily in the mind.
 
 That which is the *aadhaara* of all the *shaktis*, the mind has to be established in that during *dhaaranaa*. This is *shuddha dhaaranaa*. This is in order to get *shuddha* *dhaaranaa*.
@@ -4162,8 +4023,6 @@ The minds of other beings, which are not fixed upon that asylum, are altogether 
 </details>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * * * * * | * * * * | * * * * * * * * | * * * * * * * * * | \* * * * * \* * * * * * * | * \* * * | * \* * * * * | * * * * | * * * * * | * * \* * * * |
 
@@ -4240,9 +4099,6 @@ O foremost of men, the gods and others who rest in the minds are impure and spri
 
 <details><summary>AN Narasimhan</summary>
 
-*
-* * * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * * * * * * * * * * * | * * \* * * | * * * | * * * * * * | * * * * * * * * * * * | * * * * * * * * * * * * | * \* * | * \* * * * \* * | \* * * * \* * * | * |
 All others are *ashuddhaas*, it is said. The *baddha* and *mukta roopaas* told, the *moorta* and *amoorta roopaas*, are all *ashuddhaas*, are *ashubhaashrayaas*, they are different from *bhagavat roopa*. It is told clearly that from *Chaturmukha* Brahma to the lowest being, which are all there in this *prakruti mandala*, which are having a body, and are *baddha*, are all born because of the fruits of experiencing their *karma*. They are all under the sway of *samsaara*, going in the cycle of birth and death. All the *baddha jeevaas* are not fit for *dhyaana* by a *yogi*. They themselves are having *avidyaa, karma*, and they are in *samsaara*, so they cannot be meditated upon by one who is desirous of liberation, *moksha*. Those who have escaped this *samsaara*, and have got rid of all their *karma*, their *jnyaana* is in its proper full state, original state, they have got the *jnyaana*; they are also not useful for one who is engaged in *dhyaana*; because their *jnyaana* is not natural; they were bound selves at one time, and with *Bhagavaan's anugraha*, His grace, they got rid of this *karma*, and then they became *muktaas*; so the *jnyaana* was always not there for them. So, the *Brahman* who is eternally having *asankuchita* *jnyaana, Satyam jnyaanam anantam Brahma*, is only to be meditated upon, as told by *Shounaka*. This is also told in the *Mahaabhaarata*, that they are all in this *samsaara* only. *Manu, Mahaabhaarata*, and *Puraanaas* are given as *pramaana* here. They are told as *ashuddhaas* because of *karmayonitva*.
 </details>
@@ -4301,9 +4157,7 @@ The apprehension by the mild, of that visible form of Vishnu without regard to s
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * * * * *
-
-Sri Engal Aalwaan’s Commentary:* * *
+Sri Engal Aalwaan’s Commentary:*
 * * * * * | * * * * * * | * * |
 In *dhaaranaa* and *dhyaana*, what is the form to be meditated upon, is told here. The gross form of *Bhagavaan*. This is *Shubhaashraya* and is the one fit for *dhaaranaa* and *dhyaana*.
 </details>
@@ -4347,7 +4201,6 @@ In *dhaaranaa* and *dhyaana*, what is the form to be meditated upon, is told her
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * *
 O King, what is the *sthoola roopa* of *Bhagavaan*? How is it to be meditated upon? That I am going to tell you, listen to me. *Keshidhvaja* said. *Dhaaranaa* cannot be done without thinking about a form in the mind. Something has to be established in the mind. The mind needs an *aadhaara* for *dhaaranaa*. One has to establish a form in the mind, and then meditate upon it. Without that, it is not possible. What is the form to be established in the mind for *dhyaana*, is now told as the *Bhagavad roopa*, the *divya mangala vigraha*, the most wonderful description of *Bhagavat divya mangala vigraha*.
 </details>
 </details>
@@ -4420,18 +4273,13 @@ The meditating sage must think of Vishnu as having a delightful and lovely count
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * *
 The most pleasant face of *Bhagavaan, divya vadana*, most beautiful. It is like the petal of the lotus, His eyes are like that, most beautiful, resplendent. He has beautiful cheeks. He has a broad and radiant forehead. This form is to be meditated upon, established in the mind.
 
-* * * * *
 Equally spaced with the ears, the earrings which are most beautiful, and ornaments, with a wonderful neck, with a broad chest, having the mark of *Shreevatsa*.
-
-* * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * | * * * * * | * |
 There are three most wonderful folds in His stomach, just like the waves in the sea. There is a deep navel in His stomach. He has got long eight arms. Or four arms. We have to meditate upon the four arms of *Vishnu*, or eight arms, as *ashtabhuja*.
 
-* * * * * * *
 Firm and steady, and flat, His legs and thighs, and His Lotus Feet, which are most well formed, and clad in clean yellow robes, the *Peetaambara*, this is the form of *Brahman, Paramaatman*, which is to be meditated upon. With all the *aayudhaas* and *bhooshanaas*, this is the form of *Paramaatman* which one has to establish in the mind, and then meditate upon it.
 </details>
 </details>
@@ -4499,17 +4347,13 @@ Let him, with well-governed thoughts, contemplate, as long as he can persevere w
 
 <details><summary>AN Narasimhan</summary>
 
-* * * *
 The crown, garland, armlets, bracelets - He is decorated with all these ornaments.
 
-* * * * * *
-
-Sri Engal Aalwaan’s Commentary:* * * * * * * * * | * * * * *,* * * *,* * * * | * * | * * *,* * * * * * * * * | * * |
+Sri Engal Aalwaan’s Commentary:* * * * * * * * * | * * * * *,* *,* * * * | * * | * * *,* * * * * * * * * | * * |
 The *Shaarnga* bow, then *Shankha, Gadaa, Khadga, Chakra, Akshamaalaa*, He has got *Varada hasta*, and *Abhaya hasta*, and the *Mudrikaa ratna*. His wonderful form is with all the *bhooshanaas* and *astraas*.
 
 There are four kinds of *dhaaranaa*, told. The weapons that He is carrying, in *Ashtabhuja* and in *Chaturbhuja* are told.
 
-* * * * * * * * * *
 With complete concentration, the *yogi* has to meditate on the form of the Lord with the *Shaarnga, Shankha*, the *Varada Abhaya hasta*, etc., keeping his mind tranquil and equipoised. He has to meditate upon this as long as he has firmly established the form, he has to think of only this and nothing else. This is *dhaaranaa*.
 </details>
 </details>
@@ -4559,7 +4403,6 @@ The Yogi may believe his retention to be perfect when this image never vanishes 
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * * * *
 Whether is walking or standing, or whatever he is doing, whatever work he is engaged in, when such a form of *Bhagavaan*, the wonderful *divya mangala vigraha* of *Bhagavaan* does not go away from his mind, is always established in his mind, whatever he may be doing, walking, sitting, standing, or doing any other work, that is when he can understand that his *dhaaranaa* is now mastered, that he has attained the state of *dhaaranaa*.
 </details>
 </details>
@@ -4608,8 +4451,6 @@ Whether is walking or standing, or whatever he is doing, whatever work he is eng
 </details>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * | * * * * * * * * * * * * | * * |
 First, it is said that he has to meditate *Bhagavaan* with all the *astra, bhooshana*. Now, the second kind of meditation is told here. This second form of meditation is with only *bhooshanaas*, without the *Shankha, Gadaa, Chakra, Shaarnga*. The first form is *astra* and *bhooshana*. The *Bhagavaan's* form is to be meditated upon, with *sphatika akshamaalaa, yajnyopaveeta*, etc.
@@ -4669,9 +4510,7 @@ The sage may then meditate upon the form of Vishnu without his arms as the shell
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * *
-
-Sri Engal Aalwaan’s Commentary:* * *
+Sri Engal Aalwaan’s Commentary:*
 * | * * *
 * * | * * |
 The next stage is without *bhooshanaas* also, thinking about all the various *angaas* of *Bhagavaan*. Mainly concentrating on the *angaas* or *avayavas* of *Bhagavaan*. After establishing and mastering the *dhaaranaa* of *bhooshanaas*, one has to meditate without the *bhooshanaas*.
@@ -4727,8 +4566,6 @@ When the idea of this image is firmly retained, then he may meditate on Vishnu w
 </details>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * | * * * * * * * * * | * * * * * * * * * * * * * * * * * * * * | * * * | * * * * * * | * * | *
 * * * * * * * |
@@ -4813,8 +4650,6 @@ He may next contemplate him as having but one single limb and may then fix his w
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * * * * | * * * * * | * * * * | * * | * *
 *
 * *,* * * * * * | * * * * | * * * * * * * * | * * * * * * * * * * * \* * * * * |
@@ -4867,9 +4702,7 @@ The *dhyaana* is now established with the six *angaas - yama, niyama, aasana,* *
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * *
-
-Sri Engal Aalwaan’s Commentary:* * * * * * * * - * * * | * * *,* * * * | * * * * * * * | * * * * * * * \* * * * * \* * * \* * *,* * * * * * * *,* * * * * * | * * *,* * * * * * * * * |
+Sri Engal Aalwaan’s Commentary:* * * * * * * * - * * * | * * *,* * * * | * * * * * * * | * * * * * * * \* * * * * \* * * \* * *,* *,* * * * * * | * * *,* * * * * * * * * |
 This is *samaadhi*, said to be *Nirbeeja yoga*. The meditation with *astra, bhooshana* is *Sabeeja yoga*. That which is realized with the *sapta angaas* of *yoga*, up to *dhyaana*, is called *Nirbeeja yoga*, and this is *Bhagavaan's* essential nature. This means, One who is meditated upon with all the *divya mangala vigraha, astra*, *bhooshana* - thinking that He does not have *naama, roopa* like what we see in this world, and that there are not the *shat bhaava vikaaraas, asti iti kevalam*, who is without any *vikaaraas*, with this, the *svaroopa grahana* has to be done. This is to be achieved through meditation in the mind. This is said to be *samaadhi*. The previous chapter is told as *para vidyaa* and *apara vidyaa. Apara vidyaa* is *shaastra* *janya jnyaana, para vidyaa* is as told in the *Mundakopanishad*, is the *vivekaja* *jnyaana*, which is *upaasanaatmaka*. This is already established in the *Astra bhooshana adhyaaya* for one who has all these attributes - *astra, bhooshana*, who is *vishishta* with all these things, such a *Bhagavaan* having the *divya mangala* *vigraha*. One can meditate upon the *svaroopa* of *Bhagavaan*, starting with the meditation on the *divya mangala vigraha*, with all the *astraas* and *bhooshanaas*, the most resplendent form of *Bhagavaan*, and then thinking without the *astraas* thinking about the same form, without the *bhooshanaas* thinking about the same form, and meditating upon the *svaroopa* of *Bhagavaan*. Always, *Bhagavaan* is qualified by all these things, but the focus is on the *svaroopa, astra, bhooshanaas*; without this, it is not possible to proceed in this form. Without this, it is not possible to achieve. One should not leave them away, but this is the way to progress. Finally, the one who is to be attained, *Bhagavaan*, is qualified by all of these, *astraas, bhooshanaas, vigraha*, as per *Tat kratu nyaaya - "Yathaa kraturasmin loke purusho bhavati, tathaa itah pretya bhavati*" - "As one meditates, he attains that only; whatever form one meditates upon, he attains that", so if he meditates upon *jeevaatman*, he attains *jeevaatman* only. If one meditates upon *Bhagavaan*, he attains that. *Bhagavaan's* form is having all of these - *divya mangala vigraha, astra, bhooshana*, so meditation is only upon such a form, and not leaving all those things. However, one can focus more and more on various aspects, as what is told in the four ways of *dhaaranaa*. One who attains *Bhagavaan* in the final stage, the ultimate stage, is the *Bhagavaan* having the *divya mangala vigraha*, and the *astra, bhooshana*, etc.
 </details>
 </details>
@@ -4926,9 +4759,7 @@ This is *samaadhi*, said to be *Nirbeeja yoga*. The meditation with *astra, bhoo
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * *
-
-Sri Engal Aalwaan’s Commentary:* * * * * * * * * * * * | * * * * * *,* * * * * * * * * * * * * | \* * * \* * * \( *\) * \* * * * *, \* * * *, \* * * \* * |
+Sri Engal Aalwaan’s Commentary:* * * * * * * * * * * * | * * * * * *,* * * * * * * * * * * * * | \* * * \* * * \( *\) *, *, \* * * \* * |
 The attainer is *aatman*, and this kind of *vijnyaana*, which is the *saadhanaa* for attaining *Bhagavaan* is told here. This *vijnyaana*, told up to *samaadhi*, this *yoga*, is the one which helps one to attain *Paramaatman*. Just like *Parabrahman*, he will also be getting rid of all his blemish, his *karma bandha, prakruti sambandha*; he will get rid of *bhaavanaa traya*, the *bhagavat upaasaka* is the attainer. This is also told in the *Shruti* - one who meditates upon *Brahman* attains *Brahman*. The *pramaanaas* about *upaasanaa* are given here.
 </details>
 </details>
@@ -4986,9 +4817,7 @@ Embodied spirit is the user of the instrument, which instrument is true knowledg
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * *
-
-Sri Engal Aalwaan’s Commentary:* * * * * * *,* * * * * * * * * | *
+Sri Engal Aalwaan’s Commentary:* *,* * * * * * * * * | *
 * |
 * * | * * * | * * * * * * * * * * * * * * * |
 It is not only that it will lead one to *Brahman*, but also will make one get liberated. *Kshetrajnya* is the *jeevaatman, upaasaka*, who is meditating, is the *karani*. The *karana, saadhana* is *jnyaana*, the *upaasana*. It will definitely give him the fruit of *mukti*, and then only will it return, it is told here. He has to do until he gets *moksha, aharahah anustheya*, this *bhakti yoga* he has to perform everyday, he will attain *moksha*. The *prakruti*, which is *guna traya*, called *maayaa*, in the form of *kshetra*, the *shareera*, his *svaroopa* is covered by that. *Karani* is one who performs the *upaasanaa. Karana*, the instrument is *upaasanaa*, the *samaadhi* *roopa jnyaana*. It will not end before getting him liberation. He has to perform this till he gets liberation.
@@ -5049,10 +4878,8 @@ Liberation which is the object to be effected being accomplished discriminative 
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * *
-
-Sri Engal Aalwaan’s Commentary:* * *
-* * * | * * * * * * *,* * * * *,* * * *,* * * * * * * * * * * * | * *,* * * * * * * *; \* * * *, \* * *, \* * * * * *, \* * *, \* * * * \* * | * * * * * * | * * * * * * \* * * * * * * *
+Sri Engal Aalwaan’s Commentary:*
+* * * | * * * * * * *,* *,* *,* * * * * * * * * * * * | * *,* *; *, *, *, *, \* * * * \* * | * * * * * * | * * * * * * \* * * * * * * *
 
 * * * * |
 This is said to be the *moksha svaroopa. Tadbhaava bhaavam* means *Bhagavaan's* *svabhaava*, which is *apahata paapmatva, vijarah, vimrutyuh, vishokah*, etc. - these will be *aavirbhaava*, that means that these will not be created, but will be in his natural state, because it was covered, like the dust covered on a gem; if the dust is removed, it will shine forth in its original form. He will be not different from *Paramaatman*, he will be in the same form as *Bhagavaan*, He will attain similarity with *Bhagavaan*, is the meaning. *Bheda* is the *deva, manushya* and other forms, which he was in the bound state, because of the ignorance in the form of *karma*, because of which he thought he was *deva, manushya*, etc.; having got rid of all his blemish, he attains similarity with *Paramaatman*, he will be in his original form. Having attained *Paramaatman*, he will get *samaana dharma*, *saadharmya*, with *Bhagavaan. Svaroopa aikya*, identity cannot be told here, because *bhaava bhaava* is told, and the second *bhaava* will be futile in this case, it will not be meaningful. That would again become repetition. One *dravya* cannot become another *dravya*, even when they are mixed together. Though they may be like a river merging into the sea, both are called as sea, as the river leaves its name and form; but the particles of the river are still present, and there is no *svaroopa naasha* or *svaroopa* *aikya* with *samudra*. It becomes one with *samudra* means that it will also have the same form, similarity, that is what is meant here also. These are all explained here. *Abheda* does not mean *svaroopa naasha* and identity with *Bhagavaan*, but it means similarity, *saamya* with *Bhagavaan, guna saamya*.
@@ -5125,8 +4952,6 @@ When that ignorance which is the cause of the difference between the individual 
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * * * * | * * * | * * * * * * * * * *,* * * * * * * * * - * * * * * * * | * * * \* * * * * * |
 The *moksha svaroopa* is only explained here. The differences with respect to *deva, manushya*, etc., his *karma* gets completely destroyed when he sees *Paramaatman* and goes and joins Him. The *ajnyaana*, ignorance of the nature of *karma*, is the cause of various differences like various forms of *deva, manushya*, etc. When that is destroyed completely with the *darshana* of *Paramaatman*, with the *aatman* being *jnyaanaika roopa* itself, then who will say that he is *deva*, or he is *manushya*, then the *aatma Paramaatma saamya* with respect to *jnyaana* *aakaaratva svaroopa* and in the *jnyaana dharma*, the similarity will be there. That *jeevaatman* is *anu*, and *Paramaatman* is *vibhu* will remain, but both will be of the nature of consciousness. One will not differentiate like *deva, manushya*. *Shounaka's* words are also told as *pramaana* here. The four kinds of *bheda* told here - *deva, manushya, tiryak, sthaavara*, is because of the *ajnyaana* which is happening due to *karma*.
 </details>
@@ -5190,7 +5015,6 @@ What else do you wish to hear?"
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * *
 *Keshidhvaja* after teaching all these to *Khaandikya Janaka*, the nature of *yoga*, *ashtaanga yoga, samaadhi*, what forms to meditate upon, what to meditate upon, what is the nature of liberation, and he said finally - "Thus, I have taught you the *yoga, Khaandikya*, which you asked me. I have told you briefly and also in detail. What else do you want to know?"
 </details>
 </details>
@@ -5237,7 +5061,6 @@ Khāndikya replied to Keshidhwaja and said:—"The explanation that has been giv
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * *
 *Khaandikya* replied - O *Keshidhvaja*, with your teaching of this *yoga*, everything is done. I am happy, there is nothing else I want. With this *upadesha* instruction of yours, all the impurities in my mind are completely destroyed now. I have nothing else to ask of you.
 
 He shows the indication that he has absorbed the knowledge, which *Keshidhvaja* has taught him. He said that "My mind has become pure".
@@ -5297,9 +5120,7 @@ The expression 'mine' that I have been accustomed to use is untruth and cannot b
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * *
-
-Sri Engal Aalwaan’s Commentary:* * * * * * *
+Sri Engal Aalwaan’s Commentary:*
 * * * * | * * * * * * * * * * * | * * * * * * * * * * |
 I said "My, mine, that I have heard everything, my mind has now been cleared". These words "I, mine", without using these words, I cannot convey you these. That is why I told, and not with any other reason. I have lost this *ahamkaara*, *mamakaara*. If I tell that my mind is pure, then it may mean that I still have *ahamkaara*, but that is not what I am meaning here. I am not having any *ahamkaara, mamakaara*. When the impurities are all destroyed, I still have to tell that "My mind". When the complete impurities are destroyed, I should not even be using *aham, mama*, but those who have understood the truth, and are trying to tell, even those who have realized the ultimate, cannot convey this without using those words. That is why I am using that, he says.
 </details>
@@ -5355,8 +5176,6 @@ Supreme truth cannot be defined for it is not to be explained by words.
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * * * * * | * * * * * | * * * * * * * * * * * | * * * * * | * * *,* * - * *
 * * * * | * * * * * * *
 |
@@ -5409,7 +5228,6 @@ Depart, therefore, Keshidwaja; you have done all that is necessary for my real h
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * *
 You can return, O *Keshidhvaja*. You told me everything for my good, *shreyas*. *Shreyas* is told in *Upanishads* as the reality principle, and not *preyas*, the pleasure principle. You have taught me all these for my ultimate good. You have taught me the *yoga* which will get me ultimate liberation itself. You have taught me the eternal *moksha* itself - the means to that, O *Keshidhvaja*.
 </details>
 </details>
@@ -5458,7 +5276,6 @@ After receiving becoming homage from Khāndikya, Keshidhwaja came back to his ca
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * * * *
 *Sri Paraasharar* - Having shown all the honour, respect, as *Keshidhvaja* deserved, by *Khaandikya Janaka, Keshidhvaja* came back to his city.
 </details>
 </details>
@@ -5505,7 +5322,6 @@ And having made his son Raja he repaired to woods to accomplish his devotions, h
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * *
 *Khaandikya* also made his son as the king, and in order to perfect and practice his *yoga*, which was taught by *Keshidhvaja*, he went to the forest, having fixed his mind in *Govinda*. He wanted to meditate, do *upaasanaa*, and attain *moksha*. So, he retired to the forest.
 </details>
 </details>
@@ -5560,9 +5376,7 @@ And having made his son Raja he repaired to woods to accomplish his devotions, h
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * *
-
-Sri Engal Aalwaan’s Commentary:* * * * | * *, \* * * * * * * * *, \* * * * * *, \* * *, \* * * * * \* * | * * * *,* * * * | * * * * * * * * | * * * * * |
+Sri Engal Aalwaan’s Commentary:* * * * | * *, *, *, *, \* * * * * \* * | * * * *,* * * * | * * * * * * * * | * * * * * |
 Concentrating on *Bhagavaan* only, with *yama, niyama, aasana*, etc., having perfected all of that, he merged into *Vishnu*, who is *nirmala, Parabrahman*.
 
 The meaning of *laya* is told in the commentary. *Laya* is the complete destruction of the *naama, roopa, karma*. He got this when he attained *Vishnu*. This is told in the *Shrutis*. Just like the rivers. The river is called *Gangaa*, and it has a form, that it is flowing like this, and that is *Yamunaa* river, this is *Kaaveri* river, etc., and they all go and merge into the ocean. When they go into the ocean, inside the ocean, we cannot say that "this is river *Gangaa*, this is river *Kaaveri*, this is river *Yamunaa*". They leave their form and name and merge into the ocean. But they don't lose their essential nature. Similarly, *jeevaatman* attains *moksha*, in the same way.
@@ -5610,8 +5424,6 @@ In the *Aatyantika laya, moksha*, he will not get another body. This is the diff
 </details>
 
 <details><summary>AN Narasimhan</summary>
-
-* * * * * * *
 
 Sri Engal Aalwaan’s Commentary:* * * * | * * |
 *Keshidhvaja*, for the purpose of liberation, in order to destroy all his *karmaas* which were there, he performed acts without any desire for fruits therein, and with the *mamataa tyaaga, kartrutva tyaaga, sambandha tyaaga, phala tyaaga*, without any desire in the fruits, and with *Bhagavat aaraadhana roopa*. And he also enjoyed based on the *karma*, without any attachment, because it has to be destroyed. The *praarabdha karmaas*, which have started to give fruits, have to be experienced. But there should be no attachment to any of that. If something bad happens, he will experience it, but he will not have any attachment to the fruits. If something good happens also, he will experience without any attachment. *Keshidhvaja* was doing like this.
@@ -5670,14 +5482,11 @@ And in order to obtain liberation Keshidhwaja became averse from his own perisha
 
 <details><summary>AN Narasimhan</summary>
 
-* * * * * * *
-
 Sri Engal Aalwaan’s Commentary:* * * * | * * |
 Having got destroyed all the *praarabdha karmaas*, which had started to give fruit already, and which cannot be avoided, having experienced them, and having got rid of all the *paapaas* having experienced them, which had already started to give fruits, having become *amala*, having got his *praarabdha karma* destroyed fully, then he became eligible for *atyanta siddhi*, liberation.
 
 This completes Chapter Seven.
 
-* * * * *
 Conclusion
 Now, Chapter Eight. This is mostly about the *phala*, and what was told in the entire *Vishnu Puraana*, is summarized by *Paraasharar* here. *Paraasharar* also tells the fruits, benefits for someone who studies this most sacred work about *Vishnu*, the *Vishnu Puraana*, which he taught all this time to *Maitreyar*, the benefits of listening to this teaching, doing *manana*, he will tell here.
 </details>
