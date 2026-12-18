@@ -2,6 +2,8 @@
 title = "Utsavams and Special Occasions — Tatachar Roles and Responsibilities"
 +++
 
+> **Source**: `Roles and Responsibilities of tatacahars in all Utsavams and special occasions.docx` (archived at [Archive.org](https://archive.org/details/shrI-vaiShNava-itihAsa-granthAH) under `kAnchI/viveka-sUrya/`).
+
 ## Occasional and Special Rituals
 
 

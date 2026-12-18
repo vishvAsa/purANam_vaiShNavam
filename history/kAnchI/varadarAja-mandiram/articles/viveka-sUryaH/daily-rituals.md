@@ -2,6 +2,8 @@
 title = "Daily Rituals — Tatachar Roles and Responsibilities"
 +++
 
+> **Source**: `Roles and Responsibilities of tatachars in Daily Rituals.docx` (archived at [Archive.org](https://archive.org/details/shrI-vaiShNava-itihAsa-granthAH) under `kAnchI/viveka-sUrya/`).
+
 ## Nithyapadi Poojas- Daily Rituals
 
 

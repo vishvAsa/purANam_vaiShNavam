@@ -3,7 +3,7 @@ title = "+History, Temple–Tatachar Proofs & Inscriptions"
 text_extraction_tools = ["drive 20261218"]
 +++
 
-> **Source**: `Document on history, characteristics and connection between the temple and tatachar with inscription and other proofs (1).pdf` (153 pp.; digital text pp. 1–37 + 97, Google Drive OCR + extracted images pp. 4, 38–153).
+> **Source**: `Document on history, characteristics and connection between the temple and tatachar with inscription and other proofs (1).pdf` (153 pp.; digital text pp. 1–37 + 97, Google Drive OCR + extracted images pp. 4, 38–153; archived at [Archive.org](https://archive.org/details/shrI-vaiShNava-itihAsa-granthAH) under `kAnchI/viveka-sUrya/`).
 
 > **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
 >
