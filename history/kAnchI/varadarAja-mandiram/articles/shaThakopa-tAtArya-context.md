@@ -179,6 +179,14 @@ Pending.
 > **Audio transcripts (2026-12-17 / 2026-12-18)**: [Shaṭhakopa-tātārya conversations (full verbatim Devanāgarī transcripts)](../shaThakopa-tAtArya-transcripts/)
 
 
+### Mediation
+<details><summary>विस्तारः (द्रष्टुं नोद्यम्) - प्रस्तावः</summary>
+
+> SC said - try mediation first. He was paid five lakhs per sitting. Total 7-8 sitting maybe. 50% by each side. - RL
+
+vivek sUrya claims that TK made a solid impression, VKs were pitifully begging as they had nothing to offer.
+</details>
+
 
 ### En
 THE THATHACHARI COMMUNITIES ARE ENJOYING THE TRUSTEESHIP FOR CENTURIES. IN THE PROPOSED MODIFICTION OF SCHEME, TO PUT AN END TO ALL DISPUTES IT CAN BE AMENDED IN ANY OF THE METHODS SUGGESTED:
