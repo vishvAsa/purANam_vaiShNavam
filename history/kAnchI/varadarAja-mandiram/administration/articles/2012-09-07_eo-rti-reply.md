@@ -8,8 +8,8 @@ text_extraction_tools = ["drive 20261219"]
 > **TODO: Pending details** — contextual proofreading done 2026-12-19 (Muse Ember 1.1 Free); visual scan verification pending (do not treat as fully proofread; no `proofreader` stamp).
 >
 > - Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/2012-09-07_eo-rti-reply_ta.pdf`; OCR: Google Drive OCR.
-> - Done: Tamil RTI reply proofread contextually (Q&A as `## கேள்வி N` headings, 1–12) with inline corrections and illegible-span markers; pages 1–3 (letterhead, Q1, Q7, Q12, and Executive Trustees table rows 1–41) visually verified against the scans (`Devaryaswamy_EORTI_r_p1.png`, `2012_rti_p2.png`, `2012_rti_p3.png`). Clear English OCR errors in the annexed AS 175/1934 scheme and H.R.E. Board rules corrected inline (shared wording with the 2017 file's annexure used only where identical). No Tamil/English hyphenation applied; no stray Drive bold asterisks found outside intentional bold.
-> - Pending: visual verification against the faded blue mimeograph/scan pages (pp. 4–22) for remaining `[[...|??]]` markers, Executive Trustees rows 42+, party names in the annexed court copy, and column-edge fragments in the annexures. Do not stamp `proofreader` until those spans are resolved against the scans.
+> - Done: Tamil RTI reply proofread contextually (Q&A as `## கேள்வி N` headings, 1–12) with inline corrections and illegible-span markers; pages 1–4 (letterhead, Q1, Q7, Q12, and complete 54-row Executive Trustees table 1941–2012) visually verified against the scans (`Devaryaswamy_EORTI_r_p1.png`, `2012_rti_p2.png`, `2012_rti_p3.png`, `2012_rti_p4.png`). Clear English OCR errors in the annexed AS 175/1934 scheme and H.R.E. Board rules corrected inline (shared wording with the 2017 file's annexure used only where identical). No Tamil/English hyphenation applied; no stray Drive bold asterisks found outside intentional bold.
+> - Pending: visual verification against the faded blue mimeograph/scan pages (pp. 5–22, annexed court copy & rules) for remaining `[[...|??]]` markers, party names in the annexed court copy, and column-edge fragments in the annexures. Do not stamp `proofreader` until those spans are resolved against the scans.
 
 ஸ்ரீ:
 
@@ -133,85 +133,24 @@ text_extraction_tools = ["drive 20261219"]
 | 39 | திரு. வி. சுந்தரராஜன், உதவி ஆணையர் | 01.10.1997 முதல் 31.10.1998 |
 | 40 | திரு. எ.ஜி. சுப்பிரமணியன், உதவி ஆணையர் | 31.10.1998 முதல் 31.03.1999 |
 | 41 | திரு. சு. சாம்பசிவம், உதவி ஆணையர் | 31.03.1999 முதல் 10.7.2000 |
+| 42 | திரு. இரா. சுப்பிரமணியன், உதவி ஆணையர் | 10.07.2000 முதல் 10.3.[2001] |
+| 43 | திரு. ஆர். ஞானசம்பந்தம், உதவி ஆணையர் | 10.03.2001 முதல் 7.2.200[2] |
+| 44 | திரு. ஆர். சுப்பிரமணியன், உதவி ஆணையர் | 07.02.2002 முதல் 30.6.2002 |
+| 45 | திரு. எஸ். பாரதி, உதவி ஆணையர் | 30.06.2002 முதல் 15.2.2003 |
+| 46 | திரு. ஆர். ஞானசம்பந்தம், உதவி ஆணையர் | 15.02.2003 முதல் 28.2.200[5] |
+| 47 | திரு. எஸ். பாரதி, உதவி ஆணையர் | 28.02.2005 முதல் 24.5.2005 |
+| 48 | திரு. கே. பரமேஸ்வரன், உதவி ஆணையர் | 03.06.2005 முதல் 28.12.[2]005 |
+| 49 | திரு. எஸ். பாரதி, உதவி ஆணையர் | 28.12.2005 முதல் 30.6.2006 |
+| 50 | திரு. கே. பரமேஸ்வரன், உதவி ஆணையர் | 30.06.2006 முதல் 28.4.2008 |
+| 51 | திரு. எச். நாராயணசாமி, உதவி ஆணையர் | 28.04.2008 முதல் 31.3.2009 |
+| 52 | திரு. ஜி. கோபாலகிருஷ்ணன், உதவி ஆணையர் | 31.03.2009 முதல் 11.7.2009 |
+| 53 | திரு. எல். வெங்கிடேஸ்வரன், உதவி ஆணையர் | 11.07.2009 முதல் 1.3.2010 |
+| 54 | திரு. த. தியாகராஜன் | 10.03.2010 முதல் நாளது தேதி வரை |
 
-...4
-3-ஆம் பக்கத் தொடர்ச்சி
+உதவி ஆணையர்/நிர்வாக அறங்காவலர் (கூடுதல் பொறுப்பு), அருள்மிகு தேவராஜ சுவாமி திருக்கோயில், காஞ்சிபுரம்.  
+*(கீழே: கே.எல்.)*
 
-42. திரு.[[இரா, சுப்பிரமணியன்|இரா. சுப்பிரமணியன்]]
-உதவி ஆணையர்.
-
-43, திரு.[[ர்.ரு ாவசம்பந்தப்|??]]
-உதவி ஆணையர்,
-
-44.திரு.ஆர் சுப்பிரம
-[[உதவி தனையர்|உதவி ஆணையர்]],
-
-45. திரு. எல். பாரதி
-உதவி ஆணையர்
-
-46.திரு.ஆர்.கு ாவசம்பந்தப்
-[[உதவி தலையர்|உதவி ஆணையர்]].
-47. திரு. எல். பாரதி
-உதவி ஆணையர்.
-
-48.திரு.[[சுே. பரமேஸ்வரல்|சு. பரமேஸ்வரன்]]
-உதவி ஆணையர்.
-49. திரு. எஸ். பாரதி
-உதவி ஆணையர்.
-
-50.திரு.சுே. பரமேஸ்வரன்
-உதவி ஆணையர்.
-
-51, திரு. [[எச். நாராயன சாபி|எச். நாராயணசாமி]]
-உதவி ஆணையர்
-
-52. திரு.ஜி.[[கோபாலசிருஷ்டி எல்|??]]
-உதவி ஆணையர்.
-
-53. திரு. [[எல். வெங் கிடேல்லரல்|??]]
-[[உதவி துவறர்|உதவி ஆணையர்]],
-
-54. திரு. [[ந.தியாகராஜ|ந. தியாகராஜன்]]
-முதல்
-.. 10.07.2000 os 10.3.
-
-.. 10.03.2001 se 7.2.200.
-
-67.02,2002 முதல்
-30.6.2002
-
-30. 06.2002 முதல்
-15.2.2003
-
-..
-. 15.02.2003 030 28.2.200
-
-..
-28.02.2005 usb 24.5.2008 முதல்
-
-03.06.2005 முதல் 28.12.005
-
-28:12.2005 முதல் 30.6.2006
-
-30,06,2006 முதல் 28.4.2008
-
-28.64.2008 முதல் 31.3.2009
-
-31.03.2009 op 11.7.2009
-
-..
-.11.07.2009 ose 1.3.2010
-
-10.03.2010 முதல்
-நாளது தேதி
-
-[[4க. எல்.|??]]
-[[d ஆணை/திரவாக அறம் காவலர்|??]]
-[[உத்வி ஆர்விக் அறங்காவலர்|உதவி ஆணையர்/நிர்வாக அறங்காவலர்]]. அருள்மிகு தேவராஜ சுவாமி திருக்கோயில், காஞ்சிபுரம்.
-10. 3.
-7.2.200
-2002
-IN SHE HIGH COURT OF JUDICATURE [[AT MADHAS|AT MADRAS]]
+IN THE HIGH COURT OF JUDICATURE [[AT MADHAS|AT MADRAS]]
 
 Friday the seventeenth day of January, One thousand nine hundred and forty one.
 
