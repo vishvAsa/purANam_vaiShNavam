@@ -8,8 +8,8 @@ text_extraction_tools = ["drive 20261219"]
 > **TODO: Pending details** — contextual proofreading done 2026-12-19 (Muse Ember 1.1 Free); visual scan verification pending (do not treat as fully proofread; no `proofreader` stamp).
 >
 > - Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/2017-06-25_tk-sampath-rti-appeal.pdf`; OCR: Google Drive OCR.
-> - Done: Tamil RTI reply proofread contextually (answers 1–31 as bold-labelled paragraphs) with inline corrections and illegible-span markers for stamp/column fragments. Clear English/Tamil OCR errors in the annexures corrected inline where the wording is unambiguous (scheme/rules wording cross-checked against the cleaner parallel copy in the 2012 file). No Tamil/English hyphenation applied; no stray Drive bold asterisks found outside intentional bold (the answer labels are intentional).
-> - Pending: visual verification against the scans, page by page, for every illegible-span marker; alignment of the vacancy table (தகவல் 16) and salary tables, whose post, pay-band and amount columns are interleaved; the Commissioner-order annexure (office-holder/promotion table interleaved with RTI stamps); duplicate/fragment lines in the scheme-rules annexure (rules 54–79 especially); and Gazette seal/name fragments. Do not stamp `proofreader` until those spans are resolved against the scans.
+> - Done: Tamil RTI reply proofread contextually (answers 1–31 as bold-labelled paragraphs) with inline corrections and illegible-span markers for stamp/column fragments; pages 1–2 (including தகவல் 16 vacancy table & தகவல் 17–31) visually verified against scans (`2017_rti_p1.png`, `2017_rti_p2.png`). Clear English/Tamil OCR errors in the annexures corrected inline where the wording is unambiguous (scheme/rules wording cross-checked against the cleaner parallel copy in the 2012 file). No Tamil/English hyphenation applied; no stray Drive bold asterisks found outside intentional bold (the answer labels are intentional).
+> - Pending: visual verification against the scans, page by page (pp. 3–18), for every illegible-span marker; alignment of the salary tables, whose post, pay-band and amount columns are interleaved; the Commissioner-order annexure (office-holder/promotion table interleaved with RTI stamps); duplicate/fragment lines in the scheme-rules annexure (rules 54–79 especially); and Gazette seal/name fragments. Do not stamp `proofreader` until those spans are resolved against the scans.
 
 ஸ்ரீ:
 
@@ -20,7 +20,6 @@ text_extraction_tools = ["drive 20261219"]
 காஞ்சிபுரம்-631501
 
 த.வே.வி எண்:4(2)/2017 - நாள்: 25.06.2017
-[[M.E|??]]
 
 பொருள்: தகவல் அறியும் விண்ணப்பம் - திரு.T.K.சம்பத்குமாரன் - விவரம் தெரிவித்தல்-தொடர்பாக
 
@@ -37,7 +36,7 @@ text_extraction_tools = ["drive 20261219"]
 
 **தகவல் 4 :** Declaration நகல் இல்லை.
 
-**தகவல் 6 :** ஊதியம், [[ஊழியம் வாங்குபவர்கள்|ஊதியம் வாங்குபவர்கள்]] அனைவரும் ஊழியர்கள்.
+**தகவல் 6 :** ஊதியம், ஊழியம் வாங்குபவர்கள் அனைவரும் ஊழியர்கள்.
 
 **தகவல் 7 :** ஊதியம் வாங்கும் பணியாளர் பட்டியல் வழங்கப்படுகிறது. ஊதிய விகிதம், அரசாணை எண்.257
 த.வ.அ.நி.(அ.நி4.1) நாள்:30.06.2010 & அரசாணை எண்.(நிலை)305 த.வ.அ.நி.(அ.நி4.1) நாள்:23.07.2010 படி வழங்கப்படுகிறது.
@@ -64,94 +63,28 @@ Information (RE4-2), 28th June 2010,Aani 14, Thiruvalluvar Aandu 2041 படி 
 
 **தகவல் 16 :** காலிப்பணியிடங்கள் விவரம்
 
-வ.
+| வ. எண் | பதவி | காலிப்பணியிடங்கள் எண்ணிக்கை |
+|---|---|---|
+| 1 | காசாளர் | 1 |
+| 2 | மேலாளர் | 1 |
+| 3 | மணியம் | 2 |
+| 4 | மடைப்பள்ளி | 2 |
+| 5 | உக்ராண பாதுகாவலர் | 1 |
+| 6 | உக்ராண நகை கணக்கர் | 1 |
+| 7 | சீட்டு விற்பனையாளர் | 5 |
+| 8 | நாதசுரம் | 1 |
+| 9 | பெருக்குபவர் | 2 |
+| 10 | வண்ணார் (ஏவலர்) | 1 |
+| 11 | குளக்காவல் | 1 |
+| 12 | திருவிளக்கு | 1 |
+| 13 | சக்கரத்தாழ்வார் சன்னிதி சீட்டு விற்பனையாளர் | 1 |
+| 14 | அத்தியூர் மேல்தூளி | 1 |
+| 15 | அடிப்படை ஊழியர் | 1 |
+| 16 | காவல் | 1 |
+| 17 | கூர்கா காவல் | 2 |
+| 18 | குதிரை வண்டி [[ஒட்டுனர்|ஓட்டுநர்]] | 1 |
+| **கூடுதல்** | | **26** |
 
-எண்
-பதவி
-காலிப்பணியிடங்கள்
-
-எண்ணிக்கை
-
-1
-காசாளர்
-1
-
-2
-மேலாளர்
-1
-
-3
-மணியம்
-2
-
-4
-மடைப்பள்ளி
-2
-
-5
-
-6
-உக்ராண பாதுகாவலர்
-
-உக்ராண நகை கணக்கர்
-1
-
-1
-
-7
-சீட்டு விற்பனையாளர்
-5
-
-8
-நாதசுரம்
-1
-
-9
-பெருக்குபவர்
-2
-
-10
-வண்ணார் (ஏவலர்)
-1
-
-11
-குளக்காவல்
-1
-
-12
-திருவிளக்கு
-1
-
-13
-சக்கரத்தாழ்வார் சன்னிதி
-சீட்டு விற்பனையாளர்
-1
-
-14
-[[அத்தியூர் மேல்தூளி|??]]
-
-15
-அடிப்படை ஊழியர்
-
-16
-காவல்
-
-17
-கூர்கா காவல்
-1
-
-1
-
-1
-
-2
-
-1
-
-26
-18 குதிரை வண்டி [[ஒட்டுனர்|ஓட்டுநர்]]
-
-கூடுதல்
 காலிப்பணியிடங்களை நிரப்ப நடவடிக்கை மேற்கொள்ளப்பட்டு வருகிறது.
 
 **தகவல் 17 :** ஓய்வூதிய பலன் உண்டு, ஓய்வுக்குப்பின் வேலை நியமனம், தேவைக்கேற்ப செய்யப்படும். [[ஒய்வு|ஓய்வு]]
