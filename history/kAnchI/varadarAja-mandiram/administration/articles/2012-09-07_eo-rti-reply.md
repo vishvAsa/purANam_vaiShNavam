@@ -8,8 +8,8 @@ text_extraction_tools = ["drive 20261219"]
 > **TODO: Pending details** — contextual proofreading done 2026-12-19 (Muse Ember 1.1 Free); visual scan verification pending (do not treat as fully proofread; no `proofreader` stamp).
 >
 > - Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/2012-09-07_eo-rti-reply_ta.pdf`; OCR: Google Drive OCR.
-> - Done: Tamil RTI reply proofread contextually (Q&A as `## கேள்வி N` headings, 1–12) with inline corrections and illegible-span markers; pages 1–2 (letterhead, Q1, Q7, Q12, and Executive Trustees table rows 1–18) visually verified against the scans (`Devaryaswamy_EORTI_r_p1.png`, `2012_rti_p2.png`). Clear English OCR errors in the annexed AS 175/1934 scheme and H.R.E. Board rules corrected inline (shared wording with the 2017 file's annexure used only where identical). No Tamil/English hyphenation applied; no stray Drive bold asterisks found outside intentional bold.
-> - Pending: visual verification against the faded blue mimeograph/scan pages (pp. 3–22) for remaining `[[...|??]]` markers, Executive Trustees rows 19+, party names in the annexed court copy, and column-edge fragments in the annexures. Do not stamp `proofreader` until those spans are resolved against the scans.
+> - Done: Tamil RTI reply proofread contextually (Q&A as `## கேள்வி N` headings, 1–12) with inline corrections and illegible-span markers; pages 1–3 (letterhead, Q1, Q7, Q12, and Executive Trustees table rows 1–41) visually verified against the scans (`Devaryaswamy_EORTI_r_p1.png`, `2012_rti_p2.png`, `2012_rti_p3.png`). Clear English OCR errors in the annexed AS 175/1934 scheme and H.R.E. Board rules corrected inline (shared wording with the 2017 file's annexure used only where identical). No Tamil/English hyphenation applied; no stray Drive bold asterisks found outside intentional bold.
+> - Pending: visual verification against the faded blue mimeograph/scan pages (pp. 4–22) for remaining `[[...|??]]` markers, Executive Trustees rows 42+, party names in the annexed court copy, and column-edge fragments in the annexures. Do not stamp `proofreader` until those spans are resolved against the scans.
 
 ஸ்ரீ:
 
@@ -110,126 +110,32 @@ text_extraction_tools = ["drive 20261219"]
 | 16 | திரு. என். வைத்யநாதன் | 4.8.1967 முதல் 13.2.1969 |
 | 17 | திரு. பி.கே. வைத்தியநாதன் | 14.2.1969 முதல் 14.4.1971 |
 | 18 | திரு. என். வைத்யநாதன் | 15.4.1971 முதல் 12.10.1974 |
+| 19 | திரு. என். வைத்யநாதன் | 13.10.1974 முதல் 17.8.1976 |
+| 20 | திரு. வி. சுந்தரராஜன் | 18.08.1976 முதல் 6.8.1978 |
+| 21 | திரு. கே. சுப்பிரமணியம், உதவி ஆணையர் | 07.08.1978 முதல் 1.4.1980 |
+| 22 | திரு. கே.வி. சங்கரநாராயணன், உதவி ஆணையர் | 02.04.1980 முதல் 4.4.1981 |
+| 23 | திரு. பி.பி. ராமதுரை, உதவி ஆணையர் | 05.04.1981 முதல் 8.5.1981 |
+| 24 | திரு. கே.வி. சங்கரநாராயணன், உதவி ஆணையர் | 09.05.1981 முதல் 10.8.1982 |
+| 25 | திரு. எம். லட்சுமணன், உதவி ஆணையர் | 11.08.1982 முதல் 31.12.1983 |
+| 26 | திரு. கே.வி. சங்கரநாராயணன், உதவி ஆணையர் | 01.01.1984 முதல் 2.2.1984 |
+| 27 | திரு. கே. சுப்பிரமணியம், உதவி ஆணையர் | 03.02.1984 முதல் 29.12.1984 |
+| 28 | திரு. கே.வி. சங்கரநாராயணன், உதவி ஆணையர் | 30.12.1984 முதல் 31.6.1984 *(sic)* |
+| 29 | திரு. எஸ். மகாதேவன், உதவி ஆணையர் | 01.07.1985 முதல் 18.5.1986 |
+| 30 | திரு. எ. சீனிவாசன், உதவி ஆணையர் | 19.05.1986 முதல் 28.2.1992 |
+| 31 | திரு. வி. வைத்யநாதன், உதவி ஆணையர் | 08.08.1993 *(sic)* முதல் 27.5.1992 |
+| 32 | திரு. தரி. தியாகராஜன், உதவி ஆணையர் | 18.03.1992 முதல் 27.9.1993 |
+| 33 | திரு. எஸ். கோதண்டராமன், உதவி ஆணையர் | 28.09.1993 முதல் 7.3.1994 |
+| 34 | திரு. வி. வைத்தீஸ்வரன், உதவி ஆணையர் | 8.03.1994 முதல் 31.7.1994 |
+| 35 | திரு. என். வேதமணி, உதவி ஆணையர் | 01.08.1994 முதல் 13.1.1995 |
+| 36 | திரு. ஜி. இராமமூர்த்திராவ், உதவி ஆணையர் | 14.01.1995 முதல் 31.10.1996 |
+| 37 | திரு. எஸ். வெங்கட்ராமராவ், உதவி ஆணையர் | 01.11.1996 முதல் 31.03.1997 |
+| 38 | திரு. ஜி. இராஜாராவ், உதவி ஆணையர் | 01.04.1997 முதல் 31.9.1997 *(sic)* |
+| 39 | திரு. வி. சுந்தரராஜன், உதவி ஆணையர் | 01.10.1997 முதல் 31.10.1998 |
+| 40 | திரு. எ.ஜி. சுப்பிரமணியன், உதவி ஆணையர் | 31.10.1998 முதல் 31.03.1999 |
+| 41 | திரு. சு. சாம்பசிவம், உதவி ஆணையர் | 31.03.1999 முதல் 10.7.2000 |
 
-...3
-2-ஆம் பக்கத் தொடர்ச்சி
-
-29. திரு. எஸ். [[வைத்யநாதல்|வைத்யநாதன்]]
-
-20. திரு. வி. சுந்தரராஜல் 21. திரு. கே. சுப்பிரமணியம்
-
-உதவி ஆணையர்.
-.3...
-
-. 13. 10. 1974 @se
-17.8.1976
-
-18.08.1976 pe 6.8.1978 07.08.1978 ose 1.4.2980
-
-22. திரு. கே. வி. [[சய்காநாராயணன்|சங்கரநாராயணன்]]. 62.04. 1980 மு 4.4.1981
-உதவி ஆணையர்.
-
-23.ரு.ப்பி. ராமசரை
-உதவி ஆணையர்
-ose
-
-05.04.1981 ose 8.5.1981
-முதல்
-
-கே.வி. [[சங்கரநாராயணல்|சங்கரநாராயணன்]]. 09.05.1982 முதல் 20.8.1982
-உதவி ஆணையர்,
-24.
-
-25. திரு. எம். [[எட்சுமனப்|??]]
-உதவி ஆணையர்
-26.திரு.கே.வி. [[சம்கரநாராயணல்|சங்கரநாராயணன்]].
-உதவி ஆணையர்.
-
-27.திரு.சு. சுப்பிரமணியன்
-
-உதவி ஆணையர்.
-
-28.திரு.கே, 4. சப் கரநாராயணம். 30. 12. 1984 முதல்
-11.08.1982 ose 31.12.198 3
-
-01.01.1984 முதல் 2.2.1984
-
-93.02.1984 முதல்
-29.12.1984
-
-வி.
-31.6.1984
-
-01.07.1985 0s 18.5.1986
-
-19.05.1986 s 28.2.1992
-
-08.08, 1993 முதல் 27. 5.1992
-உதவி ஆணையர்.
-
-29. திரு. எஸ்.மகாதேவன்:
-உதவி ஆணையர்,
-
-30. 5. சீலிவாசம்
-45
-
-[[உதவி தலையர்|உதவி ஆணையர்]],
-
-31. திரு. வி.[[வைத்ய நாதல்|வைத்யநாதன்]] உதவி ஆணையர்,
-
-32.திரு.தர், [[தியாகராஜர்|தியாகராஜன்]]
-உதவி ஆணையர்.
-
-33.ந் [[எஸ்.கோதாடராமல்|எஸ். கோதண்டராமன்]]
-
-உதவி ஆணையர்.
-
-34. திரு. [[வி. வைத்தீஸ்வரஜ்|வி. வைத்தீஸ்வரன்]]
-உதவி ஆணையர்
-
-35. திரு. [[எ. வதமணி|??]]
-உதவி ஆணையர்.
-
-36.திரு.ஜி.[[இராமமூர்த்திராப்|இராமமூர்த்தி]]
-உதவி ஆணையர்,
-
-37. [[As. எஸ். வேப்ராமரால்|??]]
-
-உதவி ஆணையர்.
-
-38. திரு.[[இ.இராஜாரால்|??]]
-38.திரு.
-உதவி ஆணையர்.
-
-39. திரு. [[வி.சுந்தர்ராஜம்|வி. சுந்தரராஜன்]]
-உதவி ஆணையர்.
-
-[[உதவி ஆணை|உதவி ஆணையர்]]
-8. சுப்பிரமணியன்
-
-41. சு. சாம்பசிவம்
-உதவி ஆணையர்,
-18.03.1992 முதல் 27.9.1993
-
-28.09.1993 os 7.3.1994
-
-8.03.1994 use
-31.7.1994
-
-.01.08.1994 ose 13.1.1995
-
-14.01.1995 முதல் 31.10.1996
-
-01.11.1996 முதல்
-31.03.1997
-
-01.04.1997 ope: 31.9.1997
-
-01.10.1997 s 31.10.1998
-
-31.10.1998 ose 31.03.1999
-
-31.95.2999 osb 10.7.2000
+...4
+3-ஆம் பக்கத் தொடர்ச்சி
 
 42. திரு.[[இரா, சுப்பிரமணியன்|இரா. சுப்பிரமணியன்]]
 உதவி ஆணையர்.
