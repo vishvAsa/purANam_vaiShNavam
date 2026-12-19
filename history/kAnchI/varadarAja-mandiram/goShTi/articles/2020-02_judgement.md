@@ -1,6 +1,8 @@
 +++
 title = "202002 judgement"
 +++
+
+> **Status note:** This order (`Cont.P. No. 367 of 2020`) was set aside on appeal in Contempt Appeals Nos. 6 & 8 of 2020, and `Cont.P. No. 367 of 2020` was subsequently closed on `28.11.2025` by [2025:MHC:2741](../2025-11-28_judgement/) (paras 13, 53–54, 64(d)).
  
 IN THE HIGH COURT OF JUDICATURE AT MADRAS  
 DATED : 24.02.2020  
