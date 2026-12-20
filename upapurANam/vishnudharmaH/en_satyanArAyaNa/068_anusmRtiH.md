@@ -162,3 +162,182 @@ Lord spoke.
 मनो-गुणांश् च यो भुङ्क्ते स महा-त्मा प्रसीदतु ॥ ३० ॥
 
 30. He is the kṣetrajña and assisted by the Guṇas and attributes. He enjoys in five ways, the mahān and also the other attributes.
+
+सांख्य-योगाश् च ये चान्ये सिद्धाश् चैव महर्षयः ।  
+यं विदित्वा विमुच्यन्ते स महा-त्मा प्रसीदतु ॥ ३१ ॥
+
+31. These experts in Sāṃkhya-yoga and other Siddhas and sages get emancipated by knowing Him; let that Great Soul be pleased.
+
+नमस् ते सर्वतो-भद्र सर्वतो ऽक्षि-शिरो-मुख ।  
+निर्विकार नमस् ते ऽस्तु साक्षि-भूत [[हृदिस्थितः|हृदि-स्थित]] ॥ ३२ ॥
+
+32. I salute unto You who pervades all space and extends His eyes, head, and face to all directions, and is free from any change, and stays in the inner heart as the witness.
+
+अतीन्द्रिय नमस् तुभ्यं [[लियेभ्यस्त्वं|लिङ्गेभ्यस् त्वम्]] प्रमीयसे ।  
+ये [[तू|तु]] त्वां नाभिजानन्ति संसारे [[संस्मरन्ति|संसरन्ति]] ते ॥ ३३ ॥
+
+33. Salutations to You, O You who are beyond all sense organs; You are to be inferred by symbols. Those who do not know You fall in the cycle of this world.
+
+राग-द्वेष-विनिर्मुक्त लोभ-मोह-[[विर्वाजित|विवर्जित]] ।  
+अशरीरं शरीर-स्थ समं सर्वेषु देहिषु ॥ ३४ ॥
+
+34. O You, free from all passions, free from avarice and envy, and though without any body, residing in all beings uniformly.
+
+अव्यक्तं [[बुद्धहंकारो|बुद्ध्य्-अहङ्कारौ]] महा-भूतेन्द्रियाणि च ।  
+[१३६ अ] त्वयि तानि न तेषु त्वं तेषु तानि त्वं न त्वयि ॥ ३५ ॥
+
+35. You pervade the Indeterminate, the first principles, the Buddhi (intellect), Ahaṃkāra (the ego), the primordial energies, and the organs; these all exist due to You and not vice versa.
+
+[[P14]]
+
+स्रष्टा भोक्तासि [[कूटस्यो|कूट-स्थो]] गुणानां [[प्रभुः ईश्वरः|प्रभुर् ईश्वरः]] ।  
+अकर्ता हेतु-रहितः प्रभुः [[स्वात्मन्यव स्थितः|स्वात्मन्य् अवस्थितः]] ॥ ३६ ॥
+
+36. You are the creator, the enjoyer, the unchangeable, and controller of all the attributes, non-agent without any cause, and residing in Your own Self.
+
+नमस् ते पुण्डरीकाक्ष पुनर् एव नमो ऽस्तु ते ।  
+ईश्वरो ऽसि जगन्-नाथ किम् अतः परम् उच्यते ॥ ३७ ॥
+
+37. O Puṇḍarīkākṣa! I salute unto You whose eyes are like lotus; once again I salute You. You are master of all the world, what else can be said?
+
+भक्तानां यद् धितं [[बैवं तचचाय त्रिवशेश्वर|देव तद् ध्याय त्रि-दशेश्वर]] ।  
+मा मे भूतेषु संयोगः पुनर् भवतु जन्मनि ॥ ३८ ॥
+
+38. Please grace me with the good as You know full well what is good for the devotees. Please see that I do not get any more births.
+
+अहङ्कारेण [[बुद्धया|बुद्ध्या]] वा तथा सत्त्वादिभिर् गुणैः ।  
+मा मे धर्मो [[ह्यथर्मो|ह्य् अधर्मो]] वा पुनर् भवतु [[जन्मति|जन्मनि]] ॥ ३९ ॥
+
+39. May I not be associated with ego or with attributes, sattva etc.; may there not be any prescription or prescribed action for me in the next birth.
+
+[[विषयेरिन्द्रियैर्वापि|विषयैर् इन्द्रियैर् वापि]] मा मे भूयात् समागमः ॥ ४० ॥
+
+40. May I not again be given a birth to possess contact with sense-organs or with objects of this world.
+
+पृथिवीं पातु मे घ्राणं पातु मे रसना जलम् ।  
+[[चक्षुताशनं|चक्षुर् हुताशनं]] पातु [[स्पर्शामया तु|स्पर्शो मे यातु]] मारुतम् ॥ ४१ ॥
+
+41. Let the earth protect my powers of olfactory sense, and fluids/waters protect my tongue, and the eyes be protected by fire, and the wind (protect touch), all those that can be known by inference.
+
+शब्दो ह्य् आकाशम् अभ्येतु मनो वैकारिकं तथा ।  
+अहङ्कारश् च मे [[बुद्धि|बुद्धिं]] त्वयि [[बुद्धिस्स|बुद्धिः सा]] मे ऽवतु ॥ ४२ ॥
+
+42. Let sound be expanded in space, and the mind in Vaikārika, and ahaṃkāra in buddhi, and buddhi in You.
+
+वियोगः [[सर्वकरणः गुणैर्भूर्तश्च मेऽभवत्|सर्व-करणैर् गुणैर् भूतैश् च मे भवेत्]] ।  
+सत्त्वं रजस् तमश् चैव [[प्रकृति|प्रकृतिं]] प्रविशन्तु मे ॥ ४३ ॥
+
+43. May I be freed from all the instrumentalities, all attributes, and also the beings, and may all my outer self enter into Prakṛti.
+
+[[निष्केबलं|निष्केवलं]] पदं चैव प्रयामि परमं तव ।  
+एकी-भावस् त्वयैवास्तु मा मे जन्म भवेत् पुनः ॥ ४४ ॥
+
+44. May I reach the highest status that You are, and may I be identified with You, and may there not be any birth hereafter.
+
+[[P15]]
+
+नमो भगवते तस्मै [१३६ ब] विष्णवे [[प्रभ विष्णवे|प्रभ-विष्णवे]] ।  
+[[त्वन्मना त्वद्गत प्राणा त्वमुक्तः स्वत्परायणः|त्वन्-मनास् त्वद्-गत-प्राणस् त्वद्-भक्तस् त्वत्-परायणः]] ।  
+[[त्वामेवानुस्मरेवेव|त्वाम् एवानुस्मरे देव]] मरणे प्रत्युपस्थिते ॥ ४४ ॥
+
+44-A. Salutations unto Lord Viṣṇu who is all-competent. One should remember You alone when death approaches, with mind fully given to You, being Your devotee with full concentration.
+
+[[पूर्व देहकृता|पूर्व-देह-कृता]] ये मे [[व्याजयः ते|व्याधयस् ते]] विशन्तु माम् ।  
+[[अर्वयन्तु|आर्दयन्तु]] च दुःखानि [[प्रतिमुचामि|प्रतिमुञ्चामि]] यद् ऋणम् ॥ ४४ब ॥
+
+44-B. All such ailments that are borne out of my former body may appear so as to absolve me of all the reciprocal consequences.
+
+उपतिष्ठन्तु मे रोगा ये मया [[पूर्वसंचिता|पूर्व-सञ्चिताः]] ।  
+अनृणो गन्तुम् इच्छामि तद् विष्णोः परमं पदम् ॥ ४५ ॥
+
+45. All such diseases that I have accumulated earlier, may all attend upon me. I want to be free from all the diseases. That is the supreme abode of Viṣṇu.
+
+अहं भगवतस् तस्य मम [[चासो मुरेश्वरः|चासौ सुरेश्वरः]] ।  
+तस्याहं न प्रणश्यामि स च मे न प्रणश्यति ॥ ४६ ॥
+
+46. He is my super lord. He is not non-existent for me, nor am I for Him.
+
+नमो भगवते [[तस्मं|तस्मै]] येन सर्वम् इदं ततम् ।  
+तम् एव च [[प्रपश्नोस्मि|प्रपन्नो ऽस्मि]] मम यो यस्य चाप्य् अहम् ॥ ४७ ॥
+
+47. Salutations to Him, who pervades all this objective world. I seek refuge in Him, as He is mine and I am His.
+
+इमाम् [[अनुस्मृति|अनुस्मृतिं]] नित्यं [[वैष्णवों|वैष्णवीं]] पाप-नाशिनीम् ।  
+[[स्वपज्जा प्रत्पठेद्यस्तु|स्वपञ् जाग्रत् पठेद् यस् तु]] त्रिसन्ध्यं वापि यः स्मरेत् ॥ ४८ ॥  
+मरणे चाप्य् अनुप्राप्ते यस् त्व् इमां समनुस्मरेत् ।  
+अपि पाप-समाचारः सो ऽपि याति [[परा|परां]] गतिम् ॥ ४९ ॥
+
+48-49. Anybody, even a sinner, who recites this Anusmṛti, the prayer which is heavenly and belongs to Vaiṣṇava order, can wash away all sins—for him who recites this in sleeping stage, waking stage, the three conjoining parts of the day, or at the time of death.
+
+[[अन्नपि|अर्चयन्न् अपि]] यो देवं गृहे वापि [[बल वदन्|बलिं ददेत्]] ।  
+[[जुहर्दाग्नि|जुह्वद् अग्निं]] स्मरेद् वापि लभते स परां गतिम् ॥ ५० ॥
+
+50. Even he who worships the Lord or offers oblations in one's own house, or instituting sacrifices or remembering, secures the highest status.
+
+पौर्णमास्याम् अमावास्यां द्वादश्यां च विशेषतः ।  
+श्रावयेत् श्रद्धधानांस् तु ये चान्ये माम् उपाश्रि[१३७ अ][[साः|ताः]] ॥ ५१ ॥
+
+51. Even he who makes it known to other devotees by loudly reading on full-moon day or amāvāsyā day, or even those who are dedicated to Me, shall obtain the highest bliss.
+
+नम इत्य् एव यो ब्रूयात् मद्-भक्तः श्रद्धयान्वितः ।  
+तस्य स्युर् अक्षया [[लोका|लोकाः]] श्व-पाकस्यापि नारद ॥ ५२ ॥
+
+52. My devotee, even of degraded caste, if he once spells out salutations by the word namaḥ with devotion, shall attain undecaying worlds.
+
+किं पुनर् ये यजन्ते मां साधवो विधि-पूर्वकम् ।  
+ध्यायन्ति च यथा-न्यायं ते यान्ति परमां गतिम् ॥ ५३ ॥
+
+53. What to speak of those who are offering sacrifices as prescribed or concentrate upon Me in true spirit?
+
+अश्व-मेध-सहस्राणां यः [[सहस्त्रं|सहस्रं]] समाचरेत् ।  
+नासौ तत् पदम् आप्नोति मद्-भक्तैर् यद् अवाप्नुते ॥ ५४ ॥
+
+54. Even those who institute thousands of sacrifices named Aśvamedha do not obtain that position which is obtained by My devotee.
+
+[[इष्टवं तं|इष्टं दत्तं]] तपो ऽधीतं व्रतानि तिथयश् च ये ।  
+सर्वम् एतद् विनाशान्तं [[ज्ञानस्वान्तो|ज्ञानस्यान्तो]] न विद्यते ॥ ५५ ॥
+
+55. All the donations of the choicest objects, penances, vows, and fasts on particular days—all these are likely to be decayed and destroyed, but not knowledge.
+
+तस्मात् प्रदेयं साधुभ्यो [[धम्यं सत्वाभयंकरम्|धर्म्यं सत्त्वाभयङ्करम्]] ।  
+[[दानावीन्यन्तवन्तीह|दानादीन्य् अन्तवन्तीह]] मद्-भक्तो [[नान्यमश्नुते|नान्तम् अश्नुते]] ॥ ५६ ॥
+
+56. Therefore one should donate fine sāttvic objects that yield fearlessness; since all other donations are decaying, and My devotee alone outlasts.
+
+यो [[वखात् भगवन्|दद्याद् भगवज्]]-ज्ञानं कुर्याद् वा [[धर्मवेशनाम्|धर्म-देशनाम्]] ।  
+कृत्स्नां वा पृथिवीं दद्यात् न तु तुल्यं कथञ्चन ॥ ५७ ॥
+
+57. He who gives knowledge of the Lord or preaches dharma cannot be equaled by one who donates the whole earth, since there is nothing like knowledge.
+
+कान्तार-वन-दुर्गेषु कृच्छ्रेष्व् आपत्सु संभ्रमे ।  
+[[बस्युभिः|दस्युभिः]] संनिरुद्धश् च नामभिर् [[मा|मां]] प्रकीर्तयेत् ॥ ५८ ॥
+
+58. One who is in predicaments due to inextricable jungles, in great dangers, encircled by enemies, should remember Me by My names.
+
+वराहो रक्षतु जले विषमेषु च वामनः ।  
+रामो [[रामञ्च|रामश् च]] रामश् च [[चन्द्राय दोषतः दस्यु|त्रायन्तां दस्यु-दोषतः]] ॥ ५९ ॥
+
+59. Let the Boar protect me in the waters, in difficult circumstances Vāmana, and from felony Rāma, Balarāma, and Paraśurāma.
+
+अटव्यां नारसिंहस् तु सर्वतः पातु केशवः ॥ ६० ॥
+
+60. In the woods let Narasiṃha protect us, and Keśava protect all round.
+
+बद्धः परिकरस् तेन मोक्षाय गमनं प्रति ।  
+सकृद् उच्चा[१३७ ब]रितं तेन येन हरिर् इत्य् अक्षर-द्वयम् ॥ ६१ ॥
+
+61. He who has uttered the two syllables making "Hari" has girded up his loins to achieve mokṣa.
+
+तस्मान् माम् एव देवर्षे [[ध्यायश्चातन्द्रितः|ध्यायस्वातन्द्रितः]] सदा ।  
+अवाप्स्यसि ततः सिद्धिं पदं द्रक्ष्यसि च ध्रुवम् ॥ ६२ ॥
+
+62. O Sage! Therefore always concentrate upon Me without any lassitude; you will obtain perfect fulfilment and shall see the eternal abode.
+
+एवं स देव-देवेन नारदः प्रतिबोधितः ।  
+चकार केशवे [[भक्ति|भक्तिं]] [[तस्मात्वं|तस्मात् त्वं]] कुरु भू-पते ॥ ६३ ॥
+
+63. He, in this way, being instructed and awakened by Nārada, began to have devotion in Keśava. Therefore, O King! you also act in the same way.
+
+इति विष्णु-धर्मेषु अनुस्मृतिर् नाम [[ष्टषष्टितमोऽध्यायः|अष्ट-षष्टितमो ऽध्यायः]] ।
+
+Here ends the Sixty-Eighth Chapter named Anusmṛti or Recollection.
