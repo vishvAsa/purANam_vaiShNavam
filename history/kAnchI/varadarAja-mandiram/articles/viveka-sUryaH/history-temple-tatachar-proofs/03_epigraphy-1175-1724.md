@@ -5,11 +5,14 @@ text_extraction_tools = ["drive 20261218"]
 
 > **Source**: `Document on history, characteristics and connection between the temple and tatachar with inscription and other proofs (1).pdf` (Google Drive OCR `--detext` + extracted page images).
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/Document on history, characteristics and connection between the temple and tatachar with inscription and other proofs (1).pdf`; OCR: Google Drive OCR (`--detext`).
-> - Done: deterministic cleanup and page-by-page image pairing.
-> - Pending: exhaustive contextual proofreading of Tamil/Grantha inscriptions, Sanskrit dictionary entries, archival scans, and OCR noise.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/Document on history, characteristics and connection between the temple and tatachar with inscription and other proofs (1).pdf`; OCR: Google Drive OCR (`--detext`).
+- Done: deterministic cleanup and page-by-page image pairing.
+- Pending: exhaustive contextual proofreading of Tamil/Grantha inscriptions, Sanskrit dictionary entries, archival scans, and OCR noise.
+</details>
 
 ---
 

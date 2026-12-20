@@ -5,11 +5,14 @@ text_extraction_tools = ["drive 20261219"]
 
 > **Source**: Board of Revenue Proceedings No. 466 dated 24.10.1842 & Collector A. Freese letter dated 25.04.1843 (`1842-10-24_board-of-revenue-sole-dharmakarta.jpeg`, Google Drive OCR).
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/1842-10-24_board-of-revenue-sole-dharmakarta.jpeg`; OCR: Google Drive OCR.
-> - Done: deterministic OCR cleanup & scan attached.
-> - Pending: verify top clipped lines against `06_british-records-1842.md`.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/1842-10-24_board-of-revenue-sole-dharmakarta.jpeg`; OCR: Google Drive OCR.
+- Done: deterministic OCR cleanup & scan attached.
+- Pending: verify top clipped lines against `06_british-records-1842.md`.
+</details>
 
 <details><summary>Scan</summary>
 

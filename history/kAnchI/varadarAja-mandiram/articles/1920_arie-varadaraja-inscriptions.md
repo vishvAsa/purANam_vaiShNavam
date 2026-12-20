@@ -5,11 +5,14 @@ text_extraction_tools = ["drive 20261219"]
 
 > **Source**: Annual Report on Epigraphy for 1919–20 (G.O. No. 985, Home (Education), 31 Aug 1920), bound in [Archive.org `in.ernet.dli.2015.56651`](https://archive.org/details/in.ernet.dli.2015.56651) (`vv-pdfs:itihAsaH/india/epigraphy/arie_1915-1920_dli-2015-56651.pdf`, PDF pp. 602–638 & 711–720, Google Drive OCR). See also [ARIE 1919](https://vishvasa.github.io/epigraphy_AryAvartAdi/corpora/arie/v1919/).
 
-> **TODO: Pending details** — Appendix B scan verification pending (do not treat Appendix B row alignment as fully proofread).
->
-> - Source: `vv-pdfs:itihAsaH/india/epigraphy/arie_1915-1920_dli-2015-56651.pdf` (`in.ernet.dli.2015.56651`); OCR: Google Drive OCR.
-> - Done: Proofread Part II (paras 36–66) with bracketed corrections for English OCR errors, IAST diacritics and Sanskrit/Tamil names; removed running headers and page numbers and repaired column-interleaved margin labels. Appendix B (Nos. 347–741): removed running headers and column heads, joined OCR line breaks, bracketed clear name and number corrections, and flagged illegible spans as doubtful.
-> - Pending: Visually verify Appendix B against scans — multi-column table alignment (king/date/language/remarks per inscription), remaining doubtful spans, and misread or duplicated inscription numbers.
+<details><summary>TODO: Pending</summary>
+
+Appendix B scan verification pending (do not treat Appendix B row alignment as fully proofread).
+
+- Source: `vv-pdfs:itihAsaH/india/epigraphy/arie_1915-1920_dli-2015-56651.pdf` (`in.ernet.dli.2015.56651`); OCR: Google Drive OCR.
+- Done: Proofread Part II (paras 36–66) with bracketed corrections for English OCR errors, IAST diacritics and Sanskrit/Tamil names; removed running headers and page numbers and repaired column-interleaved margin labels. Appendix B (Nos. 347–741): removed running headers and column heads, joined OCR line breaks, bracketed clear name and number corrections, and flagged illegible spans as doubtful.
+- Pending: Visually verify Appendix B against scans — multi-column table alignment (king/date/language/remarks per inscription), remaining doubtful spans, and misread or duplicated inscription numbers.
+</details>
 
 ## Part II — Historical Summary (Vijayanagara Kings, Tātācārya, Todaramalla & Statues)
 

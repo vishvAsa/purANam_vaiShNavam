@@ -5,11 +5,14 @@ text_extraction_tools = ["drive 20261219"]
 
 > **Source**: Commissioner HR&CE letter Na.Ka.No. 57162/2016/A1 dated 15.11.2016 (`2019_jc-to-eo-nomination-of-trustees.pdf`, Google Drive OCR `--detext`).
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/2019_jc-to-eo-nomination-of-trustees.pdf`; OCR: Google Drive OCR.
-> - Done: deterministic OCR cleanup.
-> - Pending: Tamil proofreading against scan.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/2019_jc-to-eo-nomination-of-trustees.pdf`; OCR: Google Drive OCR.
+- Done: deterministic OCR cleanup.
+- Pending: Tamil proofreading against scan.
+</details>
 
 அனுப்புநர்
 

@@ -5,11 +5,14 @@ text_extraction_tools = ["drive 20261219"]
 
 > **Source**: Sri Thathadesika Thiruvamsasthar Sabha letter to Commissioner HR&CE dated 03.11.2016 (`2016-11-03_order_letter.pdf`, Google Drive OCR).
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/2016-11-03_order_letter.pdf`; OCR: Google Drive OCR.
-> - Done: deterministic OCR cleanup.
-> - Pending: contextual proofreading of scanned letter and annexures.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/2016-11-03_order_letter.pdf`; OCR: Google Drive OCR.
+- Done: deterministic OCR cleanup.
+- Pending: contextual proofreading of scanned letter and annexures.
+</details>
 
 Srip:
 

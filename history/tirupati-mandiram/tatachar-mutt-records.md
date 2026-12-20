@@ -5,11 +5,14 @@ text_extraction_tools = ["drive 20261219"]
 
 > **Source**: Telugu archival scans & audio (`tirumala-mariyAdA.m4a`) from `Tatachar Mut` folder (`vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/tirumala-tatachar-mutt/`, Google Drive OCR).
 
-> **TODO: Pending details** — paid-LLM / human proofreading pending (do not treat as fully proofread).
->
-> - Sources: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/tirumala-tatachar-mutt/01_savAlu-javAbu-lekha-tasadIku.jpg`, `02_ArANi-inAm-AchAryapuruShas.jpg`, `03_kaTTAchAri-bokkiSam-sabhAvAru.jpg`; OCR: Google Drive OCR.
-> - Done: deterministic OCR cleanup & scans attached; audio transcription of `tirumala-mariyAdA.m4a` (9m15s, stitched with `[MM:SS]` timestamps below); audio-cross-checked cleanup of the 3 Telugu archival OCR sections (`[[OLD|NEW]]` corrections, `[[...|??]]` for unclear spans, scan reading order restored; pages 1 & 2 visually checked against scans).
-> - Pending: visual check of page 3 scan (`03_kaTTAchAri-bokkiSam-sabhAvAru.jpg`) for remaining `[[...|??]]` spans, and final proofreader metadata (not stamped yet).
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM / human proofreading pending (do not treat as fully proofread).
+
+- Sources: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/tirumala-tatachar-mutt/01_savAlu-javAbu-lekha-tasadIku.jpg`, `02_ArANi-inAm-AchAryapuruShas.jpg`, `03_kaTTAchAri-bokkiSam-sabhAvAru.jpg`; OCR: Google Drive OCR.
+- Done: deterministic OCR cleanup & scans attached; audio transcription of `tirumala-mariyAdA.m4a` (9m15s, stitched with `[MM:SS]` timestamps below); audio-cross-checked cleanup of the 3 Telugu archival OCR sections (`[[OLD|NEW]]` corrections, `[[...|??]]` for unclear spans, scan reading order restored; pages 1 & 2 visually checked against scans).
+- Pending: visual check of page 3 scan (`03_kaTTAchAri-bokkiSam-sabhAvAru.jpg`) for remaining `[[...|??]]` spans, and final proofreader metadata (not stamped yet).
+</details>
 
 Audio recording `tirumala-mariyAdA.m4a` (9m15s) archived in `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/tirumala-tatachar-mutt/tirumala-mariyAdA.m4a`.
 

@@ -5,11 +5,14 @@ text_extraction_tools = ["drive 20261219"]
 
 > **Source**: Executive Trustee, Sri Devarajaswami Thirukkovil RTI reply dated 07.09.2012 (`2012-09-07_eo-rti-reply_ta.pdf`, Google Drive OCR).
 
-> **TODO: Pending details** — contextual proofreading done 2026-12-19 (Muse Ember 1.1 Free); visual scan verification pending (do not treat as fully proofread; no `proofreader` stamp).
->
-> - Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/2012-09-07_eo-rti-reply_ta.pdf`; OCR: Google Drive OCR.
-> - Done: Tamil RTI reply proofread contextually (Q&A as `## கேள்வி N` headings, 1–12) with inline corrections and illegible-span markers; pages 1–4 (letterhead, Q1, Q7, Q12, and complete 54-row Executive Trustees table 1941–2012) visually verified against the scans (`Devaryaswamy_EORTI_r_p1.png`, `2012_rti_p2.png`, `2012_rti_p3.png`, `2012_rti_p4.png`). Clear English OCR errors in the annexed AS 175/1934 scheme and H.R.E. Board rules corrected inline (shared wording with the 2017 file's annexure used only where identical). No Tamil/English hyphenation applied; no stray Drive bold asterisks found outside intentional bold.
-> - Pending: visual verification against the faded blue mimeograph/scan pages (pp. 5–22, annexed court copy & rules) for remaining `[[...|??]]` markers, party names in the annexed court copy, and column-edge fragments in the annexures. Do not stamp `proofreader` until those spans are resolved against the scans.
+<details><summary>TODO: Pending</summary>
+
+Contextual proofreading done 2026-12-19 (Muse Ember 1.1 Free); visual scan verification pending (do not treat as fully proofread; no `proofreader` stamp).
+
+- Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/2012-09-07_eo-rti-reply_ta.pdf`; OCR: Google Drive OCR.
+- Done: Tamil RTI reply proofread contextually (Q&A as `## கேள்வி N` headings, 1–12) with inline corrections and illegible-span markers; pages 1–4 (letterhead, Q1, Q7, Q12, and complete 54-row Executive Trustees table 1941–2012) visually verified against the scans (`Devaryaswamy_EORTI_r_p1.png`, `2012_rti_p2.png`, `2012_rti_p3.png`, `2012_rti_p4.png`). Clear English OCR errors in the annexed AS 175/1934 scheme and H.R.E. Board rules corrected inline (shared wording with the 2017 file's annexure used only where identical). No Tamil/English hyphenation applied; no stray Drive bold asterisks found outside intentional bold.
+- Pending: visual verification against the faded blue mimeograph/scan pages (pp. 5–22, annexed court copy & rules) for remaining `[[...|??]]` markers, party names in the annexed court copy, and column-edge fragments in the annexures. Do not stamp `proofreader` until those spans are resolved against the scans.
+</details>
 
 ஸ்ரீ:
 

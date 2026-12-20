@@ -5,11 +5,14 @@ text_extraction_tools = ["drive 20261219"]
 
 > **Source**: Kancheepuram District Gazette No. 10 dated 1 Nov 2019 (`2019_trusteeship-notification.pdf`, Google Drive OCR `--detext`).
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/2019_trusteeship-notification.pdf`; OCR: Google Drive OCR.
-> - Done: deterministic OCR cleanup.
-> - Pending: contextual proofreading of gazette scan.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/2019_trusteeship-notification.pdf`; OCR: Google Drive OCR.
+- Done: deterministic OCR cleanup.
+- Pending: contextual proofreading of gazette scan.
+</details>
 
 GOVERNMENT OF TAMIL NADU
 

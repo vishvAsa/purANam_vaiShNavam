@@ -5,11 +5,14 @@ text_extraction_tools = ["drive 20261219"]
 
 > **Source**: HR&CE Regional Audit Officer (Kanchipuram) letter Na.Ka.No. 169/2018/Kanchi dated 31.10.2018 & Audit Report for Fasli 1427 (208 pp., `2018-10-31_hrce-audit-report-fasli-1427_ta.pdf`, Google Drive OCR).
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/2018-10-31_hrce-audit-report-fasli-1427_ta.pdf`; OCR: Google Drive OCR.
-> - Done: Tamil contextual proofreading & heading formatting of covering letter, Part 1(அ)/(ஆ) (lines ~14–320), and Part 3–IV conclusion (lines ~14444–14570) by Muse Ember 1.1 Free.
-> - Pending: visual verification of doubtful spans and exhaustive proofreading/tabular formatting of audit paragraphs & schedules (lines ~321–14443).
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/2018-10-31_hrce-audit-report-fasli-1427_ta.pdf`; OCR: Google Drive OCR.
+- Done: Tamil contextual proofreading & heading formatting of covering letter, Part 1(அ)/(ஆ) (lines ~14–320), and Part 3–IV conclusion (lines ~14444–14570) by Muse Ember 1.1 Free.
+- Pending: visual verification of doubtful spans and exhaustive proofreading/tabular formatting of audit paragraphs & schedules (lines ~321–14443).
+</details>
 
 [[1|??]]
 [[22|??]]

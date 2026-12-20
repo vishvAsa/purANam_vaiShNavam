@@ -5,11 +5,14 @@ text_extraction_tools = ["drive 20261219"]
 
 > **Source**: RTI application by T.K. Sampathkumaran dated 10.02.2017 (`2017-02-10_tk-sampath-rti-request.pdf`, Google Drive OCR).
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/2017-02-10_tk-sampath-rti-request.pdf`; OCR: Google Drive OCR.
-> - Done: deterministic OCR cleanup.
-> - Pending: contextual proofreading (stamp OCR noise removal & numbered item checks).
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/2017-02-10_tk-sampath-rti-request.pdf`; OCR: Google Drive OCR.
+- Done: deterministic OCR cleanup.
+- Pending: contextual proofreading (stamp OCR noise removal & numbered item checks).
+</details>
 
 Date: 10/02/2017
 

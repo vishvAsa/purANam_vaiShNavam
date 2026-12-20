@@ -5,11 +5,14 @@ text_extraction_tools = ["drive 20261219"]
 
 > **Source**: Joint Commissioner, HR&CE Vellore order & annexure in S.M.R.O.A. 95/78 dated 12 Oct 2012 (`2012-10-12_scheme_sm-oa-95-1978-order-annexure.pdf`, Google Drive OCR `--detext`).
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/2012-10-12_scheme_sm-oa-95-1978-order-annexure.pdf`; OCR: Google Drive OCR (`--detext`).
-> - Done: deterministic OCR cleanup; preserved existing note block.
-> - Pending: contextual proofreading of Tamil/English header lines and scanned order text.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/2012-10-12_scheme_sm-oa-95-1978-order-annexure.pdf`; OCR: Google Drive OCR (`--detext`).
+- Done: deterministic OCR cleanup; preserved existing note block.
+- Pending: contextual proofreading of Tamil/English header lines and scanned order text.
+</details>
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 

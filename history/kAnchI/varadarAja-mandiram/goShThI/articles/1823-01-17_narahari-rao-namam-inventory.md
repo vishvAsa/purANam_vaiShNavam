@@ -5,11 +5,14 @@ text_extraction_tools = ["drive 20261219"]
 
 > **Source**: Exhibit A-1: List of Thenkalai namams prepared by Temple Superintendent Narahari Rao dated 17.01.1823 (`1823-01-17_narahari-rao-namam-inventory.pdf`, Google Drive OCR).
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/1823-01-17_narahari-rao-namam-inventory.pdf`; OCR: Google Drive OCR.
-> - Done: deterministic OCR cleanup & margin-noise removal.
-> - Pending: contextual proofreading of 1823 place/sannidhi names.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/1823-01-17_narahari-rao-namam-inventory.pdf`; OCR: Google Drive OCR.
+- Done: deterministic OCR cleanup & margin-noise removal.
+- Pending: contextual proofreading of 1823 place/sannidhi names.
+</details>
 
 298
 

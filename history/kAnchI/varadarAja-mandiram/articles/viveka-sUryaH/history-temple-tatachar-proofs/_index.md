@@ -5,11 +5,14 @@ text_extraction_tools = ["drive 20261218"]
 
 > **Source**: `Document on history, characteristics and connection between the temple and tatachar with inscription and other proofs (1).pdf` (153 pp.; digital text pp. 1–37 + 97, Google Drive OCR + extracted images pp. 4, 38–153; archived at [Archive.org](https://archive.org/details/shrI-vaiShNava-itihAsa-granthAH) under `kAnchI/viveka-sUrya/`).
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/Document on history, characteristics and connection between the temple and tatachar with inscription and other proofs (1).pdf`; OCR: Google Drive OCR (`--detext`, pp. 38–153) + native PDF text (pp. 1–37, 97).
-> - Done: deterministic extraction, Markdown table/heading structuring, and extraction of all 128 embedded photographs/scans.
-> - Pending: exhaustive contextual proofreading of Tamil/Grantha epigraphical transcriptions, Sanskrit dictionary excerpts, 1842 British archival scans, and ASI reports.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/Document on history, characteristics and connection between the temple and tatachar with inscription and other proofs (1).pdf`; OCR: Google Drive OCR (`--detext`, pp. 38–153) + native PDF text (pp. 1–37, 97).
+- Done: deterministic extraction, Markdown table/heading structuring, and extraction of all 128 embedded photographs/scans.
+- Pending: exhaustive contextual proofreading of Tamil/Grantha epigraphical transcriptions, Sanskrit dictionary excerpts, 1842 British archival scans, and ASI reports.
+</details>
 
 ## Sections
 

@@ -5,11 +5,14 @@ text_extraction_tools = ["drive 20261219"]
 
 > **Source**: Exhibit A-2: List of Thenkalai namams in stone cut prepared by Ramaswamy Maistry dated 03.08.1827 (`1827-08-03_ramaswamy-maistry-namam-inventory.pdf`, Google Drive OCR).
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/1827-08-03_ramaswamy-maistry-namam-inventory.pdf`; OCR: Google Drive OCR.
-> - Done: deterministic OCR cleanup.
-> - Pending: contextual proofreading of 1827 place/mandapam names.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/1827-08-03_ramaswamy-maistry-namam-inventory.pdf`; OCR: Google Drive OCR.
+- Done: deterministic OCR cleanup.
+- Pending: contextual proofreading of 1827 place/mandapam names.
+</details>
 
 ITEM NO. 38.
 

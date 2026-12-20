@@ -5,11 +5,14 @@ text_extraction_tools = ["drive 20261219"]
 
 > **Source**: Madras High Court judgment & scheme in Appeal No. 175 of 1934 dated 17 Jan 1941 (`1941-01-17_scheme_appeal-175-1934_mhc.pdf`, Google Drive OCR `--detext`).
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/1941-01-17_scheme_appeal-175-1934_mhc.pdf`; OCR: Google Drive OCR (`--detext`).
-> - Done: deterministic OCR cleanup; preserved existing `Implementation` notes block.
-> - Pending: contextual proofreading of scanned court judgment & scheme clauses.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/1941-01-17_scheme_appeal-175-1934_mhc.pdf`; OCR: Google Drive OCR (`--detext`).
+- Done: deterministic OCR cleanup; preserved existing `Implementation` notes block.
+- Pending: contextual proofreading of scanned court judgment & scheme clauses.
+</details>
 
 <details><summary>Implementation</summary>
 

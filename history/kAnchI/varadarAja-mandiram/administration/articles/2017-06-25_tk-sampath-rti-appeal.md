@@ -5,11 +5,14 @@ text_extraction_tools = ["drive 20261219"]
 
 > **Source**: RTI reply Na.Ve.Vi. No. 4(2)/2017 dated 25.06.2017 & appeal (`2017-06-25_tk-sampath-rti-appeal.pdf`, Google Drive OCR `--detext`).
 
-> **TODO: Pending details** — contextual proofreading done 2026-12-19 (Muse Ember 1.1 Free); visual scan verification pending (do not treat as fully proofread; no `proofreader` stamp).
->
-> - Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/2017-06-25_tk-sampath-rti-appeal.pdf`; OCR: Google Drive OCR.
-> - Done: Tamil RTI reply proofread contextually (answers 1–31 as bold-labelled paragraphs) with inline corrections and illegible-span markers for stamp/column fragments; pages 1–2 (including தகவல் 16 vacancy table & தகவல் 17–31) visually verified against scans (`2017_rti_p1.png`, `2017_rti_p2.png`). Clear English/Tamil OCR errors in the annexures corrected inline where the wording is unambiguous (scheme/rules wording cross-checked against the cleaner parallel copy in the 2012 file). No Tamil/English hyphenation applied; no stray Drive bold asterisks found outside intentional bold (the answer labels are intentional).
-> - Pending: visual verification against the scans, page by page (pp. 3–18), for every illegible-span marker; alignment of the salary tables, whose post, pay-band and amount columns are interleaved; the Commissioner-order annexure (office-holder/promotion table interleaved with RTI stamps); duplicate/fragment lines in the scheme-rules annexure (rules 54–79 especially); and Gazette seal/name fragments. Do not stamp `proofreader` until those spans are resolved against the scans.
+<details><summary>TODO: Pending</summary>
+
+Contextual proofreading done 2026-12-19 (Muse Ember 1.1 Free); visual scan verification pending (do not treat as fully proofread; no `proofreader` stamp).
+
+- Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/2017-06-25_tk-sampath-rti-appeal.pdf`; OCR: Google Drive OCR.
+- Done: Tamil RTI reply proofread contextually (answers 1–31 as bold-labelled paragraphs) with inline corrections and illegible-span markers for stamp/column fragments; pages 1–2 (including தகவல் 16 vacancy table & தகவல் 17–31) visually verified against scans (`2017_rti_p1.png`, `2017_rti_p2.png`). Clear English/Tamil OCR errors in the annexures corrected inline where the wording is unambiguous (scheme/rules wording cross-checked against the cleaner parallel copy in the 2012 file). No Tamil/English hyphenation applied; no stray Drive bold asterisks found outside intentional bold (the answer labels are intentional).
+- Pending: visual verification against the scans, page by page (pp. 3–18), for every illegible-span marker; alignment of the salary tables, whose post, pay-band and amount columns are interleaved; the Commissioner-order annexure (office-holder/promotion table interleaved with RTI stamps); duplicate/fragment lines in the scheme-rules annexure (rules 54–79 especially); and Gazette seal/name fragments. Do not stamp `proofreader` until those spans are resolved against the scans.
+</details>
 
 ஸ்ரீ:
 

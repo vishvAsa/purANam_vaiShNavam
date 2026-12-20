@@ -5,11 +5,14 @@ text_extraction_tools = ["drive 20261219"]
 
 > **Source**: Commissioner HR&CE order dated 21.09.2019 in A.P. Nos. 12, 13 & 14/2013 D2 (`2019-09-21_commissioner-scheme-appeal-ap-12-13-14-2013.pdf`, Google Drive OCR).
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/2019-09-21_commissioner-scheme-appeal-ap-12-13-14-2013.pdf`; OCR: Google Drive OCR.
-> - Done: deterministic OCR cleanup.
-> - Pending: contextual proofreading of party names & scanned order text.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/2019-09-21_commissioner-scheme-appeal-ap-12-13-14-2013.pdf`; OCR: Google Drive OCR.
+- Done: deterministic OCR cleanup.
+- Pending: contextual proofreading of party names & scanned order text.
+</details>
 
 AND
 BERT ONE RUPEE
