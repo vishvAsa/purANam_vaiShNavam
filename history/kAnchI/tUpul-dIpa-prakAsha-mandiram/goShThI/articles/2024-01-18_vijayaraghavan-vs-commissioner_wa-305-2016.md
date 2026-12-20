@@ -1,6 +1,13 @@
 +++
-title = "2024 tUppul deshika sannidhi rights"
+title = "2024-01-18 T.E. Vijayaraghavan v. The Commissioner (W.A. 305/2016)"
 +++
+
+> **Status note:** Dismissing Writ Appeal No. 305 of 2016 against the order dated 15.12.2014 in `W.P. No. 20952/2006`. Special Leave Petition `S.L.P.(C) No. 17743/2024` challenging this judgment was dismissed by the Supreme Court on 27.08.2024 (see also [`2025:MHC:1381`](../2025-06-17_srirangachari-vs-commissioner_2025-mhc-1381/)).
+
+**Court:** Madras High Court  
+**Case:** T.E. Vijayaraghavan (deceased) & T.T.V. Lakshmi Narasimhan v. The Commissioner, HR&CE (W.A. No. 305 of 2016, decided 18 January 2024)  
+
+---
 
   
 IN THE HIGH COURT OF JUDICATURE AT MADRAS  

@@ -6,6 +6,7 @@ Chronological administration, scheme, RTI, and audit records for Śrī Varadarā
 
 - **1842–1843:** [Board of Revenue Proceedings recognizing sole hereditary Dharmakarta](articles/1842-10-24_board-of-revenue-sole-dharmakarta/) (see also [British Records 1841–1843](../articles/viveka-sUryaH/history-temple-tatachar-proofs/06_british-records-1842/)).
 - **1912:** [Madras High Court Scheme (`Veeraraghava Thatha Chariar v. Srinivasa Thatha Chariar`, 23 MLJ 134)](articles/1912-04-26_scheme-mhc/).
+- **1923:** [`M. Runganatha Thathachariar v. Krishnaswami Thathachariar` (`(1924) ILR 47 Mad 139` / `AIR 1924 Mad 369`, 1923-03-21)](articles/1923-03-21_runganatha-thathachariar-vs-krishnaswami_ilr-47-mad-139/) — holding orders filling trustee vacancies under clause 10 of the `A.S. No. 212/1909` scheme are not appealable as execution orders under Section 47 CPC.
 - **1927:** [`A. Chinnaswami Thathachariar v. Srirangam Nallan Chakravarthi Singara-Chariar`](articles/1927-08-25_chinnaswami-thathachariar-vs-nallan-chakravarthi/) (3rd Aruḷappāḍu / 3rd Tīrtham).
 - **1940:** [`T.V. Bashyakar v. Madras HREB` ((1941) 1 MLJ 250)](articles/1940-11-14_tv-bashyakar-vs-mhrb/).
 - **1941:** [Modified Scheme in Appeal No. 175 of 1934 (Wadsworth & Patanjali Sastri JJ.)](articles/1941_scheme/).

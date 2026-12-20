@@ -1,0 +1,156 @@
++++
+title = "2017-03-22 Varadaraja Bhattar v. Minister for Excise and Muzrai"
++++
+
+Source: [Indian Kanoon](https://indiankanoon.org/doc/110843126/)
+
+**Court:** Karnataka High Court  
+**Case:** Shri. Varadaraja Bhattar vs The Minister For Excise And Muzrai on 22 March, 2017  
+**Author: Ravi Malimath**  
+**Bench: Ravi Malimath**  
+
+---
+
+```text
+1
+
+
+
+
+     IN THE HIGH COURT OF KARNATAKA AT BENGALURU
+
+            ON THE 22nd DAY OF MARCH 2017
+
+                        BEFORE
+
+         THE HON'BLE Mr. JUSTICE RAVI MALIMATH
+
+ WRIT PETITION Nos.27642 TO 27643 OF 2016 (GM-R/C)
+
+
+BETWEEN
+
+1.     SHRI. VARADARAJA BHATTAR
+       AGED ABOUT 63 YEARS,
+       S/O SHRI SAMPATH KUMARA BHATTAR
+       R/A VANAMAMALAI MUTT STREET
+       MELUKOTE,
+       PANDAVAPURA TALUK
+       MANDYA DISTRICT-571431.
+
+2.     SHRI YOGANANDA
+       AGED ABOUT 27 YEARS
+       S/O VARADARAJA BHATTAR
+       R/A VANAMAMALAI MUTT STREET
+       MELUKOTE,
+       PANDAVAPURA TALUK
+       MANDYA DISTRICT-571431.
+                                     ... PETITIONERS
+
+(By Sri. ABHINAV R, ADVOCATE)
+
+
+AND
+
+1.     THE MINISTER FOR EXCISE
+       AND MUZRAI,
+       NO.234-235, 2ND FLOOR,
+                          2
+
+
+
+
+     VIKASA SOUDHA
+     BENGALURU-560001.
+
+2.   THE PRINCIPAL SECRETARY
+     REVENUE DEPARTMENT
+     (MUZRAI)
+     M S BUILDINGS,
+     DR AMBEDKAR ROAD
+     BENGALURU-560001.
+
+3.   THE MUZARAI COMMISSIONER
+     COMMISSIONER-
+     HINDU CHARITABLE AND
+     RELIGIOUS ENDOWMENTS
+     DEPARTEMENT
+     OFFICE OF THE
+     MUZRAI COMMISSIONER
+     2ND FLOOR,
+     SRI MALAI
+     MAHADESHWARA VARTHA BHAVANA
+     ALOORU VENKATARAM ROAD
+     CHAMARAJAPET
+     BENGALURU-560018.
+
+4.   THE DISTRICT COMMISSIONER
+     (DEPUTY COMMISSIONER)
+     AND ADMINISTRATOR
+     SRI CHELUVANARAYANASWAMY TEMPLE
+     MANDYA DISTRICT
+     MANDYA-571401.
+
+5.   THE ASSISTANT COMMISSIONER
+     PANDAVAPURA SUB-DIVISION
+     PANDAVAPURA
+     MANDYA DISTRICT
+     MANDYA-571401.
+                         3
+
+
+
+
+6.   THE EXECUTIVE OFFICER
+     OF SRI CHALUVANARAYANASWAMY
+     TEMPLE
+     MELOKOTE,
+     PANDAVAPURA TALUK
+     MANDYA DISTRICT-571434.
+
+7.   SRI D ANANDALWAR
+     AGED ABOUT 37 YEARS
+     S/O B V NARASIMHACHAR
+     ARCHAK
+     SRI NARAYANASWAMI TEMPLE
+     MELKOTE,
+     PANDAVAPURA TALUK
+     MANDYA DISTRICT-571431.
+
+8.   SRI BASHYAMSWAMY
+     AGED ABOUT 62 YEARS
+     S/O LATE S NARASIMHACHAR
+     UTTARADHI MATH ROAD
+     MYSORE-570004.
+                             ... RESPONDENTS
+
+(By Sri.C M POONACHA, ADVOCATE FOR R-8,
+      Mrs.SHWETA KRISHNAPPA, HIGH COURT
+      GOVERNMENT PLEADER FOR R-1 TO 6,
+      R-7 SERVED & UNREPRESENTED)
+
+
+     THESE WRIT PETITIONS ARE FILED UNDER
+ARTICLES 226 & 227 OF THE CONSTITUTION OF INDIA,
+PRAYING TO QUASH THE DIRECTION GIVEN BY THE R-3
+DATED 2.5.2016 AT ANNEXURE-M.
+
+     THESE PETITIONS COMING ON FOR ORDERS, THIS
+DAY, THE COURT MADE THE FOLLOWING:-
+                               4
+
+
+
+
+                           ORDER
+```
+
+Learned counsel for the petitioners submits that the petitions may be dismissed as infructuous.
+
+2. Petitions are ordered as such. The dismissal of the writ petition will not affect the rights of the parties in any subsequent proceedings.
+
+In view of disposal of the writ petition, I.A.II/16 stands rejected.
+
+SD/-
+
+JUDGE bnv*
