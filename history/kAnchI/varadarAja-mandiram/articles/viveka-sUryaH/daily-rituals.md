@@ -152,12 +152,12 @@ I conclude that the day starts with the service of tatachars in vishwaroop seva,
 | 1 | The protection to the idol of temple deities (tirumaeni kaaval) | Behalf of Viswaksena |
 | 2 | Permitting and being the adhyaksha (divine presence) any/all kainkaryams by other sishays/workers of this temple | Behalf of Brahma, Viswaksena and Ramanuja Acaharya, Kooti kannikadhaani lakshmi kumara tattacharya. |
 | 3 | Tirumanjana Kudam(fetching the first pot of holy water for every day all round the year ) | Behalf of the Devatas(poorna kalasha) and The Duty of Sri Ramanuja aacahrya |
-| 4 | Veda parayana , upanishad parayana Brahmasutra bashya (sri baashya parayana), | Behalf of Sri Brahma, Sri Satamarshana rishi, Ramanuja aacharya |
-| 5 | Purana patana | Behalf of Sri Brahma, Satamarshana rishi, Nathamuni ,yaamunachaarya , Nadathur ammaal |
-| 6 | Stotrapaatam | Behalf of Sri Brahma, Satamarshana rishi, Nathamuni ,yaamunachaarya , Nadathur ammaal , Ramanuja aacharya , vedanta deshika |
+| 4 | Veda parayana , upanishad parayana Brahmasutra bashya (sri baashya parayana), | Behalf of Sri Brahma, Satamarshana rishis, Ramanuja aacharya |
+| 5 | Purana patana | Behalf of Sri Brahma, Satamarshana rishis, Nathamuni ,yaamunachaarya , Nadathur ammaal |
+| 6 | Stotrapaatam | Behalf of Sri Brahma, Satamarshana rishis, Nathamuni ,yaamunachaarya , Nadathur ammaal , Ramanuja aacharya , vedanta deshika |
 | 7 | Traditionaly 4000 divya prabandams before udayarpalayam | Representatives of 12 aalvaars |
-| 8 | Receiving the first prasada and honours | Behalf of Tirumali Nambi(the first tatachar ) Behalf of Ramanuja Aacharya , Kooti Kannikadhaana Tatacahar |
-| 9 | Initiation/Giving vaishnava deeksha to all workers of temples like paricharakas karanam,mudhaliyar(untill last generation), | Behalf of Tirumali Nambi(the first tatachar ) Ramanuja Aacharya , Kooti Kannikadhaana Tatacahar |
-| 10 | Divine, first and foremost presence in Initiation of archakas of this temple to pancharatra agama | Behalf of Sri Brahma,Sri Viswaksena, Sri Kooti Kannikadhaana tatacahar |
-| 11 | Offering Akshata and Receiving Agra Tamboolam during Kalyana Utsavas of Loard Varadharaja with Andal and Malayala Naachiyar | Behalf of Namalwar, ramanuja acharya and kooti kannakadhana Tatachar |
+| 8 | Receiving the first prasada and honours | ~~Behalf of Tirumali Nambi(the first tatachar ) Behalf of Ramanuja Aacharya ,~~ Kooti Kannikadhaana Tatacahar |
+| 9 | Initiation/Giving vaishnava deeksha to all workers of temples like paricharakas karanam,mudhaliyar(untill last generation), | ~~Behalf of Tirumali Nambi(the first tatachar )~~ Ramanuja Aacharya , Kooti Kannikadhaana Tatacahar |
+| 10 | Divine, first and foremost presence in Initiation of archakas of this temple to pancharatra agama | Behalf of Sri Brahma, Sri Viswaksena, Sri Kooti Kannikadhaana tatacahar |
+| 11 | Offering Akshata and Receiving Agra Tamboolam during Kalyana Utsavas of Loard Varadharaja with Andal and Malayala Naachiyar | ~~Behalf of Namalwar, ramanuja acharya and~~ kooti kannakadhana Tatachar |
 | 12 | Offering Darshana Tamboolam to the lord during special utsavams like jenmotsavam of that acharya | Behalf of all Acharyas and alwars including sri ramanuja acharya , Sri vendanta deshika and Sri kootikannikadhaana Tatachar |
