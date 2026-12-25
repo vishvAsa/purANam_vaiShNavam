@@ -135,3 +135,9 @@ Yours faithfully,
   
 Public Information Officer/ Research Officer
 </details>
+
+<details><summary>Follow-up Record Availability Inquiry (2026-12-25)</summary>
+
+- **2026-12-25:** Emailed Chengalpattu & Kancheepuram Principal District / Chief Judicial Magistrate Courts (`kpmcgl.pdc-tn@indiancourts.nic.in`, `kpmcgl.cjm-tn@indiancourts.nic.in`, `kpm.pdc-tn@indiancourts.nic.in`, `kpm.cjm-tn@indiancourts.nic.in`), cc'ing Chengalpattu Collectorate PIO (`pagen.cpt@tn.gov.in`) and Madras HC Records/RTI (`sec.adrecords-mhc@indiancourts.nic.in`, `jrrti.mhc@tn.gov.in`) — Gmail message ID `1a2ad715117b1e2a` — to locate the surviving `C.C. No. 31 of 1911` (`06-01-1912`) judgment / calendar register (and connected `C.C. No. 102 of 1910` retrial order) for filing a third-party Certified Copy application.
+
+</details>
