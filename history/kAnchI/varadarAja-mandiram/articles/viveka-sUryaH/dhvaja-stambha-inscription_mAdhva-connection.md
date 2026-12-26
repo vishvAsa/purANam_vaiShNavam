@@ -3,32 +3,28 @@ title = "Dhvajastambha Maṇḍapa Inscription in Varadarājasvāmī Temple & Ut
 text_extraction_tools = ["drive 20261226"]
 +++
 
-> **Source**: `viveka-sUrya_varadarAja-dhvaja-stambha-inscription_mAdhva-connection.pdf` (*The dwajastamba inscription in varadharajaswami temple- Inscription and Inference*, 63 slides; Google Drive OCR `--detext` + extracted slide images; archived at [Archive.org](https://archive.org/details/shrI-vaiShNava-itihAsa-granthAH) under `kAnchI/viveka-sUrya/`).
+> **Source**: `viveka-sUrya_varadarAja-dhvaja-stambha-inscription_mAdhva-connection.pdf` (*The dwajastamba inscription in varadharajaswami temple- Inscription and Inference*, 63 slides; Google Drive OCR `--detext` + 41 extracted photo/inscription/map/coin images; archived at [Archive.org](https://archive.org/details/shrI-vaiShNava-itihAsa-granthAH) under `kAnchI/viveka-sUrya/`).
 
 <details><summary>TODO: Pending</summary>
 
 Paid-LLM proofreading pending (do not treat as fully proofread).
 
 - Source: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/viveka-sUrya_varadarAja-dhvaja-stambha-inscription_mAdhva-connection.pdf`; OCR: Google Drive OCR (`--detext`).
-- Done: deterministic slide-by-slide image pairing (`63` slides) and Drive OCR cleanup.
+- Done: deterministic Drive OCR cleanup and pairing of `41` photo/inscription/map/coin images (pure text/book-scan slide screenshots omitted).
 - Pending: exhaustive contextual proofreading of the Marathi/Moḍī, Telugu, and Tamil epigraphical transcriptions on Slides 3–5 and 8, Sanskrit *Rājavyavahārakośa* verses on Slide 20, and Tamil Encumbrance Certificate text on Slide 62.
 </details>
 
 
 ## Dhvajastambha Maṇḍapa Inscription (Śaka 1708 / 1786 CE)
 
-
 ### Slide 01
-
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p01.jpg)
 
 Sri Varadharaja swami Dwajastamba Inscription and Inference.
 The connection between The temple of Varadharaja swami - The Mantrees(Pants) of chatrapathi shivaji and The peeta of Sri Uttaradhimath
 
-
 ### Slide 02
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p02.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/dhvaja-stambha_mandapa-location.jpg)
 
 Place Of inscription
 Dwajasthambam
@@ -36,29 +32,26 @@ Mantapam of the Shrine of Tatachar
 Bali Peetam
 Seperate Shrine of Tatacabr
 
-
 ### Slide 03
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p03.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/inscription_marathi-north.jpg)
 
 Marati (North)
 मान सब लेने अत्रशुध मागुन वानायि
 5. जदि व सीह चित सोननु यज्यु शाखा व्याय वुल पाठीज में न दी दिन ताचे पात्र से वापि ताचें पुत्र से नय ऋ उमय तो प्र तु गद्रो का केक प्रस्मृति अनेक चैन सामाजित सोमवा जपेयीकविराजितुं स ने तो मुख बैंक टेशन या जीनियस कुटुं बस दासेवेत पुन वेतन
 
-
 ### Slide 04
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p04.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/inscription_telugu-west.jpg)
 
 Telugu (West)
 సంవత్సర చైత్ర శుదన్ నాళ మిగురు నానందితా నక్షత్రంయీ శుభదినమందు
 ఉన్న దీర్ఘతుల వారి పాత్రులయిన అంబర్బాజీ వంతులవారిపుత్పు అయిన సినందు
 జ రుణామ
 
-
 ### Slide 05
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p05.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/inscription_tamil-south.jpg)
 
 Tamil(South)
 கறிந்த
@@ -67,25 +60,20 @@ Tamil(South)
 வாய்க்டிண,சேவிதாபானது பாகை வாஜி எணயிதல்
 Bir
 
-
 ### Slide 06
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p06.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/donee_venkateshvara-yAjI_sculpture.jpg)
 
 The donee
 
-
 ### Slide 07
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p07.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/hanumAn_below-telugu-inscription.jpg)
 
 The Baktha Hanumar below
 Telugu Script
 
-
 ### Slide 08
-
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p08.jpg)
 
 Epigraphy
 శ్రీదేవరాజాయ మంగళం
@@ -97,10 +85,7 @@ Epigraphy
 పాత
 వాడ సహజమని సేయ పాంత్రిక విశ్వజిత్ సద్వతముఖ వేంకటేశ్వర తయాజుల
 
-
 ### Slide 09
-
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p09.jpg)
 
 Key information
 Donee name : Venkateshwara yaaji
@@ -116,41 +101,30 @@ Date : Chaitra Pournima
 Special note: The donee has done many yagas like paudraka, sarvathomuka, soma, vajapayaa etc.... (hence a'brahmana)
 P
 
-
 ### Slide 10
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p10.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/satyanAtha-tIrtha_mandapa-inscription-overview.jpg)
 
 Click here for video
 TL
 
-
 ### Slide 11
-
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p11.jpg)
 
 Inscription mentioning the name of Sri Sathyanatha Teertha Inferences
 The Idol of the Donee is in the east facing face denotes someone/related of a Marata clan
 The Name Panth also proves he is a brahmana and Related to Maratas, possible a minister of higher rank.
 The Same donee along with his family, closed ear krishna, the Madwa yathi shila, The inscription of Sri Sathyanatha teertha swami in the Mantapa next to the dwajastamba - Points to a Madwa, Sri Uttaradhi Math Sishya
 
-
 ## Marāṭhā Court Lineage — Jagannātha Paṇṭa, Vyankoṭī Paṇṭa & Nāro Paṇṭa
 
-
 ### Slide 12
-
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p12.jpg)
 
 Who is, Jaganatha Dikshit(Pant)?
 EXTRACTS AND DOCUMENTS RELATING
 TO MARATHA HISTORY
 VOL. I
 
-
 ### Slide 13
-
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p13.jpg)
 
 SIVA CHHATRAPATI
 BEING A TRANSLATION OF SABHASAD BAKHAR WITH
@@ -166,28 +140,19 @@ LIFE OF SIVA CHHATRAPATI
 beyond calculation. A great battle was fought. Trimal Mahal was conquered after such performances.
 Then Rajsri Vyankaji Raje, Raje's younger brother, who had taken possession of the kingdom of Tanjore and was raling there, came to see the Raje accompanied by his *Karkuns* The brother met the brother. Kākāji Pant *Peswa*, Ekoji Raja's150 *Karkun*, and Konher Mahadev *Majumdar,* saw (the Raje). Jagannath Pant, son of Vyankaji Datto the whole army and Bhimji Raje and Pratāpji Raje ons of the Maharaja's (Sahajis) concubines, also came
 
-
 ### Slide 14
-
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p14.jpg)
 
 We see that there is a person called Jaganath Pant, as one of the ministers of Ekoji (a.k.a Venkoji Rajae, half brother of Shivaji Raje and the ruler of Tanjavur), Along with another minister Koneri Mahadev
 We see that this person Jaganath Pant is a son of Vyenkoji Datto .
 Page 85 of the same book says, that Vyenkoji has left the service of Maharaj Sahaji and has joined his son Venkoji (Ekoji) Raja,
 Maharaj Sahaji is father of Shivaji Raje
 
-
 ### Slide 15
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p15.jpg)
-
-with the information that-"If Surat is plundered, wealth beyond counting will be found." So (he) reported. Thereupon the Raje argued,-" (If) the army (is led) by servants, the work is not likely to be done satisfactorily. Therefore, if going (is decided) I should go in person with the army." So he decided. And Makāji Ananda Rav the natural son of Mahārāj Śāhājī, and yankoji Datto, a Brahman, a great military *Sardar* of renown, who had left the services of the Mahārājā and come to the Rāje,— these the Raje exalted and invested with the rank of *Panch Hazāri*. And Pratap Rav *Sarnobat* and Vyankoji Datto and Ananda Rav and other *Sarda*
+> ...with the information that-"If Surat is plundered, wealth beyond counting will be found." So (he) reported. Thereupon the Raje argued,-" (If) the army (is led) by servants, the work is not likely to be done satisfactorily. Therefore, if going (is decided) I should go in person with the army." So he decided. And Makāji Ananda Rav the natural son of Mahārāj Śāhājī, and yankoji Datto, a Brahman, a great military *Sardar* of renown, who had left the services of the Mahārājā and come to the Rāje,— these the Raje exalted and invested with the rank of *Panch Hazāri*. And Pratap Rav *Sarnobat* and Vyankoji Datto and Ananda Rav and other *Sarda*
 ten thousand Pāgā 112 and ten thousand Siledar
 
-
 ### Slide 16
-
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p16.jpg)
 
 Relationship of Vyankoji Pant with Naro Panth(Dikshit)
 In Page 110 we see that Shahji had other minister called Naro Dikishit, who as also of the same Panth family as Veyankaji.
@@ -196,54 +161,30 @@ From this we understand that the Family Name Panth, Dikshit are used interchange
 We also understand that both Vyankaji Panth and Naro Panth, both served sahaji till his death and started serving his son Ekoji (Venkoji) in tanjavur after that.
 We also see the son of vyenkaji Pant is Jaganatha Pant and Sons of Naro Pant are Raghunatha Panth and Janardhana Panth, who later started serving Shivaji Raje as Venkoji Raje(Ekoji) was obedient to the Mughal Kings .
 
-
 ### Slide 17
-
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p17.jpg)
 
 (80) Then, Sahāji Raje died. His youngest son was
 Vyankājī Rāje. On him did the Badshah of Bijapur confer his *Jagir*. Naro Dikshit, who was the sole *Karbhari* of the Mahārājā (Śāhājī) died. Of him (were born) Raghunath Narayan and Janardan Nārāyaṇ; these two brothers were skilled in all (branches of) learning, good diplomatists, sagacious, shrewd and intelligent. They and Vyankājī Rāje did not agree
 
-
 ### Slide 18
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p18.jpg)
+| King | Minister 1 | Minister 2 |
+| :--- | :--- | :--- |
+| Shahaji | Vyankoji Pant | Naro Pant |
+| Shivaji / Venkoji (Ekoji) | Jagannatha Panth | Raghunatha Pant & Janardhana Pant |
 
-King
-Shahaji
-“
-Minister 1
-Minister 2
-"5
-Vyankoji Pant
-Naro
-Pant
-Shivaji Venkoji(Ekoj
-i)
-Jaganaath
-a Panth
-Raghunatha Pant
-Jannardhana
-pant
-There is another significant minister called Koner Mahadev (page 125 in book and page 13 in this slide), who we will discuss latter
-
+There is another significant minister called Koner Mahadev (page 125 in book and page 13 in this slide), whom we will discuss later.
 
 ### Slide 19
-
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p19.jpg)
 
 Naro pant and Raghunatha Pant- Relationship to Sri Uttaradhi Math
 These father son duo were important ministers in the court of tanjavur and latter a trusted mister to Shivaji Raje himself, who has a significant role in destroying Muslim incursions in Kshetras like, Vrudhachalam, Tiruvanamali and Chidambaram. We know this information from the book composed by Ragunatha Panth, in the orders of Shivaji Raje called "Rajavyavajara Kosha"
 In SriMushnam, where UM still enjoys mariyadha and pooja, which was started in times of Sri Satyapoorna teertha
 The Name of Naro pant is time and again mentioned in The Guru Parampara chartira of Sri SathyaAbvinava teertha swami .
 
-
 ## Uttarādi Maṭha Connection & *Satyasandha Vijaya*
 
-
 ### Slide 20
-
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p20.jpg)
 
 नारायणाशभूताप शिवस्य हृदयगमः ॥
 ॥स्य सुकवीशस्य न समो भृतकाकविः ॥ ७ क्रांत्या मंत्रबलेन यस्य निखिलामाशामत्राच क्रम Q टक्षितिपांश्च भागनगराधीशं च कृत्वा वशे ।
@@ -255,10 +196,9 @@ The Name of Naro pant is time and again mentioned in The Guru Parampara chartira
 पूजोत्सवान् प्रथयतिस्म सहात्मकीर्त्या ॥ ८० कृते म्लेच्छोच्छेदे भूवि निरवशेषं रविकुला- वतंसेनात्यर्थे यवनवचनैलुससरणिम् ॥ नृपव्याहारार्थे स तु विबुध भाषां वितनितुं नियुक्तोऽभूत् विद्वान्नृपवरशिवच्छत्रपतिना ॥ सोऽयं शिवच्छत्रपतेरनुशां
 मूर्धाभिषिक्तस्य निधाय मूर्ध्नि ॥ अमात्यवर्यो रघुनाथनामा
 
-
 ### Slide 21
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p21.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/uttarAdi-maTha_mUla-rAma_bhU-varAha-pUjA.jpg)
 
 करोति राजव्यवहारकोशम् ॥ ८२ ॥ उद्देशाय गृहीताऽत्र म्लेच्छभाषा न दुष्यति ॥ Moola Rama
 Srimushnam BhoVarahar
@@ -266,10 +206,7 @@ OCC
 Pooja Done By Sri Satyatmateertha Swami, Present pontif of Sri
 UttaradhiMath
 
-
 ### Slide 22
-
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p22.jpg)
 
 Koneri Mahadev
 We find an interesting book on Sri SathyaSandhaTeertha swami, in Tanjavur Marathi, by a person called KonerAthmaja (meaning son of Koneri)
@@ -278,18 +215,12 @@ This also proves the other minister Koneri and His son
 KonerAthamJa(whose name we dont know) are sishyas of Sri Uttaradhi
 Math.
 
-
 ### Slide 23
-
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p23.jpg)
 
 Jaganath Panth- Raghunatha Panth-Jannardhan Panth-Koneri Panth are all related in family, work and sishyas of UM
 Special notes that the inscription is given in the year 1786, just 2 years after the Peetarohana of Sri SathyaSandha teertha. The Grandson Venketeshwara yaji of Jaganatha Pant has given it. Also note worthy to recognize that the son of Koneri Panth has composed A Biography of Sri SathyaSandha Teertha swami.
 
-
 ### Slide 24
-
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p24.jpg)
 
 Book: Shivaji And His Times (1920) ac 3452
 1677]
@@ -299,10 +230,7 @@ Tanjore had sent his ministers for a preliminary discussion. They returned to th
 Shivaji learnt of his brother's flight next morning and, ascribing it to the advice of the Tanjore ministers,-Jagannath (the son of Vyankoji Datto), Konher Mahadev and Shivaji Shankar (two majmuadars) and Nilon Nayak (a merchant), he placed them under arrest and threatened to send Janardan Narayan Hanumante to take possession of the kingdom of Tanjore He was rightly indignant
 *Dil* 113-114. The Marathi accounts are much later and less reliable: Sabb 89-90: Dig 306-313; Chit 139-140 (deliberate falafication): *T* S 38a, Zedhe Chronology.
 
-
 ### Slide 25
-
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p25.jpg)
 
 Works [edit]
 Most of the information about his life is
@@ -315,10 +243,7 @@ is a commentary on Vishnu Sahasranama,
 *Vishnu Stuti,* a praise-poem on Lord Vishnu and *Krishnashtakam,* a stotra consisting of 8 verses (ashtakam) in praise of Lord Krishna.[3][4][5]
 Tanjore Saraswathi Mahal Series No. 24-
 
-
 ### Slide 26
-
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p26.jpg)
 
 SRI SATYASANDHA VIJAYA
 (A Biographical Work in Marathi)
@@ -332,23 +257,20 @@ the year 1792, that is, during the reign of King Amarsingh (1788- 1798). Short s
 The author who chooses to be anonymous calls himself a Rajakavi and the son of Koneri. The date of the composition is given as Saka 1747, i. e., 1825. He was evidently a court-poet of Serfoji (1798-1832), the celebrated scholar-king and patron of letters; the work itself must
 the King
 
-
 ## Bhakta Hanumān, Satyasandha Tīrtha & T.K. Nambi Street Temple
-
 
 ### Slide 27
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p27.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/satyasandha-tIrtha_anjali-hanumAn_pillar.jpg)
 
 Sri SathyaSandha Swami
 Hanumatha
 As Like 732 Prana Devuru of Vyasaraja swami, the identification of the Sri SatyaSandhaSwami Prathita Hanumanta is Anjali Hastha Pranadevuru (Baktha Anjaneya).
 Sri Swami has done 108 such Hanumantha prathista. The same can be seen in the same pillar of the inscription.
 
-
 ### Slide 28
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p28.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/satyasandha-tIrtha_ashTottara-hanumAn-grid.jpg)
 
 కదలి
 B/WestG
@@ -381,7 +303,6 @@ Pydipala F.G.D
 PEGAPURAM VILLAGE
 Pikaparam
 శ్లో. శ్రీవాయ హనుమ స్టీమ మధ్వాచార్య స్వరూపిణీ, జగద్గురు వరేణ్యాయ జగత్రాణాయ *మంగళమ్*. శ్రీ అష్టోత్తర శశేషుపై, ప్రతిష్ఠితం హనుమంతం, క్షేత్రేషు ప్రణమామ్యహమ్
-శ్రీ మదర్ రామారావు 9390295623, 7981291005 ammazcabin@gmail.com, శ్రీ అమ్మ వేంకట కృష్ణా 10
 M
 లకలూరిపేట కోట్ల-2
 పేమెంట్ హాస్పిటల్
@@ -393,26 +314,23 @@ BigD
 విశాఖపట్నం (బురుజుపేట)
 విజయనగరం- మఠం
 
-
 ### Slide 29
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p29.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/satyasandha-tIrtha_statue_dhvaja-stambha-pillar.jpg)
 
 Statue of Sri Sathya Sandha Teertha The KulaGuru of Sri Venkateswara Ya the Donee of the mantapa and 26 th
 pontiff of Sri Uttaradhi Math
 
-
 ### Slide 30
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p30.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/satyapUrNa-tIrtha_karNa-pidhAna-kRShNa_pillar.jpg)
 
 The Closed Ear Krishna, The symbol of Sri Satyapoorna Teertha Swami after a famous Incident in the court of
 Tanjavur King Ekoji CC
 
-
 ### Slide 31
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p31.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/donee_opposite-pillar_mandapa.jpg)
 
 The donee in
 the Opposite
@@ -420,79 +338,67 @@ Pillar in the
 same Mantapa
 ワラー
 
-
 ### Slide 32
-
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p32.jpg)
 
 Relationship to TK Nambi street hanumar Temple.
 Text
 
-
 ### Slide 33
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p33.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/varadarAja-temple_vs_hanumAn-temple_flanking-idols.jpg)
 
 Found in walls of Sri Varadharaja swami temple
 In Hanumar temple
 The right and left idols are Cow head and human body and not Rukmani Satyabhama Not to confuse with the idols of VM, which has Rukmani Satyabhama on the both sid
 SHI
 
-
 ### Slide 34
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p34.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/hanumAn_varadarAja-temple_vs_nambi-street_comparison.jpg)
 
 Click here for
 video
 
-
 ### Slide 35
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p35.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/hanumAn_closeup_nambi-street-vs-uttarAdi-maTha.jpg)
 
 フラー
 *வாமி*
 
-
 ### Slide 36
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p36.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/hanumAn_base-pedestal_comparison.jpg)
 
 PAS
 
-
 ## Mādhva *Tilaka*, Satyapūrṇa Maṇḍapa & Shared Iconography
-
 
 ### Slide 37
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p37.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/mAdhva-tilaka_uttarAdi-maTha-pillar.jpg)
 
 Madwa sampradaya Thilaka
 Two separate lines, with Angara and Akshata marks In the middle
 •
 Unique from Vadakalai and Thenkarai lyengars Thilaka
 
-
 ### Slide 38
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p38.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/hanumAn_mAdhva-tilaka_uttarAdi-maTha-kanchi.jpg)
 
 Pillar in Sri Uttaradhi Math, kanchi
 OT
 
-
 ### Slide 39
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p39.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/hanumAn_mAdhva-tilaka_forehead-closeup.jpg)
 
 The Madwa Thilaka on hanumar, can be only found in UM Kanchipuram
 
-
 ### Slide 40
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p40.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/satyapUrNa-mandapa_hanumAn-arrow-overview.jpg)
 
 Note the red arrow In Satyapoorna Mantpa
 Inside Sri Varadharaja temple
@@ -503,17 +409,15 @@ P
 இ வீர ஆஞ்சநேயர்
 ஜயம்
 
-
 ### Slide 41
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p41.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/satyapUrNa-mandapa_hanumAn-border-detail.jpg)
 
 In Satyapoorna Mantpa Inside Sri Varadharaja temple
 
-
 ### Slide 42
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p42.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/karNa-pidhAna-kRShNa_lakShmI-shrine_vs_uttarAdi-maTha.jpg)
 
 Other unique idols found only in Sri Uttaradhi Mati kanchi and Mantapas connected to UM and SriSatyapoorna teertha
 Sri Krishna with his ears closed
@@ -523,17 +427,15 @@ Cruze
 Infront of Sri Lakshmi devi shrine
 Sri Varadharaja Temple
 
-
 ### Slide 43
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p43.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/karNa-pidhAna-kRShNa_vasantotsava-anantasaras.jpg)
 
 Vasanthathotsava Teerthavari Mantapa, Anathasaras
 
-
 ### Slide 44
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p44.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/karNa-pidhAna-kRShNa_flagpost_punyakoTIshvara_hanumAn.jpg)
 
 Sri Varadharaja Temple Near Flag post
 Sri Punyakotishwara Temple Near Flag post
@@ -542,10 +444,9 @@ infront of Sri varadharaja
 swami
 temple
 
-
 ### Slide 45
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p45.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/kanchipuram-map_varadarAja_uttarAdi-maTha.jpg)
 
 Landmark of Uttaradhi Math
 ஆரயா வைசியா...
@@ -595,10 +496,9 @@ Shuttle pick
 badminton academy
 ate Bank
 
-
 ### Slide 46
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p46.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/kRShNajI-panta-diwan_uttarAdi-maTha_vs_varadarAja.jpg)
 
 Diwan Krishnaji Panth (solo and with wife), Sishya of SriSatyapoorna Teertharu
 Sri Varadharaja Swami,
@@ -609,10 +509,9 @@ Sri Varadharaja temple,
 Brahmotsava Teerthavari Mantap
 Sri Uttaradhi Math
 
-
 ### Slide 47
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p47.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/satyapUrNa-tIrtha-idol_uttarAdi-maTha_brahmotsava_hanumAn.jpg)
 
 Idol of Sri Satyapoorna Teertha
 Brahmotsava Teerthavar Mantapa, Anathasaras
@@ -630,37 +529,30 @@ Mar 3
 Mar
 Mar
 
-
 ### Slide 48
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p48.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/kRShNajI-panta-wife_hanumAn-temple_uttarAdi-maTha_varadarAja.jpg)
 
 Hanumar temple Facing Hanumar
 Sri Uttaradhi Math
 Sri Krishna ji Panth and his wife
 Sri Varadharaja swami Temple
 
-
 ### Slide 49
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p49.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/satyapUrNa-satyavijaya-kRShNajI-panta_east-pillar.jpg)
 
 Same piller - east facing (Sri satyapoorna teertha, Sri Satyavijaya teertha, Sri Krishnajipanth Diwan)
 
-
 ### Slide 50
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p50.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/satyanAtha-tIrtha_shilA-shAsana_mandapa.jpg)
 
 The shilasasana of satyanatha teertha in the same Mantapa
 
-
 ## Comparative Uttarādi Maṭha Hanumān Idols & Arani Coins
 
-
 ### Slide 51
-
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p51.jpg)
 
 Other Sample-idols of Hanumar installed by Sri UttaradhiMath Peetathipathees
 •
@@ -673,56 +565,49 @@ Knife in hip
 Prathimas choosen are installed by Sri Vidhyadeesha Teertha, Sri Satyanatha Teertha moola brundhavana, Sri Satyabhinava moola brundhavana, Sri Satyapoornateertha(Tirupathi UM), Sri Satyapriya teertha (behind his moola
 brundhavana)
 
-
 ### Slide 52
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p52.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/uttarAdi-maTha-hanumAn_iconography-collage.jpg)
 
 CO
 
-
 ### Slide 53
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p53.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/hanumAn_vidyAdhIsha-tIrtha_vijayavADA.jpg)
 
 Sri Vidhyadeesha Teertha-
 Vijayawada
 
-
 ### Slide 54
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p54.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/hanumAn_satyanAtha-tIrtha_vIra-choLapuram.jpg)
 
 Sri Satyanathateertha Moolabrundhavana
 Veeracholapura
 
-
 ### Slide 55
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p55.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/hanumAn_satyAbhinava-tIrtha_nAchchiyAr-koyil.jpg)
 
 Sri Satyabhivana Teertha Moola Brundhavana
 Nachiyar kovil
 
-
 ### Slide 56
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p56.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/hanumAn_satyapUrNa-tIrtha_tirupati-uttarAdi-maTha.jpg)
 
 By Sri Satyapoorna Teertha - Tirupathi UM
 
-
 ### Slide 57
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p57.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/hanumAn_satyavijaya-tIrtha_araNi.jpg)
 
 Near Satyavijaya teertha moola Brundhavana Satyavijaya nagara- Arani
 AquAltha in
 
-
 ### Slide 58
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p58.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/coin_araNi-venkaTa-rAo_tulasI-marAThA.jpg)
 
 Arani King - Venkata Rao Sahib Coin View: 466
 Start Price
@@ -742,10 +627,9 @@ Maratha Confederacy, Tanjavur Maratha, Tulasi (1763-1787 AD), Copper
 Kasu, Arani Issue, *In the name of* Venkata Rao, Obv: *Hanuman to right*, Rev: *Nagari legend "Sri ve ka/ta ra v"*, 3.30g, 12.40mm, (K.Ganesh # 13.38), *about very fine,* Very
 Rare.
 
-
 ### Slide 59
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p59.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/coin_araNi-venkaTa-rAo_thanjavur-marAThA.jpg)
 
 Arani King - Venkata Rao Sahib Coin
 Start Price
@@ -763,19 +647,17 @@ Full Description :
 Maratha Confederacy, Thanjavur Marathas, Venkata Rao, Copper Kasu,
 Obv: *hanuman to right,* Rev: *nagari legend "sri ve ka/ta ra v"*, 3.12g, 14.49mm, *about very fine*.
 
-
 ### Slide 60
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p60.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/hanumAn_satyapriya-tIrtha_mAnAmadurai.jpg)
 
 Behind Sri Satyapriya teertha
 moolabrundhavana
 VeeraVanara Madurai (ManaMadurai) AMA
 
-
 ### Slide 61
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p61.jpg)
+![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/hanumAn_satyasandha-tIrtha_gadwal.jpg)
 
 Sri Sathya Sandateertha Kararchita prathima- Gadwal
 5913
@@ -783,13 +665,9 @@ BLU
 3
 26
 
-
 ## T.K. Nambi Street Survey No. 49/1–49/2 Encumbrance Issue
 
-
 ### Slide 62
-
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p62.jpg)
 
 Legal issue with the Encumbrance.
 2
@@ -817,10 +695,7 @@ Nambi Street
 எல்லை விபரங்கள்:
 (வ)ல் முனிபல் நாராசம் எதோத்காரி சன்னதி தெரு, (தெ)ல் டவுன் சர்வே (Schedule Remarks/சொத்து விவரம் தொடர்பான குறிப்புரை: இதன் மத்தியில் 1900 49 பகுதிகள், (கி)ல் கதவு எண் 9 கந்தசாமி செட்டியார், (மே)ல் கதவு எண் 7 சதுர அடி கி.மே 38 அடி, வ.தெ 50 அடி, ஆஞ்சனேய மண்டபம்
 
-
 ### Slide 63
 
-![](/purANam_vaiShNavam/history/kAnchI/varadarAja-mandiram/articles/viveka-sUryaH/images/dhvaja-stambha_mAdhva/p63.jpg)
-
-in the year 1988, the Hanumar mantapa was the east border of the said survey number 49/1 and 49/2 and some where in the future the survey number 49/1 and 49/2 was assigned to the hanumar mantapa and the further transactions were made.
+In the year 1988, the Hanumar mantapa was the east border of the said survey number 49/1 and 49/2 and some where in the future the survey number 49/1 and 49/2 was assigned to the hanumar mantapa and the further transactions were made.
 Lawers pointed out a clear scam in this encumbrance, the sale deed was also invalid and the title is irrelevant to the revenue document.
