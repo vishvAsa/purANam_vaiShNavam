@@ -2,7 +2,7 @@
 title = "1911 pba jailed post apology defamation"
 +++
 ## Context
-Ozhapakkam Ramanujachariar famously converted from TK to VK.
+Ozhapakkam Ramanujachariar famously converted from TK to VK. (Secondary reference - deshika's birthday 700th Bday magazine, released in 1968])
 
 ## Summary of Proceedings
 ### Events

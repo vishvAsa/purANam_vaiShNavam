@@ -14,7 +14,7 @@ Paid-LLM / human proofreading pending (do not treat as fully proofread).
 - Pending: visual check of page 3 scan (`03_kaTTAchAri-bokkiSam-sabhAvAru.jpg`) for remaining `[[...|??]]` spans, and final proofreader metadata (not stamped yet).
 </details>
 
-Audio recording `tirumala-mariyAdA.m4a` (9m15s) archived in `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/kAnchI/varadarAja-mandiram/tirumala-tatachar-mutt/tirumala-mariyAdA.m4a`.
+Audio recording [`tirumala-mariyAdA.m4a`](https://archive.org/download/shrI-vaiShNava-kalpa-vivaraNAni/kAnchI/varadarAja-mandiram/tirumala-tatachar-mutt/tirumala-mariyAdA.m4a) (9m15s) archived on [Archive.org (`shrI-vaiShNava-kalpa-vivaraNAni`)](https://archive.org/details/shrI-vaiShNava-kalpa-vivaraNAni) under `kAnchI/varadarAja-mandiram/tirumala-tatachar-mutt/`.
 
 ## 1. Savālu Javābu Lekha Tasadīku
 
