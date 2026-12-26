@@ -55,6 +55,12 @@ title = "Utsavams and Special Occasions — Tatachar Roles and Responsibilities"
 - The KotiKannikadhaana Tatachars Birthday celebration is the only celebration in which any or both deities viz The lord and his consort been performed with Abhishekam
 - No other Acharya's Birthday celebration has the Abishekam of the lord as part of the celebration.
 
+<details><summary>Gemini 4 Hydrogen</summary>
+
+- **Sectarian-honours overstatement:** The claim that no other ācārya's *tirunakṣatram* features *abhiṣeka* or comparable festival honours reflects a partisan presentation of Tātācārya shrine privileges rather than a neutral account of the temple's full 10-day *Avatāra Utsavam* calendar (e.g., for Rāmānuja and Vedānta Deśika).
+
+</details>
+
 ## Processions and Vedaparayana(photos at page 29 and 35)
 
 - Any procession of any deity of the temple, including the acharyas starts only after tatachars have had dharshan of the deity in person, inside the closed screens.
@@ -243,6 +249,12 @@ title = "Utsavams and Special Occasions — Tatachar Roles and Responsibilities"
 - Everyday vedamantra recited is offered to the lotus feet of the lord via these consecrated water pots.
 - Tatachars directly place the water pots in front of the deity , without the intermediation of the Paricharakas.
 - Then the archakas using Dharba(holly grass) sprinkle the consecrated water in the lotus feet of the lord.
+
+<details><summary>Gemini 4 Hydrogen</summary>
+
+- **Omission of *Nālāyira Divya Prabandham*:** Characterizing the Mārgaḻi *Adhyayana Utsavam* solely as a 10-day *Kṛṣṇa Yajurveda* recitation ignores the festival's central 20-day (*Pagal-pattu* + *Rāp-pattu*) recitation of the **4000 Divya Prabandham**, which proceeds alongside Veda-pārāyaṇam and has been the focus of Vaḍakalai–Tenkalai litigation since the 19th century.
+
+</details>
 
 ## Yatra dhanam
 

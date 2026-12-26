@@ -115,6 +115,13 @@ The Idol of the Donee is in the east facing face denotes someone/related of a Ma
 The Name Panth also proves he is a brahmana and Related to Maratas, possible a minister of higher rank.
 The Same donee along with his family, closed ear krishna, the Madwa yathi shila, The inscription of Sri Sathyanatha teertha swami in the Mantapa next to the dwajastamba - Points to a Madwa, Sri Uttaradhi Math Sishya
 
+<details><summary>Gemini 4 Hydrogen</summary>
+
+- **Dhvajastambha inscription date (Slides 08–09):** *Parābhava* Śaka 1708, Caitra Śuddha Paurṇamī, Thursday, Citrā nakṣatra accurately corresponds to **13 April 1786 CE**.
+- **`Satyanātha Tīrtha` attribution (Slides 10–11, 50):** **Satyanātha Tīrtha** (20th pontiff of Uttarādi Maṭha) reigned **1660–1673 CE**. No Varadarāja temple inscription published in *ARIE 1919–20* mentions Satyanātha Tīrtha; the documented Uttarādi Maṭha grant at the temple is **`377/1919`** (honoring **Satyavijaya Tīrtha**, 23rd pontiff, on Śaka 1649 Plavaṅga Tai 21 Friday = **30 January 1728 CE**; *Vyāsa Tīrtha* appears earlier in `370/1919`, 1511 CE). The Slide 10/50 attribution to Satyanātha Tīrtha is uncorroborated and likely conflates Satyanātha with Satyavijaya Tīrtha or Satyasandha Tīrtha.
+
+</details>
+
 ## Marāṭhā Court Lineage — Jagannātha Paṇṭa, Vyankoṭī Paṇṭa & Nāro Paṇṭa
 
 ### Slide 12
@@ -219,6 +226,15 @@ Math.
 
 Jaganath Panth- Raghunatha Panth-Jannardhan Panth-Koneri Panth are all related in family, work and sishyas of UM
 Special notes that the inscription is given in the year 1786, just 2 years after the Peetarohana of Sri SathyaSandha teertha. The Grandson Venketeshwara yaji of Jaganatha Pant has given it. Also note worthy to recognize that the son of Koneri Panth has composed A Biography of Sri SathyaSandha Teertha swami.
+
+<details><summary>Gemini 4 Hydrogen</summary>
+
+- **Nāgalapāṭi Jagganna Dīkṣita ≠ Jagannātha Panta, son of Vyankojī Datto (Slides 08–18, 23–24):** The 1786 CE inscription (Slide 08) identifies donor Veṅkaṭeśvara Yājī as grandson of **Nāgalapāṭi Jagganna Dīkṣita** (`Harītasa-gotra, Āpastamba-sūtra, Yajuś-śākhā`). Vyankojī Datto's son Jagannātha Panta was already an adult Thanjavur minister in **1677 CE** (`109` years earlier; Slide 24), and Vyankojī Datto had joined Śivājī before 1664 CE (Slide 15). Both the ~109-year generational gap and the Telugu-origin surname *Nāgalapāṭi* argue against identifying the two.
+- **Conflating *Panta* / *Dīkṣita* titles with a single family & Nāro Dīkṣita's service (Slides 16–18):** *Panta* is a Marāṭhā ministerial honorific and *Dīkṣita* a Vedic-sacrificer title, not interchangeable family surnames linking Vyankojī Datto and Nāro Dīkṣita (Hanumante). Furthermore, Slide 17's own Sabhāsad Bakhar extract states Nāro Dīkṣita died in Śāhājī's service (Śāhājī d. 1664 CE) — over a decade before Ekojī captured Thanjavur in 1676 CE — so Nāro Panta never served Ekojī in Thanjavur.
+- **Konerātmaja (*Satyasandha Vijaya*) ≠ 1677 CE minister Konher Mahādev (Slides 22–26):** Slides 22–23 claim *Satyasandha Vijaya* was written by the son of Ekojī's 1677 CE minister Konher Mahādev, contradicting Slide 26's own preface showing the work was composed in **Śaka 1747 (1825 CE)** by a court poet of Serfoji II (r. 1798–1832 CE) recounting Satyasandha Tīrtha's **1792 CE** Thanjavur visit (`148` years after 1677).
+- **Satyasandha Tīrtha's *pīṭhārohaṇa* (Slide 23):** Standard Uttarādi Maṭha chronology places Satyasandha Tīrtha's accession in **1783 CE** (succeeding Satyabodha Tīrtha, 1744–1783 CE), 3 years before 1786 CE rather than 2.
+
+</details>
 
 ### Slide 24
 
@@ -327,6 +343,12 @@ pontiff of Sri Uttaradhi Math
 
 The Closed Ear Krishna, The symbol of Sri Satyapoorna Teertha Swami after a famous Incident in the court of
 Tanjavur King Ekoji CC
+
+<details><summary>Gemini 4 Hydrogen</summary>
+
+- **Satyapūrṇa Tīrtha vs. Ekojī I (Slide 30):** **Satyapūrṇa Tīrtha** served as Uttarādi Maṭha pontiff from **1706 to 1726 CE** (born c. 1648 CE as Kolhapur Krishnacharya). If the Thanjavur court incident occurred during his pontificate, the ruler was Śāhājī II (r. 1684–1712) or Serfoji I (r. 1712–1728), not **Ekojī I** (r. 1676–c. 1684/86), unless the hagiography refers to his *pūrvāśrama* or conflates the king's name (distinct from Ekojī II, who reigned briefly in 1736–1737).
+
+</details>
 
 ### Slide 31
 
@@ -635,11 +657,6 @@ Arani King - Venkata Rao Sahib Coin
 Start Price
 ₹1,500 Estimated Price
 1,500-2,000
-Login to view Hammer Price
-Quick Description
-Feedback
-Last bids
-Denomination
 Copper Kasu
 Metal
 Copper

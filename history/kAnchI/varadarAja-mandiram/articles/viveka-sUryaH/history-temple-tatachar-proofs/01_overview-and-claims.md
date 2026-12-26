@@ -135,6 +135,13 @@ title = "01 Overview, Claims, and Chronology"
 
 36. The prasadam of any/every pooja performed for all the deities of the temple is first respectfully offered to 2 tatachar representatives as a form of respect to the Guru
 
+<details><summary>Gemini 4 Hydrogen</summary>
+
+- **Periya Tirumalai Nambi parentage & date (item 6):** Calls Periya Tirumalai Nambi *"the son of alavandar, the grand-son of Nathamuni"* and places him *"around end of 10th century"*. In fact, **Yāmunācārya (Āḷavandār, trad. 918–1038 CE)** was Nāthamuni's grandson, and **Periya Tirumalai Nambi (Śrīśailapūrṇa, trad. 1000–1074 CE)** was Āḷavandār's **grandson** (daughter's son; 11th century), as shown in [02 Genealogy](../02_genealogy/), PDF pp. 38, 42.
+- **Vijayanagara genealogy & *sannyāsin* deference exaggerations (Background/Characteristics items 32, 45–46):** Lists `"Venkata and Venkata II"` (overlapping numbering: Veṅkaṭapati I r. 1586–1614 vs. Veṅkaṭa II r. 1630–1642); moreover, Kṛṣṇadevarāya's 1523 CE copper-plate grant (*MAR 1918*, para 110) names *Veṅkaṭatātayārya*, son of Ahobalācārya and grandson of Śrīraṅgadeśika, whose relation to the Eṭṭūr line is unsettled (K.A. Nilakanta Sastri; R. Varada Tatacharya notes the discrepancy with Sundara Deśika), while Allasāni Peddana's guru was Vaṇ Śaṭhakopa Jīyar of Ahobila Maṭha. Similarly, claiming Vaḍakalai *tridaṇḍi sannyāsin*s bow to householder Tātācāryas and Tātācāryas never prostrate to *sannyāsin*s generalizes sectarian etiquette contrary to standard *yati-vandana* norms in Ahobila/Parakāla Maṭha practice.
+
+</details>
+
 
 ## List of Dates and Events
 
@@ -161,6 +168,14 @@ title = "01 Overview, Claims, and Chronology"
 |  | HR&CE Appoints its own employee as the Executive Trustee, thereby taking indirect control of the Temple |
 |  | For several decades the Temple, upkeep, maintenance and preservation is in shambles and in reality no interest whatsoever is shown by the Executive Trustee in such activities. |
 |  | Several ancient sub shrines, mandaps are in a dilapidated condition |
+
+<details><summary>Gemini 4 Hydrogen</summary>
+
+- **Mid-10th / early-11th century misdating:** Places Periya Tirumalai Nambi in *"Mid 10th century"* and Rāmānuja's training of Piḷḷān in *"Early 11th century"*; Rāmānuja lived 1017–1137 CE and Piḷḷān was born in 1062 CE ([02 Genealogy](../02_genealogy/), PDF pp. 38, 42), putting their activity in the **late 11th / early 12th century**.
+- **Udayarpalayam flight & unsigned 1711 "Āttān Jīyar Agreement":** Places the Udayarpalayam removal in *"Mid 17th century"* (actually **1688 CE**, with restoration in **1710 CE** per Rājā Lālā Toḍaramalla's inscription `641/1919`, Śaka 1632 Virodhi Phālguna). Also treats the *"Atan Jiyar Agreement"* as authentic (and later misdates it *"mid 18th century"* in items 89–91), whereas `O.S. No. 10 of 1906` noted `Exhibit A` ("1711 CE") is **unsigned** and anachronistically styles Lakṣmīkumāra Tātācārya (d. 1632 CE) as Vijayanagara Rājaguru in 1711 CE; see [1711 Unsigned Kāñcī Agreement](../../../../goShThI/articles/1711_exhibit-a-attan-jiyar-agreement/).
+- **1842 vs. 1843 handover dates & official names:** Misdates the Revenue Board and Collector restoration orders (`24 Oct 1842`, `10–11 Nov 1842`, `16 Dec 1842` in [06 British Records](../06_british-records-1842/)) as **`1843`** (only the post-mortem succession order for Kumāra Tātācārya's heirs is `1 May 1843`). Also misspells Chingleput Collector **Arthur Freese** (`"Freeze"`) and 1941 Madras High Court judge **Sir Sidney Wadsworth** (`"Justice Wordsword"` / `"Wordsworth"`).
+
+</details>
 
 
 ## Background of Shri Devaraja Swamy Temple, Kancheepuram
@@ -365,6 +380,19 @@ title = "01 Overview, Claims, and Chronology"
 72. I submit that the British Officials and the revenue department at the same time rejected the claim of archakas , paricharakas , mudaliyars and karanams as they are mere servant of the temple from time immemorial and dosent have any claim of Churchwarden-ship
 
 73. I submit that the British Offcials and the revenue department at the same time rejected the claim of Thenkalaiyaars , mentioning that the tenkalai acharyas were mere gumasthas of the tatachars and not the rightful holders of church wardens-hip of the temple.
+
+<details><summary>Gemini 4 Hydrogen</summary>
+
+- **~165-year misdating of `640/1919` (`1175 AD` → `1340 CE`):** Claims `640/1919` (6th regnal year of Māravarman Parākrama Pāṇḍya) dates to **1175 CE** right after Piḷḷān. The Tamil Nadu Archaeology sheet ([03 Epigraphy](../03_epigraphy-1175-1724/), PDF p. 45) leaves the historical year blank, and the inscription's *meykkīrtti* (`Tiruvāykkeḻvi munnāga`) identifies the king as **Māravarman Parākrama Pāṇḍya II** (acc. 1335 CE), whose 6th year, Vṛścika śu. 3 Monday Anurādhā (`ARIE 1919–20`, No. 640), falls in **1340 CE** — not 12th-century Parākrama Pāṇḍya I (d. c. 1166–1169 CE).
+- **Conflating `Tādanambimār` (`Dāsanambi` garland-makers) with Tātācāryas (items 64–70):** The 13th–14th-century inscriptions `640/1919` (1340), `628/1919` (1235), `400/1919` (1236), `568/1919` (1245), `562/1919` (1256), `571/1919` (1257), `41/1893` (1272), `637/1919` (1276), `485/1919` (1342), `486/1919`, `523/1919`, and `524/1919` all concern **`Tādanambimār` / `Tādar`** (flower-garden and garland servants; *ARIE 1919–20* explicitly translates Garuḍanmēl-Aḻagiyār as *"of the nambi caste"*), NOT *Śaṭhamarṣaṇa-gotra* Tātācāryas (whose verified Varadarāja epigraphs begin in **1465 CE**, `SII IV 360`). In `640/1919`, the *Perumāḷ Kōyil Tānattōm* (temple trustees) sell land and direct the *Tādanambi* — not the reverse.
+- **Chronological table citation & date errors (item 70):**
+  - `566/1919` is a typo for **`568/1919`**; `637/1918` for **`637/1919`**; `587/1918` for **`587/1919`**.
+  - `523/1919` (Sāyaṇa Uḍaiyār) and `524/1919` (Rājanārāyaṇa Śambhuvarāyar) are dated **`1500s`** in the table, though [03 Epigraphy](../03_epigraphy-1175-1724/) (PDF pp. 58–60) itself dates them to the **14th century** (`கி.பி. 14-ஆம் நூற்றாண்டு`).
+  - `475/1919` (**Śaka 1504 = 1582 CE**) and `499/1919` (**Veṅkaṭapati I, r. 1586–1614 CE**) are misdated **`1700s`**, contradicting [07 ASI Reports](../07_asi-epigraphical-reports/) (PDF pp. 136–137).
+  - `377/1919` is inconsistently given as `1724`, `1726`, and `1728` across the file; its exact calendar date (*Śaka 1649 Plavaṅga Tai 21 Friday*) is **30 January 1728 CE**.
+- **Tirumala Golden Vimāna claim (item 134):** As noted by T.K.T. Viraraghavacharya (*History of Tirupati*, Vol. II), no Tirumala/Tirupati inscription records Lakṣmīkumāra Tātācārya gilding the Tirumala Ānanda-nilaya Vimāna (Kāñcī inscription `354/1919` of 1630 CE records a *vimāna* at *Phaṇipatigiri*/Tirupati).
+
+</details>
 
 
 ## Tatachars of Kanchi Functioning as Religious Leaders Inside the Temple
@@ -621,3 +649,9 @@ Malyoru Appavaya
 Sannidhi Singaiya
 Nadar Kovilaeshappaiyaha
 Stanam Kodhandarama Aiyah
+
+<details><summary>Gemini 4 Hydrogen</summary>
+
+- **Exact date & epithet slips:** *Śaka 1649, Plavaṅga, Tai 21, Friday, Uttara-Phalgunī* corresponds to **30 January 1728 CE** (not `1726 CE` as in item 70 or `1724 CE` in item 7). Also, `"Sena Modaliyar"` (`సేనామొదలియారు` / *Sēnāmudaliyār*) is the temple title of **Viṣvaksena** (in Tamil, *Sēnai-mudaliyār*), and `"SriMatham Tatacharyalu"` (`శ్రీమతం తాతాచార్యులవారు`) translates *"Śrīmatāṁ Tātācāryāṇām"* (plural honorific), not a literal Telugu pluralization of *Śrīmath*.
+
+</details>

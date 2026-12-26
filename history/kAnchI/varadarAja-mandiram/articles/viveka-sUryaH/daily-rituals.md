@@ -105,6 +105,12 @@ title = "Daily Rituals — Tatachar Roles and Responsibilities"
 - Sthala puranam sloka from Brahma Purana
 - Any one Stotra composed by Yamunacharya(grandson of Nathamuni, father of Periya TIrumalai Nambi)
 - One Sloka from Devaraja Astakam by Tirukachi nambi a.k.a Kanchi Poornar
+
+<details><summary>Gemini 4 Hydrogen</summary>
+
+- **Genealogical error:** Yāmunācārya (Āḷavandār) was the **grandfather** (maternal grandfather) and guru of Periya Tirumalai Nambi (Śrīśailapūrṇa, c. 1000–1074 CE), not his father (see [02 Genealogy](../history-temple-tatachar-proofs/02_genealogy/), PDF pp. 38, 42).
+
+</details>
 - SriBashya- the Commentary to Brahmasootra by Sri Ramanuja Acharya.
 - Stotras on the deity by various Srivaishinava acharyas like Kooorthaalvan , Vedanta Deshikar and the like.
 - Stotras depicting the greatness on Sri Ramanuja Acharya , Sri Vedanta Deshika etc.. is recited
@@ -161,3 +167,10 @@ I conclude that the day starts with the service of tatachars in vishwaroop seva,
 | 10 | Divine, first and foremost presence in Initiation of archakas of this temple to pancharatra agama | Behalf of Sri Brahma, Sri Viswaksena, Sri Kooti Kannikadhaana tatacahar |
 | 11 | Offering Akshata and Receiving Agra Tamboolam during Kalyana Utsavas of Loard Varadharaja with Andal and Malayala Naachiyar | ~~Behalf of Namalwar, ramanuja acharya and~~ kooti kannakadhana Tatachar |
 | 12 | Offering Darshana Tamboolam to the lord during special utsavams like jenmotsavam of that acharya | Behalf of all Acharyas and alwars including sri ramanuja acharya , Sri vendanta deshika and Sri kootikannikadhaana Tatachar |
+
+<details><summary>Gemini 4 Hydrogen</summary>
+
+- **Row 7 (*4000 Divya Prabandham* & Udayarpalayam):** Claiming Tātācāryas held the Divya Prabandham office until the Udayarpalayam restoration rests on the unsigned 1711 *"Āttān Jīyar Agreement"* (`Exhibit A` in `O.S. No. 10 of 1906`, which anachronistically names Lakṣmīkumāra Tātācārya as Vijayanagara Rājaguru in 1711 CE); cf. [1711 Unsigned Kāñcī Agreement](../../../goShThI/articles/1711_exhibit-a-attan-jiyar-agreement/).
+- **Rows 8–9 (exclusive first honours & *pañcasaṁskāra*):** The claims that all temple workers received Vaiṣṇava *dīkṣā* exclusively from Tātācāryas until the last generation, and that earlier *mūla-puruṣa* representatives were superseded solely by Kōṭikanyādāna Tātācārya, reflect partisan ritual claims rather than attested medieval epigraphy.
+
+</details>
