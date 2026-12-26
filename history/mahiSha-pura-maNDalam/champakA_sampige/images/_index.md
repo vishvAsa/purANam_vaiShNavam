@@ -5,17 +5,22 @@ unicode_script: devanagari
 
 Sources: [चित्रगळु चित्राणि (Google Sites)](https://sites.google.com/view/sampige-shrinivaasa/%E0%B2%9A%E0%B2%A4%E0%B2%B0%E0%B2%97%E0%B2%B3-%E0%A4%9A%E0%A4%A4%E0%A4%B0%E0%A4%A3), [Gallery (sampigesrinivasa.org)](https://sampigesrinivasa.org/category/gallery/)
 
-## Videos
+## Videos (with Vaḍakalai Tirumaṇ / Earlier Documentation)
+- **2020-01** (`2020-01-06`): [Sri Sampige Srinivasa Temple (Charan TV India)](https://www.youtube.com/watch?v=bGwcMwsgKRg)
+- **2022-04** (`2022-04-11`): [Sampige Srinivasa — Utsava-mūrti close-up with Vaḍakalai ūrdhvapuṇḍra (Kuvalesh Prasad)](https://www.youtube.com/watch?v=dRYen2Hk7tQ)
+- **2022-04** (`2022-04-16`): [Sri Champakapuri (Sampige) Srinivasa temple — Mūla-vigraha darśana with Vaḍakalai ūrdhvapuṇḍra (Pallavi Music Academy)](https://www.youtube.com/watch?v=ON18Pv8tzNY)
+- **2023-01** (`2023-01-05`): [तिरूपतिगिंतलू पुरातन देगुलदल्लि वैकुंठ वैभव (Vijayavani — Vaikuṇṭha Ekādaśī darśana with Vaḍakalai ūrdhvapuṇḍra)](https://www.youtube.com/watch?v=AljchWj3n50)
+
+## Other Videos
 - Temple YouTube Channel: [youtube.com/@SampigeSriSrinivasaTemple](https://www.youtube.com/@SampigeSriSrinivasaTemple)
 - [Google Sites YouTube Playlist](https://www.youtube.com/playlist?list=PLxfo5T5lxGzWNhpIF90JfmjtNNe_YdqNi)
-- Featured Videos (from [sampigesrinivasa.org/category/gallery/videos/](https://sampigesrinivasa.org/category/gallery/videos/)):
-  - [तिरुपतिगिंतलू पुरातन देगुलदल्लि वैकुंठ वैभव (2023-01-05)](https://www.youtube.com/watch?v=AljchWj3n50)
-  - [Sampige Srinivasa Brahmotsava (2021-12-20)](https://www.youtube.com/watch?v=rPCPKHy0kw8)
-  - [Sri Kshetra Sampige (2020-12-20)](https://www.youtube.com/watch?v=HmgWdwvBkRs)
-  - [Sampige Srinivasa Temple (KarnatakaWorld FB video)](https://www.facebook.com/KarnatakaWorld/videos/237508901241344/)
+- [Sampige Srinivasa Brahmotsava (2021-12-20)](https://www.youtube.com/watch?v=rPCPKHy0kw8)
+- [Sri Kshetra Sampige (2020-12-20)](https://www.youtube.com/watch?v=HmgWdwvBkRs)
+- [Sampige Srinivasa Temple (KarnatakaWorld FB video)](https://www.facebook.com/KarnatakaWorld/videos/237508901241344/)
 
 ## Photo Albums
 - Google Photos album: [here](https://photos.app.goo.gl/3KHUST819z4lXbLV2)
+- Old Facebook page photos (2008–2022): [SampigeSrinivasaTemple/photos](https://www.facebook.com/SampigeSrinivasaTemple/photos)
 - sampigesrinivasa.org Photo Galleries ([all photos](https://sampigesrinivasa.org/category/gallery/photos/)):
   - [Pavithrotsavam (Nov 2026)](https://sampigesrinivasa.org/pavithrotsavam-of-sampige-sri-srinivasa-temple-nov-2026/)
   - [Brahma Rathotsava (Apr 30, 2026)](https://sampigesrinivasa.org/brahma-rathotsava-of-sampige-sri-srinivasa-temple/)
