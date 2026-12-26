@@ -139,3 +139,6 @@ Later shyamaNNa was suspected of insurrection. Folks belonging to his bhAradvAja
 Later still, his native village was given over to parakAla maTha (around 1793).
 </details>
 
+## See Also
+- [1905–1947 Agrathīrtha & Yatirāja Maṭha *Sanad* Claims (Muzrai Orders)](../goShThI/articles/1905-1947_agrathIrtha-muzrai-sanad-claims/) (with 1811 Mummaḍi Kṛṣṇarāja Woḍeyar *nirūp*, *MAR 1938* No. 19, and Karnataka State Archives Muzrai rulings).
+
