@@ -1,5 +1,5 @@
 ---
-title: +चित्राणि - Dwajastamba & Madhva Connection
+title: +चित्राणि - dhvaja-stambha & Madhva Connection
 unicode_script: devanagari
 ---
 

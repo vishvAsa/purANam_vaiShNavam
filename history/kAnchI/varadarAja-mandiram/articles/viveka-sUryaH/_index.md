@@ -7,4 +7,4 @@ Documents and photographs compiled regarding Kāñcī Varadarāja Svāmī Temple
 - [Daily Rituals — Tatachar Roles and Responsibilities](daily-rituals/)
 - [Utsavams and Special Occasions — Tatachar Roles and Responsibilities](utsavams-special-occasions/)
 - [History, Characteristics, Inscriptions, and Documentary Proofs](history-temple-tatachar-proofs/)
-- [Dhvajastambha Maṇḍapa Inscription &amp; Mādhva (Uttarādi Maṭha) Connection](dwajastambha-inscription-mAdhva-connection/)
+- [Dhvajastambha Maṇḍapa Inscription &amp; Mādhva (Uttarādi Maṭha) Connection](dhvaja-stambha-inscription_mAdhva-connection/)
