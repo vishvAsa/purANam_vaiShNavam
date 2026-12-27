@@ -14,9 +14,9 @@ See [images](images).
 Photographs and videos from before 2018 consistently document the traditional Vaḍakalai U-shaped *ūrdhvapuṇḍra* on the *mūla-vigraha*, *utsava-mūrti*, Ācārya Rāmānujar, and the *dhvaja-stambha*:
 
 ### Dated Photos (in `../images/`)
-- **Old B&W**: [Framed B&W photograph of bare stone mūla-vigraha with clear Vaḍakalai ūrdhvapuṇḍra](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/old-bw_mUla-vigrahaH_vaDakalai-tirumaN.jpg)
+- **pre-1980 (B&W)**: [Framed B&W photograph of bare stone mūla-vigraha with clear Vaḍakalai ūrdhvapuṇḍra](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/pre-1980_mUla-vigrahaH_vaDakalai-tirumaN.jpg)
 
-![Old B&W photograph of mūla-vigraha with Vaḍakalai ūrdhvapuṇḍra](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/old-bw_mUla-vigrahaH_vaDakalai-tirumaN.jpg)
+![pre-1980 B&W photograph of mūla-vigraha with Vaḍakalai ūrdhvapuṇḍra](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/pre-1980_mUla-vigrahaH_vaDakalai-tirumaN.jpg)
 
 - **2008-05**: [Utsava-mūrti with Śrīdevī & Bhūdevī during Brahmotsava, May 2008](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/2008-05_utsava-mUrtiH_vaDakalai-tirumaN.jpg) ([FB](https://www.facebook.com/photo/?fbid=290666074349014); also reposted 2012-04 [FB](https://www.facebook.com/photo/?fbid=290837174331904))
 - **2016-09**: [Brass dhvaja-stambha with Vaḍakalai ūrdhvapuṇḍra (2016-09-08)](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/2016-09_dhvaja-stambhaH_vaDakalai-tirumaN.jpg) ([Kshethradanam](../articles/2021-11_kshethradanam_sampige-srinivasa-temple/))

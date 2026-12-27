@@ -79,7 +79,7 @@ Per the Karnataka HR&CE Act, 1997 (and CAG Compliance Audit Report Ch. II § 2.1
 
 <details><summary>TODO - RTI details</summary>
 
-**Status:** Pending filing (`rtionline.karnataka.gov.in` unreachable/timing out on `2026-12-27`; also fileable via Speed Post + ₹10 Indian Postal Order).
+**Status:** Emailed `2026-12-27` to `endowmentcommissioner@gmail.com` (CC `tahsildhar.tvk@gmail.com`, `dctumkur-ka@nic.in`), noting that `rtionline.karnataka.gov.in` was unreachable/timing out on `2026-12-27` and requesting an online fee/submission channel. Pending formal portal filing once `rtionline.karnataka.gov.in` recovers.
 
 **To:**
 1. The Public Information Officer (PIO), Office of the Tahsildar (Muzrai / Endowment Wing), Taluk Office, Turuvekere – `572227`, Tumakuru District, Karnataka (`tahsildhar.tvk@gmail.com`).
@@ -95,7 +95,7 @@ Under Section 6(1) of the Right to Information Act, 2005, please provide certifi
    Certified copy of the complete up-to-date inventory/register of all gold, silver, precious-stone, brass, and other ornaments, *kavaca*s, *mukuṭa*s, *ūrdhvapuṇḍra* / *tirumaṇ* / *nāma* ornaments, and *vastra*s belonging to Sri Venkataramana Swamy (Srinivasa) Temple, Sampige (`TM000267`), including entries for both the *mūla-vigraha* and *utsava-mūrti*s, from the earliest available register on record through `2026`.
 
 2. **Records Concerning the Traditional Vaḍakalai *Tirumaṇ* (*Ūrdhvapuṇḍra*) in Use Until 2018:**
-   - Copies of all register entries, stock/custody verification reports, handover notes, inspection memos, complaints, or correspondence showing what happened to, and who currently holds physical custody of, the Vaḍakalai U-shaped *ūrdhvapuṇḍra* (*tirumaṇ* / *nāma*) ornament(s) traditionally adorning the *mūla-vigraha* and *utsava-mūrti* from time immemorial up to `2018`.
+   - Copies of all register entries, stock/custody verification reports, handover notes, inspection memos, complaints, or correspondence showing what happened to, and who currently holds physical custody of, the Vaḍakalai U-shaped *ūrdhvapuṇḍra* (*tirumaṇ* / *nāma*) ornament(s) traditionally adorning the *mūla-vigraha* and *utsava-mūrti* from [time immemorial](https://vishvasa.github.io/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/pre-1980_mUla-vigrahaH_vaDakalai-tirumaN.jpg) up to [`2018`](https://vishvasa.github.io/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/mUla-vigrahaH_kumbhAbhiShekaH_2018.jpg).
    - Copies of any Departmental order, Zilla Dharmika Parishat / Managing Committee resolution, *āgama* opinion, or written permission (from `2018` to date) authorizing the discontinuance, alteration, or substitution of the traditional Vaḍakalai *tirumaṇ* with a Tenkalai-style *tirumaṇ*.
 
 3. **Current Managing Committee / Executive Officer / Administrator:**
