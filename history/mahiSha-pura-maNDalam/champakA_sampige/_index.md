@@ -2,7 +2,7 @@
 title = "+चम्पका सम्पिगॆ"
 +++
 
-Sources: [Sampige Shrinivāsa temple (Google Sites)](https://sites.google.com/view/sampige-shrinivaasa/), [sampigesrinivasa.org](https://sampigesrinivasa.org/)
+Sources: [sampigesrinivasa.org](https://sampigesrinivasa.org/)
 
 > ॥ संपिगॆ श्रीनिवास मंदिर ॥  
 > ॥ संपिगॆ श्री श्रीनिवास देवस्थान ॥  
@@ -40,7 +40,7 @@ See [Location & Directions](location/) (address, map, Kodigehalli–Sampige Road
 
 ## Contact
 - **Temple Contact** ([sampigesrinivasa.org/contact-us/](https://sampigesrinivasa.org/contact-us/)):
-  - E-mail: [champakapuri@gmail.com](mailto:champakapuri@gmail.com)
+  - E-mail: [champakapuri@gmail.com](mailto:champakapuri AT gmail.com)
   - Mr. S. K. Sridhara: `+91 80884 51710`, `+91 94804 21321`
   - Mr. Chidananda Murthy: `+91 98808 29357`, `+91 98803 98886`
 - General enquiries or contributions: Please see [सेवाव्यवस्था](sevA-vyavasthA/) or [भक्तसमूहाः](bhakta-samUhAH/).

@@ -7,14 +7,18 @@ See [images](images).
 ## 2024-06 Tenkalai Tirumaṇ Alaṅkāra
 - Source: [Instagram (sampigesrinivasatemple, 2024-06-16)](https://www.instagram.com/p/C8Ranqgv8c9/?img_index=1)
 - Caption: "श्री चंपकापुरि श्रीनिवास स्वामि शनिवारद अलंकार दर्शन, संपिगॆ ग्राम 🙏🙏"
-- Shows a Tenkalai-style (*pādam*) *tirumaṇ*/*nāmam* placed on the *mūla-vigraha*.
+- Shows a Tenkalai-style (*pāda*) *tirumaṇ*/*nāma* placed on the *mūla-vigraha*.
 
 
 ## Earlier Record of Vaḍakalai Ūrdhvapuṇḍra (Pre 2018)
 Photographs and videos from before 2018 consistently document the traditional Vaḍakalai U-shaped *ūrdhvapuṇḍra* on the *mūla-vigraha*, *utsava-mūrti*, Ācārya Rāmānujar, and the *dhvaja-stambha*:
 
 ### Dated Photos (in `../images/`)
-- **2008-05**: [Utsava-mūrti with Śrīdevī & Bhūdevī during Brahmotsavam, May 2008](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/2008-05_utsava-mUrtiH_vaDakalai-tirumaN.jpg) ([FB](https://www.facebook.com/photo/?fbid=290666074349014); also reposted 2012-04 [FB](https://www.facebook.com/photo/?fbid=290837174331904))
+- **Old B&W**: [Framed B&W photograph of bare stone mūla-vigraha with clear Vaḍakalai ūrdhvapuṇḍra](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/old-bw_mUla-vigrahaH_vaDakalai-tirumaN.jpg)
+
+![Old B&W photograph of mūla-vigraha with Vaḍakalai ūrdhvapuṇḍra](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/old-bw_mUla-vigrahaH_vaDakalai-tirumaN.jpg)
+
+- **2008-05**: [Utsava-mūrti with Śrīdevī & Bhūdevī during Brahmotsava, May 2008](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/2008-05_utsava-mUrtiH_vaDakalai-tirumaN.jpg) ([FB](https://www.facebook.com/photo/?fbid=290666074349014); also reposted 2012-04 [FB](https://www.facebook.com/photo/?fbid=290837174331904))
 - **2016-09**: [Brass dhvaja-stambha with Vaḍakalai ūrdhvapuṇḍra (2016-09-08)](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/2016-09_dhvaja-stambhaH_vaDakalai-tirumaN.jpg) ([Kshethradanam](../articles/2021-11_kshethradanam_sampige-srinivasa-temple/))
 - **2017-11**: [Bare stone mūla-vigraha without kavacam (2017-11-12)](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/2017-11_mUla-vigrahaH_nirAlankAraH.jpg) ([Google Photos](https://photos.app.goo.gl/3KHUST819z4lXbLV2))
 - **2017-12** (printed in *Turuvekere Times* 25 Dec 2017): [Mūla-vigraha & Lakṣmī with Vaḍakalai ūrdhvapuṇḍra](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/mUla-vigrahaH_lakShmI.jpg)
@@ -24,7 +28,7 @@ Photographs and videos from before 2018 consistently document the traditional Va
 - **2019-07**: [Mūla-vigraha & Padmāvatī in haridrā alaṅkāra, Jul 2019](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/2019-07_mUla-vigrahaH_padmAvatI_haridrA_vaDakalai-tirumaN.jpg) ([IG](https://www.instagram.com/p/C16VhL3tqnY/))
 
 
-## Tenkalaification
+## Tenkalaification (Post 2018)
 
 ### Dated Photos
 - **2022-05**: [Mūla-vigraha in golden kavacam, May 2022](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/2022-05_mUla-vigrahaH_suvarNa-kavacham_vaDakalai-tirumaN.jpg) ([IG](https://www.instagram.com/p/C16XmN_tPMC/)) and [Ācārya Rāmānujar, May 2022](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/2022-05_rAmAnujaH_vaDakalai-tirumaN.jpg) ([IG](https://www.instagram.com/p/C16XV9uNJIh/))
