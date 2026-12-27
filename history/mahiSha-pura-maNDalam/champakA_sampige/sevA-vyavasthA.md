@@ -41,6 +41,8 @@ Source: [sampigesrinivasa.org/seva-details/](https://sampigesrinivasa.org/seva-d
 
 ## संपिगॆ श्रीनिवास सेवा समिति / श्री संपिगॆ श्रीवत्स सेवा ट्रस्ट्
 
+*(See [HR&CE (Muzrai) & Administrative Details](../HRCE_details/) for official Karnataka Endowment Department registration `TM000267` and Taluk/District contacts.)*
+
 ### Contact details
 - Sampige Srinivaasa seva trust, Near Srinivasa temple, Sampige Post, Turuvekere Taluk, Dandinashivara Hobli, Tumkur District, pin 572225.
 - Contacts ([sampigesrinivasa.org/contact-us/](https://sampigesrinivasa.org/contact-us/)):

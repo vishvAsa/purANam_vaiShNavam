@@ -26,7 +26,7 @@ Sources: [sampigesrinivasa.org](https://sampigesrinivasa.org/)
   - A popular temple, visited by close to a lakh people during the vaikuṇṭha ekādaśī season, it is the main focus of pilgrimage for thousands of families (local and otherwise).
   - Sri chombāyi Śrīnivasa is the Hāth Perumāḷ (Kula Daivam) of many Hebbār Śrīvaiśṇava diaspora.
 
-See also: [Intros](intros/), [Articles](articles/), [Tenkalaification](tenkalaification/), [About Temple (sampigesrinivasa.org)](https://sampigesrinivasa.org/about-temple/), and [सप्तगिरि लेखन (मे २०२३)](articles/2023-05_saptagiri_sampige-shrInivAsa-devAlaya/).
+See also: [Intros](intros/), [Articles](articles/), [Tenkalaification](tenkalaification/), [HR&CE (Muzrai) & Administrative Details](HRCE_details/), [About Temple (sampigesrinivasa.org)](https://sampigesrinivasa.org/about-temple/), and [सप्तगिरि लेखन (मे २०२३)](articles/2023-05_saptagiri_sampige-shrInivAsa-devAlaya/).
 
 ## Directions
 See [Location & Directions](location/) (address, map, Kodigehalli–Sampige Road train `66505`, and 4 km station-to-temple route).
