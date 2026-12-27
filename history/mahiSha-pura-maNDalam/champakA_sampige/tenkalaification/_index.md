@@ -9,10 +9,9 @@ See [images](images).
 - Caption: "श्री चंपकापुरि श्रीनिवास स्वामि शनिवारद अलंकार दर्शन, संपिगॆ ग्राम 🙏🙏"
 - Shows a Tenkalai-style (*pādam*) *tirumaṇ*/*nāmam* placed on the *mūla-vigraha*.
 
-![2024-06 Tenkalai tirumaṇ alaṅkāra](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/tenkalaification/images/2024-06_tenkalai-tirumaN-alankAraH.jpg)
 
-## Earlier Record of Vaḍakalai Ūrdhvapuṇḍra (2008–2023)
-Photographs and videos from 2008 through 2023 consistently document the traditional Vaḍakalai U-shaped *ūrdhvapuṇḍra* on the *mūla-vigraha*, *utsava-mūrti*, Ācārya Rāmānujar, and the *dhvaja-stambha*:
+## Earlier Record of Vaḍakalai Ūrdhvapuṇḍra (Pre 2018)
+Photographs and videos from before 2018 consistently document the traditional Vaḍakalai U-shaped *ūrdhvapuṇḍra* on the *mūla-vigraha*, *utsava-mūrti*, Ācārya Rāmānujar, and the *dhvaja-stambha*:
 
 ### Dated Photos (in `../images/`)
 - **2008-05**: [Utsava-mūrti with Śrīdevī & Bhūdevī during Brahmotsavam, May 2008](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/2008-05_utsava-mUrtiH_vaDakalai-tirumaN.jpg) ([FB](https://www.facebook.com/photo/?fbid=290666074349014); also reposted 2012-04 [FB](https://www.facebook.com/photo/?fbid=290837174331904))
@@ -23,7 +22,15 @@ Photographs and videos from 2008 through 2023 consistently document the traditio
 - **2018-09**: [Mūla-vigraha during Kumbhābhiṣeka, Sep 2018](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/mUla-vigrahaH_kumbhAbhiShekaH_2018.jpg) ([IG](https://www.instagram.com/p/C16UL31NC6b/))
 - **2019-04**: [Mūla-vigraha in haridrā alaṅkāra, Apr 2019](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/2019-04_mUla-vigrahaH_haridrA_vaDakalai-tirumaN.jpg) ([IG](https://www.instagram.com/p/C16U7QAtjg2/))
 - **2019-07**: [Mūla-vigraha & Padmāvatī in haridrā alaṅkāra, Jul 2019](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/2019-07_mUla-vigrahaH_padmAvatI_haridrA_vaDakalai-tirumaN.jpg) ([IG](https://www.instagram.com/p/C16VhL3tqnY/))
+
+
+## Tenkalaification
+
+### Dated Photos
 - **2022-05**: [Mūla-vigraha in golden kavacam, May 2022](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/2022-05_mUla-vigrahaH_suvarNa-kavacham_vaDakalai-tirumaN.jpg) ([IG](https://www.instagram.com/p/C16XmN_tPMC/)) and [Ācārya Rāmānujar, May 2022](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/2022-05_rAmAnujaH_vaDakalai-tirumaN.jpg) ([IG](https://www.instagram.com/p/C16XV9uNJIh/))
+
+![2024-06 Tenkalai tirumaṇ alaṅkāra](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/tenkalaification/images/2024-06_tenkalai-tirumaN-alankAraH.jpg)
+
 
 ### Dated Videos
 - **2020-01** (`2020-01-06`): [Sri Sampige Srinivasa Temple (Charan TV India)](https://www.youtube.com/watch?v=bGwcMwsgKRg)
