@@ -29,11 +29,7 @@ Sources: [Sampige Shrinivāsa temple (Google Sites)](https://sites.google.com/vi
 See also: [Intros](intros/), [Articles](articles/), [Tenkalaification](tenkalaification/), [About Temple (sampigesrinivasa.org)](https://sampigesrinivasa.org/about-temple/), and [सप्तगिरि लेखन (मे २०२३)](articles/2023-05_saptagiri_sampige-shrInivAsa-devAlaya/).
 
 ## Directions
-- **Address**: Sri Srinivasa Temple, Sampige Post, Turuvekere Taluk, Dandinashivara Hobli, Tumkur District, Karnataka 572225.
-- **Map**: `13.250713, 76.785464` ([Google Maps](https://maps.google.com/?q=13.250713,76.785464))
-- **Road**: About 10 km from Nitturu (Gubbi Taluk) on the Nitturu–Turuvekere road; ~110–120 km from Bengaluru and ~41 km from Tumakuru.
-- **Train**: The Ammasandra Railway Station and Sampige Road Railway Station are nearest to the temple. The Bangalore Junction Railway Station is ~100–120 kms away from the temple and is well connected to other cities of India.
-- *(Please [send us information](https://groups.google.com/forum/#!aboutgroup/sampige-bhakta) about buses and lodging.)*
+See [Location & Directions](location/) (address, map, Kodigehalli–Sampige Road train `66505`, and 4 km station-to-temple route).
 
 ## Timings
 - **Pooja and Darshan Timings** ([sampigesrinivasa.org/contact-us/](https://sampigesrinivasa.org/contact-us/)):
