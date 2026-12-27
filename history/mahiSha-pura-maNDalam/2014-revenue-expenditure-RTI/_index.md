@@ -6,6 +6,8 @@ title = "+2014 Revenue & Expenditure RTI (Muzrai & Wakf)"
 
 RTI application filed in December 2014 (dispatched January 2015) seeking 2013–2014 figures on Karnataka State revenue from and expenditure/grants to Hindu temples (Muzrai / Religious & Charitable Endowments) and Muslim institutions (Wakf Board / Madrasas).
 
+See **[Assessment & Summary of Responses](assessment/)** for a synthesis of the fiscal disparities, Common Pool remittances, statutory *Tastik* vs. grants, and administrative takeaways across all 7 PDFs.
+
 ## RTI Query & Filing History
 
 <details open><summary>Submitted RTI Text & Filing Timeline (OnlineRTI #48868)</summary>
