@@ -9,7 +9,7 @@ title = "सर्व-प्रस्तुतिः"
 श्रीमते रामानुजाय नमः  
 श्रीभगवद्रामानुजविरचिते गद्यत्रये श्रीरङ्गगद्यम्  
 
-Source: [TW](https://archive.org/details/gadyatrayamramanujacharyasrutaprakasikabhasyasudarsanasurirahasyaraksavedantades/page/n120/mode/1up)
+Source: [TW](https://archive.org/details/gadyatrayamramanujacharyasrutaprakasikabhasyasudarsanasurirahasyaraksavedantades/page/n120/mode/1up) · [Nyasabhakti.com](https://nyasabhakti.com/book-reader/?book=Sriranga_Gadyam&wc=Sriranga_Gadyam-candidate-20261219T141538Z&page=page-0001)
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
