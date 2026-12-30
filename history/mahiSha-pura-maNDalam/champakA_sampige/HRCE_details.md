@@ -75,39 +75,45 @@ Per the Karnataka HR&CE Act, 1997 (and CAG Compliance Audit Report Ch. II § 2.1
 - **Mr. S. K. Sridhara** (`ansastry@yahoo.com`, `+91 80884 51710`, `+91 94804 21321`) serves as Convener of **Sampige Srinivasa Seva Samiti / Sri Sampige Srivatsa Seva Trust** (`champakapuri@gmail.com`, `sampigesrinivasa.org`, sole phone listed on Google Maps).
 - Because `TM000267` is a **notified Category C Muzrai temple**, statutory authority over temple *ābharaṇa* (*tiruvābharaṇa*) inventory, Managing Committee / Administrator appointments, and *sampradāya* compliance under the Karnataka HR&CE Act lies with the **Turuvekere Tahsildar / Tumakuru Deputy Commissioner (Zilla Dharmika Parishat) / HR&CE Commissioner**, not with a private seva trust convener.
 
-## 5. Pending RTI (`2026-12-27`)
+## 5. Filed RTI (`RVTUM/R/2026/60995`, `2026-12-30`)
 
-<details><summary>TODO - RTI details</summary>
+- **Portal Filing (`2026-12-30`):** Filed online on `https://rtionline.karnataka.gov.in/` once the portal recovered from its `2026-12-27`–`29` outage (prior fallback email sent `2026-12-27` to `endowmentcommissioner@gmail.com`, CC `tahsildhar.tvk@gmail.com`, `dctumkur-ka@nic.in`):
 
-**Status:** Emailed `2026-12-27` to `endowmentcommissioner@gmail.com` (CC `tahsildhar.tvk@gmail.com`, `dctumkur-ka@nic.in`), noting that `rtionline.karnataka.gov.in` was unreachable/timing out on `2026-12-27` and requesting an online fee/submission channel. Pending formal portal filing once `rtionline.karnataka.gov.in` recovers.
+| Field | Value |
+|---|---|
+| Registration Number | `RVTUM/R/2026/60995` |
+| Date of Filing | `30-12-2026` |
+| Public Authority | `Tumakuru-REVENUE` |
+| Designated PIO | `PRADEEP R - Tahsildar Turuvekere` (`tahsildar.tvk@gmail.com`) |
+| Online Reference Number | `3113598053346` |
+| K2 Reference Number | `RT1226007000020072` |
+| RTI Fee Paid | `₹10` (`SUCCESS`) |
 
-**To:**
-1. The Public Information Officer (PIO), Office of the Tahsildar (Muzrai / Endowment Wing), Taluk Office, Turuvekere – `572227`, Tumakuru District, Karnataka (`tahsildhar.tvk@gmail.com`).
-2. *(Parallel / Copy to)* The Public Information Officer (PIO), Muzrai / Religious Endowments Branch, Office of the Deputy Commissioner (Chairman, Zilla Dharmika Parishat), Mini Vidhana Soudha, Tumakuru – `572101`, Karnataka (`dctumkur-ka@nic.in`).
+<details><summary>Submitted RTI Text — Sampige Temple (TM000267, RVTUM/R/2026/60995)</summary>
 
-**Subject:** Application under Section 6(1) of the Right to Information Act, 2005 seeking records pertaining to **Sri Venkataramana Swamy (Sri Srinivasa) Temple, Sampige Village, Dandinashivara Hobli, Turuvekere Taluk, Tumakuru District (ITMS Temple ID: TM000267)**.
+```text
+Subject: RTI u/s 6(1) - Sri Venkataramana Swamy (Srinivasa) Temple, Sampige, Turuvekere Tq, Tumakuru (TM000267)
 
-Sir / Madam,
+Jurisdiction (Why Tahsildar Turuvekere is Proper PIO): TM000267 is a Category C Muzrai temple (under Rs 5 lakh revenue) in Turuvekere Tq, Tumakuru Dist (no separate HRCE AC). Under Karnataka HRCE Act 1997 and Rules 2002, local Muzrai supervision, ornament register custody, and EO/Committee administration rest with Tahsildar Turuvekere and DC/ADC Tumakuru. Any item held solely by DC Tumakuru or HRCE Commissioner may be transferred u/s 6(3).
 
-Under Section 6(1) of the Right to Information Act, 2005, please provide certified copies / recorded information on the following points concerning the above-mentioned notified Muzrai institution (`TM000267`):
+Under Section 6(1) of RTI Act 2005, please provide certified copies/records for TM000267:
 
-1. **Complete Inventory of Ornaments & Valuables (*Ābharaṇa* / *Tiruvābharaṇa* Register):**  
-   Certified copy of the complete up-to-date inventory/register of all gold, silver, precious-stone, brass, and other ornaments, *kavaca*s, *mukuṭa*s, *ūrdhvapuṇḍra* / *tirumaṇ* / *nāma* ornaments, and *vastra*s belonging to Sri Venkataramana Swamy (Srinivasa) Temple, Sampige (`TM000267`), including entries for both the *mūla-vigraha* and *utsava-mūrti*s, from the earliest available register on record through `2026`.
+1. Ornament Inventory (Abharana / Tiruvabharana Register):
+Complete up-to-date inventory/register of all gold, silver, precious-stone, brass, and other ornaments, kavacas, mukutas, urdhvapundra/tiruman/nama ornaments, and vastras of Sri Venkataramana Swamy (Srinivasa) Temple, Sampige (TM000267), covering mula-vigraha and utsava-murtis, from earliest record through 2026.
 
-2. **Records Concerning the Traditional Vaḍakalai *Tirumaṇ* (*Ūrdhvapuṇḍra*) in Use Until 2018:**
-   - Copies of all register entries, stock/custody verification reports, handover notes, inspection memos, complaints, or correspondence showing what happened to, and who currently holds physical custody of, the Vaḍakalai U-shaped *ūrdhvapuṇḍra* (*tirumaṇ* / *nāma*) ornament(s) traditionally adorning the *mūla-vigraha* and *utsava-mūrti* from [time immemorial](https://vishvasa.github.io/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/pre-1980_mUla-vigrahaH_bare-vaDakalaish-tirumaN.jpg) up to [`2018`](https://vishvasa.github.io/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/mUla-vigrahaH_kumbhAbhiShekaH_2018.jpg).
-   - Copies of any Departmental order, Zilla Dharmika Parishat / Managing Committee resolution, *āgama* opinion, or written permission (from `2018` to date) authorizing the discontinuance, alteration, or substitution of the traditional Vaḍakalai *tirumaṇ* with a Tenkalai-style *tirumaṇ*.
+2. Traditional Vadakalai Tiruman (Urdhvapundra) Used Until 2018:
+(a) Register entries, stock/custody verification reports, handover notes, inspection memos, complaints, or correspondence showing what happened to and who holds custody of the Vadakalai U-shaped urdhvapundra (tiruman/nama) ornament(s) adorning mula-vigraha and utsava-murti (pre-1980: https://vishvasa.github.io/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/pre-1980_mUla-vigrahaH_bare-vaDakalaish-tirumaN.jpg and 2018 Kumbhabhisheka: https://vishvasa.github.io/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/champakA_sampige/images/mUla-vigrahaH_kumbhAbhiShekaH_2018.jpg).
+(b) Any Departmental order, Zilla Dharmika Parishat / Committee resolution, agama opinion, or written permission (2018 to date) authorizing discontinuance, alteration, or substitution of the Vadakalai tiruman with a Tenkalai tiruman.
 
-3. **Current Managing Committee / Executive Officer / Administrator:**
-   - Current Muzrai classification (Category A/B/C) and notification number/date of `TM000267`.
-   - Name, designation, contact details, and copies of appointment orders/notifications of the current Executive Officer (EO), Managing Committee / Dharmika Samiti members (or Administrator, if no committee is currently in office) for `TM000267`.
+3. Current Managing Committee / EO / Administrator:
+(a) Current Muzrai classification (Category A/B/C) and notification number/date of TM000267.
+(b) Name, designation, contact details, and appointment orders of current Executive Officer (EO), Managing Committee / Dharmika Samiti members, or Administrator for TM000267.
 
-4. **Rules & Procedure for *Ābharaṇa* / *Tiruvābharaṇa* Register & Devotee Offerings:**
-   - Copies of Departmental rules, circulars, or guidelines governing maintenance/annual audit of the temple's ornament (*tiruvābharaṇa*) register under the Karnataka Hindu Religious Institutions and Charitable Endowments Act, 1997 and Rules, 2002, and the procedure for devotees to offer new ornaments (such as a silver/gold Vaḍakalai *tirumaṇ*) and have them entered into the official temple ornament register.
+4. Rules for Abharana Register & Devotee Offerings:
+Departmental rules/circulars governing maintenance/audit of temple ornament registers under Karnataka HRCE Act 1997 and Rules 2002, and procedure for devotees to offer new ornaments (e.g. silver/gold Vadakalai tiruman) and enter them in the official register.
 
-5. **Relationship & Permissions with Private Seva Samiti / Trust:**
-   - Copies of any registration, authorization, MOU, lease/permission, or correspondence between the Department / temple management and **"Sampige Srinivasa Seva Samiti"** / **"Sri Sampige Srivatsa Seva Trust"** (Sampige, PIN `572225`; website `sampigesrinivasa.org`), including whether any *hundi*, *seva*, *annadāna*, *gośālā*, or festival collections handled by the said Samiti/Trust are audited or accounted for by the Department.
-
-**Fee:** ₹10 (Indian Postal Order / online RTI portal fee).
+5. Relationship with Private Seva Samiti / Trust:
+Any registration, authorization, MOU, lease/permission, or correspondence between Department/temple management and Sampige Srinivasa Seva Samiti / Sri Sampige Srivatsa Seva Trust (Sampige 572225, sampigesrinivasa.org), including whether hundi, seva, annadana, gosala, or festival collections handled by them are audited/accounted for by the Department.
+```
 
 </details>
