@@ -8,6 +8,11 @@ title = "Vedānta Deśika utsava suppression"
 >
 > Cases settled in brit period are not reopened easily by courts these days. And srirangam vdks hv mostly given up today.
 
+> Next major reason for fight was post 1800s when renovation was done to the temple after all the carnatic wars tks installed a tk namam on VD sannidhi - which wasnt there before. And the only reason they managed to maintain it was becoz they claimed ownership of the entire saptaprAkAras.
+>
+> tks accepted that the namam outside the VD shrine was put by them newly - it wasnt there b4. Since they owned the temple - essentially they claimed they can do as they wanted.
+> — SV
+
 Related case records:
 - [`Vathiar Ramanuja Aiyangar v. P.R. Aiyanachariar` (`1912`)](../1912-05-03_vathiar-ramanuja-aiyangar-vs-aiyanachariar/)
 - [`The Executive Officer, Srirangam v. H.H. 44th Jeer of Sri Ahobila Math` (`1989`)](../1989-01-06_eo-srirangam-vs-ahobila-math-44th-jeer/)
