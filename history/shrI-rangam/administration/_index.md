@@ -4,6 +4,8 @@ title = "+Admin"
 
 Chronological administration, scheme, trusteeship, audit, and temple-property records for Śrī Raṅganāthaswāmi Temple, Śrīraṅgam:
 
+- **Topical notes:** [Archaka suppression](articles/archaka-suppression/), [Ābharaṇa remelting](articles/AbharaNa-remelting/)
+
 - **1898:** [`Seshadri Ayyangar v. Nataraja Ayyar` (`(1898) ILR 21 Mad 179`, 1898-02-24)](articles/1898-02-24_seshadri-ayyangar-vs-nataraja-ayyar_ilr-21-mad-179/) — wrongful dismissal of trustee by Temple Committee under Act XX of 1863.
 - **1906:** [`Ganapathi Ayyar v. Sri Vedavyasa Alasinga Bhattar` (`(1906) ILR 29 Mad 534`, 1906-03-16)](articles/1906-03-16_ganapathi-ayyar-vs-vedavyasa-alasinga-bhattar_ilr-29-mad-534/) — invalidating Temple Committee's appointment of temporary additional trustees alongside hereditary trustees (1842 Board of Revenue arrangement).
 - **1911:** [`K. Seshadri Aiyangar v. Ranga Bhattar` (`(1912) ILR 35 Mad 631`, 1911-04-07)](articles/1911-04-07_seshadri-aiyangar-vs-ranga-bhattar_ilr-35-mad-631/) — holding an *arcaka* of Śrīraṅgam temple is a temple servant subject to the disciplinary suspension power of the trustees.
