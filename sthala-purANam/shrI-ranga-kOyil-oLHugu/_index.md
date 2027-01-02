@@ -6,7 +6,7 @@ unicode_script = "devanagari"
 Chronicle of the Śrīraṅgam temple (*Kōyil Oḻugu*):
 
 - **Part I (Tamil Maṇipravāḷam, Ānanda Mudrākṣara Śālai 1909 edition, collated with MSS):** [`Ananda-mudrAxara-shAlA_1909`](Ananda-mudrAxara-shAlA_1909/) ([archive.org `Tamil-Vishnu-Koyil-Ozhugu`](https://archive.org/details/Tamil-Vishnu-Koyil-Ozhugu), [`tdl.4227-nuul-kooyilollluku`](https://archive.org/details/tdl.4227-nuul-kooyilollluku))
-- **Part I (Tamil Maṇipravāḷam, Puttūr 1976 edition):** [`puttUr-saMskaraNam/`](puttUr-saMskaraNam/) ([archive.org `ko-pki-ao`](https://archive.org/details/ko-pki-ao), [`TVA_BOK_0002646`](https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZhelJQy.TVA_BOK_0002646))
+- **Part I (Tamil Maṇipravāḷam, Puttūr 1976 edition):** [`puttUr-kRShNa-svAmi-sanxepaH/`](puttUr-kRShNa-svAmi-sanxepaH/) ([archive.org `ko-pki-ao`](https://archive.org/details/ko-pki-ao), [`TVA_BOK_0002646`](https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZhelJQy.TVA_BOK_0002646))
 - **Condensed English version (Parts I & II through 1803 CE, T. S. Parthasarathy, TTD 1954):** [`ts-pArthasArathi_1954_en`](ts-pArthasArathi_1954_en/) ([archive.org `kuh.ag.1093.032190`](https://archive.org/details/kuh.ag.1093.032190), [`Koil-Olugu-English-1954`](https://archive.org/details/Koil-Olugu-English-1954))
 - **Meta / textual history & sectarian bias notes:** [`meta/koyil-oLHugu-bias`](meta/koyil-oLHugu-bias/)
 

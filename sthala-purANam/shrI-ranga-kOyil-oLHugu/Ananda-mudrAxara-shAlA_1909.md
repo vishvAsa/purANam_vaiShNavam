@@ -6,7 +6,7 @@ text_extraction_tools = ["drive 20270102"]
 +++
 
 > **Source**: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/shrI-rangam/kOyil-oLHugu_1909_ta.pdf` ([archive.org `Tamil-Vishnu-Koyil-Ozhugu`](https://archive.org/details/Tamil-Vishnu-Koyil-Ozhugu); also [`tdl.4227-nuul-kooyilollluku`](https://archive.org/details/tdl.4227-nuul-kooyilollluku)).  
-> **Section alignment**: Headings are numbered `1–104` to match [`puttUr-saMskaraNam/01_kOyil-oLHugu`](../puttUr-saMskaraNam/01_kOyil-oLHugu/), while preserving this 1909 edition's chronological order (where `§ 38–39` Gopaṇārya/Kuṇḍu Sāḷuvar appear after `§ 55`) and unabridged text (`§ 47`, `§ 50`, `§ 99`).
+> **Section alignment**: Headings are numbered `1–104` to match [`puttUr-kRShNa-svAmi-sanxepaH/01_kOyil-oLHugu`](../puttUr-kRShNa-svAmi-sanxepaH/01_kOyil-oLHugu/), while preserving this 1909 edition's chronological order (where `§ 38–39` Gopaṇārya/Kuṇḍu Sāḷuvar appear after `§ 55`) and unabridged text (`§ 47`, `§ 50`, `§ 99`).
 
 <details><summary>TODO: Pending</summary>
 
