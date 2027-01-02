@@ -4,6 +4,7 @@ title = "+Admin"
 
 Chronological administration, scheme, trusteeship, audit, and temple-property records for Śrī Raṅganāthaswāmi Temple, Śrīraṅgam:
 
+- **1887 & 1894 Collections of Temple Papers:** [M. S. Thiruvenkata Chari (1887)](tengalai-temple-records_en/), [K. S. Rangaswami Aiyangar (1894, Second Collection)](ks-rangasvAmi-aiyangAr_1894_en/)
 - **Topical notes:** [Archaka suppression](articles/archaka-suppression/), [Ābharaṇa remelting](articles/AbharaNa-remelting/)
 
 - **1898:** [`Seshadri Ayyangar v. Nataraja Ayyar` (`(1898) ILR 21 Mad 179`, 1898-02-24)](articles/1898-02-24_seshadri-ayyangar-vs-nataraja-ayyar_ilr-21-mad-179/) — wrongful dismissal of trustee by Temple Committee under Act XX of 1863.

@@ -9,4 +9,4 @@ title = "British-era litigation bias"
 > If having vk sannidhi in tk temple was blasphemous then why is it done in kanchi alone which was declared by the courts as being vk in nature. In few of the srirangam judgements you can see that the brits compared the dispute between vks and tks to that between catholics and protestants.
 > — SV
 
-See also [`koyil-oLHugu-bias`](../koyil-oLHugu-bias/) and [`tengalai-temple-records_en`](../../administration/tengalai-temple-records_en/).
+See also [`koyil-oLHugu-bias`](/purANam_vaiShNavam/sthala-purANam/shrI-ranga-kOyil-oLHugu/meta/koyil-oLHugu-bias/) and [`tengalai-temple-records_en`](../../administration/tengalai-temple-records_en/).
