@@ -22,7 +22,7 @@ title = "स्तुति-मुक्तक-सङ्ग्रहः"
 तं देवमेव वरदं शरणं गतोऽस्मि ॥१ ॥
 </details>
 
-<div class="js_include" url="/rAmAnujIyam/kAvyam/padyam/parAshara-bhaTTaH/tvam_me.md" unfilled newLevelForH1="5" includeTitle="false">   
+<div class="js_include" url="/rAmAnujIya-kAvyam/padyam/parAshara-bhaTTaH/tvam_me.md" unfilled newLevelForH1="5" includeTitle="false">   
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
