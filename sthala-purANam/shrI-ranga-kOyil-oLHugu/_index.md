@@ -13,4 +13,4 @@ Chronicle of the Śrīraṅgam temple (*Kōyil Oḻugu*):
 ### Other editions & studies (external archive.org links)
 
 - **1961 V. N. Hari Rao annotated English translation (Parts I & II, `xv + 214` pp., incl. unprinted Part II MSS pp. 180–204):** partial scan (through p. 55) at [`KoilOzhuguChroniclesoftheSriRangamTemple`](https://archive.org/details/KoilOzhuguChroniclesoftheSriRangamTemple) *(full 214-page scan still needed)*
-- **1967 V. N. Hari Rao, *The Srirangam Temple* (SVU):** [`in.ernet.dli.2015.220502`](https://archive.org/details/in.ernet.dli.2015.220502)
+- **1967 V. N. Hari Rao, *The Srirangam Temple* (SVU):** [`vn-hari-rao_srirangam-temple_1967_en`](/purANam_vaiShNavam/history/shrI-rangam/vn-hari-rao_srirangam-temple_1967_en/) ([archive.org `in.ernet.dli.2015.220502`](https://archive.org/details/in.ernet.dli.2015.220502))
